@@ -395,7 +395,9 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/402733-1668181612.jpg?lm=4711",
 			"rasgos": [
-				"centrador"
+				"centrador",
+				"llegada",
+				"pulmon"
 			],
 			"sofascore": 7.05,
 			"secundarias": []
@@ -721,7 +723,8 @@
 				"Extremo derecho"
 			],
 			"rasgos": [
-				"pulmon"
+				"pulmon",
+				"llegada"
 			]
 		},
 		{
@@ -863,7 +866,8 @@
 			"rasgos": [
 				"gambeta",
 				"liviano",
-				"flojo de arriba"
+				"flojo de arriba",
+				"goleador"
 			]
 		},
 		{

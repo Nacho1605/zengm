@@ -193,7 +193,10 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/538374-1708009770.JPG?lm=4711",
 			"secundarias": [],
-			"sofascore": 6.88
+			"sofascore": 6.88,
+			"rasgos": [
+				"aereo"
+			]
 		},
 		{
 			"n": "2",
@@ -288,7 +291,10 @@
 			"secundarias": [
 				"Interior izquierdo"
 			],
-			"sofascore": 6.87
+			"sofascore": 6.87,
+			"rasgos": [
+				"pulmon"
+			]
 		},
 		{
 			"n": "5",
@@ -484,7 +490,8 @@
 			],
 			"rasgos": [
 				"recuperador",
-				"lento"
+				"lento",
+				"tactico"
 			]
 		},
 		{
@@ -747,7 +754,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/974336-1720122452.png?lm=4711",
 			"rasgos": [
 				"gambeta",
-				"pelota parada"
+				"pelota parada",
+				"liviano"
 			],
 			"sofascore": 6.9,
 			"secundarias": [
@@ -788,6 +796,9 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Extremo izquierdo"
+			],
+			"rasgos": [
+				"goleador"
 			]
 		},
 		{

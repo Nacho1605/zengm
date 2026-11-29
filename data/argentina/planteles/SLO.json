@@ -268,7 +268,8 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/348273-1770650569.png?lm=4711",
 			"secundarias": [],
-			"sofascore": 6.81
+			"sofascore": 6.81,
+			"seleccion": "Bandera de Siria en Transfermarkt: argentino con ascendencia siria que se naturalizó para jugar en la Selección de Siria (proceso de 2023; dato del usuario, 29/11/2026)"
 		},
 		{
 			"n": "42",
@@ -331,7 +332,8 @@
 			},
 			"college": "Club Nacional de Football",
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/486210-1770562186.jpg?lm=4711",
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": ["aereo"]
 		},
 		{
 			"n": "35",
@@ -457,7 +459,8 @@
 			"secundarias": [
 				"Defensa central"
 			],
-			"sofascore": 6.79
+			"sofascore": 6.79,
+			"rasgos": ["pulmon"]
 		},
 		{
 			"n": "30",
@@ -549,7 +552,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/275614-1749583410.jpg?lm=4711",
 			"capitan": true,
 			"rasgos": [
-				"pulmon"
+				"pulmon",
+				"tactico"
 			],
 			"sofascore": 6.88,
 			"secundarias": [

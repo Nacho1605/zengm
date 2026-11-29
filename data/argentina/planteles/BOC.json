@@ -406,7 +406,7 @@
 			"secundarias": [
 				"Extremo izquierdo"
 			],
-			"rasgos": ["tactico"]
+			"rasgos": ["tactico", "centrador", "pulmon"]
 		},
 		{
 			"n": "27",
@@ -475,7 +475,8 @@
 			"secundarias": [
 				"Lateral izquierdo",
 				"Interior derecho"
-			]
+			],
+			"rasgos": ["llegada"]
 		},
 		{
 			"n": "24",
@@ -540,7 +541,8 @@
 			"sofascore": 6.94,
 			"secundarias": [
 				"Mediocentro"
-			]
+			],
+			"rasgos": ["liviano"]
 		},
 		{
 			"n": "25",
@@ -872,7 +874,7 @@
 			"college": "Club Deportes Tolima",
 			"ovr": 71,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/493000-1781278600.jpg?lm=4711",
-			"rasgos": ["veloz+"],
+			"rasgos": ["veloz+", "gambeta", "centrador"],
 			"sofascore": 7.18,
 			"secundarias": [
 				"Extremo derecho",
@@ -911,7 +913,8 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Extremo derecho"
-			]
+			],
+			"rasgos": ["liviano"]
 		},
 		{
 			"n": "19",

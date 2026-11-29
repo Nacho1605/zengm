@@ -147,7 +147,10 @@
 				"Lateral izquierdo",
 				"Lateral derecho"
 			],
-			"sofascore": 6.64
+			"sofascore": 6.64,
+			"rasgos": [
+				"faltero"
+			]
 		},
 		{
 			"n": "22",
@@ -211,7 +214,10 @@
 			"college": "Arsenal Fútbol Club",
 			"ovr": 53,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/283398-1771009796.JPG?lm=4711",
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"aereo"
+			]
 		},
 		{
 			"n": "6",
@@ -475,7 +481,10 @@
 				"Interior derecho",
 				"Extremo derecho"
 			],
-			"sofascore": 6.62
+			"sofascore": 6.62,
+			"rasgos": [
+				"pulmon"
+			]
 		},
 		{
 			"n": "16",
@@ -507,6 +516,9 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/697045-1771011330.JPG?lm=4711",
 			"secundarias": [
 				"Mediocentro"
+			],
+			"rasgos": [
+				"faltero"
 			]
 		},
 		{
@@ -611,7 +623,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/260652-1720462376.JPG?lm=4711",
 			"capitan": true,
 			"rasgos": [
-				"pulmon"
+				"pulmon",
+				"recuperador"
 			],
 			"secundarias": [
 				"Interior izquierdo",
@@ -874,6 +887,9 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/618986-1771011906.JPG?lm=4711",
 			"secundarias": [
 				"Extremo derecho"
+			],
+			"rasgos": [
+				"flojo de arriba"
 			]
 		},
 		{
@@ -909,7 +925,11 @@
 				"Interior izquierdo",
 				"Extremo izquierdo"
 			],
-			"sofascore": 6.55
+			"sofascore": 6.55,
+			"rasgos": [
+				"aereo",
+				"erratico"
+			]
 		},
 		{
 			"n": "21",
@@ -943,6 +963,9 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
+			],
+			"rasgos": [
+				"flojo de arriba"
 			]
 		},
 		{
@@ -974,7 +997,11 @@
 			"college": "Club Atlético Boca Juniors",
 			"ovr": 47,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/438926-1771012200.JPG?lm=4711",
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"erratico",
+				"faltero"
+			]
 		},
 		{
 			"n": "29",

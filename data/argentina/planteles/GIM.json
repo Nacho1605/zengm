@@ -394,7 +394,8 @@
 			"rasgos": [
 				"centrador",
 				"pulmon",
-				"llegada"
+				"llegada",
+				"faltero"
 			],
 			"secundarias": [
 				"Interior derecho",
@@ -495,7 +496,7 @@
 				"anio": 2025
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1123309-1770216831.jpg?lm=4711",
-			"rasgos": ["cerebro", "recuperador"],
+			"rasgos": ["cerebro", "recuperador", "llegada"],
 			"sofascore": 7.1,
 			"secundarias": [
 				"Mediocentro",
@@ -636,7 +637,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/149770-1739197474.jpg?lm=4711",
 			"secundarias": [
 				"Pivote"
-			]
+			],
+			"rasgos": ["faltero"]
 		},
 		{
 			"n": "8",
@@ -979,7 +981,8 @@
 			"secundarias": [
 				"Mediapunta"
 			],
-			"sofascore": 6.67
+			"sofascore": 6.67,
+			"rasgos": ["goleador"]
 		},
 		{
 			"n": "29",

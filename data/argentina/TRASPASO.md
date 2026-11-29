@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/11/2026. Última versión: **v2.30.1**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.1_futbol.json`, sha256
-`fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab`).
+Estado al 29/11/2026. Última versión: **v2.30.2**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.2_futbol.json`, sha256
+`d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,21 +16,24 @@ Estado al 29/11/2026. Última versión: **v2.30.1**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 29/11 (v2.30.1): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 29/11 (v2.30.2): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.1.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.2.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.29.2, v2.30 y v2.30.1); las otras 120 salieron de la
+  versiones (v2.30, v2.30.1 y v2.30.2); las otras 121 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
 
 **Lo que sigue:**
-1. **Atlético Tucumán (v2.30, segunda revisión en la v2.30.1):** esperar
-   las correcciones del usuario (dudas en la bitácora del 29/11: Ingolotti,
-   el peso de la Selección de Siria en Ham, Godoy y Laméndola, Ortiz). SAR y ALD cerrados. Fotos de SAR, ALD y
+1. **Atlético Tucumán cerrado** (v2.30 y v2.30.1; el usuario aceptó
+   Ingolotti 63, la lesión de Ortiz y Godoy 63/Laméndola 62). **Revisión
+   general de rasgos (v2.30.2):** esperar las correcciones del usuario (las
+   puede hacer en la escalera) y sus respuestas a las dudas de
+   `revision-rasgos-2026-11-29.md` (Merentiel, González Pírez, Laméndola y si
+   la Selección de Siria pesa en el OVR de Hesar, Elías, Abraham y Amor). SAR y ALD cerrados. Fotos de SAR, ALD y
    ATU pendientes (las pone en el juego).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
@@ -677,6 +680,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**29/11/2026 (v2.30.2): revisión general de rasgos.** Huella:
+`d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84`.
+
+- Respuestas del usuario sobre ATU: acepta Ingolotti 63, la lesión de Ortiz y
+  Godoy 63 / Laméndola 62.
+- Selección de Siria (dato del usuario): los jugadores con bandera siria son
+  argentinos con ascendencia que se naturalizaron en 2023 para jugar en la
+  Selección de Siria; Ibrahim Hesar, Ezequiel Ham y Jalil Elías jugaron la
+  Copa Asiática 2023. El fútbol argentino tiene muchos con ascendencia siria,
+  pero solo los que tienen la bandera pudieron naturalizarse. Anotado en
+  `seleccion` de Ham, Hesar, Elías, Abraham (BAN) y Amor (SLO); el OVR no se
+  tocó (pregunta abierta).
+- Revisión general de rasgos de los 28 planteles (pedido del usuario, con
+  libertad creativa): 146 rasgos nuevos en 134 jugadores, solo agregados
+  (ninguno de los del usuario se sacó). Criterio y lista completa, con el
+  porqué de cada uno, en `revision-rasgos-2026-11-29.md`. Por tipo: faltero
+  24, pulmón 18, aéreo 14, llegada 13, goleador 9 (Tarragona "goleador+"),
+  pase 9, liviano 8, centrador 7, reflejos 7, errático 7, gambeta 7, flojo de
+  arriba 6, táctico 6, sin aire 5, cerebro 2, veloz 2, potente 1,
+  recuperador 1. También en `rasgos-usuario.ts` (la lista y los planteles
+  coinciden en los 811 jugadores). Dudas: Merentiel y González Pírez (rasgos
+  que se anulan), Laméndola ("pulmón" con muchos cambios) y el peso de la
+  Selección de Siria.
+- Contra la v2.30.1: cambian solo los ratings de esos 134 jugadores (ningún
+  OVR); los otros 3338, iguales. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual. Sale de la carpeta la v2.29.2.
+
 **29/11/2026 (v2.30.1): segunda revisión de Atlético Tucumán.** Huella:
 `fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab`.
 

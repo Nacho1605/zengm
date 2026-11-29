@@ -51,7 +51,10 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/870032-1755785095.jpg?lm=4711",
 			"sofascore": 7.24,
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"reflejos"
+			]
 		},
 		{
 			"n": "1",
@@ -181,7 +184,10 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/66736-1583506940.jpg?lm=4711",
 			"secundarias": [],
-			"sofascore": 6.85
+			"sofascore": 6.85,
+			"rasgos": [
+				"tactico"
+			]
 		},
 		{
 			"n": "18",
@@ -246,7 +252,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/302139-1720645277.jpg?lm=4711",
 			"capitan": true,
 			"rasgos": [
-				"centrador"
+				"centrador",
+				"pulmon"
 			],
 			"sofascore": 6.94,
 			"secundarias": [
@@ -314,6 +321,9 @@
 			"sofascore": 6.9,
 			"secundarias": [
 				"Lateral izquierdo"
+			],
+			"rasgos": [
+				"pulmon"
 			]
 		},
 		{
@@ -531,7 +541,8 @@
 			"college": "Club Atlético Vélez Sarsfield",
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/135853-1694001401.png?lm=4711",
 			"rasgos": [
-				"larga distancia"
+				"larga distancia",
+				"pase"
 			],
 			"sofascore": 7.11,
 			"secundarias": [
@@ -663,7 +674,10 @@
 				"Mediocentro ofensivo",
 				"Extremo izquierdo"
 			],
-			"sofascore": 6.88
+			"sofascore": 6.88,
+			"rasgos": [
+				"centrador"
+			]
 		},
 		{
 			"n": "17",

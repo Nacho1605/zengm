@@ -68,7 +68,10 @@
 			"college": "Club Atlético River Plate",
 			"sofascore": 7.29,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1229028-1721743621.jpg?lm=4711",
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"reflejos"
+			]
 		},
 		{
 			"n": "21",
@@ -538,7 +541,11 @@
 			"secundarias": [
 				"Mediocentro"
 			],
-			"sofascore": 6.85
+			"sofascore": 6.85,
+			"rasgos": [
+				"pulmon",
+				"tactico"
+			]
 		},
 		{
 			"n": "10",
@@ -1058,7 +1065,10 @@
 			"college": "Rampla Juniors Fútbol Club",
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/454625-1710100418.jpg?lm=4711",
 			"secundarias": [],
-			"sofascore": 6.64
+			"sofascore": 6.64,
+			"rasgos": [
+				"potente"
+			]
 		},
 		{
 			"n": "99",

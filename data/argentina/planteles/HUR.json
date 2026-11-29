@@ -225,7 +225,8 @@
 			"college": "Comisión de Actividades Infantiles",
 			"sofascore": 6.93,
 			"rasgos": [
-				"recuperador"
+				"recuperador",
+				"faltero"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/610248-1755534929.jpg?lm=4711",
 			"secundarias": []
@@ -353,7 +354,9 @@
 				"anio": 2016
 			},
 			"rasgos": [
-				"tactico"
+				"tactico",
+				"llegada",
+				"pulmon"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/503348-1739896937.jpg?lm=4711",
 			"secundarias": [
@@ -600,6 +603,9 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Extremo derecho"
+			],
+			"rasgos": [
+				"sin aire"
 			]
 		},
 		{
@@ -781,7 +787,10 @@
 				"Mediocentro ofensivo",
 				"Extremo derecho"
 			],
-			"sofascore": 6.79
+			"sofascore": 6.79,
+			"rasgos": [
+				"gambeta"
+			]
 		},
 		{
 			"n": "17",
@@ -883,7 +892,8 @@
 			"rasgos": [
 				"aereo",
 				"potente",
-				"faltero"
+				"faltero",
+				"goleador"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/360412-1760543461.jpg?lm=4711",
 			"secundarias": [],
@@ -919,7 +929,8 @@
 			},
 			"college": "Club Deportivo Universidad Católica",
 			"rasgos": [
-				"habilidoso"
+				"habilidoso",
+				"veloz"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/737920-1771862665.jpg?lm=4711",
 			"secundarias": [

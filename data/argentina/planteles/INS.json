@@ -139,7 +139,7 @@
 			"college": "Club Atlético Rosario Central",
 			"sofascore": 6.98,
 			"capitan": true,
-			"rasgos": ["aereo"],
+			"rasgos": ["aereo", "faltero"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/376853-1771006860.png?lm=4711",
 			"secundarias": []
 		},
@@ -308,7 +308,7 @@
 				"anio": 2017
 			},
 			"sofascore": 6.95,
-			"rasgos": ["llegada"],
+			"rasgos": ["llegada", "pulmon"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/464365-1771006775.png?lm=4711",
 			"secundarias": [
 				"Interior izquierdo",

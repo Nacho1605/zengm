@@ -188,6 +188,9 @@
 			"secundarias": [
 				"Lateral izquierdo",
 				"Pivote"
+			],
+			"rasgos": [
+				"flojo de arriba"
 			]
 		},
 		{
@@ -325,7 +328,8 @@
 			},
 			"secundarias": [],
 			"rasgos": [
-				"aereo"
+				"aereo",
+				"pulmon"
 			],
 			"sofascore": 6.92,
 			"sofascoreSudamericana": 6.78
@@ -420,7 +424,10 @@
 				"Interior derecho",
 				"Extremo derecho"
 			],
-			"sofascore": 6.94
+			"sofascore": 6.94,
+			"rasgos": [
+				"liviano"
+			]
 		},
 		{
 			"n": "17",
@@ -560,7 +567,8 @@
 				"Interior izquierdo"
 			],
 			"rasgos": [
-				"cerebro"
+				"cerebro",
+				"pase"
 			],
 			"sofascore": 6.78
 		},
@@ -830,7 +838,8 @@
 			],
 			"rasgos": [
 				"gambeta",
-				"liviano"
+				"liviano",
+				"centrador"
 			],
 			"sofascore": 6.7
 		},

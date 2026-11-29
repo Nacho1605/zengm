@@ -152,6 +152,9 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/909736-1684336489.jpeg?lm=4711",
 			"secundarias": [
 				"Pivote"
+			],
+			"rasgos": [
+				"faltero"
 			]
 		},
 		{
@@ -297,6 +300,9 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1371519-1755109849.png?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo"
+			],
+			"rasgos": [
+				"llegada"
 			]
 		},
 		{
@@ -458,7 +464,8 @@
 				"Mediocentro"
 			],
 			"rasgos": [
-				"llegada"
+				"llegada",
+				"pase"
 			]
 		},
 		{
@@ -805,6 +812,9 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Delantero centro"
+			],
+			"rasgos": [
+				"gambeta"
 			]
 		},
 		{

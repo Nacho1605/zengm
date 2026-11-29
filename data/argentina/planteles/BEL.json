@@ -68,7 +68,8 @@
 			"college": "Club Atlético Peñarol",
 			"sofascore": 7.37,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/294843-1758833003.png?lm=4711",
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": ["reflejos"]
 		},
 		{
 			"n": "23",
@@ -525,7 +526,7 @@
 			},
 			"sofascore": 7.04,
 			"capitan": true,
-			"rasgos": ["gambeta"],
+			"rasgos": ["gambeta", "pase"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/230030-1758831350.png?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo",
@@ -808,7 +809,7 @@
 					"nombre": "Brian Fernández"
 				}
 			],
-			"rasgos": ["goleador"],
+			"rasgos": ["goleador", "flojo de arriba"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/333921-1758832545.png?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo"
@@ -844,7 +845,7 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/334586-1758831368.png?lm=4711",
 			"secundarias": [],
-			"rasgos": ["goleador", "morfon"],
+			"rasgos": ["goleador", "morfon", "aereo"],
 			"sofascore": 6.47
 		},
 		{

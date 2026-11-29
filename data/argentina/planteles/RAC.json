@@ -140,6 +140,9 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/839029-1724348267.png?lm=4711",
 			"secundarias": [
 				"Pivote"
+			],
+			"rasgos": [
+				"faltero"
 			]
 		},
 		{
@@ -362,6 +365,9 @@
 			"sofascore": 6.83,
 			"secundarias": [
 				"Interior derecho"
+			],
+			"rasgos": [
+				"pulmon"
 			]
 		},
 		{
@@ -710,6 +716,9 @@
 			"secundarias": [
 				"Interior derecho",
 				"Interior izquierdo"
+			],
+			"rasgos": [
+				"faltero"
 			]
 		},
 		{

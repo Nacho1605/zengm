@@ -93,8 +93,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (120 fuera de la carpeta
-desde la v2.30.1), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (121 fuera de la carpeta
+desde la v2.30.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -133,7 +133,9 @@ v2.14.1 → v2.14.2).
   patadura, liviano y flojo de arriba valen para los dos). Con "+" (ej. `gambeta+`) el efecto
   es 1,5 veces. Dan forma; el OVR no cambia. Efectos en `ratings-futbol.ts`;
   la lista del usuario, en `tools/argentina/rasgos-usuario.ts`. Pedirlos con
-  cada equipo nuevo. A un jugador con ratings a mano, `aplicar-listas.ts` le
+  cada equipo nuevo. Revisión general de los 28 planteles el 29/11 (v2.30.2,
+  libertad creativa del usuario): 146 rasgos nuevos en 134 jugadores, solo
+  agregados (`revision-rasgos-2026-11-29.md`). A un jugador con ratings a mano, `aplicar-listas.ts` le
   suma el corrimiento del rasgo (el usuario prefiere la consistencia).
 - OVR: valor a mano en el plantel (`ovr`), escala amplia, top sin repetir
   (Paredes 80, Di María 78, Montiel 76, Almada 74, Correa 73; +1 a los tres

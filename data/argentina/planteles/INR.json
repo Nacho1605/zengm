@@ -145,7 +145,8 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1190390-1781278682.jpg?lm=4711",
 			"rasgos": [
-				"recuperador"
+				"recuperador",
+				"aereo"
 			],
 			"secundarias": [],
 			"sofascore": 6.82
@@ -184,6 +185,9 @@
 			"secundarias": [
 				"Lateral derecho",
 				"Interior derecho"
+			],
+			"rasgos": [
+				"aereo"
 			]
 		},
 		{
@@ -323,7 +327,11 @@
 				"Lateral derecho",
 				"Interior izquierdo"
 			],
-			"sofascore": 6.86
+			"sofascore": 6.86,
+			"rasgos": [
+				"centrador",
+				"pulmon"
+			]
 		},
 		{
 			"n": "14",
@@ -358,6 +366,9 @@
 			"secundarias": [
 				"Lateral izquierdo",
 				"Interior derecho"
+			],
+			"rasgos": [
+				"liviano"
 			]
 		},
 		{
@@ -426,6 +437,9 @@
 			"secundarias": [
 				"Lateral izquierdo",
 				"Interior derecho"
+			],
+			"rasgos": [
+				"sin aire"
 			]
 		},
 		{
@@ -601,7 +615,10 @@
 			"secundarias": [
 				"Pivote"
 			],
-			"sofascore": 6.85
+			"sofascore": 6.85,
+			"rasgos": [
+				"tactico"
+			]
 		},
 		{
 			"n": "10",
@@ -634,7 +651,8 @@
 			"college": "Quilmes Atlético Club",
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/707153-1781282905.jpg?lm=4711",
 			"rasgos": [
-				"gambeta"
+				"gambeta",
+				"pase"
 			],
 			"secundarias": [
 				"Interior derecho",

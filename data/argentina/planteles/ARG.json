@@ -266,7 +266,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/749016-1621169548.jpg?lm=4711",
 			"secundarias": [
 				"Lateral derecho"
-			]
+			],
+			"rasgos": ["flojo de arriba"]
 		},
 		{
 			"n": "4",
@@ -362,7 +363,8 @@
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/613708-1720122570.png?lm=4711",
 			"sofascore": 6.96,
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": ["llegada"]
 		},
 		{
 			"n": "30",
@@ -665,7 +667,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/332250-1720123236.png?lm=4711",
 			"capitan": true,
 			"rasgos": [
-				"pulmon"
+				"pulmon",
+				"cerebro"
 			],
 			"sofascore": 6.97,
 			"secundarias": [

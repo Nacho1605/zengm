@@ -161,7 +161,10 @@
 			"secundarias": [
 				"Lateral izquierdo"
 			],
-			"sofascore": 6.63
+			"sofascore": 6.63,
+			"rasgos": [
+				"tactico"
+			]
 		},
 		{
 			"n": "20",
@@ -713,7 +716,10 @@
 				"Lateral derecho",
 				"Extremo derecho"
 			],
-			"sofascore": 6.71
+			"sofascore": 6.71,
+			"rasgos": [
+				"faltero"
+			]
 		},
 		{
 			"n": "21",
@@ -914,7 +920,8 @@
 				"Mediapunta"
 			],
 			"rasgos": [
-				"liviano"
+				"liviano",
+				"faltero"
 			]
 		},
 		{
@@ -948,7 +955,8 @@
 			"college": "Club Deportivo Capiatá",
 			"secundarias": [],
 			"rasgos": [
-				"aereo"
+				"aereo",
+				"goleador"
 			],
 			"sofascore": 6.71
 		},

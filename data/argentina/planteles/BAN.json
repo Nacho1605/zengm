@@ -142,7 +142,8 @@
 				"Lateral izquierdo"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/941511-1771515778.jpg?lm=4711",
-			"sofascore": 6.64
+			"sofascore": 6.64,
+			"rasgos": ["faltero"]
 		},
 		{
 			"n": "37",
@@ -309,7 +310,9 @@
 				"Interior izquierdo"
 			],
 			"sofascore": 6.91,
-			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/985269-1755785976.jpg?lm=4711"
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/985269-1755785976.jpg?lm=4711",
+			"rasgos": ["pulmon"],
+			"seleccion": "Bandera de Siria en Transfermarkt: argentino con ascendencia siria que se naturalizó para jugar en la Selección de Siria (proceso de 2023; dato del usuario, 29/11/2026)"
 		},
 		{
 			"n": "19",
@@ -574,7 +577,8 @@
 				"Mediocentro"
 			],
 			"sofascore": 6.84,
-			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/654813-1755787943.jpg?lm=4711"
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/654813-1755787943.jpg?lm=4711",
+			"rasgos": ["pulmon"]
 		},
 		{
 			"n": "20",
@@ -678,7 +682,7 @@
 				"Interior izquierdo",
 				"Extremo izquierdo"
 			],
-			"rasgos": ["larga distancia"],
+			"rasgos": ["larga distancia", "llegada"],
 			"sofascore": 6.87,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1232512-1771518003.jpg?lm=4711"
 		},
@@ -807,7 +811,7 @@
 			"secundarias": [
 				"Interior izquierdo"
 			],
-			"rasgos": ["sin aire"],
+			"rasgos": ["sin aire", "gambeta"],
 			"sofascore": 6.84,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/983867-1771517705.jpg?lm=4711"
 		},

@@ -176,7 +176,8 @@
 			"ovr": 69,
 			"rasgos": [
 				"aereo",
-				"recuperador"
+				"recuperador",
+				"faltero"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/993645-1739282030.jpg?lm=4711",
 			"sofascore": 7.25,
@@ -212,7 +213,10 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/959208-1739827145.jpg?lm=4711",
 			"capitanias": 3,
 			"sofascore": 7.08,
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"faltero"
+			]
 		},
 		{
 			"n": "14",
@@ -243,7 +247,8 @@
 			"ovr": 67,
 			"rasgos": [
 				"tactico",
-				"desordenado"
+				"desordenado",
+				"faltero"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/113130-1644878036.png?lm=4711",
 			"capitanias": 1,
@@ -553,7 +558,8 @@
 			"secundarias": [
 				"Mediocentro",
 				"Interior derecho"
-			]
+			],
+			"seleccion": "Jugó para la Selección de Siria, también en la Copa Asiática 2023 (dato del usuario, 29/11/2026): argentino con ascendencia siria, naturalizado en el proceso de 2023"
 		},
 		{
 			"n": "8",
@@ -628,7 +634,8 @@
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/487346-1718721777.jpg?lm=4711",
 			"rasgos": [
-				"pulmon"
+				"pulmon",
+				"faltero"
 			],
 			"sofascore": 7.09,
 			"secundarias": [
@@ -669,7 +676,8 @@
 				"Extremo izquierdo"
 			],
 			"rasgos": [
-				"llegada"
+				"llegada",
+				"sin aire"
 			]
 		},
 		{
@@ -948,6 +956,10 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Mediapunta"
+			],
+			"rasgos": [
+				"gambeta",
+				"liviano"
 			]
 		},
 		{
@@ -981,6 +993,9 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Extremo izquierdo"
+			],
+			"rasgos": [
+				"goleador"
 			]
 		},
 		{

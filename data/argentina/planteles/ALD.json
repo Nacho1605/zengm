@@ -85,7 +85,10 @@
 				"club": "BEL",
 				"anio": 2017
 			},
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"reflejos"
+			]
 		},
 		{
 			"n": "23",
@@ -215,7 +218,10 @@
 				"club": "ARS",
 				"anio": 2023
 			},
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": [
+				"aereo"
+			]
 		},
 		{
 			"n": "28",
@@ -646,7 +652,10 @@
 				"Lateral derecho",
 				"Pivote"
 			],
-			"saleEnEnero": true
+			"saleEnEnero": true,
+			"rasgos": [
+				"faltero"
+			]
 		},
 		{
 			"n": "8",
@@ -786,7 +795,8 @@
 			],
 			"rasgos": [
 				"habilidoso",
-				"sin aire"
+				"sin aire",
+				"pase"
 			]
 		},
 		{
@@ -858,7 +868,10 @@
 				"Mediocentro ofensivo",
 				"Extremo derecho"
 			],
-			"sofascore": 6.92
+			"sofascore": 6.92,
+			"rasgos": [
+				"cerebro"
+			]
 		},
 		{
 			"n": "11",
@@ -891,7 +904,10 @@
 			"secundarias": [
 				"Delantero centro"
 			],
-			"sofascore": 6.72
+			"sofascore": 6.72,
+			"rasgos": [
+				"erratico"
+			]
 		},
 		{
 			"n": "24",
@@ -956,6 +972,9 @@
 			"secundarias": [
 				"Interior derecho",
 				"Delantero centro"
+			],
+			"rasgos": [
+				"centrador"
 			]
 		},
 		{
@@ -1024,7 +1043,8 @@
 			],
 			"rasgos": [
 				"aereo",
-				"potente"
+				"potente",
+				"goleador"
 			],
 			"saleEnEnero": true
 		},

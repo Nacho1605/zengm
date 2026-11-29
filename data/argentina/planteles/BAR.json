@@ -79,7 +79,8 @@
 			},
 			"sofascore": 7.41,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/508135-1723469706.JPG?lm=4711",
-			"secundarias": []
+			"secundarias": [],
+			"rasgos": ["reflejos"]
 		},
 		{
 			"n": "1",
@@ -378,7 +379,8 @@
 			"college": "Club Atlético Aldosivi",
 			"rasgos": [
 				"larga distancia",
-				"llegada"
+				"llegada",
+				"pulmon"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/721235-1692106274.JPG?lm=4711",
 			"secundarias": [
@@ -450,7 +452,8 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/107282-1637535257.JPG?lm=4711",
 			"secundarias": [
 				"Interior derecho"
-			]
+			],
+			"rasgos": ["sin aire"]
 		},
 		{
 			"n": "13",
@@ -720,7 +723,8 @@
 			"college": "Club Atlético San Lorenzo de Almagro",
 			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/150422",
 			"secundarias": [],
-			"sofascore": 6.8
+			"sofascore": 6.8,
+			"rasgos": ["pase"]
 		},
 		{
 			"n": "33",
@@ -996,7 +1000,7 @@
 				"anio": 2017
 			},
 			"college": "Club Estudiantes de La Plata",
-			"rasgos": ["aereo", "potente"],
+			"rasgos": ["aereo", "potente", "erratico", "faltero"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/538880-1715627909.JPG?lm=4711",
 			"parientes": [
 				{
@@ -1070,7 +1074,8 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"rasgos": ["erratico"]
 		},
 		{
 			"n": "34",

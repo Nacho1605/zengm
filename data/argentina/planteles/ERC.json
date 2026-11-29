@@ -212,7 +212,8 @@
 			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/69701",
 			"secundarias": [
 				"Lateral derecho"
-			]
+			],
+			"rasgos": ["faltero"]
 		},
 		{
 			"n": "31",
@@ -278,7 +279,7 @@
 			},
 			"sofascore": 6.84,
 			"capitan": true,
-			"rasgos": ["aereo"],
+			"rasgos": ["aereo", "faltero"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/844242-1639162999.JPG?lm=4711",
 			"secundarias": []
 		},
@@ -578,7 +579,7 @@
 				"anio": 2021
 			},
 			"sofascore": 6.89,
-			"rasgos": ["recuperador"],
+			"rasgos": ["recuperador", "pase"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/836253-1706803594.JPG?lm=4711",
 			"secundarias": [
 				"Mediocentro"
@@ -728,7 +729,8 @@
 				"Mediocentro",
 				"Interior izquierdo"
 			],
-			"sofascore": 6.53
+			"sofascore": 6.53,
+			"rasgos": ["pulmon"]
 		},
 		{
 			"n": "40",
@@ -830,7 +832,8 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Delantero centro"
-			]
+			],
+			"seleccion": "Jugó para la Selección de Siria, también en la Copa Asiática 2023 (dato del usuario, 29/11/2026): argentino con ascendencia siria, naturalizado en el proceso de 2023"
 		},
 		{
 			"n": "99",
@@ -964,7 +967,8 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"rasgos": ["erratico"]
 		},
 		{
 			"n": "7",

@@ -63,7 +63,10 @@
 			},
 			"secundarias": [],
 			"sofascore": 7.22,
-			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/592427-1771031291.jpg?lm=4711"
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/592427-1771031291.jpg?lm=4711",
+			"rasgos": [
+				"reflejos"
+			]
 		},
 		{
 			"n": "36",
@@ -404,7 +407,8 @@
 				"Extremo derecho"
 			],
 			"rasgos": [
-				"desordenado"
+				"desordenado",
+				"llegada"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/841207-1770651665.png?lm=4711"
 		},
@@ -544,7 +548,10 @@
 				"Pivote"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1253317-1770651137.jpg?lm=4711",
-			"sofascore": 6.83
+			"sofascore": 6.83,
+			"rasgos": [
+				"faltero"
+			]
 		},
 		{
 			"n": "8",
@@ -825,7 +832,8 @@
 				"Delantero centro"
 			],
 			"rasgos": [
-				"gambeta"
+				"gambeta",
+				"centrador"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/581321-1770653614.png?lm=4711",
 			"sofascore": 6.79

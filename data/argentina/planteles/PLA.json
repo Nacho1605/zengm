@@ -270,7 +270,10 @@
 			},
 			"college": "Club Atlético Boca Juniors",
 			"secundarias": [],
-			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1197773-1771032748.jpg?lm=4711"
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1197773-1771032748.jpg?lm=4711",
+			"rasgos": [
+				"aereo"
+			]
 		},
 		{
 			"n": "42",
@@ -371,7 +374,10 @@
 			"college": "Club Atlético San Lorenzo de Almagro",
 			"secundarias": [],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/984072-1771029333.jpg?lm=4711",
-			"sofascore": 6.85
+			"sofascore": 6.85,
+			"rasgos": [
+				"pulmon"
+			]
 		},
 		{
 			"n": "38",
@@ -854,7 +860,8 @@
 			"college": "Club Atlético Platense",
 			"rasgos": [
 				"habilidoso",
-				"liviano"
+				"liviano",
+				"gambeta"
 			],
 			"secundarias": [
 				"Mediocentro ofensivo",
@@ -968,7 +975,10 @@
 				"Delantero centro"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/991849-1771033112.jpg?lm=4711",
-			"sofascore": 6.71
+			"sofascore": 6.71,
+			"rasgos": [
+				"llegada"
+			]
 		},
 		{
 			"n": "33",
@@ -1150,7 +1160,10 @@
 			},
 			"college": "Club Atlético Belgrano",
 			"secundarias": [],
-			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/660338-1771033257.jpg?lm=4711"
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/660338-1771033257.jpg?lm=4711",
+			"rasgos": [
+				"erratico"
+			]
 		},
 		{
 			"n": "21",

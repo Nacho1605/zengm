@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.29.2, v2.30 y v2.30.1): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.30, v2.30.1 y v2.30.2): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -146,6 +146,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.28.1 | 2026-11-28 | `2b9e3bf028cb5bc85ac58a4e2caed93c0ca5c622a96bfe46098f96af263a2476` | `b78b2e578` | segunda revisión de OVR de Sarmiento (9 cambios) | no |
 | v2.29 | 2026-11-28 | `14d412fe74e43a966be1034a903952a15949b332ddb900c1abcd2d257286ba72` | `d1fe521d8` | Aldosivi (32 jugadores), Arboleda 44 y revisión hacia atrás de Rolón y R. Márquez | no |
 | v2.29.1 | 2026-11-28 | `e2ec23576031b71aed1db43b0da78816bebe0123e9f262233875d6af6f1de5ee` | `1515ca2ed` | segunda revisión de OVR de Aldosivi (3 cambios) y los que se van en enero | no |
-| v2.29.2 | 2026-11-28 | `77d2f21ca4eedcd10f7e35dd870d75016fbcb2fbdc30531761fcf0d86133fdf7` | `a5770caf8` | respuestas del usuario: Werner 48, Pombo 58, "faltero" a Martín García | sí |
+| v2.29.2 | 2026-11-28 | `77d2f21ca4eedcd10f7e35dd870d75016fbcb2fbdc30531761fcf0d86133fdf7` | `a5770caf8` | respuestas del usuario: Werner 48, Pombo 58, "faltero" a Martín García | no |
 | v2.30 | 2026-11-29 | `a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36` | `3de4d8b3b` | Atlético Tucumán (31 jugadores); Paredes 80 y "sin aire+", Lázaro 62 y "veloz", "achique" a Beltrán | sí |
 | v2.30.1 | 2026-11-29 | `fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab` | `8648d1367` | segunda revisión de OVR de Atlético Tucumán (4 cambios) | sí |
+| v2.30.2 | 2026-11-29 | `d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84` | (commit de la v2.30.2) | revisión general de rasgos (146 nuevos en 134 jugadores) y la Selección de Siria | sí |

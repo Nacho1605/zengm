@@ -83,7 +83,8 @@
 			},
 			"secundarias": [],
 			"rasgos": [
-				"patadura"
+				"patadura",
+				"reflejos"
 			],
 			"sofascore": 6.72
 		},
@@ -539,7 +540,8 @@
 				"Mediocentro"
 			],
 			"rasgos": [
-				"recuperador"
+				"recuperador",
+				"faltero"
 			]
 		},
 		{
@@ -651,7 +653,7 @@
 			"rasgos": [
 				"flojo de arriba"
 			],
-			"seleccion": "Jugó para la Selección de Siria (dato del usuario, 29/11/2026): es oficialmente sirio"
+			"seleccion": "Jugó para la Selección de Siria, también en la Copa Asiática 2023 (dato del usuario, 29/11/2026): argentino con ascendencia siria, naturalizado en el proceso de 2023"
 		},
 		{
 			"n": "37",
@@ -711,7 +713,8 @@
 			],
 			"rasgos": [
 				"sin aire",
-				"liviano"
+				"liviano",
+				"llegada"
 			],
 			"sofascore": 6.6,
 			"capitan": true
@@ -927,6 +930,9 @@
 			"college": "Club Atlético Vélez Sarsfield",
 			"secundarias": [
 				"Extremo izquierdo"
+			],
+			"rasgos": [
+				"liviano"
 			]
 		},
 		{
