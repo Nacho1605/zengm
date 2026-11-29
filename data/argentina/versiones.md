@@ -148,4 +148,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.29.1 | 2026-11-28 | `e2ec23576031b71aed1db43b0da78816bebe0123e9f262233875d6af6f1de5ee` | `1515ca2ed` | segunda revisión de OVR de Aldosivi (3 cambios) y los que se van en enero | no |
 | v2.29.2 | 2026-11-28 | `77d2f21ca4eedcd10f7e35dd870d75016fbcb2fbdc30531761fcf0d86133fdf7` | `a5770caf8` | respuestas del usuario: Werner 48, Pombo 58, "faltero" a Martín García | sí |
 | v2.30 | 2026-11-29 | `a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36` | `3de4d8b3b` | Atlético Tucumán (31 jugadores); Paredes 80 y "sin aire+", Lázaro 62 y "veloz", "achique" a Beltrán | sí |
-| v2.30.1 | 2026-11-29 | `fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab` | (commit de la v2.30.1) | segunda revisión de OVR de Atlético Tucumán (4 cambios) | sí |
+| v2.30.1 | 2026-11-29 | `fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab` | `8648d1367` | segunda revisión de OVR de Atlético Tucumán (4 cambios) | sí |
