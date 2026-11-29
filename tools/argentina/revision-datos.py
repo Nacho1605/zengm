@@ -13,7 +13,7 @@ for p in liga["players"]:
 sal = json.load(open(R+"salidas-2026.json", encoding="utf8"))["jugadores"]
 tab = json.load(open(R+"tablas-2026.json", encoding="utf8"))
 anual = {r["equipo"]: r for r in tab["anual"]}
-COPA = {"BOC":3,"EST":3,"PLA":2.5,"INR":1.5,"ROS":1.2,"BEL":1,"LAN":0.8,"RIV":0.8,"TIG":0.7,"BAN":0.6,"RAC":0.5,"RIE":0.5,"ARG":0.3,"SLO":0.3,"BAR":0.3,"GIM":0.2,"IND":0.2,"INS":0.2,"VEL":0.2}
+COPA = {"BOC":3,"EST":3,"PLA":2.5,"INR":1.5,"ROS":1.2,"BEL":1,"LAN":0.8,"RIV":0.8,"TIG":0.7,"BAN":0.6,"RAC":0.5,"RIE":0.5,"ARG":0.3,"SLO":0.3,"BAR":0.3,"GIM":0.2,"IND":0.2,"INS":0.2,"VEL":0.2,"ATU":0.6,"ALD":0.2}
 G = {"C":"ARQ","FC":"CEN","PF":"CEN","GF":"LAT","G":"MED","SG":"MED","PG":"OFE","SF":"OFE","F":"DEL"}
 # valores fijados por el usuario: listas de la escalera + decisiones anotadas
 fijos = set()
@@ -24,7 +24,13 @@ for f in os.listdir(R+"escalera/listas"):
 MANUAL = [("BOC","Santiago Ascacíbar"),("BOC","Miguel Merentiel"),("BOC","Lautaro Blanco"),("BOC","Leandro Lozano"),("RAC","Adrián Martínez"),
  ("SLO","Facundo Farías"),("IND","Ezequiel Ávila"),("TAL","Franco Fattori"),("IND","Santiago Mele"),("RAC","Valentín Carboni"),("VEL","Facundo Sanguinetti"),
  ("RAC","Facundo Cambeses"),("UNI","Cristian Tarragona"),("RIV","Sebastián Driussi"),("PLA","Juan Carlos Gauto"),("PLA","Bautista Merlini"),("PLA","Franco Zapiola"),
- ("BOC","Sebastián Villa"),("INR","Matías Fernández"),("BEL","Thiago Cardozo"),("INR","Sheyko Studer"),("INR","Álex Arce")]
+ ("BOC","Sebastián Villa"),("INR","Matías Fernández"),("BEL","Thiago Cardozo"),("INR","Sheyko Studer"),("INR","Álex Arce"),
+ # OVR que el usuario cambió en el juego (v2.27.7), juveniles que sostuvo (v2.27.5), propuestas denegadas y el top
+ ("DYJ","Valentín Loza"),("DYJ","Tiziano Perrotta"),("GIM","Nicolás Barros Schelotto"),("NOB","Facundo Guch"),("RIV","Tobías Andrada"),
+ ("ROS","Ignacio Ovando"),("TAL","Giovanni Baroni"),("TIG","Alan Barrionuevo"),("TIG","Gonzalo Martínez"),("TIG","Santiago López"),
+ ("TIG","Jerónimo Dómina"),("VEL","Luca Feler"),("BOC","Leonel Flores"),("BOC","Tomás Aranda"),("BOC","Facundo Herrera"),
+ ("EST","Edwuin Cetré"),("IND","Rodrigo Rey"),("ARG","Hernán López Muñoz"),("RIE","Braian Sánchez"),("ALD","Joaquín Pombo"),
+ ("BOC","Leandro Paredes"),("ROS","Ángel Di María"),("RIV","Gonzalo Montiel"),("RIV","Thiago Almada"),("RIV","Ángel Correa")]
 for e,n in MANUAL: fijos.add((e, norm(n)))
 out = []
 for f in sorted(os.listdir(R+"planteles")):

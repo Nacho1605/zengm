@@ -93,8 +93,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (121 fuera de la carpeta
-desde la v2.30.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (122 fuera de la carpeta
+desde la v2.30.3), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -238,7 +238,12 @@ v2.14.1 → v2.14.2).
   - Los valores que fijó el usuario se proponen aparte antes de cambiarlos.
     Los jugadores con `ratings` a mano SÍ se pueden cambiar (OVR o forma),
     justificando el cambio (el usuario, 23/11): `ajustar-ovr.ts` los mueve
-    parejo y conserva su forma.
+    parejo y conserva su forma. Las revisiones los reconocen por las listas
+    de la escalera y por `MANUAL` en `revision-datos.py`: sumar ahí los que
+    fije en el juego o en una decisión. Revisión general de OVR de los 28
+    (29/11, v2.30.3): `revision-ovr-2026-11-29.md`. `ajustar-ovr.ts`
+    reescribe el formato de los planteles con listas en una línea: en esos,
+    cambiar solo la línea del `ovr` (revisar `git diff`).
   - Mostrarlos en cuadros (N.º, jugador, OVR, por qué), uno por sección:
     Arqueros, Centrales, Laterales, Mediocampistas, Ofensivos y Delanteros.
 - Draft = club y año en que fue promovido al primer equipo (el usuario lo anota

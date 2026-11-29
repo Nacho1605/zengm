@@ -247,7 +247,6 @@
 			"ovr": 67,
 			"rasgos": [
 				"tactico",
-				"desordenado",
 				"faltero"
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/113130-1644878036.png?lm=4711",
@@ -553,7 +552,7 @@
 				"club": "NOB",
 				"anio": 2015
 			},
-			"ovr": 60,
+			"ovr": 61,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/376859-1650231253.JPG?lm=4711",
 			"secundarias": [
 				"Mediocentro",
@@ -993,9 +992,6 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Extremo izquierdo"
-			],
-			"rasgos": [
-				"goleador"
 			]
 		},
 		{

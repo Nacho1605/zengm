@@ -874,7 +874,7 @@
 			"college": "Club Deportes Tolima",
 			"ovr": 71,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/493000-1781278600.jpg?lm=4711",
-			"rasgos": ["veloz+", "gambeta", "centrador"],
+			"rasgos": ["veloz+", "centrador"],
 			"sofascore": 7.18,
 			"secundarias": [
 				"Extremo derecho",
@@ -1019,7 +1019,7 @@
 			"college": "Club Atlético Peñarol",
 			"ovr": 71,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/481367-1739899560.jpg?lm=4711",
-			"rasgos": ["goleador", "erratico"],
+			"rasgos": ["goleador"],
 			"secundarias": [
 				"Extremo derecho"
 			],

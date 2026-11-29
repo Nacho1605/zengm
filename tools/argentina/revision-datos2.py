@@ -15,7 +15,7 @@ tab = json.load(open(R+"tablas-2026.json", encoding="utf8"))
 anual = {r["equipo"]: r for r in tab["anual"]}
 res = {}
 for r in tab.get("reserva", []) if isinstance(tab.get("reserva"), list) else []: pass
-COPA = {"BOC":3,"EST":3,"PLA":2.5,"INR":1.5,"ROS":1.2,"BEL":1,"LAN":0.8,"RIV":0.8,"TIG":0.7,"BAN":0.6,"RAC":0.5,"RIE":0.5,"ARG":0.3,"SLO":0.3,"BAR":0.3,"GIM":0.2,"IND":0.2,"INS":0.2,"VEL":0.2}
+COPA = {"BOC":3,"EST":3,"PLA":2.5,"INR":1.5,"ROS":1.2,"BEL":1,"LAN":0.8,"RIV":0.8,"TIG":0.7,"BAN":0.6,"RAC":0.5,"RIE":0.5,"ARG":0.3,"SLO":0.3,"BAR":0.3,"GIM":0.2,"IND":0.2,"INS":0.2,"VEL":0.2,"ATU":0.6,"ALD":0.2}
 G = {"C":"ARQ","FC":"CEN","PF":"CEN","GF":"LAT","G":"MED","SG":"MED","PG":"OFE","SF":"OFE","F":"DEL"}
 fijos = set()
 for f in os.listdir(R+"escalera/listas"):

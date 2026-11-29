@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/11/2026. Última versión: **v2.30.2**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.2_futbol.json`, sha256
-`d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84`).
+Estado al 29/11/2026. Última versión: **v2.30.3**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.3_futbol.json`, sha256
+`fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,25 +16,29 @@ Estado al 29/11/2026. Última versión: **v2.30.2**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 29/11 (v2.30.2): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 29/11 (v2.30.3): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.2.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.3.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30, v2.30.1 y v2.30.2); las otras 121 salieron de la
+  versiones (v2.30.1, v2.30.2 y v2.30.3); las otras 122 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
 
 **Lo que sigue:**
-1. **Atlético Tucumán cerrado** (v2.30 y v2.30.1; el usuario aceptó
-   Ingolotti 63, la lesión de Ortiz y Godoy 63/Laméndola 62). **Revisión
-   general de rasgos (v2.30.2):** esperar las correcciones del usuario (las
-   puede hacer en la escalera) y sus respuestas a las dudas de
-   `revision-rasgos-2026-11-29.md` (Merentiel, González Pírez, Laméndola y si
-   la Selección de Siria pesa en el OVR de Hesar, Elías, Abraham y Amor). SAR y ALD cerrados. Fotos de SAR, ALD y
-   ATU pendientes (las pone en el juego).
+1. **Revisión general de OVR (v2.30.3):** esperar las respuestas del
+   usuario a `revision-ovr-2026-11-29.md`: propuestas Barrionuevo 64 → 66,
+   Baroni 41 → 43 y Ham 52 → 53 (Selección de Siria, como Hesar y Elías);
+   dudas sobre los montones (19 valores con más de 20 jugadores), los equipos
+   arriba del modelo (RAC, HUR, EST) y los arqueros que jugaron todo. Puede
+   corregir los 8 cambios en la escalera. La revisión de rasgos quedó cerrada
+   con su lista del 29/11 (Merentiel sin "errático", González Pírez sin
+   "desordenado", Laméndola sin "pulmón"; Siria: +1 a Hesar y Elías, que
+   jugaron la Copa Asiática; a Abraham y Amor, solo con la bandera, no los tocó).
+   SAR, ALD y ATU cerrados. Fotos de SAR, ALD y ATU pendientes (las pone en
+   el juego).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
    2026, debut e inferiores, los que siguen en reserva, lesiones, parientes,
@@ -680,6 +684,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**29/11/2026 (v2.30.3): listas de la escalera y revisión general de OVR.**
+Huella: `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754`.
+
+- Listas del usuario (`escalera/listas/2026-11-29.txt`): Hesar 52 → 53 y
+  Elías 60 → 61 (Selección de Siria); rasgos de 12 jugadores (Vombergar
+  "potente+" y "patadura" en lugar de "potente" y "goleador"; Meza "cerebro"
+  en lugar de "goleador"; Tarragona "goleador" en lugar de "goleador+"; sin
+  "goleador" Driussi, Di María, F. Pérez y M. Torres; sin "gambeta" Villa;
+  sin "errático" Merentiel; sin "desordenado" González Pírez; sin "pulmón"
+  Laméndola; sin "potente" Cóccaro). También en `rasgos-usuario.ts`: la
+  lista da exactamente los planteles (835 jugadores, 0 diferencias).
+- Revisión general de OVR de los 28 planteles (pedido del usuario): 8
+  cambios, todos con un par concreto (`revision-ovr-2026-11-29.md`):
+  - Amor 57 → 59 y Tripichio 64 → 65 (SLO).
+  - Villalba 61 → 62 (INR).
+  - Randazzo 53 → 55, Goitía 52 → 54, Benegas 47 → 49 y Gallo 43 → 46 (RIE):
+    Riestra seguía siendo el equipo más abajo del modelo desde el cambio de
+    escala; pasa de −1,4 a −1,1.
+  - Antonini 48 → 50 (ERC).
+- Propuestas sin aplicar: Barrionuevo 66, Baroni 43, Ham 53. Dudas: montones,
+  equipos arriba del modelo, arqueros.
+- Herramientas:
+  - `revision-datos.py` y `revision-datos2.py`: peso de la copa para ATU
+    (semis de Copa Argentina, 0,6, como BAN) y ALD (octavos, 0,2).
+  - `MANUAL` de `revision-datos.py`: 25 valores del usuario más (cambios en
+    el juego de la v2.27.7, juveniles que sostuvo, propuestas denegadas, top
+    5 y Pombo); 94 marcados.
+  - `ajustar-ovr.ts` reformateaba ERC, SLO, INR y RIE (listas en una línea):
+    se cambió solo la línea del `ovr`.
+- Contra la v2.30.2: cambian los 10 OVR (con sus ratings y sueldo), la forma
+  de los 12 jugadores con rasgos nuevos y el orden en el plantel de algunos
+  compañeros; los demás, iguales. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual (53 controles, 9 con alertas, las
+  mismas). Sale de la carpeta la v2.30.
+
 **29/11/2026 (v2.30.2): revisión general de rasgos.** Huella:
 `d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84`.
 
@@ -1978,7 +2017,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.3.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.
