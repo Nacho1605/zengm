@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/11/2026. Última versión: **v2.30**
-(`data/argentina/BBGM_Argentina_2026_v.2.30_futbol.json`, sha256
-`a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36`).
+Estado al 29/11/2026. Última versión: **v2.30.1**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.1_futbol.json`, sha256
+`fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,20 +16,21 @@ Estado al 29/11/2026. Última versión: **v2.30**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 29/11 (v2.30): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 29/11 (v2.30.1): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.1.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.29.1, v2.29.2 y v2.30); las otras 119 salieron de la
+  versiones (v2.29.2, v2.30 y v2.30.1); las otras 120 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
 
 **Lo que sigue:**
-1. **Atlético Tucumán (v2.30):** esperar las correcciones del usuario
-   (dudas en la bitácora del 29/11). SAR y ALD cerrados. Fotos de SAR, ALD y
+1. **Atlético Tucumán (v2.30, segunda revisión en la v2.30.1):** esperar
+   las correcciones del usuario (dudas en la bitácora del 29/11: Ingolotti,
+   el peso de la Selección de Siria en Ham, Godoy y Laméndola, Ortiz). SAR y ALD cerrados. Fotos de SAR, ALD y
    ATU pendientes (las pone en el juego).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
@@ -676,6 +677,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**29/11/2026 (v2.30.1): segunda revisión de Atlético Tucumán.** Huella:
+`fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab`.
+
+- Pedido del usuario. Ángulos nuevos además de las miradas de la v2.30
+  (vueltas a correr con ATU ya valorado): (1) a nivel equipo, contra sus
+  vecinos de tabla y los otros semifinalistas de la Copa Argentina: ATU
+  (modelo +0,65, pares −1,6) queda en la línea de NOB (+0,43, −0,1), TAL
+  (+0,38, +0,6) y PLA (+0,92, −1,0), y menos generoso que BAN (+0,94, −2,1,
+  también semifinalista): sin ajuste en bloque; (2) puesto por puesto contra
+  BAN, SAR, NOB, UNI y PLA; (3) el comentario del usuario (bloque cerrado,
+  poca creación, pelota parada, expulsiones caras): los creadores y
+  defensores de ATU quedan en la línea de los de esos equipos; (4) ppp del
+  jugador contra el del equipo (Vega +0,19 y Compagnucci +0,18; Ferrari
+  −0,20 y Ham −0,19); (5) la lección de la v2.29.2: cuando el modelo y los
+  pares coinciden en un valor más alto, ese número.
+- 4 cambios: Tesuri 61 → 62 (capitán: modelo 62,1 y pares 63; el Sofascore
+  6,60 ya está en el modelo), Di Plácido 55 → 56 (modelo 55,9, pares 59), Ham
+  53 → 52 (el equipo sumó 0,85 por partido con él; modelos 51,5: sigue medio
+  punto arriba por la Selección de Siria), Ferrari 51 → 50 (0,73 por
+  partido; modelos 50,3 y 49,7).
+- Once 60,0 (antes 59,8), como NOB; desvío del modelo +0,64 y por minutos
+  −1,6. Contra la v2.30: esos 4 OVR (ratings y sueldo) y el orden de 8
+  compañeros; los otros 3460 jugadores, iguales. Armada dos veces con la
+  misma huella; validación 0 errores; auditoría igual. Sale de la carpeta la
+  v2.29.1.
+
 **29/11/2026 (v2.30): Atlético Tucumán.** Huella:
 `a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36`.
 

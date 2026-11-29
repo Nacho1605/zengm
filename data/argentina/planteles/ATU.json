@@ -237,7 +237,7 @@
 			"ppp": 0.73,
 			"convocado": 36,
 			"fichado": "01/01/2025",
-			"ovr": 51,
+			"ovr": 50,
 			"debut": {
 				"club": null,
 				"anio": 2016
@@ -467,7 +467,7 @@
 			"ppp": 1.12,
 			"convocado": 35,
 			"fichado": "14/01/2026",
-			"ovr": 55,
+			"ovr": 56,
 			"debut": {
 				"club": "ALL",
 				"anio": 2014
@@ -640,7 +640,7 @@
 			"ppp": 0.85,
 			"convocado": 35,
 			"fichado": "14/01/2026",
-			"ovr": 53,
+			"ovr": 52,
 			"debut": {
 				"club": "ARG",
 				"anio": 2015
@@ -700,7 +700,7 @@
 			"ppp": 1.19,
 			"convocado": 37,
 			"fichado": "01/07/2021",
-			"ovr": 61,
+			"ovr": 62,
 			"debut": {
 				"club": "JUG",
 				"anio": 2016
