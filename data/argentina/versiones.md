@@ -151,4 +151,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.1 | 2026-11-29 | `fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab` | `8648d1367` | segunda revisión de OVR de Atlético Tucumán (4 cambios) | no |
 | v2.30.2 | 2026-11-29 | `d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84` | `2b1540770` | revisión general de rasgos (146 nuevos en 134 jugadores) y la Selección de Siria | sí |
 | v2.30.3 | 2026-11-29 | `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754` | `ef6d79b3d` | listas de la escalera del usuario (Hesar 53, Elías 61, 12 jugadores con rasgos) y revisión general de OVR (8 cambios) | sí |
-| v2.30.4 | 2026-11-29 | `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d` | (commit de la v2.30.4) | respuesta del usuario a la revisión de OVR: Ham 53 | sí |
+| v2.30.4 | 2026-11-29 | `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d` | `293231fa9` | respuesta del usuario a la revisión de OVR: Ham 53 | sí |
