@@ -655,12 +655,13 @@
 			"ppp": 1.83,
 			"convocado": 32,
 			"fichado": "01/07/2024",
-			"ovr": 61,
+			"ovr": 62,
 			"debut": {
 				"club": "INS",
 				"anio": 2024
 			},
 			"sofascore": 6.97,
+			"rasgos": ["veloz"],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1227286-1771007602.png?lm=4711",
 			"secundarias": [
 				"Interior izquierdo",

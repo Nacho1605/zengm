@@ -1,14 +1,14 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 28/11/2026. Última versión: **v2.29.2**
-(`data/argentina/BBGM_Argentina_2026_v.2.29.2_futbol.json`, sha256
-`77d2f21ca4eedcd10f7e35dd870d75016fbcb2fbdc30531761fcf0d86133fdf7`).
+Estado al 29/11/2026. Última versión: **v2.30**
+(`data/argentina/BBGM_Argentina_2026_v.2.30_futbol.json`, sha256
+`a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36`).
 
-- **Planteles:** 27 de 30 equipos con plantel 2026 (faltan ATU, CCO y GEM),
-  Rendimiento completo, comentario (`contexto`) en los 27, fotos de los 778
-  jugadores de los 25 primeros (faltan las 32 de Sarmiento y las 32 de
-  Aldosivi: las pone el usuario en el juego).
-- **OVR:** escala de 20 a 79 (Paredes 79, Di María 78, Montiel 76); método de
+- **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
+  Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
+  jugadores de los 25 primeros (faltan las de Sarmiento, Aldosivi y
+  Atlético Tucumán: las pone el usuario en el juego).
+- **OVR:** escala de 20 a 80 (Paredes 80, Di María 78, Montiel 76); método de
   juveniles de punto medio (CLAUDE.md). Ningún jugador con ratings a mano:
   todos con la forma del archivo (autogenerada), pedido del usuario (28/11).
 - **Forma de los ratings:** forma 5 (posiciones secundarias, defectos y rasgo
@@ -16,24 +16,23 @@ Estado al 28/11/2026. Última versión: **v2.29.2**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 28/11 (v2.29.2): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 64
-  fotos de Sarmiento y Aldosivi).
+- **Comprobado** el 29/11 (v2.30): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
+  fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.29.2.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.29, v2.29.1 y v2.29.2); las otras 118 salieron de la
+  versiones (v2.29.1, v2.29.2 y v2.30); las otras 119 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
 
 **Lo que sigue:**
-1. **Aldosivi cerrado** (v2.29, segunda revisión en la v2.29.1, respuestas
-   del usuario en la v2.29.2). Fotos de SAR y ALD pendientes (las pone en el
-   juego). Sarmiento cerrado (Arboleda
-   44, Herrera 55 y Marabel 66, confirmados por el usuario).
-   **Próximo equipo (v2.30): Atlético Tucumán.** Después CCO y GEM (orden
-   del usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
+1. **Atlético Tucumán (v2.30):** esperar las correcciones del usuario
+   (dudas en la bitácora del 29/11). SAR y ALD cerrados. Fotos de SAR, ALD y
+   ATU pendientes (las pone en el juego).
+   **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
+   usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
    2026, debut e inferiores, los que siguen en reserva, lesiones, parientes,
    capitán, comentario, Sofascore (Liga y copas) y rasgos (con defectos). Ya
    están: secundarias (`secundarias-2026.json`), copas y tablas. Método (el
@@ -86,7 +85,7 @@ Las reglas esenciales están en `/CLAUDE.md`. Esto es el detalle.
 - **Fase 1 (v1.x, terminada):** esqueleto de la liga. Motor de fútbol con
   ajustes del archivo (`activar-futbol.ts`), 163 equipos (30 activos), zonas,
   premios y lesiones en español, drafts generados con norma de posición.
-- **Fase 2 (v2.x, en curso):** temporada 2026 y planteles reales. Van **27 de
+- **Fase 2 (v2.x, en curso):** temporada 2026 y planteles reales. Van **28 de
   30** equipos.
 - **Fase 3 (futura):** historia de la liga (temporadas pasadas, campeones,
   premios, Salón de la Fama — hay 32 retirados en el Salón, mal hechos, como
@@ -95,7 +94,7 @@ Las reglas esenciales están en `/CLAUDE.md`. Esto es el detalle.
 ## 2. Equipos
 
 Activos (✔ = plantel 2026 cargado), con el orden de carga actual:
-`RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB ERC UNI BAR PLA DYJ BAN TIG SAR ALD`.
+`RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB ERC UNI BAR PLA DYJ BAN TIG SAR ALD ATU`.
 
 | Abrev | En el juego | Zona / división | |
 |---|---|---|---|
@@ -125,7 +124,7 @@ Activos (✔ = plantel 2026 cargado), con el orden de carga actual:
 | UNI | Santa Fe Royals (Unión) | Fed / Santa Fe | ✔ |
 | ROS | Rosario Scoundrels (Central, "CARC") | Fed / Santa Fe | ✔ |
 | NOB | Rosario Lepers (Newell's) | Fed / Santa Fe | ✔ |
-| ATU | Tucumán Deans | Fed / Noroeste | |
+| ATU | Tucumán Deans | Fed / Noroeste | ✔ |
 | CCO | Santiago Railroaders (Central Córdoba SdE) | Fed / Chaqueña | |
 | GEM | Mendoza 33ers (Gimnasia de Mendoza) | Fed / Cuyo | |
 | INR | Mendoza Blues (Independiente Rivadavia, "CSIR") | Fed / Cuyo | ✔ |
@@ -136,7 +135,7 @@ CSIR = INR, GELP = GIM, SMSJ = SMJ (San Martín de San Juan, inactivo). Colón
 PVN. En las tablas, "Gimnasia y Esgrima" aparece dos veces (GIM y GEM) y
 "Estudiantes" también (EST y ERC).
 
-**Próximos:** ATU, CCO, GEM (de a uno o de
+**Próximos:** CCO, GEM (de a uno o de
 a dos; el usuario manda las capturas). CCO quedó sin arquero (Mansilla, que
 estaba ahí con datos de 2023, pasó a UNI): se arregla al cargar CCO.
 
@@ -254,7 +253,7 @@ lesionados) · RIE 78. Estudiantes queda alto siendo 11.º porque está por juga
 la final de la Libertadores 2026. Los 17 sin cargar tienen datos de 2023
 (47–60).
 
-Techo: Paredes 79, Di María 78, Montiel 76 (+1 en la v2.27.5), Almada 74, Correa 73. Orientación
+Techo: Paredes 80 (+1 en la v2.27.5 y +1 en la v2.30), Di María 78, Montiel 76 (+1 en la v2.27.5), Almada 74, Correa 73. Orientación
 en la escala nueva (v2.23.1; no son reglas): pocos por encima de 70;
 titulares de los de arriba 64–72, del resto 56–66; suplentes con minutos
 45–57; pocos minutos 32–45; sin minutos 20–30. Como mucho unos 20 jugadores
@@ -345,7 +344,8 @@ hasta su venta a Vélez lo fue Facundo Sanguinetti). Tigre: sin capitán fijo, s
 reparten la cinta Laso y Zenobio (los dos con `capitan`) y a veces Russo.
 Unión no tiene capitán fijo; suele serlo Cristian Tarragona (con `capitan`).
 Sarmiento: Juan Manuel "Chaco" Insaurralde, desde hace varios años (42 años).
-Aldosivi: Lucas Castro (37 años; llegó en julio de Gimnasia).
+Aldosivi: Lucas Castro (37 años; llegó en julio de Gimnasia). Atlético
+Tucumán: Renzo Tesuri.
 Barracas: sin capitán fijo, suele serlo Iván Tapia (con `capitan`); Carlos
 Arce es el capitán histórico (más presencias en la historia del club).
 ERC no tiene capitán fijo; suele serlo Maffini (anotado con `capitan`). Estudiantes no tiene
@@ -380,14 +380,14 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 ## 6. Archivos de datos
 
 **Datos (fuente de todo; `armar-v2.sh` arma desde acá):**
-- `planteles/XXX.json`: los 27 planteles cargados. `planteles/preparacion/`:
+- `planteles/XXX.json`: los 28 planteles cargados. `planteles/preparacion/`:
   los que están en preparación (hoy ninguno; solo los lee `cruces.ts`).
 - `equipos.csv`: fuente única de los 163 equipos (abreviatura, ciudad, apodo,
   nombre oficial del club para el College, zona, división, colores, camiseta,
   estadio, población y logos). La aplica `equipos-interior.ts`;
   `desde-juego.ts` escribe ahí lo que el usuario cambia en el juego. Nombres
   oficiales corregidos por el usuario el 24/11 y el 26/11 (16 clubes).
-- `salidas-2026.json` (412): los que se fueron de los equipos cargados, con
+- `salidas-2026.json` (421): los que se fueron de los equipos cargados, con
   sus números 2026, por si aparecen en otro equipo (`cruces.ts`).
 - `secundarias-2026.json`: posiciones secundarias de los equipos sin cargar
   (pasan al plantel al cargarlos).
@@ -436,9 +436,10 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
 
 ## 7. Pendientes
 
-1. **Cargar los 3 equipos restantes** (ATU, CCO, GEM).
+1. **Cargar los 2 equipos restantes** (CCO, GEM).
 2. **Fotos:** completas en los 25 primeros planteles (778 desde la v2.27.7);
-   faltan las 32 de Sarmiento (v2.28) y las 32 de Aldosivi (v2.29;
+   faltan las 32 de Sarmiento (v2.28), las 32 de Aldosivi (v2.29) y las 31
+   de Atlético Tucumán (v2.30;
    las pone el usuario en el juego y vuelven con `desde-juego.ts`). Prospectos sin foto: 21 de los 24 de los planteles (el usuario
    decide). Ya no hay fotos repetidas: el Sebastián Moyano libre que tenía
    la de Mele se reemplazó al cargar ALD (v2.29; el nuevo, sin foto). Hugo Gatti (retirado) tiene una miniatura de
@@ -675,6 +676,55 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**29/11/2026 (v2.30): Atlético Tucumán.** Huella:
+`a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36`.
+
+- Pedidos del usuario en otros equipos: Paredes (BOC) 79 → 80 y "sin aire" →
+  "sin aire+" (el techo de la escala pasa a 80); Lázaro (INS) 61 → 62 y
+  "veloz"; Beltrán (RIV) "achique" (no tenía "reflejos": no tenía ningún
+  rasgo). También en `rasgos-usuario.ts`.
+- Atlético Tucumán (31 jugadores): capturas del usuario (plantel Ampliado y
+  Rendimiento leídos con zoom; 40 filas, 36.553' contra 36.630' de 37
+  partidos, 32 de Liga y 5 de Copa Argentina: la diferencia son 7
+  expulsiones), debut e inferiores, rasgos (15 jugadores; L. Díaz
+  "faltero+" por violento, a pedido del usuario), capitán (Tesuri),
+  Sofascore de la Liga (y de las listas por puesto: Ingolotti, Galván,
+  Laméndola, Díaz, Tesuri y Nicola), lesiones (Suso, cruzado, 5 partidos;
+  Ortiz, molestias en el aductor sin fecha: 2 estimados; traducción nueva
+  "Sore Groin"), Ham sirio con `seleccion` (jugó para Siria) y comentario.
+  "Lautaro Agustín" Godoy como lo escribió el usuario en el Sofascore. Sin
+  prospectos ni jugadores que se van en enero. Albornoz y E. Godoy sin valor
+  ("-": `valor` null); Pimienta sin contrato (hasta 2027). Secundarias desde
+  `secundarias-2026.json` (las 31 coinciden). `reemplaza`: 12 (Durso,
+  Ferrari, Suso, J. G. Rodríguez, Di Placido, Ortíz, Julián Fernández 1996,
+  Tesuri, Compagnucci, Benítez, L. Díaz, Ruíz Rodríguez); los 10 que quedaban
+  de ATU (datos 2023) pasan a libres. Leales por la regla: Laméndola y Ruiz
+  Rodríguez. Clubes: All Boys = ALL, Fénix = FEN, Sportivo Belgrano = SBE,
+  Juventud Unida (Gualeguaychú) = JUG, Almirante Brown = ALT; Colleges
+  nuevos: Club Sportivo Ameliano, Associazione Dilettantistica Valdinievole
+  Montecatini, Club de Fútbol Peralada y Montevideo City Torque. Parientes
+  fuera del archivo (Emir Ham, Nicolás Godoy, Benjamín Ruiz Rodríguez), en
+  el `contexto`.
+- Salidas (9) a `salidas-2026.json`; ninguna está en otro equipo cargado, y
+  nadie llegó con números de otro club cargado.
+- OVR (Claude, a corregir por el usuario), con las miradas de siempre (modelo
+  sin ATU, modelo general, defensores, pares por minutos, vecinos) y la
+  tendencia del usuario: once 59,8 (26.º en la anual, pero semifinalista de
+  la Copa Argentina; 17,4 M€), entre SAR 59,6 y NOB 60,0. Ferreira 64
+  (7,19, = Barrionuevo), L. Godoy 63 (6,89, el que condujo), Ingolotti 63
+  (lista 57; titular de todo el año y héroe de las tandas: = Mansilla y
+  Cozzani), Laméndola 62, L. Díaz 62 (8 goles, = Méndez TIG), Tesuri 61
+  (capitán), Vallejo 59 (debut en 2026, 6,86). Ajustes después de las
+  miradas: Ingolotti +1, Ham −1 (53: uno arriba de los modelos por la
+  Selección de Siria), E. Godoy +2. Desvío del modelo +0,65 y por minutos
+  −1,6.
+- Contra la v2.29.2: 31 nuevos (ATU), 12 borrados (`reemplaza`), 10 ex ATU a
+  libres, Paredes, Lázaro y Beltrán; los otros 3428 jugadores, iguales.
+  Armada dos veces con la misma huella; validación 0 errores; auditoría 53
+  controles, 9 con alertas: ATU sale de "planteles" y de "arqueros", "Foto"
+  95, "mismo nombre" 13 (Julián Fernández, el libre de 1996, era el de ATU:
+  queda el homónimo real con el de ROS). Sale de la carpeta la v2.29.
+
 **28/11/2026 (sin versión): escudos de la escalera.** Pedido del usuario: en la
 página de la escalera, cada circulito con el diseño de su club (con los colores
 de siempre): liso, banda diagonal (RIV, ARG, DYJ, BAN), franja horizontal (BOC,
@@ -1871,9 +1921,9 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.29.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
-> líneas que entendiste el estado. Seguimos con Atlético Tucumán: decime qué
+> líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.
 
 Al arrancar (Claude):

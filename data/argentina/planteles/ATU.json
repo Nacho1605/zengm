@@ -1,0 +1,1101 @@
+{
+	"equipo": "ATU",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 (capturas del usuario, 29/11/2026); posiciones secundarias (captura del usuario, 24/11/2026); debut, inferiores, Sofascore (Liga y listas por puesto del usuario), rasgos, capitán, parientes, lesiones y contexto: datos del usuario. OVR: Claude.",
+	"contexto": "Atlético Tucumán firmó una liga pobre, sin playoffs ni copas y a salvo del descenso. Perdió peso en el José Fierro —cerró el Clausura sin triunfos en casa— y rindió mejor afuera. Su desahogo fue la Copa Argentina, donde goleó a rivales de peso y cayó por penales en semifinales. Tras un cambio temprano en el banco, renunció a la tenencia y creó poquísimo en juego abierto; resistió con un bloque cerrado y la pelota parada más eficaz, pese a expulsiones costosas. Clever Ferreira dominó por arriba, Lautaro Godoy condujo y asistió, Luis Ingolotti sostuvo el arco y las tandas, se afirmaron Luciano Vallejo y Leonel Vega, y Leandro Díaz con Ramiro Ruiz Rodríguez cargaron el gol. Sofascore (Liga): Clever Ferreira (7,19) es el único que supera 6,90; completan el top 5 Lautaro Agustín Godoy (6,89), Luciano Vallejo (6,86), Maximiliano Villa (6,79) y Leonel Di Plácido (6,74). De las listas por puesto del usuario: Ingolotti, Galván y Laméndola 6,72, Díaz 6,69, Tesuri 6,60 y Nicola 6,49. Capitán: Renzo Tesuri. Lesiones: Gastón Suso, rotura del ligamento cruzado (vuelta probable 31/12/2026: 5 partidos); Kevin Ortiz, molestias en el aductor (vuelta desconocida: estimada en 2 partidos). Ezequiel Ham es oficialmente sirio: jugó para la Selección de Siria (Syria, primera bandera; también argentino). Leandro Díaz: a pesar de ser históricamente un gran goleador, es localmente reconocido por ser sumamente violento y reaccionario a la hora de jugar; por eso \"faltero+\" (dato del usuario). Parientes fuera del archivo: Ezequiel Ham es hermano de Emir Ham (lateral, 1990, 0 €, nunca rankeado; draft de Los Andes en 2010, inferiores en Argentinos Juniors; AND 2010–2013, STE 2013–2014, MID 2014–2016, ACA 2016–2018, FEN 2018–2019, LUJ 2019, LAM 2020–2021 y 2023–2025, CDE 2025, FEN desde el 02/01/2026; breve paso por el ascenso español e italiano; es argentino). Lautaro Godoy es hermano de Nicolás Godoy (mediocentro, 1997, 0 €, nunca rankeado; draft de Fénix en 2018, inferiores en River; FEN 2018–2020, sin equipo desde el 01/01/2020). Ramiro Ruiz Rodríguez es hermano de Benjamín Ruiz Rodríguez (delantero, 2002, 0 €, nunca rankeado; draft de CON en 2023, inferiores en San Martín de Tucumán; CON 2023–2025, TCE desde el 25/02/2026: 3 goles y 1 asistencia en 12 de 24 partidos en tercera división). Lautaro Agustín Godoy, como lo escribió el usuario en el Sofascore (Transfermarkt: Lautaro). Gianluca Ferrari debutó en la Associazione Dilettantistica Valdinievole Montecatini (Italia; A.D.V. Montecatini). Sin número de contrato (\"-\"): Facundo Pimienta (hasta 2027); sin valor de mercado (\"-\"): Albornoz y Ezequiel Godoy. Llegaron a mitad de año: Juan Gabriel Rodríguez (Talleres), Julián Fernández y Alexis Canelo. Tabla anual 2026: 26.º (32 pts, 31-37); Apertura 13.º de la zona B (14 pts, 15-20); Clausura 11.º del grupo B (18 pts, 16-17); promedios: 25.º. Reserva: 18.ª en la anual. Copas 2026 (dato del usuario, 23/11): Copa Argentina: semifinalista (cayó por penales).",
+	"reemplaza": [
+		{
+			"nombre": "Tomás Durso",
+			"nacimiento": 1999
+		},
+		{
+			"nombre": "Gianluca Ferrari",
+			"nacimiento": 1998
+		},
+		{
+			"nombre": "Gastón Suso",
+			"nacimiento": 1992
+		},
+		{
+			"nombre": "Juan Gabriel Rodríguez",
+			"nacimiento": 1994
+		},
+		{
+			"nombre": "Leonel Di Placido",
+			"nacimiento": 1994
+		},
+		{
+			"nombre": "Kevin Ortíz",
+			"nacimiento": 2001
+		},
+		{
+			"nombre": "Julián Fernández",
+			"nacimiento": 1996
+		},
+		{
+			"nombre": "Renzo Tesuri",
+			"nacimiento": 1997
+		},
+		{
+			"nombre": "Gabriel Compagnucci",
+			"nacimiento": 1992
+		},
+		{
+			"nombre": "Martín Benítez",
+			"nacimiento": 1995
+		},
+		{
+			"nombre": "Leandro Díaz",
+			"nacimiento": 1993
+		},
+		{
+			"nombre": "Ramiro Ruíz Rodríguez",
+			"nacimiento": 2001
+		}
+	],
+	"jugadores": [
+		{
+			"n": "1",
+			"nombre": "Luis",
+			"apellido": "Ingolotti",
+			"pos": "Portero",
+			"nac": "14/01/2000",
+			"pais": "Argentina",
+			"altura": 1.85,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 2000000,
+			"pj": 36,
+			"goles": 0,
+			"min": 3240,
+			"asist": 1,
+			"amarillas": 4,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 1.14,
+			"convocado": 37,
+			"fichado": "14/01/2026",
+			"ovr": 63,
+			"debut": {
+				"club": "ALD",
+				"anio": 2021
+			},
+			"secundarias": [],
+			"rasgos": [
+				"patadura"
+			],
+			"sofascore": 6.72
+		},
+		{
+			"n": "25",
+			"nombre": "Tomás",
+			"apellido": "Durso",
+			"pos": "Portero",
+			"nac": "26/02/1999",
+			"pais": "Argentina",
+			"altura": 1.85,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 500000,
+			"pj": 1,
+			"goles": 0,
+			"min": 90,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 3,
+			"convocado": 37,
+			"fichado": "01/01/2025",
+			"ovr": 36,
+			"debut": {
+				"club": "GIM",
+				"anio": 2019
+			},
+			"secundarias": []
+		},
+		{
+			"n": "12",
+			"nombre": "Patricio",
+			"apellido": "Albornoz",
+			"pos": "Portero",
+			"nac": "04/04/2000",
+			"pais": "Argentina",
+			"altura": 1.93,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": null,
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"convocado": 0,
+			"fichado": "01/01/2025",
+			"ovr": 24,
+			"debut": {
+				"club": "ERC",
+				"anio": 2024
+			},
+			"college": "Club Atlético Lanús",
+			"secundarias": []
+		},
+		{
+			"n": "26",
+			"nombre": "Clever",
+			"apellido": "Ferreira",
+			"pos": "Defensa central",
+			"nac": "20/02/2003",
+			"pais": "Paraguay",
+			"altura": 1.85,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 2500000,
+			"pj": 29,
+			"goles": 4,
+			"min": 2453,
+			"asist": 1,
+			"amarillas": 7,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 2,
+			"salio": 0,
+			"ppp": 1.34,
+			"convocado": 35,
+			"fichado": "21/06/2025",
+			"ovr": 64,
+			"debut": {
+				"club": null,
+				"anio": 2025
+			},
+			"college": "Club Sportivo Ameliano",
+			"secundarias": [],
+			"rasgos": [
+				"aereo",
+				"patadura"
+			],
+			"sofascore": 7.19
+		},
+		{
+			"n": "36",
+			"nombre": "Luciano",
+			"apellido": "Vallejo",
+			"pos": "Defensa central",
+			"nac": "29/05/2004",
+			"pais": "Argentina",
+			"altura": 1.81,
+			"pie": "Izquierdo",
+			"contrato": "31/12/2026",
+			"valor": 900000,
+			"pj": 25,
+			"goles": 1,
+			"min": 2049,
+			"asist": 0,
+			"amarillas": 2,
+			"dobleAmarilla": 2,
+			"rojas": 0,
+			"entro": 2,
+			"salio": 3,
+			"ppp": 1.32,
+			"convocado": 35,
+			"fichado": "01/01/2026",
+			"ovr": 59,
+			"debut": {
+				"club": "ATU",
+				"anio": 2026
+			},
+			"college": "Club Atlético Boca Juniors",
+			"secundarias": [
+				"Lateral izquierdo"
+			],
+			"rasgos": [
+				"faltero"
+			],
+			"sofascore": 6.86
+		},
+		{
+			"n": "6",
+			"nombre": "Gianluca",
+			"apellido": "Ferrari",
+			"pos": "Defensa central",
+			"nac": "30/06/1997",
+			"pais": "Argentina",
+			"altura": 1.81,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 350000,
+			"pj": 11,
+			"goles": 0,
+			"min": 901,
+			"asist": 1,
+			"amarillas": 2,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 1,
+			"salio": 0,
+			"ppp": 0.73,
+			"convocado": 36,
+			"fichado": "01/01/2025",
+			"ovr": 51,
+			"debut": {
+				"club": null,
+				"anio": 2016
+			},
+			"college": "Associazione Dilettantistica Valdinievole Montecatini",
+			"secundarias": [
+				"Lateral derecho"
+			]
+		},
+		{
+			"n": "20",
+			"nombre": "Gastón",
+			"apellido": "Suso",
+			"pos": "Defensa central",
+			"nac": "12/03/1991",
+			"pais": "Argentina",
+			"altura": 1.9,
+			"pie": "Izquierdo",
+			"contrato": "31/12/2027",
+			"valor": 275000,
+			"pj": 17,
+			"goles": 0,
+			"min": 1508,
+			"asist": 1,
+			"amarillas": 3,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 1,
+			"ppp": 1,
+			"convocado": 17,
+			"fichado": "19/01/2026",
+			"ovr": 55,
+			"debut": {
+				"club": "RAF",
+				"anio": 2012
+			},
+			"secundarias": [],
+			"rasgos": [
+				"aereo"
+			],
+			"lesion": {
+				"tipo": "Rotura del ligamento cruzado",
+				"partidos": 5
+			}
+		},
+		{
+			"n": "17",
+			"nombre": "Juan Gabriel",
+			"apellido": "Rodríguez",
+			"pos": "Defensa central",
+			"nac": "28/02/1994",
+			"pais": "Argentina",
+			"altura": 1.88,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 250000,
+			"pj": 1,
+			"goles": 2,
+			"min": 90,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 1,
+			"convocado": 12,
+			"fichado": "30/07/2026",
+			"ovr": 44,
+			"debut": {
+				"club": "FEN",
+				"anio": 2015
+			},
+			"college": "Club Atlético River Plate",
+			"secundarias": []
+		},
+		{
+			"n": "21",
+			"nombre": "Ignacio",
+			"apellido": "Galván",
+			"pos": "Lateral izquierdo",
+			"nac": "06/09/2002",
+			"pais": "Argentina",
+			"altura": 1.81,
+			"pie": "Izquierdo",
+			"contrato": "31/12/2026",
+			"valor": 500000,
+			"pj": 27,
+			"goles": 0,
+			"min": 2021,
+			"asist": 1,
+			"amarillas": 2,
+			"dobleAmarilla": 1,
+			"rojas": 0,
+			"entro": 5,
+			"salio": 5,
+			"ppp": 1.19,
+			"convocado": 30,
+			"fichado": "06/07/2025",
+			"ovr": 56,
+			"debut": {
+				"club": "RAC",
+				"anio": 2023
+			},
+			"secundarias": [
+				"Defensa central",
+				"Lateral derecho"
+			],
+			"sofascore": 6.72
+		},
+		{
+			"n": "32",
+			"nombre": "Juan",
+			"apellido": "Infante",
+			"pos": "Lateral izquierdo",
+			"nac": "07/01/1996",
+			"pais": "Argentina",
+			"altura": 1.77,
+			"pie": "Izquierdo",
+			"contrato": "31/12/2027",
+			"valor": 400000,
+			"pj": 12,
+			"goles": 0,
+			"min": 773,
+			"asist": 2,
+			"amarillas": 1,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 4,
+			"salio": 0,
+			"ppp": 1.25,
+			"convocado": 19,
+			"fichado": "23/01/2024",
+			"ovr": 51,
+			"debut": {
+				"club": "PLA",
+				"anio": 2014
+			},
+			"secundarias": []
+		},
+		{
+			"n": "2",
+			"nombre": "Ramiro",
+			"apellido": "Paunero",
+			"pos": "Lateral izquierdo",
+			"nac": "14/03/2005",
+			"pais": "Argentina",
+			"altura": 1.76,
+			"pie": null,
+			"contrato": "31/12/2027",
+			"valor": 25000,
+			"pj": 3,
+			"goles": 0,
+			"min": 71,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 2,
+			"salio": 1,
+			"ppp": 0.33,
+			"convocado": 16,
+			"fichado": "01/01/2026",
+			"ovr": 34,
+			"debut": {
+				"club": "ATU",
+				"anio": 2026
+			},
+			"secundarias": []
+		},
+		{
+			"n": "3",
+			"nombre": "Maximiliano",
+			"apellido": "Villa",
+			"pos": "Lateral derecho",
+			"nac": "03/03/1997",
+			"pais": "Uruguay",
+			"altura": 1.84,
+			"pie": "Derecho",
+			"contrato": "31/12/2028",
+			"valor": 375000,
+			"pj": 21,
+			"goles": 2,
+			"min": 1527,
+			"asist": 1,
+			"amarillas": 6,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 4,
+			"salio": 4,
+			"ppp": 1.14,
+			"convocado": 32,
+			"fichado": "06/07/2025",
+			"ovr": 55,
+			"debut": {
+				"club": null,
+				"anio": 2017
+			},
+			"college": "Club de Fútbol Peralada",
+			"secundarias": [
+				"Defensa central",
+				"Interior derecho"
+			],
+			"sofascore": 6.79
+		},
+		{
+			"n": "24",
+			"nombre": "Leonel",
+			"apellido": "Di Plácido",
+			"pos": "Lateral derecho",
+			"nac": "28/01/1994",
+			"pais": "Argentina",
+			"altura": 1.76,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 200000,
+			"pj": 25,
+			"goles": 0,
+			"min": 1963,
+			"asist": 1,
+			"amarillas": 6,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 3,
+			"salio": 5,
+			"ppp": 1.12,
+			"convocado": 35,
+			"fichado": "14/01/2026",
+			"ovr": 55,
+			"debut": {
+				"club": "ALL",
+				"anio": 2014
+			},
+			"secundarias": [
+				"Pivote",
+				"Interior derecho"
+			],
+			"rasgos": [
+				"desordenado"
+			],
+			"sofascore": 6.74
+		},
+		{
+			"n": "16",
+			"nombre": "Moisés",
+			"apellido": "Brandán",
+			"pos": "Lateral derecho",
+			"nac": "26/08/2000",
+			"pais": "Argentina",
+			"altura": 1.82,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 75000,
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"convocado": 0,
+			"fichado": "01/01/2023",
+			"ovr": 30,
+			"debut": {
+				"club": "ATU",
+				"anio": 2023
+			},
+			"secundarias": [
+				"Defensa central",
+				"Pivote"
+			]
+		},
+		{
+			"n": "19",
+			"nombre": "Leonel",
+			"apellido": "Vega",
+			"pos": "Pivote",
+			"nac": "08/01/2004",
+			"pais": "Argentina",
+			"altura": 1.76,
+			"pie": "Derecho",
+			"contrato": "31/12/2029",
+			"valor": 1000000,
+			"pj": 21,
+			"goles": 0,
+			"min": 1581,
+			"asist": 0,
+			"amarillas": 9,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 2,
+			"salio": 7,
+			"ppp": 1.52,
+			"convocado": 23,
+			"fichado": "01/01/2025",
+			"ovr": 56,
+			"debut": {
+				"club": "ATU",
+				"anio": 2025
+			},
+			"secundarias": [
+				"Mediocentro"
+			],
+			"rasgos": [
+				"recuperador"
+			]
+		},
+		{
+			"n": "45",
+			"nombre": "Kevin",
+			"apellido": "Ortiz",
+			"pos": "Pivote",
+			"nac": "18/09/2000",
+			"pais": "Argentina",
+			"altura": 1.7,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 1000000,
+			"pj": 17,
+			"goles": 0,
+			"min": 860,
+			"asist": 1,
+			"amarillas": 0,
+			"dobleAmarilla": 1,
+			"rojas": 0,
+			"entro": 8,
+			"salio": 1,
+			"ppp": 1.35,
+			"convocado": 20,
+			"fichado": "06/07/2025",
+			"ovr": 52,
+			"debut": {
+				"club": "ROS",
+				"anio": 2022
+			},
+			"secundarias": [
+				"Mediocentro"
+			],
+			"rasgos": [
+				"recuperador"
+			],
+			"lesion": {
+				"tipo": "Molestias en el aductor",
+				"partidos": 2
+			}
+		},
+		{
+			"n": "5",
+			"nombre": "Julián",
+			"apellido": "Fernández",
+			"pos": "Pivote",
+			"nac": "22/03/1995",
+			"pais": "Argentina",
+			"altura": 1.73,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 400000,
+			"pj": 13,
+			"goles": 0,
+			"min": 562,
+			"asist": 0,
+			"amarillas": 3,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 8,
+			"salio": 1,
+			"ppp": 1.38,
+			"convocado": 18,
+			"fichado": "17/07/2026",
+			"ovr": 51,
+			"debut": {
+				"club": "ALL",
+				"anio": 2013
+			},
+			"secundarias": [
+				"Mediocentro"
+			],
+			"rasgos": [
+				"recuperador",
+				"faltero"
+			]
+		},
+		{
+			"n": "8",
+			"nombre": "Ezequiel",
+			"apellido": "Ham",
+			"pos": "Mediocentro",
+			"nac": "10/03/1994",
+			"pais": "Syria",
+			"altura": 1.73,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 500000,
+			"pj": 20,
+			"goles": 0,
+			"min": 936,
+			"asist": 2,
+			"amarillas": 3,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 10,
+			"salio": 9,
+			"ppp": 0.85,
+			"convocado": 35,
+			"fichado": "14/01/2026",
+			"ovr": 53,
+			"debut": {
+				"club": "ARG",
+				"anio": 2015
+			},
+			"secundarias": [
+				"Pivote"
+			],
+			"rasgos": [
+				"flojo de arriba"
+			],
+			"seleccion": "Jugó para la Selección de Siria (dato del usuario, 29/11/2026): es oficialmente sirio"
+		},
+		{
+			"n": "37",
+			"nombre": "Ezequiel",
+			"apellido": "Godoy",
+			"pos": "Mediocentro",
+			"nac": "09/10/2003",
+			"pais": "Argentina",
+			"altura": 1.72,
+			"pie": "Izquierdo",
+			"contrato": "31/12/2027",
+			"valor": null,
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"convocado": 5,
+			"fichado": "01/01/2025",
+			"ovr": 30,
+			"debut": {
+				"club": "ATU",
+				"anio": 2025
+			},
+			"college": "Club Atlético San Lorenzo de Almagro",
+			"secundarias": []
+		},
+		{
+			"n": "11",
+			"nombre": "Renzo",
+			"apellido": "Tesuri",
+			"pos": "Interior derecho",
+			"nac": "07/06/1996",
+			"pais": "Argentina",
+			"altura": 1.7,
+			"pie": "Derecho",
+			"contrato": "31/12/2028",
+			"valor": 1000000,
+			"pj": 37,
+			"goles": 4,
+			"min": 2720,
+			"asist": 1,
+			"amarillas": 4,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 1,
+			"salio": 30,
+			"ppp": 1.19,
+			"convocado": 37,
+			"fichado": "01/07/2021",
+			"ovr": 61,
+			"debut": {
+				"club": "JUG",
+				"anio": 2016
+			},
+			"secundarias": [
+				"Extremo izquierdo",
+				"Extremo derecho"
+			],
+			"rasgos": [
+				"sin aire",
+				"liviano"
+			],
+			"sofascore": 6.6,
+			"capitan": true
+		},
+		{
+			"n": "28",
+			"nombre": "Gabriel",
+			"apellido": "Compagnucci",
+			"pos": "Interior derecho",
+			"nac": "29/08/1991",
+			"pais": "Argentina",
+			"altura": 1.79,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 125000,
+			"pj": 23,
+			"goles": 0,
+			"min": 499,
+			"asist": 2,
+			"amarillas": 1,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 19,
+			"salio": 4,
+			"ppp": 1.48,
+			"convocado": 36,
+			"fichado": "14/01/2026",
+			"ovr": 47,
+			"debut": {
+				"club": "SBE",
+				"anio": 2011
+			},
+			"secundarias": [
+				"Defensa central",
+				"Lateral derecho"
+			]
+		},
+		{
+			"n": "31",
+			"nombre": "Lautaro Agustín",
+			"apellido": "Godoy",
+			"pos": "Mediocentro ofensivo",
+			"nac": "15/03/2003",
+			"pais": "Argentina",
+			"altura": 1.69,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 1200000,
+			"pj": 34,
+			"goles": 3,
+			"min": 2206,
+			"asist": 5,
+			"amarillas": 3,
+			"dobleAmarilla": 1,
+			"rojas": 0,
+			"entro": 11,
+			"salio": 10,
+			"ppp": 1.15,
+			"convocado": 36,
+			"fichado": "18/07/2024",
+			"ovr": 63,
+			"debut": {
+				"club": "ATU",
+				"anio": 2024
+			},
+			"college": "Club Atlético River Plate",
+			"secundarias": [],
+			"rasgos": [
+				"gambeta",
+				"pelota parada",
+				"pulmon",
+				"liviano"
+			],
+			"sofascore": 6.89
+		},
+		{
+			"n": "7",
+			"nombre": "Martín",
+			"apellido": "Benítez",
+			"pos": "Mediocentro ofensivo",
+			"nac": "17/06/1994",
+			"pais": "Argentina",
+			"altura": 1.75,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 400000,
+			"pj": 3,
+			"goles": 1,
+			"min": 94,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 2,
+			"salio": 1,
+			"ppp": 1,
+			"convocado": 11,
+			"fichado": "01/01/2026",
+			"ovr": 43,
+			"debut": {
+				"club": "IND",
+				"anio": 2012
+			},
+			"secundarias": [
+				"Extremo izquierdo",
+				"Extremo derecho"
+			],
+			"rasgos": [
+				"habilidoso",
+				"sin aire"
+			]
+		},
+		{
+			"n": "10",
+			"nombre": "Franco",
+			"apellido": "Nicola",
+			"pos": "Extremo izquierdo",
+			"nac": "18/04/2002",
+			"pais": "Uruguay",
+			"altura": 1.78,
+			"pie": "Izquierdo",
+			"contrato": "31/12/2026",
+			"valor": 650000,
+			"pj": 34,
+			"goles": 3,
+			"min": 2371,
+			"asist": 1,
+			"amarillas": 2,
+			"dobleAmarilla": 0,
+			"rojas": 1,
+			"entro": 5,
+			"salio": 19,
+			"ppp": 1.21,
+			"convocado": 36,
+			"fichado": "21/08/2024",
+			"ovr": 57,
+			"debut": {
+				"club": null,
+				"anio": 2022
+			},
+			"college": "Montevideo City Torque",
+			"secundarias": [
+				"Extremo derecho",
+				"Delantero centro"
+			],
+			"sofascore": 6.49
+		},
+		{
+			"n": "23",
+			"nombre": "Nicolás",
+			"apellido": "Laméndola",
+			"pos": "Extremo derecho",
+			"nac": "12/12/1998",
+			"pais": "Argentina",
+			"altura": 1.78,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 1500000,
+			"pj": 34,
+			"goles": 5,
+			"min": 2526,
+			"asist": 5,
+			"amarillas": 7,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 4,
+			"salio": 25,
+			"ppp": 1.18,
+			"convocado": 36,
+			"fichado": "01/01/2020",
+			"ovr": 62,
+			"debut": {
+				"club": "ATU",
+				"anio": 2020
+			},
+			"secundarias": [
+				"Interior derecho",
+				"Extremo izquierdo"
+			],
+			"rasgos": [
+				"pulmon"
+			],
+			"sofascore": 6.72
+		},
+		{
+			"n": "22",
+			"nombre": "Facundo",
+			"apellido": "Pimienta",
+			"pos": "Extremo derecho",
+			"nac": "17/07/2003",
+			"pais": "Argentina",
+			"altura": 1.63,
+			"pie": "Derecho",
+			"contrato": null,
+			"valor": 25000,
+			"pj": 4,
+			"goles": 0,
+			"min": 126,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 3,
+			"salio": 1,
+			"ppp": 1.25,
+			"convocado": 19,
+			"fichado": "01/01/2025",
+			"ovr": 36,
+			"debut": {
+				"club": "ATU",
+				"anio": 2025
+			},
+			"college": "Club Atlético Vélez Sarsfield",
+			"secundarias": [
+				"Extremo izquierdo"
+			]
+		},
+		{
+			"n": "9",
+			"nombre": "Leandro",
+			"apellido": "Díaz",
+			"pos": "Delantero centro",
+			"nac": "06/06/1992",
+			"pais": "Argentina",
+			"altura": 1.84,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 400000,
+			"pj": 27,
+			"goles": 8,
+			"min": 2083,
+			"asist": 3,
+			"amarillas": 5,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 2,
+			"salio": 11,
+			"ppp": 1.19,
+			"convocado": 30,
+			"fichado": "11/02/2025",
+			"ovr": 62,
+			"debut": {
+				"club": "LAN",
+				"anio": 2010
+			},
+			"secundarias": [],
+			"rasgos": [
+				"aereo",
+				"potente",
+				"sin aire",
+				"faltero+"
+			],
+			"sofascore": 6.69
+		},
+		{
+			"n": "18",
+			"nombre": "Ramiro",
+			"apellido": "Ruiz Rodríguez",
+			"pos": "Delantero centro",
+			"nac": "21/03/2000",
+			"pais": "Argentina",
+			"altura": 1.85,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 400000,
+			"pj": 22,
+			"goles": 3,
+			"min": 1014,
+			"asist": 3,
+			"amarillas": 0,
+			"dobleAmarilla": 1,
+			"rojas": 0,
+			"entro": 13,
+			"salio": 6,
+			"ppp": 1.05,
+			"convocado": 26,
+			"fichado": "10/08/2020",
+			"ovr": 54,
+			"debut": {
+				"club": "ATU",
+				"anio": 2020
+			},
+			"secundarias": [
+				"Extremo izquierdo",
+				"Extremo derecho"
+			],
+			"rasgos": [
+				"veloz",
+				"erratico"
+			]
+		},
+		{
+			"n": "35",
+			"nombre": "Gabriel",
+			"apellido": "Abeldaño",
+			"pos": "Delantero centro",
+			"nac": "09/04/2005",
+			"pais": "Argentina",
+			"altura": 1.78,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 225000,
+			"pj": 9,
+			"goles": 1,
+			"min": 576,
+			"asist": 0,
+			"amarillas": 2,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 3,
+			"salio": 3,
+			"ppp": 0.56,
+			"convocado": 15,
+			"fichado": "01/01/2026",
+			"ovr": 45,
+			"debut": {
+				"club": "ATU",
+				"anio": 2026
+			},
+			"secundarias": []
+		},
+		{
+			"n": "14",
+			"nombre": "Alexis",
+			"apellido": "Canelo",
+			"pos": "Delantero centro",
+			"nac": "03/02/1992",
+			"pais": "Argentina",
+			"altura": 1.78,
+			"pie": "Derecho",
+			"contrato": "31/12/2027",
+			"valor": 150000,
+			"pj": 12,
+			"goles": 3,
+			"min": 325,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 10,
+			"salio": 1,
+			"ppp": 1,
+			"convocado": 15,
+			"fichado": "27/07/2026",
+			"ovr": 52,
+			"debut": {
+				"club": "ALT",
+				"anio": 2014
+			},
+			"secundarias": [
+				"Extremo izquierdo",
+				"Extremo derecho"
+			]
+		},
+		{
+			"n": "30",
+			"nombre": "Manuel",
+			"apellido": "Brondo",
+			"pos": "Delantero centro",
+			"nac": "25/02/2002",
+			"pais": "Argentina",
+			"altura": 1.78,
+			"pie": "Derecho",
+			"contrato": "31/12/2026",
+			"valor": 25000,
+			"pj": 17,
+			"goles": 1,
+			"min": 427,
+			"asist": 1,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 14,
+			"salio": 3,
+			"ppp": 1.53,
+			"convocado": 34,
+			"fichado": "14/01/2026",
+			"ovr": 44,
+			"debut": {
+				"club": "ARG",
+				"anio": 2024
+			},
+			"college": "Club Atlético Nueva Chicago",
+			"secundarias": []
+		}
+	]
+}

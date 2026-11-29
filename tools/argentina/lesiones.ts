@@ -150,4 +150,5 @@ export const EN_INGLES: Record<string, string> = {
 	"Lesión de hombro": "Shoulder Injury",
 	"Operación de rodilla": "Knee Surgery",
 	"Artroscopia": "Arthroscopic Surgery",
+	"Molestias en el aductor": "Sore Groin",
 };

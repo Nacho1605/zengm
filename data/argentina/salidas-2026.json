@@ -412,6 +412,15 @@
 		{ "club": "ALD", "nombre": "Facundo", "apellido": "De La Vega", "pos": "Delantero centro", "edad": 23, "pais": "Argentina", "convocado": 13, "pj": 6, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 4, "salio": 2, "ppp": 0.83, "min": 218 },
 		{ "club": "ALD", "nombre": "Rodrigo", "apellido": "Márquez", "pos": "Extremo izquierdo", "edad": 24, "pais": "Argentina", "convocado": 8, "pj": 4, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 4, "salio": 0, "ppp": 0, "min": 115 },
 		{ "club": "ALD", "nombre": "David", "apellido": "Juárez", "pos": "Extremo derecho", "edad": 19, "pais": "Argentina", "convocado": 2, "pj": 1, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 1, "salio": 0, "ppp": 0, "min": 19 },
-		{ "club": "ALD", "nombre": "Augusto", "apellido": "Fernández", "pos": "Delantero centro", "edad": 20, "pais": "Argentina", "convocado": 6, "pj": 1, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 1, "salio": 0, "ppp": 1, "min": 9 }
+		{ "club": "ALD", "nombre": "Augusto", "apellido": "Fernández", "pos": "Delantero centro", "edad": 20, "pais": "Argentina", "convocado": 6, "pj": 1, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 1, "salio": 0, "ppp": 1, "min": 9 },
+		{ "club": "ATU", "nombre": "Juan", "apellido": "Posse", "pos": "Defensa central", "edad": 21, "pais": "Argentina", "convocado": 2, "pj": 0 },
+		{ "club": "ATU", "nombre": "Ramiro", "apellido": "González", "pos": "Lateral derecho", "edad": 22, "pais": "Argentina", "convocado": 1, "pj": 0 },
+		{ "club": "ATU", "nombre": "Tomás", "apellido": "Jung", "pos": "Defensa central", "edad": 21, "pais": "Argentina", "convocado": 5, "pj": 0 },
+		{ "club": "ATU", "nombre": "Javier", "apellido": "Domínguez", "pos": "Mediocentro", "edad": 26, "pais": "Paraguay", "convocado": 17, "pj": 13, "goles": 0, "asist": 0, "amarillas": 3, "dobleAmarilla": 0, "rojas": 0, "entro": 3, "salio": 7, "ppp": 1, "min": 780 },
+		{ "club": "ATU", "nombre": "Rodrigo", "apellido": "Granillo", "pos": "Mediocentro", "edad": 20, "pais": "Argentina", "convocado": 19, "pj": 8, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 8, "salio": 0, "ppp": 1.13, "min": 78 },
+		{ "club": "ATU", "nombre": "Mauro", "apellido": "Carrizo", "pos": "Pivote", "edad": 20, "pais": "Argentina", "convocado": 4, "pj": 0 },
+		{ "club": "ATU", "nombre": "Alexis", "apellido": "Segovia", "pos": "Extremo derecho", "edad": 22, "pais": "Argentina", "convocado": 14, "pj": 8, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 8, "salio": 0, "ppp": 0.88, "min": 97 },
+		{ "club": "ATU", "nombre": "Lucas", "apellido": "Román", "pos": "Extremo derecho", "edad": 22, "pais": "Italy", "convocado": 10, "pj": 1, "goles": 0, "asist": 0, "amarillas": 0, "dobleAmarilla": 0, "rojas": 0, "entro": 1, "salio": 0, "ppp": 0, "min": 6 },
+		{ "club": "ATU", "nombre": "Martín", "apellido": "Ortega", "pos": "Extremo izquierdo", "edad": 19, "pais": "Argentina", "convocado": 3, "pj": 0 }
 	]
 }

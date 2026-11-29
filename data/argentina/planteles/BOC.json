@@ -599,14 +599,14 @@
 			"salio": 15,
 			"ppp": 2.1,
 			"convocado": 44,
-			"ovr": 79,
+			"ovr": 80,
 			"debut": {
 				"club": "BOC",
 				"anio": 2012
 			},
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/166237-1692881087.jpg?lm=4711",
 			"capitan": true,
-			"rasgos": ["habilidoso", "pase+", "recuperador", "lento", "cerebro+", "sin aire", "larga distancia"],
+			"rasgos": ["habilidoso", "pase+", "recuperador", "lento", "cerebro+", "sin aire+", "larga distancia"],
 			"sofascore": 7.74,
 			"secundarias": [
 				"Mediocentro"

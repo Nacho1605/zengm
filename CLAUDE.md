@@ -93,8 +93,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (118 fuera de la carpeta
-desde la v2.29.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (119 fuera de la carpeta
+desde la v2.30), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -136,9 +136,9 @@ v2.14.1 → v2.14.2).
   cada equipo nuevo. A un jugador con ratings a mano, `aplicar-listas.ts` le
   suma el corrimiento del rasgo (el usuario prefiere la consistencia).
 - OVR: valor a mano en el plantel (`ovr`), escala amplia, top sin repetir
-  (Paredes 79, Di María 78, Montiel 76, Almada 74, Correa 73; +1 a los tres
-  primeros en la v2.27.5, pedido del usuario). Desde la v2.23.1 la escala va
-  de 20 a 78 (79 desde la v2.27.5): el techo queda arriba (Paredes y Di María
+  (Paredes 80, Di María 78, Montiel 76, Almada 74, Correa 73; +1 a los tres
+  primeros en la v2.27.5 y otro +1 a Paredes en la v2.30, pedidos del usuario). Desde la v2.23.1 la escala va
+  de 20 a 78 (79 desde la v2.27.5, 80 desde la v2.30): el techo queda arriba (Paredes y Di María
   bien separados del resto) y se abre hacia abajo (piso 20: arqueros y
   juveniles que no jugaron), sin montones (como mucho unos 20 jugadores por
   valor). Correspondencia con la escala vieja en
