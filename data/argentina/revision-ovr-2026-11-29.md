@@ -8,6 +8,14 @@ Aplicados: **8 cambios**. Aparte, sin aplicar: **3 propuestas** sobre valores
 tuyos o tu criterio, y 3 dudas. En la misma versión van las dos listas de la
 escalera del 29/11 (Hesar 53, Elías 61 y los 12 cambios de rasgos).
 
+## Decisión del usuario (29/11/2026, aplicada en la v2.30.4)
+
+- Barrionuevo queda en 64 y Baroni en 41.
+- Acepta Ham 53 (Copa Asiática 2023, como Hesar y Elías).
+- Montones: se analizan después de cargar CCO y GEM.
+- Arqueros: pidió el análisis solo para saber ("me gusta cómo se están
+  evaluando hasta ahora"). Está al final; no se tocó nada.
+
 ## Cómo se hizo
 
 1. **Números del año completo** de cada jugador (las salidas sumadas):
@@ -134,3 +142,43 @@ Después de los cambios:
   como propuesta). Juan Villalba (TIG, 50) y Demián Domínguez (DYJ, 47) quedan 2 a
   4 arriba, con menos de 900': la regla de mitad de camino los deja cerca.
 - **Los de 0 minutos** (el piso de la escala, de 20 a 38): sin cambios.
+
+## Análisis de arqueros (solo informativo, pedido del usuario)
+
+Sobre la v2.30.4, con los 41 arqueros que jugaron 400' o más.
+
+- **La escalera de titulares sigue la jerarquía, no el Sofascore del año.**
+  Entre los 20 arqueros con Sofascore, el orden del OVR casi no se parece al
+  del Sofascore (correlación de orden 0,1) ni al del valor de mercado (0,0);
+  se parece algo más al de los minutos (0,5).
+  - Arriba con Sofascore normal: Beltrán 71 (6,93), Cambeses 68 (6,82), Rey 67
+    (6,87).
+  - Más abajo con Sofascore alto: Miño 66 (7,41, el mejor), Reinatti 64
+    (7,29), Arce 67 (7,28), Borgogno 66 (7,22).
+  - Tiene sentido: el Sofascore de un arquero sube cuando lo atacan mucho
+    (Arce en Riestra, Miño en Barracas), así que mide tanto al arquero como
+    a su defensa. Tu lista mide el nivel del arquero.
+- **Los de media temporada se ven "altos" para los números, por regla.**
+  Marchiori 64, Cozzani 63, Ayala 58, Devecchi 55 y Marchesín 60 están 6 a 9
+  puntos arriba de lo que da el modelo. El modelo suma minutos del año; vos
+  los valorás por partido (la norma de CLAUDE.md). No es un error.
+- **Los que jugaron todo y son jóvenes y caros quedan "bajos".** Zenobio 65
+  (3780', 26 años, 3,5 M€), Bolcato 66 (3856', 22 años, 3 M€) y Losada 68
+  (3900') están 3 a 4 puntos debajo del modelo. Es porque el modelo premia
+  minutos y valor, y vos los ponés por cómo atajaron (Sofascore de 6,87 a
+  7,08): coherente con "por lo que jugó, no por el nombre".
+- **La lista del Apertura sigue siendo la base.** 19 de los 28 titulares
+  están a 2 puntos o menos de su valor de la lista. Los que se movieron mucho
+  cambiaron de lugar en el año:
+  - Ganaron el puesto: Reinatti +12, Devecchi +12, Ingolotti +6.
+  - Lo perdieron o casi no jugaron: Arias −12, Arboleda −12, Iacovich −8.
+- **Dentro de cada equipo**, el que más jugó en el club está arriba en todos
+  menos en ERC. Lastra (42, 1170') queda debajo de Bruera (48, 810'), que
+  llegó a mitad de año y se valora por partido. En VEL, Sanguinetti (61)
+  sumó más minutos en el año (2070'), pero en Banfield: en Vélez no jugó y
+  queda debajo de Marchiori (64).
+- **El único que miraría si algún día se revisan:** Marchesín (BOC, 60).
+  - En contra: 38 años, 1084', lesionado, y Boca sumó menos con él (−0,21
+    puntos por partido).
+  - A favor: es el 2.º de Boca y tu lista le daba 63.
+  - Está bien donde está; lo anoto por si aparece algo.

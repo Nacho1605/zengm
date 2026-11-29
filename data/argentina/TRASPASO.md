@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/11/2026. Última versión: **v2.30.3**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.3_futbol.json`, sha256
-`fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754`).
+Estado al 29/11/2026. Última versión: **v2.30.4**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.4_futbol.json`, sha256
+`60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,24 +16,24 @@ Estado al 29/11/2026. Última versión: **v2.30.3**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 29/11 (v2.30.3): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 29/11 (v2.30.4): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.3.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.4.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.1, v2.30.2 y v2.30.3); las otras 122 salieron de la
+  versiones (v2.30.2, v2.30.3 y v2.30.4); las otras 123 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
 
 **Lo que sigue:**
-1. **Revisión general de OVR (v2.30.3):** esperar las respuestas del
-   usuario a `revision-ovr-2026-11-29.md`: propuestas Barrionuevo 64 → 66,
-   Baroni 41 → 43 y Ham 52 → 53 (Selección de Siria, como Hesar y Elías);
-   dudas sobre los montones (19 valores con más de 20 jugadores), los equipos
-   arriba del modelo (RAC, HUR, EST) y los arqueros que jugaron todo. Puede
-   corregir los 8 cambios en la escalera. La revisión de rasgos quedó cerrada
+1. **Revisión general de OVR cerrada** (v2.30.3 y v2.30.4): el usuario
+   mantuvo Barrionuevo 64 y Baroni 41 y aceptó Ham 53. **Montones** (19
+   valores con más de 20 jugadores): analizarlos después de cargar CCO y GEM
+   (pedido del usuario). Arqueros: le gusta cómo se evalúan; el análisis
+   informativo está al final de `revision-ovr-2026-11-29.md`. Puede corregir
+   los 8 cambios en la escalera. La revisión de rasgos quedó cerrada
    con su lista del 29/11 (Merentiel sin "errático", González Pírez sin
    "desordenado", Laméndola sin "pulmón"; Siria: +1 a Hesar y Elías, que
    jugaron la Copa Asiática; a Abraham y Amor, solo con la bandera, no los tocó).
@@ -684,6 +684,17 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**29/11/2026 (v2.30.4): respuesta a la revisión de OVR.** Huella:
+`60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d`.
+
+- El usuario mantiene Barrionuevo 64 y Baroni 41, acepta Ham 52 → 53 (Copa
+  Asiática 2023, como Hesar y Elías) y deja los montones para después de CCO
+  y GEM. Pidió el análisis de arqueros solo para saber (le gusta cómo se
+  vienen evaluando): en `revision-ovr-2026-11-29.md`, sin cambios.
+- Contra la v2.30.3: solo Ham (OVR, ratings y sueldo) y el orden de Ortiz en
+  el plantel. Armada dos veces con la misma huella; validación 0 errores;
+  auditoría igual. Sale de la carpeta la v2.30.1.
+
 **29/11/2026 (v2.30.3): listas de la escalera y revisión general de OVR.**
 Huella: `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754`.
 
@@ -2017,7 +2028,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.3.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.4.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.
