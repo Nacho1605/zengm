@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.30.7**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.7_futbol.json`, sha256
-`b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94`).
+Estado al 30/11/2026. Última versión: **v2.30.8**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.8_futbol.json`, sha256
+`919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -13,16 +13,16 @@ Estado al 30/11/2026. Última versión: **v2.30.7**
   todos con la forma del archivo (autogenerada), pedido del usuario (28/11).
 - **Forma de los ratings:** forma 5 (posiciones secundarias, defectos y rasgo
   "llegada").
-- **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
-  draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
+- **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
+  traspasos IA ×1,15; expansión automática 25% (tope 30); draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.30.7): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.30.8): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.7.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.5, v2.30.6 y v2.30.7); las otras 126 salieron de la
+  versiones (v2.30.6, v2.30.7 y v2.30.8); las otras 127 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -41,7 +41,8 @@ Estado al 30/11/2026. Última versión: **v2.30.7**
    jugaron la Copa Asiática; a Abraham y Amor, solo con la bandera, no los tocó).
    SAR, ALD y ATU cerrados. Fotos de SAR, ALD y ATU pendientes: el usuario no
    carga más fotos hasta terminar CCO y GEM (30/11; las pone en
-   el juego).
+   el juego). Pregunta abierta: en su liga del 30/11 el equipo del usuario
+   era Sarmiento (el archivo trae Rosario Central): ¿se cambia?
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
    2026, debut e inferiores, los que siguen en reserva, lesiones, parientes,
@@ -385,8 +386,10 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 - Desde la v2.27.8-v2.27.11 (26/11):
   - Draft generado (2100 prospectos ficticios de 2026-2055): +12 de OVR parejo
     después de la escala nueva. `SUBA_DRAFT=N` arma con otra suba.
-  - Salón de la Fama: `hofFactor` 0,5 (umbral 43,1). `HOF_FACTOR=1.2` arma como
-    antes.
+  - Salón de la Fama: `hofFactor` 0,46 (umbral 39,6; el usuario, 30/11).
+    `HOF_FACTOR=N` arma con otro (0,5 = como la v2.30.7).
+  - Traspasos de la IA ×1,15 y expansión automática (25% por temporada,
+    hasta 30 equipos activos): el usuario, 30/11.
   - Lesiones en inglés al armar: `EN_INGLES` en `lesiones.ts`; los datos siguen
     en castellano. `INGLES=no` arma como antes.
   - Cierre de pases a mitad de temporada (`tradeDeadline` 0,5; ya venía así).
@@ -690,6 +693,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.30.8): configuración de la liga del usuario.** Huella:
+`919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704`.
+
+- El usuario avisó que en su liga del 30/11 también había cambiado la
+  configuración; `desde-juego.ts` no la miraba. Cambios contra la v2.30.5
+  (su base):
+  - `hofFactor` 0,5 → 0,46 (umbral del Salón de la Fama 43,1 → 39,6).
+  - `aiTradesFactor` 1 → 1,15 (más traspasos de la IA).
+  - `autoExpandProb` 0 → 0,25 y `autoExpandMaxNumTeams` 40 → 30.
+  - Equipo del usuario: Rosario Central → Sarmiento. No se pasó: se le
+    pregunta.
+- Los cuatro primeros, en `cargar-plantel.ts`.
+- Expansión, según el código del juego (`relocateExpand.ts`):
+  - Solo agrega equipos si hay menos activos que el tope. Con 30 activos y
+    tope 30, por ahora no se dispara.
+  - Los equipos nuevos los saca de su propia lista de ciudades, no de los
+    clubes inactivos del archivo. Se le avisó al usuario.
+- `desde-juego.ts`: al final muestra las diferencias de configuración
+  ("configuración"), sin escribirlas. Probado con la liga del 30/11: muestra
+  las 6.
+- Contra la v2.30.7: solo esos 4 valores de la configuración; jugadores y
+  equipos iguales. Contra la liga del usuario, la configuración es igual
+  salvo el equipo del usuario. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual (traspasos IA ×1,15 en la línea
+  informativa). Sale de la carpeta la v2.30.5.
+
 **30/11/2026 (v2.30.7): camisetas sin número.** Huella:
 `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94`.
 
@@ -2105,7 +2134,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.7.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.8.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.

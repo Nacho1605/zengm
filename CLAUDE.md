@@ -93,8 +93,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (126 fuera de la carpeta
-desde la v2.30.7), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (127 fuera de la carpeta
+desde la v2.30.8), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -300,9 +300,16 @@ v2.14.1 → v2.14.2).
   calibrar.ts). Una liga simulada NO se importa con desde-juego.ts (sus
   ratings cambiaron por la simulación): solo se miran fotos o cambios del
   usuario. Para una liga ya empezada: `premios-para-importar.json` (Award
-  Settings → Import settings). Salón de la Fama: `hofFactor` 0,5 desde la
-  v2.27.10 (umbral 43,1; con el 1,2 de la base no entraba nadie en 20
-  temporadas simuladas; `HOF_FACTOR=1.2` arma como antes).
+  Settings → Import settings). Salón de la Fama: `hofFactor` 0,46 desde la
+  v2.30.8 (umbral 39,6; lo puso el usuario en el juego). Antes 0,5 desde la
+  v2.27.10 (con el 1,2 de la base no entraba nadie en 20 temporadas
+  simuladas); `HOF_FACTOR=N` arma con otro.
+- Configuración de la liga que el usuario cambia en el juego (Salón de la
+  Fama, traspasos de la IA, expansión, etc.): `desde-juego.ts` la muestra al
+  final ("configuración") y NO la escribe: pasarla a mano a
+  `cargar-plantel.ts`. Desde la v2.30.8: traspasos IA ×1,15, expansión
+  automática 25% por temporada hasta 30 equipos activos (el juego la saca de
+  su propia lista de ciudades, no de los clubes inactivos del archivo).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el

@@ -16,7 +16,9 @@
 //   pone a los que no tienen número no se guardan (desde el 30/11).
 // - Equipos (data/argentina/equipos.csv): ciudad, apodo,
 //   abreviatura, logos, colores, camiseta, población y estadio.
-// Imprime todo lo que cambió. No toca la configuración de la liga.
+// Imprime todo lo que cambió. La configuración de la liga (gameAttributes) no
+// la escribe: la muestra al final ("configuración"), para pasarla a mano a
+// cargar-plantel.ts (el usuario la cambia en el juego: v2.30.8).
 
 import { CAMPOS, escribirEquipos, leerEquipos } from "./equipos-csv.ts";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -198,4 +200,19 @@ for (const [k, v] of Object.entries(resumen)) {
 }
 console.log(
 	`equipos: ${equipos.length}${equipos.length ? ` — ${equipos.join(", ")}` : ""}`,
+);
+
+// ---------------------------------------------------------- Configuración
+// Lo que el usuario cambió en la configuración de la liga: solo se muestra
+const attrs = (L: any) =>
+	Array.isArray(L.gameAttributes)
+		? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value]))
+		: L.gameAttributes;
+const gu = attrs(U);
+const gb = attrs(base);
+const config = [...new Set([...Object.keys(gu), ...Object.keys(gb)])]
+	.filter((k) => JSON.stringify(gu[k]) !== JSON.stringify(gb[k]))
+	.map((k) => `${k} ${JSON.stringify(gb[k])} → ${JSON.stringify(gu[k])}`.slice(0, 200));
+console.log(
+	`configuración (no se escribe; pasarla a cargar-plantel.ts): ${config.length}${config.length ? ` — ${config.join("; ")}` : ""}`,
 );

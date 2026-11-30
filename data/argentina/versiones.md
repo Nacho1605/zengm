@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.30.5, v2.30.6 y v2.30.7): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.30.6, v2.30.7 y v2.30.8): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -152,6 +152,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.2 | 2026-11-29 | `d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84` | `2b1540770` | revisión general de rasgos (146 nuevos en 134 jugadores) y la Selección de Siria | no |
 | v2.30.3 | 2026-11-29 | `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754` | `ef6d79b3d` | listas de la escalera del usuario (Hesar 53, Elías 61, 12 jugadores con rasgos) y revisión general de OVR (8 cambios) | no |
 | v2.30.4 | 2026-11-29 | `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d` | `293231fa9` | respuesta del usuario a la revisión de OVR: Ham 53 | no |
-| v2.30.5 | 2026-11-30 | `a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d` | `331500350` | seis clubes más del interior (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos | sí |
+| v2.30.5 | 2026-11-30 | `a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d` | `331500350` | seis clubes más del interior (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos | no |
 | v2.30.6 | 2026-11-30 | `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749` | `c00024640` | liga del usuario: datos de los seis clubes del interior, CBL "Warriors" y 6 camisetas | sí |
 | v2.30.7 | 2026-11-30 | `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94` | `fdf3790d4` | sin número los 23 a los que el juego les había puesto camiseta (el juego los sortea al cargar) | sí |
+| v2.30.8 | 2026-11-30 | `919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704` | (commit de la v2.30.8) | configuración de la liga del usuario: Salón de la Fama 0,46, traspasos IA ×1,15, expansión automática | sí |

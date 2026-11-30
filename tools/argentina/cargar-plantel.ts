@@ -107,8 +107,14 @@ for (const a of ga.awards ?? []) {
 // puntaje de carrera > 120 × duración de temporada (0,718 con 43 partidos de
 // 2 × 45') × hofFactor. Con 0,5 el umbral es 43,1: entran Di María y Paredes
 // con el promedio de sus puntajes en las dos simulaciones (57,8 y 43,9).
-// HOF_FACTOR=1.2 arma como la v2.27.9
-ga.hofFactor = Number(process.env.HOF_FACTOR ?? 0.5);
+// HOF_FACTOR=1.2 arma como la v2.27.9. Desde la v2.30.8, 0,46 (umbral 39,6):
+// lo cambió el usuario en el juego (liga del 30/11)
+ga.hofFactor = Number(process.env.HOF_FACTOR ?? 0.46);
+// Cambios del usuario en el juego (liga del 30/11, v2.30.8): más traspasos de
+// la IA y expansión automática (25% por temporada, hasta 30 equipos activos)
+ga.aiTradesFactor = 1.15;
+ga.autoExpandProb = 0.25;
+ga.autoExpandMaxNumTeams = 30;
 if (process.env.PREMIOS !== "viejos") {
 	ga.awards = PREMIOS;
 	// Nombre corto de cada zona: el juego lo pone delante de los premios por
