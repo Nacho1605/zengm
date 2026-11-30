@@ -157,4 +157,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.7 | 2026-11-30 | `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94` | `fdf3790d4` | sin número los 23 a los que el juego les había puesto camiseta (el juego los sortea al cargar) | no |
 | v2.30.8 | 2026-11-30 | `919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704` | `2d4155704` | configuración de la liga del usuario: Salón de la Fama 0,46, traspasos IA ×1,15, expansión automática | sí |
 | v2.30.9 | 2026-11-30 | `37835d62de847e2b47a43d587fe5c23af0740beffb224e7dffc6c7a4ad448a8e` | `d793e849f` | expansión automática apagada (el juego no usa los clubes inactivos) | sí |
-| v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | (commit de la v2.30.10) | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD | sí |
+| v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | `c17d96be2` | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD | sí |
