@@ -155,4 +155,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.5 | 2026-11-30 | `a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d` | `331500350` | seis clubes más del interior (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos | no |
 | v2.30.6 | 2026-11-30 | `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749` | `c00024640` | liga del usuario: datos de los seis clubes del interior, CBL "Warriors" y 6 camisetas | sí |
 | v2.30.7 | 2026-11-30 | `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94` | `fdf3790d4` | sin número los 23 a los que el juego les había puesto camiseta (el juego los sortea al cargar) | sí |
-| v2.30.8 | 2026-11-30 | `919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704` | (commit de la v2.30.8) | configuración de la liga del usuario: Salón de la Fama 0,46, traspasos IA ×1,15, expansión automática | sí |
+| v2.30.8 | 2026-11-30 | `919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704` | `2d4155704` | configuración de la liga del usuario: Salón de la Fama 0,46, traspasos IA ×1,15, expansión automática | sí |
