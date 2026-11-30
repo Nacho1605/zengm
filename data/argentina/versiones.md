@@ -154,4 +154,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.4 | 2026-11-29 | `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d` | `293231fa9` | respuesta del usuario a la revisión de OVR: Ham 53 | no |
 | v2.30.5 | 2026-11-30 | `a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d` | `331500350` | seis clubes más del interior (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos | sí |
 | v2.30.6 | 2026-11-30 | `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749` | `c00024640` | liga del usuario: datos de los seis clubes del interior, CBL "Warriors" y 6 camisetas | sí |
-| v2.30.7 | 2026-11-30 | `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94` | (commit de la v2.30.7) | sin número los 23 a los que el juego les había puesto camiseta (el juego los sortea al cargar) | sí |
+| v2.30.7 | 2026-11-30 | `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94` | `fdf3790d4` | sin número los 23 a los que el juego les había puesto camiseta (el juego los sortea al cargar) | sí |
