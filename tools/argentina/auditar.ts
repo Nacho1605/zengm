@@ -215,6 +215,42 @@ control(
 	tidsActivos.has(user) ? [] : [`tid ${user} no está activo`],
 	abbrev(user),
 );
+// Ascensos y descensos programados (eventos-programados.ts): los que
+// descienden tienen que estar activos y los que ascienden, inactivos; después
+// de cada temporada tienen que quedar 30 equipos activos
+{
+	const eventos: any[] = L.scheduledEvents ?? [];
+	const problemas: string[] = [];
+	const activosAhora = new Set(tidsActivos);
+	const detalle: string[] = [];
+	for (const season of [...new Set(eventos.map((e) => e.season))].sort()) {
+		const delAnio = eventos.filter((e) => e.season === season);
+		const bajan = delAnio.filter((e) => e.type === "contraction").map((e) => e.info.tid);
+		const suben = delAnio
+			.filter((e) => e.type === "expansionDraft")
+			.flatMap((e) => e.info.teams.map((t: any) => t.tid));
+		for (const tid of bajan) {
+			if (!activosAhora.has(tid)) {
+				problemas.push(`${season}: ${abbrev(tid)} desciende pero no está activo`);
+			}
+			activosAhora.delete(tid);
+		}
+		for (const tid of suben) {
+			if (activosAhora.has(tid) || !T.some((t) => t.tid === tid)) {
+				problemas.push(`${season}: ${abbrev(tid)} asciende pero no es un equipo inactivo`);
+			}
+			activosAhora.add(tid);
+		}
+		if (season < SEASON) {
+			problemas.push(`${season}: temporada ya pasada`);
+		}
+		if (activosAhora.size !== 30) {
+			problemas.push(`al terminar ${season} quedan ${activosAhora.size} equipos activos (no 30)`);
+		}
+		detalle.push(`${season}: bajan ${bajan.map(abbrev).join(", ") || "nadie"}; suben ${suben.map(abbrev).join(", ") || "nadie"}`);
+	}
+	control("Ascensos y descensos programados", problemas, detalle.join(" · ") || "ninguno");
+}
 const bio = ga.playerBioInfo;
 control(
 	"Biografías: frecuencias de países",

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.30.9**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.9_futbol.json`, sha256
-`37835d62de847e2b47a43d587fe5c23af0740beffb224e7dffc6c7a4ad448a8e`).
+Estado al 30/11/2026. Última versión: **v2.30.10**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.10_futbol.json`, sha256
+`70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,13 +16,13 @@ Estado al 30/11/2026. Última versión: **v2.30.9**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.30.9): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
-  fotos de SAR, ALD y ATU).
+- **Comprobado** el 30/11 (v2.30.10): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 54 controles, 10 con alertas (las de siempre, las 95
+  fotos de SAR, ALD y ATU y la del segundo ascenso sin confirmar).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.9.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.10.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.7, v2.30.8 y v2.30.9); las otras 128 salieron de la
+  versiones (v2.30.8, v2.30.9 y v2.30.10); las otras 129 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -43,9 +43,10 @@ Estado al 30/11/2026. Última versión: **v2.30.9**
    carga más fotos hasta terminar CCO y GEM (30/11; las pone en
    el juego). Equipo del usuario: lo quiere al azar al empezar; el archivo
    no puede (se le explicó el botón "Random"); queda Rosario Central.
-   **Ascensos y descensos programados (pedido del usuario, 30/11):** con
-   eventos programados en el archivo (`scheduledEvents`, aceptados por el
-   esquema oficial: probado). Plan: temporada 2026, fase "después del
+   **Ascensos y descensos programados (v2.30.10, aceptado por el usuario):**
+   `eventos-programados.ts`. **Falta el segundo ascenso** (MAD, COL, TSU o
+   ATL, sin confirmar): sumarlo a `ASCENSOS` cuando el usuario lo diga; la
+   auditoría avisa mientras queden 29. Temporada 2026, fase "después del
    draft" (6):
    - "contraction" de ERC y ALD: dejan de jugar y TODOS sus jugadores
      quedan libres (el juego no tiene segunda división). Si el usuario
@@ -53,9 +54,9 @@ Estado al 30/11/2026. Última versión: **v2.30.9**
    - "expansionDraft" con el tid de GOD (25, inactivo: el juego lo reactiva)
      y el "+1": cada nuevo arma 22 jugadores con un draft de expansión (cada
      club protege 20 y puede perder hasta 2), más la agencia libre.
-   - Falta: quién es el "+1" (si es de la zona Metropolitano, las zonas
-     quedan 16 y 14 y hay que acomodar una: hoy 15 y 15, 28 partidos de
-     zona). Los que se van en enero (`saleEnEnero`) no se pueden programar:
+   - Si el segundo es TSU o ATL (zona Metropolitano), las zonas quedan 16
+     y 14 (hoy 15 y 15, 28 partidos de zona): preguntarle cómo acomodarlas.
+     Con MAD o COL (Federal) quedan 15 y 15. Los que se van en enero (`saleEnEnero`) no se pueden programar:
      los eventos no cambian jugadores de club (solo retirar o
      desretirar).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
@@ -708,6 +709,28 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.30.10): ascensos y descensos programados.** Huella:
+`70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982`.
+
+- El usuario aceptó programar en el archivo los ascensos y descensos de
+  2027, con lo que eso implica en los planteles (los que bajan quedan sin
+  jugadores; los que suben se arman con un draft de expansión).
+- `eventos-programados.ts` (nuevo, último paso de `armar-v2.sh`): al
+  terminar 2026, en la fase "después del draft", "contraction" de ERC (tid
+  41) y ALD (30), y "expansionDraft" con GOD (25, inactivo), con su escudo,
+  colores, estadio, población y división (Cuyo).
+- El segundo ascenso no está confirmado (MAD, COL, TSU o ATL; el usuario).
+  Mientras tanto, en 2027 quedarían 29 equipos: el juego no se frena, pero
+  algún equipo juega un partido de más (`newScheduleGood.ts`). La auditoría
+  tiene un control nuevo (54): los que bajan, activos; los que suben,
+  inactivos; 30 activos después de cada temporada. Hoy da la alerta de los
+  29.
+- Probado solo el formato (validación oficial 0 errores). Que funcione en el
+  juego se ve al llegar al final de 2026.
+- Contra la v2.30.9: solo los eventos programados; jugadores, equipos y
+  configuración iguales. Armada dos veces con la misma huella. Sale de la
+  carpeta la v2.30.7.
+
 **30/11/2026 (v2.30.9): expansión automática apagada.** Huella:
 `37835d62de847e2b47a43d587fe5c23af0740beffb224e7dffc6c7a4ad448a8e`.
 
@@ -2186,7 +2209,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.9.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.10.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.

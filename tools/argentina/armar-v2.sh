@@ -19,4 +19,7 @@ archivos=()
 for p in RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB ERC UNI BAR PLA DYJ BAN TIG SAR ALD ATU; do
 	archivos+=("$dir/data/argentina/planteles/$p.json")
 done
-node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base.json" "$salida" "${archivos[@]}"
+node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base.json" "$tmp/planteles.json" "${archivos[@]}"
+
+# Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/planteles.json" "$salida"

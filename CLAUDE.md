@@ -49,7 +49,7 @@ oficial.
 export PATH=/opt/node24/bin:$PATH   # Node 24 (los .ts corren directo)
 tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json
 node tools/argentina/validar.ts ARCHIVO.json     # esquema oficial: 0 errores
-node tools/argentina/auditar.ts ARCHIVO.json     # 53 controles
+node tools/argentina/auditar.ts ARCHIVO.json     # 54 controles
 node tools/argentina/escalera.ts ARCHIVO.json 52 EQUIPO   # OVR por posición
 node tools/argentina/ver-equipo.ts EQUIPO [...]  # plantel por línea con datos
 node tools/argentina/cruces.ts                   # jugadores con números en dos clubes
@@ -68,6 +68,7 @@ node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
+node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -81,7 +82,8 @@ mkdir -p node_modules && ln -sfn /tmp/ajv/node_modules/* node_modules/
 `armar-v2.sh` parte siempre de la v2.0 y aplica, en orden:
 `equipos-interior.ts` (equipos, datos del usuario, pid, logos) y
 `cargar-plantel.ts` con los planteles de `data/argentina/planteles/*.json` en
-el orden de carga (de ese orden dependen los picks). Al cargar un equipo nuevo:
+el orden de carga (de ese orden dependen los picks), y al final
+`eventos-programados.ts` (ascensos y descensos). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
@@ -93,8 +95,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (128 fuera de la carpeta
-desde la v2.30.9), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (129 fuera de la carpeta
+desde la v2.30.10), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -314,6 +316,15 @@ v2.14.1 → v2.14.2).
   Expansion Draft, que los ofrece) o con eventos programados en el archivo
   (`scheduledEvents`, temporada fija). Equipo del usuario: el archivo no
   puede sortearlo; en "Pick your team" está el botón "Random".
+- Ascensos y descensos (desde la v2.30.10, aceptado por el usuario):
+  eventos programados en `eventos-programados.ts`, al terminar cada
+  temporada (fase "después del draft"). El que desciende deja de jugar y sus
+  jugadores quedan libres; el que asciende es un equipo inactivo del archivo
+  que el juego reactiva y arma con un draft de expansión (cada club protege
+  20 y puede perder hasta 2) y la agencia libre. Al terminar 2026: bajan ERC
+  y ALD, sube GOD; el segundo ascenso está sin confirmar (MAD, COL, TSU o
+  ATL). La auditoría controla que queden 30 activos. Solo lo confirmado: lo
+  demás es especulación (el usuario).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el

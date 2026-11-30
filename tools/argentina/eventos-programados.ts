@@ -1,0 +1,102 @@
+// Ascensos y descensos programados en el archivo (eventos programados del
+// juego, "scheduledEvents"; pedido del usuario, 30/11/2026). Uso:
+//
+//   node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json
+//
+// Lo corre armar-v2.sh al final. Cómo funciona en el juego
+// (core/phase/processScheduledEvents.ts):
+//
+// - Descenso = "contraction": el equipo deja de jugar y TODOS sus jugadores
+//   quedan libres (el juego no tiene segunda división). Si el usuario dirige
+//   ese equipo, se le termina la partida.
+// - Ascenso = "expansionDraft" con el tid de un equipo inactivo del archivo:
+//   el juego lo reactiva con sus datos (escudo, colores, estadio) y arma su
+//   plantel con un draft de expansión (cada club protege minRosterSize menos
+//   la cantidad de ascendidos y puede perder hasta 2; cada ascendido elige
+//   minRosterSize jugadores), más la agencia libre.
+//
+// Fase: "después del draft" (6) de la temporada que termina: el draft se
+// juega con los equipos de ese año y la temporada siguiente arranca con los
+// nuevos. Después del draft de expansión el juego vuelve a esa misma fase.
+
+import { readFileSync, writeFileSync } from "node:fs";
+
+const [entrada, salida] = process.argv.slice(2);
+if (!entrada || !salida) {
+	throw new Error("Uso: node eventos-programados.ts ENTRADA.json SALIDA.json");
+}
+
+const DESPUES_DEL_DRAFT = 6;
+
+// Temporada que termina -> equipos (abreviaturas)
+const DESCENSOS: Record<number, string[]> = {
+	2026: ["ERC", "ALD"],
+};
+const ASCENSOS: Record<number, string[]> = {
+	// El segundo ascenso de 2026 no está confirmado (el usuario, 30/11): MAD,
+	// COL, TSU o ATL. MAD y COL son de la zona Federal (quedan 15 y 15); TSU y
+	// ATL, de la Metropolitano (quedarían 16 y 14: ver con el usuario)
+	2026: ["GOD"],
+};
+
+const league = JSON.parse(readFileSync(entrada, "utf8"));
+const porAbrev = new Map(league.teams.map((t: any) => [t.abbrev, t]));
+const equipo = (abbrev: string) => {
+	const t: any = porAbrev.get(abbrev);
+	if (!t) {
+		throw new Error(`No existe el equipo ${abbrev}`);
+	}
+	return t;
+};
+
+const eventos: any[] = [];
+for (const season of Object.keys(DESCENSOS).map(Number)) {
+	for (const abbrev of DESCENSOS[season]!) {
+		const t = equipo(abbrev);
+		if (t.disabled) {
+			throw new Error(`${abbrev} desciende en ${season} pero ya está inactivo`);
+		}
+		eventos.push({
+			type: "contraction",
+			season,
+			phase: DESPUES_DEL_DRAFT,
+			info: { tid: t.tid },
+		});
+		console.log(`Desciende al terminar ${season}: ${abbrev} (${t.region} ${t.name})`);
+	}
+}
+for (const season of Object.keys(ASCENSOS).map(Number)) {
+	const teams = ASCENSOS[season]!.map((abbrev) => {
+		const t = equipo(abbrev);
+		if (!t.disabled) {
+			throw new Error(`${abbrev} asciende en ${season} pero ya está activo`);
+		}
+		console.log(`Asciende al terminar ${season}: ${abbrev} (${t.region} ${t.name})`);
+		return {
+			tid: t.tid,
+			abbrev: t.abbrev,
+			region: t.region,
+			name: t.name,
+			imgURL: t.imgURL,
+			imgURLSmall: t.imgURLSmall,
+			colors: t.colors,
+			jersey: t.jersey,
+			pop: String(t.pop),
+			stadiumCapacity: String(t.stadiumCapacity),
+			did: String(t.did),
+			takeControl: false,
+		};
+	});
+	if (teams.length > 0) {
+		eventos.push({
+			type: "expansionDraft",
+			season,
+			phase: DESPUES_DEL_DRAFT,
+			info: { teams },
+		});
+	}
+}
+
+league.scheduledEvents = eventos;
+writeFileSync(salida, JSON.stringify(league));
+console.log(`Eventos programados: ${eventos.length}`);
