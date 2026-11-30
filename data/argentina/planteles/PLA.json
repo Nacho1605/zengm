@@ -481,7 +481,7 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/698551-1771029345.jpg?lm=4711"
 		},
 		{
-			"n": "44",
+			"n": null,
 			"nombre": "Fabricio",
 			"apellido": "López",
 			"pos": "Lateral derecho",
@@ -1271,7 +1271,7 @@
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/985755-1755536855.png?lm=4711"
 		},
 		{
-			"n": "0",
+			"n": null,
 			"nombre": "Bruno",
 			"apellido": "Sepúlveda",
 			"pos": "Delantero centro",

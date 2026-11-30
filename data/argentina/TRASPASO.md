@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.30.6**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.6_futbol.json`, sha256
-`7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749`).
+Estado al 30/11/2026. Última versión: **v2.30.7**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.7_futbol.json`, sha256
+`b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,13 +16,13 @@ Estado al 30/11/2026. Última versión: **v2.30.6**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.30.6): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.30.7): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.6.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.7.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.4, v2.30.5 y v2.30.6); las otras 125 salieron de la
+  versiones (v2.30.5, v2.30.6 y v2.30.7); las otras 126 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -39,7 +39,8 @@ Estado al 30/11/2026. Última versión: **v2.30.6**
    con su lista del 29/11 (Merentiel sin "errático", González Pírez sin
    "desordenado", Laméndola sin "pulmón"; Siria: +1 a Hesar y Elías, que
    jugaron la Copa Asiática; a Abraham y Amor, solo con la bandera, no los tocó).
-   SAR, ALD y ATU cerrados. Fotos de SAR, ALD y ATU pendientes (las pone en
+   SAR, ALD y ATU cerrados. Fotos de SAR, ALD y ATU pendientes: el usuario no
+   carga más fotos hasta terminar CCO y GEM (30/11; las pone en
    el juego).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
@@ -236,7 +237,9 @@ entran al juego; `peso` (kg) reemplaza el peso calculado por la altura.
 `pos` usa la posición de Transfermarkt en español; `pais` en inglés (nombre
 del juego: "USA", "Japan", "Syria", "Malaysia"…; con doble nacionalidad, la
 primera bandera); `ratings` solo si el usuario los ajustó a mano (los guarda
-`desde-juego.ts`); `n` null deja que el juego asigne camiseta. Nombres como
+`desde-juego.ts`); `n` null deja que el juego asigne camiseta, al azar cada
+vez que se carga un archivo nuevo: las que pone el juego no se guardan (el
+usuario, 30/11; `desde-juego.ts` solo las cuenta). Nombres como
 los escribe el usuario cuando los da (ej.: "Juan José" Pérez, "Unsaín" con
 tilde como en su lista de arqueros); si no, como Transfermarkt. Un solo
 nombre (Rick, TAL): el nombre en `nombre` y `apellido` vacío (corrección del
@@ -687,6 +690,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.30.7): camisetas sin número.** Huella:
+`b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94`.
+
+- Pedido del usuario: los que en Transfermarkt no tienen número tienen que
+  quedar sin número en el archivo, así el juego les da uno al azar cada vez
+  que se carga una versión nueva (con el número guardado, Moyano tenía
+  siempre el #43, Sepúlveda el #0, etc.).
+- Se buscó en el historial cada número que no salió de las capturas: 24.
+  - 23 los había puesto el juego y se trajeron con las ligas del usuario
+    (v2.10.3 a v2.30.6). Vuelven a no tener número: Marchesín, J. Ramírez
+    (BOC), Márquez (IND), Bravo (RIE), Salinardi (SLO), Vaquero (VEL), Reali
+    (INR), Luján (HUR), Olmos (TAL), Soñora, Tirado, M. García (NOB), L.
+    Herrera (ERC), E. Ramírez (UNI), Sepúlveda (#0) y F. López (PLA), Dómina
+    (TIG), Vallejos (SAR), Moyano, L. Rodríguez, Bochi, Gino y L. Chávez
+    (ALD).
+  - Queda Mendoza #23 (ARG): lo pidió el usuario en la v2.11.1, junto con
+    López Muñoz #10.
+- `desde-juego.ts` ya no guarda las camisetas del juego: las cuenta ("del
+  juego, no se guarda"). Probado con la liga del usuario del 30/11: las 23
+  aparecen y no escribe nada.
+- Contra la v2.30.6: esos 23 sin número (son los únicos de los equipos
+  activos sin número); el resto igual. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual. Sale de la carpeta la v2.30.4.
+
 **30/11/2026 (v2.30.6): liga del usuario (los seis clubes del interior).**
 Huella: `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749`.
 
@@ -2078,7 +2105,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.6.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.7.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.

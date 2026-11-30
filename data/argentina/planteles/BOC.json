@@ -122,7 +122,7 @@
 			"secundarias": []
 		},
 		{
-			"n": "40",
+			"n": null,
 			"nombre": "Agustín",
 			"apellido": "Marchesín",
 			"pos": "Portero",
@@ -744,7 +744,7 @@
 			]
 		},
 		{
-			"n": "45",
+			"n": null,
 			"nombre": "Juan",
 			"apellido": "Ramírez",
 			"pos": "Mediocentro",

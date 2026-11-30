@@ -128,7 +128,7 @@
 			"secundarias": []
 		},
 		{
-			"n": "43",
+			"n": null,
 			"nombre": "Sebastián",
 			"apellido": "Moyano",
 			"pos": "Portero",
@@ -382,7 +382,7 @@
 			]
 		},
 		{
-			"n": "1",
+			"n": null,
 			"nombre": "Lucas",
 			"apellido": "Rodríguez",
 			"pos": "Lateral izquierdo",
@@ -547,7 +547,7 @@
 			]
 		},
 		{
-			"n": "3",
+			"n": null,
 			"nombre": "Roberto",
 			"apellido": "Bochi",
 			"pos": "Pivote",
@@ -620,7 +620,7 @@
 			]
 		},
 		{
-			"n": "20",
+			"n": null,
 			"nombre": "Federico",
 			"apellido": "Gino",
 			"pos": "Mediocentro",
@@ -735,7 +735,7 @@
 			"capitan": true
 		},
 		{
-			"n": "52",
+			"n": null,
 			"nombre": "Lautaro",
 			"apellido": "Chávez",
 			"pos": "Mediocentro ofensivo",

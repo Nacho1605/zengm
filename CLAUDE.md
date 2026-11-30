@@ -62,7 +62,7 @@ python3 tools/argentina/sofascore-listas.py S.json  # cruza las listas de Sofasc
 node tools/argentina/techo-esperado.mjs EQUIPO APELLIDO OVR "rasgo1,rasgo2" ...  # techo esperado con distintas formas (reglas de crecimiento del juego, sin azar)
 node tools/argentina/arqueros.ts ARCHIVO.json > data/argentina/arqueros/valores-actuales.md  # lista de arqueros vs hoy
 node tools/argentina/ajustar-ovr.ts EQUIPO APELLIDO OVR  # cambia un OVR (y sus ratings a mano)
-node tools/argentina/desde-juego.ts LIGA_DEL_USUARIO.json VERSION_QUE_USÓ.json # importa fotos, camisetas, ratings, parientes y equipos (a equipos.csv)
+node tools/argentina/desde-juego.ts LIGA_DEL_USUARIO.json VERSION_QUE_USÓ.json # importa fotos, OVR, parientes y equipos (a equipos.csv); las camisetas del juego no
 node tools/argentina/equipos-csv.ts ARCHIVO.json # regenera equipos.csv desde una versión (conserva "club" y "revisar")
 node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de un plantel ya cargado (datos en data/argentina/rendimiento/)
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
@@ -93,8 +93,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (125 fuera de la carpeta
-desde la v2.30.6), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (126 fuera de la carpeta
+desde la v2.30.7), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -305,6 +305,10 @@ v2.14.1 → v2.14.2).
   temporadas simuladas; `HOF_FACTOR=1.2` arma como antes).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
+- Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
+  juego le da uno al azar en cada carga. Los números que pone el juego NO se
+  guardan (el usuario, 30/11). Solo se guardan los de las capturas o los que
+  pida el usuario (ej.: Mendoza #23 y López Muñoz #10, ARG).
 - Dos equipos a la vez (cada uno es su versión: v2.16 HUR y v2.17 TAL, se
   arman y comprueban por separado y se manda la última): el usuario manda las capturas de cada equipo por
   separado (límite de 5 imágenes por mensaje) y el comentario después.

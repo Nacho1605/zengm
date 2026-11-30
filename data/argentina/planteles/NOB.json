@@ -781,7 +781,7 @@
 			]
 		},
 		{
-			"n": "34",
+			"n": null,
 			"nombre": "Alan",
 			"apellido": "Soñora",
 			"pos": "Mediocentro ofensivo",
@@ -824,7 +824,7 @@
 			]
 		},
 		{
-			"n": "11",
+			"n": null,
 			"nombre": "Fabricio",
 			"apellido": "Tirado",
 			"pos": "Mediocentro ofensivo",
@@ -1002,7 +1002,7 @@
 			"sofascore": 6.89
 		},
 		{
-			"n": "52",
+			"n": null,
 			"nombre": "Mateo",
 			"apellido": "García",
 			"pos": "Extremo derecho",

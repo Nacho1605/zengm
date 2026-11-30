@@ -609,7 +609,7 @@
 			]
 		},
 		{
-			"n": "42",
+			"n": null,
 			"nombre": "Santiago",
 			"apellido": "Luján",
 			"pos": "Interior derecho",

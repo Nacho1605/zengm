@@ -9,11 +9,11 @@
 // que la que usó el usuario: si no, los OVR cambiados después parecerían
 // "ratings ajustados a mano" y volverían al valor viejo.
 //
-// - Planteles (data/argentina/planteles/*.json): fotos, camisetas que asignó
-//   el juego, OVR que cambió el usuario (solo el OVR desde el 28/11; con
-//   RATINGS_A_MANO=si, los ratings exactos en "ratings") y
-//   parientes nuevos (en "parientes", de un solo lado: el cargador los une en
-//   los dos sentidos).
+// - Planteles (data/argentina/planteles/*.json): fotos, OVR que cambió el
+//   usuario (solo el OVR desde el 28/11; con RATINGS_A_MANO=si, los ratings
+//   exactos en "ratings") y parientes nuevos (en "parientes", de un solo lado:
+//   el cargador los une en los dos sentidos). Las camisetas que el juego les
+//   pone a los que no tienen número no se guardan (desde el 30/11).
 // - Equipos (data/argentina/equipos.csv): ciudad, apodo,
 //   abreviatura, logos, colores, camiseta, población y estadio.
 // Imprime todo lo que cambió. No toca la configuración de la liga.
@@ -112,10 +112,12 @@ for (const pl of planteles) {
 			resumen.fotos!.push(`${j.apellido} (${d.equipo})`);
 			pl.cambios += 1;
 		}
+		// Camisetas: las que el juego les pone a los que no tienen número en
+		// Transfermarkt NO se guardan (el usuario, 30/11): sin número en el
+		// plantel, el juego les da uno al azar cada vez que se carga un archivo
+		// nuevo. Solo se cuentan.
 		if (!j.n && p.jerseyNumber && !j.prospecto) {
-			j.n = p.jerseyNumber;
-			resumen.camisetas!.push(`${j.apellido} #${p.jerseyNumber}`);
-			pl.cambios += 1;
+			resumen.camisetas!.push(`${j.apellido} #${p.jerseyNumber} (del juego, no se guarda)`);
 		}
 		const r = p.ratings.at(-1);
 		const bp = enBase.get(clave(p)) as any;
