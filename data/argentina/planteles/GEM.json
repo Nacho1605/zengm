@@ -1,6 +1,25 @@
 {
 	"equipo": "GEM",
-	"fuente": "Transfermarkt, plantel y rendimiento 2026 (capturas del usuario, 30/11/2026); posiciones secundarias (captura del usuario, 24/11/2026). En preparación: faltan debut, inferiores, lesiones, capitán, comentario, Sofascore, rasgos y nada más del plantel (alturas completas).",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 (capturas del usuario, 30/11/2026); posiciones secundarias (captura del usuario, 24/11/2026); debut, inferiores, reserva, lesión, Sofascore, rasgos, capitán, parientes y Selección: datos del usuario (30/11/2026). OVR: Claude.",
+	"contexto": "Gimnasia y Esgrima de Mendoza, recién ascendido (en los promedios solo suma 2026), se mantuvo con un año parejo: 17.º en la tabla anual (41 puntos, 32-39), 11.º en la zona A del Apertura (19 puntos, 14-22) y 8.º en el grupo A del Clausura (22 puntos, 18-17), con lugar en los playoffs; 20.º en los promedios y eliminado en treintaidosavos de la Copa Argentina. Reserva: 12.ª en la anual. Sofascore (Liga): César Rigamonti (7,21), Facundo Lencioni (7,13), Ezequiel Muñoz (6,98), Esteban Fernández (6,94) y Agustín Módica (6,94). Goleador: Agustín Módica (14 goles). Capitán: no hay uno oficial; suele serlo Diego Mondino, y a lo largo del año también lo llevaron Facundo Lencioni y Santiago López García (hoy en BAN). Lesiones: Franco Saavedra, rotura del ligamento cruzado anterior de la rodilla izquierda a fines de julio de 2026, entre 6 y 9 meses de recuperación estimada (15 partidos, hasta mediados de marzo de 2027). Agustín Módica, nacido en Villanova d'Albenga (Italia), está en la órbita de la Selección de Italia. Matías Vargas jugó dos partidos para la Selección Argentina en 2018; en su primera etapa en el fútbol argentino (2017-2019) fue de los mejores del país, pero tras irse fracasó en España y pasó por Turquía, China y Arabia Saudita con contratos millonarios y bajo nivel; volvió a GEM por ser de Mendoza. Parientes: Fermín Antonini es hermano de Juan Antonini (ERC). Fuera del archivo: Matías Recalde es hermano de Luciano Recalde (central zurdo, 1995, 275 mil €; draft de VDA en 2015, inferiores en ROS; VDA 2015-2017, ROS 2018-2019, PLA 2019-2022, Perú y Ecuador, BAN 2024-2025, SMJ 2025, QUI 2026, en MID desde el 02/07/2026); los dos son primos de Federico Recalde (pivote, 1996, 275 mil €; draft de VDA en 2016; VDA 2016-2021, RAF 2021, en MAD desde el 01/01/2022). Sigue en reserva: Martín Úbeda. Llegaron a mitad de año: Guiffrey (de TIG, sin partidos allí) y Vargas (del exterior). Copas 2026: Copa Argentina, eliminado en treintaidosavos. (El usuario no mandó un comentario del equipo: el contexto se armó con sus datos y las tablas guardadas.)",
+	"reemplaza": [
+		{
+			"nombre": "Germán Guiffrey",
+			"nacimiento": 1998
+		},
+		{
+			"nombre": "Juan Franco",
+			"nacimiento": 1992
+		},
+		{
+			"nombre": "Blas Armoa",
+			"nacimiento": 2000
+		},
+		{
+			"nombre": "Ulises Sánchez",
+			"nacimiento": 1999
+		}
+	],
 	"jugadores": [
 		{
 			"n": "31",
@@ -25,7 +44,12 @@
 			"ppp": 0.67,
 			"convocado": 33,
 			"fichado": "04/01/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "INS",
+				"anio": 2019
+			},
+			"ovr": 36
 		},
 		{
 			"n": "23",
@@ -50,7 +74,13 @@
 			"ppp": 1.26,
 			"convocado": 31,
 			"fichado": "24/01/2025",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "BEL",
+				"anio": 2007
+			},
+			"sofascore": 7.21,
+			"ovr": 63
 		},
 		{
 			"n": "6",
@@ -75,7 +105,13 @@
 			"ppp": 1.29,
 			"convocado": 7,
 			"fichado": "23/01/2025",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": null,
+				"anio": 2018
+			},
+			"college": "Senglea Athletic Football Club",
+			"ovr": 50
 		},
 		{
 			"n": "16",
@@ -102,7 +138,12 @@
 			"fichado": "24/07/2026",
 			"secundarias": [
 				"Lateral izquierdo"
-			]
+			],
+			"debut": {
+				"club": "GIM",
+				"anio": 2019
+			},
+			"ovr": 47
 		},
 		{
 			"n": "2",
@@ -127,7 +168,16 @@
 			"ppp": 1.28,
 			"convocado": 31,
 			"fichado": "02/06/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "SBE",
+				"anio": 2012
+			},
+			"rasgos": [
+				"aereo"
+			],
+			"capitan": true,
+			"ovr": 60
 		},
 		{
 			"n": "4",
@@ -154,7 +204,17 @@
 			"fichado": "14/01/2026",
 			"secundarias": [
 				"Lateral derecho"
-			]
+			],
+			"debut": {
+				"club": "BOC",
+				"anio": 2008
+			},
+			"rasgos": [
+				"aereo",
+				"tactico"
+			],
+			"sofascore": 6.98,
+			"ovr": 62
 		},
 		{
 			"n": "42",
@@ -179,7 +239,12 @@
 			"ppp": 1.17,
 			"convocado": 34,
 			"fichado": "19/06/2025",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "INS",
+				"anio": 2025
+			},
+			"ovr": 50
 		},
 		{
 			"n": "41",
@@ -204,7 +269,12 @@
 			"ppp": 0,
 			"convocado": 14,
 			"fichado": "27/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "CNU",
+				"anio": 2024
+			},
+			"ovr": 31
 		},
 		{
 			"n": "3",
@@ -232,7 +302,13 @@
 			"secundarias": [
 				"Mediocentro",
 				"Interior izquierdo"
-			]
+			],
+			"debut": {
+				"club": "ARO",
+				"anio": 2019
+			},
+			"college": "Club Atlético Rosario Central",
+			"ovr": 58
 		},
 		{
 			"n": "24",
@@ -260,7 +336,21 @@
 			"secundarias": [
 				"Mediocentro",
 				"Interior izquierdo"
-			]
+			],
+			"debut": {
+				"club": "TAL",
+				"anio": 2025
+			},
+			"college": "Club Atlético Tigre",
+			"rasgos": [
+				"faltero",
+				"llegada"
+			],
+			"lesion": {
+				"tipo": "Rotura del ligamento cruzado",
+				"partidos": 15
+			},
+			"ovr": 52
 		},
 		{
 			"n": "32",
@@ -288,12 +378,18 @@
 			"secundarias": [
 				"Defensa central",
 				"Interior derecho"
-			]
+			],
+			"debut": {
+				"club": "MAI",
+				"anio": 2023
+			},
+			"college": "Club Atlético Talleres (Córdoba)",
+			"ovr": 57
 		},
 		{
 			"n": "22",
 			"nombre": "Juan",
-			"apellido": "Franco",
+			"apellido": "Franco Arrellaga",
 			"pos": "Lateral derecho",
 			"nac": "10/02/1992",
 			"pais": "Paraguay",
@@ -316,7 +412,13 @@
 			"secundarias": [
 				"Interior derecho",
 				"Extremo derecho"
-			]
+			],
+			"debut": {
+				"club": null,
+				"anio": 2012
+			},
+			"college": "Club Cerro Porteño",
+			"ovr": 49
 		},
 		{
 			"n": "36",
@@ -344,7 +446,13 @@
 			"secundarias": [
 				"Lateral izquierdo",
 				"Interior derecho"
-			]
+			],
+			"debut": {
+				"club": "GEM",
+				"anio": 2022
+			},
+			"college": "Club Deportivo Godoy Cruz Antonio Tomba",
+			"ovr": 45
 		},
 		{
 			"n": "21",
@@ -372,7 +480,27 @@
 			"secundarias": [
 				"Mediocentro",
 				"Interior derecho"
-			]
+			],
+			"debut": {
+				"club": "FLA",
+				"anio": 2022
+			},
+			"college": "Club Atlético Sarmiento (Junín)",
+			"rasgos": [
+				"recuperador",
+				"faltero",
+				"sin aire",
+				"liviano",
+				"flojo de arriba"
+			],
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Juan Antonini",
+					"equipo": "ERC"
+				}
+			],
+			"ovr": 56
 		},
 		{
 			"n": "25",
@@ -399,7 +527,10 @@
 			"fichado": null,
 			"secundarias": [
 				"Defensa central"
-			]
+			],
+			"prospecto": true,
+			"college": "Club Atlético Gimnasia y Esgrima (Mendoza)",
+			"ovr": 35
 		},
 		{
 			"n": "28",
@@ -427,7 +558,12 @@
 			"secundarias": [
 				"Interior derecho",
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "ROS",
+				"anio": 2023
+			},
+			"ovr": 48
 		},
 		{
 			"n": "19",
@@ -454,7 +590,13 @@
 			"fichado": "14/01/2026",
 			"secundarias": [
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "ALL",
+				"anio": 2025
+			},
+			"college": "Club Atlético Boca Juniors",
+			"ovr": 50
 		},
 		{
 			"n": "5",
@@ -482,7 +624,13 @@
 			"secundarias": [
 				"Pivote",
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "SBA",
+				"anio": 2020
+			},
+			"college": "Asociación Atlética Argentinos Juniors",
+			"ovr": 51
 		},
 		{
 			"n": "20",
@@ -510,7 +658,12 @@
 			"secundarias": [
 				"Pivote",
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "DYJ",
+				"anio": 2022
+			},
+			"ovr": 36
 		},
 		{
 			"n": "30",
@@ -535,7 +688,19 @@
 			"ppp": 1.27,
 			"convocado": 33,
 			"fichado": "14/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "RIV",
+				"anio": 2023
+			},
+			"rasgos": [
+				"cerebro",
+				"pulmon",
+				"pase",
+				"sin aire"
+			],
+			"sofascore": 6.94,
+			"ovr": 59
 		},
 		{
 			"n": "8",
@@ -563,7 +728,18 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Delantero centro"
-			]
+			],
+			"debut": {
+				"club": "VEL",
+				"anio": 2017
+			},
+			"rasgos": [
+				"habilidoso+",
+				"flojo de arriba",
+				"sin aire"
+			],
+			"seleccion": "Jugó dos partidos para la Selección Argentina en 2018 (dato del usuario, 30/11/2026); en 2017-2019 fue de los mejores del fútbol argentino",
+			"ovr": 57
 		},
 		{
 			"n": "26",
@@ -591,7 +767,18 @@
 			"secundarias": [
 				"Interior izquierdo",
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "BEL",
+				"anio": 2023
+			},
+			"college": "Asociación Mutual Social y Deportiva Atlético de Rafaela",
+			"rasgos": [
+				"larga distancia",
+				"pase"
+			],
+			"sofascore": 7.13,
+			"ovr": 66
 		},
 		{
 			"n": "27",
@@ -619,7 +806,13 @@
 			"secundarias": [
 				"Interior izquierdo",
 				"Mediapunta"
-			]
+			],
+			"debut": {
+				"club": null,
+				"anio": 2017
+			},
+			"college": "Sportivo Luqueño",
+			"ovr": 46
 		},
 		{
 			"n": "33",
@@ -647,7 +840,13 @@
 			"secundarias": [
 				"Extremo derecho",
 				"Mediapunta"
-			]
+			],
+			"debut": {
+				"club": null,
+				"anio": 2018
+			},
+			"college": "Club Atlético Gimnasia y Esgrima (Mendoza)",
+			"ovr": 45
 		},
 		{
 			"n": "15",
@@ -675,7 +874,12 @@
 			"secundarias": [
 				"Interior izquierdo",
 				"Extremo izquierdo"
-			]
+			],
+			"debut": {
+				"club": "BEL",
+				"anio": 2019
+			},
+			"ovr": 51
 		},
 		{
 			"n": "7",
@@ -702,7 +906,17 @@
 			"fichado": "23/01/2025",
 			"secundarias": [
 				"Extremo izquierdo"
-			]
+			],
+			"debut": {
+				"club": "GOD",
+				"anio": 2023
+			},
+			"college": "Club Atlético Newell's Old Boys",
+			"rasgos": [
+				"faltero",
+				"erratico"
+			],
+			"ovr": 53
 		},
 		{
 			"n": "17",
@@ -730,7 +944,17 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Delantero centro"
-			]
+			],
+			"debut": {
+				"club": "HLH",
+				"anio": 2022
+			},
+			"college": "Club Atlético Mitre (Santiago del Estero)",
+			"rasgos": [
+				"liviano",
+				"erratico"
+			],
+			"ovr": 52
 		},
 		{
 			"n": "10",
@@ -758,7 +982,12 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"debut": {
+				"club": "GEM",
+				"anio": 2018
+			},
+			"ovr": 34
 		},
 		{
 			"n": "29",
@@ -783,7 +1012,17 @@
 			"ppp": 1.2,
 			"convocado": 30,
 			"fichado": "31/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "ROS",
+				"anio": 2024
+			},
+			"rasgos": [
+				"goleador"
+			],
+			"sofascore": 6.94,
+			"seleccion": "Está en la órbita de la Selección de Italia (dato del usuario, 30/11/2026); nació en Villanova d'Albenga",
+			"ovr": 67
 		},
 		{
 			"n": "11",
@@ -811,7 +1050,13 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"debut": {
+				"club": null,
+				"anio": 2015
+			},
+			"college": "Club Sportivo Estudiantes (San Luis)",
+			"ovr": 51
 		},
 		{
 			"n": "35",
@@ -836,7 +1081,13 @@
 			"ppp": 1.15,
 			"convocado": 32,
 			"fichado": "14/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "BOC",
+				"anio": 2026
+			},
+			"college": "Club Cipolletti",
+			"ovr": 49
 		}
 	]
 }

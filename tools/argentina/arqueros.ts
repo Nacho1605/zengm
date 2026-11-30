@@ -58,8 +58,9 @@ const arqueros = planteles.flatMap((p) =>
 // Mismo jugador: mismo nombre de pila y apellido igual o casi (Arzamendi/Arzamendia)
 const mismo = (nombreLista: string, nombre: string, apellido: string) => {
 	const [pila, ...resto] = nombreLista.split(" ");
-	// Sin letras dobles: la lista dice "Sitaro" y Transfermarkt "Sittaro"
-	const simple = (x: string) => x.replace(/(.)\1/g, "$1");
+	// Sin letras dobles: la lista dice "Sitaro" y Transfermarkt "Sittaro"; "ch"
+	// como "c": la lista dice "Petrucci" y Transfermarkt "Petruchi"
+	const simple = (x: string) => x.replace(/(.)\1/g, "$1").replace(/ch/g, "c");
 	const a = simple(norm(resto.join(" ")));
 	const b = simple(norm(apellido));
 	// Nombre de pila compuesto ("Juan Pablo Cozzani"): nombre completo igual

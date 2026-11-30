@@ -1,6 +1,6 @@
 # Arqueros: lista del Apertura y valores de hoy
 
-Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.31_futbol.json`.
+Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.32_futbol.json`.
 La lista es la del usuario (`lista-apertura-2026.md`, desactualizada); "hoy" es
 el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 
@@ -57,7 +57,7 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | RIV | Ezequiel Centurión | 48 | 37 | −11 | 0 | 0 |
 | ATU | Tomás Durso | 42 | 36 | −6 | 1 | 90 |
 | BAN | Gino Santilli | 41 | 36 | −5 | 2 | 180 |
-| GEM | Lautaro Petruchi | — | 36 | no estaba | 3 | 270 |
+| GEM | Lautaro Petruchi | 39 | 36 | −3 | 3 | 270 |
 | IND | Joaquín Blázquez | — | 36 | no estaba | 1 | 90 |
 | TIG | Lautaro Morales | 42 (LAN) | 36 | −6 | 1 | 90 |
 | UNI | Federico Gomes Gerth | 45 | 36 | −9 | 0 | 0 |
@@ -97,7 +97,6 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | Lista | Arquero | Club en la lista | Hoy en el archivo |
 |---|---|---|---|
 | 72 | Orlando Gill | SLO | no está en el archivo |
-| 39 | Lautaro Petrucci | GEM | no está en el archivo |
 | 37 | Lautaro Maldonado | INS | no está en el archivo |
 
 ## Equipos sin cargar: la lista es la base (0)
