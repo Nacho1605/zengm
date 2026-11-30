@@ -355,7 +355,13 @@ v2.14.1 → v2.14.2).
   https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX; hoja "Libres", una fila
   por libre con su `pid`; se lee con el conector Claude Docs, proyecto
   `7743c5b9-fa04-43f8-a229-d6db5604a380`). Cuando avise, se lee, se valoran
-  como los 44 y se pasan a `libres-2026.json`.
+  como los 44 y se pasan a `libres-2026.json`. Retirados en la planilla
+  (convención del usuario, 30/11; ej.: Andujar): valor de mercado más alto
+  con su fecha, números totales de la carrera, sin Sofascore; arqueros:
+  goles = goles recibidos (en negativo) y asistencias = vallas invictas.
+  Cómo cargarlos y la historia de la carrera (fase 3):
+  `fase3-historia-2026-11-30.md` (goles y puntos del motor no se mezclan;
+  cargar años reales de un activo le cierra el Salón de la Fama).
 - Selección Sub-17 (Mundial Sub-17 2026): `data/argentina/seleccion-sub17-2026.json`
   (nómina y números del torneo). Los 4 de los planteles (Escobar y Policella,
   VEL; Baroni, TAL; Alcaraz, ARG) tienen la nota en `"seleccion"` (solo

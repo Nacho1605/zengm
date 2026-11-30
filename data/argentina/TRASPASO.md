@@ -107,6 +107,13 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    club por el escudo (Lanús), a confirmar.
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
+   **Retirados y carrera histórica (30/11, solo análisis):**
+   `fase3-historia-2026-11-30.md`. Andujar (pid 14) figura retirado en la
+   planilla. Propuesta: retiro 2023, 1983, 196 cm, sin la fila vacía de
+   2026, nota con los totales; las filas por temporada, en la fase 3. Hay 6
+   decisiones pendientes del usuario: Andujar; goles; minutos; clubes del
+   exterior; historia de los activos (el Salón de la Fama); temporadas
+   partidas.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
@@ -774,6 +781,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   huella; validación 0 errores; auditoría igual. Sale de la carpeta la v2.32.5.
 - Cálculo de prueba de 5 libres de la planilla (sin aplicar, a pedido del
   usuario): `libres-planilla-prueba-2026-11-30.md`.
+
+**30/11/2026 (sin versión nueva): retirados y carrera histórica, para la fase 3.**
+
+- Pedido del usuario: revisar cómo se cargan las estadísticas de los
+  retirados y la carrera de un jugador, con una liga simulada hasta 2041
+  (parche antiguo) como ejemplo. Andujar (retirado en enero de 2024) está en
+  la planilla de libres con la convención de retirados del usuario: totales
+  de carrera, valor máximo con fecha y, para arqueros, goles recibidos y
+  vallas invictas.
+- Hallazgos (código del juego y la liga de 2041, sin importar nada):
+  - el juego acepta filas de carrera de cualquier año y temporadas pasadas
+    de los clubes; "League History" arranca en el año más viejo cargado,
+    pero los líderes por año arrancan en `startingSeason`;
+  - goles reales y puntos del motor no se pueden mezclar (Dómina, 1001
+    puntos en 2035); los minutos tampoco del todo (los titulares simulados
+    juegan unos 46 por partido);
+  - `madeHof` rellena los años antes de 2026 con la mejor temporada (desde
+    el draft + 5). Cargar años reales sin `ows`/`dws`/`ewa` borra ese relleno.
+    En la liga de 2041 Nacho Fernández (36,1) y Di María (34,1) quedaban
+    cerca de 39,6 solo por el relleno;
+  - un club que no está en el archivo va como `DNE` (tid −7), que el Salón
+    de la Fama no cuenta, o como un club inactivo;
+  - 296 libres de 2023 tienen una fila vacía de 2026 con su club viejo
+    (desde la v2.0).
+- Documento: `fase3-historia-2026-11-30.md`. Convención de retirados en
+  CLAUDE.md (Libres).
 
 **30/11/2026 (v2.32.7): los 17 de la Sub-17 como juveniles reales; camada 2026 de 70.** Huella:
 `ccb31879c3670e64ffe48a92f5a33297fc7a3ae4aaf1e47b734228b3a26311b1`.
