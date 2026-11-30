@@ -1,5 +1,5 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo.",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador).",
 	"jugadores": [
 		{
 			"nombre": "Guido",
@@ -522,6 +522,194 @@
 			"pos": "G",
 			"antes": {
 				"ovr": 30,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Mateo",
+			"apellido": "Retegui",
+			"nacimiento": 2000,
+			"nuevoNacimiento": 1999,
+			"planilla": {
+				"club": "Al-Qadsiah",
+				"pais": "Arabia Saudita",
+				"min": 1116,
+				"goles": 10
+			},
+			"ovr": 75,
+			"pos": "F",
+			"altura": 186,
+			"antes": {
+				"ovr": 67,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Nicolás",
+			"apellido": "de la Cruz",
+			"nacimiento": 1997,
+			"planilla": {
+				"club": "Flamengo",
+				"pais": "Brasil",
+				"min": 681,
+				"goles": 1
+			},
+			"ovr": 65,
+			"pos": "SG",
+			"altura": 167,
+			"antes": {
+				"ovr": 65,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Alan",
+			"apellido": "Varela",
+			"nacimiento": 2001,
+			"planilla": {
+				"club": "Porto",
+				"pais": "Portugal",
+				"min": 596,
+				"goles": 0
+			},
+			"ovr": 72,
+			"pos": "G",
+			"altura": 177,
+			"antes": {
+				"ovr": 59,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Augusto",
+			"apellido": "Batalla",
+			"nacimiento": 1996,
+			"fuera": "juega en el Rayo Vallecano, de LaLiga, una de las cinco grandes ligas (planilla, 30/11)"
+		},
+		{
+			"nombre": "Esequiel",
+			"apellido": "Barco",
+			"nacimiento": 1999,
+			"planilla": {
+				"club": "Spartak Moscú",
+				"pais": "Rusia",
+				"min": 919,
+				"goles": 2
+			},
+			"ovr": 68,
+			"pos": "PG",
+			"altura": 166,
+			"antes": {
+				"ovr": 56,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Juan Ignacio",
+			"apellido": "Nardoni",
+			"nacimiento": 2002,
+			"planilla": {
+				"club": "Gremio",
+				"pais": "Brasil",
+				"min": 1560,
+				"goles": 1
+			},
+			"ovr": 59,
+			"pos": "G",
+			"altura": 180,
+			"antes": {
+				"ovr": 53,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Mariano",
+			"apellido": "Andujar",
+			"nacimiento": 1984,
+			"nuevoNacimiento": 1983,
+			"ovr": 53,
+			"pos": "C",
+			"altura": 196,
+			"retirado": 2023,
+			"carrera": "andujar",
+			"nota": "Retirado en enero de 2024. Carrera (Transfermarkt): 664 partidos, todos de titular salvo uno, 59.664 minutos, 693 goles recibidos y 243 vallas invictas. Huracán 9, Palermo 21, Estudiantes 458 (el segundo con más partidos en la historia del club), Catania 149 y Napoli 27. 11 partidos con la Selección Argentina. Valor de mercado más alto: 4,5 M€ (18/06/2013). Los años en Italia no figuran en la tabla.",
+			"antes": {
+				"ovr": 53,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Miguel",
+			"apellido": "Borja",
+			"nacimiento": 1993,
+			"planilla": {
+				"club": "América",
+				"pais": "México",
+				"min": 584,
+				"goles": 7
+			},
+			"ovr": 67,
+			"pos": "F",
+			"altura": 184,
+			"antes": {
+				"ovr": 53,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Pablo",
+			"apellido": "Vegetti",
+			"nacimiento": 1989,
+			"nuevoNacimiento": 1988,
+			"planilla": {
+				"club": "Cerro Porteño",
+				"pais": "Paraguay",
+				"min": 4017,
+				"goles": 15
+			},
+			"ovr": 63,
+			"pos": "F",
+			"altura": 187,
+			"draft": {
+				"club": "VSC",
+				"anio": 2012
+			},
+			"college": "Club Atlético Villa San Carlos",
+			"antes": {
+				"ovr": 53,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Rafael",
+			"apellido": "Pérez",
+			"nacimiento": 1990,
+			"ovr": 53,
+			"pos": "FC",
+			"altura": 186,
+			"retirado": 2025,
+			"carrera": "perez",
+			"nota": "Retirado el 01/01/2026. Carrera (Transfermarkt): 477 partidos, 12 goles, 1 asistencia y 40.864 minutos. En la Argentina: Talleres 2020-2022 (112 partidos, 9512 minutos, 2 goles) y San Lorenzo 2023 (52 partidos, 4603 minutos, 2 goles). Valor de mercado más alto: 3,2 M€ (19/10/2021). Lo que jugó en el exterior no figura en la tabla.",
+			"antes": {
+				"ovr": 53,
+				"pos": "FC"
+			}
+		},
+		{
+			"nombre": "Rodrigo",
+			"apellido": "Garro",
+			"nacimiento": 1998,
+			"planilla": {
+				"club": "Corinthians",
+				"pais": "Brasil",
+				"min": 3738,
+				"goles": 3
+			},
+			"ovr": 71,
+			"pos": "PG",
+			"altura": 174,
+			"antes": {
+				"ovr": 53,
 				"pos": "G"
 			}
 		}

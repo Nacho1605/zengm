@@ -5,7 +5,9 @@ cuenta el nivel de la liga en la que juegan en comparación con la liga
 argentina para darles más o menos OVR." Por ahora, solo los retirados llevan
 carrera (pregunta 5 de `fase3-historia-2026-11-30.md`).
 
-**Tercera vuelta. Solo propuesta: el archivo no cambia** (sigue la v2.32.8).
+**Tercera vuelta, aceptada por el usuario y aplicada en la v2.32.9** ("me
+cierra muy bien cómo ubicaste a los jugadores"; la ubicación de los clubes no
+del todo).
 Las vueltas anteriores quedan en el historial del repositorio.
 - **1.ª vuelta:** un ajuste por liga, con mi lectura de cada liga.
 - **2.ª vuelta:** el mismo ajuste, con tu lectura de las ligas.

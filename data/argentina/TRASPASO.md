@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.8**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.8_futbol.json`, sha256
-`9b4a6a554bb585faa2549fbefbb54cfe147874628bf7677aa572271f47caf5ed`). Revisión general del archivo y cómo seguir:
+Estado al 30/11/2026. Última versión: **v2.32.9**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.9_futbol.json`, sha256
+`b1ff63007f9d19e0b6edb9d04cc0b465b959be20039335927241dba0dede503c`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,13 +18,12 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.8): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
-  fotos de SAR, ALD, ATU, CCO y GEM).
+- **Comprobado** el 30/11 (v2.32.9): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 54 controles, 6 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
   (copia en `data/argentina/escalera/`), al día con la v2.32.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.6, v2.32.7 y v2.32.8); las otras 141 salieron de la
+  versiones (v2.32.7, v2.32.8 y v2.32.9); las otras 142 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -122,7 +121,7 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    solo para los retirados.
    **Los 11 de la planilla (revisión 191), con el nivel de cada liga**
    (pedido del usuario): `libres-planilla-11-2026-11-30.md`; datos en
-   `libres-planilla-2026-11-30.json`. Tercera vuelta (sin aplicar): por el
+   `libres-planilla-2026-11-30.json`. Tercera vuelta (aplicada en la v2.32.9): por el
    nivel del club, no de la liga. Al usuario no le cerraba el cuadro de
    ligas: con los mismos números, el de River va antes que el de Riestra.
    - Ubicación de los clubes: Porto y Flamengo arriba de Boca; América como
@@ -140,8 +139,8 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    archivo, con PJ y titularidades. Minutos y puntos quedan vacíos hasta la
    escala de la fase 3.
 
-   Pendiente del usuario: aprobar la ubicación de los clubes y decir si se
-   aplica ya (v2.32.9) o se espera a más libres. En la planilla ya está
+   **Aplicado en la v2.32.9** (el usuario aceptó los jugadores; la
+   ubicación de los clubes no le cierra del todo). En la planilla ya están
    Roger Martínez (Al-Shabab) y Romero a medias (revisión 209): valorarlos
    cuando avise.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -795,6 +794,53 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.9): los 11 primeros de la planilla de libres; Andujar y Pérez retirados con su carrera.** Huella:
+`b1ff63007f9d19e0b6edb9d04cc0b465b959be20039335927241dba0dede503c`.
+
+- **Pedido del usuario:** valorar a los 11 que cargó en la planilla
+  (revisión 191) teniendo en cuenta el nivel de su liga. Hubo tres vueltas:
+  - 1.ª y 2.ª: con un ajuste por liga;
+  - 3.ª: por el nivel del club (cada club del exterior ubicado como un club
+    de acá). Con los mismos números, el de River va antes que el de Riestra.
+
+  El usuario aceptó los jugadores de la 3.ª ("me cierra muy bien cómo
+  ubicaste a los jugadores"); la ubicación de los clubes, no del todo. Ver
+  `libres-planilla-11-2026-11-30.md`.
+- **OVR:** Retegui 75 (F), Varela 72 (G), Garro 71 (PG, antes G), Barco 68
+  (PG, antes SF), Borja 67 (F), De la Cruz 65 (SG, antes PG), Vegetti 63 (F),
+  Nardoni 59 (G).
+- **Otros datos:**
+  - nacimientos: Retegui 1999, Vegetti 1988, Andujar 1983;
+  - alturas de la planilla (el rating, de los cm exactos);
+  - Vegetti, draft de VSC 2012 (R2 P11) y College Club Atlético Villa San
+    Carlos.
+
+  Batalla sale del archivo (LaLiga).
+- **Retirados:**
+  - Andujar: retiro 2023, 14 temporadas en HUR y EST (467 PJ). Italia es
+    hiato.
+  - Rafael Pérez: retiro 2025, TAL 2020-2022 y SLO 2023 (164 PJ). Lo del
+    exterior es hiato.
+
+  Filas con partidos y titularidades. Minutos y puntos quedan vacíos hasta la
+  escala de la fase 3 (el juego suma bien las columnas que faltan). Una nota
+  en la página de cada uno con los totales de la carrera. Sin la fila vacía
+  de 2026.
+- **Herramientas:** `libres.ts` toma de `libres-2026.json` "planilla",
+  "altura", "draft", "college" y "retirado" con "carrera" (de
+  `carreras/*.json`) y "nota".
+- **Comprobado:**
+  - armada con la lista vieja de libres, da la huella de la v2.32.8 (el
+    código nuevo no cambia lo anterior);
+  - armada dos veces con la misma huella;
+  - validación 0 errores;
+  - auditoría: las mismas 6 alertas, con arqueros con tiro de 27 a 25 y
+    alturas fuera de la regla de 352 a 342;
+  - contra la v2.32.8: cambian solo esos 10 jugadores y sale Batalla.
+- **Repositorio y escalera:** sale de la carpeta la v2.32.6. La escalera,
+  republicada en el mismo link (no muestra a los libres; solo cambia la
+  versión).
+
 **30/11/2026 (v2.32.8): alturas en pulgadas enteras.** Huella:
 `9b4a6a554bb585faa2549fbefbb54cfe147874628bf7677aa572271f47caf5ed`.
 

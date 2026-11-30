@@ -10,6 +10,19 @@
 // la regla de tres, su experiencia de 2026 con los números de salidas-2026.json),
 // y el OVR da exacto. Los marcados "fuera" (los que se fueron a una de las
 // cinco grandes ligas) salen del archivo.
+//
+// Desde la v2.32.9, también los de la planilla de libres del usuario:
+// - "planilla": su club y sus números de 2026 (los que se usan para la forma,
+//   en lugar de salidas-2026.json);
+// - "altura": la de la planilla, en cm (el rating sale de los cm exactos; la
+//   altura en pantalla, en pulgadas enteras);
+// - "draft" ({club, anio}) y "college", si el usuario los corrigió;
+// - "retirado": el año del retiro. Pasa a retirado, con una fila por
+//   temporada y club del archivo de su carrera (data/argentina/carreras/,
+//   "carrera"): partidos y titularidades tal cual; minutos y puntos quedan
+//   vacíos hasta la escala de la fase 3 (fase3-historia-2026-11-30.md). Los
+//   años en clubes que no están en el archivo no se cargan (hiato). "nota" va
+//   a la nota de su página.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
@@ -27,8 +40,52 @@ const salidas = JSON.parse(readFileSync(new URL("salidas-2026.json", dir), "utf8
 const ga = league.gameAttributes;
 const season = (Array.isArray(ga) ? ga.find((x: any) => x.key === "season").value : ga.season) as number;
 const norm = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+const PICKS_POR_RONDA = 30;
+const tidDe = (abbrev: string) => {
+	const t = league.teams.find((x: any) => x.abbrev === abbrev);
+	if (!t) {
+		throw new Error(`No existe el club ${abbrev}`);
+	}
+	return t.tid as number;
+};
+// Temporadas partidas ("09/10"): el año en que terminan (decisión del usuario, 30/11)
+const anioTemporada = (t: string) => (t.includes("/") ? 2000 + Number(t.slice(-2)) : Number(t));
+
+// Carrera de un retirado: una fila por temporada y club del archivo
+const carrera = (archivo: string) => {
+	const { filas } = JSON.parse(readFileSync(new URL(`carreras/${archivo}.json`, dir), "utf8"));
+	const abbrevs = new Set(league.teams.map((t: any) => t.abbrev));
+	const porClave = new Map<string, { season: number; club: string; gp: number; gs: number; min: number }>();
+	let ultimoMin = 0;
+	let ultimaTemporada = -Infinity;
+	for (const f of filas) {
+		if (!f.pj) {
+			continue;
+		}
+		const s = anioTemporada(f.temporada);
+		if (s > ultimaTemporada) {
+			ultimaTemporada = s;
+			ultimoMin = 0;
+		}
+		if (s === ultimaTemporada) {
+			ultimoMin += f.minutos ?? 0;
+		}
+		if (!abbrevs.has(f.club)) {
+			continue; // hiato: club que no está en el archivo
+		}
+		const k = `${s}|${f.club}`;
+		const fila = porClave.get(k) ?? { season: s, club: f.club, gp: 0, gs: 0, min: 0 };
+		fila.gp += f.pj;
+		fila.gs += f.pj - (f.entro ?? 0);
+		fila.min += f.minutos ?? 0;
+		porClave.set(k, fila);
+	}
+	const filasJuego = [...porClave.values()].sort((a, b) => a.season - b.season);
+	return { filas: filasJuego, ultimoMin };
+};
 
 let cambiados = 0;
+let retirados = 0;
 const fuera = new Set<number>();
 for (const e of jugadores) {
 	const nombre = `${e.nombre} ${e.apellido}`;
@@ -44,18 +101,36 @@ for (const e of jugadores) {
 		console.log(`Sale del archivo: ${nombre} (${e.fuera})`);
 		continue;
 	}
-	const s = salidas.find((x: any) => x.club === e.salida && norm(`${x.nombre} ${x.apellido}`) === norm(nombre));
-	if (!s) {
-		throw new Error(`${nombre}: no está en salidas-2026.json con ${e.salida}`);
-	}
 	if (e.nuevoNacimiento) {
 		p.born.year = e.nuevoNacimiento;
 	}
-	const edad = season - p.born.year;
-	// Altura en cm enteros, como la de los planteles (el archivo la guarda en pulgadas)
-	const cm = Math.round(p.hgt * 2.54);
-	// Datos para la forma: semilla propia (nombre y año), su altura y sus números de 2026
-	const j = { nombre: e.nombre, apellido: e.apellido, nac: `libre ${e.nacimiento}`, altura: cm / 100, min: s.min ?? 0, goles: s.goles ?? 0 };
+
+	// Números para la forma: los de la planilla, los de su carrera (retirados) o
+	// los de salidas-2026.json
+	let numeros: { min: number; goles: number };
+	let hist: ReturnType<typeof carrera> | undefined;
+	if (e.retirado) {
+		hist = carrera(e.carrera);
+		numeros = { min: hist.ultimoMin, goles: 0 };
+	} else if (e.planilla) {
+		numeros = { min: e.planilla.min, goles: e.planilla.goles };
+	} else {
+		const s = salidas.find((x: any) => x.club === e.salida && norm(`${x.nombre} ${x.apellido}`) === norm(nombre));
+		if (!s) {
+			throw new Error(`${nombre}: no está en salidas-2026.json con ${e.salida}`);
+		}
+		numeros = { min: s.min ?? 0, goles: s.goles ?? 0 };
+	}
+
+	// Altura en cm enteros, como la de los planteles: la de la planilla o la del
+	// archivo (que la guarda en pulgadas)
+	const cm = e.altura ?? Math.round(p.hgt * 2.54);
+	if (e.altura) {
+		p.hgt = Math.round(cm / 2.54);
+	}
+	const edad = (e.retirado ?? season) - p.born.year;
+	// Datos para la forma: semilla propia (nombre y año), su altura y sus números
+	const j = { nombre: e.nombre, apellido: e.apellido, nac: `libre ${e.nacimiento}`, altura: cm / 100, min: numeros.min, goles: numeros.goles };
 	const g = generarRatings(j, e.pos, edad, e.ovr, FORMA_VIGENTE);
 	const r = p.ratings.at(-1);
 	for (const k of KEYS) {
@@ -72,6 +147,42 @@ for (const e of jugadores) {
 	p.pos = e.pos;
 	delete r.pot;
 	delete r.skills;
+
+	if (e.draft) {
+		const tid = tidDe(e.draft.club);
+		const usados = league.players
+			.filter((x: any) => x.draft.year === e.draft.anio && x.draft.round > 0)
+			.map((x: any) => (x.draft.round - 1) * PICKS_POR_RONDA + x.draft.pick);
+		const n = Math.max(0, ...usados) + 1;
+		Object.assign(p.draft, {
+			round: Math.ceil(n / PICKS_POR_RONDA),
+			pick: ((n - 1) % PICKS_POR_RONDA) + 1,
+			tid,
+			originalTid: tid,
+			year: e.draft.anio,
+		});
+	}
+	if (e.college !== undefined) {
+		p.college = e.college;
+	}
+
+	if (e.retirado) {
+		p.tid = -3;
+		p.retiredYear = e.retirado;
+		r.season = e.retirado;
+		// Sin la fila vacía de 2026 que traía de los datos de 2023: su carrera,
+		// con partidos y titularidades (minutos y puntos, vacíos hasta la fase 3)
+		p.stats = hist!.filas.map((f) => ({ playoffs: false, season: f.season, tid: tidDe(f.club), gp: f.gp, gs: f.gs }));
+		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
+		p.injury = { type: "Healthy", gamesRemaining: 0 };
+		if (e.nota) {
+			p.note = e.nota;
+			p.noteBool = 1;
+		}
+		retirados += 1;
+		const resumen = hist!.filas.map((f) => `${f.season} ${f.club} ${f.gp}`).join(", ");
+		console.log(`Retirado (${e.retirado}): ${nombre}; carrera: ${resumen}`);
+	}
 	cambiados += 1;
 }
 
@@ -84,5 +195,7 @@ if (fuera.size > 0) {
 	}
 }
 
-console.log(`Libres con números de 2026: ${cambiados} con OVR, puesto y forma nuevos; ${fuera.size} fuera del archivo`);
+console.log(
+	`Libres con números de 2026: ${cambiados - retirados} con OVR, puesto y forma nuevos; ${retirados} retirados con su carrera; ${fuera.size} fuera del archivo`,
+);
 writeFileSync(salida, JSON.stringify(league));
