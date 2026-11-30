@@ -3,8 +3,19 @@
 Pedido del usuario: "¿Podrías revisar los nuevos jugadores?" Son las filas
 13 a 20 de la planilla (revisión 318): 6 en actividad y 2 retirados.
 
-**Segunda vuelta, con tu devolución. Solo propuesta: el archivo no cambia**
-(sigue la v2.32.9).
+**Aplicada en la v2.32.10 con los valores finales del usuario:**
+- Sosa 68 ("no dejamos de estar hablando de un suplente"; como Cetré, EST);
+- Roger Martínez 66;
+- Villagra 65;
+- De la Vega 62, lesionado 11 partidos;
+- Cauteruccio 61;
+- Alemán 60;
+- Vegetti, revisado desde Cauteruccio: 63 → 60;
+- De la Cruz se queda en 65.
+
+Lema: 34 goles y 12 asistencias (la planilla estaba confundida), las 9
+entradas desde el banco que dio el usuario y los 30 de Guillermo Brown en 2009.
+Abajo, la segunda vuelta de la propuesta tal como se presentó.
 
 Datos:
 - las filas de la planilla, tal cual: `libres-planilla-tanda-2-2026-11-30.json`;

@@ -1,5 +1,5 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador).",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana).",
 	"jugadores": [
 		{
 			"nombre": "Guido",
@@ -667,7 +667,7 @@
 				"min": 4017,
 				"goles": 15
 			},
-			"ovr": 63,
+			"ovr": 60,
 			"pos": "F",
 			"altura": 187,
 			"draft": {
@@ -710,6 +710,158 @@
 			"altura": 174,
 			"antes": {
 				"ovr": 53,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Roger",
+			"apellido": "Martínez",
+			"nacimiento": 1994,
+			"planilla": {
+				"club": "Al-Shabab",
+				"pais": "Arabia Saudita",
+				"min": 885,
+				"goles": 3
+			},
+			"ovr": 66,
+			"pos": "F",
+			"altura": 180,
+			"antes": {
+				"ovr": 53,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Sergio",
+			"apellido": "Romero",
+			"nacimiento": 1987,
+			"ovr": 53,
+			"pos": "C",
+			"altura": 192,
+			"retirado": 2025,
+			"carrera": "romero",
+			"nota": "Retirado el 16/03/2026 (sin club desde el 01/01/2026). Carrera (Transfermarkt): 371 partidos, todos de titular, 33.184 minutos, 351 goles recibidos y 149 vallas invictas. Es el arquero con más partidos en la historia de la Selección Argentina. En la Argentina: Racing 2007 (4 partidos), Boca 2023-2024 (88) y Argentinos 2025 (4). Valor de mercado más alto: 7 M€ (16/01/2011). Lo que jugó en el exterior no figura en la tabla.",
+			"antes": {
+				"ovr": 53,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Brahian",
+			"apellido": "Alemán",
+			"nacimiento": 1990,
+			"nuevoNacimiento": 1989,
+			"planilla": {
+				"club": "Cerro",
+				"pais": "Uruguay",
+				"min": 2202,
+				"goles": 3
+			},
+			"ovr": 60,
+			"pos": "PG",
+			"altura": 177,
+			"antes": {
+				"ovr": 52,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Cristian",
+			"apellido": "Lema",
+			"nacimiento": 1991,
+			"nuevoNacimiento": 1990,
+			"ovr": 52,
+			"pos": "FC",
+			"altura": 191,
+			"retirado": 2025,
+			"carrera": "lema",
+			"draft": {
+				"club": "GBR",
+				"anio": 2008
+			},
+			"college": "Club Social y Atlético Guillermo Brown",
+			"nota": "Retirado el 05/03/2026 (sin club desde el 01/01/2026). Carrera (Transfermarkt): 374 partidos, 34 goles, 12 asistencias y 32.341 minutos, más 30 partidos en Guillermo Brown, en la tercera división, que Transfermarkt no tiene. En la Argentina: Guillermo Brown, Newell's, Tigre, Quilmes, Belgrano, Lanús y Boca. Valor de mercado más alto: 4,5 M€ (07/05/2018). Lo que jugó en el exterior (Benfica, Peñarol y Arabia Saudita) no figura en la tabla.",
+			"antes": {
+				"ovr": 52,
+				"pos": "FC"
+			}
+		},
+		{
+			"nombre": "Martín",
+			"apellido": "Cauteruccio",
+			"nacimiento": 1988,
+			"nuevoNacimiento": 1987,
+			"planilla": {
+				"club": "Bolívar",
+				"pais": "Bolivia",
+				"min": 2274,
+				"goles": 17
+			},
+			"ovr": 61,
+			"pos": "F",
+			"altura": 179,
+			"antes": {
+				"ovr": 52,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Pedro",
+			"apellido": "de la Vega",
+			"nacimiento": 2001,
+			"planilla": {
+				"club": "Seattle Sounders",
+				"pais": "Estados Unidos (MLS)",
+				"min": 13,
+				"goles": 0
+			},
+			"ovr": 62,
+			"pos": "SF",
+			"altura": 177,
+			"lesion": {
+				"tipo": "Desgarro de cuádriceps",
+				"partidos": 11,
+				"nota": "Agosto de 2026, al volver de casi diez meses afuera por una fractura de rótula; vuelve en 2027 (estimado: mediados de febrero, el arranque de la MLS)"
+			},
+			"antes": {
+				"ovr": 52,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Ramón",
+			"apellido": "Sosa",
+			"nacimiento": 2000,
+			"nuevoNacimiento": 1999,
+			"planilla": {
+				"club": "Palmeiras",
+				"pais": "Brasil",
+				"min": 2284,
+				"goles": 11
+			},
+			"ovr": 68,
+			"pos": "SF",
+			"altura": 178,
+			"antes": {
+				"ovr": 52,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Rodrigo",
+			"apellido": "Villagra",
+			"nacimiento": 2001,
+			"planilla": {
+				"club": "Internacional",
+				"pais": "Brasil",
+				"min": 3397,
+				"goles": 0
+			},
+			"ovr": 65,
+			"pos": "G",
+			"altura": 178,
+			"antes": {
+				"ovr": 52,
 				"pos": "G"
 			}
 		}

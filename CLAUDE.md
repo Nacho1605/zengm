@@ -98,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (142 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (143 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -357,7 +357,8 @@ v2.14.1 → v2.14.2).
   `7743c5b9-fa04-43f8-a229-d6db5604a380`). Cuando avise, se lee, se valoran
   como los 44 y se pasan a `libres-2026.json` (desde la v2.32.9, los 11
   primeros de la planilla: `libres.ts` toma de cada entrada "planilla", "altura",
-  "draft", "college" y "retirado" con su "carrera" y su "nota"). Retirados en la planilla
+  "draft", "college" y "retirado" con su "carrera" y su "nota"; desde la
+  v2.32.10, también "lesion" y filas de carrera "sinTitularidades"). Retirados en la planilla
   (convención del usuario, 30/11; ej.: Andujar): valor de mercado más alto
   con su fecha, números totales de la carrera, sin Sofascore; arqueros:
   goles = goles recibidos (en negativo) y asistencias = vallas invictas.
@@ -376,14 +377,23 @@ v2.14.1 → v2.14.2).
   Valoración de los libres del exterior (el usuario, 30/11): **por el nivel
   del club, no de la liga**. Las ligas no son parejas: con los mismos
   números, el de River va antes que el de Riestra, y lo mismo afuera.
-  - Cada club se ubica como un club de acá: Porto y Flamengo arriba de Boca;
-    Gremio, que pelea el descenso en Brasil, como Lanús.
+  - Cada club se ubica como un club de acá: Palmeiras y Flamengo a la par de
+    Boca y River (no encima; el usuario, 30/11); Porto arriba; Gremio e
+    Internacional, que pelean el descenso en Brasil, como Lanús.
   - En el modelo general, el club entra con el puntaje por partido y el peso
     de copas de ese club de acá.
-  - Lectura del usuario sobre las ligas, para ubicarlos: Argentina, Brasil y
-    México, las tres mejores del continente y parejas; detrás, la MLS.
-    Portugal, la sexta del mundo. Rusia, menor desde la exclusión de la UEFA.
-    En Brasil, los de abajo son mejores que muchos de acá.
+  - Lectura del usuario sobre las ligas, para ubicarlos:
+    - México y Brasil, las mejores del continente junto con la Argentina;
+      detrás, la MLS.
+    - Orden sudamericano (30/11): Brasil > Argentina > Ecuador (concentrada
+      arriba) / Colombia (pareja) > Paraguay (concentrada arriba) / Chile >
+      Uruguay (salvo Peñarol y Nacional) > Perú / Bolivia > Venezuela.
+    - Portugal, la sexta del mundo. Rusia, menor desde la exclusión de la
+      UEFA. En Brasil, los de abajo son mejores que muchos de acá.
+    - "Estamos sobrevalorando a los de ligas chicas": sus números valen menos.
+      Comparar también con los pares de la liga argentina, más allá de la liga
+      (Vegetti 63 → 60 en la v2.32.10).
+    - Al suplente de un club grande no se lo infla por el club (Sosa 68).
   - Ver `libres-planilla-11-2026-11-30.md` (tres vueltas).
 
   Carreras de los retirados: copia de las capturas en

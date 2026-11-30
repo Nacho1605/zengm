@@ -22,7 +22,11 @@
 //   "carrera"): partidos y titularidades tal cual; minutos y puntos quedan
 //   vacíos hasta la escala de la fase 3 (fase3-historia-2026-11-30.md). Los
 //   años en clubes que no están en el archivo no se cargan (hiato). "nota" va
-//   a la nota de su página.
+//   a la nota de su página. Una fila de la carrera con "sinTitularidades" (no
+//   se sabe cuántas veces entró desde el banco) deja la columna de titular en
+//   blanco en esa temporada;
+// - "lesion" ({tipo, partidos}): la lesión de un libre, en partidos desde la
+//   fecha actual (1 partido ≈ 1 semana; desde la v2.32.10).
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
@@ -55,7 +59,7 @@ const anioTemporada = (t: string) => (t.includes("/") ? 2000 + Number(t.slice(-2
 const carrera = (archivo: string) => {
 	const { filas } = JSON.parse(readFileSync(new URL(`carreras/${archivo}.json`, dir), "utf8"));
 	const abbrevs = new Set(league.teams.map((t: any) => t.abbrev));
-	const porClave = new Map<string, { season: number; club: string; gp: number; gs: number; min: number }>();
+	const porClave = new Map<string, { season: number; club: string; gp: number; gs: number; min: number; sinGs: boolean }>();
 	let ultimoMin = 0;
 	let ultimaTemporada = -Infinity;
 	for (const f of filas) {
@@ -74,9 +78,10 @@ const carrera = (archivo: string) => {
 			continue; // hiato: club que no está en el archivo
 		}
 		const k = `${s}|${f.club}`;
-		const fila = porClave.get(k) ?? { season: s, club: f.club, gp: 0, gs: 0, min: 0 };
+		const fila = porClave.get(k) ?? { season: s, club: f.club, gp: 0, gs: 0, min: 0, sinGs: false };
 		fila.gp += f.pj;
 		fila.gs += f.pj - (f.entro ?? 0);
+		fila.sinGs ||= !!f.sinTitularidades;
 		fila.min += f.minutos ?? 0;
 		porClave.set(k, fila);
 	}
@@ -165,6 +170,10 @@ for (const e of jugadores) {
 	if (e.college !== undefined) {
 		p.college = e.college;
 	}
+	if (e.lesion) {
+		p.injury = { type: e.lesion.tipo, gamesRemaining: e.lesion.partidos };
+		console.log(`Lesionado: ${nombre} (${e.lesion.tipo}, ${e.lesion.partidos} partidos)`);
+	}
 
 	if (e.retirado) {
 		p.tid = -3;
@@ -172,7 +181,11 @@ for (const e of jugadores) {
 		r.season = e.retirado;
 		// Sin la fila vacía de 2026 que traía de los datos de 2023: su carrera,
 		// con partidos y titularidades (minutos y puntos, vacíos hasta la fase 3)
-		p.stats = hist!.filas.map((f) => ({ playoffs: false, season: f.season, tid: tidDe(f.club), gp: f.gp, gs: f.gs }));
+		p.stats = hist!.filas.map((f) =>
+			f.sinGs
+				? { playoffs: false, season: f.season, tid: tidDe(f.club), gp: f.gp }
+				: { playoffs: false, season: f.season, tid: tidDe(f.club), gp: f.gp, gs: f.gs },
+		);
 		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
 		p.injury = { type: "Healthy", gamesRemaining: 0 };
 		if (e.nota) {

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.9**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.9_futbol.json`, sha256
-`b1ff63007f9d19e0b6edb9d04cc0b465b959be20039335927241dba0dede503c`). Revisión general del archivo y cómo seguir:
+Estado al 30/11/2026. Última versión: **v2.32.10**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.10_futbol.json`, sha256
+`f52b3cf74f0fad4c32cf466aa242c80eaa4e27da2aaaf347100f1905c3b2b012`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,12 +18,12 @@ Estado al 30/11/2026. Última versión: **v2.32.9**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.9): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.10): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
   (copia en `data/argentina/escalera/`), al día con la v2.32.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.7, v2.32.8 y v2.32.9); las otras 142 salieron de la
+  versiones (v2.32.8, v2.32.9 y v2.32.10); las otras 143 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -141,7 +141,11 @@ Estado al 30/11/2026. Última versión: **v2.32.9**
 
    **Aplicado en la v2.32.9** (el usuario aceptó los jugadores; la
    ubicación de los clubes no le cierra del todo).
-   **Segunda tanda (filas 13 a 20, revisión 318), sin aplicar:**
+   **Segunda tanda (filas 13 a 20, revisión 318), aplicada en la v2.32.10**
+   (valores finales del usuario: Sosa 68, R. Martínez 66, Villagra 65, De la
+   Vega 62 lesionado, Cauteruccio 61, Alemán 60, Vegetti 63 → 60, De la Cruz
+   sigue en 65; Lema: 34 goles y 12 asistencias, 9 entradas desde el banco
+   en la Argentina, GBR en 2009). Historia de la propuesta:
    `libres-planilla-tanda-2-2026-11-30.md`; datos en
    `libres-planilla-tanda-2-2026-11-30.json`.
    - **Segunda vuelta**, con el orden sudamericano del usuario (Brasil >
@@ -161,9 +165,8 @@ Estado al 30/11/2026. Última versión: **v2.32.9**
    asistencia (los de Pérez) y la captura 34 y 12; titularidades (la vista
    minimizada no trae "entró"); cómo se reparten los 30 de GBR.
 
-   Para aplicar, `libres.ts` necesita la lesión de un libre y las carreras
-   sin "entró". Antes: el usuario carga las fotos que faltan (3 de CCO y 41
-   juveniles reales) y manda su liga exportada.
+   Fotos: el usuario carga ahora las 3 de CCO (Tijanovich, Casermeiro,
+   Bernabéu) y, cuando terminen los libres, las de los 41 juveniles reales.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
@@ -815,6 +818,56 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.10): segunda tanda de la planilla de libres; Romero y Lema retirados con su carrera.** Huella:
+`f52b3cf74f0fad4c32cf466aa242c80eaa4e27da2aaaf347100f1905c3b2b012`.
+
+- **Pedido del usuario:** revisar los 8 nuevos de la planilla (filas 13 a 20,
+  revisión 318). Hubo dos vueltas: la segunda, con su orden sudamericano y
+  "estamos sobrevalorando a los de ligas chicas". Ver
+  `libres-planilla-tanda-2-2026-11-30.md`.
+- **Valores que fijó él sobre la propuesta:**
+  - Sosa a la baja ("no dejamos de estar hablando de un suplente"): 68,
+    como Cetré (EST), el otro extremo de rotación de la final de la
+    Libertadores;
+  - Roger Martínez 66 (pasa a F);
+  - Villagra 66 → 65;
+  - De la Vega 62;
+  - Cauteruccio 61, y Vegetti revisado desde ahí: 63 → 60. Cauteruccio
+    produce el doble por minuto con mejor Sofascore; entre los delanteros
+    titulares de acá con su ritmo de gol, el piso es Michael Santos (CCO, 61);
+  - Alemán 60;
+  - De la Cruz se queda en 65.
+- **De la Vega:** lesionado, "Desgarro de cuádriceps", 11 partidos.
+  - Agosto de 2026, al volver de casi diez meses afuera por una fractura de
+    rótula.
+  - Vuelve en 2027. La fecha es estimada: mediados de febrero, cuando arranca
+    la MLS.
+- **Romero:** retiro 2025, carrera en RAC 2007, BOC 2023-2024 y ARG 2025 (96
+  PJ, todos de titular).
+- **Lema:**
+  - retiro 2025, nacimiento 1990, draft GBR 2008 (R1 P26) y College Guillermo
+    Brown;
+  - carrera en GBR 2009 (30 PJ, sin titularidades: la tercera división no
+    está en Transfermarkt), NOB, TIG, QUI, BEL, LAN y BOC (371 PJ en la
+    Argentina);
+  - las 9 entradas desde el banco en clubes argentinos, dato del usuario;
+  - la captura da exacto contra la fila "Total" (374, 34 goles, 12
+    asistencias, 120, 8, 8, 32.341'). En la planilla los goles estaban
+    confundidos (lo confirmó él).
+- **Herramientas:** `libres.ts` suma "lesion" (de un libre) y las filas de
+  carrera "sinTitularidades".
+- **Comprobado:**
+  - armada con la lista de libres anterior, da la huella de la v2.32.9;
+  - armada dos veces con la misma huella;
+  - validación 0 errores;
+  - auditoría: las mismas 6 alertas, con arqueros con tiro de 25 a 24 y
+    alturas de 342 a 336; De la Vega entre los lesionados;
+  - contra la v2.32.9: cambian solo esos 9 jugadores.
+- **Carpeta y escalera:** sale de la carpeta la v2.32.7. La escalera solo
+  cambia la versión.
+- **Fotos:** el usuario carga las 3 de CCO ahora. Las de los 41 juveniles
+  reales, cuando terminen los libres.
+
 **30/11/2026 (v2.32.9): los 11 primeros de la planilla de libres; Andujar y Pérez retirados con su carrera.** Huella:
 `b1ff63007f9d19e0b6edb9d04cc0b465b959be20039335927241dba0dede503c`.
 

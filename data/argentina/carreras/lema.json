@@ -1,12 +1,13 @@
 {
  "jugador": "Cristian Lema",
  "pid": 176,
- "fuente": "Capturas del usuario (datos detallados de rendimiento de Transfermarkt, vista minimizada con escudos, toda la carrera), 30/11/2026. Columnas: PJ, goles, asistencias, amarillas, doble amarilla, roja, minutos (la vista minimizada no trae convocado, entró ni salió). Las sumas dan exacto contra la fila Total (374 PJ, 34, 12, 120, 8, 8, 32.341'). Más los 30 partidos en Guillermo Brown (tercera división) que Transfermarkt no tiene, dato del usuario.",
+ "fuente": "Capturas del usuario (datos detallados de rendimiento de Transfermarkt, vista minimizada con escudos, toda la carrera), 30/11/2026. Columnas: PJ, goles, asistencias, amarillas, doble amarilla, roja, minutos (la vista minimizada no trae convocado, entró ni salió). Las sumas dan exacto contra la fila Total (374 PJ, 34, 12, 120, 8, 8, 32.341'). Más los 30 partidos en Guillermo Brown (tercera división) que Transfermarkt no tiene, dato del usuario. 'entro': las entradas desde el banco en clubes argentinos que dio el usuario (30/11): una en Copa Argentina 2024, Primera División 16/17, Primera División 2015, Transición 14/15, Inicial 12/13, Clausura 11/12 y Apertura 10/11, y dos en Inicial 13/14 (9 en total). En Guillermo Brown no se sabe ('sinTitularidades').",
  "columnas": [
   "temporada",
   "competicion",
   "club",
   "pj",
+  "entro",
   "goles",
   "asistencias",
   "amarillas",
@@ -26,7 +27,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2025",
@@ -38,7 +40,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2025",
@@ -50,7 +53,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2025",
@@ -62,7 +66,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2025",
@@ -74,7 +79,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2025",
@@ -86,7 +92,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2025",
@@ -98,7 +105,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2024",
@@ -110,7 +118,8 @@
    "amarillas": 4,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 810
+   "minutos": 810,
+   "entro": 0
   },
   {
    "temporada": "2024",
@@ -122,7 +131,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 209
+   "minutos": 209,
+   "entro": 1
   },
   {
    "temporada": "2024",
@@ -134,7 +144,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 622
+   "minutos": 622,
+   "entro": 0
   },
   {
    "temporada": "2024",
@@ -146,7 +157,8 @@
    "amarillas": null,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 163
+   "minutos": 163,
+   "entro": 0
   },
   {
    "temporada": "2024",
@@ -158,7 +170,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1170
+   "minutos": 1170,
+   "entro": 0
   },
   {
    "temporada": "2023",
@@ -170,7 +183,8 @@
    "amarillas": 2,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 1125
+   "minutos": 1125,
+   "entro": 0
   },
   {
    "temporada": "2023",
@@ -182,7 +196,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 156
+   "minutos": 156,
+   "entro": 0
   },
   {
    "temporada": "2023",
@@ -194,7 +209,8 @@
    "amarillas": 7,
    "dobleAmarilla": 1,
    "roja": 1,
-   "minutos": 2045
+   "minutos": 2045,
+   "entro": 0
   },
   {
    "temporada": "2022",
@@ -206,7 +222,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 1503
+   "minutos": 1503,
+   "entro": 0
   },
   {
    "temporada": "2022",
@@ -218,7 +235,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 90
+   "minutos": 90,
+   "entro": 0
   },
   {
    "temporada": "2022",
@@ -230,7 +248,8 @@
    "amarillas": 3,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1080
+   "minutos": 1080,
+   "entro": 0
   },
   {
    "temporada": "2021",
@@ -242,7 +261,8 @@
    "amarillas": 6,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1448
+   "minutos": 1448,
+   "entro": 0
   },
   {
    "temporada": "2021",
@@ -254,7 +274,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 321
+   "minutos": 321,
+   "entro": 0
   },
   {
    "temporada": "2021",
@@ -266,7 +287,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 990
+   "minutos": 990,
+   "entro": 0
   },
   {
    "temporada": "20/21",
@@ -278,7 +300,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 923
+   "minutos": 923,
+   "entro": 0
   },
   {
    "temporada": "20/21",
@@ -290,7 +313,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "20/21",
@@ -302,7 +326,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "20/21",
@@ -314,7 +339,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2020",
@@ -326,7 +352,8 @@
    "amarillas": null,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 55
+   "minutos": 55,
+   "entro": 0
   },
   {
    "temporada": "19/20",
@@ -338,7 +365,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "19/20",
@@ -350,7 +378,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2020",
@@ -362,7 +391,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "19/20",
@@ -374,7 +404,8 @@
    "amarillas": 8,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1980
+   "minutos": 1980,
+   "entro": 0
   },
   {
    "temporada": "2019",
@@ -386,7 +417,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1163
+   "minutos": 1163,
+   "entro": 0
   },
   {
    "temporada": "2019",
@@ -398,7 +430,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 180
+   "minutos": 180,
+   "entro": 0
   },
   {
    "temporada": "2019",
@@ -410,7 +443,8 @@
    "amarillas": 2,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 450
+   "minutos": 450,
+   "entro": 0
   },
   {
    "temporada": "18/19",
@@ -422,7 +456,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "18/19",
@@ -434,7 +469,8 @@
    "amarillas": null,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 83
+   "minutos": 83,
+   "entro": 0
   },
   {
    "temporada": "18/19",
@@ -446,7 +482,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "18/19",
@@ -458,7 +495,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 45
+   "minutos": 45,
+   "entro": 0
   },
   {
    "temporada": "18/19",
@@ -470,7 +508,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "2018",
@@ -482,7 +521,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "17/18",
@@ -494,7 +534,8 @@
    "amarillas": 10,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 2250
+   "minutos": 2250,
+   "entro": 0
   },
   {
    "temporada": "2017",
@@ -506,7 +547,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 180
+   "minutos": 180,
+   "entro": 0
   },
   {
    "temporada": "16/17",
@@ -518,7 +560,8 @@
    "amarillas": 6,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 1786
+   "minutos": 1786,
+   "entro": 1
   },
   {
    "temporada": "2016",
@@ -530,7 +573,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 450
+   "minutos": 450,
+   "entro": 0
   },
   {
    "temporada": "2016",
@@ -542,7 +586,8 @@
    "amarillas": 2,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 360
+   "minutos": 360,
+   "entro": 0
   },
   {
    "temporada": "2016",
@@ -554,7 +599,8 @@
    "amarillas": 4,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 1248
+   "minutos": 1248,
+   "entro": 0
   },
   {
    "temporada": "2015",
@@ -566,7 +612,8 @@
    "amarillas": 2,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 180
+   "minutos": 180,
+   "entro": 0
   },
   {
    "temporada": "2015",
@@ -578,7 +625,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 90
+   "minutos": 90,
+   "entro": 0
   },
   {
    "temporada": "2015",
@@ -590,7 +638,8 @@
    "amarillas": 10,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 2218
+   "minutos": 2218,
+   "entro": 1
   },
   {
    "temporada": "2015",
@@ -602,7 +651,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 180
+   "minutos": 180,
+   "entro": 0
   },
   {
    "temporada": "14/15",
@@ -614,7 +664,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 90
+   "minutos": 90,
+   "entro": 0
   },
   {
    "temporada": "14/15",
@@ -626,7 +677,8 @@
    "amarillas": 5,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1573
+   "minutos": 1573,
+   "entro": 1
   },
   {
    "temporada": "13/14",
@@ -638,7 +690,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "13/14",
@@ -650,7 +703,8 @@
    "amarillas": 5,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 1530
+   "minutos": 1530,
+   "entro": 0
   },
   {
    "temporada": "13/14",
@@ -662,7 +716,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 332
+   "minutos": 332,
+   "entro": 2
   },
   {
    "temporada": "12/13",
@@ -674,7 +729,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 135
+   "minutos": 135,
+   "entro": 0
   },
   {
    "temporada": "12/13",
@@ -686,7 +742,8 @@
    "amarillas": 4,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 900
+   "minutos": 900,
+   "entro": 0
   },
   {
    "temporada": "12/13",
@@ -698,7 +755,8 @@
    "amarillas": 2,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 388
+   "minutos": 388,
+   "entro": 1
   },
   {
    "temporada": "11/12",
@@ -710,7 +768,8 @@
    "amarillas": 1,
    "dobleAmarilla": null,
    "roja": 1,
-   "minutos": 517
+   "minutos": 517,
+   "entro": 1
   },
   {
    "temporada": "11/12",
@@ -722,7 +781,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 270
+   "minutos": 270,
+   "entro": 0
   },
   {
    "temporada": "11/12",
@@ -734,7 +794,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 90
+   "minutos": 90,
+   "entro": 0
   },
   {
    "temporada": "10/11",
@@ -746,7 +807,8 @@
    "amarillas": 4,
    "dobleAmarilla": 1,
    "roja": null,
-   "minutos": 828
+   "minutos": 828,
+   "entro": 0
   },
   {
    "temporada": "10/11",
@@ -758,7 +820,8 @@
    "amarillas": 2,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": 135
+   "minutos": 135,
+   "entro": 1
   },
   {
    "temporada": "2010",
@@ -770,7 +833,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "09/10",
@@ -782,7 +846,8 @@
    "amarillas": null,
    "dobleAmarilla": null,
    "roja": null,
-   "minutos": null
+   "minutos": null,
+   "entro": null
   },
   {
    "temporada": "08/09",
@@ -795,7 +860,9 @@
    "dobleAmarilla": null,
    "roja": null,
    "minutos": null,
-   "nota": "Dato del usuario: 'jugó exactamente 30 partidos en el club'. Temporada supuesta (draft de GBR en 2008)."
+   "nota": "Dato del usuario: 'jugó exactamente 30 partidos en el club'. Temporada supuesta (draft de GBR en 2008).",
+   "entro": null,
+   "sinTitularidades": true
   }
  ],
  "totalCaptura": {
