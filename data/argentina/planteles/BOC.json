@@ -982,7 +982,7 @@
 				"tipo": "Desgarro muscular",
 				"partidos": 3
 			},
-			"ovr": 50,
+			"ovr": 51,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/262262-1718340912.jpg?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo",
@@ -1052,7 +1052,7 @@
 				"anio": 2015
 			},
 			"college": "Club Olimpia",
-			"ovr": 58,
+			"ovr": 59,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/514120-1740664400.png?lm=4711",
 			"secundarias": [],
 			"rasgos": ["goleador"]

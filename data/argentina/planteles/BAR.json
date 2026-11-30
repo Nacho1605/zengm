@@ -137,7 +137,7 @@
 			"ppp": 3,
 			"convocado": 4,
 			"fichado": "01/01/2025",
-			"ovr": 30,
+			"ovr": 29,
 			"debut": {
 				"club": "BAR",
 				"anio": 2025
@@ -371,7 +371,7 @@
 			"ppp": 1.41,
 			"convocado": 42,
 			"fichado": "01/01/2023",
-			"ovr": 63,
+			"ovr": 64,
 			"debut": {
 				"club": "CHA",
 				"anio": 2019

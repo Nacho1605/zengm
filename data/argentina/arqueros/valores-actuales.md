@@ -1,6 +1,6 @@
 # Arqueros: lista del Apertura y valores de hoy
 
-Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.32.1_futbol.json`.
+Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.32.2_futbol.json`.
 La lista es la del usuario (`lista-apertura-2026.md`, desactualizada); "hoy" es
 el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 
@@ -71,14 +71,14 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | RIE | Marino Arzamendia | 39 | 32 | −7 | 4 | 360 |
 | INS | Emanuel Sittaro | 34 | 31 | −3 | 1 | 90 |
 | ALD | Sebastián Moyano | 38 | 30 | −8 | 0 | 0 |
-| BAR | Juan Pablo Insúa | — | 30 | no estaba | 1 | 21 |
 | PLA | Brian Bustos | 41 | 30 | −11 | 0 | 0 |
-| ROS | Damián Fernández | — | 30 | no estaba | 0 | 0 |
 | TAL | Santino Barbi | 35 | 30 | −5 | 0 | 0 |
 | VEL | Álvaro Busso | 40 | 30 | −10 | 0 | 0 |
+| BAR | Juan Pablo Insúa | — | 29 | no estaba | 1 | 21 |
 | ERC | Francisco Gualtieri | — | 29 | no estaba | 1 | 90 |
 | EST | Rodrigo Borzone | — | 29 | no estaba | 0 | 0 |
 | INR | Emmanuel Gómez Riga | 38 | 29 | −9 | 2 | 180 |
+| ROS | Damián Fernández | — | 29 | no estaba | 0 | 0 |
 | BOC | Javier García | 40 | 28 | −12 | 1 | 66 |
 | GIM | Julián Kadijevic | — | 28 | no estaba | 2 | 152 |
 | UNI | Lucas Meuli | — | 28 | no estaba | 0 | 0 |

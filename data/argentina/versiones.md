@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.31, v2.32 y v2.32.1): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.32, v2.32.1 y v2.32.2): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -160,6 +160,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | `c17d96be2` | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD (en una fase que el juego no procesa: no anduvo) | no |
 | v2.30.11 | 2026-11-30 | `2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7` | `a633c8c64` | ascensos y descensos en la fase del sorteo del draft (la que procesa el juego) | no |
 | v2.30.12 | 2026-11-30 | `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b` | `617ff0c95` | Colón, segundo ascenso provisorio (2027) | no |
-| v2.31 | 2026-11-30 | `05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507` | `5a2185a92` | Central Córdoba (31 jugadores) | sí |
+| v2.31 | 2026-11-30 | `05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507` | `5a2185a92` | Central Córdoba (31 jugadores) | no |
 | v2.32 | 2026-11-30 | `cacd07262f891a0aed03a8420276ee373bba5f8d851234fb49afb6bc66c7ead1` | `3ace2c2a7` | Gimnasia de Mendoza (31 jugadores): los 30 equipos cargados; Linares 49 | sí |
 | v2.32.1 | 2026-11-30 | `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28` | `c36e8a295` | respuestas del usuario y segunda revisión de CCO y GEM (7 cambios) | sí |
+| v2.32.2 | 2026-11-30 | `3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82` | (commit de la v2.32.2) | montones: regla de unos 30 por valor y 28 cambios de un punto | sí |

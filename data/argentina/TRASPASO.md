@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.1**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.1_futbol.json`, sha256
-`51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28`).
+Estado al 30/11/2026. Última versión: **v2.32.2**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.2_futbol.json`, sha256
+`3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82`).
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
@@ -17,13 +17,13 @@ Estado al 30/11/2026. Última versión: **v2.32.1**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.1): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.2): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.1.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.2.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.31, v2.32 y v2.32.1); las otras 134 salieron de la
+  versiones (v2.32, v2.32.1 y v2.32.2); las otras 135 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -66,9 +66,10 @@ Estado al 30/11/2026. Última versión: **v2.32.1**
    `valoracion-cco-gem-2026-11-30.md`. Puede corregir en la escalera.
    Pittón (libre) sigue con nacimiento 1995 (es 1994): con los libres
    (§7.6).
-   **Después:** los montones (22 valores con más de 20 jugadores con los 30
-   equipos; el usuario lo dejó para después de CCO y GEM) y las fotos de
-   SAR, ALD, ATU, CCO y GEM (las pone el usuario en el juego).
+   **Montones resueltos (v2.32.2):** regla en proporción (unos 30 por valor)
+   y 28 cambios de un punto; ver `montones-2026-11-30.md`.
+   **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
+   en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
@@ -285,7 +286,8 @@ la final de la Libertadores 2026. Los 17 sin cargar tienen datos de 2023
 Techo: Paredes 80 (+1 en la v2.27.5 y +1 en la v2.30), Di María 78, Montiel 76 (+1 en la v2.27.5), Almada 74, Correa 73. Orientación
 en la escala nueva (v2.23.1; no son reglas): pocos por encima de 70;
 titulares de los de arriba 64–72, del resto 56–66; suplentes con minutos
-45–57; pocos minutos 32–45; sin minutos 20–30. Como mucho unos 20 jugadores
+45–57; pocos minutos 32–45; sin minutos 20–30. Unos 30 jugadores por valor con 30 equipos (desde la v2.32.2; eran 20 con 21; ver
+`montones-2026-11-30.md`); antes, como mucho unos 20 jugadores
 por valor. El usuario prefiere el análisis propio de cada jugador. Los
 valores citados más abajo (lecciones, bitácora) están en la escala vieja: ver
 la correspondencia en `revision-escala-2026-11-23.md` (63 → 60–61, 60 →
@@ -707,6 +709,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.2): montones (opción 1 del usuario).** Huella:
+`3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82`.
+
+- Análisis en `montones-2026-11-30.md`. Con 30 equipos, la regla de 20 por
+  valor (puesta con 21 equipos y 615 jugadores) pasa a unos 30 por valor,
+  uno por equipo.
+- Se alisaron los picos al lado de huecos (55 al lado de 56, 57-58 al lado
+  de 59, 50-51 al lado de 52, 36 al lado de 37, 30 al lado de 29-31, 62-63).
+  Fueron 28 cambios de un punto, elegidos por el modelo (los que más se
+  apartan hacia el lado del hueco) y con un par concreto cada uno.
+- No se tocaron los valores del usuario, los juveniles del método, las
+  propuestas que aceptó (salvo Reali, que el modelo pone en 59) ni los
+  arqueros de su lista.
+- Antes → después: 55 34 → 30, 57 33 → 31, 58 33 → 31, 50 30 → 25, 56 25
+  → 30, 59 24 → 26, 52 20 → 24, 37 8 → 12, 30 14 → 10. Máximo: 31. Ningún
+  valor queda a 6 o más del promedio de sus vecinos.
+- Contra la v2.32.1: esos 28 OVR (con ratings y sueldo) y el orden de
+  algunos compañeros; el resto igual. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual. Sale de la carpeta la v2.31.
+
 **30/11/2026 (v2.32.1): respuestas del usuario y segunda revisión de CCO y GEM.**
 Huella: `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28`.
 
@@ -2355,7 +2377,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.1.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.2.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.

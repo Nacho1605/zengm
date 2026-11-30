@@ -95,8 +95,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (134 fuera de la carpeta
-desde la v2.32.1), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (135 fuera de la carpeta
+desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -144,8 +144,10 @@ v2.14.1 → v2.14.2).
   primeros en la v2.27.5 y otro +1 a Paredes en la v2.30, pedidos del usuario). Desde la v2.23.1 la escala va
   de 20 a 78 (79 desde la v2.27.5, 80 desde la v2.30): el techo queda arriba (Paredes y Di María
   bien separados del resto) y se abre hacia abajo (piso 20: arqueros y
-  juveniles que no jugaron), sin montones (como mucho unos 20 jugadores por
-  valor). Correspondencia con la escala vieja en
+  juveniles que no jugaron), sin montones: unos 30 jugadores por valor con
+  los 30 equipos, uno por equipo (desde la v2.32.2, pedido del usuario; eran
+  20 con 21 equipos), y sin picos al lado de huecos
+  (`montones-2026-11-30.md`). Correspondencia con la escala vieja en
   `data/argentina/revision-escala-2026-11-23.md`. Desde la v2.23.2 todo el
   archivo está en la escala nueva (libres, equipos sin cargar y prospectos
   generados: `cargar-plantel.ts` los baja con esa correspondencia) y el
