@@ -89,6 +89,18 @@ Estado al 30/11/2026. Última versión: **v2.32.6**
    **Lo que sigue** (orden sugerido, ver `estado-2026-11-30.md`): revisión
    de los demás libres (la hará el usuario), segundo ascenso, lista fija de
    ascensos y descensos, paso a 2027, fase 3.
+   **Revisión de libres en curso:** el usuario carga a los 419 en la planilla
+   https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX (hoja "Libres": columnas
+   grises del archivo, azules para completar; "Cómo cargar" con el avance).
+   Cuando avise: leerla con el conector Claude Docs (proyecto
+   `7743c5b9-fa04-43f8-a229-d6db5604a380`, por la columna `pid`), valorar
+   como a los 44 (`libres-44-2026-11-30.md`) y pasar a `libres-2026.json`.
+   **Sub-17 (30/11):** nómina del Mundial Sub-17 en
+   `seleccion-sub17-2026.json`. 4 están en los planteles (nota en
+   "seleccion"), 4 en salidas (Güich ROS, Mendizabal BAN, Machuca IND, Ortíz
+   BEL) y 13 fuera del archivo: posibles prospectos reales, a decidir por el
+   usuario. Baroni ya tenía en cuenta el Mundial cuando el usuario lo dejó
+   en 41 (29/11).
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -482,6 +494,10 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
   `cambios-ovr-desde-v2.27.md` (decididos en la v2.27.4).
 - `prospectos-2026-2055.json` y `posiciones_a_revisar.csv`: de la fase 1
   (v1.67); ninguna herramienta los usa.
+- `libres-2026.json`: los libres con números de 2026 (OVR, puesto, "fuera");
+  los aplica `libres.ts` (v2.32.6).
+- `seleccion-sub17-2026.json`: la Selección Argentina en el Mundial Sub-17
+  2026 (nómina y números del torneo, dato del usuario del 30/11).
 - `prospectos-2056-2076.json` (y su `.log.txt`, la calibración): las camadas
   2056-2076 en crudo, como salen del generador
   (`src/worker/core/player/generarDrafts.tool.test.ts`, con la v2.0 como meta

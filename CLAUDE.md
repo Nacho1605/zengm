@@ -348,7 +348,15 @@ v2.14.1 → v2.14.2).
 - Libres: `data/argentina/libres-2026.json` y `tools/argentina/libres.ts`
   (desde la v2.32.6, los 44 de salidas con números de 2026). Los de las
   cinco grandes ligas salen del archivo ("fuera"; Lomónaco). Revisión de los
-  demás: la hace el usuario más adelante.
+  demás (419): el usuario los carga de a poco en una planilla (Sheets,
+  https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX; hoja "Libres", una fila
+  por libre con su `pid`; se lee con el conector Claude Docs, proyecto
+  `7743c5b9-fa04-43f8-a229-d6db5604a380`). Cuando avise, se lee, se valoran
+  como los 44 y se pasan a `libres-2026.json`.
+- Selección Sub-17 (Mundial Sub-17 2026): `data/argentina/seleccion-sub17-2026.json`
+  (nómina y números del torneo). Los 4 de los planteles (Escobar y Policella,
+  VEL; Baroni, TAL; Alcaraz, ARG) tienen la nota en `"seleccion"` (solo
+  informativa: no cambia el archivo).
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
   juego le da uno al azar en cada carga. Los números que pone el juego NO se
   guardan (el usuario, 30/11). Solo se guardan los de las capturas o los que

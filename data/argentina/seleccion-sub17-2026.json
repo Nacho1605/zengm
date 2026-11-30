@@ -1,0 +1,645 @@
+{
+	"_nota": "Selección Argentina Sub-17 en la Copa Mundial Sub-17 2026 (capturas de Transfermarkt del usuario, 30/11/2026: nómina y Rendimiento en el torneo, después de la fase de grupos; octavos contra México). 'club' es el de la captura; 'enElArchivo', dónde está hoy cada uno en el archivo. Los que no están en el archivo no entran a los equipos (no figuran en las capturas de los planteles): quedan como dato para futuros drafts.",
+	"jugadores": [
+		{
+			"n": 1,
+			"nombre": "Valentin",
+			"apellido": "Reigia",
+			"pos": "Portero",
+			"nac": "30/09/2009",
+			"club": "ARG",
+			"altura": 1.85,
+			"pie": null,
+			"partidosSeleccion": 10,
+			"golesSeleccion": 0,
+			"debutSeleccion": "09/11/2025",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 0,
+				"ppp": 1.33,
+				"min": 270
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 12,
+			"nombre": "Thiago",
+			"apellido": "Parga",
+			"pos": "Portero",
+			"nac": "24/03/2009",
+			"club": "HUR",
+			"altura": 1.81,
+			"pie": null,
+			"partidosSeleccion": 1,
+			"golesSeleccion": 0,
+			"debutSeleccion": "11/04/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 0
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 21,
+			"nombre": "Kevin",
+			"apellido": "Báez",
+			"pos": "Portero",
+			"nac": "26/06/2009",
+			"club": "DYJ",
+			"altura": 1.85,
+			"pie": "Izquierdo",
+			"partidosSeleccion": 0,
+			"golesSeleccion": 0,
+			"debutSeleccion": null,
+			"valor": null,
+			"pais": [
+				"Paraguay",
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 0
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 2,
+			"nombre": "Alvaro",
+			"apellido": "Güich",
+			"pos": "Defensa central",
+			"nac": "23/03/2009",
+			"club": "ROS",
+			"altura": 1.85,
+			"pie": "Izquierdo",
+			"partidosSeleccion": 10,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": 25000,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 1,
+				"salio": 1,
+				"ppp": 1.33,
+				"min": 173
+			},
+			"enElArchivo": "salidas (ROS: 1 PJ, 31')"
+		},
+		{
+			"n": 6,
+			"nombre": "Julio",
+			"apellido": "Coria",
+			"pos": "Defensa central",
+			"nac": "15/05/2009",
+			"club": "BOC",
+			"altura": 1.8,
+			"pie": null,
+			"partidosSeleccion": 7,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 1,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 0,
+				"ppp": 0.0,
+				"min": 90
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 13,
+			"nombre": "Mateo",
+			"apellido": "Mendizabal",
+			"pos": "Defensa central",
+			"nac": "14/09/2009",
+			"club": "BAN",
+			"altura": 1.84,
+			"pie": "Derecho",
+			"partidosSeleccion": 9,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 2,
+				"pj": 2,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 0,
+				"ppp": 2.0,
+				"min": 180
+			},
+			"enElArchivo": "salidas (BAN: convocado, sin jugar)"
+		},
+		{
+			"n": 14,
+			"nombre": "Bautista",
+			"apellido": "Giménez",
+			"pos": "Defensa central",
+			"nac": "06/06/2010",
+			"club": "RIV",
+			"altura": 1.83,
+			"pie": null,
+			"partidosSeleccion": 3,
+			"golesSeleccion": 0,
+			"debutSeleccion": "19/11/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 2,
+				"salio": 0,
+				"ppp": 1.33,
+				"min": 112
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 3,
+			"nombre": "Simón",
+			"apellido": "Escobar",
+			"pos": "Lateral izquierdo",
+			"nac": "17/07/2009",
+			"club": "VEL",
+			"altura": 1.85,
+			"pie": "Izquierdo",
+			"partidosSeleccion": 12,
+			"golesSeleccion": 1,
+			"debutSeleccion": "03/11/2025",
+			"valor": 4000000,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 2,
+				"pj": 2,
+				"goles": 1,
+				"asist": 1,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 1,
+				"ppp": 2.0,
+				"min": 166
+			},
+			"enElArchivo": "plantel VEL"
+		},
+		{
+			"n": 16,
+			"nombre": "Alex",
+			"apellido": "Cardozo",
+			"pos": "Lateral izquierdo",
+			"nac": "16/01/2009",
+			"club": "LAN",
+			"altura": 1.81,
+			"pie": null,
+			"partidosSeleccion": 8,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 1,
+				"ppp": 1.33,
+				"min": 225
+			},
+			"enElArchivo": "no está en el archivo",
+			"notaClub": "club por el escudo de la captura (Lanús): a confirmar"
+		},
+		{
+			"n": 4,
+			"nombre": "Thiago",
+			"apellido": "Pérez Ferreira",
+			"pos": "Lateral derecho",
+			"nac": "25/03/2009",
+			"club": "HUR",
+			"altura": 1.85,
+			"pie": null,
+			"partidosSeleccion": 10,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina",
+				"Paraguay"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 0,
+				"ppp": 1.33,
+				"min": 270
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 5,
+			"nombre": "Matheo",
+			"apellido": "Machuca",
+			"pos": "Pivote",
+			"nac": "26/01/2009",
+			"club": "IND",
+			"altura": 1.82,
+			"pie": null,
+			"partidosSeleccion": 9,
+			"golesSeleccion": 1,
+			"debutSeleccion": "04/04/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 1,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 3,
+				"ppp": 1.33,
+				"min": 192
+			},
+			"enElArchivo": "salidas (IND: convocado, sin jugar)"
+		},
+		{
+			"n": 8,
+			"nombre": "Marcos",
+			"apellido": "Ortíz",
+			"pos": "Mediocentro",
+			"nac": "05/03/2009",
+			"club": "BEL",
+			"altura": 1.85,
+			"pie": "Derecho",
+			"partidosSeleccion": 9,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": 25000,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 1,
+				"ppp": 1.33,
+				"min": 244
+			},
+			"enElArchivo": "salidas (BEL: 1 PJ, 2')"
+		},
+		{
+			"n": 15,
+			"nombre": "Benjamin",
+			"apellido": "Vallejo",
+			"pos": "Mediocentro",
+			"nac": "12/04/2009",
+			"club": "VEL",
+			"altura": 1.78,
+			"pie": "Derecho",
+			"partidosSeleccion": 1,
+			"golesSeleccion": 0,
+			"debutSeleccion": "19/11/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 1,
+				"pj": 1,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 1,
+				"entro": 1,
+				"salio": 0,
+				"ppp": 0.0,
+				"min": 26
+			},
+			"enElArchivo": "no está en el archivo",
+			"notaMundial": "expulsado (roja) en su único partido"
+		},
+		{
+			"n": 18,
+			"nombre": "Galo",
+			"apellido": "Escobar",
+			"pos": "Mediocentro",
+			"nac": "08/12/2009",
+			"club": "RIV",
+			"altura": 1.78,
+			"pie": null,
+			"partidosSeleccion": 7,
+			"golesSeleccion": 0,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 2,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 2,
+				"salio": 0,
+				"ppp": 2.0,
+				"min": 41
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 10,
+			"nombre": "Giovanni",
+			"apellido": "Baroni",
+			"pos": "Mediocentro ofensivo",
+			"nac": "21/01/2009",
+			"club": "TAL",
+			"altura": 1.85,
+			"pie": "Izquierdo",
+			"partidosSeleccion": 9,
+			"golesSeleccion": 1,
+			"debutSeleccion": "04/04/2026",
+			"valor": 2500000,
+			"pais": [
+				"Argentina",
+				"Italia"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 1,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 2,
+				"ppp": 1.33,
+				"min": 217
+			},
+			"enElArchivo": "plantel TAL"
+		},
+		{
+			"n": 20,
+			"nombre": "Mateo",
+			"apellido": "Sánchez",
+			"pos": "Mediocentro ofensivo",
+			"nac": "24/08/2009",
+			"club": "BOC",
+			"altura": 1.77,
+			"pie": null,
+			"partidosSeleccion": 3,
+			"golesSeleccion": 0,
+			"debutSeleccion": "19/11/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 1,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 3,
+				"salio": 0,
+				"ppp": 1.33,
+				"min": 90
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 11,
+			"nombre": "Juan Cruz",
+			"apellido": "Policella",
+			"pos": "Extremo izquierdo",
+			"nac": "03/08/2009",
+			"club": "VEL",
+			"altura": 1.81,
+			"pie": "Derecho",
+			"partidosSeleccion": 11,
+			"golesSeleccion": 4,
+			"debutSeleccion": "14/05/2024",
+			"valor": 500000,
+			"pais": [
+				"Argentina",
+				"Chile"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 1,
+				"asist": 1,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 1,
+				"salio": 2,
+				"ppp": 1.33,
+				"min": 184
+			},
+			"enElArchivo": "plantel VEL"
+		},
+		{
+			"n": 17,
+			"nombre": "Emiliano",
+			"apellido": "Barrionuevo",
+			"pos": "Extremo izquierdo",
+			"nac": "02/01/2009",
+			"club": "BOC",
+			"altura": 1.81,
+			"pie": "Derecho",
+			"partidosSeleccion": 8,
+			"golesSeleccion": 2,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 2,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 1,
+				"salio": 0,
+				"ppp": 1.5,
+				"min": 104
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 7,
+			"nombre": "Tobías",
+			"apellido": "Goytia",
+			"pos": "Extremo derecho",
+			"nac": "14/04/2009",
+			"club": "RIV",
+			"altura": 1.77,
+			"pie": "Derecho",
+			"partidosSeleccion": 9,
+			"golesSeleccion": 2,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 2,
+				"salio": 0,
+				"ppp": 1.33,
+				"min": 155
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 19,
+			"nombre": "Facundo",
+			"apellido": "Salinas",
+			"pos": "Extremo derecho",
+			"nac": "29/01/2009",
+			"club": "VEL",
+			"altura": 1.77,
+			"pie": "Izquierdo",
+			"partidosSeleccion": 9,
+			"golesSeleccion": 2,
+			"debutSeleccion": "20/03/2026",
+			"valor": null,
+			"pais": [
+				"Argentina"
+			],
+			"mundial": {
+				"convocado": 3,
+				"pj": 3,
+				"goles": 0,
+				"asist": 0,
+				"amarillas": 0,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 1,
+				"salio": 2,
+				"ppp": 1.33,
+				"min": 142
+			},
+			"enElArchivo": "no está en el archivo"
+		},
+		{
+			"n": 9,
+			"nombre": "Alan",
+			"apellido": "Alcaraz",
+			"pos": "Delantero centro",
+			"nac": "11/07/2009",
+			"club": "ARG",
+			"altura": 1.8,
+			"pie": "Ambidiestro",
+			"partidosSeleccion": 5,
+			"golesSeleccion": 3,
+			"debutSeleccion": "20/03/2026",
+			"valor": 200000,
+			"pais": [
+				"Argentina",
+				"Paraguay"
+			],
+			"mundial": {
+				"convocado": 1,
+				"pj": 1,
+				"goles": 1,
+				"asist": 1,
+				"amarillas": 1,
+				"dobleAmarilla": 0,
+				"rojas": 0,
+				"entro": 0,
+				"salio": 1,
+				"ppp": 1.0,
+				"min": 90
+			},
+			"enElArchivo": "prospecto de ARG (reserva)"
+		}
+	]
+}
