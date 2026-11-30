@@ -373,7 +373,17 @@ v2.14.1 → v2.14.2).
 
   Valoración de los libres de la planilla: se tiene en cuenta el nivel de la
   liga donde juegan, comparado con la argentina (pedido del usuario, 30/11;
-  cuadro de ajustes en `libres-planilla-11-2026-11-30.md`).
+  cuadro de ajustes en `libres-planilla-11-2026-11-30.md`, corregido por él):
+  - Brasil y México, igual que la Argentina (las tres mejores del
+    continente). En Brasil no se le resta nada al que juega en un equipo de
+    abajo: son mejores que muchos de acá.
+  - Portugal +3; MLS −1; Arabia −1; Rusia −2 (liga menor desde la exclusión
+    de la UEFA); Paraguay −3.
+
+  Carreras de los retirados: copia de las capturas en
+  `data/argentina/carreras/*.json`. El club se deduce por la temporada y la
+  competición (la vista ampliada no muestra los escudos). Se controlan
+  contra la fila "Total" y los totales por club.
 - Selección Sub-17 (Mundial Sub-17 2026): `data/argentina/seleccion-sub17-2026.json`
   (nómina y números del torneo). Los 4 de los planteles (Escobar y Policella,
   VEL; Baroni, TAL; Alcaraz, ARG) tienen la nota en `"seleccion"` (solo

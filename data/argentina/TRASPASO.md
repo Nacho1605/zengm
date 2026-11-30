@@ -122,15 +122,22 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    solo para los retirados.
    **Los 11 de la planilla (revisión 191), con el nivel de cada liga**
    (pedido del usuario): `libres-planilla-11-2026-11-30.md`; datos en
-   `libres-planilla-2026-11-30.json`. Propuesta sin aplicar:
-   - Garro 73, Retegui 73, Barco 72, Varela 70;
-   - Vegetti 64, Borja 63, De la Cruz 62, Nardoni 59;
-   - Batalla sale; Andujar (retiro 2023) y Rafael Pérez (retiro 2025),
-     retirados.
+   `libres-planilla-2026-11-30.json`. Segunda vuelta, con la lectura del
+   usuario sobre las ligas (sin aplicar):
+   - Retegui 75, Varela 71, Garro 70, Barco 67;
+   - Borja 66, De la Cruz 64, Vegetti 63, Nardoni 59;
+   - Batalla sale; Andujar (retiro 2023) y Pérez (retiro 2025, nacido en
+     1990), retirados.
 
-   Dudas para el usuario: los ajustes por liga; el 73 (top sin repetir); el
-   nacimiento de Pérez (1980 o 1990); sus goles. Para la carrera de los dos
-   retirados falta su Rendimiento por temporada.
+   Carreras transcriptas en `carreras/andujar.json` y `carreras/perez.json`.
+   Las de Andujar dan exacto contra la fila "Total". En la de Pérez, las 4
+   filas de 2023 son de SLO y el resto de TAL (el usuario lo dijo al revés);
+   2 goles en cada club. Al aplicar: una fila por temporada y club del
+   archivo, con PJ y titularidades. Minutos y puntos quedan vacíos hasta la
+   escala de la fase 3.
+
+   Pendiente del usuario: aprobar el cuadro de ligas y decir si se aplica
+   ya (v2.32.9) o se espera a más libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
