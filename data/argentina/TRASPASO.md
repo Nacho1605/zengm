@@ -43,8 +43,21 @@ Estado al 30/11/2026. Última versión: **v2.30.9**
    carga más fotos hasta terminar CCO y GEM (30/11; las pone en
    el juego). Equipo del usuario: lo quiere al azar al empezar; el archivo
    no puede (se le explicó el botón "Random"); queda Rosario Central.
-   Clubes inactivos que se suman cada tanto: decide él cómo (a mano en el
-   juego o con eventos programados en el archivo; v2.30.9).
+   **Ascensos y descensos programados (pedido del usuario, 30/11):** con
+   eventos programados en el archivo (`scheduledEvents`, aceptados por el
+   esquema oficial: probado). Plan: temporada 2026, fase "después del
+   draft" (6):
+   - "contraction" de ERC y ALD: dejan de jugar y TODOS sus jugadores
+     quedan libres (el juego no tiene segunda división). Si el usuario
+     dirige a uno de ellos, se le termina la partida.
+   - "expansionDraft" con el tid de GOD (25, inactivo: el juego lo reactiva)
+     y el "+1": cada nuevo arma 22 jugadores con un draft de expansión (cada
+     club protege 20 y puede perder hasta 2), más la agencia libre.
+   - Falta: quién es el "+1" (si es de la zona Metropolitano, las zonas
+     quedan 16 y 14 y hay que acomodar una: hoy 15 y 15, 28 partidos de
+     zona). Los que se van en enero (`saleEnEnero`) no se pueden programar:
+     los eventos no cambian jugadores de club (solo retirar o
+     desretirar).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
    2026, debut e inferiores, los que siguen en reserva, lesiones, parientes,
