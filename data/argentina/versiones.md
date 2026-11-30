@@ -169,4 +169,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.32.5 | 2026-11-30 | `5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a` | `847f8689` | camadas de draft 2056-2076 (1470 prospectos, mismas reglas) || no |
 | v2.32.6 | 2026-11-30 | `58db5d8fe0de2f6474a1ebc8ae53f4039f86df94bf41bdc93c45cf7c0ec31c02` | `484c38b3` | fotos de SAR, ALD, ATU, CCO y GEM (151); 43 libres con números de 2026; Lomónaco fuera | sí |
 | v2.32.7 | 2026-11-30 | `ccb31879c3670e64ffe48a92f5a33297fc7a3ae4aaf1e47b734228b3a26311b1` | `bc99481b` | 17 de la Sub-17 como juveniles reales; camada 2026 de 70 | sí |
-| v2.32.8 | 2026-11-30 | `9b4a6a554bb585faa2549fbefbb54cfe147874628bf7677aa572271f47caf5ed` | (commit de la v2.32.8) | alturas en pulgadas enteras (se veían con decimales) | sí |
+| v2.32.8 | 2026-11-30 | `9b4a6a554bb585faa2549fbefbb54cfe147874628bf7677aa572271f47caf5ed` | `f7a633a0` | alturas en pulgadas enteras (se veían con decimales) | sí |
