@@ -1,5 +1,7 @@
 // Agrega como inactivos a los clubes ya clasificados al Torneo Argentino del
-// Interior 2027 (cuarta división; 10 de 64 confirmados a noviembre de 2026).
+// Interior 2027 (la futura tercera división del interior, como la llama el
+// usuario; 16 de 64 confirmados al 30/11/2026: los 10 primeros y, desde la
+// v2.30.5, GPJ, VCU, ESC, ALI, PAR y AJM).
 // Uso:
 //
 //   node tools/argentina/equipos-interior.ts ENTRADA.json SALIDA.json
@@ -58,6 +60,19 @@ const EQUIPOS: [string, string, string, string, string][] = [
 		"Club Municipal de San Francisco de Laishí",
 		"SMF",
 	],
+	// Confirmados el 30/11/2026 (dato del usuario); apodos provisorios
+	["GPJ", "Córdoba", "Juniors", "Club Atlético General Paz Juniors", "CAR"],
+	["VCU", "Catamarca", "Cubs", "Club Sportivo Villa Cubas", "ATU"],
+	["ESC", "Río Gallegos", "Scorpions", "Escorpión Fútbol Club", "MAD"],
+	[
+		"ALI",
+		"Cutral Có",
+		"Allies",
+		"Club Social y Deportivo Alianza (Cutral Có)",
+		"CIP",
+	],
+	["PAR", "San Nicolás", "Rafters", "Club Atlético Paraná (San Nicolás)", "OLI"],
+	["AJM", "Lincoln", "Bosses", "Academia Javier Mascherano", "LIN"],
 ];
 
 const plantilla = league.teams.find((t: any) => t.abbrev === "GCU");

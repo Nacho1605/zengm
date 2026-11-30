@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/11/2026. Última versión: **v2.30.4**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.4_futbol.json`, sha256
-`60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d`).
+Estado al 30/11/2026. Última versión: **v2.30.5**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.5_futbol.json`, sha256
+`a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,13 +16,13 @@ Estado al 29/11/2026. Última versión: **v2.30.4**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,5;
   draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 29/11 (v2.30.4): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 53 controles, 9 con alertas (las de siempre y las 95
-  fotos de SAR, ALD y ATU).
+- **Comprobado** el 30/11 (v2.30.5): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 53 controles, 10 con alertas (las de siempre, las 95
+  fotos de SAR, ALD y ATU y los 6 logos de los clubes nuevos del interior).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.4.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.5.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.2, v2.30.3 y v2.30.4); las otras 123 salieron de la
+  versiones (v2.30.3, v2.30.4 y v2.30.5); las otras 124 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -33,7 +33,10 @@ Estado al 29/11/2026. Última versión: **v2.30.4**
    valores con más de 20 jugadores): analizarlos después de cargar CCO y GEM
    (pedido del usuario). Arqueros: le gusta cómo se evalúan; el análisis
    informativo está al final de `revision-ovr-2026-11-29.md`. Puede corregir
-   los 8 cambios en la escalera. La revisión de rasgos quedó cerrada
+   los 8 cambios en la escalera. **Interior (v2.30.5):** 6 clubes nuevos
+   (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos, con apodo, colores, estadio y
+   población provisorios y sin logo (la auditoría lo marca): los completa el
+   usuario en el juego y se traen con `desde-juego.ts`. La revisión de rasgos quedó cerrada
    con su lista del 29/11 (Merentiel sin "errático", González Pírez sin
    "desordenado", Laméndola sin "pulmón"; Siria: +1 a Hesar y Elías, que
    jugaron la Copa Asiática; a Abraham y Amor, solo con la bandera, no los tocó).
@@ -147,9 +150,10 @@ PVN. En las tablas, "Gimnasia y Esgrima" aparece dos veces (GIM y GEM) y
 a dos; el usuario manda las capturas). CCO quedó sin arquero (Mansilla, que
 estaba ahí con datos de 2023, pasó a UNI): se arregla al cargar CCO.
 
-133 inactivos: Primera Nacional, Federal A, Primera B y C Metro, Patagonia y 10
-clasificados al Torneo Argentino del Interior 2027 (AHZ DES JUG CON PAC CSJ HGO
-RAO HIW MSL). Los datos de los 163 equipos (también lo que el usuario edita en
+139 inactivos: Primera Nacional, Federal A, Primera B y C Metro, Patagonia y 16
+clasificados al Torneo Argentino del Interior 2027, la futura tercera división
+del interior (AHZ DES JUG CON PAC CSJ HGO RAO HIW MSL; desde el 30/11, GPJ VCU
+ESC ALI PAR AJM, con datos provisorios). Los datos de los 169 equipos (también lo que el usuario edita en
 el juego) están en `equipos.csv`.
 
 ## 3. Proceso para cargar un equipo
@@ -390,7 +394,7 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 **Datos (fuente de todo; `armar-v2.sh` arma desde acá):**
 - `planteles/XXX.json`: los 28 planteles cargados. `planteles/preparacion/`:
   los que están en preparación (hoy ninguno; solo los lee `cruces.ts`).
-- `equipos.csv`: fuente única de los 163 equipos (abreviatura, ciudad, apodo,
+- `equipos.csv`: fuente única de los 169 equipos (abreviatura, ciudad, apodo,
   nombre oficial del club para el College, zona, división, colores, camiseta,
   estadio, población y logos). La aplica `equipos-interior.ts`;
   `desde-juego.ts` escribe ahí lo que el usuario cambia en el juego. Nombres
@@ -684,6 +688,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.30.5): seis clubes más del interior.** Huella:
+`a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d`.
+
+- Dato del usuario: seis ascensos confirmados al Torneo Argentino del
+  Interior 2027 (la futura tercera división del interior):
+  - Club Atlético General Paz Juniors (Córdoba): GPJ.
+  - Club Sportivo Villa Cubas (San Fernando del Valle de Catamarca): VCU,
+    ciudad "Catamarca".
+  - Escorpión Fútbol Club (Río Gallegos): ESC.
+  - Club Social y Deportivo Alianza (Cutral Có): ALI.
+  - Club Atlético Paraná (San Nicolás): PAR.
+  - Academia Javier Mascherano (Lincoln): AJM.
+- Van inactivos (tid 163 a 168), cada uno en la división regional de su
+  provincia: Córdoba, Noroeste, Patagonia (2) y Buenos Aires (2).
+  `equipos-interior.ts` los agrega; `equipos.csv` tiene sus 6 filas con el
+  nombre oficial (College).
+- Apodos provisorios: Juniors, Cubs, Scorpions, Allies, Rafters, Bosses.
+  Colores grises, estadio 5000, población 0,1 y sin logo: todo eso lo
+  completa el usuario en el juego.
+- Contra la v2.30.4: jugadores idénticos (3472), los 163 equipos de antes
+  iguales, 6 equipos nuevos. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría con una alerta nueva (6 equipos sin logo).
+  Sale de la carpeta la v2.30.2.
+
 **29/11/2026 (v2.30.4): respuesta a la revisión de OVR.** Huella:
 `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d`.
 
@@ -2028,7 +2056,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.4.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.5.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.
