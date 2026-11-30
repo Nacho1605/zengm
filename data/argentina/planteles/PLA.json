@@ -231,7 +231,7 @@
 			"ppp": 2,
 			"convocado": 12,
 			"fichado": "25/01/2026",
-			"ovr": 49,
+			"ovr": 44,
 			"debut": {
 				"club": "RAC",
 				"anio": 2023
@@ -291,7 +291,7 @@
 			"min": 0,
 			"convocado": 0,
 			"fichado": "04/02/2025",
-			"ovr": 27,
+			"ovr": 31,
 			"debut": {
 				"club": "AGR",
 				"anio": 2018
@@ -1043,7 +1043,7 @@
 			"ppp": 1.5,
 			"convocado": 16,
 			"fichado": "01/01/2025",
-			"ovr": 42,
+			"ovr": 38,
 			"debut": {
 				"club": "PLA",
 				"anio": 2025

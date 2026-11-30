@@ -255,7 +255,7 @@
 			"ppp": 1.2,
 			"convocado": 16,
 			"fichado": "23/01/2026",
-			"ovr": 41,
+			"ovr": 43,
 			"debut": {
 				"club": "SAC",
 				"anio": 2021
@@ -457,7 +457,7 @@
 			"ppp": 0,
 			"convocado": 0,
 			"fichado": "01/01/2025",
-			"ovr": 26,
+			"ovr": 31,
 			"debut": {
 				"club": "GIM",
 				"anio": 2025
@@ -734,7 +734,7 @@
 			"ppp": 0,
 			"convocado": 0,
 			"fichado": "01/01/2023",
-			"ovr": 23,
+			"ovr": 30,
 			"debut": {
 				"club": "GIM",
 				"anio": 2023

@@ -192,7 +192,7 @@
 			"salio": 0,
 			"ppp": 0,
 			"convocado": 4,
-			"ovr": 31,
+			"ovr": 35,
 			"debut": {
 				"club": "SLO",
 				"anio": 2024
@@ -957,7 +957,7 @@
 			"salio": 6,
 			"ppp": 1.57,
 			"convocado": 7,
-			"ovr": 49,
+			"ovr": 47,
 			"debut": {
 				"club": "SAR",
 				"anio": 2012

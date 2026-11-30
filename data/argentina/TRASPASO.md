@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.2**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.2_futbol.json`, sha256
-`3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82`).
+Estado al 30/11/2026. Última versión: **v2.32.3**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.3_futbol.json`, sha256
+`6357554da9832fc8ab16654f6d844f88822c378424d33f2d8f1bf14694da27f7`).
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
@@ -17,13 +17,13 @@ Estado al 30/11/2026. Última versión: **v2.32.2**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.2): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.3): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.2.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.3.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32, v2.32.1 y v2.32.2); las otras 135 salieron de la
+  versiones (v2.32.1, v2.32.2 y v2.32.3); las otras 136 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -67,7 +67,12 @@ Estado al 30/11/2026. Última versión: **v2.32.2**
    Pittón (libre) sigue con nacimiento 1995 (es 1994): con los libres
    (§7.6).
    **Montones resueltos (v2.32.2):** regla en proporción (unos 30 por valor)
-   y 28 cambios de un punto; ver `montones-2026-11-30.md`.
+   y 28 cambios de un punto; ver `montones-2026-11-30.md`. El usuario los
+   aceptó todos.
+   **Los que estaban a 4 o más del modelo (v2.32.3, pedido del usuario):**
+   24 cambios (sobre todo suplentes sin minutos que estaban muy abajo, 4 de
+   Riestra) y una propuesta sin aplicar: **Céliz (RIE) 50 → 52**, valor del
+   usuario (esperar su respuesta). Ver `revision-modelo-4-2026-11-30.md`.
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -286,7 +291,7 @@ la final de la Libertadores 2026. Los 17 sin cargar tienen datos de 2023
 Techo: Paredes 80 (+1 en la v2.27.5 y +1 en la v2.30), Di María 78, Montiel 76 (+1 en la v2.27.5), Almada 74, Correa 73. Orientación
 en la escala nueva (v2.23.1; no son reglas): pocos por encima de 70;
 titulares de los de arriba 64–72, del resto 56–66; suplentes con minutos
-45–57; pocos minutos 32–45; sin minutos 20–30. Unos 30 jugadores por valor con 30 equipos (desde la v2.32.2; eran 20 con 21; ver
+45–57; pocos minutos 32–45; sin minutos 20–30 (los adultos de campo, unos 29 a 36 según convocatorias y valor, desde la v2.32.3; el piso queda para arqueros y juveniles). Unos 30 jugadores por valor con 30 equipos (desde la v2.32.2; eran 20 con 21; ver
 `montones-2026-11-30.md`); antes, como mucho unos 20 jugadores
 por valor. El usuario prefiere el análisis propio de cada jugador. Los
 valores citados más abajo (lecciones, bitácora) están en la escala vieja: ver
@@ -709,6 +714,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.3): los que estaban a 4 o más del modelo.** Huella:
+`6357554da9832fc8ab16654f6d844f88822c378424d33f2d8f1bf14694da27f7`.
+
+- Pedido del usuario, que además aceptó los 28 cambios de los montones. Análisis
+  en `revision-modelo-4-2026-11-30.md`.
+- Modelo general sobre la v2.32.2: 97 a 4 o más.
+  - Sin cambios: arqueros (21, el modelo los mide mal: análisis del 29/11),
+    valores del usuario (30) y juveniles del método (10: el modelo les
+    descuenta lo mismo a todos los de 20 o menos).
+  - Del resto (36): 21 cambios y 15 mirados sin cambios. Más Smarra y
+    G. Flores (RIE, pendientes desde los montones) y Cena (INR, a 3,6, por
+    coherencia): 24 cambios, cada uno con un par concreto.
+- Lo principal: 11 adultos de campo sin minutos (o casi) estaban en 21 a 29,
+  muy debajo de los de su mismo perfil (30 a 36); 4 de Riestra y 2 de
+  Gimnasia, que venían de la escala vieja. Del 20 al 28 quedan solo arqueros y
+  dos juveniles de 19 que no jugaron.
+- Propuesta sin aplicar: Céliz (RIE) 50 → 52 (lo subió el usuario de 49 a
+  50 en la escalera).
+- Jainikoski (ARG, valor del usuario) se sumó a `MANUAL` en
+  `revision-datos.py`.
+- Contra la v2.32.2: esos 24 OVR (con ratings y sueldo), el orden de algunos
+  compañeros y 3 pares de picks del draft que se cruzan (el pick sigue al OVR
+  dentro de cada camada); equipos, configuración y eventos, iguales. Armada dos
+  veces con la misma huella; validación 0 errores; auditoría igual. Modelo
+  sobre la v2.32.3: quedan 80 a 4 o más (20 del resto, explicados en el
+  análisis). Sale de la carpeta la v2.32.
+
 **30/11/2026 (v2.32.2): montones (opción 1 del usuario).** Huella:
 `3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82`.
 
@@ -2377,10 +2409,10 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.2.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.3.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
-> líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
-> datos te tengo que mandar.
+> líneas que entendiste el estado. Seguimos con las fotos de SAR, ALD, ATU,
+> CCO y GEM (te mando mi liga exportada) y después con los libres.
 
 Al arrancar (Claude):
 1. `git fetch origin liga-profesional-ar-2026-json` y `git merge --ff-only
