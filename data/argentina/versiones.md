@@ -162,6 +162,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.12 | 2026-11-30 | `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b` | `617ff0c95` | Colón, segundo ascenso provisorio (2027) | no |
 | v2.31 | 2026-11-30 | `05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507` | `5a2185a92` | Central Córdoba (31 jugadores) | no |
 | v2.32 | 2026-11-30 | `cacd07262f891a0aed03a8420276ee373bba5f8d851234fb49afb6bc66c7ead1` | `3ace2c2a7` | Gimnasia de Mendoza (31 jugadores): los 30 equipos cargados; Linares 49 || no |
-| v2.32.1 | 2026-11-30 | `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28` | `c36e8a295` | respuestas del usuario y segunda revisión de CCO y GEM (7 cambios) | sí |
+| v2.32.1 | 2026-11-30 | `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28` | `c36e8a295` | respuestas del usuario y segunda revisión de CCO y GEM (7 cambios) || no |
 | v2.32.2 | 2026-11-30 | `3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82` | `195b87a6` | montones: regla de unos 30 por valor y 28 cambios de un punto | sí |
 | v2.32.3 | 2026-11-30 | `6357554da9832fc8ab16654f6d844f88822c378424d33f2d8f1bf14694da27f7` | `c5f0dd0c` | los que estaban a 4 o más del modelo: 24 cambios (suplentes sin minutos muy abajo, 4 de RIE); propuesta Céliz 52 | sí |
+| v2.32.4 | 2026-11-30 | `7f4bc3e179061cf875e2a97617740abf16e485222ef3fd0fcd4887aabe14c1a3` | (commit de la v2.32.4) | el usuario acepta todo: Céliz (RIE) 50 → 52 | sí |

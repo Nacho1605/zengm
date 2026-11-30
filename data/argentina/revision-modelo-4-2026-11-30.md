@@ -180,3 +180,8 @@ que hagas los cambios necesarios para los jugadores que consideres que tengan
     los mismos números que Brandán, Ciccioli y Minniti.
   - Patritti (GEM, 31) queda con los centrales Baños (ERC) y Goñi, en 31.
   - Bernabéu (CCO, 30) queda con Murillo (30).
+
+## Decisión del usuario (30/11/2026, v2.32.4)
+
+"Acepto TODOS los cambios": los 24 de la v2.32.3 y la propuesta de Céliz
+(RIE), que pasa de 50 a 52.

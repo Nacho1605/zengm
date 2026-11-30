@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.3**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.3_futbol.json`, sha256
-`6357554da9832fc8ab16654f6d844f88822c378424d33f2d8f1bf14694da27f7`).
+Estado al 30/11/2026. Última versión: **v2.32.4**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.4_futbol.json`, sha256
+`7f4bc3e179061cf875e2a97617740abf16e485222ef3fd0fcd4887aabe14c1a3`).
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
@@ -17,13 +17,13 @@ Estado al 30/11/2026. Última versión: **v2.32.3**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.3): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.4): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.3.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.4.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.1, v2.32.2 y v2.32.3); las otras 136 salieron de la
+  versiones (v2.32.2, v2.32.3 y v2.32.4); las otras 137 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -71,8 +71,8 @@ Estado al 30/11/2026. Última versión: **v2.32.3**
    aceptó todos.
    **Los que estaban a 4 o más del modelo (v2.32.3, pedido del usuario):**
    24 cambios (sobre todo suplentes sin minutos que estaban muy abajo, 4 de
-   Riestra) y una propuesta sin aplicar: **Céliz (RIE) 50 → 52**, valor del
-   usuario (esperar su respuesta). Ver `revision-modelo-4-2026-11-30.md`.
+   Riestra). El usuario aceptó todo, también Céliz (RIE) 50 → 52 (v2.32.4).
+   Ver `revision-modelo-4-2026-11-30.md`.
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -714,6 +714,15 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.4): el usuario acepta todo; Céliz 52.** Huella:
+`7f4bc3e179061cf875e2a97617740abf16e485222ef3fd0fcd4887aabe14c1a3`.
+
+- "Acepto TODOS los cambios": los 24 de la v2.32.3 y la propuesta de Céliz
+  (RIE, capitán), que pasa de 50 a 52.
+- Contra la v2.32.3: solo el OVR de Céliz (con ratings y sueldo) y el orden
+  de T. González en el plantel; el resto igual. Armada dos veces con la misma
+  huella; validación 0 errores; auditoría igual. Sale de la carpeta la v2.32.1.
+
 **30/11/2026 (v2.32.3): los que estaban a 4 o más del modelo.** Huella:
 `6357554da9832fc8ab16654f6d844f88822c378424d33f2d8f1bf14694da27f7`.
 
@@ -2409,7 +2418,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.3.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.4.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con las fotos de SAR, ALD, ATU,
 > CCO y GEM (te mando mi liga exportada) y después con los libres.
