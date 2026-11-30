@@ -40,9 +40,11 @@ const DESCENSOS: Record<number, string[]> = {
 };
 const ASCENSOS: Record<number, string[]> = {
 	// El segundo ascenso de 2026 no está confirmado (el usuario, 30/11): MAD,
-	// COL, TSU o ATL. MAD y COL son de la zona Federal (quedan 15 y 15); TSU y
-	// ATL, de la Metropolitano (quedarían 16 y 14: ver con el usuario)
-	2026: ["GOD"],
+	// COL, TSU o ATL. Mientras tanto, Colón, el club del usuario, como
+	// provisorio (pedido del usuario, 30/11). MAD y COL son de la zona Federal
+	// (quedan 15 y 15); TSU y ATL, de la Metropolitano (quedarían 16 y 14: ver
+	// con el usuario)
+	2026: ["GOD", "COL"],
 };
 
 const league = JSON.parse(readFileSync(entrada, "utf8"));

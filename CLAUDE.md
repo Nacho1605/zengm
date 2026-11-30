@@ -95,8 +95,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (130 fuera de la carpeta
-desde la v2.30.11), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (131 fuera de la carpeta
+desde la v2.30.12), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -324,8 +324,8 @@ v2.14.1 → v2.14.2).
   jugadores quedan libres; el que asciende es un equipo inactivo del archivo
   que el juego reactiva y arma con un draft de expansión (cada club protege
   20 y puede perder hasta 2) y la agencia libre. Al terminar 2026: bajan ERC
-  y ALD, sube GOD; el segundo ascenso está sin confirmar (MAD, COL, TSU o
-  ATL). La auditoría controla que queden 30 activos. Solo lo confirmado: lo
+  y ALD, suben GOD y COL. COL es provisorio (el club del usuario, pedido
+  suyo) hasta que se confirme el segundo ascenso (MAD, COL, TSU o ATL). La auditoría controla que queden 30 activos. Solo lo confirmado: lo
   demás es especulación (el usuario).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.

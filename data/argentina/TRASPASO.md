@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.30.11**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.11_futbol.json`, sha256
-`2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7`).
+Estado al 30/11/2026. Última versión: **v2.30.12**
+(`data/argentina/BBGM_Argentina_2026_v.2.30.12_futbol.json`, sha256
+`1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b`).
 
 - **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
@@ -16,13 +16,13 @@ Estado al 30/11/2026. Última versión: **v2.30.11**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.30.11): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 54 controles, 10 con alertas (las de siempre, las 95
-  fotos de SAR, ALD y ATU y la del segundo ascenso sin confirmar).
+- **Comprobado** el 30/11 (v2.30.12): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 54 controles, 9 con alertas (las de siempre y las 95
+  fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.30.11.
+  (copia en `data/argentina/escalera/`), al día con la v2.30.12.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.9, v2.30.10 y v2.30.11); las otras 130 salieron de la
+  versiones (v2.30.10, v2.30.11 y v2.30.12); las otras 131 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -45,9 +45,9 @@ Estado al 30/11/2026. Última versión: **v2.30.11**
    no puede (se le explicó el botón "Random"); queda Rosario Central.
    **Ascensos y descensos programados (v2.30.10 y v2.30.11, aceptado por el
    usuario):**
-   `eventos-programados.ts`. **Falta el segundo ascenso** (MAD, COL, TSU o
-   ATL, sin confirmar): sumarlo a `ASCENSOS` cuando el usuario lo diga; la
-   auditoría avisa mientras queden 29. Temporada 2026, fase del sorteo del
+   `eventos-programados.ts`. **Segundo ascenso: Colón provisorio** (el club
+   del usuario, pedido suyo, 30/11) hasta que se confirme (MAD, COL, TSU o
+   ATL): cambiarlo en `ASCENSOS` cuando el usuario lo diga. Temporada 2026, fase del sorteo del
    draft (4; en la v2.30.10 estaban en la 6 y el juego no los procesó):
    - "contraction" de ERC y ALD: dejan de jugar y TODOS sus jugadores
      quedan libres (el juego no tiene segunda división). Si el usuario
@@ -69,7 +69,16 @@ Estado al 30/11/2026. Última versión: **v2.30.11**
    en CCO antes de ERC (1540' en el año): revisar su OVR al cargar.
    Sequeira (HUR + CCO), Santos (VEL + CCO), Cáceres (DYJ + CCO); sin
    números del club anterior: Aguilar, Garrido y Cuitiño (llegaron en julio
-   o después: por partido, o pedirlos). El usuario manda GEM de a poco.
+   o después: por partido, o pedirlos).
+   **Gimnasia de Mendoza en preparación** (`planteles/preparacion/GEM.json`,
+   30/11): 31 jugadores, los mismos 31 de su captura de posiciones; 5 de
+   Rendimiento sin plantel a `salidas-2026.json` (Roggero, Linares, Ferreyra,
+   J. P. Álvarez y Cervera, con la primera bandera de Palestina, leída de una
+   bandera chica). Faltan los mismos datos que CCO; lesión de Franco Saavedra
+   (cruz roja). Cruces: Linares (ALD, 45) jugó 654' en GEM antes de ALD
+   (933' en el año): revisar su OVR al cargar; J. P. Álvarez (SLO, 47; 28'
+   en GEM). Sin números del club anterior: Guiffrey (0 PJ en TIG) y Vargas
+   (llegó del exterior en agosto).
    **Próximo equipo (v2.31): Central Córdoba.** Después GEM (orden del
    usuario). Pedir lo de siempre (§3): plantel "Ampliado" y Rendimiento
    2026, debut e inferiores, los que siguen en reserva, lesiones, parientes,
@@ -431,7 +440,7 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
   estadio, población y logos). La aplica `equipos-interior.ts`;
   `desde-juego.ts` escribe ahí lo que el usuario cambia en el juego. Nombres
   oficiales corregidos por el usuario el 24/11 y el 26/11 (16 clubes).
-- `salidas-2026.json` (431): los que se fueron de los equipos cargados, con
+- `salidas-2026.json` (436): los que se fueron de los equipos cargados, con
   sus números 2026, por si aparecen en otro equipo (`cruces.ts`).
 - `secundarias-2026.json`: posiciones secundarias de los equipos sin cargar
   (pasan al plantel al cargarlos).
@@ -720,6 +729,29 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.30.12): Colón, segundo ascenso provisorio; GEM en preparación.**
+Huella: `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b`.
+
+- Pedido del usuario: mientras no se confirme el segundo ascenso de 2027,
+  Colón (su club) es el provisorio. `eventos-programados.ts`: el draft de
+  expansión de 2026 lleva a GOD y COL (tid 21, zona Federal, división Santa
+  Fe), con sus datos del archivo. Las zonas quedan 15 y 15; la auditoría ya
+  no avisa (30 activos después de 2026). Con dos ascendidos, cada club
+  protege 20 (22 − 2) y cada ascendido elige 22.
+- Gimnasia de Mendoza (capturas del usuario: 2 de plantel y 3 de
+  Rendimiento) en `planteles/preparacion/GEM.json`, sin OVR ni debut.
+  - 31 jugadores, los mismos 31 de su captura de posiciones.
+  - Control de minutos: 34 partidos (convocados hasta 34) × 990 =
+    33.660'; suman 33.522': 138' menos por 5 expulsiones (Saavedra 2,
+    Franco, Sabatini y la doble amarilla de Cingolani).
+  - Goles: 31 de jugadores contra 32 a favor en la Liga (la diferencia
+    serían goles en contra de rivales, que no se le anotan a nadie).
+  - Agustín Módica: primera bandera Italia ("Italy").
+- 5 en Rendimiento sin plantel, a `salidas-2026.json` (436).
+- Contra la v2.30.11: solo el evento de expansión (GOD → GOD y COL). Armada
+  dos veces con la misma huella; validación 0 errores; auditoría sin la
+  alerta de los 29. Sale de la carpeta la v2.30.9.
+
 **30/11/2026 (v2.30.11): eventos en la fase correcta y CCO en preparación.**
 Huella: `2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7`.
 
@@ -2253,7 +2285,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.11.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.12.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.
