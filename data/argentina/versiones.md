@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.30.3, v2.30.4 y v2.30.5): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.30.4, v2.30.5 y v2.30.6): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -150,6 +150,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30 | 2026-11-29 | `a23bb1817d02fbd9d3b51e17d701afe34e44dc9687e2d3e9108f57553de4fd36` | `3de4d8b3b` | Atlético Tucumán (31 jugadores); Paredes 80 y "sin aire+", Lázaro 62 y "veloz", "achique" a Beltrán | no |
 | v2.30.1 | 2026-11-29 | `fa78f4a695b7f982fae14ba6e85e47e0b97a1c504e3d61b762eec3eb526d3eab` | `8648d1367` | segunda revisión de OVR de Atlético Tucumán (4 cambios) | no |
 | v2.30.2 | 2026-11-29 | `d8adb9ae2c5cf93e2f9cd68f75039144905518d5a7aa8fa05574d4be669eac84` | `2b1540770` | revisión general de rasgos (146 nuevos en 134 jugadores) y la Selección de Siria | no |
-| v2.30.3 | 2026-11-29 | `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754` | `ef6d79b3d` | listas de la escalera del usuario (Hesar 53, Elías 61, 12 jugadores con rasgos) y revisión general de OVR (8 cambios) | sí |
+| v2.30.3 | 2026-11-29 | `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754` | `ef6d79b3d` | listas de la escalera del usuario (Hesar 53, Elías 61, 12 jugadores con rasgos) y revisión general de OVR (8 cambios) | no |
 | v2.30.4 | 2026-11-29 | `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d` | `293231fa9` | respuesta del usuario a la revisión de OVR: Ham 53 | sí |
 | v2.30.5 | 2026-11-30 | `a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d` | `331500350` | seis clubes más del interior (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos | sí |
+| v2.30.6 | 2026-11-30 | `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749` | (commit de la v2.30.6) | liga del usuario: datos de los seis clubes del interior, CBL "Warriors" y 6 camisetas | sí |
