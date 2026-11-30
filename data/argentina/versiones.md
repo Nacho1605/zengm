@@ -162,4 +162,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.12 | 2026-11-30 | `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b` | `617ff0c95` | Colón, segundo ascenso provisorio (2027) | no |
 | v2.31 | 2026-11-30 | `05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507` | `5a2185a92` | Central Córdoba (31 jugadores) | sí |
 | v2.32 | 2026-11-30 | `cacd07262f891a0aed03a8420276ee373bba5f8d851234fb49afb6bc66c7ead1` | `3ace2c2a7` | Gimnasia de Mendoza (31 jugadores): los 30 equipos cargados; Linares 49 | sí |
-| v2.32.1 | 2026-11-30 | `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28` | (commit de la v2.32.1) | respuestas del usuario y segunda revisión de CCO y GEM (7 cambios) | sí |
+| v2.32.1 | 2026-11-30 | `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28` | `c36e8a295` | respuestas del usuario y segunda revisión de CCO y GEM (7 cambios) | sí |
