@@ -166,4 +166,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.32.2 | 2026-11-30 | `3e1523c594ef21382b452ad23f13ef0f5b33a1e37ffad925c668695b07ca3c82` | `195b87a6` | montones: regla de unos 30 por valor y 28 cambios de un punto || no |
 | v2.32.3 | 2026-11-30 | `6357554da9832fc8ab16654f6d844f88822c378424d33f2d8f1bf14694da27f7` | `c5f0dd0c` | los que estaban a 4 o más del modelo: 24 cambios (suplentes sin minutos muy abajo, 4 de RIE); propuesta Céliz 52 | sí |
 | v2.32.4 | 2026-11-30 | `7f4bc3e179061cf875e2a97617740abf16e485222ef3fd0fcd4887aabe14c1a3` | `7c2df659` | el usuario acepta todo: Céliz (RIE) 50 → 52 | sí |
-| v2.32.5 | 2026-11-30 | `5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a` | (commit de la v2.32.5) | camadas de draft 2056-2076 (1470 prospectos, mismas reglas) | sí |
+| v2.32.5 | 2026-11-30 | `5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a` | `847f8689` | camadas de draft 2056-2076 (1470 prospectos, mismas reglas) | sí |
