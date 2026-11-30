@@ -371,14 +371,18 @@ v2.14.1 → v2.14.2).
     un activo le cierra el Salón de la Fama). Una fila puede ir solo con
     partidos y titularidades; las columnas que faltan se ven vacías.
 
-  Valoración de los libres de la planilla: se tiene en cuenta el nivel de la
-  liga donde juegan, comparado con la argentina (pedido del usuario, 30/11;
-  cuadro de ajustes en `libres-planilla-11-2026-11-30.md`, corregido por él):
-  - Brasil y México, igual que la Argentina (las tres mejores del
-    continente). En Brasil no se le resta nada al que juega en un equipo de
-    abajo: son mejores que muchos de acá.
-  - Portugal +3; MLS −1; Arabia −1; Rusia −2 (liga menor desde la exclusión
-    de la UEFA); Paraguay −3.
+  Valoración de los libres del exterior (el usuario, 30/11): **por el nivel
+  del club, no de la liga**. Las ligas no son parejas: con los mismos
+  números, el de River va antes que el de Riestra, y lo mismo afuera.
+  - Cada club se ubica como un club de acá: Porto y Flamengo arriba de Boca;
+    Gremio, que pelea el descenso en Brasil, como Lanús.
+  - En el modelo general, el club entra con el puntaje por partido y el peso
+    de copas de ese club de acá.
+  - Lectura del usuario sobre las ligas, para ubicarlos: Argentina, Brasil y
+    México, las tres mejores del continente y parejas; detrás, la MLS.
+    Portugal, la sexta del mundo. Rusia, menor desde la exclusión de la UEFA.
+    En Brasil, los de abajo son mejores que muchos de acá.
+  - Ver `libres-planilla-11-2026-11-30.md` (tres vueltas).
 
   Carreras de los retirados: copia de las capturas en
   `data/argentina/carreras/*.json`. El club se deduce por la temporada y la

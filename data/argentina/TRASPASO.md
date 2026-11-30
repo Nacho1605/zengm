@@ -122,10 +122,14 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    solo para los retirados.
    **Los 11 de la planilla (revisión 191), con el nivel de cada liga**
    (pedido del usuario): `libres-planilla-11-2026-11-30.md`; datos en
-   `libres-planilla-2026-11-30.json`. Segunda vuelta, con la lectura del
-   usuario sobre las ligas (sin aplicar):
-   - Retegui 75, Varela 71, Garro 70, Barco 67;
-   - Borja 66, De la Cruz 64, Vegetti 63, Nardoni 59;
+   `libres-planilla-2026-11-30.json`. Tercera vuelta (sin aplicar): por el
+   nivel del club, no de la liga. Al usuario no le cerraba el cuadro de
+   ligas: con los mismos números, el de River va antes que el de Riestra.
+   - Ubicación de los clubes: Porto y Flamengo arriba de Boca; América como
+     Boca; Corinthians (provisorio) y Gremio como Lanús; Spartak y Al-Qadsiah
+     (provisorio) en la mitad; Cerro Porteño como Banfield.
+   - Valores: Retegui 75, Varela 72, Garro 71, Barco 68;
+   - Borja 67, De la Cruz 65, Vegetti 63, Nardoni 59;
    - Batalla sale; Andujar (retiro 2023) y Pérez (retiro 2025, nacido en
      1990), retirados.
 
@@ -136,8 +140,10 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    archivo, con PJ y titularidades. Minutos y puntos quedan vacíos hasta la
    escala de la fase 3.
 
-   Pendiente del usuario: aprobar el cuadro de ligas y decir si se aplica
-   ya (v2.32.9) o se espera a más libres.
+   Pendiente del usuario: aprobar la ubicación de los clubes y decir si se
+   aplica ya (v2.32.9) o se espera a más libres. En la planilla ya está
+   Roger Martínez (Al-Shabab) y Romero a medias (revisión 209): valorarlos
+   cuando avise.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,

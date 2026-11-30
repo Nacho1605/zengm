@@ -1,85 +1,100 @@
-# Revisión de libres: los 11 de la planilla, con el nivel de cada liga (30/11/2026)
+# Revisión de libres: los 11 de la planilla, según el nivel de su club (30/11/2026)
 
 Pedido del usuario: "Evalúa a los 11 jugadores cargados [...] que tengas en
 cuenta el nivel de la liga en la que juegan en comparación con la liga
 argentina para darles más o menos OVR." Por ahora, solo los retirados llevan
 carrera (pregunta 5 de `fase3-historia-2026-11-30.md`).
 
-**Segunda vuelta, con tu devolución. Solo propuesta: el archivo no cambia**
-(sigue la v2.32.8). Las cifras de la primera vuelta quedan en el historial del
-repositorio.
+**Tercera vuelta. Solo propuesta: el archivo no cambia** (sigue la v2.32.8).
+Las vueltas anteriores quedan en el historial del repositorio.
+- **1.ª vuelta:** un ajuste por liga, con mi lectura de cada liga.
+- **2.ª vuelta:** el mismo ajuste, con tu lectura de las ligas.
+- **3.ª vuelta (esta):** el nivel de cada club, como pediste. Las ligas no son
+  parejas: con los mismos números, el jugador de River va antes que el de
+  Riestra, y lo mismo afuera.
 
 Datos:
-- la planilla (revisión 191): `libres-planilla-2026-11-30.json`;
+- la planilla (revisión 191; las 11 filas siguen iguales en la 209):
+  `libres-planilla-2026-11-30.json`;
 - las carreras de Andujar y Pérez, copiadas de tus capturas:
   `carreras/andujar.json` y `carreras/perez.json`.
 
 ## En pocas palabras
 
-| Jugador | Liga | Hoy | 1.ª vuelta | **Ahora** |
+| Jugador | Club | Hoy | 2.ª vuelta | **Ahora** |
 |---|---|---|---|---|
-| Mateo Retegui | Arabia Saudita | 67 | 73 | **75** |
-| Alan Varela | Portugal | 59 | 70 | **71** |
-| Rodrigo Garro | Brasil | 53 | 73 | **70** |
-| Esequiel Barco | Rusia | 56 | 72 | **67** |
-| Miguel Borja | México | 53 | 63 | **66** |
-| Nicolás de la Cruz | Brasil | 65 | 62 | **64** |
-| Pablo Vegetti | Paraguay | 53 | 64 | **63** |
-| Juan Ignacio Nardoni | Brasil | 53 | 59 | **59** |
-| Augusto Batalla | España | 56 | sale | **sale** (cinco grandes ligas) |
+| Mateo Retegui | Al-Qadsiah | 67 | 75 | **75** |
+| Alan Varela | Porto | 59 | 71 | **72** |
+| Rodrigo Garro | Corinthians | 53 | 70 | **71** |
+| Esequiel Barco | Spartak Moscú | 56 | 67 | **68** |
+| Miguel Borja | América | 53 | 66 | **67** |
+| Nicolás de la Cruz | Flamengo | 65 | 64 | **65** |
+| Pablo Vegetti | Cerro Porteño | 53 | 63 | **63** |
+| Juan Ignacio Nardoni | Gremio | 53 | 59 | **59** |
+| Augusto Batalla | Rayo Vallecano | 56 | sale | **sale** (cinco grandes ligas) |
 | Mariano Andujar | — | 53 | retirado | **retirado, retiro 2023**, con su carrera |
 | Rafael Pérez | — | 53 | retirado | **retirado, retiro 2025**, con su carrera |
 
-## El nivel de cada liga (corregido con tu lectura)
+## El nivel de cada club: ¿como qué club de acá?
 
-| Liga | Comparada con la argentina | Ajuste |
+En vez de un ajuste por liga, ubico cada club en la tabla de los clubes
+argentinos: ¿a qué club de acá se parece por su fuerza? Con eso, el modelo
+general hace lo mismo que con los de acá.
+
+**Cuánto pesa el club en el modelo.** Con los mismos números, un jugador de
+Boca da casi 6 puntos más que uno de Riestra si no se cuenta el valor de
+mercado, y unos 3,5 si se cuenta. Es lo que ya está en la escalera (River
+antes que Riestra). Para los clubes que están arriba de los grandes de acá,
+el modelo estira un poco más allá de Boca.
+
+| Club | Como qué club de acá | Por qué |
 |---|---|---|
-| Portugal | Sexta liga de Europa: mejor | **+3** |
-| Brasil | Al mismo nivel (las tres mejores del continente). Pero sus equipos de abajo son bastante mejores que muchos de acá: a un jugador de un equipo que pelea el descenso no se le resta nada | **0** |
-| México | Al mismo nivel | **0** |
-| MLS | Apenas detrás de esas tres (para cuando aparezca alguno) | **−1** |
-| Arabia Saudita | No la comentaste: la dejo como estaba | **−1** |
-| Rusia | Liga menor desde que la UEFA la excluyó | **−2** |
-| Paraguay | Más débil | **−3** |
+| Porto | **Arriba de Boca** | Juega con los grandes del mundo; a los mejores de acá les costaría mucho ganarle (tu lectura). |
+| Flamengo | **Arriba de Boca** | De los mejores del continente en los últimos cinco años, con Palmeiras; campeón de América el año pasado, semifinalista este año. |
+| América | **Como Boca** | El club más grande de México, una liga al nivel de la nuestra. |
+| Corinthians | **Como Lanús** (provisorio) | No sé dónde terminó este año. Un grande de Brasil, donde hasta los de abajo cuestan. |
+| Gremio | **Como Lanús** | Pelea el descenso en Brasil, pero a un equipo argentino le costaría ganarle (tu lectura). |
+| Spartak Moscú | **Mitad de tabla (como Huracán)** | Un grande de una liga que quedó menor. No sé dónde terminó. |
+| Al-Qadsiah | **Mitad de tabla** (provisorio) | No sé su nivel. A Retegui no le cambia: lo fijaste entre 74 y 75. |
+| Cerro Porteño | **Como Banfield** | Un grande de una liga más débil. |
 
-El ajuste va sobre lo que dicen los números de este año. El valor de mercado,
-el año pasado, la Selección y el talento probado se pesan aparte.
+**Para los próximos:** si en las Notas de la planilla anotás dónde terminó el
+club en su liga (o a qué club de acá se parece), lo ubico mejor.
 
-## Tu pregunta: ¿el modelo realmente le dio 72 o más a Garro y a Barco?
+## Tu pregunta de antes: ¿el modelo realmente le dio 72 o más a Garro y a Barco?
 
-**Sí, pero hay cosas que lo inflan.** Sin el ajuste de la liga:
+**Sí, pero hay cosas que lo inflan.**
 
 | Jugador | Números | Con valor | Qué lo empuja | Los de la escalera con números parecidos |
 |---|---|---|---|---|
 | Garro | 71,7 | 73,5 | Los minutos: 3738', más que cualquier mediapunta de acá (el que más tiene es Galván, con 3250'), porque en Brasil se juegan más partidos por año. Contando sus partidos como en el calendario argentino (80-90 %), da 70 a 72,7. También pesan las 13 asistencias, el Sofascore 7,11 y los 12 M€ | Mediana 67 (de 63 a 73): Zelarayán 71, Matías Fernández 70, Nacho Fernández 69, Galván 67, Salvio 66 |
 | Barco | 67,8 | 71,1 | El Sofascore 7,45 (con 7,00 daría 65,4 y 68,8) y los 16 M€ | Mediana 66 (de 60 a 74): Tiago Palacios 69, Pellegrini 66, Molinas 66, Moreno 66 |
 
-En la primera vuelta les había sumado la liga (+2 a Brasil, +1 a Rusia): de
-ahí el 73 y el 72. Con Brasil igual a la Argentina y Rusia como liga menor,
-bajan.
+Estas cifras son con un equipo promedio de acá. Abajo, cada uno va con el
+club que le toca.
 
 ## Mediocampistas
 
-| Jugador | Puesto | OVR | Por qué |
-|---|---|---|---|
-| Alan Varela | G (pivote) | **71** | Este semestre rota en el Porto: 13 PJ, 6 de titular, 596', Sofascore 6,60. Pero es la sexta liga de Europa (+3) en uno de sus grandes. Fue titular el año pasado (45 PJ, 3053'), vale 28 M€ y estuvo en la Selección los últimos tres años, como suplente. Sube de 70 a 71: queda arriba de Ibarra (ROS, 70), el mejor pivote después de Paredes. Mismo valor que Zelarayán, Villa, Merentiel y Campaz. |
-| Nicolás de la Cruz | SG (mediocentro) | **64** | Este año, suplente en el Flamengo: 26 PJ, 20 desde el banco, 681'. El año pasado fue titular del Flamengo campeón de América, y eso pesa más que en la primera vuelta. Vale 7 M€. Como Fausto Vera (RIV, 64), titular en River, y Waller (HUR, 64). Pasa de mediapunta a mediocentro (Transfermarkt). |
-| Juan Ignacio Nardoni | G (pivote) | **59** | Titular cuando estuvo sano: 28 PJ, 21 de titular, 1560'. Se perdió partidos por dos lesiones en el muslo y una en la rodilla. Sofascore 6,58. Gremio pelea el descenso, pero en Brasil eso no resta. 7 M€, y River y Racing lo quieren para 2027. El modelo da 55 y 58; los de minutos parecidos, 55. Como Peña Biafore (LAN, 59) y Sforza (TAL, 59). |
+| Jugador | Puesto | Modelo con su club (números / con valor) | OVR | Por qué |
+|---|---|---|---|---|
+| Alan Varela | G (pivote) | 57 / 61 | **72** | Es el pivote del Porto. Este semestre rota: 13 PJ, 6 de titular, 596', Sofascore 6,60. El modelo solo ve eso. Pero fue titular el año pasado (45 PJ, 3053'), vale 28 M€ y estuvo en la Selección los últimos tres años, como suplente. Con un club arriba de los grandes de acá, queda claramente arriba de Ibarra (ROS, 70), el mejor pivote después de Paredes. Mismo valor que Arce (INR, 72), en otro puesto. |
+| Nicolás de la Cruz | SG (mediocentro) | 55 / 57 | **65** | Suplente este año en el Flamengo (26 PJ, 20 desde el banco, 681'), pero titular del Flamengo campeón de América el año pasado. Vale 7 M€. Entre los suplentes del mejor equipo del continente, no de uno de acá. Como Aliendro (VEL, 65) y Adrián Sánchez (BEL, 65); arriba de Fausto Vera (RIV, 64). Pasa de mediapunta a mediocentro (Transfermarkt). |
+| Juan Ignacio Nardoni | G (pivote) | 56 / 59 | **59** | Titular cuando estuvo sano: 28 PJ, 21 de titular, 1560'. Se perdió partidos por dos lesiones en el muslo y una en la rodilla. Sofascore 6,58. Gremio, como un Lanús de acá. 7 M€, y River y Racing lo quieren para 2027. Como Peña Biafore (LAN, 59) y Sforza (TAL, 59). |
 
 ## Ofensivos
 
-| Jugador | Puesto | OVR | Por qué |
-|---|---|---|---|
-| Rodrigo Garro | PG (mediapunta) | **70** | Temporada completa en el Corinthians: 54 PJ, 41 de titular, 3738', 3 goles y 13 asistencias. Sofascore 7,11, y cuatro años seguidos arriba de 7. 12 M€. Con el calendario argentino, el modelo da 70 a 72; los de números parecidos, 67. Como Matías Fernández (INR, 70; 3086', 4+11, 6,81), con mejor Sofascore. Pasa de pivote a mediapunta. |
-| Esequiel Barco | PG (mediapunta) | **67** | Titular cuando estuvo sano (11 de 12; se perdió partidos por lesión): 2 goles y 5 asistencias en 919', medio año. Sofascore 7,45, pero en una liga menor (−2). 16 M€. Como Valdés (VEL, 67; 4+7 en 1128') y Galván (RIV, 67). Arriba de Molinas (DYJ, 66; 7,27). Pasa de extremo a mediapunta. |
+| Jugador | Puesto | Modelo con su club (números / con valor) | OVR | Por qué |
+|---|---|---|---|---|
+| Rodrigo Garro | PG (mediapunta) | 71 / 73 (con el calendario argentino) | **71** | Temporada completa en el Corinthians: 54 PJ, 41 de titular, 3738', 3 goles y 13 asistencias. Sofascore 7,11, y cuatro años seguidos arriba de 7. 12 M€. Como Zelarayán (BEL, 71; 5+6, 7,04) y Villa (BOC, 71; 5+17, 7,18); abajo del 72 que te hacía dudar. Si el Corinthians está arriba en Brasil, podría ser 72. Pasa de pivote a mediapunta. |
+| Esequiel Barco | PG (mediapunta) | 68 / 71 | **68** | Titular cuando estuvo sano (11 de 12; se perdió partidos por lesión): 2 goles y 5 asistencias en 919', medio año. Sofascore 7,45 en un grande de una liga menor, como un club de mitad de tabla de acá. 16 M€. Como Lanzini (VEL, 68; 6+4, 7,11) y Alex Luna (INS, 68); arriba de Molinas (DYJ, 66; 7,27). Pasa de extremo a mediapunta. |
 
 ## Delanteros
 
-| Jugador | Puesto | OVR | Por qué |
-|---|---|---|---|
-| Mateo Retegui | F | **75** | 10 goles y 2 asistencias en 1116' (15 PJ, medio año), Sofascore 7,32, el valor más alto (30 M€). Fue capocannoniere en Italia. Lo pusiste entre 74 y 75; el 74 es de Almada, así que va al 75, que está libre: entre Montiel (76) y Almada (74). |
-| Miguel Borja | F | **66** | En el América desde el 20/08: 12 PJ (5 de titular), 584', 7 goles, Sofascore 6,94. En tres meses, la mitad de los goles de Vegetti en el año (1,08 cada 90 minutos contra 0,34), en una liga más difícil. Del semestre en Emiratos no hay datos. Como Copetti (ROS, 66) y Nicolás Fernández (BEL, 66; 7+5 en 1763'); arriba de Valencia (BOC, 64; 6+2 en 623'). |
-| Pablo Vegetti | F | **63** | Titular todo el año en el Cerro Porteño: 51 PJ, 47 de titular, 4017', 15 goles y 3 asistencias (8 en los 20 partidos del Clausura). Sofascore 6,55. Liga más débil (−3). Tres puntos abajo de Borja. Como Molina (ARG, 63; 5+3 en 2493', 6,57). La edad (38) no se castiga. |
+| Jugador | Puesto | Modelo con su club (números / con valor) | OVR | Por qué |
+|---|---|---|---|---|
+| Mateo Retegui | F | 72 / 75 | **75** | 10 goles y 2 asistencias en 1116' (15 PJ, medio año), Sofascore 7,32, el valor más alto (30 M€). Fue capocannoniere en Italia. Lo pusiste entre 74 y 75; el 74 es de Almada, así que va al 75, que está libre: entre Montiel (76) y Almada (74). |
+| Miguel Borja | F | 67 / 67 | **67** | En el América (como Boca) desde el 20/08: 12 PJ (5 de titular), 584', 7 goles, Sofascore 6,94. En tres meses, la mitad de los goles de Vegetti en el año (1,08 cada 90 minutos contra 0,34). Del semestre en Emiratos no hay datos. Como Driussi (RIV, 67; 9 goles en 1757', medio año) y Caicedo (HUR, 67). |
+| Pablo Vegetti | F | 67 / 66 | **63** | Titular todo el año en el Cerro Porteño: 51 PJ, 47 de titular, 4017', 15 goles y 3 asistencias (8 en los 20 partidos del Clausura). Queda abajo del modelo, que premia el volumen: jugó todo. Pero hizo un gol cada 270 minutos, con Sofascore 6,55, en un grande de una liga más débil. Cuatro puntos abajo de Borja, como dijiste. Como Molina (ARG, 63; 5+3 en 2493', 6,57). La edad (38) no se castiga. |
 
 ## Los retirados y su carrera
 
@@ -164,10 +179,11 @@ Hiato: todo lo del exterior (313 PJ).
 
 ## Dudas para vos
 
-1. **El cuadro de ligas corregido:** ¿estás de acuerdo con Portugal +3,
-   Rusia −2 y Arabia −1?
+1. **¿Te cierra cómo ubiqué cada club?** Sobre todo los que no sé cómo les fue
+   este año: Corinthians, Spartak y Al-Qadsiah.
 2. **¿Aplico ya estos 11 en una versión nueva** (v2.32.9), o espero a que
-   cargues más libres en la planilla?
+   cargues más libres? Vi que ya completaste a Roger Martínez y empezaste con
+   Romero: los valoro cuando me avises.
 
 ## Lo que cambia además del OVR (al aplicar)
 
@@ -188,7 +204,8 @@ Hiato: todo lo del exterior (313 PJ).
 
 - **La planilla** leída con el conector (revisión 191).
 - **El modelo general**, ajustado sobre los 870 de los planteles de la
-  v2.32.8:
+  v2.32.8, con cada club del exterior en el lugar de un club de acá (su
+  puntaje por partido en la tabla anual y su peso de copas):
   - error medio de 2,3 puntos con valor de mercado y de 2,7 sin él;
   - para Garro, probado también con el 80, 85 y 90 % de sus partidos;
   - para Barco, con Sofascore 7,00.
