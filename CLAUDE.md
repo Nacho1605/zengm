@@ -95,8 +95,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (129 fuera de la carpeta
-desde la v2.30.10), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (130 fuera de la carpeta
+desde la v2.30.11), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -318,7 +318,9 @@ v2.14.1 → v2.14.2).
   puede sortearlo; en "Pick your team" está el botón "Random".
 - Ascensos y descensos (desde la v2.30.10, aceptado por el usuario):
   eventos programados en `eventos-programados.ts`, al terminar cada
-  temporada (fase "después del draft"). El que desciende deja de jugar y sus
+  temporada (fase del sorteo del draft, 4: el juego solo procesa los eventos
+  en la pretemporada, el sorteo o la agencia libre; en la v2.30.10 estaban en
+  otra fase y no pasaron). El que desciende deja de jugar y sus
   jugadores quedan libres; el que asciende es un equipo inactivo del archivo
   que el juego reactiva y arma con un draft de expansión (cada club protege
   20 y puede perder hasta 2) y la agencia libre. Al terminar 2026: bajan ERC

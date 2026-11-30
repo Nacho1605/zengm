@@ -15,9 +15,15 @@
 //   la cantidad de ascendidos y puede perder hasta 2; cada ascendido elige
 //   minRosterSize jugadores), más la agencia libre.
 //
-// Fase: "después del draft" (6) de la temporada que termina: el draft se
-// juega con los equipos de ese año y la temporada siguiente arranca con los
-// nuevos. Después del draft de expansión el juego vuelve a esa misma fase.
+// Fase: el sorteo del draft (4, DRAFT_LOTTERY), justo después de los playoffs
+// de la temporada que termina. El juego solo procesa los eventos programados
+// al entrar en la pretemporada (0), el sorteo del draft (4) o la agencia libre
+// (8) (core/phase/finalize.ts); los de otras fases los borra sin aplicarlos
+// (en la v2.30.10 estaban en 6, "después del draft", y no pasó nada: el
+// usuario simuló hasta 2028). El draft de expansión está pensado para el
+// sorteo (expansionDraft/finalize.ts rehace el sorteo si todavía no hubo
+// draft), así que los nuevos entran al draft de ese año. Después del draft
+// de expansión el juego vuelve a esa misma fase.
 
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -26,7 +32,7 @@ if (!entrada || !salida) {
 	throw new Error("Uso: node eventos-programados.ts ENTRADA.json SALIDA.json");
 }
 
-const DESPUES_DEL_DRAFT = 6;
+const SORTEO_DEL_DRAFT = 4;
 
 // Temporada que termina -> equipos (abreviaturas)
 const DESCENSOS: Record<number, string[]> = {
@@ -59,7 +65,7 @@ for (const season of Object.keys(DESCENSOS).map(Number)) {
 		eventos.push({
 			type: "contraction",
 			season,
-			phase: DESPUES_DEL_DRAFT,
+			phase: SORTEO_DEL_DRAFT,
 			info: { tid: t.tid },
 		});
 		console.log(`Desciende al terminar ${season}: ${abbrev} (${t.region} ${t.name})`);
@@ -91,7 +97,7 @@ for (const season of Object.keys(ASCENSOS).map(Number)) {
 		eventos.push({
 			type: "expansionDraft",
 			season,
-			phase: DESPUES_DEL_DRAFT,
+			phase: SORTEO_DEL_DRAFT,
 			info: { teams },
 		});
 	}

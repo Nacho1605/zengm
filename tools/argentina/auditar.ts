@@ -217,7 +217,7 @@ control(
 );
 // Ascensos y descensos programados (eventos-programados.ts): los que
 // descienden tienen que estar activos y los que ascienden, inactivos; después
-// de cada temporada tienen que quedar 30 equipos activos
+// de cada temporada tienen que quedar 30 equipos activos; fase 0, 4 u 8
 {
 	const eventos: any[] = L.scheduledEvents ?? [];
 	const problemas: string[] = [];
@@ -243,6 +243,13 @@ control(
 		}
 		if (season < SEASON) {
 			problemas.push(`${season}: temporada ya pasada`);
+		}
+		// El juego solo los procesa en la pretemporada, el sorteo del draft o
+		// la agencia libre (core/phase/finalize.ts); en otra fase se pierden
+		for (const e of delAnio) {
+			if (![0, 4, 8].includes(e.phase)) {
+				problemas.push(`${season}: ${e.type} en la fase ${e.phase}, que el juego no procesa (solo 0, 4 u 8)`);
+			}
 		}
 		if (activosAhora.size !== 30) {
 			problemas.push(`al terminar ${season} quedan ${activosAhora.size} equipos activos (no 30)`);
