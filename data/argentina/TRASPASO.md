@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.7**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.7_futbol.json`, sha256
-`ccb31879c3670e64ffe48a92f5a33297fc7a3ae4aaf1e47b734228b3a26311b1`). Revisión general del archivo y cómo seguir:
+Estado al 30/11/2026. Última versión: **v2.32.8**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.8_futbol.json`, sha256
+`9b4a6a554bb585faa2549fbefbb54cfe147874628bf7677aa572271f47caf5ed`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,13 +18,13 @@ Estado al 30/11/2026. Última versión: **v2.32.7**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.7): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.8): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.7.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.5, v2.32.6 y v2.32.7); las otras 140 salieron de la
+  versiones (v2.32.6, v2.32.7 y v2.32.8); las otras 141 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -758,6 +758,23 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.8): alturas en pulgadas enteras.** Huella:
+`9b4a6a554bb585faa2549fbefbb54cfe147874628bf7677aa572271f47caf5ed`.
+
+- Pedido del usuario: en el juego la altura se veía con decimales (Paredes:
+  5'11.650000000000006", 182 cm), porque `cargar-plantel.ts` la guardaba en
+  pulgadas con dos decimales. Ahora va redondeada a la pulgada más cercana
+  (Paredes: 6'0", 183 cm), como en el archivo viejo; el rating de altura
+  sigue saliendo de los centímetros exactos (lo pidió así el usuario).
+- 914 jugadores (los 870 de los planteles y los 44 juveniles reales): en
+  pantalla, 478 cambian 1 cm y 436 quedan igual. Los libres, los inventados y
+  los retirados ya tenían pulgadas enteras.
+- Contra la v2.32.7: solo la altura en pantalla (`hgt`) de esos 914; ratings,
+  OVR, pid, equipos y todo lo demás, iguales. Armada dos veces con la misma
+  huella; validación 0 errores; auditoría igual. Sale de la carpeta la v2.32.5.
+- Cálculo de prueba de 5 libres de la planilla (sin aplicar, a pedido del
+  usuario): `libres-planilla-prueba-2026-11-30.md`.
+
 **30/11/2026 (v2.32.7): los 17 de la Sub-17 como juveniles reales; camada 2026 de 70.** Huella:
 `ccb31879c3670e64ffe48a92f5a33297fc7a3ae4aaf1e47b734228b3a26311b1`.
 

@@ -489,8 +489,10 @@ const cargar = (plantel: any) => {
 			firstName: j.nombre,
 			lastName: j.apellido,
 			pos,
-			// Pulgadas con decimales: así la altura en pantalla es la real
-			hgt: Math.round((cm / 2.54) * 100) / 100,
+			// Altura en pulgadas enteras, como la muestra el juego (con decimales se
+			// veía 5'11.65"; pedido del usuario, 30/11/2026). El rating de altura
+			// sigue saliendo de los centímetros exactos (regla de tres)
+			hgt: Math.round(cm / 2.54),
 			// Peso en libras: el real si el usuario lo da ("peso" en kg); si no,
 			// el de un índice de masa corporal de 23,5
 			weight: Math.round((j.peso ?? 23.5 * j.altura ** 2) * 2.2046),
