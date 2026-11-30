@@ -153,4 +153,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.3 | 2026-11-29 | `fab5530ab4d36b956563b3818a444f803865be732b691c02a79ba0f4f903a754` | `ef6d79b3d` | listas de la escalera del usuario (Hesar 53, Elías 61, 12 jugadores con rasgos) y revisión general de OVR (8 cambios) | no |
 | v2.30.4 | 2026-11-29 | `60119c6f440434051690306cd033fdd0e7d5f8661e0ff9908d57d95dee6e962d` | `293231fa9` | respuesta del usuario a la revisión de OVR: Ham 53 | sí |
 | v2.30.5 | 2026-11-30 | `a39752b684070ec0c7f898520577aba5184cf45981a2b8dcabf9aaced433219d` | `331500350` | seis clubes más del interior (GPJ, VCU, ESC, ALI, PAR, AJM), inactivos | sí |
-| v2.30.6 | 2026-11-30 | `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749` | (commit de la v2.30.6) | liga del usuario: datos de los seis clubes del interior, CBL "Warriors" y 6 camisetas | sí |
+| v2.30.6 | 2026-11-30 | `7494426e8e33502e7206db684cff44fa79c85486a8aae0c37f731ca47e666749` | `c00024640` | liga del usuario: datos de los seis clubes del interior, CBL "Warriors" y 6 camisetas | sí |
