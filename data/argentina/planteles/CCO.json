@@ -1,6 +1,33 @@
 {
 	"equipo": "CCO",
-	"fuente": "Transfermarkt, plantel y rendimiento 2026 (capturas del usuario, 30/11/2026); posiciones secundarias (captura del usuario, 24/11/2026). En preparación: faltan debut, inferiores, lesiones, capitán, comentario, Sofascore, rasgos y las alturas de Garrido y Tiziano Ramirez.",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 (capturas del usuario, 30/11/2026); posiciones secundarias (captura del usuario, 24/11/2026); debut, inferiores, reserva, lesión, Sofascore, rasgos, capitán, parientes y alturas de Garrido y T. Ramírez: datos del usuario (30/11/2026). OVR: Claude.",
+	"contexto": "Central Córdoba (Santiago del Estero) tuvo un año para el olvido: 27.º en la tabla anual (27 puntos, 23-47), 13.º en la zona A del Apertura (16 puntos, 11-21) y 15.º en el grupo A del Clausura (11 puntos, 12-26, solo dos triunfos); 26.º en los promedios y eliminado en treintaidosavos de la Copa Argentina. Reserva: 31.ª en la anual. Sofascore (Liga): Alejandro Maciel (7,09) y Alan Aguerre (6,99); nadie más supera 6,90; completan el top 5 Matías Vera (6,88), Facundo Mansilla (6,84) y Michael Santos (6,83). Goleador: Michael Santos (9 goles). Capitán: no hay uno oficial; suele serlo el arquero Alan Aguerre. Lesiones: Fernando Juárez, rotura del ligamento cruzado anterior de la rodilla izquierda en febrero de 2026 (sin fecha de vuelta: estimada en 4 partidos). Michael Santos jugó dos partidos para la Selección de Uruguay en 2015. Parientes fuera del archivo: Felipe Aguilar es hermano de Juan José Felipe Aguilar (2000, central zurdo, 125 mil €; sin draft en 2022, inferiores en el DIM de Colombia; en Argentina solo seis meses, ALM 2024; hoy en el segundo equipo de Sport Huancayo, Perú, tras pasar por Águilas Doradas); Leonardo Marchi es hijo de Sergio Marchi (central zurdo, 1960; draft de Gimnasia; GIM 1980-1985, SAR 1985-1986, ALT 1986, SLO 1986-1990, México 1990-1993, PLA 1993-1995, UNI 1995-1996; retirado en 1996); Lucas González es hijo de Alejandro González (lateral, 1972; draft de Gimnasia de Jujuy en 1994; ídolo de GJU, el de más partidos en su historia a nivel AFA, 347 y 32 goles, con los tres ascensos del club: Torneo del Interior 1992/93, Nacional B 1993/94 y 2004/05; GJU 1994-2006, CNO 2006-2007, INR 2007-2008). Siguen en reserva: Tiziano Ramírez y Lautaro Amarelle. Llegaron a mitad de año: Aguilar, Cáceres (de DYJ), Garrido, Sequeira (de HUR) y Cuitiño. Copas 2026: Copa Argentina, eliminado en treintaidosavos. (El usuario no mandó un comentario del equipo: el contexto se armó con sus datos y las tablas guardadas.)",
+	"reemplaza": [
+		{
+			"nombre": "Alan Aguerre",
+			"nacimiento": 1991
+		},
+		{
+			"nombre": "Alejandro Maciel",
+			"nacimiento": 1998
+		},
+		{
+			"nombre": "Facundo Mansilla",
+			"nacimiento": 1999
+		},
+		{
+			"nombre": "Felipe Aguilar",
+			"nacimiento": 1993
+		},
+		{
+			"nombre": "Leonardo Marchi",
+			"nacimiento": 1997
+		},
+		{
+			"nombre": "Michael Santos",
+			"nacimiento": 1993
+		}
+	],
 	"jugadores": [
 		{
 			"n": "1",
@@ -25,7 +52,14 @@
 			"ppp": 0.77,
 			"convocado": 31,
 			"fichado": "10/01/2025",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "VEL",
+				"anio": 2015
+			},
+			"sofascore": 6.99,
+			"capitan": true,
+			"ovr": 61
 		},
 		{
 			"n": "25",
@@ -50,7 +84,13 @@
 			"ppp": 0.75,
 			"convocado": 33,
 			"fichado": "01/01/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "CCO",
+				"anio": 2024
+			},
+			"college": "Club Social y Deportivo San Jorge (Tucumán)",
+			"ovr": 37
 		},
 		{
 			"n": "2",
@@ -75,7 +115,18 @@
 			"ppp": 0.9,
 			"convocado": 30,
 			"fichado": "19/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "TAL",
+				"anio": 2018
+			},
+			"college": "Club Atlético Boca Juniors",
+			"rasgos": [
+				"aereo",
+				"faltero"
+			],
+			"sofascore": 7.09,
+			"ovr": 63
 		},
 		{
 			"n": "6",
@@ -102,7 +153,13 @@
 			"fichado": "14/01/2026",
 			"secundarias": [
 				"Pivote"
-			]
+			],
+			"debut": {
+				"club": "NOB",
+				"anio": 2021
+			},
+			"sofascore": 6.84,
+			"ovr": 58
 		},
 		{
 			"n": "21",
@@ -127,7 +184,13 @@
 			"ppp": 1,
 			"convocado": 6,
 			"fichado": "09/07/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": null,
+				"anio": 2011
+			},
+			"college": "Atlético Nacional",
+			"ovr": 44
 		},
 		{
 			"n": "17",
@@ -152,7 +215,16 @@
 			"ppp": 1.13,
 			"convocado": 30,
 			"fichado": "02/07/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": null,
+				"anio": 2023
+			},
+			"college": "Alebrijes de Oaxaca",
+			"rasgos": [
+				"aereo"
+			],
+			"ovr": 49
 		},
 		{
 			"n": "42",
@@ -177,7 +249,12 @@
 			"ppp": 0.8,
 			"convocado": 21,
 			"fichado": "06/07/2025",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "PLA",
+				"anio": 2022
+			},
+			"ovr": 47
 		},
 		{
 			"n": "32",
@@ -186,7 +263,7 @@
 			"pos": "Defensa central",
 			"nac": "28/07/2005",
 			"pais": "Argentina",
-			"altura": null,
+			"altura": 1.85,
 			"pie": "Izquierdo",
 			"contrato": "31/12/2027",
 			"valor": 50000,
@@ -202,7 +279,13 @@
 			"ppp": 0.5,
 			"convocado": 8,
 			"fichado": "15/08/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "CCO",
+				"anio": 2026
+			},
+			"college": "Club Atlético Independiente",
+			"ovr": 42
 		},
 		{
 			"n": "26",
@@ -227,7 +310,12 @@
 			"ppp": 1,
 			"convocado": 8,
 			"fichado": "14/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "BEL",
+				"anio": 2025
+			},
+			"ovr": 30
 		},
 		{
 			"n": "23",
@@ -252,7 +340,15 @@
 			"ppp": 0.58,
 			"convocado": 12,
 			"fichado": "26/07/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "LAN",
+				"anio": 2018
+			},
+			"rasgos": [
+				"centrador"
+			],
+			"ovr": 52
 		},
 		{
 			"n": "3",
@@ -277,7 +373,13 @@
 			"ppp": 0.6,
 			"convocado": 33,
 			"fichado": "22/01/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "ARS",
+				"anio": 2020
+			},
+			"college": "Club Social y Deportivo Defensa y Justicia",
+			"ovr": 44
 		},
 		{
 			"n": "33",
@@ -305,7 +407,16 @@
 			"secundarias": [
 				"Defensa central",
 				"Pivote"
-			]
+			],
+			"debut": {
+				"club": "INS",
+				"anio": 2018
+			},
+			"college": "Club Atlético Talleres (Córdoba)",
+			"rasgos": [
+				"sin aire"
+			],
+			"ovr": 55
 		},
 		{
 			"n": "20",
@@ -330,7 +441,17 @@
 			"ppp": 0.77,
 			"convocado": 32,
 			"fichado": "01/07/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "CCO",
+				"anio": 2022
+			},
+			"college": "Club de Gimnasia y Esgrima La Plata",
+			"rasgos": [
+				"recuperador",
+				"llegada"
+			],
+			"ovr": 56
 		},
 		{
 			"n": "13",
@@ -355,7 +476,12 @@
 			"ppp": 0.67,
 			"convocado": 24,
 			"fichado": "01/07/2023",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "CCO",
+				"anio": 2023
+			},
+			"ovr": 36
 		},
 		{
 			"n": "22",
@@ -383,7 +509,16 @@
 			"secundarias": [
 				"Mediocentro",
 				"Interior izquierdo"
-			]
+			],
+			"debut": {
+				"club": "NCH",
+				"anio": 2015
+			},
+			"rasgos": [
+				"pase"
+			],
+			"sofascore": 6.88,
+			"ovr": 61
 		},
 		{
 			"n": "5",
@@ -410,16 +545,24 @@
 			"fichado": "14/01/2026",
 			"secundarias": [
 				"Mediocentro"
-			]
+			],
+			"debut": {
+				"club": "BEL",
+				"anio": 2024
+			},
+			"rasgos": [
+				"recuperador"
+			],
+			"ovr": 50
 		},
 		{
 			"n": "41",
 			"nombre": "Tiziano",
-			"apellido": "Ramirez",
+			"apellido": "Ramírez",
 			"pos": "Pivote",
 			"nac": "09/06/2008",
 			"pais": "Argentina",
-			"altura": null,
+			"altura": 1.68,
 			"pie": null,
 			"contrato": null,
 			"valor": 50000,
@@ -437,7 +580,10 @@
 			"fichado": null,
 			"secundarias": [
 				"Mediocentro ofensivo"
-			]
+			],
+			"prospecto": true,
+			"college": "Club Atlético Central Córdoba (Santiago del Estero)",
+			"ovr": 36
 		},
 		{
 			"n": "18",
@@ -464,7 +610,15 @@
 			"fichado": "16/01/2026",
 			"secundarias": [
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "IND",
+				"anio": 2020
+			},
+			"rasgos": [
+				"pase"
+			],
+			"ovr": 56
 		},
 		{
 			"n": "8",
@@ -492,7 +646,17 @@
 			"secundarias": [
 				"Pivote",
 				"Mediocentro ofensivo"
-			]
+			],
+			"debut": {
+				"club": "AGR",
+				"anio": 2019
+			},
+			"college": "Club Atlético Talleres (Córdoba)",
+			"lesion": {
+				"tipo": "Rotura del ligamento cruzado",
+				"partidos": 4
+			},
+			"ovr": 48
 		},
 		{
 			"n": "55",
@@ -519,7 +683,12 @@
 			"fichado": "17/02/2026",
 			"secundarias": [
 				"Pivote"
-			]
+			],
+			"debut": {
+				"club": "ARG",
+				"anio": 2024
+			},
+			"ovr": 46
 		},
 		{
 			"n": "10",
@@ -547,7 +716,16 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"debut": {
+				"club": "ALL",
+				"anio": 2020
+			},
+			"rasgos": [
+				"gambeta",
+				"flojo de arriba"
+			],
+			"ovr": 55
 		},
 		{
 			"n": "11",
@@ -575,7 +753,13 @@
 			"secundarias": [
 				"Mediocentro ofensivo",
 				"Extremo derecho"
-			]
+			],
+			"debut": {
+				"club": "AGR",
+				"anio": 2016
+			},
+			"college": "Club de Gimnasia y Esgrima La Plata",
+			"ovr": 51
 		},
 		{
 			"n": "29",
@@ -602,7 +786,13 @@
 			"fichado": "14/01/2026",
 			"secundarias": [
 				"Delantero centro"
-			]
+			],
+			"debut": {
+				"club": "CCO",
+				"anio": 2026
+			},
+			"college": "Club Atlético River Plate",
+			"ovr": 35
 		},
 		{
 			"n": "7",
@@ -629,7 +819,15 @@
 			"fichado": "21/01/2025",
 			"secundarias": [
 				"Extremo izquierdo"
-			]
+			],
+			"debut": {
+				"club": "TAL",
+				"anio": 2025
+			},
+			"rasgos": [
+				"erratico"
+			],
+			"ovr": 57
 		},
 		{
 			"n": "28",
@@ -657,7 +855,15 @@
 			"secundarias": [
 				"Interior derecho",
 				"Delantero centro"
-			]
+			],
+			"debut": {
+				"club": "CCO",
+				"anio": 2014
+			},
+			"rasgos": [
+				"patadura"
+			],
+			"ovr": 53
 		},
 		{
 			"n": null,
@@ -685,7 +891,10 @@
 			"secundarias": [
 				"Interior derecho",
 				"Extremo izquierdo"
-			]
+			],
+			"prospecto": true,
+			"college": "Club Atlético Central Córdoba (Santiago del Estero)",
+			"ovr": 29
 		},
 		{
 			"n": "19",
@@ -710,7 +919,12 @@
 			"ppp": 0.85,
 			"convocado": 28,
 			"fichado": "14/01/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "EST",
+				"anio": 2022
+			},
+			"ovr": 50
 		},
 		{
 			"n": "27",
@@ -738,7 +952,18 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"debut": {
+				"club": null,
+				"anio": 2011
+			},
+			"college": "Club Atlético River Plate (Montevideo)",
+			"rasgos": [
+				"goleador"
+			],
+			"sofascore": 6.83,
+			"seleccion": "Jugó dos partidos para la Selección de Uruguay en 2015 (dato del usuario, 30/11/2026)",
+			"ovr": 61
 		},
 		{
 			"n": "9",
@@ -763,7 +988,12 @@
 			"ppp": 0.82,
 			"convocado": 22,
 			"fichado": "28/06/2024",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "LAN",
+				"anio": 2022
+			},
+			"ovr": 42
 		},
 		{
 			"n": "37",
@@ -791,7 +1021,13 @@
 			"secundarias": [
 				"Interior izquierdo",
 				"Extremo izquierdo"
-			]
+			],
+			"debut": {
+				"club": "CCO",
+				"anio": 2026
+			},
+			"college": "Club Atlético Independiente",
+			"ovr": 40
 		},
 		{
 			"n": "47",
@@ -816,7 +1052,13 @@
 			"ppp": 0.43,
 			"convocado": 13,
 			"fichado": "01/07/2026",
-			"secundarias": []
+			"secundarias": [],
+			"debut": {
+				"club": "CCO",
+				"anio": 2026
+			},
+			"college": "Club Atlético Talleres (Córdoba)",
+			"ovr": 41
 		}
 	]
 }

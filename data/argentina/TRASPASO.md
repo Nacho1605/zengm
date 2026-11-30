@@ -1,10 +1,11 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.30.12**
-(`data/argentina/BBGM_Argentina_2026_v.2.30.12_futbol.json`, sha256
-`1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b`).
+Estado al 30/11/2026. Última versión: **v2.31**
+(`data/argentina/BBGM_Argentina_2026_v.2.31_futbol.json`, sha256
+`05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507`).
 
-- **Planteles:** 28 de 30 equipos con plantel 2026 (faltan CCO y GEM),
+- **Planteles:** 29 de 30 equipos con plantel 2026 (falta GEM, en `planteles/`
+  pero todavía no en el armado),
   Rendimiento completo, comentario (`contexto`) en los 28, fotos de los 778
   jugadores de los 25 primeros (faltan las de Sarmiento, Aldosivi y
   Atlético Tucumán: las pone el usuario en el juego).
@@ -16,13 +17,13 @@ Estado al 30/11/2026. Última versión: **v2.30.12**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.30.12): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.31): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 9 con alertas (las de siempre y las 95
   fotos de SAR, ALD y ATU).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
   (copia en `data/argentina/escalera/`), al día con la v2.30.12.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.10, v2.30.11 y v2.30.12); las otras 131 salieron de la
+  versiones (v2.30.11, v2.30.12 y v2.31); las otras 132 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -729,6 +730,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.31): Central Córdoba (31 jugadores).** Huella:
+`05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507`.
+
+- Datos del usuario: debut e inferiores, rasgos, Sofascore (Liga), lesión de
+  Juárez (cruzado, febrero; estimada en 4 partidos), capitán habitual
+  (Aguerre), parientes (fuera del archivo: el hermano de Aguilar, el padre de
+  Marchi y el de Lucas González), Selección de Uruguay de Santos (2015),
+  alturas de Garrido (1,85) y T. Ramírez (1,68). En reserva: T. Ramírez y
+  Amarelle (prospectos). El usuario no mandó comentario del equipo: el
+  `contexto` se armó con sus datos y las tablas.
+- `reemplaza`: 6 (Aguerre, Maciel, Mansilla, Aguilar, Marchi y Santos, con
+  datos de 2023). Los 11 que tenía CCO en el archivo pasan a libres (Pittón
+  entre ellos, todavía con nacimiento 1995: §7.6).
+- OVR (Claude): once 57,8, entre RIE (57,4) y ATU (60,0). Modelo con CCO:
+  +0,3 (ALD +0,6, ATU +0,7, BAN +0,8); pares por minutos −3,0 (un 27.º).
+  Maciel 63, Aguerre 61 (= su lista), Vera 61, Santos 61, Mansilla 58,
+  Barrera 57; detalle y pares en `valoracion-cco-gem-2026-11-30.md`.
+- Cruces: Quiroga (ERC, 48) sigue igual con el año completo (1540'; en ERC
+  se lo valoró por partido).
+- Rasgos también en `rasgos-usuario.ts` (lista = planteles: 897 jugadores,
+  0 diferencias).
+- Contra la v2.30.12: 31 jugadores nuevos (29 en CCO y 2 prospectos), 6
+  borrados por `reemplaza`, los 11 de CCO a libres; el resto igual. Armada
+  dos veces con la misma huella; validación 0 errores; auditoría sin las
+  alertas de CCO (plantel y arqueros); 3 nombres repetidos nuevos, todos de
+  personas distintas (Fernando Martínez, Matías Vera y Lucas González).
+  Sale de la carpeta la v2.30.10.
+
 **30/11/2026 (v2.30.12): Colón, segundo ascenso provisorio; GEM en preparación.**
 Huella: `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b`.
 
@@ -2285,7 +2314,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.30.12.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.31.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.

@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.30.10, v2.30.11 y v2.30.12): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.30.11, v2.30.12 y v2.31): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -157,6 +157,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.7 | 2026-11-30 | `b414194b73e5af97fe24476e5138255f4d268fab48f03e878933eb0f6df7bc94` | `fdf3790d4` | sin número los 23 a los que el juego les había puesto camiseta (el juego los sortea al cargar) | no |
 | v2.30.8 | 2026-11-30 | `919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704` | `2d4155704` | configuración de la liga del usuario: Salón de la Fama 0,46, traspasos IA ×1,15, expansión automática | no |
 | v2.30.9 | 2026-11-30 | `37835d62de847e2b47a43d587fe5c23af0740beffb224e7dffc6c7a4ad448a8e` | `d793e849f` | expansión automática apagada (el juego no usa los clubes inactivos) | no |
-| v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | `c17d96be2` | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD (en una fase que el juego no procesa: no anduvo) | sí |
+| v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | `c17d96be2` | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD (en una fase que el juego no procesa: no anduvo) | no |
 | v2.30.11 | 2026-11-30 | `2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7` | `a633c8c64` | ascensos y descensos en la fase del sorteo del draft (la que procesa el juego) | sí |
 | v2.30.12 | 2026-11-30 | `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b` | `617ff0c95` | Colón, segundo ascenso provisorio (2027) | sí |
+| v2.31 | 2026-11-30 | `05ac2cb7520ef95ab076121158cb06a5cb01e37d6ce9f5c6889547c280c34507` | (commit de la v2.31) | Central Córdoba (31 jugadores) | sí |

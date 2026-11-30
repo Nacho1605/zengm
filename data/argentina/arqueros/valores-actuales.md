@@ -1,10 +1,10 @@
 # Arqueros: lista del Apertura y valores de hoy
 
-Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.30.12_futbol.json`.
+Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.31_futbol.json`.
 La lista es la del usuario (`lista-apertura-2026.md`, desactualizada); "hoy" es
 el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 
-## Equipos cargados (28)
+## Equipos cargados (30)
 
 | Equipo | Arquero | Lista | Hoy | Cambio | PJ 2026 | Min |
 |---|---|---|---|---|---|---|
@@ -27,10 +27,12 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | NOB | Josué Reinatti | 52 | 64 | +12 | 21 | 1890 |
 | VEL | Tomás Marchiori | 66 | 64 | −2 | 20 | 1830 |
 | ATU | Luis Ingolotti | 57 | 63 | +6 | 36 | 3240 |
+| GEM | César Rigamonti | 55 | 63 | +8 | 31 | 2790 |
 | PLA | Juan Pablo Cozzani | 63 | 63 | = | 22 | 1980 |
 | UNI | Matías Mansilla | 60 | 63 | +3 | 36 | 3240 |
 | INS | Marcos Ledesma | 59 | 62 | +3 | 17 | 1530 |
 | TAL | Ezequiel Unsaín | 63 | 62 | −1 | 16 | 1440 |
+| CCO | Alan Aguerre | 61 | 61 | = | 31 | 2659 |
 | VEL | Facundo Sanguinetti | 62 (BAN) | 61 | −1 | 0 | 0 |
 | BOC | Agustín Marchesín | 63 | 60 | −3 | 13 | 1084 |
 | SAR | Thyago Ayala | — | 58 | no estaba | 15 | 1350 |
@@ -50,10 +52,12 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | GIM | Harlen Castillo | 42 | 40 | −2 | 5 | 450 |
 | BEL | Manuel Vicentini | 45 | 38 | −7 | 3 | 270 |
 | RAC | Matías Tagliamonte | 46 | 38 | −8 | 3 | 225 |
+| CCO | Javier Vallejos | — | 37 | no estaba | 4 | 311 |
 | HUR | Sebastián Meza | 43 | 37 | −6 | 4 | 360 |
 | RIV | Ezequiel Centurión | 48 | 37 | −11 | 0 | 0 |
 | ATU | Tomás Durso | 42 | 36 | −6 | 1 | 90 |
 | BAN | Gino Santilli | 41 | 36 | −5 | 2 | 180 |
+| GEM | Lautaro Petruchi | — | 36 | no estaba | 3 | 270 |
 | IND | Joaquín Blázquez | — | 36 | no estaba | 1 | 90 |
 | TIG | Lautaro Morales | 42 (LAN) | 36 | −6 | 1 | 90 |
 | UNI | Federico Gomes Gerth | 45 | 36 | −9 | 0 | 0 |
@@ -93,13 +97,11 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | Lista | Arquero | Club en la lista | Hoy en el archivo |
 |---|---|---|---|
 | 72 | Orlando Gill | SLO | no está en el archivo |
+| 39 | Lautaro Petrucci | GEM | no está en el archivo |
 | 37 | Lautaro Maldonado | INS | no está en el archivo |
 
-## Equipos sin cargar: la lista es la base (3)
+## Equipos sin cargar: la lista es la base (0)
 
 | Lista | Arquero | Club en la lista | Hoy en el archivo (datos 2023) |
 |---|---|---|---|
-| 61 | Alan Aguerre | CCO | libre |
-| 55 | César Rigamonti | GEM | no está en el archivo |
-| 39 | Lautaro Petrucci | GEM | no está en el archivo |
 
