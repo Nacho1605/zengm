@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.4**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.4_futbol.json`, sha256
-`7f4bc3e179061cf875e2a97617740abf16e485222ef3fd0fcd4887aabe14c1a3`).
+Estado al 30/11/2026. Última versión: **v2.32.5**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.5_futbol.json`, sha256
+`5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a`).
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
@@ -17,13 +17,13 @@ Estado al 30/11/2026. Última versión: **v2.32.4**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.4): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.5): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.4.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.5.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.2, v2.32.3 y v2.32.4); las otras 137 salieron de la
+  versiones (v2.32.3, v2.32.4 y v2.32.5); las otras 138 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -73,6 +73,14 @@ Estado al 30/11/2026. Última versión: **v2.32.4**
    24 cambios (sobre todo suplentes sin minutos que estaban muy abajo, 4 de
    Riestra). El usuario aceptó todo, también Céliz (RIE) 50 → 52 (v2.32.4).
    Ver `revision-modelo-4-2026-11-30.md`.
+   **Camadas de draft hasta 2076 (v2.32.5, pedido del usuario):** 21 camadas
+   nuevas (2056-2076, 70 por año) con el mismo generador y las mismas reglas
+   que las de 2026-2055 (`prospectos-2056-2076.json`). Duda para el usuario:
+   Imanol Acosta (2064, pivote) sale con 69, y ninguno de 2027-2055 pasa de
+   61: ¿queda como crack o se baja? Ascensos y descensos hasta 2076: se le
+   explicó que en el archivo quedarían fijos de antemano (no por la tabla) y
+   que el juego deja cargarlos cada temporada en Tools > Scheduled Events
+   (God Mode); esperar su decisión.
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -405,7 +413,7 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
   por defecto: Central (ROS).
 - Banderas: Siria con imagen propia; "Sao Tome and Principe".
 - Desde la v2.27.8-v2.27.11 (26/11):
-  - Draft generado (2100 prospectos ficticios de 2026-2055): +12 de OVR parejo
+  - Draft generado (3570 prospectos ficticios de 2026-2076; 2056-2076 desde la v2.32.5): +12 de OVR parejo
     después de la escala nueva. `SUBA_DRAFT=N` arma con otra suba.
   - Salón de la Fama: `hofFactor` 0,46 (umbral 39,6; el usuario, 30/11).
     `HOF_FACTOR=N` arma con otro (0,5 = como la v2.30.7).
@@ -466,6 +474,11 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
   `cambios-ovr-desde-v2.27.md` (decididos en la v2.27.4).
 - `prospectos-2026-2055.json` y `posiciones_a_revisar.csv`: de la fase 1
   (v1.67); ninguna herramienta los usa.
+- `prospectos-2056-2076.json` (y su `.log.txt`, la calibración): las camadas
+  2056-2076 en crudo, como salen del generador
+  (`src/worker/core/player/generarDrafts.tool.test.ts`, con la v2.0 como meta
+  de nivel, `ITERACIONES=8 MUESTRA=6000`). Las suma `camadas-futuras.ts` en
+  cada armado; `cargar-plantel.ts` les aplica lo mismo que a las de 2026-2055.
 
 **Herramientas** (`tools/argentina/`): las de CLAUDE.md. Además,
 `simulacion/` (leen una liga simulada del usuario: `sim-escala`,
@@ -714,6 +727,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.5): camadas de draft hasta 2076.** Huella:
+`5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a`.
+
+- Pedido del usuario: camadas hasta 2076 (había hasta 2055; desde 2056 el
+  juego inventaba los suyos sin las reglas del archivo).
+- 21 camadas (2056-2076), 70 por año (1470), con el generador de las de
+  2026-2055 (`generarDrafts.tool.test.ts`, meta de nivel: los prospectos de
+  la v2.0; calibración más fina, 8 vueltas de 6000). Guardadas en crudo en
+  `prospectos-2056-2076.json`: el armado las suma con `camadas-futuras.ts`
+  antes de `cargar-plantel.ts`, que les aplica lo mismo que a las otras
+  (altura, nivel base y forma 5, escala nueva, +12, techo). Van sin pid hasta
+  el final, así los demás jugadores conservan los suyos.
+- Contra 2027-2055: OVR medio 29,7 (29,8), mismas alturas (180 cm), edades
+  (19 a 21) y países (92% argentinos); 4,1 por mil con 55 o más (4,4). Un
+  caso aparte: Imanol Acosta (2064, pivote, 69; ninguno de 2027-2055 pasa de
+  61): se le pregunta al usuario.
+- Contra la v2.32.4: los 3524 jugadores, idénticos (mismo pid y mismos
+  datos); 1470 prospectos nuevos (pid 5434 en adelante); equipos,
+  configuración y eventos iguales. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual, salvo la cuenta de prospectos
+  (3597), las clases (2026–2076) y un país más (Bolivia, 2 prospectos).
+- Ascensos y descensos hasta 2076: en el archivo se puede, pero con los
+  equipos fijos de antemano. Se le explicó la otra vía (Tools > Scheduled
+  Events en el juego, cada temporada, con la tabla). Sale de la carpeta la
+  v2.32.2.
+
 **30/11/2026 (v2.32.4): el usuario acepta todo; Céliz 52.** Huella:
 `7f4bc3e179061cf875e2a97617740abf16e485222ef3fd0fcd4887aabe14c1a3`.
 
@@ -2418,7 +2457,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.4.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.5.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con las fotos de SAR, ALD, ATU,
 > CCO y GEM (te mando mi liga exportada) y después con los libres.

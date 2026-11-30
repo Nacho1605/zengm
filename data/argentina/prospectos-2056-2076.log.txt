@@ -1,0 +1,11 @@
+iteración 0: C 26.0, GF 33.1, PF 32.5, FC 32.8, G 32.2, SG 32.6, PG 34.2, SF 34.2, F 33.9
+iteración 1: C 32.2, GF 30.0, PF 30.9, FC 31.3, G 31.3, SG 31.0, PG 30.0, SF 28.7, F 30.3
+iteración 2: C 30.8, GF 30.9, PF 31.2, FC 30.8, G 30.2, SG 30.9, PG 31.1, SF 32.2, F 31.0
+iteración 3: C 30.4, GF 31.1, PF 31.0, FC 30.7, G 31.0, SG 31.3, PG 30.0, SF 29.9, F 31.0
+iteración 4: C 30.9, GF 30.6, PF 30.2, FC 31.1, G 30.7, SG 30.6, PG 32.0, SF 31.2, F 31.2
+iteración 5: C 30.5, GF 31.3, PF 31.0, FC 30.7, G 31.1, SG 30.6, PG 30.5, SF 31.1, F 30.2
+iteración 6: C 31.9, GF 30.5, PF 30.7, FC 30.8, G 30.3, SG 30.4, PG 30.1, SF 30.4, F 31.2
+iteración 7: C 30.4, GF 31.2, PF 30.4, FC 31.0, G 31.4, SG 31.3, PG 32.0, SF 30.9, F 30.8
+meta OVR 30.9
+talento: {"C":0.8897682735835918,"GF":1.0264754767301385,"PF":1.00038779744149,"FC":0.9820866811106023,"G":1.0383672742585912,"SG":1.1244136286891022,"PG":1.1246029378263436,"SF":1.0883699750431028,"F":1.18179108293824}
+final: PG 145 jugadores, OVR 29.8 | FC 139 jugadores, OVR 30.5 | SG 174 jugadores, OVR 30.8 | SF 206 jugadores, OVR 32.0 | GF 215 jugadores, OVR 30.6 | G 150 jugadores, OVR 31.2 | F 200 jugadores, OVR 30.2 | PF 131 jugadores, OVR 33.0 | C 110 jugadores, OVR 30.6

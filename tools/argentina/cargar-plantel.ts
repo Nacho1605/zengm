@@ -894,7 +894,7 @@ console.log(
 			return o as Ratings;
 		};
 		const ovrMeta = ovrOficial(redondo(r1));
-		const pseudo = { nombre: p.firstName, apellido: p.lastName, nac: `pid ${p.pid}`, altura: (p.hgt * 2.54) / 100, min: 0, goles: 0 };
+		const pseudo = { nombre: p.firstName, apellido: p.lastName, nac: `pid ${p.pid ?? `${p.draft.year}-${p.born.year}`}`, altura: (p.hgt * 2.54) / 100, min: 0, goles: 0 };
 		let r2 = r1;
 		try {
 			const g1 = generarRatings(pseudo, p.pos, edad, ovrMeta, FORMA_1);

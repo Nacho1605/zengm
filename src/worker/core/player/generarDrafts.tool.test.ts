@@ -146,9 +146,13 @@ test.skipIf(!env.GENERAR_DRAFTS)(
 
 		// Calibrar el talento de cada posición para el OVR oficial
 		const log: string[] = [];
-		for (let iter = 0; iter < 4; iter++) {
+		// ITERACIONES y MUESTRA: calibración más fina (por defecto, 4 y 1200, como
+		// las clases 2026-2055; las de 2056-2076 se hicieron con 8 y 6000)
+		const iteraciones = Number(env.ITERACIONES ?? 4);
+		const muestra = Number(env.MUESTRA ?? 1200);
+		for (let iter = 0; iter < iteraciones; iter++) {
 			const byPos: Record<string, number[]> = {};
-			for (let i = 0; i < 1200; i++) {
+			for (let i = 0; i < muestra; i++) {
 				const p = await genProspect(desde);
 				(byPos[p.pos] ??= []).push(p.ratings[0].ovr);
 			}

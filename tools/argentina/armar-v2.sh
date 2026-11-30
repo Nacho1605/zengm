@@ -15,11 +15,18 @@ trap 'rm -r "$tmp"' EXIT
 node "$dir/tools/argentina/equipos-interior.ts" \
 	"$dir/data/argentina/BBGM_Argentina_2026_v.2.0_futbol.json" "$tmp/base.json"
 
+# Camadas de draft 2056-2076 (desde la v2.32.5): sin pid hasta el final
+node "$dir/tools/argentina/camadas-futuras.ts" agregar "$tmp/base.json" \
+	"$dir/data/argentina/prospectos-2056-2076.json" "$tmp/base2.json"
+
 archivos=()
 for p in RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB ERC UNI BAR PLA DYJ BAN TIG SAR ALD ATU CCO GEM; do
 	archivos+=("$dir/data/argentina/planteles/$p.json")
 done
-node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base.json" "$tmp/planteles.json" "${archivos[@]}"
+node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base2.json" "$tmp/planteles.json" "${archivos[@]}"
 
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-node "$dir/tools/argentina/eventos-programados.ts" "$tmp/planteles.json" "$salida"
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/planteles.json" "$tmp/eventos.json"
+
+# pid para las camadas futuras, después de todos los demás jugadores
+node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$salida"

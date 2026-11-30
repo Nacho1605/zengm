@@ -80,10 +80,12 @@ mkdir -p node_modules && ln -sfn /tmp/ajv/node_modules/* node_modules/
 ```
 
 `armar-v2.sh` parte siempre de la v2.0 y aplica, en orden:
-`equipos-interior.ts` (equipos, datos del usuario, pid, logos) y
+`equipos-interior.ts` (equipos, datos del usuario, pid, logos),
+`camadas-futuras.ts agregar` (camadas de draft 2056-2076, sin pid),
 `cargar-plantel.ts` con los planteles de `data/argentina/planteles/*.json` en
 el orden de carga (de ese orden dependen los picks), y al final
-`eventos-programados.ts` (ascensos y descensos). Al cargar un equipo nuevo:
+`eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
+(el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
@@ -95,7 +97,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (137 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (138 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -153,7 +155,9 @@ v2.14.1 → v2.14.2).
   generados: `cargar-plantel.ts` los baja con esa correspondencia) y el
   sueldo inicial se calcula con el OVR equivalente de la escala vieja (la
   economía queda como antes). `ESCALA=1` arma como la v2.23.1.
-  Draft generado (los 2100 prospectos ficticios de 2026-2055): +12 de OVR
+  Draft generado (los 3570 prospectos ficticios de 2026-2076; los de
+  2056-2076, desde la v2.32.5, en `prospectos-2056-2076.json`, hechos con el
+  mismo generador y las mismas reglas, pedido del usuario): +12 de OVR
   parejo después de la escala nueva desde la v2.27.9 (+8 en la v2.27.8; el
   usuario, con sus dos ligas simuladas: no llegaban al nivel de la Primera y la
   liga se desinflaba; ver `simulacion-2042-analisis.md`). `SUBA_DRAFT=N` arma
@@ -328,7 +332,12 @@ v2.14.1 → v2.14.2).
   20 y puede perder hasta 2) y la agencia libre. Al terminar 2026: bajan ERC
   y ALD, suben GOD y COL. COL es provisorio (el club del usuario, pedido
   suyo) hasta que se confirme el segundo ascenso (MAD, COL, TSU o ATL). La auditoría controla que queden 30 activos. Solo lo confirmado: lo
-  demás es especulación (el usuario).
+  demás es especulación (el usuario). En el archivo no conviene programarlos
+  más allá de lo confirmado: los equipos quedan fijos de antemano (no salen de
+  la tabla) y si baja el equipo del usuario se le termina la partida. En el
+  juego, con God Mode, Tools > Scheduled Events deja agregar descensos
+  ("Contraction") y ascensos ("Expansion draft") de la temporada en curso
+  mirando la tabla, antes del sorteo del draft (respuesta del 30/11).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el

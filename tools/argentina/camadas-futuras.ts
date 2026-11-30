@@ -1,0 +1,66 @@
+// Camadas de draft futuras (2056-2076, pedido del usuario del 30/11/2026), en
+// dos pasos de armar-v2.sh:
+//
+//   node tools/argentina/camadas-futuras.ts agregar ENTRADA.json PROSPECTOS.json SALIDA.json
+//   node tools/argentina/camadas-futuras.ts pid ENTRADA.json SALIDA.json
+//
+// "agregar" (antes de cargar-plantel.ts): suma los prospectos de
+// data/argentina/prospectos-2056-2076.json, hechos con el mismo generador que
+// los de 2026-2055 (src/worker/core/player/generarDrafts.tool.test.ts, con la
+// v2.0 como meta de nivel: 70 por camada). Van como prospectos generados, así
+// cargar-plantel.ts les aplica lo mismo que a los de 2026-2055: altura con la
+// regla de tres, nivel base y forma vigente, escala nueva, la suba del draft
+// (+12) y el techo. Van sin pid: así los jugadores que crea cargar-plantel.ts
+// conservan los suyos (el pid nuevo sale del más alto del archivo).
+//
+// "pid" (al final): les da pid a los que no tienen (el juego descarta al
+// importar a los jugadores sin pid), después de todos los demás.
+
+import { readFileSync, writeFileSync } from "node:fs";
+
+const [modo, ...args] = process.argv.slice(2);
+
+if (modo === "agregar") {
+	const [entrada, prospectos, salida] = args;
+	if (!entrada || !prospectos || !salida) {
+		throw new Error("Uso: camadas-futuras.ts agregar ENTRADA.json PROSPECTOS.json SALIDA.json");
+	}
+	const league = JSON.parse(readFileSync(entrada, "utf8"));
+	const nuevos = JSON.parse(readFileSync(prospectos, "utf8"));
+	const anios = new Set(nuevos.map((p: any) => p.draft.year));
+	const yaEstan = league.players.filter((p: any) => p.tid === -2 && anios.has(p.draft.year));
+	if (yaEstan.length > 0) {
+		throw new Error(`Ya hay ${yaEstan.length} prospectos de esos años en el archivo`);
+	}
+	for (const p of nuevos) {
+		if (p.tid !== -2 || "pid" in p) {
+			throw new Error(`${p.firstName} ${p.lastName}: tiene que ser prospecto y sin pid`);
+		}
+		league.players.push(p);
+	}
+	const orden = [...anios].sort();
+	console.log(`Camadas ${orden[0]}-${orden.at(-1)}: ${nuevos.length} prospectos agregados`);
+	writeFileSync(salida, JSON.stringify(league));
+} else if (modo === "pid") {
+	const [entrada, salida] = args;
+	if (!entrada || !salida) {
+		throw new Error("Uso: camadas-futuras.ts pid ENTRADA.json SALIDA.json");
+	}
+	const league = JSON.parse(readFileSync(entrada, "utf8"));
+	let pid =
+		Math.max(
+			...league.players.map((p: any) => p.pid).filter((x: unknown) => typeof x === "number"),
+		) + 1;
+	let n = 0;
+	for (const p of league.players) {
+		if (typeof p.pid !== "number") {
+			p.pid = pid;
+			pid += 1;
+			n += 1;
+		}
+	}
+	console.log(`pid asignado a ${n} prospectos de las camadas futuras`);
+	writeFileSync(salida, JSON.stringify(league));
+} else {
+	throw new Error("Modo: agregar o pid");
+}
