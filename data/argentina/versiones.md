@@ -159,4 +159,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.9 | 2026-11-30 | `37835d62de847e2b47a43d587fe5c23af0740beffb224e7dffc6c7a4ad448a8e` | `d793e849f` | expansión automática apagada (el juego no usa los clubes inactivos) | no |
 | v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | `c17d96be2` | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD (en una fase que el juego no procesa: no anduvo) | sí |
 | v2.30.11 | 2026-11-30 | `2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7` | `a633c8c64` | ascensos y descensos en la fase del sorteo del draft (la que procesa el juego) | sí |
-| v2.30.12 | 2026-11-30 | `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b` | (commit de la v2.30.12) | Colón, segundo ascenso provisorio (2027) | sí |
+| v2.30.12 | 2026-11-30 | `1f5ce038229f62ad96a262209b7f97cd38fd78cd9bb84e019dc76946ebb7ea2b` | `617ff0c95` | Colón, segundo ascenso provisorio (2027) | sí |
