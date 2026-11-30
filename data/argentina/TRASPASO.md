@@ -1,14 +1,15 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.5**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.5_futbol.json`, sha256
-`5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a`).
+Estado al 30/11/2026. Última versión: **v2.32.6**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.6_futbol.json`, sha256
+`58db5d8fe0de2f6474a1ebc8ae53f4039f86df94bf41bdc93c45cf7c0ec31c02`). Revisión general del archivo y cómo seguir:
+**`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
-  GEM armado con los datos del usuario: no mandó comentario), fotos de los
-  778 jugadores de los 25 primeros (faltan las de SAR, ALD, ATU, CCO y GEM:
-  las pone el usuario en el juego, después de CCO y GEM).
+  GEM armado con los datos del usuario: no mandó comentario), fotos de 867
+  de los 870 jugadores (faltan Tijanovich, Casermeiro y Bernabéu, CCO; y 24
+  prospectos de reserva).
 - **OVR:** escala de 20 a 80 (Paredes 80, Di María 78, Montiel 76); método de
   juveniles de punto medio (CLAUDE.md). Ningún jugador con ratings a mano:
   todos con la forma del archivo (autogenerada), pedido del usuario (28/11).
@@ -17,13 +18,13 @@ Estado al 30/11/2026. Última versión: **v2.32.5**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.5): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.6): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.5.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.6.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.3, v2.32.4 y v2.32.5); las otras 138 salieron de la
+  versiones (v2.32.4, v2.32.5 y v2.32.6); las otras 139 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -80,7 +81,14 @@ Estado al 30/11/2026. Última versión: **v2.32.5**
    61: ¿queda como crack o se baja? Ascensos y descensos hasta 2076: se le
    explicó que en el archivo quedarían fijos de antemano (no por la tabla) y
    que el juego deja cargarlos cada temporada en Tools > Scheduled Events
-   (God Mode); esperar su decisión.
+   (God Mode). El usuario prefiere la lista fija, pero más adelante.
+   **Fotos y libres (v2.32.6):** fotos de SAR, ALD, ATU, CCO y GEM importadas
+   (151); revisión de fotos en `estado-2026-11-30.md`. Los 44 libres con
+   números de 2026, aceptados: 43 con OVR, puesto y forma nuevos
+   (`libres-2026.json`, `libres.ts`) y Lomónaco fuera (cinco grandes ligas).
+   **Lo que sigue** (orden sugerido, ver `estado-2026-11-30.md`): revisión
+   de los demás libres (la hará el usuario), segundo ascenso, lista fija de
+   ascensos y descensos, paso a 2027, fase 3.
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -487,12 +495,11 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
 
 ## 7. Pendientes
 
-1. **Cargar los 2 equipos restantes** (CCO, GEM).
-2. **Fotos:** completas en los 25 primeros planteles (778 desde la v2.27.7);
-   faltan las 32 de Sarmiento (v2.28), las 32 de Aldosivi (v2.29) y las 31
-   de Atlético Tucumán (v2.30;
-   las pone el usuario en el juego y vuelven con `desde-juego.ts`). Prospectos sin foto: 21 de los 24 de los planteles (el usuario
-   decide). Ya no hay fotos repetidas: el Sebastián Moyano libre que tenía
+1. ~~Cargar los 2 equipos restantes~~: hecho (CCO v2.31, GEM v2.32).
+2. **Fotos:** completas desde la v2.32.6 (867 de 870); faltan Tijanovich,
+   Casermeiro y Bernabéu (CCO) y 24 prospectos de reserva (el usuario
+   decide). Moyano (ALD): número de Transfermarkt distinto del de 2023, a
+   confirmar con el usuario. Ya no hay fotos repetidas: el Sebastián Moyano libre que tenía
    la de Mele se reemplazó al cargar ALD (v2.29; el nuevo, sin foto). Hugo Gatti (retirado) tiene una miniatura de
    Google: fase 3. La red de la sesión bloquea Transfermarkt.
 3. **Jugadores de élite de las cinco grandes ligas** (ej. Giovani Lo Celso,
@@ -503,14 +510,17 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
    acepta).
 4. **Para drafts futuros:** Juan Solari (RIV, reserva, clase 2007; hermano de
    Santiago, NOB, y de Pablo, libre).
-5. **Libres (442):** versiones viejas de 2023. Al final de la fase 2: retirar
-   a los que ya no juegan en el país y normalizar al resto (forma de los
-   ratings pendiente en ellos).
+5. **Libres (462):** 43 con números de 2026 hechos en la v2.32.6
+   (`libres-2026.json`). Los demás son versiones viejas de 2023: retirar a los
+   que ya no juegan en el país y normalizar al resto (forma de los ratings,
+   altura con la regla de tres, arqueros sin tiro, homónimos). La revisión la
+   hará el usuario más adelante (30/11). Los que se fueron a una de las cinco
+   grandes ligas salen del archivo; los de otras ligas del exterior quedan.
 6. **Parentescos:** el usuario los va dando con cada equipo o los agrega en el
    juego (vuelven con `desde-juego.ts`). Datos del usuario para corregir al
    normalizar libres o al cargar CCO: Mauro Pittón (hermano de Bruno, UNI;
-   pivote, hoy en el CD Tenerife; en el archivo está en CCO con nacimiento
-   1995, es de 1994) y Matías Palacios (hermano de Julián, UNI; mediapunta,
+   pivote, hoy en el CD Tenerife; libre, nacimiento corregido a 1994 en la
+   v2.32.6) y Matías Palacios (hermano de Julián, UNI; mediapunta,
    hoy en el Al-Ain; libre con nacimiento 2003, es de 2002). Augusto Solari
    (UNI): nieto de Jorge Solari, sobrino de Fernando Redondo y primo de
    Santiago, Esteban y David Solari y de Fernando y Federico Redondo; ninguno
@@ -727,6 +737,31 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.6): fotos de los 5 últimos equipos y los 44 libres.** Huella:
+`58db5d8fe0de2f6474a1ebc8ae53f4039f86df94bf41bdc93c45cf7c0ec31c02`.
+
+- Liga exportada por el usuario en pretemporada 2026, hecha sobre la v2.32.4
+  (los 3524 jugadores con el mismo pid y nombre, ningún OVR cambiado).
+  Mandó primero, por error, una liga simulada hasta 2041: no se usó.
+  `desde-juego.ts` con la v2.32.4 de base: 151 fotos (SAR 32, ALD 32, ATU
+  31, GEM 30, CCO 26); nada más (sin OVR, parientes ni equipos cambiados; las
+  23 camisetas del juego no se guardan). Configuración: el usuario eligió SAR
+  en esa liga (userTid 17); no se escribe (el equipo se elige al crear la liga).
+- Revisión de fotos: 867 de 870 con foto; sin fotos repetidas ni el mismo
+  número de Transfermarkt en dos jugadores; 226 de 227 con el mismo número
+  que en los datos de 2023; Moyano (ALD) tiene otro: a confirmar. La red de la
+  sesión no llega a los sitios de las fotos.
+- Los 44 libres de `libres-44-2026-11-30.md`, aceptados por el usuario:
+  `libres-2026.json` y `libres.ts` (después de cargar-plantel.ts). 43 con OVR,
+  puesto y forma nuevos (6 cambian de puesto; Pittón nace en 1994); Lomónaco
+  sale del archivo (cinco grandes ligas).
+- Contra la v2.32.5: 151 fotos, los 43 libres (ratings; 6 con puesto, 1 con
+  nacimiento) y Lomónaco fuera; el resto igual (equipos, configuración,
+  eventos, prospectos). Armada dos veces con la misma huella; validación 0
+  errores; auditoría: fotos 154 → 3, arqueros con tiro 31 → 27, altura fuera
+  de la regla 388 → 352, libres 463 → 462. Sale de la carpeta la v2.32.3.
+- Revisión general del archivo y procedimiento: `estado-2026-11-30.md`.
+
 **30/11/2026 (v2.32.5): camadas de draft hasta 2076.** Huella:
 `5856ded6a0bc3b78b08b992838e9698ef0a99ec0ed98c3580f0f0ee00035141a`.
 
@@ -2457,10 +2492,10 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.5.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.6.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
-> líneas que entendiste el estado. Seguimos con las fotos de SAR, ALD, ATU,
-> CCO y GEM (te mando mi liga exportada) y después con los libres.
+> líneas que entendiste el estado (data/argentina/estado-2026-11-30.md).
+> Después te digo con qué seguimos.
 
 Al arrancar (Claude):
 1. `git fetch origin liga-profesional-ar-2026-json` y `git merge --ff-only

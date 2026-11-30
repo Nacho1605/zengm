@@ -60,7 +60,8 @@
 			"secundarias": [],
 			"rasgos": [
 				"reflejos"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1157864-1742328509.jpg?lm=4711"
 		},
 		{
 			"n": "1",
@@ -91,7 +92,8 @@
 				"anio": 2013
 			},
 			"college": "Asociación Deportivo Pasto",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/260740-1749717623.jpg?lm=4711"
 		},
 		{
 			"n": "44",
@@ -127,7 +129,8 @@
 			],
 			"rasgos": [
 				"patadura"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/737892-1742328533.jpg?lm=4711"
 		},
 		{
 			"n": "3",
@@ -164,7 +167,8 @@
 			"sofascore": 6.63,
 			"rasgos": [
 				"tactico"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/322190-1662913045.png?lm=4711"
 		},
 		{
 			"n": "20",
@@ -197,7 +201,8 @@
 			"college": "Club Atlético River Plate",
 			"secundarias": [
 				"Lateral derecho"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1005802-1681414488.jpg?lm=4711"
 		},
 		{
 			"n": "6",
@@ -228,7 +233,8 @@
 				"anio": 2021
 			},
 			"college": "Club Ferro Carril Oeste (General Pico)",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/971529-1771517883.jpeg?lm=4711"
 		},
 		{
 			"n": "34",
@@ -262,7 +268,8 @@
 			"lesion": {
 				"tipo": "Rotura del ligamento cruzado",
 				"partidos": 9
-			}
+			},
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1263525-1742328708.jpg?lm=4711"
 		},
 		{
 			"n": "2",
@@ -299,7 +306,8 @@
 				"faltero+"
 			],
 			"sofascore": 6.84,
-			"capitan": true
+			"capitan": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/65072-1742328594.jpg?lm=4711"
 		},
 		{
 			"n": "39",
@@ -324,7 +332,8 @@
 			},
 			"secundarias": [
 				"Defensa central"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1270723-1742329622.jpg?lm=4711"
 		},
 		{
 			"n": "33",
@@ -357,7 +366,8 @@
 			"secundarias": [
 				"Interior izquierdo",
 				"Extremo izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/906940-1742328747.jpg?lm=4711"
 		},
 		{
 			"n": "77",
@@ -390,7 +400,8 @@
 			"secundarias": [
 				"Mediocentro",
 				"Interior izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/270987-1721832165.jpg?lm=4711"
 		},
 		{
 			"n": "29",
@@ -423,7 +434,8 @@
 			"secundarias": [],
 			"rasgos": [
 				"llegada"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1225290-1722266314.png?lm=4711"
 		},
 		{
 			"n": "4",
@@ -453,7 +465,8 @@
 				"club": "ARG",
 				"anio": 2022
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1029002-1756918283.jpg?lm=4711"
 		},
 		{
 			"n": null,
@@ -476,7 +489,8 @@
 				"club": "SAR",
 				"anio": 2025
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1227611-1742328879.jpg?lm=4711"
 		},
 		{
 			"n": "5",
@@ -509,7 +523,8 @@
 			"secundarias": [],
 			"rasgos": [
 				"flojo de arriba"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/869941-1742328897.jpg?lm=4711"
 		},
 		{
 			"n": "17",
@@ -542,7 +557,8 @@
 			"college": "Club Atlético Boston River",
 			"secundarias": [
 				"Defensa central"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/445283-1757344479.jpg?lm=4711"
 		},
 		{
 			"n": "25",
@@ -575,7 +591,8 @@
 			"college": "Club Atlético Rentistas",
 			"secundarias": [
 				"Mediocentro"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/652968-1724877459.jpg?lm=4711"
 		},
 		{
 			"n": "23",
@@ -610,7 +627,8 @@
 			],
 			"rasgos": [
 				"liviano"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1290521-1742328974.jpg?lm=4711"
 		},
 		{
 			"n": "14",
@@ -646,7 +664,8 @@
 			"rasgos": [
 				"pase"
 			],
-			"sofascore": 7.01
+			"sofascore": 7.01,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/309388-1636325818.JPG?lm=4711"
 		},
 		{
 			"n": "15",
@@ -682,7 +701,8 @@
 			"rasgos": [
 				"pulmon"
 			],
-			"sofascore": 7.01
+			"sofascore": 7.01,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/613095-1739213108.jpg?lm=4711"
 		},
 		{
 			"n": "8",
@@ -719,7 +739,8 @@
 			"sofascore": 6.71,
 			"rasgos": [
 				"faltero"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1108153-1677163287.JPG?lm=4711"
 		},
 		{
 			"n": "21",
@@ -754,7 +775,8 @@
 			"rasgos": [
 				"gambeta"
 			],
-			"sofascore": 7.16
+			"sofascore": 7.16,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1144681-1758833992.png?lm=4711"
 		},
 		{
 			"n": "18",
@@ -781,7 +803,8 @@
 			"secundarias": [
 				"Interior derecho",
 				"Interior izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1226344-1759151601.jpg?lm=4711"
 		},
 		{
 			"n": "22",
@@ -816,7 +839,8 @@
 			],
 			"rasgos": [
 				"liviano"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/689052-1719947690.png?lm=4711"
 		},
 		{
 			"n": "26",
@@ -849,7 +873,8 @@
 			"secundarias": [
 				"Extremo derecho",
 				"Delantero centro"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/440006-1742329299.jpg?lm=4711"
 		},
 		{
 			"n": "10",
@@ -885,7 +910,8 @@
 			],
 			"rasgos": [
 				"gambeta"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/medium/1289854-1758729492.jpg?lm=4711"
 		},
 		{
 			"n": "19",
@@ -922,7 +948,8 @@
 			"rasgos": [
 				"liviano",
 				"faltero"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/978967-1721743711.jpg?lm=4711"
 		},
 		{
 			"n": "27",
@@ -958,7 +985,8 @@
 				"aereo",
 				"goleador"
 			],
-			"sofascore": 6.71
+			"sofascore": 6.71,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/567737-1715821683.jpg?lm=4711"
 		},
 		{
 			"n": "24",
@@ -992,7 +1020,8 @@
 			"rasgos": [
 				"goleador"
 			],
-			"sofascore": 6.48
+			"sofascore": 6.48,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/485880-1771011984.JPG?lm=4711"
 		},
 		{
 			"n": "7",
@@ -1022,7 +1051,8 @@
 				"club": "UNI",
 				"anio": 2010
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/144236-1742329388.jpg?lm=4711"
 		},
 		{
 			"n": "9",
@@ -1053,7 +1083,8 @@
 				"anio": 2010
 			},
 			"college": "Club Atlético Independiente",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/68747-1738285140.png?lm=4711"
 		},
 		{
 			"n": "40",
@@ -1085,7 +1116,8 @@
 			},
 			"secundarias": [
 				"Extremo izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1270722-1742329399.jpg?lm=4711"
 		}
 	]
 }

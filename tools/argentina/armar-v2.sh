@@ -25,8 +25,11 @@ for p in RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB
 done
 node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base2.json" "$tmp/planteles.json" "${archivos[@]}"
 
+# Libres con números de 2026: OVR, puesto y forma (desde la v2.32.6)
+node "$dir/tools/argentina/libres.ts" "$tmp/planteles.json" "$tmp/libres.json"
+
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-node "$dir/tools/argentina/eventos-programados.ts" "$tmp/planteles.json" "$tmp/eventos.json"
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/libres.json" "$tmp/eventos.json"
 
 # pid para las camadas futuras, después de todos los demás jugadores
 node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$salida"

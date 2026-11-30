@@ -83,8 +83,9 @@ mkdir -p node_modules && ln -sfn /tmp/ajv/node_modules/* node_modules/
 `equipos-interior.ts` (equipos, datos del usuario, pid, logos),
 `camadas-futuras.ts agregar` (camadas de draft 2056-2076, sin pid),
 `cargar-plantel.ts` con los planteles de `data/argentina/planteles/*.json` en
-el orden de carga (de ese orden dependen los picks), y al final
-`eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
+el orden de carga (de ese orden dependen los picks), `libres.ts` (los libres
+de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo), y
+al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
 (el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
@@ -97,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (138 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (139 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -340,6 +341,14 @@ v2.14.1 → v2.14.2).
   mirando la tabla, antes del sorteo del draft (respuesta del 30/11).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
+  Completas desde la v2.32.6 (867 de 870; faltan 3 de CCO y 24 prospectos).
+  Revisión: sin fotos repetidas ni el mismo número de Transfermarkt en dos
+  jugadores, y la misma persona que en 2023 (salvo Moyano, ALD: a confirmar).
+  La red de la sesión no llega a los sitios de las fotos (no se pueden abrir).
+- Libres: `data/argentina/libres-2026.json` y `tools/argentina/libres.ts`
+  (desde la v2.32.6, los 44 de salidas con números de 2026). Los de las
+  cinco grandes ligas salen del archivo ("fuera"; Lomónaco). Revisión de los
+  demás: la hace el usuario más adelante.
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
   juego le da uno al azar en cada carga. Los números que pone el juego NO se
   guardan (el usuario, 30/11). Solo se guardan los de las capturas o los que

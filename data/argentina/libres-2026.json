@@ -1,0 +1,529 @@
+{
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo.",
+	"jugadores": [
+		{
+			"nombre": "Guido",
+			"apellido": "Herrera",
+			"nacimiento": 1992,
+			"salida": "TAL",
+			"ovr": 64,
+			"pos": "C",
+			"antes": {
+				"ovr": 52,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Manuel",
+			"apellido": "Roffo",
+			"nacimiento": 2001,
+			"salida": "INS",
+			"ovr": 60,
+			"pos": "C",
+			"antes": {
+				"ovr": 38,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Franco",
+			"apellido": "Jara",
+			"nacimiento": 1989,
+			"salida": "INS",
+			"ovr": 49,
+			"pos": "F",
+			"antes": {
+				"ovr": 41,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Armando",
+			"apellido": "Méndez",
+			"nacimiento": 1997,
+			"salida": "NOB",
+			"ovr": 57,
+			"pos": "GF",
+			"antes": {
+				"ovr": 38,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Jherson",
+			"apellido": "Mosquera",
+			"nacimiento": 2000,
+			"salida": "NOB",
+			"ovr": 40,
+			"pos": "GF",
+			"antes": {
+				"ovr": 42,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Gabriel",
+			"apellido": "Risso Patrón",
+			"nacimiento": 1996,
+			"salida": "NOB",
+			"ovr": 45,
+			"pos": "GF",
+			"antes": {
+				"ovr": 36,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Fabián",
+			"apellido": "Noguera",
+			"nacimiento": 1994,
+			"salida": "NOB",
+			"ovr": 43,
+			"pos": "PF",
+			"antes": {
+				"ovr": 43,
+				"pos": "PF"
+			}
+		},
+		{
+			"nombre": "Claudio",
+			"apellido": "Corvalán",
+			"nacimiento": 1990,
+			"salida": "UNI",
+			"ovr": 36,
+			"pos": "GF",
+			"antes": {
+				"ovr": 45,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Mauro",
+			"apellido": "Pittón",
+			"nacimiento": 1995,
+			"salida": "UNI",
+			"ovr": 61,
+			"pos": "G",
+			"antes": {
+				"ovr": 42,
+				"pos": "G"
+			},
+			"nuevoNacimiento": 1994
+		},
+		{
+			"nombre": "Marcelo",
+			"apellido": "Weigandt",
+			"nacimiento": 2000,
+			"salida": "BOC",
+			"ovr": 60,
+			"pos": "GF",
+			"antes": {
+				"ovr": 41,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Agustín",
+			"apellido": "Martegani",
+			"nacimiento": 2000,
+			"salida": "BOC",
+			"ovr": 33,
+			"pos": "PG",
+			"antes": {
+				"ovr": 43,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Exequiel",
+			"apellido": "Zeballos",
+			"nacimiento": 2002,
+			"salida": "BOC",
+			"ovr": 59,
+			"pos": "SF",
+			"antes": {
+				"ovr": 47,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Kevin",
+			"apellido": "Zenón",
+			"nacimiento": 2002,
+			"salida": "BOC",
+			"ovr": 52,
+			"pos": "SF",
+			"antes": {
+				"ovr": 40,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Edinson",
+			"apellido": "Cavani",
+			"nacimiento": 1987,
+			"salida": "BOC",
+			"ovr": 50,
+			"pos": "F",
+			"antes": {
+				"ovr": 66,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Franco",
+			"apellido": "Armani",
+			"nacimiento": 1987,
+			"salida": "RIV",
+			"ovr": 46,
+			"pos": "C",
+			"antes": {
+				"ovr": 59,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Paulo",
+			"apellido": "Díaz",
+			"nacimiento": 1995,
+			"salida": "RIV",
+			"ovr": 51,
+			"pos": "PF",
+			"antes": {
+				"ovr": 51,
+				"pos": "PF"
+			}
+		},
+		{
+			"nombre": "Fabricio",
+			"apellido": "Bustos",
+			"nacimiento": 1997,
+			"salida": "RIV",
+			"ovr": 55,
+			"pos": "GF",
+			"antes": {
+				"ovr": 48,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Giuliano",
+			"apellido": "Galoppo",
+			"nacimiento": 2000,
+			"salida": "RIV",
+			"ovr": 54,
+			"pos": "SG",
+			"antes": {
+				"ovr": 49,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Facundo",
+			"apellido": "Colidio",
+			"nacimiento": 2000,
+			"salida": "RIV",
+			"ovr": 65,
+			"pos": "F",
+			"antes": {
+				"ovr": 52,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Gabriel",
+			"apellido": "Rojas",
+			"nacimiento": 1997,
+			"salida": "RAC",
+			"ovr": 63,
+			"pos": "GF",
+			"antes": {
+				"ovr": 49,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Santiago",
+			"apellido": "Sosa",
+			"nacimiento": 2000,
+			"salida": "RAC",
+			"ovr": 67,
+			"pos": "G",
+			"antes": {
+				"ovr": 41,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Bruno",
+			"apellido": "Zuculini",
+			"nacimiento": 1993,
+			"salida": "RAC",
+			"ovr": 55,
+			"pos": "G",
+			"antes": {
+				"ovr": 42,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Luciano",
+			"apellido": "Vietto",
+			"nacimiento": 1994,
+			"salida": "SLO",
+			"ovr": 57,
+			"pos": "F",
+			"antes": {
+				"ovr": 48,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Kevin",
+			"apellido": "Lomónaco",
+			"nacimiento": 2002,
+			"salida": "IND",
+			"fuera": "se fue a una de las cinco grandes ligas (el usuario, 30/11)"
+		},
+		{
+			"nombre": "Gabriel",
+			"apellido": "Ávalos",
+			"nacimiento": 1991,
+			"salida": "IND",
+			"ovr": 69,
+			"pos": "F",
+			"antes": {
+				"ovr": 52,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Jorge",
+			"apellido": "Broun",
+			"nacimiento": 1987,
+			"salida": "ROS",
+			"ovr": 47,
+			"pos": "C",
+			"antes": {
+				"ovr": 40,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Alejo",
+			"apellido": "Veliz",
+			"nacimiento": 2004,
+			"salida": "ROS",
+			"ovr": 63,
+			"pos": "F",
+			"antes": {
+				"ovr": 40,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Maximiliano",
+			"apellido": "Lovera",
+			"nacimiento": 2000,
+			"salida": "ROS",
+			"ovr": 33,
+			"pos": "SF",
+			"antes": {
+				"ovr": 40,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Franco",
+			"apellido": "Frías",
+			"nacimiento": 2003,
+			"salida": "ROS",
+			"ovr": 30,
+			"pos": "F",
+			"antes": {
+				"ovr": 28,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Fabricio",
+			"apellido": "Oviedo",
+			"nacimiento": 2004,
+			"salida": "ROS",
+			"ovr": 40,
+			"pos": "F",
+			"antes": {
+				"ovr": 22,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Cristian",
+			"apellido": "Medina",
+			"nacimiento": 2002,
+			"salida": "EST",
+			"ovr": 54,
+			"pos": "SG",
+			"antes": {
+				"ovr": 56,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Francis",
+			"apellido": "Mac Allister",
+			"nacimiento": 1996,
+			"salida": "ARG",
+			"ovr": 36,
+			"pos": "G",
+			"antes": {
+				"ovr": 43,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Enzo",
+			"apellido": "Pérez",
+			"nacimiento": 1986,
+			"salida": "ARG",
+			"ovr": 48,
+			"pos": "G",
+			"antes": {
+				"ovr": 48,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Francisco",
+			"apellido": "Pizzini",
+			"nacimiento": 1994,
+			"salida": "VEL",
+			"ovr": 32,
+			"pos": "SF",
+			"antes": {
+				"ovr": 42,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Braian",
+			"apellido": "Romero",
+			"nacimiento": 1992,
+			"salida": "VEL",
+			"ovr": 50,
+			"pos": "F",
+			"antes": {
+				"ovr": 43,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Tomás",
+			"apellido": "Muro",
+			"nacimiento": 2003,
+			"salida": "INR",
+			"ovr": 31,
+			"pos": "SG",
+			"antes": {
+				"ovr": 36,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Walter",
+			"apellido": "Bou",
+			"nacimiento": 1994,
+			"salida": "LAN",
+			"ovr": 57,
+			"pos": "F",
+			"antes": {
+				"ovr": 47,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Santiago",
+			"apellido": "Toloza",
+			"nacimiento": 2003,
+			"salida": "DYJ",
+			"ovr": 34,
+			"pos": "PG",
+			"antes": {
+				"ovr": 33,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Abiel",
+			"apellido": "Osorio",
+			"nacimiento": 2002,
+			"salida": "DYJ",
+			"ovr": 41,
+			"pos": "F",
+			"antes": {
+				"ovr": 40,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Elías",
+			"apellido": "Cabrera",
+			"nacimiento": 2003,
+			"salida": "TIG",
+			"ovr": 56,
+			"pos": "PG",
+			"antes": {
+				"ovr": 42,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Jonatan",
+			"apellido": "Gómez",
+			"nacimiento": 1990,
+			"salida": "SAR",
+			"ovr": 52,
+			"pos": "PG",
+			"antes": {
+				"ovr": 46,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Joaquín",
+			"apellido": "Novillo",
+			"nacimiento": 1998,
+			"salida": "ALD",
+			"ovr": 52,
+			"pos": "FC",
+			"antes": {
+				"ovr": 40,
+				"pos": "FC"
+			}
+		},
+		{
+			"nombre": "Guillermo",
+			"apellido": "Enrique",
+			"nacimiento": 2000,
+			"salida": "ALD",
+			"ovr": 46,
+			"pos": "GF",
+			"antes": {
+				"ovr": 42,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Franco",
+			"apellido": "Leys",
+			"nacimiento": 1994,
+			"salida": "ALD",
+			"ovr": 50,
+			"pos": "G",
+			"antes": {
+				"ovr": 30,
+				"pos": "G"
+			}
+		}
+	]
+}

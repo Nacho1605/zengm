@@ -59,7 +59,8 @@
 			},
 			"sofascore": 6.99,
 			"capitan": true,
-			"ovr": 61
+			"ovr": 61,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/269784-1721933451.png?lm=4711"
 		},
 		{
 			"n": "25",
@@ -90,7 +91,8 @@
 				"anio": 2024
 			},
 			"college": "Club Social y Deportivo San Jorge (Tucumán)",
-			"ovr": 37
+			"ovr": 37,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/143462"
 		},
 		{
 			"n": "2",
@@ -126,7 +128,8 @@
 				"faltero"
 			],
 			"sofascore": 7.09,
-			"ovr": 63
+			"ovr": 63,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/535033-1744671363.JPG?lm=4711"
 		},
 		{
 			"n": "6",
@@ -159,7 +162,8 @@
 				"anio": 2021
 			},
 			"sofascore": 6.84,
-			"ovr": 58
+			"ovr": 58,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/833783-1722978720.jpg?lm=4711"
 		},
 		{
 			"n": "21",
@@ -190,7 +194,8 @@
 				"anio": 2011
 			},
 			"college": "Atlético Nacional",
-			"ovr": 44
+			"ovr": 44,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/260377-1737332182.JPG?lm=4711"
 		},
 		{
 			"n": "17",
@@ -221,9 +226,7 @@
 				"anio": 2023
 			},
 			"college": "Alebrijes de Oaxaca",
-			"rasgos": [
-				"aereo"
-			],
+			"rasgos": ["aereo"],
 			"ovr": 49
 		},
 		{
@@ -254,7 +257,8 @@
 				"club": "PLA",
 				"anio": 2022
 			},
-			"ovr": 47
+			"ovr": 47,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/984882-1724877624.jpg?lm=4711"
 		},
 		{
 			"n": "32",
@@ -285,7 +289,8 @@
 				"anio": 2026
 			},
 			"college": "Club Atlético Independiente",
-			"ovr": 42
+			"ovr": 42,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1402284-1756411105.jpeg?lm=4711"
 		},
 		{
 			"n": "26",
@@ -348,7 +353,8 @@
 			"rasgos": [
 				"centrador"
 			],
-			"ovr": 52
+			"ovr": 52,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/567663-1692279298.jpg?lm=4711"
 		},
 		{
 			"n": "3",
@@ -379,7 +385,8 @@
 				"anio": 2020
 			},
 			"college": "Club Social y Deportivo Defensa y Justicia",
-			"ovr": 43
+			"ovr": 43,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/642521-1658093834.JPG?lm=4711"
 		},
 		{
 			"n": "33",
@@ -417,7 +424,8 @@
 				"sin aire"
 			],
 			"ovr": 55,
-			"sofascore": 6.67
+			"sofascore": 6.67,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/568551-1760988382.jpg?lm=4711"
 		},
 		{
 			"n": "20",
@@ -453,7 +461,8 @@
 				"llegada"
 			],
 			"ovr": 56,
-			"sofascore": 6.73
+			"sofascore": 6.73,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/415845-1677497803.JPG?lm=4711"
 		},
 		{
 			"n": "13",
@@ -483,7 +492,8 @@
 				"club": "CCO",
 				"anio": 2023
 			},
-			"ovr": 36
+			"ovr": 36,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_3,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/110572"
 		},
 		{
 			"n": "22",
@@ -520,7 +530,8 @@
 				"pase"
 			],
 			"sofascore": 6.88,
-			"ovr": 61
+			"ovr": 61,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/368801-1715629196.jpg?lm=4711"
 		},
 		{
 			"n": "5",
@@ -555,7 +566,8 @@
 			"rasgos": [
 				"recuperador"
 			],
-			"ovr": 50
+			"ovr": 50,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/891681-1730308444.jpg?lm=4711"
 		},
 		{
 			"n": "41",
@@ -621,7 +633,8 @@
 				"pase"
 			],
 			"ovr": 57,
-			"sofascore": 6.79
+			"sofascore": 6.79,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/688778-1720465627.png?lm=4711"
 		},
 		{
 			"n": "8",
@@ -659,7 +672,8 @@
 				"tipo": "Rotura del ligamento cruzado",
 				"partidos": 4
 			},
-			"ovr": 46
+			"ovr": 46,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/439627-1724877468.jpg?lm=4711"
 		},
 		{
 			"n": "55",
@@ -691,7 +705,8 @@
 				"club": "ARG",
 				"anio": 2024
 			},
-			"ovr": 46
+			"ovr": 46,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/912696-1720123203.png?lm=4711"
 		},
 		{
 			"n": "10",
@@ -728,7 +743,8 @@
 				"gambeta",
 				"flojo de arriba"
 			],
-			"ovr": 55
+			"ovr": 55,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/699886-1782232302.jpeg?lm=4711"
 		},
 		{
 			"n": "11",
@@ -795,7 +811,8 @@
 				"anio": 2026
 			},
 			"college": "Club Atlético River Plate",
-			"ovr": 35
+			"ovr": 35,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1203752-1787345475.png?lm=4711"
 		},
 		{
 			"n": "7",
@@ -831,7 +848,8 @@
 				"erratico"
 			],
 			"ovr": 57,
-			"sofascore": 6.65
+			"sofascore": 6.65,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1103406-1760988446.jpg?lm=4711"
 		},
 		{
 			"n": "28",
@@ -867,7 +885,8 @@
 			"rasgos": [
 				"patadura"
 			],
-			"ovr": 53
+			"ovr": 53,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/384761-1755536775.jpg?lm=4711"
 		},
 		{
 			"n": null,
@@ -928,7 +947,8 @@
 				"club": "EST",
 				"anio": 2022
 			},
-			"ovr": 50
+			"ovr": 50,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/909314-1741113698.png?lm=4711"
 		},
 		{
 			"n": "27",
@@ -967,7 +987,8 @@
 			],
 			"sofascore": 6.83,
 			"seleccion": "Jugó dos partidos para la Selección de Uruguay en 2015 (dato del usuario, 30/11/2026)",
-			"ovr": 61
+			"ovr": 61,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/178107-1662916366.png?lm=4711"
 		},
 		{
 			"n": "9",
@@ -997,7 +1018,8 @@
 				"club": "LAN",
 				"anio": 2022
 			},
-			"ovr": 42
+			"ovr": 42,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/87127"
 		},
 		{
 			"n": "37",
@@ -1031,7 +1053,8 @@
 				"anio": 2026
 			},
 			"college": "Club Atlético Independiente",
-			"ovr": 40
+			"ovr": 40,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_3,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/227050"
 		},
 		{
 			"n": "47",
@@ -1062,7 +1085,8 @@
 				"anio": 2026
 			},
 			"college": "Club Atlético Talleres (Córdoba)",
-			"ovr": 41
+			"ovr": 41,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/242518"
 		}
 	]
 }

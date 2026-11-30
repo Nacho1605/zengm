@@ -88,7 +88,8 @@
 			"secundarias": [],
 			"rasgos": [
 				"reflejos"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/296799-1742328464.jpg?lm=4711"
 		},
 		{
 			"n": "23",
@@ -125,7 +126,8 @@
 					"nombre": "Julián Chicco"
 				}
 			],
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/503329-1758830331.png?lm=4711"
 		},
 		{
 			"n": null,
@@ -153,7 +155,8 @@
 				"tipo": "Artroscopia",
 				"partidos": 4
 			},
-			"saleEnEnero": true
+			"saleEnEnero": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/148789-1771937070.jpg?lm=4711"
 		},
 		{
 			"n": "33",
@@ -188,7 +191,8 @@
 				"Lateral izquierdo",
 				"Lateral derecho"
 			],
-			"sofascore": 6.95
+			"sofascore": 6.95,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/471640-1728830711.jpg?lm=4711"
 		},
 		{
 			"n": "32",
@@ -219,9 +223,8 @@
 				"anio": 2023
 			},
 			"secundarias": [],
-			"rasgos": [
-				"aereo"
-			]
+			"rasgos": ["aereo"],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/849258-1755785631.jpg?lm=4711"
 		},
 		{
 			"n": "28",
@@ -251,7 +254,8 @@
 				"club": "HUR",
 				"anio": 2022
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/885621-1771937198.jpg?lm=4711"
 		},
 		{
 			"n": "25",
@@ -284,7 +288,8 @@
 			"college": "Club Atlético Independiente",
 			"secundarias": [
 				"Lateral derecho"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/334056-1771937121.jpg?lm=4711"
 		},
 		{
 			"n": "2",
@@ -317,7 +322,8 @@
 			"secundarias": [],
 			"rasgos": [
 				"tactico"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/54570-1724349074.png?lm=4711"
 		},
 		{
 			"n": "17",
@@ -347,7 +353,8 @@
 				"club": "CHA",
 				"anio": 2024
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1059224-1771937202.jpg?lm=4711"
 		},
 		{
 			"n": "13",
@@ -379,7 +386,8 @@
 			},
 			"secundarias": [
 				"Interior izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/401521-1678634245.jpg?lm=4711"
 		},
 		{
 			"n": null,
@@ -415,7 +423,8 @@
 			"rasgos": [
 				"flojo de arriba"
 			],
-			"saleEnEnero": true
+			"saleEnEnero": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/171593-1771937289.jpg?lm=4711"
 		},
 		{
 			"n": "38",
@@ -447,7 +456,8 @@
 			},
 			"secundarias": [
 				"Extremo izquierdo"
-			]
+			],
+			"imgURL": "https://i.imgur.com/O2F0bTs.png"
 		},
 		{
 			"n": "4",
@@ -478,7 +488,8 @@
 				"anio": 2021
 			},
 			"college": "Club Atlético Rosario Central",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/659589-1771937390.jpg?lm=4711"
 		},
 		{
 			"n": "14",
@@ -508,7 +519,8 @@
 				"club": "RIV",
 				"anio": 2021
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/491691-1758830791.png?lm=4711"
 		},
 		{
 			"n": "5",
@@ -544,7 +556,8 @@
 			],
 			"rasgos": [
 				"recuperador"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/534616-1715822202.jpg?lm=4711"
 		},
 		{
 			"n": null,
@@ -578,7 +591,8 @@
 			"rasgos": [
 				"faltero"
 			],
-			"saleEnEnero": true
+			"saleEnEnero": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/267387-1771937498.jpg?lm=4711"
 		},
 		{
 			"n": "15",
@@ -617,7 +631,8 @@
 			],
 			"secundarias": [
 				"Pivote"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/963139-1754161810.jpg?lm=4711"
 		},
 		{
 			"n": null,
@@ -655,7 +670,8 @@
 			"saleEnEnero": true,
 			"rasgos": [
 				"faltero"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/273130-1771937512.jpg?lm=4711"
 		},
 		{
 			"n": "8",
@@ -692,7 +708,8 @@
 			"rasgos": [
 				"faltero"
 			],
-			"sofascore": 6.7
+			"sofascore": 6.7,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1282681-1771937660.jpg?lm=4711"
 		},
 		{
 			"n": "19",
@@ -732,7 +749,8 @@
 				"sin aire"
 			],
 			"sofascore": 6.76,
-			"capitan": true
+			"capitan": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/105892-1739197508.jpg?lm=4711"
 		},
 		{
 			"n": null,
@@ -759,7 +777,8 @@
 				"Extremo izquierdo",
 				"Extremo derecho"
 			],
-			"saleEnEnero": true
+			"saleEnEnero": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/566712-1699913176.jpg?lm=4711"
 		},
 		{
 			"n": "10",
@@ -797,7 +816,8 @@
 				"habilidoso",
 				"sin aire",
 				"pase"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/75442-1554742365.jpg?lm=4711"
 		},
 		{
 			"n": "21",
@@ -834,7 +854,8 @@
 			"rasgos": [
 				"veloz",
 				"erratico"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/582168-1662916316.png?lm=4711"
 		},
 		{
 			"n": "22",
@@ -871,7 +892,8 @@
 			"sofascore": 6.92,
 			"rasgos": [
 				"cerebro"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1103941-1739197697.jpg?lm=4711"
 		},
 		{
 			"n": "11",
@@ -907,7 +929,8 @@
 			"sofascore": 6.72,
 			"rasgos": [
 				"erratico"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/943969-1771937719.jpg?lm=4711"
 		},
 		{
 			"n": "24",
@@ -939,7 +962,8 @@
 			},
 			"secundarias": [
 				"Delantero centro"
-			]
+			],
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_3,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/235261"
 		},
 		{
 			"n": "27",
@@ -975,7 +999,8 @@
 			],
 			"rasgos": [
 				"centrador"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/613364-1771937810.jpg?lm=4711"
 		},
 		{
 			"n": "7",
@@ -1007,7 +1032,8 @@
 			},
 			"secundarias": [
 				"Extremo izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/741105-1771937877.jpg?lm=4711"
 		},
 		{
 			"n": "29",
@@ -1046,7 +1072,8 @@
 				"potente+",
 				"patadura"
 			],
-			"saleEnEnero": true
+			"saleEnEnero": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/486926-1749584185.jpg?lm=4711"
 		},
 		{
 			"n": "9",
@@ -1079,7 +1106,8 @@
 			"secundarias": [],
 			"rasgos": [
 				"erratico"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/652948-1771937935.jpg?lm=4711"
 		},
 		{
 			"n": "16",
@@ -1109,7 +1137,8 @@
 				"club": "RIV",
 				"anio": 2026
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1000691-1781277530.jpg?lm=4711"
 		},
 		{
 			"n": "18",
@@ -1145,7 +1174,8 @@
 			"rasgos": [
 				"lento",
 				"sin aire"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/193768-1747859973.png?lm=4711"
 		}
 	]
 }

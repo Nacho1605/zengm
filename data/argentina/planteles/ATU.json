@@ -86,7 +86,8 @@
 				"patadura",
 				"reflejos"
 			],
-			"sofascore": 6.72
+			"sofascore": 6.72,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/552636-1739196942.jpg?lm=4711"
 		},
 		{
 			"n": "25",
@@ -116,7 +117,8 @@
 				"club": "GIM",
 				"anio": 2019
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/534625-1724863383.jpg?lm=4711"
 		},
 		{
 			"n": "12",
@@ -140,7 +142,8 @@
 				"anio": 2024
 			},
 			"college": "Club Atlético Lanús",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1068088-1771529837.jpeg?lm=4711"
 		},
 		{
 			"n": "26",
@@ -176,7 +179,8 @@
 				"aereo",
 				"patadura"
 			],
-			"sofascore": 7.19
+			"sofascore": 7.19,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1244188-1755110399.png?lm=4711"
 		},
 		{
 			"n": "36",
@@ -213,7 +217,8 @@
 			"rasgos": [
 				"faltero"
 			],
-			"sofascore": 6.86
+			"sofascore": 6.86,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1327411-1776348113.png?lm=4711"
 		},
 		{
 			"n": "6",
@@ -246,7 +251,8 @@
 			"college": "Associazione Dilettantistica Valdinievole Montecatini",
 			"secundarias": [
 				"Lateral derecho"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/340507-1724863654.jpg?lm=4711"
 		},
 		{
 			"n": "20",
@@ -277,13 +283,12 @@
 				"anio": 2012
 			},
 			"secundarias": [],
-			"rasgos": [
-				"aereo"
-			],
+			"rasgos": ["aereo"],
 			"lesion": {
 				"tipo": "Rotura del ligamento cruzado",
 				"partidos": 5
-			}
+			},
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/469776-1739197081.jpg?lm=4711"
 		},
 		{
 			"n": "17",
@@ -314,7 +319,8 @@
 				"anio": 2015
 			},
 			"college": "Club Atlético River Plate",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/189448-1621169602.jpg?lm=4711"
 		},
 		{
 			"n": "21",
@@ -348,7 +354,8 @@
 				"Defensa central",
 				"Lateral derecho"
 			],
-			"sofascore": 6.72
+			"sofascore": 6.72,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/863140-1771530329.jpeg?lm=4711"
 		},
 		{
 			"n": "32",
@@ -378,7 +385,8 @@
 				"club": "PLA",
 				"anio": 2014
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/615255-1724863747.jpg?lm=4711"
 		},
 		{
 			"n": "2",
@@ -408,7 +416,8 @@
 				"club": "ATU",
 				"anio": 2026
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/202783"
 		},
 		{
 			"n": "3",
@@ -443,7 +452,8 @@
 				"Defensa central",
 				"Interior derecho"
 			],
-			"sofascore": 6.79
+			"sofascore": 6.79,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/521234-1742574205.png?lm=4711"
 		},
 		{
 			"n": "24",
@@ -480,7 +490,8 @@
 			"rasgos": [
 				"desordenado"
 			],
-			"sofascore": 6.74
+			"sofascore": 6.74,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/322843-1771530371.png?lm=4711"
 		},
 		{
 			"n": "16",
@@ -506,7 +517,8 @@
 			"secundarias": [
 				"Defensa central",
 				"Pivote"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/908390-1724865193.jpg?lm=4711"
 		},
 		{
 			"n": "19",
@@ -542,7 +554,8 @@
 			"rasgos": [
 				"recuperador",
 				"faltero"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1224637-1771530420.png?lm=4711"
 		},
 		{
 			"n": "45",
@@ -581,7 +594,8 @@
 			"lesion": {
 				"tipo": "Molestias en el aductor",
 				"partidos": 2
-			}
+			},
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/984079-1742570613.png?lm=4711"
 		},
 		{
 			"n": "5",
@@ -617,7 +631,8 @@
 			"rasgos": [
 				"recuperador",
 				"faltero"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/275319-1739896074.jpg?lm=4711"
 		},
 		{
 			"n": "8",
@@ -653,7 +668,8 @@
 			"rasgos": [
 				"flojo de arriba"
 			],
-			"seleccion": "Jugó para la Selección de Siria, también en la Copa Asiática 2023 (dato del usuario, 29/11/2026): argentino con ascendencia siria, naturalizado en el proceso de 2023"
+			"seleccion": "Jugó para la Selección de Siria, también en la Copa Asiática 2023 (dato del usuario, 29/11/2026): argentino con ascendencia siria, naturalizado en el proceso de 2023",
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/321612-1724873132.jpg?lm=4711"
 		},
 		{
 			"n": "37",
@@ -677,7 +693,8 @@
 				"anio": 2025
 			},
 			"college": "Club Atlético San Lorenzo de Almagro",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/668511-1675974674.png?lm=4711"
 		},
 		{
 			"n": "11",
@@ -717,7 +734,8 @@
 				"llegada"
 			],
 			"sofascore": 6.6,
-			"capitan": true
+			"capitan": true,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/457666-1724864231.jpg?lm=4711"
 		},
 		{
 			"n": "28",
@@ -750,7 +768,8 @@
 			"secundarias": [
 				"Defensa central",
 				"Lateral derecho"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/538608-1758831117.png?lm=4711"
 		},
 		{
 			"n": "31",
@@ -788,7 +807,8 @@
 				"pulmon",
 				"liviano"
 			],
-			"sofascore": 6.89
+			"sofascore": 6.89,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1098440-1724864399.jpg?lm=4711"
 		},
 		{
 			"n": "7",
@@ -825,7 +845,8 @@
 			"rasgos": [
 				"habilidoso",
 				"sin aire"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/189418-1682803853.jpg?lm=4711"
 		},
 		{
 			"n": "10",
@@ -860,7 +881,8 @@
 				"Extremo derecho",
 				"Delantero centro"
 			],
-			"sofascore": 6.49
+			"sofascore": 6.49,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1015626-1724866067.jpg?lm=4711"
 		},
 		{
 			"n": "23",
@@ -894,7 +916,8 @@
 				"Interior derecho",
 				"Extremo izquierdo"
 			],
-			"sofascore": 6.72
+			"sofascore": 6.72,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/756809-1732813491.JPG?lm=4711"
 		},
 		{
 			"n": "22",
@@ -930,7 +953,8 @@
 			],
 			"rasgos": [
 				"liviano"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1162321-1771530538.png?lm=4711"
 		},
 		{
 			"n": "9",
@@ -967,7 +991,8 @@
 				"sin aire",
 				"faltero+"
 			],
-			"sofascore": 6.69
+			"sofascore": 6.69,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/140214-1721936051.png?lm=4711"
 		},
 		{
 			"n": "18",
@@ -1004,7 +1029,8 @@
 			"rasgos": [
 				"veloz",
 				"erratico"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/633048-1677497328.JPG?lm=4711"
 		},
 		{
 			"n": "35",
@@ -1034,7 +1060,8 @@
 				"club": "ATU",
 				"anio": 2026
 			},
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1327450-1771530215.png?lm=4711"
 		},
 		{
 			"n": "14",
@@ -1067,7 +1094,8 @@
 			"secundarias": [
 				"Extremo izquierdo",
 				"Extremo derecho"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/249789-1720466354.png?lm=4711"
 		},
 		{
 			"n": "30",
@@ -1098,7 +1126,8 @@
 				"anio": 2024
 			},
 			"college": "Club Atlético Nueva Chicago",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1103930-1771530678.png?lm=4711"
 		}
 	]
 }
