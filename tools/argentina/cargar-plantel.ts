@@ -110,11 +110,18 @@ for (const a of ga.awards ?? []) {
 // HOF_FACTOR=1.2 arma como la v2.27.9. Desde la v2.30.8, 0,46 (umbral 39,6):
 // lo cambió el usuario en el juego (liga del 30/11)
 ga.hofFactor = Number(process.env.HOF_FACTOR ?? 0.46);
-// Cambios del usuario en el juego (liga del 30/11, v2.30.8): más traspasos de
-// la IA y expansión automática (25% por temporada, hasta 30 equipos activos)
+// Traspasos de la IA ×1,15 (el usuario en el juego, liga del 30/11; lo dejó
+// a análisis de Claude y se mantiene: con 43 partidos y el cierre de pases a
+// mitad de año, la IA intenta un traspaso por día de partido antes del cierre
+// y por día de agencia libre, muchos menos días que una liga normal del juego)
 ga.aiTradesFactor = 1.15;
-ga.autoExpandProb = 0.25;
-ga.autoExpandMaxNumTeams = 30;
+// Expansión automática apagada (v2.30.9). El usuario la había puesto en el
+// juego (25%, tope 30) esperando que se sumaran de a poco los clubes inactivos,
+// pero el juego la arma con ciudades de su propia lista, no con los equipos
+// inactivos del archivo (relocateExpand.ts). Los inactivos se suman a mano
+// (God Mode, Expansion Draft) o con eventos programados en el archivo
+ga.autoExpandProb = 0;
+ga.autoExpandMaxNumTeams = 40;
 if (process.env.PREMIOS !== "viejos") {
 	ga.awards = PREMIOS;
 	// Nombre corto de cada zona: el juego lo pone delante de los premios por

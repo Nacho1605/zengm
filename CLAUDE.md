@@ -93,8 +93,8 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (127 fuera de la carpeta
-desde la v2.30.8), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
+fecha, huella, commit, qué cambió). Ahí están todas (128 fuera de la carpeta
+desde la v2.30.9), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
@@ -307,9 +307,13 @@ v2.14.1 → v2.14.2).
 - Configuración de la liga que el usuario cambia en el juego (Salón de la
   Fama, traspasos de la IA, expansión, etc.): `desde-juego.ts` la muestra al
   final ("configuración") y NO la escribe: pasarla a mano a
-  `cargar-plantel.ts`. Desde la v2.30.8: traspasos IA ×1,15, expansión
-  automática 25% por temporada hasta 30 equipos activos (el juego la saca de
-  su propia lista de ciudades, no de los clubes inactivos del archivo).
+  `cargar-plantel.ts`. Traspasos IA ×1,15 desde la v2.30.8 (el usuario lo
+  dejó al análisis de Claude: se mantiene). Expansión automática apagada
+  desde la v2.30.9: el juego la arma con ciudades de su propia lista, no con
+  los clubes inactivos del archivo; esos se suman a mano (God Mode,
+  Expansion Draft, que los ofrece) o con eventos programados en el archivo
+  (`scheduledEvents`, temporada fija). Equipo del usuario: el archivo no
+  puede sortearlo; en "Pick your team" está el botón "Random".
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
