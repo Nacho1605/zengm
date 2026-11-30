@@ -140,9 +140,17 @@ Estado al 30/11/2026. Última versión: **v2.32.9**
    escala de la fase 3.
 
    **Aplicado en la v2.32.9** (el usuario aceptó los jugadores; la
-   ubicación de los clubes no le cierra del todo). En la planilla ya están
-   Roger Martínez (Al-Shabab) y Romero a medias (revisión 209): valorarlos
-   cuando avise.
+   ubicación de los clubes no le cierra del todo).
+   **Segunda tanda (filas 13 a 20, revisión 318), sin aplicar:**
+   `libres-planilla-tanda-2-2026-11-30.md`; datos en
+   `libres-planilla-tanda-2-2026-11-30.json`.
+   - Propuesta: Sosa 71, Roger Martínez 67 (pasa a F), Villagra 66,
+     Cauteruccio 64, De la Vega 62, Alemán 60.
+   - Romero y Lema, retirados (retiro 2025); Lema con draft de GBR 2008.
+
+   Dudas para el usuario: si De la Vega sigue lesionado; el retiro 2025 de
+   los dos; las capturas de las carreras de Romero y Lema; si se aplica en
+   la v2.32.10.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
