@@ -158,4 +158,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.30.8 | 2026-11-30 | `919449c217673f7e08e0b5d50fcc3aff544614df3f71ab6b6cdfe943c5dd5704` | `2d4155704` | configuración de la liga del usuario: Salón de la Fama 0,46, traspasos IA ×1,15, expansión automática | no |
 | v2.30.9 | 2026-11-30 | `37835d62de847e2b47a43d587fe5c23af0740beffb224e7dffc6c7a4ad448a8e` | `d793e849f` | expansión automática apagada (el juego no usa los clubes inactivos) | sí |
 | v2.30.10 | 2026-11-30 | `70ec247714fd129e4e2ce0ea70b57b05e392c34c60f47d264f4ef1047c5ea982` | `c17d96be2` | ascensos y descensos programados: al terminar 2026 bajan ERC y ALD, sube GOD (en una fase que el juego no procesa: no anduvo) | sí |
-| v2.30.11 | 2026-11-30 | `2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7` | (commit de la v2.30.11) | ascensos y descensos en la fase del sorteo del draft (la que procesa el juego) | sí |
+| v2.30.11 | 2026-11-30 | `2de74b3eaa4cf147fc20b8e52d951be2c88142c87e48cc02254af04ec7765db7` | `a633c8c64` | ascensos y descensos en la fase del sorteo del draft (la que procesa el juego) | sí |
