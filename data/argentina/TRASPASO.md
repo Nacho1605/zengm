@@ -144,13 +144,26 @@ Estado al 30/11/2026. Última versión: **v2.32.9**
    **Segunda tanda (filas 13 a 20, revisión 318), sin aplicar:**
    `libres-planilla-tanda-2-2026-11-30.md`; datos en
    `libres-planilla-tanda-2-2026-11-30.json`.
-   - Propuesta: Sosa 71, Roger Martínez 67 (pasa a F), Villagra 66,
-     Cauteruccio 64, De la Vega 62, Alemán 60.
-   - Romero y Lema, retirados (retiro 2025); Lema con draft de GBR 2008.
+   - **Segunda vuelta**, con el orden sudamericano del usuario (Brasil >
+     Argentina > Ecuador/Colombia > Paraguay/Chile > Uruguay salvo Peñarol y
+     Nacional > Perú/Bolivia > Venezuela). Palmeiras y Flamengo, a la par de
+     Boca y River. "Estamos sobrevalorando a los de ligas chicas."
+   - Valores: Sosa 70, Roger Martínez 66 (pasa a F), Villagra 66,
+     De la Vega 62 (lesionado: desgarro de cuádriceps, 11 partidos, vuelve en
+     2027), Cauteruccio 60, Alemán 60 (le gusta).
+   - Aparte: De la Cruz 65 → 64 (Flamengo como Boca).
+   - Romero y Lema: retiro 2025 (aceptado). Carreras en
+     `carreras/romero.json` (solo Argentina: RAC 2007, BOC 2023-2024, ARG
+     2025) y `carreras/lema.json` (da exacto contra la fila Total; más 30 PJ
+     en GBR, tercera división, en 2009).
 
-   Dudas para el usuario: si De la Vega sigue lesionado; el retiro 2025 de
-   los dos; las capturas de las carreras de Romero y Lema; si se aplica en
-   la v2.32.10.
+   Dudas para el usuario sobre Lema: la planilla dice 12 goles y 1
+   asistencia (los de Pérez) y la captura 34 y 12; titularidades (la vista
+   minimizada no trae "entró"); cómo se reparten los 30 de GBR.
+
+   Para aplicar, `libres.ts` necesita la lesión de un libre y las carreras
+   sin "entró". Antes: el usuario carga las fotos que faltan (3 de CCO y 41
+   juveniles reales) y manda su liga exportada.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
