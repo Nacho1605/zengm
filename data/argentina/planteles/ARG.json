@@ -1113,6 +1113,35 @@
 			"secundarias": [
 				"Lateral izquierdo"
 			]
+		},
+		{
+			"n": null,
+			"nombre": "Valentin",
+			"apellido": "Reigia",
+			"pos": "Portero",
+			"nac": "30/09/2009",
+			"seleccion": "Convocado a la Selección Argentina Sub-17 para el Mundial Sub-17 2026 (dato del usuario, 30/11/2026): 10 partidos y 0 goles con la Sub-17; en el Mundial, 3 PJ, 270' hasta los octavos",
+			"pais": "Argentina",
+			"altura": 1.85,
+			"pie": null,
+			"contrato": null,
+			"valor": null,
+			"convocado": 0,
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0,
+			"ovr": 28,
+			"prospecto": true,
+			"college": "Asociación Atlética Argentinos Juniors",
+			"secundarias": [],
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
 		}
 	]
 }

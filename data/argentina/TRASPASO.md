@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.6**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.6_futbol.json`, sha256
-`58db5d8fe0de2f6474a1ebc8ae53f4039f86df94bf41bdc93c45cf7c0ec31c02`). Revisión general del archivo y cómo seguir:
+Estado al 30/11/2026. Última versión: **v2.32.7**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.7_futbol.json`, sha256
+`ccb31879c3670e64ffe48a92f5a33297fc7a3ae4aaf1e47b734228b3a26311b1`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,13 +18,13 @@ Estado al 30/11/2026. Última versión: **v2.32.6**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.6): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.7): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.6.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.7.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.4, v2.32.5 y v2.32.6); las otras 139 salieron de la
+  versiones (v2.32.5, v2.32.6 y v2.32.7); las otras 140 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -98,9 +98,13 @@ Estado al 30/11/2026. Última versión: **v2.32.6**
    **Sub-17 (30/11):** nómina del Mundial Sub-17 en
    `seleccion-sub17-2026.json`. 4 están en los planteles (nota en
    "seleccion"), 4 en salidas (Güich ROS, Mendizabal BAN, Machuca IND, Ortíz
-   BEL) y 13 fuera del archivo: posibles prospectos reales, a decidir por el
-   usuario. Baroni ya tenía en cuenta el Mundial cuando el usuario lo dejó
-   en 41 (29/11).
+   BEL) y 13 fuera del archivo. Baroni ya tenía en cuenta el Mundial cuando
+   el usuario lo dejó en 41 (29/11).
+   **Juveniles reales (v2.32.7):** los 17 de la Sub-17 que no estaban en los
+   planteles, sumados como juveniles de reserva de su club (pedido del
+   usuario). Quería camadas de 30; el juego exige 70, así que los 44 reales
+   quedan en la camada 2026 (recortada a 70) hasta que haya más. Cardozo:
+   club por el escudo (Lanús), a confirmar.
    **Después:** las fotos de SAR, ALD, ATU, CCO y GEM (las pone el usuario
    en el juego) y los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
@@ -620,11 +624,12 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     `src/worker/data/defaultColleges.ts`): el archivo de liga lo permite con
     `playerBioInfo` (países con nombres, apellidos, colleges y razas). Sirve
     para los prospectos que genera el juego cada año. Para más adelante.
-15. **Draft**: hoy es de 1 ronda (30 picks) con clases de 70 prospectos (la
-    de 2026, 94): de cada clase quedan sin elegir 40 a 64, que pasan a ser
-    libres. Propuesta: 2 rondas (60 picks, como la proporción del juego:
-    clase = 7/6 de los picks) o achicar las clases a 35. El usuario (26/11):
-   se analiza con los prospectos, después de libres y planteles.
+15. **Draft**: 1 ronda (30 picks) con camadas de 70 (desde la v2.32.7,
+    también la de 2026). De cada camada quedan sin elegir 40, que pasan a ser
+    libres. No se puede achicar: el juego completa cada camada hasta 70
+    (toma las 2 rondas de fábrica aunque haya 1), con jugadores de básquet
+    al azar si faltan. El usuario quería 30 (30/11): se mantienen los 70, y
+    los juveniles reales que aparezcan reemplazan a los inventados.
 16. Nombres completos de `equipos.csv`: completos (el usuario dio los 23 que
     faltaban o eran dudosos, 24/11). CES = Centro Social y Recreativo
     Español (draft de Smarra, RIE).
@@ -753,6 +758,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.7): los 17 de la Sub-17 como juveniles reales; camada 2026 de 70.** Huella:
+`ccb31879c3670e64ffe48a92f5a33297fc7a3ae4aaf1e47b734228b3a26311b1`.
+
+- Pedido del usuario: sumar a los 17 convocados a la Sub-17 que no estaban
+  en los planteles como juveniles reales del draft, con camadas de 30 (una
+  ronda, 30 equipos) y los que sobren a la camada siguiente por edad. El
+  juego exige 70 por camada (si faltan, agrega jugadores de básquet al
+  azar); el usuario decidió dejarlos a todos en 2026 hasta que haya más
+  juveniles reales.
+- Entradas de prospecto en el plantel de su club (ARG 1, HUR 2, DYJ 1, ROS
+  1, BOC 3, BAN 1, RIV 3, LAN 1, IND 1, BEL 1, VEL 2), con `"origen"` y la
+  nota de la Selección; College = su club. Güich, Ortíz, Machuca y Mendizabal
+  salieron de `salidas-2026.json` (sus números pasaron al plantel). OVR de
+  23 a 31 por comparación con los juveniles de reserva que ya estaban (ver
+  la respuesta del 30/11): los que tenían minutos en Primera arriba, los
+  titulares del Mundial en el medio, los arqueros suplentes abajo.
+- `recortar-camadas.ts` (nuevo, después de `cargar-plantel.ts`): la camada
+  2026 pasa de 114 a 70 (44 reales y los 26 mejores inventados; salen 44
+  inventados de OVR 21 a 31). La auditoría pide ahora 70 por camada, como el
+  juego (antes decía 35).
+- Contra la v2.32.6: 17 juveniles nuevos, 44 inventados de 2026 fuera, el
+  orden de algunos planteles y los pid de los jugadores creados después de
+  ARG (por el orden de carga); los libres conservan su pid (la planilla de
+  libres sigue sirviendo). El resto igual. Armada dos veces con la misma
+  huella; validación 0 errores; auditoría igual salvo las camadas (70 cada
+  una). Sale de la carpeta la v2.32.4.
+
 **30/11/2026 (v2.32.6): fotos de los 5 últimos equipos y los 44 libres.** Huella:
 `58db5d8fe0de2f6474a1ebc8ae53f4039f86df94bf41bdc93c45cf7c0ec31c02`.
 

@@ -941,6 +941,35 @@
 				"Mediocentro ofensivo",
 				"Extremo derecho"
 			]
+		},
+		{
+			"n": null,
+			"nombre": "Matheo",
+			"apellido": "Machuca",
+			"pos": "Pivote",
+			"nac": "26/01/2009",
+			"seleccion": "Convocado a la Selección Argentina Sub-17 para el Mundial Sub-17 2026 (dato del usuario, 30/11/2026): 9 partidos y 1 gol con la Sub-17; en el Mundial, 3 PJ, 1 gol, 192' hasta los octavos",
+			"pais": "Argentina",
+			"altura": 1.82,
+			"pie": null,
+			"contrato": null,
+			"valor": null,
+			"convocado": 1,
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0,
+			"ovr": 30,
+			"prospecto": true,
+			"college": "Club Atlético Independiente",
+			"secundarias": [],
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
 		}
 	]
 }

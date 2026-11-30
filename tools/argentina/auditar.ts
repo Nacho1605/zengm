@@ -595,7 +595,12 @@ control(
 );
 const prospectos = P.filter((p) => p.tid === -2);
 const porClase = cuenta(prospectos, (p) => p.draft.year);
-const minimoClase = Math.round((ga.numDraftRounds * activos.length * 7) / 6);
+// Como el juego (draft/genPlayersWithoutSaving.ts): toma al menos las 2 rondas
+// de fábrica del básquet aunque el draft tenga 1, así que pide 70 con 30 equipos
+const minimoClase = Math.max(
+	Math.round((ga.numDraftRounds * activos.length * 7) / 6),
+	Math.round((2 * activos.length * 7) / 6),
+);
 control(
 	`Clases de draft con al menos ${minimoClase} prospectos`,
 	Object.entries(porClase)

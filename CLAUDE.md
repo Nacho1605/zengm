@@ -98,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (139 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (140 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -381,7 +381,16 @@ v2.14.1 → v2.14.2).
 - Solo entran al equipo los jugadores de las capturas del plantel; los
   juveniles que figuran solo en Rendimiento no se agregan (van a salidas).
 - Juveniles del plantel que siguen en reserva (el usuario lo aclara):
-  prospectos del draft 2026 (`prospecto: true`, College = el club).
+  prospectos del draft 2026 (`prospecto: true`, College = el club). Desde la
+  v2.32.7 también los 17 de la Sub-17 que no estaban en las capturas (pedido
+  del usuario; `"origen"` en el plantel): 44 juveniles reales, todos en la
+  camada 2026 hasta que haya más.
+- Camadas del draft: el juego exige 70 por camada aunque el draft tenga una
+  ronda (toma las 2 rondas de fábrica del básquet; si faltan, agrega
+  jugadores de básquet al azar). El usuario quería 30; quedan en 70 y la de
+  2026 se recorta a 70 sacando a los inventados más flojos
+  (`recortar-camadas.ts`, nunca a un real). Con más juveniles reales, van
+  reemplazando a los inventados.
 - Lealtad (rasgo L): debut en 2021 o antes y juega en su club de draft o College;
   o a mano, si el usuario lo pide (`"leal": true` en el plantel; ej.: Arce).
 - Lesiones: 1 partido ≈ 1 semana desde la fecha actual. Sin fecha de vuelta:

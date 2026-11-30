@@ -1050,6 +1050,35 @@
 			"ovr": 44,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/30825-1636496485.JPG?lm=4711",
 			"secundarias": []
+		},
+		{
+			"n": null,
+			"nombre": "Alvaro",
+			"apellido": "Güich",
+			"pos": "Defensa central",
+			"nac": "23/03/2009",
+			"seleccion": "Convocado a la Selección Argentina Sub-17 para el Mundial Sub-17 2026 (dato del usuario, 30/11/2026): 10 partidos y 0 goles con la Sub-17; en el Mundial, 3 PJ, 173' hasta los octavos",
+			"pais": "Argentina",
+			"altura": 1.85,
+			"pie": "Izquierdo",
+			"contrato": null,
+			"valor": 25000,
+			"convocado": 10,
+			"pj": 1,
+			"goles": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 1,
+			"salio": 0,
+			"ppp": 3,
+			"min": 31,
+			"ovr": 31,
+			"prospecto": true,
+			"college": "Club Atlético Rosario Central",
+			"secundarias": [],
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
 		}
 	]
 }

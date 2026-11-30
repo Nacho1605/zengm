@@ -1,6 +1,6 @@
 # Arqueros: lista del Apertura y valores de hoy
 
-Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.32.6_futbol.json`.
+Generado con `tools/argentina/arqueros.ts` sobre `BBGM_Argentina_2026_v.2.32.7_futbol.json`.
 La lista es la del usuario (`lista-apertura-2026.md`, desactualizada); "hoy" es
 el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 
@@ -79,6 +79,7 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | EST | Rodrigo Borzone | — | 29 | no estaba | 0 | 0 |
 | INR | Emmanuel Gómez Riga | 38 | 29 | −9 | 2 | 180 |
 | ROS | Damián Fernández | — | 29 | no estaba | 0 | 0 |
+| ARG | Valentin Reigia | — | 28 | no estaba | 0 | 0 |
 | BOC | Javier García | 40 | 28 | −12 | 1 | 66 |
 | GIM | Julián Kadijevic | — | 28 | no estaba | 2 | 152 |
 | UNI | Lucas Meuli | — | 28 | no estaba | 0 | 0 |
@@ -87,6 +88,8 @@ el OVR de los planteles cargados. Se vuelve a generar al cargar cada equipo.
 | ATU | Patricio Albornoz | — | 24 | no estaba | 0 | 0 |
 | RIE | Iván López | — | 24 | no estaba | 1 | 90 |
 | SLO | Mateo Clemente | — | 24 | no estaba | 0 | 0 |
+| DYJ | Kevin Báez | — | 23 | no estaba | 0 | 0 |
+| HUR | Thiago Parga | — | 23 | no estaba | 0 | 0 |
 | VEL | Agustín Cortez | — | 23 | no estaba | 0 | 0 |
 | BAN | Joaquín Molina | — | 22 | no estaba | 0 | 0 |
 | HUR | Nazareno Durán | — | 22 | no estaba | 0 | 0 |

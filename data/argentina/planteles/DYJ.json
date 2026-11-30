@@ -1061,6 +1061,35 @@
 				}
 			],
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/131840-1666624522.JPG?lm=4711"
+		},
+		{
+			"n": null,
+			"nombre": "Kevin",
+			"apellido": "Báez",
+			"pos": "Portero",
+			"nac": "26/06/2009",
+			"seleccion": "Convocado a la Selección Argentina Sub-17 para el Mundial Sub-17 2026 (dato del usuario, 30/11/2026): 0 partidos con la Sub-17; en el Mundial no jugó hasta los octavos",
+			"pais": "Paraguay",
+			"altura": 1.85,
+			"pie": "Izquierdo",
+			"contrato": null,
+			"valor": null,
+			"convocado": 0,
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0,
+			"ovr": 23,
+			"prospecto": true,
+			"college": "Club Social y Deportivo Defensa y Justicia",
+			"secundarias": [],
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
 		}
 	]
 }

@@ -880,6 +880,35 @@
 			"secundarias": [
 				"Mediocentro ofensivo"
 			]
+		},
+		{
+			"n": null,
+			"nombre": "Marcos",
+			"apellido": "Ortíz",
+			"pos": "Mediocentro",
+			"nac": "05/03/2009",
+			"seleccion": "Convocado a la Selección Argentina Sub-17 para el Mundial Sub-17 2026 (dato del usuario, 30/11/2026): 9 partidos y 0 goles con la Sub-17; en el Mundial, 3 PJ, 244' hasta los octavos",
+			"pais": "Argentina",
+			"altura": 1.85,
+			"pie": "Derecho",
+			"contrato": null,
+			"valor": 25000,
+			"convocado": 4,
+			"pj": 1,
+			"goles": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 1,
+			"salio": 0,
+			"ppp": 3,
+			"min": 2,
+			"ovr": 30,
+			"prospecto": true,
+			"college": "Club Atlético Belgrano",
+			"secundarias": [],
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
 		}
 	]
 }

@@ -25,8 +25,12 @@ for p in RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB
 done
 node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base2.json" "$tmp/planteles.json" "${archivos[@]}"
 
+# Camadas del draft al mínimo del juego (70; desde la v2.32.7): a la de 2026
+# le salen los inventados más flojos, nunca los juveniles reales
+node "$dir/tools/argentina/recortar-camadas.ts" "$tmp/planteles.json" "$tmp/camadas.json"
+
 # Libres con números de 2026: OVR, puesto y forma (desde la v2.32.6)
-node "$dir/tools/argentina/libres.ts" "$tmp/planteles.json" "$tmp/libres.json"
+node "$dir/tools/argentina/libres.ts" "$tmp/camadas.json" "$tmp/libres.json"
 
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
 node "$dir/tools/argentina/eventos-programados.ts" "$tmp/libres.json" "$tmp/eventos.json"
