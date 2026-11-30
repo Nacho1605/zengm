@@ -379,7 +379,7 @@
 				"anio": 2020
 			},
 			"college": "Club Social y Deportivo Defensa y Justicia",
-			"ovr": 44
+			"ovr": 43
 		},
 		{
 			"n": "33",
@@ -416,7 +416,8 @@
 			"rasgos": [
 				"sin aire"
 			],
-			"ovr": 55
+			"ovr": 55,
+			"sofascore": 6.67
 		},
 		{
 			"n": "20",
@@ -451,7 +452,8 @@
 				"recuperador",
 				"llegada"
 			],
-			"ovr": 56
+			"ovr": 56,
+			"sofascore": 6.73
 		},
 		{
 			"n": "13",
@@ -618,7 +620,8 @@
 			"rasgos": [
 				"pase"
 			],
-			"ovr": 56
+			"ovr": 57,
+			"sofascore": 6.79
 		},
 		{
 			"n": "8",
@@ -656,7 +659,7 @@
 				"tipo": "Rotura del ligamento cruzado",
 				"partidos": 4
 			},
-			"ovr": 48
+			"ovr": 46
 		},
 		{
 			"n": "55",
@@ -827,7 +830,8 @@
 			"rasgos": [
 				"erratico"
 			],
-			"ovr": 57
+			"ovr": 57,
+			"sofascore": 6.65
 		},
 		{
 			"n": "28",

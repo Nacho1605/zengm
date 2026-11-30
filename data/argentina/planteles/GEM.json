@@ -143,7 +143,7 @@
 				"club": "GIM",
 				"anio": 2019
 			},
-			"ovr": 47
+			"ovr": 48
 		},
 		{
 			"n": "2",
@@ -177,7 +177,8 @@
 				"aereo"
 			],
 			"capitan": true,
-			"ovr": 60
+			"ovr": 60,
+			"sofascore": 6.85
 		},
 		{
 			"n": "4",
@@ -308,7 +309,8 @@
 				"anio": 2019
 			},
 			"college": "Club Atlético Rosario Central",
-			"ovr": 58
+			"ovr": 58,
+			"sofascore": 6.69
 		},
 		{
 			"n": "24",
@@ -350,7 +352,7 @@
 				"tipo": "Rotura del ligamento cruzado",
 				"partidos": 15
 			},
-			"ovr": 52
+			"ovr": 51
 		},
 		{
 			"n": "32",
@@ -384,7 +386,8 @@
 				"anio": 2023
 			},
 			"college": "Club Atlético Talleres (Córdoba)",
-			"ovr": 57
+			"ovr": 57,
+			"sofascore": 6.65
 		},
 		{
 			"n": "22",
@@ -500,7 +503,8 @@
 					"equipo": "ERC"
 				}
 			],
-			"ovr": 56
+			"ovr": 56,
+			"sofascore": 6.66
 		},
 		{
 			"n": "25",
@@ -696,8 +700,7 @@
 			"rasgos": [
 				"cerebro",
 				"pulmon",
-				"pase",
-				"sin aire"
+				"pase"
 			],
 			"sofascore": 6.94,
 			"ovr": 59
@@ -778,7 +781,7 @@
 				"pase"
 			],
 			"sofascore": 7.13,
-			"ovr": 66
+			"ovr": 67
 		},
 		{
 			"n": "27",
@@ -845,7 +848,7 @@
 				"club": null,
 				"anio": 2018
 			},
-			"college": "Club Atlético Gimnasia y Esgrima (Mendoza)",
+			"college": "Club de Gimnasia y Esgrima La Plata",
 			"ovr": 45
 		},
 		{
@@ -1087,7 +1090,7 @@
 				"anio": 2026
 			},
 			"college": "Club Cipolletti",
-			"ovr": 49
+			"ovr": 48
 		}
 	]
 }

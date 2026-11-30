@@ -170,3 +170,42 @@ Mod. = OVR esperado por el modelo ajustado sin el equipo.
     meses y sigue con la cruz roja.
   - Saavedra: 15 partidos, hasta mediados de marzo, a mitad de los 6 a 9
     meses que diste.
+
+## Decisión del usuario (30/11/2026, aplicada en la v2.32.1)
+
+- Juan Franco Arrellaga: así queda ("Franco Arrellaga" es el apellido; el
+  nombre, Juan José, queda como Juan).
+- Brian Andrada: inferiores en GELP (College: Gimnasia y Esgrima La Plata;
+  deja de ser leal).
+- Acepta Rigamonti 63 y las lesiones estimadas de Juárez (4) y Saavedra (15).
+- Esteban Fernández: sin "sin aire", queda "pulmón".
+
+## Segunda revisión (v2.32.1, pedido del usuario)
+
+Con los dos equipos ya en el archivo, y dos datos nuevos:
+
+- El Sofascore de 8 jugadores más, de tus listas por puesto, todos debajo de
+  6,90: L. González 6,79, F. Martínez 6,73, Moyano 6,67, Barrera 6,65
+  (CCO); Mondino 6,85, Recalde 6,69, Antonini 6,66, Paredes 6,65 (GEM).
+- Cuánto sumó el equipo por partido con cada uno en cancha, contra sin él.
+
+Modelo con los 30 equipos: CCO +0,1 y GEM +0,6. Cambios (7):
+
+| Eq. | Jugador | OVR | Por qué |
+|---|---|---|---|
+| CCO | Lucas González | 56 → 57 | Sofascore 6,79 (6.º del equipo), el de más valor (1,3 M€). Modelo 57. Como Ojeda (HUR, 57) y Barrios (PLA, 57). |
+| CCO | Fernando Juárez | 48 → 46 | De sus 5 partidos, 2 fueron desde el banco: no era titular fijo antes de lesionarse. Modelo 45. Como Sotelo (NOB, 46). |
+| CCO | Leonardo Marchi | 44 → 43 | 429', menos que R. Lozano (ERC, 44; 630'). CCO sumó menos con él. Modelo 41. |
+| GEM | Facundo Lencioni | 66 → 67 | Jugó todo, 13 goles y asistencias, Sofascore 7,13. Modelo 68. Más números que Oroz (ARG, 67; 6,97, 6 goles y asistencias). |
+| GEM | Germán Guiffrey | 47 → 48 | Desde julio, 1 gol, y GEM sumó bastante más con él (+0,19 puntos por partido). Modelo 48,5. |
+| GEM | Franco Saavedra | 52 → 51 | GEM sumó menos con él (−0,11). Modelo 50. Como Infante (ATU, 51). |
+| GEM | Valentino Simoni | 49 → 48 | 1 gol en 725'. Modelo 47. Como Fonseca (INS, 48; 1 gol en 611'). |
+
+Sin cambios (miré y quedan):
+
+- Cravero (50), Casermeiro (49) y Cardozo (46), de CCO, están arriba del
+  modelo, pero CCO sumó más con ellos (+0,18, +0,14, +0,26).
+- Barboza (51) y Franco Arrellaga (49), de GEM: lo mismo (+0,11, +0,15).
+- Barrera (57): Sofascore 6,65, bajo para un ofensivo, pero queda como
+  Nicola (ATU, 57; 6,49).
+- Moyano (55) y Martínez (56): el Sofascore (6,67 y 6,73) confirma el orden.

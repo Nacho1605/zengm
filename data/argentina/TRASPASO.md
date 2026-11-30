@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32**
-(`data/argentina/BBGM_Argentina_2026_v.2.32_futbol.json`, sha256
-`cacd07262f891a0aed03a8420276ee373bba5f8d851234fb49afb6bc66c7ead1`).
+Estado al 30/11/2026. Última versión: **v2.32.1**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.1_futbol.json`, sha256
+`51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28`).
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
@@ -17,13 +17,13 @@ Estado al 30/11/2026. Última versión: **v2.32**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 30/11 (v2.32.1): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 6 con alertas (las de siempre y las 154
   fotos de SAR, ALD, ATU, CCO y GEM).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.
+  (copia en `data/argentina/escalera/`), al día con la v2.32.1.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.30.12, v2.31 y v2.32); las otras 133 salieron de la
+  versiones (v2.31, v2.32 y v2.32.1); las otras 134 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -61,12 +61,11 @@ Estado al 30/11/2026. Última versión: **v2.32**
      Con MAD o COL (Federal) quedan 15 y 15. Los que se van en enero (`saleEnEnero`) no se pueden programar:
      los eventos no cambian jugadores de club (solo retirar o
      desretirar).
-   **CCO y GEM cargados (v2.31 y v2.32): los 30 equipos.** Esperar las
-   correcciones del usuario (escalera) y sus respuestas a las dudas de
-   `valoracion-cco-gem-2026-11-30.md` (Juan Franco Arrellaga, Andrada y
-   Gimnasia, Rigamonti +8 sobre su lista, "pulmón" y "sin aire" de E.
-   Fernández, lesiones estimadas de Juárez y Saavedra). Pittón (libre)
-   sigue con nacimiento 1995 (es 1994): con los libres (§7.6).
+   **CCO y GEM cargados (v2.31 y v2.32): los 30 equipos.** Dudas
+   resueltas por el usuario y segunda revisión (v2.32.1, 7 cambios): ver
+   `valoracion-cco-gem-2026-11-30.md`. Puede corregir en la escalera.
+   Pittón (libre) sigue con nacimiento 1995 (es 1994): con los libres
+   (§7.6).
    **Después:** los montones (22 valores con más de 20 jugadores con los 30
    equipos; el usuario lo dejó para después de CCO y GEM) y las fotos de
    SAR, ALD, ATU, CCO y GEM (las pone el usuario en el juego).
@@ -708,6 +707,37 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**30/11/2026 (v2.32.1): respuestas del usuario y segunda revisión de CCO y GEM.**
+Huella: `51f35ce3fa4019745219457f6244714e09306824936ad12771f0e7adb093da28`.
+
+- Respuestas del usuario:
+  - Juan Franco Arrellaga queda así (el apellido es Franco Arrellaga).
+  - Andrada hizo inferiores en GELP: College Gimnasia y Esgrima La Plata;
+    deja de ser leal.
+  - Acepta Rigamonti 63 (anotado en `MANUAL` de `revision-datos.py`) y las
+    lesiones de Juárez y Saavedra.
+  - E. Fernández: sin "sin aire" (también en `rasgos-usuario.ts`).
+- Sofascore de 8 jugadores más, de las listas por puesto del usuario
+  (`sofascore-listas.py`), guardado en los planteles: L. González, F.
+  Martínez, Moyano, Barrera (CCO), Mondino, Recalde, Antonini, Paredes (GEM).
+- Segunda revisión (pedido del usuario), con esos Sofascore y los puntos del
+  equipo con cada jugador: 7 cambios. CCO: L. González 57, Juárez 46,
+  Marchi 43. GEM: Lencioni 67, Guiffrey 48, Saavedra 51, Simoni 48.
+  Modelo con los 30: CCO +0,1, GEM +0,6.
+- Jugadores por valor en los 30 planteles (870), pedido del usuario:
+  - De 80 a 72, uno por valor (80, 78, 76, 74, 73, 72); 71: 5; 70: 9; 69: 10;
+    68: 15; 67: 20; 66: 24; 65: 26; 64: 25; 63: 30; 62: 31; 61: 28; 60: 28.
+  - 59: 24; 58: 33; 57: 33; 56: 25; 55: 34; 54: 29; 53: 23; 52: 20; 51: 29;
+    50: 30; 49: 23; 48: 22; 47: 19; 46: 25; 45: 17; 44: 24; 43: 22; 42: 19;
+    41: 17; 40: 11.
+  - 39: 14; 38: 13; 37: 8; 36: 18; 35: 12; 34: 11; 33: 5; 32: 7; 31: 7; 30: 14;
+    29: 5; 28: 6; 27: 2; 26: 1; 24: 3; 23: 1; 22: 4; 21: 2; 20: 1.
+  - 21 valores con más de 20.
+- Contra la v2.32: esos 7 OVR (con ratings y sueldo), la forma de E.
+  Fernández, el College y la lealtad de Andrada y el orden de algunos
+  compañeros; el resto igual. Armada dos veces con la misma huella;
+  validación 0 errores; auditoría igual. Sale de la carpeta la v2.30.12.
+
 **30/11/2026 (v2.32): Gimnasia de Mendoza (31 jugadores): los 30 equipos.**
 Huella: `cacd07262f891a0aed03a8420276ee373bba5f8d851234fb49afb6bc66c7ead1`.
 
@@ -2325,7 +2355,7 @@ Mensaje sugerido del usuario:
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.
+> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.1.
 > Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
 > líneas que entendiste el estado. Seguimos con Central Córdoba: decime qué
 > datos te tengo que mandar.

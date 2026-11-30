@@ -30,7 +30,8 @@ MANUAL = [("BOC","Santiago Ascacíbar"),("BOC","Miguel Merentiel"),("BOC","Lauta
  ("ROS","Ignacio Ovando"),("TAL","Giovanni Baroni"),("TIG","Alan Barrionuevo"),("TIG","Gonzalo Martínez"),("TIG","Santiago López"),
  ("TIG","Jerónimo Dómina"),("VEL","Luca Feler"),("BOC","Leonel Flores"),("BOC","Tomás Aranda"),("BOC","Facundo Herrera"),
  ("EST","Edwuin Cetré"),("IND","Rodrigo Rey"),("ARG","Hernán López Muñoz"),("RIE","Braian Sánchez"),("ALD","Joaquín Pombo"),
- ("BOC","Leandro Paredes"),("ROS","Ángel Di María"),("RIV","Gonzalo Montiel"),("RIV","Thiago Almada"),("RIV","Ángel Correa")]
+ ("BOC","Leandro Paredes"),("ROS","Ángel Di María"),("RIV","Gonzalo Montiel"),("RIV","Thiago Almada"),("RIV","Ángel Correa"),
+ ("GEM","César Rigamonti")]
 for e,n in MANUAL: fijos.add((e, norm(n)))
 out = []
 for f in sorted(os.listdir(R+"planteles")):
