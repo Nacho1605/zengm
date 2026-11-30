@@ -8,6 +8,17 @@ disparó: Mariano Andujar, retirado, en la planilla de libres.
 
 **Solo análisis: el archivo no cambia** (sigue la v2.32.8).
 
+## Lo que decidiste (30/11)
+
+| # | Tema | Decisión |
+|---|---|---|
+| 1 | Andujar | Pasa a retirado **con la revisión de libres**, con retiro en 2023, nacimiento 1983, 196 cm, sin la fila vacía de 2026 y una nota con sus totales. El draft de Huracán en 2001 es correcto: queda. |
+| 2 | Goles | **Como puntos, mezclados con los del motor.** La escala para pasarlos se arma en la fase 3. Ojo para esa escala: en el motor hasta los arqueros hacen puntos (unos 121 por temporada), así que tendrá que mirar el puesto. |
+| 3 | Partidos, titularidades y minutos | Partidos y titularidades, **tal cual**. Los minutos los dejaste a mi criterio: van **en la escala del motor**, con la misma escala de la fase 3. Si no, la tabla de carrera mostraría 90 minutos por partido en los años reales y 46 en los simulados. Los minutos reales quedan guardados en los datos y en la nota. |
+| 4 | Clubes que no están en el archivo | **Hiato:** esos años no se cargan y el juego los muestra como un hueco en la tabla, como los de Michael Jordan (1994 y 1999-2001). Ni "DNE" ni club "Exterior". A Andujar se le cargarían Huracán y Estudiantes; Italia queda como hiato, con los totales completos en la nota. |
+| 5 | Carrera de los que siguen jugando | **Pendiente:** está explicado de nuevo al final ("La pregunta 5, más simple"). |
+| 6 | Temporadas partidas | **El año en que terminan** ("09/10" → 2010). |
+
 ## En pocas palabras
 
 - **Sí se puede cargar la carrera de un jugador antes de 2026.** El juego guarda
@@ -203,11 +214,9 @@ de Italia, según la opción del cuidado 3. Su página mostraría la carrera añ
 por año. Para eso necesito su Rendimiento por temporada (la captura de
 Transfermarkt de toda la carrera), como hacés con los planteles.
 
-### Lo que hay que revisar de su ficha
+### Su draft
 
-En el archivo figura con draft de Huracán en 2001. Con la regla del archivo, el
-draft es el club y el año en que fue promovido. Si tenés el dato de "debutó
-en", lo corrijo.
+En el archivo figura con draft de Huracán en 2001: lo confirmaste (30/11).
 
 ## Para la fase 3, lo que necesitaría de vos
 
@@ -224,7 +233,7 @@ en", lo corrijo.
 - **Para el Salón de la Fama:** quiénes entran y en qué año. Hoy están los
   32 hechos a mano.
 
-## Decisiones tuyas
+## Las preguntas que te hice (respondidas arriba, salvo la 5)
 
 1. **Andujar:** ¿el paso 1 con la revisión de libres? ¿Retiro en 2023?
 2. **Goles en los años reales:** ¿solo en la nota (recomiendo esto) o como
@@ -241,6 +250,36 @@ en", lo corrijo.
 6. **Temporadas partidas** (Europa, y Argentina hasta 2014: "09/10"): ¿se
    anotan con el año en que terminan (2010) o con el año en que empiezan
    (2009)? Recomiendo el año en que terminan.
+
+## La pregunta 5, más simple
+
+Supongamos que Di María se retira durante tu partida. El juego decide si
+entra al Salón de la Fama: le pone una **nota a cada temporada que jugó** y las
+suma. Si llega a 39,6, entra.
+
+- **Esa nota no se carga en el archivo:** la calcula el juego con lo que pasó
+  en los partidos simulados.
+- **De los años antes de 2026 el juego no sabe nada, y hoy les inventa la
+  nota.** Supone que fue tan bueno como en su mejor año en la liga, desde 5
+  años después de su draft. A Di María le cuenta 15 años con la nota de su
+  mejor temporada.
+- **Si cargamos su carrera real, el juego deja de inventar,** porque ya "ve"
+  esos años. Pero esas filas llegan sin nota y valen cero. Di María pasaría de
+  rozar el Salón a no tener ninguna chance.
+- **A los retirados como Andujar no les pasa nada:** el juego ya no los
+  evalúa.
+
+Opciones:
+
+- **(a) Por ahora, carrera solo para los retirados (recomiendo esto).** Nadie
+  que sigue jugando pierde nada. Las carreras de los activos se cargan cuando
+  esté la escala de la fase 3, eligiendo entonces (b) o (c).
+- **(b) Carrera también para los activos, con una nota estimada por año.** Se
+  calcula para que el Salón quede como hoy, y conviene armarla junto con la
+  escala de puntos.
+- **(c) Carrera para los activos, sin nota.** El Salón de los que hoy juegan
+  queda a mano: en el juego, con God Mode, el editor del jugador tiene la
+  casilla del Salón de la Fama.
 
 ## Cómo se verificó
 

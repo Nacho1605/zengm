@@ -360,8 +360,15 @@ v2.14.1 → v2.14.2).
   con su fecha, números totales de la carrera, sin Sofascore; arqueros:
   goles = goles recibidos (en negativo) y asistencias = vallas invictas.
   Cómo cargarlos y la historia de la carrera (fase 3):
-  `fase3-historia-2026-11-30.md` (goles y puntos del motor no se mezclan;
-  cargar años reales de un activo le cierra el Salón de la Fama).
+  `fase3-historia-2026-11-30.md`. Decisiones del usuario (30/11):
+  - Andujar pasa a retirado con la revisión de libres (retiro 2023; draft
+    HUR 2001 correcto).
+  - Goles como puntos del motor, con una escala a armar en la fase 3.
+  - Partidos y titularidades, tal cual; minutos en la escala del motor.
+  - Clubes que no están en el archivo: hiato (esos años no se cargan).
+  - Temporadas partidas: el año en que terminan (09/10 → 2010).
+  - Pendiente: carrera de los activos (cargar sus años reales les cierra el
+    Salón de la Fama).
 - Selección Sub-17 (Mundial Sub-17 2026): `data/argentina/seleccion-sub17-2026.json`
   (nómina y números del torneo). Los 4 de los planteles (Escobar y Policella,
   VEL; Baroni, TAL; Alcaraz, ARG) tienen la nota en `"seleccion"` (solo

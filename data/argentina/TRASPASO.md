@@ -110,10 +110,16 @@ Estado al 30/11/2026. Última versión: **v2.32.8**
    **Retirados y carrera histórica (30/11, solo análisis):**
    `fase3-historia-2026-11-30.md`. Andujar (pid 14) figura retirado en la
    planilla. Propuesta: retiro 2023, 1983, 196 cm, sin la fila vacía de
-   2026, nota con los totales; las filas por temporada, en la fase 3. Hay 6
-   decisiones pendientes del usuario: Andujar; goles; minutos; clubes del
-   exterior; historia de los activos (el Salón de la Fama); temporadas
-   partidas.
+   2026, nota con los totales; las filas por temporada, en la fase 3.
+   Decidido por el usuario (30/11):
+   - Andujar, con la revisión de libres (retiro 2023; draft HUR 2001 correcto);
+   - goles como puntos del motor, con una escala de la fase 3;
+   - partidos y titularidades tal cual; minutos en la escala del motor;
+   - clubes fuera del archivo: hiato;
+   - temporadas partidas: el año en que terminan.
+
+   **Pendiente:** la carrera de los activos. No la entendió y se le explicó de
+   nuevo; recomendado (a), solo los retirados por ahora.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
