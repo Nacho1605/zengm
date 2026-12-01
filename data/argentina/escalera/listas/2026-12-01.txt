@@ -1,0 +1,23 @@
+# Lista del usuario del 01/12/2026 (libres valorados, equipo LIB), copiada tal cual.
+# Única corrección: "desTordenado" (Villagra) se aplicó como "desordenado".
+LIB Pablo Solari: 69 → 68
+LIB Ramón Sosa: 68 → 67
+
+LIB Mateo Retegui: + goleador+, + patadura, + liviano
+LIB Alan Varela: + cerebro+, + lento
+LIB Rodrigo Garro: + pelota parada, + flojo de arriba
+LIB Gabriel Ávalos: + potente, + aereo, + morfon, + erratico
+LIB Kevin Mac Allister: + tactico
+LIB Ramón Sosa: + liviano+, + veloz
+LIB Santiago Sosa: + patadura+, + recuperador, + potente
+LIB Miguel Borja: + erratico, + potente, + lento
+LIB Cristian Pavón: + veloz, + morfon+, + centrador, + larga distancia
+LIB Nicolás de la Cruz: + cerebro, + habilidoso, + liviano
+LIB Roger Martínez: + veloz, + erratico
+LIB Rodrigo Villagra: + desordenado
+LIB Juan Ignacio Nardoni: + pulmon, + patadura
+LIB Martín Cauteruccio: + goleador+
+LIB Brahian Alemán: + sin aire, + larga distancia
+LIB Bruno Valdez: + faltero
+LIB Gabriel Hauche: + veloz, + sin aire, + flojo de arriba
+LIB Lucas Pratto: + potente+, + lento+

@@ -99,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (149 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (150 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -331,7 +331,13 @@ v2.14.1 → v2.14.2).
   cargada (las copas no cuentan). Un campeón por temporada (el juego no
   admite dos): los años con dos o más torneos (1936, 1967-1985, 1992-2012,
   2013/14 y 2025) quedan pendientes del recuento de puntos del usuario. La
-  auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`.
+  auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
+  v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
+  página de la temporada da "Invalid season"); tablas de posiciones en
+  `data/argentina/tablas-historicas/AÑO.json` (general, local y visitante,
+  controladas contra los totales de la captura; la de 1932, primera); antes
+  de 2026, zona única "Primera División" y 2 puntos por victoria hasta 1995
+  (configuración con historia, sin tocar 2026).
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
   inglés por ahora, explicada en `data/argentina/premios.md`). Nunca usar WS en una
   fórmula (el motor las dispara con 11 en cancha). Calibrarlos con una

@@ -289,8 +289,9 @@ control(
 	).map((t) => t.abbrev),
 );
 // Títulos históricos (desde la v2.34.3, titulos.ts): antes de 2026, un solo
-// campeón por temporada, filas sin partidos, sin temporadas repetidas, y los
-// anillos solo en temporadas con campeón
+// campeón por temporada, partidos que cierran (ganados + empatados +
+// perdidos, local + visitante; las tablas desde la v2.34.4), sin temporadas
+// repetidas, y los anillos solo en temporadas con campeón
 {
 	const historicas = T.flatMap((t) => (t.seasons ?? []).filter((s: any) => s.season < SEASON).map((s: any) => ({ t, s })));
 	const campeones = new Map<number, string[]>();
@@ -299,8 +300,13 @@ control(
 		if (s.playoffRoundsWon === 4) {
 			campeones.set(s.season, [...(campeones.get(s.season) ?? []), t.abbrev]);
 		}
-		if (s.gp || s.won || s.lost || s.tied) {
-			problemas.push(`${t.abbrev} ${s.season}: con partidos`);
+		if (
+			s.won + s.lost + s.tied !== s.gp ||
+			s.wonHome + s.wonAway !== s.won ||
+			s.lostHome + s.lostAway !== s.lost ||
+			s.tiedHome + s.tiedAway !== s.tied
+		) {
+			problemas.push(`${t.abbrev} ${s.season}: los partidos no cierran`);
 		}
 	}
 	for (const t of T) {

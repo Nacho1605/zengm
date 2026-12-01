@@ -901,6 +901,48 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.4): lista de libres, Centurión–Ditta y tabla de 1932.** Huella:
+`9239b029d159297416b4d499a57f7c4f92da6a61c26a5b05c325ab98a837aef3`.
+- **Lista de la escalera** (`escalera/listas/2026-12-01.txt`, la primera
+  con libres): Solari 69 → 68, Ramón Sosa 68 → 67 y rasgos de 18 libres.
+  "desTordenado" (Villagra) se aplicó como "desordenado".
+- **Planilla, filas 38 a 48** (revisión 1106; datos en
+  `libres-planilla-tanda-6-2026-12-01.json`). En actividad, valores de Claude:
+  - Ditta 67 (FC; Cruz Azul campeón → como Boca; titular, 7 M€, mejor
+    defensor del Apertura 2025; modelo 64 este medio año y 74 el pasado;
+    como Canale y Martínez Quarta, 67);
+  - Piovi 64 (PF, zurdo; Cruz Azul; modelo 63 y 72; como H. D. Martínez y
+    Cuesta, 64; College Vélez, sus inferiores);
+  - Villalba 61 (pasa a GF; Cruzeiro → como River; rotación; modelo 61;
+    como Zabala, IND);
+  - Cano 58 (casi no jugó en 2026: modelo 44; en 2025, 20 goles: modelo 70;
+    como Bareiro, BOC, el suplente de un grande);
+  - Centurión 50 (Racing de Córdoba, Primera Nacional, mitad de tabla →
+    como ERC; suplente; modelo 51; como Bogarín y Cingolani, 50);
+  - Funes Mori 49 (León y Universidad de Concepción; 1 gol en 1286'; modelo
+    50; abajo de Pratto, 50);
+  - Rojas 48 (sin club; en 2026, 320' en Libertad; modelo 42 a 44; en 2025,
+    51 a 52; a mitad de camino; como Ulises Sánchez, GEM).
+  - Ditta y Rojas, sin draft (Barranquilla FC y Cerro Porteño de College).
+    Piovi y los Bou ya estaban vinculados como hermanos.
+- **Retirados (Carlos Sánchez, Gustavo Bou, Aued, Luis Miguel Rodríguez):**
+  esperan las capturas de su carrera en clubes de acá (y el año de retiro de
+  Rodríguez). Duda: la planilla dice que Gustavo (1990) es gemelo de Walter
+  Bou, que tiene 33 en la captura de Lanús.
+- **Temporadas históricas:** la página de cada temporada daba "Invalid
+  season" (le faltaba la entrada de premios del año): ahora la tienen las
+  53 con campeón. Tabla de 1932 (`tablas-historicas/1932.json`), controlada
+  fila por fila y contra los totales (encontró un error de copia mío en Ferro:
+  goles recibidos de local 25 y de visitante 34). Antes de 2026, zona única
+  "Primera División" y 2 puntos por victoria hasta 1995 (`titulos.ts`).
+  Auditoría: el control de títulos ahora revisa que los partidos cierren.
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas (altura 320 → 315); contra la v2.34.3
+  cambian los 7 nuevos, los 18 con rasgos y Solari (26 jugadores), las filas
+  históricas (las de 1932 y la zona única) y la configuración de zonas y
+  puntos (2026 sin cambios).
+- **Carpeta:** sale la v2.34.1.
+
 **01/12/2026 (v2.34.3): títulos históricos.** Huella:
 `468566e8a16add674d2a0599264d60d99d48d295a3aadf37d1f091878fcd7613`.
 - **Pedido del usuario:** la lista de campeones y subcampeones "asegurada al

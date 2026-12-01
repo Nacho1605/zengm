@@ -274,7 +274,12 @@
 				"pos": "G"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/576026-1678216970.jpg?lm=4711",
-			"ovrEscalaAnterior": 67
+			"ovrEscalaAnterior": 67,
+			"rasgos": [
+				"patadura+",
+				"recuperador",
+				"potente"
+			]
 		},
 		{
 			"nombre": "Bruno",
@@ -321,7 +326,13 @@
 				"pos": "F"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/358418-1720465400.png?lm=4711",
-			"ovrEscalaAnterior": 69
+			"ovrEscalaAnterior": 69,
+			"rasgos": [
+				"potente",
+				"aereo",
+				"morfon",
+				"erratico"
+			]
 		},
 		{
 			"nombre": "Jorge",
@@ -596,7 +607,12 @@
 				"pos": "F"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/554903-1681311414.jpg?lm=4711",
-			"ovrEscalaAnterior": 75
+			"ovrEscalaAnterior": 75,
+			"rasgos": [
+				"goleador+",
+				"patadura",
+				"liviano"
+			]
 		},
 		{
 			"nombre": "Nicolás",
@@ -625,7 +641,12 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/397458-1719565799.jpg?lm=4711",
 			"ovrPropuesto": 65,
 			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
-			"ovrEscalaAnterior": 66
+			"ovrEscalaAnterior": 66,
+			"rasgos": [
+				"cerebro",
+				"habilidoso",
+				"liviano"
+			]
 		},
 		{
 			"nombre": "Alan",
@@ -654,7 +675,11 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/756990-1758829907.jpg?lm=4711",
 			"ovrPropuesto": 72,
 			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
-			"ovrEscalaAnterior": 73
+			"ovrEscalaAnterior": 73,
+			"rasgos": [
+				"cerebro+",
+				"lento"
+			]
 		},
 		{
 			"nombre": "Augusto",
@@ -716,7 +741,11 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/689211-1724349034.png?lm=4711",
 			"ovrPropuesto": 59,
 			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
-			"ovrEscalaAnterior": 62
+			"ovrEscalaAnterior": 62,
+			"rasgos": [
+				"pulmon",
+				"patadura"
+			]
 		},
 		{
 			"nombre": "Mariano",
@@ -760,7 +789,12 @@
 				"pos": "F"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/211397-1693315161.png?lm=4711",
-			"ovrEscalaAnterior": 67
+			"ovrEscalaAnterior": 67,
+			"rasgos": [
+				"erratico",
+				"potente",
+				"lento"
+			]
 		},
 		{
 			"nombre": "Pablo",
@@ -838,7 +872,11 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/565009-1725327608.jpg?lm=4711",
 			"ovrPropuesto": 71,
 			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
-			"ovrEscalaAnterior": 70
+			"ovrEscalaAnterior": 70,
+			"rasgos": [
+				"pelota parada",
+				"flojo de arriba"
+			]
 		},
 		{
 			"nombre": "Roger",
@@ -865,7 +903,11 @@
 				"pos": "SF"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/285771-1724348495.png?lm=4711",
-			"ovrEscalaAnterior": 66
+			"ovrEscalaAnterior": 66,
+			"rasgos": [
+				"veloz",
+				"erratico"
+			]
 		},
 		{
 			"nombre": "Sergio",
@@ -909,7 +951,11 @@
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/76886-1637447334.JPG?lm=4711",
 			"ovrEscalaAnterior": 60,
-			"college": "Defensor Sporting Club"
+			"college": "Defensor Sporting Club",
+			"rasgos": [
+				"sin aire",
+				"larga distancia"
+			]
 		},
 		{
 			"nombre": "Cristian",
@@ -959,7 +1005,10 @@
 				"pos": "F"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/76599-1757623234.jpeg?lm=4711",
-			"ovrEscalaAnterior": 61
+			"ovrEscalaAnterior": 61,
+			"rasgos": [
+				"goleador+"
+			]
 		},
 		{
 			"nombre": "Pedro",
@@ -1011,7 +1060,7 @@
 				"puesto": "Extremo izquierdo",
 				"bianual": false
 			},
-			"ovr": 68,
+			"ovr": 67,
 			"pos": "SF",
 			"altura": 178,
 			"antes": {
@@ -1019,7 +1068,13 @@
 				"pos": "SF"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/745191-1731056200.jpg?lm=4711",
-			"ovrEscalaAnterior": 68
+			"ovrEscalaAnterior": 68,
+			"ovrPropuesto": 68,
+			"ovrUsuario": 67,
+			"rasgos": [
+				"liviano+",
+				"veloz"
+			]
 		},
 		{
 			"nombre": "Rodrigo",
@@ -1046,7 +1101,10 @@
 				"pos": "G"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/657220-1757589430.png?lm=4711",
-			"ovrEscalaAnterior": 65
+			"ovrEscalaAnterior": 65,
+			"rasgos": [
+				"desordenado"
+			]
 		},
 		{
 			"nombre": "Santiago",
@@ -1132,7 +1190,10 @@
 			"antes": {
 				"ovr": 48,
 				"pos": "FC"
-			}
+			},
+			"rasgos": [
+				"faltero"
+			]
 		},
 		{
 			"nombre": "Ezequiel",
@@ -1185,7 +1246,13 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "SF"
-			}
+			},
+			"rasgos": [
+				"veloz",
+				"morfon+",
+				"centrador",
+				"larga distancia"
+			]
 		},
 		{
 			"nombre": "Esteban",
@@ -1263,7 +1330,12 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "SF"
-			}
+			},
+			"rasgos": [
+				"veloz",
+				"sin aire",
+				"flojo de arriba"
+			]
 		},
 		{
 			"nombre": "Gastón",
@@ -1326,7 +1398,10 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "PF"
-			}
+			},
+			"rasgos": [
+				"tactico"
+			]
 		},
 		{
 			"nombre": "Luca",
@@ -1411,7 +1486,11 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "F"
-			}
+			},
+			"rasgos": [
+				"potente+",
+				"lento+"
+			]
 		},
 		{
 			"nombre": "Luciano",
@@ -1487,12 +1566,204 @@
 				"puesto": "Extremo derecho",
 				"bianual": true
 			},
-			"ovr": 69,
+			"ovr": 68,
 			"pos": "SF",
 			"altura": 178,
 			"antes": {
 				"ovr": 46,
 				"pos": "SF"
+			},
+			"ovrPropuesto": 69,
+			"ovrUsuario": 68
+		},
+		{
+			"nombre": "Ricardo",
+			"apellido": "Centurión",
+			"nacimiento": 1993,
+			"planilla": {
+				"club": "Racing (Cba.)",
+				"pais": "Argentina (Primera Nacional)",
+				"min": 689,
+				"goles": 3,
+				"pj": 14,
+				"entro": 6,
+				"asist": 2,
+				"sofa": 7.01,
+				"valor": 125000,
+				"puesto": "Extremo izquierdo",
+				"bianual": false
+			},
+			"ovr": 50,
+			"pos": "SF",
+			"altura": 174,
+			"antes": {
+				"ovr": 46,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Germán",
+			"apellido": "Cano",
+			"nacimiento": 1988,
+			"planilla": {
+				"club": "Fluminense",
+				"pais": "Brasil",
+				"min": 240,
+				"goles": 1,
+				"pj": 16,
+				"entro": 16,
+				"asist": 0,
+				"sofa": 6.5,
+				"valor": 500000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 58,
+			"pos": "F",
+			"altura": 176,
+			"antes": {
+				"ovr": 45,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Gonzalo",
+			"apellido": "Piovi",
+			"nacimiento": 1995,
+			"nuevoNacimiento": 1994,
+			"planilla": {
+				"club": "Cruz Azul",
+				"pais": "México",
+				"min": 1025,
+				"goles": 0,
+				"pj": 13,
+				"entro": 1,
+				"asist": 0,
+				"sofa": 6.93,
+				"valor": 2000000,
+				"puesto": "Defensa central",
+				"bianual": true
+			},
+			"ovr": 64,
+			"pos": "PF",
+			"altura": 178,
+			"college": "Club Atlético Vélez Sarsfield",
+			"antes": {
+				"ovr": 45,
+				"pos": "PF"
+			}
+		},
+		{
+			"nombre": "Lucas",
+			"apellido": "Villalba",
+			"nacimiento": 1995,
+			"nuevoNacimiento": 1994,
+			"planilla": {
+				"club": "Cruzeiro",
+				"pais": "Brasil",
+				"min": 2115,
+				"goles": 1,
+				"pj": 31,
+				"entro": 8,
+				"asist": 3,
+				"sofa": 6.77,
+				"valor": 1700000,
+				"puesto": "Lateral izquierdo",
+				"bianual": false
+			},
+			"ovr": 61,
+			"pos": "GF",
+			"altura": 177,
+			"antes": {
+				"ovr": 45,
+				"pos": "PF"
+			}
+		},
+		{
+			"nombre": "Matías",
+			"apellido": "Rojas",
+			"nacimiento": 1996,
+			"nuevoNacimiento": 1995,
+			"planilla": {
+				"club": "Sin club (jugó en Libertad)",
+				"pais": "Paraguay",
+				"min": 320,
+				"goles": 0,
+				"pj": 11,
+				"entro": 7,
+				"asist": 0,
+				"sofa": 6.75,
+				"valor": 1200000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
+			},
+			"ovr": 48,
+			"pos": "PG",
+			"altura": 180,
+			"draft": {
+				"club": null,
+				"anio": 2015
+			},
+			"college": "Club Cerro Porteño",
+			"antes": {
+				"ovr": 45,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Rogelio",
+			"apellido": "Funes Mori",
+			"nacimiento": 1991,
+			"planilla": {
+				"club": "Universidad de Concepción",
+				"pais": "Chile (antes León, México)",
+				"min": 1286,
+				"goles": 1,
+				"pj": 33,
+				"entro": 18,
+				"asist": 1,
+				"sofa": 6.57,
+				"valor": 400000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 49,
+			"pos": "F",
+			"altura": 184,
+			"antes": {
+				"ovr": 45,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Willer",
+			"apellido": "Ditta",
+			"nacimiento": 1998,
+			"nuevoNacimiento": 1997,
+			"planilla": {
+				"club": "Cruz Azul",
+				"pais": "México",
+				"min": 1035,
+				"goles": 1,
+				"pj": 13,
+				"entro": 2,
+				"asist": 0,
+				"sofa": 6.95,
+				"valor": 7000000,
+				"puesto": "Defensa central",
+				"bianual": true
+			},
+			"ovr": 67,
+			"pos": "FC",
+			"altura": 180,
+			"draft": {
+				"club": null,
+				"anio": 2018
+			},
+			"college": "Barranquilla Fútbol Club",
+			"antes": {
+				"ovr": 45,
+				"pos": "PF"
 			}
 		}
 	]

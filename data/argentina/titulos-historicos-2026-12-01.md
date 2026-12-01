@@ -25,6 +25,27 @@ esto asegurado al 100%"), copiada en `campeones.json`:
   es el Torneo de Transición (Racing). 2013 es de Vélez (2012/13). Hay que
   decidir dónde va.
 
+**v2.34.4 (01/12):**
+- **"Invalid season" arreglado:** la página de cada temporada pide una entrada
+  de premios de ese año. Ahora la tienen las 53 temporadas con campeón, sin
+  premios. El mejor récord es el de más puntos de la tabla, y en las
+  temporadas sin tabla, ninguno.
+- **Tabla de 1932** (captura del usuario): `tablas-historicas/1932.json`.
+  - Los 18 clubes cargados con ganados, empatados y perdidos, de local y de
+    visitante.
+  - El armado controla cada fila (ganados + empatados + perdidos = jugados;
+    local + visitante = total; puntos = 2 por victoria + empates) y los
+    totales de la captura. El control encontró un error de copia mío en Ferro
+    (goles recibidos de local y de visitante), corregido.
+- **Antes de 2026:**
+  - una sola zona, "Primera División";
+  - 2 puntos por victoria hasta 1995, 3 desde 1995/96 (temporada 1996).
+  - Es configuración con historia: desde 2026, las mismas zonas y los mismos
+    puntos de siempre.
+- **Lo que no se ve:** los goles a favor y en contra. El juego los guarda en
+  las estadísticas de equipo de cada temporada. Quedan en las tablas para
+  más adelante.
+
 Abajo, la explicación tal como se dio.
 
 ## Cómo lo cuenta el juego (código de la página oficial)
