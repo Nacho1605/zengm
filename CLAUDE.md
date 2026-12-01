@@ -98,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (147 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (148 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -195,7 +195,11 @@ v2.14.1 → v2.14.2).
   guardan tal cual en `escalera/listas/FECHA.txt` y se aplican con
   `aplicar-listas.ts` (a los de ratings a mano les suma el corrimiento del
   rasgo, como a los demás); la página borra sola de sus listas lo que ya está
-  aplicado. Los que jugaron en dos clubes cargados
+  aplicado. Desde la v2.34.2 (pedido del usuario) también están los libres
+  valorados, como un equipo más ("LIB", con su club de hoy y "½" si su liga
+  es bianual), para anotarles OVR y rasgos: `aplicar-listas.ts` pasa esas
+  líneas a `libres-2026.json` ("ovr" con "ovrUsuario", y "rasgos", que
+  `libres.ts` usa). Los que jugaron en dos clubes cargados
   (salidas-2026.json, mismo nombre y edad ±1) aparecen con el año completo. Arqueros: la
   lista del usuario en `data/argentina/arqueros/lista-apertura-2026.md`
   (hecha en el Apertura, antes del Mundial 2026: DESACTUALIZADA, es una base

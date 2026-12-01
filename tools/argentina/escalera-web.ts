@@ -7,6 +7,9 @@
 // equipos). BASE: una versión anterior para la columna de cambio ("Δ"); si no
 // se da, no hay cambio. Escribe data/argentina/escalera/escalera.json.
 //
+// Desde la v2.34.2, también los libres valorados (libres-2026.json), como el
+// equipo "LIB".
+//
 // Los que jugaron en dos clubes en 2026: si el club anterior está en
 // salidas-2026.json (mismo nombre y edad ±1, otro club), se suman sus números
 // y se guarda el detalle ("otros").
@@ -132,6 +135,94 @@ for (const f of readdirSync(plantelDir).filter((f) => f.endsWith(".json")).sort(
 	});
 }
 equipos.sort((a, b) => b.once - a.once);
+
+// Libres valorados (libres-2026.json, desde la v2.34.2, pedido del usuario):
+// van como un equipo más, "LIB", con sus números de la planilla (o los del
+// club que dejaron, en salidas-2026.json) y sus rasgos. El club donde juegan
+// va en "club"; los de liga bianual llevan "bianual" (números de medio año)
+const CODIGO: Record<string, [string, string]> = {
+	C: ["ARQ", "Portero"],
+	FC: ["CEN", "Defensa central"],
+	PF: ["CEN", "Defensa central"],
+	GF: ["LAT", "Lateral"],
+	G: ["MED", "Pivote"],
+	SG: ["MED", "Mediocentro"],
+	PG: ["OFE", "Mediapunta"],
+	SF: ["OFE", "Extremo"],
+	F: ["DEL", "Delantero centro"],
+};
+const ovrBasePid = new Map<number, number>();
+for (const p of base?.players ?? []) {
+	ovrBasePid.set(p.pid, p.ratings.at(-1).ovr);
+}
+const libres = leer(new URL("libres-2026.json", dir)).jugadores;
+const lib: any[] = [];
+for (const e of libres) {
+	if (e.fuera || e.retirado) {
+		continue;
+	}
+	const nac = e.nuevoNacimiento ?? e.nacimiento;
+	const ps = L.players.filter(
+		(p: any) => p.tid === -1 && norm(`${p.firstName} ${p.lastName}`) === norm(`${e.nombre} ${e.apellido}`) && p.born.year === nac,
+	);
+	if (ps.length !== 1) {
+		throw new Error(`Libre ${e.nombre} ${e.apellido} (${nac}): ${ps.length} en el archivo`);
+	}
+	const p = ps[0];
+	const pl = e.planilla;
+	const s = pl
+		? null
+		: salidas.find((x: any) => x.club === e.salida && norm(`${x.nombre} ${x.apellido}`) === norm(`${e.nombre} ${e.apellido}`));
+	const puesto: string | undefined = pl?.puesto ?? s?.pos;
+	const g = (puesto && G[puesto]) ?? CODIGO[e.pos]![0];
+	const pj = pl ? (pl.pj ?? 0) : (s?.pj ?? 0);
+	const min = pl ? (pl.min ?? 0) : (s?.min ?? 0);
+	const entro = pl ? pl.entro : s?.entro;
+	lib.push({
+		eq: "LIB",
+		g,
+		pos: puesto ?? CODIGO[e.pos]![1],
+		n: e.nombre,
+		a: e.apellido,
+		ovr: e.ovr,
+		antes: base ? (ovrBasePid.get(p.pid) ?? null) : null,
+		edad: 2026 - nac,
+		pjClub: pj,
+		minClub: min,
+		pj,
+		tit: entro == null ? null : pj - entro,
+		min,
+		pct: null,
+		gol: pl ? (pl.goles ?? 0) : (s?.goles ?? 0),
+		as: pl ? (pl.asist ?? null) : (s?.asist ?? null),
+		otros: [],
+		val: pl?.valor ?? null,
+		sofa: pl?.sofa ?? null,
+		ppp: s?.ppp ?? null,
+		r: e.rasgos ?? [],
+		medio: false,
+		bianual: !!pl?.bianual,
+		les: e.lesion?.partidos ?? null,
+		pros: false,
+		cap: !!e.capitan,
+		mano: false,
+		pie: e.pie ?? null,
+		sec: e.secundarias ?? [],
+		club: pl ? `${pl.club} · ${pl.pais}` : `dejó ${e.salida}`,
+	});
+}
+jugadores.push(...lib);
+const onceLib = lib.map((j) => j.ovr).sort((a, b) => b - a).slice(0, 11);
+equipos.push({
+	eq: "LIB",
+	nombre: "Libres valorados",
+	colores: ["#6b7280", "#d1d5db"],
+	pos: null,
+	pts: null,
+	gf: null,
+	gc: null,
+	once: onceLib.length ? Number((onceLib.reduce((a, b) => a + b) / onceLib.length).toFixed(1)) : 0,
+});
 const hoy = new Date();
 const salida = new URL("escalera/escalera.json", dir);
 writeFileSync(
@@ -156,6 +247,6 @@ writeFileSync(
 );
 const dos = jugadores.filter((j) => j.otros.length);
 console.log(
-	`${jugadores.length} jugadores de ${equipos.length} equipos; con números en dos clubes: ${dos.length}`,
+	`${jugadores.length - lib.length} jugadores de ${equipos.length - 1} equipos y ${lib.length} libres valorados (LIB); con números en dos clubes: ${dos.length}`,
 );
 console.log(dos.map((j) => `${j.a} (${j.eq} + ${j.otros.map((o: any) => o.club).join(", ")})`).join(", "));

@@ -137,7 +137,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">v2.23.2</span></div>
 		<h1>Escalera por puesto</h1>
-		<p class="sub">Los <span id="n-jug">615</span> jugadores de los <span id="n-eq">21</span> planteles cargados con la escala abierta (17 a 81, desde la v2.34.0), con sus números de 2026 (los que jugaron en dos clubes cargados, con el año completo). Anotá tu OVR en la última columna y copiá la lista para mandármela.</p>
+		<p class="sub">Los <span id="n-jug">615</span> jugadores de los <span id="n-eq">21</span> planteles cargados y los <span id="n-lib">0</span> libres ya valorados (equipo LIB, con su club de hoy), con la escala abierta (17 a 81, desde la v2.34.0) y sus números de 2026 (los que jugaron en dos clubes cargados, con el año completo). Anotá tu OVR y tus rasgos y copiá las listas para mandármelas.</p>
 	</header>
 
 	<section aria-label="Once de cada equipo">
@@ -157,6 +157,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 	<div class="leyenda">
 		<span><b>Δ</b> cambio contra la <span id="base">v2.23</span></span>
 		<span><span class="marca medio">jul</span> llegó en julio o después (números solo de la segunda mitad, salvo que tenga otro club)</span>
+		<span><span class="marca medio">½</span> libre en una liga bianual (números de su temporada, que va por la mitad)</span>
 		<span><span class="marca dos">+IRM</span> también jugó en ese club en 2026: PJ, Min, G y A suman los dos</span>
 		<span><span class="marca les">L7</span> lesionado (partidos)</span>
 		<span><span class="marca">P</span> prospecto</span>
@@ -316,7 +317,7 @@ function filas() {
 	const clave = (j) => {
 		switch (estado.orden) {
 			case "nombre": return j.a + " " + j.n;
-			case "eq": return equipoDe(j.eq).pos;
+			case "eq": return equipoDe(j.eq).pos ?? 99;
 			case "ga90": return j.min >= 90 ? ((j.gol + (j.as ?? 0)) / j.min) * 90 : -1;
 			case "rasgos": return rasgosDe(j).join(",");
 			case "tuyo": return anotados[id(j)] ?? -1;
@@ -339,7 +340,7 @@ function render() {
 	}).join("");
 	// Onces
 	document.getElementById("onces").innerHTML = DATOS.equipos.map((e) =>
-		`<button class="once" type="button" aria-pressed="${estado.equipo === e.eq}" data-eq="${e.eq}" title="${esc(e.nombre)} · ${e.pos}.º en la anual (${e.pts} pts)">${escudo(e)}<span>${e.eq}</span><b>${num(e.once, 1)}</b><small>${e.pos}.º</small></button>`
+		`<button class="once" type="button" aria-pressed="${estado.equipo === e.eq}" data-eq="${e.eq}" title="${e.pos != null ? `${esc(e.nombre)} · ${e.pos}.º en la anual (${e.pts} pts)` : `${esc(e.nombre)}: promedio de los 11 mejores`}">${escudo(e)}<span>${e.eq}</span><b>${num(e.once, 1)}</b><small>${e.pos != null ? `${e.pos}.º` : "libres"}</small></button>`
 	).join("");
 	// Cabecera
 	document.getElementById("cab").innerHTML = COLS.map((c) =>
@@ -362,6 +363,7 @@ function render() {
 		const delta = d === "" ? `<span class="delta">nuevo</span>` : d === 0 ? "" : `<span class="delta ${d > 0 ? "sube" : "baja"}">${d > 0 ? "+" : "−"}${Math.abs(d)}</span>`;
 		const marcas = [
 			j.medio ? `<span class="marca medio" title="Llegó en julio o después">jul</span>` : "",
+			j.bianual ? `<span class="marca medio" title="Liga bianual: los números son de su temporada, que va por la mitad">½</span>` : "",
 			...j.otros.map((o) => `<span class="marca dos" title="También jugó en ${o.club}: ${o.pj} PJ, ${o.min.toLocaleString("es-AR")}', ${o.gol} goles${o.as != null ? ", " + o.as + " asistencias" : ""}">+${o.club}</span>`),
 			j.les ? `<span class="marca les" title="Lesionado: ${j.les} partidos">L${j.les}</span>` : "",
 			j.pros ? `<span class="marca" title="Prospecto (sigue en reserva)">P</span>` : "",
@@ -373,12 +375,12 @@ function render() {
 		html += `<tr>
 			<td class="ovr">${j.ovr}${delta}</td>
 			<td class="izq"><span class="nombre">${esc(nombreCorto(j))}</span>${marcas}<br><span class="pos">${esc(j.pos)}${j.pie && j.g === "CEN" ? " · " + esc(j.pie.toLowerCase()) : ""}${j.sec && j.sec.length ? " · también " + esc(j.sec.map((x) => ABREV[x] || x).join(", ")) : ""}</span></td>
-			<td class="izq"><span class="equipo">${escudo(e)}${j.eq}<span class="pos">${e.pos}.º</span></span></td>
+			<td class="izq"><span class="equipo">${escudo(e)}${j.eq}<span class="pos">${j.club ? esc(j.club) : `${e.pos}.º`}</span></span></td>
 			<td>${j.edad}</td>
 			<td>${j.pj}${j.otros.length ? `<br><span class="pos">${j.pjClub} + ${j.otros.map((o) => o.pj).join(" + ")}</span>` : ""}</td>
 			<td>${j.tit ?? "–"}</td>
 			<td>${j.min.toLocaleString("es-AR")}${j.otros.length ? `<br><span class="pos">${j.minClub.toLocaleString("es-AR")} + ${j.otros.map((o) => o.min.toLocaleString("es-AR")).join(" + ")}</span>` : ""}</td>
-			<td>${j.pct}</td>
+			<td>${j.pct ?? "–"}</td>
 			<td>${j.gol}</td>
 			<td>${j.as ?? "–"}</td>
 			<td>${ga90}</td>
@@ -499,13 +501,14 @@ fetch("escalera.json").then((r) => r.json()).then((d) => {
 	guardar();
 	guardarR();
 	document.getElementById("version").textContent = `${d.version} · ${d.fecha}`;
-	document.getElementById("n-jug").textContent = d.jugadores.length;
-	document.getElementById("n-eq").textContent = d.equipos.length;
+	document.getElementById("n-jug").textContent = d.jugadores.filter((j) => j.eq !== "LIB").length;
+	document.getElementById("n-eq").textContent = d.equipos.filter((e) => e.eq !== "LIB").length;
+	document.getElementById("n-lib").textContent = d.jugadores.filter((j) => j.eq === "LIB").length;
 	document.getElementById("base").textContent = d.versionBase || "la versión anterior";
 	const sel = document.getElementById("equipo");
-	for (const e of d.equipos.slice().sort((a, b) => a.pos - b.pos)) {
+	for (const e of d.equipos.slice().sort((a, b) => (a.pos ?? 99) - (b.pos ?? 99))) {
 		const o = document.createElement("option");
-		o.value = e.eq; o.textContent = `${e.eq} · ${e.nombre} (${e.pos}.º)`;
+		o.value = e.eq; o.textContent = e.pos != null ? `${e.eq} · ${e.nombre} (${e.pos}.º)` : `${e.eq} · ${e.nombre}`;
 		sel.appendChild(o);
 	}
 	render();

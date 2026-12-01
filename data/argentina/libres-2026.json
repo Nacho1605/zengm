@@ -1,5 +1,5 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college'). Desde la v2.34.0, en la escala abierta ('ovrEscalaAnterior': el OVR de antes; los retirados no cambian). Desde la v2.34.1: 'secundarias' (con 'pie') y 'capitan', como en los planteles; 'draft' con club null = sin draft (debutó en un club que no está en el archivo); 'retiroAConfirmar': el año de retiro sale de sus capturas y falta que el usuario lo confirme.",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college'). Desde la v2.34.0, en la escala abierta ('ovrEscalaAnterior': el OVR de antes; los retirados no cambian). Desde la v2.34.1: 'secundarias' (con 'pie') y 'capitan', como en los planteles; 'draft' con club null = sin draft (debutó en un club que no está en el archivo); 'retiroAConfirmar': el año de retiro sale de sus capturas y falta que el usuario lo confirme. Desde la v2.34.2, 'planilla' también trae pj, entro, asist, sofa (el corregido), valor (€), puesto (Transfermarkt) y bianual, para la escalera (los libres valorados van ahí como un equipo más, LIB); y 'rasgos', como en los planteles.",
 	"jugadores": [
 		{
 			"nombre": "Guido",
@@ -579,7 +579,14 @@
 				"club": "Al-Qadsiah",
 				"pais": "Arabia Saudita",
 				"min": 1116,
-				"goles": 10
+				"goles": 10,
+				"pj": 15,
+				"entro": 2,
+				"asist": 2,
+				"sofa": 7.26,
+				"valor": 30000000,
+				"puesto": "Delantero centro",
+				"bianual": true
 			},
 			"ovr": 75,
 			"pos": "F",
@@ -599,7 +606,14 @@
 				"club": "Flamengo",
 				"pais": "Brasil",
 				"min": 681,
-				"goles": 1
+				"goles": 1,
+				"pj": 26,
+				"entro": 20,
+				"asist": 1,
+				"sofa": 6.92,
+				"valor": 7000000,
+				"puesto": "Mediocentro",
+				"bianual": false
 			},
 			"ovr": 66,
 			"pos": "SG",
@@ -621,7 +635,14 @@
 				"club": "Porto",
 				"pais": "Portugal",
 				"min": 596,
-				"goles": 0
+				"goles": 0,
+				"pj": 13,
+				"entro": 7,
+				"asist": 0,
+				"sofa": 6.62,
+				"valor": 28000000,
+				"puesto": "Pivote",
+				"bianual": true
 			},
 			"ovr": 73,
 			"pos": "G",
@@ -649,7 +670,14 @@
 				"club": "Spartak Moscú",
 				"pais": "Rusia",
 				"min": 919,
-				"goles": 2
+				"goles": 2,
+				"pj": 12,
+				"entro": 1,
+				"asist": 5,
+				"sofa": 7.5,
+				"valor": 16000000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": true
 			},
 			"ovr": 68,
 			"pos": "PG",
@@ -669,7 +697,14 @@
 				"club": "Gremio",
 				"pais": "Brasil",
 				"min": 1560,
-				"goles": 1
+				"goles": 1,
+				"pj": 28,
+				"entro": 7,
+				"asist": 1,
+				"sofa": 6.6,
+				"valor": 7000000,
+				"puesto": "Pivote",
+				"bianual": false
 			},
 			"ovr": 61,
 			"pos": "G",
@@ -708,7 +743,14 @@
 				"club": "América",
 				"pais": "México",
 				"min": 584,
-				"goles": 7
+				"goles": 7,
+				"pj": 12,
+				"entro": 7,
+				"asist": 0,
+				"sofa": 7.04,
+				"valor": 1500000,
+				"puesto": "Delantero centro",
+				"bianual": true
 			},
 			"ovr": 67,
 			"pos": "F",
@@ -729,7 +771,14 @@
 				"club": "Cerro Porteño",
 				"pais": "Paraguay",
 				"min": 4017,
-				"goles": 15
+				"goles": 15,
+				"pj": 51,
+				"entro": 4,
+				"asist": 3,
+				"sofa": 6.63,
+				"valor": 300000,
+				"puesto": "Delantero centro",
+				"bianual": false
 			},
 			"ovr": 59,
 			"pos": "F",
@@ -770,7 +819,14 @@
 				"club": "Corinthians",
 				"pais": "Brasil",
 				"min": 3738,
-				"goles": 3
+				"goles": 3,
+				"pj": 54,
+				"entro": 13,
+				"asist": 13,
+				"sofa": 7.04,
+				"valor": 12000000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
 			},
 			"ovr": 70,
 			"pos": "PG",
@@ -792,7 +848,14 @@
 				"club": "Al-Shabab",
 				"pais": "Arabia Saudita",
 				"min": 885,
-				"goles": 3
+				"goles": 3,
+				"pj": 11,
+				"entro": 1,
+				"asist": 3,
+				"sofa": 7.06,
+				"valor": 1500000,
+				"puesto": "Delantero centro",
+				"bianual": true
 			},
 			"ovr": 66,
 			"pos": "F",
@@ -828,7 +891,14 @@
 				"club": "Cerro",
 				"pais": "Uruguay",
 				"min": 2202,
-				"goles": 3
+				"goles": 3,
+				"pj": 31,
+				"entro": 3,
+				"asist": 8,
+				"sofa": 7.08,
+				"valor": 50000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
 			},
 			"ovr": 59,
 			"pos": "PG",
@@ -872,7 +942,14 @@
 				"club": "Bolívar",
 				"pais": "Bolivia",
 				"min": 2274,
-				"goles": 17
+				"goles": 17,
+				"pj": 36,
+				"entro": 9,
+				"asist": 3,
+				"sofa": 6.84,
+				"valor": 75000,
+				"puesto": "Delantero centro",
+				"bianual": false
 			},
 			"ovr": 60,
 			"pos": "F",
@@ -892,7 +969,14 @@
 				"club": "Seattle Sounders",
 				"pais": "Estados Unidos (MLS)",
 				"min": 13,
-				"goles": 0
+				"goles": 0,
+				"pj": 1,
+				"entro": 1,
+				"asist": 0,
+				"sofa": 6.5,
+				"valor": 1500000,
+				"puesto": "Extremo derecho",
+				"bianual": false
 			},
 			"ovr": 61,
 			"pos": "SF",
@@ -918,7 +1002,14 @@
 				"club": "Palmeiras",
 				"pais": "Brasil",
 				"min": 2284,
-				"goles": 11
+				"goles": 11,
+				"pj": 48,
+				"entro": 24,
+				"asist": 7,
+				"sofa": 6.8,
+				"valor": 10000000,
+				"puesto": "Extremo izquierdo",
+				"bianual": false
 			},
 			"ovr": 68,
 			"pos": "SF",
@@ -938,7 +1029,14 @@
 				"club": "Internacional",
 				"pais": "Brasil",
 				"min": 3397,
-				"goles": 0
+				"goles": 0,
+				"pj": 49,
+				"entro": 11,
+				"asist": 0,
+				"sofa": 6.93,
+				"valor": 3500000,
+				"puesto": "Pivote",
+				"bianual": false
 			},
 			"ovr": 65,
 			"pos": "G",
@@ -959,7 +1057,14 @@
 				"club": "Olympiakos",
 				"pais": "Grecia",
 				"min": 943,
-				"goles": 1
+				"goles": 1,
+				"pj": 15,
+				"entro": 5,
+				"asist": 0,
+				"sofa": 7.04,
+				"valor": 14000000,
+				"puesto": "Pivote",
+				"bianual": true
 			},
 			"ovr": 63,
 			"pos": "G",
@@ -984,7 +1089,14 @@
 				"club": "Pachuca",
 				"pais": "México",
 				"min": 1530,
-				"goles": 0
+				"goles": 0,
+				"pj": 17,
+				"entro": 0,
+				"asist": 1,
+				"sofa": 6.78,
+				"valor": 3000000,
+				"puesto": "Defensa central",
+				"bianual": true
 			},
 			"ovr": 63,
 			"pos": "FC",
@@ -1004,7 +1116,14 @@
 				"club": "Sportivo Trinidense",
 				"pais": "Paraguay",
 				"min": 1879,
-				"goles": 1
+				"goles": 1,
+				"pj": 22,
+				"entro": 1,
+				"asist": 1,
+				"sofa": 7.02,
+				"valor": 150000,
+				"puesto": "Defensa central",
+				"bianual": false
 			},
 			"ovr": 55,
 			"pos": "FC",
@@ -1046,7 +1165,14 @@
 				"club": "Gremio",
 				"pais": "Brasil",
 				"min": 3802,
-				"goles": 5
+				"goles": 5,
+				"pj": 50,
+				"entro": 4,
+				"asist": 5,
+				"sofa": 7.12,
+				"valor": 2500000,
+				"puesto": "Extremo derecho",
+				"bianual": false
 			},
 			"ovr": 67,
 			"pos": "SF",
@@ -1069,7 +1195,15 @@
 				"club": "Monterrey",
 				"pais": "México",
 				"min": 810,
-				"goles": 0
+				"goles": 0,
+				"pj": 9,
+				"entro": 0,
+				"sofa": null,
+				"valor": 150000,
+				"puesto": "Portero",
+				"bianual": true,
+				"vallas": 2,
+				"asist": null
 			},
 			"ovr": 62,
 			"pos": "C",
@@ -1087,7 +1221,14 @@
 				"club": "Ascoli",
 				"pais": "Italia (Serie B)",
 				"min": 277,
-				"goles": 1
+				"goles": 1,
+				"pj": 6,
+				"entro": 3,
+				"asist": 0,
+				"sofa": 6.75,
+				"valor": 800000,
+				"puesto": "Defensa central",
+				"bianual": true
 			},
 			"ovr": 48,
 			"pos": "FC",
@@ -1106,7 +1247,14 @@
 				"club": "Temperley",
 				"pais": "Argentina (Primera Nacional)",
 				"min": 1852,
-				"goles": 9
+				"goles": 9,
+				"pj": 29,
+				"entro": 7,
+				"asist": 4,
+				"sofa": 6.98,
+				"valor": 10000,
+				"puesto": "Delantero centro",
+				"bianual": false
 			},
 			"ovr": 54,
 			"pos": "F",
@@ -1126,7 +1274,14 @@
 				"club": "Athletico Paranaense",
 				"pais": "Brasil",
 				"min": 2640,
-				"goles": 1
+				"goles": 1,
+				"pj": 32,
+				"entro": 2,
+				"asist": 5,
+				"sofa": 6.98,
+				"valor": 3500000,
+				"puesto": "Lateral derecho",
+				"bianual": false
 			},
 			"ovr": 65,
 			"pos": "GF",
@@ -1150,7 +1305,14 @@
 				"club": "Union Saint-Gilloise",
 				"pais": "Bélgica",
 				"min": 818,
-				"goles": 2
+				"goles": 2,
+				"pj": 9,
+				"entro": 0,
+				"asist": 0,
+				"sofa": 7.51,
+				"valor": 12000000,
+				"puesto": "Defensa central",
+				"bianual": true
 			},
 			"ovr": 69,
 			"pos": "FC",
@@ -1174,7 +1336,14 @@
 				"club": "New England Revolution",
 				"pais": "Estados Unidos (MLS)",
 				"min": 1432,
-				"goles": 3
+				"goles": 3,
+				"pj": 28,
+				"entro": 12,
+				"asist": 7,
+				"sofa": 6.82,
+				"valor": 5000000,
+				"puesto": "Extremo derecho",
+				"bianual": false
 			},
 			"ovr": 60,
 			"pos": "SF",
@@ -1193,7 +1362,16 @@
 				"club": "Panathinaikos",
 				"pais": "Grecia",
 				"min": 0,
-				"goles": 0
+				"goles": 0,
+				"pj": 0,
+				"entro": 0,
+				"sofa": null,
+				"valor": 900000,
+				"puesto": "Portero",
+				"bianual": true,
+				"vallas": 0,
+				"asist": null,
+				"sofaNota": "El 7,41 de la planilla no vale: le cuenta partidos que no jugó (el usuario)"
 			},
 			"ovr": 55,
 			"pos": "C",
@@ -1217,7 +1395,14 @@
 				"club": "Coquimbo Unido",
 				"pais": "Chile",
 				"min": 1463,
-				"goles": 7
+				"goles": 7,
+				"pj": 45,
+				"entro": 31,
+				"asist": 0,
+				"sofa": 6.68,
+				"valor": 75000,
+				"puesto": "Delantero centro",
+				"bianual": false
 			},
 			"ovr": 50,
 			"pos": "F",
@@ -1226,6 +1411,88 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Luciano",
+			"apellido": "Gondou",
+			"nacimiento": 2002,
+			"nuevoNacimiento": 2001,
+			"planilla": {
+				"club": "CSKA",
+				"pais": "Rusia",
+				"min": 1221,
+				"goles": 3,
+				"pj": 19,
+				"entro": 6,
+				"asist": 3,
+				"sofa": 6.63,
+				"valor": 7000000,
+				"puesto": "Delantero centro",
+				"bianual": true
+			},
+			"ovr": 61,
+			"pos": "F",
+			"altura": 189,
+			"antes": {
+				"ovr": 46,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Nicolás",
+			"apellido": "Servetto",
+			"nacimiento": 1997,
+			"nuevoNacimiento": 1996,
+			"planilla": {
+				"club": "Dep. Madryn",
+				"pais": "Argentina (Primera Nacional)",
+				"min": 1991,
+				"goles": 4,
+				"pj": 38,
+				"entro": 15,
+				"asist": 0,
+				"sofa": 6.66,
+				"valor": 175000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 49,
+			"pos": "F",
+			"altura": 181,
+			"draft": {
+				"club": "BRO",
+				"anio": 2017
+			},
+			"college": "Club Atlético Vélez Sarsfield",
+			"antes": {
+				"ovr": 46,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Pablo",
+			"apellido": "Solari",
+			"nacimiento": 2001,
+			"planilla": {
+				"club": "Spartak Moscú",
+				"pais": "Rusia",
+				"min": 1557,
+				"goles": 6,
+				"pj": 21,
+				"entro": 2,
+				"asist": 4,
+				"sofa": 7.21,
+				"valor": 8000000,
+				"puesto": "Extremo derecho",
+				"bianual": true
+			},
+			"ovr": 69,
+			"pos": "SF",
+			"altura": 178,
+			"antes": {
+				"ovr": 46,
+				"pos": "SF"
 			}
 		}
 	]

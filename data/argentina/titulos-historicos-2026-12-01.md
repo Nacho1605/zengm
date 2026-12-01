@@ -1,0 +1,77 @@
+# Títulos históricos y anillos: cómo se harían (01/12/2026)
+
+Pregunta del usuario: "Estudiantes ganó los Apertura 2006 y 2010, y si no me
+equivoco, Andújar y/o Boselli formaron parte de alguno de los dos. […]
+Suponiendo que Estudiantes ganó una de esas dos temporadas: ¿cómo se haría
+para que Boselli/Andújar aparezcan con un anillo? En el caso de poder
+hacerse, te enviaré una lista con los campeones desde 1931."
+
+**Se puede, desde el archivo, sin tocar el juego.** Por ahora no se cargó
+nada: falta la lista del usuario.
+
+## Cómo lo cuenta el juego (código de la página oficial)
+
+- **Título de un club:** el juego lo lee de la fila de esa temporada del club
+  (`teams[].seasons`). Es campeón si "ganó todas las rondas de playoffs".
+  - La liga tiene 4 rondas de playoff, así que en esa fila va
+    `playoffRoundsWon` = 4.
+  - Así lo cuentan la historia del club ("N Championships") y la historia de
+    la liga (columna del campeón). Se lee en `teamHistory.ts` y
+    `historyAll.ts`.
+  - El subcampeón, si se quiere, va con 3.
+- **Hoy el archivo no tiene ninguna temporada anterior a 2026:** por eso
+  Estudiantes figura con "0 Championships". Las únicas filas por club son las
+  de 2026.
+- **Anillo de un jugador:** es un premio en su ficha ("Won Championship",
+  con la temporada).
+  - En la historia del club, el anillo se cuenta solo si ese club fue
+    campeón esa temporada.
+  - El jugador aparece en esa lista solo si tiene partidos con el club; hoy
+    lo tienen solo los retirados con carrera cargada.
+
+## Lo que haría con la lista
+
+1. **Una fila de temporada para cada campeón,** con 4 rondas ganadas y, si los
+   das, sus puntos (ganados, empatados y perdidos). Si das el subcampeón, va
+   con 3.
+2. **El anillo a cada jugador que jugó el torneo de liga** con ese club esa
+   temporada, según su carrera cargada.
+   - Hoy eso alcanza solo a los 5 retirados con carrera.
+   - Para los jugadores en actividad, si querés, con una lista aparte (no
+     tienen carrera cargada, por la decisión del 30/11).
+3. **Temporadas partidas:** el año en que terminan, igual que en las
+   carreras.
+   - El Apertura 2006 es la temporada 06/07, es decir, **2007**.
+   - El Apertura 2010 es la 10/11, es decir, **2011**.
+4. **Clubes que no están en el archivo:** esa temporada queda sin campeón
+   (como el hiato de las carreras).
+
+## Andujar y Boselli, con esa regla
+
+- **Andujar:** jugó el Apertura y el Clausura 06/07 con Estudiantes (sus
+  capturas). Si Estudiantes es el campeón de 2007, tiene anillo. En 10/11
+  estaba en el Catania: el de 2011 no le toca.
+- **Boselli:** no estuvo en ninguno de los dos.
+  - En 06/07 jugaba en Boca.
+  - En 10/11 sus capturas de Estudiantes no tienen torneo de liga. Solo
+    tienen la Sudamericana 2011, que con la regla del año calendario cae en
+    2011, pero se jugó en la segunda mitad del año.
+  - Por eso el anillo va **solo a los que jugaron el torneo de liga** (Apertura,
+    Clausura o el campeonato del año), no por partidos de copa.
+- Boselli sí jugó con Estudiantes en 08/09 y 09/10. Si en tu recuento alguna
+  de esas sale para Estudiantes, tendría anillo.
+
+## La lista que necesito
+
+Una línea por temporada, con el club por su abreviatura del archivo o por su
+nombre. Por ejemplo:
+
+```
+1931 BOC
+...
+2007 EST (Apertura 2006; puntos: 45)
+```
+
+Si podés, sumá el subcampeón y los puntos. Con la lista armo los títulos en
+una versión nueva y te muestro, club por club, cuántos quedan y qué jugadores
+reciben anillo.

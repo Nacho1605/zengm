@@ -34,6 +34,7 @@
 // - Desde la v2.34.1: "secundarias" (con "pie"), "capitan" (arquetipo y rasgo
 //   W, como en los planteles) y "draft" con club null (sin draft: debutó en
 //   un club que no está en el archivo).
+// - Desde la v2.34.2: "rasgos" (arquetipos y defectos, como en los planteles).
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
@@ -160,6 +161,9 @@ for (const e of jugadores) {
 		goles: numeros.goles,
 		...(e.secundarias ? { secundarias: e.secundarias, pie: e.pie ?? null } : {}),
 		...(e.capitan ? { capitan: true } : {}),
+		// Desde la v2.34.2: rasgos y defectos (los que el usuario anota en la
+		// escalera, donde los libres valorados van como el equipo LIB)
+		...(e.rasgos?.length ? { rasgos: e.rasgos } : {}),
 	};
 	const g = generarRatings(j, e.pos, edad, e.ovr, FORMA_VIGENTE);
 	const r = p.ratings.at(-1);

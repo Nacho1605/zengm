@@ -6,13 +6,17 @@
 //   EQUIPO Nombre Apellido: 70 → 69                 (OVR, con ajustar-ovr.ts)
 //   EQUIPO Nombre Apellido: + gambeta+, − pase      (rasgos: + agrega, − quita)
 //
+// EQUIPO "LIB" (desde la v2.34.2): los libres valorados, que la escalera
+// muestra como un equipo más; los cambios van a data/argentina/libres-2026.json
+// ("ovr", con "ovrUsuario" y "ovrPropuesto", y "rasgos").
+//
 // Primero los OVR, después los rasgos. A un jugador con ratings a mano, un
 // rasgo que cambia le suma el mismo corrimiento que le daría el generador
 // (con el OVR exacto), como las secundarias: el usuario prefiere la
 // consistencia del archivo a sus retoques (24/11).
 
 import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { escribirPlantel, leerPlantel, nombreCompleto, norm } from "./plantel-io.ts";
 import {
 	FORMA_VIGENTE,
@@ -59,9 +63,35 @@ const buscar = (d: any, nombre: string) => {
 	return js[0];
 };
 
+// Libres valorados (equipo LIB de la escalera)
+const rutaLibres = new URL("../../data/argentina/libres-2026.json", import.meta.url);
+const libres = JSON.parse(readFileSync(rutaLibres, "utf8"));
+let libresCambiados = false;
+const buscarLibre = (nombre: string) => {
+	const es = libres.jugadores.filter(
+		(e: any) => !e.fuera && !e.retirado && norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre),
+	);
+	if (es.length !== 1) {
+		throw new Error(`LIB ${nombre}: ${es.length} coincidencias en libres-2026.json`);
+	}
+	return es[0];
+};
+
 // 1. OVR
 let avisos = 0;
-for (const c of ovr) {
+for (const c of ovr.filter((c) => c.eq === "LIB")) {
+	const e = buscarLibre(c.nombre);
+	if (e.ovr !== c.viejo) {
+		console.log(`AVISO LIB ${c.nombre}: tenía ${e.ovr}, la lista dice ${c.viejo}`);
+		avisos++;
+	}
+	e.ovrPropuesto ??= e.ovr;
+	e.ovr = c.nuevo;
+	e.ovrUsuario = c.nuevo;
+	libresCambiados = true;
+	console.log(`LIB ${c.nombre}: ${c.viejo} → ${c.nuevo}`);
+}
+for (const c of ovr.filter((c) => c.eq !== "LIB")) {
 	const { d } = leerPlantel(c.eq);
 	const j = buscar(d, c.nombre);
 	if (j.ovr !== c.viejo) {
@@ -78,11 +108,12 @@ for (const c of ovr) {
 // 2. Rasgos
 const validos = new Set(Object.keys(FORMA_VIGENTE.rasgos));
 for (const c of rasgos) {
-	const { ruta, original, d } = leerPlantel(c.eq);
-	const j = buscar(d, c.nombre);
+	const lib = c.eq === "LIB";
+	const { ruta, original, d } = lib ? { ruta: "", original: "", d: null as any } : leerPlantel(c.eq);
+	const j = lib ? buscarLibre(c.nombre) : buscar(d, c.nombre);
 	const antes: string[] = j.rasgos ?? [];
 	let fin = [...antes];
-	const arquero = j.pos === "Portero";
+	const arquero = lib ? j.pos === "C" : j.pos === "Portero";
 	for (const { signo, rasgo } of c.cambios) {
 		const base = rasgo.replace(/\+$/, "");
 		if (!validos.has(base)) {
@@ -105,7 +136,7 @@ for (const c of rasgos) {
 			fin.push(rasgo);
 		}
 	}
-	if (j.ratings) {
+	if (!lib && j.ratings) {
 		// Corrimiento del generador entre los rasgos de antes y los de ahora
 		const pos = posicion(j.pos, j.pie ?? null);
 		const edad = SEASON - Number(j.nac.split("/")[2]);
@@ -134,6 +165,13 @@ for (const c of rasgos) {
 		delete j.rasgos;
 	}
 	console.log(`${c.eq} ${c.nombre}: [${antes.join(", ")}] → [${fin.join(", ")}]`);
-	escribirPlantel(ruta, original, d);
+	if (lib) {
+		libresCambiados = true;
+	} else {
+		escribirPlantel(ruta, original, d);
+	}
+}
+if (libresCambiados) {
+	writeFileSync(rutaLibres, JSON.stringify(libres, null, "\t") + "\n");
 }
 console.log(`${ovr.length} OVR y ${rasgos.length} jugadores con rasgos; avisos: ${avisos}`);

@@ -901,6 +901,44 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.2): Solari, Gondou y Servetto; los libres en la escalera.** Huella:
+`8ec6509d8912dc7f5a91589e872c105fb09ec180fc4e8b241bd169f294f87e30`.
+- **Pedido del usuario:** cargar a Gondou, Servetto y Solari (filas 35 a 37,
+  revisión 802; datos en `libres-planilla-tanda-5-2026-12-01.json`); sumar la
+  valoración de los libres a la escalera "para poder, eventualmente,
+  cargarles rasgos arquetípicos y defectos"; revisar los títulos de los
+  equipos. Confirmó: Boselli se retiró en 2023; la sanción de Andrada no
+  sigue.
+- **Valores (de Claude, a revisar por el usuario):**
+  - Solari 69 (SF): Spartak, Rusia arriba → mitad de tabla; titular, 6+4 en
+    medio año, 7,21, 8 M€; modelo 72,5, menos 3,5 por la liga (Barco, misma
+    liga: modelo 70 → 68). Como Tiago Palacios (EST) y Santiago Montiel
+    (IND), 69.
+  - Gondou 61 (F): CSKA, rotación, 3+3 en medio año, 6,63, 7 M€; modelo 63,
+    menos 2 por la liga. Como Mauro Méndez (TIG) y Vombergar (ALD), 61.
+  - Servetto 49 (F): Madryn (Primera Nacional, arriba) → como ERC; rotación,
+    4 goles en 1991'; modelo 52, menos 3 por el ascenso (como Hauche: 57 →
+    54). Como Cordero (ALD) y Gonzalo Morales (BAR), 49. Draft BRO 2017
+    (debutó en Brown de Adrogué, en el archivo) y College Vélez (sus
+    inferiores).
+  - Solari ya estaba vinculado con su hermano Santiago (NOB).
+- **Escalera con libres:** `escalera-web.ts` suma los 72 libres valorados como
+  el equipo "LIB" (club de hoy y país, "½" si su liga es bianual; los 44 de
+  salidas con los números del club que dejaron). `aplicar-listas.ts` entiende
+  "LIB Nombre: X → Y" y los rasgos, y los escribe en `libres-2026.json`;
+  `libres.ts` usa "rasgos". En `libres-2026.json`, "planilla" suma pj,
+  entro, asist, sofa (el corregido; el de Chaves no vale), valor, puesto y
+  bianual; arqueros: "vallas" aparte.
+- **Títulos:** se pueden cargar desde el archivo (fila de temporada del
+  campeón con 4 rondas ganadas; anillo "Won Championship" a los que jugaron
+  el torneo de liga). Hoy no hay temporadas anteriores a 2026. Ver
+  `titulos-historicos-2026-12-01.md`; falta la lista del usuario.
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas (altura 323 → 320); contra la v2.34.1
+  cambian solo esos 3 jugadores. La escalera se miró en un navegador (72
+  libres, sin errores) antes de publicarla en el mismo link.
+- **Carpeta:** sale la v2.33.0.
+
 **01/12/2026 (v2.34.1): cuarta tanda de la planilla de libres, Chaves y Pratto; Lencioni 66.** Huella:
 `0133e0ccf6a18f251bdde652c8afc2c6397a2221328ee47f83187f4d42c2752b`.
 - **Pedido del usuario:** la cuarta tanda con sus respuestas, "un −1 a Pavón
