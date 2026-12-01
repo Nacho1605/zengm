@@ -102,8 +102,10 @@ Estado al 01/12/2026. Última versión: **v2.34.0**
      anual/bianual) nueva; **Y–AM nuevas**: Rol este año (menú), Su club en
      la tabla (menú), Inferiores (College), Club de debut en Primera, Año de
      debut, Lesión actual, Vuelve (fecha), Llegó a su club (fecha), Club
-     anterior en el año, Temporada pasada (PJ, minutos, goles, asist.,
-     Sofascore; agrupadas), Selección; AN Notas; AO pid.
+     anterior en el año, Temporada pasada AH–AM (PJ, goles, asist., entró,
+     minutos, Sofascore: el mismo orden que las de 2026, pedido del usuario,
+     revisión 641; agrupadas), AN Selección; AO Notas; AP pid. El usuario
+     sumó opciones a los menús: "Desconozco" (temporada) y "Capitán" (rol).
    - **Fila verde** (formato condicional): F no está vacía. Al aplicar cada
      libre en una versión, llenar E (modelo general en la ubicación del
      club, promedio con y sin valor de mercado, escala abierta; vacía en
@@ -111,7 +113,14 @@ Estado al 01/12/2026. Última versión: **v2.34.0**
      G (versión), y reescribir D con la versión nueva.
    - "Cómo cargar": instrucciones nuevas (colores, qué cargar, retirados,
      Notas) y en el Avance "Ya trabajados (en verde)" = COUNTA(F).
-   - Valdez (fila 23) tiene la situación cargada y todavía no se valoró.
+   - **Cuarta tanda (01/12, revisión 640, filas 23 a 32), propuesta:**
+     `libres-planilla-tanda-4-2026-12-01.md`; datos en
+     `libres-planilla-tanda-4-2026-12-01.json`. Mac Allister 69 (lesionado),
+     Pavón 68, Benavídez 65, Andrada 62, Langoni 60, Valdez 55, Hauche 54,
+     Gattoni 48; E. Fernández fuera (Bundesliga); Boselli retirado (faltan año
+     y carrera). Dudas: los números de Andrada (iguales a los de Rigamonti),
+     puesto de Pavón, fecha de la lesión de Mac Allister, debut de
+     Benavídez. Alemán: College Defensor Sporting Club (fila 15).
    **Sub-17 (30/11):** nómina del Mundial Sub-17 en
    `seleccion-sub17-2026.json`. 4 están en los planteles (nota en
    "seleccion"), 4 en salidas (Güich ROS, Mendizabal BAN, Machuca IND, Ortíz
