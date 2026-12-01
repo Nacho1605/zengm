@@ -190,8 +190,15 @@ Estado al 01/12/2026. Última versión: **v2.33.0**
        tocar;
      - economía: tope blando de 115 M, impuesto desde 130 M ×1,5, contrato
        máximo de 12 M, ingresos por hinchada (ranking del usuario).
-   - Pendiente del usuario: confirmar y dar el ranking de hinchadas.
-     Después, v2.34.0.
+   - **Aceptado (01/12):** escala combinada y economía, sin ingresos por
+     hinchada. Valores del usuario: Paredes 81, Di María 79, Arce 71.
+   - Corrección de Claude: el contrato máximo queda en 10 M. Nadie se acerca
+     al tope al renovar; con 12 M subirían todos un 13 % parejo.
+   - Valores jugador por jugador en `escala-abierta-valores-2026-12-01.md`.
+     Los escalones 65, 59 y 53 se parten por el modelo; los fijados por el
+     usuario van arriba.
+   - Pendiente del usuario: los cinco de 71 (¿72 o 71?), los fijados en los
+     escalones partidos y el máximo de 10 M. Después, v2.34.0.
    **Desde el 01/12**, hasta terminar los libres: cada respuesta termina con
    el link de la planilla (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX),
    como el de la escalera. La tanda 2 terminó en la fila 20 (revisión 318).
