@@ -373,6 +373,9 @@ v2.14.1 → v2.14.2).
   `7743c5b9-fa04-43f8-a229-d6db5604a380`). Desde el 01/12, hasta terminar los
   libres: **cada respuesta de Claude termina con el link de la planilla**
   (como el de la escalera), para que el usuario la tenga siempre a mano.
+  Desde el 01/12 (pedido del usuario), cada libre ya aplicado queda **en
+  verde** con "OVR modelo", "OVR oficial" y "Aplicado en" (columnas E, F y
+  G; detalle de las columnas en TRASPASO): llenarlas con cada versión.
   Cuando avise, se lee, se valoran
   como los 44 y se pasan a `libres-2026.json` (desde la v2.32.9, los 11
   primeros de la planilla: `libres.ts` toma de cada entrada "planilla", "altura",

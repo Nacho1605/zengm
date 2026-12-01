@@ -94,6 +94,24 @@ Estado al 01/12/2026. Última versión: **v2.34.0**
    Cuando avise: leerla con el conector Claude Docs (proyecto
    `7743c5b9-fa04-43f8-a229-d6db5604a380`, por la columna `pid`), valorar
    como a los 44 (`libres-44-2026-11-30.md`) y pasar a `libres-2026.json`.
+   **Planilla mejorada (01/12, revisiones 381 a 387, pedido del usuario):**
+   - Columnas (A a AO): A–C y H–I grises (archivo); D "OVR en el archivo"
+     (el de la última versión, escala abierta); **E "OVR modelo", F "OVR
+     oficial", G "Aplicado en"** (encabezado verde: los llena Claude); J
+     Situación; K–X lo de antes, con M "Temporada de su liga" (menú
+     anual/bianual) nueva; **Y–AM nuevas**: Rol este año (menú), Su club en
+     la tabla (menú), Inferiores (College), Club de debut en Primera, Año de
+     debut, Lesión actual, Vuelve (fecha), Llegó a su club (fecha), Club
+     anterior en el año, Temporada pasada (PJ, minutos, goles, asist.,
+     Sofascore; agrupadas), Selección; AN Notas; AO pid.
+   - **Fila verde** (formato condicional): F no está vacía. Al aplicar cada
+     libre en una versión, llenar E (modelo general en la ubicación del
+     club, promedio con y sin valor de mercado, escala abierta; vacía en
+     retirados y "fuera"), F (OVR oficial, o "Retirado" / "Fuera (liga)") y
+     G (versión), y reescribir D con la versión nueva.
+   - "Cómo cargar": instrucciones nuevas (colores, qué cargar, retirados,
+     Notas) y en el Avance "Ya trabajados (en verde)" = COUNTA(F).
+   - Valdez (fila 23) tiene la situación cargada y todavía no se valoró.
    **Sub-17 (30/11):** nómina del Mundial Sub-17 en
    `seleccion-sub17-2026.json`. 4 están en los planteles (nota en
    "seleccion"), 4 en salidas (Güich ROS, Mendizabal BAN, Machuca IND, Ortíz
