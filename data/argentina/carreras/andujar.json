@@ -1391,5 +1391,13 @@
   "2022": 6.91,
   "2023": 6.93
  },
- "sofascoreNota": "Sofascore en Estudiantes, captura del usuario (01/12/2026; en las temporadas viejas no hay). Por temporada (año en que termina), el promedio pesado por minutos de las filas de Sofascore que caen en ella, como las de la carrera: 2017 = 16/17 y 2017; 2018 = 17/18 y 2018; 2019 = 18/19 y 2019; 2020 = 19/20 y 20/21 (la Copa Maradona, que la carrera pone en 2020)."
+ "sofascoreNota": "Sofascore en Estudiantes, captura del usuario (01/12/2026; en las temporadas viejas no hay). Por temporada (año en que termina), el promedio pesado por minutos de las filas de Sofascore que caen en ella, como las de la carrera: 2017 = 16/17 y 2017; 2018 = 17/18 y 2018; 2019 = 18/19 y 2019; 2020 = 19/20 y 20/21 (la Copa Maradona, que la carrera pone en 2020).",
+ "ovrFijado": {
+  "2009": {
+   "ovr": 70,
+   "origen": "usuario",
+   "vecinos": true,
+   "nota": "el usuario, 01/12: mejor año ('66 en 2022/23 está bien')"
+  }
+ }
 }

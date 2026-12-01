@@ -834,7 +834,7 @@
 			"nombre": "Rafael",
 			"apellido": "Pérez",
 			"nacimiento": 1990,
-			"ovr": 63,
+			"ovr": 53,
 			"pos": "FC",
 			"altura": 186,
 			"retirado": 2025,
@@ -915,7 +915,7 @@
 			"nombre": "Sergio",
 			"apellido": "Romero",
 			"nacimiento": 1987,
-			"ovr": 52,
+			"ovr": 53,
 			"pos": "C",
 			"altura": 192,
 			"retirado": 2025,
@@ -1604,7 +1604,13 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "SF"
-			}
+			},
+			"rasgos": [
+				"gambeta+",
+				"erratico",
+				"morfon",
+				"liviano"
+			]
 		},
 		{
 			"nombre": "Germán",
@@ -1656,7 +1662,11 @@
 			"antes": {
 				"ovr": 45,
 				"pos": "PF"
-			}
+			},
+			"rasgos": [
+				"pase",
+				"tactico"
+			]
 		},
 		{
 			"nombre": "Lucas",
@@ -1713,7 +1723,12 @@
 			"antes": {
 				"ovr": 45,
 				"pos": "PG"
-			}
+			},
+			"rasgos": [
+				"habilidoso",
+				"liviano",
+				"sin aire"
+			]
 		},
 		{
 			"nombre": "Rogelio",
@@ -1738,7 +1753,10 @@
 			"antes": {
 				"ovr": 45,
 				"pos": "F"
-			}
+			},
+			"rasgos": [
+				"erratico"
+			]
 		},
 		{
 			"nombre": "Willer",
@@ -1769,7 +1787,10 @@
 			"antes": {
 				"ovr": 45,
 				"pos": "PF"
-			}
+			},
+			"rasgos": [
+				"potente+"
+			]
 		},
 		{
 			"nombre": "Carlos",
@@ -1791,7 +1812,7 @@
 			"nombre": "Gustavo",
 			"apellido": "Bou",
 			"nacimiento": 1990,
-			"ovr": 57,
+			"ovr": 48,
 			"pos": "F",
 			"altura": 177,
 			"retirado": 2025,
@@ -1823,18 +1844,17 @@
 			"nombre": "Luis Miguel",
 			"apellido": "Rodríguez",
 			"nacimiento": 1985,
-			"ovr": 61,
+			"ovr": 50,
 			"pos": "PG",
 			"altura": 167,
-			"retirado": 2025,
-			"retiroAConfirmar": true,
+			"retirado": 2026,
 			"carrera": "rodriguez",
 			"draft": {
 				"club": "CAR",
 				"anio": 2004
 			},
 			"college": "Club Atlético Racing (Córdoba)",
-			"nota": "El Pulga. Retirado (año a confirmar: su última temporada en las capturas es 2025). Carrera (Transfermarkt): 542 partidos, 196 goles, 94 asistencias y 36.262 minutos. Máximo ídolo de Atlético Tucumán y su segundo goleador histórico: los ascensos a Primera de 2009 y 2015 y el subcampeonato de la Copa Argentina 2016-17. Ídolo de Colón: figura de la Copa de la Liga 2021, el primer título del club. También Newell's, Gimnasia, Central Córdoba y Gimnasia de Jujuy. Debutó en Racing de Córdoba (2005, sin partidos). 1 partido con la Selección Argentina (2009). Valor de mercado más alto: 2 M€ (10/06/2021).",
+			"nota": "El Pulga. Retirado el 14/06/2026, en un club de cuarta división de Tucumán. Carrera (Transfermarkt): 542 partidos, 196 goles, 94 asistencias y 36.262 minutos. Máximo ídolo de Atlético Tucumán y su segundo goleador histórico: los ascensos a Primera de 2009 y 2015 y el subcampeonato de la Copa Argentina 2016-17. Ídolo de Colón: figura de la Copa de la Liga 2021, el primer título del club. También Newell's, Gimnasia, Central Córdoba y Gimnasia de Jujuy. Debutó en Racing de Córdoba (2005, sin partidos). 1 partido con la Selección Argentina (2009). Valor de mercado más alto: 2 M€ (10/06/2021).",
 			"antes": {
 				"ovr": 45,
 				"pos": "F"

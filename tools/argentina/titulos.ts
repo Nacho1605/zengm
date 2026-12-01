@@ -151,43 +151,68 @@ for (const x of temporadas) {
 	titulos.set(x.campeon, (titulos.get(x.campeon) ?? 0) + 1);
 }
 
-// Tablas de posiciones de temporadas pasadas
+// Tablas de posiciones de temporadas pasadas. Un archivo por temporada: una
+// tabla ("filas") o, si hubo varios torneos (desde la v2.34.7, 1936),
+// "torneos" con una tabla cada uno; la temporada suma todos. "final": el
+// partido que definió al campeón (1936: la Copa de Oro, entre los campeones)
 const dirTablas = new URL("tablas-historicas/", dir);
 const PUNTOS_VICTORIA = (s: number) => (s >= 1996 ? 3 : 2);
-const tablas: string[] = [];
-for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()) {
+const claves = ["pj", "g", "e", "p", "gf", "gc", "pts"] as const;
+const leerTabla = (f: string) => {
 	const tabla = JSON.parse(readFileSync(new URL(f, dirTablas), "utf8"));
 	const s: number = tabla.temporada;
 	const pv = PUNTOS_VICTORIA(s);
 	if (tabla.puntosPorVictoria !== undefined && tabla.puntosPorVictoria !== pv) {
 		throw new Error(`${f}: ${tabla.puntosPorVictoria} puntos por victoria, la regla dice ${pv}`);
 	}
-	const claves = ["pj", "g", "e", "p", "gf", "gc", "pts"] as const;
-	const suma = { general: [0, 0, 0, 0, 0, 0, 0], local: [0, 0, 0, 0, 0, 0, 0], visitante: [0, 0, 0, 0, 0, 0, 0] };
-	for (const r of tabla.filas) {
+	const torneos: any[] = tabla.torneos ?? [tabla];
+	const sumaClub = new Map<string, any>();
+	for (const tor of torneos) {
+		const nombre = tor.nombre ? `${f} (${tor.nombre})` : f;
+		const suma = { general: [0, 0, 0, 0, 0, 0, 0], local: [0, 0, 0, 0, 0, 0, 0], visitante: [0, 0, 0, 0, 0, 0, 0] };
+		for (const r of tor.filas) {
+			for (const parte of ["general", "local", "visitante"] as const) {
+				const x = r[parte];
+				if (x.g + x.e + x.p !== x.pj || pv * x.g + x.e !== x.pts) {
+					throw new Error(`${nombre} ${r.club} (${parte}): no cierran partidos o puntos`);
+				}
+				claves.forEach((k, i) => (suma[parte][i] += x[k]));
+			}
+			for (const k of claves) {
+				if (r.local[k] + r.visitante[k] !== r.general[k]) {
+					throw new Error(`${nombre} ${r.club}: local + visitante no da el total (${k})`);
+				}
+			}
+			const acc = sumaClub.get(r.abbrev) ?? { abbrev: r.abbrev, general: {}, local: {}, visitante: {} };
+			for (const parte of ["general", "local", "visitante"] as const) {
+				for (const k of claves) {
+					acc[parte][k] = (acc[parte][k] ?? 0) + r[parte][k];
+				}
+			}
+			sumaClub.set(r.abbrev, acc);
+		}
 		for (const parte of ["general", "local", "visitante"] as const) {
-			const x = r[parte];
-			if (x.g + x.e + x.p !== x.pj || pv * x.g + x.e !== x.pts) {
-				throw new Error(`${f} ${r.club} (${parte}): no cierran partidos o puntos`);
-			}
-			claves.forEach((k, i) => (suma[parte][i] += x[k]));
-		}
-		for (const k of claves) {
-			if (r.local[k] + r.visitante[k] !== r.general[k]) {
-				throw new Error(`${f} ${r.club}: local + visitante no da el total (${k})`);
+			if (tor.totales?.[parte] && suma[parte].join() !== tor.totales[parte].join()) {
+				throw new Error(`${nombre}: los totales ${parte} no dan los de la captura`);
 			}
 		}
-	}
-	for (const parte of ["general", "local", "visitante"] as const) {
-		if (tabla.totales?.[parte] && suma[parte].join() !== tabla.totales[parte].join()) {
-			throw new Error(`${f}: los totales ${parte} no dan los de la captura`);
+		if (suma.general[1] !== suma.general[3] || suma.general[4] !== suma.general[5]) {
+			throw new Error(`${nombre}: ganados y perdidos, o goles a favor y en contra, no son iguales`);
+		}
+		if (tor.campeon) {
+			const max = Math.max(...tor.filas.map((r: any) => r.general.pts));
+			if (tor.filas.find((r: any) => r.abbrev === tor.campeon)?.general.pts !== max) {
+				throw new Error(`${nombre}: su campeón (${tor.campeon}) no es el de más puntos`);
+			}
 		}
 	}
-	if (suma.general[1] !== suma.general[3] || suma.general[4] !== suma.general[5]) {
-		throw new Error(`${f}: ganados y perdidos, o goles a favor y en contra, no son iguales`);
-	}
+	return { tabla, s, torneos, filas: [...sumaClub.values()] };
+};
+const tablas: string[] = [];
+for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()) {
+	const { tabla, s, torneos, filas } = leerTabla(f);
 	const n = rondas(s);
-	for (const r of tabla.filas) {
+	for (const r of filas) {
 		const t = equipo(r.abbrev);
 		t.seasons ??= [];
 		let row = t.seasons.find((x: any) => x.season === s);
@@ -211,17 +236,21 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 			lostAway: V.p,
 		});
 	}
-	// El campeón de la lista tiene que estar entre los de más puntos
-	const max = Math.max(...tabla.filas.map((r: any) => r.general.pts));
+	// El campeón de la lista: el de más puntos o, si hubo una final, el que la
+	// ganó
+	const max = Math.max(...filas.map((r: any) => r.general.pts));
 	const campeon = campeones.get(s)?.campeon;
-	const filaCampeon = tabla.filas.find((r: any) => r.abbrev === campeon);
-	if (campeon && filaCampeon?.general.pts !== max) {
+	if (campeon && tabla.final) {
+		if (tabla.final.ganador !== campeon) {
+			throw new Error(`${f}: el campeón de la lista (${campeon}) no ganó la final`);
+		}
+	} else if (campeon && filas.find((r: any) => r.abbrev === campeon)?.general.pts !== max) {
 		throw new Error(`${f}: el campeón de la lista (${campeon}) no es el de más puntos`);
 	}
 	if (campeon && !t2(campeon, s, n)) {
 		throw new Error(`${f}: ${campeon} no quedó campeón`);
 	}
-	tablas.push(`${s} (${tabla.filas.length} clubes)`);
+	tablas.push(`${s} (${filas.length} clubes${torneos.length > 1 ? `, ${torneos.length} torneos` : ""}${tabla.final ? " y final" : ""})`);
 }
 
 // Una entrada de premios (sin premios) por temporada con campeón o con
@@ -230,11 +259,11 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 // ninguno (-7, "no existe", como hace el juego)
 const mejorDe = new Map<number, number>();
 for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json"))) {
-	const tabla = JSON.parse(readFileSync(new URL(f, dirTablas), "utf8"));
-	const max = Math.max(...tabla.filas.map((r: any) => r.general.pts));
-	const arriba = tabla.filas.filter((r: any) => r.general.pts === max).map((r: any) => r.abbrev);
-	const c = campeones.get(tabla.temporada)?.campeon;
-	mejorDe.set(tabla.temporada, equipo(arriba.includes(c) ? c : arriba[0]).tid);
+	const { s, filas } = leerTabla(f);
+	const max = Math.max(...filas.map((r: any) => r.general.pts));
+	const arriba = filas.filter((r: any) => r.general.pts === max).map((r: any) => r.abbrev);
+	const c = campeones.get(s)?.campeon;
+	mejorDe.set(s, equipo(arriba.includes(c) ? c : arriba[0]).tid);
 }
 const conPagina = [...new Set([...campeones.keys(), ...mejorDe.keys()])].sort((a, b) => a - b);
 const yaHay = new Set((league.awards ?? []).map((a: any) => a.season));

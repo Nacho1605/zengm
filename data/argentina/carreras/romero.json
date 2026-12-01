@@ -388,5 +388,13 @@
   "2024": 6.97,
   "2025": 6.55
  },
- "sofascoreNota": "Sofascore por temporada, captura del usuario (01/12/2026)."
+ "sofascoreNota": "Sofascore por temporada, captura del usuario (01/12/2026).",
+ "ovrFijado": {
+  "2023": {
+   "ovr": 72,
+   "origen": "usuario",
+   "vecinos": true,
+   "nota": "el usuario, 01/12: mejor año (arquero: pasa el tope de 70 porque lo aclaró él)"
+  }
+ }
 }

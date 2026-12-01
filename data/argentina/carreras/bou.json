@@ -253,5 +253,14 @@
    "asistencias": 0,
    "sinTitularidades": true
   }
- ]
+ ],
+ "ovrFijado": {
+  "2025": {
+   "ovr": 48,
+   "origen": "Claude",
+   "sinDatos": true,
+   "club": "Defensores de Barrio Nebel (amateur)",
+   "nota": "se retiró el 29/12/2025 en un club amateur (el usuario: tenerlo en cuenta para el OVR del retiro); sin números"
+  }
+ }
 }

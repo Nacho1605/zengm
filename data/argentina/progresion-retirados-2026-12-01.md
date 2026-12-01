@@ -5,7 +5,7 @@ retirados, la progresión de OVR [...] ¿Qué dice el modelo para cada una de
 ellas? (Ej: el Rodríguez de Colón en 2021 (MVP) debería tener más valoración
 que el Rodríguez de Newell's)".
 
-**Aplicada en la v2.34.6**, con lo que respondió el usuario:
+**Aplicada en la v2.34.6 y ajustada en la v2.34.7**, con lo que respondió el usuario:
 - "Cárgala con tope de 70 a los arqueros salvo que se aclare."
 - "El OVR del retirado es el de su última temporada en general, no solo de
   Argentina."
@@ -43,27 +43,86 @@ temporada entera (por ejemplo, Andujar 2012, Estudiantes y Catania). La última
 temporada cuenta aunque haya sido afuera (Aued 2024, en Chile y Uruguay: sus
 clubes, como Riestra).
 
-## Antes y ahora
+## Ajustes del usuario (v2.34.7)
 
-| Jugador | OVR de antes | Pico (1.ª vuelta) | **Pico (ahora)** | **OVR del retirado** |
-|---|---|---|---|---|
-| Luis Miguel Rodríguez | 48 | 70 (2021) | **68** (2021) | **61** (2025) |
-| Mauro Boselli | 51 | 74 (2010) | **70** (2010) | **64** (2023) |
-| Mariano Andujar | 53 | 74 (2022) | **66** (2022) | **66** (2023) |
-| Sergio Romero | 53 | 73 (2023) | **67** (2023) | **52** (2025) |
-| Gustavo Bou | 48 | 68 (2015) | **66** (2015) | **57** (2024) |
-| Cristian Lema | 52 | 68 (2015) | **64** (2021) | **63** (2024) |
-| Rafael Pérez | 53 | 68 (2021) | **64** (2021) | **63** (2023) |
-| Luciano Aued | 48 | 62 (2014) | **61** (2014) | **53** (2024) |
-| Carlos Sánchez | 48 | 63 (2023) | **61** (2023) | **57** (2024) |
+- **Mejor año:**
+  - Boselli 72 (2010);
+  - Romero 72 (2023; arquero, pasa el tope porque lo aclaró él);
+  - Andujar 70 (2009; "66 en 2022/23 está bien");
+  - Rodríguez 70 (2021), "menos OVR en 2025".
+- **A las temporadas de al lado** se les sumó la mitad de la diferencia, para
+  que no quede un pico aislado. Por ejemplo, Andujar 2008 y 2012, Romero
+  2024.
+- **Últimas temporadas:**
+  - Bou se retiró en un club amateur (2025, sin números): 48;
+  - Pérez jugó 6 partidos en Unión Magdalena en 2025: a mitad de camino entre
+    su 2023 y lo que dice el modelo con 6 partidos;
+  - Rodríguez se retiró el 14/06/2026 en un club de cuarta división de
+    Tucumán: retiro 2026, con 50 en 2026 y 57 en 2025.
+  - Esos tres valores (48, 57, 50) son míos, a confirmar.
 
-**Tu ejemplo:**
-- El Pulga de 2021 (Colón y Gimnasia, 17 goles y 9 asistencias) da **68**.
-- El de Newell's (2011, con Atlético Tucumán) da **57**.
+## Cómo quedaron
+
+| Jugador | Mejor año | **OVR del retirado** |
+|---|---|---|
+| Mauro Boselli | **72** (2010) | **64** (2023) |
+| Sergio Romero | **72** (2023) | **53** (2025) |
+| Mariano Andujar | **70** (2009) | **66** (2023) |
+| Luis Miguel Rodríguez | **70** (2021) | **50** (2026) |
+| Gustavo Bou | **66** (2015) | **48** (2025) |
+| Cristian Lema | **64** (2021) | **63** (2024) |
+| Rafael Pérez | **64** (2021) | **53** (2025) |
+| Luciano Aued | **61** (2014) | **53** (2024) |
+| Carlos Sánchez | **61** (2023) | **57** (2024) |
 
 ## Temporada por temporada
 
-### Luis Miguel Rodríguez (PG; retiro 2025; OVR del retirado 61)
+### Mauro Boselli (F; retiro 2023; OVR del retirado 64)
+
+| Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
+|---|---|---|---|---|---|---|---|---|---|
+| 2003 | BOC 1 | 1.ª | 18 | 1 | 57 | 0+0 | – | 28 | **28** |
+| 2004 | BOC 1 | 1.ª | 19 | 1 | 16 | 0+0 | – | 27 | **28** |
+| 2005 | BOC 10 | 1.ª | 20 | 10 | 460 | 2+1 | – | 44 | **44** |
+| 2006 | BOC 1 | 1.ª | 21 | 1 | 45 | 0+0 | – | 32 | **44** |
+| 2007 | BOC 21 | 1.ª | 22 | 21 | 834 | 5+1 | – | 52 | **52** |
+| 2008 | EST 10 + BOC 25 | 1.ª | 23 | 35 | 1.910 | 8+5 | – | 60 | **60** |
+| 2009 | EST 40 | 1.ª | 24 | 40 | 3.270 | 18+1 | – | 66 | **67** |
+| 2010 | EST 42 | 1.ª | 25 | 42 | 3.594 | 27+7 | – | 70 | **72** (tuyo) |
+| 2011 | EST 2 | 1.ª | 26 | 2 | 180 | 0+0 | – | 38 | **67** |
+| 2012 | EST 30 | 1.ª | 27 | 30 | 2.629 | 11+0 | – | 63 | **63** |
+| 2022 | EST 44 | 1.ª | 37 | 44 | 2.922 | 18+3 | – | 67 | **67** |
+| 2023 | EST 43 | 1.ª | 38 | 43 | 2.568 | 15+2 | – | 64 | **64** |
+
+### Sergio Romero (C; retiro 2025; OVR del retirado 53)
+
+| Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
+|---|---|---|---|---|---|---|---|---|---|
+| 2007 | RAC 4 | 1.ª | 20 | 4 | 360 | – | – | 32 | **32** |
+| 2023 | BOC 49 | 1.ª | 36 | 49 | 4.440 | – | 7,23 | 67 | **72** (tuyo) |
+| 2024 | BOC 39 | 1.ª | 37 | 39 | 3.475 | – | 6,97 | 66 | **68** |
+| 2025 | ARG 4 | 1.ª | 38 | 4 | 360 | – | 6,55 | 38 | **53** |
+
+### Mariano Andujar (C; retiro 2023; OVR del retirado 66)
+
+| Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
+|---|---|---|---|---|---|---|---|---|---|
+| 2003 | HUR 7 | 1.ª | 20 | 7 | 612 | – | – | 35 | **35** |
+| 2005 | HUR 2 | 1.ª | 22 | 2 | 180 | – | – | 30 | **35** |
+| 2007 | EST 37 | 1.ª | 24 | 37 | 3.330 | – | – | 60 | **60** |
+| 2008 | EST 54 | 1.ª | 25 | 54 | 4.920 | – | – | 60 | **65** |
+| 2009 | EST 50 | 1.ª | 26 | 50 | 4.455 | – | – | 60 | **70** (tuyo) |
+| 2012 | EST 18 + Catania 17 | 1.ª | 29 | 35 | 3.150 | – | – | 62 | **66** |
+| 2016 | EST 15 | 1.ª | 33 | 15 | 1.350 | – | – | 48 | **65** |
+| 2017 | EST 35 | 1.ª | 34 | 35 | 3.150 | – | 6,92 | 65 | **65** |
+| 2018 | EST 37 | 1.ª | 35 | 37 | 3.330 | – | 6,81 | 65 | **65** |
+| 2019 | EST 32 | 1.ª | 36 | 32 | 2.880 | – | 6,89 | 64 | **64** |
+| 2020 | EST 36 | 1.ª | 37 | 36 | 3.240 | – | 6,84 | 65 | **65** |
+| 2021 | EST 38 | 1.ª | 38 | 38 | 3.420 | – | 6,86 | 65 | **65** |
+| 2022 | EST 52 | 1.ª | 39 | 52 | 4.680 | – | 6,91 | 66 | **66** |
+| 2023 | EST 54 | 1.ª | 40 | 54 | 4.852 | – | 6,93 | 66 | **66** |
+
+### Luis Miguel Rodríguez (PG; retiro 2026; OVR del retirado 50)
 
 | Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
 |---|---|---|---|---|---|---|---|---|---|
@@ -80,58 +139,14 @@ clubes, como Riestra).
 | 2018 | ATU 34 | 1.ª | 33 | 34 | 1.832* | 15+5 | – | 66 | **66** |
 | 2019 | ATU 18 + COL 14 | 1.ª | 34 | 32 | 1.724* | 13+10 | – | 67 | **67** |
 | 2020 | COL 37 | 1.ª | 35 | 37 | 1.993* | 12+6 | – | 65 | **65** |
-| 2021 | COL 14 + GIM 22 | 1.ª | 36 | 36 | 1.940* | 17+9 | – | 68 | **68** |
-| 2022 | COL 35 | 1.ª | 37 | 35 | 1.886* | 13+6 | – | 64 | **64** |
+| 2021 | COL 14 + GIM 22 | 1.ª | 36 | 36 | 1.940* | 17+9 | – | 68 | **70** (tuyo) |
+| 2022 | COL 35 | 1.ª | 37 | 35 | 1.886* | 13+6 | – | 64 | **65** |
 | 2023 | CCO 20 | 1.ª | 38 | 20 | 1.078* | 3+1 | – | 52 | **52** |
-| 2024 | GJU 16 | 2.ª | 39 | 16 | 862* | 5+3 | – | 47 | **56** |
-| 2025 | ATU 33 + COL 8 | 1.ª | 40 | 41 | 2.209* | 6+7 | – | 61 | **61** |
+| 2024 | GJU 16 | 2.ª | 39 | 16 | 862* | 5+3 | – | 47 | **54** |
+| 2025 | ATU 33 + COL 8 | 1.ª | 40 | 41 | 2.209* | 6+7 | – | 61 | **57** (Claude) |
+| 2026 | club de cuarta división de Tucumán | sin datos | 41 | – | – | – | – | – | **50** (Claude) |
 
-### Mauro Boselli (F; retiro 2023; OVR del retirado 64)
-
-| Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
-|---|---|---|---|---|---|---|---|---|---|
-| 2003 | BOC 1 | 1.ª | 18 | 1 | 57 | 0+0 | – | 28 | **28** |
-| 2004 | BOC 1 | 1.ª | 19 | 1 | 16 | 0+0 | – | 27 | **28** |
-| 2005 | BOC 10 | 1.ª | 20 | 10 | 460 | 2+1 | – | 44 | **44** |
-| 2006 | BOC 1 | 1.ª | 21 | 1 | 45 | 0+0 | – | 32 | **44** |
-| 2007 | BOC 21 | 1.ª | 22 | 21 | 834 | 5+1 | – | 52 | **52** |
-| 2008 | EST 10 + BOC 25 | 1.ª | 23 | 35 | 1.910 | 8+5 | – | 60 | **60** |
-| 2009 | EST 40 | 1.ª | 24 | 40 | 3.270 | 18+1 | – | 66 | **66** |
-| 2010 | EST 42 | 1.ª | 25 | 42 | 3.594 | 27+7 | – | 70 | **70** |
-| 2011 | EST 2 | 1.ª | 26 | 2 | 180 | 0+0 | – | 38 | **66** |
-| 2012 | EST 30 | 1.ª | 27 | 30 | 2.629 | 11+0 | – | 63 | **63** |
-| 2022 | EST 44 | 1.ª | 37 | 44 | 2.922 | 18+3 | – | 67 | **67** |
-| 2023 | EST 43 | 1.ª | 38 | 43 | 2.568 | 15+2 | – | 64 | **64** |
-
-### Mariano Andujar (C; retiro 2023; OVR del retirado 66)
-
-| Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
-|---|---|---|---|---|---|---|---|---|---|
-| 2003 | HUR 7 | 1.ª | 20 | 7 | 612 | – | – | 35 | **35** |
-| 2005 | HUR 2 | 1.ª | 22 | 2 | 180 | – | – | 30 | **35** |
-| 2007 | EST 37 | 1.ª | 24 | 37 | 3.330 | – | – | 60 | **60** |
-| 2008 | EST 54 | 1.ª | 25 | 54 | 4.920 | – | – | 60 | **60** |
-| 2009 | EST 50 | 1.ª | 26 | 50 | 4.455 | – | – | 60 | **60** |
-| 2012 | EST 18 + Catania 17 | 1.ª | 29 | 35 | 3.150 | – | – | 62 | **62** |
-| 2016 | EST 15 | 1.ª | 33 | 15 | 1.350 | – | – | 48 | **64** |
-| 2017 | EST 35 | 1.ª | 34 | 35 | 3.150 | – | 6,92 | 65 | **65** |
-| 2018 | EST 37 | 1.ª | 35 | 37 | 3.330 | – | 6,81 | 65 | **65** |
-| 2019 | EST 32 | 1.ª | 36 | 32 | 2.880 | – | 6,89 | 64 | **64** |
-| 2020 | EST 36 | 1.ª | 37 | 36 | 3.240 | – | 6,84 | 65 | **65** |
-| 2021 | EST 38 | 1.ª | 38 | 38 | 3.420 | – | 6,86 | 65 | **65** |
-| 2022 | EST 52 | 1.ª | 39 | 52 | 4.680 | – | 6,91 | 66 | **66** |
-| 2023 | EST 54 | 1.ª | 40 | 54 | 4.852 | – | 6,93 | 66 | **66** |
-
-### Sergio Romero (C; retiro 2025; OVR del retirado 52)
-
-| Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
-|---|---|---|---|---|---|---|---|---|---|
-| 2007 | RAC 4 | 1.ª | 20 | 4 | 360 | – | – | 32 | **32** |
-| 2023 | BOC 49 | 1.ª | 36 | 49 | 4.440 | – | 7,23 | 67 | **67** |
-| 2024 | BOC 39 | 1.ª | 37 | 39 | 3.475 | – | 6,97 | 66 | **66** |
-| 2025 | ARG 4 | 1.ª | 38 | 4 | 360 | – | 6,55 | 38 | **52** |
-
-### Gustavo Bou (F; retiro 2025; OVR del retirado 57)
+### Gustavo Bou (F; retiro 2025; OVR del retirado 48)
 
 | Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
 |---|---|---|---|---|---|---|---|---|---|
@@ -146,6 +161,7 @@ clubes, como Riestra).
 | 2017 | RAC 26 | 1.ª | 27 | 26 | 1.350* | 10+6 | – | 63 | **63** |
 | 2018 | RAC 10 | 1.ª | 28 | 10 | 519* | 1+4 | – | 53 | **58** |
 | 2024 | TAL 12 | 1.ª (subcampeón) | 34 | 12 | 623* | 2+1 | – | 51 | **57** |
+| 2025 | Defensores de Barrio Nebel (amateur) | sin datos | 35 | – | – | – | – | – | **48** (Claude) |
 
 ### Cristian Lema (FC; retiro 2025; OVR del retirado 63)
 
@@ -166,7 +182,7 @@ clubes, como Riestra).
 | 2023 | LAN 39 | 1.ª | 33 | 39 | 3.326 | 2+1 | – | 63 | **63** |
 | 2024 | BOC 34 | 1.ª | 34 | 34 | 2.974 | 1+2 | – | 63 | **63** |
 
-### Rafael Pérez (FC; retiro 2025; OVR del retirado 63)
+### Rafael Pérez (FC; retiro 2025; OVR del retirado 53)
 
 | Temporada | Club (partidos) | División | Edad | PJ | Min. | G+A | Sofascore | Modelo | **OVR** |
 |---|---|---|---|---|---|---|---|---|---|
@@ -174,6 +190,7 @@ clubes, como Riestra).
 | 2021 | TAL 42 | 1.ª | 31 | 42 | 3.596 | 2+0 | – | 64 | **64** |
 | 2022 | TAL 47 | 1.ª | 32 | 47 | 3.858 | 0+0 | – | 63 | **63** |
 | 2023 | SLO 52 | 1.ª | 33 | 52 | 4.603 | 2+0 | – | 63 | **63** |
+| 2025 | Unión Magdalena 6 | afuera | 35 | 6 | 464* | 0+0 | – | 42 | **53** |
 
 ### Luciano Aued (SG; retiro 2024; OVR del retirado 53)
 
@@ -202,13 +219,7 @@ clubes, como Riestra).
 
 ## Lo que queda por mirar
 
-- **Romero en Boca 2023 queda en 67.**
-  - Con Sofascore 7,23, Boca va como "mitad de tabla" porque ese año no fue
-    campeón, pero llegó a la final de la Libertadores.
-  - Con las tablas de cada año se podría usar la ubicación real del club.
-- **Pérez:** no tengo sus temporadas 2024 y 2025 (se retiró el 01/01/2026).
-  Su OVR es el de 2023.
-- **Lema:** en 2025 estuvo en Boca sin jugar. Su OVR es el de 2024.
-- **Bou:** su última temporada (2025) fue en un club amateur, sin datos. Su
-  OVR es el de Talleres 2024.
-- **Pulga Rodríguez:** el año del retiro sigue a confirmar (2025).
+- **Lema:** en 2025 estuvo en Boca sin jugar; su OVR es el de 2024.
+- **El club de cada año** sigue siendo una aproximación: campeón, subcampeón
+  o mitad de tabla. Con las tablas de cada año se podría usar su ubicación
+  real.

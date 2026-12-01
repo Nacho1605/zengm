@@ -25,6 +25,8 @@
 #   titular, 90' cada uno): las temporadas de 50 partidos con copas de antes
 #   no tienen par en 2026.
 # - Arqueros: tope de 70 (el usuario, 01/12, "salvo que se aclare").
+# - "ovrFijado" en la carrera (desde la v2.34.7): valores fijados por el usuario
+#   (su mejor año, con "vecinos") o temporadas sin números ("sinDatos").
 # - La propuesta: el modelo en las temporadas con 20 partidos o más; las de
 #   menos, interpoladas entre la anterior y la siguiente con 20 o más; si es la
 #   última, a mitad de camino entre la anterior y el modelo; antes de la
@@ -189,9 +191,32 @@ for ruta in sorted(glob.glob(str(DATOS / "carreras/*.json"))):
         d = dict(g=g, edad=s - nac, pj=tit + min(en, max(PJ_COMPLETA - tit, 0)), min=mi_t, entro=min(en, max(PJ_COMPLETA - tit, 0)), goles=x["goles"] * factor, asist=x["asist"] * factor, sofa=sofas.get(s), medio=False, ppg=ppg, copa=copa, capitan=False)
         v = modelo(d) - CASTIGO.get(div, 0)
         filas.append(dict(temporada=s, clubes=" + ".join(f"{k} {n}" for k, n in (x["clubes"] + x["afuera"]).items()), division=div, ubicacion=ubic, edad=s - nac, pj=x["pj"], min=mi, minEstimados=not (x["minOk"] and x["min"] > 0), entro=en, goles=x["goles"], asist=x["asist"], sofa=sofas.get(s), modelo=round(v, 1)))
+    # Valores fijados (desde la v2.34.7): "ovrFijado" en la carrera, {temporada:
+    # {ovr, origen, vecinos, sinDatos, nota}}. Los del usuario (su mejor año)
+    # mandan aunque pasen el tope de los arqueros; con "vecinos", las
+    # temporadas de al lado (de 20 partidos o más) suben o bajan la mitad,
+    # para que no quede un pico aislado. "sinDatos": una temporada sin
+    # números (el retiro en un club amateur o del ascenso) con ese OVR
+    fijados = {int(k): v for k, v in c.get("ovrFijado", {}).items()}
+    for s, v in sorted(fijados.items()):
+        if v.get("sinDatos"):
+            filas.append(dict(temporada=s, clubes=v.get("club", "sin datos"), division="sin datos", ubicacion="", edad=s - nac, pj=0, min=0, minEstimados=False, entro=0, goles=0, asist=0, sofa=None, modelo=None))
+    filas.sort(key=lambda f: f["temporada"])
     rep = [f["pj"] >= 20 for f in filas]
     prim = next((i for i, r in enumerate(rep) if r), None)
-    prop = [f["modelo"] if r else None for f, r in zip(filas, rep)]
+    tope = (lambda x: min(x, TOPE_ARQUERO)) if g == "ARQ" else (lambda x: x)
+    prop = [tope(f["modelo"]) if r else None for f, r in zip(filas, rep)]
+    for i, f in enumerate(filas):
+        v = fijados.get(f["temporada"])
+        if not v:
+            continue
+        if v.get("vecinos") and prop[i] is not None:
+            delta = v["ovr"] - prop[i]
+            for j in (i - 1, i + 1):
+                if 0 <= j < len(filas) and rep[j] and filas[j]["temporada"] not in fijados:
+                    prop[j] = tope(prop[j] + delta / 2)
+        prop[i] = v["ovr"]
+        rep[i] = True
     mx = 0
     for i in range(0, prim if prim is not None else len(filas)):
         mx = max(mx, filas[i]["modelo"])
@@ -200,14 +225,21 @@ for ruta in sorted(glob.glob(str(DATOS / "carreras/*.json"))):
         if prop[i] is not None:
             continue
         a = max(j for j in range(i) if rep[j])
-        b = next((j for j in range(i + 1, len(filas)) if rep[j]), None)
+        if f["modelo"] is None:
+            raise SystemExit(f"{nombre} {f['temporada']}: temporada sin datos y sin OVR fijado")
+        # Una temporada sin datos (el retiro en un club amateur) no sirve para
+        # interpolar las anteriores: la anterior queda como la última
+        b = next((j for j in range(i + 1, len(filas)) if rep[j] and filas[j]["modelo"] is not None), None)
         if b is None:
             prop[i] = (prop[a] + f["modelo"]) / 2
         else:
             sa, sb = filas[a]["temporada"], filas[b]["temporada"]
             prop[i] = prop[a] + (prop[b] - prop[a]) * (f["temporada"] - sa) / (sb - sa)
     for f, p in zip(filas, prop):
-        f["propuesta"] = min(round(p), TOPE_ARQUERO) if g == "ARQ" else round(p)
+        v = fijados.get(f["temporada"])
+        f["propuesta"] = v["ovr"] if v else (min(round(p), TOPE_ARQUERO) if g == "ARQ" else round(p))
+        if v:
+            f["fijado"] = v.get("origen", "usuario")
     salida[nombre] = {"jugador": c["jugador"], "pid": c["pid"], "pos": POS[nombre], "retirado": e["retirado"], "filas": filas, "ovrFinal": filas[-1]["propuesta"]}
 
 json.dump(
@@ -221,4 +253,4 @@ for n, v in salida.items():
     print(f"{v['jugador']:24} pico {pico['propuesta']} ({pico['temporada']}), final {v['ovrFinal']} ({v['filas'][-1]['temporada']})")
     if DETALLE:
         for f in v["filas"]:
-            print(f"    {f['temporada']} {f['clubes']:28} {f['division']:6} {f['ubicacion']:10} {f['edad']}a {f['pj']:3}PJ {f['min']:5}'{'*' if f['minEstimados'] else ' '} {f['goles']}+{f['asist']} sofa {f['sofa']} → {f['modelo']} → {f['propuesta']}")
+            print(f"    {f['temporada']} {f['clubes']:28} {f['division']:6} {f['ubicacion']:10} {f['edad']}a {f['pj']:3}PJ {f['min']:5}'{'*' if f['minEstimados'] else ' '} {f['goles']}+{f['asist']} sofa {f['sofa']} → {f['modelo']} → {f['propuesta']}{' (fijado: ' + f['fijado'] + ')' if f.get('fijado') else ''}")

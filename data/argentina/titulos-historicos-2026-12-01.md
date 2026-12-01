@@ -46,6 +46,24 @@ esto asegurado al 100%"), copiada en `campeones.json`:
   las estadísticas de equipo de cada temporada. Quedan en las tablas para
   más adelante.
 
+**v2.34.7 (01/12): 1936, la primera temporada con varios torneos.**
+- **Tres torneos:** la Copa de Honor (campeón San Lorenzo, 28 puntos), la Copa
+  Campeonato (River, 28) y la Copa de Oro, el partido entre los dos
+  campeones: River 4-2 San Lorenzo, el 20/12/1936.
+- **En el juego, un campeón por temporada:**
+  - la temporada suma los dos torneos: 34 partidos por club, con local y
+    visitante;
+  - campeón: River, ganador de la final entre campeones;
+  - subcampeón: San Lorenzo, que en la suma tiene más puntos (52 contra 49) y
+    queda como "mejor récord";
+  - es lo que el juego muestra cuando el que ganó la final no es el de más
+    puntos.
+- **Controles:** las dos tablas cierran contra sus totales, y cada campeón de
+  torneo es el de más puntos del suyo.
+- **La nota** de la temporada nombra los tres torneos (`tablas-historicas/1936.json`).
+- **Otra forma posible:** campeón por puntos en la suma (San Lorenzo), sin
+  contar la final.
+
 Abajo, la explicación tal como se dio.
 
 ## Cómo lo cuenta el juego (código de la página oficial)

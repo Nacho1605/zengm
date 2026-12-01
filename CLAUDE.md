@@ -99,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (152 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (153 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -329,13 +329,16 @@ v2.14.1 → v2.14.2).
   subcampeón con 3; sin partidos ni puntos) y el anillo ("Won Championship")
   a los que jugaron el torneo de liga con el campeón según su carrera
   cargada (las copas no cuentan). Un campeón por temporada (el juego no
-  admite dos): los años con dos o más torneos (1936, 1967-1985, 1992-2012,
-  2013/14 y 2025) quedan pendientes del recuento de puntos del usuario. La
+  admite dos): los años con dos o más torneos (1967-1985, 1992-2012 y 2025)
+  quedan pendientes del recuento de puntos del usuario (2013/14: Racing, con
+  2014). La
   auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en
   `data/argentina/tablas-historicas/AÑO.json` (general, local y visitante,
-  controladas contra los totales de la captura; la de 1932, primera); antes
+  controladas contra los totales de la captura; la de 1932, primera; desde la
+  v2.34.7, varios torneos en un año con "torneos", que se suman, y "final":
+  1936, campeón River por la final entre campeones); antes
   de 2026, zona única "Primera División" y 2 puntos por victoria hasta 1995
   (configuración con historia, sin tocar 2026).
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
@@ -456,7 +459,10 @@ v2.14.1 → v2.14.2).
   - arqueros con tope de 70 "salvo que se aclare";
   - contra el inflado: carga topeada en 34 partidos de titular y solo el
     Sofascore que se conoce ("sofascore" en la carrera).
-  Hay que volver a correrlo cuando se agregan carreras o campeones. Ver
+  Hay que volver a correrlo cuando se agregan carreras o campeones. Desde la
+  v2.34.7, "ovrFijado" en la carrera: el mejor año que da el usuario (manda
+  aunque pase el tope de arqueros; a las temporadas de al lado, la mitad) y
+  temporadas sin números (retiro en un club amateur o del ascenso). Ver
   `progresion-retirados-2026-12-01.md`. El club se deduce por la temporada y la
   competición (la vista ampliada no muestra los escudos). Se controlan
   contra la fila "Total" y los totales por club.

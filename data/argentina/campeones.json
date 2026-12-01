@@ -1,5 +1,5 @@
 {
-	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'.",
+	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'. 1936 (01/12, prueba para las temporadas con varios torneos): campeón River, ganador del partido entre los campeones de la Copa de Honor (San Lorenzo) y la Copa Campeonato (River); subcampeón San Lorenzo. Tablas en tablas-historicas/1936.json.",
 	"temporadas": [
 		{
 			"temporada": 1931,
@@ -35,6 +35,14 @@
 			"subcampeon": [
 				"IND"
 			]
+		},
+		{
+			"temporada": 1936,
+			"campeon": "RIV",
+			"subcampeon": [
+				"SLO"
+			],
+			"torneo": "Copa de Honor (San Lorenzo), Copa Campeonato (River) y Copa de Oro (River 4-2 San Lorenzo)"
 		},
 		{
 			"temporada": 1937,
@@ -387,7 +395,6 @@
 		}
 	],
 	"pendientes": [
-		"1936: tres torneos en un año",
 		"1967 a 1985: torneos Nacional y Metropolitano",
 		"1991/92 a 2011/12 (temporadas 1992 a 2012): Apertura y Clausura",
 		"2025: Apertura y Clausura"

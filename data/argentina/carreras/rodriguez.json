@@ -423,5 +423,25 @@
    "asistencias": 0,
    "sinTitularidades": true
   }
- ]
+ ],
+ "ovrFijado": {
+  "2021": {
+   "ovr": 70,
+   "origen": "usuario",
+   "vecinos": true,
+   "nota": "el usuario, 01/12: mejor año"
+  },
+  "2025": {
+   "ovr": 57,
+   "origen": "Claude",
+   "nota": "el usuario: 'menos OVR en 2025' (el modelo daba 61; a los 40, entre Atlético Tucumán y Colón en la segunda)"
+  },
+  "2026": {
+   "ovr": 50,
+   "origen": "Claude",
+   "sinDatos": true,
+   "club": "club de cuarta división de Tucumán",
+   "nota": "se retiró el 14/06/2026 en un club de cuarta división de Tucumán (el usuario); sin números"
+  }
+ }
 }

@@ -69,7 +69,7 @@
 					"asist": 0,
 					"sofa": null,
 					"modelo": 60.0,
-					"propuesta": 60
+					"propuesta": 65
 				},
 				{
 					"temporada": 2009,
@@ -85,7 +85,8 @@
 					"asist": 0,
 					"sofa": null,
 					"modelo": 60.5,
-					"propuesta": 60
+					"propuesta": 70,
+					"fijado": "usuario"
 				},
 				{
 					"temporada": 2012,
@@ -101,7 +102,7 @@
 					"asist": 0,
 					"sofa": null,
 					"modelo": 61.7,
-					"propuesta": 62
+					"propuesta": 66
 				},
 				{
 					"temporada": 2016,
@@ -117,7 +118,7 @@
 					"asist": 0,
 					"sofa": null,
 					"modelo": 48.1,
-					"propuesta": 64
+					"propuesta": 65
 				},
 				{
 					"temporada": 2017,
@@ -567,7 +568,7 @@
 					"asist": 1,
 					"sofa": null,
 					"modelo": 66.0,
-					"propuesta": 66
+					"propuesta": 67
 				},
 				{
 					"temporada": 2010,
@@ -583,7 +584,8 @@
 					"asist": 7,
 					"sofa": null,
 					"modelo": 70.0,
-					"propuesta": 70
+					"propuesta": 72,
+					"fijado": "usuario"
 				},
 				{
 					"temporada": 2011,
@@ -599,7 +601,7 @@
 					"asist": 0,
 					"sofa": null,
 					"modelo": 37.6,
-					"propuesta": 66
+					"propuesta": 67
 				},
 				{
 					"temporada": 2012,
@@ -833,9 +835,26 @@
 					"sofa": null,
 					"modelo": 50.8,
 					"propuesta": 57
+				},
+				{
+					"temporada": 2025,
+					"clubes": "Defensores de Barrio Nebel (amateur)",
+					"division": "sin datos",
+					"ubicacion": "",
+					"edad": 35,
+					"pj": 0,
+					"min": 0,
+					"minEstimados": false,
+					"entro": 0,
+					"goles": 0,
+					"asist": 0,
+					"sofa": null,
+					"modelo": null,
+					"propuesta": 48,
+					"fijado": "Claude"
 				}
 			],
-			"ovrFinal": 57
+			"ovrFinal": 48
 		},
 		"lema": {
 			"jugador": "Cristian Lema",
@@ -1139,15 +1158,31 @@
 					"sofa": null,
 					"modelo": 63.3,
 					"propuesta": 63
+				},
+				{
+					"temporada": 2025,
+					"clubes": "Unión Magdalena 6",
+					"division": "afuera",
+					"ubicacion": "Banfield",
+					"edad": 35,
+					"pj": 6,
+					"min": 464,
+					"minEstimados": true,
+					"entro": 1,
+					"goles": 0,
+					"asist": 0,
+					"sofa": null,
+					"modelo": 42.5,
+					"propuesta": 53
 				}
 			],
-			"ovrFinal": 63
+			"ovrFinal": 53
 		},
 		"rodriguez": {
 			"jugador": "Luis Miguel Rodríguez",
 			"pid": 148,
 			"pos": "PG",
-			"retirado": 2025,
+			"retirado": 2026,
 			"filas": [
 				{
 					"temporada": 2008,
@@ -1371,7 +1406,8 @@
 					"asist": 9,
 					"sofa": null,
 					"modelo": 68.4,
-					"propuesta": 68
+					"propuesta": 70,
+					"fijado": "usuario"
 				},
 				{
 					"temporada": 2022,
@@ -1387,7 +1423,7 @@
 					"asist": 6,
 					"sofa": null,
 					"modelo": 64.4,
-					"propuesta": 64
+					"propuesta": 65
 				},
 				{
 					"temporada": 2023,
@@ -1419,7 +1455,7 @@
 					"asist": 3,
 					"sofa": null,
 					"modelo": 47.3,
-					"propuesta": 56
+					"propuesta": 54
 				},
 				{
 					"temporada": 2025,
@@ -1435,10 +1471,28 @@
 					"asist": 7,
 					"sofa": null,
 					"modelo": 60.8,
-					"propuesta": 61
+					"propuesta": 57,
+					"fijado": "Claude"
+				},
+				{
+					"temporada": 2026,
+					"clubes": "club de cuarta división de Tucumán",
+					"division": "sin datos",
+					"ubicacion": "",
+					"edad": 41,
+					"pj": 0,
+					"min": 0,
+					"minEstimados": false,
+					"entro": 0,
+					"goles": 0,
+					"asist": 0,
+					"sofa": null,
+					"modelo": null,
+					"propuesta": 50,
+					"fijado": "Claude"
 				}
 			],
-			"ovrFinal": 61
+			"ovrFinal": 50
 		},
 		"romero": {
 			"jugador": "Sergio Romero",
@@ -1476,7 +1530,8 @@
 					"asist": 0,
 					"sofa": 7.23,
 					"modelo": 66.7,
-					"propuesta": 67
+					"propuesta": 72,
+					"fijado": "usuario"
 				},
 				{
 					"temporada": 2024,
@@ -1492,7 +1547,7 @@
 					"asist": 0,
 					"sofa": 6.97,
 					"modelo": 65.7,
-					"propuesta": 66
+					"propuesta": 68
 				},
 				{
 					"temporada": 2025,
@@ -1508,10 +1563,10 @@
 					"asist": 0,
 					"sofa": 6.55,
 					"modelo": 38.4,
-					"propuesta": 52
+					"propuesta": 53
 				}
 			],
-			"ovrFinal": 52
+			"ovrFinal": 53
 		},
 		"sanchez": {
 			"jugador": "Carlos Sánchez",

@@ -901,6 +901,37 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.7): 1936 con varios torneos; ajustes de la progresión.** Huella:
+`442c7b72ca44d3560a14343ff3e1dd416ccf7ac3934588f0ea6baa8fffbea21b`.
+- **Progresión de los retirados**, con lo que dijo el usuario ("ovrFijado" en
+  cada carrera):
+  - mejor año: Boselli 72 (2010), Romero 72 (2023, pasa el tope de arqueros
+    porque lo aclaró él), Andujar 70 (2009; "66 en 2022/23 está bien"),
+    Rodríguez 70 (2021); las temporadas de al lado suben la mitad;
+  - Rodríguez: "menos OVR en 2025" → 57 (de Claude); se retiró el 14/06/2026
+    en un club de cuarta de Tucumán → retiro 2026, 50 (de Claude);
+  - Bou: retiro en un club amateur → 2025 con 48 (de Claude);
+  - Pérez: 6 partidos en Unión Magdalena en 2025 → 53.
+  - OVR del retirado: Andujar 66, Boselli 64, Lema 63, Sánchez 57, Romero
+    53, Pérez 53, Aued 53, Rodríguez 50, Bou 48.
+- **1936** (`tablas-historicas/1936.json`, capturas del usuario):
+  - Copa de Honor (San Lorenzo) y Copa Campeonato (River), cada una
+    controlada contra sus totales;
+  - la Copa de Oro, River 4-2 San Lorenzo, el partido entre los campeones;
+  - en el juego, la temporada suma los dos torneos;
+  - campeón River (la final), subcampeón y mejor récord San Lorenzo (52
+    contra 49 puntos);
+  - `titulos.ts` acepta "torneos" y "final".
+  - Propuesta para las temporadas con varios torneos; el usuario decide.
+- **Rasgos** de Ditta, Piovi, Centurión, Funes Mori y Rojas (lista
+  `escalera/listas/2026-12-01-b.txt`).
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas (títulos: 54 temporadas, uno por
+  temporada); contra la v2.34.6 cambian solo los ratings de 6 retirados y de
+  los 5 libres con rasgos, la nota y el año de retiro de Rodríguez, y las
+  filas de 1936.
+- **Carpeta:** sale la v2.34.4.
+
 **01/12/2026 (v2.34.6): progresión de OVR de los retirados.** Huella:
 `634c800a2a824b177b55658a136b32a38784acb211412d3ae8bbeb855af0c512`.
 - **Pedido del usuario:**

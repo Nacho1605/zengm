@@ -1,7 +1,7 @@
 {
  "jugador": "Rafael Pérez",
  "pid": 20,
- "fuente": "Captura del usuario (Rendimiento detallado de Transfermarkt, solo TAL y SLO), 30/11/2026. Las 4 filas de arriba (2023) son de San Lorenzo y el resto de Talleres: así dan los totales de su nota (SLO 52 PJ y 4603', TAL 112 PJ y 9512'). Orden de las columnas de tarjetas, entró y salió deducido (la captura no trae el encabezado).",
+ "fuente": "Captura del usuario (Rendimiento detallado de Transfermarkt, solo TAL y SLO), 30/11/2026. Las 4 filas de arriba (2023) son de San Lorenzo y el resto de Talleres: así dan los totales de su nota (SLO 52 PJ y 4603', TAL 112 PJ y 9512'). Orden de las columnas de tarjetas, entró y salió deducido (la captura no trae el encabezado). 2025: 6 partidos en Unión Magdalena (Colombia) en todo el año (el usuario, 01/12); solo para el OVR de su última temporada (no se carga como partidos).",
  "columnas": [
   "temporada",
   "competicion",
@@ -344,6 +344,17 @@
    "minutosPorGol": null,
    "minutos": 450,
    "club": "TAL"
+  },
+  {
+   "temporada": "2025",
+   "competicion": "Liga (todo el año)",
+   "club": "Unión Magdalena",
+   "pj": 6,
+   "sinTitularidades": true,
+   "afuera": "Colombia"
   }
- ]
+ ],
+ "ubicacionAfuera": {
+  "2025": "Banfield"
+ }
 }

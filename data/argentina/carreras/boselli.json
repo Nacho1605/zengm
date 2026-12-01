@@ -782,5 +782,13 @@
    "minPorGol": null,
    "minutos": 57
   }
- ]
+ ],
+ "ovrFijado": {
+  "2010": {
+   "ovr": 72,
+   "origen": "usuario",
+   "vecinos": true,
+   "nota": "el usuario, 01/12: mejor año"
+  }
+ }
 }
