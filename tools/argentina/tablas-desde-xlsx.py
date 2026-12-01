@@ -18,7 +18,8 @@
 #   visitante, goles de local = goles recibidos de visitante, etc.).
 #
 # Clubes: nombre del anuario → abreviatura del archivo (CLUBES). Las fusiones
-# de 1934 van al primer club del nombre (decisión de Claude, a confirmar).
+# de 1934 van al primer club del nombre (propuesta de Claude, aceptada por el
+# usuario el 01/12).
 
 import json
 import sys

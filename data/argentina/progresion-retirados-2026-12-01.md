@@ -59,7 +59,8 @@ clubes, como Riestra).
     su 2023 y lo que dice el modelo con 6 partidos;
   - Rodríguez se retiró el 14/06/2026 en un club de cuarta división de
     Tucumán: retiro 2026, con 50 en 2026 y 57 en 2025.
-  - Esos tres valores (48, 57, 50) son míos, a confirmar.
+  - Esos tres valores (48, 57, 50) son míos; aceptados por el usuario el
+    01/12 ("Acepto todo lo que propusiste").
 
 ## Cómo quedaron
 

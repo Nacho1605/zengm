@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.34.8**
-(`data/argentina/BBGM_Argentina_2026_v.2.34.8_futbol.json`, sha256
-`85c3009d5bc6399fc73d5515289ff906a4521424115d0f39e7f592a834c9211e`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.34.9**
+(`data/argentina/BBGM_Argentina_2026_v.2.34.9_futbol.json`, sha256
+`fe18d781294c087cfd3633bd36446f67ae99bea4fdbcc2a6c8d9089dad9ba177`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
 y tablas históricas): la bitácora (§9).
 
@@ -19,12 +19,12 @@ y tablas históricas): la bitácora (§9).
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.34.8): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 01/12 (v2.34.9): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 55 controles, 5 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.34.8.
+  (copia en `data/argentina/escalera/`), al día con la v2.34.9.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.34.6, v2.34.7 y v2.34.8); las otras 154 salieron de la
+  versiones (v2.34.7, v2.34.8 y v2.34.9); las otras 155 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -902,6 +902,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.9): séptima tanda de la planilla de libres (Zapelli a Miranda).** Huella:
+`fe18d781294c087cfd3633bd36446f67ae99bea4fdbcc2a6c8d9089dad9ba177`.
+- **El usuario aceptó** todo lo propuesto antes: las fusiones de 1934 al
+  primer club del nombre, River campeón de 1936 por la final, y los valores
+  de Claude en la progresión (Rodríguez 57 en 2025 y 50 en 2026, Bou 48 en
+  2025).
+- **Planilla, filas 49 a 61** (revisión 1475; datos en
+  `libres-planilla-tanda-7-2026-12-01.json`, valoración en
+  `libres-planilla-tanda-7-2026-12-01.md`). Valores de Claude, como en la
+  tanda 6:
+  - José Manuel López 74 (Palmeiras → Boca; como Correa, abajo de Retegui);
+  - Calleri 70 (São Paulo → Lanús; capitán; como Adrián Martínez);
+  - Carbonero 68 (Internacional → Lanús; como Cetré y Luna);
+  - Javier Báez 61 (Barcelona de Ecuador → Banfield; como Muñoz y Galván;
+    se llamaba Cristian en el archivo: "nombreArchivo", nuevo en `libres.ts`);
+  - Zapelli 59 (Athletico → River; pasa a PG; como Millán);
+  - Enzo Díaz 57, Luján 57 (pasa a FC), Mura 56;
+  - Cazares 54 (no jugó en 2026; lesionado 8 partidos, estimado);
+  - Guillermo Acosta 49 (San Martín de San Juan → ERC; SG con lateral
+    derecho y pivote de secundarias; draft JUG 2007);
+  - Miranda 42 (Primera C, capitán, sin datos; draft IND 2013).
+  - Garcés fuera (Alavés, LaLiga).
+  - Lautaro Acosta: retirado (01/01/2026, retiro 2025 en el juego); esperan
+    las capturas de su carrera. Su hermano Rodrigo (GF, 1986) no está en el
+    archivo.
+- **Carga topeada** en el modelo para los de Brasil y Ecuador (3060', 34 de
+  titular), como en la progresión: sin el tope, López daba 82 y Báez 70.
+- **Planilla:** filas 49 a 59 y 61 en verde (D a G); la 60 (Lautaro Acosta)
+  queda sin pintar. La columna A sigue diciendo "Cristian Báez" (gris, sin
+  tocar: preguntar).
+- **Comprobado:** armada dos veces con la misma huella (y la v2.34.8 armada
+  desde cero da la suya); validación 0 errores; auditoría con las mismas 5
+  alertas (altura 312 → 301); contra la v2.34.8 cambian solo los 11 en
+  actividad de la tanda y sale Garcés (4963 jugadores).
+- **Carpeta:** sale la v2.34.6.
+
 **01/12/2026 (v2.34.8): tablas de 1932 a 1966; sin notas en las temporadas.** Huella:
 `85c3009d5bc6399fc73d5515289ff906a4521424115d0f39e7f592a834c9211e`.
 - **Pedido del usuario:** "No me gusta que le pongas notas a las temporadas
@@ -920,7 +956,7 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
     las capturas (el programa lo comprueba); se conservan los totales, la
     final de 1936 y las notas del archivo de la tabla.
   - Clubes con su abreviatura; "(EP)" = La Plata en 1953-1954 (Eva Perón).
-    Fusiones de 1934 (decisión de Claude, a confirmar): "Atlanta-Arg.
+    Fusiones de 1934 (propuesta de Claude, aceptada el 01/12): "Atlanta-Arg.
     Juniors" (25 fechas) a Atlanta, y Argentinos sigue con sus 14 partidos
     propios; "Talleres (R.E.)-Lanús" a Talleres de Escalada.
   - Puntos descontados (en "descuento"; el juego no puede mostrarlos, calcula

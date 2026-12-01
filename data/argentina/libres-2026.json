@@ -1860,6 +1860,321 @@
 				"pos": "F"
 			},
 			"ovrAntesProgresion": 48
+		},
+		{
+			"nombre": "Bruno",
+			"apellido": "Zapelli",
+			"nacimiento": 2003,
+			"nuevoNacimiento": 2002,
+			"planilla": {
+				"club": "Athletico Paranaense",
+				"pais": "Brasil",
+				"min": 1336,
+				"goles": 1,
+				"pj": 33,
+				"entro": 20,
+				"asist": 2,
+				"sofa": 6.73,
+				"valor": 4500000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
+			},
+			"ovr": 59,
+			"pos": "PG",
+			"altura": 183,
+			"antes": {
+				"ovr": 44,
+				"pos": "SG"
+			}
+		},
+		{
+			"nombre": "Javier",
+			"nombreArchivo": "Cristian",
+			"apellido": "Báez",
+			"nacimiento": 1991,
+			"nuevoNacimiento": 1990,
+			"planilla": {
+				"club": "Barcelona",
+				"pais": "Ecuador",
+				"min": 4295,
+				"goles": 1,
+				"pj": 48,
+				"entro": 0,
+				"asist": 0,
+				"sofa": 7.02,
+				"valor": 250000,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 61,
+			"pos": "FC",
+			"altura": 180,
+			"draft": {
+				"club": "IND",
+				"anio": 2010
+			},
+			"antes": {
+				"ovr": 44,
+				"pos": "FC"
+			}
+		},
+		{
+			"nombre": "Enzo",
+			"apellido": "Díaz",
+			"nacimiento": 1996,
+			"nuevoNacimiento": 1995,
+			"planilla": {
+				"club": "São Paulo",
+				"pais": "Brasil",
+				"min": 1839,
+				"goles": 0,
+				"pj": 24,
+				"entro": 2,
+				"asist": 1,
+				"sofa": 6.54,
+				"valor": 3000000,
+				"puesto": "Lateral izquierdo",
+				"bianual": false
+			},
+			"ovr": 57,
+			"pos": "GF",
+			"altura": 177,
+			"antes": {
+				"ovr": 44,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Facundo",
+			"apellido": "Garcés",
+			"nacimiento": 2000,
+			"fuera": "juega en el Alavés, de LaLiga, una de las cinco grandes ligas (planilla, 01/12)"
+		},
+		{
+			"nombre": "Facundo",
+			"apellido": "Mura",
+			"nacimiento": 1999,
+			"planilla": {
+				"club": "Inter Miami",
+				"pais": "Estados Unidos (MLS)",
+				"min": 1727,
+				"goles": 0,
+				"pj": 34,
+				"entro": 18,
+				"asist": 0,
+				"sofa": 6.52,
+				"valor": 2000000,
+				"puesto": "Lateral derecho",
+				"bianual": false
+			},
+			"ovr": 56,
+			"pos": "GF",
+			"altura": 170,
+			"antes": {
+				"ovr": 44,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Gonzalo",
+			"apellido": "Luján",
+			"nacimiento": 2001,
+			"planilla": {
+				"club": "Inter Miami",
+				"pais": "Estados Unidos (MLS)",
+				"min": 2002,
+				"goles": 1,
+				"pj": 29,
+				"entro": 7,
+				"asist": 0,
+				"sofa": 6.59,
+				"valor": 2000000,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 57,
+			"pos": "FC",
+			"altura": 182,
+			"antes": {
+				"ovr": 44,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Guillermo",
+			"apellido": "Acosta",
+			"nacimiento": 1989,
+			"nuevoNacimiento": 1988,
+			"planilla": {
+				"club": "San Martín (SJ)",
+				"pais": "Argentina (Primera Nacional)",
+				"min": 1507,
+				"goles": 1,
+				"pj": 27,
+				"entro": 9,
+				"asist": 1,
+				"sofa": 6.82,
+				"valor": 25000,
+				"puesto": "Mediocentro",
+				"bianual": false
+			},
+			"ovr": 49,
+			"pos": "SG",
+			"altura": 168,
+			"draft": {
+				"club": "JUG",
+				"anio": 2007
+			},
+			"college": "Club Atlético Concepción (Tucumán)",
+			"secundarias": [
+				"Lateral derecho",
+				"Pivote"
+			],
+			"pie": "Derecho",
+			"antes": {
+				"ovr": 44,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Johan",
+			"apellido": "Carbonero",
+			"nacimiento": 1999,
+			"planilla": {
+				"club": "Internacional",
+				"pais": "Brasil",
+				"min": 2772,
+				"goles": 7,
+				"pj": 42,
+				"entro": 11,
+				"asist": 6,
+				"sofa": 6.9,
+				"valor": 7000000,
+				"puesto": "Extremo izquierdo",
+				"bianual": false
+			},
+			"ovr": 68,
+			"pos": "SF",
+			"altura": 170,
+			"antes": {
+				"ovr": 44,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Jonathan",
+			"apellido": "Calleri",
+			"nacimiento": 1994,
+			"nuevoNacimiento": 1993,
+			"planilla": {
+				"club": "São Paulo",
+				"pais": "Brasil",
+				"min": 3584,
+				"goles": 18,
+				"pj": 48,
+				"entro": 8,
+				"asist": 4,
+				"sofa": 6.82,
+				"valor": 1500000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 70,
+			"pos": "F",
+			"altura": 181,
+			"capitan": true,
+			"antes": {
+				"ovr": 44,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "José Manuel",
+			"apellido": "López",
+			"nacimiento": 2001,
+			"nuevoNacimiento": 2000,
+			"planilla": {
+				"club": "Palmeiras",
+				"pais": "Brasil",
+				"min": 4705,
+				"goles": 24,
+				"pj": 64,
+				"entro": 9,
+				"asist": 14,
+				"sofa": 7.08,
+				"valor": 30000000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 74,
+			"pos": "F",
+			"altura": 190,
+			"college": "Club Atlético Independiente",
+			"antes": {
+				"ovr": 44,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Juan",
+			"apellido": "Cazares",
+			"nacimiento": 1993,
+			"nuevoNacimiento": 1992,
+			"planilla": {
+				"club": "Independiente del Valle",
+				"pais": "Ecuador",
+				"min": 0,
+				"goles": 0,
+				"pj": 0,
+				"entro": 0,
+				"asist": 0,
+				"sofa": null,
+				"valor": 150000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
+			},
+			"ovr": 54,
+			"pos": "PG",
+			"altura": 171,
+			"college": "Club Sport Norte América",
+			"lesion": {
+				"tipo": "Lesión de ligamentos",
+				"partidos": 8
+			},
+			"antes": {
+				"ovr": 44,
+				"pos": "PG"
+			}
+		},
+		{
+			"nombre": "Leonel",
+			"apellido": "Miranda",
+			"nacimiento": 1994,
+			"planilla": {
+				"club": "Berazategui",
+				"pais": "Argentina (Primera C)",
+				"min": 0,
+				"goles": 0,
+				"pj": 0,
+				"entro": 0,
+				"asist": 0,
+				"sofa": null,
+				"valor": null,
+				"puesto": "Mediocentro",
+				"bianual": false
+			},
+			"ovr": 42,
+			"pos": "SG",
+			"altura": 173,
+			"draft": {
+				"club": "IND",
+				"anio": 2013
+			},
+			"capitan": true,
+			"antes": {
+				"ovr": 44,
+				"pos": "G"
+			}
 		}
 	]
 }

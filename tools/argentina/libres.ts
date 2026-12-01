@@ -118,8 +118,12 @@ let retirados = 0;
 const fuera = new Set<number>();
 for (const e of jugadores) {
 	const nombre = `${e.nombre} ${e.apellido}`;
+	// "nombreArchivo" (desde la v2.34.9): el nombre de pila que tiene en el
+	// archivo, si el usuario lo corrigió (Javier Báez, antes Cristian). Con ese
+	// se lo busca y es la semilla de su forma; en el juego queda "nombre".
+	const nombreArchivo = `${e.nombreArchivo ?? e.nombre} ${e.apellido}`;
 	const ps = league.players.filter(
-		(p: any) => p.tid === -1 && norm(`${p.firstName} ${p.lastName}`) === norm(nombre) && p.born.year === e.nacimiento,
+		(p: any) => p.tid === -1 && norm(`${p.firstName} ${p.lastName}`) === norm(nombreArchivo) && p.born.year === e.nacimiento,
 	);
 	if (ps.length !== 1) {
 		throw new Error(`${nombre} (${e.nacimiento}): ${ps.length} libres con ese nombre y año`);
@@ -132,6 +136,10 @@ for (const e of jugadores) {
 	}
 	if (e.nuevoNacimiento) {
 		p.born.year = e.nuevoNacimiento;
+	}
+	if (e.nombreArchivo) {
+		p.firstName = e.nombre;
+		console.log(`Nombre: ${nombreArchivo} → ${nombre}`);
 	}
 	// Foto que el usuario puso en el juego (desde la v2.32.11)
 	if (e.foto) {
@@ -166,7 +174,7 @@ for (const e of jugadores) {
 	// Desde la v2.34.1: "secundarias" (puestos de Transfermarkt, con "pie") y
 	// "capitan" (arquetipo de capitán según el puesto), como en los planteles
 	const j = {
-		nombre: e.nombre,
+		nombre: e.nombreArchivo ?? e.nombre,
 		apellido: e.apellido,
 		nac: `libre ${e.nacimiento}`,
 		altura: cm / 100,

@@ -64,7 +64,8 @@ esto asegurado al 100%"), copiada en `campeones.json`:
   (el usuario no quiere notas en las temporadas). Quedan en
   `tablas-historicas/1936.json`.
 - **Otra forma posible:** campeón por puntos en la suma (San Lorenzo), sin
-  contar la final.
+  contar la final. El usuario aceptó la propuesta (River, por la final) el
+  01/12.
 
 **v2.34.8 (01/12): tablas de 1932 a 1966; sin notas.**
 - **Pedido del usuario:** "No me gusta que le pongas notas a las temporadas
@@ -81,7 +82,7 @@ esto asegurado al 100%"), copiada en `campeones.json`:
   puntos que en el anuario.
 - **Fusiones de 1934:** "Atlanta-Arg. Juniors" a Atlanta, con Argentinos
   aparte por sus 14 partidos; "Talleres (R.E.)-Lanús" a Talleres de
-  Escalada. A confirmar por el usuario.
+  Escalada. Aceptado por el usuario (01/12).
 - **Campeones:** en las 35 el campeón de la lista es el de más puntos (o
   empatado arriba: 1932 River e Independiente, 1951 Racing y Banfield),
   salvo 1936 (la final).
