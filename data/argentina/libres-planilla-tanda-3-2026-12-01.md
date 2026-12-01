@@ -9,7 +9,9 @@ Lo que mandó el usuario (planilla, revisión 366):
 - **"Agregales el College":** a los libres del último archivo les faltaba.
 - **Pregunta:** qué tiene que ir sí o sí en las notas.
 
-**Solo propuesta: el archivo no cambia** (sigue la v2.32.11). Será la v2.33.0.
+**Aplicada en la v2.33.0:** el usuario aceptó a Hezze y Barreto en 64; sin
+cambios por los Sofascore corregidos; College de 47 libres por su club de draft.
+Faltan 8 Colleges (los que no tienen draft).
 Datos en `libres-planilla-2026-12-01.json`.
 
 ## Los Sofascore corregidos no mueven a nadie

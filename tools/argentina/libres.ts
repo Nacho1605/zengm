@@ -27,11 +27,14 @@
 //   blanco en esa temporada;
 // - "lesion" ({tipo, partidos}): la lesión de un libre, en partidos desde la
 //   fecha actual (1 partido ≈ 1 semana; desde la v2.32.10).
+// - College: si la entrada no lo trae y el jugador no tiene, el del club de su
+//   draft, con el nombre oficial (desde la v2.33.0);
 // - "foto": la que el usuario le puso en el juego (desde la v2.32.11; las de
 //   los planteles las trae desde-juego.ts a los planteles).
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
+import { nombresCompletos } from "./equipos-csv.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -91,6 +94,8 @@ const carrera = (archivo: string) => {
 	return { filas: filasJuego, ultimoMin };
 };
 
+const NOMBRE_COMPLETO: Record<string, string> = nombresCompletos();
+let collegeDraft = 0;
 let cambiados = 0;
 let retirados = 0;
 const fuera = new Set<number>();
@@ -175,6 +180,16 @@ for (const e of jugadores) {
 	}
 	if (e.college !== undefined) {
 		p.college = e.college;
+	} else if (!p.college && p.draft.tid >= 0) {
+		// Sin College: el club de su draft, con el nombre oficial (regla del
+		// archivo; desde la v2.33.0, pedido del usuario)
+		const abbrev = league.teams.find((t: any) => t.tid === p.draft.tid)?.abbrev;
+		const club = abbrev ? NOMBRE_COMPLETO[abbrev] : undefined;
+		if (!club) {
+			throw new Error(`${nombre}: falta el nombre completo del club de su draft (${abbrev})`);
+		}
+		p.college = club;
+		collegeDraft += 1;
 	}
 	if (e.lesion) {
 		p.injury = { type: e.lesion.tipo, gamesRemaining: e.lesion.partidos };
@@ -215,6 +230,6 @@ if (fuera.size > 0) {
 }
 
 console.log(
-	`Libres con números de 2026: ${cambiados - retirados} con OVR, puesto y forma nuevos; ${retirados} retirados con su carrera; ${fuera.size} fuera del archivo`,
+	`Libres con números de 2026: ${cambiados - retirados} con OVR, puesto y forma nuevos; ${retirados} retirados con su carrera; ${fuera.size} fuera del archivo; ${collegeDraft} con el College de su club de draft`,
 );
 writeFileSync(salida, JSON.stringify(league));

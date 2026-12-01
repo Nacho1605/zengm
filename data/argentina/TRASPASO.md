@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.32.11**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.11_futbol.json`, sha256
-`22032d0ae1388ad99ad4162400a42d50be5e90db395b35bad27ee25330684da3`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.33.0**
+(`data/argentina/BBGM_Argentina_2026_v.2.33.0_futbol.json`, sha256
+`5dab6b515b4fd2d325c44ba04e7ac8645f5fc7d09b6168ef932556561eb8b76e`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,12 +18,12 @@ Estado al 01/12/2026. Última versión: **v2.32.11**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.32.11): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 01/12 (v2.33.0): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 5 con alertas (las de siempre; ya no la de fotos).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
   (copia en `data/argentina/escalera/`), al día con la v2.32.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.9, v2.32.10 y v2.32.11); las otras 144 salieron de la
+  versiones (v2.32.10, v2.32.11 y v2.33.0); las otras 145 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -165,7 +165,8 @@ Estado al 01/12/2026. Última versión: **v2.32.11**
    asistencia (los de Pérez) y la captura 34 y 12; titularidades (la vista
    minimizada no trae "entró"); cómo se reparten los 30 de GBR.
 
-   **Tercera tanda (01/12, revisión 366), sin aplicar (será la v2.33.0):**
+   **Tercera tanda (01/12, revisión 366), aplicada en la v2.33.0** (Hezze 64,
+   Barreto 64, College de 47 libres):
    `libres-planilla-tanda-3-2026-12-01.md`; datos en
    `libres-planilla-2026-12-01.json`.
    - Los Sofascore corregidos (antes eran de los últimos 5 partidos) mueven
@@ -842,6 +843,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.33.0): tercera tanda de la planilla (Hezze, Barreto) y College de los libres.** Huella:
+`5dab6b515b4fd2d325c44ba04e7ac8645f5fc7d09b6168ef932556561eb8b76e`.
+
+- **Valores:** Hezze 64 (G, antes SG; lesión de ligamentos, 3 partidos,
+  vuelve el 21/12) y Barreto 64 (FC, antes PF). Los aceptó el usuario.
+- **Nacimientos y alturas:** Hezze 2001 y 178 cm; Barreto 1999 y 186 cm.
+- **Sofascore corregidos** de las tandas 1 y 2 (antes eran de los últimos 5
+  partidos): el modelo se mueve a lo sumo un punto, así que no cambia ningún
+  OVR. Guardados en `libres-planilla-2026-12-01.json`.
+- **College:** 47 libres de la lista que no lo tenían llevan el de su club de
+  draft, con el nombre oficial (`libres.ts`): los 45 de antes, Hezze y
+  Barreto. Faltan 8 sin draft (Méndez, Mosquera, Ávalos, Frías, Oviedo, B.
+  Romero, Alemán, Cauteruccio): se le pidió al usuario el club de inferiores.
+- **Comprobado:**
+  - armada dos veces con la misma huella;
+  - validación 0 errores;
+  - auditoría: las mismas 5 alertas, con alturas de 336 a 334;
+  - contra la v2.32.11: 45 solo cambian el College, y Hezze y Barreto.
+- **Carpeta:** sale la v2.32.9.
+
 **01/12/2026 (v2.32.11): fotos de CCO y de los libres de la planilla; 4 OVR que el usuario cambió en el juego.** Huella:
 `22032d0ae1388ad99ad4162400a42d50be5e90db395b35bad27ee25330684da3`.
 

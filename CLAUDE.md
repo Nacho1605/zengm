@@ -98,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (144 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (145 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -364,7 +364,8 @@ v2.14.1 → v2.14.2).
   como los 44 y se pasan a `libres-2026.json` (desde la v2.32.9, los 11
   primeros de la planilla: `libres.ts` toma de cada entrada "planilla", "altura",
   "draft", "college" y "retirado" con su "carrera" y su "nota"; desde la
-  v2.32.10, también "lesion" y filas de carrera "sinTitularidades"). Retirados en la planilla
+  v2.32.10, también "lesion" y filas de carrera "sinTitularidades"; desde la
+  v2.33.0, a los que no tienen College les pone el de su club de draft). Retirados en la planilla
   (convención del usuario, 30/11; ej.: Andujar): valor de mercado más alto
   con su fecha, números totales de la carrera, sin Sofascore; arqueros:
   goles = goles recibidos (en negativo) y asistencias = vallas invictas.

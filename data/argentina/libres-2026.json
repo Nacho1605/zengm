@@ -1,5 +1,5 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto).",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college').",
 	"jugadores": [
 		{
 			"nombre": "Guido",
@@ -891,6 +891,49 @@
 				"pos": "G"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/657220-1757589430.png?lm=4711"
+		},
+		{
+			"nombre": "Santiago",
+			"apellido": "Hezze",
+			"nacimiento": 2002,
+			"nuevoNacimiento": 2001,
+			"planilla": {
+				"club": "Olympiakos",
+				"pais": "Grecia",
+				"min": 943,
+				"goles": 1
+			},
+			"ovr": 64,
+			"pos": "G",
+			"altura": 178,
+			"lesion": {
+				"tipo": "Lesión de ligamentos",
+				"partidos": 3,
+				"nota": "Vuelve el 21/12/2026 (dato del usuario)"
+			},
+			"antes": {
+				"ovr": 52,
+				"pos": "SG"
+			}
+		},
+		{
+			"nombre": "Sergio",
+			"apellido": "Barreto",
+			"nacimiento": 2000,
+			"nuevoNacimiento": 1999,
+			"planilla": {
+				"club": "Pachuca",
+				"pais": "México",
+				"min": 1530,
+				"goles": 0
+			},
+			"ovr": 64,
+			"pos": "FC",
+			"altura": 186,
+			"antes": {
+				"ovr": 52,
+				"pos": "PF"
+			}
 		}
 	]
 }
