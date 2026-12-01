@@ -1,0 +1,230 @@
+{
+	"_nota": "Goleadores históricos del fútbol argentino (captura del usuario, 01/12/2026, tabla de Wikipedia), tal cual. La captura salta del 12.º al 14.º: falta el 13.º. El usuario: 'el único futbolista del siglo XXI que aparece en esta lista es Martín Palermo, así que estos números deben ser parámetro de algo difícil de conseguir. Labruna y Erico deben ser casi imposibles de superar pero manteniendo la distancia correcta dentro de la lista. El segundo jugador del S. XXI en aparecer entra recién en el #23.' Sirve para calibrar la conversión de goles a puntos de la fase 3. Promedios: la tabla los corta (no redondea); el de Ohaco no cierra con sus goles y partidos (ver 'avisos').",
+	"avisos": [
+		"Alberto Ohaco: 244/278 = 0.878, la tabla dice 0.78",
+		"Carlos Bianchi: 206/324 = 0.636, la tabla dice 0.76",
+		"Delfín Benítez Cáceres: 193/312 = 0.619, la tabla dice 0.69"
+	],
+	"columnas": [
+		"puesto",
+		"jugador",
+		"pais",
+		"goles",
+		"partidos",
+		"promedio",
+		"debut",
+		"equipos"
+	],
+	"goleadores": [
+		{
+			"puesto": 1,
+			"jugador": "Ángel Labruna",
+			"pais": "ARG",
+			"goles": 295,
+			"partidos": 515,
+			"promedio": 0.57,
+			"debut": 1939,
+			"equipos": "River Plate (295)"
+		},
+		{
+			"puesto": 2,
+			"jugador": "Arsenio Erico",
+			"pais": "PAR",
+			"goles": 293,
+			"partidos": 325,
+			"promedio": 0.9,
+			"debut": 1934,
+			"equipos": "Independiente (293) - Huracán (0)"
+		},
+		{
+			"puesto": 3,
+			"jugador": "Herminio Masantonio",
+			"pais": "ARG",
+			"goles": 253,
+			"partidos": 358,
+			"promedio": 0.7,
+			"debut": 1931,
+			"equipos": "Huracán (251) - Banfield (2)"
+		},
+		{
+			"puesto": 4,
+			"jugador": "Manuel Seoane",
+			"pais": "ARG",
+			"goles": 249,
+			"partidos": 299,
+			"promedio": 0.83,
+			"debut": 1939,
+			"equipos": "Independiente (230) - Progresista (5) - El Porvenir (14)"
+		},
+		{
+			"puesto": 5,
+			"jugador": "Alberto Ohaco",
+			"pais": "ARG",
+			"goles": 244,
+			"partidos": 278,
+			"promedio": 0.78,
+			"debut": 1912,
+			"equipos": "Racing (244)"
+		},
+		{
+			"puesto": 6,
+			"jugador": "Bernabé Ferreyra",
+			"pais": "ARG",
+			"goles": 235,
+			"partidos": 234,
+			"promedio": 1.0,
+			"debut": 1929,
+			"equipos": "Tigre (47) - River Plate (188)"
+		},
+		{
+			"puesto": 7,
+			"jugador": "Manuel Pelegrina",
+			"pais": "ARG",
+			"goles": 231,
+			"partidos": 490,
+			"promedio": 0.47,
+			"debut": 1938,
+			"equipos": "Estudiantes de La Plata (221) - Huracán (10)"
+		},
+		{
+			"puesto": 8,
+			"jugador": "Roberto Cherro",
+			"pais": "ARG",
+			"goles": 230,
+			"partidos": 340,
+			"promedio": 0.67,
+			"debut": 1924,
+			"equipos": "Sportivo Barracas (15) - Quilmes (2) - Ferro Carril Oeste (4) - Boca Juniors (209)"
+		},
+		{
+			"puesto": 9,
+			"jugador": "Martín Palermo",
+			"pais": "ARG",
+			"goles": 227,
+			"partidos": 329,
+			"promedio": 0.69,
+			"debut": 1992,
+			"equipos": "Estudiantes de La Plata (34) - Boca Juniors (193)"
+		},
+		{
+			"puesto": 10,
+			"jugador": "José Sanfilippo",
+			"pais": "ARG",
+			"goles": 226,
+			"partidos": 330,
+			"promedio": 0.68,
+			"debut": 1953,
+			"equipos": "San Lorenzo (200) - Boca Juniors (7) - Banfield (19)"
+		},
+		{
+			"puesto": 11,
+			"jugador": "Ricardo Infante",
+			"pais": "ARG",
+			"goles": 217,
+			"partidos": 439,
+			"promedio": 0.49,
+			"debut": 1942,
+			"equipos": "Estudiantes de La Plata (180) - Huracán (31) - Gimnasia y Esgrima La Plata (6)"
+		},
+		{
+			"puesto": 12,
+			"jugador": "Oscar Más",
+			"pais": "ARG",
+			"goles": 215,
+			"partidos": 429,
+			"promedio": 0.5,
+			"debut": 1964,
+			"equipos": "River Plate (198) - Quilmes (3) - Sarmiento (6) - Mariano Moreno (7) - Huracán Las Heras (1)"
+		},
+		{
+			"puesto": 14,
+			"jugador": "Francisco Varallo",
+			"pais": "ARG",
+			"goles": 210,
+			"partidos": 273,
+			"promedio": 0.76,
+			"debut": 1929,
+			"equipos": "Gimnasia y Esgrima La Plata (30) - Boca Juniors (180)"
+		},
+		{
+			"puesto": 15,
+			"jugador": "Domingo Tarasconi",
+			"pais": "ARG",
+			"goles": 209,
+			"partidos": 284,
+			"promedio": 0.73,
+			"debut": 1921,
+			"equipos": "Atlanta (8) - Boca Juniors (185) - Sportivo Barracas (0) - General San Martín (16) - Argentinos Juniors (0)"
+		},
+		{
+			"puesto": 16,
+			"jugador": "Carlos Bianchi",
+			"pais": "ARG",
+			"goles": 206,
+			"partidos": 324,
+			"promedio": 0.76,
+			"debut": 1967,
+			"equipos": "Vélez Sarsfield (206)"
+		},
+		{
+			"puesto": 17,
+			"jugador": "Miguel Brindisi",
+			"pais": "ARG",
+			"goles": 194,
+			"partidos": 441,
+			"promedio": 0.44,
+			"debut": 1967,
+			"equipos": "Huracán (165) - Boca Juniors (27), Unión (2)"
+		},
+		{
+			"puesto": 18,
+			"jugador": "Delfín Benítez Cáceres",
+			"pais": "PAR",
+			"goles": 193,
+			"partidos": 312,
+			"promedio": 0.69,
+			"debut": 1932,
+			"equipos": "Boca Juniors (108) - Racing (65) - Ferro Carril Oeste (20)"
+		},
+		{
+			"puesto": 19,
+			"jugador": "José Manuel Moreno",
+			"pais": "ARG",
+			"goles": 187,
+			"partidos": 359,
+			"promedio": 0.52,
+			"debut": 1935,
+			"equipos": "River Plate (179) - Boca Juniors (7) - Ferro Carril Oeste (1)"
+		},
+		{
+			"puesto": 20,
+			"jugador": "Hugo Gottardi",
+			"pais": "ARG",
+			"goles": 186,
+			"partidos": 450,
+			"promedio": 0.41,
+			"debut": 1973,
+			"equipos": "Racing (54) - Estudiantes de La Plata (125) - Talleres (7)"
+		},
+		{
+			"puesto": 21,
+			"jugador": "Roque Avallay",
+			"pais": "ARG",
+			"goles": 184,
+			"partidos": 522,
+			"promedio": 0.35,
+			"debut": 1965,
+			"equipos": "Independiente (5) - Newell's Old Boys (51) - Huracán (70) - Atlanta (6) - Chacarita Juniors (22) - Racing (30)"
+		},
+		{
+			"puesto": 22,
+			"jugador": "Juan José Pizzuti",
+			"pais": "ARG",
+			"goles": 182,
+			"partidos": 349,
+			"promedio": 0.52,
+			"debut": 1947,
+			"equipos": "Banfield (47) - River Plate (7) - Racing (118) - Boca Juniors (10)"
+		}
+	]
+}

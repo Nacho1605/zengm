@@ -908,6 +908,36 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (sin versión): conversión de goles a puntos, primeros pasos (fase 3).**
+- **Pedido del usuario:** convertir goles a puntos del motor. Su
+  metodología: simular ligas largas con box scores, analizar por puesto y
+  carrera, sacar el valor de un gol y sortear resultados.
+- **Decisiones del usuario:**
+  - la diferencia entre épocas se ve (una conversión para todos los años);
+  - la tabla de goleadores históricos es el parámetro de lo difícil
+    (Labruna y Erico casi imposibles de superar, con la distancia de la
+    lista).
+  - Tabla en `conversion/goleadores-historicos.json`; falta el 13.º y la
+    fuente tiene tres promedios que no cierran: Ohaco, Bianchi y Benítez
+    Cáceres.
+- **Análisis de la liga 2041 del usuario** (14 temporadas, v2.30):
+  `tools/argentina/conversion/analizar-simulacion.py` →
+  `conversion/escala-motor-liga-2041.md`.
+  - Unos 111 puntos por equipo y por partido; 3,4 % de empates (24,4 % en
+    el fútbol de 1932-1966).
+  - Anotan todos los puestos: el arquero, 2,5 por partido; el delantero,
+    6,2.
+  - Récord de una temporada: 26,7 por partido.
+  - Mejor carrera en 14 temporadas: 11.468.
+- **Propuesta:** `conversion/propuesta-2026-12-01.md`.
+  - Equivalencias por ranking dentro del puesto (no un valor fijo por gol);
+  - los partidos, por franjas de diferencia y total sorteadas entre
+    resultados reales del motor;
+  - la tensión entre totales y promedios de las leyendas (opciones A, B y
+    C): **decide el usuario**.
+  - Espera sus ligas simuladas nuevas (una de 20 temporadas o más para el
+    techo de carrera).
+
 **01/12/2026 (v2.34.12): cara a cara 1932-1966 y finales reales de 1932 y 1951.** Huella:
 `ed6c0711228f693bb5508c93962d05827383b759f986d0641d75c536b17d8f0c`.
 - **Datos:** la planilla del proyecto "Anuarios" del usuario
