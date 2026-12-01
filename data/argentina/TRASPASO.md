@@ -181,10 +181,17 @@ Estado al 01/12/2026. Última versión: **v2.33.0**
    economía. Ver `escala-y-economia-propuesta-2026-12-01.md`.
    - El juego valora por desvíos sobre el promedio de planteles y libres:
      estirar parejo no cambia la economía; estirar la punta, sí.
-   - Recomendada la variante A (×1,05 parejo, ×1,2 desde 65: Paredes 86).
-   - Pendiente del usuario: variante y rumbo de la economía (paridad o
-     realismo).
-   - Plan: v2.33.0 (tanda 3), después v2.34.0 (escala y economía).
+   - El usuario: techo de Paredes en 82 como mucho; estirar de abajo solo en
+     casos excepcionales; economía "con un poco más de realismo" y fair play
+     (impuesto al lujo).
+   - Segunda vuelta propuesta:
+     - escala combinada: de 50 a 80 ×1,17 anclado en 82; de 20 a 50, −3
+       (piso 17 solo para los 17 que hoy tienen 20 a 22); prospectos sin
+       tocar;
+     - economía: tope blando de 115 M, impuesto desde 130 M ×1,5, contrato
+       máximo de 12 M, ingresos por hinchada (ranking del usuario).
+   - Pendiente del usuario: confirmar y dar el ranking de hinchadas.
+     Después, v2.34.0.
    **Desde el 01/12**, hasta terminar los libres: cada respuesta termina con
    el link de la planilla (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX),
    como el de la escalera. La tanda 2 terminó en la fila 20 (revisión 318).

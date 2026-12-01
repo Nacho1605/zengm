@@ -121,3 +121,98 @@ más resolución en el medio (menos jugadores por escalón), la B.
 5. **Tu prueba:** jugás o simulás unas temporadas y me mandás la liga. Ahí
    miramos si las planillas aguantan, si la punta se sostiene y cómo salen los
    premios.
+
+## Segunda vuelta, con tu devolución (01/12)
+
+Lo que dijiste:
+- "El techo está MUY estirado": a Paredes, como mucho 82, "siendo muy
+  generosos".
+- "Podríamos incluso estirarla de abajo en casos excepcionales."
+- Economía: "un poco más de realismo, pero a la vez que haya financial fair
+  play, quizás un luxury tax".
+- Hezze y Barreto, 64 en la escala de hoy (aplicados en la v2.33.0). "El
+  problema es que se empieza a tergiversar la parte alta de la tabla."
+
+### La escala: la combinada, con Paredes en 82
+
+Los tres métodos juntos, con el techo bajo:
+
+1. **Techo:** Paredes 82. Lo que quede arriba de 82, solo para un caso
+   excepcional de afuera (las cinco grandes ligas, cuando lleguen).
+2. **Estirar arriba:** de 50 a 80 se estira ×1,17, anclado en 82.
+3. **Estirar abajo:** de 20 a 50 baja parejo 3 puntos. El piso pasa de 20 a
+   17, pero solo llegan ahí los que hoy están en 20 a 22: 17 jugadores, 14 de
+   ellos libres de los datos de 2023. Esos son los casos excepcionales.
+
+| OVR hoy | Quiénes | Queda en |
+|---|---|---|
+| 80 | Paredes | **82** |
+| 78 | Di María | 79,7 |
+| 76 | Montiel | 77,3 |
+| 75 | Retegui | 76,2 |
+| 74 | Almada | 75 |
+| 73 | Correa, Varela | 73,8 |
+| 72 | Arce | 72,7 |
+| 70 | Ibarra y 9 más | 70,3 |
+| 68 | | 68 |
+| 66 | | 65,7 |
+| 65 | | 64,5 |
+| 60 | | 58,7 |
+| 55 | | 52,8 |
+| 50 | | 47 |
+| 40 | | 37 |
+| 30 | | 27 |
+| 20 | el piso | 17 |
+
+Lo que se gana:
+
+- **Arriba:** los 579 jugadores que hoy van de 50 a 80 pasan de 31 escalones
+  a 36. Hay más lugar justo donde entran los de afuera.
+- **La punta se separa:** Paredes, Di María, Montiel, Almada, Correa y Arce
+  quedan a un punto o más entre sí.
+- **Después**, a criterio y uno por uno, se reparten los escalones apilados
+  (los de 70, 69, 68…). Los valores que fijaste vos te los propongo aparte.
+
+Lo que no cambia mucho:
+
+- **La economía, por la escala:** Paredes pasa de 2,68 a 2,83 desvíos sobre
+  el promedio, y un 70, de 1,84 a 1,92. Las figuras piden algo más al
+  renovar, pero poco.
+- **Los prospectos:** propongo **no pasarlos por la curva**. La suba del draft
+  (+12) la calibraste con tus simulaciones; si los bajamos 3, llegarían menos
+  arriba y la liga se desinflaría más rápido. Se revisa con tu próxima
+  simulación.
+
+### La economía: realismo con fair play
+
+| Palanca | Hoy | Propuesta | Por qué |
+|---|---|---|---|
+| Tipo de tope | Estricto, 115 M | **Blando, 115 M** | Arriba del tope un club puede renovar a los suyos y firmar contratos mínimos, pero no fichar libres caros. Es el fair play: no se compra más de lo que se tiene. |
+| Impuesto al lujo | Desde 125 M, ×2 | **Desde 130 M, ×1,5** | El que se pasa paga por cada peso de más. Boca (140,8 M) arranca pagando; River (124,6 M), no. |
+| Ingresos de los clubes | "Población" de la ciudad: Boca = Barracas (3,12 M); Sarmiento 0,10 M | **Hinchada de cada club** | Los grandes recaudan más y pueden bancar el impuesto; los chicos viven de vender. Es la palanca del realismo. |
+| Contrato máximo | 10 M (nadie lo cobra) | **12 M** | Que el 82 cobre bastante más que un 70. |
+| Contrato mínimo | 1 M | Igual | |
+| Planilla mínima | 55 M | Igual | |
+| Sueldos iniciales | Mitad valor de mercado, mitad juego | Igual, recalculados con la escala nueva | Para que no salten al renovar. |
+
+**Para las hinchadas necesito tu ranking.** Propongo cuatro escalones y vos los
+corregís:
+1. Boca y River;
+2. los otros tres grandes: Racing, Independiente y San Lorenzo;
+3. los grandes del interior y los populares: Rosario Central, Newell's,
+   Estudiantes, Talleres, Belgrano, Vélez, Huracán, Gimnasia, Colón, Unión…;
+4. el resto.
+
+### Cómo seguiría
+
+1. **Me confirmás:**
+   - la escala combinada;
+   - la economía: tope blando, impuesto desde 130 M, contrato máximo de 12 M;
+   - tu ranking de hinchadas.
+2. **Te muestro:**
+   - la punta, jugador por jugador, con los escalones repartidos;
+   - las planillas de cada club con los sueldos nuevos.
+3. **Armo la v2.34.0** con todo, comprobada como siempre.
+4. **Tu prueba:** jugás o simulás unas temporadas y me mandás la liga, para
+   ver si las planillas aguantan, quién paga el impuesto y si la punta se
+   sostiene.
