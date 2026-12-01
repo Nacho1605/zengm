@@ -99,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (156 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (157 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -346,7 +346,15 @@ v2.14.1 → v2.14.2).
   controla cada fila y cada tabla); puntos descontados como "descuento" (el
   juego no los muestra: calcula los puntos con ganados y empatados); fusiones
   de 1934 al primer club del nombre. **Sin notas en las filas de temporada**
-  (el usuario, 01/12: "se ve extraño en el display").
+  (el usuario, 01/12: "se ve extraño en el display"). Desde la v2.34.11, una
+  final a un partido por temporada con campeón (antes de 2026 los playoffs
+  tienen una ronda: campeón 1, subcampeón 0), en
+  `data/argentina/finales-historicas.json`. Los resultados son inventados
+  ("inventado": true, pedido del usuario), salvo los reales (1936). El
+  analizador del usuario (bbgm-league-explorer) toma el campeón de esa llave.
+  Partidos reales 1932-1966: pedidos al proyecto del usuario
+  (`tablas-historicas/pedido-partidos-1932-1966.md`), para el cara a cara
+  (`headToHeads`) y las finales reales.
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
   inglés por ahora, explicada en `data/argentina/premios.md`). Nunca usar WS en una
   fórmula (el motor las dispara con 11 en cancha). Calibrarlos con una

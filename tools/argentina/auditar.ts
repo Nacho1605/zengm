@@ -294,10 +294,25 @@ control(
 // repetidas, y los anillos solo en temporadas con campeón
 {
 	const historicas = T.flatMap((t) => (t.seasons ?? []).filter((s: any) => s.season < SEASON).map((s: any) => ({ t, s })));
+	// Rondas de playoffs de cada temporada (configuración con historia; desde
+	// la v2.34.11, una final a un partido antes de 2026)
+	const nGames = ga.numGamesPlayoffSeries;
+	const rondasDe = (season: number) => {
+		if (!Array.isArray(nGames) || !nGames[0] || typeof nGames[0] !== "object") {
+			return (nGames as number[]).length;
+		}
+		let v = nGames[0].value;
+		for (const x of nGames) {
+			if (x.start === null || x.start <= season) {
+				v = x.value;
+			}
+		}
+		return v.length as number;
+	};
 	const campeones = new Map<number, string[]>();
 	const problemas: string[] = [];
 	for (const { t, s } of historicas) {
-		if (s.playoffRoundsWon === 4) {
+		if (s.playoffRoundsWon === rondasDe(s.season)) {
 			campeones.set(s.season, [...(campeones.get(s.season) ?? []), t.abbrev]);
 		}
 		if (
@@ -320,6 +335,23 @@ control(
 			problemas.push(`${s}: ${eqs.length} campeones (${eqs.join(", ")})`);
 		}
 	}
+	// La final de cada temporada histórica la gana su campeón
+	const tidAbbrev = new Map(T.map((t) => [t.tid, t.abbrev]));
+	for (const ps of L.playoffSeries ?? []) {
+		if (ps.season >= SEASON) {
+			continue;
+		}
+		const fin = ps.series.at(-1)?.[0];
+		const ganador = fin && (fin.home.won > (fin.away?.won ?? -1) ? fin.home : fin.away);
+		if (!ganador || campeones.get(ps.season)?.[0] !== tidAbbrev.get(ganador.tid)) {
+			problemas.push(`${ps.season}: la final no la gana el campeón`);
+		}
+	}
+	for (const s of campeones.keys()) {
+		if ((L.playoffSeries ?? []).filter((ps: any) => ps.season === s).length !== 1) {
+			problemas.push(`${s}: sin final (o con más de una)`);
+		}
+	}
 	for (const p of P) {
 		for (const a of p.awards ?? []) {
 			if (a.type === "Won Championship" && a.season < SEASON && !campeones.has(a.season)) {
@@ -328,7 +360,7 @@ control(
 		}
 	}
 	control(
-		`Títulos históricos (${campeones.size} temporadas con campeón; uno por temporada)`,
+		`Títulos históricos (${campeones.size} temporadas con campeón; uno por temporada, con su final)`,
 		problemas,
 	);
 }

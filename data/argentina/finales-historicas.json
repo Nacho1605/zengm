@@ -1,0 +1,655 @@
+{
+	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Los desempates reales de 1932 y 1951, pendientes de los datos del usuario.",
+	"finales": [
+		{
+			"temporada": 1931,
+			"local": "BOC",
+			"visitante": "SLO",
+			"campeon": "BOC",
+			"subcampeon": "SLO",
+			"goles": {
+				"BOC": 2,
+				"SLO": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1932,
+			"local": "RIV",
+			"visitante": "IND",
+			"campeon": "RIV",
+			"subcampeon": "IND",
+			"goles": {
+				"RIV": 3,
+				"IND": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1933,
+			"local": "SLO",
+			"visitante": "BOC",
+			"campeon": "SLO",
+			"subcampeon": "BOC",
+			"goles": {
+				"SLO": 1,
+				"BOC": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1934,
+			"local": "BOC",
+			"visitante": "IND",
+			"campeon": "BOC",
+			"subcampeon": "IND",
+			"goles": {
+				"BOC": 4,
+				"IND": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1935,
+			"local": "BOC",
+			"visitante": "IND",
+			"campeon": "BOC",
+			"subcampeon": "IND",
+			"goles": {
+				"BOC": 2,
+				"IND": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1936,
+			"local": "SLO",
+			"visitante": "RIV",
+			"campeon": "RIV",
+			"subcampeon": "SLO",
+			"goles": {
+				"RIV": 4,
+				"SLO": 2
+			},
+			"inventado": false,
+			"nota": "Copa de Oro (partido entre los campeones de 1936), 1936-12-20 (cancha de Independiente): el partido real (tablas-historicas/1936.json)."
+		},
+		{
+			"temporada": 1937,
+			"local": "RIV",
+			"visitante": "IND",
+			"campeon": "RIV",
+			"subcampeon": "IND",
+			"goles": {
+				"RIV": 3,
+				"IND": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1938,
+			"local": "IND",
+			"visitante": "RIV",
+			"campeon": "IND",
+			"subcampeon": "RIV",
+			"goles": {
+				"IND": 1,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1939,
+			"local": "IND",
+			"visitante": "RIV",
+			"campeon": "IND",
+			"subcampeon": "RIV",
+			"goles": {
+				"IND": 1,
+				"RIV": 0
+			},
+			"inventado": true,
+			"nota": "Dos subcampeones (RIV, HUR): la final, con el primero de la lista."
+		},
+		{
+			"temporada": 1940,
+			"local": "BOC",
+			"visitante": "IND",
+			"campeon": "BOC",
+			"subcampeon": "IND",
+			"goles": {
+				"BOC": 2,
+				"IND": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1941,
+			"local": "RIV",
+			"visitante": "SLO",
+			"campeon": "RIV",
+			"subcampeon": "SLO",
+			"goles": {
+				"RIV": 4,
+				"SLO": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1942,
+			"local": "RIV",
+			"visitante": "SLO",
+			"campeon": "RIV",
+			"subcampeon": "SLO",
+			"goles": {
+				"RIV": 3,
+				"SLO": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1943,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 2,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1944,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 3,
+				"RIV": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1945,
+			"local": "RIV",
+			"visitante": "BOC",
+			"campeon": "RIV",
+			"subcampeon": "BOC",
+			"goles": {
+				"RIV": 1,
+				"BOC": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1946,
+			"local": "SLO",
+			"visitante": "BOC",
+			"campeon": "SLO",
+			"subcampeon": "BOC",
+			"goles": {
+				"SLO": 3,
+				"BOC": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1947,
+			"local": "RIV",
+			"visitante": "BOC",
+			"campeon": "RIV",
+			"subcampeon": "BOC",
+			"goles": {
+				"RIV": 2,
+				"BOC": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1948,
+			"local": "IND",
+			"visitante": "RIV",
+			"campeon": "IND",
+			"subcampeon": "RIV",
+			"goles": {
+				"IND": 4,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1949,
+			"local": "RAC",
+			"visitante": "RIV",
+			"campeon": "RAC",
+			"subcampeon": "RIV",
+			"goles": {
+				"RAC": 2,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1950,
+			"local": "RAC",
+			"visitante": "BOC",
+			"campeon": "RAC",
+			"subcampeon": "BOC",
+			"goles": {
+				"RAC": 3,
+				"BOC": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1951,
+			"local": "RAC",
+			"visitante": "BAN",
+			"campeon": "RAC",
+			"subcampeon": "BAN",
+			"goles": {
+				"RAC": 3,
+				"BAN": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1952,
+			"local": "RIV",
+			"visitante": "RAC",
+			"campeon": "RIV",
+			"subcampeon": "RAC",
+			"goles": {
+				"RIV": 3,
+				"RAC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1953,
+			"local": "RIV",
+			"visitante": "VEL",
+			"campeon": "RIV",
+			"subcampeon": "VEL",
+			"goles": {
+				"RIV": 2,
+				"VEL": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1954,
+			"local": "BOC",
+			"visitante": "IND",
+			"campeon": "BOC",
+			"subcampeon": "IND",
+			"goles": {
+				"BOC": 1,
+				"IND": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1955,
+			"local": "RIV",
+			"visitante": "RAC",
+			"campeon": "RIV",
+			"subcampeon": "RAC",
+			"goles": {
+				"RIV": 4,
+				"RAC": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1956,
+			"local": "RIV",
+			"visitante": "LAN",
+			"campeon": "RIV",
+			"subcampeon": "LAN",
+			"goles": {
+				"RIV": 2,
+				"LAN": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1957,
+			"local": "RIV",
+			"visitante": "SLO",
+			"campeon": "RIV",
+			"subcampeon": "SLO",
+			"goles": {
+				"RIV": 2,
+				"SLO": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1958,
+			"local": "RAC",
+			"visitante": "BOC",
+			"campeon": "RAC",
+			"subcampeon": "BOC",
+			"goles": {
+				"RAC": 2,
+				"BOC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1959,
+			"local": "SLO",
+			"visitante": "RAC",
+			"campeon": "SLO",
+			"subcampeon": "RAC",
+			"goles": {
+				"SLO": 1,
+				"RAC": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1960,
+			"local": "IND",
+			"visitante": "RIV",
+			"campeon": "IND",
+			"subcampeon": "RIV",
+			"goles": {
+				"IND": 4,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1961,
+			"local": "RAC",
+			"visitante": "SLO",
+			"campeon": "RAC",
+			"subcampeon": "SLO",
+			"goles": {
+				"RAC": 2,
+				"SLO": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1962,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 2,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1963,
+			"local": "IND",
+			"visitante": "RIV",
+			"campeon": "IND",
+			"subcampeon": "RIV",
+			"goles": {
+				"IND": 3,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1964,
+			"local": "BOC",
+			"visitante": "IND",
+			"campeon": "BOC",
+			"subcampeon": "IND",
+			"goles": {
+				"BOC": 2,
+				"IND": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1965,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 2,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1966,
+			"local": "RAC",
+			"visitante": "RIV",
+			"campeon": "RAC",
+			"subcampeon": "RIV",
+			"goles": {
+				"RAC": 2,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1986,
+			"local": "RIV",
+			"visitante": "NOB",
+			"campeon": "RIV",
+			"subcampeon": "NOB",
+			"goles": {
+				"RIV": 1,
+				"NOB": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1987,
+			"local": "ROS",
+			"visitante": "NOB",
+			"campeon": "ROS",
+			"subcampeon": "NOB",
+			"goles": {
+				"ROS": 2,
+				"NOB": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1988,
+			"local": "NOB",
+			"visitante": "SLO",
+			"campeon": "NOB",
+			"subcampeon": "SLO",
+			"goles": {
+				"NOB": 2,
+				"SLO": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1989,
+			"local": "IND",
+			"visitante": "BOC",
+			"campeon": "IND",
+			"subcampeon": "BOC",
+			"goles": {
+				"IND": 1,
+				"BOC": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1990,
+			"local": "RIV",
+			"visitante": "IND",
+			"campeon": "RIV",
+			"subcampeon": "IND",
+			"goles": {
+				"RIV": 1,
+				"IND": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1991,
+			"local": "NOB",
+			"visitante": "BOC",
+			"campeon": "NOB",
+			"subcampeon": "BOC",
+			"goles": {
+				"NOB": 2,
+				"BOC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2013,
+			"local": "VEL",
+			"visitante": "NOB",
+			"campeon": "VEL",
+			"subcampeon": "NOB",
+			"goles": {
+				"VEL": 2,
+				"NOB": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2014,
+			"local": "RAC",
+			"visitante": "RIV",
+			"campeon": "RAC",
+			"subcampeon": "RIV",
+			"goles": {
+				"RAC": 2,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2015,
+			"local": "BOC",
+			"visitante": "SLO",
+			"campeon": "BOC",
+			"subcampeon": "SLO",
+			"goles": {
+				"BOC": 1,
+				"SLO": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2016,
+			"local": "LAN",
+			"visitante": "SLO",
+			"campeon": "LAN",
+			"subcampeon": "SLO",
+			"goles": {
+				"LAN": 3,
+				"SLO": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2017,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 1,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2018,
+			"local": "BOC",
+			"visitante": "GOD",
+			"campeon": "BOC",
+			"subcampeon": "GOD",
+			"goles": {
+				"BOC": 2,
+				"GOD": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2019,
+			"local": "RAC",
+			"visitante": "DYJ",
+			"campeon": "RAC",
+			"subcampeon": "DYJ",
+			"goles": {
+				"RAC": 2,
+				"DYJ": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2020,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 3,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2021,
+			"local": "RIV",
+			"visitante": "DYJ",
+			"campeon": "RIV",
+			"subcampeon": "DYJ",
+			"goles": {
+				"RIV": 2,
+				"DYJ": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2022,
+			"local": "BOC",
+			"visitante": "RAC",
+			"campeon": "BOC",
+			"subcampeon": "RAC",
+			"goles": {
+				"BOC": 3,
+				"RAC": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2023,
+			"local": "RIV",
+			"visitante": "TAL",
+			"campeon": "RIV",
+			"subcampeon": "TAL",
+			"goles": {
+				"RIV": 1,
+				"TAL": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2024,
+			"local": "VEL",
+			"visitante": "TAL",
+			"campeon": "VEL",
+			"subcampeon": "TAL",
+			"goles": {
+				"VEL": 1,
+				"TAL": 0
+			},
+			"inventado": true
+		}
+	]
+}

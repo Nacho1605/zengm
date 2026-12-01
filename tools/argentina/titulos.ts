@@ -23,6 +23,9 @@
 // "Invalid season", y mandó la tabla de 1932):
 // - Una entrada de premios (sin premios) para cada temporada con campeón o
 //   con tabla (el resumen de la temporada la necesita para abrirse).
+// - Desde la v2.34.11, una final por temporada con campeón (playoffs de una
+//   ronda antes de 2026; finales-historicas.json, resultados inventados salvo
+//   los reales).
 // - Desde la v2.34.8, las tablas 1932-1966 de la planilla del usuario
 //   (tablas-desde-xlsx.py) y sin notas en las temporadas (pedido del usuario).
 // - Las tablas de data/argentina/tablas-historicas/ (una por temporada):
@@ -44,6 +47,24 @@ const league = JSON.parse(readFileSync(entrada, "utf8"));
 const { temporadas } = JSON.parse(readFileSync(new URL("campeones.json", dir), "utf8"));
 const ga = league.gameAttributes;
 const season: number = Array.isArray(ga) ? ga.find((x: any) => x.key === "season").value : ga.season;
+
+// Zona única y puntos de cada época antes de 2026 (configuración con
+// historia: el valor "start: null" vale para los años anteriores)
+// historico: lista de { start, value } para los años anteriores al archivo
+const conHistoria = (clave: string, historico: { start: number | null; value: any }[]) => {
+	if (Array.isArray(ga)) {
+		throw new Error("gameAttributes en formato de lista: no previsto");
+	}
+	const actual = ga[clave];
+	const lista = Array.isArray(actual) && actual[0] && "start" in actual[0] ? actual : [{ start: null, value: actual }];
+	const desde2026 = lista.find((x: any) => x.start === season) ?? { start: season, value: lista.at(-1).value };
+	ga[clave] = [...historico, desde2026];
+};
+// Desde la v2.34.11: antes de 2026 los playoffs son una final a un partido,
+// campeón contra subcampeón (finales-historicas.json; pedido del usuario: su
+// analizador toma el campeón de la llave de playoffs). Campeón = 1 ronda
+// ganada, subcampeón = 0
+conHistoria("numGamesPlayoffSeries", [{ start: null, value: [1] }]);
 
 // Rondas de playoff de una temporada (el valor vigente ese año; para los años
 // anteriores al archivo, el primero de la historia)
@@ -153,6 +174,47 @@ for (const x of temporadas) {
 	campeonDe.set(s, equipo(x.campeon).tid);
 	titulos.set(x.campeon, (titulos.get(x.campeon) ?? 0) + 1);
 }
+
+// Finales de las temporadas históricas (desde la v2.34.11): una llave de
+// playoffs de una ronda por temporada con campeón; gana el campeón. "pts" =
+// goles del partido (inventados salvo los reales, "inventado": false)
+const { finales } = JSON.parse(readFileSync(new URL("finales-historicas.json", dir), "utf8"));
+league.playoffSeries ??= [];
+const conFinal = new Set<number>();
+for (const fi of finales) {
+	const s: number = fi.temporada;
+	const x = campeones.get(s);
+	if (!x || fi.campeon !== x.campeon || !(x.subcampeon ?? []).includes(fi.subcampeon)) {
+		throw new Error(`Final de ${s}: no es entre el campeón y un subcampeón de campeones.json`);
+	}
+	if (rondas(s) !== 1 || conFinal.has(s) || league.playoffSeries.some((p: any) => p.season === s)) {
+		throw new Error(`Final de ${s}: repetida o con más de una ronda`);
+	}
+	const equipos = [fi.local, fi.visitante].sort();
+	if (equipos.join() !== [fi.campeon, fi.subcampeon].sort().join() || !(fi.goles[fi.campeon] > fi.goles[fi.subcampeon])) {
+		throw new Error(`Final de ${s}: los equipos o el resultado no cierran (gana el campeón)`);
+	}
+	const lado = (abbrev: string, seed: number) => ({
+		tid: equipo(abbrev).tid,
+		cid: 0,
+		seed,
+		won: abbrev === fi.campeon ? 1 : 0,
+		pts: fi.goles[abbrev],
+	});
+	league.playoffSeries.push({
+		season: s,
+		currentRound: 0,
+		byConf: false,
+		series: [[{ home: lado(fi.local, 1), away: lado(fi.visitante, 2), gids: [] }]],
+	});
+	conFinal.add(s);
+}
+for (const s of campeones.keys()) {
+	if (!conFinal.has(s)) {
+		throw new Error(`${s}: temporada con campeón y sin final en finales-historicas.json`);
+	}
+}
+league.playoffSeries.sort((a: any, b: any) => a.season - b.season);
 
 // Tablas de posiciones de temporadas pasadas. Un archivo por temporada: una
 // tabla ("filas") o, si hubo varios torneos (desde la v2.34.7, 1936),
@@ -296,18 +358,6 @@ for (const s of conPagina) {
 }
 league.awards.sort((a: any, b: any) => a.season - b.season);
 
-// Zona única y puntos de cada época antes de 2026 (configuración con
-// historia: el valor "start: null" vale para los años anteriores)
-// historico: lista de { start, value } para los años anteriores al archivo
-const conHistoria = (clave: string, historico: { start: number | null; value: any }[]) => {
-	if (Array.isArray(ga)) {
-		throw new Error("gameAttributes en formato de lista: no previsto");
-	}
-	const actual = ga[clave];
-	const lista = Array.isArray(actual) && actual[0] && "start" in actual[0] ? actual : [{ start: null, value: actual }];
-	const desde2026 = lista.find((x: any) => x.start === season) ?? { start: season, value: lista.at(-1).value };
-	ga[clave] = [...historico, desde2026];
-};
 conHistoria("confs", [{ start: null, value: [{ cid: 0, name: "Primera División", abbrev: "Primera" }] }]);
 conHistoria("divs", [{ start: null, value: [{ did: 0, cid: 0, name: "Primera División" }] }]);
 conHistoria("pointsFormula", [
@@ -365,6 +415,9 @@ for (const f of readdirSync(new URL("carreras/", dir)).filter((f) => f.endsWith(
 console.log(
 	`Títulos históricos: ${temporadas.length} temporadas (${filas} filas de campeón y subcampeón); ` +
 		[...titulos].sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(", "),
+);
+console.log(
+	`Finales: ${finales.length} (${finales.filter((f: any) => !f.inventado).length} reales, ${finales.filter((f: any) => f.inventado).length} con resultado inventado); una ronda de playoffs antes de ${season}`,
 );
 console.log(`Anillos: ${anillos.length ? anillos.join(", ") : "ninguno (nadie con carrera cargada jugó con un campeón)"}`);
 console.log(`Tablas históricas: ${tablas.length ? tablas.join(", ") : "ninguna"}; páginas de temporada: ${conPagina.length}; zona única y puntos de época antes de ${season}`);

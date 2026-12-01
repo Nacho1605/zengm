@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.34.10**
-(`data/argentina/BBGM_Argentina_2026_v.2.34.10_futbol.json`, sha256
-`743f741634eeeeddad33d87c1d20ede978623bdb6169b720166cbdeecb420702`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.34.11**
+(`data/argentina/BBGM_Argentina_2026_v.2.34.11_futbol.json`, sha256
+`6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
 y tablas históricas): la bitácora (§9).
 
@@ -19,12 +19,12 @@ y tablas históricas): la bitácora (§9).
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.34.10): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 01/12 (v2.34.11): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 55 controles, 5 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.34.10.
+  (copia en `data/argentina/escalera/`), al día con la v2.34.11.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.34.8, v2.34.9 y v2.34.10); las otras 156 salieron de la
+  versiones (v2.34.9, v2.34.10 y v2.34.11); las otras 157 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -908,6 +908,43 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.11): una final por temporada histórica.** Huella:
+`6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7`.
+- **Pedido del usuario:** "me gustaría 'simular' unos playoffs, aunque sea
+  con resultados inventados". Su analizador
+  (https://icamcmusic-ship-it.github.io/bbgm-league-explorer/, leído con
+  permiso de red: entorno personal "zengm", que permite solo ese sitio):
+  - toma el campeón solo de la llave de playoffs (`playoffSeries`, el
+    ganador de la última ronda; js/model.js);
+  - sin llave, a un club con 4 rondas ganadas lo pone "Lost finals"
+    (js/views/team.js), y la temporada sale "no finals result on file".
+  - En el juego se veía bien porque lee la fila de cada temporada.
+- **Cambio:**
+  - antes de 2026, los playoffs son una final a un partido
+    (`numGamesPlayoffSeries` con historia: [1] hasta 2025, [1,1,1,1] desde
+    2026);
+  - campeón con 1 ronda ganada y subcampeón con 0 (antes 4 y 3);
+  - una llave por temporada con campeón (54), que gana el campeón, en
+    `data/argentina/finales-historicas.json`:
+    - local, el de más puntos en la tabla (sin tabla, el campeón);
+    - la de 1936 es la real (River 4-2 San Lorenzo, Copa de Oro);
+    - las otras 53, con resultado inventado (azar con semilla por
+      temporada: 1-0, 2-1, 2-0…, marcado "inventado");
+    - 1939: final con River, el primero de los dos subcampeones.
+- **Pedido al proyecto "Anuarios"** del usuario (partidos 1932-1966, para el
+  cara a cara y las finales reales):
+  `tablas-historicas/pedido-partidos-1932-1966.md`.
+- **Comprobado:**
+  - armada dos veces con la misma huella; validación 0 errores;
+  - auditoría con las mismas 5 alertas; el control de títulos ahora mira
+    las rondas de cada temporada y que cada final la gane su campeón;
+  - contra la v2.34.10: jugadores idénticos; cambian solo las rondas
+    ganadas de las 109 filas de campeón y subcampeón, el formato de playoffs
+    antes de 2026 y las 54 llaves nuevas;
+  - con la regla del analizador (copiada de su código), las 54 temporadas
+    dan el campeón y el subcampeón de `campeones.json`.
+- **Carpeta:** sale la v2.34.8.
+
 **01/12/2026 (v2.34.10): respuestas de la tanda 7, Lautaro Acosta con su carrera y columna "Número" en la planilla.** Huella:
 `743f741634eeeeddad33d87c1d20ede978623bdb6169b720166cbdeecb420702`.
 - **Respuestas del usuario a la tanda 7:**

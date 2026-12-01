@@ -87,6 +87,16 @@ esto asegurado al 100%"), copiada en `campeones.json`:
   empatado arriba: 1932 River e Independiente, 1951 Racing y Banfield),
   salvo 1936 (la final).
 
+**v2.34.11 (01/12): una final por temporada.**
+- **Pedido del usuario:** "simular unos playoffs, aunque sea con resultados
+  inventados". Su analizador toma el campeón solo de la llave de playoffs.
+- **Antes de 2026:** playoffs de una ronda, la final a un partido entre el
+  campeón y el subcampeón (1939: River, el primero de los dos). El campeón
+  queda con 1 ronda ganada y el subcampeón con 0.
+- **Resultados** en `finales-historicas.json`: el de 1936 es el real; los
+  otros 53 son inventados y se reemplazan cuando lleguen los reales (pedido
+  al proyecto: `tablas-historicas/pedido-partidos-1932-1966.md`).
+
 Abajo, la explicación tal como se dio.
 
 ## Cómo lo cuenta el juego (código de la página oficial)
