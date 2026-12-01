@@ -8,8 +8,32 @@ de la planilla (revisión 640):
 
 Además, en la fila 15 cargó las inferiores de Alemán: Defensor Sporting Club.
 
-**Solo propuesta: el archivo no cambia** (sigue la v2.34.0). Los datos, tal
-cual: `libres-planilla-tanda-4-2026-12-01.json`.
+**Aplicada en la v2.34.1** con las respuestas del usuario (abajo, la propuesta
+tal como se presentó). Los datos, tal cual:
+`libres-planilla-tanda-4-2026-12-01.json` (con Chaves y Pratto).
+
+## Lo que respondiste y cómo quedó
+
+- **Andrada:** los números están bien → 62. La sanción no se cargó (no
+  quedó dicho si sigue).
+- **Pavón:** extremo, con lateral derecho de puesto secundario; "un −1" → **67**.
+- **Lencioni (GEM):** "un −1" → **66** (pasa a la lista de tus valores).
+- **Mac Allister:** vuelve en abril o mayo de 2027 → **22 partidos** de
+  lesión.
+- **Benavídez:** debutó en Tiro Federal de Morteros → sin draft (2013) y
+  College "Club Tiro Federal y Deportivo Morteros", el nombre que ya tenían
+  Hesar (INS) y Orsini (BAR).
+- **Boselli:** capturas de Estudiantes y de Boca. Cierran exactas contra la
+  fila Total de cada una (`carreras/boselli.json`). **Retiro en 2023, a
+  confirmar:** es el último año de las capturas.
+- **Chaves (fila 33), 55:** sin partidos en 2026 (el Sofascore de 2026 no
+  vale, como avisaste); la mitad de la temporada pasada en el Panetolikos
+  (16 PJ, 7,40) da 63 en el modelo. A mitad de camino: entre Mele (IND, 54)
+  y Ayala (SAR, 56). "Sin autorización para jugar": 4 partidos, como lesión.
+- **Pratto (fila 34), 50:** Coquimbo, arriba en Chile → como Riestra.
+  Suplente que entra (31 de 45 partidos), 7 goles en 1463'. El modelo da 52;
+  dos menos por la liga, como Valdez. Entre Cordero (ALD) y Canelo (ATU), 49,
+  y Balboa (BAN, 51). College Boca (sus inferiores); el draft sigue TIG 2007.
 
 Arreglo de la planilla, a pedido del usuario: las columnas de la temporada
 pasada estaban en otro orden que las de 2026. Ahora van igual (PJ, goles,
