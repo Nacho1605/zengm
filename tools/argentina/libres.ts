@@ -27,6 +27,8 @@
 //   blanco en esa temporada;
 // - "lesion" ({tipo, partidos}): la lesión de un libre, en partidos desde la
 //   fecha actual (1 partido ≈ 1 semana; desde la v2.32.10).
+// - "foto": la que el usuario le puso en el juego (desde la v2.32.11; las de
+//   los planteles las trae desde-juego.ts a los planteles).
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
@@ -108,6 +110,10 @@ for (const e of jugadores) {
 	}
 	if (e.nuevoNacimiento) {
 		p.born.year = e.nuevoNacimiento;
+	}
+	// Foto que el usuario puso en el juego (desde la v2.32.11)
+	if (e.foto) {
+		p.imgURL = e.foto;
 	}
 
 	// Números para la forma: los de la planilla, los de su carrera (retirados) o

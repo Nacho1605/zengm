@@ -1,5 +1,5 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana).",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto).",
 	"jugadores": [
 		{
 			"nombre": "Guido",
@@ -252,7 +252,8 @@
 			"antes": {
 				"ovr": 41,
 				"pos": "G"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/576026-1678216970.jpg?lm=4711"
 		},
 		{
 			"nombre": "Bruno",
@@ -295,7 +296,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/358418-1720465400.png?lm=4711"
 		},
 		{
 			"nombre": "Jorge",
@@ -542,7 +544,8 @@
 			"antes": {
 				"ovr": 67,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/554903-1681311414.jpg?lm=4711"
 		},
 		{
 			"nombre": "Nicolás",
@@ -554,13 +557,16 @@
 				"min": 681,
 				"goles": 1
 			},
-			"ovr": 65,
+			"ovr": 66,
 			"pos": "SG",
 			"altura": 167,
 			"antes": {
 				"ovr": 65,
 				"pos": "PG"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/397458-1719565799.jpg?lm=4711",
+			"ovrPropuesto": 65,
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
 		},
 		{
 			"nombre": "Alan",
@@ -572,13 +578,16 @@
 				"min": 596,
 				"goles": 0
 			},
-			"ovr": 72,
+			"ovr": 73,
 			"pos": "G",
 			"altura": 177,
 			"antes": {
 				"ovr": 59,
 				"pos": "G"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/756990-1758829907.jpg?lm=4711",
+			"ovrPropuesto": 72,
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
 		},
 		{
 			"nombre": "Augusto",
@@ -602,7 +611,8 @@
 			"antes": {
 				"ovr": 56,
 				"pos": "SF"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/456623-1789563294.png?lm=4711"
 		},
 		{
 			"nombre": "Juan Ignacio",
@@ -614,13 +624,16 @@
 				"min": 1560,
 				"goles": 1
 			},
-			"ovr": 59,
+			"ovr": 62,
 			"pos": "G",
 			"altura": 180,
 			"antes": {
 				"ovr": 53,
 				"pos": "G"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/689211-1724349034.png?lm=4711",
+			"ovrPropuesto": 59,
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
 		},
 		{
 			"nombre": "Mariano",
@@ -636,7 +649,8 @@
 			"antes": {
 				"ovr": 53,
 				"pos": "C"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/35491-1739867780.jpg?lm=4711"
 		},
 		{
 			"nombre": "Miguel",
@@ -654,7 +668,8 @@
 			"antes": {
 				"ovr": 53,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/211397-1693315161.png?lm=4711"
 		},
 		{
 			"nombre": "Pablo",
@@ -678,7 +693,8 @@
 			"antes": {
 				"ovr": 53,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/334229-1772566527.PNG?lm=4711"
 		},
 		{
 			"nombre": "Rafael",
@@ -693,7 +709,8 @@
 			"antes": {
 				"ovr": 53,
 				"pos": "FC"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/117874-1723948165.JPG?lm=4711"
 		},
 		{
 			"nombre": "Rodrigo",
@@ -705,13 +722,16 @@
 				"min": 3738,
 				"goles": 3
 			},
-			"ovr": 71,
+			"ovr": 70,
 			"pos": "PG",
 			"altura": 174,
 			"antes": {
 				"ovr": 53,
 				"pos": "G"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/565009-1725327608.jpg?lm=4711",
+			"ovrPropuesto": 71,
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
 		},
 		{
 			"nombre": "Roger",
@@ -729,7 +749,8 @@
 			"antes": {
 				"ovr": 53,
 				"pos": "SF"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/285771-1724348495.png?lm=4711"
 		},
 		{
 			"nombre": "Sergio",
@@ -763,7 +784,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "PG"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/76886-1637447334.JPG?lm=4711"
 		},
 		{
 			"nombre": "Cristian",
@@ -784,7 +806,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "FC"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/147128-1739889091.jpg?lm=4711"
 		},
 		{
 			"nombre": "Martín",
@@ -803,7 +826,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/76599-1757623234.jpeg?lm=4711"
 		},
 		{
 			"nombre": "Pedro",
@@ -826,7 +850,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "SF"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/618984-1771756659.jpg?lm=4711"
 		},
 		{
 			"nombre": "Ramón",
@@ -845,7 +870,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "SF"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/745191-1731056200.jpg?lm=4711"
 		},
 		{
 			"nombre": "Rodrigo",
@@ -863,7 +889,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "G"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/657220-1757589430.png?lm=4711"
 		}
 	]
 }

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/11/2026. Última versión: **v2.32.10**
-(`data/argentina/BBGM_Argentina_2026_v.2.32.10_futbol.json`, sha256
-`f52b3cf74f0fad4c32cf466aa242c80eaa4e27da2aaaf347100f1905c3b2b012`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.32.11**
+(`data/argentina/BBGM_Argentina_2026_v.2.32.11_futbol.json`, sha256
+`22032d0ae1388ad99ad4162400a42d50be5e90db395b35bad27ee25330684da3`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,12 +18,12 @@ Estado al 30/11/2026. Última versión: **v2.32.10**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 30/11 (v2.32.10): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 54 controles, 6 con alertas (las de siempre).
+- **Comprobado** el 01/12 (v2.32.11): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 54 controles, 5 con alertas (las de siempre; ya no la de fotos).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
   (copia en `data/argentina/escalera/`), al día con la v2.32.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.8, v2.32.9 y v2.32.10); las otras 143 salieron de la
+  versiones (v2.32.9, v2.32.10 y v2.32.11); las otras 144 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -165,8 +165,10 @@ Estado al 30/11/2026. Última versión: **v2.32.10**
    asistencia (los de Pérez) y la captura 34 y 12; titularidades (la vista
    minimizada no trae "entró"); cómo se reparten los 30 de GBR.
 
-   Fotos: el usuario carga ahora las 3 de CCO (Tijanovich, Casermeiro,
-   Bernabéu) y, cuando terminen los libres, las de los 41 juveniles reales.
+   Fotos: las 3 de CCO y las de los libres de la planilla, importadas en la
+   v2.32.11 (con 4 OVR que el usuario cambió en el juego: Nardoni 62, De la
+   Cruz 66, Varela 73, Garro 70). Las de los 41 juveniles reales, cuando
+   terminen los libres.
 2. **Libres (463 desde la v2.32)**, cuando estén los planteles.
    Transfermarkt no los da en bloque. Propuesta aceptada en principio: juntar
    sus números de a poco sin calcular (capturas por tandas que se transcriben,
@@ -818,6 +820,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.32.11): fotos de CCO y de los libres de la planilla; 4 OVR que el usuario cambió en el juego.** Huella:
+`22032d0ae1388ad99ad4162400a42d50be5e90db395b35bad27ee25330684da3`.
+
+- **Lo que mandó el usuario:** su liga exportada, hecha sobre la v2.32.10
+  (4961 de 4965 jugadores iguales) y en la pretemporada.
+- **Fotos (22):**
+  - las 3 que faltaban en CCO (Tijanovich, Casermeiro, Bernabéu); los
+    planteles quedan con 870 de 870;
+  - 16 libres: los 14 en actividad de la planilla, más Ávalos y Santiago
+    Sosa;
+  - 3 retirados: Andujar, Pérez y Lema. La de Romero no la cambió ("la foto
+    vieja es mejor").
+- **OVR que cambió en el juego (4 libres):** Nardoni 59 → 62, De la Cruz
+  65 → 66, Varela 72 → 73 (queda igual que Correa, RIV) y Garro 71 → 70.
+  En `libres-2026.json`, con "ovrUsuario" (y "ovrPropuesto", el valor de
+  antes).
+- **Herramientas:**
+  - `desde-juego.ts` trae solo lo de los planteles (las 3 de CCO);
+  - las fotos de libres y retirados van como "foto" en `libres-2026.json`, y
+    `libres.ts` las aplica;
+  - la configuración de su liga solo cambia el equipo elegido (no se guarda).
+- **Comprobado:**
+  - armada dos veces con la misma huella;
+  - validación 0 errores;
+  - auditoría: 5 alertas (sale la de fotos);
+  - contra la v2.32.10: cambian solo esos 22 jugadores (18 solo la foto, 4
+    foto y OVR);
+  - contra la liga del usuario: 0 fotos y 0 OVR distintos;
+  - ninguna foto repetida.
+- **Lo que quedó para mirar:** el mismo número de Transfermarkt (415845) en
+  Fernando Martínez (CCO, 2000) y en un libre de 2023 con el mismo nombre
+  (1995). Ya estaba así antes. ¿La misma persona? Queda para la revisión de
+  libres.
+- **Carpeta y escalera:** sale de la carpeta la v2.32.8. La escalera solo
+  cambia la versión.
+
 **30/11/2026 (v2.32.10): segunda tanda de la planilla de libres; Romero y Lema retirados con su carrera.** Huella:
 `f52b3cf74f0fad4c32cf466aa242c80eaa4e27da2aaaf347100f1905c3b2b012`.
 

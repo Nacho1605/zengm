@@ -227,7 +227,8 @@
 			},
 			"college": "Alebrijes de Oaxaca",
 			"rasgos": ["aereo"],
-			"ovr": 49
+			"ovr": 49,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_250,h_250,c_limit,q_auto:eco,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/143308"
 		},
 		{
 			"n": "42",
@@ -320,7 +321,8 @@
 				"club": "BEL",
 				"anio": 2025
 			},
-			"ovr": 30
+			"ovr": 30,
+			"imgURL": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_3,d_Athletes:default.png,r_max,c_thumb,g_face,z_0.65/Athletes/137276"
 		},
 		{
 			"n": "23",
@@ -778,7 +780,8 @@
 				"anio": 2016
 			},
 			"college": "Club de Gimnasia y Esgrima La Plata",
-			"ovr": 51
+			"ovr": 51,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/380974-1645449211.JPG?lm=4711"
 		},
 		{
 			"n": "29",

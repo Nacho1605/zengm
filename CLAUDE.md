@@ -98,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (143 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (144 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -344,7 +344,10 @@ v2.14.1 → v2.14.2).
   mirando la tabla, antes del sorteo del draft (respuesta del 30/11).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
-  Completas desde la v2.32.6 (867 de 870; faltan 3 de CCO y 24 prospectos).
+  En los planteles, completas desde la v2.32.11 (870 de 870). Faltan los 41
+  juveniles reales (el usuario las carga cuando terminen los libres). Las de
+  los libres y retirados de la planilla van en `libres-2026.json` ("foto";
+  `desde-juego.ts` solo trae las de los planteles).
   Revisión: sin fotos repetidas ni el mismo número de Transfermarkt en dos
   jugadores, y la misma persona que en 2023 (salvo Moyano, ALD: a confirmar).
   La red de la sesión no llega a los sitios de las fotos (no se pueden abrir).
