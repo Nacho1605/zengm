@@ -358,9 +358,9 @@ v2.14.1 → v2.14.2).
   https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX; hoja "Libres", una fila
   por libre con su `pid`; se lee con el conector Claude Docs, proyecto
   `7743c5b9-fa04-43f8-a229-d6db5604a380`). Desde el 01/12, hasta terminar los
-  libres, cada mensaje del usuario trae la planilla: leer las filas nuevas
-  (las de "Situación" completa después de la última tanda aplicada), valorarlas
-  y proponer; aplicar recién cuando él lo apruebe. Cuando avise, se lee, se valoran
+  libres: **cada respuesta de Claude termina con el link de la planilla**
+  (como el de la escalera), para que el usuario la tenga siempre a mano.
+  Cuando avise, se lee, se valoran
   como los 44 y se pasan a `libres-2026.json` (desde la v2.32.9, los 11
   primeros de la planilla: `libres.ts` toma de cada entrada "planilla", "altura",
   "draft", "college" y "retirado" con su "carrera" y su "nota"; desde la
