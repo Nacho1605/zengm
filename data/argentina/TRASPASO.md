@@ -165,6 +165,16 @@ Estado al 01/12/2026. Última versión: **v2.32.11**
    asistencia (los de Pérez) y la captura 34 y 12; titularidades (la vista
    minimizada no trae "entró"); cómo se reparten los 30 de GBR.
 
+   **Tercera tanda (01/12, revisión 366), sin aplicar (será la v2.33.0):**
+   `libres-planilla-tanda-3-2026-12-01.md`; datos en
+   `libres-planilla-2026-12-01.json`.
+   - Los Sofascore corregidos (antes eran de los últimos 5 partidos) mueven
+     a lo sumo un punto el modelo: sin cambios.
+   - Propuesta: Hezze 64 (lesionado 3 partidos), Barreto 64 (pasa a FC).
+   - College: 45 libres sin College con club de draft → el del draft (la
+     regla). 8 sin draft (Méndez, Mosquera, Ávalos, Frías, Oviedo, B.
+     Romero, Alemán, Cauteruccio): pedido el club de inferiores.
+   - Se le dio la lista de lo que tiene que ir en las notas.
    **Desde el 01/12**, hasta terminar los libres: cada respuesta termina con
    el link de la planilla (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX),
    como el de la escalera. La tanda 2 terminó en la fila 20 (revisión 318).
