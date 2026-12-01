@@ -174,3 +174,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.32.10 | 2026-11-30 | `f52b3cf74f0fad4c32cf466aa242c80eaa4e27da2aaaf347100f1905c3b2b012` | `1d37ad44` | segunda tanda de la planilla (8: 6 libres y Romero y Lema retirados con su carrera); Vegetti 63 → 60; De la Vega lesionado | no |
 | v2.32.11 | 2026-12-01 | `22032d0ae1388ad99ad4162400a42d50be5e90db395b35bad27ee25330684da3` | `b2ce8b57` | fotos de CCO (planteles 870 de 870) y de 19 libres y retirados de la planilla; 4 OVR del usuario en el juego | sí |
 | v2.33.0 | 2026-12-01 | `5dab6b515b4fd2d325c44ba04e7ac8645f5fc7d09b6168ef932556561eb8b76e` | `e3319558` | tercera tanda de libres (Hezze, Barreto) y College de 47 libres por su club de draft | sí |
+| v2.34.0 | 2026-12-01 | `a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709` | `2f037568` | escala abierta (17 a 81: Paredes 81, Di María 79); tope blando de 115 M e impuesto al lujo desde 130 M (×1,5) | sí |
