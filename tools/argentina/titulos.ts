@@ -23,6 +23,8 @@
 // "Invalid season", y mandó la tabla de 1932):
 // - Una entrada de premios (sin premios) para cada temporada con campeón o
 //   con tabla (el resumen de la temporada la necesita para abrirse).
+// - Desde la v2.34.8, las tablas 1932-1966 de la planilla del usuario
+//   (tablas-desde-xlsx.py) y sin notas en las temporadas (pedido del usuario).
 // - Las tablas de data/argentina/tablas-historicas/ (una por temporada):
 //   partidos, ganados, empatados y perdidos de cada club, en total, de local
 //   y de visitante. Se controlan contra los totales de la captura y los
@@ -69,7 +71,7 @@ const equipo = (abbrev: string) => {
 };
 
 // Fila de temporada histórica: los datos del club, sin partidos ni finanzas
-const fila = (t: any, s: number, playoffRoundsWon: number, torneo?: string) => ({
+const fila = (t: any, s: number, playoffRoundsWon: number) => ({
 	tid: t.tid,
 	// Antes de 2026, todos en la zona única "Primera División"
 	cid: 0,
@@ -118,7 +120,8 @@ const fila = (t: any, s: number, playoffRoundsWon: number, torneo?: string) => (
 	payrollEndOfSeason: -1,
 	ownerMood: { money: 0, playoffs: 0, wins: 0 },
 	numPlayersTradedAway: 0,
-	...(torneo ? { note: torneo } : {}),
+	// Sin "note": el usuario no quiere notas en las temporadas (01/12: "se ve
+	// extraño en el display"); el torneo queda en campeones.json
 });
 
 const campeones = new Map<number, any>(temporadas.map((x: any) => [x.temporada, x]));
@@ -139,7 +142,7 @@ for (const x of temporadas) {
 		if (t.seasons.some((r: any) => r.season === s)) {
 			throw new Error(`${abbrev} ya tiene la temporada ${s}`);
 		}
-		t.seasons.push(fila(t, s, ganadas, x.torneo));
+		t.seasons.push(fila(t, s, ganadas));
 		t.seasons.sort((a: any, b: any) => a.season - b.season);
 		filas += 1;
 	};
@@ -171,15 +174,19 @@ const leerTabla = (f: string) => {
 		const nombre = tor.nombre ? `${f} (${tor.nombre})` : f;
 		const suma = { general: [0, 0, 0, 0, 0, 0, 0], local: [0, 0, 0, 0, 0, 0, 0], visitante: [0, 0, 0, 0, 0, 0, 0] };
 		for (const r of tor.filas) {
+			// "descuento": puntos descontados por el torneo (1941, 1948, 1958);
+			// el juego no los puede mostrar (calcula los puntos con ganados y
+			// empatados)
+			const desc = r.descuento ?? 0;
 			for (const parte of ["general", "local", "visitante"] as const) {
 				const x = r[parte];
-				if (x.g + x.e + x.p !== x.pj || pv * x.g + x.e !== x.pts) {
+				if (x.g + x.e + x.p !== x.pj || pv * x.g + x.e - (parte === "general" ? desc : 0) !== x.pts) {
 					throw new Error(`${nombre} ${r.club} (${parte}): no cierran partidos o puntos`);
 				}
 				claves.forEach((k, i) => (suma[parte][i] += x[k]));
 			}
 			for (const k of claves) {
-				if (r.local[k] + r.visitante[k] !== r.general[k]) {
+				if (r.local[k] + r.visitante[k] !== r.general[k] + (k === "pts" ? desc : 0)) {
 					throw new Error(`${nombre} ${r.club}: local + visitante no da el total (${k})`);
 				}
 			}
@@ -199,6 +206,12 @@ const leerTabla = (f: string) => {
 		if (suma.general[1] !== suma.general[3] || suma.general[4] !== suma.general[5]) {
 			throw new Error(`${nombre}: ganados y perdidos, o goles a favor y en contra, no son iguales`);
 		}
+		// Lo de local de unos es lo de visitante de otros
+		const [, lg, le, lp, lgf, lgc] = suma.local;
+		const [, vg, ve, vp, vgf, vgc] = suma.visitante;
+		if (lg !== vp || lp !== vg || le !== ve || lgf !== vgc || lgc !== vgf) {
+			throw new Error(`${nombre}: local y visitante no se corresponden`);
+		}
 		if (tor.campeon) {
 			const max = Math.max(...tor.filas.map((r: any) => r.general.pts));
 			if (tor.filas.find((r: any) => r.abbrev === tor.campeon)?.general.pts !== max) {
@@ -217,7 +230,7 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 		t.seasons ??= [];
 		let row = t.seasons.find((x: any) => x.season === s);
 		if (!row) {
-			row = fila(t, s, -1, campeones.get(s)?.torneo);
+			row = fila(t, s, -1);
 			t.seasons.push(row);
 			t.seasons.sort((a: any, b: any) => a.season - b.season);
 		}

@@ -60,9 +60,31 @@ esto asegurado al 100%"), copiada en `campeones.json`:
     puntos.
 - **Controles:** las dos tablas cierran contra sus totales, y cada campeón de
   torneo es el de más puntos del suyo.
-- **La nota** de la temporada nombra los tres torneos (`tablas-historicas/1936.json`).
+- **La nota** de la temporada nombraba los tres torneos; sale en la v2.34.8
+  (el usuario no quiere notas en las temporadas). Quedan en
+  `tablas-historicas/1936.json`.
 - **Otra forma posible:** campeón por puntos en la suma (San Lorenzo), sin
   contar la final.
+
+**v2.34.8 (01/12): tablas de 1932 a 1966; sin notas.**
+- **Pedido del usuario:** "No me gusta que le pongas notas a las temporadas
+  porque se ve extraño en el display", con la planilla de las tablas
+  1932-1966.
+- **Sin notas:** ninguna fila de temporada lleva "note".
+- **35 tablas**, de la planilla (`tools/argentina/tablas-desde-xlsx.py`):
+  general, local y visitante de cada club.
+  - Cada fila y cada tabla cierran (ver la bitácora de TRASPASO).
+  - 1932 y 1936 coinciden con lo copiado de las capturas.
+- **Puntos descontados:** Banfield 1941 (16), Racing 1948 (4), River 1958
+  (2). Quedan en las tablas; el juego no los puede mostrar (calcula los
+  puntos con ganados y empatados), así que esos tres clubes figuran con más
+  puntos que en el anuario.
+- **Fusiones de 1934:** "Atlanta-Arg. Juniors" a Atlanta, con Argentinos
+  aparte por sus 14 partidos; "Talleres (R.E.)-Lanús" a Talleres de
+  Escalada. A confirmar por el usuario.
+- **Campeones:** en las 35 el campeón de la lista es el de más puntos (o
+  empatado arriba: 1932 River e Independiente, 1951 Racing y Banfield),
+  salvo 1936 (la final).
 
 Abajo, la explicación tal como se dio.
 

@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.34.5, v2.34.6 y v2.34.7): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.34.6, v2.34.7 y v2.34.8): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -179,6 +179,6 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.34.2 | 2026-12-01 | `8ec6509d8912dc7f5a91589e872c105fb09ec180fc4e8b241bd169f294f87e30` | `39b18e28` | Solari 69, Gondou 61 y Servetto 49 (planilla de libres); los libres valorados en la escalera (equipo LIB, con rasgos) | no |
 | v2.34.3 | 2026-12-01 | `468566e8a16add674d2a0599264d60d99d48d295a3aadf37d1f091878fcd7613` | `46432c71` | títulos históricos: 53 temporadas con campeón y subcampeón (lista del usuario, 1931-2024); control nuevo en la auditoría | no |
 | v2.34.4 | 2026-12-01 | `9239b029d159297416b4d499a57f7c4f92da6a61c26a5b05c325ab98a837aef3` | `2c2e4242` | lista de libres del usuario (Solari 68, R. Sosa 67, rasgos de 18); Ditta 67, Piovi 64, Villalba 61, Cano 58, Centurión 50, Funes Mori 49, Rojas 48; páginas de temporada históricas y tabla de 1932 | no |
-| v2.34.5 | 2026-12-01 | `744fba0cbe67f8b6e45083292fbd11552167e488ca4cf45bb72901296da25b8e` | `40fd3eaa` | Carlos Sánchez, Gustavo Bou, Aued y Luis Miguel Rodríguez retirados con su carrera (anillos de Racing 2014 para Aued y Bou); notas de 1932; 2014 = Racing (también la 2013/14) | sí |
+| v2.34.5 | 2026-12-01 | `744fba0cbe67f8b6e45083292fbd11552167e488ca4cf45bb72901296da25b8e` | `40fd3eaa` | Carlos Sánchez, Gustavo Bou, Aued y Luis Miguel Rodríguez retirados con su carrera (anillos de Racing 2014 para Aued y Bou); notas de 1932; 2014 = Racing (también la 2013/14) | no |
 | v2.34.6 | 2026-12-01 | `634c800a2a824b177b55658a136b32a38784acb211412d3ae8bbeb855af0c512` | `273ddca2` | progresión de OVR de los 9 retirados (una fila de ratings por temporada; OVR del retirado = el de su última temporada; arqueros con tope de 70; Sofascore de Andujar y Romero) | sí |
 | v2.34.7 | 2026-12-01 | `442c7b72ca44d3560a14343ff3e1dd416ccf7ac3934588f0ea6baa8fffbea21b` | `c1a8fe60` | 1936 con dos torneos y la final de campeones (River); mejores años del usuario en la progresión de los retirados y sus últimas temporadas (Rodríguez, retiro 2026); rasgos de 5 libres | sí |

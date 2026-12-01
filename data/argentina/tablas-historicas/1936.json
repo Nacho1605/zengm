@@ -1,42 +1,27 @@
 {
 	"temporada": 1936,
 	"puntosPorVictoria": 2,
-	"fuente": "Capturas del usuario (01/12/2026): 'Fútbol Argentino: Crónicas y Estadísticas', A.F.A. - 1ª División - 1936, p. 20 y p. 59 (tablas de posiciones, general, local y visitante) y p. 81 (partido entre los campeones).",
+	"fuente": "Planilla del usuario (01/12/2026), tablas de posiciones 1932-1966 de los anuarios 'Fútbol Argentino: Crónicas y Estadísticas' (hoja 'Todas'; notas de la hoja 'Notas anuario').",
+	"fuenteCapturas": "Capturas del usuario (01/12/2026): 'Fútbol Argentino: Crónicas y Estadísticas', A.F.A. - 1ª División - 1936, p. 20 y p. 59 (tablas de posiciones, general, local y visitante) y p. 81 (partido entre los campeones).",
+	"final": {
+		"nombre": "Copa de Oro (partido entre los campeones de 1936)",
+		"fecha": "1936-12-20",
+		"cancha": "Independiente",
+		"equipos": [
+			"RIV",
+			"SLO"
+		],
+		"goles": [
+			4,
+			2
+		],
+		"ganador": "RIV",
+		"detalle": "River Plate 4 (Cesarini 37', B. Ferreyra 73' y 86', Pedernera 76'), San Lorenzo 2 (Pantó 55', Canteli 81'). Árbitro: José Bartolomé Macías. Recaudación: $ 30.742. A los 64' fue expulsado el director técnico de River, Emérico Hirsch, por protestar un gol invalidado."
+	},
+	"notas": "Temporada con tres torneos: Copa de Honor (San Lorenzo), Copa Campeonato (River) y la Copa de Oro, el partido entre los dos campeones (River 4-2). En el juego (un campeón por temporada): la temporada suma los dos torneos (34 partidos por club) y el campeón es River, ganador del partido entre los campeones, como una final; subcampeón San Lorenzo, que tiene más puntos en la suma (52 contra 49) y queda como mejor récord.",
 	"torneos": [
 		{
 			"nombre": "Copa de Honor",
-			"campeon": "SLO",
-			"pagina": 20,
-			"totales": {
-				"general": [
-					306,
-					126,
-					54,
-					126,
-					573,
-					573,
-					306
-				],
-				"local": [
-					153,
-					72,
-					27,
-					54,
-					317,
-					256,
-					171
-				],
-				"visitante": [
-					153,
-					54,
-					27,
-					72,
-					256,
-					317,
-					135
-				]
-			},
-			"nota": "(1) El partido entre Racing e Independiente se suspendió cuando empataban 1-1 e Independiente contaba con un penal a su favor. La AFA le dio por ganado el encuentro a Independiente. (Racing figura 7.º con 18 puntos y Atlanta 8.º con 19, tal cual la captura.)",
 			"filas": [
 				{
 					"pos": 1,
@@ -170,7 +155,6 @@
 					"pos": 5,
 					"club": "Independiente",
 					"abbrev": "IND",
-					"marca": "1",
 					"general": {
 						"pj": 17,
 						"g": 9,
@@ -197,7 +181,8 @@
 						"gf": 21,
 						"gc": 16,
 						"pts": 10
-					}
+					},
+					"observaciones": "Ver nota(s) del anuario: (1)"
 				},
 				{
 					"pos": 6,
@@ -235,7 +220,6 @@
 					"pos": 7,
 					"club": "Racing Club",
 					"abbrev": "RAC",
-					"marca": "1",
 					"general": {
 						"pj": 17,
 						"g": 8,
@@ -262,7 +246,8 @@
 						"gf": 22,
 						"gc": 15,
 						"pts": 10
-					}
+					},
+					"observaciones": "Ver nota(s) del anuario: (1)"
 				},
 				{
 					"pos": 8,
@@ -616,41 +601,46 @@
 						"pts": 3
 					}
 				}
-			]
-		},
-		{
-			"nombre": "Copa Campeonato",
-			"campeon": "RIV",
-			"pagina": 59,
+			],
+			"notasAnuario": [
+				"(1) El partido entre Racing e Independiente se suspendió cuando empataban 1-1 e Independiente contaba con un penal a su favor.",
+				"La AFA le dio por ganado el encuentro a Independiente."
+			],
 			"totales": {
 				"general": [
 					306,
-					125,
-					56,
-					125,
-					592,
-					592,
+					126,
+					54,
+					126,
+					573,
+					573,
 					306
 				],
 				"local": [
 					153,
-					90,
-					28,
-					35,
-					370,
-					222,
-					208
+					72,
+					27,
+					54,
+					317,
+					256,
+					171
 				],
 				"visitante": [
 					153,
-					35,
-					28,
-					90,
-					222,
-					370,
-					98
+					54,
+					27,
+					72,
+					256,
+					317,
+					135
 				]
 			},
+			"campeon": "SLO",
+			"pagina": 20,
+			"nota": "(1) El partido entre Racing e Independiente se suspendió cuando empataban 1-1 e Independiente contaba con un penal a su favor. La AFA le dio por ganado el encuentro a Independiente. (Racing figura 7.º con 18 puntos y Atlanta 8.º con 19, tal cual la captura.)"
+		},
+		{
+			"nombre": "Copa Campeonato",
 			"filas": [
 				{
 					"pos": 1,
@@ -1228,23 +1218,38 @@
 						"pts": 0
 					}
 				}
-			]
+			],
+			"totales": {
+				"general": [
+					306,
+					125,
+					56,
+					125,
+					592,
+					592,
+					306
+				],
+				"local": [
+					153,
+					90,
+					28,
+					35,
+					370,
+					222,
+					208
+				],
+				"visitante": [
+					153,
+					35,
+					28,
+					90,
+					222,
+					370,
+					98
+				]
+			},
+			"campeon": "RIV",
+			"pagina": 59
 		}
-	],
-	"final": {
-		"nombre": "Copa de Oro (partido entre los campeones de 1936)",
-		"fecha": "1936-12-20",
-		"cancha": "Independiente",
-		"equipos": [
-			"RIV",
-			"SLO"
-		],
-		"goles": [
-			4,
-			2
-		],
-		"ganador": "RIV",
-		"detalle": "River Plate 4 (Cesarini 37', B. Ferreyra 73' y 86', Pedernera 76'), San Lorenzo 2 (Pantó 55', Canteli 81'). Árbitro: José Bartolomé Macías. Recaudación: $ 30.742. A los 64' fue expulsado el director técnico de River, Emérico Hirsch, por protestar un gol invalidado."
-	},
-	"notas": "Temporada con tres torneos: Copa de Honor (San Lorenzo), Copa Campeonato (River) y la Copa de Oro, el partido entre los dos campeones (River 4-2). En el juego (un campeón por temporada): la temporada suma los dos torneos (34 partidos por club) y el campeón es River, ganador del partido entre los campeones, como una final; subcampeón San Lorenzo, que tiene más puntos en la suma (52 contra 49) y queda como mejor récord."
+	]
 }

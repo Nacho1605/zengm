@@ -1,0 +1,584 @@
+{
+	"temporada": 1933,
+	"puntosPorVictoria": 2,
+	"fuente": "Planilla del usuario (01/12/2026), tablas de posiciones 1932-1966 de los anuarios 'Fútbol Argentino: Crónicas y Estadísticas' (hoja 'Todas'; notas de la hoja 'Notas anuario').",
+	"nombreTorneo": "Campeonato L.A.F. (profesional)",
+	"filas": [
+		{
+			"pos": 1,
+			"club": "San Lorenzo",
+			"abbrev": "SLO",
+			"general": {
+				"pj": 34,
+				"g": 22,
+				"e": 6,
+				"p": 6,
+				"gf": 81,
+				"gc": 48,
+				"pts": 50
+			},
+			"local": {
+				"pj": 17,
+				"g": 13,
+				"e": 3,
+				"p": 1,
+				"gf": 50,
+				"gc": 20,
+				"pts": 29
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 9,
+				"e": 3,
+				"p": 5,
+				"gf": 31,
+				"gc": 28,
+				"pts": 21
+			}
+		},
+		{
+			"pos": 2,
+			"club": "Boca Juniors",
+			"abbrev": "BOC",
+			"general": {
+				"pj": 34,
+				"g": 22,
+				"e": 5,
+				"p": 7,
+				"gf": 86,
+				"gc": 47,
+				"pts": 49
+			},
+			"local": {
+				"pj": 17,
+				"g": 13,
+				"e": 3,
+				"p": 1,
+				"gf": 48,
+				"gc": 22,
+				"pts": 29
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 9,
+				"e": 2,
+				"p": 6,
+				"gf": 38,
+				"gc": 25,
+				"pts": 20
+			}
+		},
+		{
+			"pos": 3,
+			"club": "Racing Club",
+			"abbrev": "RAC",
+			"general": {
+				"pj": 34,
+				"g": 21,
+				"e": 6,
+				"p": 7,
+				"gf": 76,
+				"gc": 33,
+				"pts": 48
+			},
+			"local": {
+				"pj": 17,
+				"g": 15,
+				"e": 1,
+				"p": 1,
+				"gf": 54,
+				"gc": 13,
+				"pts": 31
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 6,
+				"e": 5,
+				"p": 6,
+				"gf": 22,
+				"gc": 20,
+				"pts": 17
+			}
+		},
+		{
+			"pos": 4,
+			"club": "River Plate",
+			"abbrev": "RIV",
+			"general": {
+				"pj": 34,
+				"g": 20,
+				"e": 6,
+				"p": 8,
+				"gf": 71,
+				"gc": 36,
+				"pts": 46
+			},
+			"local": {
+				"pj": 17,
+				"g": 13,
+				"e": 3,
+				"p": 1,
+				"gf": 47,
+				"gc": 13,
+				"pts": 29
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 7,
+				"e": 3,
+				"p": 7,
+				"gf": 24,
+				"gc": 23,
+				"pts": 17
+			}
+		},
+		{
+			"pos": 5,
+			"club": "Gimnasia y Esg. (LP)",
+			"abbrev": "GIM",
+			"general": {
+				"pj": 34,
+				"g": 21,
+				"e": 4,
+				"p": 9,
+				"gf": 90,
+				"gc": 55,
+				"pts": 46
+			},
+			"local": {
+				"pj": 17,
+				"g": 16,
+				"e": 1,
+				"p": 0,
+				"gf": 55,
+				"gc": 12,
+				"pts": 33
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 5,
+				"e": 3,
+				"p": 9,
+				"gf": 35,
+				"gc": 43,
+				"pts": 13
+			}
+		},
+		{
+			"pos": 6,
+			"club": "Independiente",
+			"abbrev": "IND",
+			"general": {
+				"pj": 34,
+				"g": 18,
+				"e": 5,
+				"p": 11,
+				"gf": 54,
+				"gc": 39,
+				"pts": 41
+			},
+			"local": {
+				"pj": 17,
+				"g": 14,
+				"e": 2,
+				"p": 1,
+				"gf": 41,
+				"gc": 15,
+				"pts": 30
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 4,
+				"e": 3,
+				"p": 10,
+				"gf": 13,
+				"gc": 24,
+				"pts": 11
+			}
+		},
+		{
+			"pos": 7,
+			"club": "Vélez Sarsfield",
+			"abbrev": "VEL",
+			"general": {
+				"pj": 34,
+				"g": 15,
+				"e": 8,
+				"p": 11,
+				"gf": 60,
+				"gc": 43,
+				"pts": 38
+			},
+			"local": {
+				"pj": 17,
+				"g": 11,
+				"e": 4,
+				"p": 2,
+				"gf": 42,
+				"gc": 11,
+				"pts": 26
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 4,
+				"e": 4,
+				"p": 9,
+				"gf": 18,
+				"gc": 32,
+				"pts": 12
+			}
+		},
+		{
+			"pos": 8,
+			"club": "Chacarita Juniors",
+			"abbrev": "CHA",
+			"general": {
+				"pj": 34,
+				"g": 14,
+				"e": 7,
+				"p": 13,
+				"gf": 55,
+				"gc": 61,
+				"pts": 35
+			},
+			"local": {
+				"pj": 17,
+				"g": 10,
+				"e": 2,
+				"p": 5,
+				"gf": 37,
+				"gc": 34,
+				"pts": 22
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 4,
+				"e": 5,
+				"p": 8,
+				"gf": 18,
+				"gc": 27,
+				"pts": 13
+			}
+		},
+		{
+			"pos": 9,
+			"club": "Platense",
+			"abbrev": "PLA",
+			"general": {
+				"pj": 34,
+				"g": 11,
+				"e": 9,
+				"p": 14,
+				"gf": 61,
+				"gc": 74,
+				"pts": 31
+			},
+			"local": {
+				"pj": 17,
+				"g": 9,
+				"e": 5,
+				"p": 3,
+				"gf": 36,
+				"gc": 21,
+				"pts": 23
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 2,
+				"e": 4,
+				"p": 11,
+				"gf": 25,
+				"gc": 53,
+				"pts": 8
+			}
+		},
+		{
+			"pos": 10,
+			"club": "Estudiantes (LP)",
+			"abbrev": "EST",
+			"general": {
+				"pj": 34,
+				"g": 12,
+				"e": 6,
+				"p": 16,
+				"gf": 60,
+				"gc": 65,
+				"pts": 30
+			},
+			"local": {
+				"pj": 17,
+				"g": 11,
+				"e": 2,
+				"p": 4,
+				"gf": 41,
+				"gc": 24,
+				"pts": 24
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 1,
+				"e": 4,
+				"p": 12,
+				"gf": 19,
+				"gc": 41,
+				"pts": 6
+			}
+		},
+		{
+			"pos": 11,
+			"club": "Ferro Carril Oeste",
+			"abbrev": "FCO",
+			"general": {
+				"pj": 34,
+				"g": 9,
+				"e": 10,
+				"p": 15,
+				"gf": 43,
+				"gc": 56,
+				"pts": 28
+			},
+			"local": {
+				"pj": 17,
+				"g": 5,
+				"e": 8,
+				"p": 4,
+				"gf": 25,
+				"gc": 26,
+				"pts": 18
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 4,
+				"e": 2,
+				"p": 11,
+				"gf": 18,
+				"gc": 30,
+				"pts": 10
+			}
+		},
+		{
+			"pos": 12,
+			"club": "Huracán",
+			"abbrev": "HUR",
+			"general": {
+				"pj": 34,
+				"g": 10,
+				"e": 7,
+				"p": 17,
+				"gf": 49,
+				"gc": 60,
+				"pts": 27
+			},
+			"local": {
+				"pj": 17,
+				"g": 8,
+				"e": 3,
+				"p": 6,
+				"gf": 30,
+				"gc": 22,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 2,
+				"e": 4,
+				"p": 11,
+				"gf": 19,
+				"gc": 38,
+				"pts": 8
+			}
+		},
+		{
+			"pos": 13,
+			"club": "Quilmes",
+			"abbrev": "QUI",
+			"general": {
+				"pj": 34,
+				"g": 8,
+				"e": 10,
+				"p": 16,
+				"gf": 41,
+				"gc": 61,
+				"pts": 26
+			},
+			"local": {
+				"pj": 17,
+				"g": 8,
+				"e": 6,
+				"p": 3,
+				"gf": 30,
+				"gc": 15,
+				"pts": 22
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 0,
+				"e": 4,
+				"p": 13,
+				"gf": 11,
+				"gc": 46,
+				"pts": 4
+			}
+		},
+		{
+			"pos": 14,
+			"club": "Argentinos Juniors",
+			"abbrev": "ARG",
+			"general": {
+				"pj": 34,
+				"g": 8,
+				"e": 9,
+				"p": 17,
+				"gf": 45,
+				"gc": 71,
+				"pts": 25
+			},
+			"local": {
+				"pj": 17,
+				"g": 8,
+				"e": 3,
+				"p": 6,
+				"gf": 29,
+				"gc": 27,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 0,
+				"e": 6,
+				"p": 11,
+				"gf": 16,
+				"gc": 44,
+				"pts": 6
+			}
+		},
+		{
+			"pos": 15,
+			"club": "Lanús",
+			"abbrev": "LAN",
+			"general": {
+				"pj": 34,
+				"g": 7,
+				"e": 10,
+				"p": 17,
+				"gf": 52,
+				"gc": 76,
+				"pts": 24
+			},
+			"local": {
+				"pj": 17,
+				"g": 6,
+				"e": 7,
+				"p": 4,
+				"gf": 31,
+				"gc": 26,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 1,
+				"e": 3,
+				"p": 13,
+				"gf": 21,
+				"gc": 50,
+				"pts": 5
+			}
+		},
+		{
+			"pos": 16,
+			"club": "Talleres (R.E.)",
+			"abbrev": "TRE",
+			"general": {
+				"pj": 34,
+				"g": 7,
+				"e": 9,
+				"p": 18,
+				"gf": 61,
+				"gc": 84,
+				"pts": 23
+			},
+			"local": {
+				"pj": 17,
+				"g": 5,
+				"e": 6,
+				"p": 6,
+				"gf": 29,
+				"gc": 31,
+				"pts": 16
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 2,
+				"e": 3,
+				"p": 12,
+				"gf": 32,
+				"gc": 53,
+				"pts": 7
+			}
+		},
+		{
+			"pos": 17,
+			"club": "Atlanta",
+			"abbrev": "ATL",
+			"general": {
+				"pj": 34,
+				"g": 9,
+				"e": 5,
+				"p": 20,
+				"gf": 46,
+				"gc": 70,
+				"pts": 23
+			},
+			"local": {
+				"pj": 17,
+				"g": 8,
+				"e": 2,
+				"p": 7,
+				"gf": 30,
+				"gc": 23,
+				"pts": 18
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 1,
+				"e": 3,
+				"p": 13,
+				"gf": 16,
+				"gc": 47,
+				"pts": 5
+			}
+		},
+		{
+			"pos": 18,
+			"club": "Tigre",
+			"abbrev": "TIG",
+			"general": {
+				"pj": 34,
+				"g": 9,
+				"e": 4,
+				"p": 21,
+				"gf": 44,
+				"gc": 96,
+				"pts": 22
+			},
+			"local": {
+				"pj": 17,
+				"g": 8,
+				"e": 2,
+				"p": 7,
+				"gf": 32,
+				"gc": 33,
+				"pts": 18
+			},
+			"visitante": {
+				"pj": 17,
+				"g": 1,
+				"e": 2,
+				"p": 14,
+				"gf": 12,
+				"gc": 63,
+				"pts": 4
+			}
+		}
+	]
+}

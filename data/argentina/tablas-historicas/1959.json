@@ -1,0 +1,530 @@
+{
+	"temporada": 1959,
+	"puntosPorVictoria": 2,
+	"fuente": "Planilla del usuario (01/12/2026), tablas de posiciones 1932-1966 de los anuarios 'Fútbol Argentino: Crónicas y Estadísticas' (hoja 'Todas'; notas de la hoja 'Notas anuario').",
+	"nombreTorneo": "Campeonato de Primera División (AFA)",
+	"filas": [
+		{
+			"pos": 1,
+			"club": "San Lorenzo",
+			"abbrev": "SLO",
+			"general": {
+				"pj": 30,
+				"g": 21,
+				"e": 3,
+				"p": 6,
+				"gf": 75,
+				"gc": 42,
+				"pts": 45
+			},
+			"local": {
+				"pj": 15,
+				"g": 11,
+				"e": 1,
+				"p": 3,
+				"gf": 37,
+				"gc": 22,
+				"pts": 23
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 10,
+				"e": 2,
+				"p": 3,
+				"gf": 38,
+				"gc": 20,
+				"pts": 22
+			}
+		},
+		{
+			"pos": 2,
+			"club": "Racing Club",
+			"abbrev": "RAC",
+			"general": {
+				"pj": 30,
+				"g": 17,
+				"e": 4,
+				"p": 9,
+				"gf": 80,
+				"gc": 48,
+				"pts": 38
+			},
+			"local": {
+				"pj": 15,
+				"g": 9,
+				"e": 3,
+				"p": 3,
+				"gf": 48,
+				"gc": 25,
+				"pts": 21
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 8,
+				"e": 1,
+				"p": 6,
+				"gf": 32,
+				"gc": 23,
+				"pts": 17
+			}
+		},
+		{
+			"pos": 3,
+			"club": "Independiente",
+			"abbrev": "IND",
+			"general": {
+				"pj": 30,
+				"g": 11,
+				"e": 11,
+				"p": 8,
+				"gf": 44,
+				"gc": 37,
+				"pts": 33
+			},
+			"local": {
+				"pj": 15,
+				"g": 7,
+				"e": 4,
+				"p": 4,
+				"gf": 27,
+				"gc": 18,
+				"pts": 18
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 4,
+				"e": 7,
+				"p": 4,
+				"gf": 17,
+				"gc": 19,
+				"pts": 15
+			}
+		},
+		{
+			"pos": 4,
+			"club": "Ferro Carril Oeste",
+			"abbrev": "FCO",
+			"general": {
+				"pj": 30,
+				"g": 10,
+				"e": 13,
+				"p": 7,
+				"gf": 47,
+				"gc": 41,
+				"pts": 33
+			},
+			"local": {
+				"pj": 15,
+				"g": 6,
+				"e": 7,
+				"p": 2,
+				"gf": 25,
+				"gc": 13,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 4,
+				"e": 6,
+				"p": 5,
+				"gf": 22,
+				"gc": 28,
+				"pts": 14
+			}
+		},
+		{
+			"pos": 5,
+			"club": "Newell's Old Boys",
+			"abbrev": "NOB",
+			"general": {
+				"pj": 30,
+				"g": 12,
+				"e": 8,
+				"p": 10,
+				"gf": 35,
+				"gc": 36,
+				"pts": 32
+			},
+			"local": {
+				"pj": 15,
+				"g": 9,
+				"e": 4,
+				"p": 2,
+				"gf": 22,
+				"gc": 11,
+				"pts": 22
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 3,
+				"e": 4,
+				"p": 8,
+				"gf": 13,
+				"gc": 25,
+				"pts": 10
+			}
+		},
+		{
+			"pos": 6,
+			"club": "River Plate",
+			"abbrev": "RIV",
+			"general": {
+				"pj": 30,
+				"g": 14,
+				"e": 4,
+				"p": 12,
+				"gf": 49,
+				"gc": 45,
+				"pts": 32
+			},
+			"local": {
+				"pj": 15,
+				"g": 11,
+				"e": 1,
+				"p": 3,
+				"gf": 35,
+				"gc": 18,
+				"pts": 23
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 3,
+				"e": 3,
+				"p": 9,
+				"gf": 14,
+				"gc": 27,
+				"pts": 9
+			}
+		},
+		{
+			"pos": 7,
+			"club": "Atlanta",
+			"abbrev": "ATL",
+			"general": {
+				"pj": 30,
+				"g": 9,
+				"e": 14,
+				"p": 7,
+				"gf": 34,
+				"gc": 35,
+				"pts": 32
+			},
+			"local": {
+				"pj": 15,
+				"g": 8,
+				"e": 5,
+				"p": 2,
+				"gf": 21,
+				"gc": 16,
+				"pts": 21
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 1,
+				"e": 9,
+				"p": 5,
+				"gf": 13,
+				"gc": 19,
+				"pts": 11
+			}
+		},
+		{
+			"pos": 8,
+			"club": "Boca Juniors",
+			"abbrev": "BOC",
+			"general": {
+				"pj": 30,
+				"g": 12,
+				"e": 6,
+				"p": 12,
+				"gf": 51,
+				"gc": 44,
+				"pts": 30
+			},
+			"local": {
+				"pj": 15,
+				"g": 5,
+				"e": 4,
+				"p": 6,
+				"gf": 24,
+				"gc": 23,
+				"pts": 14
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 7,
+				"e": 2,
+				"p": 6,
+				"gf": 27,
+				"gc": 21,
+				"pts": 16
+			}
+		},
+		{
+			"pos": 9,
+			"club": "Huracán",
+			"abbrev": "HUR",
+			"general": {
+				"pj": 30,
+				"g": 9,
+				"e": 12,
+				"p": 9,
+				"gf": 46,
+				"gc": 57,
+				"pts": 30
+			},
+			"local": {
+				"pj": 15,
+				"g": 5,
+				"e": 7,
+				"p": 3,
+				"gf": 18,
+				"gc": 19,
+				"pts": 17
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 4,
+				"e": 5,
+				"p": 6,
+				"gf": 28,
+				"gc": 38,
+				"pts": 13
+			}
+		},
+		{
+			"pos": 10,
+			"club": "Estudiantes (LP)",
+			"abbrev": "EST",
+			"general": {
+				"pj": 30,
+				"g": 10,
+				"e": 8,
+				"p": 12,
+				"gf": 52,
+				"gc": 62,
+				"pts": 28
+			},
+			"local": {
+				"pj": 15,
+				"g": 8,
+				"e": 3,
+				"p": 4,
+				"gf": 35,
+				"gc": 28,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 2,
+				"e": 5,
+				"p": 8,
+				"gf": 17,
+				"gc": 34,
+				"pts": 9
+			}
+		},
+		{
+			"pos": 11,
+			"club": "Lanús",
+			"abbrev": "LAN",
+			"general": {
+				"pj": 30,
+				"g": 10,
+				"e": 7,
+				"p": 13,
+				"gf": 54,
+				"gc": 59,
+				"pts": 27
+			},
+			"local": {
+				"pj": 15,
+				"g": 7,
+				"e": 3,
+				"p": 5,
+				"gf": 29,
+				"gc": 24,
+				"pts": 17
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 3,
+				"e": 4,
+				"p": 8,
+				"gf": 25,
+				"gc": 35,
+				"pts": 10
+			}
+		},
+		{
+			"pos": 12,
+			"club": "Vélez Sarsfield",
+			"abbrev": "VEL",
+			"general": {
+				"pj": 30,
+				"g": 6,
+				"e": 14,
+				"p": 10,
+				"gf": 43,
+				"gc": 46,
+				"pts": 26
+			},
+			"local": {
+				"pj": 15,
+				"g": 4,
+				"e": 6,
+				"p": 5,
+				"gf": 25,
+				"gc": 24,
+				"pts": 14
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 2,
+				"e": 8,
+				"p": 5,
+				"gf": 18,
+				"gc": 22,
+				"pts": 12
+			}
+		},
+		{
+			"pos": 13,
+			"club": "Argentinos Juniors",
+			"abbrev": "ARG",
+			"general": {
+				"pj": 30,
+				"g": 7,
+				"e": 11,
+				"p": 12,
+				"gf": 46,
+				"gc": 45,
+				"pts": 25
+			},
+			"local": {
+				"pj": 15,
+				"g": 5,
+				"e": 6,
+				"p": 4,
+				"gf": 30,
+				"gc": 20,
+				"pts": 16
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 2,
+				"e": 5,
+				"p": 8,
+				"gf": 16,
+				"gc": 25,
+				"pts": 9
+			}
+		},
+		{
+			"pos": 14,
+			"club": "Gimnasia y Esg. (LP)",
+			"abbrev": "GIM",
+			"general": {
+				"pj": 30,
+				"g": 9,
+				"e": 7,
+				"p": 14,
+				"gf": 49,
+				"gc": 62,
+				"pts": 25
+			},
+			"local": {
+				"pj": 15,
+				"g": 8,
+				"e": 3,
+				"p": 4,
+				"gf": 33,
+				"gc": 27,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 1,
+				"e": 4,
+				"p": 10,
+				"gf": 16,
+				"gc": 35,
+				"pts": 6
+			}
+		},
+		{
+			"pos": 15,
+			"club": "Rosario Central",
+			"abbrev": "ROS",
+			"general": {
+				"pj": 30,
+				"g": 8,
+				"e": 7,
+				"p": 15,
+				"gf": 38,
+				"gc": 50,
+				"pts": 23
+			},
+			"local": {
+				"pj": 15,
+				"g": 7,
+				"e": 5,
+				"p": 3,
+				"gf": 25,
+				"gc": 14,
+				"pts": 19
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 1,
+				"e": 2,
+				"p": 12,
+				"gf": 13,
+				"gc": 36,
+				"pts": 4
+			}
+		},
+		{
+			"pos": 16,
+			"club": "Central Córdoba (Ros.)",
+			"abbrev": "CCR",
+			"general": {
+				"pj": 30,
+				"g": 7,
+				"e": 7,
+				"p": 16,
+				"gf": 32,
+				"gc": 66,
+				"pts": 21
+			},
+			"local": {
+				"pj": 15,
+				"g": 6,
+				"e": 6,
+				"p": 3,
+				"gf": 19,
+				"gc": 20,
+				"pts": 18
+			},
+			"visitante": {
+				"pj": 15,
+				"g": 1,
+				"e": 1,
+				"p": 13,
+				"gf": 13,
+				"gc": 46,
+				"pts": 3
+			}
+		}
+	],
+	"notasAnuario": [
+		"NOTA: A Newell’s se le dio por perdido el partido disputado en la 29ª fecha frente a Huracán.",
+		"El criterio para definir el 5º puesto, de importancia para el sistema de descensos, fue sumar los puntos obtenidos por",
+		"los 3 clubes que igualaron la posición (Newell’s, River y Atlanta) en los enfrentamientos entre sí y ante los 4 mejores",
+		"colocados en la tabla.",
+		"En 1959 el descenso se determinó por el promedio de puntos obtenidos en las últimas 3 temporadas. Gimnasia y",
+		"Central Córdoba terminaron igualados, por lo que se aplicó un criterio de desempate, sumando los puntos obtenidos",
+		"entre sí y frente a los 5 primeros de la tabla.",
+		"La mayor cantidad de puntos obtenidos por Gimnasia (9 a 6), motivó el descenso de Central Córdoba."
+	]
+}

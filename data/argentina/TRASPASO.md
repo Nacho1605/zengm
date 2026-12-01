@@ -1,9 +1,10 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.34.0**
-(`data/argentina/BBGM_Argentina_2026_v.2.34.0_futbol.json`, sha256
-`a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709`). Revisión general del archivo y cómo seguir:
-**`estado-2026-11-30.md`**.
+Estado al 01/12/2026. Última versión: **v2.34.8**
+(`data/argentina/BBGM_Argentina_2026_v.2.34.8_futbol.json`, sha256
+`85c3009d5bc6399fc73d5515289ff906a4521424115d0f39e7f592a834c9211e`). Revisión general del archivo y cómo seguir:
+**`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
+y tablas históricas): la bitácora (§9).
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
   la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
@@ -18,12 +19,12 @@ Estado al 01/12/2026. Última versión: **v2.34.0**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.34.0): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 54 controles, 5 con alertas (las de siempre; ya no la de fotos).
+- **Comprobado** el 01/12 (v2.34.8): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 55 controles, 5 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.32.8.
+  (copia en `data/argentina/escalera/`), al día con la v2.34.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.11, v2.33.0 y v2.34.0); las otras 146 salieron de la
+  versiones (v2.34.6, v2.34.7 y v2.34.8); las otras 154 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -901,6 +902,43 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.8): tablas de 1932 a 1966; sin notas en las temporadas.** Huella:
+`85c3009d5bc6399fc73d5515289ff906a4521424115d0f39e7f592a834c9211e`.
+- **Pedido del usuario:** "No me gusta que le pongas notas a las temporadas
+  porque se ve extraño en el display. Adjunto las tablas entre 1932 y 1966"
+  (planilla `tablas_posiciones_1932_1966.xlsx`, copiada en
+  `tablas-historicas/fuente/`).
+- **Notas:** las filas de temporada ya no llevan "note" (eran 42); el torneo
+  queda en `campeones.json` y en las tablas.
+- **Tablas:** `tools/argentina/tablas-desde-xlsx.py` escribe las 35
+  (`tablas-historicas/1932.json` a `1966.json`; 1936 con sus dos torneos).
+  - Controles de cada fila: G + E + P = PJ; local + visitante = total; puntos
+    = 2 por victoria + empates (menos el descuento). Y de cada tabla:
+    ganados = perdidos, goles a favor = en contra, y lo de local de unos es lo
+    de visitante de otros. Todo cerró, sin correcciones.
+  - 1932 y 1936: las filas de la planilla son las mismas que las copiadas de
+    las capturas (el programa lo comprueba); se conservan los totales, la
+    final de 1936 y las notas del archivo de la tabla.
+  - Clubes con su abreviatura; "(EP)" = La Plata en 1953-1954 (Eva Perón).
+    Fusiones de 1934 (decisión de Claude, a confirmar): "Atlanta-Arg.
+    Juniors" (25 fechas) a Atlanta, y Argentinos sigue con sus 14 partidos
+    propios; "Talleres (R.E.)-Lanús" a Talleres de Escalada.
+  - Puntos descontados (en "descuento"; el juego no puede mostrarlos, calcula
+    los puntos con ganados y empatados): Banfield 1941 (16), Racing 1948 (4),
+    River 1958 (2).
+  - Campeones de la lista contra las tablas: en todas el campeón es el de más
+    puntos; empatados arriba en 1932 (River e Independiente) y 1951 (Racing y
+    Banfield), con el campeón de la lista; 1936, por la final.
+- **En el juego:** 479 filas nuevas de temporada (clubes que no fueron
+  campeón ni subcampeón) y las de campeón y subcampeón con ganados,
+  empatados y perdidos (local y visitante); 620 filas antes de 2026.
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas (títulos: 54 temporadas, uno por
+  temporada); contra la v2.34.7 los 4964 jugadores son idénticos y cambian
+  solo las filas históricas de los equipos (y el mejor récord de las
+  temporadas con tabla nueva).
+- **Carpeta:** sale la v2.34.5.
+
 **01/12/2026 (v2.34.7): 1936 con varios torneos; ajustes de la progresión.** Huella:
 `442c7b72ca44d3560a14343ff3e1dd416ccf7ac3934588f0ea6baa8fffbea21b`.
 - **Progresión de los retirados**, con lo que dijo el usuario ("ovrFijado" en

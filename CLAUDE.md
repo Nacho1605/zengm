@@ -99,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (153 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (154 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -340,7 +340,13 @@ v2.14.1 → v2.14.2).
   v2.34.7, varios torneos en un año con "torneos", que se suman, y "final":
   1936, campeón River por la final entre campeones); antes
   de 2026, zona única "Primera División" y 2 puntos por victoria hasta 1995
-  (configuración con historia, sin tocar 2026).
+  (configuración con historia, sin tocar 2026). Desde la v2.34.8: las 35
+  tablas de 1932 a 1966, de la planilla del usuario
+  (`tablas-historicas/fuente/`, `tools/argentina/tablas-desde-xlsx.py`, que
+  controla cada fila y cada tabla); puntos descontados como "descuento" (el
+  juego no los muestra: calcula los puntos con ganados y empatados); fusiones
+  de 1934 al primer club del nombre. **Sin notas en las filas de temporada**
+  (el usuario, 01/12: "se ve extraño en el display").
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
   inglés por ahora, explicada en `data/argentina/premios.md`). Nunca usar WS en una
   fórmula (el motor las dispara con 11 en cancha). Calibrarlos con una

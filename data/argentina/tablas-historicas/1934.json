@@ -1,0 +1,492 @@
+{
+	"temporada": 1934,
+	"puntosPorVictoria": 2,
+	"fuente": "Planilla del usuario (01/12/2026), tablas de posiciones 1932-1966 de los anuarios 'Fútbol Argentino: Crónicas y Estadísticas' (hoja 'Todas'; notas de la hoja 'Notas anuario').",
+	"nombreTorneo": "Campeonato L.A.F. (profesional)",
+	"filas": [
+		{
+			"pos": 1,
+			"club": "Boca Juniors",
+			"abbrev": "BOC",
+			"general": {
+				"pj": 39,
+				"g": 23,
+				"e": 9,
+				"p": 7,
+				"gf": 101,
+				"gc": 62,
+				"pts": 55
+			},
+			"local": {
+				"pj": 19,
+				"g": 14,
+				"e": 2,
+				"p": 3,
+				"gf": 53,
+				"gc": 29,
+				"pts": 30
+			},
+			"visitante": {
+				"pj": 20,
+				"g": 9,
+				"e": 7,
+				"p": 4,
+				"gf": 48,
+				"gc": 33,
+				"pts": 25
+			}
+		},
+		{
+			"pos": 2,
+			"club": "Independiente",
+			"abbrev": "IND",
+			"general": {
+				"pj": 39,
+				"g": 23,
+				"e": 8,
+				"p": 8,
+				"gf": 73,
+				"gc": 41,
+				"pts": 54
+			},
+			"local": {
+				"pj": 20,
+				"g": 12,
+				"e": 6,
+				"p": 2,
+				"gf": 37,
+				"gc": 19,
+				"pts": 30
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 11,
+				"e": 2,
+				"p": 6,
+				"gf": 36,
+				"gc": 22,
+				"pts": 24
+			}
+		},
+		{
+			"pos": 3,
+			"club": "San Lorenzo",
+			"abbrev": "SLO",
+			"general": {
+				"pj": 39,
+				"g": 22,
+				"e": 7,
+				"p": 10,
+				"gf": 84,
+				"gc": 63,
+				"pts": 51
+			},
+			"local": {
+				"pj": 20,
+				"g": 13,
+				"e": 4,
+				"p": 3,
+				"gf": 51,
+				"gc": 30,
+				"pts": 30
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 9,
+				"e": 3,
+				"p": 7,
+				"gf": 33,
+				"gc": 33,
+				"pts": 21
+			}
+		},
+		{
+			"pos": 4,
+			"club": "River Plate",
+			"abbrev": "RIV",
+			"general": {
+				"pj": 39,
+				"g": 23,
+				"e": 4,
+				"p": 12,
+				"gf": 91,
+				"gc": 44,
+				"pts": 50
+			},
+			"local": {
+				"pj": 20,
+				"g": 15,
+				"e": 3,
+				"p": 2,
+				"gf": 56,
+				"gc": 14,
+				"pts": 33
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 8,
+				"e": 1,
+				"p": 10,
+				"gf": 35,
+				"gc": 30,
+				"pts": 17
+			}
+		},
+		{
+			"pos": 5,
+			"club": "Estudiantes (LP)",
+			"abbrev": "EST",
+			"general": {
+				"pj": 39,
+				"g": 17,
+				"e": 10,
+				"p": 12,
+				"gf": 70,
+				"gc": 56,
+				"pts": 44
+			},
+			"local": {
+				"pj": 20,
+				"g": 14,
+				"e": 3,
+				"p": 3,
+				"gf": 47,
+				"gc": 21,
+				"pts": 31
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 3,
+				"e": 7,
+				"p": 9,
+				"gf": 23,
+				"gc": 35,
+				"pts": 13
+			}
+		},
+		{
+			"pos": 6,
+			"club": "Racing Club",
+			"abbrev": "RAC",
+			"general": {
+				"pj": 39,
+				"g": 18,
+				"e": 7,
+				"p": 14,
+				"gf": 83,
+				"gc": 64,
+				"pts": 43
+			},
+			"local": {
+				"pj": 20,
+				"g": 11,
+				"e": 2,
+				"p": 7,
+				"gf": 50,
+				"gc": 30,
+				"pts": 24
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 7,
+				"e": 5,
+				"p": 7,
+				"gf": 33,
+				"gc": 34,
+				"pts": 19
+			}
+		},
+		{
+			"pos": 7,
+			"club": "Platense",
+			"abbrev": "PLA",
+			"general": {
+				"pj": 39,
+				"g": 16,
+				"e": 11,
+				"p": 12,
+				"gf": 70,
+				"gc": 74,
+				"pts": 43
+			},
+			"local": {
+				"pj": 20,
+				"g": 10,
+				"e": 7,
+				"p": 3,
+				"gf": 42,
+				"gc": 29,
+				"pts": 27
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 6,
+				"e": 4,
+				"p": 9,
+				"gf": 28,
+				"gc": 45,
+				"pts": 16
+			}
+		},
+		{
+			"pos": 8,
+			"club": "Vélez Sarsfield",
+			"abbrev": "VEL",
+			"general": {
+				"pj": 39,
+				"g": 16,
+				"e": 9,
+				"p": 14,
+				"gf": 80,
+				"gc": 70,
+				"pts": 41
+			},
+			"local": {
+				"pj": 19,
+				"g": 10,
+				"e": 5,
+				"p": 4,
+				"gf": 45,
+				"gc": 25,
+				"pts": 25
+			},
+			"visitante": {
+				"pj": 20,
+				"g": 6,
+				"e": 4,
+				"p": 10,
+				"gf": 35,
+				"gc": 45,
+				"pts": 16
+			}
+		},
+		{
+			"pos": 9,
+			"club": "Gimnasia y Esg. (LP)",
+			"abbrev": "GIM",
+			"general": {
+				"pj": 39,
+				"g": 14,
+				"e": 10,
+				"p": 15,
+				"gf": 82,
+				"gc": 86,
+				"pts": 38
+			},
+			"local": {
+				"pj": 19,
+				"g": 11,
+				"e": 3,
+				"p": 5,
+				"gf": 49,
+				"gc": 38,
+				"pts": 25
+			},
+			"visitante": {
+				"pj": 20,
+				"g": 3,
+				"e": 7,
+				"p": 10,
+				"gf": 33,
+				"gc": 48,
+				"pts": 13
+			}
+		},
+		{
+			"pos": 10,
+			"club": "Huracán",
+			"abbrev": "HUR",
+			"general": {
+				"pj": 39,
+				"g": 14,
+				"e": 9,
+				"p": 16,
+				"gf": 59,
+				"gc": 67,
+				"pts": 37
+			},
+			"local": {
+				"pj": 20,
+				"g": 12,
+				"e": 3,
+				"p": 5,
+				"gf": 42,
+				"gc": 29,
+				"pts": 27
+			},
+			"visitante": {
+				"pj": 19,
+				"g": 2,
+				"e": 6,
+				"p": 11,
+				"gf": 17,
+				"gc": 38,
+				"pts": 10
+			}
+		},
+		{
+			"pos": 11,
+			"club": "Chacarita Juniors",
+			"abbrev": "CHA",
+			"general": {
+				"pj": 39,
+				"g": 13,
+				"e": 8,
+				"p": 18,
+				"gf": 63,
+				"gc": 74,
+				"pts": 34
+			},
+			"local": {
+				"pj": 19,
+				"g": 8,
+				"e": 4,
+				"p": 7,
+				"gf": 32,
+				"gc": 29,
+				"pts": 20
+			},
+			"visitante": {
+				"pj": 20,
+				"g": 5,
+				"e": 4,
+				"p": 11,
+				"gf": 31,
+				"gc": 45,
+				"pts": 14
+			}
+		},
+		{
+			"pos": 12,
+			"club": "Talleres (R.E.)-Lanús",
+			"abbrev": "TRE",
+			"general": {
+				"pj": 39,
+				"g": 8,
+				"e": 11,
+				"p": 20,
+				"gf": 50,
+				"gc": 81,
+				"pts": 27
+			},
+			"local": {
+				"pj": 19,
+				"g": 7,
+				"e": 7,
+				"p": 5,
+				"gf": 34,
+				"gc": 30,
+				"pts": 21
+			},
+			"visitante": {
+				"pj": 20,
+				"g": 1,
+				"e": 4,
+				"p": 15,
+				"gf": 16,
+				"gc": 51,
+				"pts": 6
+			}
+		},
+		{
+			"pos": 13,
+			"club": "Ferro Carril Oeste",
+			"abbrev": "FCO",
+			"general": {
+				"pj": 39,
+				"g": 6,
+				"e": 8,
+				"p": 25,
+				"gf": 51,
+				"gc": 100,
+				"pts": 20
+			},
+			"local": {
+				"pj": 19,
+				"g": 4,
+				"e": 6,
+				"p": 9,
+				"gf": 29,
+				"gc": 39,
+				"pts": 14
+			},
+			"visitante": {
+				"pj": 20,
+				"g": 2,
+				"e": 2,
+				"p": 16,
+				"gf": 22,
+				"gc": 61,
+				"pts": 6
+			}
+		},
+		{
+			"pos": 14,
+			"club": "Atlanta-Arg. Juniors",
+			"abbrev": "ATL",
+			"general": {
+				"pj": 25,
+				"g": 2,
+				"e": 3,
+				"p": 20,
+				"gf": 24,
+				"gc": 69,
+				"pts": 7
+			},
+			"local": {
+				"pj": 13,
+				"g": 1,
+				"e": 2,
+				"p": 10,
+				"gf": 14,
+				"gc": 32,
+				"pts": 4
+			},
+			"visitante": {
+				"pj": 12,
+				"g": 1,
+				"e": 1,
+				"p": 10,
+				"gf": 10,
+				"gc": 37,
+				"pts": 3
+			}
+		},
+		{
+			"pos": 14,
+			"club": "Argentinos Juniors",
+			"abbrev": "ARG",
+			"general": {
+				"pj": 14,
+				"g": 0,
+				"e": 2,
+				"p": 12,
+				"gf": 14,
+				"gc": 44,
+				"pts": 2
+			},
+			"local": {
+				"pj": 6,
+				"g": 0,
+				"e": 1,
+				"p": 5,
+				"gf": 3,
+				"gc": 17,
+				"pts": 1
+			},
+			"visitante": {
+				"pj": 8,
+				"g": 0,
+				"e": 1,
+				"p": 7,
+				"gf": 11,
+				"gc": 27,
+				"pts": 1
+			}
+		}
+	],
+	"notasAnuario": [
+		"NOTA. La fusión entra Atlanta y Argentinos Juniors se disolvió después de disputarse 25 fechas. La Liga le",
+		"permitió a Argentinos Juniors completar el programa de partidos."
+	]
+}
