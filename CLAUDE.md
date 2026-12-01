@@ -99,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (151 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (152 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -445,8 +445,19 @@ v2.14.1 → v2.14.2).
   Carreras de los retirados: copia de las capturas en
   `data/argentina/carreras/*.json` (desde la v2.34.5 también tablas por club
   y temporada, sin minutos: "division" y "sinTitularidades"; temporadas
-  "2009-10" o "2009/10"). Progresión de OVR por temporada (análisis, sin
-  cargar): `progresion-retirados-2026-12-01.md`. El club se deduce por la temporada y la
+  "2009-10" o "2009/10"). Progresión de OVR por temporada (desde la
+  v2.34.6, pedido del usuario): `tools/argentina/progresion-retirados.py
+  D.json` (D.json de `revision-datos.py`) escribe
+  `progresion-retirados.json`, que `libres.ts` carga como una fila de ratings
+  por temporada. Reglas:
+  - el OVR del retirado es el de su última temporada "en general, no solo de
+    Argentina" (la última, aunque haya sido afuera; "ubicacionAfuera" en la
+    carrera), y el "ovr" de la entrada tiene que coincidir;
+  - arqueros con tope de 70 "salvo que se aclare";
+  - contra el inflado: carga topeada en 34 partidos de titular y solo el
+    Sofascore que se conoce ("sofascore" en la carrera).
+  Hay que volver a correrlo cuando se agregan carreras o campeones. Ver
+  `progresion-retirados-2026-12-01.md`. El club se deduce por la temporada y la
   competición (la vista ampliada no muestra los escudos). Se controlan
   contra la fila "Total" y los totales por club.
 - Selección Sub-17 (Mundial Sub-17 2026): `data/argentina/seleccion-sub17-2026.json`

@@ -1313,5 +1313,83 @@
   "golesRecibidos": 693,
   "vallasInvictas": 243,
   "minutos": 59664
- }
+ },
+ "sofascoreCaptura": [
+  {
+   "temporada": "2023",
+   "pj": 54,
+   "min": 4852,
+   "sofascore": 6.93
+  },
+  {
+   "temporada": "2022",
+   "pj": 52,
+   "min": 4680,
+   "sofascore": 6.91
+  },
+  {
+   "temporada": "2021",
+   "pj": 38,
+   "min": 3420,
+   "sofascore": 6.86
+  },
+  {
+   "temporada": "20/21",
+   "pj": 12,
+   "min": 1080,
+   "sofascore": 6.77
+  },
+  {
+   "temporada": "19/20",
+   "pj": 23,
+   "min": 2070,
+   "sofascore": 6.88
+  },
+  {
+   "temporada": "2019",
+   "pj": 3,
+   "min": 270,
+   "sofascore": 6.7
+  },
+  {
+   "temporada": "18/19",
+   "pj": 24,
+   "min": 2153,
+   "sofascore": 6.91
+  },
+  {
+   "temporada": "2018",
+   "pj": 10,
+   "min": 907,
+   "sofascore": 6.76
+  },
+  {
+   "temporada": "17/18",
+   "pj": 26,
+   "min": 2340,
+   "sofascore": 6.83
+  },
+  {
+   "temporada": "2017",
+   "pj": 7,
+   "min": 630,
+   "sofascore": 6.97
+  },
+  {
+   "temporada": "16/17",
+   "pj": 19,
+   "min": 1710,
+   "sofascore": 6.9
+  }
+ ],
+ "sofascore": {
+  "2017": 6.92,
+  "2018": 6.81,
+  "2019": 6.89,
+  "2020": 6.84,
+  "2021": 6.86,
+  "2022": 6.91,
+  "2023": 6.93
+ },
+ "sofascoreNota": "Sofascore en Estudiantes, captura del usuario (01/12/2026; en las temporadas viejas no hay). Por temporada (año en que termina), el promedio pesado por minutos de las filas de Sofascore que caen en ella, como las de la carrera: 2017 = 16/17 y 2017; 2018 = 17/18 y 2018; 2019 = 18/19 y 2019; 2020 = 19/20 y 20/21 (la Copa Maradona, que la carrera pone en 2020)."
 }

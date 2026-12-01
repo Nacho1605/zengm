@@ -359,5 +359,34 @@
   "amarillas": 19,
   "roja": 2,
   "minutos": 33184
- }
+ },
+ "sofascoreCaptura": [
+  {
+   "temporada": "2025",
+   "club": "ARG",
+   "pj": 4,
+   "min": 360,
+   "sofascore": 6.55
+  },
+  {
+   "temporada": "2024",
+   "club": "BOC",
+   "pj": 39,
+   "min": 3468,
+   "sofascore": 6.97
+  },
+  {
+   "temporada": "2023",
+   "club": "BOC",
+   "pj": 49,
+   "min": 4440,
+   "sofascore": 7.23
+  }
+ ],
+ "sofascore": {
+  "2023": 7.23,
+  "2024": 6.97,
+  "2025": 6.55
+ },
+ "sofascoreNota": "Sofascore por temporada, captura del usuario (01/12/2026)."
 }

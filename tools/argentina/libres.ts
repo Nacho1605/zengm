@@ -35,6 +35,8 @@
 //   W, como en los planteles) y "draft" con club null (sin draft: debutó en
 //   un club que no está en el archivo).
 // - Desde la v2.34.2: "rasgos" (arquetipos y defectos, como en los planteles).
+// - Desde la v2.34.6: la progresión de OVR de los retirados
+//   (progresion-retirados.json): una fila de ratings por temporada.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
@@ -108,6 +110,8 @@ const carrera = (archivo: string) => {
 };
 
 const NOMBRE_COMPLETO: Record<string, string> = nombresCompletos();
+// Progresión de OVR de los retirados (desde la v2.34.6)
+const PROGRESION: Record<string, any> = JSON.parse(readFileSync(new URL("progresion-retirados.json", dir), "utf8")).jugadores;
 let collegeDraft = 0;
 let cambiados = 0;
 let retirados = 0;
@@ -259,6 +263,43 @@ for (const e of jugadores) {
 		retirados += 1;
 		const resumen = hist!.filas.map((f) => `${f.season} ${f.club} ${f.gp}`).join(", ");
 		console.log(`Retirado (${e.retirado}): ${nombre}; carrera: ${resumen}`);
+
+		// Progresión de OVR (desde la v2.34.6, pedido del usuario): una fila de
+		// ratings por temporada con el OVR de progresion-retirados.json (la
+		// calcula tools/argentina/progresion-retirados.py); la última, la del
+		// retiro, con el OVR de su última temporada
+		const prog = PROGRESION[e.carrera];
+		if (prog) {
+			if (prog.ovrFinal !== e.ovr) {
+				throw new Error(`${nombre}: el OVR final de la progresión (${prog.ovrFinal}) no es el de la entrada (${e.ovr})`);
+			}
+			const filas: { s: number; ovr: number; min: number; goles: number }[] = prog.filas.map((f: any) => ({
+				s: f.temporada,
+				ovr: f.propuesta,
+				min: f.min,
+				goles: f.goles,
+			}));
+			const ultima = filas.at(-1)!;
+			if (ultima.s < e.retirado) {
+				filas.push({ s: e.retirado, ovr: ultima.ovr, min: 0, goles: 0 });
+			} else if (ultima.s > e.retirado) {
+				throw new Error(`${nombre}: la progresión termina en ${ultima.s}, después del retiro (${e.retirado})`);
+			}
+			const plantilla = { ...r };
+			p.ratings = filas.map((f) => {
+				const gs = generarRatings({ ...j, min: f.min, goles: f.goles }, e.pos, f.s - p.born.year, f.ovr, FORMA_VIGENTE);
+				const fila: any = { ...plantilla, season: f.s, pos: e.pos };
+				for (const k of KEYS) {
+					fila[k] = gs[k];
+				}
+				if (ovrOficial(fila) !== f.ovr || fila.hgt !== hgtRating(cm)) {
+					throw new Error(`${nombre} ${f.s}: los ratings no dan OVR ${f.ovr}`);
+				}
+				fila.ovr = f.ovr;
+				return fila;
+			});
+			console.log(`  progresión: ${p.ratings.map((x: any) => `${x.season} ${x.ovr}`).join(", ")}`);
+		}
 	}
 	cambiados += 1;
 }

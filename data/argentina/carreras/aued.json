@@ -1,7 +1,7 @@
 {
  "jugador": "Luciano Aued",
  "pid": 90,
- "fuente": "Captura del usuario (01/12/2026): tabla de su carrera por club y temporada (como la de Bou). Solo los clubes de acá; Universidad Católica, Unión La Calera y Liverpool, hiato. Cierra exacto contra el 'Total club': Gimnasia 78/0/17, Racing 148/2/9, Unión 19/1/1, Instituto 10/0/0 (total de la carrera 464/35/53).",
+ "fuente": "Captura del usuario (01/12/2026): tabla de su carrera por club y temporada (como la de Bou). Solo los clubes de acá; Universidad Católica, Unión La Calera y Liverpool, hiato. Cierra exacto contra el 'Total club': Gimnasia 78/0/17, Racing 148/2/9, Unión 19/1/1, Instituto 10/0/0 (total de la carrera 464/35/53). Desde el 01/12 también su última temporada, afuera (Unión La Calera, 21 partidos y 1 gol, y Liverpool de Uruguay, 12): no se carga como partidos (hiato), solo para el OVR de su última temporada (el usuario: 'el OVR del retirado es el de su última temporada en general'); clubes ubicados como Riestra.",
  "columnas": [
   "temporada",
   "competicion",
@@ -252,6 +252,53 @@
    "goles": 0,
    "asistencias": 0,
    "sinTitularidades": true
+  },
+  {
+   "temporada": "2024",
+   "competicion": "Liga",
+   "club": "Unión La Calera",
+   "division": "1.ª",
+   "pj": 14,
+   "goles": 1,
+   "asistencias": 0,
+   "sinTitularidades": true,
+   "afuera": "Chile"
+  },
+  {
+   "temporada": "2024",
+   "competicion": "Copas nacionales",
+   "club": "Unión La Calera",
+   "division": "1.ª",
+   "pj": 1,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true,
+   "afuera": "Chile"
+  },
+  {
+   "temporada": "2024",
+   "competicion": "Torneos internacionales",
+   "club": "Unión La Calera",
+   "division": "1.ª",
+   "pj": 6,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true,
+   "afuera": "Chile"
+  },
+  {
+   "temporada": "2024",
+   "competicion": "Liga",
+   "club": "Liverpool (Uruguay)",
+   "division": "1.ª",
+   "pj": 12,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true,
+   "afuera": "Uruguay"
   }
- ]
+ ],
+ "ubicacionAfuera": {
+  "2024": "Riestra"
+ }
 }

@@ -901,6 +901,35 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.6): progresión de OVR de los retirados.** Huella:
+`634c800a2a824b177b55658a136b32a38784acb211412d3ae8bbeb855af0c512`.
+- **Pedido del usuario:**
+  - "Cárgala con tope de 70 a los arqueros salvo que se aclare";
+  - "El OVR del retirado es el de su última temporada en general, no solo de
+    Argentina";
+  - los Sofascore de Andujar (EST, 2017-2023) y Romero (2023-2025), guardados
+    en sus carreras;
+  - "El modelo está siendo un poco generoso [...] Se ven bastante inflados,
+    algunos."
+- **Corrección del inflado** (`tools/argentina/progresion-retirados.py`):
+  - carga topeada en una temporada completa sin copas (34 partidos de
+    titular, 3060'), porque las de 50 partidos con copas no tienen par en
+    2026;
+  - solo el Sofascore conocido: suponer 6,90 era suponerlos por encima de la
+    barrera del usuario.
+  - Picos: 74 → 70 Boselli, 74 → 66 Andujar, 73 → 67 Romero, 70 → 68 Pulga,
+    68 → 64 Lema y Pérez.
+- **OVR del retirado** (el de su última temporada): Andujar 66, Boselli 64,
+  Lema 63, Pérez 63, Rodríguez 61, Bou 57, Sánchez 57, Aued 53 (su última,
+  2024, en Chile y Uruguay, agregada a su carrera sin cargarse como partidos)
+  y Romero 52 (4 partidos en 2025).
+- **En el archivo:** una fila de ratings por temporada con datos, más la del
+  año del retiro si no jugó (Lema 2025, Pérez 2025, Bou 2025).
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas; contra la v2.34.5 cambian solo los
+  ratings de los 9 retirados.
+- **Carpeta:** sale la v2.34.3.
+
 **01/12/2026 (v2.34.5): cuatro retirados con su carrera; 2014 = Racing.** Huella:
 `744fba0cbe67f8b6e45083292fbd11552167e488ca4cf45bb72901296da25b8e`.
 - **El usuario aceptó** los valores de los 7 libres de la v2.34.4. Explicó los
