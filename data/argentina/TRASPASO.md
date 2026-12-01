@@ -175,6 +175,15 @@ Estado al 01/12/2026. Última versión: **v2.32.11**
      regla). 8 sin draft (Méndez, Mosquera, Ávalos, Frías, Oviedo, B.
      Romero, Alemán, Cauteruccio): pedido el club de inferiores.
    - Se le dio la lista de lo que tiene que ir en las notas.
+   **Escala y economía (01/12, propuesta):** el usuario quiere combinar techo
+   abierto, estirar la punta y estirar toda la escala, y reordenar la
+   economía. Ver `escala-y-economia-propuesta-2026-12-01.md`.
+   - El juego valora por desvíos sobre el promedio de planteles y libres:
+     estirar parejo no cambia la economía; estirar la punta, sí.
+   - Recomendada la variante A (×1,05 parejo, ×1,2 desde 65: Paredes 86).
+   - Pendiente del usuario: variante y rumbo de la economía (paridad o
+     realismo).
+   - Plan: v2.33.0 (tanda 3), después v2.34.0 (escala y economía).
    **Desde el 01/12**, hasta terminar los libres: cada respuesta termina con
    el link de la planilla (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX),
    como el de la escalera. La tanda 2 terminó en la fila 20 (revisión 318).
