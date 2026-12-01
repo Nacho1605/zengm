@@ -49,7 +49,7 @@
 				"club": "INS",
 				"anio": 2019
 			},
-			"ovr": 36,
+			"ovr": 33,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/667653-1745525472.jpg?lm=4711"
 		},
 		{
@@ -81,7 +81,7 @@
 				"anio": 2007
 			},
 			"sofascore": 7.21,
-			"ovr": 63,
+			"ovr": 62,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/76159-1745525362.jpg?lm=4711"
 		},
 		{
@@ -113,7 +113,7 @@
 				"anio": 2018
 			},
 			"college": "Senglea Athletic Football Club",
-			"ovr": 50,
+			"ovr": 47,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/426529-1745525735.jpg?lm=4711"
 		},
 		{
@@ -146,7 +146,7 @@
 				"club": "GIM",
 				"anio": 2019
 			},
-			"ovr": 48,
+			"ovr": 45,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/610616-1738422688.png?lm=4711"
 		},
 		{
@@ -179,7 +179,7 @@
 			},
 			"rasgos": ["aereo"],
 			"capitan": true,
-			"ovr": 60,
+			"ovr": 59,
 			"sofascore": 6.85,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/279793-1745532386.jpg?lm=4711"
 		},
@@ -218,7 +218,7 @@
 				"tactico"
 			],
 			"sofascore": 6.98,
-			"ovr": 62,
+			"ovr": 61,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/75127-1721934067.png?lm=4711"
 		},
 		{
@@ -249,7 +249,7 @@
 				"club": "INS",
 				"anio": 2025
 			},
-			"ovr": 50,
+			"ovr": 47,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1225789-1717079737.jpeg?lm=4711"
 		},
 		{
@@ -280,7 +280,7 @@
 				"club": "CNU",
 				"anio": 2024
 			},
-			"ovr": 31,
+			"ovr": 28,
 			"imgURL": "https://cdn.soccerwiki.org/images/player/172803.png"
 		},
 		{
@@ -315,7 +315,7 @@
 				"anio": 2019
 			},
 			"college": "Club Atlético Rosario Central",
-			"ovr": 58,
+			"ovr": 56,
 			"sofascore": 6.69,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/870219-1745525962.jpg?lm=4711"
 		},
@@ -359,7 +359,7 @@
 				"tipo": "Rotura del ligamento cruzado",
 				"partidos": 15
 			},
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/992528-1745587352.jpg?lm=4711"
 		},
 		{
@@ -394,7 +394,7 @@
 				"anio": 2023
 			},
 			"college": "Club Atlético Talleres (Córdoba)",
-			"ovr": 57,
+			"ovr": 55,
 			"sofascore": 6.65,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1108415-1771950757.jpeg?lm=4711"
 		},
@@ -430,7 +430,7 @@
 				"anio": 2012
 			},
 			"college": "Club Cerro Porteño",
-			"ovr": 49,
+			"ovr": 46,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/331245-1717079603.jpeg?lm=4711"
 		},
 		{
@@ -465,7 +465,7 @@
 				"anio": 2022
 			},
 			"college": "Club Deportivo Godoy Cruz Antonio Tomba",
-			"ovr": 45,
+			"ovr": 42,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/945274-1745526667.jpg?lm=4711"
 		},
 		{
@@ -514,7 +514,7 @@
 					"equipo": "ERC"
 				}
 			],
-			"ovr": 56,
+			"ovr": 54,
 			"sofascore": 6.66,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/433926-1745526861.jpg?lm=4711"
 		},
@@ -579,7 +579,7 @@
 				"club": "ROS",
 				"anio": 2023
 			},
-			"ovr": 48,
+			"ovr": 45,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1027880-1742570778.png?lm=4711"
 		},
 		{
@@ -613,7 +613,7 @@
 				"anio": 2025
 			},
 			"college": "Club Atlético Boca Juniors",
-			"ovr": 50,
+			"ovr": 47,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1149569-1739900338.jpg?lm=4711"
 		},
 		{
@@ -648,7 +648,7 @@
 				"anio": 2020
 			},
 			"college": "Asociación Atlética Argentinos Juniors",
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1105937-1745530770.jpg?lm=4711"
 		},
 		{
@@ -682,7 +682,7 @@
 				"club": "DYJ",
 				"anio": 2022
 			},
-			"ovr": 36,
+			"ovr": 33,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/639384-1621170349.jpg?lm=4711"
 		},
 		{
@@ -719,7 +719,7 @@
 				"pase"
 			],
 			"sofascore": 6.94,
-			"ovr": 59,
+			"ovr": 58,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/908102-1721742960.jpg?lm=4711"
 		},
 		{
@@ -759,7 +759,7 @@
 				"sin aire"
 			],
 			"seleccion": "Jugó dos partidos para la Selección Argentina en 2018 (dato del usuario, 30/11/2026); en 2017-2019 fue de los mejores del fútbol argentino",
-			"ovr": 57,
+			"ovr": 55,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/376211-1731948891.jpg?lm=4711"
 		},
 		{
@@ -834,7 +834,7 @@
 				"anio": 2017
 			},
 			"college": "Sportivo Luqueño",
-			"ovr": 46,
+			"ovr": 43,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/491603-1727450567.jpg?lm=4711"
 		},
 		{
@@ -869,7 +869,7 @@
 				"anio": 2018
 			},
 			"college": "Club de Gimnasia y Esgrima La Plata",
-			"ovr": 45,
+			"ovr": 42,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/361467-1745531648.jpg?lm=4711"
 		},
 		{
@@ -903,7 +903,7 @@
 				"club": "BEL",
 				"anio": 2019
 			},
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/724220-1758831639.png?lm=4711"
 		},
 		{
@@ -941,7 +941,7 @@
 				"faltero",
 				"erratico"
 			],
-			"ovr": 53,
+			"ovr": 50,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/847293-1739449109.JPG?lm=4711"
 		},
 		{
@@ -980,7 +980,7 @@
 				"liviano",
 				"erratico"
 			],
-			"ovr": 52,
+			"ovr": 49,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/847934-1771950722.jpeg?lm=4711"
 		},
 		{
@@ -1014,7 +1014,7 @@
 				"club": "GEM",
 				"anio": 2018
 			},
-			"ovr": 34,
+			"ovr": 31,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/624095-1745525551.jpeg?lm=4711"
 		},
 		{
@@ -1085,7 +1085,7 @@
 				"anio": 2015
 			},
 			"college": "Club Sportivo Estudiantes (San Luis)",
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/465819-1789917791.jpg?lm=4711"
 		},
 		{
@@ -1117,7 +1117,7 @@
 				"anio": 2026
 			},
 			"college": "Club Cipolletti",
-			"ovr": 48,
+			"ovr": 45,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1182161-1739900261.jpg?lm=4711"
 		}
 	]

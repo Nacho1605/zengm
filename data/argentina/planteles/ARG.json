@@ -99,7 +99,7 @@
 			"salio": 0,
 			"ppp": 3,
 			"convocado": 34,
-			"ovr": 35,
+			"ovr": 32,
 			"debut": {
 				"club": "ARG",
 				"anio": 2024
@@ -129,7 +129,7 @@
 			"salio": 0,
 			"ppp": 0,
 			"convocado": 1,
-			"ovr": 20,
+			"ovr": 17,
 			"debut": {
 				"club": "ARG",
 				"anio": 2026
@@ -195,7 +195,7 @@
 			"ppp": 1.8,
 			"convocado": 8,
 			"fichado": "14/09/2026",
-			"ovr": 51,
+			"ovr": 48,
 			"debut": {
 				"club": "GOD",
 				"anio": 2024
@@ -227,7 +227,7 @@
 			"salio": 1,
 			"ppp": 1.83,
 			"convocado": 12,
-			"ovr": 56,
+			"ovr": 54,
 			"debut": {
 				"club": "ARG",
 				"anio": 2025
@@ -257,7 +257,7 @@
 			"salio": 4,
 			"ppp": 2.2,
 			"convocado": 26,
-			"ovr": 53,
+			"ovr": 50,
 			"debut": {
 				"club": "DYJ",
 				"anio": 2020
@@ -291,7 +291,7 @@
 			"salio": 1,
 			"ppp": 1.9,
 			"convocado": 30,
-			"ovr": 60,
+			"ovr": 59,
 			"debut": {
 				"club": "TIG",
 				"anio": 2012
@@ -324,7 +324,7 @@
 			"salio": 2,
 			"ppp": 1.5,
 			"convocado": 38,
-			"ovr": 51,
+			"ovr": 48,
 			"debut": {
 				"club": "BAN",
 				"anio": 2015
@@ -389,7 +389,7 @@
 			"ppp": 0,
 			"convocado": 8,
 			"fichado": "06/08/2026",
-			"ovr": 39,
+			"ovr": 36,
 			"debut": {
 				"club": null,
 				"anio": 2022
@@ -420,7 +420,7 @@
 			"salio": 5,
 			"ppp": 1.87,
 			"convocado": 39,
-			"ovr": 56,
+			"ovr": 54,
 			"debut": {
 				"club": "ARG",
 				"anio": 2024
@@ -450,7 +450,7 @@
 			"salio": 0,
 			"ppp": 0,
 			"convocado": 0,
-			"ovr": 36,
+			"ovr": 33,
 			"debut": {
 				"club": "INR",
 				"anio": 2015
@@ -483,7 +483,7 @@
 			"ppp": 1.82,
 			"convocado": 17,
 			"fichado": "17/07/2026",
-			"ovr": 64,
+			"ovr": 63,
 			"debut": {
 				"club": "RAC",
 				"anio": 2018
@@ -513,7 +513,7 @@
 			"salio": 0,
 			"ppp": 1.33,
 			"convocado": 22,
-			"ovr": 42,
+			"ovr": 39,
 			"debut": {
 				"club": "ROS",
 				"anio": 2021
@@ -547,7 +547,7 @@
 			"ppp": 0,
 			"convocado": 3,
 			"fichado": "31/07/2026",
-			"ovr": 40,
+			"ovr": 37,
 			"debut": {
 				"club": "IND",
 				"anio": 2009
@@ -583,7 +583,7 @@
 			"salio": 0,
 			"ppp": 0,
 			"convocado": 6,
-			"ovr": 41,
+			"ovr": 38,
 			"debut": {
 				"club": "SAR",
 				"anio": 2023
@@ -698,7 +698,7 @@
 			"salio": 2,
 			"ppp": 1.29,
 			"convocado": 24,
-			"ovr": 49,
+			"ovr": 46,
 			"debut": {
 				"club": "ARG",
 				"anio": 2019
@@ -730,7 +730,7 @@
 			"salio": 15,
 			"ppp": 1.52,
 			"convocado": 27,
-			"ovr": 57,
+			"ovr": 55,
 			"debut": {
 				"club": "ARS",
 				"anio": 2023
@@ -763,7 +763,7 @@
 			"salio": 16,
 			"ppp": 1.85,
 			"convocado": 34,
-			"ovr": 63,
+			"ovr": 62,
 			"debut": {
 				"club": "ALT",
 				"anio": 2018
@@ -799,7 +799,7 @@
 			"salio": 7,
 			"ppp": 1.78,
 			"convocado": 38,
-			"ovr": 46,
+			"ovr": 43,
 			"debut": {
 				"club": "ARG",
 				"anio": 2026
@@ -832,7 +832,7 @@
 			"salio": 11,
 			"ppp": 1.82,
 			"convocado": 18,
-			"ovr": 63,
+			"ovr": 62,
 			"debut": {
 				"club": "EBA",
 				"anio": 2020
@@ -865,7 +865,7 @@
 			"salio": 4,
 			"ppp": 1.87,
 			"convocado": 16,
-			"ovr": 59,
+			"ovr": 58,
 			"debut": {
 				"club": "SMJ",
 				"anio": 2019
@@ -897,7 +897,7 @@
 			"salio": 9,
 			"ppp": 1.64,
 			"convocado": 38,
-			"ovr": 59,
+			"ovr": 57,
 			"debut": {
 				"club": "ARG",
 				"anio": 2025
@@ -929,7 +929,7 @@
 			"salio": 0,
 			"ppp": 1.2,
 			"convocado": 12,
-			"ovr": 43,
+			"ovr": 40,
 			"debut": {
 				"club": null,
 				"anio": 2024

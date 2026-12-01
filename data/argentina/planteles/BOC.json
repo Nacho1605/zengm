@@ -113,7 +113,7 @@
 			"salio": 1,
 			"ppp": 2.18,
 			"convocado": 53,
-			"ovr": 50,
+			"ovr": 47,
 			"debut": {
 				"club": "AND",
 				"anio": 2021
@@ -143,7 +143,7 @@
 			"salio": 2,
 			"ppp": 1.62,
 			"convocado": 13,
-			"ovr": 60,
+			"ovr": 59,
 			"debut": {
 				"club": "LAN",
 				"anio": 2008
@@ -178,7 +178,7 @@
 			"salio": 0,
 			"ppp": 0,
 			"convocado": 18,
-			"ovr": 28,
+			"ovr": 25,
 			"debut": {
 				"club": "BOC",
 				"anio": 2008
@@ -278,7 +278,7 @@
 				"club": "BOC",
 				"anio": 2026
 			},
-			"ovr": 58,
+			"ovr": 56,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1291698-1787730598.jpg?lm=4711",
 			"secundarias": []
 		},
@@ -308,7 +308,7 @@
 				"club": "PLA",
 				"anio": 2023
 			},
-			"ovr": 55,
+			"ovr": 53,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/776303-1695024223.jpg?lm=4711",
 			"rasgos": ["tactico"],
 			"secundarias": []
@@ -367,7 +367,7 @@
 				"club": "IND",
 				"anio": 2014
 			},
-			"ovr": 52,
+			"ovr": 49,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/334055-1739889062.jpg?lm=4711",
 			"secundarias": [
 				"Lateral derecho"
@@ -434,7 +434,7 @@
 				"club": "INS",
 				"anio": 2018
 			},
-			"ovr": 53,
+			"ovr": 51,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/552185-1749583747.jpg?lm=4711",
 			"secundarias": [
 				"Interior izquierdo",
@@ -504,7 +504,7 @@
 				"club": "BOC",
 				"anio": 2026
 			},
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1000669-1739900037.jpg?lm=4711",
 			"secundarias": [
 				"Interior derecho"
@@ -601,7 +601,8 @@
 			"salio": 15,
 			"ppp": 2.1,
 			"convocado": 44,
-			"ovr": 80,
+			"ovr": 81,
+			"ovrSueldo": 80,
 			"debut": {
 				"club": "BOC",
 				"anio": 2012
@@ -640,7 +641,7 @@
 				"club": "LAN",
 				"anio": 2018
 			},
-			"ovr": 58,
+			"ovr": 56,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/483446-1739897240.jpg?lm=4711",
 			"secundarias": [
 				"Mediocentro"
@@ -672,7 +673,7 @@
 				"club": "BOC",
 				"anio": 2025
 			},
-			"ovr": 44,
+			"ovr": 41,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1000671-1739899221.jpg?lm=4711",
 			"secundarias": [
 				"Mediocentro"
@@ -704,7 +705,7 @@
 				"club": "HUR",
 				"anio": 2011
 			},
-			"ovr": 44,
+			"ovr": 41,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/89297-1739889334.jpg?lm=4711",
 			"secundarias": [
 				"Defensa central"
@@ -737,7 +738,7 @@
 				"anio": 2019
 			},
 			"college": "Club Social y Deportivo Colo-Colo",
-			"ovr": 50,
+			"ovr": 47,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/599552-1739898603.jpg?lm=4711",
 			"secundarias": [
 				"Pivote"
@@ -769,7 +770,7 @@
 				"club": "ARG",
 				"anio": 2012
 			},
-			"ovr": 32,
+			"ovr": 29,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/190756-1633537974.JPG?lm=4711",
 			"secundarias": [
 				"Interior izquierdo",
@@ -802,7 +803,7 @@
 				"club": "BOC",
 				"anio": 2026
 			},
-			"ovr": 64,
+			"ovr": 63,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1322355-1770725367.jpg?lm=4711",
 			"sofascore": 6.99,
 			"secundarias": [
@@ -837,7 +838,7 @@
 				"anio": 2018
 			},
 			"college": "Unión Española",
-			"ovr": 49,
+			"ovr": 46,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/571219-1739898808.jpg?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo",
@@ -907,7 +908,7 @@
 				"club": "IND",
 				"anio": 2020
 			},
-			"ovr": 61,
+			"ovr": 60,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/661154-1739898867.jpg?lm=4711",
 			"sofascore": 7.01,
 			"secundarias": [
@@ -982,7 +983,7 @@
 				"tipo": "Desgarro muscular",
 				"partidos": 3
 			},
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/262262-1718340912.jpg?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo",
@@ -1052,7 +1053,7 @@
 				"anio": 2015
 			},
 			"college": "Club Olimpia",
-			"ovr": 59,
+			"ovr": 58,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/514120-1740664400.png?lm=4711",
 			"secundarias": [],
 			"rasgos": ["goleador"]
@@ -1083,7 +1084,7 @@
 				"club": "ATL",
 				"anio": 2015
 			},
-			"ovr": 54,
+			"ovr": 52,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/730779-1739899590.jpg?lm=4711",
 			"rasgos": ["potente"],
 			"secundarias": []
@@ -1116,7 +1117,7 @@
 				"anio": 2010
 			},
 			"college": "Club Sport Emelec",
-			"ovr": 64,
+			"ovr": 63,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/139503-1781508325.jpg?lm=4711",
 			"rasgos": ["aereo+", "erratico+"],
 			"secundarias": [

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.33.0**
-(`data/argentina/BBGM_Argentina_2026_v.2.33.0_futbol.json`, sha256
-`5dab6b515b4fd2d325c44ba04e7ac8645f5fc7d09b6168ef932556561eb8b76e`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.34.0**
+(`data/argentina/BBGM_Argentina_2026_v.2.34.0_futbol.json`, sha256
+`a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**.
 
 - **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
@@ -18,12 +18,12 @@ Estado al 01/12/2026. Última versión: **v2.33.0**
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.33.0): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 01/12 (v2.34.0): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 54 controles, 5 con alertas (las de siempre; ya no la de fotos).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
   (copia en `data/argentina/escalera/`), al día con la v2.32.8.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.32.10, v2.32.11 y v2.33.0); las otras 145 salieron de la
+  versiones (v2.32.11, v2.33.0 y v2.34.0); las otras 146 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -197,8 +197,10 @@ Estado al 01/12/2026. Última versión: **v2.33.0**
    - Valores jugador por jugador en `escala-abierta-valores-2026-12-01.md`.
      Los escalones 65, 59 y 53 se parten por el modelo; los fijados por el
      usuario van arriba.
-   - Pendiente del usuario: los cinco de 71 (¿72 o 71?), los fijados en los
-     escalones partidos y el máximo de 10 M. Después, v2.34.0.
+   - **Aplicado en la v2.34.0.** Decisiones finales del usuario: los cinco de
+     71 en 71; los fijados, arriba ("confío en tu criterio"); máximo de 10 M;
+     Montiel 76, Retegui 75, Varela 73. Desde ahora, los libres se valoran en
+     la escala abierta.
    **Desde el 01/12**, hasta terminar los libres: cada respuesta termina con
    el link de la planilla (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX),
    como el de la escalera. La tanda 2 terminó en la fila 20 (revisión 318).
@@ -401,6 +403,15 @@ Transfermarkt: `pie` null (un central sin pie va de #6). Sin fecha de fichaje
 
 ## 4. Escala de OVR y criterio
 
+**Desde la v2.34.0, escala abierta (17 a 81):**
+- de 50 a 80 se estiró ×7/6, anclada en 82; de 20 a 50 bajó 3;
+- punta del usuario: Paredes 81, Di María 79, Montiel 76, Almada y Retegui
+  75, Correa 74, Varela 73, Arce y los cinco de 71 en 71;
+- prospectos y retirados sin curva.
+
+Ver `escala-abierta-valores-2026-12-01.md`. Lo que sigue es de la escala
+anterior.
+
 Once (promedio de los 11 mejores), **v2.23.1 (escala nueva)**: RIV 69,5 ·
 BOC 69,3 · ROS 67,9 · EST 66,5 · BEL 65,6 · VEL 65,6 · INR 65,5 · ARG 64,9 ·
 GIM 64,2 · LAN 64,1 · INS 63,5 · HUR 63,2 · IND 62,9 · RAC 62,1 · TAL 62,0 ·
@@ -524,8 +535,8 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 
 - Temporada 2026, pretemporada. 43 fechas (28 de zona), playoffs de 16 (8 por
   zona), partidos únicos, final en cancha neutral, 2×45', empate, 3*W+T.
-- Planteles 22–36. Economía achicada: contratos $1M–$10M, tope estricto $115M,
-  lujo $125M (x2), mínimo $55M. Sueldo inicial: mitad valor de mercado
+- Planteles 22–36. Economía achicada: contratos $1M–$10M, tope blando $115M
+  (desde la v2.34.0; antes estricto), lujo $130M (x1,5; antes $125M x2), mínimo $55M. Sueldo inicial: mitad valor de mercado
   (escala raíz: 15 M€ → máximo) y mitad fórmula de renovación del juego.
   Pasados del tope: Boca, River, Estudiantes, Central.
 - Lesiones de fútbol (`lesiones.ts`), ritmo 0,00003; muertes trágicas 0,0001;
@@ -857,6 +868,49 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.0): escala abierta y economía con impuesto al lujo.** Huella:
+`a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709`.
+
+- **Pedido del usuario:** abrir la escala ("si vamos a empezar a agregar
+  jugadores libres de otras ligas") combinando techo abierto, punta estirada
+  y escala estirada, y "un poco más de realismo, pero a la vez que haya
+  financial fair play, quizás un luxury tax". Propuesta en dos vueltas
+  (`escala-y-economia-propuesta-2026-12-01.md`). Valores jugador por jugador
+  en `escala-abierta-valores-2026-12-01.md`.
+- **Escala:**
+  - de 50 a 80, ×7/6 anclada en 82; de 20 a 50, −3 (piso 17);
+  - valores del usuario encima de la curva: Paredes 81, Di María 79,
+    Montiel 76, Arce 71, Retegui 75 y Varela 73; los cinco de 71 (Campaz,
+    Zelarayán, Merentiel, Beltrán, Villa) en 71, con Arce;
+  - los escalones 65, 59 y 53 (caen en x,5) se partieron por el modelo
+    general; los fijados por el usuario, arriba ("confío en tu criterio");
+  - prospectos y retirados, sin curva.
+- **Cómo se hizo:**
+  - `migrar-escala-abierta.py` reescribió una vez los OVR de los planteles
+    (solo la línea del "ovr"; 770 cambiados) y de `libres-2026.json` (47,
+    con "ovrEscalaAnterior");
+  - los 463 libres de 2023 pasan por la curva en el armado
+    (`escala-abierta.ts`, en `cargar-plantel.ts`);
+  - los sueldos iniciales salen del OVR de antes (`deEscalaAbierta`; con
+    "ovrSueldo" en Paredes, Di María, Montiel y Arce): las planillas quedan
+    iguales.
+- **Economía:** tope blando de 115 M (arriba del tope se renueva a los
+  propios y se firman mínimos, pero no se fichan libres); impuesto al lujo
+  desde 130 M, ×1,5 (Boca arranca pagando). El contrato máximo sigue en 10 M:
+  nadie se acerca al renovar, y con 12 M subían todos parejo (corrección de
+  Claude). Sin ingresos por hinchada (decisión del usuario).
+- **Comprobado:**
+  - armada dos veces con la misma huella;
+  - validación 0 errores;
+  - auditoría: las mismas 5 alertas; solo cambia la línea de la economía;
+  - contra la v2.33.0: 0 contratos distintos; retirados y prospectos iguales
+    (16 juveniles solo cambian el orden en el plantel); todo OVR nuevo sigue
+    la curva, salvo los del usuario.
+- **Carpeta y escalera:** sale la v2.32.10. La escalera se republicó en el
+  mismo link, con el texto de la escala nueva.
+- **Pendientes:** revisar con una liga jugada por el usuario las planillas, el
+  impuesto, la punta en el tiempo (draft), los premios y el Salón de la Fama.
+
 **01/12/2026 (v2.33.0): tercera tanda de la planilla (Hezze, Barreto) y College de los libres.** Huella:
 `5dab6b515b4fd2d325c44ba04e7ac8645f5fc7d09b6168ef932556561eb8b76e`.
 

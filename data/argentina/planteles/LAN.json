@@ -96,7 +96,7 @@
 			"ppp": 0.67,
 			"convocado": 46,
 			"fichado": "15/01/2026",
-			"ovr": 35,
+			"ovr": 32,
 			"debut": {
 				"club": "RIV",
 				"anio": 2022
@@ -204,7 +204,7 @@
 			"ppp": 1.04,
 			"convocado": 46,
 			"fichado": "21/01/2025",
-			"ovr": 60,
+			"ovr": 59,
 			"debut": {
 				"club": null,
 				"anio": 2022
@@ -240,7 +240,7 @@
 			"ppp": 1.95,
 			"convocado": 46,
 			"fichado": "02/08/2023",
-			"ovr": 55,
+			"ovr": 53,
 			"debut": {
 				"club": null,
 				"anio": 2020
@@ -274,7 +274,7 @@
 			"ppp": 1,
 			"convocado": 20,
 			"fichado": "01/01/2026",
-			"ovr": 35,
+			"ovr": 32,
 			"debut": {
 				"club": "LAN",
 				"anio": 2026
@@ -343,7 +343,7 @@
 			"ppp": 1.5,
 			"convocado": 45,
 			"fichado": "14/01/2026",
-			"ovr": 63,
+			"ovr": 62,
 			"debut": {
 				"club": "BEL",
 				"anio": 2017
@@ -380,7 +380,7 @@
 			"ppp": 1,
 			"convocado": 46,
 			"fichado": "16/01/2020",
-			"ovr": 45,
+			"ovr": 42,
 			"debut": {
 				"club": "PLA",
 				"anio": 2013
@@ -445,7 +445,7 @@
 			"ppp": 1.7,
 			"convocado": 41,
 			"fichado": "01/01/2025",
-			"ovr": 60,
+			"ovr": 59,
 			"debut": {
 				"club": "LAN",
 				"anio": 2025
@@ -478,7 +478,7 @@
 			"ppp": 1.52,
 			"convocado": 44,
 			"fichado": "22/08/2024",
-			"ovr": 59,
+			"ovr": 58,
 			"debut": {
 				"club": "RIV",
 				"anio": 2021
@@ -515,7 +515,7 @@
 			"ppp": 1,
 			"convocado": 7,
 			"fichado": "21/06/2022",
-			"ovr": 44,
+			"ovr": 41,
 			"debut": {
 				"club": null,
 				"anio": 2013
@@ -553,7 +553,7 @@
 			"ppp": 1.55,
 			"convocado": 40,
 			"fichado": "02/01/2024",
-			"ovr": 60,
+			"ovr": 59,
 			"debut": {
 				"club": "ARS",
 				"anio": 2013
@@ -591,7 +591,7 @@
 			"ppp": 1.44,
 			"convocado": 40,
 			"fichado": "15/01/2026",
-			"ovr": 55,
+			"ovr": 53,
 			"debut": {
 				"club": null,
 				"anio": 2017
@@ -629,7 +629,7 @@
 			"ppp": 1.4,
 			"convocado": 31,
 			"fichado": "01/07/2025",
-			"ovr": 38,
+			"ovr": 35,
 			"debut": {
 				"club": "LAN",
 				"anio": 2025
@@ -700,7 +700,7 @@
 			"ppp": 1.63,
 			"convocado": 46,
 			"fichado": "04/09/2023",
-			"ovr": 54,
+			"ovr": 52,
 			"debut": {
 				"club": "INS",
 				"anio": 2019
@@ -777,7 +777,7 @@
 			"ppp": 1.49,
 			"convocado": 45,
 			"fichado": "01/01/2022",
-			"ovr": 55,
+			"ovr": 53,
 			"debut": {
 				"club": "LAN",
 				"anio": 2022
@@ -811,7 +811,7 @@
 			"ppp": 0.5,
 			"convocado": 27,
 			"fichado": "01/07/2025",
-			"ovr": 36,
+			"ovr": 33,
 			"debut": {
 				"club": "LAN",
 				"anio": 2025
@@ -845,7 +845,7 @@
 			"ppp": 1.53,
 			"convocado": 19,
 			"fichado": "16/07/2026",
-			"ovr": 61,
+			"ovr": 60,
 			"debut": {
 				"club": null,
 				"anio": 2023
@@ -881,7 +881,7 @@
 			"ppp": 1.39,
 			"convocado": 34,
 			"fichado": "16/03/2026",
-			"ovr": 58,
+			"ovr": 56,
 			"debut": {
 				"club": null,
 				"anio": 2024

@@ -1,222 +1,240 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college').",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college'). Desde la v2.34.0, en la escala abierta ('ovrEscalaAnterior': el OVR de antes; los retirados no cambian).",
 	"jugadores": [
 		{
 			"nombre": "Guido",
 			"apellido": "Herrera",
 			"nacimiento": 1992,
 			"salida": "TAL",
-			"ovr": 64,
+			"ovr": 63,
 			"pos": "C",
 			"antes": {
 				"ovr": 52,
 				"pos": "C"
-			}
+			},
+			"ovrEscalaAnterior": 64
 		},
 		{
 			"nombre": "Manuel",
 			"apellido": "Roffo",
 			"nacimiento": 2001,
 			"salida": "INS",
-			"ovr": 60,
+			"ovr": 59,
 			"pos": "C",
 			"antes": {
 				"ovr": 38,
 				"pos": "C"
-			}
+			},
+			"ovrEscalaAnterior": 60
 		},
 		{
 			"nombre": "Franco",
 			"apellido": "Jara",
 			"nacimiento": 1989,
 			"salida": "INS",
-			"ovr": 49,
+			"ovr": 46,
 			"pos": "F",
 			"antes": {
 				"ovr": 41,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 49
 		},
 		{
 			"nombre": "Armando",
 			"apellido": "Méndez",
 			"nacimiento": 1997,
 			"salida": "NOB",
-			"ovr": 57,
+			"ovr": 55,
 			"pos": "GF",
 			"antes": {
 				"ovr": 38,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 57
 		},
 		{
 			"nombre": "Jherson",
 			"apellido": "Mosquera",
 			"nacimiento": 2000,
 			"salida": "NOB",
-			"ovr": 40,
+			"ovr": 37,
 			"pos": "GF",
 			"antes": {
 				"ovr": 42,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 40
 		},
 		{
 			"nombre": "Gabriel",
 			"apellido": "Risso Patrón",
 			"nacimiento": 1996,
 			"salida": "NOB",
-			"ovr": 45,
+			"ovr": 42,
 			"pos": "GF",
 			"antes": {
 				"ovr": 36,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 45
 		},
 		{
 			"nombre": "Fabián",
 			"apellido": "Noguera",
 			"nacimiento": 1994,
 			"salida": "NOB",
-			"ovr": 43,
+			"ovr": 40,
 			"pos": "PF",
 			"antes": {
 				"ovr": 43,
 				"pos": "PF"
-			}
+			},
+			"ovrEscalaAnterior": 43
 		},
 		{
 			"nombre": "Claudio",
 			"apellido": "Corvalán",
 			"nacimiento": 1990,
 			"salida": "UNI",
-			"ovr": 36,
+			"ovr": 33,
 			"pos": "GF",
 			"antes": {
 				"ovr": 45,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 36
 		},
 		{
 			"nombre": "Mauro",
 			"apellido": "Pittón",
 			"nacimiento": 1995,
 			"salida": "UNI",
-			"ovr": 61,
+			"ovr": 60,
 			"pos": "G",
 			"antes": {
 				"ovr": 42,
 				"pos": "G"
 			},
-			"nuevoNacimiento": 1994
+			"nuevoNacimiento": 1994,
+			"ovrEscalaAnterior": 61
 		},
 		{
 			"nombre": "Marcelo",
 			"apellido": "Weigandt",
 			"nacimiento": 2000,
 			"salida": "BOC",
-			"ovr": 60,
+			"ovr": 59,
 			"pos": "GF",
 			"antes": {
 				"ovr": 41,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 60
 		},
 		{
 			"nombre": "Agustín",
 			"apellido": "Martegani",
 			"nacimiento": 2000,
 			"salida": "BOC",
-			"ovr": 33,
+			"ovr": 30,
 			"pos": "PG",
 			"antes": {
 				"ovr": 43,
 				"pos": "PG"
-			}
+			},
+			"ovrEscalaAnterior": 33
 		},
 		{
 			"nombre": "Exequiel",
 			"apellido": "Zeballos",
 			"nacimiento": 2002,
 			"salida": "BOC",
-			"ovr": 59,
+			"ovr": 58,
 			"pos": "SF",
 			"antes": {
 				"ovr": 47,
 				"pos": "SF"
-			}
+			},
+			"ovrEscalaAnterior": 59
 		},
 		{
 			"nombre": "Kevin",
 			"apellido": "Zenón",
 			"nacimiento": 2002,
 			"salida": "BOC",
-			"ovr": 52,
+			"ovr": 49,
 			"pos": "SF",
 			"antes": {
 				"ovr": 40,
 				"pos": "SF"
-			}
+			},
+			"ovrEscalaAnterior": 52
 		},
 		{
 			"nombre": "Edinson",
 			"apellido": "Cavani",
 			"nacimiento": 1987,
 			"salida": "BOC",
-			"ovr": 50,
+			"ovr": 47,
 			"pos": "F",
 			"antes": {
 				"ovr": 66,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 50
 		},
 		{
 			"nombre": "Franco",
 			"apellido": "Armani",
 			"nacimiento": 1987,
 			"salida": "RIV",
-			"ovr": 46,
+			"ovr": 43,
 			"pos": "C",
 			"antes": {
 				"ovr": 59,
 				"pos": "C"
-			}
+			},
+			"ovrEscalaAnterior": 46
 		},
 		{
 			"nombre": "Paulo",
 			"apellido": "Díaz",
 			"nacimiento": 1995,
 			"salida": "RIV",
-			"ovr": 51,
+			"ovr": 48,
 			"pos": "PF",
 			"antes": {
 				"ovr": 51,
 				"pos": "PF"
-			}
+			},
+			"ovrEscalaAnterior": 51
 		},
 		{
 			"nombre": "Fabricio",
 			"apellido": "Bustos",
 			"nacimiento": 1997,
 			"salida": "RIV",
-			"ovr": 55,
+			"ovr": 53,
 			"pos": "GF",
 			"antes": {
 				"ovr": 48,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 55
 		},
 		{
 			"nombre": "Giuliano",
 			"apellido": "Galoppo",
 			"nacimiento": 2000,
 			"salida": "RIV",
-			"ovr": 54,
+			"ovr": 52,
 			"pos": "SG",
 			"antes": {
 				"ovr": 49,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 54
 		},
 		{
 			"nombre": "Facundo",
@@ -228,19 +246,21 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 65
 		},
 		{
 			"nombre": "Gabriel",
 			"apellido": "Rojas",
 			"nacimiento": 1997,
 			"salida": "RAC",
-			"ovr": 63,
+			"ovr": 62,
 			"pos": "GF",
 			"antes": {
 				"ovr": 49,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 63
 		},
 		{
 			"nombre": "Santiago",
@@ -253,31 +273,34 @@
 				"ovr": 41,
 				"pos": "G"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/576026-1678216970.jpg?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/576026-1678216970.jpg?lm=4711",
+			"ovrEscalaAnterior": 67
 		},
 		{
 			"nombre": "Bruno",
 			"apellido": "Zuculini",
 			"nacimiento": 1993,
 			"salida": "RAC",
-			"ovr": 55,
+			"ovr": 53,
 			"pos": "G",
 			"antes": {
 				"ovr": 42,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 55
 		},
 		{
 			"nombre": "Luciano",
 			"apellido": "Vietto",
 			"nacimiento": 1994,
 			"salida": "SLO",
-			"ovr": 57,
+			"ovr": 55,
 			"pos": "F",
 			"antes": {
 				"ovr": 48,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 57
 		},
 		{
 			"nombre": "Kevin",
@@ -297,235 +320,255 @@
 				"ovr": 52,
 				"pos": "F"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/358418-1720465400.png?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/358418-1720465400.png?lm=4711",
+			"ovrEscalaAnterior": 69
 		},
 		{
 			"nombre": "Jorge",
 			"apellido": "Broun",
 			"nacimiento": 1987,
 			"salida": "ROS",
-			"ovr": 47,
+			"ovr": 44,
 			"pos": "C",
 			"antes": {
 				"ovr": 40,
 				"pos": "C"
-			}
+			},
+			"ovrEscalaAnterior": 47
 		},
 		{
 			"nombre": "Alejo",
 			"apellido": "Veliz",
 			"nacimiento": 2004,
 			"salida": "ROS",
-			"ovr": 63,
+			"ovr": 62,
 			"pos": "F",
 			"antes": {
 				"ovr": 40,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 63
 		},
 		{
 			"nombre": "Maximiliano",
 			"apellido": "Lovera",
 			"nacimiento": 2000,
 			"salida": "ROS",
-			"ovr": 33,
+			"ovr": 30,
 			"pos": "SF",
 			"antes": {
 				"ovr": 40,
 				"pos": "SF"
-			}
+			},
+			"ovrEscalaAnterior": 33
 		},
 		{
 			"nombre": "Franco",
 			"apellido": "Frías",
 			"nacimiento": 2003,
 			"salida": "ROS",
-			"ovr": 30,
+			"ovr": 27,
 			"pos": "F",
 			"antes": {
 				"ovr": 28,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 30
 		},
 		{
 			"nombre": "Fabricio",
 			"apellido": "Oviedo",
 			"nacimiento": 2004,
 			"salida": "ROS",
-			"ovr": 40,
+			"ovr": 37,
 			"pos": "F",
 			"antes": {
 				"ovr": 22,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 40
 		},
 		{
 			"nombre": "Cristian",
 			"apellido": "Medina",
 			"nacimiento": 2002,
 			"salida": "EST",
-			"ovr": 54,
+			"ovr": 52,
 			"pos": "SG",
 			"antes": {
 				"ovr": 56,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 54
 		},
 		{
 			"nombre": "Francis",
 			"apellido": "Mac Allister",
 			"nacimiento": 1996,
 			"salida": "ARG",
-			"ovr": 36,
+			"ovr": 33,
 			"pos": "G",
 			"antes": {
 				"ovr": 43,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 36
 		},
 		{
 			"nombre": "Enzo",
 			"apellido": "Pérez",
 			"nacimiento": 1986,
 			"salida": "ARG",
-			"ovr": 48,
+			"ovr": 45,
 			"pos": "G",
 			"antes": {
 				"ovr": 48,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 48
 		},
 		{
 			"nombre": "Francisco",
 			"apellido": "Pizzini",
 			"nacimiento": 1994,
 			"salida": "VEL",
-			"ovr": 32,
+			"ovr": 29,
 			"pos": "SF",
 			"antes": {
 				"ovr": 42,
 				"pos": "SF"
-			}
+			},
+			"ovrEscalaAnterior": 32
 		},
 		{
 			"nombre": "Braian",
 			"apellido": "Romero",
 			"nacimiento": 1992,
 			"salida": "VEL",
-			"ovr": 50,
+			"ovr": 47,
 			"pos": "F",
 			"antes": {
 				"ovr": 43,
 				"pos": "SF"
-			}
+			},
+			"ovrEscalaAnterior": 50
 		},
 		{
 			"nombre": "Tomás",
 			"apellido": "Muro",
 			"nacimiento": 2003,
 			"salida": "INR",
-			"ovr": 31,
+			"ovr": 28,
 			"pos": "SG",
 			"antes": {
 				"ovr": 36,
 				"pos": "PG"
-			}
+			},
+			"ovrEscalaAnterior": 31
 		},
 		{
 			"nombre": "Walter",
 			"apellido": "Bou",
 			"nacimiento": 1994,
 			"salida": "LAN",
-			"ovr": 57,
+			"ovr": 55,
 			"pos": "F",
 			"antes": {
 				"ovr": 47,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 57
 		},
 		{
 			"nombre": "Santiago",
 			"apellido": "Toloza",
 			"nacimiento": 2003,
 			"salida": "DYJ",
-			"ovr": 34,
+			"ovr": 31,
 			"pos": "PG",
 			"antes": {
 				"ovr": 33,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 34
 		},
 		{
 			"nombre": "Abiel",
 			"apellido": "Osorio",
 			"nacimiento": 2002,
 			"salida": "DYJ",
-			"ovr": 41,
+			"ovr": 38,
 			"pos": "F",
 			"antes": {
 				"ovr": 40,
 				"pos": "F"
-			}
+			},
+			"ovrEscalaAnterior": 41
 		},
 		{
 			"nombre": "Elías",
 			"apellido": "Cabrera",
 			"nacimiento": 2003,
 			"salida": "TIG",
-			"ovr": 56,
+			"ovr": 54,
 			"pos": "PG",
 			"antes": {
 				"ovr": 42,
 				"pos": "PG"
-			}
+			},
+			"ovrEscalaAnterior": 56
 		},
 		{
 			"nombre": "Jonatan",
 			"apellido": "Gómez",
 			"nacimiento": 1990,
 			"salida": "SAR",
-			"ovr": 52,
+			"ovr": 49,
 			"pos": "PG",
 			"antes": {
 				"ovr": 46,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 52
 		},
 		{
 			"nombre": "Joaquín",
 			"apellido": "Novillo",
 			"nacimiento": 1998,
 			"salida": "ALD",
-			"ovr": 52,
+			"ovr": 49,
 			"pos": "FC",
 			"antes": {
 				"ovr": 40,
 				"pos": "FC"
-			}
+			},
+			"ovrEscalaAnterior": 52
 		},
 		{
 			"nombre": "Guillermo",
 			"apellido": "Enrique",
 			"nacimiento": 2000,
 			"salida": "ALD",
-			"ovr": 46,
+			"ovr": 43,
 			"pos": "GF",
 			"antes": {
 				"ovr": 42,
 				"pos": "GF"
-			}
+			},
+			"ovrEscalaAnterior": 46
 		},
 		{
 			"nombre": "Franco",
 			"apellido": "Leys",
 			"nacimiento": 1994,
 			"salida": "ALD",
-			"ovr": 50,
+			"ovr": 47,
 			"pos": "G",
 			"antes": {
 				"ovr": 30,
 				"pos": "G"
-			}
+			},
+			"ovrEscalaAnterior": 50
 		},
 		{
 			"nombre": "Mateo",
@@ -545,7 +588,8 @@
 				"ovr": 67,
 				"pos": "F"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/554903-1681311414.jpg?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/554903-1681311414.jpg?lm=4711",
+			"ovrEscalaAnterior": 75
 		},
 		{
 			"nombre": "Nicolás",
@@ -566,7 +610,8 @@
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/397458-1719565799.jpg?lm=4711",
 			"ovrPropuesto": 65,
-			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
+			"ovrEscalaAnterior": 66
 		},
 		{
 			"nombre": "Alan",
@@ -587,7 +632,8 @@
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/756990-1758829907.jpg?lm=4711",
 			"ovrPropuesto": 72,
-			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
+			"ovrEscalaAnterior": 73
 		},
 		{
 			"nombre": "Augusto",
@@ -612,7 +658,8 @@
 				"ovr": 56,
 				"pos": "SF"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/456623-1789563294.png?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/456623-1789563294.png?lm=4711",
+			"ovrEscalaAnterior": 68
 		},
 		{
 			"nombre": "Juan Ignacio",
@@ -624,7 +671,7 @@
 				"min": 1560,
 				"goles": 1
 			},
-			"ovr": 62,
+			"ovr": 61,
 			"pos": "G",
 			"altura": 180,
 			"antes": {
@@ -633,7 +680,8 @@
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/689211-1724349034.png?lm=4711",
 			"ovrPropuesto": 59,
-			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
+			"ovrEscalaAnterior": 62
 		},
 		{
 			"nombre": "Mariano",
@@ -669,7 +717,8 @@
 				"ovr": 53,
 				"pos": "F"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/211397-1693315161.png?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/211397-1693315161.png?lm=4711",
+			"ovrEscalaAnterior": 67
 		},
 		{
 			"nombre": "Pablo",
@@ -682,7 +731,7 @@
 				"min": 4017,
 				"goles": 15
 			},
-			"ovr": 60,
+			"ovr": 59,
 			"pos": "F",
 			"altura": 187,
 			"draft": {
@@ -694,7 +743,8 @@
 				"ovr": 53,
 				"pos": "F"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/334229-1772566527.PNG?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/334229-1772566527.PNG?lm=4711",
+			"ovrEscalaAnterior": 60
 		},
 		{
 			"nombre": "Rafael",
@@ -731,7 +781,8 @@
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/565009-1725327608.jpg?lm=4711",
 			"ovrPropuesto": 71,
-			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)"
+			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
+			"ovrEscalaAnterior": 70
 		},
 		{
 			"nombre": "Roger",
@@ -750,7 +801,8 @@
 				"ovr": 53,
 				"pos": "SF"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/285771-1724348495.png?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/285771-1724348495.png?lm=4711",
+			"ovrEscalaAnterior": 66
 		},
 		{
 			"nombre": "Sergio",
@@ -778,14 +830,15 @@
 				"min": 2202,
 				"goles": 3
 			},
-			"ovr": 60,
+			"ovr": 59,
 			"pos": "PG",
 			"altura": 177,
 			"antes": {
 				"ovr": 52,
 				"pos": "PG"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/76886-1637447334.JPG?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/76886-1637447334.JPG?lm=4711",
+			"ovrEscalaAnterior": 60
 		},
 		{
 			"nombre": "Cristian",
@@ -820,14 +873,15 @@
 				"min": 2274,
 				"goles": 17
 			},
-			"ovr": 61,
+			"ovr": 60,
 			"pos": "F",
 			"altura": 179,
 			"antes": {
 				"ovr": 52,
 				"pos": "F"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/76599-1757623234.jpeg?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/76599-1757623234.jpeg?lm=4711",
+			"ovrEscalaAnterior": 61
 		},
 		{
 			"nombre": "Pedro",
@@ -839,7 +893,7 @@
 				"min": 13,
 				"goles": 0
 			},
-			"ovr": 62,
+			"ovr": 61,
 			"pos": "SF",
 			"altura": 177,
 			"lesion": {
@@ -851,7 +905,8 @@
 				"ovr": 52,
 				"pos": "SF"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/618984-1771756659.jpg?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/618984-1771756659.jpg?lm=4711",
+			"ovrEscalaAnterior": 62
 		},
 		{
 			"nombre": "Ramón",
@@ -871,7 +926,8 @@
 				"ovr": 52,
 				"pos": "SF"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/745191-1731056200.jpg?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/745191-1731056200.jpg?lm=4711",
+			"ovrEscalaAnterior": 68
 		},
 		{
 			"nombre": "Rodrigo",
@@ -890,7 +946,8 @@
 				"ovr": 52,
 				"pos": "G"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/657220-1757589430.png?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/657220-1757589430.png?lm=4711",
+			"ovrEscalaAnterior": 65
 		},
 		{
 			"nombre": "Santiago",
@@ -903,7 +960,7 @@
 				"min": 943,
 				"goles": 1
 			},
-			"ovr": 64,
+			"ovr": 63,
 			"pos": "G",
 			"altura": 178,
 			"lesion": {
@@ -914,7 +971,8 @@
 			"antes": {
 				"ovr": 52,
 				"pos": "SG"
-			}
+			},
+			"ovrEscalaAnterior": 64
 		},
 		{
 			"nombre": "Sergio",
@@ -927,13 +985,14 @@
 				"min": 1530,
 				"goles": 0
 			},
-			"ovr": 64,
+			"ovr": 63,
 			"pos": "FC",
 			"altura": 186,
 			"antes": {
 				"ovr": 52,
 				"pos": "PF"
-			}
+			},
+			"ovrEscalaAnterior": 64
 		}
 	]
 }

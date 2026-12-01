@@ -7,8 +7,12 @@ cambios:
 - **"Con el techo estirado solo cambio a Arce a 71, Di María a 79 y Paredes
   en 81."**
 
-**Propuesta para la v2.34.0: el archivo todavía no cambia** (sigue la
-v2.33.0).
+**Aplicada en la v2.34.0.** Decisiones finales del usuario:
+- los cinco de 71, en 71 con Arce;
+- los fijados en los escalones partidos, arriba ("confío en tu criterio");
+- contrato máximo de 10 M;
+- además, Montiel 76, Retegui 75 y Varela 73 (los cuadros de abajo son la
+  propuesta anterior a esos ajustes).
 
 ## La curva
 

@@ -26,6 +26,7 @@
 // ovrSugerido() (valor de mercado, minutos jugados y edad).
 
 import { nombresCompletos } from "./equipos-csv.ts";
+import { aEscalaAbierta, deEscalaAbierta } from "./escala-abierta.ts";
 import { PREMIOS } from "./premios.ts";
 import { EN_INGLES } from "./lesiones.ts";
 import { readFileSync, writeFileSync } from "node:fs";
@@ -71,10 +72,17 @@ ga.minContract = 1000;
 // fichar a todos, y deja margen a los chicos. Impuesto al lujo apenas arriba
 // del tope (lo pagan los que arrancan pasados) y planilla mínima a la altura
 // de los clubes más chicos. Se recalibra a medida que se cargan los planteles.
+// Desde la v2.34.0 (pedido del usuario, 01/12/2026: "un poco más de
+// realismo, pero a la vez que haya financial fair play, quizás un luxury
+// tax"): tope blando (arriba del tope se puede renovar a los propios y firmar
+// mínimos, pero no fichar libres) e impuesto al lujo desde 130 M, ×1,5. El
+// contrato máximo sigue en 10 M (nadie se acerca al renovar: con más, subían
+// todos parejo)
 const ECONOMIA = {
-	salaryCapType: "hard",
+	salaryCapType: "soft",
 	salaryCap: 115000,
-	luxuryPayroll: 125000,
+	luxuryPayroll: 130000,
+	luxuryTax: 1.5,
 	minPayroll: 55000,
 };
 Object.assign(ga, ECONOMIA);
@@ -464,9 +472,13 @@ const cargar = (plantel: any) => {
 		}
 		// Contrato sin fecha en Transfermarkt ("-"): hasta 2027
 		const exp = j.contrato ? parseFecha(j.contrato).y : SEASON + 1;
+		// Sueldo inicial con el OVR de antes de la escala abierta (v2.34.0): la
+		// economía de los sueldos no cambia. "ovrSueldo": el de los que el
+		// usuario movió encima de la curva
+		const ovrPrevio = j.prospecto ? ovrMeta : (j.ovrSueldo ?? deEscalaAbierta(ovrMeta));
 		const amount = sueldo(
 			j.valor,
-			ESCALA_TODO ? aEscalaVieja(ovrMeta) : ovrMeta,
+			ESCALA_TODO ? aEscalaVieja(ovrPrevio) : ovrPrevio,
 		);
 		const cm = j.altura * 100;
 
@@ -836,6 +848,48 @@ if (ESCALA_TODO) {
 	}
 	console.log(
 		`\nEscala nueva para libres y equipos sin cargar: ${n} jugadores (OVR medio ${(antes / n).toFixed(1)} -> ${(despues / n).toFixed(1)})`,
+	);
+
+	// Escala abierta (v2.34.0) para los libres que todavía no se revisaron: la
+	// curva de escala-abierta.ts (los que caen en x,5, a la mitad de abajo).
+	// Mueve parejo todos los ratings menos la altura (y el tiro de los
+	// arqueros), para conservar la forma. Los de la lista de libres los rehace
+	// después libres.ts, con su OVR ya en la escala abierta
+	let m = 0;
+	let antes3 = 0;
+	let despues3 = 0;
+	for (const p of league.players) {
+		if (creados.has(p.pid) || p.tid !== -1) {
+			continue;
+		}
+		const r = p.ratings.at(-1);
+		const meta = aEscalaAbierta(r.ovr);
+		antes3 += r.ovr;
+		const ks = KEYS.filter((k) => k !== "hgt" && !(p.pos === "C" && SIN_TIRO.includes(k)));
+		for (let i = 0; i < 100 && ovrOficial(r) !== meta; i++) {
+			const paso = ovrOficial(r) < meta ? 1 : -1;
+			for (const k of ks) {
+				r[k] = Math.max(0, Math.min(100, r[k] + paso));
+			}
+			if (Math.sign(meta - ovrOficial(r)) !== paso) {
+				break;
+			}
+		}
+		const llave: Key = ["C", "PF", "FC", "G", "GF"].includes(r.pos ?? p.pos) ? "diq" : "oiq";
+		for (let i = 0; i < 30 && ovrOficial(r) !== meta; i++) {
+			r[llave] = Math.max(0, Math.min(100, r[llave] + (ovrOficial(r) < meta ? 1 : -1)));
+		}
+		if (ovrOficial(r) !== meta) {
+			throw new Error(`${p.firstName} ${p.lastName}: no llega a OVR ${meta} en la escala abierta`);
+		}
+		r.ovr = meta;
+		delete r.pot;
+		delete r.skills;
+		despues3 += meta;
+		m += 1;
+	}
+	console.log(
+		`Escala abierta para los libres sin revisar: ${m} jugadores (OVR medio ${(antes3 / m).toFixed(1)} -> ${(despues3 / m).toFixed(1)})`,
 	);
 }
 

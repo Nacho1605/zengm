@@ -75,7 +75,7 @@
 			"ppp": 0.75,
 			"convocado": 18,
 			"fichado": "01/07/2026",
-			"ovr": 32,
+			"ovr": 29,
 			"debut": {
 				"club": null,
 				"anio": 2017
@@ -106,7 +106,7 @@
 			"salio": 0,
 			"ppp": 3,
 			"convocado": 24,
-			"ovr": 24,
+			"ovr": 21,
 			"debut": {
 				"club": "FCO",
 				"anio": 2017
@@ -141,7 +141,7 @@
 				"anio": 2020
 			},
 			"college": "Asociación Atlética Argentinos Juniors",
-			"ovr": 60,
+			"ovr": 59,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/865442-1771009731.JPG?lm=4711",
 			"secundarias": [
 				"Lateral izquierdo",
@@ -179,7 +179,7 @@
 				"anio": 2017
 			},
 			"college": "Club Atlético Temperley",
-			"ovr": 59,
+			"ovr": 58,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/357338-1771009739.JPG?lm=4711",
 			"secundarias": [
 				"Lateral izquierdo"
@@ -212,7 +212,7 @@
 				"anio": 2015
 			},
 			"college": "Arsenal Fútbol Club",
-			"ovr": 55,
+			"ovr": 53,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/283398-1771009796.JPG?lm=4711",
 			"secundarias": [],
 			"rasgos": [
@@ -247,7 +247,7 @@
 				"anio": 2020
 			},
 			"college": "Club Estudiantes de La Plata",
-			"ovr": 47,
+			"ovr": 44,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/830848-1757625524.jpg?lm=4711",
 			"secundarias": []
 		},
@@ -278,7 +278,7 @@
 				"club": "LAN",
 				"anio": 2007
 			},
-			"ovr": 49,
+			"ovr": 46,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/54596-1742570498.png?lm=4711",
 			"rasgos": [
 				"potente",
@@ -312,7 +312,7 @@
 				"club": "ALT",
 				"anio": 2013
 			},
-			"ovr": 32,
+			"ovr": 29,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/697418-1771009805.JPG?lm=4711",
 			"secundarias": []
 		},
@@ -343,7 +343,7 @@
 				"anio": 2015
 			},
 			"college": "Club Sportivo Estudiantes",
-			"ovr": 30,
+			"ovr": 27,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/439088-1771010498.JPG?lm=4711",
 			"rasgos": [
 				"potente"
@@ -378,7 +378,7 @@
 				"club": "DYJ",
 				"anio": 2021
 			},
-			"ovr": 57,
+			"ovr": 55,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/832088-1771011401.JPG?lm=4711",
 			"secundarias": [
 				"Lateral derecho",
@@ -411,7 +411,7 @@
 				"club": "GIM",
 				"anio": 2021
 			},
-			"ovr": 46,
+			"ovr": 43,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/852747-1771010512.JPG?lm=4711",
 			"secundarias": [
 				"Defensa central",
@@ -444,7 +444,7 @@
 				"club": "MOR",
 				"anio": 2019
 			},
-			"ovr": 55,
+			"ovr": 53,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/662756-1771010221.JPG?lm=4711",
 			"sofascore": 6.77,
 			"secundarias": []
@@ -475,7 +475,7 @@
 				"club": "ALM",
 				"anio": 2017
 			},
-			"ovr": 55,
+			"ovr": 53,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/441341-1771010179.JPG?lm=4711",
 			"secundarias": [
 				"Interior derecho",
@@ -512,7 +512,7 @@
 				"club": "INS",
 				"anio": 2022
 			},
-			"ovr": 54,
+			"ovr": 52,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/697045-1771011330.JPG?lm=4711",
 			"secundarias": [
 				"Mediocentro"
@@ -548,7 +548,7 @@
 				"anio": 2016
 			},
 			"college": "Club Atlético Atlas",
-			"ovr": 54,
+			"ovr": 52,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/553854-1771010944.JPG?lm=4711",
 			"secundarias": [
 				"Lateral derecho",
@@ -585,7 +585,7 @@
 				"anio": 2020
 			},
 			"college": "Club Atlético Vélez Sarsfield",
-			"ovr": 56,
+			"ovr": 54,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/992605-1771011542.JPG?lm=4711",
 			"sofascore": 6.77,
 			"secundarias": [
@@ -619,7 +619,7 @@
 				"club": "ARS",
 				"anio": 2012
 			},
-			"ovr": 52,
+			"ovr": 49,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/260652-1720462376.JPG?lm=4711",
 			"capitan": true,
 			"rasgos": [
@@ -658,7 +658,7 @@
 				"anio": 2014
 			},
 			"college": "Club Atlético San Miguel",
-			"ovr": 41,
+			"ovr": 38,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/540163-1645363467.JPG?lm=4711",
 			"secundarias": [
 				"Mediapunta"
@@ -691,7 +691,7 @@
 				"anio": 2021
 			},
 			"college": "Club Atlético Huracán",
-			"ovr": 41,
+			"ovr": 38,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1169692-1771012184.JPG?lm=4711",
 			"secundarias": []
 		},
@@ -723,7 +723,7 @@
 				"anio": 2024
 			},
 			"college": "Club Defensores de Cambaceres",
-			"ovr": 32,
+			"ovr": 29,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1246521-1775063790.jpg?lm=4711",
 			"secundarias": []
 		},
@@ -753,7 +753,7 @@
 				"club": "RIE",
 				"anio": 2014
 			},
-			"ovr": 29,
+			"ovr": 26,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/464349-1720211501.JPG?lm=4711",
 			"secundarias": []
 		},
@@ -784,7 +784,7 @@
 				"club": "FEN",
 				"anio": 2021
 			},
-			"ovr": 34,
+			"ovr": 31,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/header/996005-1777561756.JPG?lm=4711",
 			"secundarias": [
 				"Extremo derecho",
@@ -817,7 +817,7 @@
 				"club": "DOC",
 				"anio": 2018
 			},
-			"ovr": 44,
+			"ovr": 41,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/988734-1771011136.JPG?lm=4711",
 			"secundarias": [
 				"Extremo derecho"
@@ -850,7 +850,7 @@
 				"anio": 2017
 			},
 			"college": "Club Atlético Huracán (Trelew)",
-			"ovr": 47,
+			"ovr": 44,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1118715-1771011876.JPG?lm=4711",
 			"secundarias": [
 				"Interior derecho",
@@ -883,7 +883,7 @@
 				"club": "SLO",
 				"anio": 2020
 			},
-			"ovr": 57,
+			"ovr": 55,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/618986-1771011906.JPG?lm=4711",
 			"secundarias": [
 				"Extremo derecho"
@@ -919,7 +919,7 @@
 				"anio": 2019
 			},
 			"college": "Club Atlético Atlas",
-			"ovr": 56,
+			"ovr": 54,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/844800-1771011945.JPG?lm=4711",
 			"secundarias": [
 				"Interior izquierdo",
@@ -958,7 +958,7 @@
 				"club": "NCH",
 				"anio": 2022
 			},
-			"ovr": 51,
+			"ovr": 48,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/989579-1787795045.PNG?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo",
@@ -995,7 +995,7 @@
 				"anio": 2016
 			},
 			"college": "Club Atlético Boca Juniors",
-			"ovr": 49,
+			"ovr": 46,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/438926-1771012200.JPG?lm=4711",
 			"secundarias": [],
 			"rasgos": [
@@ -1030,7 +1030,7 @@
 				"club": "DME",
 				"anio": 2016
 			},
-			"ovr": 43,
+			"ovr": 40,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/851121-1763871931.jpg?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo",
@@ -1063,7 +1063,7 @@
 				"club": "TIG",
 				"anio": 2023
 			},
-			"ovr": 40,
+			"ovr": 37,
 			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/843243-1757518861.jpg?lm=4711",
 			"secundarias": [
 				"Extremo izquierdo"

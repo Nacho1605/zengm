@@ -98,7 +98,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (145 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (146 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -145,6 +145,19 @@ v2.14.1 → v2.14.2).
   libertad creativa del usuario): 146 rasgos nuevos en 134 jugadores, solo
   agregados (`revision-rasgos-2026-11-29.md`). A un jugador con ratings a mano, `aplicar-listas.ts` le
   suma el corrimiento del rasgo (el usuario prefiere la consistencia).
+- **Escala abierta desde la v2.34.0** (aceptada por el usuario el 01/12):
+  - va de 17 a 81 (`tools/argentina/escala-abierta.ts`);
+  - de 50 a 80 se estiró ×7/6, anclada en 82; de 20 a 50 bajó 3;
+  - punta del usuario: Paredes 81, Di María 79, Montiel 76, Almada y Retegui
+    75, Correa 74, Varela 73, Arce y los cinco de 71 en 71;
+  - arriba de 81 y abajo de 20, solo casos excepcionales;
+  - prospectos y retirados no pasaron por la curva;
+  - los sueldos iniciales salen del OVR de antes (`deEscalaAbierta`;
+    "ovrSueldo" en los 4 que el usuario movió encima de la curva);
+  - migración: `migrar-escala-abierta.py`; valores en
+    `escala-abierta-valores-2026-12-01.md`.
+
+  Lo que sigue describe la escala anterior, para la historia.
 - OVR: valor a mano en el plantel (`ovr`), escala amplia, top sin repetir
   (Paredes 80, Di María 78, Montiel 76, Almada 74, Correa 73; +1 a los tres
   primeros en la v2.27.5 y otro +1 a Paredes en la v2.30, pedidos del usuario). Desde la v2.23.1 la escala va
