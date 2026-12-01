@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.34.9**
-(`data/argentina/BBGM_Argentina_2026_v.2.34.9_futbol.json`, sha256
-`fe18d781294c087cfd3633bd36446f67ae99bea4fdbcc2a6c8d9089dad9ba177`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.34.10**
+(`data/argentina/BBGM_Argentina_2026_v.2.34.10_futbol.json`, sha256
+`743f741634eeeeddad33d87c1d20ede978623bdb6169b720166cbdeecb420702`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
 y tablas históricas): la bitácora (§9).
 
@@ -19,12 +19,12 @@ y tablas históricas): la bitácora (§9).
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.34.9): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 01/12 (v2.34.10): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 55 controles, 5 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.34.9.
+  (copia en `data/argentina/escalera/`), al día con la v2.34.10.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.34.7, v2.34.8 y v2.34.9); las otras 155 salieron de la
+  versiones (v2.34.8, v2.34.9 y v2.34.10); las otras 156 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -96,6 +96,12 @@ y tablas históricas): la bitácora (§9).
    `7743c5b9-fa04-43f8-a229-d6db5604a380`, por la columna `pid`), valorar
    como a los 44 (`libres-44-2026-11-30.md`) y pasar a `libres-2026.json`.
    **Planilla mejorada (01/12, revisiones 381 a 387, pedido del usuario):**
+   - **Desde el 01/12 (revisión 1477, pedido del usuario):** columna L
+     "Número" (camiseta, después de "Club actual"; `libres.ts` la carga como
+     "numero") y el draft antes que el College: "Club de debut en Primera",
+     "Año de debut", "Inferiores (College)" (AB, AC, AD). Lo de abajo
+     describe las columnas antes de ese cambio: de L en adelante, una letra
+     más (AQ pid).
    - Columnas (A a AO): A–C y H–I grises (archivo); D "OVR en el archivo"
      (el de la última versión, escala abierta); **E "OVR modelo", F "OVR
      oficial", G "Aplicado en"** (encabezado verde: los llena Claude); J
@@ -902,6 +908,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.10): respuestas de la tanda 7, Lautaro Acosta con su carrera y columna "Número" en la planilla.** Huella:
+`743f741634eeeeddad33d87c1d20ede978623bdb6169b720166cbdeecb420702`.
+- **Respuestas del usuario a la tanda 7:**
+  - Báez +1 → **62** y Carbonero −1 → **67** (valores suyos, "ovrUsuario");
+  - López, 74 está bien;
+  - Luján: los cuatro partidos desde 2024 son con la Selección mayor → **58**
+    (Claude, +1: la convocatoria pesa, aunque ya no lo llamen);
+  - Enzo Díaz: en 2025 fueron 52 partidos, 1 gol, 7 asistencias, 11 entradas
+    y 3811' (la planilla decía 27 partidos; la celda quedó como estaba). El
+    modelo da 67 para ese año en River → **59** (Claude, como con Zapelli:
+    manda 2026, el año anterior empuja);
+  - Cazares: lesionado el 17/10/2025 (operado; 6 a 8 meses que se
+    extendieron, quizás empeoró) → **16 partidos** (estimado: mediados de
+    marzo de 2027);
+  - "Javier" Báez también en la columna A de la planilla.
+- **Lautaro Acosta:** capturas de su carrera en Boca (12/13) y Lanús
+  (`carreras/acosta.json`). Cierran exacto contra la fila Total de cada
+  una; el 07/08 Clausura es de 8 partidos (puntos por partido 1,13 solo
+  cierra así; yo había leído 9). Retiro 2025 (01/01/2026), OVR **44** (su
+  último año: 154'). Progresión: 36 en 2006, pico de 67 en 2015-2017, 44 en
+  2025. **2016 a 67** (Claude, a confirmar: el torneo corto de 16 fechas
+  daba 62 en el año del título). Anillo de campeón 2016 con Lanús. Su
+  hermano Rodrigo no está en el archivo.
+- **Primera Nacional 2026** (capturas del usuario):
+  `tablas-primera-nacional-2026.json`, controlada fila por fila y entre las
+  dos zonas. Confirma la ubicación de los libres del ascenso (Racing de
+  Córdoba 14.º, San Martín de San Juan 9.º, Temperley 3.º).
+- **Planilla:** columna L "Número" y draft antes que College (pedido del
+  usuario); "Cómo cargar" al día. Filas 50, 51, 54, 56 y 60 con los valores
+  nuevos.
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas; contra la v2.34.9 cambian solo Báez,
+  Carbonero, Luján, Díaz, Cazares (lesión) y Lautaro Acosta (retirado, con
+  17 filas de ratings y su anillo); los equipos, iguales.
+- **Carpeta:** sale la v2.34.7.
+
 **01/12/2026 (v2.34.9): séptima tanda de la planilla de libres (Zapelli a Miranda).** Huella:
 `fe18d781294c087cfd3633bd36446f67ae99bea4fdbcc2a6c8d9089dad9ba177`.
 - **El usuario aceptó** todo lo propuesto antes: las fusiones de 1934 al

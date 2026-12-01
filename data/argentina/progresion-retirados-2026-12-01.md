@@ -224,3 +224,11 @@ clubes, como Riestra).
 - **El club de cada año** sigue siendo una aproximación: campeón, subcampeón
   o mitad de tabla. Con las tablas de cada año se podría usar su ubicación
   real.
+
+**v2.34.10: Lautaro Acosta** (`carreras/acosta.json`, Boca 12/13 y Lanús).
+- 36 en 2006, 51, 58; 59 en Boca (2012-2013) y a la vuelta; pico de 67 en
+  2015-2017; 60 a 64 entre 2018 y 2022; 52, 48 y 44 al final (2025: 154').
+- **2016 fijado en 67** (Claude, a confirmar): el año del título el torneo
+  fue corto (16 fechas) y el modelo, que premia los minutos, daba 62 entre
+  dos años de 67.
+- OVR del retirado: 44 (su última temporada). Anillo de 2016 (Lanús campeón).

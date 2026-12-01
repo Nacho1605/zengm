@@ -104,7 +104,20 @@ usuario corrige. Los datos, tal cual: `libres-planilla-tanda-7-2026-12-01.json`.
 - **Nombre:** Cristian Báez → Javier Báez (`nombreArchivo` en `libres-2026.json`,
   nuevo en `libres.ts`: con el nombre viejo se lo encuentra y se arma su forma).
 
-## Lo que queda
+## Lo que respondiste (v2.34.10)
+
+- Báez +1 → **62**; Carbonero −1 → **67**; López, 74 está bien.
+- Luján: los cuatro partidos son con la Selección mayor → **58** (+1 mío).
+- Enzo Díaz: en 2025 fueron 52 partidos (no 27), 1 gol, 7 asistencias, 11
+  entradas y 3811'. El modelo da 67 para ese año en River → **59** (como
+  Zapelli: manda 2026, el año anterior empuja).
+- Cazares: lesionado el 17/10/2025, operado; la recuperación se extendió y
+  quizás empeoró → **16 partidos** (estimado).
+- "Javier" Báez también en la planilla.
+- Lautaro Acosta, con sus capturas de Boca y Lanús: retiro 2025, OVR 44,
+  pico 67 (ver la bitácora de TRASPASO).
+
+## Lo que quedaba (v2.34.9)
 
 - **Lautaro Acosta:** retirado el 01/01/2026 (en el juego, retiro 2025, como
   Carlos Sánchez). Faltan las capturas de su carrera año por año para

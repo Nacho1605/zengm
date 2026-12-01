@@ -141,6 +141,11 @@ for (const e of jugadores) {
 		p.firstName = e.nombre;
 		console.log(`Nombre: ${nombreArchivo} → ${nombre}`);
 	}
+	// Número de camiseta (desde la v2.34.10, columna "Número" de la planilla):
+	// el juego se lo deja al firmar con un club si ahí está libre
+	if (e.numero != null) {
+		p.jerseyNumber = String(e.numero);
+	}
 	// Foto que el usuario puso en el juego (desde la v2.32.11)
 	if (e.foto) {
 		p.imgURL = e.foto;

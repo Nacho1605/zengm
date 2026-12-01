@@ -1906,7 +1906,7 @@
 				"puesto": "Defensa central",
 				"bianual": false
 			},
-			"ovr": 61,
+			"ovr": 62,
 			"pos": "FC",
 			"altura": 180,
 			"draft": {
@@ -1916,7 +1916,9 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "FC"
-			}
+			},
+			"ovrPropuesto": 61,
+			"ovrUsuario": 62
 		},
 		{
 			"nombre": "Enzo",
@@ -1936,13 +1938,14 @@
 				"puesto": "Lateral izquierdo",
 				"bianual": false
 			},
-			"ovr": 57,
+			"ovr": 59,
 			"pos": "GF",
 			"altura": 177,
 			"antes": {
 				"ovr": 44,
 				"pos": "GF"
-			}
+			},
+			"ovrPropuesto": 57
 		},
 		{
 			"nombre": "Facundo",
@@ -1992,13 +1995,14 @@
 				"puesto": "Defensa central",
 				"bianual": false
 			},
-			"ovr": 57,
+			"ovr": 58,
 			"pos": "FC",
 			"altura": 182,
 			"antes": {
 				"ovr": 44,
 				"pos": "GF"
-			}
+			},
+			"ovrPropuesto": 57
 		},
 		{
 			"nombre": "Guillermo",
@@ -2053,13 +2057,15 @@
 				"puesto": "Extremo izquierdo",
 				"bianual": false
 			},
-			"ovr": 68,
+			"ovr": 67,
 			"pos": "SF",
 			"altura": 170,
 			"antes": {
 				"ovr": 44,
 				"pos": "SF"
-			}
+			},
+			"ovrPropuesto": 68,
+			"ovrUsuario": 67
 		},
 		{
 			"nombre": "Jonathan",
@@ -2139,7 +2145,7 @@
 			"college": "Club Sport Norte América",
 			"lesion": {
 				"tipo": "Lesión de ligamentos",
-				"partidos": 8
+				"partidos": 16
 			},
 			"antes": {
 				"ovr": 44,
@@ -2174,6 +2180,22 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Lautaro",
+			"apellido": "Acosta",
+			"nacimiento": 1989,
+			"nuevoNacimiento": 1988,
+			"ovr": 44,
+			"pos": "SF",
+			"altura": 171,
+			"retirado": 2025,
+			"carrera": "acosta",
+			"nota": "Retirado el 01/01/2026. Carrera (Transfermarkt): 511 partidos, 64 goles, 68 asistencias y 33.951 minutos. Máximo ídolo de Lanús: casi todo su camino en el club (2006-2008 y 2013-2025), campeón de la Primera División 2016 y, con la Copa Sudamericana 2025, el futbolista más laureado de la institución; se retiró buscando el récord de partidos del club (429). También Boca (2012-2013). Selección Argentina: 3 partidos y 1 gol (2008), otra convocatoria en 2017. Valor de mercado más alto: 6 M€ (07/05/2018). Hermano de Rodrigo Acosta (lateral, 1986; inferiores de Lanús, debut en Temperley en 2009, retirado en 2017). Lo que jugó en el exterior (Sevilla, Racing de Santander) no figura en la tabla.",
+			"antes": {
+				"ovr": 44,
+				"pos": "SF"
 			}
 		}
 	]

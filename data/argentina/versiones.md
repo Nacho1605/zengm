@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.34.7, v2.34.8 y v2.34.9): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.34.8, v2.34.9 y v2.34.10): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -181,6 +181,6 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.34.4 | 2026-12-01 | `9239b029d159297416b4d499a57f7c4f92da6a61c26a5b05c325ab98a837aef3` | `2c2e4242` | lista de libres del usuario (Solari 68, R. Sosa 67, rasgos de 18); Ditta 67, Piovi 64, Villalba 61, Cano 58, Centurión 50, Funes Mori 49, Rojas 48; páginas de temporada históricas y tabla de 1932 | no |
 | v2.34.5 | 2026-12-01 | `744fba0cbe67f8b6e45083292fbd11552167e488ca4cf45bb72901296da25b8e` | `40fd3eaa` | Carlos Sánchez, Gustavo Bou, Aued y Luis Miguel Rodríguez retirados con su carrera (anillos de Racing 2014 para Aued y Bou); notas de 1932; 2014 = Racing (también la 2013/14) | no |
 | v2.34.6 | 2026-12-01 | `634c800a2a824b177b55658a136b32a38784acb211412d3ae8bbeb855af0c512` | `273ddca2` | progresión de OVR de los 9 retirados (una fila de ratings por temporada; OVR del retirado = el de su última temporada; arqueros con tope de 70; Sofascore de Andujar y Romero) | no |
-| v2.34.7 | 2026-12-01 | `442c7b72ca44d3560a14343ff3e1dd416ccf7ac3934588f0ea6baa8fffbea21b` | `c1a8fe60` | 1936 con dos torneos y la final de campeones (River); mejores años del usuario en la progresión de los retirados y sus últimas temporadas (Rodríguez, retiro 2026); rasgos de 5 libres | sí |
+| v2.34.7 | 2026-12-01 | `442c7b72ca44d3560a14343ff3e1dd416ccf7ac3934588f0ea6baa8fffbea21b` | `c1a8fe60` | 1936 con dos torneos y la final de campeones (River); mejores años del usuario en la progresión de los retirados y sus últimas temporadas (Rodríguez, retiro 2026); rasgos de 5 libres || no |
 | v2.34.8 | 2026-12-01 | `85c3009d5bc6399fc73d5515289ff906a4521424115d0f39e7f592a834c9211e` | `62bae59c` | tablas de 1932 a 1966 (planilla del usuario, 35 tablas con local y visitante; puntos descontados de Banfield 1941, Racing 1948 y River 1958); sin notas en las filas de temporada | sí |
 | v2.34.9 | 2026-12-01 | `fe18d781294c087cfd3633bd36446f67ae99bea4fdbcc2a6c8d9089dad9ba177` | `b7fac993` | séptima tanda de la planilla de libres (J. M. López 74, Calleri 70, Carbonero 68, Javier Báez 61, Zapelli 59, E. Díaz 57, Luján 57, Mura 56, Cazares 54, G. Acosta 49, Miranda 42; Garcés fuera) | sí |

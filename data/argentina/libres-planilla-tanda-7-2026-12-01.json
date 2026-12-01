@@ -1,5 +1,5 @@
 {
-	"_nota": "Filas 49 a 61 de la planilla de libres (Zapelli a Miranda), revisión 1475 (01/12/2026), tal cual. Valoración: libres-planilla-tanda-7-2026-12-01.md.",
+	"_nota": "Filas 49 a 61 de la planilla de libres (Zapelli a Miranda), revisión 1475 (01/12/2026), tal cual. Valoración: libres-planilla-tanda-7-2026-12-01.md. Respuestas del usuario del 01/12 en 'correccion'; Báez se llama Javier (también en la planilla).",
 	"jugadores": [
 		{
 			"fila": 49,
@@ -42,7 +42,7 @@
 		},
 		{
 			"fila": 50,
-			"jugador": "Cristian Báez",
+			"jugador": "Javier Báez",
 			"pid": 374,
 			"situacion": "Exterior: otra liga",
 			"club": "Barcelona",
@@ -108,7 +108,7 @@
 			"llego": "2026-01-01",
 			"club_anterior": null,
 			"pasada": {
-				"pj": 27,
+				"pj": 52,
 				"goles": 1,
 				"asist": 7,
 				"entro": 11,
@@ -116,7 +116,8 @@
 				"sofascore": 6.96
 			},
 			"seleccion": "No",
-			"notas": "No tengo notas."
+			"notas": "No tengo notas.",
+			"correccion": "El usuario (01/12): en 2025 fueron 52 partidos (la planilla decía 27), 1 gol, 7 asistencias, 11 entradas desde el banco y 3811 minutos."
 		},
 		{
 			"fila": 52,
@@ -226,7 +227,8 @@
 				"sofascore": 6.8
 			},
 			"seleccion": "Cuatro partidos desde 2024. Ya no es convocado.",
-			"notas": "No tengo notas."
+			"notas": "No tengo notas.",
+			"correccion": "El usuario (01/12): los cuatro partidos desde 2024 son con la Selección mayor."
 		},
 		{
 			"fila": 55,
@@ -421,7 +423,8 @@
 				"sofascore": 7.04
 			},
 			"seleccion": "22 partidos y un gol, debut en 2014. Ex jugador. ",
-			"notas": "No tengo notas."
+			"notas": "No tengo notas.",
+			"correccion": "El usuario (01/12): se lesionó el 17/10/2025 con Independiente del Valle ante Orense; operado en Quito, recuperación estimada de 6 a 8 meses, que se extendió buena parte de 2026; posiblemente haya empeorado."
 		},
 		{
 			"fila": 60,
