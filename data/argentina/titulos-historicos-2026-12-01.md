@@ -6,8 +6,26 @@ Suponiendo que Estudiantes ganó una de esas dos temporadas: ¿cómo se haría
 para que Boselli/Andújar aparezcan con un anillo? En el caso de poder
 hacerse, te enviaré una lista con los campeones desde 1931."
 
-**Se puede, desde el archivo, sin tocar el juego.** Por ahora no se cargó
-nada: falta la lista del usuario.
+**Se puede, desde el archivo, sin tocar el juego.**
+
+**Aplicado en la v2.34.3** con la lista del usuario ("por el momento tenemos
+esto asegurado al 100%"), copiada en `campeones.json`:
+- **53 temporadas** con campeón y subcampeón: 1931-1935, 1937-1966, 1986-1991
+  (1985/86 a 1990/91) y 2013-2024. En 1939, dos subcampeones (River y
+  Huracán): en la historia de la liga el juego muestra uno solo; en la de cada
+  club, los dos.
+- **Títulos:** Boca 15, River 15, Racing 8, Independiente 6, San Lorenzo 3,
+  Newell's 2, Vélez 2, Rosario Central 1 y Lanús 1.
+- **Anillos:** ninguno todavía. De los 5 retirados con carrera, ninguno jugó
+  el torneo de liga con el campeón de una de esas temporadas (las de
+  Andujar y Boselli con Estudiantes están entre las pendientes).
+- **Pendientes** (recuento del usuario): 1936, 1967-1985, 1992-2012, 2013/14 y
+  2025.
+- **Duda: 2013/14.** Con la regla del año en que termina cae en 2014, que ya
+  es el Torneo de Transición (Racing). 2013 es de Vélez (2012/13). Hay que
+  decidir dónde va.
+
+Abajo, la explicación tal como se dio.
 
 ## Cómo lo cuenta el juego (código de la página oficial)
 

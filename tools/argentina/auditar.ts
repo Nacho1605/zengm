@@ -288,6 +288,44 @@ control(
 			Boolean(t.disabled),
 	).map((t) => t.abbrev),
 );
+// Títulos históricos (desde la v2.34.3, titulos.ts): antes de 2026, un solo
+// campeón por temporada, filas sin partidos, sin temporadas repetidas, y los
+// anillos solo en temporadas con campeón
+{
+	const historicas = T.flatMap((t) => (t.seasons ?? []).filter((s: any) => s.season < SEASON).map((s: any) => ({ t, s })));
+	const campeones = new Map<number, string[]>();
+	const problemas: string[] = [];
+	for (const { t, s } of historicas) {
+		if (s.playoffRoundsWon === 4) {
+			campeones.set(s.season, [...(campeones.get(s.season) ?? []), t.abbrev]);
+		}
+		if (s.gp || s.won || s.lost || s.tied) {
+			problemas.push(`${t.abbrev} ${s.season}: con partidos`);
+		}
+	}
+	for (const t of T) {
+		const ss = (t.seasons ?? []).map((s: any) => s.season);
+		if (new Set(ss).size !== ss.length) {
+			problemas.push(`${t.abbrev}: temporadas repetidas`);
+		}
+	}
+	for (const [s, eqs] of campeones) {
+		if (eqs.length !== 1) {
+			problemas.push(`${s}: ${eqs.length} campeones (${eqs.join(", ")})`);
+		}
+	}
+	for (const p of P) {
+		for (const a of p.awards ?? []) {
+			if (a.type === "Won Championship" && a.season < SEASON && !campeones.has(a.season)) {
+				problemas.push(`${p.firstName} ${p.lastName}: anillo en ${a.season}, sin campeón`);
+			}
+		}
+	}
+	control(
+		`Títulos históricos (${campeones.size} temporadas con campeón; uno por temporada)`,
+		problemas,
+	);
+}
 control(
 	"Colores (3, en hexadecimal)",
 	T.filter(

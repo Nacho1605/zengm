@@ -32,8 +32,12 @@ node "$dir/tools/argentina/recortar-camadas.ts" "$tmp/planteles.json" "$tmp/cama
 # Libres con números de 2026: OVR, puesto y forma (desde la v2.32.6)
 node "$dir/tools/argentina/libres.ts" "$tmp/camadas.json" "$tmp/libres.json"
 
+# Títulos históricos (campeones y subcampeones de la lista del usuario) y
+# anillos de los que tienen carrera cargada (desde la v2.34.3)
+node "$dir/tools/argentina/titulos.ts" "$tmp/libres.json" "$tmp/titulos.json"
+
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-node "$dir/tools/argentina/eventos-programados.ts" "$tmp/libres.json" "$tmp/eventos.json"
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/titulos.json" "$tmp/eventos.json"
 
 # pid para las camadas futuras, después de todos los demás jugadores
 node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$salida"

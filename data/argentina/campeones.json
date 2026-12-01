@@ -1,0 +1,396 @@
+{
+	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'.",
+	"temporadas": [
+		{
+			"temporada": 1931,
+			"campeon": "BOC",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 1932,
+			"campeon": "RIV",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1933,
+			"campeon": "SLO",
+			"subcampeon": [
+				"BOC"
+			]
+		},
+		{
+			"temporada": 1934,
+			"campeon": "BOC",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1935,
+			"campeon": "BOC",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1937,
+			"campeon": "RIV",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1938,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1939,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV",
+				"HUR"
+			]
+		},
+		{
+			"temporada": 1940,
+			"campeon": "BOC",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1941,
+			"campeon": "RIV",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 1942,
+			"campeon": "RIV",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 1943,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1944,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1945,
+			"campeon": "RIV",
+			"subcampeon": [
+				"BOC"
+			]
+		},
+		{
+			"temporada": 1946,
+			"campeon": "SLO",
+			"subcampeon": [
+				"BOC"
+			]
+		},
+		{
+			"temporada": 1947,
+			"campeon": "RIV",
+			"subcampeon": [
+				"BOC"
+			]
+		},
+		{
+			"temporada": 1948,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1949,
+			"campeon": "RAC",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1950,
+			"campeon": "RAC",
+			"subcampeon": [
+				"BOC"
+			]
+		},
+		{
+			"temporada": 1951,
+			"campeon": "RAC",
+			"subcampeon": [
+				"BAN"
+			]
+		},
+		{
+			"temporada": 1952,
+			"campeon": "RIV",
+			"subcampeon": [
+				"RAC"
+			]
+		},
+		{
+			"temporada": 1953,
+			"campeon": "RIV",
+			"subcampeon": [
+				"VEL"
+			]
+		},
+		{
+			"temporada": 1954,
+			"campeon": "BOC",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1955,
+			"campeon": "RIV",
+			"subcampeon": [
+				"RAC"
+			]
+		},
+		{
+			"temporada": 1956,
+			"campeon": "RIV",
+			"subcampeon": [
+				"LAN"
+			]
+		},
+		{
+			"temporada": 1957,
+			"campeon": "RIV",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 1958,
+			"campeon": "RAC",
+			"subcampeon": [
+				"BOC"
+			]
+		},
+		{
+			"temporada": 1959,
+			"campeon": "SLO",
+			"subcampeon": [
+				"RAC"
+			]
+		},
+		{
+			"temporada": 1960,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1961,
+			"campeon": "RAC",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 1962,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1963,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1964,
+			"campeon": "BOC",
+			"subcampeon": [
+				"IND"
+			]
+		},
+		{
+			"temporada": 1965,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1966,
+			"campeon": "RAC",
+			"subcampeon": [
+				"RIV"
+			]
+		},
+		{
+			"temporada": 1986,
+			"campeon": "RIV",
+			"subcampeon": [
+				"NOB"
+			],
+			"torneo": "1985/86"
+		},
+		{
+			"temporada": 1987,
+			"campeon": "ROS",
+			"subcampeon": [
+				"NOB"
+			],
+			"torneo": "1986/87"
+		},
+		{
+			"temporada": 1988,
+			"campeon": "NOB",
+			"subcampeon": [
+				"SLO"
+			],
+			"torneo": "1987/88"
+		},
+		{
+			"temporada": 1989,
+			"campeon": "IND",
+			"subcampeon": [
+				"BOC"
+			],
+			"torneo": "1988/89"
+		},
+		{
+			"temporada": 1990,
+			"campeon": "RIV",
+			"subcampeon": [
+				"IND"
+			],
+			"torneo": "1989/90"
+		},
+		{
+			"temporada": 1991,
+			"campeon": "NOB",
+			"subcampeon": [
+				"BOC"
+			],
+			"torneo": "1990/91"
+		},
+		{
+			"temporada": 2013,
+			"campeon": "VEL",
+			"subcampeon": [
+				"NOB"
+			],
+			"torneo": "2012/13"
+		},
+		{
+			"temporada": 2014,
+			"campeon": "RAC",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Torneo de Transición 2014"
+		},
+		{
+			"temporada": 2015,
+			"campeon": "BOC",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 2016,
+			"campeon": "LAN",
+			"subcampeon": [
+				"SLO"
+			]
+		},
+		{
+			"temporada": 2017,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "2016/17"
+		},
+		{
+			"temporada": 2018,
+			"campeon": "BOC",
+			"subcampeon": [
+				"GOD"
+			],
+			"torneo": "2017/18"
+		},
+		{
+			"temporada": 2019,
+			"campeon": "RAC",
+			"subcampeon": [
+				"DYJ"
+			],
+			"torneo": "2018/19"
+		},
+		{
+			"temporada": 2020,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "2019/20"
+		},
+		{
+			"temporada": 2021,
+			"campeon": "RIV",
+			"subcampeon": [
+				"DYJ"
+			]
+		},
+		{
+			"temporada": 2022,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RAC"
+			]
+		},
+		{
+			"temporada": 2023,
+			"campeon": "RIV",
+			"subcampeon": [
+				"TAL"
+			]
+		},
+		{
+			"temporada": 2024,
+			"campeon": "VEL",
+			"subcampeon": [
+				"TAL"
+			]
+		}
+	],
+	"pendientes": [
+		"1936: tres torneos en un año",
+		"1967 a 1985: torneos Nacional y Metropolitano",
+		"1991/92 a 2011/12 (temporadas 1992 a 2012): Apertura y Clausura",
+		"2013/14: dos torneos (con la regla del año en que termina cae en 2014, que ya es del Torneo de Transición: a definir)",
+		"2025: Apertura y Clausura"
+	]
+}

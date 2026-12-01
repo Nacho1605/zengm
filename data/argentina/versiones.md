@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.34.0, v2.34.1 y v2.34.2): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.34.1, v2.34.2 y v2.34.3): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -174,6 +174,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.32.10 | 2026-11-30 | `f52b3cf74f0fad4c32cf466aa242c80eaa4e27da2aaaf347100f1905c3b2b012` | `1d37ad44` | segunda tanda de la planilla (8: 6 libres y Romero y Lema retirados con su carrera); Vegetti 63 → 60; De la Vega lesionado | no |
 | v2.32.11 | 2026-12-01 | `22032d0ae1388ad99ad4162400a42d50be5e90db395b35bad27ee25330684da3` | `b2ce8b57` | fotos de CCO (planteles 870 de 870) y de 19 libres y retirados de la planilla; 4 OVR del usuario en el juego | no |
 | v2.33.0 | 2026-12-01 | `5dab6b515b4fd2d325c44ba04e7ac8645f5fc7d09b6168ef932556561eb8b76e` | `e3319558` | tercera tanda de libres (Hezze, Barreto) y College de 47 libres por su club de draft | no |
-| v2.34.0 | 2026-12-01 | `a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709` | `2f037568` | escala abierta (17 a 81: Paredes 81, Di María 79); tope blando de 115 M e impuesto al lujo desde 130 M (×1,5) | sí |
+| v2.34.0 | 2026-12-01 | `a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709` | `2f037568` | escala abierta (17 a 81: Paredes 81, Di María 79); tope blando de 115 M e impuesto al lujo desde 130 M (×1,5) | no |
 | v2.34.1 | 2026-12-01 | `0133e0ccf6a18f251bdde652c8afc2c6397a2221328ee47f83187f4d42c2752b` | `469254f7` | cuarta tanda de la planilla de libres (Mac Allister 69, Pavón 67, Benavídez 65, Andrada 62, Langoni 60, Valdez 55, Chaves 55, Hauche 54, Pratto 50, Gattoni 48; E. Fernández fuera; Boselli retirado con su carrera); Lencioni 66 | sí |
 | v2.34.2 | 2026-12-01 | `8ec6509d8912dc7f5a91589e872c105fb09ec180fc4e8b241bd169f294f87e30` | `39b18e28` | Solari 69, Gondou 61 y Servetto 49 (planilla de libres); los libres valorados en la escalera (equipo LIB, con rasgos) | sí |
+| v2.34.3 | 2026-12-01 | `468566e8a16add674d2a0599264d60d99d48d295a3aadf37d1f091878fcd7613` | (este commit) | títulos históricos: 53 temporadas con campeón y subcampeón (lista del usuario, 1931-2024); control nuevo en la auditoría | sí |

@@ -901,6 +901,36 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.3): títulos históricos.** Huella:
+`468566e8a16add674d2a0599264d60d99d48d295a3aadf37d1f091878fcd7613`.
+- **Pedido del usuario:** la lista de campeones y subcampeones "asegurada al
+  100%" (1931-2024, con huecos). Copiada en `campeones.json`.
+- **Herramienta:** `titulos.ts` (en `armar-v2.sh`, después de `libres.ts`):
+  - una fila de temporada por club: el campeón con 4 rondas de playoff
+    ganadas y el subcampeón con 3; sin partidos (la lista no trae puntos);
+    "note" con el torneo cuando no es el año calendario (por ejemplo,
+    "1985/86");
+  - el anillo a los que jugaron el torneo de liga con el campeón según su
+    carrera (las copas no cuentan).
+  - Revisado en el código de la página oficial: el juego acepta filas de
+    temporadas pasadas en el archivo y las completa. El humor del dueño no
+    mira antes de 2026. GOD, inactivo, lleva su fila de 2018 (subcampeón);
+    la auditoría controla que no tenga la de 2026.
+- **Resultado:** 53 temporadas, 107 filas. Boca 15, River 15, Racing 8,
+  Independiente 6, San Lorenzo 3, Newell's 2, Vélez 2, Central 1 y Lanús 1.
+  Anillos: ninguno (ningún retirado con carrera jugó con un campeón de esas
+  temporadas).
+- **Pendientes del usuario:** recuento de 1936, 1967-1985, 1992-2012,
+  2013/14 y 2025. Duda: 2013/14 cae en 2014, que ya es de Racing
+  (Transición), y 2013 es de Vélez.
+- **Auditoría:** control nuevo (55): un campeón por temporada, filas sin
+  partidos, sin temporadas repetidas, anillos solo con campeón.
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas y el control nuevo en OK; contra la
+  v2.34.2, jugadores idénticos; de los equipos solo cambian las filas nuevas
+  (las de 2026, iguales).
+- **Carpeta:** sale la v2.34.0.
+
 **01/12/2026 (v2.34.2): Solari, Gondou y Servetto; los libres en la escalera.** Huella:
 `8ec6509d8912dc7f5a91589e872c105fb09ec180fc4e8b241bd169f294f87e30`.
 - **Pedido del usuario:** cargar a Gondou, Servetto y Solari (filas 35 a 37,

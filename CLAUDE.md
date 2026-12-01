@@ -49,7 +49,7 @@ oficial.
 export PATH=/opt/node24/bin:$PATH   # Node 24 (los .ts corren directo)
 tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json
 node tools/argentina/validar.ts ARCHIVO.json     # esquema oficial: 0 errores
-node tools/argentina/auditar.ts ARCHIVO.json     # 54 controles
+node tools/argentina/auditar.ts ARCHIVO.json     # 55 controles
 node tools/argentina/escalera.ts ARCHIVO.json 52 EQUIPO   # OVR por posición
 node tools/argentina/ver-equipo.ts EQUIPO [...]  # plantel por línea con datos
 node tools/argentina/cruces.ts                   # jugadores con números en dos clubes
@@ -84,8 +84,9 @@ mkdir -p node_modules && ln -sfn /tmp/ajv/node_modules/* node_modules/
 `camadas-futuras.ts agregar` (camadas de draft 2056-2076, sin pid),
 `cargar-plantel.ts` con los planteles de `data/argentina/planteles/*.json` en
 el orden de carga (de ese orden dependen los picks), `libres.ts` (los libres
-de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo), y
-al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
+de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo),
+`titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
+v2.34.3), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
 (el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
@@ -98,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (148 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (149 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -321,6 +322,16 @@ v2.14.1 → v2.14.2).
   `"semilla"` con el nombre viejo en el plantel, así el azar del jugador
   (ratings y personalidad) no cambia. En `reemplaza` va el nombre que tiene
   el jugador viejo en el archivo.
+- Títulos históricos (desde la v2.34.3, lista del usuario del 01/12):
+  `data/argentina/campeones.json` (campeón y subcampeón por temporada, con el
+  año en que termina, como las carreras) y `tools/argentina/titulos.ts`: una
+  fila de temporada por club (campeón con las 4 rondas de playoff ganadas,
+  subcampeón con 3; sin partidos ni puntos) y el anillo ("Won Championship")
+  a los que jugaron el torneo de liga con el campeón según su carrera
+  cargada (las copas no cuentan). Un campeón por temporada (el juego no
+  admite dos): los años con dos o más torneos (1936, 1967-1985, 1992-2012,
+  2013/14 y 2025) quedan pendientes del recuento de puntos del usuario. La
+  auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`.
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
   inglés por ahora, explicada en `data/argentina/premios.md`). Nunca usar WS en una
   fórmula (el motor las dispara con 11 en cancha). Calibrarlos con una
