@@ -31,7 +31,8 @@ MANUAL = [("BOC","Santiago Ascacíbar"),("BOC","Miguel Merentiel"),("BOC","Lauta
  ("TIG","Jerónimo Dómina"),("VEL","Luca Feler"),("BOC","Leonel Flores"),("BOC","Tomás Aranda"),("BOC","Facundo Herrera"),
  ("EST","Edwuin Cetré"),("IND","Rodrigo Rey"),("ARG","Hernán López Muñoz"),("RIE","Braian Sánchez"),("ALD","Joaquín Pombo"),
  ("BOC","Leandro Paredes"),("ROS","Ángel Di María"),("RIV","Gonzalo Montiel"),("RIV","Thiago Almada"),("RIV","Ángel Correa"),
- ("GEM","César Rigamonti"),("ARG","Facundo Jainikoski")]  # Jainikoski: valor del usuario (propuestas del 25 y 27/11 sin cambios)
+ ("GEM","César Rigamonti"),("ARG","Facundo Jainikoski"),
+ ("GEM","Facundo Lencioni")]  # Jainikoski: valor del usuario (propuestas del 25 y 27/11 sin cambios). Lencioni: −1 del usuario (01/12, v2.34.1)
 for e,n in MANUAL: fijos.add((e, norm(n)))
 out = []
 for f in sorted(os.listdir(R+"planteles")):

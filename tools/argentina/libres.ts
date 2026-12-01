@@ -31,6 +31,9 @@
 //   draft, con el nombre oficial (desde la v2.33.0);
 // - "foto": la que el usuario le puso en el juego (desde la v2.32.11; las de
 //   los planteles las trae desde-juego.ts a los planteles).
+// - Desde la v2.34.1: "secundarias" (con "pie"), "capitan" (arquetipo y rasgo
+//   W, como en los planteles) y "draft" con club null (sin draft: debutó en
+//   un club que no está en el archivo).
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
@@ -146,7 +149,18 @@ for (const e of jugadores) {
 	}
 	const edad = (e.retirado ?? season) - p.born.year;
 	// Datos para la forma: semilla propia (nombre y año), su altura y sus números
-	const j = { nombre: e.nombre, apellido: e.apellido, nac: `libre ${e.nacimiento}`, altura: cm / 100, min: numeros.min, goles: numeros.goles };
+	// Desde la v2.34.1: "secundarias" (puestos de Transfermarkt, con "pie") y
+	// "capitan" (arquetipo de capitán según el puesto), como en los planteles
+	const j = {
+		nombre: e.nombre,
+		apellido: e.apellido,
+		nac: `libre ${e.nacimiento}`,
+		altura: cm / 100,
+		min: numeros.min,
+		goles: numeros.goles,
+		...(e.secundarias ? { secundarias: e.secundarias, pie: e.pie ?? null } : {}),
+		...(e.capitan ? { capitan: true } : {}),
+	};
 	const g = generarRatings(j, e.pos, edad, e.ovr, FORMA_VIGENTE);
 	const r = p.ratings.at(-1);
 	for (const k of KEYS) {
@@ -164,7 +178,11 @@ for (const e of jugadores) {
 	delete r.pot;
 	delete r.skills;
 
-	if (e.draft) {
+	if (e.draft && e.draft.club === null) {
+		// Sin draft (debutó en un club que no está en el archivo): undrafted, con
+		// el año de su debut
+		Object.assign(p.draft, { round: 0, pick: 0, tid: -2, originalTid: -2, year: e.draft.anio });
+	} else if (e.draft) {
 		const tid = tidDe(e.draft.club);
 		const usados = league.players
 			.filter((x: any) => x.draft.year === e.draft.anio && x.draft.round > 0)
@@ -190,6 +208,18 @@ for (const e of jugadores) {
 		}
 		p.college = club;
 		collegeDraft += 1;
+	}
+	// Capitanes: rasgo W (ganador), como en los planteles; si ya tenía dos
+	// rasgos, W reemplaza al que no es L (desde la v2.34.1)
+	if (e.capitan) {
+		const rasgos: string[] = [...(p.moodTraits ?? [])];
+		if (!rasgos.includes("W")) {
+			if (rasgos.length >= 2) {
+				rasgos.splice(rasgos.findIndex((x) => x !== "L"), 1);
+			}
+			rasgos.push("W");
+		}
+		p.moodTraits = rasgos.sort();
 	}
 	if (e.lesion) {
 		p.injury = { type: e.lesion.tipo, gamesRemaining: e.lesion.partidos };

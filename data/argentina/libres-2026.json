@@ -1,5 +1,5 @@
 {
-	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college'). Desde la v2.34.0, en la escala abierta ('ovrEscalaAnterior': el OVR de antes; los retirados no cambian).",
+	"_nota": "Libres con números de 2026 (los 44 de salidas-2026.json que figuran como libres en el archivo): OVR y puesto que aceptó el usuario el 30/11/2026 (libres-44-2026-11-30.md). Los aplica tools/argentina/libres.ts en cada armado, con la forma vigente. 'nacimiento' es el año que tiene el jugador en la v2.0 (para encontrarlo); 'salida', el club cuyos números se usan; 'fuera', los que salen del archivo. Desde la v2.32.9, también los de la planilla de libres del usuario (libres-planilla-11-2026-11-30.md, aceptados el 30/11): 'planilla' trae su club y sus números de 2026 (los que se usan para la forma), 'altura' (cm) la de la planilla, 'draft' y 'college' si el usuario los corrigió, y 'retirado' (año de retiro) con 'carrera' (archivo de data/argentina/carreras/) y 'nota' (texto para la página del jugador). 'lesion' ({tipo, partidos}): la lesión de un libre, en partidos desde la fecha actual (1 partido ≈ 1 semana). Desde la v2.32.11: 'foto', la que el usuario puso en el juego; 'ovrUsuario', OVR fijado por él en el juego ('ovrPropuesto', el que se le había propuesto). Desde la v2.33.0, los libres de la lista sin College llevan el nombre oficial del club de su draft (regla del archivo; si el usuario da el club de inferiores, va 'college'). Desde la v2.34.0, en la escala abierta ('ovrEscalaAnterior': el OVR de antes; los retirados no cambian). Desde la v2.34.1: 'secundarias' (con 'pie') y 'capitan', como en los planteles; 'draft' con club null = sin draft (debutó en un club que no está en el archivo); 'retiroAConfirmar': el año de retiro sale de sus capturas y falta que el usuario lo confirme.",
 	"jugadores": [
 		{
 			"nombre": "Guido",
@@ -838,7 +838,8 @@
 				"pos": "PG"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/76886-1637447334.JPG?lm=4711",
-			"ovrEscalaAnterior": 60
+			"ovrEscalaAnterior": 60,
+			"college": "Defensor Sporting Club"
 		},
 		{
 			"nombre": "Cristian",
@@ -993,6 +994,239 @@
 				"pos": "PF"
 			},
 			"ovrEscalaAnterior": 64
+		},
+		{
+			"nombre": "Bruno",
+			"apellido": "Valdez",
+			"nacimiento": 1993,
+			"nuevoNacimiento": 1992,
+			"planilla": {
+				"club": "Sportivo Trinidense",
+				"pais": "Paraguay",
+				"min": 1879,
+				"goles": 1
+			},
+			"ovr": 55,
+			"pos": "FC",
+			"altura": 181,
+			"capitan": true,
+			"antes": {
+				"ovr": 48,
+				"pos": "FC"
+			}
+		},
+		{
+			"nombre": "Ezequiel",
+			"apellido": "Fernández",
+			"nacimiento": 2002,
+			"fuera": "juega en el Bayer Leverkusen, de la Bundesliga, una de las cinco grandes ligas (planilla, 01/12)"
+		},
+		{
+			"nombre": "Mauro",
+			"apellido": "Boselli",
+			"nacimiento": 1986,
+			"nuevoNacimiento": 1985,
+			"ovr": 51,
+			"pos": "F",
+			"altura": 181,
+			"retirado": 2023,
+			"carrera": "boselli",
+			"nota": "Retirado (año a confirmar: el último de sus capturas es 2023). Carrera (Transfermarkt): 658 partidos, 272 goles, 43 asistencias y 45.946 minutos. Ídolo de Estudiantes: 93 goles en 211 partidos y uno de los estandartes de la Copa Libertadores 2009. En la Argentina: Boca 2003-2008 (59 partidos, 11 goles) y Estudiantes 2008-2012 y 2022-2023 (211 partidos, 93 goles). 4 partidos con la Selección Argentina (2009). Valor de mercado más alto: 7,5 M€ (19/04/2010). Lo que jugó en el exterior no figura en la tabla.",
+			"antes": {
+				"ovr": 48,
+				"pos": "F"
+			},
+			"retiroAConfirmar": true
+		},
+		{
+			"nombre": "Cristian",
+			"apellido": "Pavón",
+			"nacimiento": 1996,
+			"planilla": {
+				"club": "Gremio",
+				"pais": "Brasil",
+				"min": 3802,
+				"goles": 5
+			},
+			"ovr": 67,
+			"pos": "SF",
+			"altura": 174,
+			"secundarias": [
+				"Lateral derecho"
+			],
+			"pie": "Derecho",
+			"ovrPropuesto": 68,
+			"antes": {
+				"ovr": 46,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Esteban",
+			"apellido": "Andrada",
+			"nacimiento": 1991,
+			"planilla": {
+				"club": "Monterrey",
+				"pais": "México",
+				"min": 810,
+				"goles": 0
+			},
+			"ovr": 62,
+			"pos": "C",
+			"altura": 194,
+			"antes": {
+				"ovr": 46,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Federico",
+			"apellido": "Gattoni",
+			"nacimiento": 1999,
+			"planilla": {
+				"club": "Ascoli",
+				"pais": "Italia (Serie B)",
+				"min": 277,
+				"goles": 1
+			},
+			"ovr": 48,
+			"pos": "FC",
+			"altura": 183,
+			"antes": {
+				"ovr": 46,
+				"pos": "PF"
+			}
+		},
+		{
+			"nombre": "Gabriel",
+			"apellido": "Hauche",
+			"nacimiento": 1987,
+			"nuevoNacimiento": 1986,
+			"planilla": {
+				"club": "Temperley",
+				"pais": "Argentina (Primera Nacional)",
+				"min": 1852,
+				"goles": 9
+			},
+			"ovr": 54,
+			"pos": "F",
+			"altura": 169,
+			"capitan": true,
+			"antes": {
+				"ovr": 46,
+				"pos": "SF"
+			}
+		},
+		{
+			"nombre": "Gastón",
+			"apellido": "Benavídez",
+			"nacimiento": 1996,
+			"nuevoNacimiento": 1995,
+			"planilla": {
+				"club": "Athletico Paranaense",
+				"pais": "Brasil",
+				"min": 2640,
+				"goles": 1
+			},
+			"ovr": 65,
+			"pos": "GF",
+			"altura": 175,
+			"draft": {
+				"club": null,
+				"anio": 2013
+			},
+			"college": "Club Tiro Federal y Deportivo Morteros",
+			"antes": {
+				"ovr": 46,
+				"pos": "GF"
+			}
+		},
+		{
+			"nombre": "Kevin",
+			"apellido": "Mac Allister",
+			"nacimiento": 1999,
+			"nuevoNacimiento": 1997,
+			"planilla": {
+				"club": "Union Saint-Gilloise",
+				"pais": "Bélgica",
+				"min": 818,
+				"goles": 2
+			},
+			"ovr": 69,
+			"pos": "FC",
+			"altura": 175,
+			"capitan": true,
+			"lesion": {
+				"tipo": "Rotura de ligamentos cruzados",
+				"partidos": 22,
+				"nota": "Vuelve en abril o mayo de 2027 (dato del usuario, 01/12)"
+			},
+			"antes": {
+				"ovr": 46,
+				"pos": "PF"
+			}
+		},
+		{
+			"nombre": "Luca",
+			"apellido": "Langoni",
+			"nacimiento": 2002,
+			"planilla": {
+				"club": "New England Revolution",
+				"pais": "Estados Unidos (MLS)",
+				"min": 1432,
+				"goles": 3
+			},
+			"ovr": 60,
+			"pos": "SF",
+			"altura": 175,
+			"antes": {
+				"ovr": 46,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Lucas",
+			"apellido": "Chaves",
+			"nacimiento": 1996,
+			"nuevoNacimiento": 1995,
+			"planilla": {
+				"club": "Panathinaikos",
+				"pais": "Grecia",
+				"min": 0,
+				"goles": 0
+			},
+			"ovr": 55,
+			"pos": "C",
+			"altura": 182,
+			"lesion": {
+				"tipo": "Sin autorización para jugar",
+				"partidos": 4,
+				"nota": "Dato de la planilla (01/12)"
+			},
+			"antes": {
+				"ovr": 46,
+				"pos": "C"
+			}
+		},
+		{
+			"nombre": "Lucas",
+			"apellido": "Pratto",
+			"nacimiento": 1990,
+			"nuevoNacimiento": 1988,
+			"planilla": {
+				"club": "Coquimbo Unido",
+				"pais": "Chile",
+				"min": 1463,
+				"goles": 7
+			},
+			"ovr": 50,
+			"pos": "F",
+			"altura": 187,
+			"college": "Club Atlético Boca Juniors",
+			"antes": {
+				"ovr": 46,
+				"pos": "F"
+			}
 		}
 	]
 }

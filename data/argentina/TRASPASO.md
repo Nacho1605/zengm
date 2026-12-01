@@ -113,7 +113,13 @@ Estado al 01/12/2026. Última versión: **v2.34.0**
      G (versión), y reescribir D con la versión nueva.
    - "Cómo cargar": instrucciones nuevas (colores, qué cargar, retirados,
      Notas) y en el Avance "Ya trabajados (en verde)" = COUNTA(F).
-   - **Cuarta tanda (01/12, revisión 640, filas 23 a 32), propuesta:**
+   - **Cuarta tanda (01/12, revisión 640, filas 23 a 32), aplicada en la
+     v2.34.1** con las respuestas del usuario (Pavón −1, a 67, extremo con
+     lateral derecho de secundaria; Mac Allister vuelve en abril o mayo: 22
+     partidos; Benavídez debutó en Tiro Federal de Morteros: sin draft;
+     Lencioni −1, a 66) y Chaves 55 y Pratto 50 (filas 33 y 34, valorados en
+     la misma versión, a pedido del usuario). Boselli: retiro 2023 a
+     confirmar (el último año de sus capturas). Antes, la propuesta:
      `libres-planilla-tanda-4-2026-12-01.md`; datos en
      `libres-planilla-tanda-4-2026-12-01.json`. Mac Allister 69 (lesionado),
      Pavón 68, Benavídez 65, Andrada 62, Langoni 60, Valdez 55, Hauche 54,
@@ -895,6 +901,39 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.1): cuarta tanda de la planilla de libres, Chaves y Pratto; Lencioni 66.** Huella:
+`0133e0ccf6a18f251bdde652c8afc2c6397a2221328ee47f83187f4d42c2752b`.
+- **Pedido del usuario:** la cuarta tanda con sus respuestas, "un −1 a Pavón
+  y Lencioni" y "revisar a Chaves y Pratto para un nuevo parche con todo
+  incluido". Detalle: `libres-planilla-tanda-4-2026-12-01.md`.
+- **Libres:** Mac Allister 69 (FC, capitán, rotura de ligamentos cruzados, 22
+  partidos), Pavón 67 (SF, lateral derecho de secundaria), Benavídez 65 (GF,
+  sin draft, College Club Tiro Federal y Deportivo Morteros, como Hesar y
+  Orsini), Andrada 62, Langoni 60 (pasa a SF), Valdez 55 (capitán), Chaves 55
+  (C, "Sin autorización para jugar", 4 partidos), Hauche 54 (pasa a F,
+  capitán), Pratto 50 (College Boca), Gattoni 48 (pasa a FC). Ezequiel
+  Fernández, fuera (Bundesliga). Boselli, retirado en 2023 (a confirmar) con
+  su carrera en Boca y Estudiantes (`carreras/boselli.json`: las dos capturas
+  cierran exactas contra su fila Total). Alemán: College Defensor Sporting
+  Club. Nacimientos corregidos: Valdez, Hauche, Benavídez, Mac Allister,
+  Chaves, Pratto y Boselli.
+- **Chaves (planilla, fila 33):** Panathinaikos, sin partidos en 2026; la
+  mitad de la temporada pasada en el Panetolikos (16 PJ, 7,40): el modelo da
+  63 por eso y casi nada por 2026. A mitad de camino: 55, entre Mele (IND,
+  54) y Ayala (SAR, 56). El Sofascore de 2026 (7,41) no vale: el usuario
+  avisa que le cuenta partidos que no jugó.
+- **Pratto (fila 34):** Coquimbo (Chile, arriba) → como Riestra; suplente que
+  entra (31 de 45), 7 goles en 1463'. Modelo 52; dos menos por la liga, como
+  Valdez: 50, entre Cordero y Canelo (49) y Balboa (51).
+- **Herramientas:** `libres.ts` suma "secundarias" (con "pie"), "capitan"
+  (arquetipo y rasgo W) y "draft" con club null (sin draft). Lencioni, a la
+  lista de valores del usuario (`MANUAL` en `revision-datos.py`).
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas, con menos casos (draft 2 → 1, arqueros
+  24 → 22, altura 334 → 323); contra la v2.34.0 cambian solo esos 13
+  jugadores y sale Ezequiel Fernández; contratos y planillas iguales.
+- **Carpeta:** sale la v2.32.11.
+
 **01/12/2026 (v2.34.0): escala abierta y economía con impuesto al lujo.** Huella:
 `a28bc47d43dc3cbcc0b3c6f89489edf0fdb0d3b6b5bc7b4d7fbb3ccc4d4ac709`.
 
