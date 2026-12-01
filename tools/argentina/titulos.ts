@@ -275,8 +275,17 @@ conHistoria("pointsFormula", [
 
 // Anillos, según las carreras cargadas
 const LIGA =
-	/^(Apertura|Clausura|Inicial|Final|Transición|Primera División|Superliga|Liga Profesional|Partidos definición|Playoff Torneo (Apertura|Clausura))( \(.*\))?$/;
-const anioTemporada = (t: string) => (t.includes("/") ? 2000 + Number(t.slice(-2)) : Number(t));
+	/^(Apertura|Clausura|Inicial|Final|Transición|Primera División|Superliga|Liga Profesional|Liga|Partidos definición|Playoff Torneo (Apertura|Clausura))( \(.*\))?$/;
+// "09/10", "2009/10" o "2009-10" → 2010 (desde la v2.34.5 también con guion)
+const anioTemporada = (t: string) => {
+	const m = t.match(/^(\d{2}|\d{4})[/-](\d{2})$/);
+	if (!m) {
+		return Number(t);
+	}
+	const inicio = m[1]!.length === 4 ? Number(m[1]) : 2000 + Number(m[1]);
+	const fin = Math.floor(inicio / 100) * 100 + Number(m[2]);
+	return fin < inicio ? fin + 100 : fin;
+};
 const porPid = new Map(league.players.map((p: any) => [p.pid, p]));
 const anillos: string[] = [];
 for (const f of readdirSync(new URL("carreras/", dir)).filter((f) => f.endsWith(".json")).sort()) {
@@ -287,7 +296,8 @@ for (const f of readdirSync(new URL("carreras/", dir)).filter((f) => f.endsWith(
 	}
 	const temporadasLiga = new Set<number>();
 	for (const r of c.filas) {
-		if (!r.pj || !LIGA.test(r.competicion)) {
+		// "Liga" (tablas por temporada): solo la de Primera ("division" 1.ª)
+		if (!r.pj || !LIGA.test(r.competicion) || (r.division && r.division !== "1.ª")) {
 			continue;
 		}
 		const s = anioTemporada(r.temporada);

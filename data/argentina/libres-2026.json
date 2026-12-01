@@ -1765,6 +1765,72 @@
 				"ovr": 45,
 				"pos": "PF"
 			}
+		},
+		{
+			"nombre": "Carlos",
+			"apellido": "Sánchez",
+			"nacimiento": 1986,
+			"ovr": 48,
+			"pos": "G",
+			"altura": 182,
+			"retirado": 2024,
+			"carrera": "sanchez",
+			"nota": "Retirado el 01/01/2025. Colombiano (homónimo del Carlos Sánchez uruguayo). Carrera (Transfermarkt): 605 partidos, 17 goles, 12 asistencias y 38.101 minutos. Ídolo de la Selección Colombia: 88 partidos desde 2007 y varios mundiales. En la Argentina, ya pasado su mejor momento: San Lorenzo 2023-2024 (50 partidos) y Barracas Central 2024 (11). Valor de mercado más alto: 6 M€ (11/02/2015). Lo que jugó en el exterior no figura en la tabla.",
+			"antes": {
+				"ovr": 45,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Gustavo",
+			"apellido": "Bou",
+			"nacimiento": 1990,
+			"ovr": 48,
+			"pos": "F",
+			"altura": 177,
+			"retirado": 2025,
+			"carrera": "bou",
+			"nota": "Retirado el 29/12/2025, en Defensores de Barrio Nebel (Liga Concordiense, amateur). Carrera (Transfermarkt): 370 partidos, 128 goles, 59 asistencias y 25.658 minutos. Su mejor época, en Racing (2014-2018: 110 partidos y 46 goles): campeón en 2014, goleador de la Copa Libertadores y en el Equipo Ideal de América. En la Argentina también River (2008-2012), Olimpo (2013, el ascenso), Gimnasia (2014) y Talleres (2024). Valor de mercado más alto: 6 M€ (17/12/2020). Hermano de Walter Bou. Lo que jugó en el exterior (Liga de Quito, Tijuana, New England) no figura en la tabla.",
+			"antes": {
+				"ovr": 45,
+				"pos": "F"
+			}
+		},
+		{
+			"nombre": "Luciano",
+			"apellido": "Aued",
+			"nacimiento": 1987,
+			"ovr": 48,
+			"pos": "SG",
+			"altura": 178,
+			"retirado": 2024,
+			"carrera": "aued",
+			"nota": "Retirado el 01/01/2025, después de jugar en el Liverpool de Uruguay desde el 16/07/2024. Carrera (Transfermarkt): 517 partidos, 35 goles, 32 asistencias y 34.900 minutos. Jugador de culto en Racing (148 partidos en siete temporadas, campeón en 2014) e ícono de la Universidad Católica de Chile. En la Argentina también Gimnasia (2007-2011, su club de origen), Unión e Instituto (2023). 2 partidos y 1 gol con la Selección Argentina (2011). Valor de mercado más alto: 1,4 M€ (20/04/2010). Lo que jugó en el exterior no figura en la tabla.",
+			"antes": {
+				"ovr": 45,
+				"pos": "G"
+			}
+		},
+		{
+			"nombre": "Luis Miguel",
+			"apellido": "Rodríguez",
+			"nacimiento": 1985,
+			"ovr": 48,
+			"pos": "PG",
+			"altura": 167,
+			"retirado": 2025,
+			"retiroAConfirmar": true,
+			"carrera": "rodriguez",
+			"draft": {
+				"club": "CAR",
+				"anio": 2004
+			},
+			"college": "Club Atlético Racing (Córdoba)",
+			"nota": "El Pulga. Retirado (año a confirmar: su última temporada en las capturas es 2025). Carrera (Transfermarkt): 542 partidos, 196 goles, 94 asistencias y 36.262 minutos. Máximo ídolo de Atlético Tucumán y su segundo goleador histórico: los ascensos a Primera de 2009 y 2015 y el subcampeonato de la Copa Argentina 2016-17. Ídolo de Colón: figura de la Copa de la Liga 2021, el primer título del club. También Newell's, Gimnasia, Central Córdoba y Gimnasia de Jujuy. Debutó en Racing de Córdoba (2005, sin partidos). 1 partido con la Selección Argentina (2009). Valor de mercado más alto: 2 M€ (10/06/2021).",
+			"antes": {
+				"ovr": 45,
+				"pos": "F"
+			}
 		}
 	]
 }

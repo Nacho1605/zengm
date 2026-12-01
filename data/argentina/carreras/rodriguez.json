@@ -1,0 +1,427 @@
+{
+ "jugador": "Luis Miguel Rodríguez",
+ "pid": 148,
+ "fuente": "Captura del usuario (01/12/2026): tabla de su carrera por club y temporada (como la de Bou). En Racing de Córdoba, su club de debut, estuvo en 2005 sin partidos (dato del usuario). Controles: Newell's 18/3/2, Gimnasia 22/9/3 y Gimnasia de Jujuy 16/5/3 cierran exacto. La captura tiene tres diferencias propias, y se cargan las filas tal cual: (1) Atlético Tucumán, 358 partidos como el total del club, pero las filas suman 136 goles y 59 asistencias y el 'Total club' dice 141 y 54 (las 59 asistencias cierran con el total de la carrera, 94); en 2024-25 la temporada suma 33 partidos y 6 goles, 2 y 2 más que la liga, sin columna: van aparte; (2) Colón, las filas suman 108 partidos y el total del club dice 109; (3) Central Córdoba, liga 9 + copas 11 = 20 partidos y el total dice 19. Total de la carrera en la captura: 542/196/94.",
+ "columnas": [
+  "temporada",
+  "competicion",
+  "club",
+  "division",
+  "pj",
+  "goles",
+  "asistencias",
+  "sinTitularidades"
+ ],
+ "filas": [
+  {
+   "temporada": "2007-08",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "3.ª",
+   "pj": 28,
+   "goles": 7,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2008-09",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 33,
+   "goles": 20,
+   "asistencias": 4,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2009-10",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 29,
+   "goles": 8,
+   "asistencias": 2,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2010-11",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 10,
+   "goles": 1,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2011-12",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 15,
+   "goles": 4,
+   "asistencias": 4,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2012-13",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 32,
+   "goles": 20,
+   "asistencias": 5,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2012-13",
+   "competicion": "Copas nacionales",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 3,
+   "goles": 1,
+   "asistencias": 2,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2013-14",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 29,
+   "goles": 13,
+   "asistencias": 10,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2014",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 16,
+   "goles": 6,
+   "asistencias": 4,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2015",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 32,
+   "goles": 17,
+   "asistencias": 6,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2015",
+   "competicion": "Copas nacionales",
+   "club": "ATU",
+   "division": "2.ª",
+   "pj": 1,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2016",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 15,
+   "goles": 5,
+   "asistencias": 2,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2016",
+   "competicion": "Copas nacionales",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 1,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2016-17",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 21,
+   "goles": 4,
+   "asistencias": 3,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2016-17",
+   "competicion": "Torneos internacionales",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 8,
+   "goles": 1,
+   "asistencias": 2,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2017-18",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 20,
+   "goles": 6,
+   "asistencias": 4,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2017-18",
+   "competicion": "Copas nacionales",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 5,
+   "goles": 2,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2017-18",
+   "competicion": "Torneos internacionales",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 9,
+   "goles": 7,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2018-19",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 12,
+   "goles": 8,
+   "asistencias": 4,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2018-19",
+   "competicion": "Copas nacionales",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 2,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2018-19",
+   "competicion": "Torneos internacionales",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 4,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2024-25",
+   "competicion": "Liga",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 31,
+   "goles": 4,
+   "asistencias": 5,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2010-11",
+   "competicion": "Liga",
+   "club": "NOB",
+   "division": "1.ª",
+   "pj": 14,
+   "goles": 3,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2010-11",
+   "competicion": "Torneos internacionales",
+   "club": "NOB",
+   "division": "1.ª",
+   "pj": 4,
+   "goles": 0,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2018-19",
+   "competicion": "Liga",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 8,
+   "goles": 3,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2018-19",
+   "competicion": "Copas nacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 3,
+   "goles": 1,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2018-19",
+   "competicion": "Torneos internacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 3,
+   "goles": 1,
+   "asistencias": 4,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2019-20",
+   "competicion": "Liga",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 18,
+   "goles": 3,
+   "asistencias": 6,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2019-20",
+   "competicion": "Copas nacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 12,
+   "goles": 6,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2019-20",
+   "competicion": "Torneos internacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 7,
+   "goles": 3,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2021",
+   "competicion": "Copas nacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 14,
+   "goles": 8,
+   "asistencias": 6,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2022",
+   "competicion": "Liga",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 20,
+   "goles": 7,
+   "asistencias": 2,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2022",
+   "competicion": "Copas nacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 11,
+   "goles": 5,
+   "asistencias": 3,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2022",
+   "competicion": "Torneos internacionales",
+   "club": "COL",
+   "division": "1.ª",
+   "pj": 4,
+   "goles": 1,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2025",
+   "competicion": "Liga",
+   "club": "COL",
+   "division": "2.ª",
+   "pj": 8,
+   "goles": 0,
+   "asistencias": 2,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2021",
+   "competicion": "Liga",
+   "club": "GIM",
+   "division": "1.ª",
+   "pj": 21,
+   "goles": 8,
+   "asistencias": 3,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2021",
+   "competicion": "Copas nacionales",
+   "club": "GIM",
+   "division": "1.ª",
+   "pj": 1,
+   "goles": 1,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2023",
+   "competicion": "Liga",
+   "club": "CCO",
+   "division": "1.ª",
+   "pj": 9,
+   "goles": 0,
+   "asistencias": 0,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2023",
+   "competicion": "Copas nacionales",
+   "club": "CCO",
+   "division": "1.ª",
+   "pj": 11,
+   "goles": 3,
+   "asistencias": 1,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2024",
+   "competicion": "Liga",
+   "club": "GJU",
+   "division": "2.ª",
+   "pj": 16,
+   "goles": 5,
+   "asistencias": 3,
+   "sinTitularidades": true
+  },
+  {
+   "temporada": "2024-25",
+   "competicion": "Sin detalle (diferencia entre la liga y el total de la temporada)",
+   "club": "ATU",
+   "division": "1.ª",
+   "pj": 2,
+   "goles": 2,
+   "asistencias": 0,
+   "sinTitularidades": true
+  }
+ ]
+}

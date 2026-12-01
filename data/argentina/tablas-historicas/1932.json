@@ -3,7 +3,7 @@
 	"torneo": "Primera División 1932 (L.A.F.)",
 	"fuente": "Captura del usuario (01/12/2026): 'Fútbol Argentino: Crónicas y Estadísticas', L.A.F. - 1ª División - 1932, p. 37, tabla de posiciones (general, local y visitante). Totales de la captura: 612 PJ, 240 G, 132 E, 240 P, 1089 GF, 1089 GC, 612 PTS; local 306/156/66/84/625/464/378; visitante 306/84/66/156/464/625/234. Victoria = 2 puntos.",
 	"puntosPorVictoria": 2,
-	"notas": "River e Independiente terminaron igualados en 50 puntos; campeón River (lista de campeones del usuario). Los números entre paréntesis junto a algunos clubes, tal cual la captura (a confirmar qué indican: los puntos cierran con 2 por victoria y 1 por empate en todos).",
+	"notas": "River e Independiente terminaron igualados en 50 puntos; campeón River (lista de campeones del usuario). Los números entre paréntesis son partidos dados por ganados por la L.A.F. (explicación del usuario, 01/12): (1) fecha 21, Platense-Gimnasia, 2-2, penal para Platense resistido por Gimnasia, partido suspendido y dado por ganado a Platense; (2) fecha 21, Lanús-Independiente, 0-0, penal para Independiente resistido por Lanús, dado por ganado a Independiente; (3) fecha 13, Boca 2-1 Vélez, penal para Vélez resistido por Boca, dado por ganado a Vélez. Ya están en la tabla.",
 	"totales": {
 		"general": [
 			612,

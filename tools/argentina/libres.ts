@@ -62,7 +62,16 @@ const tidDe = (abbrev: string) => {
 	return t.tid as number;
 };
 // Temporadas partidas ("09/10"): el año en que terminan (decisión del usuario, 30/11)
-const anioTemporada = (t: string) => (t.includes("/") ? 2000 + Number(t.slice(-2)) : Number(t));
+// "09/10", "2009/10" o "2009-10" → 2010 (desde la v2.34.5 también con guion)
+const anioTemporada = (t: string) => {
+	const m = t.match(/^(\d{2}|\d{4})[/-](\d{2})$/);
+	if (!m) {
+		return Number(t);
+	}
+	const inicio = m[1]!.length === 4 ? Number(m[1]) : 2000 + Number(m[1]);
+	const fin = Math.floor(inicio / 100) * 100 + Number(m[2]);
+	return fin < inicio ? fin + 100 : fin;
+};
 
 // Carrera de un retirado: una fila por temporada y club del archivo
 const carrera = (archivo: string) => {

@@ -1,5 +1,5 @@
 {
-	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'.",
+	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'.",
 	"temporadas": [
 		{
 			"temporada": 1931,
@@ -309,7 +309,7 @@
 			"subcampeon": [
 				"RIV"
 			],
-			"torneo": "Torneo de Transición 2014"
+			"torneo": "Temporada 2013/14 y Torneo de Transición 2014"
 		},
 		{
 			"temporada": 2015,
@@ -390,7 +390,6 @@
 		"1936: tres torneos en un año",
 		"1967 a 1985: torneos Nacional y Metropolitano",
 		"1991/92 a 2011/12 (temporadas 1992 a 2012): Apertura y Clausura",
-		"2013/14: dos torneos (con la regla del año en que termina cae en 2014, que ya es del Torneo de Transición: a definir)",
 		"2025: Apertura y Clausura"
 	]
 }

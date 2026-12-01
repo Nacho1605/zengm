@@ -901,6 +901,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.5): cuatro retirados con su carrera; 2014 = Racing.** Huella:
+`744fba0cbe67f8b6e45083292fbd11552167e488ca4cf45bb72901296da25b8e`.
+- **El usuario aceptó** los valores de los 7 libres de la v2.34.4. Explicó los
+  paréntesis de 1932 (partidos dados por ganados, ya en la tabla; notas en
+  `tablas-historicas/1932.json`) y decidió: "En 2014 damos como campeón a
+  Racing" (la 2013/14 cae en 2014, con el Torneo de Transición).
+- **Retirados, con las capturas del usuario** (`carreras/`):
+  - Carlos Sánchez (retiro 2024: el 01/01/2025): Transfermarkt; la primera
+    fila es de BAR, el resto de SLO;
+  - Gustavo Bou (retiro 2025): tabla por club y temporada; cierra exacto
+    contra el total de cada club;
+  - Luciano Aued (retiro 2024): ídem; cierra exacto;
+  - Luis Miguel Rodríguez (retiro 2025, a confirmar): ídem; draft CAR 2004
+    (debutó en Racing de Córdoba, sin partidos) y College Racing (Córdoba).
+    La tabla tiene tres diferencias propias: ATU (goles y asistencias del
+    total del club), Colón (108 contra 109 partidos) y Central Córdoba (20
+    contra 19). Se cargaron las filas.
+  - Las tablas sin minutos ni entradas van con "sinTitularidades".
+    `libres.ts` y `titulos.ts` entienden temporadas "2009-10"; el anillo
+    cuenta "Liga" solo en Primera ("division" 1.ª).
+- **Anillos:** Aued y Bou, Racing 2014.
+- **Progresión de OVR de los retirados** (pedido del usuario): análisis
+  temporada por temporada con el modelo, sin cargar. Ver
+  `progresion-retirados-2026-12-01.md`. Pulga 2021 70 contra Newell's 2011 59;
+  dudas: arqueros (Andujar 74 a los 39-40, el modelo mira casi solo los
+  minutos) y el OVR del retirado (el de su última temporada).
+- **Comprobado:** armada dos veces con la misma huella; validación 0 errores;
+  auditoría con las mismas 5 alertas (mismo nombre 16 → 15, altura 315 →
+  312); contra la v2.34.4 cambian solo los 4 retirados y la nota de 2014 (RIV
+  y RAC).
+- **Carpeta:** sale la v2.34.2.
+
 **01/12/2026 (v2.34.4): lista de libres, Centurión–Ditta y tabla de 1932.** Huella:
 `9239b029d159297416b4d499a57f7c4f92da6a61c26a5b05c325ab98a837aef3`.
 - **Lista de la escalera** (`escalera/listas/2026-12-01.txt`, la primera
