@@ -165,6 +165,9 @@ Estado al 01/12/2026. Última versión: **v2.32.11**
    asistencia (los de Pérez) y la captura 34 y 12; titularidades (la vista
    minimizada no trae "entró"); cómo se reparten los 30 de GBR.
 
+   **Desde el 01/12** cada mensaje del usuario trae la planilla. Hasta
+   terminar los libres: leer las filas nuevas (la tanda 2 terminó en la fila
+   20, revisión 318), valorarlas y proponer; aplicar cuando él apruebe.
    Fotos: las 3 de CCO y las de los libres de la planilla, importadas en la
    v2.32.11 (con 4 OVR que el usuario cambió en el juego: Nardoni 62, De la
    Cruz 66, Varela 73, Garro 70). Las de los 41 juveniles reales, cuando
