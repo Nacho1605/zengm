@@ -31,38 +31,9 @@ import openpyxl
 RAIZ = Path(__file__).resolve().parents[2]
 DIR = RAIZ / "data/argentina/tablas-historicas"
 
-CLUBES = {
-    "Almagro": "ALM",
-    "Argentino de Quilmes": "AQU",
-    "Argentinos Juniors": "ARG",
-    "Atlanta": "ATL",
-    "Atlanta-Arg. Juniors": "ATL",  # fusión de 1934 (25 fechas): a Atlanta
-    "Banfield": "BAN",
-    "Boca Juniors": "BOC",
-    "Central Córdoba (Ros.)": "CCR",
-    "Chacarita Juniors": "CHA",
-    "Colón": "COL",
-    "Estudiantes (EP)": "EST",
-    "Estudiantes (LP)": "EST",
-    "Ferro Carril Oeste": "FCO",
-    "Gimnasia y Esg. (EP)": "GIM",
-    "Gimnasia y Esg. (LP)": "GIM",
-    "Huracán": "HUR",
-    "Independiente": "IND",
-    "Lanús": "LAN",
-    "Los Andes": "AND",
-    "Newell's Old Boys": "NOB",
-    "Platense": "PLA",
-    "Quilmes": "QUI",
-    "Racing Club": "RAC",
-    "River Plate": "RIV",
-    "Rosario Central": "ROS",
-    "San Lorenzo": "SLO",
-    "Talleres (R.E.)": "TRE",
-    "Talleres (R.E.)-Lanús": "TRE",  # fusión de 1934: a Talleres de Escalada
-    "Tigre": "TIG",
-    "Vélez Sarsfield": "VEL",
-}
+# Nombre del anuario → abreviatura del archivo (desde la v2.34.12, en
+# clubes-anuarios.json, compartido con partidos-desde-xlsx.py)
+CLUBES = json.load(open(Path(__file__).resolve().parents[2] / "data/argentina/clubes-anuarios.json"))["clubes"]
 CLAVES = ["pj", "g", "e", "p", "gf", "gc", "pts"]
 
 wb = openpyxl.load_workbook(sys.argv[1], data_only=True)
@@ -141,7 +112,9 @@ for anio, torneos in por_anio.items():
                     tn[k] = tv[k]
     salida = OrderedDict(temporada=anio, puntosPorVictoria=2, fuente=FUENTE)
     if viejo:
-        salida["fuenteCapturas"] = viejo.get("fuente")
+        # Las capturas de 1932 y 1936; al volver a correrlo, lo que ya tenía
+        if viejo.get("fuenteCapturas") or viejo.get("fuente") != FUENTE:
+            salida["fuenteCapturas"] = viejo.get("fuenteCapturas") or viejo.get("fuente")
         for k in ("final", "notas"):
             if viejo.get(k):
                 salida[k] = viejo[k]

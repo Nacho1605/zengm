@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.34.11**
-(`data/argentina/BBGM_Argentina_2026_v.2.34.11_futbol.json`, sha256
-`6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7`). Revisión general del archivo y cómo seguir:
+Estado al 01/12/2026. Última versión: **v2.34.12**
+(`data/argentina/BBGM_Argentina_2026_v.2.34.12_futbol.json`, sha256
+`ed6c0711228f693bb5508c93962d05827383b759f986d0641d75c536b17d8f0c`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
 y tablas históricas): la bitácora (§9).
 
@@ -19,12 +19,12 @@ y tablas históricas): la bitácora (§9).
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.34.11): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 55 controles, 5 con alertas (las de siempre).
+- **Comprobado** el 01/12 (v2.34.12): armada dos veces desde la v2.0, misma huella; validación
+  0 errores; auditoría 56 controles, 5 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.34.11.
+  (copia en `data/argentina/escalera/`), al día con la v2.34.12.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.34.9, v2.34.10 y v2.34.11); las otras 157 salieron de la
+  versiones (v2.34.10, v2.34.11 y v2.34.12); las otras 158 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -908,6 +908,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**01/12/2026 (v2.34.12): cara a cara 1932-1966 y finales reales de 1932 y 1951.** Huella:
+`ed6c0711228f693bb5508c93962d05827383b759f986d0641d75c536b17d8f0c`.
+- **Datos:** la planilla del proyecto "Anuarios" del usuario
+  (`tablas-historicas/fuente/partidos_1932_1966.xlsx`), hecha con el pedido
+  de `tablas-historicas/pedido-partidos-1932-1966.md`: 9230 partidos, con
+  las hojas "Resumen" y "Notas" del proyecto.
+- **Conversión:** `tools/argentina/partidos-desde-xlsx.py` escribe
+  `data/argentina/partidos-historicos/AÑO.json`, un partido por línea. Cada
+  partido se cuenta como en la tabla del anuario:
+  - el resultado oficial si lo hay (dado por ganado);
+  - los goles de la cancha;
+  - sin los anulados.
+  - Los nombres de los clubes, en `data/argentina/clubes-anuarios.json`
+    (compartido con `tablas-desde-xlsx.py`, que da las mismas tablas).
+- **Control propio contra las tablas** (no solo el resumen del proyecto):
+  - en los 37 torneos, cada club da su fila (jugados, ganados, empatados,
+    perdidos, goles a favor y en contra), en general, de local y de
+    visitante;
+  - única diferencia: el reparto local/visitante del Independiente-Racing
+    de la Copa de Honor 1936 (1-1 suspendido, dado por ganado a
+    Independiente), que el proyecto ya había marcado; la tabla general
+    cierra.
+- **En el juego:** `tools/argentina/cara-a-cara.ts` (en `armar-v2.sh`,
+  después de `titulos.ts`) escribe `headToHeads`:
+  - los 9209 partidos de liga (sin el anulado de 1937), por temporada y par
+    de clubes;
+  - la final de cada temporada histórica (54; las inventadas también, como
+    en la llave).
+  - Controla que cada club dé su temporada.
+  - Ejemplos 1932-1966: Boca-River 29-15-27 (goles 107-104), Racing-
+    Independiente 26-20-25, San Lorenzo-Huracán 40-14-17.
+- **Finales reales** (`finales-historicas.json`):
+  - 1932, desempate River 3-0 Independiente;
+  - 1951, Racing 0-0 y 1-0 Banfield (en la llave, una serie que gana Racing
+    1-0 en goles);
+  - 1936, la Copa de Oro, coincide con los partidos.
+  - Quedan 51 inventadas.
+- **Fuera del cara a cara** (en los partidos, sin cargar; preguntar al
+  usuario): los otros 15 desempates, que no definieron campeón:
+  - 1937 y 1939, primera rueda;
+  - 1939, 1949, 1950 y 1958, segundo puesto;
+  - 1949 y 1950, descenso.
+- **Auditoría:** control nuevo (56), el cara a cara de cada temporada da su
+  fila.
+- **Comprobado:**
+  - armada dos veces con la misma huella; validación 0 errores;
+  - auditoría con las mismas 5 alertas y los controles de títulos y cara a
+    cara en OK;
+  - contra la v2.34.11 cambian solo `headToHeads` (nuevo) y las finales de
+    1932 y 1951; jugadores, equipos y configuración, iguales.
+- **Carpeta:** sale la v2.34.9.
+
 **01/12/2026 (v2.34.11): una final por temporada histórica.** Huella:
 `6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7`.
 - **Pedido del usuario:** "me gustaría 'simular' unos playoffs, aunque sea

@@ -1,0 +1,149 @@
+// Cara a cara histórico (head to head) desde los partidos de los anuarios
+// (desde la v2.34.12). Uso:
+//
+//   node tools/argentina/cara-a-cara.ts ENTRADA.json SALIDA.json
+//
+// Lo corre armar-v2.sh después de titulos.ts. Escribe "headToHeads" en el
+// archivo de liga, con el formato que usa el juego (una entrada por
+// temporada; por cada par de clubes, la fila del de tid más bajo):
+// - "regularSeason": los partidos de liga de data/argentina/partidos-historicos/
+//   (los genera partidos-desde-xlsx.py), contados como la tabla del anuario:
+//   el resultado oficial si lo hay (partidos dados por ganados), los goles de
+//   la cancha, sin los anulados;
+// - "playoffs": la final de cada temporada histórica, la de la llave de
+//   playoffs que arma titulos.ts (finales-historicas.json: reales o
+//   inventadas).
+// Control: en cada temporada con partidos, los ganados, empatados y perdidos
+// de cada club en el cara a cara tienen que dar los de su fila de la
+// temporada (la tabla del anuario).
+// Los desempates que no definieron al campeón (segundo puesto, descenso,
+// primera rueda) no entran: quedan en los partidos, fuera de la tabla.
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+
+const [entrada, salida] = process.argv.slice(2);
+if (!entrada || !salida) {
+	throw new Error("Uso: node cara-a-cara.ts ENTRADA.json SALIDA.json");
+}
+const dir = new URL("../../data/argentina/", import.meta.url);
+const league = JSON.parse(readFileSync(entrada, "utf8"));
+const season: number = league.gameAttributes.season;
+const tidDe = new Map<string, number>(league.teams.map((t: any) => [t.abbrev, t.tid]));
+const tid = (abbrev: string) => {
+	const x = tidDe.get(abbrev);
+	if (x === undefined) {
+		throw new Error(`No existe el club ${abbrev}`);
+	}
+	return x;
+};
+
+type Fila = { won: number; lost: number; tied: number; otl: number; otw: number; pts: number; oppPts: number };
+const porTemporada = new Map<number, { season: number; regularSeason: Record<number, Record<number, Fila>>; playoffs: Record<number, Record<number, any>> }>();
+const entradaDe = (s: number) => {
+	let h = porTemporada.get(s);
+	if (!h) {
+		h = { season: s, regularSeason: {}, playoffs: {} };
+		porTemporada.set(s, h);
+	}
+	return h;
+};
+
+// 1. Partidos de liga
+const dirPartidos = new URL("partidos-historicos/", dir);
+let partidos = 0;
+const temporadasConPartidos: number[] = [];
+for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort()) {
+	const { temporada: s, partidos: ps } = JSON.parse(readFileSync(new URL(f, dirPartidos), "utf8"));
+	if (s >= season) {
+		throw new Error(`${f}: solo temporadas anteriores a ${season}`);
+	}
+	temporadasConPartidos.push(s);
+	const h = entradaDe(s);
+	for (const p of ps) {
+		if (p.tipo !== "Liga" || p.estado === "Anulado") {
+			continue;
+		}
+		const [gl, gv] = p.goles;
+		let gana: "L" | "V" | "E";
+		if (p.ganador) {
+			gana = p.ganador === p.local ? "L" : "V";
+		} else if (gl === null || gv === null) {
+			throw new Error(`${s} ${p.local}-${p.visitante}: sin goles ni resultado oficial`);
+		} else {
+			gana = gl > gv ? "L" : gv > gl ? "V" : "E";
+		}
+		const tl = tid(p.local);
+		const tv = tid(p.visitante);
+		const [t0, t1] = tl < tv ? [tl, tv] : [tv, tl];
+		const soyLocal = t0 === tl;
+		h.regularSeason[t0] ??= {};
+		const x = (h.regularSeason[t0][t1] ??= { won: 0, lost: 0, tied: 0, otl: 0, otw: 0, pts: 0, oppPts: 0 });
+		if (gana === "E") {
+			x.tied += 1;
+		} else if ((gana === "L") === soyLocal) {
+			x.won += 1;
+		} else {
+			x.lost += 1;
+		}
+		x.pts += (soyLocal ? gl : gv) ?? 0;
+		x.oppPts += (soyLocal ? gv : gl) ?? 0;
+		partidos += 1;
+	}
+}
+
+// Control contra las filas de temporada (la tabla del anuario)
+for (const s of temporadasConPartidos) {
+	const h = porTemporada.get(s)!;
+	const suma = new Map<number, [number, number, number]>();
+	for (const [a, filas] of Object.entries(h.regularSeason)) {
+		for (const [b, x] of Object.entries(filas)) {
+			const sa = suma.get(Number(a)) ?? [0, 0, 0];
+			const sb = suma.get(Number(b)) ?? [0, 0, 0];
+			suma.set(Number(a), [sa[0] + x.won, sa[1] + x.tied, sa[2] + x.lost]);
+			suma.set(Number(b), [sb[0] + x.lost, sb[1] + x.tied, sb[2] + x.won]);
+		}
+	}
+	for (const t of league.teams) {
+		const r = (t.seasons ?? []).find((x: any) => x.season === s);
+		const c = suma.get(t.tid);
+		if (!r && !c) {
+			continue;
+		}
+		if (!r || !c || r.won !== c[0] || r.tied !== c[1] || r.lost !== c[2]) {
+			throw new Error(`${s} ${t.abbrev}: el cara a cara (${c}) no da su temporada (${r ? [r.won, r.tied, r.lost] : "sin fila"})`);
+		}
+	}
+}
+
+// 2. La final de cada temporada histórica (la llave de playoffs)
+let finales = 0;
+for (const ps of league.playoffSeries ?? []) {
+	if (ps.season >= season) {
+		continue;
+	}
+	const fin = ps.series.at(-1)?.[0];
+	if (!fin?.away) {
+		throw new Error(`${ps.season}: llave sin final`);
+	}
+	const ronda = ps.series.length - 1;
+	const [a, b] = fin.home.tid < fin.away.tid ? [fin.home, fin.away] : [fin.away, fin.home];
+	const h = entradaDe(ps.season);
+	h.playoffs[a.tid] ??= {};
+	h.playoffs[a.tid][b.tid] = {
+		round: ronda,
+		result: a.won > b.won ? "won" : "lost",
+		won: a.won,
+		lost: b.won,
+		pts: a.pts ?? 0,
+		oppPts: b.pts ?? 0,
+	};
+	finales += 1;
+}
+
+if (league.headToHeads?.length) {
+	throw new Error("El archivo ya trae cara a cara: no previsto");
+}
+league.headToHeads = [...porTemporada.values()].sort((a, b) => a.season - b.season);
+console.log(
+	`Cara a cara: ${partidos} partidos de liga en ${temporadasConPartidos.length} temporadas (${temporadasConPartidos[0]}-${temporadasConPartidos.at(-1)}), controlados contra cada temporada; ${finales} finales; ${league.headToHeads.length} temporadas en total`,
+);
+writeFileSync(salida, JSON.stringify(league));

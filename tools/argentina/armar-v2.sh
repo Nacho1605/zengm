@@ -36,8 +36,12 @@ node "$dir/tools/argentina/libres.ts" "$tmp/camadas.json" "$tmp/libres.json"
 # anillos de los que tienen carrera cargada (desde la v2.34.3)
 node "$dir/tools/argentina/titulos.ts" "$tmp/libres.json" "$tmp/titulos.json"
 
+# Cara a cara histórico: los partidos de los anuarios 1932-1966 y las finales
+# (desde la v2.34.12)
+node "$dir/tools/argentina/cara-a-cara.ts" "$tmp/titulos.json" "$tmp/caracara.json"
+
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-node "$dir/tools/argentina/eventos-programados.ts" "$tmp/titulos.json" "$tmp/eventos.json"
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/caracara.json" "$tmp/eventos.json"
 
 # pid para las camadas futuras, después de todos los demás jugadores
 node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$salida"

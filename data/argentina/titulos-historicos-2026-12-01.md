@@ -97,6 +97,16 @@ esto asegurado al 100%"), copiada en `campeones.json`:
   otros 53 son inventados y se reemplazan cuando lleguen los reales (pedido
   al proyecto: `tablas-historicas/pedido-partidos-1932-1966.md`).
 
+**v2.34.12 (01/12): cara a cara y finales reales.**
+- **Partidos 1932-1966** del proyecto del usuario: 9230. Cada club da su
+  fila de la tabla (en general, de local y de visitante), salvo el reparto
+  local/visitante de un partido de 1936 que ya trae el anuario.
+- **Cara a cara en el juego** (página "Head-to-Head"): los partidos de liga
+  de cada temporada y las finales.
+- **Finales reales:** 1932 (River 3-0 Independiente, desempate), 1936 (Copa
+  de Oro) y 1951 (Racing 0-0 y 1-0 Banfield). Las otras 51 siguen
+  inventadas.
+
 Abajo, la explicación tal como se dio.
 
 ## Cómo lo cuenta el juego (código de la página oficial)
