@@ -910,6 +910,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**02/12/2026 (sin versión): propuesta de OVR de los históricos por temporada.**
+- **Respuesta del usuario a la prueba (02/12):**
+  1. "Por ahora no hagamos nada con esa lista" (los 674).
+  2. "Arma una propuesta para corregir."
+  3. Los grandes pueden y deben pasar el 81 (Maradona, Moreno o Erico no
+     pueden quedar debajo de Retegui), pero "el análisis de OVR debe ser por
+     temporada y acorde a su año". Erico 1938 (43 goles en 30) no es Erico
+     1945 (20 en 30), y en 1945 descollaban Pontoni, Moreno, Labruna,
+     Pedernera, Martino, Salomón, Sosa y Pescia.
+  4. Puestos 4 y 6 como laterales: "creería que está bien, aunque tengo mis
+     dudas".
+- **Propuesta** (`fase3/historicos-ovr-propuesta-2026-12-02.md`; cuadros en
+  `fase3/historicos-ovr-temporada-cuadros.md`, de
+  `tools/argentina/historicos-ovr-temporada.py`):
+  1. cada temporada contra los de su línea ese año (15 partidos o más):
+     arqueros, defensores, medios y atacantes (los cinco de adelante juntos);
+  2. a la escala de hoy con el promedio y el desvío de los titulares de 2026
+     de esa línea, sin tope;
+  3. jerarquía por jugador (`historicos/jerarquia.json`, propuesta de Claude),
+     como la que tienen hoy Paredes y Montiel (+10 sobre sus números).
+- **Resultado:**
+  - Erico 85 (1937; 1945: 76), Moreno 84, Labruna 84, Sanfilippo 85 (sin
+    jerarquía), Zárate 83, Di Stéfano, Pedernera y Martino 81, Carrizo 81,
+    Salomón 76;
+  - Maradona, provisorio: 88 en 1980, el techo (en la liga de 2023 tenía 86;
+    los puestos de 1967-1989 llegan con la parte 3);
+  - la forma de los ratings llega a 90 en jugadores de campo y a unos 87 en
+    arqueros, sin pasar el tope de 95.
+- **Dudas al usuario:** la jerarquía; 1945 (por números, Erico fue el segundo
+  atacante del año, y Moreno no juega ese año en la planilla); Sanfilippo y
+  Zárate; el tope de los arqueros; cómo ubicar a defensores y medios; el
+  techo.
+- **No se cargó nada en el archivo.** Para cargarlos faltan las alturas, los
+  puestos de 1967-1989 y suavizar las temporadas con pocos partidos.
+
 **02/12/2026 (v3.2.1): Paredes 80 y Di María 78.**
 - **Pedido del usuario:** "volvemos a bajar a Paredes a 80 y Di María a 78"
   (estaban en 81 y 79 desde la v2.34.0). Solo cambia la línea del `ovr` en

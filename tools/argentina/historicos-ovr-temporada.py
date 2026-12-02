@@ -1,0 +1,302 @@
+# Propuesta: OVR de los históricos temporada por temporada, "acorde a su año"
+# (fase 3; pedido del usuario del 02/12/2026). Solo lee; escribe un informe
+# con cuadros. Uso:
+#
+#   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
+#   python3 tools/argentina/historicos-ovr-temporada.py D.json JUGADORES_1932_1966.xlsx SALIDA.md \
+#       [--anuarios ANUARIOS_1967_1989.xlsx] [--temporadas 1937,1938,1945] [--jugadores "APELLIDO, Nombre;..."]
+#
+# El usuario (02/12): los grandes deben pasar el 81 ("no es serio que grandes
+# del fútbol mundial, como Maradona, Moreno o Erico, queden por debajo de
+# Mateo Retegui"), pero "el análisis de OVR debe ser por temporada y acorde a
+# su año": los 20 goles en 30 partidos de Erico en 1945 son muy buenos, pero
+# ese año descollaban Pontoni, Moreno, Labruna, Pedernera, Martino, Salomón,
+# Sosa o Pescia.
+#
+# Método (propuesta, fase3/historicos-ovr-propuesta-2026-12-02.md):
+# 1. Valor de la temporada: el modelo de historicos-progresion.py (minutos,
+#    titularidades, goles por 90' en la escala de 2026, fuerza del club,
+#    campeón, edad, puesto), ajustado sobre los 870 de 2026.
+# 2. Acorde a su año: en cada temporada, cada jugador se compara con los de su
+#    línea que jugaron 15 partidos o más ese año: arqueros, defensores (los
+#    dos backs), medios (los tres medios) y atacantes (insiders, punteros y
+#    centrodelantero, juntos: todos viven del gol). Cuántos desvíos está por
+#    encima o por debajo del promedio de su línea ese año (z).
+# 3. A la escala de hoy: el mismo z en los de 2026 de esa línea con 15
+#    partidos o más (promedio + z × desvío de sus OVR). Sin tope: el que se
+#    despegó como nadie de su año pasa el 81 solo.
+# 4. Jerarquía: lo que los números no ven, en puntos que se suman a cada
+#    temporada (data/argentina/historicos/jerarquia.json; propuesta de Claude,
+#    a corregir por el usuario). Como en 2026: Paredes y Montiel tienen unos
+#    10 puntos más que sus números.
+# 1932-1966 solamente: en 1967-1989 falta el puesto de la mayoría (parte 3);
+# con --anuarios, un cuadro aparte de los goleadores (para Maradona).
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import numpy as np
+import openpyxl
+
+RAIZ = Path(__file__).resolve().parents[2]
+DATOS = RAIZ / "data/argentina"
+D = json.load(open(sys.argv[1]))
+SALIDA = sys.argv[3]
+ARGS = sys.argv[4:]
+opcion = lambda k: ARGS[ARGS.index(k) + 1] if k in ARGS else None
+TEMPORADAS = [int(x) for x in opcion("--temporadas").split(",")] if opcion("--temporadas") else []
+JUGADORES = opcion("--jugadores").split(";") if opcion("--jugadores") else []
+G = {"C": "ARQ", "FC": "CEN", "PF": "CEN", "GF": "LAT", "G": "MED", "SG": "MED", "PG": "OFE", "SF": "OFE", "F": "DEL"}
+LINEA = {"ARQ": "arqueros", "DEF": "defensores", "MED": "medios", "ATA": "atacantes"}
+GRUPO = {"ARQ": "ARQ", "CEN": "DEF", "LAT": "MED", "MED": "MED", "OFE": "ATA", "DEL": "ATA"}
+PUESTO = {1: "C", 2: "FC", 3: "PF", 4: "GF", 5: "G", 6: "GF", 7: "SF", 8: "PG", 9: "F", 10: "PG", 11: "SF"}
+REGULAR = 15
+
+
+def feats(x):
+    m = x["min"] * (2 if x["medio"] else 1)
+    ms = min(m / 3600, 1.3)
+    st = max(x["pj"] - x["entro"], 0) * (2 if x["medio"] else 1) / 40
+    g90 = x["goles"] / max(x["min"], 270) * 90
+    e = x["edad"] - 27
+    g = x["g"]
+    f = [1, ms, ms**0.5, st, x["ppg"], x["copa"], e, e * e / 10, 1 if x["edad"] <= 20 else 0]
+    if g != "ARQ":
+        f += [1 if g == kk else 0 for kk in ("LAT", "MED", "OFE", "DEL")]
+        f += [g90 if g in ("OFE", "DEL") else 0, g90 if g == "MED" else 0, g90 if g in ("CEN", "LAT") else 0]
+    return f
+
+
+B = {}
+for grupo in ("ARQ", "CAMPO"):
+    xs = [d for d in D if (d["g"] == "ARQ") == (grupo == "ARQ")]
+    A = np.array([feats(d) for d in xs], float)
+    y = np.array([d["ovr"] for d in xs], float)
+    lam = np.eye(A.shape[1])
+    lam[0, 0] = 0
+    B[grupo] = np.linalg.solve(A.T @ A + lam, A.T @ y)
+modelo = lambda x: float(np.array(feats(x)) @ B["ARQ" if x["g"] == "ARQ" else "CAMPO"])
+# 2026 por línea (15 partidos o más): promedio y desvío de los OVR
+REF = {}
+for gr in LINEA:
+    o = np.array([d["ovr"] for d in D if GRUPO[d["g"]] == gr and d["pj"] >= REGULAR], float)
+    REF[gr] = (o.mean(), o.std(), o.max(), len(o))
+# Cuánto les da 2026 a los de arriba por encima de sus números (la jerarquía de hoy)
+HOY = []
+for d in sorted(D, key=lambda d: -d["ovr"])[:8]:
+    gr = GRUPO[d["g"]]
+    xs = [x for x in D if GRUPO[x["g"]] == gr and x["pj"] >= REGULAR]
+    v = np.array([modelo(x) for x in xs])
+    z = (modelo(d) - v.mean()) / v.std()
+    HOY.append((d["nombre"], d["ovr"], LINEA[gr], z, REF[gr][0] + z * REF[gr][1]))
+
+t26 = json.load(open(DATOS / "tablas-2026.json"))["anual"]
+gpm26 = sum(r["gf"] for r in t26) / (sum(r["j"] for r in t26) / 2)
+gpm, ppg = {}, {}
+for f in (DATOS / "partidos-historicos").glob("*.json"):
+    d = json.load(open(f))
+    gs = [sum(p["goles"]) for p in d["partidos"] if p["tipo"] == "Liga" and p.get("campeonato") is not False and None not in p["goles"]]
+    if gs:
+        gpm[d["temporada"]] = sum(gs) / len(gs)
+for f in (DATOS / "tablas-historicas").glob("[0-9]*.json"):
+    t = json.load(open(f))
+    acc = defaultdict(lambda: [0, 0, 0])
+    for tor in t.get("torneos", [t]):
+        for r in tor["filas"]:
+            a = acc[r["club"]]
+            a[0] += r["general"]["g"]
+            a[1] += r["general"]["e"]
+            a[2] += r["general"]["pj"]
+    for club, (g, e, pj) in acc.items():
+        ppg[(t["temporada"], club)] = (3 * g + e) / pj
+CLUBES = json.load(open(DATOS / "clubes-anuarios.json"))["clubes"]
+camp = {x["temporada"]: x for x in json.load(open(DATOS / "campeones.json"))["temporadas"]}
+leyendas = {e["nombreAnuario"]: e for e in json.load(open(DATOS / "leyendas.json"))["jugadores"] if e.get("nombreAnuario")}
+JER = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
+
+wb = openpyxl.load_workbook(sys.argv[2], read_only=True, data_only=True)
+JUG = [r for r in list(wb["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+lugares = defaultdict(Counter)
+orden = defaultdict(list)
+for r in list(wb["Formaciones"].iter_rows(values_only=True))[1:]:
+    if r and r[0] is not None and r[7] == "Titular":
+        orden[(r[0], r[1], r[2], r[3], r[4], r[5])].append(r[6])
+for v in orden.values():
+    if len(v) == 11:
+        for i, j in enumerate(v):
+            lugares[j][i + 1] += 1
+debut = {}
+for r in JUG:
+    debut[r[3]] = min(debut.get(r[3], 9999), r[0])
+
+# Temporadas de cada jugador
+tem = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter()})
+for r in JUG:
+    t = tem[(r[0], r[3])]
+    t["pj"] += r[6] or 0
+    t["tit"] += r[7] or 0
+    t["entro"] += r[8] or 0
+    t["goles"] += r[9] or 0
+    t["clubes"][r[2]] += r[6] or 0
+valores = defaultdict(list)  # (temporada, línea) -> [(valor, nombre, pj)]
+detalle = {}
+for (s, nombre), t in tem.items():
+    if not lugares.get(nombre):
+        continue
+    pos = PUESTO[lugares[nombre].most_common(1)[0][0]]
+    g = G[pos]
+    ley = leyendas.get(nombre)
+    nac = ley["nacimiento"] if ley else debut[nombre] - 20
+    club = t["clubes"].most_common(1)[0][0]
+    tit = min(t["tit"], 34)
+    entro = min(t["entro"], max(34 - tit, 0))
+    factor = (tit + entro) / max(t["pj"], 1)
+    goles = t["goles"] * factor * gpm26 / gpm.get(s, gpm26)
+    c = camp.get(s, {})
+    copa = 0.8 if c.get("campeon") == CLUBES.get(club) else 0.2 if CLUBES.get(club) in c.get("subcampeon", []) else 0.0
+    x = dict(g=g, edad=s - nac, pj=tit + entro, min=tit * 90 + entro * 25, entro=entro, goles=goles, medio=False, ppg=ppg.get((s, club), 1.38), copa=copa)
+    v = modelo(x)
+    gr = GRUPO[g]
+    valores[(s, gr)].append((v, nombre, t["pj"]))
+    detalle[(s, nombre)] = dict(pos=pos, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
+
+for (s, gr), xs in valores.items():
+    reg = sorted((v for v, _, pj in xs if pj >= REGULAR), reverse=True)
+    if len(reg) < 3:
+        continue
+    mu, sd = np.mean(reg), np.std(reg) or 1
+    m26, s26, _, _ = REF[gr]
+    for v, nombre, pj in xs:
+        d = detalle[(s, nombre)]
+        d["z"] = (v - mu) / sd
+        d["base"] = m26 + d["z"] * s26
+        d["lugar"] = reg.index(v) + 1 if pj >= REGULAR else None
+        d["de"] = len(reg)
+        d["jer"] = JER.get(nombre, {}).get("jerarquia", 0)
+        d["prop"] = d["base"] + d["jer"]
+
+nombre_corto = lambda n: " ".join(reversed(n.split(", "))).title() if ", " in n else n.title()
+L = []
+L.append("# OVR de los históricos por temporada: cuadros de la propuesta")
+L.append("")
+L.append("Lo arma `tools/argentina/historicos-ovr-temporada.py` con la planilla de")
+L.append("jugadores 1932-1966 del proyecto Anuarios y los 870 de 2026 (v3.2.1). La")
+L.append("explicación está en `historicos-ovr-propuesta-2026-12-02.md`.")
+L.append("")
+L.append("- **Base:** la temporada contra los de su línea ese año (15 partidos o")
+L.append("  más), llevada a la escala de hoy.")
+L.append("- **Jer.:** jerarquía, lo que los números no ven (`historicos/jerarquia.json`,")
+L.append("  propuesta de Claude).")
+L.append("- **Propuesta:** base + jerarquía.")
+L.append("- **Lugar:** puesto entre los de su línea que jugaron 15 partidos o más ese año.")
+L.append("")
+L.append("## La escala de hoy (2026, 15 partidos o más)")
+L.append("")
+L.append("| Línea | Jugadores | Promedio | Desvío | El mejor |")
+L.append("|---|---|---|---|---|")
+for gr, (m, sd, mx, n) in REF.items():
+    L.append(f"| {LINEA[gr]} | {n} | {m:.1f} | {sd:.1f} | {mx:.0f} |")
+L.append("")
+L.append("Los ocho de mayor OVR de 2026, con lo que les daría el mismo cálculo (lo")
+L.append("que les sobra es su jerarquía):")
+L.append("")
+L.append("| Jugador | OVR | Línea | Por sus números | Jerarquía |")
+L.append("|---|---|---|---|---|")
+for n, o, li, z, b in HOY:
+    L.append(f"| {n} | {o} | {li} | {b:.0f} | {o - b:+.0f} |")
+L.append("")
+
+
+def fila(d, n, con_anio=None):
+    lugar = f"{d['lugar']}.º de {d['de']}" if d.get("lugar") else "—"
+    c = " (campeón)" if d["campeon"] else ""
+    ini = f"| {con_anio} " if con_anio else f"| {nombre_corto(n)} | {LINEA[d['gr']]} "
+    return f"{ini}| {d['club']}{c} | {d['pj']} | {d['goles']} | {lugar} | {d['base']:.0f} | {d['jer']:+d} | **{round(d['prop'])}** |"
+
+
+for s in TEMPORADAS:
+    xs = sorted(((d["prop"], n) for (ss, n), d in detalle.items() if ss == s and "prop" in d and d["pj"] >= 10), reverse=True)
+    marcados = [n for n in JUGADORES if (s, n) in detalle and "prop" in detalle[(s, n)] and detalle[(s, n)]["pj"] >= 5]
+    L.append(f"## {s}: los 12 mejores del año (y los nombrados)")
+    L.append("")
+    L.append(f"Goles por partido del campeonato: {gpm.get(s, 0):.2f} (2026: {gpm26:.2f}).")
+    L.append("")
+    L.append("| Jugador | Línea | Club | PJ | Goles | Lugar | Base | Jer. | Propuesta |")
+    L.append("|---|---|---|---|---|---|---|---|---|")
+    vistos = set()
+    for _, n in xs[:12]:
+        L.append(fila(detalle[(s, n)], n))
+        vistos.add(n)
+    for n in marcados:
+        if n not in vistos:
+            L.append(fila(detalle[(s, n)], n))
+    # Los que jugaron antes y después de ese año, pero no ese año
+    ausentes = [n for n in JUGADORES if (s, n) not in detalle and any(ss < s for ss, nn in detalle if nn == n) and any(ss > s for ss, nn in detalle if nn == n)]
+    if ausentes:
+        L.append("")
+        L.append("No juegan ese año en la planilla: " + ", ".join(nombre_corto(n) for n in ausentes) + ".")
+    L.append("")
+
+L.append("## Los que más se despegaron de su año (25 temporadas, 15 partidos o más)")
+L.append("")
+L.append("| Año | Jugador | Línea | Club | PJ | Goles | Desvíos sobre su línea | Base |")
+L.append("|---|---|---|---|---|---|---|---|")
+top = sorted(((d["z"], s, n) for (s, n), d in detalle.items() if "z" in d and d["pj"] >= REGULAR), reverse=True)[:25]
+for z, s, n in top:
+    d = detalle[(s, n)]
+    L.append(f"| {s} | {nombre_corto(n)} | {LINEA[d['gr']]} | {d['club']}{' (campeón)' if d['campeon'] else ''} | {d['pj']} | {d['goles']} | {z:+.2f} | {d['base']:.0f} |")
+L.append("")
+
+for n in JUGADORES:
+    serie = sorted((s, d) for (s, nn), d in detalle.items() if nn == n and "prop" in d and d["pj"] >= 5)
+    if not serie:
+        L.append(f"## {nombre_corto(n)}: sin datos en la planilla 1932-1966")
+        L.append("")
+        continue
+    arriba = sum(1 for _, d in serie if d.get("lugar") and d["lugar"] <= 3)
+    titulos = sum(1 for _, d in serie if d["campeon"] and d["pj"] >= REGULAR)
+    goles = sum(d["goles"] for _, d in serie)
+    j = JER.get(n, {})
+    L.append(f"## {nombre_corto(n)} ({LINEA[serie[0][1]['gr']]})")
+    L.append("")
+    L.append(f"- Temporadas entre los 3 mejores de su línea: {arriba}; campeón como titular (15 partidos o más): {titulos}; goles 1932-1966: {goles}.")
+    L.append(f"- Jerarquía propuesta: {j.get('jerarquia', 0):+d}" + (f" ({j['por']})." if j.get("por") else "."))
+    L.append("")
+    L.append("| Año | Club | PJ | Goles | Lugar | Base | Jer. | Propuesta |")
+    L.append("|---|---|---|---|---|---|---|---|")
+    for s, d in serie:
+        L.append(fila(d, n, s))
+    L.append(f"| **Mejor** | | | | | | | **{round(max(d['prop'] for _, d in serie))}** |")
+    L.append("")
+
+# 1967-1989: sin puestos (parte 3); los goleadores del año, para Maradona
+if opcion("--anuarios"):
+    wa = openpyxl.load_workbook(opcion("--anuarios"), read_only=True, data_only=True)
+    JA = [r for r in list(wa["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+    CAMP = ("Campeonato Metropolitano", "Campeonato Nacional", "Campeonato de Primera División")
+    anio = lambda a: int(a) if isinstance(a, int) else int(str(a)[:2] + str(a)[-2:])
+    goles_a = defaultdict(Counter)
+    pj_a = defaultdict(Counter)
+    for r in JA:
+        if r[1] in CAMP:
+            goles_a[anio(r[0])][r[3]] += r[9] or 0
+            pj_a[anio(r[0])][r[3]] += r[6] or 0
+    n = "MARADONA, Diego Armando"
+    L.append("## Diego Maradona (1976-1981, planilla 1967-1989)")
+    L.append("")
+    L.append("Sin puestos en 1967-1989 (llegan con la parte 3), no hay base: solo")
+    L.append("sus goles contra los goleadores de cada año (campeonatos sumados).")
+    L.append("")
+    L.append("| Año | PJ | Goles | Goles por partido | Lugar entre los goleadores | El que le sigue (o lo supera) |")
+    L.append("|---|---|---|---|---|---|")
+    for a in sorted(x for x in goles_a if pj_a[x].get(n)):
+        tabla = goles_a[a].most_common()
+        lugar = [x for x, _ in tabla].index(n) + 1
+        otro = tabla[1] if lugar == 1 else tabla[0]
+        L.append(f"| {a} | {pj_a[a][n]} | {goles_a[a][n]} | {goles_a[a][n] / pj_a[a][n]:.2f} | {lugar}.º | {nombre_corto(otro[0])}, {otro[1]} en {pj_a[a][otro[0]]} |")
+    L.append("")
+
+open(SALIDA, "w").write("\n".join(L) + "\n")
+print(f"{len(detalle)} temporadas de jugadores; informe en {SALIDA}")

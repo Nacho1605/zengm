@@ -135,7 +135,13 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   inflados, el usuario). Planilla de jugadores 1932-1966:
   `tablas-historicas/fuente/jugadores_1932_1966.xlsx`, control con
   `anuarios-jugadores-verificar.py`, informe en `fase3/jugadores-1932-1966.md`
-  (qué jugadores se cargan: pendiente del usuario).
+  (qué jugadores se cargan: pendiente del usuario). OVR de los históricos
+  (propuesta del 02/12, sin cargar):
+  - cada temporada contra los de su línea ese año, a la escala de hoy y sin
+    tope ("acorde a su año"; los grandes pasan el 81);
+  - más una jerarquía por jugador;
+  - detalle en `fase3/historicos-ovr-propuesta-2026-12-02.md`, con
+    `historicos-ovr-temporada.py` y `historicos/jerarquia.json`.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →

@@ -1,0 +1,17 @@
+{
+  "_nota": "Jerarquía de los históricos: lo que los números de la planilla no ven (juego, Selección, ídolo, el lugar que le da la historia), en puntos de OVR que se suman a cada temporada. Es lo mismo que pasa en 2026: Paredes y Montiel tienen unos 10 puntos más de lo que dicen sus números, Almada y Retegui unos 6, Di María y Correa casi nada. PROPUESTA de Claude del 02/12/2026, a corregir por el usuario (fase3/historicos-ovr-propuesta-2026-12-02.md). Los que no figuran, 0. Lo usa tools/argentina/historicos-ovr-temporada.py.",
+  "estado": "propuesta",
+  "jugadores": {
+    "MORENO, José Manuel": { "jerarquia": 7, "por": "entre los 3 mejores atacantes de cada año de 1936 a 1942, 5 títulos; su juego no era solo el gol" },
+    "PEDERNERA, Adolfo Alfredo": { "jerarquia": 7, "por": "el usuario lo pone entre los que descollaban; sus goles (nunca más de 23) no muestran su juego" },
+    "ERICO, Arsenio Pastor": { "jerarquia": 6, "por": "47, 43 y 40 goles en 1937-1939, segundo goleador de la historia (293 en la tabla del usuario)" },
+    "LABRUNA, Angel Amadeo": { "jerarquia": 6, "por": "el goleador de la historia (295), 20 años en River y ocho temporadas entre los mejores del año" },
+    "DI STEFANO, Alfredo Stéfano": { "jerarquia": 6, "por": "una sola temporada grande en la planilla (1947, 28 goles, campeón); lo demás de su carrera fue afuera" },
+    "PONTONI, René Alejandro": { "jerarquia": 5, "por": "el usuario lo pone entre los que descollaban; sus años grandes, 1946 y 1947 con San Lorenzo" },
+    "MARTINO, Fioramonte Rinaldo": { "jerarquia": 5, "por": "el usuario lo pone entre los que descollaban; entre los mejores atacantes de 1942 a 1946" },
+    "SALOMON, José": { "jerarquia": 8, "por": "defensor: los números solo dicen que era titular fijo; el usuario lo pone entre los que descollaban" },
+    "SOSA, Carlos Adolfo": { "jerarquia": 6, "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban" },
+    "PESCIA, Natalio Agustín": { "jerarquia": 6, "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban" },
+    "CARRIZO, Amadeo Raúl": { "jerarquia": 4, "por": "arquero de River por 18 años; los números de los arqueros solo ven partidos y el equipo" }
+  }
+}
