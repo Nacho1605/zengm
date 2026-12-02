@@ -908,6 +908,27 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (sin versión): cuatro ligas simuladas por el usuario.**
+Informe: `conversion/informe-ligas-2026-12-02.md`.
+- **Las ligas:** cuatro corridas independientes de la v2.34.12, de 11 a 14
+  temporadas cada una, con los box scores de las últimas 3; huellas en el
+  informe. Herramientas nuevas en `tools/argentina/conversion/`:
+  `resumen-simulacion.py` e `informe-simulaciones.py`.
+- **Conversión:**
+  - la escala del motor es la misma que en la liga de la v2.30 (111 puntos
+    por equipo, mismas franjas de partido);
+  - techo de una carrera entera, unos 15.700;
+  - récord de una temporada, 35,1 por partido (Leonel Flores).
+  - Con la opción C, Labruna 26,6 por partido y Erico 41,8.
+  - El cara a cara de 1932-1966 suma goles con los puntos de las
+    simulaciones: hay que convertirlo.
+  - **Sigue pendiente la decisión del usuario (A, B o C).**
+- **Salud de la liga, mucho mejor que en la simulación de la v2.27.6:**
+  - la mediana baja de 52 a 41 en 14 temporadas (antes, a 27);
+  - desde 2034, la mitad de los 100 mejores sale del draft generado;
+  - arriba, los juveniles reales: Flores llega a 90 y 93, y Andrada,
+    Ovando, Aranda, Delgado y Di Lollo, a 84-88.
+
 **01/12/2026 (sin versión): conversión de goles a puntos, primeros pasos (fase 3).**
 - **Pedido del usuario:** convertir goles a puntos del motor. Su
   metodología: simular ligas largas con box scores, analizar por puesto y

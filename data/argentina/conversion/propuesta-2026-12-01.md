@@ -97,3 +97,29 @@ cosas a la vez:
 Los números son estimados: el techo de 16.000 sale de una liga de 14
 temporadas armada con la v2.30. Se recalculan con las ligas nuevas del
 usuario.
+
+## Con las cuatro ligas nuevas (02/12/2026)
+
+Ver `informe-ligas-2026-12-02.md`: cuatro corridas de la v2.34.12, 50
+temporadas en total y 7.752 partidos de temporada regular con box score.
+- **Lo mismo que en la de la v2.30:**
+  - unos 111 puntos por equipo (105 en 2026, 111-112 desde 2029);
+  - las mismas franjas de partido, con diferencias de un punto;
+  - los mismos promedios por puesto.
+- **Techo de una carrera entera:** unos 15.700 puntos (Leonel Flores en la
+  liga 2040, proyectado a los 36 años con la curva de edad de los
+  goleadores).
+- **Récord de una temporada:** 35,1 por partido (Flores, la misma liga); el
+  resto, 26 o menos.
+- **Mejor promedio de una carrera:** 21,1 por partido (Flores).
+- **Con Labruna un 10 % arriba del techo:** 17.300 puntos, 58,6 por gol de
+  carrera.
+  - Opción A, partidos tal cual: Labruna 33,6 por partido, Erico 52,9.
+  - Opción C, partidos ×1,26: Labruna 26,6, Erico 41,8. Labruna queda
+    arriba de cualquier promedio de carrera del motor y abajo del récord de
+    una temporada.
+- **La época se ve** con una sola conversión: la mediana de un partido de
+  los años 30 da 229 puntos; la de los 60, 211.
+- **El cara a cara mezcla goles y puntos** (Boca-River en la liga 2040:
+  107-104 de goles más 3.047-2.946 de puntos). Hay que convertirlo.
+
