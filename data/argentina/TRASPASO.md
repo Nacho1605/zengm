@@ -908,6 +908,61 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (v3.1): tablas, partidos y playoffs de 1967-1989.**
+- **Decisiones del usuario (02/12):**
+  1. Antes de 1986 hubo dos campeonatos por año. Final entre el campeón del
+     Metropolitano y el del Nacional, que gana el que sacó más puntos en el
+     año. Los que más puntos sumaron (River 1969, Rosario Central 1974,
+     Huracán 1976, Unión 1978, Ferro 1981) quedan con el mejor récord del
+     año. Pidió también "playoffs un poco más elaborados basados en los
+     datos reales" para 1967-1985.
+  2. Los 29 clubes que no están: "anótalos y yo los creo"
+     (`fase3/clubes-para-crear-1967-1989.md`).
+  3. Qué cuenta en la temporada: a criterio de Claude. Solo los campeonatos
+     (Metropolitano, Nacional, Primera División); no el Reclasificatorio, el
+     Promocional, el Petit Torneo, los clasificatorios ni las liguillas.
+  4. Leyendas: Alberto Acosta es "Alberto Federico" y Carlos Mac Allister,
+     "Carlos Javier" (Patricio es el hermano). `leyendas.json` lleva
+     "nombreAnuario" de 35.
+  5. 1988/89: a criterio de Claude. 3 puntos por victoria, sin el punto de los
+     penales (el juego no lo puede mostrar).
+- **`tools/argentina/anuarios-cargar.py`** (con la planilla):
+  - tablas de 1967-1989 por campeonato, calculadas con los partidos de liga
+    de todas sus fases;
+  - descuentos de las tablas del anuario;
+  - control contra el anuario: 10 diferencias, todas errores del anuario ya
+    explicados; el triangular de 1968 no tiene tabla;
+  - `partidos-historicos/1967-1989` (11.611; "campeonato": false en los
+    torneos que no cuentan);
+  - `playoffs-historicos.json` y `campeones.json` 1967-1985;
+  - resumen en `fase3/playoffs-1967-1985.md`.
+- **Llaves 1967-1985:** 8 clubes y tres rondas.
+  - Las semifinales y la final de cada campeonato, y la final de los
+    campeones.
+  - Si el mismo club ganó los dos (1972, 1975, 1976, 1979), la final es la
+    del otro campeonato contra su subcampeón, y ese lado arranca en cuartos.
+  - 1985: solo el Nacional.
+  - 45 cruces reales de 133; los demás inventados, con marcadores reales de
+    eliminación.
+- **Cambios en los programas:**
+  - `titulos.ts`: llaves de varias rondas, 3 puntos en 1989, clubes fuera del
+    archivo y el "perdido por ambos" de 1988/89.
+  - `cara-a-cara.ts`: todas las rondas; los partidos contra clubes que no
+    están cuentan solo en la temporada.
+  - `auditar.ts`: lo mismo en el control.
+- **Verificado:**
+  - armada dos veces con la misma huella (9a701d05); la v3.0 armada de nuevo
+    desde su commit da su huella;
+  - esquema: 0 errores; auditoría: 56 controles, las 5 alertas de siempre
+    (títulos y cara a cara, OK);
+  - contra la v3.0 cambian solo:
+    - las temporadas 1967-1989 de los clubes (de 8 a 606 filas);
+    - las llaves (19 nuevas);
+    - el cara a cara (de 54 a 73 temporadas; el de antes, igual);
+    - las páginas de temporada (de 54 a 73);
+    - los puntos y las rondas por temporada;
+  - jugadores, iguales.
+
 **02/12/2026 (sin versión): anuarios 1967-1989, parte 2.**
 - **Planilla del proyecto de los anuarios** (el usuario la mandó sin
   comentario): `tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx`.

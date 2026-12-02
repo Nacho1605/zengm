@@ -1,0 +1,1036 @@
+{
+	"temporada": 1985,
+	"fuente": "Planilla del proyecto Anuarios del usuario (anuarios_1967_1989_parte2.xlsx), calculada con los partidos de liga de cada campeonato (anuarios-cargar.py)",
+	"puntosPorVictoria": 2,
+	"torneos": [
+		{
+			"nombre": "Campeonato Nacional",
+			"filas": [
+				{
+					"pos": 1,
+					"club": "River Plate",
+					"abbrev": "RIV",
+					"general": {
+						"pj": 6,
+						"g": 4,
+						"e": 2,
+						"p": 0,
+						"gf": 10,
+						"gc": 4,
+						"pts": 10
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 7,
+						"gc": 3,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 3,
+						"gc": 1,
+						"pts": 5
+					}
+				},
+				{
+					"pos": 2,
+					"club": "Argentinos Juniors",
+					"abbrev": "ARG",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 3,
+						"p": 0,
+						"gf": 16,
+						"gc": 5,
+						"pts": 9
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 10,
+						"gc": 1,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 2,
+						"p": 0,
+						"gf": 6,
+						"gc": 4,
+						"pts": 4
+					}
+				},
+				{
+					"pos": 3,
+					"club": "Estudiantes (LP)",
+					"abbrev": "EST",
+					"general": {
+						"pj": 6,
+						"g": 4,
+						"e": 1,
+						"p": 1,
+						"gf": 12,
+						"gc": 4,
+						"pts": 9
+					},
+					"local": {
+						"pj": 3,
+						"g": 3,
+						"e": 0,
+						"p": 0,
+						"gf": 7,
+						"gc": 0,
+						"pts": 6
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 5,
+						"gc": 4,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 4,
+					"club": "Ferro Carril Oeste",
+					"abbrev": "FCO",
+					"general": {
+						"pj": 6,
+						"g": 4,
+						"e": 1,
+						"p": 1,
+						"gf": 8,
+						"gc": 2,
+						"pts": 9
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 6,
+						"gc": 1,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 2,
+						"e": 0,
+						"p": 1,
+						"gf": 2,
+						"gc": 1,
+						"pts": 4
+					}
+				},
+				{
+					"pos": 5,
+					"club": "San Martín (Tucumán)",
+					"abbrev": "SMT",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 2,
+						"p": 1,
+						"gf": 12,
+						"gc": 4,
+						"pts": 8
+					},
+					"local": {
+						"pj": 3,
+						"g": 3,
+						"e": 0,
+						"p": 0,
+						"gf": 9,
+						"gc": 0,
+						"pts": 6
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 3,
+						"gc": 4,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 6,
+					"club": "Boca Juniors",
+					"abbrev": "BOC",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 2,
+						"p": 1,
+						"gf": 13,
+						"gc": 6,
+						"pts": 8
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 10,
+						"gc": 3,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 3,
+						"gc": 3,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 7,
+					"club": "Vélez Sarsfield",
+					"abbrev": "VEL",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 2,
+						"p": 1,
+						"gf": 11,
+						"gc": 6,
+						"pts": 8
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 8,
+						"gc": 3,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 3,
+						"gc": 3,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 8,
+					"club": "Newell's Old Boys",
+					"abbrev": "NOB",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 4,
+						"p": 0,
+						"gf": 9,
+						"gc": 6,
+						"pts": 8
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 2,
+						"p": 0,
+						"gf": 5,
+						"gc": 4,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 2,
+						"p": 0,
+						"gf": 4,
+						"gc": 2,
+						"pts": 4
+					}
+				},
+				{
+					"pos": 9,
+					"club": "Chacarita Juniors",
+					"abbrev": "CHA",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 1,
+						"p": 2,
+						"gf": 11,
+						"gc": 6,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 6,
+						"gc": 2,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 5,
+						"gc": 4,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 10,
+					"club": "Independiente",
+					"abbrev": "IND",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 1,
+						"p": 2,
+						"gf": 11,
+						"gc": 6,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 4,
+						"gc": 2,
+						"pts": 3
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 2,
+						"e": 0,
+						"p": 1,
+						"gf": 7,
+						"gc": 4,
+						"pts": 4
+					}
+				},
+				{
+					"pos": 11,
+					"club": "San Lorenzo",
+					"abbrev": "SLO",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 3,
+						"p": 1,
+						"gf": 10,
+						"gc": 5,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 2,
+						"p": 0,
+						"gf": 5,
+						"gc": 1,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 5,
+						"gc": 4,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 12,
+					"club": "Deportivo Español",
+					"abbrev": "CDE",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 1,
+						"p": 2,
+						"gf": 9,
+						"gc": 6,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 0,
+						"p": 1,
+						"gf": 7,
+						"gc": 3,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 2,
+						"gc": 3,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 13,
+					"club": "Estudiantes (Río Cuarto)",
+					"abbrev": "ERC",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 1,
+						"p": 2,
+						"gf": 12,
+						"gc": 12,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 8,
+						"gc": 1,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 4,
+						"gc": 11,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 14,
+					"club": "Huracán Las Heras",
+					"abbrev": "HLH",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 3,
+						"p": 1,
+						"gf": 8,
+						"gc": 8,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 7,
+						"gc": 4,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 1,
+						"gc": 4,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 15,
+					"club": "Talleres (Córdoba)",
+					"abbrev": "TAL",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 1,
+						"p": 2,
+						"gf": 6,
+						"gc": 6,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 0,
+						"p": 1,
+						"gf": 4,
+						"gc": 3,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 2,
+						"gc": 3,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 16,
+					"club": "Guaraní Antonio Franco",
+					"abbrev": null,
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 1,
+						"p": 2,
+						"gf": 6,
+						"gc": 8,
+						"pts": 7
+					},
+					"local": {
+						"pj": 3,
+						"g": 3,
+						"e": 0,
+						"p": 0,
+						"gf": 5,
+						"gc": 1,
+						"pts": 6
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 1,
+						"p": 2,
+						"gf": 1,
+						"gc": 7,
+						"pts": 1
+					}
+				},
+				{
+					"pos": 17,
+					"club": "Instituto (Córdoba)",
+					"abbrev": "INS",
+					"general": {
+						"pj": 6,
+						"g": 3,
+						"e": 0,
+						"p": 3,
+						"gf": 9,
+						"gc": 9,
+						"pts": 6
+					},
+					"local": {
+						"pj": 3,
+						"g": 3,
+						"e": 0,
+						"p": 0,
+						"gf": 7,
+						"gc": 3,
+						"pts": 6
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 0,
+						"p": 3,
+						"gf": 2,
+						"gc": 6,
+						"pts": 0
+					}
+				},
+				{
+					"pos": 18,
+					"club": "Unión",
+					"abbrev": "UNI",
+					"general": {
+						"pj": 6,
+						"g": 1,
+						"e": 3,
+						"p": 2,
+						"gf": 9,
+						"gc": 6,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 6,
+						"gc": 2,
+						"pts": 3
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 3,
+						"gc": 4,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 19,
+					"club": "Ramón Santamarina",
+					"abbrev": "SAN",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 1,
+						"p": 3,
+						"gf": 5,
+						"gc": 6,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 4,
+						"gc": 4,
+						"pts": 3
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 1,
+						"gc": 2,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 20,
+					"club": "Temperley",
+					"abbrev": "TEM",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 1,
+						"p": 3,
+						"gf": 8,
+						"gc": 11,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 0,
+						"p": 1,
+						"gf": 7,
+						"gc": 4,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 1,
+						"p": 2,
+						"gf": 1,
+						"gc": 7,
+						"pts": 1
+					}
+				},
+				{
+					"pos": 21,
+					"club": "Racing (Córdoba)",
+					"abbrev": "CAR",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 1,
+						"p": 3,
+						"gf": 5,
+						"gc": 8,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 2,
+						"gc": 2,
+						"pts": 2
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 3,
+						"gc": 6,
+						"pts": 3
+					}
+				},
+				{
+					"pos": 22,
+					"club": "Platense",
+					"abbrev": "PLA",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 1,
+						"p": 3,
+						"gf": 5,
+						"gc": 9,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 3,
+						"gc": 5,
+						"pts": 3
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 2,
+						"gc": 4,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 23,
+					"club": "Argentino (Firmat)",
+					"abbrev": null,
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 1,
+						"p": 3,
+						"gf": 5,
+						"gc": 10,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 1,
+						"p": 0,
+						"gf": 4,
+						"gc": 1,
+						"pts": 5
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 0,
+						"p": 3,
+						"gf": 1,
+						"gc": 9,
+						"pts": 0
+					}
+				},
+				{
+					"pos": 24,
+					"club": "Gimnasia y Esg. (LP)",
+					"abbrev": "GIM",
+					"general": {
+						"pj": 6,
+						"g": 1,
+						"e": 3,
+						"p": 2,
+						"gf": 4,
+						"gc": 10,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 2,
+						"p": 0,
+						"gf": 3,
+						"gc": 2,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 1,
+						"p": 2,
+						"gf": 1,
+						"gc": 8,
+						"pts": 1
+					}
+				},
+				{
+					"pos": 25,
+					"club": "Central Norte (Salta)",
+					"abbrev": "CNO",
+					"general": {
+						"pj": 6,
+						"g": 1,
+						"e": 3,
+						"p": 2,
+						"gf": 4,
+						"gc": 14,
+						"pts": 5
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 2,
+						"p": 0,
+						"gf": 3,
+						"gc": 2,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 1,
+						"p": 2,
+						"gf": 1,
+						"gc": 12,
+						"pts": 1
+					}
+				},
+				{
+					"pos": 26,
+					"club": "Cipolletti",
+					"abbrev": "CIP",
+					"general": {
+						"pj": 6,
+						"g": 0,
+						"e": 4,
+						"p": 2,
+						"gf": 5,
+						"gc": 8,
+						"pts": 4
+					},
+					"local": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 2,
+						"gc": 3,
+						"pts": 2
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 3,
+						"gc": 5,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 27,
+					"club": "Altos Hornos Zapla",
+					"abbrev": "AHZ",
+					"general": {
+						"pj": 6,
+						"g": 2,
+						"e": 0,
+						"p": 4,
+						"gf": 5,
+						"gc": 9,
+						"pts": 4
+					},
+					"local": {
+						"pj": 3,
+						"g": 2,
+						"e": 0,
+						"p": 1,
+						"gf": 3,
+						"gc": 2,
+						"pts": 4
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 0,
+						"p": 3,
+						"gf": 2,
+						"gc": 7,
+						"pts": 0
+					}
+				},
+				{
+					"pos": 28,
+					"club": "Huracán",
+					"abbrev": "HUR",
+					"general": {
+						"pj": 6,
+						"g": 0,
+						"e": 3,
+						"p": 3,
+						"gf": 7,
+						"gc": 10,
+						"pts": 3
+					},
+					"local": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 5,
+						"gc": 6,
+						"pts": 2
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 1,
+						"p": 2,
+						"gf": 2,
+						"gc": 4,
+						"pts": 1
+					}
+				},
+				{
+					"pos": 29,
+					"club": "Belgrano (Córdoba)",
+					"abbrev": "BEL",
+					"general": {
+						"pj": 6,
+						"g": 0,
+						"e": 3,
+						"p": 3,
+						"gf": 8,
+						"gc": 14,
+						"pts": 3
+					},
+					"local": {
+						"pj": 3,
+						"g": 0,
+						"e": 1,
+						"p": 2,
+						"gf": 5,
+						"gc": 10,
+						"pts": 1
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 2,
+						"p": 1,
+						"gf": 3,
+						"gc": 4,
+						"pts": 2
+					}
+				},
+				{
+					"pos": 30,
+					"club": "Juventud Alianza (San Juan)",
+					"abbrev": null,
+					"general": {
+						"pj": 6,
+						"g": 1,
+						"e": 1,
+						"p": 4,
+						"gf": 4,
+						"gc": 12,
+						"pts": 3
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 1,
+						"p": 1,
+						"gf": 4,
+						"gc": 3,
+						"pts": 3
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 0,
+						"p": 3,
+						"gf": 0,
+						"gc": 9,
+						"pts": 0
+					}
+				},
+				{
+					"pos": 31,
+					"club": "Círculo Deportivo (N. Otamendi)",
+					"abbrev": "CIR",
+					"general": {
+						"pj": 6,
+						"g": 1,
+						"e": 0,
+						"p": 5,
+						"gf": 6,
+						"gc": 14,
+						"pts": 2
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 3,
+						"gc": 4,
+						"pts": 2
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 0,
+						"p": 3,
+						"gf": 3,
+						"gc": 10,
+						"pts": 0
+					}
+				},
+				{
+					"pos": 32,
+					"club": "Juventud Antoniana",
+					"abbrev": "JUV",
+					"general": {
+						"pj": 6,
+						"g": 1,
+						"e": 0,
+						"p": 5,
+						"gf": 4,
+						"gc": 13,
+						"pts": 2
+					},
+					"local": {
+						"pj": 3,
+						"g": 1,
+						"e": 0,
+						"p": 2,
+						"gf": 1,
+						"gc": 2,
+						"pts": 2
+					},
+					"visitante": {
+						"pj": 3,
+						"g": 0,
+						"e": 0,
+						"p": 3,
+						"gf": 3,
+						"gc": 11,
+						"pts": 0
+					}
+				}
+			]
+		}
+	]
+}

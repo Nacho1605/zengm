@@ -19,6 +19,11 @@
 // temporada (la tabla del anuario).
 // Los desempates que no definieron al campeón (segundo puesto, descenso,
 // primera rueda) no entran: quedan en los partidos, fuera de la tabla.
+// Desde la v3.1 (1967-1989): los torneos que no son campeonatos
+// ("campeonato": false) no entran; los partidos contra clubes que no están en
+// el archivo (local o visitante null) y el que el tribunal dio por perdido a
+// los dos (1988/89) cuentan en la fila de temporada pero no en el cara a cara
+// (el control los suma aparte); "playoffs": todas las rondas de la llave.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { partidoEnPuntos } from "./conversion/escala.ts";
 
@@ -52,6 +57,9 @@ const entradaDe = (s: number) => {
 // 1. Partidos de liga
 const dirPartidos = new URL("partidos-historicos/", dir);
 let partidos = 0;
+// Partidos fuera del cara a cara, por temporada y club: [ganados, empatados, perdidos]
+const fuera = new Map<string, number[]>();
+let fueraN = 0;
 const temporadasConPartidos: number[] = [];
 for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort()) {
 	const { temporada: s, partidos: ps } = JSON.parse(readFileSync(new URL(f, dirPartidos), "utf8"));
@@ -61,7 +69,33 @@ for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort
 	temporadasConPartidos.push(s);
 	const h = entradaDe(s);
 	for (const [i, p] of ps.entries()) {
-		if (p.tipo !== "Liga" || p.estado === "Anulado") {
+		if (p.tipo !== "Liga" || p.estado === "Anulado" || p.campeonato === false) {
+			continue;
+		}
+		// Fuera del cara a cara, pero en la fila de temporada
+		if (p.estado === "Perdido por ambos" || p.local === null || p.visitante === null) {
+			const [gl, gv] = p.goles;
+			for (const [club, yo] of [
+				[p.local, "L"],
+				[p.visitante, "V"],
+			] as const) {
+				if (club === null) {
+					continue;
+				}
+				let r: number;
+				if (p.estado === "Perdido por ambos") {
+					r = 2;
+				} else if (p.ganador) {
+					r = p.ganador === club ? 0 : 2;
+				} else {
+					r = gl === gv ? 1 : (gl > gv) === (yo === "L") ? 0 : 2;
+				}
+				const k = `${s}|${tid(club)}`;
+				const x = fuera.get(k) ?? [0, 0, 0];
+				x[r] += 1;
+				fuera.set(k, x);
+			}
+			fueraN += 1;
 			continue;
 		}
 		const [gl, gv] = p.goles;
@@ -111,7 +145,9 @@ for (const s of temporadasConPartidos) {
 	}
 	for (const t of league.teams) {
 		const r = (t.seasons ?? []).find((x: any) => x.season === s);
-		const c = suma.get(t.tid);
+		const f = fuera.get(`${s}|${t.tid}`);
+		const c0 = suma.get(t.tid) ?? (f ? [0, 0, 0] : undefined);
+		const c = c0 && f ? [c0[0] + f[0], c0[1] + f[1], c0[2] + f[2]] : c0;
 		if (!r && !c) {
 			continue;
 		}
@@ -121,28 +157,36 @@ for (const s of temporadasConPartidos) {
 	}
 }
 
-// 2. La final de cada temporada histórica (la llave de playoffs)
+// 2. La llave de cada temporada histórica: desde la v3.1, todas sus rondas
+// (1967-1985 tienen tres)
 let finales = 0;
+let cruces = 0;
 for (const ps of league.playoffSeries ?? []) {
 	if (ps.season >= season) {
 		continue;
 	}
-	const fin = ps.series.at(-1)?.[0];
-	if (!fin?.away) {
+	if (!ps.series.at(-1)?.[0]?.away) {
 		throw new Error(`${ps.season}: llave sin final`);
 	}
-	const ronda = ps.series.length - 1;
-	const [a, b] = fin.home.tid < fin.away.tid ? [fin.home, fin.away] : [fin.away, fin.home];
-	const h = entradaDe(ps.season);
-	h.playoffs[a.tid] ??= {};
-	h.playoffs[a.tid][b.tid] = {
-		round: ronda,
-		result: a.won > b.won ? "won" : "lost",
-		won: a.won,
-		lost: b.won,
-		pts: a.pts ?? 0,
-		oppPts: b.pts ?? 0,
-	};
+	ps.series.forEach((ronda: any[], r: number) => {
+		for (const c of ronda) {
+			const [a, b] = c.home.tid < c.away.tid ? [c.home, c.away] : [c.away, c.home];
+			const h = entradaDe(ps.season);
+			h.playoffs[a.tid] ??= {};
+			if (h.playoffs[a.tid][b.tid]) {
+				throw new Error(`${ps.season}: dos cruces entre los mismos clubes`);
+			}
+			h.playoffs[a.tid][b.tid] = {
+				round: r,
+				result: a.won > b.won ? "won" : "lost",
+				won: a.won,
+				lost: b.won,
+				pts: a.pts ?? 0,
+				oppPts: b.pts ?? 0,
+			};
+			cruces += 1;
+		}
+	});
 	finales += 1;
 }
 
@@ -151,6 +195,6 @@ if (league.headToHeads?.length) {
 }
 league.headToHeads = [...porTemporada.values()].sort((a, b) => a.season - b.season);
 console.log(
-	`Cara a cara: ${partidos} partidos de liga en ${temporadasConPartidos.length} temporadas (${temporadasConPartidos[0]}-${temporadasConPartidos.at(-1)}), controlados contra cada temporada; ${finales} finales; ${league.headToHeads.length} temporadas en total`,
+	`Cara a cara: ${partidos} partidos de liga en ${temporadasConPartidos.length} temporadas (${temporadasConPartidos[0]}-${temporadasConPartidos.at(-1)}), controlados contra cada temporada (${fueraN} partidos solo en la fila de temporada: contra clubes que no están en el archivo o perdidos por ambos); ${finales} llaves con ${cruces} cruces; ${league.headToHeads.length} temporadas en total`,
 );
 writeFileSync(salida, JSON.stringify(league));

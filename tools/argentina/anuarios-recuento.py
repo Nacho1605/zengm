@@ -72,7 +72,9 @@ for r in hoja("Todas"):
     if r[1] in CAMPEONATOS and r[10] is not None and (r[0], r[1]) in anio_de:
         d = 2 * r[5] + r[6] - r[10]
         a = anio_de[(r[0], r[1])]
-        if d > 0 and a <= 1985 and "dedujeron" in str(r[26]) + "descontaron":
+        # Todos los puntos de menos de las tablas, como en anuarios-cargar.py
+        # (desde la v3.1; antes solo los que el anuario explicaba)
+        if d > 0 and a <= 1985:
             tabla[a][r[3]]["descuento"] += d
             descuentos.append(f"{a} {r[1]}: {r[3]} −{d}")
 
@@ -90,7 +92,7 @@ lineas = [
     "",
     "- 2 puntos por victoria y 1 por empate.",
     "- Con el resultado oficial (los partidos dados por ganados).",
-    "- Menos los puntos que descuentan las tablas.",
+    "- Menos los puntos que descuentan las tablas (todos, también los que el\n  anuario no explica).",
     "- Sin los torneos que el anuario dice que no son campeonatos de Primera:",
     "  Reclasificatorio, Promocional, Petit Torneo, clasificatorios y liguillas.",
     "",

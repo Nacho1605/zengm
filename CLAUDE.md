@@ -118,8 +118,18 @@ pero coherentes, con "gemelos" de las ligas simuladas):
 anuarios 1967-1989 (parte 2, sin goles por partido ni formaciones, que vienen
 en la parte 3): `tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx`;
 control propio con `tools/argentina/anuarios-verificar.py`, recuento de
-puntos 1967-1985 con `anuarios-recuento.py`; informe y decisiones pendientes
-en `fase3/anuarios-1967-1989-parte2.md`.
+puntos 1967-1985 con `anuarios-recuento.py`; informe en
+`fase3/anuarios-1967-1989-parte2.md`. Desde la v3.1, cargada con
+`tools/argentina/anuarios-cargar.py PLANILLA` (escribe las tablas y los
+partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
+- temporada = solo los campeonatos;
+- llaves de 8 clubes en 1967-1985, con la final entre el campeón del
+  Metropolitano y el del Nacional, que gana el de más puntos en el año
+  (decisión del usuario);
+- 1989 con 3 puntos;
+- los 29 clubes del interior que no están los crea el usuario
+  (`fase3/clubes-para-crear-1967-1989.md`); después, mapearlos en
+  `clubes-anuarios.json` y correr de nuevo el cargador.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
@@ -349,9 +359,9 @@ v2.14.1 → v2.14.2).
   subcampeón con 3; sin partidos ni puntos) y el anillo ("Won Championship")
   a los que jugaron el torneo de liga con el campeón según su carrera
   cargada (las copas no cuentan). Un campeón por temporada (el juego no
-  admite dos): los años con dos o más torneos (1967-1985, 1992-2012 y 2025)
-  quedan pendientes del recuento de puntos del usuario (2013/14: Racing, con
-  2014). La
+  admite dos): 1967-1985, con la llave de `playoffs-historicos.json` desde
+  la v3.1; 1992-2012 y 2025 quedan pendientes del recuento de puntos del
+  usuario (2013/14: Racing, con 2014). La
   auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en

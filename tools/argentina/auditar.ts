@@ -6,7 +6,7 @@
 // jugadores contra las reglas del juego y las normas del proyecto. Imprime cada
 // control con OK o ALERTA, y al final un resumen.
 
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 
 const [file, oficial = new URL("../..", import.meta.url).pathname] =
 	process.argv.slice(2);
@@ -367,11 +367,42 @@ control(
 // Cara a cara histórico (desde la v2.34.12, cara-a-cara.ts): en cada
 // temporada pasada, los ganados, empatados y perdidos de cada club en el
 // cara a cara dan los de su fila de temporada; la final, entre clubes que
-// existen
+// existen. Desde la v3.1, más los partidos que solo cuentan en la fila de
+// temporada (contra clubes que no están en el archivo, o perdidos por ambos;
+// de data/argentina/partidos-historicos/)
 {
 	const problemas: string[] = [];
 	const tids = new Set(T.map((t) => t.tid));
 	let partidos = 0;
+	const tidDe = new Map(T.map((t) => [t.abbrev, t.tid]));
+	const fuera = new Map<string, number[]>();
+	const dirP = new URL("../../data/argentina/partidos-historicos/", import.meta.url);
+	for (const f of readdirSync(dirP).filter((f) => f.endsWith(".json"))) {
+		const { temporada: s, partidos: ps } = JSON.parse(readFileSync(new URL(f, dirP), "utf8"));
+		for (const p of ps) {
+			if (p.tipo !== "Liga" || p.estado === "Anulado" || p.campeonato === false) {
+				continue;
+			}
+			if (p.estado !== "Perdido por ambos" && p.local !== null && p.visitante !== null) {
+				continue;
+			}
+			const [gl, gv] = p.goles;
+			for (const [club, local] of [
+				[p.local, true],
+				[p.visitante, false],
+			] as const) {
+				if (club === null) {
+					continue;
+				}
+				const r =
+					p.estado === "Perdido por ambos" ? 2 : p.ganador ? (p.ganador === club ? 0 : 2) : gl === gv ? 1 : (gl > gv) === local ? 0 : 2;
+				const k = `${s}|${tidDe.get(club)}`;
+				const x = fuera.get(k) ?? [0, 0, 0];
+				x[r] += 1;
+				fuera.set(k, x);
+			}
+		}
+	}
 	for (const h of L.headToHeads ?? []) {
 		if (h.season >= SEASON) {
 			continue;
@@ -389,7 +420,15 @@ control(
 				partidos += x.won + x.tied + x.lost;
 			}
 		}
-		for (const [tid, [w, e, l]] of suma) {
+		for (const [k, x] of fuera) {
+			const [s, tid] = k.split("|").map(Number);
+			if (s === h.season && !suma.has(tid)) {
+				suma.set(tid, [0, 0, 0]);
+			}
+		}
+		for (const [tid, [w0, e0, l0]] of suma) {
+			const f = fuera.get(`${h.season}|${tid}`) ?? [0, 0, 0];
+			const [w, e, l] = [w0 + f[0], e0 + f[1], l0 + f[2]];
 			const r = T.find((t) => t.tid === tid)?.seasons?.find((s: any) => s.season === h.season);
 			if (!r || r.won !== w || r.tied !== e || r.lost !== l) {
 				problemas.push(`${h.season} tid ${tid}: el cara a cara no da su temporada`);

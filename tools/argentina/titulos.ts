@@ -66,7 +66,13 @@ const conHistoria = (clave: string, historico: { start: number | null; value: an
 // campeón contra subcampeón (finales-historicas.json; pedido del usuario: su
 // analizador toma el campeón de la llave de playoffs). Campeón = 1 ronda
 // ganada, subcampeón = 0
-conHistoria("numGamesPlayoffSeries", [{ start: null, value: [1] }]);
+// Desde la v3.1: de 1967 a 1985, llaves de 8 clubes en tres rondas
+// (playoffs-historicos.json; pedido del usuario del 02/12)
+conHistoria("numGamesPlayoffSeries", [
+	{ start: null, value: [1] },
+	{ start: 1967, value: [1, 1, 1] },
+	{ start: 1986, value: [1] },
+]);
 
 // Rondas de playoff de una temporada (el valor vigente ese año; para los años
 // anteriores al archivo, el primero de la historia)
@@ -181,10 +187,15 @@ for (const x of temporadas) {
 // playoffs de una ronda por temporada con campeón; gana el campeón. "pts" =
 // goles del partido (inventados salvo los reales, "inventado": false)
 const { finales } = JSON.parse(readFileSync(new URL("finales-historicas.json", dir), "utf8"));
+const { llaves } = JSON.parse(readFileSync(new URL("playoffs-historicos.json", dir), "utf8"));
+const conLlave = new Map<number, any>(llaves.map((ll: any) => [ll.temporada, ll]));
 league.playoffSeries ??= [];
 const conFinal = new Set<number>();
 for (const fi of finales) {
 	const s: number = fi.temporada;
+	if (conLlave.has(s)) {
+		throw new Error(`Final de ${s}: la temporada tiene llave en playoffs-historicos.json`);
+	}
 	const x = campeones.get(s);
 	if (!x || fi.campeon !== x.campeon || !(x.subcampeon ?? []).includes(fi.subcampeon)) {
 		throw new Error(`Final de ${s}: no es entre el campeón y un subcampeón de campeones.json`);
@@ -224,9 +235,93 @@ for (const fi of finales) {
 	});
 	conFinal.add(s);
 }
+// Llaves de 1967 a 1985 (desde la v3.1, playoffs-historicos.json, que arma
+// anuarios-cargar.py): tres rondas a un cruce; cada cruce, real (todas sus
+// vueltas) o inventado. Puntos: cada partido por la escala, con semilla fija;
+// si los goles empatan el cruce (definido por goles de visitante o penales),
+// el último partido lo gana en puntos el que pasó, y si aun así no le da,
+// otra semilla. El campeón y el subcampeón tienen que ser los de
+// campeones.json
+const ganadasEnLlave = new Map<number, Map<string, number>>();
+for (const ll of llaves) {
+	const s: number = ll.temporada;
+	const x = campeones.get(s);
+	if (!x || x.campeon !== ll.campeon || (x.subcampeon ?? []).join() !== ll.subcampeon) {
+		throw new Error(`Llave de ${s}: no da el campeón y el subcampeón de campeones.json`);
+	}
+	if (rondas(s) !== ll.rondas.length || ll.rondas.some((r: any[], i: number) => r.length !== 2 ** (ll.rondas.length - 1 - i))) {
+		throw new Error(`Llave de ${s}: rondas mal armadas`);
+	}
+	const semilla = new Map<string, number>(ll.equipos.map((e: any) => [e.abbrev, e.semilla]));
+	const ganadas = new Map<string, number>(ll.equipos.map((e: any) => [e.abbrev, 0]));
+	const series = ll.rondas.map((ronda: any[], r: number) =>
+		ronda.map((c: any, i: number) => {
+			if (r > 0) {
+				// Juegan los ganadores de los dos cruces anteriores
+				const antes = [ll.rondas[r - 1][2 * i].ganador, ll.rondas[r - 1][2 * i + 1].ganador].sort().join();
+				if ([c.local, c.visitante].sort().join() !== antes) {
+					throw new Error(`Llave de ${s}, ronda ${r + 1}: no juegan los que ganaron la anterior`);
+				}
+			}
+			if (![c.local, c.visitante].includes(c.ganador)) {
+				throw new Error(`Llave de ${s}: ${c.ganador} no juega su cruce`);
+			}
+			let pts: Record<string, number> = {};
+			for (let k = 0; k < 100; k++) {
+				pts = { [c.local]: 0, [c.visitante]: 0 };
+				c.partidos.forEach((p: any, j: number) => {
+					const ultimo = j === c.partidos.length - 1;
+					// El ganador oficial, o en el último partido el que pasó si
+					// el cruce quedó igualado en goles
+					let gana: "L" | "V" | undefined = p.ganador ? (p.ganador === p.local ? "L" : "V") : undefined;
+					const golesCruce = c.partidos.reduce(
+						(a: any, q: any) => {
+							a[q.local] = (a[q.local] ?? 0) + q.goles[0];
+							a[q.visitante] = (a[q.visitante] ?? 0) + q.goles[1];
+							return a;
+						},
+						{} as Record<string, number>,
+					);
+					const perdedor = c.ganador === c.local ? c.visitante : c.local;
+					if (ultimo && !gana && golesCruce[c.ganador] <= golesCruce[perdedor]) {
+						gana = c.ganador === p.local ? "L" : "V";
+					}
+					const [a, b] = partidoEnPuntos(p.goles[0], p.goles[1], `playoff|${s}|${r}|${i}|${j}${k ? `|${k}` : ""}`, gana);
+					pts[p.local] += a;
+					pts[p.visitante] += b;
+				});
+				const perdedor = c.ganador === c.local ? c.visitante : c.local;
+				if (pts[c.ganador]! > pts[perdedor]!) {
+					break;
+				}
+			}
+			const perdedor = c.ganador === c.local ? c.visitante : c.local;
+			if (!(pts[c.ganador]! > pts[perdedor]!)) {
+				throw new Error(`Llave de ${s}: en puntos no gana ${c.ganador}`);
+			}
+			ganadas.set(c.ganador, ganadas.get(c.ganador)! + 1);
+			const lado = (abbrev: string) => ({
+				tid: equipo(abbrev).tid,
+				cid: 0,
+				seed: semilla.get(abbrev),
+				won: abbrev === c.ganador ? 1 : 0,
+				pts: pts[abbrev],
+			});
+			// Local: el de mejor semilla (como en el juego)
+			const [h, a] = semilla.get(c.local)! < semilla.get(c.visitante)! ? [c.local, c.visitante] : [c.visitante, c.local];
+			return { home: lado(h), away: lado(a), gids: [] };
+		}),
+	);
+	if (league.playoffSeries.some((p: any) => p.season === s)) {
+		throw new Error(`Llave de ${s}: repetida`);
+	}
+	league.playoffSeries.push({ season: s, currentRound: series.length - 1, byConf: false, series });
+	ganadasEnLlave.set(s, ganadas);
+	conFinal.add(s);
+}
 for (const s of campeones.keys()) {
 	if (!conFinal.has(s)) {
-		throw new Error(`${s}: temporada con campeón y sin final en finales-historicas.json`);
+		throw new Error(`${s}: temporada con campeón y sin final ni llave`);
 	}
 }
 league.playoffSeries.sort((a: any, b: any) => a.season - b.season);
@@ -236,7 +331,10 @@ league.playoffSeries.sort((a: any, b: any) => a.season - b.season);
 // "torneos" con una tabla cada uno; la temporada suma todos. "final": el
 // partido que definió al campeón (1936: la Copa de Oro, entre los campeones)
 const dirTablas = new URL("tablas-historicas/", dir);
-const PUNTOS_VICTORIA = (s: number) => (s >= 1996 ? 3 : 2);
+// 1988/89 (temporada 1989): 3 puntos por victoria (desde la v3.1; el punto
+// de los penales en los empates, que también se daba, el juego no lo puede
+// mostrar)
+const PUNTOS_VICTORIA = (s: number) => (s >= 1996 || s === 1989 ? 3 : 2);
 const claves = ["pj", "g", "e", "p", "gf", "gc", "pts"] as const;
 const leerTabla = (f: string) => {
 	const tabla = JSON.parse(readFileSync(new URL(f, dirTablas), "utf8"));
@@ -267,6 +365,11 @@ const leerTabla = (f: string) => {
 					throw new Error(`${nombre} ${r.club}: local + visitante no da el total (${k})`);
 				}
 			}
+			// Clubes que no están en el archivo (desde la v3.1, abbrev null): entran
+			// en los controles de la tabla, pero no tienen fila de temporada
+			if (r.abbrev === null) {
+				continue;
+			}
 			const acc = sumaClub.get(r.abbrev) ?? { abbrev: r.abbrev, general: {}, local: {}, visitante: {} };
 			for (const parte of ["general", "local", "visitante"] as const) {
 				for (const k of claves) {
@@ -280,13 +383,17 @@ const leerTabla = (f: string) => {
 				throw new Error(`${nombre}: los totales ${parte} no dan los de la captura`);
 			}
 		}
-		if (suma.general[1] !== suma.general[3] || suma.general[4] !== suma.general[5]) {
+		// "perdidoPorAmbos" (desde la v3.1; 1988/89, Newell's-Central): el
+		// partido que el tribunal dio por perdido a los dos, 0-1: una derrota y
+		// un gol en contra de más para cada uno
+		const n: number = tor.perdidoPorAmbos ?? 0;
+		if (suma.general[1] + 2 * n !== suma.general[3] || suma.general[4] + 2 * n !== suma.general[5]) {
 			throw new Error(`${nombre}: ganados y perdidos, o goles a favor y en contra, no son iguales`);
 		}
 		// Lo de local de unos es lo de visitante de otros
 		const [, lg, le, lp, lgf, lgc] = suma.local;
 		const [, vg, ve, vp, vgf, vgc] = suma.visitante;
-		if (lg !== vp || lp !== vg || le !== ve || lgf !== vgc || lgc !== vgf) {
+		if (lg + n !== vp || lp !== vg + n || le !== ve || lgf + n !== vgc || lgc !== vgf + n) {
 			throw new Error(`${nombre}: local y visitante no se corresponden`);
 		}
 		if (tor.campeon) {
@@ -330,7 +437,23 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 	// ganó
 	const max = Math.max(...filas.map((r: any) => r.general.pts));
 	const campeon = campeones.get(s)?.campeon;
-	if (campeon && tabla.final) {
+	if (campeon && conLlave.has(s)) {
+		// Con llave (1967-1985): el campeón es el que la ganó; las rondas
+		// ganadas de los otros 6 de la llave
+		for (const [abbrev, n] of ganadasEnLlave.get(s)!) {
+			const row = equipo(abbrev).seasons?.find((x: any) => x.season === s);
+			if (!row) {
+				throw new Error(`${f}: ${abbrev} está en la llave y no jugó la temporada`);
+			}
+			if (abbrev === campeon || (campeones.get(s).subcampeon ?? []).includes(abbrev)) {
+				if (row.playoffRoundsWon !== n) {
+					throw new Error(`${f}: ${abbrev} ganó ${n} rondas de la llave y su fila dice ${row.playoffRoundsWon}`);
+				}
+			} else {
+				row.playoffRoundsWon = n;
+			}
+		}
+	} else if (campeon && tabla.final) {
 		if (tabla.final.ganador !== campeon) {
 			throw new Error(`${f}: el campeón de la lista (${campeon}) no ganó la final`);
 		}
@@ -350,6 +473,7 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 const mejorDe = new Map<number, number>();
 for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json"))) {
 	const { s, filas } = leerTabla(f);
+	// (leerTabla ya deja afuera a los clubes que no están en el archivo)
 	const max = Math.max(...filas.map((r: any) => r.general.pts));
 	const arriba = filas.filter((r: any) => r.general.pts === max).map((r: any) => r.abbrev);
 	const c = campeones.get(s)?.campeon;
@@ -377,6 +501,8 @@ conHistoria("confs", [{ start: null, value: [{ cid: 0, name: "Primera División"
 conHistoria("divs", [{ start: null, value: [{ did: 0, cid: 0, name: "Primera División" }] }]);
 conHistoria("pointsFormula", [
 	{ start: null, value: "2*W+T" },
+	{ start: 1989, value: "3*W+T" },
+	{ start: 1990, value: "2*W+T" },
 	{ start: 1996, value: "3*W+T" },
 ]);
 
@@ -432,7 +558,10 @@ console.log(
 		[...titulos].sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(", "),
 );
 console.log(
-	`Finales: ${finales.length} (${finales.filter((f: any) => !f.inventado).length} reales, ${finales.filter((f: any) => f.inventado).length} con resultado inventado); una ronda de playoffs antes de ${season}`,
+	`Finales: ${finales.length} (${finales.filter((f: any) => !f.inventado).length} reales, ${finales.filter((f: any) => f.inventado).length} con resultado inventado); una ronda de playoffs antes de ${season}, salvo 1967-1985`,
+);
+console.log(
+	`Llaves 1967-1985: ${llaves.length}, ${llaves.reduce((a: number, ll: any) => a + ll.rondas.flat().filter((c: any) => !c.inventado).length, 0)} cruces reales de ${llaves.reduce((a: number, ll: any) => a + ll.rondas.flat().length, 0)}`,
 );
 console.log(`Anillos: ${anillos.length ? anillos.join(", ") : "ninguno (nadie con carrera cargada jugó con un campeón)"}`);
 console.log(`Tablas históricas: ${tablas.length ? tablas.join(", ") : "ninguna"}; páginas de temporada: ${conPagina.length}; zona única y puntos de época antes de ${season}`);

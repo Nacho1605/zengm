@@ -256,6 +256,177 @@
 			]
 		},
 		{
+			"temporada": 1967,
+			"campeon": "EST",
+			"subcampeon": [
+				"IND"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1968,
+			"campeon": "SLO",
+			"subcampeon": [
+				"VEL"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1969,
+			"campeon": "BOC",
+			"subcampeon": [
+				"CHA"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1970,
+			"campeon": "BOC",
+			"subcampeon": [
+				"IND"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1971,
+			"campeon": "IND",
+			"subcampeon": [
+				"ROS"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1972,
+			"campeon": "SLO",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1973,
+			"campeon": "HUR",
+			"subcampeon": [
+				"ROS"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1974,
+			"campeon": "NOB",
+			"subcampeon": [
+				"SLO"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1975,
+			"campeon": "RIV",
+			"subcampeon": [
+				"EST"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1976,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1977,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1978,
+			"campeon": "IND",
+			"subcampeon": [
+				"QUI"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1979,
+			"campeon": "RIV",
+			"subcampeon": [
+				"UNI"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1980,
+			"campeon": "RIV",
+			"subcampeon": [
+				"ROS"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1981,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1982,
+			"campeon": "EST",
+			"subcampeon": [
+				"FCO"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1983,
+			"campeon": "IND",
+			"subcampeon": [
+				"EST"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1984,
+			"campeon": "FCO",
+			"subcampeon": [
+				"ARG"
+			],
+			"torneo": "Metropolitano y Nacional",
+			"origen": "playoffs-historicos"
+		},
+		{
+			"temporada": 1985,
+			"campeon": "ARG",
+			"subcampeon": [
+				"VEL"
+			],
+			"torneo": "Nacional 1985",
+			"origen": "playoffs-historicos"
+		},
+		{
 			"temporada": 1986,
 			"campeon": "RIV",
 			"subcampeon": [
@@ -395,7 +566,6 @@
 		}
 	],
 	"pendientes": [
-		"1967 a 1985: torneos Nacional y Metropolitano",
 		"1991/92 a 2011/12 (temporadas 1992 a 2012): Apertura y Clausura",
 		"2025: Apertura y Clausura"
 	]
