@@ -91,7 +91,10 @@ export const golesPorDivision = (division?: string) => {
 // Una temporada de un jugador (fútbol) en la escala del motor: partidos y
 // titularidades (×43/34, hasta 43), minutos (los de un titular del motor, en
 // proporción a sus minutos por partido), puntos (cada gol vale K, más una base
-// por partido según el puesto) y asistencias (como en el motor, por puesto)
+// por partido según el puesto) y asistencias (como en el motor, por puesto).
+// Desde la v3.0, libres.ts no le pasa las asistencias: van por ranking
+// (carrera.ts, asistenciasEnMotor), y el resto de la temporada sale de
+// completarTemporada
 export const temporadaEnMotor = (
 	pos: string,
 	x: { pj: number; gs?: number; min?: number; goles?: number | null; asist?: number | null },

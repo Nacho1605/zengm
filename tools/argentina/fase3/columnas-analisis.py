@@ -30,7 +30,7 @@ base = {
     "B": [pg("min"), pg("pts"), seguro(X["gs"], gp)],
     "C": [gp, pg("min"), seguro(X["gs"], gp)],
 }
-rat = [X[k] for k in RAT]
+rat = [X[k] for k in ["ovr"]] + [X["r_" + k] for k in RAT[1:]]
 juegos = {**base, **{k + "+R": v + rat for k, v in base.items()}}
 
 objetivos = {

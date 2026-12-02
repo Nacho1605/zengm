@@ -64,45 +64,45 @@ azar del motor).
 
 | Columna | Con todo | + ratings | Sin asistencias | + ratings | Solo partidos | + ratings |
 |---|---|---|---|---|---|---|
-| FGA por partido | 98 % | 98 % | 98 % | 98 % | 80 % | 98 % |
-| FG% | 4 % | 17 % | 3 % | 17 % | 1 % | 15 % |
-| 3PA por partido | 86 % | 96 % | 85 % | 96 % | 54 % | 95 % |
-| 3P% | 3 % | 8 % | 3 % | 8 % | 1 % | 8 % |
-| FTA por partido | 28 % | 90 % | 28 % | 90 % | 23 % | 90 % |
-| FT% | 2 % | 23 % | 2 % | 23 % | 2 % | 23 % |
-| ORB por partido | 66 % | 80 % | 66 % | 80 % | 65 % | 80 % |
-| DRB por partido | 81 % | 100 % | 81 % | 100 % | 81 % | 99 % |
-| TOV por partido | 69 % | 82 % | 68 % | 82 % | 63 % | 82 % |
+| FGA por partido | 98 % | 98 % | 98 % | 98 % | 80 % | 90 % |
+| FG% | 4 % | 16 % | 3 % | 15 % | 1 % | 12 % |
+| 3PA por partido | 86 % | 91 % | 85 % | 91 % | 54 % | 82 % |
+| 3P% | 3 % | 5 % | 3 % | 5 % | 1 % | 4 % |
+| FTA por partido | 28 % | 28 % | 28 % | 28 % | 23 % | 26 % |
+| FT% | 2 % | 6 % | 2 % | 6 % | 2 % | 6 % |
+| ORB por partido | 66 % | 75 % | 66 % | 75 % | 65 % | 75 % |
+| DRB por partido | 81 % | 89 % | 81 % | 89 % | 81 % | 89 % |
+| TOV por partido | 69 % | 82 % | 68 % | 82 % | 63 % | 80 % |
 | STL por partido | 67 % | 79 % | 67 % | 79 % | 65 % | 79 % |
-| BLK por partido | 41 % | 63 % | 40 % | 63 % | 40 % | 62 % |
-| BA por partido | 81 % | 82 % | 80 % | 82 % | 68 % | 82 % |
+| BLK por partido | 41 % | 60 % | 40 % | 60 % | 40 % | 59 % |
+| BA por partido | 81 % | 82 % | 80 % | 82 % | 68 % | 79 % |
 | PF por partido | 25 % | 27 % | 25 % | 27 % | 25 % | 27 % |
-| +/- por partido | 6 % | 36 % | 5 % | 35 % | 1 % | 35 % |
-| Tiros At Rim (parte de FGA) | 20 % | 54 % | 20 % | 54 % | 13 % | 54 % |
-| Low Post (parte) | 5 % | 17 % | 5 % | 16 % | 2 % | 16 % |
-| Mid-Range (parte) | 3 % | 37 % | 3 % | 37 % | 1 % | 37 % |
-| At Rim % | 3 % | 12 % | 2 % | 12 % | 0 % | 11 % |
-| DD por partido | 36 % | 44 % | 25 % | 35 % | 8 % | 34 % |
-| TD por partido | 5 % | 7 % | 3 % | 5 % | 0 % | 5 % |
-| PER | 53 % | 67 % | 49 % | 66 % | 28 % | 62 % |
-| EWA por partido | 73 % | 90 % | 66 % | 86 % | 24 % | 84 % |
-| AST% | 79 % | 81 % | 27 % | 45 % | 14 % | 45 % |
-| BLK% | 3 % | 30 % | 3 % | 30 % | 2 % | 29 % |
-| DRB% | 12 % | 60 % | 12 % | 60 % | 12 % | 59 % |
-| ORB% | 8 % | 29 % | 8 % | 28 % | 7 % | 28 % |
+| +/- por partido | 6 % | 34 % | 5 % | 34 % | 1 % | 34 % |
+| Tiros At Rim (parte de FGA) | 20 % | 57 % | 20 % | 57 % | 13 % | 57 % |
+| Low Post (parte) | 5 % | 24 % | 5 % | 24 % | 2 % | 24 % |
+| Mid-Range (parte) | 3 % | 55 % | 3 % | 55 % | 1 % | 55 % |
+| At Rim % | 3 % | 11 % | 2 % | 10 % | 0 % | 9 % |
+| DD por partido | 36 % | 41 % | 25 % | 33 % | 8 % | 27 % |
+| TD por partido | 5 % | 6 % | 3 % | 4 % | 0 % | 4 % |
+| PER | 53 % | 65 % | 49 % | 63 % | 28 % | 54 % |
+| EWA por partido | 73 % | 86 % | 66 % | 82 % | 24 % | 68 % |
+| AST% | 79 % | 80 % | 27 % | 45 % | 14 % | 41 % |
+| BLK% | 3 % | 28 % | 3 % | 28 % | 2 % | 28 % |
+| DRB% | 12 % | 38 % | 12 % | 38 % | 12 % | 38 % |
+| ORB% | 8 % | 24 % | 8 % | 24 % | 7 % | 24 % |
 | STL% | 14 % | 29 % | 14 % | 29 % | 13 % | 29 % |
-| TRB% | 14 % | 64 % | 14 % | 64 % | 13 % | 63 % |
-| USG% | 69 % | 79 % | 69 % | 79 % | 29 % | 77 % |
-| ORtg | 10 % | 25 % | 9 % | 25 % | 6 % | 23 % |
-| DRtg | 7 % | 36 % | 7 % | 36 % | 4 % | 36 % |
-| +/- cada 100 | 3 % | 26 % | 3 % | 26 % | 2 % | 27 % |
+| TRB% | 14 % | 44 % | 14 % | 44 % | 13 % | 44 % |
+| USG% | 69 % | 78 % | 69 % | 78 % | 29 % | 64 % |
+| ORtg | 10 % | 24 % | 9 % | 24 % | 6 % | 22 % |
+| DRtg | 7 % | 36 % | 7 % | 35 % | 4 % | 36 % |
+| +/- cada 100 | 3 % | 25 % | 3 % | 25 % | 2 % | 26 % |
 | On-Off | 5 % | 7 % | 5 % | 7 % | 4 % | 7 % |
-| OWS por partido | 49 % | 69 % | 42 % | 66 % | 23 % | 65 % |
+| OWS por partido | 49 % | 67 % | 42 % | 64 % | 23 % | 58 % |
 | DWS por partido | 45 % | 63 % | 44 % | 63 % | 39 % | 63 % |
-| OBPM | 56 % | 69 % | 52 % | 66 % | 27 % | 64 % |
-| DBPM | 31 % | 53 % | 22 % | 48 % | 16 % | 47 % |
-| VORP por partido | 75 % | 89 % | 66 % | 84 % | 37 % | 83 % |
-| Asistencias por partido | (dato) | (dato) | 64 % | 75 % | 53 % | 75 % |
+| OBPM | 56 % | 67 % | 52 % | 65 % | 27 % | 55 % |
+| DBPM | 31 % | 53 % | 22 % | 47 % | 16 % | 45 % |
+| VORP por partido | 75 % | 87 % | 66 % | 82 % | 37 % | 72 % |
+| Asistencias por partido | (dato) | (dato) | 64 % | 75 % | 53 % | 72 % |
 
 **Récord de un partido sobre el promedio de la temporada** (mediana en el
 motor, y entre el 10 % y el 90 % de las temporadas):
@@ -120,21 +120,26 @@ motor, y entre el 10 % y el 90 % de las temporadas):
 Las faltas y los tiros libres son tan raros en el motor (con 11 en cancha)
 que su récord suele ser 1 en toda la temporada.
 
+**Corrección (02/12, más tarde):** la primera versión de esta tabla tenía un
+error. Cuatro ratings (fg, tp, ft y drb) se llaman igual que estadísticas y la
+extracción guardó las estadísticas encima. Las columnas "+ ratings" estaban
+infladas en tiros libres (decía 90 %), rebotes (100 % y 60 %) y triples. Esta
+es la tabla rehecha; la lectura de abajo, también.
+
 **Lectura:**
 - **Lo que depende de la producción** se deduce casi entero de los goles y
   los minutos: tiros intentados, triples intentados, rebotes defensivos,
   pérdidas, tapas recibidas, EWA, VORP y USG%.
 - **Los ratings, es decir los arquetipos, pesan mucho en:**
-  - tiros libres intentados: de 28 % a 90 %;
-  - rebotes: el % de rebotes defensivos, de 12 % a 60 %;
-  - de dónde tira: Mid-Range, de 3 % a 37 %;
-  - las defensivas: DRtg, DBPM, BLK% y +/-.
+  - de dónde tira: Mid-Range, de 3 % a 55 %; At Rim, de 20 % a 57 %;
+  - rebotes: el % de rebotes totales, de 14 % a 44 %;
+  - las defensivas: DRtg (de 7 % a 36 %), DBPM, BLK% y +/-.
 
   Por eso conviene que los retirados tengan sus rasgos: son los que le dan a
   cada uno una línea propia.
-- **Los porcentajes de tiro, las faltas y el On-Off son casi puro azar
-  también en el motor.** Generarlos con azar alrededor de lo normal para su
-  puesto y sus ratings es lo coherente.
+- **Los porcentajes de tiro, los tiros libres, las faltas y el On-Off son
+  casi puro azar también en el motor.** Generarlos con azar alrededor de lo
+  normal para su puesto y sus ratings es lo coherente.
 
 ## 3. Dos problemas de la v2.35 que aparecen en las capturas
 
@@ -215,3 +220,36 @@ Para cada temporada de un retirado o de una leyenda:
    acepta, o se dejan vacíos?
 3. Arreglar en la v3.0 las asistencias y los minutos de los 10 retirados de
    la planilla con el modelo nuevo.
+
+**Respuesta del usuario (02/12):** "Al final decidí no poner los Game Highs
+(revisé una liga con jugadores reales pregenerada y no los pone para
+determinados jugadores). El resto, total libertad creativa."
+
+## 6. Lo que se hizo en la v3.0
+
+- **`tools/argentina/conversion/carrera.ts`**, desde `libres.ts`, para cada
+  temporada de los 10 retirados con carrera.
+  - Todas las columnas de C, menos los récords de un partido.
+  - Lo típico: una regresión por puesto con lo que se sabe. Lo propio: el
+    desvío de un gemelo, una de las 25 temporadas más parecidas, elegida con
+    semilla fija.
+- **Base del motor:** `data/argentina/conversion/motor-temporadas.json.gz`.
+  - Las 37.007 temporadas de las 4 ligas, sin los récords.
+  - La escribe `tools/argentina/conversion/pool-motor.py` desde la salida de
+    `fase3/columnas-motor.py`.
+- **Asistencias por ranking dentro del puesto**, contra los planteles de
+  2026 (`conversion/carrera.json`).
+  - Por encima del mejor de 2026 se acercan al récord del motor de a poco,
+    sin llegar: las muestras son chicas, 30 a 90 por puesto.
+  - Rodríguez: el máximo pasa de 18,9 a 10,7 por partido (récord del motor
+    13,3).
+- **Minutos y titularidades que no trae la carrera:** del modelo.
+  - Rodríguez ya no tiene 37,4 en todas las temporadas: entre 22,7 y 57,9.
+  - El techo es el de un titular de 90' (`minutosTitular` de `escala.json`),
+    igual que cuando se saben.
+- **Puntos, partidos, temporadas y clubes:** como en la v2.35.
+- **Control:** `tools/argentina/conversion/control-carrera.ts`.
+  - Cada temporada tiene todas las columnas y cuadra: 2 × FG + 3P + FT =
+    PTS, zonas, convertidos ≤ intentados, nada negativo.
+  - Por partido, contra el récord del motor de su puesto: solo los puntos
+    (a propósito, opción C) y con ellos los tiros de campo pasan el récord.

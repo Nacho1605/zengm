@@ -69,6 +69,7 @@ node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la e
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
+node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -389,8 +390,13 @@ v2.14.1 → v2.14.2).
     - cada gol vale 58,64 (Labruna, 10 % arriba del techo de carrera del
       motor) más una base por partido según el puesto;
     - el ascenso vale menos;
-    - asistencias y minutos como en el motor;
-    - rebotes y demás, vacíos.
+    - minutos como en el motor; asistencias por ranking desde la v3.0;
+    - desde la v3.0, carrera completa de los retirados
+      (`conversion/carrera.ts`): todas las columnas del juego menos los
+      récords de un partido (el usuario, 02/12: sin Game Highs), con lo
+      típico del motor más el desvío de un "gemelo" (base: las 37.007
+      temporadas de las 4 ligas simuladas, `motor-temporadas.json.gz`, de
+      `pool-motor.py`). Control: `control-carrera.ts ARCHIVO [ANTERIOR]`.
   - Control: `control-escala.ts`.
   - Explicación: `conversion/escala-v2.35.md`.
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en

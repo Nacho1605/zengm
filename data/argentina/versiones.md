@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v2.34.11, v2.34.12 y v2.35): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v2.34.12, v2.35 y v3.0): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -185,6 +185,6 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.34.8 | 2026-12-01 | `85c3009d5bc6399fc73d5515289ff906a4521424115d0f39e7f592a834c9211e` | `62bae59c` | tablas de 1932 a 1966 (planilla del usuario, 35 tablas con local y visitante; puntos descontados de Banfield 1941, Racing 1948 y River 1958); sin notas en las filas de temporada || no |
 | v2.34.9 | 2026-12-01 | `fe18d781294c087cfd3633bd36446f67ae99bea4fdbcc2a6c8d9089dad9ba177` | `b7fac993` | séptima tanda de la planilla de libres (J. M. López 74, Calleri 70, Carbonero 68, Javier Báez 61, Zapelli 59, E. Díaz 57, Luján 57, Mura 56, Cazares 54, G. Acosta 49, Miranda 42; Garcés fuera) || no |
 | v2.34.10 | 2026-12-01 | `743f741634eeeeddad33d87c1d20ede978623bdb6169b720166cbdeecb420702` | `274c48c1` | respuestas de la tanda 7 (Báez 62, Carbonero 67, Luján 58, E. Díaz 59, Cazares lesionado 16 partidos); Lautaro Acosta retirado con su carrera (pico 67, final 44, anillo 2016); camiseta de los libres ("numero"); tabla de la Primera Nacional 2026 || no |
-| v2.34.11 | 2026-12-01 | `6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7` | `aa223a64` | una final por temporada histórica (playoffs de una ronda antes de 2026; 1936 real, 53 con resultado inventado), para el analizador del usuario | sí |
+| v2.34.11 | 2026-12-01 | `6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7` | `aa223a64` | una final por temporada histórica (playoffs de una ronda antes de 2026; 1936 real, 53 con resultado inventado), para el analizador del usuario || no |
 | v2.34.12 | 2026-12-01 | `ed6c0711228f693bb5508c93962d05827383b759f986d0641d75c536b17d8f0c` | `98aa1d18` | cara a cara 1932-1966 (9209 partidos de liga de los anuarios, controlados contra las tablas) y finales reales de 1932 y 1951 | sí |
 | v2.35 | 2026-12-02 | `e663ef9be4eba3e71bf71358556c51f67725d0c1da63b93508c732648c97740c` | `c0abf86a` | escala de conversión de goles a puntos (fase 3, opción C): cara a cara 1932-1966 y finales en puntos, carreras de los 10 retirados con minutos, puntos y asistencias | sí |

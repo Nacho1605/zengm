@@ -908,6 +908,44 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (v3.0): carrera completa de los retirados.**
+- **Decisión del usuario:** sin Game Highs ("revisé una liga con jugadores
+  reales pregenerada y no los pone para determinados jugadores"); el resto,
+  total libertad creativa.
+- **`conversion/carrera.ts`** (desde `libres.ts`): cada temporada de los 10
+  retirados con carrera lleva todas las columnas que guarda el juego, menos
+  los récords de un partido: tiros por zona, rebotes, robos, tapas, pérdidas,
+  +/-, hazañas y avanzadas.
+  - Lo típico: una regresión por puesto con puntos, asistencias, minutos y
+    titularidades por partido, partidos, OVR y ratings de esa temporada (la
+    forma y los rasgos).
+  - Lo propio: el desvío de un gemelo, una de las 25 temporadas del motor
+    más parecidas, con semilla fija.
+  - Base: `conversion/motor-temporadas.json.gz`, las 37.007 temporadas de
+    las 4 ligas simuladas por el usuario, sin las ligas (`pool-motor.py`).
+- **Arreglos de la v2.35:**
+  - asistencias por ranking dentro del puesto contra los planteles de 2026
+    (`conversion/carrera.json`), sin pasar el récord del motor (Rodríguez:
+    máximo de 18,9 a 10,7);
+  - minutos y titularidades que no trae la carrera, del modelo, con el techo
+    de un titular de 90' (Rodríguez ya no tiene 37,4 en todas).
+- **Corrección del análisis del 02/12:** cuatro ratings se pisaban con
+  estadísticas del mismo nombre; tabla rehecha en
+  `fase3/modelo-carrera-2026-12-02.md` (los tiros libres no dependen de los
+  ratings).
+- **Verificado:**
+  - armada dos veces con la misma huella (6c25ec06); la v2.35 armada de
+    nuevo desde su commit da su huella (e663ef9b);
+  - esquema oficial: 0 errores; auditoría: 56 controles, las 5 alertas de
+    siempre;
+  - contra la v2.35, solo cambian las filas de estadísticas de los 10
+    retirados; puntos, partidos, temporadas y clubes, iguales;
+  - `control-carrera.ts`: 117 temporadas, todas con sus columnas y
+    cuadradas; por partido, solo los puntos (opción C, a propósito) y con
+    ellos los tiros de campo pasan el récord del motor de su puesto.
+- **Escalera** republicada (v3.0; sin cambios de OVR). **Carpeta:** sale la
+  v2.34.11.
+
 **02/12/2026 (sin versión): pedido de 1967-1989, carrera completa y retirados en la escalera.**
 - **Anuarios:** el usuario tiene hasta 1989. Mensaje para su proyecto, que
   junta todo 1967-1989 en un solo archivo:
@@ -923,8 +961,9 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
     el juego y las que hay que generar.
   - Cuánto de cada una se deduce, con 37.007 temporadas de las 4 ligas
     simuladas, solo leídas (`fase3/columnas-motor.py` y
-    `columnas-analisis.py`). Los ratings (arquetipos) pesan mucho en tiros
-    libres, rebotes, zonas de tiro y defensa.
+    `columnas-analisis.py`). Los ratings (arquetipos) pesan mucho en
+    rebotes, zonas de tiro y defensa (primero decía también tiros libres:
+    error de la extracción, corregido después el mismo día).
   - Propuesta: "gemelos del motor".
   - Encontrado en la v2.35:
     - asistencias de más en los mediapuntas (Rodríguez 18,4 y 18,9 por

@@ -39,7 +39,9 @@ for f in ligas:
                 continue
             r = rat[season]
             fila = {"liga": f.split("/")[-1], "season": season, "pos": r["pos"], "edad": season - p["born"]["year"], "ovr": r["ovr"]}
-            fila.update({k: r[k] for k in RAT})
+            # Los ratings con prefijo "r_": fg, tp, ft y drb se llaman igual
+            # que estadísticas (en la primera extracción del 02/12 se pisaban)
+            fila.update({"r_" + k: r[k] for k in RAT})
             fila.update({k: s.get(k) for k in RAW + ADV})
             fila.update({k: (s[k][0] if isinstance(s.get(k), list) else None) for k in MAX})
             filas.append(fila)

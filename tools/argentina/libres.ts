@@ -37,11 +37,15 @@
 // - Desde la v2.34.2: "rasgos" (arquetipos y defectos, como en los planteles).
 // - Desde la v2.34.6: la progresión de OVR de los retirados
 //   (progresion-retirados.json): una fila de ratings por temporada.
+// - Desde la v3.0: la carrera completa de los retirados
+//   (conversion/carrera.ts): todas las columnas del juego, menos los récords
+//   de un partido, coherentes con su puesto y sus ratings de cada temporada.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
 import { nombresCompletos } from "./equipos-csv.ts";
 import { golesPorDivision, temporadaEnMotor } from "./conversion/escala.ts";
+import { asistenciasEnMotor, completarTemporada } from "./conversion/carrera.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -275,22 +279,6 @@ for (const e of jugadores) {
 		p.tid = -3;
 		p.retiredYear = e.retirado;
 		r.season = e.retirado;
-		// Sin la fila vacía de 2026 que traía de los datos de 2023: su carrera.
-		// Desde la v2.35, en la escala del motor (conversion/escala.ts):
-		// partidos y titularidades ×43/34, minutos, puntos y asistencias
-		p.stats = hist!.filas.map((f) => ({
-			playoffs: false,
-			season: f.season,
-			tid: tidDe(f.club),
-			...temporadaEnMotor(e.pos, {
-				pj: f.gp,
-				...(f.sinGs ? {} : { gs: f.gs }),
-				...(f.sinMin ? {} : { min: f.min }),
-				goles: f.goles,
-				asist: f.asist,
-			}),
-		}));
-		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
 		p.injury = { type: "Healthy", gamesRemaining: 0 };
 		if (e.nota) {
 			p.note = e.nota;
@@ -299,8 +287,6 @@ for (const e of jugadores) {
 		retirados += 1;
 		const resumen = hist!.filas.map((f) => `${f.season} ${f.club} ${f.gp}`).join(", ");
 		console.log(`Retirado (${e.retirado}): ${nombre}; carrera: ${resumen}`);
-		const tot = p.stats.reduce((a: any, x: any) => ({ gp: a.gp + x.gp, pts: a.pts + x.pts, ast: a.ast + (x.ast ?? 0) }), { gp: 0, pts: 0, ast: 0 });
-		console.log(`  en el motor: ${tot.gp} PJ, ${tot.pts} puntos (${(tot.pts / tot.gp).toFixed(1)} por partido), ${tot.ast} asistencias`);
 
 		// Progresión de OVR (desde la v2.34.6, pedido del usuario): una fila de
 		// ratings por temporada con el OVR de progresion-retirados.json (la
@@ -338,6 +324,40 @@ for (const e of jugadores) {
 			});
 			console.log(`  progresión: ${p.ratings.map((x: any) => `${x.season} ${x.ovr}`).join(", ")}`);
 		}
+
+		// Su carrera, sin la fila vacía de 2026 que traía de los datos de 2023.
+		// Desde la v2.35, en la escala del motor (conversion/escala.ts):
+		// partidos y titularidades ×43/34, minutos y puntos. Desde la v3.0, las
+		// asistencias por ranking y todas las demás columnas del juego (menos
+		// los récords de un partido) con conversion/carrera.ts, con los ratings
+		// de esa temporada (los de la progresión: su forma y sus rasgos)
+		const ratingsDe = (s: number) =>
+			p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
+		p.stats = hist!.filas.map((f) => {
+			const base = temporadaEnMotor(e.pos, {
+				pj: f.gp,
+				...(f.sinGs ? {} : { gs: f.gs }),
+				...(f.sinMin ? {} : { min: f.min }),
+				goles: f.goles,
+			});
+			const ast = f.asist === null ? undefined : Math.round(asistenciasEnMotor(e.pos, f.asist / f.gp) * base.gp);
+			return {
+				playoffs: false,
+				season: f.season,
+				tid: tidDe(f.club),
+				...completarTemporada(
+					e.pos,
+					{ gp: base.gp, pts: base.pts, ...(f.sinMin ? {} : { min: base.min }), ...(base.gs === undefined ? {} : { gs: base.gs }), ...(ast === undefined ? {} : { ast }) },
+					ratingsDe(f.season),
+					`${e.nombre} ${e.apellido}|${f.season}|${f.club}`,
+				),
+			};
+		});
+		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
+		const tot = p.stats.reduce((a: any, x: any) => ({ gp: a.gp + x.gp, pts: a.pts + x.pts, ast: a.ast + x.ast, min: a.min + x.min }), { gp: 0, pts: 0, ast: 0, min: 0 });
+		console.log(
+			`  en el motor: ${tot.gp} PJ, ${tot.pts} puntos (${(tot.pts / tot.gp).toFixed(1)} por partido), ${tot.ast} asistencias (${(tot.ast / tot.gp).toFixed(1)}), ${(tot.min / tot.gp).toFixed(1)} minutos por partido`,
+		);
 	}
 	cambiados += 1;
 }
