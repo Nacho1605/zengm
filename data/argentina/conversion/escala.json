@@ -4,7 +4,7 @@
 		"motor": "4 ligas simuladas por el usuario (v2.34.12): 7752 partidos de temporada regular y 45336 temporadas de jugador",
 		"futbolPartidos": "9157 partidos de liga jugados de 1932-1966 (partidos-historicos)",
 		"futbol2026": "planteles 2026 (conversion/futbol-2026.json)",
-		"techoCarrera": 15727
+		"techoCarrera": 16041.5
 	},
 	"partidos": {
 		"futbolTotales": [
@@ -447,7 +447,7 @@
 	"jugadores": {
 		"factorPartidos": 1.2647,
 		"maxPartidosTemporada": 43,
-		"puntosPorGol": 58.643,
+		"puntosPorGol": 59.816,
 		"golesPorDivision": {
 			"1.ª": 1.0,
 			"2.ª": 0.5,
@@ -455,13 +455,13 @@
 		},
 		"basePorPartido": {
 			"C": 2.698,
-			"FC": 1.316,
-			"PF": 1.148,
-			"GF": 1.524,
+			"FC": 1.287,
+			"PF": 1.121,
+			"GF": 1.502,
 			"G": 2.977,
-			"SG": 2.655,
-			"PG": 2.495,
-			"SF": 0.971,
+			"SG": 2.63,
+			"PG": 2.42,
+			"SF": 0.887,
 			"F": 0.0
 		},
 		"asistencias": {

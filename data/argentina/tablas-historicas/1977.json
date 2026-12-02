@@ -1070,7 +1070,7 @@
 				{
 					"pos": 11,
 					"club": "Los Andes (San Juan)",
-					"abbrev": null,
+					"abbrev": "LOA",
 					"general": {
 						"pj": 14,
 						"g": 6,
@@ -1550,7 +1550,7 @@
 				{
 					"pos": 26,
 					"club": "Atlético Ledesma",
-					"abbrev": null,
+					"abbrev": "LED",
 					"general": {
 						"pj": 14,
 						"g": 3,

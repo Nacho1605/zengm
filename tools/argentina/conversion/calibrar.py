@@ -42,7 +42,10 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[3]
 DATOS = RAIZ / "data/argentina"
 PUESTOS = ["C", "FC", "PF", "GF", "G", "SG", "PG", "SF", "F"]
-TECHO_CARRERA = 15727  # informe-ligas-2026-12-02.md: Leonel Flores (liga 2040), proyectado a los 36 años
+# informe-ligas-2026-12-02.md: Leonel Flores (liga 2040), proyectado a los 36
+# años (15.727); desde la v3.2, un 2 % más (pedido del usuario del 02/12:
+# "aumentar el tope de 15700 en un 2% para todos los jugadores")
+TECHO_CARRERA = 15727 * 1.02
 ARRIBA_DEL_TECHO = 1.10
 PJ_TEMPORADA_FUTBOL = 34
 PJ_TEMPORADA_MOTOR = 43
@@ -64,7 +67,11 @@ for L in ligas:
     filas += [dict(zip(C, x)) for x in L["jugadores"]]
 
 # Partidos
+# Los partidos de 1932-1966, con los que se calibró en la v2.35 (desde la
+# v3.1 hay también 1967-1989 en la carpeta: no entran, así la conversión de
+# los partidos no cambia)
 futbol = [p["goles"] for f in sorted(glob.glob(str(DATOS / "partidos-historicos/*.json")))
+          if json.load(open(f))["temporada"] <= 1966
           for p in json.load(open(f))["partidos"] if p["tipo"] == "Liga" and p["estado"] == "Jugado" and None not in p["goles"]]
 tot_f = Counter(a + b for a, b in futbol)
 mar_f = Counter(abs(a - b) for a, b in futbol if a != b)
@@ -114,7 +121,7 @@ escala = {
         "motor": f"{len(ligas)} ligas simuladas por el usuario (v2.34.12): {len(juegos)} partidos de temporada regular y {len(filas)} temporadas de jugador",
         "futbolPartidos": f"{len(futbol)} partidos de liga jugados de 1932-1966 (partidos-historicos)",
         "futbol2026": "planteles 2026 (conversion/futbol-2026.json)",
-        "techoCarrera": TECHO_CARRERA,
+        "techoCarrera": round(TECHO_CARRERA, 1),
     },
     "partidos": {
         "futbolTotales": [tot_f.get(t, 0) for t in range(max(tot_f) + 1)],

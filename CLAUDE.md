@@ -127,9 +127,15 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   Metropolitano y el del Nacional, que gana el de más puntos en el año
   (decisión del usuario);
 - 1989 con 3 puntos;
-- los 29 clubes del interior que no están los crea el usuario
-  (`fase3/clubes-para-crear-1967-1989.md`); después, mapearlos en
-  `clubes-anuarios.json` y correr de nuevo el cargador.
+- los 29 clubes del interior que faltaban los creó el usuario en el juego
+  (02/12; desde la v3.2: tid 169-197, en `equipos-interior.ts` y
+  `equipos.csv`, con sus abreviaturas en `clubes-anuarios.json`);
+- cruces de varios partidos (ida y vuelta): muestran el promedio de sus
+  partidos, en la escala de un partido (desde la v3.2; sumados quedaban
+  inflados, el usuario). Planilla de jugadores 1932-1966:
+  `tablas-historicas/fuente/jugadores_1932_1966.xlsx`, control con
+  `anuarios-jugadores-verificar.py`, informe en `fase3/jugadores-1932-1966.md`
+  (qué jugadores se cargan: pendiente del usuario).
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
@@ -402,8 +408,9 @@ v2.14.1 → v2.14.2).
     empate queda empate y la época se ve.
   - **Jugadores:**
     - partidos ×43/34 (hasta 43);
-    - cada gol vale 58,64 (Labruna, 10 % arriba del techo de carrera del
-      motor) más una base por partido según el puesto;
+    - cada gol vale 59,82 (Labruna, 10 % arriba del techo de carrera del
+      motor; techo de 15.727 + 2 % desde la v3.2, pedido del usuario; 58,64
+      hasta la v3.1) más una base por partido según el puesto;
     - el ascenso vale menos;
     - minutos como en el motor; asistencias por ranking desde la v3.0;
     - desde la v3.0, carrera completa de los retirados

@@ -1231,7 +1231,7 @@
 				{
 					"pos": 17,
 					"club": "Huracán (Comodoro Rivadavia)",
-					"abbrev": null,
+					"abbrev": "HCR",
 					"general": {
 						"pj": 18,
 						"g": 7,
@@ -1359,7 +1359,7 @@
 				{
 					"pos": 21,
 					"club": "Atlético Ledesma",
-					"abbrev": null,
+					"abbrev": "LED",
 					"general": {
 						"pj": 16,
 						"g": 6,
@@ -1616,7 +1616,7 @@
 				{
 					"pos": 29,
 					"club": "Sportivo Patria",
-					"abbrev": null,
+					"abbrev": "CSP",
 					"general": {
 						"pj": 18,
 						"g": 4,
@@ -1744,7 +1744,7 @@
 				{
 					"pos": 33,
 					"club": "San Lorenzo (MdP)",
-					"abbrev": null,
+					"abbrev": "SLM",
 					"general": {
 						"pj": 18,
 						"g": 2,

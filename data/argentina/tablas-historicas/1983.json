@@ -9,7 +9,7 @@
 				{
 					"pos": 1,
 					"club": "Loma Negra",
-					"abbrev": null,
+					"abbrev": "LOM",
 					"general": {
 						"pj": 12,
 						"g": 7,
@@ -745,7 +745,7 @@
 				{
 					"pos": 24,
 					"club": "Renato Cesarini",
-					"abbrev": null,
+					"abbrev": "RCE",
 					"general": {
 						"pj": 12,
 						"g": 2,
@@ -809,7 +809,7 @@
 				{
 					"pos": 26,
 					"club": "Atlético Concepción",
-					"abbrev": null,
+					"abbrev": "ACO",
 					"general": {
 						"pj": 6,
 						"g": 1,
@@ -873,7 +873,7 @@
 				{
 					"pos": 28,
 					"club": "Andino (La Rioja)",
-					"abbrev": null,
+					"abbrev": "ASC",
 					"general": {
 						"pj": 6,
 						"g": 1,
@@ -969,7 +969,7 @@
 				{
 					"pos": 31,
 					"club": "Unión San Vicente",
-					"abbrev": null,
+					"abbrev": "USV",
 					"general": {
 						"pj": 6,
 						"g": 0,
@@ -1001,7 +1001,7 @@
 				{
 					"pos": 32,
 					"club": "Atlético Santa Rosa",
-					"abbrev": null,
+					"abbrev": "ASR",
 					"general": {
 						"pj": 6,
 						"g": 0,

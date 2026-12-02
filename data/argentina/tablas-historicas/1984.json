@@ -649,7 +649,7 @@
 				{
 					"pos": 21,
 					"club": "Unión (General Pinedo)",
-					"abbrev": null,
+					"abbrev": "UGP",
 					"general": {
 						"pj": 6,
 						"g": 0,
@@ -777,7 +777,7 @@
 				{
 					"pos": 25,
 					"club": "Atlético Ledesma",
-					"abbrev": null,
+					"abbrev": "LED",
 					"general": {
 						"pj": 6,
 						"g": 1,
@@ -842,7 +842,7 @@
 				{
 					"pos": 27,
 					"club": "Ferro (General Pico)",
-					"abbrev": null,
+					"abbrev": "FGP",
 					"general": {
 						"pj": 6,
 						"g": 0,
@@ -938,7 +938,7 @@
 				{
 					"pos": 30,
 					"club": "Unión San Vicente",
-					"abbrev": null,
+					"abbrev": "USV",
 					"general": {
 						"pj": 6,
 						"g": 0,
@@ -1002,7 +1002,7 @@
 				{
 					"pos": 32,
 					"club": "Atlético Uruguay",
-					"abbrev": null,
+					"abbrev": "URU",
 					"general": {
 						"pj": 6,
 						"g": 0,

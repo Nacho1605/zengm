@@ -1102,7 +1102,7 @@
 				{
 					"pos": 16,
 					"club": "Renato Cesarini",
-					"abbrev": null,
+					"abbrev": "RCE",
 					"general": {
 						"pj": 16,
 						"g": 5,
@@ -1262,7 +1262,7 @@
 				{
 					"pos": 21,
 					"club": "Deportivo Roca",
-					"abbrev": null,
+					"abbrev": "DGR",
 					"general": {
 						"pj": 16,
 						"g": 5,
@@ -1390,7 +1390,7 @@
 				{
 					"pos": 25,
 					"club": "Guaraní Antonio Franco",
-					"abbrev": null,
+					"abbrev": "GAF",
 					"general": {
 						"pj": 16,
 						"g": 4,
@@ -1454,7 +1454,7 @@
 				{
 					"pos": 27,
 					"club": "Atlético Concepción",
-					"abbrev": null,
+					"abbrev": "ACO",
 					"general": {
 						"pj": 16,
 						"g": 4,
@@ -1518,7 +1518,7 @@
 				{
 					"pos": 29,
 					"club": "San Lorenzo (MdP)",
-					"abbrev": null,
+					"abbrev": "SLM",
 					"general": {
 						"pj": 16,
 						"g": 3,
@@ -1550,7 +1550,7 @@
 				{
 					"pos": 30,
 					"club": "Unión San Vicente",
-					"abbrev": null,
+					"abbrev": "USV",
 					"general": {
 						"pj": 16,
 						"g": 1,
@@ -1582,7 +1582,7 @@
 				{
 					"pos": 31,
 					"club": "Estudiantes (SdE)",
-					"abbrev": null,
+					"abbrev": "CAE",
 					"general": {
 						"pj": 16,
 						"g": 1,
@@ -1614,7 +1614,7 @@
 				{
 					"pos": 32,
 					"club": "Mariano Moreno (Junín)",
-					"abbrev": null,
+					"abbrev": "MMO",
 					"general": {
 						"pj": 16,
 						"g": 0,

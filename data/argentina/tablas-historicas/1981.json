@@ -718,7 +718,7 @@
 				{
 					"pos": 5,
 					"club": "Loma Negra",
-					"abbrev": null,
+					"abbrev": "LOM",
 					"general": {
 						"pj": 14,
 						"g": 7,
@@ -1263,7 +1263,7 @@
 				{
 					"pos": 22,
 					"club": "Guaraní Antonio Franco",
-					"abbrev": null,
+					"abbrev": "GAF",
 					"general": {
 						"pj": 14,
 						"g": 3,
@@ -1391,7 +1391,7 @@
 				{
 					"pos": 26,
 					"club": "San Lorenzo (MdP)",
-					"abbrev": null,
+					"abbrev": "SLM",
 					"general": {
 						"pj": 14,
 						"g": 3,
@@ -1455,7 +1455,7 @@
 				{
 					"pos": 28,
 					"club": "Huracán (San Rafael)",
-					"abbrev": null,
+					"abbrev": "HSR",
 					"general": {
 						"pj": 14,
 						"g": 1,

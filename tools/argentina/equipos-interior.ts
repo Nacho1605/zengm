@@ -105,6 +105,70 @@ for (const [abbrev, region, name, club, ref] of EQUIPOS) {
 	tid += 1;
 }
 
+// Clubes históricos de 1967-1989 que no estaban en el archivo (desde la
+// v3.2): los 29 del interior que jugaron los Nacionales, creados por el
+// usuario en el juego el 02/12/2026 (fase3/clubes-para-crear-1967-1989.md).
+// Mismo orden y tid que en su liga (169 a 197); zona "Federal" y la división
+// que les dio; el resto de sus datos (apodo, colores, escudo, estadio,
+// población) está en equipos.csv. Inactivos, sin temporadas: las de
+// 1967-1989 las agrega titulos.ts con las tablas de los anuarios
+const HISTORICOS: [string, number, string][] = [
+	["SLM", 2, "Club Atlético San Lorenzo (Mar del Plata)"],
+	["LED", 5, "Club Atlético Ledesma (Libertador General San Martín, Jujuy)"],
+	["GAF", 6, "Club Guaraní Antonio Franco (Posadas)"],
+	["ACO", 5, "Club Atlético Concepción (Banda del Río Salí, Tucumán)"],
+	["MAN", 6, "Club Deportivo Mandiyú (Corrientes)"],
+	["HCR", 9, "Club Atlético Huracán (Comodoro Rivadavia)"],
+	["AJA", 8, "Club Atlético de la Juventud Alianza (Santa Lucía, San Juan)"],
+	["USV", 3, "Club Unión San Vicente (Córdoba)"],
+	["DGR", 9, "Club Social y Deportivo Roca (General Roca, Río Negro)"],
+	["HSR", 8, "Club Huracán (San Rafael, Mendoza)"],
+	["JNJ", 2, "Club Jorge Newbery (Junín)"],
+	["LOM", 2, "Club Social y Deportivo Loma Negra (Olavarría)"],
+	["RCE", 4, "Club Renato Cesarini (Rosario)"],
+	["ASC", 5, "Andino Sport Club (La Rioja)"],
+	["ARF", 4, "Club Atlético Argentino (Firmat, Santa Fe)"],
+	["REG", 9, "Club Atlético Regina (Villa Regina, Río Negro)"],
+	["ASR", 9, "Club Atlético Santa Rosa (Santa Rosa, La Pampa)"],
+	["DOR", 7, "Don Orione Athletic Club (Barranqueras, Chaco)"],
+	["CAE", 7, "Club Atlético Estudiantes (Santiago del Estero)"],
+	["FGP", 9, "Club Atlético Ferro Carril Oeste (General Pico, La Pampa)"],
+	["HCO", 6, "Club Atlético Huracán (Corrientes)"],
+	["INT", 9, "Asociación Civil Club Atlético Independiente (Trelew)"],
+	["LOA", 8, "Club Atlético Los Andes (San Juan)"],
+	["MMO", 2, "Club Atlético Mariano Moreno (Junín)"],
+	["PCO", 2, "Club Atlético Puerto Comercial (Ingeniero White)"],
+	["GUZ", 5, "Asociación Cultural Sportivo Alfredo Guzmán (Tucumán)"],
+	["CSP", 7, "Club Sportivo Patria (Formosa)"],
+	["UGP", 7, "Club Atlético Unión (General Pinedo, Chaco)"],
+	["URU", 6, "Club Atlético Uruguay (Concepción del Uruguay)"],
+];
+if (tid !== 169) {
+	throw new Error(`Clubes históricos: el primero tendría tid ${tid}, no 169 (el de la liga del usuario)`);
+}
+for (const [abbrev, did] of HISTORICOS) {
+	if (league.teams.some((t: any) => t.abbrev === abbrev)) {
+		throw new Error(`${abbrev} ya existe`);
+	}
+	league.teams.push({
+		...structuredClone(plantilla),
+		tid,
+		cid: 1,
+		did,
+		abbrev,
+		imgURL: "",
+		imgURLSmall: "",
+		pop: 0.1,
+		stadiumCapacity: 5000,
+		retiredJerseyNumbers: [],
+		disabled: true,
+		seasons: [],
+		stats: [],
+	});
+	tid += 1;
+}
+console.log(`Clubes históricos 1967-1989: ${HISTORICOS.length} (tid 169 a ${tid - 1})`);
+
 // Datos de los equipos (data/argentina/equipos.csv, por tid): abreviatura,
 // ciudad, apodo, logos, colores, camiseta, población y estadio. Es la fuente
 // única desde la v2.23.3 (antes, equipos-usuario.json con solo lo que el

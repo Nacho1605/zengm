@@ -207,16 +207,23 @@ for (const fi of finales) {
 	if (equipos.join() !== [fi.campeon, fi.subcampeon].sort().join() || !(fi.goles[fi.campeon] > fi.goles[fi.subcampeon])) {
 		throw new Error(`Final de ${s}: los equipos o el resultado no cierran (gana el campeón)`);
 	}
-	// Desde la v2.35, en puntos del motor: cada partido de la final pasa por
-	// la escala (conversion/escala.ts), con semilla fija
+	// Desde la v2.35, en puntos del motor (conversion/escala.ts), con semilla
+	// fija. Desde la v3.2, una final de varios partidos (1951) muestra el
+	// promedio de sus partidos, en la escala de un partido: sumarlos inflaba
+	// el marcador (el usuario, 02/12: "224 a 217, un partido que hubiera
+	// terminado 4 a 2 en el global")
 	const juegos: [number, number][] = fi.partidos ?? [[fi.goles[fi.local], fi.goles[fi.visitante]]];
-	let ptsLocal = 0;
-	let ptsVisitante = 0;
+	let sumaLocal = 0;
+	let sumaVisitante = 0;
 	juegos.forEach(([a, b], i) => {
 		const [x, y] = partidoEnPuntos(a, b, `final|${s}|${i}`);
-		ptsLocal += x;
-		ptsVisitante += y;
+		sumaLocal += x;
+		sumaVisitante += y;
 	});
+	const ganaLocal = fi.campeon === fi.local;
+	const promedio = (v: number, gana: boolean) => (gana ? Math.ceil : Math.floor)(v / juegos.length);
+	const ptsLocal = promedio(sumaLocal, ganaLocal);
+	const ptsVisitante = promedio(sumaVisitante, !ganaLocal);
 	if ((fi.campeon === fi.local) !== ptsLocal > ptsVisitante) {
 		throw new Error(`Final de ${s}: en puntos no gana el campeón`);
 	}
@@ -266,36 +273,38 @@ for (const ll of llaves) {
 			if (![c.local, c.visitante].includes(c.ganador)) {
 				throw new Error(`Llave de ${s}: ${c.ganador} no juega su cruce`);
 			}
+			// Cada partido del cruce pasa por la escala; si los goles empatan el
+			// cruce (definido por goles de visitante o penales), el último
+			// partido lo gana en puntos el que pasó, y si aun así no le da, otra
+			// semilla. Desde la v3.2, el cruce muestra el PROMEDIO de sus
+			// partidos (en la escala de un partido; el que pasó, redondeado
+			// para arriba): antes se sumaban y un cruce de ida y vuelta quedaba
+			// con el doble (el usuario, 02/12: "224 a 217, un partido que
+			// hubiera terminado 4 a 2 en el global")
+			const perdedor = c.ganador === c.local ? c.visitante : c.local;
+			const golesCruce: Record<string, number> = { [c.local]: 0, [c.visitante]: 0 };
+			for (const p of c.partidos) {
+				golesCruce[p.local] += p.goles[0];
+				golesCruce[p.visitante] += p.goles[1];
+			}
 			let pts: Record<string, number> = {};
 			for (let k = 0; k < 100; k++) {
-				pts = { [c.local]: 0, [c.visitante]: 0 };
+				const suma: Record<string, number> = { [c.local]: 0, [c.visitante]: 0 };
 				c.partidos.forEach((p: any, j: number) => {
-					const ultimo = j === c.partidos.length - 1;
-					// El ganador oficial, o en el último partido el que pasó si
-					// el cruce quedó igualado en goles
 					let gana: "L" | "V" | undefined = p.ganador ? (p.ganador === p.local ? "L" : "V") : undefined;
-					const golesCruce = c.partidos.reduce(
-						(a: any, q: any) => {
-							a[q.local] = (a[q.local] ?? 0) + q.goles[0];
-							a[q.visitante] = (a[q.visitante] ?? 0) + q.goles[1];
-							return a;
-						},
-						{} as Record<string, number>,
-					);
-					const perdedor = c.ganador === c.local ? c.visitante : c.local;
-					if (ultimo && !gana && golesCruce[c.ganador] <= golesCruce[perdedor]) {
+					if (j === c.partidos.length - 1 && !gana && golesCruce[c.ganador]! <= golesCruce[perdedor]!) {
 						gana = c.ganador === p.local ? "L" : "V";
 					}
-					const [a, b] = partidoEnPuntos(p.goles[0], p.goles[1], `playoff|${s}|${r}|${i}|${j}${k ? `|${k}` : ""}`, gana);
-					pts[p.local] += a;
-					pts[p.visitante] += b;
+					const [x, y] = partidoEnPuntos(p.goles[0], p.goles[1], `playoff|${s}|${r}|${i}|${j}${k ? `|${k}` : ""}`, gana);
+					suma[p.local] += x;
+					suma[p.visitante] += y;
 				});
-				const perdedor = c.ganador === c.local ? c.visitante : c.local;
+				const n = c.partidos.length;
+				pts = { [c.ganador]: Math.ceil(suma[c.ganador]! / n), [perdedor]: Math.floor(suma[perdedor]! / n) };
 				if (pts[c.ganador]! > pts[perdedor]!) {
 					break;
 				}
 			}
-			const perdedor = c.ganador === c.local ? c.visitante : c.local;
 			if (!(pts[c.ganador]! > pts[perdedor]!)) {
 				throw new Error(`Llave de ${s}: en puntos no gana ${c.ganador}`);
 			}

@@ -489,7 +489,7 @@
 				{
 					"pos": 16,
 					"club": "Guaraní Antonio Franco",
-					"abbrev": null,
+					"abbrev": "GAF",
 					"general": {
 						"pj": 6,
 						"g": 3,
@@ -713,7 +713,7 @@
 				{
 					"pos": 23,
 					"club": "Argentino (Firmat)",
-					"abbrev": null,
+					"abbrev": "ARF",
 					"general": {
 						"pj": 6,
 						"g": 2,
@@ -937,7 +937,7 @@
 				{
 					"pos": 30,
 					"club": "Juventud Alianza (San Juan)",
-					"abbrev": null,
+					"abbrev": "AJA",
 					"general": {
 						"pj": 6,
 						"g": 1,

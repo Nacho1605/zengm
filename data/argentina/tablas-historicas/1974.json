@@ -1326,7 +1326,7 @@
 				{
 					"pos": 24,
 					"club": "Huracán (Comodoro Rivadavia)",
-					"abbrev": null,
+					"abbrev": "HCR",
 					"general": {
 						"pj": 18,
 						"g": 4,
@@ -1454,7 +1454,7 @@
 				{
 					"pos": 28,
 					"club": "Jorge Newbery (Junín)",
-					"abbrev": null,
+					"abbrev": "JNJ",
 					"general": {
 						"pj": 18,
 						"g": 2,
@@ -1486,7 +1486,7 @@
 				{
 					"pos": 29,
 					"club": "Atlético Regina",
-					"abbrev": null,
+					"abbrev": "REG",
 					"general": {
 						"pj": 18,
 						"g": 3,
@@ -1518,7 +1518,7 @@
 				{
 					"pos": 30,
 					"club": "San Lorenzo (MdP)",
-					"abbrev": null,
+					"abbrev": "SLM",
 					"general": {
 						"pj": 18,
 						"g": 3,
@@ -1550,7 +1550,7 @@
 				{
 					"pos": 31,
 					"club": "Deportivo Mandiyú",
-					"abbrev": null,
+					"abbrev": "MAN",
 					"general": {
 						"pj": 18,
 						"g": 3,
@@ -1678,7 +1678,7 @@
 				{
 					"pos": 35,
 					"club": "Huracán (San Rafael)",
-					"abbrev": null,
+					"abbrev": "HSR",
 					"general": {
 						"pj": 18,
 						"g": 1,
@@ -1710,7 +1710,7 @@
 				{
 					"pos": 36,
 					"club": "Puerto Comercial",
-					"abbrev": null,
+					"abbrev": "PCO",
 					"general": {
 						"pj": 18,
 						"g": 2,

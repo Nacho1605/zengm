@@ -1071,7 +1071,7 @@
 				{
 					"pos": 16,
 					"club": "San Lorenzo (MdP)",
-					"abbrev": null,
+					"abbrev": "SLM",
 					"general": {
 						"pj": 13,
 						"g": 5,
@@ -1391,7 +1391,7 @@
 				{
 					"pos": 26,
 					"club": "Independiente (Trelew)",
-					"abbrev": null,
+					"abbrev": "INT",
 					"general": {
 						"pj": 13,
 						"g": 0,

@@ -1262,7 +1262,7 @@
 				{
 					"pos": 21,
 					"club": "Guaraní Antonio Franco",
-					"abbrev": null,
+					"abbrev": "GAF",
 					"general": {
 						"pj": 14,
 						"g": 3,
@@ -1422,7 +1422,7 @@
 				{
 					"pos": 26,
 					"club": "Don Orione (Chaco)",
-					"abbrev": null,
+					"abbrev": "DOR",
 					"general": {
 						"pj": 14,
 						"g": 4,
@@ -1487,7 +1487,7 @@
 				{
 					"pos": 28,
 					"club": "Huracán (Comodoro Rivadavia)",
-					"abbrev": null,
+					"abbrev": "HCR",
 					"general": {
 						"pj": 14,
 						"g": 1,

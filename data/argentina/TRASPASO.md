@@ -908,6 +908,52 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (v3.2): clubes históricos, cruces sin inflar y techo +2 %.**
+- **Liga del usuario** (preseason 2026, jugada sobre la v3.1; sha256
+  80b3e763…), importada con `desde-juego.ts`:
+  - creó los 29 clubes que faltaban (inactivos, con abreviatura, apodo,
+    colores, escudo, estadio y población);
+  - CBR pasa a General Pico Coasters y DPA a Paraguayans (GAF usa
+    "Guaranis").
+  - Sin cambios de fotos, OVR ni parientes.
+  - El juego generó 204 prospectos al agregar los clubes (las camadas
+    2026-2028 de 70 a 138): no se importan.
+  - userTid 14 no se escribe: el equipo se elige en el juego.
+- **Los 29 clubes en el armado:** `equipos-interior.ts` los crea con tid 169
+  a 197, en el orden y con la división de la liga del usuario; sus datos van
+  en `equipos.csv`; `clubes-anuarios.json` los mapea. Ya tienen sus
+  temporadas y su cara a cara de 1967-1989. Las llaves y los campeones no
+  cambian.
+- **Cruces de varios partidos** (pedido del usuario: "224 a 217, un partido
+  que, en todo caso, hubiera terminado 4 a 2 en el global... los resultados
+  están exageradamente inflados"):
+  - muestran el promedio de sus partidos (el que pasó, redondeado para
+    arriba), en la escala de un partido; antes se sumaban;
+  - se probó también el global como un solo partido: daba marcadores
+    extremos con globales de muchos goles (161 en Newell's-River 1980);
+  - River-San Lorenzo 1984: 112-108. El máximo de los cruces históricos baja
+    de 325 a 143; los cruces de un partido no cambian.
+- **Techo de carrera +2 %** (pedido del usuario: 15.727 → 16.041,5):
+  - cada gol pasa de 58,64 a 59,82 puntos; las bases por puesto cambian un
+    poco; la conversión de los partidos no cambia;
+  - `calibrar.py` toma solo los partidos de 1932-1966, como al calibrar.
+  - Cambian 7 de los 10 retirados (los arqueros y Sánchez, sin goles, no).
+- **Planilla de jugadores 1932-1966** (proyecto Anuarios):
+  `tablas-historicas/fuente/jugadores_1932_1966.xlsx`, con goleadores,
+  jugadores, goles de cada partido y formaciones.
+  - Control propio (`anuarios-jugadores-verificar.py`): coherente.
+  - Informe: `fase3/jugadores-1932-1966.md`.
+  - Unos 9.900 jugadores en 1932-1989: cuáles se cargan queda pendiente
+    del usuario.
+- **Verificado:**
+  - armada dos veces con la misma huella (35e4d8f9);
+  - esquema: 0 errores; auditoría: 56 controles, las 5 alertas de siempre
+    (198 equipos, 30 activos);
+  - `control-carrera.ts`: 117 temporadas, todas cuadran;
+  - contra la v3.1 cambian solo los equipos (29 nuevos y dos nombres), las
+    estadísticas de 7 retirados, los puntos de 11 llaves (mismos cruces y
+    ganadores) y el cara a cara.
+
 **02/12/2026 (v3.1): tablas, partidos y playoffs de 1967-1989.**
 - **Decisiones del usuario (02/12):**
   1. Antes de 1986 hubo dos campeonatos por año. Final entre el campeón del
