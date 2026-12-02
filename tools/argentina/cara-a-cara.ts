@@ -8,8 +8,9 @@
 // temporada; por cada par de clubes, la fila del de tid más bajo):
 // - "regularSeason": los partidos de liga de data/argentina/partidos-historicos/
 //   (los genera partidos-desde-xlsx.py), contados como la tabla del anuario:
-//   el resultado oficial si lo hay (partidos dados por ganados), los goles de
-//   la cancha, sin los anulados;
+//   el resultado oficial si lo hay (partidos dados por ganados), sin los
+//   anulados; desde la v2.35, los goles pasan a puntos del motor
+//   (conversion/escala.ts);
 // - "playoffs": la final de cada temporada histórica, la de la llave de
 //   playoffs que arma titulos.ts (finales-historicas.json: reales o
 //   inventadas).
@@ -19,6 +20,7 @@
 // Los desempates que no definieron al campeón (segundo puesto, descenso,
 // primera rueda) no entran: quedan en los partidos, fuera de la tabla.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { partidoEnPuntos } from "./conversion/escala.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -58,7 +60,7 @@ for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort
 	}
 	temporadasConPartidos.push(s);
 	const h = entradaDe(s);
-	for (const p of ps) {
+	for (const [i, p] of ps.entries()) {
 		if (p.tipo !== "Liga" || p.estado === "Anulado") {
 			continue;
 		}
@@ -84,8 +86,13 @@ for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort
 		} else {
 			x.lost += 1;
 		}
-		x.pts += (soyLocal ? gl : gv) ?? 0;
-		x.oppPts += (soyLocal ? gv : gl) ?? 0;
+		// Desde la v2.35, en puntos del motor (conversion/escala.ts); los no
+		// jugados (puntos asignados) no suman puntos
+		if (gl !== null && gv !== null) {
+			const [pl, pv] = partidoEnPuntos(gl, gv, `${s}|${p.torneo}|${p.fecha}|${p.local}|${p.visitante}|${i}`, gana === "E" ? undefined : gana);
+			x.pts += soyLocal ? pl : pv;
+			x.oppPts += soyLocal ? pv : pl;
+		}
 		partidos += 1;
 	}
 }

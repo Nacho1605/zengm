@@ -23,6 +23,7 @@
 // "Invalid season", y mandó la tabla de 1932):
 // - Una entrada de premios (sin premios) para cada temporada con campeón o
 //   con tabla (el resumen de la temporada la necesita para abrirse).
+// - Desde la v2.35, la final en puntos del motor (conversion/escala.ts).
 // - Desde la v2.34.11, una final por temporada con campeón (playoffs de una
 //   ronda antes de 2026; finales-historicas.json, resultados inventados salvo
 //   los reales).
@@ -37,6 +38,7 @@
 //   desde 2026, las de siempre), y con los puntos de su época.
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { partidoEnPuntos } from "./conversion/escala.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -194,12 +196,25 @@ for (const fi of finales) {
 	if (equipos.join() !== [fi.campeon, fi.subcampeon].sort().join() || !(fi.goles[fi.campeon] > fi.goles[fi.subcampeon])) {
 		throw new Error(`Final de ${s}: los equipos o el resultado no cierran (gana el campeón)`);
 	}
+	// Desde la v2.35, en puntos del motor: cada partido de la final pasa por
+	// la escala (conversion/escala.ts), con semilla fija
+	const juegos: [number, number][] = fi.partidos ?? [[fi.goles[fi.local], fi.goles[fi.visitante]]];
+	let ptsLocal = 0;
+	let ptsVisitante = 0;
+	juegos.forEach(([a, b], i) => {
+		const [x, y] = partidoEnPuntos(a, b, `final|${s}|${i}`);
+		ptsLocal += x;
+		ptsVisitante += y;
+	});
+	if ((fi.campeon === fi.local) !== ptsLocal > ptsVisitante) {
+		throw new Error(`Final de ${s}: en puntos no gana el campeón`);
+	}
 	const lado = (abbrev: string, seed: number) => ({
 		tid: equipo(abbrev).tid,
 		cid: 0,
 		seed,
 		won: abbrev === fi.campeon ? 1 : 0,
-		pts: fi.goles[abbrev],
+		pts: abbrev === fi.local ? ptsLocal : ptsVisitante,
 	});
 	league.playoffSeries.push({
 		season: s,

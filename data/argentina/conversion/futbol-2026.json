@@ -1,0 +1,122 @@
+{
+	"_nota": "Fútbol de 2026 por puesto del archivo: los jugadores de los 30 planteles con 10 partidos y 600 minutos o más (Rendimiento de Transfermarkt, todas las competiciones). Sale de revision-datos.py sobre la v2.34.12 (D.json). Lo usa calibrar.py.",
+	"puestos": {
+		"C": {
+			"jugadores": 36,
+			"golesPorPJ": {
+				"mediana": 0.0,
+				"p95": 0.0,
+				"maximo": 0.0
+			},
+			"asistPorPJ": {
+				"mediana": 0.0,
+				"p95": 0.0289
+			},
+			"minPorPJ": 89.2
+		},
+		"FC": {
+			"jugadores": 82,
+			"golesPorPJ": {
+				"mediana": 0.0313,
+				"p95": 0.119,
+				"maximo": 0.1667
+			},
+			"asistPorPJ": {
+				"mediana": 0.0,
+				"p95": 0.0747
+			},
+			"minPorPJ": 76.8
+		},
+		"PF": {
+			"jugadores": 33,
+			"golesPorPJ": {
+				"mediana": 0.0294,
+				"p95": 0.1145,
+				"maximo": 0.1842
+			},
+			"asistPorPJ": {
+				"mediana": 0.0,
+				"p95": 0.0744
+			},
+			"minPorPJ": 77.2
+		},
+		"GF": {
+			"jugadores": 92,
+			"golesPorPJ": {
+				"mediana": 0.0238,
+				"p95": 0.1019,
+				"maximo": 0.2105
+			},
+			"asistPorPJ": {
+				"mediana": 0.0426,
+				"p95": 0.1538
+			},
+			"minPorPJ": 70.9
+		},
+		"G": {
+			"jugadores": 55,
+			"golesPorPJ": {
+				"mediana": 0.0,
+				"p95": 0.1111,
+				"maximo": 0.2083
+			},
+			"asistPorPJ": {
+				"mediana": 0.0,
+				"p95": 0.1335
+			},
+			"minPorPJ": 66.2
+		},
+		"SG": {
+			"jugadores": 47,
+			"golesPorPJ": {
+				"mediana": 0.0278,
+				"p95": 0.1673,
+				"maximo": 0.2326
+			},
+			"asistPorPJ": {
+				"mediana": 0.04,
+				"p95": 0.1391
+			},
+			"minPorPJ": 65.0
+		},
+		"PG": {
+			"jugadores": 61,
+			"golesPorPJ": {
+				"mediana": 0.0811,
+				"p95": 0.2273,
+				"maximo": 0.3333
+			},
+			"asistPorPJ": {
+				"mediana": 0.0811,
+				"p95": 0.2059
+			},
+			"minPorPJ": 58.2
+		},
+		"SF": {
+			"jugadores": 71,
+			"golesPorPJ": {
+				"mediana": 0.0909,
+				"p95": 0.2435,
+				"maximo": 0.3846
+			},
+			"asistPorPJ": {
+				"mediana": 0.0952,
+				"p95": 0.2143
+			},
+			"minPorPJ": 55.5
+		},
+		"F": {
+			"jugadores": 73,
+			"golesPorPJ": {
+				"mediana": 0.1818,
+				"p95": 0.4731,
+				"maximo": 0.5882
+			},
+			"asistPorPJ": {
+				"mediana": 0.0385,
+				"p95": 0.1406
+			},
+			"minPorPJ": 55.9
+		}
+	}
+}

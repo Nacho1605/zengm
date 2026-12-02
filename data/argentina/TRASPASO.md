@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 01/12/2026. Última versión: **v2.34.12**
-(`data/argentina/BBGM_Argentina_2026_v.2.34.12_futbol.json`, sha256
-`ed6c0711228f693bb5508c93962d05827383b759f986d0641d75c536b17d8f0c`). Revisión general del archivo y cómo seguir:
+Estado al 02/12/2026. Última versión: **v2.35**
+(`data/argentina/BBGM_Argentina_2026_v.2.35_futbol.json`, sha256
+`e663ef9be4eba3e71bf71358556c51f67725d0c1da63b93508c732648c97740c`). Revisión general del archivo y cómo seguir:
 **`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
 y tablas históricas): la bitácora (§9).
 
@@ -19,12 +19,12 @@ y tablas históricas): la bitácora (§9).
 - **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
   traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
   §5.
-- **Comprobado** el 01/12 (v2.34.12): armada dos veces desde la v2.0, misma huella; validación
+- **Comprobado** el 02/12 (v2.35): armada dos veces desde la v2.0, misma huella; validación
   0 errores; auditoría 56 controles, 5 con alertas (las de siempre).
 - **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.34.12.
+  (copia en `data/argentina/escalera/`), al día con la v2.35.
 - **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.34.10, v2.34.11 y v2.34.12); las otras 158 salieron de la
+  versiones (v2.34.11, v2.34.12 y v2.35); las otras 159 salieron de la
   carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
   Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
   misma huella.
@@ -908,6 +908,51 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (v2.35): escala de conversión de goles a puntos (fase 3).** Huella:
+`e663ef9be4eba3e71bf71358556c51f67725d0c1da63b93508c732648c97740c`.
+- **Decisión:** el usuario dio libertad creativa ("Te doy total libertad
+  creativa"). Claude eligió la opción C (`conversion/propuesta-2026-12-01.md`).
+  Explicación completa: `conversion/escala-v2.35.md`.
+- **Tabla de goleadores completa:** los 98 de 100 goles o más
+  (`conversion/goleadores-historicos.json`, con las rarezas de la fuente
+  anotadas).
+- **Escala** (`conversion/escala.json`, `tools/argentina/conversion/calibrar.py`
+  con las cuatro ligas simuladas, los planteles 2026 en
+  `conversion/futbol-2026.json` y la tabla de goleadores):
+  - **partidos:** franjas de total y diferencia, con azar de semilla fija;
+  - **jugadores:**
+    - partidos ×1,2647 (43/34), con 43 como máximo;
+    - cada gol vale 58,64 puntos (Labruna, un 10 % arriba del techo de
+      carrera del motor) más una base por partido según el puesto;
+    - los goles del ascenso, a la mitad (segunda) o a la cuarta parte
+      (tercera);
+    - asistencias por puesto como en el motor; minutos de titular del motor.
+- **En el archivo** (`tools/argentina/conversion/escala.ts`):
+  - el cara a cara de 1932-1966 en puntos (`cara-a-cara.ts`);
+  - las 54 finales en puntos (`titulos.ts`; 1951, dos partidos);
+  - las carreras de los 10 retirados con partidos, titularidades, minutos,
+    puntos y asistencias (`libres.ts`).
+- **Calibración por puesto:** primero se probó por grupos de puestos. Daba
+  7,2 asistencias por partido a un extremo como Lautaro Acosta (el motor:
+  1,6), así que se pasó a puestos sueltos.
+- **Control de los partidos** (`tools/argentina/conversion/control-escala.ts`,
+  9.157 con resultado):
+  - ningún ganador cambia; los 2.235 empates siguen empatados;
+  - la diferencia de puntos crece con la de goles (1 gol, 5,4; 5 o más,
+    38,6);
+  - la época se ve (años 30, 227 puntos por partido; 60, 216).
+- **Comprobado:**
+  - armada dos veces con la misma huella; validación 0 errores;
+  - auditoría con las mismas 5 alertas (títulos y cara a cara en OK);
+  - contra la v2.34.12 cambian solo:
+    - los puntos del cara a cara (mismos ganados, empatados y perdidos);
+    - los puntos de las finales (mismos ganadores);
+    - las filas de estadísticas de los 10 retirados.
+- **Pendiente:** las leyendas en el archivo (goles y partidos por temporada,
+  nacimiento y puesto) y, si el usuario quiere, los puntos de cada temporada
+  histórica de los clubes.
+- **Carpeta:** sale la v2.34.10.
+
 **02/12/2026 (sin versión): cuatro ligas simuladas por el usuario.**
 Informe: `conversion/informe-ligas-2026-12-02.md`.
 - **Las ligas:** cuatro corridas independientes de la v2.34.12, de 11 a 14

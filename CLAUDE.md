@@ -99,7 +99,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (158 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (159 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -359,6 +359,26 @@ v2.14.1 → v2.14.2).
   `headToHeads` del archivo: los partidos de liga y la final de cada
   temporada. Finales reales: 1932, 1936 y 1951. Los desempates que no
   definieron campeón quedan fuera del cara a cara.
+- **Conversión de goles a puntos (desde la v2.35, fase 3; decisión de Claude
+  con la libertad creativa que dio el usuario el 02/12, opción C):**
+  - `data/argentina/conversion/escala.json`, que calcula
+    `tools/argentina/conversion/calibrar.py` con las ligas simuladas por el
+    usuario (resúmenes de `resumen-simulacion.py`), los planteles 2026 y la
+    tabla de goleadores de Primera (`goleadores-historicos.json`, los 98 de
+    100 goles o más).
+  - `escala.ts` la aplica al cara a cara, las finales y las carreras de los
+    retirados.
+  - **Partidos:** franjas de total y diferencia, con azar de semilla fija; el
+    empate queda empate y la época se ve.
+  - **Jugadores:**
+    - partidos ×43/34 (hasta 43);
+    - cada gol vale 58,64 (Labruna, 10 % arriba del techo de carrera del
+      motor) más una base por partido según el puesto;
+    - el ascenso vale menos;
+    - asistencias y minutos como en el motor;
+    - rebotes y demás, vacíos.
+  - Control: `control-escala.ts`.
+  - Explicación: `conversion/escala-v2.35.md`.
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
   inglés por ahora, explicada en `data/argentina/premios.md`). Nunca usar WS en una
   fórmula (el motor las dispara con 11 en cancha). Calibrarlos con una

@@ -1,9 +1,13 @@
 {
-	"_nota": "Goleadores históricos del fútbol argentino (captura del usuario, 01/12/2026, tabla de Wikipedia), tal cual. La captura salta del 12.º al 14.º: falta el 13.º. El usuario: 'el único futbolista del siglo XXI que aparece en esta lista es Martín Palermo, así que estos números deben ser parámetro de algo difícil de conseguir. Labruna y Erico deben ser casi imposibles de superar pero manteniendo la distancia correcta dentro de la lista. El segundo jugador del S. XXI en aparecer entra recién en el #23.' Sirve para calibrar la conversión de goles a puntos de la fase 3. Promedios: la tabla los corta (no redondea); el de Ohaco no cierra con sus goles y partidos (ver 'avisos').",
+	"_nota": "Goleadores históricos de la Primera División (capturas del usuario, 01/12 y 02/12/2026, tabla de Wikipedia), tal cual: todos los de 100 goles o más (97 filas). La captura salta del 12.º al 14.º: falta el 13.º. El usuario: 'el único futbolista del siglo XXI que aparece en esta lista es Martín Palermo, así que estos números deben ser parámetro de algo difícil de conseguir. Labruna y Erico deben ser casi imposibles de superar pero manteniendo la distancia correcta dentro de la lista. El segundo jugador del S. XXI en aparecer entra recién en el #23.' Sirve para calibrar la conversión de goles a puntos de la fase 3. Promedios: la tabla los corta (no redondea); el de Ohaco no cierra con sus goles y partidos (ver 'avisos'). Otras rarezas de la fuente, copiadas tal cual: dos 26.º (Fuertes y Alonso); Marco Ruben (69.º) sin partidos ni promedio, 'act 10/2026'; Kempes sin puesto (empatado con Ruben en 115); no hay 13.º ni 73.º. Los goles por club no siempre suman el total.",
 	"avisos": [
 		"Alberto Ohaco: 244/278 = 0.878, la tabla dice 0.78",
 		"Carlos Bianchi: 206/324 = 0.636, la tabla dice 0.76",
-		"Delfín Benítez Cáceres: 193/312 = 0.619, la tabla dice 0.69"
+		"Delfín Benítez Cáceres: 193/312 = 0.619, la tabla dice 0.69",
+		"José Sand: 175/374 = 0.468, la tabla dice 0.57",
+		"Diego Maradona: 151/241 = 0.627, la tabla dice 0.67",
+		"Bernardo Gandulla: 123/272 = 0.452, la tabla dice 0.49",
+		"Félix Loustau: 101/374 = 0.270, la tabla dice 0.25"
 	],
 	"columnas": [
 		"puesto",
@@ -225,6 +229,776 @@
 			"promedio": 0.52,
 			"debut": 1947,
 			"equipos": "Banfield (47) - River Plate (7) - Racing (118) - Boca Juniors (10)"
+		},
+		{
+			"puesto": 23,
+			"jugador": "José Sand",
+			"pais": "ARG",
+			"goles": 175,
+			"partidos": 374,
+			"promedio": 0.57,
+			"debut": 1999,
+			"equipos": "Colón (8) - River Plate (8) - Banfield (10) - Lanús (137) - Racing (2) - Tigre (1) - Aldosivi (9) - Argentinos Juniors (0)"
+		},
+		{
+			"puesto": 24,
+			"jugador": "Jaime Sarlanga",
+			"pais": "ARG",
+			"goles": 171,
+			"partidos": 302,
+			"promedio": 0.56,
+			"debut": 1935,
+			"equipos": "Tigre (3) - Ferro Carril Oeste (47) - Boca Juniors (115) - Gimnasia y Esgrima La Plata (6)"
+		},
+		{
+			"puesto": 25,
+			"jugador": "Luis Artime",
+			"pais": "ARG",
+			"goles": 165,
+			"partidos": 219,
+			"promedio": 0.75,
+			"debut": 1959,
+			"equipos": "Atlanta (50) - River Plate (70) - Independiente (45)"
+		},
+		{
+			"puesto": 26,
+			"jugador": "Esteban Fuertes",
+			"pais": "ARG",
+			"goles": 165,
+			"partidos": 381,
+			"promedio": 0.43,
+			"debut": 1992,
+			"equipos": "Platense (9) - Racing (8) - Colón (136) - River Plate (12)"
+		},
+		{
+			"puesto": 26,
+			"jugador": "Norberto Alonso",
+			"pais": "ARG",
+			"goles": 164,
+			"partidos": 447,
+			"promedio": 0.36,
+			"debut": 1971,
+			"equipos": "River Plate (148) - Vélez Sarsfield (16)"
+		},
+		{
+			"puesto": 27,
+			"jugador": "Emilio Baldonedo",
+			"pais": "ARG",
+			"goles": 163,
+			"partidos": 262,
+			"promedio": 0.62,
+			"debut": 1935,
+			"equipos": "Huracán (163)"
+		},
+		{
+			"puesto": 28,
+			"jugador": "Carlos Morete",
+			"pais": "ARG",
+			"goles": 160,
+			"partidos": 320,
+			"promedio": 0.5,
+			"debut": 1970,
+			"equipos": "River Plate (103) - Boca Juniors (3) - Talleres (20) - Independiente (29) - Argentinos Juniors (5)"
+		},
+		{
+			"puesto": 29,
+			"jugador": "Llamil Simes",
+			"pais": "ARG",
+			"goles": 155,
+			"partidos": 292,
+			"promedio": 0.53,
+			"debut": 1943,
+			"equipos": "Huracán (40) - Racing (107) - Tigre (8)"
+		},
+		{
+			"puesto": 30,
+			"jugador": "Héctor Scotta",
+			"pais": "ARG",
+			"goles": 152,
+			"partidos": 271,
+			"promedio": 0.56,
+			"debut": 1970,
+			"equipos": "Unión (9) - San Lorenzo (140) - Ferro Carril Oeste (1) - Boca Juniors (2)"
+		},
+		{
+			"puesto": 31,
+			"jugador": "Mario Boyé",
+			"pais": "ARG",
+			"goles": 152,
+			"partidos": 312,
+			"promedio": 0.49,
+			"debut": 1941,
+			"equipos": "Boca Juniors (112) - Racing (33) - Huracán (7)"
+		},
+		{
+			"puesto": 32,
+			"jugador": "Vicente De La Mata",
+			"pais": "ARG",
+			"goles": 152,
+			"partidos": 385,
+			"promedio": 0.39,
+			"debut": 1937,
+			"equipos": "Independiente (151) - Newell's Old Boys (1)"
+		},
+		{
+			"puesto": 33,
+			"jugador": "Diego Maradona",
+			"pais": "ARG",
+			"goles": 151,
+			"partidos": 241,
+			"promedio": 0.67,
+			"debut": 1976,
+			"equipos": "Argentinos Juniors (116) - Boca Juniors (35)"
+		},
+		{
+			"puesto": 34,
+			"jugador": "Rinaldo Martino",
+			"pais": "ARG",
+			"goles": 147,
+			"partidos": 238,
+			"promedio": 0.62,
+			"debut": 1941,
+			"equipos": "San Lorenzo (144) - Boca Juniors (3)"
+		},
+		{
+			"puesto": 35,
+			"jugador": "Alberto Zozaya",
+			"pais": "ARG",
+			"goles": 144,
+			"partidos": 183,
+			"promedio": 0.78,
+			"debut": 1931,
+			"equipos": "Estudiantes de La Plata (144)"
+		},
+		{
+			"puesto": 36,
+			"jugador": "Juan José Ferraro",
+			"pais": "ARG",
+			"goles": 143,
+			"partidos": 323,
+			"promedio": 0.44,
+			"debut": 1944,
+			"equipos": "Vélez Sarsfield (111) - Boca Juniors (32)"
+		},
+		{
+			"puesto": 37,
+			"jugador": "Víctor Marchetti",
+			"pais": "ARG",
+			"goles": 143,
+			"partidos": 468,
+			"promedio": 0.3,
+			"debut": 1969,
+			"equipos": "River Plate (55), Unión (47), San Lorenzo (6), Rosario Central (17), Racing (18)"
+		},
+		{
+			"puesto": 38,
+			"jugador": "Rodolfo Fischer",
+			"pais": "ARG",
+			"goles": 142,
+			"partidos": 271,
+			"promedio": 0.52,
+			"debut": 1969,
+			"equipos": "San Lorenzo (142)"
+		},
+		{
+			"puesto": 39,
+			"jugador": "Ernesto Farías",
+			"pais": "ARG",
+			"goles": 141,
+			"partidos": 315,
+			"promedio": 0.44,
+			"debut": 1998,
+			"equipos": "Estudiantes de La Plata (94) - River Plate (35) - Independiente (12)"
+		},
+		{
+			"puesto": 40,
+			"jugador": "Agustín Cosso",
+			"pais": "ARG",
+			"goles": 140,
+			"partidos": 175,
+			"promedio": 0.8,
+			"debut": 1933,
+			"equipos": "Vélez Sarsfield (95) - San Lorenzo (34) - Banfield (11)"
+		},
+		{
+			"puesto": 41,
+			"jugador": "Alfredo Obberti",
+			"pais": "ARG",
+			"goles": 138,
+			"partidos": 258,
+			"promedio": 0.53,
+			"debut": 1962,
+			"equipos": "Huracán (26) - Los Andes (23) - Newell's Old Boys (89)"
+		},
+		{
+			"puesto": 42,
+			"jugador": "José Luis Calderón",
+			"pais": "ARG",
+			"goles": 138,
+			"partidos": 388,
+			"promedio": 0.36,
+			"debut": 1992,
+			"equipos": "Estudiantes de La Plata (56) - Independiente (50) - Arsenal (29) -Argentinos Juniors (3)"
+		},
+		{
+			"puesto": 43,
+			"jugador": "Adolfo Pedernera",
+			"pais": "ARG",
+			"goles": 137,
+			"partidos": 336,
+			"promedio": 0.4,
+			"debut": 1935,
+			"equipos": "River Plate (131) - Atlanta (4) - Huracán (2)"
+		},
+		{
+			"puesto": 44,
+			"jugador": "Evaristo Barrera",
+			"pais": "ARG",
+			"goles": 136,
+			"partidos": 142,
+			"promedio": 0.95,
+			"debut": 1933,
+			"equipos": "Racing (136)"
+		},
+		{
+			"puesto": 45,
+			"jugador": "René Pontoni",
+			"pais": "ARG",
+			"goles": 133,
+			"partidos": 212,
+			"promedio": 0.63,
+			"debut": 1941,
+			"equipos": "Newell's Old Boys (67) - San Lorenzo (66)"
+		},
+		{
+			"puesto": 46,
+			"jugador": "José Omar Reinaldi",
+			"pais": "ARG",
+			"goles": 133,
+			"partidos": 328,
+			"promedio": 0.41,
+			"debut": 1968,
+			"equipos": "Belgrano (31) - River Plate (12) - Talleres (72) - Loma Negra (4) - Rosario Central (13)"
+		},
+		{
+			"puesto": 47,
+			"jugador": "Santiago Silva",
+			"pais": "URU",
+			"goles": 131,
+			"partidos": 352,
+			"promedio": 0.37,
+			"debut": 2005,
+			"equipos": "Newell's Old Boys (4) - Gimnasia y Esgrima La Plata (18) - Vélez Sarsfield (35) - Banfield (33) - Boca Juniors (13) - Lanús (12) - Arsenal (7) - Talleres (4) - Argentinos Juniors (5)"
+		},
+		{
+			"puesto": 48,
+			"jugador": "Norberto Conde",
+			"pais": "ARG",
+			"goles": 130,
+			"partidos": 323,
+			"promedio": 0.4,
+			"debut": 1952,
+			"equipos": "Vélez Sarsfield (108) - Huracán (10) - Atlanta (11) - Ferro Carril Oeste (1)"
+		},
+		{
+			"puesto": 49,
+			"jugador": "Alberto Acosta",
+			"pais": "ARG",
+			"goles": 128,
+			"partidos": 319,
+			"promedio": 0.4,
+			"debut": 1986,
+			"equipos": "Unión (15) - San Lorenzo (102) - Boca Juniors (11)"
+		},
+		{
+			"puesto": 50,
+			"jugador": "Miguel Ángel Benito",
+			"pais": "ARG",
+			"goles": 128,
+			"partidos": 355,
+			"promedio": 0.36,
+			"debut": 1968,
+			"equipos": "Quilmes (21) - Vélez Sarsfield (74) - Estudiantes de La Plata (18) - Rosario Central (15)"
+		},
+		{
+			"puesto": 51,
+			"jugador": "Rubén Bravo",
+			"pais": "ARG",
+			"goles": 127,
+			"partidos": 232,
+			"promedio": 0.54,
+			"debut": 1941,
+			"equipos": "Rosario Central (48) - Racing (79)"
+		},
+		{
+			"puesto": 52,
+			"jugador": "Héctor Yazalde",
+			"pais": "ARG",
+			"goles": 126,
+			"partidos": 238,
+			"promedio": 0.53,
+			"debut": 1967,
+			"equipos": "Independiente (72) - Newell's Old Boys (54)"
+		},
+		{
+			"puesto": 53,
+			"jugador": "Carlos Babington",
+			"pais": "ARG",
+			"goles": 126,
+			"partidos": 305,
+			"promedio": 0.41,
+			"debut": 1969,
+			"equipos": "Huracán (126)"
+		},
+		{
+			"puesto": 54,
+			"jugador": "Ernesto Mastrangelo",
+			"pais": "ARG",
+			"goles": 126,
+			"partidos": 312,
+			"promedio": 0.4,
+			"debut": 1968,
+			"equipos": "Atlanta (26) - River Plate (33) - Unión (20) - Boca Juniors (47)"
+		},
+		{
+			"puesto": 55,
+			"jugador": "Arturo Naón",
+			"pais": "ARG",
+			"goles": 125,
+			"partidos": 170,
+			"promedio": 0.73,
+			"debut": 1931,
+			"equipos": "Gimnasia y Esgrima La Plata (100) - San Lorenzo (24) - Racing (1)"
+		},
+		{
+			"puesto": 56,
+			"jugador": "Luis Arrieta",
+			"pais": "ARG",
+			"goles": 124,
+			"partidos": 169,
+			"promedio": 0.73,
+			"debut": 1939,
+			"equipos": "Lanús (120) - Ferro Carril Oeste (4)"
+		},
+		{
+			"puesto": 57,
+			"jugador": "Alfredo Rojas",
+			"pais": "ARG",
+			"goles": 124,
+			"partidos": 253,
+			"promedio": 0.49,
+			"debut": 1956,
+			"equipos": "Lanús (40) - River Plate (2) - Gimnasia y Esgrima La Plata (35) - Boca Juniors (47)"
+		},
+		{
+			"puesto": 58,
+			"jugador": "Bernardo Gandulla",
+			"pais": "ARG",
+			"goles": 123,
+			"partidos": 272,
+			"promedio": 0.49,
+			"debut": 1935,
+			"equipos": "Ferro Carril Oeste (87) - Atlanta (10) - Boca Juniors (26)"
+		},
+		{
+			"puesto": 59,
+			"jugador": "Santiago Vernazza",
+			"pais": "ARG",
+			"goles": 123,
+			"partidos": 272,
+			"promedio": 0.45,
+			"debut": 1947,
+			"equipos": "Platense (52) - River Plate (71)"
+		},
+		{
+			"puesto": 60,
+			"jugador": "Norberto Méndez",
+			"pais": "ARG",
+			"goles": 123,
+			"partidos": 392,
+			"promedio": 0.31,
+			"debut": 1939,
+			"equipos": "Huracán (68) - Tigre (7) - Racing (48)"
+		},
+		{
+			"puesto": 61,
+			"jugador": "Esteban González",
+			"pais": "ARG",
+			"goles": 120,
+			"partidos": 343,
+			"promedio": 0.35,
+			"debut": 1982,
+			"equipos": "Ferro Carril Oeste (36) - Deportivo Español (16) - Vélez Sarsfield (49) - San Lorenzo (19)"
+		},
+		{
+			"puesto": 62,
+			"jugador": "Jorge Comas",
+			"pais": "ARG",
+			"goles": 118,
+			"partidos": 326,
+			"promedio": 0.36,
+			"debut": 1980,
+			"equipos": "Vélez Sarsfield (54) - Colón (8) - Boca Juniors (56)"
+		},
+		{
+			"puesto": 63,
+			"jugador": "Roberto D'Alessandro",
+			"pais": "ARG",
+			"goles": 117,
+			"partidos": 162,
+			"promedio": 0.72,
+			"debut": 1939,
+			"equipos": "Racing (64) - Banfield (1) - River Plate (52)"
+		},
+		{
+			"puesto": 64,
+			"jugador": "Eduardo Ricagni",
+			"pais": "ITA",
+			"goles": 117,
+			"partidos": 203,
+			"promedio": 0.58,
+			"debut": 1944,
+			"equipos": "Platense (22) - Boca Juniors (20) - Chacarita Juniors (39) - Huracán (36)"
+		},
+		{
+			"puesto": 65,
+			"jugador": "Ricardo Alarcón",
+			"pais": "ARG",
+			"goles": 117,
+			"partidos": 211,
+			"promedio": 0.55,
+			"debut": 1933,
+			"equipos": "Boca Juniors (33) - Platense (7) - San Lorenzo (77)"
+		},
+		{
+			"puesto": 66,
+			"jugador": "Víctor Ramos",
+			"pais": "ARG",
+			"goles": 117,
+			"partidos": 275,
+			"promedio": 0.43,
+			"debut": 1978,
+			"equipos": "Newell's Old Boys (102) - Unión (15)"
+		},
+		{
+			"puesto": 67,
+			"jugador": "José Iglesias",
+			"pais": "ARG",
+			"goles": 117,
+			"partidos": 288,
+			"promedio": 0.41,
+			"debut": 1976,
+			"equipos": "San Lorenzo (19) - All Boys (1) - Sarmiento (16) - Rosario Central (29) - Huracán (8) - Estudiantes de La Plata (11) - Racing (16) - Talleres (11) - Deportivo Español (2) - Lanús (4)"
+		},
+		{
+			"puesto": 68,
+			"jugador": "Ricardo Gareca",
+			"pais": "ARG",
+			"goles": 116,
+			"partidos": 334,
+			"promedio": 0.35,
+			"debut": 1978,
+			"equipos": "Boca Juniors (64) - Sarmiento (13) - River Plate (4) - Vélez Sarsfield (24) - Independiente (11)"
+		},
+		{
+			"puesto": 69,
+			"jugador": "Marco Ruben",
+			"pais": "ARG",
+			"goles": 115,
+			"partidos": null,
+			"promedio": null,
+			"debut": 2004,
+			"equipos": "Rosario Central (108), River Plate (7) (act 10/2026)"
+		},
+		{
+			"puesto": null,
+			"jugador": "Mario Kempes",
+			"pais": "ARG",
+			"goles": 115,
+			"partidos": 149,
+			"promedio": 0.77,
+			"debut": 1973,
+			"equipos": "Instituto (11), Rosario Central (89), River Plate (15)"
+		},
+		{
+			"puesto": 70,
+			"jugador": "Enzo Francescoli",
+			"pais": "URU",
+			"goles": 115,
+			"partidos": 197,
+			"promedio": 0.58,
+			"debut": 1983,
+			"equipos": "River Plate (115)"
+		},
+		{
+			"puesto": 71,
+			"jugador": "Rubén Galletti",
+			"pais": "ARG",
+			"goles": 114,
+			"partidos": 304,
+			"promedio": 0.37,
+			"debut": 1971,
+			"equipos": "Boca Juniors (4) - Estudiantes de La Plata (88) - River Plate (13) - Argentinos Juniors (9)"
+		},
+		{
+			"puesto": 72,
+			"jugador": "Carlos Peucelle",
+			"pais": "ARG",
+			"goles": 113,
+			"partidos": 307,
+			"promedio": 0.36,
+			"debut": 1931,
+			"equipos": "River Plate (113)"
+		},
+		{
+			"puesto": 74,
+			"jugador": "Daniel Sabio",
+			"pais": "ARG",
+			"goles": 112,
+			"partidos": 228,
+			"promedio": 0.49,
+			"debut": 1932,
+			"equipos": "Estudiantes de La Plata (56) - Boca Juniors (6) - Lanús (16) - Gimnasia y Esgrima La Plata (34)"
+		},
+		{
+			"puesto": 75,
+			"jugador": "René Houseman",
+			"pais": "ARG",
+			"goles": 112,
+			"partidos": 281,
+			"promedio": 0.39,
+			"debut": 1973,
+			"equipos": "Huracán (110) - River Plate (1) - Independiente (1)"
+		},
+		{
+			"puesto": 76,
+			"jugador": "Antonio Sastre",
+			"pais": "ARG",
+			"goles": 112,
+			"partidos": 338,
+			"promedio": 0.33,
+			"debut": 1931,
+			"equipos": "Independiente (112)"
+		},
+		{
+			"puesto": 77,
+			"jugador": "Isidro Lángara",
+			"pais": "ESP",
+			"goles": 110,
+			"partidos": 121,
+			"promedio": 0.91,
+			"debut": 1939,
+			"equipos": "San Lorenzo (110)"
+		},
+		{
+			"puesto": 78,
+			"jugador": "Guillermo Barros Schelotto",
+			"pais": "ARG",
+			"goles": 110,
+			"partidos": 414,
+			"promedio": 0.27,
+			"debut": 1991,
+			"equipos": "Gimnasia y Esgrima La Plata (48) - Boca Juniors (62)"
+		},
+		{
+			"puesto": 79,
+			"jugador": "Andrés Silvera",
+			"pais": "ARG",
+			"goles": 106,
+			"partidos": 320,
+			"promedio": 0.33,
+			"debut": 1998,
+			"equipos": "Huracán (6) - Unión (21) - Independiente (40) - San Lorenzo (37) - Belgrano (2)"
+		},
+		{
+			"puesto": 80,
+			"jugador": "Vicente Zito",
+			"pais": "ARG",
+			"goles": 106,
+			"partidos": 324,
+			"promedio": 0.33,
+			"debut": 1931,
+			"equipos": "Quilmes (18) - Racing Club (83) - Atlanta (15)"
+		},
+		{
+			"puesto": 81,
+			"jugador": "Oscar Dertycia",
+			"pais": "ARG",
+			"goles": 105,
+			"partidos": 236,
+			"promedio": 0.44,
+			"debut": 1982,
+			"equipos": "Instituto (83) - Argentinos Juniors (22)"
+		},
+		{
+			"puesto": 82,
+			"jugador": "Antonio Alzamendi",
+			"pais": "URU",
+			"goles": 105,
+			"partidos": 270,
+			"promedio": 0.39,
+			"debut": 1978,
+			"equipos": "Independiente (75) - River Plate (30)"
+		},
+		{
+			"puesto": 83,
+			"jugador": "Guillermo Trama",
+			"pais": "ARG",
+			"goles": 105,
+			"partidos": 369,
+			"promedio": 0.28,
+			"debut": 1971,
+			"equipos": "San Martín (M) (7) - Racing Club (16) - Rosario Central (42) - Estudiantes de La Plata (38)"
+		},
+		{
+			"puesto": 84,
+			"jugador": "Mariano Pavone",
+			"pais": "ARG",
+			"goles": 104,
+			"partidos": 334,
+			"promedio": 0.31,
+			"debut": 2000,
+			"equipos": "Estudiantes de La Plata (58) - River Plate (10) - Lanús (10) - Vélez Sarsfield (24) - Racing Club (2)"
+		},
+		{
+			"puesto": 85,
+			"jugador": "Pío Corcuera",
+			"pais": "ARG",
+			"goles": 103,
+			"partidos": 231,
+			"promedio": 0.45,
+			"debut": 1941,
+			"equipos": "Boca Juniors (79) - Gimnasia y Esgrima La Plata (24)"
+		},
+		{
+			"puesto": 86,
+			"jugador": "Ermindo Onega",
+			"pais": "ARG",
+			"goles": 103,
+			"partidos": 232,
+			"promedio": 0.44,
+			"debut": 1957,
+			"equipos": "River Plate (97) - Vélez Sarsfield (6)"
+		},
+		{
+			"puesto": 87,
+			"jugador": "Néstor Scotta",
+			"pais": "ARG",
+			"goles": 103,
+			"partidos": 275,
+			"promedio": 0.37,
+			"debut": 1968,
+			"equipos": "Unión (16) - River Plate (10) - Racing Club (63) - Platense (4) - Temperley (10)"
+		},
+		{
+			"puesto": 88,
+			"jugador": "Facundo Sava",
+			"pais": "ARG",
+			"goles": 103,
+			"partidos": 357,
+			"promedio": 0.28,
+			"debut": 1993,
+			"equipos": "Ferro Carril Oeste (8) - Gimnasia y Esgrima La Plata (63) - Racing Club (29) - Arsenal (3)"
+		},
+		{
+			"puesto": 89,
+			"jugador": "Daniel Montenegro",
+			"pais": "ARG",
+			"goles": 103,
+			"partidos": 415,
+			"promedio": 0.24,
+			"debut": 1997,
+			"equipos": "Huracán (34) - Independiente (58) - River Plate (11)"
+		},
+		{
+			"puesto": 90,
+			"jugador": "Juan Andrés Marvezzi",
+			"pais": "ARG",
+			"goles": 102,
+			"partidos": 159,
+			"promedio": 0.64,
+			"debut": 1937,
+			"equipos": "Tigre (100) - Racing (2)"
+		},
+		{
+			"puesto": 91,
+			"jugador": "Juan Armando Benavídez",
+			"pais": "ARG",
+			"goles": 102,
+			"partidos": 238,
+			"promedio": 0.43,
+			"debut": 1946,
+			"equipos": "Newell's Old Boys (34) - San Lorenzo (68)"
+		},
+		{
+			"puesto": 92,
+			"jugador": "Ernesto Grillo",
+			"pais": "ARG",
+			"goles": 102,
+			"partidos": 278,
+			"promedio": 0.37,
+			"debut": 1949,
+			"equipos": "Independiente (90) - Boca Juniors (12)"
+		},
+		{
+			"puesto": 93,
+			"jugador": "Félix Loustau",
+			"pais": "ARG",
+			"goles": 101,
+			"partidos": 374,
+			"promedio": 0.25,
+			"debut": 1942,
+			"equipos": "River Plate (101) - Estudiantes de La Plata (0)"
+		},
+		{
+			"puesto": 94,
+			"jugador": "Ángel Laferrara",
+			"pais": "ARG",
+			"goles": 101,
+			"partidos": 110,
+			"promedio": 0.91,
+			"debut": 1936,
+			"equipos": "Estudiantes de La Plata (86) - Boca Juniors (8) - Ferro Carril Oeste (7)"
+		},
+		{
+			"puesto": 95,
+			"jugador": "Luis María Rongo",
+			"pais": "ARG",
+			"goles": 101,
+			"partidos": 110,
+			"promedio": 0.91,
+			"debut": 1935,
+			"equipos": "River Plate (56) - Argentinos Juniors (8) - Platense (37)"
+		},
+		{
+			"puesto": 96,
+			"jugador": "Genaro Canteli",
+			"pais": "ARG",
+			"goles": 101,
+			"partidos": 178,
+			"promedio": 0.57,
+			"debut": 1932,
+			"equipos": "San Lorenzo (70) - Tigre (2) - Vélez Sarsfield (29)"
+		},
+		{
+			"puesto": 97,
+			"jugador": "Aníbal Troncoso",
+			"pais": "ARG",
+			"goles": 101,
+			"partidos": 253,
+			"promedio": 0.39,
+			"debut": 1932,
+			"equipos": "Talleres (RdE) (18) - Atlanta/Argentinos Juniors (5) - Boca Juniors (5) - Tigre (73)"
+		},
+		{
+			"puesto": 98,
+			"jugador": "Diego García",
+			"pais": "ARG",
+			"goles": 100,
+			"partidos": 198,
+			"promedio": 0.5,
+			"debut": 1931,
+			"equipos": "San Lorenzo (100)"
 		}
 	]
 }

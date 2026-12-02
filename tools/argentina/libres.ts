@@ -41,6 +41,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
 import { nombresCompletos } from "./equipos-csv.ts";
+import { golesPorDivision, temporadaEnMotor } from "./conversion/escala.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -79,7 +80,11 @@ const anioTemporada = (t: string) => {
 const carrera = (archivo: string) => {
 	const { filas } = JSON.parse(readFileSync(new URL(`carreras/${archivo}.json`, dir), "utf8"));
 	const abbrevs = new Set(league.teams.map((t: any) => t.abbrev));
-	const porClave = new Map<string, { season: number; club: string; gp: number; gs: number; min: number; sinGs: boolean }>();
+	const porClave = new Map<
+		string,
+		{ season: number; club: string; gp: number; gs: number; min: number; sinGs: boolean; sinMin: boolean; goles: number; asist: number | null }
+	>();
+	const conAsist = filas.some((f: any) => "asistencias" in f);
 	let ultimoMin = 0;
 	let ultimaTemporada = -Infinity;
 	for (const f of filas) {
@@ -98,11 +103,21 @@ const carrera = (archivo: string) => {
 			continue; // hiato: club que no está en el archivo
 		}
 		const k = `${s}|${f.club}`;
-		const fila = porClave.get(k) ?? { season: s, club: f.club, gp: 0, gs: 0, min: 0, sinGs: false };
+		const fila = porClave.get(k) ?? {
+			season: s, club: f.club, gp: 0, gs: 0, min: 0, sinGs: false, sinMin: false, goles: 0, asist: conAsist ? 0 : null,
+		};
 		fila.gp += f.pj;
 		fila.gs += f.pj - (f.entro ?? 0);
 		fila.sinGs ||= !!f.sinTitularidades;
 		fila.min += f.minutos ?? 0;
+		// Desde la v2.35: goles, asistencias y si se saben los minutos, para la
+		// conversión a la escala del motor (conversion/escala.ts)
+		fila.sinMin ||= typeof f.minutos !== "number";
+		// Los goles del ascenso valen menos (escala.json, golesPorDivision)
+		fila.goles += (f.goles ?? 0) * golesPorDivision(f.division);
+		if (fila.asist !== null) {
+			fila.asist += f.asistencias ?? 0;
+		}
 		porClave.set(k, fila);
 	}
 	const filasJuego = [...porClave.values()].sort((a, b) => a.season - b.season);
@@ -260,13 +275,21 @@ for (const e of jugadores) {
 		p.tid = -3;
 		p.retiredYear = e.retirado;
 		r.season = e.retirado;
-		// Sin la fila vacía de 2026 que traía de los datos de 2023: su carrera,
-		// con partidos y titularidades (minutos y puntos, vacíos hasta la fase 3)
-		p.stats = hist!.filas.map((f) =>
-			f.sinGs
-				? { playoffs: false, season: f.season, tid: tidDe(f.club), gp: f.gp }
-				: { playoffs: false, season: f.season, tid: tidDe(f.club), gp: f.gp, gs: f.gs },
-		);
+		// Sin la fila vacía de 2026 que traía de los datos de 2023: su carrera.
+		// Desde la v2.35, en la escala del motor (conversion/escala.ts):
+		// partidos y titularidades ×43/34, minutos, puntos y asistencias
+		p.stats = hist!.filas.map((f) => ({
+			playoffs: false,
+			season: f.season,
+			tid: tidDe(f.club),
+			...temporadaEnMotor(e.pos, {
+				pj: f.gp,
+				...(f.sinGs ? {} : { gs: f.gs }),
+				...(f.sinMin ? {} : { min: f.min }),
+				goles: f.goles,
+				asist: f.asist,
+			}),
+		}));
 		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
 		p.injury = { type: "Healthy", gamesRemaining: 0 };
 		if (e.nota) {
@@ -276,6 +299,8 @@ for (const e of jugadores) {
 		retirados += 1;
 		const resumen = hist!.filas.map((f) => `${f.season} ${f.club} ${f.gp}`).join(", ");
 		console.log(`Retirado (${e.retirado}): ${nombre}; carrera: ${resumen}`);
+		const tot = p.stats.reduce((a: any, x: any) => ({ gp: a.gp + x.gp, pts: a.pts + x.pts, ast: a.ast + (x.ast ?? 0) }), { gp: 0, pts: 0, ast: 0 });
+		console.log(`  en el motor: ${tot.gp} PJ, ${tot.pts} puntos (${(tot.pts / tot.gp).toFixed(1)} por partido), ${tot.ast} asistencias`);
 
 		// Progresión de OVR (desde la v2.34.6, pedido del usuario): una fila de
 		// ratings por temporada con el OVR de progresion-retirados.json (la

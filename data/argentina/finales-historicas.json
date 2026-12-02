@@ -1,5 +1,5 @@
 {
-	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario).",
+	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951).",
 	"finales": [
 		{
 			"temporada": 1931,
@@ -255,7 +255,17 @@
 				"BAN": 0
 			},
 			"inventado": false,
-			"nota": "Desempate por el título, en cancha de San Lorenzo: Racing 0-0 Banfield (01/12/1951) y Racing 1-0 Banfield (05/12/1951); Racing campeón al ganar el segundo. En la llave, una serie que gana Racing con los goles de los dos partidos (el empate no se puede guardar en una serie). Partidos reales (partidos-historicos/1951.json)."
+			"nota": "Desempate por el título, en cancha de San Lorenzo: Racing 0-0 Banfield (01/12/1951) y Racing 1-0 Banfield (05/12/1951); Racing campeón al ganar el segundo. En la llave, una serie que gana Racing con los goles de los dos partidos (el empate no se puede guardar en una serie). Partidos reales (partidos-historicos/1951.json).",
+			"partidos": [
+				[
+					0,
+					0
+				],
+				[
+					1,
+					0
+				]
+			]
 		},
 		{
 			"temporada": 1952,
