@@ -104,6 +104,10 @@ desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
 
+**Fase 3 desde el 02/12/2026** (historia; los libres quedan pendientes, en
+pausa): versiones v3.x. Inventario de lo que se puede agregar y orden
+propuesto: `data/argentina/fase3/inventario-2026-12-02.md`.
+
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
 v2.14.1 → v2.14.2).

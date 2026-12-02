@@ -908,6 +908,29 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (sin versión): empieza la fase 3; los libres quedan pendientes.**
+- **Pedido del usuario:** "Vamos a pasar inmediatamente a la fase 3 dejando a
+  los libres como pendientes a futuro."
+  - La revisión de libres queda en pausa: 60 filas de la planilla cargadas,
+    47 aplicadas.
+  - Las versiones de la fase 3 son v3.x.
+- **Inventario de todo lo que se puede agregar:** `fase3/inventario-2026-12-02.md`
+  (con `tools/argentina/fase3/inventario.py`).
+  - Hallazgo: **64 leyendas de la base** (Maradona, Bochini, Riquelme,
+    Palermo, Kempes, Francescoli…) tienen nacimiento, una fila de ratings
+    (2022), Salón de la Fama (32) y unos 1.200 premios de 1964-2023 de la
+    liga del usuario de 2023. No tienen ni una fila de estadísticas.
+  - Los años de esos premios sin página de temporada (1967-1985, 1992-2012)
+    dan "Invalid season".
+- **Orden propuesto:**
+  1. páginas de todas las temporadas;
+  2. carreras de las leyendas;
+  3. tablas y títulos de 1967-2025;
+  4. identidad de época de los clubes;
+  5. camisetas retiradas y eventos;
+  6. estadísticas de equipo;
+  7. opcionales.
+
 **02/12/2026 (v2.35): escala de conversión de goles a puntos (fase 3).** Huella:
 `e663ef9be4eba3e71bf71358556c51f67725d0c1da63b93508c732648c97740c`.
 - **Decisión:** el usuario dio libertad creativa ("Te doy total libertad
