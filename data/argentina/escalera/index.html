@@ -137,7 +137,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">v2.23.2</span></div>
 		<h1>Escalera por puesto</h1>
-		<p class="sub">Los <span id="n-jug">615</span> jugadores de los <span id="n-eq">21</span> planteles cargados y los <span id="n-lib">0</span> libres ya valorados (equipo LIB, con su club de hoy), con la escala abierta (17 a 81, desde la v2.34.0) y sus números de 2026 (los que jugaron en dos clubes cargados, con el año completo). Anotá tu OVR y tus rasgos y copiá las listas para mandármelas.</p>
+		<p class="sub">Los <span id="n-jug">615</span> jugadores de los <span id="n-eq">21</span> planteles cargados y los <span id="n-lib">0</span> libres ya valorados (equipo LIB, con su club de hoy), con la escala abierta (17 a 81, desde la v2.34.0) y sus números de 2026 (los que jugaron en dos clubes cargados, con el año completo). Anotá tu OVR y tus rasgos y copiá las listas para mandármelas. También los <span id="n-ret">0</span> retirados (equipo RET), para anotarles arquetipos y defectos: tocá RET arriba para verlos solos.</p>
 	</header>
 
 	<section aria-label="Once de cada equipo">
@@ -151,6 +151,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 		<input type="search" id="buscar" placeholder="Buscar jugador" aria-label="Buscar jugador">
 		<select id="equipo" aria-label="Equipo"><option value="">Todos los equipos</option></select>
 		<label class="chk"><input type="checkbox" id="prospectos" checked> Prospectos</label>
+		<label class="chk"><input type="checkbox" id="retirados" checked> Retirados</label>
 		<label class="chk"><input type="checkbox" id="solo"> Solo los que anoté</label>
 	</div>
 
@@ -163,6 +164,8 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 		<span><span class="marca">P</span> prospecto</span>
 		<span><span class="marca cap">C</span> capitán</span>
 		<span><span class="marca">ª</span> ratings tuyos</span>
+		<span><span class="marca cap">HOF</span> Salón de la Fama</span>
+		<span><b>RET</b> retirados: OVR del mejor año de su carrera en el archivo (las leyendas, el de tu liga de 2023), edad al retirarse, PJ, G y A de toda la carrera cargada; solo rasgos, el OVR se ve con su carrera</span>
 		<span>Tit. = partidos de titular · % = de los minutos de su equipo actual</span>
 		<span>Rasgos: tocá el nombre para alternar la versión fuerte (+), la × para quitarlo y el menú para agregar · <span style="color:var(--down)">en rojo, los defectos</span></span>
 	</div>
@@ -219,7 +222,7 @@ const COLS = [
 	{ k: "tuyo", t: "Tu OVR", d: -1 },
 ];
 let DATOS = null;
-let estado = { grupo: "ARQ", orden: "ovr", dir: -1, buscar: "", equipo: "", prospectos: true, solo: false };
+let estado = { grupo: "ARQ", orden: "ovr", dir: -1, buscar: "", equipo: "", prospectos: true, retirados: true, solo: false };
 let anotados = {};
 const CLAVE = "escalera-anotados-v1";
 try { anotados = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anotados = {}; }
@@ -309,6 +312,7 @@ function filas() {
 	if (estado.grupo !== "TODOS") xs = xs.filter((j) => j.g === estado.grupo);
 	if (estado.equipo) xs = xs.filter((j) => j.eq === estado.equipo);
 	if (!estado.prospectos) xs = xs.filter((j) => !j.pros);
+	if (!estado.retirados) xs = xs.filter((j) => !j.ret);
 	if (estado.solo) xs = xs.filter((j) => anotados[id(j)] != null || anotRasgos[id(j)]);
 	if (estado.buscar) {
 		const q = estado.buscar.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -340,7 +344,7 @@ function render() {
 	}).join("");
 	// Onces
 	document.getElementById("onces").innerHTML = DATOS.equipos.map((e) =>
-		`<button class="once" type="button" aria-pressed="${estado.equipo === e.eq}" data-eq="${e.eq}" title="${e.pos != null ? `${esc(e.nombre)} · ${e.pos}.º en la anual (${e.pts} pts)` : `${esc(e.nombre)}: promedio de los 11 mejores`}">${escudo(e)}<span>${e.eq}</span><b>${num(e.once, 1)}</b><small>${e.pos != null ? `${e.pos}.º` : "libres"}</small></button>`
+		`<button class="once" type="button" aria-pressed="${estado.equipo === e.eq}" data-eq="${e.eq}" title="${e.pos != null ? `${esc(e.nombre)} · ${e.pos}.º en la anual (${e.pts} pts)` : `${esc(e.nombre)}: promedio de los 11 mejores`}">${escudo(e)}<span>${e.eq}</span><b>${num(e.once, 1)}</b><small>${e.pos != null ? `${e.pos}.º` : e.eq === "RET" ? "retirados" : "libres"}</small></button>`
 	).join("");
 	// Cabecera
 	document.getElementById("cab").innerHTML = COLS.map((c) =>
@@ -369,6 +373,7 @@ function render() {
 			j.pros ? `<span class="marca" title="Prospecto (sigue en reserva)">P</span>` : "",
 			j.cap ? `<span class="marca cap" title="Capitán">C</span>` : "",
 			j.mano ? `<span class="marca" title="Ratings ajustados por vos en el juego">ª</span>` : "",
+			j.hof ? `<span class="marca cap" title="Salón de la Fama">HOF</span>` : "",
 		].join("");
 		const ga90 = j.min >= 90 && j.g !== "ARQ" ? num(((j.gol + (j.as ?? 0)) / j.min) * 90, 2) : "–";
 		const tuyo = anotados[id(j)];
@@ -377,18 +382,18 @@ function render() {
 			<td class="izq"><span class="nombre">${esc(nombreCorto(j))}</span>${marcas}<br><span class="pos">${esc(j.pos)}${j.pie && j.g === "CEN" ? " · " + esc(j.pie.toLowerCase()) : ""}${j.sec && j.sec.length ? " · también " + esc(j.sec.map((x) => ABREV[x] || x).join(", ")) : ""}</span></td>
 			<td class="izq"><span class="equipo">${escudo(e)}${j.eq}<span class="pos">${j.club ? esc(j.club) : `${e.pos}.º`}</span></span></td>
 			<td>${j.edad}</td>
-			<td>${j.pj}${j.otros.length ? `<br><span class="pos">${j.pjClub} + ${j.otros.map((o) => o.pj).join(" + ")}</span>` : ""}</td>
+			<td>${j.pj ?? "–"}${j.otros.length ? `<br><span class="pos">${j.pjClub} + ${j.otros.map((o) => o.pj).join(" + ")}</span>` : ""}</td>
 			<td>${j.tit ?? "–"}</td>
-			<td>${j.min.toLocaleString("es-AR")}${j.otros.length ? `<br><span class="pos">${j.minClub.toLocaleString("es-AR")} + ${j.otros.map((o) => o.min.toLocaleString("es-AR")).join(" + ")}</span>` : ""}</td>
+			<td>${j.min == null ? "–" : j.min.toLocaleString("es-AR")}${j.otros.length ? `<br><span class="pos">${j.minClub.toLocaleString("es-AR")} + ${j.otros.map((o) => o.min.toLocaleString("es-AR")).join(" + ")}</span>` : ""}</td>
 			<td>${j.pct ?? "–"}</td>
-			<td>${j.gol}</td>
+			<td>${j.gol ?? "–"}</td>
 			<td>${j.as ?? "–"}</td>
 			<td>${ga90}</td>
 			<td>${num(j.ppp, 2)}</td>
 			<td>${valor(j.val)}</td>
 			<td>${j.sofa ? num(j.sofa, 2) : "–"}</td>
 			${celdaRasgos(j)}
-			<td class="tuyo"><input type="number" inputmode="numeric" min="1" max="99" id="t-${esc(id(j)).replace(/[^\w-]/g, "_")}" data-id="${esc(id(j))}" value="${tuyo ?? ""}" placeholder="${j.ovr}" class="${tuyo != null && tuyo !== j.ovr ? "cambiado" : ""}" aria-label="Tu OVR para ${esc(nombreCorto(j))}"></td>
+			${j.ret ? `<td class="tuyo vacio" title="El OVR de un retirado se ve con su carrera">–</td>` : `<td class="tuyo"><input type="number" inputmode="numeric" min="1" max="99" id="t-${esc(id(j)).replace(/[^\w-]/g, "_")}" data-id="${esc(id(j))}" value="${tuyo ?? ""}" placeholder="${j.ovr}" class="${tuyo != null && tuyo !== j.ovr ? "cambiado" : ""}" aria-label="Tu OVR para ${esc(nombreCorto(j))}"></td>`}
 		</tr>`;
 	}
 	if (!xs.length) html = `<tr><td class="izq vacio" colspan="${COLS.length}">No hay jugadores con ese filtro.</td></tr>`;
@@ -464,6 +469,7 @@ document.getElementById("cuerpo").addEventListener("change", (ev) => {
 document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; render(); });
 document.getElementById("equipo").addEventListener("change", (ev) => { estado.equipo = ev.target.value; render(); });
 document.getElementById("prospectos").addEventListener("change", (ev) => { estado.prospectos = ev.target.checked; render(); });
+document.getElementById("retirados").addEventListener("change", (ev) => { estado.retirados = ev.target.checked; render(); });
 document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; render(); });
 document.getElementById("borrar").addEventListener("click", () => {
 	const b = document.getElementById("borrar");
@@ -501,8 +507,9 @@ fetch("escalera.json").then((r) => r.json()).then((d) => {
 	guardar();
 	guardarR();
 	document.getElementById("version").textContent = `${d.version} · ${d.fecha}`;
-	document.getElementById("n-jug").textContent = d.jugadores.filter((j) => j.eq !== "LIB").length;
-	document.getElementById("n-eq").textContent = d.equipos.filter((e) => e.eq !== "LIB").length;
+	document.getElementById("n-jug").textContent = d.jugadores.filter((j) => j.eq !== "LIB" && j.eq !== "RET").length;
+	document.getElementById("n-eq").textContent = d.equipos.filter((e) => e.eq !== "LIB" && e.eq !== "RET").length;
+	document.getElementById("n-ret").textContent = d.jugadores.filter((j) => j.eq === "RET").length;
 	document.getElementById("n-lib").textContent = d.jugadores.filter((j) => j.eq === "LIB").length;
 	document.getElementById("base").textContent = d.versionBase || "la versión anterior";
 	const sel = document.getElementById("equipo");

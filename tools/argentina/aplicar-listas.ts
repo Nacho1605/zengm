@@ -10,6 +10,11 @@
 // muestra como un equipo más; los cambios van a data/argentina/libres-2026.json
 // ("ovr", con "ovrUsuario" y "ovrPropuesto", y "rasgos").
 //
+// EQUIPO "RET" (desde el 02/12/2026, fase 3): los retirados, solo rasgos. Los
+// de la planilla van a libres-2026.json ("retirado"; libres.ts los usa para
+// la forma de su progresión) y las leyendas de la base, a leyendas.json (se
+// aplican cuando se cargue su carrera).
+//
 // Primero los OVR, después los rasgos. A un jugador con ratings a mano, un
 // rasgo que cambia le suma el mismo corrimiento que le daría el generador
 // (con el OVR exacto), como las secundarias: el usuario prefiere la
@@ -77,8 +82,26 @@ const buscarLibre = (nombre: string) => {
 	return es[0];
 };
 
+// Retirados (equipo RET de la escalera): primero los de la planilla, después
+// las leyendas de la base
+const rutaLeyendas = new URL("../../data/argentina/leyendas.json", import.meta.url);
+const leyendasTexto = readFileSync(rutaLeyendas, "utf8");
+const leyendas = JSON.parse(leyendasTexto);
+let leyendasCambiadas = false;
+const buscarRetirado = (nombre: string): { j: any; archivo: "libres" | "leyendas" } => {
+	const es = libres.jugadores.filter((e: any) => e.retirado && norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre));
+	const ls = leyendas.jugadores.filter((e: any) => norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre));
+	if (es.length + ls.length !== 1) {
+		throw new Error(`RET ${nombre}: ${es.length + ls.length} coincidencias en libres-2026.json y leyendas.json`);
+	}
+	return es.length ? { j: es[0], archivo: "libres" } : { j: ls[0], archivo: "leyendas" };
+};
+
 // 1. OVR
 let avisos = 0;
+if (ovr.some((c) => c.eq === "RET")) {
+	throw new Error("La lista trae OVR de retirados (RET): la escalera solo les toma rasgos");
+}
 for (const c of ovr.filter((c) => c.eq === "LIB")) {
 	const e = buscarLibre(c.nombre);
 	if (e.ovr !== c.viejo) {
@@ -108,9 +131,10 @@ for (const c of ovr.filter((c) => c.eq !== "LIB")) {
 // 2. Rasgos
 const validos = new Set(Object.keys(FORMA_VIGENTE.rasgos));
 for (const c of rasgos) {
-	const lib = c.eq === "LIB";
+	const ret = c.eq === "RET" ? buscarRetirado(c.nombre) : null;
+	const lib = c.eq === "LIB" || ret !== null;
 	const { ruta, original, d } = lib ? { ruta: "", original: "", d: null as any } : leerPlantel(c.eq);
-	const j = lib ? buscarLibre(c.nombre) : buscar(d, c.nombre);
+	const j = ret ? ret.j : lib ? buscarLibre(c.nombre) : buscar(d, c.nombre);
 	const antes: string[] = j.rasgos ?? [];
 	let fin = [...antes];
 	const arquero = lib ? j.pos === "C" : j.pos === "Portero";
@@ -159,13 +183,17 @@ for (const c of rasgos) {
 		j.ratings = Object.fromEntries(Object.keys(j.ratings).map((k) => [k, r[k]]));
 		console.log(`${c.eq} ${c.nombre} (ratings tuyos): ${cambios.join(", ")}`);
 	}
-	if (fin.length) {
+	if (ret?.archivo === "leyendas") {
+		j.rasgos = fin; // en leyendas.json, todas con su lista (vacía si no tiene)
+	} else if (fin.length) {
 		j.rasgos = fin;
 	} else {
 		delete j.rasgos;
 	}
 	console.log(`${c.eq} ${c.nombre}: [${antes.join(", ")}] → [${fin.join(", ")}]`);
-	if (lib) {
+	if (ret?.archivo === "leyendas") {
+		leyendasCambiadas = true;
+	} else if (lib) {
 		libresCambiados = true;
 	} else {
 		escribirPlantel(ruta, original, d);
@@ -173,5 +201,10 @@ for (const c of rasgos) {
 }
 if (libresCambiados) {
 	writeFileSync(rutaLibres, JSON.stringify(libres, null, "\t") + "\n");
+}
+if (leyendasCambiadas) {
+	// Mismo formato que el archivo: una línea por leyenda
+	const lineas = leyendas.jugadores.map((x: any, i: number) => `\t\t${JSON.stringify(x).replace(/":/g, '": ').replace(/,"/g, ', "')}${i < leyendas.jugadores.length - 1 ? "," : ""}`);
+	writeFileSync(rutaLeyendas, `{\n\t"_nota": ${JSON.stringify(leyendas._nota)},\n\t"jugadores": [\n${lineas.join("\n")}\n\t]\n}\n`);
 }
 console.log(`${ovr.length} OVR y ${rasgos.length} jugadores con rasgos; avisos: ${avisos}`);

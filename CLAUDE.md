@@ -106,7 +106,14 @@ liga-profesional-ar-2026-json`).
 
 **Fase 3 desde el 02/12/2026** (historia; los libres quedan pendientes, en
 pausa): versiones v3.x. Inventario de lo que se puede agregar y orden
-propuesto: `data/argentina/fase3/inventario-2026-12-02.md`.
+propuesto: `data/argentina/fase3/inventario-2026-12-02.md`. Los anuarios del
+usuario llegan hasta 1989; pedido a su proyecto (1967-1989, un solo archivo,
+con jugadores): `tablas-historicas/pedido-anuarios-1967-1989.md`. Carrera
+completa de retirados y leyendas (todas las columnas del juego, inventadas
+pero coherentes, con "gemelos" de las ligas simuladas):
+`fase3/modelo-carrera-2026-12-02.md` (propuesta; `fase3/columnas-motor.py` y
+`columnas-analisis.py`). Las 64 leyendas de la base, en
+`data/argentina/leyendas.json` (por ahora, sus rasgos).
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
@@ -204,7 +211,10 @@ v2.14.1 → v2.14.2).
   valorados, como un equipo más ("LIB", con su club de hoy y "½" si su liga
   es bianual), para anotarles OVR y rasgos: `aplicar-listas.ts` pasa esas
   líneas a `libres-2026.json` ("ovr" con "ovrUsuario", y "rasgos", que
-  `libres.ts` usa). Los que jugaron en dos clubes cargados
+  `libres.ts` usa). Desde el 02/12 (pedido del usuario), también los
+  retirados ("RET": los 10 de la planilla y las 64 leyendas de la base), solo
+  para anotarles rasgos: `aplicar-listas.ts` los pasa a `libres-2026.json` o a
+  `leyendas.json` (la página muestra su mejor OVR, sin "Tu OVR"). Los que jugaron en dos clubes cargados
   (salidas-2026.json, mismo nombre y edad ±1) aparecen con el año completo. Arqueros: la
   lista del usuario en `data/argentina/arqueros/lista-apertura-2026.md`
   (hecha en el Apertura, antes del Mundial 2026: DESACTUALIZADA, es una base

@@ -908,6 +908,47 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (sin versión): pedido de 1967-1989, carrera completa y retirados en la escalera.**
+- **Anuarios:** el usuario tiene hasta 1989. Mensaje para su proyecto, que
+  junta todo 1967-1989 en un solo archivo:
+  `tablas-historicas/pedido-anuarios-1967-1989.md`.
+  - Equipos: torneos, tablas con zona, partidos con fases, penales y público,
+    clubes, ascensos y descensos.
+  - Jugadores: goleadores, campaña por club, goles de cada partido y
+    formaciones.
+  - Después, los jugadores de 1932-1966.
+- **Carrera completa de un retirado** (capturas de Rodríguez: Per Game, Shot
+  Locations and Feats, Advanced, Game Highs): `fase3/modelo-carrera-2026-12-02.md`.
+  - Columnas, según el código del juego: las que se cargan, las que calcula
+    el juego y las que hay que generar.
+  - Cuánto de cada una se deduce, con 37.007 temporadas de las 4 ligas
+    simuladas, solo leídas (`fase3/columnas-motor.py` y
+    `columnas-analisis.py`). Los ratings (arquetipos) pesan mucho en tiros
+    libres, rebotes, zonas de tiro y defensa.
+  - Propuesta: "gemelos del motor".
+  - Encontrado en la v2.35:
+    - asistencias de más en los mediapuntas (Rodríguez 18,4 y 18,9 por
+      partido; récord del motor 13,3; la conversión lineal se pasa del
+      techo);
+    - minutos iguales todos los años cuando la carrera no los trae (37,4).
+  - Se arreglan con el modelo, si el usuario acepta.
+- **Retirados en la escalera** (pedido del usuario): equipo "RET", 74 (los 10
+  de la planilla y las 64 leyendas de la base), para anotarles arquetipos y
+  defectos.
+  - La página muestra su mejor OVR, sin "Tu OVR"; edad al retirarse; PJ, G y
+    A de la carrera cargada; marca HOF.
+  - `aplicar-listas.ts` pasa los rasgos de los de la planilla a
+    `libres-2026.json` (dan forma a su progresión con la próxima versión) y
+    los de las leyendas a `leyendas.json` (nuevo; se aplican cuando se cargue
+    su carrera).
+  - Controlado:
+    - la escalera de los demás quedó igual (mismos 1.004 jugadores y
+      equipos);
+    - una lista de prueba sobre copias guardó bien en los dos archivos, que
+      se restauraron;
+    - la sintaxis del script de la página.
+  - Republicada en el mismo link.
+
 **02/12/2026 (sin versión): empieza la fase 3; los libres quedan pendientes.**
 - **Pedido del usuario:** "Vamos a pasar inmediatamente a la fase 3 dejando a
   los libres como pendientes a futuro."

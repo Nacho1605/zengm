@@ -8,7 +8,8 @@
 // se da, no hay cambio. Escribe data/argentina/escalera/escalera.json.
 //
 // Desde la v2.34.2, también los libres valorados (libres-2026.json), como el
-// equipo "LIB".
+// equipo "LIB"; desde el 02/12/2026, los retirados (equipo "RET"), para
+// anotarles rasgos.
 //
 // Los que jugaron en dos clubes en 2026: si el club anterior está en
 // salidas-2026.json (mismo nombre y edad ±1, otro club), se suman sus números
@@ -223,6 +224,101 @@ equipos.push({
 	gc: null,
 	once: onceLib.length ? Number((onceLib.reduce((a, b) => a + b) / onceLib.length).toFixed(1)) : 0,
 });
+// Retirados (desde el 02/12/2026, fase 3, pedido del usuario: anotarles
+// arquetipos y defectos): los de la planilla (libres-2026.json, "retirado")
+// y las leyendas de la base (leyendas.json), como el equipo "RET". OVR: el
+// mejor de su carrera en el archivo (las leyendas tienen una sola fila, la de
+// la liga del usuario de 2023); edad: al retirarse; PJ, G y A: los de su
+// carrera cargada (todas las competiciones), si la hay. Solo rasgos: el OVR
+// de un retirado se ve con su carrera, no en la escalera.
+const leyendas = leer(new URL("leyendas.json", dir)).jugadores;
+const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
+const ret: any[] = [];
+const agregarRetirado = (p: any, n: string, a: string, pos: string, rasgos: string[], carrera: string | null) => {
+	if (p.tid !== -3) {
+		throw new Error(`Retirado ${n} ${a}: no está retirado en el archivo (tid ${p.tid})`);
+	}
+	let pj: number | null = null;
+	let gol: number | null = null;
+	let as: number | null = null;
+	if (carrera) {
+		const { filas } = leer(new URL(`carreras/${carrera}.json`, dir));
+		pj = filas.reduce((s: number, f: any) => s + (f.pj ?? 0), 0);
+		if (pos !== "C") {
+			gol = filas.reduce((s: number, f: any) => s + (f.goles ?? 0), 0);
+			as = filas.some((f: any) => "asistencias" in f) ? filas.reduce((s: number, f: any) => s + (f.asistencias ?? 0), 0) : null;
+		}
+	}
+	const clubes = [...new Set((p.stats ?? []).map((s: any) => abbrevDe.get(s.tid)))];
+	const debut = p.draft?.tid >= 0 ? abbrevDe.get(p.draft.tid) : null;
+	const ovr = Math.max(...p.ratings.map((r: any) => r.ovr));
+	ret.push({
+		eq: "RET",
+		g: CODIGO[pos]![0],
+		pos: CODIGO[pos]![1],
+		n,
+		a,
+		ovr,
+		antes: ovr,
+		edad: p.retiredYear - p.born.year,
+		pjClub: pj,
+		minClub: null,
+		pj,
+		tit: null,
+		min: null,
+		pct: null,
+		gol,
+		as,
+		otros: [],
+		val: null,
+		sofa: null,
+		ppp: null,
+		r: rasgos,
+		medio: false,
+		les: null,
+		pros: false,
+		cap: false,
+		mano: false,
+		pie: null,
+		sec: [],
+		club: `retiro ${p.retiredYear}${clubes.length ? ` · ${clubes.join(", ")}` : debut ? ` · debutó en ${debut}` : ""}`,
+		ret: true,
+		hof: !!p.hof,
+	});
+};
+for (const e of libres.filter((e: any) => e.retirado)) {
+	const nac = e.nuevoNacimiento ?? e.nacimiento;
+	const ps = L.players.filter(
+		(p: any) => norm(`${p.firstName} ${p.lastName}`) === norm(`${e.nombre} ${e.apellido}`) && p.born.year === nac && p.tid === -3,
+	);
+	if (ps.length !== 1) {
+		throw new Error(`Retirado ${e.nombre} ${e.apellido} (${nac}): ${ps.length} en el archivo`);
+	}
+	agregarRetirado(ps[0], e.nombre, e.apellido, e.pos, e.rasgos ?? [], e.carrera ?? null);
+}
+for (const e of leyendas) {
+	const p = L.players.find((x: any) => x.pid === e.pid);
+	if (!p || p.firstName !== e.nombre || p.lastName !== e.apellido) {
+		throw new Error(`Leyenda ${e.nombre} ${e.apellido} (pid ${e.pid}): no coincide con el archivo`);
+	}
+	agregarRetirado(p, e.nombre, e.apellido, e.pos, e.rasgos ?? [], null);
+}
+if (new Set(ret.map((j) => `${j.n}|${j.a}`)).size !== ret.length) {
+	throw new Error("Dos retirados con el mismo nombre: la escalera no los distingue");
+}
+jugadores.push(...ret);
+const onceRet = ret.map((j) => j.ovr).sort((a, b) => b - a).slice(0, 11);
+equipos.push({
+	eq: "RET",
+	nombre: "Retirados",
+	colores: ["#78716c", "#e7e5e4"],
+	pos: null,
+	pts: null,
+	gf: null,
+	gc: null,
+	once: Number((onceRet.reduce((a, b) => a + b) / onceRet.length).toFixed(1)),
+});
+
 const hoy = new Date();
 const salida = new URL("escalera/escalera.json", dir);
 writeFileSync(
@@ -247,6 +343,6 @@ writeFileSync(
 );
 const dos = jugadores.filter((j) => j.otros.length);
 console.log(
-	`${jugadores.length - lib.length} jugadores de ${equipos.length - 1} equipos y ${lib.length} libres valorados (LIB); con números en dos clubes: ${dos.length}`,
+	`${jugadores.length - lib.length - ret.length} jugadores de ${equipos.length - 2} equipos, ${lib.length} libres valorados (LIB) y ${ret.length} retirados (RET); con números en dos clubes: ${dos.length}`,
 );
 console.log(dos.map((j) => `${j.a} (${j.eq} + ${j.otros.map((o: any) => o.club).join(", ")})`).join(", "));
