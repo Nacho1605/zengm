@@ -16,6 +16,25 @@ Cuadros completos: `historicos-ovr-temporada-cuadros.md`, que arma
 `tools/argentina/historicos-ovr-temporada.py`. La jerarquía propuesta está en
 `data/argentina/historicos/jerarquia.json`.
 
+## Respuesta del usuario (02/12): aceptada
+
+"Me gusta muchísimo más."
+
+1. Jerarquía: "por ahora, cero correcciones".
+2. 1945: está bien como queda.
+3. "Sanfilippo es justo, Zárate no tanto": Zárate con jerarquía −4 (1957:
+   83 → 79).
+4. "Carrizo y Fillol son los dos mejores arqueros de la historia de la liga":
+   Carrizo 81 queda, sin tope de arqueros para ellos dos.
+   - Fillol (los arqueros de 1967-1989 vienen marcados en la planilla, sin
+     esperar la parte 3): sus números dan 73 en 1979 y 1988, a la par de
+     Gatti, Roma, Andrada o Biasutto (75).
+   - Con jerarquía +8 llega a 81, como Carrizo.
+5. Defensores y medios: está bien, "aunque posiblemente no tenga
+   conocimientos sobre todos".
+6. El techo: está bien.
+7. Alturas: "para la mayoría no podré conseguirlas".
+
 ## Qué fallaba en la prueba
 
 La prueba (`historicos-progresion-prueba.md`) medía cada temporada contra los

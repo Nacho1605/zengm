@@ -910,6 +910,20 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**02/12/2026 (sin versión): el usuario acepta la propuesta de los históricos.**
+- "Me gusta muchísimo más." Jerarquía sin correcciones por ahora; 1945 y el
+  techo, bien; defensores y medios, bien ("posiblemente no tenga
+  conocimientos sobre todos").
+- "Sanfilippo es justo, Zárate no tanto": Zárate −4 (1957: 79).
+- "Carrizo y Fillol son los dos mejores arqueros de la historia de la liga":
+  - sin tope de arqueros para ellos dos;
+  - Fillol, calculado ya (los arqueros de 1967-1989 vienen marcados en la
+    planilla): 73 en 1979 y 1988 por sus números, +8 de jerarquía → 81, como
+    Carrizo; los demás arqueros de 1967-1989 llegan a 75 (Gatti, Roma,
+    Andrada, Biasutto).
+- Alturas: "para la mayoría no podré conseguirlas" (propuesta de alturas
+  estimadas por puesto, pendiente).
+
 **02/12/2026 (sin versión): propuesta de OVR de los históricos por temporada.**
 - **Respuesta del usuario a la prueba (02/12):**
   1. "Por ahora no hagamos nada con esa lista" (los 674).

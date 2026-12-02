@@ -136,10 +136,11 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   `tablas-historicas/fuente/jugadores_1932_1966.xlsx`, control con
   `anuarios-jugadores-verificar.py`, informe en `fase3/jugadores-1932-1966.md`
   (qué jugadores se cargan: pendiente del usuario). OVR de los históricos
-  (propuesta del 02/12, sin cargar):
+  (propuesta del 02/12, aceptada por el usuario ese día; sin cargar):
   - cada temporada contra los de su línea ese año, a la escala de hoy y sin
     tope ("acorde a su año"; los grandes pasan el 81);
-  - más una jerarquía por jugador;
+  - más una jerarquía por jugador (Zárate −4; Carrizo y Fillol, los dos
+    mejores arqueros, 81);
   - detalle en `fase3/historicos-ovr-propuesta-2026-12-02.md`, con
     `historicos-ovr-temporada.py` y `historicos/jerarquia.json`.
 

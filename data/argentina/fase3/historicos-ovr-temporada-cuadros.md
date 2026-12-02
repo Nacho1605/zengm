@@ -145,6 +145,25 @@ Goles por partido del campeonato: 3.76 (2026: 2.18).
 
 No juegan ese año en la planilla: Amadeo Raúl Carrizo.
 
+## 1957: los 12 mejores del año (y los nombrados)
+
+Goles por partido del campeonato: 3.04 (2026: 2.18).
+
+| Jugador | Línea | Club | PJ | Goles | Lugar | Base | Jer. | Propuesta |
+|---|---|---|---|---|---|---|---|---|
+| Angel Amadeo Labruna | atacantes | River Plate (campeón) | 29 | 13 | 2.º de 77 | 77 | +6 | **83** |
+| Roberto Héctor Zarate | atacantes | River Plate (campeón) | 28 | 22 | 1.º de 77 | 83 | -4 | **79** |
+| Amadeo Raúl Carrizo | arqueros | River Plate (campeón) | 30 | 0 | 1.º de 16 | 72 | +4 | **76** |
+| José Francisco Sanfilippo | atacantes | San Lorenzo | 28 | 19 | 3.º de 77 | 76 | +0 | **76** |
+| Oscar Hernán Mantegari | medios | River Plate (campeón) | 30 | 0 | 1.º de 49 | 75 | +0 | **75** |
+| Norberto Constante Boggio | atacantes | San Lorenzo | 30 | 8 | 4.º de 77 | 72 | +0 | **72** |
+| Alfredo Ricardo Perez | defensores | River Plate (campeón) | 30 | 0 | 1.º de 35 | 72 | +0 | **72** |
+| Eliseo Prado | atacantes | River Plate (campeón) | 24 | 8 | 5.º de 77 | 72 | +0 | **72** |
+| Norberto Menendez | atacantes | River Plate (campeón) | 25 | 15 | 6.º de 77 | 71 | +0 | **71** |
+| Julio Adolfo Cozzi | arqueros | Independiente | 30 | 0 | 2.º de 16 | 71 | +0 | **71** |
+| Julio Elías Musimessi | arqueros | Boca Juniors | 30 | 0 | 3.º de 16 | 71 | +0 | **71** |
+| Angel Osvaldo Cigna | atacantes | San Lorenzo | 25 | 13 | 7.º de 77 | 71 | +0 | **71** |
+
 ## 1959: los 12 mejores del año (y los nombrados)
 
 Goles por partido del campeonato: 3.23 (2026: 2.18).
@@ -165,6 +184,7 @@ Goles por partido del campeonato: 3.23 (2026: 2.18).
 | Juan Carlos Murua | defensores | Racing Club | 29 | 0 | 2.º de 30 | 69 | +0 | **69** |
 | Angel Amadeo Labruna | atacantes | River Plate | 12 | 0 | — | 39 | +6 | **45** |
 | Amadeo Raúl Carrizo | arqueros | River Plate | 15 | 0 | 13.º de 16 | 57 | +4 | **61** |
+| Roberto Héctor Zarate | atacantes | River Plate | 16 | 6 | 44.º de 77 | 53 | -4 | **49** |
 
 ## Los que más se despegaron de su año (25 temporadas, 15 partidos o más)
 
@@ -455,6 +475,27 @@ Goles por partido del campeonato: 3.23 (2026: 2.18).
 | 1966 | Banfield | 36 | 14 | 11.º de 107 | 70 | +0 | **70** |
 | **Mejor** | | | | | | | **85** |
 
+## Roberto Héctor Zarate (atacantes)
+
+- Temporadas entre los 3 mejores de su línea: 1; campeón como titular (15 partidos o más): 2; goles 1932-1966: 85.
+- Jerarquía propuesta: -4 (el usuario: 'Sanfilippo es justo, Zárate no tanto'; su 1957 (22 goles en 28 con River campeón) baja de 83 a 79).
+
+| Año | Club | PJ | Goles | Lugar | Base | Jer. | Propuesta |
+|---|---|---|---|---|---|---|---|
+| 1951 | River Plate | 8 | 1 | — | 29 | -4 | **25** |
+| 1954 | River Plate | 7 | 2 | — | 39 | -4 | **35** |
+| 1955 | River Plate (campeón) | 12 | 6 | — | 56 | -4 | **52** |
+| 1956 | River Plate (campeón) | 20 | 8 | 18.º de 73 | 64 | -4 | **60** |
+| 1957 | River Plate (campeón) | 28 | 22 | 1.º de 77 | 83 | -4 | **79** |
+| 1958 | River Plate | 19 | 6 | 34.º de 82 | 60 | -4 | **56** |
+| 1959 | River Plate | 16 | 6 | 44.º de 77 | 53 | -4 | **49** |
+| 1960 | River Plate | 27 | 11 | 6.º de 81 | 69 | -4 | **65** |
+| 1963 | Banfield | 25 | 6 | 14.º de 63 | 64 | -4 | **60** |
+| 1964 | Banfield | 28 | 3 | 19.º de 77 | 64 | -4 | **60** |
+| 1965 | Banfield | 33 | 9 | 10.º de 93 | 67 | -4 | **63** |
+| 1966 | Banfield | 29 | 5 | 33.º de 107 | 60 | -4 | **56** |
+| **Mejor** | | | | | | | **79** |
+
 ## Diego Maradona (1976-1981, planilla 1967-1989)
 
 Sin puestos en 1967-1989 (llegan con la parte 3), no hay base: solo
@@ -468,4 +509,54 @@ sus goles contra los goleadores de cada año (campeonatos sumados).
 | 1979 | 26 | 26 | 1.00 | 1.º | Sergio Elio Angel Fortunato, 20 en 24 |
 | 1980 | 45 | 43 | 0.96 | 1.º | Dante Adrián Sanabria, 27 en 44 |
 | 1981 | 40 | 28 | 0.70 | 1.º | Raúl De La Cruz Chaparro, 25 en 46 |
+
+## Arqueros 1967-1989 (la planilla los marca)
+
+Las 20 mejores temporadas (15 partidos o más), sin jerarquía:
+
+| Año | Arquero | Club | PJ | Lugar | Base |
+|---|---|---|---|---|---|
+| 1987 | Hugo Orlando Gatti | Boca Juniors | 35 | 1.º de 25 | 75 |
+| 1970 | Antonio Roma | Boca Juniors (campeón) | 41 | 1.º de 23 | 75 |
+| 1968 | Edgardo Norberto Andrada | Rosario Central | 37 | 1.º de 21 | 75 |
+| 1974 | Carlos Angel Biasutto | Rosario Central | 42 | 1.º de 33 | 75 |
+| 1974 | Rubén Omar Sanchez | Boca Juniors | 47 | 2.º de 33 | 74 |
+| 1979 | Agustín Mario Cejas | Racing Club | 32 | 1.º de 22 | 73 |
+| 1967 | Edgardo Norberto Andrada | Rosario Central | 37 | 1.º de 24 | 73 |
+| 1967 | Miguel Angel Santoro | Independiente | 38 | 2.º de 24 | 73 |
+| 1988 | Ubaldo Matildo Fillol | Racing Club | 35 | 1.º de 22 | 73 |
+| 1974 | Hugo Orlando Gatti | Gimnasia y Esg. (LP) | 34 | 3.º de 33 | 73 |
+| 1970 | Miguel Angel Santoro | Independiente | 40 | 2.º de 23 | 73 |
+| 1967 | Antonio Roma | Boca Juniors | 32 | 3.º de 24 | 73 |
+| 1968 | Raúl Ramón Navarro | Huracán | 37 | 2.º de 21 | 73 |
+| 1969 | Agustín Mario Cejas | Racing Club | 39 | 1.º de 22 | 73 |
+| 1986 | Carlos Alfredo Gay | Huracán | 36 | 1.º de 20 | 73 |
+| 1969 | Miguel Angel Santoro | Independiente | 37 | 2.º de 22 | 73 |
+| 1979 | Ubaldo Matildo Fillol | River Plate (campeón) | 37 | 2.º de 22 | 73 |
+| 1968 | Agustín Mario Cejas | Racing Club | 33 | 3.º de 21 | 73 |
+| 1987 | Carlos Héctor Bertero | Estudiantes (LP) | 36 | 2.º de 25 | 73 |
+| 1976 | Héctor Rodolfo Baley | Huracán | 48 | 1.º de 39 | 72 |
+
+### Ubaldo Matildo Fillol
+
+Jerarquía: +8 (el usuario: 'Carrizo y Fillol son los dos mejores arqueros de la historia de la liga'; sus números lo dejan en 73 (1979 y 1988), a la par de Gatti, Roma, Andrada o Biasutto (75); con +8 llega a 81, como Carrizo).
+
+| Año | Club | PJ | Lugar | Base | Jer. | Propuesta |
+|---|---|---|---|---|---|---|
+| 1972 | Racing Club | 40 | 10.º de 23 | 66 | +8 | **74** |
+| 1973 | Racing Club | 21 | 19.º de 26 | 57 | +8 | **65** |
+| 1974 | River Plate | 22 | 15.º de 33 | 62 | +8 | **70** |
+| 1975 | River Plate (campeón) | 58 | 6.º de 32 | 70 | +8 | **78** |
+| 1976 | River Plate | 39 | 6.º de 39 | 70 | +8 | **78** |
+| 1977 | River Plate | 56 | 4.º de 30 | 68 | +8 | **76** |
+| 1978 | River Plate | 19 | 26.º de 33 | 58 | +8 | **66** |
+| 1979 | River Plate (campeón) | 37 | 2.º de 22 | 73 | +8 | **81** |
+| 1980 | River Plate (campeón) | 47 | 3.º de 30 | 71 | +8 | **79** |
+| 1981 | River Plate | 43 | 5.º de 25 | 70 | +8 | **78** |
+| 1982 | River Plate | 23 | 19.º de 32 | 62 | +8 | **70** |
+| 1983 | Argentinos Juniors | 31 | 10.º de 29 | 68 | +8 | **76** |
+| 1987 | Racing Club | 13 | — | 57 | +8 | **65** |
+| 1988 | Racing Club | 35 | 1.º de 22 | 73 | +8 | **81** |
+| 1989 | Racing Club | 24 | 15.º de 23 | 63 | +8 | **71** |
+| **Mejor** | | | | | | **81** |
 

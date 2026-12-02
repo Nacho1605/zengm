@@ -298,5 +298,78 @@ if opcion("--anuarios"):
         L.append(f"| {a} | {pj_a[a][n]} | {goles_a[a][n]} | {goles_a[a][n] / pj_a[a][n]:.2f} | {lugar}.º | {nombre_corto(otro[0])}, {otro[1]} en {pj_a[a][otro[0]]} |")
     L.append("")
 
+    # Arqueros 1967-1989: la planilla los marca ("Arquero" en Puesto), así que
+    # se comparan con los de su año sin esperar la parte 3. La temporada de
+    # cada torneo, como en anuarios-cargar.py: las partidas, al año en que
+    # terminan, salvo el Nacional (el año de sus partidos)
+    anios_p = defaultdict(Counter)
+    for p in list(wa["Partidos"].iter_rows(values_only=True))[1:]:
+        m = re.fullmatch(r"\d{2}/\d{2}/(\d{4})", str(p[3] or "")) if p and p[0] else None
+        if m:
+            anios_p[(p[0], p[1])][int(m.group(1))] += 1
+
+    def temporada(a, torneo):
+        m = re.fullmatch(r"(\d{4})/(\d{2})", str(a))
+        if not m:
+            return int(a)
+        if torneo == "Campeonato Nacional":
+            return anios_p[(a, torneo)].most_common(1)[0][0]
+        return int(m.group(1)[:2] + m.group(2))
+
+    arqueros = {r[3] for r in JA if r[5] == "Arquero"}
+    for r in JA:
+        debut[r[3]] = min(debut.get(r[3], 9999), temporada(r[0], r[1]))
+    ta = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "clubes": Counter()})
+    for r in JA:
+        if r[1] in CAMP and r[3] in arqueros:
+            t = ta[(temporada(r[0], r[1]), r[3])]
+            t["pj"] += r[6] or 0
+            t["tit"] += r[7] or 0
+            t["entro"] += r[8] or 0
+            t["clubes"][r[2]] += r[6] or 0
+    por_anio = defaultdict(list)
+    for (s, nombre), t in ta.items():
+        ley = leyendas.get(nombre)
+        nac = ley["nacimiento"] if ley else debut[nombre] - 20
+        club = t["clubes"].most_common(1)[0][0]
+        tit = min(t["tit"], 34)
+        entro = min(t["entro"], max(34 - tit, 0))
+        c = camp.get(s, {})
+        copa = 0.8 if c.get("campeon") == CLUBES.get(club) else 0.2 if CLUBES.get(club) in c.get("subcampeon", []) else 0.0
+        x = dict(g="ARQ", edad=s - nac, pj=tit + entro, min=tit * 90 + entro * 25, entro=entro, goles=0, medio=False, ppg=ppg.get((s, club), 1.38), copa=copa)
+        por_anio[s].append((modelo(x), nombre, t["pj"], club, copa == 0.8))
+    m26, s26, _, _ = REF["ARQ"]
+    arq = {}
+    for s, xs in por_anio.items():
+        reg = sorted((v for v, _, pj, _, _ in xs if pj >= REGULAR), reverse=True)
+        mu, sd = np.mean(reg), np.std(reg) or 1
+        for v, nombre, pj, club, cam in xs:
+            base = m26 + (v - mu) / sd * s26
+            jer = JER.get(nombre, {}).get("jerarquia", 0)
+            arq[(s, nombre)] = dict(pj=pj, club=club, campeon=cam, lugar=reg.index(v) + 1 if pj >= REGULAR else None, de=len(reg), base=base, jer=jer, prop=base + jer)
+    L.append("## Arqueros 1967-1989 (la planilla los marca)")
+    L.append("")
+    L.append("Las 20 mejores temporadas (15 partidos o más), sin jerarquía:")
+    L.append("")
+    L.append("| Año | Arquero | Club | PJ | Lugar | Base |")
+    L.append("|---|---|---|---|---|---|")
+    for (s, nombre), d in sorted(((k, d) for k, d in arq.items() if d["pj"] >= REGULAR), key=lambda kd: -kd[1]["base"])[:20]:
+        L.append(f"| {s} | {nombre_corto(nombre)} | {d['club']}{' (campeón)' if d['campeon'] else ''} | {d['pj']} | {d['lugar']}.º de {d['de']} | {d['base']:.0f} |")
+    L.append("")
+    for nombre in ("FILLOL, Ubaldo Matildo",):
+        serie = sorted((s, d) for (s, nn), d in arq.items() if nn == nombre and d["pj"] >= 5)
+        j = JER.get(nombre, {})
+        L.append(f"### {nombre_corto(nombre)}")
+        L.append("")
+        L.append(f"Jerarquía: {j.get('jerarquia', 0):+d}" + (f" ({j['por']})." if j.get("por") else "."))
+        L.append("")
+        L.append("| Año | Club | PJ | Lugar | Base | Jer. | Propuesta |")
+        L.append("|---|---|---|---|---|---|---|")
+        for s, d in serie:
+            lugar = f"{d['lugar']}.º de {d['de']}" if d["lugar"] else "—"
+            L.append(f"| {s} | {d['club']}{' (campeón)' if d['campeon'] else ''} | {d['pj']} | {lugar} | {d['base']:.0f} | {d['jer']:+d} | **{round(d['prop'])}** |")
+        L.append(f"| **Mejor** | | | | | | **{round(max(d['prop'] for _, d in serie))}** |")
+        L.append("")
+
 open(SALIDA, "w").write("\n".join(L) + "\n")
 print(f"{len(detalle)} temporadas de jugadores; informe en {SALIDA}")
