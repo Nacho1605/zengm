@@ -101,11 +101,13 @@ for k in personas:
         continue
     grupo[k] = list(personas[k]) + (personas[unidos[k]] if k in unidos else [])
 
+# Goleadores, por persona (nombre y planilla): un homónimo de otra época no
+# hereda los títulos de goleo
 goleador = defaultdict(list)
 for origen, G in (("1932-1966", A["Goleadores"]), ("1967-1989", B["Goleadores"])):
     for r in G:
         if r[2] == 1 and (origen == "1932-1966" or r[1] in CAMPEONATOS):
-            goleador[r[3]].append(f"{r[0]}" + ("" if origen == "1932-1966" else f" {r[1].replace('Campeonato ', '')[:5]}."))
+            goleador[(origen, r[3])].append(f"{r[0]}" + ("" if origen == "1932-1966" else f" {r[1].replace('Campeonato ', '')[:5]}."))
 
 leyendas = {e["nombreAnuario"]: e for e in json.load(open(DATOS / "leyendas.json"))["jugadores"] if e.get("nombreAnuario")}
 
@@ -129,7 +131,7 @@ for (origen, nombre), rs in grupo.items():
             if camp_torneo.get((r[0], t.strip())) == r[2]:
                 titulos.append(f"{r[0]} {t.strip().replace('Campeonato ', '')[:5]}.")
     titulos = sorted(set(titulos))
-    gol = goleador.get(nombre, [])
+    gol = goleador.get((origen, nombre), []) + (goleador.get(unidos[(origen, nombre)], []) if (origen, nombre) in unidos else [])
     ley = leyendas.get(nombre)
     motivos = [m for m, ok in (("leyenda", ley), ("200 PJ", pj >= 200), ("100 goles", goles >= 100), ("goleador", gol)) if ok]
     if not motivos:

@@ -20837,38 +20837,6 @@
 			]
 		},
 		{
-			"nombre": "ALVAREZ, Carlos Alberto",
-			"completo": "ALVAREZ, Carlos Alberto",
-			"desde": 1955,
-			"hasta": 1962,
-			"temporadas": 8,
-			"clubes": [
-				"Rosario Central",
-				"San Lorenzo"
-			],
-			"pjPorClub": {
-				"Rosario Central": 148,
-				"San Lorenzo": 9
-			},
-			"pj": 157,
-			"titular": 157,
-			"goles": 0,
-			"titulos": [],
-			"goleador": [
-				"1977 Metro."
-			],
-			"puesto": "GF",
-			"puestoOrigen": "formaciones",
-			"lugares": {
-				"4": 151,
-				"2": 6
-			},
-			"leyenda": false,
-			"motivos": [
-				"goleador"
-			]
-		},
-		{
 			"nombre": "NAON, Arturo",
 			"completo": "NAON, Arturo",
 			"desde": 1932,
@@ -22062,66 +22030,6 @@
 			"leyenda": true,
 			"motivos": [
 				"leyenda"
-			]
-		},
-		{
-			"nombre": "RICAGNI, Eduardo",
-			"completo": "RICAGNI, Eduardo",
-			"desde": 1970,
-			"hasta": 1970,
-			"temporadas": 1,
-			"clubes": [
-				"Platense"
-			],
-			"pjPorClub": {
-				"Platense": 7
-			},
-			"pj": 7,
-			"titular": 4,
-			"goles": 2,
-			"titulos": [],
-			"goleador": [
-				"1952"
-			],
-			"puesto": "PG",
-			"puestoOrigen": "formaciones",
-			"lugares": {
-				"10": 170,
-				"8": 20,
-				"11": 12
-			},
-			"leyenda": false,
-			"motivos": [
-				"goleador"
-			]
-		},
-		{
-			"nombre": "FERREYRA, Bernabé",
-			"completo": "FERREYRA, Bernabé",
-			"desde": 1978,
-			"hasta": 1978,
-			"temporadas": 1,
-			"clubes": [
-				"River Plate"
-			],
-			"pjPorClub": {
-				"River Plate": 1
-			},
-			"pj": 1,
-			"titular": 0,
-			"goles": 0,
-			"titulos": [],
-			"goleador": [
-				"1932"
-			],
-			"puesto": "F",
-			"puestoOrigen": "formaciones",
-			"lugares": {
-				"9": 183
-			},
-			"leyenda": false,
-			"motivos": [
-				"goleador"
 			]
 		}
 	]

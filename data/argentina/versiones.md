@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v3.0, v3.1 y v3.2): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v3.1, v3.2 y v3.2.1): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -188,6 +188,6 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v2.34.11 | 2026-12-01 | `6105bc9672fb5256163ebfabea9f0fee02c01edf8de35102da3ffb2aa24ec3b7` | `aa223a64` | una final por temporada histórica (playoffs de una ronda antes de 2026; 1936 real, 53 con resultado inventado), para el analizador del usuario || no |
 | v2.34.12 | 2026-12-01 | `ed6c0711228f693bb5508c93962d05827383b759f986d0641d75c536b17d8f0c` | `98aa1d18` | cara a cara 1932-1966 (9209 partidos de liga de los anuarios, controlados contra las tablas) y finales reales de 1932 y 1951 || no |
 | v2.35 | 2026-12-02 | `e663ef9be4eba3e71bf71358556c51f67725d0c1da63b93508c732648c97740c` | `c0abf86a` | escala de conversión de goles a puntos (fase 3, opción C): cara a cara 1932-1966 y finales en puntos, carreras de los 10 retirados con minutos, puntos y asistencias || no |
-| v3.0 | 2026-12-02 | `6c25ec067dad4e63091da33e4b562c05815a6779624034819319262e2b770e0f` | `c9c5551c` | fase 3: carrera completa de los 10 retirados (todas las columnas del juego menos los récords de un partido, con gemelos de las ligas simuladas), asistencias por ranking, minutos y titularidades del modelo | sí |
+| v3.0 | 2026-12-02 | `6c25ec067dad4e63091da33e4b562c05815a6779624034819319262e2b770e0f` | `c9c5551c` | fase 3: carrera completa de los 10 retirados (todas las columnas del juego menos los récords de un partido, con gemelos de las ligas simuladas), asistencias por ranking, minutos y titularidades del modelo | no |
 | v3.1 | 2026-12-02 | `9a701d05d257640fd199a517071944d0a845ed0d8aaddd826f8eaf1146c0fc52` | `ab6301f4` | tablas, partidos y cara a cara de 1967-1989 (anuarios del usuario), llaves de playoffs de 8 clubes en 1967-1985 (final entre los campeones del Metropolitano y del Nacional), 3 puntos en 1989 | sí |
 | v3.2 | 2026-12-02 | `35e4d8f93460abf6cf49a81a5ab79c9d6fa3265d6cb6dc3d9b908c0173d70bf6` | `bc8986e8` | los 29 clubes históricos que creó el usuario (tablas y cara a cara de 1967-1989), cruces de ida y vuelta con el promedio de sus partidos (no sumados), techo de carrera +2 % (cada gol 59,82) | sí |

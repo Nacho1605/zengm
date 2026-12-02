@@ -445,8 +445,9 @@ Transfermarkt: `pie` null (un central sin pie va de #6). Sin fecha de fichaje
 
 **Desde la v2.34.0, escala abierta (17 a 81):**
 - de 50 a 80 se estiró ×7/6, anclada en 82; de 20 a 50 bajó 3;
-- punta del usuario: Paredes 81, Di María 79, Montiel 76, Almada y Retegui
-  75, Correa 74, Varela 73, Arce y los cinco de 71 en 71;
+- punta del usuario: Paredes 80, Di María 78 (81 y 79 hasta la v3.2; el
+  usuario, 02/12), Montiel 76, Almada y Retegui 75, Correa 74, Varela 73,
+  Arce y los cinco de 71 en 71;
 - prospectos y retirados sin curva.
 
 Ver `escala-abierta-valores-2026-12-01.md`. Lo que sigue es de la escala
@@ -908,13 +909,27 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**02/12/2026 (v3.2.1): Paredes 80 y Di María 78.**
+- **Pedido del usuario:** "volvemos a bajar a Paredes a 80 y Di María a 78"
+  (estaban en 81 y 79 desde la v2.34.0). Solo cambia la línea del `ovr` en
+  `BOC.json` y `ROS.json` (tienen ratings a mano: bajan parejo, con la misma
+  forma). Los sueldos no cambian (salen del OVR de antes de la escala
+  abierta).
+- **Verificado:**
+  - armada dos veces con la misma huella (790bfdeb);
+  - esquema: 0 errores; auditoría: 56 controles, las 5 alertas de siempre;
+  - contra la v3.2 cambian solo esos dos jugadores (sus ratings de 2026).
+
 **02/12/2026 (sin versión): lista de históricos importantes y prueba del OVR con progresión.**
 - **Pedido del usuario:** "Me interesa lo que consideras como las leyendas más
   los importantes. ¿Podrías generarme una lista? ¿Se puede calcular el OVR de
   los jugadores con progresión como hicimos con los retirados?"
 - **Lista** (`tools/argentina/historicos-lista.py`, en
-  `data/argentina/historicos/lista.json` y `fase3/historicos-lista.md`): 677
-  jugadores de 1932-1989.
+  `data/argentina/historicos/lista.json` y `fase3/historicos-lista.md`): 674
+  jugadores de 1932-1989 (677 en la primera vuelta: un homónimo de otra época
+  heredaba los títulos de goleo, como un Bernabé Ferreyra en 1978; corregido
+  en la v3.2.1).
   - Entra el que es leyenda del archivo, tiene 200 PJ, 100 goles o fue
     goleador de un campeonato. Solo cuentan los campeonatos.
   - El mismo nombre en las dos planillas es el mismo jugador si sus

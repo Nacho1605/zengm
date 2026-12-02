@@ -14,14 +14,14 @@ Cuentan solo los campeonatos (no el Reclasificatorio, el Promocional, las
 liguillas, etc.). Si el mismo nombre está en las dos planillas, es el mismo
 jugador cuando sus temporadas se tocan; si no, son homónimos.
 
-**Total: 677 jugadores.**
+**Total: 674 jugadores.**
 - 34 leyendas;
 - 623 con 200 partidos o más;
 - 78 con 100 goles o más;
-- 71 goleadores de un campeonato.
+- 68 goleadores de un campeonato.
 
 Uno puede cumplir varias condiciones.
-Por la década en que debutaron: 1930: 120, 1940: 78, 1950: 61, 1960: 145, 1970: 224, 1980: 49.
+Por la década en que debutaron: 1930: 120, 1940: 78, 1950: 60, 1960: 145, 1970: 222, 1980: 49.
 
 **Puesto:**
 - 1932-1966: el lugar más frecuente en las formaciones, en el orden
@@ -668,48 +668,45 @@ Por la década en que debutaron: 1930: 120, 1940: 78, 1950: 61, 1960: 145, 1970:
 | 632 | COSSO, Agustín Regino | 1933-1940 | Centrodelantero | Vélez Sarsfield 123, San Lorenzo 25, Banfield 20 | 168 | 131 |  | 1935 | 100 goles, goleador |
 | 633 | D'ALESSANDRO, Roberto | 1939-1947 | Centrodelantero | Racing Club 99, River Plate 59, Rosario Central 2 | 160 | 116 | 2 |  | 100 goles |
 | 634 | MARVEZY, Juan Andrés | 1937-1942 | Centrodelantero | Tigre 148, Racing Club 10 | 158 | 102 |  |  | 100 goles |
-| 635 | ALVAREZ, Carlos Alberto | 1955-1962 | Lateral/medio | Rosario Central 148, San Lorenzo 9 | 157 | 0 |  | 1977 Metro. | goleador |
-| 636 | NAON, Arturo | 1932-1943 | Centrodelantero | Gimnasia y Esg. (LP) 97, San Lorenzo 51, Racing Club 7 | 155 | 118 |  |  | 100 goles |
-| 637 | ISLAS, Luis Alberto ⭐ | 1983-1988 | Arquero | Estudiantes (LP) 106, Independiente 48 | 154 | 0 | 1 |  | leyenda |
-| 638 | CANTELI, José Belermino | 1941-1947 | Insider | Newell's Old Boys 76, Platense 75 | 151 | 98 |  | 1941 | goleador |
-| 639 | ZOZAYA, Alberto Máximo | 1932-1940 | Centrodelantero | Estudiantes (LP) 148, Racing Club 2 | 150 | 112 |  | 1936 | 100 goles, goleador |
-| 640 | KEMPES, Mario Alberto ⭐ | 1973-1981 | Centrodelantero | Rosario Central 105, River Plate 29, Instituto (Córdoba) 13 | 147 | 111 | 1 | 1974 Nacio., 1976 Metro. | leyenda, 100 goles, goleador |
-| 641 | BURRUCHAGA, Jorge Luis ⭐ | 1982-1986 | Volante | Independiente 146 | 146 | 53 | 1 |  | leyenda |
-| 642 | GOROSITO, Néstor Raúl | 1983-1989 | ? | River Plate 107, San Lorenzo 37 | 144 | 27 | 1 | 1988/89 de Pr. | goleador |
-| 643 | BARRERA, Evaristo Vicente | 1933-1938 | Centrodelantero | Racing Club 142 | 142 | 136 |  | 1934, 1936 | 100 goles, goleador |
-| 644 | CURIONI, Hugo Alberto | 1970-1981 | ? | Boca Juniors 128, Instituto (Córdoba) 10 | 138 | 67 | 1 | 1973 Metro. | goleador |
-| 645 | ERESUMA, Norberto Omar | 1969-1979 | ? | San Lorenzo (MdP) 70, Chacarita Juniors 27, Aldosivi 14 … | 138 | 58 |  | 1976 Nacio. | goleador |
-| 646 | ACOSTA, Bernardo | 1965-1969 | Insider | Lanús 136 | 136 | 62 |  | 1967 Metro. | goleador |
-| 647 | PEÑA, Ignacio Ramón | 1969-1980 | ? | Boca Juniors 77, Estudiantes (LP) 32, Rosario Central 14 … | 131 | 41 | 2 | 1973 Metro. | goleador |
-| 648 | LACASIA, Carlos | 1949-1955 | Centrodelantero | Independiente 103, Lanús 24, Tigre 3 | 130 | 76 |  | 1950 | goleador |
-| 649 | LANGARA, Isidro | 1939-1943 | Centrodelantero | San Lorenzo 121 | 121 | 110 |  |  | 100 goles |
-| 650 | RODRIGUEZ, José Luis | 1983-1989 | ? | Deportivo Español 111, Atlético Santa Rosa 6 | 117 | 44 |  | 1987/88 de Pr. | goleador |
-| 651 | FRANCESCOLI, Enzo ⭐ | 1983-1986 | Centrodelantero | River Plate 114 | 114 | 68 | 1 | 1984 de Pr., 1985/86 de Pr. | leyenda, goleador |
-| 652 | RONGO, Luis María Agustín | 1935-1944 | Centrodelantero | Platense 50, River Plate 49, Argentinos Juniors 13 | 112 | 103 | 1 |  | 100 goles |
-| 653 | HUSILLOS, Armando Mario | 1977-1986 | ? | Boca Juniors 38, San Lorenzo 33, Loma Negra 28 … | 112 | 46 |  | 1983 Nacio. | goleador |
-| 654 | ENRIQUE, Héctor Adolfo ⭐ | 1983-1989 | Centrojás | River Plate 112 | 112 | 6 | 1 |  | leyenda |
-| 655 | CHILAVERT, José Luis Félix ⭐ | 1986-1988 | Arquero | San Lorenzo 111 | 111 | 0 |  |  | leyenda |
-| 656 | LAFERRARA, Angel Ricardo | 1936-1944 | Centrodelantero | Estudiantes (LP) 78, Ferro Carril Oeste 17, Boca Juniors 15 | 110 | 100 |  |  | 100 goles |
-| 657 | SANTOS, Benjamín César | 1944-1949 | Insider | Rosario Central 107 | 107 | 65 |  | 1948 | goleador |
-| 658 | ACOSTA, Alberto Federico ⭐ | 1987-1989 | Centrodelantero | Unión 71, San Lorenzo 34 | 105 | 30 |  |  | leyenda |
-| 659 | BORELLO, José | 1951-1959 | Centrodelantero | Boca Juniors 79, Lanús 14, Chacarita Juniors 8 | 101 | 49 | 1 | 1954 | goleador |
-| 660 | WEHBE, Omar | 1965-1971 | Centrodelantero | Vélez Sarsfield 94, Chacarita Juniors 4 | 98 | 57 | 1 | 1968 Nacio. | goleador |
-| 661 | MEDINA BELLO, Ramón Ismael ⭐ | 1987-1989 | Centrodelantero | Racing Club 98 | 98 | 24 |  |  | leyenda |
-| 662 | DI STEFANO, Alfredo Stéfano | 1945-1949 | Centrodelantero | River Plate 66, Huracán 25 | 91 | 59 | 1 | 1947 | goleador |
-| 663 | BERNI, Angel Antonio | 1953-1958 | Puntero | San Lorenzo 71, Gimnasia y Esg. (LP) 14 | 85 | 35 |  | 1954 | goleador |
-| 664 | MASSEI, Oscar Alberto | 1953-1955 | Centrodelantero | Rosario Central 80 | 80 | 44 |  | 1955 | goleador |
-| 665 | FABBRI, Néstor Ariel ⭐ | 1987-1989 | Central | Racing Club 75 | 75 | 3 |  |  | leyenda |
-| 666 | FRUTOS, Raúl | 1942-1947 | Centrodelantero | Platense 67, Newell's Old Boys 4 | 71 | 36 |  | 1943 | goleador |
-| 667 | GOYCOCHEA, Sergio Javier ⭐ | 1983-1988 | Arquero | River Plate 58 | 58 | 0 | 1 |  | leyenda |
-| 668 | TROTTA, Roberto Luis ⭐ | 1987-1989 | Central | Estudiantes (LP) 57 | 57 | 3 |  |  | leyenda |
-| 669 | DA SILVA, Jorge Orosman ⭐ | 1988-1989 | Centrodelantero | River Plate 56 | 56 | 23 |  |  | leyenda |
-| 670 | REDONDO, Fernando Carlos ⭐ | 1986-1989 | Centrojás | Argentinos Juniors 51 | 51 | 0 |  |  | leyenda |
-| 671 | PAZ, Rubén Walter ⭐ | 1988-1989 | Volante | Racing Club 49 | 49 | 16 |  |  | leyenda |
-| 672 | MELLONE, Atilio | 1944-1945 | Centrodelantero | Huracán 33 | 33 | 30 |  | 1944 | goleador |
-| 673 | MACHADO DA SILVA, Walter | 1969-1969 | ? | Racing Club 28 | 28 | 18 |  | 1969 Metro. | goleador |
-| 674 | MAC ALLISTER, Carlos Javier ⭐ | 1987-1989 | Lateral/medio | Argentinos Juniors 23 | 23 | 0 |  |  | leyenda |
-| 675 | SOÑORA, Diego Luis ⭐ | 1989-1989 | Lateral/medio | Boca Juniors 9 | 9 | 0 |  |  | leyenda |
-| 676 | RICAGNI, Eduardo | 1970-1970 | Insider | Platense 7 | 7 | 2 |  | 1952 | goleador |
-| 677 | FERREYRA, Bernabé | 1978-1978 | Centrodelantero | River Plate 1 | 1 | 0 |  | 1932 | goleador |
+| 635 | NAON, Arturo | 1932-1943 | Centrodelantero | Gimnasia y Esg. (LP) 97, San Lorenzo 51, Racing Club 7 | 155 | 118 |  |  | 100 goles |
+| 636 | ISLAS, Luis Alberto ⭐ | 1983-1988 | Arquero | Estudiantes (LP) 106, Independiente 48 | 154 | 0 | 1 |  | leyenda |
+| 637 | CANTELI, José Belermino | 1941-1947 | Insider | Newell's Old Boys 76, Platense 75 | 151 | 98 |  | 1941 | goleador |
+| 638 | ZOZAYA, Alberto Máximo | 1932-1940 | Centrodelantero | Estudiantes (LP) 148, Racing Club 2 | 150 | 112 |  | 1936 | 100 goles, goleador |
+| 639 | KEMPES, Mario Alberto ⭐ | 1973-1981 | Centrodelantero | Rosario Central 105, River Plate 29, Instituto (Córdoba) 13 | 147 | 111 | 1 | 1974 Nacio., 1976 Metro. | leyenda, 100 goles, goleador |
+| 640 | BURRUCHAGA, Jorge Luis ⭐ | 1982-1986 | Volante | Independiente 146 | 146 | 53 | 1 |  | leyenda |
+| 641 | GOROSITO, Néstor Raúl | 1983-1989 | ? | River Plate 107, San Lorenzo 37 | 144 | 27 | 1 | 1988/89 de Pr. | goleador |
+| 642 | BARRERA, Evaristo Vicente | 1933-1938 | Centrodelantero | Racing Club 142 | 142 | 136 |  | 1934, 1936 | 100 goles, goleador |
+| 643 | CURIONI, Hugo Alberto | 1970-1981 | ? | Boca Juniors 128, Instituto (Córdoba) 10 | 138 | 67 | 1 | 1973 Metro. | goleador |
+| 644 | ERESUMA, Norberto Omar | 1969-1979 | ? | San Lorenzo (MdP) 70, Chacarita Juniors 27, Aldosivi 14 … | 138 | 58 |  | 1976 Nacio. | goleador |
+| 645 | ACOSTA, Bernardo | 1965-1969 | Insider | Lanús 136 | 136 | 62 |  | 1967 Metro. | goleador |
+| 646 | PEÑA, Ignacio Ramón | 1969-1980 | ? | Boca Juniors 77, Estudiantes (LP) 32, Rosario Central 14 … | 131 | 41 | 2 | 1973 Metro. | goleador |
+| 647 | LACASIA, Carlos | 1949-1955 | Centrodelantero | Independiente 103, Lanús 24, Tigre 3 | 130 | 76 |  | 1950 | goleador |
+| 648 | LANGARA, Isidro | 1939-1943 | Centrodelantero | San Lorenzo 121 | 121 | 110 |  |  | 100 goles |
+| 649 | RODRIGUEZ, José Luis | 1983-1989 | ? | Deportivo Español 111, Atlético Santa Rosa 6 | 117 | 44 |  | 1987/88 de Pr. | goleador |
+| 650 | FRANCESCOLI, Enzo ⭐ | 1983-1986 | Centrodelantero | River Plate 114 | 114 | 68 | 1 | 1984 de Pr., 1985/86 de Pr. | leyenda, goleador |
+| 651 | RONGO, Luis María Agustín | 1935-1944 | Centrodelantero | Platense 50, River Plate 49, Argentinos Juniors 13 | 112 | 103 | 1 |  | 100 goles |
+| 652 | HUSILLOS, Armando Mario | 1977-1986 | ? | Boca Juniors 38, San Lorenzo 33, Loma Negra 28 … | 112 | 46 |  | 1983 Nacio. | goleador |
+| 653 | ENRIQUE, Héctor Adolfo ⭐ | 1983-1989 | Centrojás | River Plate 112 | 112 | 6 | 1 |  | leyenda |
+| 654 | CHILAVERT, José Luis Félix ⭐ | 1986-1988 | Arquero | San Lorenzo 111 | 111 | 0 |  |  | leyenda |
+| 655 | LAFERRARA, Angel Ricardo | 1936-1944 | Centrodelantero | Estudiantes (LP) 78, Ferro Carril Oeste 17, Boca Juniors 15 | 110 | 100 |  |  | 100 goles |
+| 656 | SANTOS, Benjamín César | 1944-1949 | Insider | Rosario Central 107 | 107 | 65 |  | 1948 | goleador |
+| 657 | ACOSTA, Alberto Federico ⭐ | 1987-1989 | Centrodelantero | Unión 71, San Lorenzo 34 | 105 | 30 |  |  | leyenda |
+| 658 | BORELLO, José | 1951-1959 | Centrodelantero | Boca Juniors 79, Lanús 14, Chacarita Juniors 8 | 101 | 49 | 1 | 1954 | goleador |
+| 659 | WEHBE, Omar | 1965-1971 | Centrodelantero | Vélez Sarsfield 94, Chacarita Juniors 4 | 98 | 57 | 1 | 1968 Nacio. | goleador |
+| 660 | MEDINA BELLO, Ramón Ismael ⭐ | 1987-1989 | Centrodelantero | Racing Club 98 | 98 | 24 |  |  | leyenda |
+| 661 | DI STEFANO, Alfredo Stéfano | 1945-1949 | Centrodelantero | River Plate 66, Huracán 25 | 91 | 59 | 1 | 1947 | goleador |
+| 662 | BERNI, Angel Antonio | 1953-1958 | Puntero | San Lorenzo 71, Gimnasia y Esg. (LP) 14 | 85 | 35 |  | 1954 | goleador |
+| 663 | MASSEI, Oscar Alberto | 1953-1955 | Centrodelantero | Rosario Central 80 | 80 | 44 |  | 1955 | goleador |
+| 664 | FABBRI, Néstor Ariel ⭐ | 1987-1989 | Central | Racing Club 75 | 75 | 3 |  |  | leyenda |
+| 665 | FRUTOS, Raúl | 1942-1947 | Centrodelantero | Platense 67, Newell's Old Boys 4 | 71 | 36 |  | 1943 | goleador |
+| 666 | GOYCOCHEA, Sergio Javier ⭐ | 1983-1988 | Arquero | River Plate 58 | 58 | 0 | 1 |  | leyenda |
+| 667 | TROTTA, Roberto Luis ⭐ | 1987-1989 | Central | Estudiantes (LP) 57 | 57 | 3 |  |  | leyenda |
+| 668 | DA SILVA, Jorge Orosman ⭐ | 1988-1989 | Centrodelantero | River Plate 56 | 56 | 23 |  |  | leyenda |
+| 669 | REDONDO, Fernando Carlos ⭐ | 1986-1989 | Centrojás | Argentinos Juniors 51 | 51 | 0 |  |  | leyenda |
+| 670 | PAZ, Rubén Walter ⭐ | 1988-1989 | Volante | Racing Club 49 | 49 | 16 |  |  | leyenda |
+| 671 | MELLONE, Atilio | 1944-1945 | Centrodelantero | Huracán 33 | 33 | 30 |  | 1944 | goleador |
+| 672 | MACHADO DA SILVA, Walter | 1969-1969 | ? | Racing Club 28 | 28 | 18 |  | 1969 Metro. | goleador |
+| 673 | MAC ALLISTER, Carlos Javier ⭐ | 1987-1989 | Lateral/medio | Argentinos Juniors 23 | 23 | 0 |  |  | leyenda |
+| 674 | SOÑORA, Diego Luis ⭐ | 1989-1989 | Lateral/medio | Boca Juniors 9 | 9 | 0 |  |  | leyenda |
 
 ⭐ = leyenda que ya está en el archivo.

@@ -182,8 +182,9 @@ v2.14.1 → v2.14.2).
 - **Escala abierta desde la v2.34.0** (aceptada por el usuario el 01/12):
   - va de 17 a 81 (`tools/argentina/escala-abierta.ts`);
   - de 50 a 80 se estiró ×7/6, anclada en 82; de 20 a 50 bajó 3;
-  - punta del usuario: Paredes 81, Di María 79, Montiel 76, Almada y Retegui
-    75, Correa 74, Varela 73, Arce y los cinco de 71 en 71;
+  - punta del usuario: Paredes 80, Di María 78 (81 y 79 hasta la v3.2;
+    el usuario, 02/12), Montiel 76, Almada y Retegui 75, Correa 74, Varela
+    73, Arce y los cinco de 71 en 71;
   - arriba de 81 y abajo de 20, solo casos excepcionales;
   - prospectos y retirados no pasaron por la curva;
   - los sueldos iniciales salen del OVR de antes (`deEscalaAbierta`;
