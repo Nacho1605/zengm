@@ -114,7 +114,12 @@ completa de retirados y leyendas (todas las columnas del juego, inventadas
 pero coherentes, con "gemelos" de las ligas simuladas):
 `fase3/modelo-carrera-2026-12-02.md` (propuesta; `fase3/columnas-motor.py` y
 `columnas-analisis.py`). Las 64 leyendas de la base, en
-`data/argentina/leyendas.json` (por ahora, sus rasgos).
+`data/argentina/leyendas.json` (por ahora, sus rasgos). Planilla de los
+anuarios 1967-1989 (parte 2, sin goles por partido ni formaciones, que vienen
+en la parte 3): `tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx`;
+control propio con `tools/argentina/anuarios-verificar.py`, recuento de
+puntos 1967-1985 con `anuarios-recuento.py`; informe y decisiones pendientes
+en `fase3/anuarios-1967-1989-parte2.md`.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →

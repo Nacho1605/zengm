@@ -908,6 +908,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (sin versión): anuarios 1967-1989, parte 2.**
+- **Planilla del proyecto de los anuarios** (el usuario la mandó sin
+  comentario): `tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx`.
+  - Torneos, tablas (125, por zona y fase), 11.611 partidos, goleadores,
+    jugadores (25.862 filas, 5.879 jugadores), clubes y ascensos y
+    descensos.
+  - La parte 3 (goles de cada partido y formaciones) está anunciada.
+- **Control propio** (`tools/argentina/anuarios-verificar.py`): cierran 119
+  de 125 tablas contra los partidos. Las otras 6 son los 5 errores del
+  anuario que explicó el proyecto y un clasificatorio. Goles de los
+  jugadores y goleadores, coherentes.
+- **Clubes:** 72 de 101 en el archivo (`clubes-anuarios.json`); 29 del
+  interior no están ("fueraDelArchivo"; 718 de 11.041 partidos de
+  campeonatos).
+- **Recuento de puntos de 1967-1985** (el pendiente de los campeones):
+  `tablas-historicas/recuento-1967-1985.md`
+  (`tools/argentina/anuarios-recuento.py`).
+- **Leyendas:** 33 de las 64 tienen temporadas en 1967-1989; dos dudas de
+  nombre (Alberto Acosta y Carlos Mac Allister).
+- **Informe y decisiones pendientes del usuario:**
+  `fase3/anuarios-1967-1989-parte2.md`.
+  - El campeón de cada año.
+  - Los 29 clubes que no están.
+  - Qué cuenta en la fila de temporada.
+  - Las carreras de las leyendas ahora o con la parte 3.
+  - Si se suman los demás jugadores.
+  - 1988/89 con 3 puntos.
+
 **02/12/2026 (v3.0): carrera completa de los retirados.**
 - **Decisión del usuario:** sin Game Highs ("revisé una liga con jugadores
   reales pregenerada y no los pone para determinados jugadores"); el resto,
