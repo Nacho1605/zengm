@@ -908,6 +908,35 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+**02/12/2026 (sin versión): lista de históricos importantes y prueba del OVR con progresión.**
+- **Pedido del usuario:** "Me interesa lo que consideras como las leyendas más
+  los importantes. ¿Podrías generarme una lista? ¿Se puede calcular el OVR de
+  los jugadores con progresión como hicimos con los retirados?"
+- **Lista** (`tools/argentina/historicos-lista.py`, en
+  `data/argentina/historicos/lista.json` y `fase3/historicos-lista.md`): 677
+  jugadores de 1932-1989.
+  - Entra el que es leyenda del archivo, tiene 200 PJ, 100 goles o fue
+    goleador de un campeonato. Solo cuentan los campeonatos.
+  - El mismo nombre en las dos planillas es el mismo jugador si sus
+    temporadas se tocan.
+  - Puesto, de las formaciones de 1932-1966. El anuario las escribe en el
+    orden clásico: 1 arquero, 2-3 backs (centrales), 4 y 6 medios (GF), 5
+    centrojás (G), 7 y 11 punteros (SF), 8 y 10 insiders (PG), 9
+    centrodelantero (F).
+  - 284 sin puesto (solo 1967-1989): esperan la parte 3.
+- **Prueba del OVR** (`tools/argentina/historicos-progresion.py`, informe en
+  `fase3/historicos-progresion-prueba.md`):
+  - modelo de los retirados ajustado sobre los 870 de 2026 sin asistencias,
+    Sofascore, valor ni capitanía (R² 0,92 campo y arqueros; error típico 3,1
+    y 4,8);
+  - goles en la escala de 2026 por los goles por partido de cada temporada;
+  - club por sus puntos por partido en las tablas (3 por victoria);
+  - nacimiento supuesto con debut a los 20 si no es leyenda.
+  - Resultado: la forma de la carrera sale bien, pero los grandes quedan
+    apretados (Maradona 74, Erico 76, Labruna 73) y los arqueros planos
+    (Carrizo 63).
+  - Propuesta: fijar el mejor año de los grandes, como con los retirados.
+
 **02/12/2026 (v3.2): clubes históricos, cruces sin inflar y techo +2 %.**
 - **Liga del usuario** (preseason 2026, jugada sobre la v3.1; sha256
   80b3e763…), importada con `desde-juego.ts`:
