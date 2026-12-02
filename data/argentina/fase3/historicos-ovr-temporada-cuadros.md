@@ -516,22 +516,22 @@ Las 20 mejores temporadas (15 partidos o más), sin jerarquía:
 
 | Año | Arquero | Club | PJ | Lugar | Base |
 |---|---|---|---|---|---|
+| 1970 | Antonio Roma | Boca Juniors (campeón) | 41 | 1.º de 27 | 76 |
 | 1987 | Hugo Orlando Gatti | Boca Juniors | 35 | 1.º de 25 | 75 |
-| 1970 | Antonio Roma | Boca Juniors (campeón) | 41 | 1.º de 23 | 75 |
 | 1968 | Edgardo Norberto Andrada | Rosario Central | 37 | 1.º de 21 | 75 |
 | 1974 | Carlos Angel Biasutto | Rosario Central | 42 | 1.º de 33 | 75 |
 | 1974 | Rubén Omar Sanchez | Boca Juniors | 47 | 2.º de 33 | 74 |
 | 1979 | Agustín Mario Cejas | Racing Club | 32 | 1.º de 22 | 73 |
+| 1970 | Miguel Angel Santoro | Independiente | 40 | 2.º de 27 | 73 |
 | 1967 | Edgardo Norberto Andrada | Rosario Central | 37 | 1.º de 24 | 73 |
 | 1967 | Miguel Angel Santoro | Independiente | 38 | 2.º de 24 | 73 |
 | 1988 | Ubaldo Matildo Fillol | Racing Club | 35 | 1.º de 22 | 73 |
 | 1974 | Hugo Orlando Gatti | Gimnasia y Esg. (LP) | 34 | 3.º de 33 | 73 |
-| 1970 | Miguel Angel Santoro | Independiente | 40 | 2.º de 23 | 73 |
 | 1967 | Antonio Roma | Boca Juniors | 32 | 3.º de 24 | 73 |
 | 1968 | Raúl Ramón Navarro | Huracán | 37 | 2.º de 21 | 73 |
-| 1969 | Agustín Mario Cejas | Racing Club | 39 | 1.º de 22 | 73 |
+| 1969 | Agustín Mario Cejas | Racing Club | 39 | 1.º de 24 | 73 |
 | 1986 | Carlos Alfredo Gay | Huracán | 36 | 1.º de 20 | 73 |
-| 1969 | Miguel Angel Santoro | Independiente | 37 | 2.º de 22 | 73 |
+| 1969 | Miguel Angel Santoro | Independiente | 37 | 2.º de 24 | 73 |
 | 1979 | Ubaldo Matildo Fillol | River Plate (campeón) | 37 | 2.º de 22 | 73 |
 | 1968 | Agustín Mario Cejas | Racing Club | 33 | 3.º de 21 | 73 |
 | 1987 | Carlos Héctor Bertero | Estudiantes (LP) | 36 | 2.º de 25 | 73 |
@@ -543,6 +543,7 @@ Jerarquía: +8 (el usuario: 'Carrizo y Fillol son los dos mejores arqueros de la
 
 | Año | Club | PJ | Lugar | Base | Jer. | Propuesta |
 |---|---|---|---|---|---|---|
+| 1970 | Quilmes | 20 | 21.º de 27 | 58 | +8 | **66** |
 | 1972 | Racing Club | 40 | 10.º de 23 | 66 | +8 | **74** |
 | 1973 | Racing Club | 21 | 19.º de 26 | 57 | +8 | **65** |
 | 1974 | River Plate | 22 | 15.º de 33 | 62 | +8 | **70** |

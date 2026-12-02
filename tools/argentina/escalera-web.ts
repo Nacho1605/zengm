@@ -234,12 +234,12 @@ equipos.push({
 const leyendas = leer(new URL("leyendas.json", dir)).jugadores;
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 const ret: any[] = [];
-const agregarRetirado = (p: any, n: string, a: string, pos: string, rasgos: string[], carrera: string | null) => {
+const agregarRetirado = (p: any, n: string, a: string, pos: string, rasgos: string[], carrera: string | null, totales?: { pj: number; gol: number }) => {
 	if (p.tid !== -3) {
 		throw new Error(`Retirado ${n} ${a}: no está retirado en el archivo (tid ${p.tid})`);
 	}
-	let pj: number | null = null;
-	let gol: number | null = null;
+	let pj: number | null = totales?.pj ?? null;
+	let gol: number | null = totales && pos !== "C" ? totales.gol : null;
 	let as: number | null = null;
 	if (carrera) {
 		const { filas } = leer(new URL(`carreras/${carrera}.json`, dir));
@@ -302,6 +302,28 @@ for (const e of leyendas) {
 		throw new Error(`Leyenda ${e.nombre} ${e.apellido} (pid ${e.pid}): no coincide con el archivo`);
 	}
 	agregarRetirado(p, e.nombre, e.apellido, e.pos, e.rasgos ?? [], null);
+}
+// Desde la v3.3: los históricos de los anuarios (historicos/tanda-*.json; los
+// que eran leyendas de la base ya están arriba), con sus partidos y goles de
+// las planillas y sus rasgos de historicos/rasgos.json
+const dirHist = new URL("historicos/", dir);
+const rasgosHist = leer(new URL("rasgos.json", dirHist)).jugadores;
+for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
+	for (const e of leer(new URL(f, dirHist)).jugadores) {
+		if (e.pid !== undefined) {
+			// Leyenda de la base con su carrera de los anuarios: sus partidos y goles
+			const r = ret.find((x) => x.n === e.nombre && x.a === e.apellido);
+			const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
+			Object.assign(r, { pj: tot.pj, pjClub: tot.pj, ...(e.pos === "C" ? {} : { gol: tot.gol }) });
+			continue;
+		}
+		const ps = L.players.filter((p: any) => p.firstName === e.nombre && p.lastName === e.apellido && p.born.year === e.nacimiento && p.tid === -3);
+		if (ps.length !== 1) {
+			throw new Error(`Histórico ${e.nombre} ${e.apellido} (${e.nacimiento}): ${ps.length} en el archivo`);
+		}
+		const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
+		agregarRetirado(ps[0], e.nombre, e.apellido, e.pos, rasgosHist[`${e.nombre} ${e.apellido}`] ?? [], null, tot);
+	}
 }
 if (new Set(ret.map((j) => `${j.n}|${j.a}`)).size !== ret.length) {
 	throw new Error("Dos retirados con el mismo nombre: la escalera no los distingue");

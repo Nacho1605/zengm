@@ -1,0 +1,189 @@
+// Jugadores históricos de los anuarios del usuario (fase 3, desde la v3.3).
+// Uso (lo corre armar-v2.sh después de libres.ts):
+//
+//   node tools/argentina/historicos.ts ENTRADA.json SALIDA.json
+//
+// Lee las tandas de data/argentina/historicos/tanda-*.json (las arma
+// tools/argentina/historicos-tanda.py con las planillas de los anuarios) y
+// carga a cada jugador como retirado, con su carrera completa:
+// - una fila de ratings por temporada, con el OVR de la tanda (su temporada
+//   contra los de su línea ese año, a la escala de hoy, más su jerarquía) y la
+//   forma vigente (ratings-futbol.ts), con su altura y sus números de ese año;
+// - una fila de estadísticas por temporada y club, en la escala del motor
+//   (conversion/escala.ts y conversion/carrera.ts, como los retirados de la
+//   planilla de libres): partidos, titularidades, minutos, puntos, asistencias
+//   y las demás columnas, menos los récords de un partido;
+// - el anillo ("Won Championship") de las temporadas en que jugó el torneo de
+//   liga con el campeón (campeones.json);
+// - el draft: el club y el año de su debut (los extranjeros, sin draft); el
+//   College, el nombre oficial de ese club.
+// Los que ya están en el archivo (las leyendas de la base, con "pid") conservan
+// su nombre, nacimiento, altura, foto, premios y Salón de la Fama: se les
+// cargan los ratings por temporada, la carrera y los anillos. Los demás se
+// crean, sin foto (el juego les dibuja una cara).
+
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
+import { nombresCompletos } from "./equipos-csv.ts";
+import { temporadaEnMotor } from "./conversion/escala.ts";
+import { completarTemporada } from "./conversion/carrera.ts";
+
+const [entrada, salida] = process.argv.slice(2);
+if (!entrada || !salida) {
+	throw new Error("Uso: node historicos.ts ENTRADA.json SALIDA.json");
+}
+
+const dir = new URL("../../data/argentina/", import.meta.url);
+const league = JSON.parse(readFileSync(entrada, "utf8"));
+const NOMBRE_COMPLETO: Record<string, string> = nombresCompletos();
+const campeonDe = new Map<number, string>(
+	JSON.parse(readFileSync(new URL("campeones.json", dir), "utf8")).temporadas.map((x: any) => [x.temporada, x.campeon]),
+);
+// Rasgos (arquetipos y defectos) que anota el usuario en la escalera (equipo
+// RET): los de los nuevos en historicos/rasgos.json, los de las leyendas en
+// leyendas.json
+const RASGOS: Record<string, string[]> = JSON.parse(readFileSync(new URL("historicos/rasgos.json", dir), "utf8")).jugadores;
+const LEYENDAS: any[] = JSON.parse(readFileSync(new URL("leyendas.json", dir), "utf8")).jugadores;
+const PICKS_POR_RONDA = 30;
+const tidDe = (abbrev: string) => {
+	const t = league.teams.find((x: any) => x.abbrev === abbrev);
+	if (!t) {
+		throw new Error(`No existe el club ${abbrev}`);
+	}
+	return t.tid as number;
+};
+
+const tandas = readdirSync(new URL("historicos/", dir))
+	.filter((f) => /^tanda-\d+\.json$/.test(f))
+	.sort((a, b) => Number(a.match(/\d+/)![0]) - Number(b.match(/\d+/)![0]));
+let pid = Math.max(...league.players.map((p: any) => p.pid));
+let creados = 0;
+let leyendas = 0;
+let anillos = 0;
+for (const archivo of tandas) {
+	const { jugadores } = JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8"));
+	for (const e of jugadores) {
+		const nombre = `${e.nombre} ${e.apellido}`;
+		let p: any;
+		if (e.pid !== undefined) {
+			p = league.players.find((x: any) => x.pid === e.pid);
+			if (!p || p.tid !== -3 || p.lastName !== e.apellido) {
+				throw new Error(`${nombre}: la leyenda (pid ${e.pid}) no coincide con el archivo`);
+			}
+			leyendas += 1;
+		} else {
+			if (league.players.some((x: any) => x.firstName === e.nombre && x.lastName === e.apellido && x.born.year === e.nacimiento)) {
+				throw new Error(`${nombre} (${e.nacimiento}): ya hay un jugador con ese nombre y año`);
+			}
+			const cm = e.altura as number;
+			pid += 1;
+			p = {
+				pid,
+				tid: -3,
+				firstName: e.nombre,
+				lastName: e.apellido,
+				born: { year: e.nacimiento, loc: e.pais },
+				college: "",
+				draft: { round: 0, pick: 0, tid: -2, originalTid: -2, year: e.draft.anio, pot: 0, ovr: 0, skills: [] },
+				hgt: Math.round(cm / 2.54),
+				// Peso estimado: índice de masa corporal de 23 (en libras)
+				weight: Math.round(23 * (cm / 100) ** 2 * 2.20462),
+				imgURL: "",
+				injury: { type: "Healthy", gamesRemaining: 0 },
+				injuries: [],
+				moodTraits: [],
+				numDaysFreeAgent: 0,
+				ptModifier: 1,
+				relatives: [],
+				ratings: [],
+				retiredYear: e.retiro,
+				rosterOrder: 0,
+				stats: [],
+				statsTids: [],
+				transactions: [],
+				yearsFreeAgent: 0,
+				gamesUntilTradable: 0,
+				awards: [],
+				contracts: [],
+				pos: e.pos,
+			};
+			if (e.draft.club !== null) {
+				const tid = tidDe(e.draft.club);
+				const usados = league.players
+					.filter((x: any) => x.draft.year === e.draft.anio && x.draft.round > 0)
+					.map((x: any) => (x.draft.round - 1) * PICKS_POR_RONDA + x.draft.pick);
+				const n = Math.max(0, ...usados) + 1;
+				Object.assign(p.draft, { round: Math.ceil(n / PICKS_POR_RONDA), pick: ((n - 1) % PICKS_POR_RONDA) + 1, tid, originalTid: tid });
+				const club = NOMBRE_COMPLETO[e.draft.club];
+				if (!club) {
+					throw new Error(`${nombre}: falta el nombre completo del club de su draft (${e.draft.club})`);
+				}
+				p.college = club;
+			}
+			league.players.push(p);
+			creados += 1;
+		}
+
+		// Ratings por temporada (la del retiro, con el OVR de su última temporada)
+		const cm = e.altura ?? Math.round(p.hgt * 2.54);
+		const rasgos: string[] = (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[nombre]) ?? [];
+		const j = { nombre: e.nombre, apellido: e.apellido, nac: `historico ${e.nacimiento}`, altura: cm / 100, ...(rasgos.length ? { rasgos } : {}) };
+		const filas: { s: number; ovr: number; min: number; goles: number }[] = e.temporadas.map((t: any) => ({
+			s: t.temporada,
+			ovr: t.ovr,
+			min: t.min,
+			goles: t.golesForma,
+		}));
+		const ultima = filas.at(-1)!;
+		if (ultima.s < e.retiro) {
+			filas.push({ s: e.retiro, ovr: ultima.ovr, min: 0, goles: 0 });
+		} else if (ultima.s > e.retiro) {
+			throw new Error(`${nombre}: juega en ${ultima.s}, después de su retiro (${e.retiro})`);
+		}
+		p.ratings = filas.map((f) => {
+			const gs = generarRatings({ ...j, min: f.min, goles: f.goles }, e.pos, f.s - p.born.year, f.ovr, FORMA_VIGENTE);
+			const fila: any = { season: f.s, pos: e.pos, fuzz: 0 };
+			for (const k of KEYS) {
+				fila[k] = gs[k];
+			}
+			if (ovrOficial(fila) !== f.ovr || fila.hgt !== hgtRating(cm)) {
+				throw new Error(`${nombre} ${f.s}: los ratings no dan OVR ${f.ovr}`);
+			}
+			fila.ovr = f.ovr;
+			return fila;
+		});
+		p.pos = e.pos;
+		const mejor = Math.max(...p.ratings.map((r: any) => r.ovr));
+		if (e.pid === undefined) {
+			Object.assign(p, { value: mejor, valueNoPot: mejor, valueFuzz: mejor, valueNoPotFuzz: mejor });
+		}
+
+		// Carrera en la escala del motor, con los ratings de cada temporada
+		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
+		p.stats = e.carrera.map((f: any) => {
+			const base = temporadaEnMotor(e.pos, { pj: f.pj, gs: f.titular, goles: f.goles });
+			return {
+				playoffs: false,
+				season: f.temporada,
+				tid: tidDe(f.club),
+				...completarTemporada(e.pos, { gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }) }, ratingsDe(f.temporada), `${nombre}|${f.temporada}|${f.club}`),
+			};
+		});
+		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
+
+		// Anillos: las temporadas en que jugó el torneo de liga con el campeón
+		p.awards ??= [];
+		for (const f of e.carrera) {
+			if (campeonDe.get(f.temporada) === f.club && !p.awards.some((a: any) => a.season === f.temporada && a.type === "Won Championship")) {
+				p.awards.push({ season: f.temporada, type: "Won Championship" });
+				anillos += 1;
+			}
+		}
+		const tot = p.stats.reduce((a: any, x: any) => ({ gp: a.gp + x.gp, pts: a.pts + x.pts }), { gp: 0, pts: 0 });
+		console.log(
+			`${nombre} (${e.pos}, ${p.born.year}, ${cm} cm): mejor OVR ${mejor}; ${e.carrera.length} filas de carrera, ${tot.gp} PJ y ${tot.pts} puntos en el motor; anillos: ${p.awards.filter((a: any) => a.type === "Won Championship").map((a: any) => a.season).join(", ") || "ninguno"}`,
+		);
+	}
+}
+console.log(`Históricos: ${creados} creados y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`);
+writeFileSync(salida, JSON.stringify(league));

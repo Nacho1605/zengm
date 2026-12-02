@@ -277,10 +277,13 @@ if opcion("--anuarios"):
     JA = [r for r in list(wa["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
     CAMP = ("Campeonato Metropolitano", "Campeonato Nacional", "Campeonato de Primera División")
     anio = lambda a: int(a) if isinstance(a, int) else int(str(a)[:2] + str(a)[-2:])
+    # Los campeonatos, también cuando la planilla los junta con otro torneo en
+    # una fila ("Campeonato Metropolitano + Petit Torneo", 1969 y 1970)
+    campeonato = lambda t: next((x.strip() for x in str(t).split(" + ") if x.strip() in CAMP), None)
     goles_a = defaultdict(Counter)
     pj_a = defaultdict(Counter)
     for r in JA:
-        if r[1] in CAMP:
+        if campeonato(r[1]):
             goles_a[anio(r[0])][r[3]] += r[9] or 0
             pj_a[anio(r[0])][r[3]] += r[6] or 0
     n = "MARADONA, Diego Armando"
@@ -321,8 +324,8 @@ if opcion("--anuarios"):
         debut[r[3]] = min(debut.get(r[3], 9999), temporada(r[0], r[1]))
     ta = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "clubes": Counter()})
     for r in JA:
-        if r[1] in CAMP and r[3] in arqueros:
-            t = ta[(temporada(r[0], r[1]), r[3])]
+        if campeonato(r[1]) and r[3] in arqueros:
+            t = ta[(temporada(r[0], campeonato(r[1])), r[3])]
             t["pj"] += r[6] or 0
             t["tit"] += r[7] or 0
             t["entro"] += r[8] or 0

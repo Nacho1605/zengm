@@ -13,7 +13,9 @@
 // EQUIPO "RET" (desde el 02/12/2026, fase 3): los retirados, solo rasgos. Los
 // de la planilla van a libres-2026.json ("retirado"; libres.ts los usa para
 // la forma de su progresión) y las leyendas de la base, a leyendas.json (se
-// aplican cuando se cargue su carrera).
+// aplican cuando se cargue su carrera). Desde la v3.3, los históricos de los
+// anuarios (historicos/tanda-*.json), a historicos/rasgos.json (historicos.ts
+// los usa para la forma de sus ratings).
 //
 // Primero los OVR, después los rasgos. A un jugador con ratings a mano, un
 // rasgo que cambia le suma el mismo corrimiento que le daría el generador
@@ -21,7 +23,7 @@
 // consistencia del archivo a sus retoques (24/11).
 
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { escribirPlantel, leerPlantel, nombreCompleto, norm } from "./plantel-io.ts";
 import {
 	FORMA_VIGENTE,
@@ -88,11 +90,28 @@ const rutaLeyendas = new URL("../../data/argentina/leyendas.json", import.meta.u
 const leyendasTexto = readFileSync(rutaLeyendas, "utf8");
 const leyendas = JSON.parse(leyendasTexto);
 let leyendasCambiadas = false;
-const buscarRetirado = (nombre: string): { j: any; archivo: "libres" | "leyendas" } => {
+// Desde la v3.3, también los históricos de los anuarios (historicos/tanda-*.json;
+// los que ya eran leyendas de la base siguen en leyendas.json): sus rasgos van
+// a historicos/rasgos.json, porque las tandas las rehace historicos-tanda.py
+const dirHistoricos = new URL("../../data/argentina/historicos/", import.meta.url);
+const historicos = readdirSync(dirHistoricos)
+	.filter((f) => /^tanda-\d+\.json$/.test(f))
+	.flatMap((f) => JSON.parse(readFileSync(new URL(f, dirHistoricos), "utf8")).jugadores)
+	.filter((e: any) => e.pid === undefined);
+const rutaRasgosHistoricos = new URL("rasgos.json", dirHistoricos);
+const rasgosHistoricos = JSON.parse(readFileSync(rutaRasgosHistoricos, "utf8"));
+let historicosCambiados = false;
+const buscarRetirado = (nombre: string): { j: any; archivo: "libres" | "leyendas" | "historicos" } => {
 	const es = libres.jugadores.filter((e: any) => e.retirado && norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre));
 	const ls = leyendas.jugadores.filter((e: any) => norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre));
-	if (es.length + ls.length !== 1) {
-		throw new Error(`RET ${nombre}: ${es.length + ls.length} coincidencias en libres-2026.json y leyendas.json`);
+	const hs = historicos.filter((e: any) => norm(`${e.nombre} ${e.apellido}`) === norm(nombre));
+	if (es.length + ls.length + hs.length !== 1) {
+		throw new Error(`RET ${nombre}: ${es.length + ls.length + hs.length} coincidencias en libres-2026.json, leyendas.json y los históricos`);
+	}
+	if (hs.length) {
+		const clave = `${hs[0].nombre} ${hs[0].apellido}`;
+		// Un objeto con los rasgos del histórico; se escriben en rasgos.json
+		return { j: { pos: hs[0].pos, clave, rasgos: rasgosHistoricos.jugadores[clave] ?? [] }, archivo: "historicos" };
 	}
 	return es.length ? { j: es[0], archivo: "libres" } : { j: ls[0], archivo: "leyendas" };
 };
@@ -183,7 +202,13 @@ for (const c of rasgos) {
 		j.ratings = Object.fromEntries(Object.keys(j.ratings).map((k) => [k, r[k]]));
 		console.log(`${c.eq} ${c.nombre} (ratings tuyos): ${cambios.join(", ")}`);
 	}
-	if (ret?.archivo === "leyendas") {
+	if (ret?.archivo === "historicos") {
+		if (fin.length) {
+			rasgosHistoricos.jugadores[j.clave] = fin;
+		} else {
+			delete rasgosHistoricos.jugadores[j.clave];
+		}
+	} else if (ret?.archivo === "leyendas") {
 		j.rasgos = fin; // en leyendas.json, todas con su lista (vacía si no tiene)
 	} else if (fin.length) {
 		j.rasgos = fin;
@@ -191,7 +216,9 @@ for (const c of rasgos) {
 		delete j.rasgos;
 	}
 	console.log(`${c.eq} ${c.nombre}: [${antes.join(", ")}] → [${fin.join(", ")}]`);
-	if (ret?.archivo === "leyendas") {
+	if (ret?.archivo === "historicos") {
+		historicosCambiados = true;
+	} else if (ret?.archivo === "leyendas") {
 		leyendasCambiadas = true;
 	} else if (lib) {
 		libresCambiados = true;
@@ -201,6 +228,9 @@ for (const c of rasgos) {
 }
 if (libresCambiados) {
 	writeFileSync(rutaLibres, JSON.stringify(libres, null, "\t") + "\n");
+}
+if (historicosCambiados) {
+	writeFileSync(rutaRasgosHistoricos, JSON.stringify(rasgosHistoricos, null, "\t") + "\n");
 }
 if (leyendasCambiadas) {
 	// Mismo formato que el archivo: una línea por leyenda

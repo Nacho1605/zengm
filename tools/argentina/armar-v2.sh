@@ -32,9 +32,13 @@ node "$dir/tools/argentina/recortar-camadas.ts" "$tmp/planteles.json" "$tmp/cama
 # Libres con números de 2026: OVR, puesto y forma (desde la v2.32.6)
 node "$dir/tools/argentina/libres.ts" "$tmp/camadas.json" "$tmp/libres.json"
 
+# Jugadores históricos de los anuarios, como retirados con su carrera
+# (historicos/tanda-*.json; desde la v3.3)
+node "$dir/tools/argentina/historicos.ts" "$tmp/libres.json" "$tmp/historicos.json"
+
 # Títulos históricos (campeones y subcampeones de la lista del usuario) y
 # anillos de los que tienen carrera cargada (desde la v2.34.3)
-node "$dir/tools/argentina/titulos.ts" "$tmp/libres.json" "$tmp/titulos.json"
+node "$dir/tools/argentina/titulos.ts" "$tmp/historicos.json" "$tmp/titulos.json"
 
 # Cara a cara histórico: los partidos de los anuarios 1932-1966 y las finales
 # (desde la v2.34.12)

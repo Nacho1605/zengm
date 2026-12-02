@@ -1,0 +1,4244 @@
+{
+	"_nota": "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. Primera tanda (02/12/2026): los 14 grandes de la propuesta de OVR por temporada (fase3/historicos-ovr-propuesta-2026-12-02.md). 'ovr' de cada temporada: base contra los de su línea ese año + jerarquía; '*suavizada': menos de 15 partidos. Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen).",
+	"jugadores": [
+		{
+			"anuario": "ERICO, Arsenio Pastor",
+			"nombre": "Arsenio",
+			"apellido": "Erico",
+			"pais": "Paraguay",
+			"pos": "F",
+			"nacimiento": 1914,
+			"temporadas": [
+				{
+					"temporada": 1934,
+					"pj": 21,
+					"base": 53.2,
+					"jerarquia": 6,
+					"calculado": 59.2,
+					"como": "contra los de su línea ese año",
+					"min": 1890,
+					"golesForma": 7,
+					"ovr": 59
+				},
+				{
+					"temporada": 1935,
+					"pj": 18,
+					"base": 66.6,
+					"jerarquia": 6,
+					"calculado": 72.6,
+					"como": "contra los de su línea ese año",
+					"min": 1620,
+					"golesForma": 13,
+					"ovr": 73
+				},
+				{
+					"temporada": 1936,
+					"pj": 26,
+					"base": 64.0,
+					"jerarquia": 6,
+					"calculado": 70.0,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 12,
+					"ovr": 70
+				},
+				{
+					"temporada": 1937,
+					"pj": 34,
+					"base": 78.7,
+					"jerarquia": 6,
+					"calculado": 84.7,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 24,
+					"ovr": 85
+				},
+				{
+					"temporada": 1938,
+					"pj": 30,
+					"base": 77.2,
+					"jerarquia": 6,
+					"calculado": 83.2,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 19,
+					"ovr": 83
+				},
+				{
+					"temporada": 1939,
+					"pj": 33,
+					"base": 78.3,
+					"jerarquia": 6,
+					"calculado": 84.3,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 21,
+					"ovr": 84
+				},
+				{
+					"temporada": 1940,
+					"pj": 30,
+					"base": 70.4,
+					"jerarquia": 6,
+					"calculado": 76.4,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 15,
+					"ovr": 76
+				},
+				{
+					"temporada": 1941,
+					"pj": 27,
+					"base": 70.2,
+					"jerarquia": 6,
+					"calculado": 76.2,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 14,
+					"ovr": 76
+				},
+				{
+					"temporada": 1942,
+					"pj": 3,
+					"base": 14.5,
+					"jerarquia": 6,
+					"calculado": 20.5,
+					"como": "contra los de su línea ese año",
+					"min": 270,
+					"golesForma": 0,
+					"ovr": 64,
+					"suavizada": true
+				},
+				{
+					"temporada": 1943,
+					"pj": 29,
+					"base": 66.4,
+					"jerarquia": 6,
+					"calculado": 72.4,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 9,
+					"ovr": 72
+				},
+				{
+					"temporada": 1944,
+					"pj": 26,
+					"base": 61.4,
+					"jerarquia": 6,
+					"calculado": 67.4,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 7,
+					"ovr": 67
+				},
+				{
+					"temporada": 1945,
+					"pj": 30,
+					"base": 70.0,
+					"jerarquia": 6,
+					"calculado": 76.0,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 11,
+					"ovr": 76
+				},
+				{
+					"temporada": 1946,
+					"pj": 20,
+					"base": 52.7,
+					"jerarquia": 6,
+					"calculado": 58.7,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 2,
+					"ovr": 59
+				},
+				{
+					"temporada": 1947,
+					"pj": 7,
+					"base": 27.8,
+					"jerarquia": 6,
+					"calculado": 33.8,
+					"como": "contra los de su línea ese año",
+					"min": 630,
+					"golesForma": 0,
+					"ovr": 47,
+					"suavizada": true
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1934,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 21,
+					"titular": 21,
+					"entro": 0,
+					"goles": 12
+				},
+				{
+					"temporada": 1935,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 18,
+					"titular": 18,
+					"entro": 0,
+					"goles": 22
+				},
+				{
+					"temporada": 1936,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 21
+				},
+				{
+					"temporada": 1937,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 34,
+					"titular": 34,
+					"entro": 0,
+					"goles": 47
+				},
+				{
+					"temporada": 1938,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 43
+				},
+				{
+					"temporada": 1939,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 40
+				},
+				{
+					"temporada": 1940,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 29
+				},
+				{
+					"temporada": 1941,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 26
+				},
+				{
+					"temporada": 1942,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 3,
+					"titular": 3,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1943,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 16
+				},
+				{
+					"temporada": 1944,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 12
+				},
+				{
+					"temporada": 1945,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 20
+				},
+				{
+					"temporada": 1946,
+					"club": "IND",
+					"clubAnuario": "Independiente",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 4
+				},
+				{
+					"temporada": 1947,
+					"club": "HUR",
+					"clubAnuario": "Huracán",
+					"pj": 7,
+					"titular": 7,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1947,
+			"nacimientoEstimado": true,
+			"altura": 177,
+			"alturaEstimada": true,
+			"draft": {
+				"club": null,
+				"anio": 1934
+			}
+		},
+		{
+			"anuario": "MORENO, José Manuel",
+			"nombre": "José Manuel",
+			"apellido": "Moreno",
+			"pais": "Argentina",
+			"pos": "PG",
+			"nacimiento": 1915,
+			"temporadas": [
+				{
+					"temporada": 1935,
+					"pj": 20,
+					"base": 52.8,
+					"jerarquia": 7,
+					"calculado": 59.8,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 4,
+					"ovr": 60
+				},
+				{
+					"temporada": 1936,
+					"pj": 33,
+					"base": 73.5,
+					"jerarquia": 7,
+					"calculado": 80.5,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 13,
+					"ovr": 80
+				},
+				{
+					"temporada": 1937,
+					"pj": 32,
+					"base": 77.1,
+					"jerarquia": 7,
+					"calculado": 84.1,
+					"como": "contra los de su línea ese año",
+					"min": 2880,
+					"golesForma": 16,
+					"ovr": 84
+				},
+				{
+					"temporada": 1938,
+					"pj": 31,
+					"base": 73.5,
+					"jerarquia": 7,
+					"calculado": 80.5,
+					"como": "contra los de su línea ese año",
+					"min": 2790,
+					"golesForma": 11,
+					"ovr": 80
+				},
+				{
+					"temporada": 1939,
+					"pj": 24,
+					"base": 68.3,
+					"jerarquia": 7,
+					"calculado": 75.3,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 11,
+					"ovr": 75
+				},
+				{
+					"temporada": 1940,
+					"pj": 33,
+					"base": 68.4,
+					"jerarquia": 7,
+					"calculado": 75.4,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 8,
+					"ovr": 75
+				},
+				{
+					"temporada": 1941,
+					"pj": 29,
+					"base": 74.3,
+					"jerarquia": 7,
+					"calculado": 81.3,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 8,
+					"ovr": 81
+				},
+				{
+					"temporada": 1942,
+					"pj": 28,
+					"base": 73.3,
+					"jerarquia": 7,
+					"calculado": 80.3,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 6,
+					"ovr": 80
+				},
+				{
+					"temporada": 1943,
+					"pj": 22,
+					"base": 65.4,
+					"jerarquia": 7,
+					"calculado": 72.4,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 3,
+					"ovr": 72
+				},
+				{
+					"temporada": 1944,
+					"pj": 6,
+					"base": 46.5,
+					"jerarquia": 7,
+					"calculado": 53.5,
+					"como": "contra los de su línea ese año",
+					"min": 540,
+					"golesForma": 2,
+					"ovr": 67,
+					"suavizada": true
+				},
+				{
+					"temporada": 1946,
+					"pj": 13,
+					"base": 56.1,
+					"jerarquia": 7,
+					"calculado": 63.1,
+					"como": "contra los de su línea ese año",
+					"min": 1170,
+					"golesForma": 5,
+					"ovr": 65,
+					"suavizada": true
+				},
+				{
+					"temporada": 1947,
+					"pj": 28,
+					"base": 71.8,
+					"jerarquia": 7,
+					"calculado": 78.8,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 6,
+					"ovr": 79
+				},
+				{
+					"temporada": 1948,
+					"pj": 23,
+					"base": 64.4,
+					"jerarquia": 7,
+					"calculado": 71.4,
+					"como": "contra los de su línea ese año",
+					"min": 2070,
+					"golesForma": 4,
+					"ovr": 71
+				},
+				{
+					"temporada": 1950,
+					"pj": 23,
+					"base": 56.8,
+					"jerarquia": 7,
+					"calculado": 63.8,
+					"como": "contra los de su línea ese año",
+					"min": 2070,
+					"golesForma": 4,
+					"ovr": 64
+				},
+				{
+					"temporada": 1953,
+					"pj": 15,
+					"base": 44.1,
+					"jerarquia": 7,
+					"calculado": 51.1,
+					"como": "contra los de su línea ese año",
+					"min": 1350,
+					"golesForma": 1,
+					"ovr": 51
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1935,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1936,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 23
+				},
+				{
+					"temporada": 1937,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 32,
+					"titular": 32,
+					"entro": 0,
+					"goles": 31
+				},
+				{
+					"temporada": 1938,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 31,
+					"titular": 31,
+					"entro": 0,
+					"goles": 24
+				},
+				{
+					"temporada": 1939,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 21
+				},
+				{
+					"temporada": 1940,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 16
+				},
+				{
+					"temporada": 1941,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 14
+				},
+				{
+					"temporada": 1942,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 10
+				},
+				{
+					"temporada": 1943,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1944,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 6,
+					"titular": 6,
+					"entro": 0,
+					"goles": 4
+				},
+				{
+					"temporada": 1946,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 13,
+					"titular": 13,
+					"entro": 0,
+					"goles": 8
+				},
+				{
+					"temporada": 1947,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 10
+				},
+				{
+					"temporada": 1948,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 23,
+					"titular": 23,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1950,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 23,
+					"titular": 23,
+					"entro": 0,
+					"goles": 7
+				},
+				{
+					"temporada": 1953,
+					"club": "FCO",
+					"clubAnuario": "Ferro Carril Oeste",
+					"pj": 15,
+					"titular": 15,
+					"entro": 0,
+					"goles": 1
+				}
+			],
+			"retiro": 1953,
+			"nacimientoEstimado": true,
+			"altura": 169,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1935
+			}
+		},
+		{
+			"anuario": "LABRUNA, Angel Amadeo",
+			"nombre": "Ángel",
+			"apellido": "Labruna",
+			"pais": "Argentina",
+			"pos": "PG",
+			"nacimiento": 1919,
+			"temporadas": [
+				{
+					"temporada": 1939,
+					"pj": 11,
+					"base": 48.2,
+					"jerarquia": 6,
+					"calculado": 54.2,
+					"como": "contra los de su línea ese año",
+					"min": 990,
+					"golesForma": 4,
+					"ovr": 58,
+					"suavizada": true
+				},
+				{
+					"temporada": 1940,
+					"pj": 26,
+					"base": 61.0,
+					"jerarquia": 6,
+					"calculado": 67.0,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 7,
+					"ovr": 67
+				},
+				{
+					"temporada": 1941,
+					"pj": 28,
+					"base": 69.4,
+					"jerarquia": 6,
+					"calculado": 75.4,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 6,
+					"ovr": 75
+				},
+				{
+					"temporada": 1942,
+					"pj": 28,
+					"base": 73.9,
+					"jerarquia": 6,
+					"calculado": 79.9,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 9,
+					"ovr": 80
+				},
+				{
+					"temporada": 1943,
+					"pj": 23,
+					"base": 75.6,
+					"jerarquia": 6,
+					"calculado": 81.6,
+					"como": "contra los de su línea ese año",
+					"min": 2070,
+					"golesForma": 13,
+					"ovr": 82
+				},
+				{
+					"temporada": 1944,
+					"pj": 30,
+					"base": 77.6,
+					"jerarquia": 6,
+					"calculado": 83.6,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 14,
+					"ovr": 84
+				},
+				{
+					"temporada": 1945,
+					"pj": 29,
+					"base": 76.6,
+					"jerarquia": 6,
+					"calculado": 82.6,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 14,
+					"ovr": 83
+				},
+				{
+					"temporada": 1946,
+					"pj": 27,
+					"base": 69.8,
+					"jerarquia": 6,
+					"calculado": 75.8,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 9,
+					"ovr": 76
+				},
+				{
+					"temporada": 1947,
+					"pj": 18,
+					"base": 68.0,
+					"jerarquia": 6,
+					"calculado": 74.0,
+					"como": "contra los de su línea ese año",
+					"min": 1620,
+					"golesForma": 9,
+					"ovr": 74
+				},
+				{
+					"temporada": 1948,
+					"pj": 22,
+					"base": 70.4,
+					"jerarquia": 6,
+					"calculado": 76.4,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 9,
+					"ovr": 76
+				},
+				{
+					"temporada": 1949,
+					"pj": 32,
+					"base": 74.2,
+					"jerarquia": 6,
+					"calculado": 80.2,
+					"como": "contra los de su línea ese año",
+					"min": 2880,
+					"golesForma": 11,
+					"ovr": 80
+				},
+				{
+					"temporada": 1950,
+					"pj": 33,
+					"base": 74.2,
+					"jerarquia": 6,
+					"calculado": 80.2,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 13,
+					"ovr": 80
+				},
+				{
+					"temporada": 1951,
+					"pj": 29,
+					"base": 70.5,
+					"jerarquia": 6,
+					"calculado": 76.5,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 8,
+					"ovr": 76
+				},
+				{
+					"temporada": 1952,
+					"pj": 22,
+					"base": 67.3,
+					"jerarquia": 6,
+					"calculado": 73.3,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 7,
+					"ovr": 73
+				},
+				{
+					"temporada": 1953,
+					"pj": 28,
+					"base": 75.6,
+					"jerarquia": 6,
+					"calculado": 81.6,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 11,
+					"ovr": 82
+				},
+				{
+					"temporada": 1954,
+					"pj": 22,
+					"base": 64.8,
+					"jerarquia": 6,
+					"calculado": 70.8,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 5,
+					"ovr": 71
+				},
+				{
+					"temporada": 1955,
+					"pj": 25,
+					"base": 72.2,
+					"jerarquia": 6,
+					"calculado": 78.2,
+					"como": "contra los de su línea ese año",
+					"min": 2250,
+					"golesForma": 7,
+					"ovr": 78
+				},
+				{
+					"temporada": 1956,
+					"pj": 22,
+					"base": 66.8,
+					"jerarquia": 6,
+					"calculado": 72.8,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 6,
+					"ovr": 73
+				},
+				{
+					"temporada": 1957,
+					"pj": 29,
+					"base": 76.7,
+					"jerarquia": 6,
+					"calculado": 82.7,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 9,
+					"ovr": 83
+				},
+				{
+					"temporada": 1958,
+					"pj": 19,
+					"base": 59.6,
+					"jerarquia": 6,
+					"calculado": 65.6,
+					"como": "contra los de su línea ese año",
+					"min": 1710,
+					"golesForma": 5,
+					"ovr": 66
+				},
+				{
+					"temporada": 1959,
+					"pj": 12,
+					"base": 39.1,
+					"jerarquia": 6,
+					"calculado": 45.1,
+					"como": "contra los de su línea ese año",
+					"min": 1080,
+					"golesForma": 0,
+					"ovr": 49,
+					"suavizada": true
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1939,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 11,
+					"titular": 11,
+					"entro": 0,
+					"goles": 7
+				},
+				{
+					"temporada": 1940,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 14
+				},
+				{
+					"temporada": 1941,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 11
+				},
+				{
+					"temporada": 1942,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 15
+				},
+				{
+					"temporada": 1943,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 23,
+					"titular": 23,
+					"entro": 0,
+					"goles": 23
+				},
+				{
+					"temporada": 1944,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 25
+				},
+				{
+					"temporada": 1945,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 25
+				},
+				{
+					"temporada": 1946,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 15
+				},
+				{
+					"temporada": 1947,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 18,
+					"titular": 18,
+					"entro": 0,
+					"goles": 16
+				},
+				{
+					"temporada": 1948,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 16
+				},
+				{
+					"temporada": 1949,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 32,
+					"titular": 32,
+					"entro": 0,
+					"goles": 18
+				},
+				{
+					"temporada": 1950,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 21
+				},
+				{
+					"temporada": 1951,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 12
+				},
+				{
+					"temporada": 1952,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 11
+				},
+				{
+					"temporada": 1953,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 16
+				},
+				{
+					"temporada": 1954,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 8
+				},
+				{
+					"temporada": 1955,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 25,
+					"titular": 25,
+					"entro": 0,
+					"goles": 10
+				},
+				{
+					"temporada": 1956,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 9
+				},
+				{
+					"temporada": 1957,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 13
+				},
+				{
+					"temporada": 1958,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 19,
+					"titular": 19,
+					"entro": 0,
+					"goles": 9
+				},
+				{
+					"temporada": 1959,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 12,
+					"titular": 12,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1959,
+			"nacimientoEstimado": true,
+			"altura": 172,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1939
+			}
+		},
+		{
+			"anuario": "PEDERNERA, Adolfo Alfredo",
+			"nombre": "Adolfo",
+			"apellido": "Pedernera",
+			"pais": "Argentina",
+			"pos": "F",
+			"nacimiento": 1915,
+			"temporadas": [
+				{
+					"temporada": 1935,
+					"pj": 2,
+					"base": 22.8,
+					"jerarquia": 7,
+					"calculado": 29.8,
+					"como": "contra los de su línea ese año",
+					"min": 180,
+					"golesForma": 0,
+					"ovr": 62,
+					"suavizada": true
+				},
+				{
+					"temporada": 1936,
+					"pj": 27,
+					"base": 59.4,
+					"jerarquia": 7,
+					"calculado": 66.4,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 3,
+					"ovr": 66
+				},
+				{
+					"temporada": 1937,
+					"pj": 32,
+					"base": 68.0,
+					"jerarquia": 7,
+					"calculado": 75.0,
+					"como": "contra los de su línea ese año",
+					"min": 2880,
+					"golesForma": 6,
+					"ovr": 75
+				},
+				{
+					"temporada": 1938,
+					"pj": 28,
+					"base": 65.1,
+					"jerarquia": 7,
+					"calculado": 72.1,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 5,
+					"ovr": 72
+				},
+				{
+					"temporada": 1939,
+					"pj": 21,
+					"base": 58.3,
+					"jerarquia": 7,
+					"calculado": 65.3,
+					"como": "contra los de su línea ese año",
+					"min": 1890,
+					"golesForma": 4,
+					"ovr": 65
+				},
+				{
+					"temporada": 1940,
+					"pj": 26,
+					"base": 61.1,
+					"jerarquia": 7,
+					"calculado": 68.1,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 8,
+					"ovr": 68
+				},
+				{
+					"temporada": 1941,
+					"pj": 21,
+					"base": 63.1,
+					"jerarquia": 7,
+					"calculado": 70.1,
+					"como": "contra los de su línea ese año",
+					"min": 1890,
+					"golesForma": 7,
+					"ovr": 70
+				},
+				{
+					"temporada": 1942,
+					"pj": 24,
+					"base": 74.1,
+					"jerarquia": 7,
+					"calculado": 81.1,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 13,
+					"ovr": 81
+				},
+				{
+					"temporada": 1943,
+					"pj": 26,
+					"base": 70.9,
+					"jerarquia": 7,
+					"calculado": 77.9,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 9,
+					"ovr": 78
+				},
+				{
+					"temporada": 1944,
+					"pj": 27,
+					"base": 64.8,
+					"jerarquia": 7,
+					"calculado": 71.8,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 3,
+					"ovr": 72
+				},
+				{
+					"temporada": 1945,
+					"pj": 29,
+					"base": 68.0,
+					"jerarquia": 7,
+					"calculado": 75.0,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 6,
+					"ovr": 75
+				},
+				{
+					"temporada": 1946,
+					"pj": 24,
+					"base": 62.3,
+					"jerarquia": 7,
+					"calculado": 69.3,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 5,
+					"ovr": 69
+				},
+				{
+					"temporada": 1947,
+					"pj": 28,
+					"base": 51.1,
+					"jerarquia": 7,
+					"calculado": 58.1,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 2,
+					"ovr": 58
+				},
+				{
+					"temporada": 1948,
+					"pj": 17,
+					"base": 47.4,
+					"jerarquia": 7,
+					"calculado": 54.4,
+					"como": "contra los de su línea ese año",
+					"min": 1530,
+					"golesForma": 1,
+					"ovr": 54
+				},
+				{
+					"temporada": 1954,
+					"pj": 3,
+					"base": 10.4,
+					"jerarquia": 7,
+					"calculado": 17.4,
+					"como": "contra los de su línea ese año",
+					"min": 270,
+					"golesForma": 0,
+					"ovr": 47,
+					"suavizada": true
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1935,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 2,
+					"titular": 2,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1936,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 5
+				},
+				{
+					"temporada": 1937,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 32,
+					"titular": 32,
+					"entro": 0,
+					"goles": 12
+				},
+				{
+					"temporada": 1938,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 12
+				},
+				{
+					"temporada": 1939,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 21,
+					"titular": 21,
+					"entro": 0,
+					"goles": 7
+				},
+				{
+					"temporada": 1940,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 16
+				},
+				{
+					"temporada": 1941,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 21,
+					"titular": 21,
+					"entro": 0,
+					"goles": 13
+				},
+				{
+					"temporada": 1942,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 23
+				},
+				{
+					"temporada": 1943,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 15
+				},
+				{
+					"temporada": 1944,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1945,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 11
+				},
+				{
+					"temporada": 1946,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 9
+				},
+				{
+					"temporada": 1947,
+					"club": "ATL",
+					"clubAnuario": "Atlanta",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 4
+				},
+				{
+					"temporada": 1948,
+					"club": "HUR",
+					"clubAnuario": "Huracán",
+					"pj": 17,
+					"titular": 17,
+					"entro": 0,
+					"goles": 2
+				},
+				{
+					"temporada": 1954,
+					"club": "HUR",
+					"clubAnuario": "Huracán",
+					"pj": 3,
+					"titular": 3,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1954,
+			"nacimientoEstimado": true,
+			"altura": 177,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1935
+			}
+		},
+		{
+			"anuario": "PONTONI, René Alejandro",
+			"nombre": "René",
+			"apellido": "Pontoni",
+			"pais": "Argentina",
+			"pos": "F",
+			"nacimiento": 1921,
+			"temporadas": [
+				{
+					"temporada": 1941,
+					"pj": 30,
+					"base": 61.8,
+					"jerarquia": 5,
+					"calculado": 66.8,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 11,
+					"ovr": 67
+				},
+				{
+					"temporada": 1942,
+					"pj": 28,
+					"base": 67.7,
+					"jerarquia": 5,
+					"calculado": 72.7,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 14,
+					"ovr": 73
+				},
+				{
+					"temporada": 1943,
+					"pj": 28,
+					"base": 56.1,
+					"jerarquia": 5,
+					"calculado": 61.1,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 6,
+					"ovr": 61
+				},
+				{
+					"temporada": 1944,
+					"pj": 24,
+					"base": 55.6,
+					"jerarquia": 5,
+					"calculado": 60.6,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 7,
+					"ovr": 61
+				},
+				{
+					"temporada": 1945,
+					"pj": 27,
+					"base": 62.0,
+					"jerarquia": 5,
+					"calculado": 67.0,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 8,
+					"ovr": 67
+				},
+				{
+					"temporada": 1946,
+					"pj": 29,
+					"base": 71.1,
+					"jerarquia": 5,
+					"calculado": 76.1,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 11,
+					"ovr": 76
+				},
+				{
+					"temporada": 1947,
+					"pj": 28,
+					"base": 67.4,
+					"jerarquia": 5,
+					"calculado": 72.4,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 13,
+					"ovr": 72
+				},
+				{
+					"temporada": 1948,
+					"pj": 16,
+					"base": 51.9,
+					"jerarquia": 5,
+					"calculado": 56.9,
+					"como": "contra los de su línea ese año",
+					"min": 1440,
+					"golesForma": 4,
+					"ovr": 57
+				},
+				{
+					"temporada": 1954,
+					"pj": 2,
+					"base": 21.3,
+					"jerarquia": 5,
+					"calculado": 26.3,
+					"como": "contra los de su línea ese año",
+					"min": 180,
+					"golesForma": 1,
+					"ovr": 53,
+					"suavizada": true
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1941,
+					"club": "NOB",
+					"clubAnuario": "Newell's Old Boys",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 20
+				},
+				{
+					"temporada": 1942,
+					"club": "NOB",
+					"clubAnuario": "Newell's Old Boys",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 24
+				},
+				{
+					"temporada": 1943,
+					"club": "NOB",
+					"clubAnuario": "Newell's Old Boys",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 10
+				},
+				{
+					"temporada": 1944,
+					"club": "NOB",
+					"clubAnuario": "Newell's Old Boys",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 13
+				},
+				{
+					"temporada": 1945,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 15
+				},
+				{
+					"temporada": 1946,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 29,
+					"titular": 28,
+					"entro": 0,
+					"goles": 20
+				},
+				{
+					"temporada": 1947,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 23
+				},
+				{
+					"temporada": 1948,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 16,
+					"titular": 16,
+					"entro": 0,
+					"goles": 7
+				},
+				{
+					"temporada": 1954,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 2,
+					"titular": 2,
+					"entro": 0,
+					"goles": 1
+				}
+			],
+			"retiro": 1954,
+			"nacimientoEstimado": true,
+			"altura": 176,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "NOB",
+				"anio": 1941
+			}
+		},
+		{
+			"anuario": "MARTINO, Fioramonte Rinaldo",
+			"nombre": "Rinaldo",
+			"apellido": "Martino",
+			"pais": "Argentina",
+			"pos": "PG",
+			"nacimiento": 1921,
+			"temporadas": [
+				{
+					"temporada": 1941,
+					"pj": 30,
+					"base": 63.1,
+					"jerarquia": 5,
+					"calculado": 68.1,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 7,
+					"ovr": 68
+				},
+				{
+					"temporada": 1942,
+					"pj": 30,
+					"base": 75.7,
+					"jerarquia": 5,
+					"calculado": 80.7,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 15,
+					"ovr": 81
+				},
+				{
+					"temporada": 1943,
+					"pj": 27,
+					"base": 68.2,
+					"jerarquia": 5,
+					"calculado": 73.2,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 10,
+					"ovr": 73
+				},
+				{
+					"temporada": 1944,
+					"pj": 30,
+					"base": 69.9,
+					"jerarquia": 5,
+					"calculado": 74.9,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 12,
+					"ovr": 75
+				},
+				{
+					"temporada": 1945,
+					"pj": 30,
+					"base": 69.3,
+					"jerarquia": 5,
+					"calculado": 74.3,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 10,
+					"ovr": 74
+				},
+				{
+					"temporada": 1946,
+					"pj": 27,
+					"base": 73.0,
+					"jerarquia": 5,
+					"calculado": 78.0,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 10,
+					"ovr": 78
+				},
+				{
+					"temporada": 1947,
+					"pj": 28,
+					"base": 68.3,
+					"jerarquia": 5,
+					"calculado": 73.3,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 10,
+					"ovr": 73
+				},
+				{
+					"temporada": 1948,
+					"pj": 22,
+					"base": 64.5,
+					"jerarquia": 5,
+					"calculado": 69.5,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 6,
+					"ovr": 70
+				},
+				{
+					"temporada": 1951,
+					"pj": 15,
+					"base": 46.6,
+					"jerarquia": 5,
+					"calculado": 51.6,
+					"como": "contra los de su línea ese año",
+					"min": 1350,
+					"golesForma": 2,
+					"ovr": 52
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1941,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 13
+				},
+				{
+					"temporada": 1942,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 26
+				},
+				{
+					"temporada": 1943,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 17
+				},
+				{
+					"temporada": 1944,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 21
+				},
+				{
+					"temporada": 1945,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 19
+				},
+				{
+					"temporada": 1946,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 18
+				},
+				{
+					"temporada": 1947,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 18
+				},
+				{
+					"temporada": 1948,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 11
+				},
+				{
+					"temporada": 1951,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 15,
+					"titular": 15,
+					"entro": 0,
+					"goles": 3
+				}
+			],
+			"retiro": 1951,
+			"nacimientoEstimado": true,
+			"altura": 171,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "SLO",
+				"anio": 1941
+			}
+		},
+		{
+			"anuario": "DI STEFANO, Alfredo Stéfano",
+			"nombre": "Alfredo",
+			"apellido": "Di Stéfano",
+			"pais": "Argentina",
+			"pos": "F",
+			"nacimiento": 1925,
+			"temporadas": [
+				{
+					"temporada": 1945,
+					"pj": 1,
+					"base": 10.3,
+					"jerarquia": 6,
+					"calculado": 16.3,
+					"como": "contra los de su línea ese año",
+					"min": 90,
+					"golesForma": 0,
+					"ovr": 57,
+					"suavizada": true
+				},
+				{
+					"temporada": 1946,
+					"pj": 25,
+					"base": 54.4,
+					"jerarquia": 6,
+					"calculado": 60.4,
+					"como": "contra los de su línea ese año",
+					"min": 2250,
+					"golesForma": 6,
+					"ovr": 60
+				},
+				{
+					"temporada": 1947,
+					"pj": 30,
+					"base": 74.7,
+					"jerarquia": 6,
+					"calculado": 80.7,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 16,
+					"ovr": 81
+				},
+				{
+					"temporada": 1948,
+					"pj": 24,
+					"base": 62.9,
+					"jerarquia": 6,
+					"calculado": 68.9,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 7,
+					"ovr": 69
+				},
+				{
+					"temporada": 1949,
+					"pj": 11,
+					"base": 46.6,
+					"jerarquia": 6,
+					"calculado": 52.6,
+					"como": "contra los de su línea ese año",
+					"min": 990,
+					"golesForma": 6,
+					"ovr": 57,
+					"suavizada": true
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1945,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 1,
+					"titular": 1,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1946,
+					"club": "HUR",
+					"clubAnuario": "Huracán",
+					"pj": 25,
+					"titular": 25,
+					"entro": 0,
+					"goles": 10
+				},
+				{
+					"temporada": 1947,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 28
+				},
+				{
+					"temporada": 1948,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 12
+				},
+				{
+					"temporada": 1949,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 11,
+					"titular": 11,
+					"entro": 0,
+					"goles": 9
+				}
+			],
+			"retiro": 1949,
+			"nacimientoEstimado": true,
+			"altura": 175,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1945
+			}
+		},
+		{
+			"anuario": "SANFILIPPO, José Francisco",
+			"nombre": "José",
+			"apellido": "Sanfilippo",
+			"pais": "Argentina",
+			"pos": "PG",
+			"nacimiento": 1933,
+			"temporadas": [
+				{
+					"temporada": 1953,
+					"pj": 2,
+					"base": 28.9,
+					"jerarquia": 0,
+					"calculado": 28.9,
+					"como": "contra los de su línea ese año",
+					"min": 180,
+					"golesForma": 1,
+					"ovr": 62,
+					"suavizada": true
+				},
+				{
+					"temporada": 1954,
+					"pj": 9,
+					"base": 39.5,
+					"jerarquia": 0,
+					"calculado": 39.5,
+					"como": "contra los de su línea ese año",
+					"min": 810,
+					"golesForma": 3,
+					"ovr": 50,
+					"suavizada": true
+				},
+				{
+					"temporada": 1955,
+					"pj": 29,
+					"base": 66.6,
+					"jerarquia": 0,
+					"calculado": 66.6,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 11,
+					"ovr": 67
+				},
+				{
+					"temporada": 1956,
+					"pj": 22,
+					"base": 59.3,
+					"jerarquia": 0,
+					"calculado": 59.3,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 7,
+					"ovr": 59
+				},
+				{
+					"temporada": 1957,
+					"pj": 28,
+					"base": 75.7,
+					"jerarquia": 0,
+					"calculado": 75.7,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 14,
+					"ovr": 76
+				},
+				{
+					"temporada": 1958,
+					"pj": 29,
+					"base": 78.7,
+					"jerarquia": 0,
+					"calculado": 78.7,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 17,
+					"ovr": 79
+				},
+				{
+					"temporada": 1959,
+					"pj": 30,
+					"base": 85.0,
+					"jerarquia": 0,
+					"calculado": 85.0,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 21,
+					"ovr": 85
+				},
+				{
+					"temporada": 1960,
+					"pj": 30,
+					"base": 79.9,
+					"jerarquia": 0,
+					"calculado": 79.9,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 22,
+					"ovr": 80
+				},
+				{
+					"temporada": 1961,
+					"pj": 24,
+					"base": 79.2,
+					"jerarquia": 0,
+					"calculado": 79.2,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 18,
+					"ovr": 79
+				},
+				{
+					"temporada": 1962,
+					"pj": 27,
+					"base": 71.9,
+					"jerarquia": 0,
+					"calculado": 71.9,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 17,
+					"ovr": 72
+				},
+				{
+					"temporada": 1963,
+					"pj": 20,
+					"base": 64.4,
+					"jerarquia": 0,
+					"calculado": 64.4,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 5,
+					"ovr": 64
+				},
+				{
+					"temporada": 1966,
+					"pj": 36,
+					"base": 69.5,
+					"jerarquia": 0,
+					"calculado": 69.5,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 12,
+					"ovr": 70
+				},
+				{
+					"temporada": 1967,
+					"pj": 14,
+					"base": 45.6,
+					"jerarquia": 0,
+					"calculado": 45.6,
+					"como": "contra los de su línea de 1966 (sin puestos en 1967-1989)",
+					"min": 1260,
+					"golesForma": 4,
+					"ovr": 47,
+					"suavizada": true
+				},
+				{
+					"temporada": 1972,
+					"pj": 28,
+					"base": 56.2,
+					"jerarquia": 0,
+					"calculado": 56.2,
+					"como": "contra los de su línea de 1966 (sin puestos en 1967-1989)",
+					"min": 1480,
+					"golesForma": 6,
+					"ovr": 56
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1953,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 2,
+					"titular": 2,
+					"entro": 0,
+					"goles": 2
+				},
+				{
+					"temporada": 1954,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 9,
+					"titular": 9,
+					"entro": 0,
+					"goles": 4
+				},
+				{
+					"temporada": 1955,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 15
+				},
+				{
+					"temporada": 1956,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 10
+				},
+				{
+					"temporada": 1957,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 19
+				},
+				{
+					"temporada": 1958,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 29
+				},
+				{
+					"temporada": 1959,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 31
+				},
+				{
+					"temporada": 1960,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 34
+				},
+				{
+					"temporada": 1961,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 26
+				},
+				{
+					"temporada": 1962,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 23
+				},
+				{
+					"temporada": 1963,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 7
+				},
+				{
+					"temporada": 1966,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 36,
+					"titular": 36,
+					"entro": 0,
+					"goles": 14
+				},
+				{
+					"temporada": 1967,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 14,
+					"titular": 14,
+					"entro": 0,
+					"goles": 5
+				},
+				{
+					"temporada": 1972,
+					"club": "SLO",
+					"clubAnuario": "San Lorenzo",
+					"pj": 28,
+					"titular": 12,
+					"entro": 16,
+					"goles": 8
+				}
+			],
+			"retiro": 1972,
+			"nacimientoEstimado": true,
+			"altura": 170,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "SLO",
+				"anio": 1953
+			}
+		},
+		{
+			"anuario": "ZARATE, Roberto Héctor",
+			"nombre": "Roberto",
+			"apellido": "Zárate",
+			"pais": "Argentina",
+			"pos": "SF",
+			"nacimiento": 1931,
+			"temporadas": [
+				{
+					"temporada": 1951,
+					"pj": 8,
+					"base": 29.0,
+					"jerarquia": -4,
+					"calculado": 25.0,
+					"como": "contra los de su línea ese año",
+					"min": 720,
+					"golesForma": 1,
+					"ovr": 42,
+					"suavizada": true
+				},
+				{
+					"temporada": 1953,
+					"pj": 3,
+					"base": 30.9,
+					"jerarquia": -4,
+					"calculado": 26.9,
+					"como": "contra los de su línea ese año",
+					"min": 270,
+					"golesForma": 0,
+					"ovr": 54,
+					"suavizada": true
+				},
+				{
+					"temporada": 1954,
+					"pj": 7,
+					"base": 38.6,
+					"jerarquia": -4,
+					"calculado": 34.6,
+					"como": "contra los de su línea ese año",
+					"min": 630,
+					"golesForma": 1,
+					"ovr": 48,
+					"suavizada": true
+				},
+				{
+					"temporada": 1955,
+					"pj": 12,
+					"base": 55.7,
+					"jerarquia": -4,
+					"calculado": 51.7,
+					"como": "contra los de su línea ese año",
+					"min": 1080,
+					"golesForma": 4,
+					"ovr": 53,
+					"suavizada": true
+				},
+				{
+					"temporada": 1956,
+					"pj": 20,
+					"base": 64.4,
+					"jerarquia": -4,
+					"calculado": 60.4,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 6,
+					"ovr": 60
+				},
+				{
+					"temporada": 1957,
+					"pj": 28,
+					"base": 82.7,
+					"jerarquia": -4,
+					"calculado": 78.7,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 16,
+					"ovr": 79
+				},
+				{
+					"temporada": 1958,
+					"pj": 19,
+					"base": 59.5,
+					"jerarquia": -4,
+					"calculado": 55.5,
+					"como": "contra los de su línea ese año",
+					"min": 1710,
+					"golesForma": 4,
+					"ovr": 56
+				},
+				{
+					"temporada": 1959,
+					"pj": 16,
+					"base": 53.5,
+					"jerarquia": -4,
+					"calculado": 49.5,
+					"como": "contra los de su línea ese año",
+					"min": 1440,
+					"golesForma": 4,
+					"ovr": 50
+				},
+				{
+					"temporada": 1960,
+					"pj": 27,
+					"base": 69.2,
+					"jerarquia": -4,
+					"calculado": 65.2,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 7,
+					"ovr": 65
+				},
+				{
+					"temporada": 1963,
+					"pj": 25,
+					"base": 64.0,
+					"jerarquia": -4,
+					"calculado": 60.0,
+					"como": "contra los de su línea ese año",
+					"min": 2250,
+					"golesForma": 5,
+					"ovr": 60
+				},
+				{
+					"temporada": 1964,
+					"pj": 28,
+					"base": 64.5,
+					"jerarquia": -4,
+					"calculado": 60.5,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 3,
+					"ovr": 60
+				},
+				{
+					"temporada": 1965,
+					"pj": 33,
+					"base": 67.5,
+					"jerarquia": -4,
+					"calculado": 63.5,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 9,
+					"ovr": 64
+				},
+				{
+					"temporada": 1966,
+					"pj": 29,
+					"base": 59.9,
+					"jerarquia": -4,
+					"calculado": 55.9,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 5,
+					"ovr": 56
+				},
+				{
+					"temporada": 1967,
+					"pj": 18,
+					"base": 46.3,
+					"jerarquia": -4,
+					"calculado": 42.3,
+					"como": "contra los de su línea de 1966 (sin puestos en 1967-1989)",
+					"min": 1620,
+					"golesForma": 3,
+					"ovr": 42
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1951,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 8,
+					"titular": 8,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1953,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 3,
+					"titular": 3,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1954,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 7,
+					"titular": 7,
+					"entro": 0,
+					"goles": 2
+				},
+				{
+					"temporada": 1955,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 12,
+					"titular": 12,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1956,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 8
+				},
+				{
+					"temporada": 1957,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 22
+				},
+				{
+					"temporada": 1958,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 19,
+					"titular": 19,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1959,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 16,
+					"titular": 16,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1960,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 11
+				},
+				{
+					"temporada": 1963,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 25,
+					"titular": 25,
+					"entro": 0,
+					"goles": 6
+				},
+				{
+					"temporada": 1964,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 3
+				},
+				{
+					"temporada": 1965,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 9
+				},
+				{
+					"temporada": 1966,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 5
+				},
+				{
+					"temporada": 1967,
+					"club": "BAN",
+					"clubAnuario": "Banfield",
+					"pj": 18,
+					"titular": 18,
+					"entro": 0,
+					"goles": 3
+				}
+			],
+			"retiro": 1967,
+			"nacimientoEstimado": true,
+			"altura": 169,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1951
+			}
+		},
+		{
+			"anuario": "SALOMON, José",
+			"nombre": "José",
+			"apellido": "Salomón",
+			"pais": "Argentina",
+			"pos": "FC",
+			"nacimiento": 1914,
+			"temporadas": [
+				{
+					"temporada": 1934,
+					"pj": 3,
+					"base": 32.1,
+					"jerarquia": 8,
+					"calculado": 40.1,
+					"como": "contra los de su línea ese año",
+					"min": 270,
+					"golesForma": 0,
+					"ovr": 57,
+					"suavizada": true
+				},
+				{
+					"temporada": 1935,
+					"pj": 6,
+					"base": 37.6,
+					"jerarquia": 8,
+					"calculado": 45.6,
+					"como": "contra los de su línea ese año",
+					"min": 540,
+					"golesForma": 0,
+					"ovr": 55,
+					"suavizada": true
+				},
+				{
+					"temporada": 1936,
+					"pj": 24,
+					"base": 53.4,
+					"jerarquia": 8,
+					"calculado": 61.4,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 0,
+					"ovr": 61
+				},
+				{
+					"temporada": 1937,
+					"pj": 32,
+					"base": 59.5,
+					"jerarquia": 8,
+					"calculado": 67.5,
+					"como": "contra los de su línea ese año",
+					"min": 2880,
+					"golesForma": 0,
+					"ovr": 68
+				},
+				{
+					"temporada": 1938,
+					"pj": 31,
+					"base": 59.6,
+					"jerarquia": 8,
+					"calculado": 67.6,
+					"como": "contra los de su línea ese año",
+					"min": 2790,
+					"golesForma": 0,
+					"ovr": 68
+				},
+				{
+					"temporada": 1939,
+					"pj": 33,
+					"base": 65.1,
+					"jerarquia": 8,
+					"calculado": 73.1,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 0,
+					"ovr": 73
+				},
+				{
+					"temporada": 1940,
+					"pj": 32,
+					"base": 67.8,
+					"jerarquia": 8,
+					"calculado": 75.8,
+					"como": "contra los de su línea ese año",
+					"min": 2880,
+					"golesForma": 0,
+					"ovr": 76
+				},
+				{
+					"temporada": 1941,
+					"pj": 30,
+					"base": 65.8,
+					"jerarquia": 8,
+					"calculado": 73.8,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 74
+				},
+				{
+					"temporada": 1942,
+					"pj": 30,
+					"base": 64.1,
+					"jerarquia": 8,
+					"calculado": 72.1,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 72
+				},
+				{
+					"temporada": 1943,
+					"pj": 30,
+					"base": 64.7,
+					"jerarquia": 8,
+					"calculado": 72.7,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 73
+				},
+				{
+					"temporada": 1944,
+					"pj": 30,
+					"base": 65.1,
+					"jerarquia": 8,
+					"calculado": 73.1,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 73
+				},
+				{
+					"temporada": 1945,
+					"pj": 30,
+					"base": 61.6,
+					"jerarquia": 8,
+					"calculado": 69.6,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 0,
+					"ovr": 70
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1934,
+					"club": "TRE",
+					"clubAnuario": "Talleres (R.E.)-Lanús",
+					"pj": 3,
+					"titular": 3,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1935,
+					"club": "TRE",
+					"clubAnuario": "Talleres (R.E.)",
+					"pj": 6,
+					"titular": 6,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1936,
+					"club": "TRE",
+					"clubAnuario": "Talleres (R.E.)",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1937,
+					"club": "TRE",
+					"clubAnuario": "Talleres (R.E.)",
+					"pj": 32,
+					"titular": 32,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1938,
+					"club": "TRE",
+					"clubAnuario": "Talleres (R.E.)",
+					"pj": 31,
+					"titular": 31,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1939,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1940,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 32,
+					"titular": 32,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1941,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1942,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1943,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1944,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1945,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 30,
+					"titular": 29,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1945,
+			"nacimientoEstimado": true,
+			"altura": 181,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "TRE",
+				"anio": 1934
+			}
+		},
+		{
+			"anuario": "SOSA, Carlos Adolfo",
+			"nombre": "Carlos",
+			"apellido": "Sosa",
+			"pais": "Argentina",
+			"pos": "GF",
+			"nacimiento": 1919,
+			"temporadas": [
+				{
+					"temporada": 1939,
+					"pj": 16,
+					"base": 42.7,
+					"jerarquia": 6,
+					"calculado": 48.7,
+					"como": "contra los de su línea ese año",
+					"min": 1440,
+					"golesForma": 0,
+					"ovr": 49
+				},
+				{
+					"temporada": 1940,
+					"pj": 25,
+					"base": 52.6,
+					"jerarquia": 6,
+					"calculado": 58.6,
+					"como": "contra los de su línea ese año",
+					"min": 2250,
+					"golesForma": 0,
+					"ovr": 59
+				},
+				{
+					"temporada": 1941,
+					"pj": 22,
+					"base": 56.5,
+					"jerarquia": 6,
+					"calculado": 62.5,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 0,
+					"ovr": 62
+				},
+				{
+					"temporada": 1942,
+					"pj": 27,
+					"base": 61.2,
+					"jerarquia": 6,
+					"calculado": 67.2,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 0,
+					"ovr": 67
+				},
+				{
+					"temporada": 1943,
+					"pj": 29,
+					"base": 67.6,
+					"jerarquia": 6,
+					"calculado": 73.6,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 0,
+					"ovr": 74
+				},
+				{
+					"temporada": 1944,
+					"pj": 27,
+					"base": 68.1,
+					"jerarquia": 6,
+					"calculado": 74.1,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 1,
+					"ovr": 74
+				},
+				{
+					"temporada": 1945,
+					"pj": 20,
+					"base": 59.1,
+					"jerarquia": 6,
+					"calculado": 65.1,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 0,
+					"ovr": 65
+				},
+				{
+					"temporada": 1946,
+					"pj": 29,
+					"base": 67.7,
+					"jerarquia": 6,
+					"calculado": 73.7,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 1,
+					"ovr": 74
+				},
+				{
+					"temporada": 1947,
+					"pj": 20,
+					"base": 59.6,
+					"jerarquia": 6,
+					"calculado": 65.6,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 1,
+					"ovr": 66
+				},
+				{
+					"temporada": 1948,
+					"pj": 23,
+					"base": 62.3,
+					"jerarquia": 6,
+					"calculado": 68.3,
+					"como": "contra los de su línea ese año",
+					"min": 2070,
+					"golesForma": 2,
+					"ovr": 68
+				},
+				{
+					"temporada": 1949,
+					"pj": 16,
+					"base": 46.6,
+					"jerarquia": 6,
+					"calculado": 52.6,
+					"como": "contra los de su línea ese año",
+					"min": 1440,
+					"golesForma": 0,
+					"ovr": 53
+				},
+				{
+					"temporada": 1950,
+					"pj": 37,
+					"base": 67.0,
+					"jerarquia": 6,
+					"calculado": 73.0,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 73
+				},
+				{
+					"temporada": 1951,
+					"pj": 21,
+					"base": 54.6,
+					"jerarquia": 6,
+					"calculado": 60.6,
+					"como": "contra los de su línea ese año",
+					"min": 1890,
+					"golesForma": 0,
+					"ovr": 61
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1939,
+					"club": "ATL",
+					"clubAnuario": "Atlanta",
+					"pj": 16,
+					"titular": 16,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1940,
+					"club": "ATL",
+					"clubAnuario": "Atlanta",
+					"pj": 25,
+					"titular": 25,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1941,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1942,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1943,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1944,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1945,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1946,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 2
+				},
+				{
+					"temporada": 1947,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1948,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 23,
+					"titular": 23,
+					"entro": 0,
+					"goles": 3
+				},
+				{
+					"temporada": 1949,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 16,
+					"titular": 16,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1950,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 37,
+					"titular": 37,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1951,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 21,
+					"titular": 21,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1951,
+			"nacimientoEstimado": true,
+			"altura": 170,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "ATL",
+				"anio": 1939
+			}
+		},
+		{
+			"anuario": "PESCIA, Natalio Agustín",
+			"nombre": "Natalio",
+			"apellido": "Pescia",
+			"pais": "Argentina",
+			"pos": "GF",
+			"nacimiento": 1922,
+			"temporadas": [
+				{
+					"temporada": 1942,
+					"pj": 1,
+					"base": 25.4,
+					"jerarquia": 6,
+					"calculado": 31.4,
+					"como": "contra los de su línea ese año",
+					"min": 90,
+					"golesForma": 0,
+					"ovr": 59,
+					"suavizada": true
+				},
+				{
+					"temporada": 1943,
+					"pj": 18,
+					"base": 55.4,
+					"jerarquia": 6,
+					"calculado": 61.4,
+					"como": "contra los de su línea ese año",
+					"min": 1620,
+					"golesForma": 1,
+					"ovr": 61
+				},
+				{
+					"temporada": 1944,
+					"pj": 28,
+					"base": 67.2,
+					"jerarquia": 6,
+					"calculado": 73.2,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 1,
+					"ovr": 73
+				},
+				{
+					"temporada": 1945,
+					"pj": 24,
+					"base": 62.1,
+					"jerarquia": 6,
+					"calculado": 68.1,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 2,
+					"ovr": 68
+				},
+				{
+					"temporada": 1946,
+					"pj": 29,
+					"base": 66.4,
+					"jerarquia": 6,
+					"calculado": 72.4,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 0,
+					"ovr": 72
+				},
+				{
+					"temporada": 1947,
+					"pj": 26,
+					"base": 64.0,
+					"jerarquia": 6,
+					"calculado": 70.0,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 1,
+					"ovr": 70
+				},
+				{
+					"temporada": 1948,
+					"pj": 24,
+					"base": 62.1,
+					"jerarquia": 6,
+					"calculado": 68.1,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 1,
+					"ovr": 68
+				},
+				{
+					"temporada": 1949,
+					"pj": 21,
+					"base": 51.4,
+					"jerarquia": 6,
+					"calculado": 57.4,
+					"como": "contra los de su línea ese año",
+					"min": 1890,
+					"golesForma": 0,
+					"ovr": 57
+				},
+				{
+					"temporada": 1950,
+					"pj": 30,
+					"base": 63.0,
+					"jerarquia": 6,
+					"calculado": 69.0,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 69
+				},
+				{
+					"temporada": 1951,
+					"pj": 30,
+					"base": 62.7,
+					"jerarquia": 6,
+					"calculado": 68.7,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 69
+				},
+				{
+					"temporada": 1952,
+					"pj": 27,
+					"base": 61.9,
+					"jerarquia": 6,
+					"calculado": 67.9,
+					"como": "contra los de su línea ese año",
+					"min": 2430,
+					"golesForma": 1,
+					"ovr": 68
+				},
+				{
+					"temporada": 1953,
+					"pj": 25,
+					"base": 58.2,
+					"jerarquia": 6,
+					"calculado": 64.2,
+					"como": "contra los de su línea ese año",
+					"min": 2250,
+					"golesForma": 0,
+					"ovr": 64
+				},
+				{
+					"temporada": 1954,
+					"pj": 24,
+					"base": 66.3,
+					"jerarquia": 6,
+					"calculado": 72.3,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 0,
+					"ovr": 72
+				},
+				{
+					"temporada": 1955,
+					"pj": 18,
+					"base": 55.1,
+					"jerarquia": 6,
+					"calculado": 61.1,
+					"como": "contra los de su línea ese año",
+					"min": 1620,
+					"golesForma": 0,
+					"ovr": 61
+				},
+				{
+					"temporada": 1956,
+					"pj": 21,
+					"base": 60.1,
+					"jerarquia": 6,
+					"calculado": 66.1,
+					"como": "contra los de su línea ese año",
+					"min": 1890,
+					"golesForma": 0,
+					"ovr": 66
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1942,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 1,
+					"titular": 1,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1943,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 18,
+					"titular": 18,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1944,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1945,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 3
+				},
+				{
+					"temporada": 1946,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1947,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1948,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 1
+				},
+				{
+					"temporada": 1949,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 21,
+					"titular": 21,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1950,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1951,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1952,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 27,
+					"titular": 27,
+					"entro": 0,
+					"goles": 2
+				},
+				{
+					"temporada": 1953,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 25,
+					"titular": 25,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1954,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1955,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 18,
+					"titular": 18,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1956,
+					"club": "BOC",
+					"clubAnuario": "Boca Juniors",
+					"pj": 21,
+					"titular": 21,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1956,
+			"nacimientoEstimado": true,
+			"altura": 175,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1942
+			}
+		},
+		{
+			"anuario": "CARRIZO, Amadeo Raúl",
+			"nombre": "Amadeo",
+			"apellido": "Carrizo",
+			"pais": "Argentina",
+			"pos": "C",
+			"nacimiento": 1925,
+			"temporadas": [
+				{
+					"temporada": 1945,
+					"pj": 2,
+					"base": 36.3,
+					"jerarquia": 4,
+					"calculado": 40.3,
+					"como": "contra los de su línea ese año",
+					"min": 180,
+					"golesForma": 0,
+					"ovr": 55,
+					"suavizada": true
+				},
+				{
+					"temporada": 1946,
+					"pj": 1,
+					"base": 29.3,
+					"jerarquia": 4,
+					"calculado": 33.3,
+					"como": "contra los de su línea ese año",
+					"min": 90,
+					"golesForma": 0,
+					"ovr": 55,
+					"suavizada": true
+				},
+				{
+					"temporada": 1948,
+					"pj": 17,
+					"base": 52.8,
+					"jerarquia": 4,
+					"calculado": 56.8,
+					"como": "contra los de su línea ese año",
+					"min": 1530,
+					"golesForma": 0,
+					"ovr": 57
+				},
+				{
+					"temporada": 1949,
+					"pj": 34,
+					"base": 70.7,
+					"jerarquia": 4,
+					"calculado": 74.7,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 75
+				},
+				{
+					"temporada": 1950,
+					"pj": 33,
+					"base": 68.0,
+					"jerarquia": 4,
+					"calculado": 72.0,
+					"como": "contra los de su línea ese año",
+					"min": 2970,
+					"golesForma": 0,
+					"ovr": 72
+				},
+				{
+					"temporada": 1951,
+					"pj": 30,
+					"base": 70.6,
+					"jerarquia": 4,
+					"calculado": 74.6,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 75
+				},
+				{
+					"temporada": 1952,
+					"pj": 22,
+					"base": 63.5,
+					"jerarquia": 4,
+					"calculado": 67.5,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 0,
+					"ovr": 68
+				},
+				{
+					"temporada": 1953,
+					"pj": 29,
+					"base": 73.4,
+					"jerarquia": 4,
+					"calculado": 77.4,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 0,
+					"ovr": 77
+				},
+				{
+					"temporada": 1954,
+					"pj": 29,
+					"base": 71.3,
+					"jerarquia": 4,
+					"calculado": 75.3,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 0,
+					"ovr": 75
+				},
+				{
+					"temporada": 1955,
+					"pj": 30,
+					"base": 72.5,
+					"jerarquia": 4,
+					"calculado": 76.5,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 76
+				},
+				{
+					"temporada": 1956,
+					"pj": 29,
+					"base": 72.9,
+					"jerarquia": 4,
+					"calculado": 76.9,
+					"como": "contra los de su línea ese año",
+					"min": 2610,
+					"golesForma": 0,
+					"ovr": 77
+				},
+				{
+					"temporada": 1957,
+					"pj": 30,
+					"base": 72.1,
+					"jerarquia": 4,
+					"calculado": 76.1,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 76
+				},
+				{
+					"temporada": 1958,
+					"pj": 20,
+					"base": 64.3,
+					"jerarquia": 4,
+					"calculado": 68.3,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 0,
+					"ovr": 68
+				},
+				{
+					"temporada": 1959,
+					"pj": 15,
+					"base": 56.6,
+					"jerarquia": 4,
+					"calculado": 60.6,
+					"como": "contra los de su línea ese año",
+					"min": 1350,
+					"golesForma": 0,
+					"ovr": 61
+				},
+				{
+					"temporada": 1960,
+					"pj": 30,
+					"base": 77.3,
+					"jerarquia": 4,
+					"calculado": 81.3,
+					"como": "contra los de su línea ese año",
+					"min": 2700,
+					"golesForma": 0,
+					"ovr": 81
+				},
+				{
+					"temporada": 1961,
+					"pj": 28,
+					"base": 73.2,
+					"jerarquia": 4,
+					"calculado": 77.2,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 0,
+					"ovr": 77
+				},
+				{
+					"temporada": 1962,
+					"pj": 20,
+					"base": 69.4,
+					"jerarquia": 4,
+					"calculado": 73.4,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 0,
+					"ovr": 73
+				},
+				{
+					"temporada": 1963,
+					"pj": 25,
+					"base": 75.1,
+					"jerarquia": 4,
+					"calculado": 79.1,
+					"como": "contra los de su línea ese año",
+					"min": 2250,
+					"golesForma": 0,
+					"ovr": 79
+				},
+				{
+					"temporada": 1964,
+					"pj": 26,
+					"base": 69.7,
+					"jerarquia": 4,
+					"calculado": 73.7,
+					"como": "contra los de su línea ese año",
+					"min": 2340,
+					"golesForma": 0,
+					"ovr": 74
+				},
+				{
+					"temporada": 1965,
+					"pj": 19,
+					"base": 62.0,
+					"jerarquia": 4,
+					"calculado": 66.0,
+					"como": "contra los de su línea ese año",
+					"min": 1710,
+					"golesForma": 0,
+					"ovr": 66
+				},
+				{
+					"temporada": 1966,
+					"pj": 28,
+					"base": 70.2,
+					"jerarquia": 4,
+					"calculado": 74.2,
+					"como": "contra los de su línea ese año",
+					"min": 2520,
+					"golesForma": 0,
+					"ovr": 74
+				},
+				{
+					"temporada": 1967,
+					"pj": 10,
+					"base": 58.3,
+					"jerarquia": 4,
+					"calculado": 62.3,
+					"como": "contra los de su línea ese año",
+					"min": 900,
+					"golesForma": 0,
+					"ovr": 66,
+					"suavizada": true
+				},
+				{
+					"temporada": 1968,
+					"pj": 13,
+					"base": 59.7,
+					"jerarquia": 4,
+					"calculado": 63.7,
+					"como": "contra los de su línea ese año",
+					"min": 1105,
+					"golesForma": 0,
+					"ovr": 65,
+					"suavizada": true
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1945,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 2,
+					"titular": 2,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1946,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 1,
+					"titular": 1,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1948,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 17,
+					"titular": 17,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1949,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 34,
+					"titular": 34,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1950,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 33,
+					"titular": 33,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1951,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1952,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1953,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1954,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1955,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1956,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 29,
+					"titular": 29,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1957,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1958,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1959,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 15,
+					"titular": 15,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1960,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 30,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1961,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1962,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1963,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 25,
+					"titular": 25,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1964,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 26,
+					"titular": 26,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1965,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 19,
+					"titular": 19,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1966,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 28,
+					"titular": 28,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1967,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 10,
+					"titular": 10,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1968,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 13,
+					"titular": 12,
+					"entro": 1,
+					"goles": 0
+				}
+			],
+			"retiro": 1968,
+			"nacimientoEstimado": true,
+			"altura": 183,
+			"alturaEstimada": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1945
+			}
+		},
+		{
+			"anuario": "FILLOL, Ubaldo Matildo",
+			"nombre": "Ubaldo",
+			"apellido": "Fillol",
+			"pais": "Argentina",
+			"pos": "C",
+			"nacimiento": 1951,
+			"temporadas": [
+				{
+					"temporada": 1969,
+					"pj": 1,
+					"base": 40.6,
+					"jerarquia": 8,
+					"calculado": 48.6,
+					"como": "contra los de su línea ese año",
+					"min": 90,
+					"golesForma": 0,
+					"ovr": 65,
+					"suavizada": true
+				},
+				{
+					"temporada": 1970,
+					"pj": 20,
+					"base": 58.1,
+					"jerarquia": 8,
+					"calculado": 66.1,
+					"como": "contra los de su línea ese año",
+					"min": 1800,
+					"golesForma": 0,
+					"ovr": 66
+				},
+				{
+					"temporada": 1972,
+					"pj": 40,
+					"base": 66.3,
+					"jerarquia": 8,
+					"calculado": 74.3,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 74
+				},
+				{
+					"temporada": 1973,
+					"pj": 21,
+					"base": 56.8,
+					"jerarquia": 8,
+					"calculado": 64.8,
+					"como": "contra los de su línea ese año",
+					"min": 1825,
+					"golesForma": 0,
+					"ovr": 65
+				},
+				{
+					"temporada": 1974,
+					"pj": 22,
+					"base": 62.0,
+					"jerarquia": 8,
+					"calculado": 70.0,
+					"como": "contra los de su línea ese año",
+					"min": 1980,
+					"golesForma": 0,
+					"ovr": 70
+				},
+				{
+					"temporada": 1975,
+					"pj": 58,
+					"base": 69.7,
+					"jerarquia": 8,
+					"calculado": 77.7,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 78
+				},
+				{
+					"temporada": 1976,
+					"pj": 39,
+					"base": 70.3,
+					"jerarquia": 8,
+					"calculado": 78.3,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 78
+				},
+				{
+					"temporada": 1977,
+					"pj": 56,
+					"base": 68.4,
+					"jerarquia": 8,
+					"calculado": 76.4,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 76
+				},
+				{
+					"temporada": 1978,
+					"pj": 19,
+					"base": 58.2,
+					"jerarquia": 8,
+					"calculado": 66.2,
+					"como": "contra los de su línea ese año",
+					"min": 1710,
+					"golesForma": 0,
+					"ovr": 66
+				},
+				{
+					"temporada": 1979,
+					"pj": 37,
+					"base": 72.6,
+					"jerarquia": 8,
+					"calculado": 80.6,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 81
+				},
+				{
+					"temporada": 1980,
+					"pj": 47,
+					"base": 70.9,
+					"jerarquia": 8,
+					"calculado": 78.9,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 79
+				},
+				{
+					"temporada": 1981,
+					"pj": 43,
+					"base": 69.8,
+					"jerarquia": 8,
+					"calculado": 77.8,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 78
+				},
+				{
+					"temporada": 1982,
+					"pj": 23,
+					"base": 61.7,
+					"jerarquia": 8,
+					"calculado": 69.7,
+					"como": "contra los de su línea ese año",
+					"min": 2070,
+					"golesForma": 0,
+					"ovr": 70
+				},
+				{
+					"temporada": 1983,
+					"pj": 31,
+					"base": 67.9,
+					"jerarquia": 8,
+					"calculado": 75.9,
+					"como": "contra los de su línea ese año",
+					"min": 2790,
+					"golesForma": 0,
+					"ovr": 76
+				},
+				{
+					"temporada": 1987,
+					"pj": 13,
+					"base": 57.1,
+					"jerarquia": 8,
+					"calculado": 65.1,
+					"como": "contra los de su línea ese año",
+					"min": 1170,
+					"golesForma": 0,
+					"ovr": 67,
+					"suavizada": true
+				},
+				{
+					"temporada": 1988,
+					"pj": 35,
+					"base": 73.2,
+					"jerarquia": 8,
+					"calculado": 81.2,
+					"como": "contra los de su línea ese año",
+					"min": 3060,
+					"golesForma": 0,
+					"ovr": 81
+				},
+				{
+					"temporada": 1989,
+					"pj": 24,
+					"base": 63.3,
+					"jerarquia": 8,
+					"calculado": 71.3,
+					"como": "contra los de su línea ese año",
+					"min": 2160,
+					"golesForma": 0,
+					"ovr": 71
+				}
+			],
+			"carrera": [
+				{
+					"temporada": 1969,
+					"club": "QUI",
+					"clubAnuario": "Quilmes",
+					"pj": 1,
+					"titular": 1,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1970,
+					"club": "QUI",
+					"clubAnuario": "Quilmes",
+					"pj": 20,
+					"titular": 20,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1972,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 40,
+					"titular": 40,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1973,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 19,
+					"titular": 19,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1973,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 2,
+					"titular": 1,
+					"entro": 1,
+					"goles": 0
+				},
+				{
+					"temporada": 1974,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 22,
+					"titular": 22,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1975,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 58,
+					"titular": 58,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1976,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 39,
+					"titular": 39,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1977,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 56,
+					"titular": 56,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1978,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 19,
+					"titular": 19,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1979,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 37,
+					"titular": 37,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1980,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 47,
+					"titular": 47,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1981,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 43,
+					"titular": 43,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1982,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 23,
+					"titular": 23,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1983,
+					"club": "ARG",
+					"clubAnuario": "Argentinos Juniors",
+					"pj": 17,
+					"titular": 17,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1983,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 14,
+					"titular": 14,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1987,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 13,
+					"titular": 13,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1988,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 35,
+					"titular": 35,
+					"entro": 0,
+					"goles": 0
+				},
+				{
+					"temporada": 1989,
+					"club": "RAC",
+					"clubAnuario": "Racing Club",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 0
+				}
+			],
+			"retiro": 1990,
+			"pid": 2063
+		}
+	]
+}

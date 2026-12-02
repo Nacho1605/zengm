@@ -70,6 +70,8 @@ node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posi
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
+python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx  # OVR por temporada de los históricos (cuadros)
+python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json  # una tanda de históricos para cargar
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -86,6 +88,8 @@ mkdir -p node_modules && ln -sfn /tmp/ajv/node_modules/* node_modules/
 `cargar-plantel.ts` con los planteles de `data/argentina/planteles/*.json` en
 el orden de carga (de ese orden dependen los picks), `libres.ts` (los libres
 de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo),
+`historicos.ts` (los jugadores históricos de `historicos/tanda-*.json`, como
+retirados con su carrera; desde la v3.3),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
 (el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
@@ -143,6 +147,18 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     mejores arqueros, 81);
   - detalle en `fase3/historicos-ovr-propuesta-2026-12-02.md`, con
     `historicos-ovr-temporada.py` y `historicos/jerarquia.json`.
+  - **En el archivo desde la v3.3, de a tandas** (`historicos-tanda.py` →
+    `historicos/tanda-N.json` → `historicos.ts`): retirados con su carrera
+    completa (una fila por temporada y club, en la escala del motor), un OVR
+    por temporada (las de menos de 15 partidos, suavizadas con sus vecinas) y
+    los anillos. Tanda 1: los 14 grandes (13 nuevos y Fillol, que ya era
+    leyenda).
+  - Altura y nacimiento estimados (el usuario, 02/12: las alturas "no las
+    podré conseguir"): la altura de hoy de su puesto, −5 cm hasta 1966 y −3
+    después, ±3 cm fijos por nombre; nacimiento, debut a los 20.
+  - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
+  - Pedido de la parte 3 (goles y formaciones de 1967-1989, para los puestos)
+    y de 1931: `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →

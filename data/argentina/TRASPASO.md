@@ -910,6 +910,52 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**02/12/2026 (v3.3): primera tanda de históricos en el archivo.**
+- **Respuestas del usuario (02/12):**
+  1. Alturas estimadas: "Acepto".
+  2. "Redacta el mensaje para enviarle al proyecto con los anuarios": la parte
+     3 (goles y formaciones de 1967-1989, con el orden de la formación para
+     los puestos), las fichas y la Selección si las traen, y 1931
+     (`tablas-historicas/pedido-anuarios-parte3-1967-1989.md`). Mandó dos
+     links de Scribd con 1931 a los que no puede entrar: desde la sesión
+     tampoco (la red no llega a ese sitio); van en el mensaje.
+  3. Primera tanda: "Acepto".
+- **Carga** (`historicos-tanda.py` → `historicos/tanda-1.json` →
+  `historicos.ts`, en `armar-v2.sh` después de `libres.ts`):
+  - Erico, Moreno, Labruna, Pedernera, Pontoni, Martino, Di Stéfano,
+    Sanfilippo, Zárate, Salomón, Sosa, Pescia y Carrizo, creados como
+    retirados; Fillol (leyenda de la base) conserva lo suyo y suma carrera,
+    ratings y anillos;
+  - carrera: una fila por temporada y club de las planillas (1967-1989, solo
+    los campeonatos, con las filas que la planilla junta con otro torneo, como
+    "Metropolitano + Petit Torneo"), en la escala del motor como los
+    retirados de la planilla;
+  - OVR por temporada: el de la propuesta; las de menos de 15 partidos,
+    suavizadas (pesan sus partidos sobre 15, el resto lo ponen sus temporadas
+    completas vecinas; piso 25). Sanfilippo 1967 y 1972 y Zárate 1967 (de
+    campo, sin puestos en 1967-1989): contra los de su línea de 1966;
+  - nombres: los de la tabla de goleadores del usuario (Rinaldo Martino) o
+    como los nombró él;
+  - nacimiento, debut a los 20; altura, la de hoy de su puesto −5 cm (±3 fijos
+    por nombre); peso, índice de masa 23;
+  - draft: club y año de su debut; Erico (Paraguay en la tabla del usuario),
+    sin draft ni College;
+  - anillos: 45 (temporadas en que jugaron la liga con el campeón);
+  - sin Salón de la Fama ni fotos (pendiente del usuario).
+- **Escalera:** los 13 nuevos en RET (rasgos a `historicos/rasgos.json`,
+  que usa `historicos.ts`); Fillol, con sus partidos de los anuarios.
+- **Ojo:** con la escala de la opción C, sus temporadas quedan muy arriba de
+  los récords del motor en puntos por partido (Erico 1938: 67,7; récord 35,1),
+  como ya mostraba `conversion/escala-v2.35.md` (Erico 41,8 de promedio).
+- **Verificado:**
+  - armada dos veces con la misma huella (c8ea2f3f);
+  - esquema: 0 errores; auditoría: 56 controles, las 5 alertas de siempre (87
+    retirados, 32 en el Salón de la Fama);
+  - `control-carrera.ts`: 24 retirados con carrera, 315 temporadas, todas
+    cuadran;
+  - contra la v3.2.1: 13 jugadores nuevos y Fillol (ratings, carrera y
+    anillos); nada más cambia.
+
 **02/12/2026 (sin versión): el usuario acepta la propuesta de los históricos.**
 - "Me gusta muchísimo más." Jerarquía sin correcciones por ahora; 1945 y el
   techo, bien; defensores y medios, bien ("posiblemente no tenga
