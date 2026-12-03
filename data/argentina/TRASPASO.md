@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 03/12/2026. Última versión: **v3.3.2**
-(`data/argentina/BBGM_Argentina_2026_v.3.3.2_futbol.json`, sha256
-`051afcc35fab64cfc2f8a32752f178ba0ea4d7cd96210a1d50669b0e1c739396`). Fase 3
+Estado al 03/12/2026. Última versión: **v3.3.3**
+(`data/argentina/BBGM_Argentina_2026_v.3.3.3_futbol.json`, sha256
+`1ce1fdc9aa9d4d58dcef93feafaf036d17cca0d136b14cc61b10564cbba0884e`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -15,16 +15,16 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   planilla con carrera completa; 64 leyendas de la base; desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
   carrera y OVR por temporada.
-- **Comprobado** el 03/12 (v3.3.2): armada dos veces desde la v2.0, misma
+- **Comprobado** el 03/12 (v3.3.3): armada dos veces desde la v2.0, misma
   huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
-  de siempre; altura 301 → 287); `control-carrera.ts`: todas las temporadas
-  cuadran; contra la v3.3.1 cambian solo los 18 esperados.
+  de siempre); `control-carrera.ts`: todas las temporadas cuadran; contra
+  la v3.3.2 cambian solo las carreras de 19 retirados e históricos.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.3.2 (retirados e históricos en RET, solo rasgos).
+  con la v3.3.3 (retirados e históricos en RET, solo rasgos).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3, v3.3.1 y
-  v3.3.2); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.1, v3.3.2
+  y v3.3.3); todas las demás en `versiones.md`.
 
 **Lo que sigue (03/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
@@ -36,8 +36,25 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    (Carbonero 66, Villagra 64, pedido del usuario) y las 510 titularidades
    del Pulga. Lo que decía este punto antes, en la bitácora (03/12, sin
    versión nueva).
-3. **Partidos de los retirados e históricos — decisión pendiente del
-   usuario (03/12).** Preguntó: "¿no estamos manteniendo los partidos exactos
+3. **Herencia en el analizador del usuario — decisión pendiente (03/12).**
+   bbgm-league-explorer muestra "mudanzas" que no existen (Quilmes Creoles →
+   Banfield, Quilmes Brewers → Río Cuarto, Morón → Mendoza 33ers, Floresta →
+   Junín). Causa (js/model.js, `linkFranchises`): a un club inactivo
+   ("defunct") lo une con el único club activo cuya primera temporada es la
+   siguiente a la última suya, si no hay plantel cargado en esas temporadas
+   (datos solo de historia); lo frena un evento "teamContraction" del viejo
+   o "teamExpansion" del nuevo. Con 1932-1989 eso pasa con los que dejaron la
+   Primera. Candidatos que da la regla con la v3.3.2: AQU 1939 → BAN; QUI,
+   GJU, SLM, DGR, CAE y MMO 1982 → ERC (se queda con el primero, QUI); ALL y
+   SMM 1980 → SAR; MOR 1969 → GEM; GOD 2018 → DYJ. Arreglo posible del lado
+   del archivo: un evento por club inactivo en su última temporada ("dejó la
+   Primera"), que se vería como noticia de esa temporada en el juego. Se le
+   preguntó si lo agregamos; otra opción, que su proyecto del analizador
+   cambie la regla para ligas con ascensos.
+4. **Partidos de los retirados e históricos — resuelto el 03/12:** se
+   mantienen ×43/34 con tope de 43 ("mantenemos los partidos y titulares
+   multiplicados por 1,26"); a cambio, cada gol vale un 7 % menos (v3.3.3).
+   Lo que decía este punto: preguntó "¿no estamos manteniendo los partidos exactos
    a través de los anuarios? ¿Qué pasará con los jugadores con muchísimos
    partidos como Hugo Gatti?". Desde la v2.35 los partidos se multiplican
    ×43/34 con tope de 43 por temporada (`escala.ts`, `temporadaEnMotor`),
@@ -46,19 +63,18 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    topeadas, las de Metropolitano + Nacional). Gatti (leyenda de la base,
    todavía sin carrera): solo en 1967-1989 tiene 699. Propuesta: volver a
    los partidos y titularidades exactos, sin multiplicar ni topear; los
-   puntos y minutos siguen por partido. Se le preguntó; con la respuesta,
-   versión nueva.
-4. **Históricos (fase 3), dudas abiertas sin respuesta** (no insistir):
+   puntos y minutos siguen por partido. Se le preguntó (v3.3.2).
+5. **Históricos (fase 3), dudas abiertas sin respuesta** (no insistir):
    Salón de la Fama para la tanda 1 (las 32 leyendas de la base ya están);
    nombres (Rinaldo Martino, etc.); qué tanda sigue (la lista de los 674 en
    `fase3/historicos-lista.md`; el usuario dijo "por ahora nada con esa
    lista" antes de aceptar la tanda 1).
-5. **Anuarios:** el usuario manda al proyecto el pedido de la parte 3 (goles y
+6. **Anuarios:** el usuario manda al proyecto el pedido de la parte 3 (goles y
    formaciones de 1967-1989, para los puestos; fichas y Selección si las
    hay; 1931): `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
    Cuando llegue: control propio, puestos por el orden de la formación y la
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
-6. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
+7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
 
@@ -947,6 +963,35 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**03/12/2026 (v3.3.3): cada gol un 7 % menos; la "herencia" del analizador.**
+Huella: `1ce1fdc9aa9d4d58dcef93feafaf036d17cca0d136b14cc61b10564cbba0884e`.
+- **Pedido del usuario:** "Mantenemos los partidos y titulares multiplicados
+  por 1,26 tal como veníamos haciéndolo desde antes, pero solicito que se
+  rebajen los totales en un 7% (anteriormente los habíamos subido un 2%)
+  porque quedan promedios bastante irreales como Arsenio Erico, 67 puntos por
+  partido en 1938. Con bajarlo 7% me conformo, aunque siga sin ser tan real."
+- **Cambio:** `REBAJA_GOLES = 0.93` en `calibrar.py`: cada gol 59,82 → 55,63;
+  la base por puesto, igual (así bajan un 7 % los puntos de los goles y los
+  que casi no hacen goles quedan como estaban). `calibrar.py --desde-escala`
+  lo recalcula sin las ligas simuladas (no están en el repositorio): sin la
+  rebaja da exacto los 59,816 de antes. Se probó antes bajar el techo un 7 %
+  y recalcular la base: con eso la base de los mediapuntas subía y Labruna
+  bajaba solo un 5,5 %; se descartó.
+- **Resultado:** Erico 17.466 → 16.245 puntos (1938: 67,7 → 62,9 por
+  partido), Labruna 19.164 → 17.935, Moreno 12.285 → 11.502, Sanfilippo
+  14.575 → 13.626, el Pulga 10.302 → 9.694, Boselli 6.221 → 5.785; Carrizo,
+  Fillol, Andujar, Romero, Sánchez y Salomón, igual. Las demás columnas de la
+  carrera que dependen de los puntos (asistencias por ranking, etc.) se
+  mueven con ellos.
+- **Herencia en el analizador** (pregunta del usuario, con capturas de
+  Quilmes/Río Cuarto y Morón/Mendoza): explicada; ver "Lo que sigue" 3.
+- **Comprobado:** armada dos veces desde la v2.0, misma huella; validación 0
+  errores; auditoría idéntica a la de la v3.3.2; `control-carrera.ts`: 0
+  temporadas que no cuadran; contra la v3.3.2 cambian solo las carreras
+  (`stats`) de 19 jugadores (retirados e históricos); equipos, cara a cara y
+  configuración, iguales.
+- **Carpeta:** sale la v3.3.
 
 **03/12/2026 (v3.3.2): tanda 8 de libres, Inter −1, titularidades del Pulga.**
 Huella: `051afcc35fab64cfc2f8a32752f178ba0ea4d7cd96210a1d50669b0e1c739396`.
@@ -3950,7 +3995,7 @@ Mensaje sugerido del usuario (03/12):
 > Primero traé la rama de GitHub (liga-profesional-ar-2026-json), que tu
 > copia puede estar atrasada. Leé CLAUDE.md y data/argentina/TRASPASO.md
 > (sobre todo el encabezado y "Lo que sigue"). La última versión es la
-> v3.3.2. Armala desde cero, comprobá que da la misma huella, corré la
+> v3.3.3. Armala desde cero, comprobá que da la misma huella, corré la
 > validación y la auditoría, y confirmame el estado en pocas líneas. Ojo: me
 > abrumé con tanta información; hablame corto y de a una decisión por vez.
 > Después te digo con qué seguimos.

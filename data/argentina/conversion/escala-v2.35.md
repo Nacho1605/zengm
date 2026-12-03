@@ -7,8 +7,20 @@ la que venía recomendando. Datos: las cuatro ligas simuladas por el usuario
 (`futbol-2026.json`) y la tabla de goleadores de Primera
 (`goleadores-historicos.json`, los 98 de 100 goles o más).
 
+**Cambios después (lo de abajo es la v2.35, para la historia):**
+- v3.2: techo de carrera +2 % (pedido del usuario): cada gol 59,82 (antes 58,64).
+- v3.3.3: cada gol un 7 % menos, 55,63, con la base por puesto igual (pedido
+  del usuario del 03/12: "solicito que se rebajen los totales en un 7%...
+  quedan promedios bastante irreales como Arsenio Erico, 67 puntos por partido
+  en 1938"). Erico 17.466 → 16.245 puntos (1938: 67,7 → 62,9 por partido),
+  Labruna 19.164 → 17.935; arqueros y defensores sin goles, igual. Los
+  partidos siguen ×43/34 con tope de 43 (el usuario, 03/12: "mantenemos los
+  partidos y titulares multiplicados por 1,26").
+
 Archivos:
-- `escala.json`: los números; lo escribe `tools/argentina/conversion/calibrar.py`.
+- `escala.json`: los números; lo escribe `tools/argentina/conversion/calibrar.py`
+  (con las ligas simuladas, que no están en el repositorio; `--desde-escala`
+  recalcula los puntos por gol con lo que ya guarda `escala.json`).
 - `tools/argentina/conversion/escala.ts`: aplica la escala al armar.
 - `tools/argentina/conversion/control-escala.ts`: control de los partidos.
 

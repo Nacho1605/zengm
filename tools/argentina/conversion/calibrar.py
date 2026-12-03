@@ -46,6 +46,12 @@ PUESTOS = ["C", "FC", "PF", "GF", "G", "SG", "PG", "SF", "F"]
 # años (15.727); desde la v3.2, un 2 % más (pedido del usuario del 02/12:
 # "aumentar el tope de 15700 en un 2% para todos los jugadores")
 TECHO_CARRERA = 15727 * 1.02
+# Desde la v3.3.3, cada gol vale un 7 % menos y la base por puesto queda como
+# estaba (pedido del usuario del 03/12: "solicito que se rebajen los totales en
+# un 7%... quedan promedios bastante irreales como Arsenio Erico, 67 puntos por
+# partido en 1938"): bajan un 7 % los puntos de los goles; los que casi no
+# hacen goles (defensores, arqueros) quedan igual
+REBAJA_GOLES = 0.93
 ARRIBA_DEL_TECHO = 1.10
 PJ_TEMPORADA_FUTBOL = 34
 PJ_TEMPORADA_MOTOR = 43
@@ -58,6 +64,43 @@ def q(xs, p):
     b = min(a + 1, len(xs) - 1)
     return xs[a] + (xs[b] - xs[a]) * (i - a)
 
+
+
+# Sin las ligas simuladas (no están en el repositorio): con --desde-escala se
+# recalculan solo los puntos por gol y la base por puesto, con los datos del
+# motor que ya guarda escala.json ("motorPorPuesto"); lo demás queda igual.
+# (Sin la rebaja da exacto lo de escala.json de la v3.2: 59,816.)
+def puntos_por_gol(motor, futbol26, lab, f):
+    objetivo = TECHO_CARRERA * ARRIBA_DEL_TECHO
+    # K y la base del delantero se calculan juntos (la base depende de K); se
+    # itera hasta que no cambian
+    K = objetivo / lab["goles"]
+    for _ in range(50):
+        base = {g: max(0.0, motor[g]["ppgMediana"] - K / f * futbol26[g]["golesPorPJ"]["mediana"]) for g in motor}
+        K = (objetivo - base["F"] * lab["partidos"] * f) / lab["goles"]
+    return K * REBAJA_GOLES, base
+
+
+if sys.argv[1:] == ["--desde-escala"]:
+    escala = json.load(open(DATOS / "conversion/escala.json"))
+    f = PJ_TEMPORADA_MOTOR / PJ_TEMPORADA_FUTBOL
+    lab = json.load(open(DATOS / "conversion/goleadores-historicos.json"))["goleadores"][0]
+    assert lab["jugador"] == "Ángel Labruna"
+    futbol26 = json.load(open(DATOS / "conversion/futbol-2026.json"))["puestos"]
+    K, base = puntos_por_gol(escala["motorPorPuesto"], futbol26, lab, f)
+    # La base guardada sale de los datos sin redondear: se conserva si el
+    # recálculo da lo mismo (difiere en el tercer decimal por el redondeo)
+    guardada = escala["jugadores"]["basePorPartido"]
+    if any(abs(guardada[g] - v) > 0.002 for g, v in base.items()):
+        guardada = {g: round(v, 3) for g, v in base.items()}
+    escala["fuentes"]["techoCarrera"] = round(TECHO_CARRERA, 1)
+    escala["jugadores"]["puntosPorGol"] = round(K, 3)
+    escala["jugadores"]["rebajaGoles"] = REBAJA_GOLES
+    escala["jugadores"]["basePorPartido"] = guardada
+    json.dump(escala, open(DATOS / "conversion/escala.json", "w"), ensure_ascii=False, indent="\t")
+    open(DATOS / "conversion/escala.json", "a").write("\n")
+    print(f"Puntos por gol {K:.3f}; base {escala['jugadores']['basePorPartido']}")
+    sys.exit(0)
 
 ligas = [json.load(open(r)) for r in sys.argv[1:]]
 juegos = [p for L in ligas for p in L["partidos"] if not p[3]]
@@ -97,13 +140,7 @@ futbol26 = json.load(open(DATOS / "conversion/futbol-2026.json"))["puestos"]
 f = PJ_TEMPORADA_MOTOR / PJ_TEMPORADA_FUTBOL
 lab = json.load(open(DATOS / "conversion/goleadores-historicos.json"))["goleadores"][0]
 assert lab["jugador"] == "Ángel Labruna"
-objetivo = TECHO_CARRERA * ARRIBA_DEL_TECHO
-# K y la base del delantero se calculan juntos (la base depende de K); se
-# itera hasta que no cambian
-K = objetivo / lab["goles"]
-for _ in range(50):
-    base = {g: max(0.0, motor[g]["ppgMediana"] - K / f * futbol26[g]["golesPorPJ"]["mediana"]) for g in motor}
-    K = (objetivo - base["F"] * lab["partidos"] * f) / lab["goles"]
+K, base = puntos_por_gol(motor, futbol26, lab, f)
 asist = {}
 for g in motor:
     a50, a95 = futbol26[g]["asistPorPJ"]["mediana"], futbol26[g]["asistPorPJ"]["p95"]
@@ -133,6 +170,7 @@ escala = {
         "factorPartidos": round(f, 4),
         "maxPartidosTemporada": PJ_TEMPORADA_MOTOR,
         "puntosPorGol": round(K, 3),
+        "rebajaGoles": REBAJA_GOLES,
         # Los goles del ascenso valen menos: la tabla de goleadores que fija K
         # cuenta solo los de Primera ("estamos sobrevalorando a los de ligas
         # chicas", el usuario, 30/11)

@@ -443,10 +443,15 @@ v2.14.1 → v2.14.2).
   - **Partidos:** franjas de total y diferencia, con azar de semilla fija; el
     empate queda empate y la época se ve.
   - **Jugadores:**
-    - partidos ×43/34 (hasta 43);
-    - cada gol vale 59,82 (Labruna, 10 % arriba del techo de carrera del
-      motor; techo de 15.727 + 2 % desde la v3.2, pedido del usuario; 58,64
-      hasta la v3.1) más una base por partido según el puesto;
+    - partidos ×43/34 (hasta 43; el usuario lo confirmó el 03/12: "mantenemos
+      los partidos y titulares multiplicados por 1,26");
+    - cada gol vale 55,63 desde la v3.3.3: un 7 % menos que los 59,82 de la
+      v3.2 (pedido del usuario del 03/12, por promedios irreales como Erico,
+      67 puntos por partido en 1938; `REBAJA_GOLES` en `calibrar.py`, que con
+      `--desde-escala` recalcula sin las ligas simuladas). 59,82 = Labruna 10 %
+      arriba del techo de carrera del motor, 15.727 + 2 % (v3.2, pedido del
+      usuario; 58,64 hasta la v3.1). Más una base por partido según el puesto
+      (sin cambios en la v3.3.3: los que casi no hacen goles quedan igual);
     - el ascenso vale menos;
     - minutos como en el motor; asistencias por ranking desde la v3.0;
     - desde la v3.0, carrera completa de los retirados

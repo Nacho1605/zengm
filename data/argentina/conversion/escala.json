@@ -447,7 +447,7 @@
 	"jugadores": {
 		"factorPartidos": 1.2647,
 		"maxPartidosTemporada": 43,
-		"puntosPorGol": 59.816,
+		"puntosPorGol": 55.629,
 		"golesPorDivision": {
 			"1.ª": 1.0,
 			"2.ª": 0.5,
@@ -541,7 +541,8 @@
 			"PG": 58.2,
 			"SF": 55.5,
 			"F": 55.9
-		}
+		},
+		"rebajaGoles": 0.93
 	},
 	"motorPorPuesto": {
 		"C": {
