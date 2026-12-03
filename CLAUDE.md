@@ -25,7 +25,9 @@ oficial.
 ## El usuario
 
 - Habla español rioplatense; responderle en español, claro, sin jerga técnica
-  (no programa). Pide brevedad cuando lo dice.
+  (no programa). Pide brevedad cuando lo dice. El 03/12 se abrumó ("el
+  proyecto avanzó más rápido de lo que puedo comprender"): mensajes cortos,
+  una decisión por vez, sin cuadros largos salvo que los pida.
 - No confía en pruebas que no puede ver: no correr simulaciones ni pruebas
   ocultas; decir siempre qué se verificó y cómo (validación de esquema,
   auditoría, comparación con la versión anterior, y contarlas).

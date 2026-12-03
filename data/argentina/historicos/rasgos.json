@@ -1,4 +1,48 @@
 {
 	"_nota": "Rasgos (arquetipos y defectos) de los jugadores históricos de los anuarios (historicos/tanda-*.json), por nombre en el juego. Los anota el usuario en la escalera (equipo RET) y los pasa aplicar-listas.ts; los usa historicos.ts para la forma de sus ratings. Los que ya eran leyendas de la base tienen sus rasgos en leyendas.json.",
-	"jugadores": {}
+	"jugadores": {
+		"Arsenio Erico": [
+			"goleador+",
+			"aereo+"
+		],
+		"José Sanfilippo": [
+			"goleador",
+			"gambeta",
+			"morfon"
+		],
+		"José Manuel Moreno": [
+			"habilidoso+",
+			"gambeta",
+			"cerebro",
+			"lento"
+		],
+		"Ángel Labruna": [
+			"goleador",
+			"sin aire+"
+		],
+		"Adolfo Pedernera": [
+			"cerebro"
+		],
+		"Rinaldo Martino": [
+			"gambeta",
+			"liviano"
+		],
+		"Alfredo Di Stéfano": [
+			"cerebro+",
+			"lento"
+		],
+		"Amadeo Carrizo": [
+			"pies",
+			"estatico"
+		],
+		"René Pontoni": [
+			"goleador+"
+		],
+		"José Salomón": [
+			"lento"
+		],
+		"Carlos Sosa": [
+			"llegada"
+		]
+	}
 }

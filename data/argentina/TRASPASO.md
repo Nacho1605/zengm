@@ -1,35 +1,55 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 02/12/2026. Última versión: **v2.35**
-(`data/argentina/BBGM_Argentina_2026_v.2.35_futbol.json`, sha256
-`e663ef9be4eba3e71bf71358556c51f67725d0c1da63b93508c732648c97740c`). Revisión general del archivo y cómo seguir:
-**`estado-2026-11-30.md`**. Lo último (libres, retirados con carrera, títulos
-y tablas históricas): la bitácora (§9).
+Estado al 03/12/2026. Última versión: **v3.3.1**
+(`data/argentina/BBGM_Argentina_2026_v.3.3.1_futbol.json`, sha256
+`f6914a8b178ccbd6765935d11275768d5b7e89cc4960eb21fb6a08df3beb66c4`). Fase 3
+(historia) en marcha; libres en pausa (el usuario va llenando su planilla).
+Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
-- **Planteles:** los 30 equipos con plantel 2026 (CCO y GEM desde la v2.31 y
-  la v2.32), Rendimiento completo, comentario (`contexto`) en los 30 (en CCO y
-  GEM armado con los datos del usuario: no mandó comentario), fotos de 867
-  de los 870 jugadores (faltan Tijanovich, Casermeiro y Bernabéu, CCO; y 24
-  prospectos de reserva).
-- **OVR:** escala de 20 a 80 (Paredes 80, Di María 78, Montiel 76); método de
-  juveniles de punto medio (CLAUDE.md). Ningún jugador con ratings a mano:
-  todos con la forma del archivo (autogenerada), pedido del usuario (28/11).
-- **Forma de los ratings:** forma 5 (posiciones secundarias, defectos y rasgo
-  "llegada").
-- **Liga:** gala de premios propia (21); Salón de la Fama con `hofFactor` 0,46;
-  traspasos IA ×1,15; sin expansión automática; draft generado +12; lesiones en inglés; cierre de pases a mitad de año. Ver
-  §5.
-- **Comprobado** el 02/12 (v2.35): armada dos veces desde la v2.0, misma huella; validación
-  0 errores; auditoría 56 controles, 5 con alertas (las de siempre).
-- **Escalera del usuario:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U
-  (copia en `data/argentina/escalera/`), al día con la v2.35.
-- **Repositorio:** en la carpeta quedan la v2.0 (base) y las tres últimas
-  versiones (v2.34.11, v2.34.12 y v2.35); las otras 159 salieron de la
-  carpeta (pedido del usuario, 28/11) y siguen en el historial de git.
-  Huella, commit y resumen de cada una en `versiones.md`; se recuperan con la
-  misma huella.
+- **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
+  fotos (870 de 870).
+- **OVR:** escala abierta de 17 a 81 (Paredes 80, Di María 78, Montiel 76);
+  los históricos pueden pasar el 81 (Erico y Sanfilippo 85).
+- **Historia en el archivo:** tablas, partidos (cara a cara), campeones y
+  llaves de 1932-1989; 29 clubes históricos (tid 169-197); 10 retirados de la
+  planilla con carrera completa; 64 leyendas de la base; desde la v3.3, la
+  primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
+  carrera y OVR por temporada.
+- **Comprobado** el 03/12 (v3.3.1): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
+  de siempre); `control-carrera.ts`: 315 temporadas de 24 retirados, todas
+  cuadran.
+- **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
+  con la v3.3.1 (retirados e históricos en RET, solo rasgos).
+- **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
+  (el usuario la está actualizando).
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.2.1, v3.3 y
+  v3.3.1); todas las demás en `versiones.md`.
 
-**Lo que sigue:**
+**Lo que sigue (03/12):**
+1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
+   de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
+   listas largas de datos; no apurar las dudas abiertas.
+2. **Libres:** cuando avise, leer la planilla (conector Claude Docs), valorar
+   las filas nuevas y armar versión. Pendiente de esta sesión: en la
+   planilla, "OVR oficial" y "Aplicado en" de Garro (69), Calleri (69) y
+   Benavídez (64), que bajaron en la v3.3.1 (no se tocó porque el usuario la
+   estaba editando).
+3. **Históricos (fase 3), dudas abiertas sin respuesta** (no insistir):
+   Salón de la Fama para la tanda 1 (las 32 leyendas de la base ya están);
+   nombres (Rinaldo Martino, etc.); qué tanda sigue (la lista de los 674 en
+   `fase3/historicos-lista.md`; el usuario dijo "por ahora nada con esa
+   lista" antes de aceptar la tanda 1).
+4. **Anuarios:** el usuario manda al proyecto el pedido de la parte 3 (goles y
+   formaciones de 1967-1989, para los puestos; fichas y Selección si las
+   hay; 1931): `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
+   Cuando llegue: control propio, puestos por el orden de la formación y la
+   base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
+5. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
+   segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
+   juveniles; libres de las cinco grandes ligas (afuera por ahora).
+
+**Lo que seguía hasta el 30/11 (para la historia):**
 1. **Revisión general de OVR cerrada** (v2.30.3 y v2.30.4): el usuario
    mantuvo Barrionuevo 64 y Baroni 41 y aceptó Ham 53. **Montones** (19
    valores con más de 20 jugadores): analizarlos después de cargar CCO y GEM
@@ -909,6 +929,24 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**03/12/2026 (v3.3.1): lista de la escalera del 03/12.**
+- `escalera/listas/2026-12-03.txt`, aplicada con `aplicar-listas.ts` (0
+  avisos):
+  - LIB: Garro 70 → 69, Calleri 70 → 69, Benavídez 65 → 64;
+  - RET, rasgos de 20 retirados: los 13 históricos nuevos (a
+    `historicos/rasgos.json`), Fillol (a `leyendas.json`) y Romero, Boselli,
+    Rodríguez, Acosta, Pérez, Lema, Sánchez y Aued (a `libres-2026.json`).
+    Cambian su forma (y las columnas de su carrera que salen de los
+    ratings); el OVR no.
+- El usuario: está "overwhelmed" por tanta información; no contestó las
+  dudas de la tanda 1 (Salón de la Fama, nombres, próxima tanda) y pidió el
+  traspaso a otra sesión (§10).
+- **Verificado:**
+  - armada dos veces con la misma huella (f6914a8b);
+  - esquema: 0 errores; auditoría: 56 controles, las 5 alertas de siempre;
+  - `control-carrera.ts`: 315 temporadas, todas cuadran;
+  - contra la v3.3: cambian solo esos 23 jugadores (3 OVR y 20 formas).
 
 **02/12/2026 (v3.3): primera tanda de históricos en el archivo.**
 - **Respuestas del usuario (02/12):**
@@ -3825,13 +3863,15 @@ ningún OVR.
 
 ## 10. Cómo empezar la próxima sesión
 
-Mensaje sugerido del usuario:
+Mensaje sugerido del usuario (03/12):
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
-> Primero traé la rama de GitHub, que tu copia puede estar atrasada. Leé
-> CLAUDE.md y data/argentina/TRASPASO.md. La última versión es la v2.32.6.
-> Corré la validación y la auditoría sobre ese archivo y confirmame en pocas
-> líneas que entendiste el estado (data/argentina/estado-2026-11-30.md).
+> Primero traé la rama de GitHub (liga-profesional-ar-2026-json), que tu
+> copia puede estar atrasada. Leé CLAUDE.md y data/argentina/TRASPASO.md
+> (sobre todo el encabezado y "Lo que sigue"). La última versión es la
+> v3.3.1. Armala desde cero, comprobá que da la misma huella, corré la
+> validación y la auditoría, y confirmame el estado en pocas líneas. Ojo: me
+> abrumé con tanta información; hablame corto y de a una decisión por vez.
 > Después te digo con qué seguimos.
 
 Al arrancar (Claude):

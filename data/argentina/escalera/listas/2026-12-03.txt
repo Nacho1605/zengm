@@ -1,0 +1,24 @@
+LIB Rodrigo Garro: 70 → 69
+LIB Jonathan Calleri: 70 → 69
+LIB Gastón Benavídez: 65 → 64
+
+RET Arsenio Erico: + goleador+, + aereo+
+RET José Sanfilippo: + goleador, + gambeta, + morfon
+RET José Manuel Moreno: + habilidoso+, + gambeta, + cerebro, + lento
+RET Ángel Labruna: + goleador, + sin aire+
+RET Ubaldo Fillol: + reflejos+
+RET Adolfo Pedernera: + cerebro
+RET Rinaldo Martino: + gambeta, + liviano
+RET Alfredo Di Stéfano: + cerebro+, + lento
+RET Amadeo Carrizo: + pies, + estatico
+RET René Pontoni: + goleador+
+RET José Salomón: + lento
+RET Carlos Sosa: + llegada
+RET Sergio Romero: + reflejos+, + inseguro
+RET Mauro Boselli: + aereo, + goleador
+RET Luis Miguel Rodríguez: + pelota parada, + larga distancia, + habilidoso, + lento+, + flojo de arriba+, + sin aire+, + gambeta
+RET Lautaro Acosta: + veloz+, + erratico
+RET Rafael Pérez: + potente, + lento
+RET Cristian Lema: + aereo, + lento, + faltero, + potente
+RET Carlos Sánchez: + lento+, + potente+, + recuperador, + patadura
+RET Luciano Aued: + recuperador, + pulmon

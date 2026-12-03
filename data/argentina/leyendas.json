@@ -8,7 +8,7 @@
 		{"pid": 2078, "nombre": "Héctor", "apellido": "Yazalde", "nacimiento": 1946, "pos": "F", "ovr": 62, "retiro": 1982, "rasgos": [], "nombreAnuario": "YAZALDE, Héctor Casimiro"},
 		{"pid": 2079, "nombre": "Néstor", "apellido": "Scotta", "nacimiento": 1948, "pos": "F", "ovr": 57, "retiro": 1987, "rasgos": [], "nombreAnuario": "SCOTTA, Néstor Leonel"},
 		{"pid": 2073, "nombre": "Miguel Ángel", "apellido": "Brindisi", "nacimiento": 1950, "pos": "G", "ovr": 68, "retiro": 1984, "rasgos": [], "nombreAnuario": "BRINDISI, Miguel Angel"},
-		{"pid": 2063, "nombre": "Ubaldo", "apellido": "Fillol", "nacimiento": 1951, "pos": "C", "ovr": 69, "retiro": 1990, "rasgos": [], "nombreAnuario": "FILLOL, Ubaldo Matildo"},
+		{"pid": 2063, "nombre": "Ubaldo", "apellido": "Fillol", "nacimiento": 1951, "pos": "C", "ovr": 69, "retiro": 1990, "rasgos": ["reflejos+"], "nombreAnuario": "FILLOL, Ubaldo Matildo"},
 		{"pid": 2075, "nombre": "Héctor", "apellido": "Scotta", "nacimiento": 1951, "pos": "F", "ovr": 62, "retiro": 1988, "rasgos": [], "nombreAnuario": "SCOTTA, Héctor Horacio"},
 		{"pid": 2072, "nombre": "Norberto", "apellido": "Alonso", "nacimiento": 1953, "pos": "PG", "ovr": 71, "retiro": 1987, "rasgos": [], "nombreAnuario": "ALONSO, Norberto Osvaldo"},
 		{"pid": 2076, "nombre": "Ricardo", "apellido": "Bochini", "nacimiento": 1954, "pos": "PG", "ovr": 73, "retiro": 1991, "rasgos": [], "nombreAnuario": "BOCHINI, Ricardo Enrique"},

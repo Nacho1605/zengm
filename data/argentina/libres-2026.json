@@ -845,7 +845,11 @@
 				"pos": "FC"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/117874-1723948165.JPG?lm=4711",
-			"ovrAntesProgresion": 53
+			"ovrAntesProgresion": 53,
+			"rasgos": [
+				"potente",
+				"lento"
+			]
 		},
 		{
 			"nombre": "Rodrigo",
@@ -864,7 +868,7 @@
 				"puesto": "Mediocentro ofensivo",
 				"bianual": false
 			},
-			"ovr": 70,
+			"ovr": 69,
 			"pos": "PG",
 			"altura": 174,
 			"antes": {
@@ -873,7 +877,7 @@
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/565009-1725327608.jpg?lm=4711",
 			"ovrPropuesto": 71,
-			"ovrUsuario": "lo fijó el usuario en el juego (liga exportada del 01/12/2026)",
+			"ovrUsuario": 69,
 			"ovrEscalaAnterior": 70,
 			"rasgos": [
 				"pelota parada",
@@ -925,7 +929,11 @@
 				"ovr": 53,
 				"pos": "C"
 			},
-			"ovrAntesProgresion": 53
+			"ovrAntesProgresion": 53,
+			"rasgos": [
+				"reflejos+",
+				"inseguro"
+			]
 		},
 		{
 			"nombre": "Brahian",
@@ -981,7 +989,13 @@
 				"pos": "FC"
 			},
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/147128-1739889091.jpg?lm=4711",
-			"ovrAntesProgresion": 52
+			"ovrAntesProgresion": 52,
+			"rasgos": [
+				"aereo",
+				"lento",
+				"faltero",
+				"potente"
+			]
 		},
 		{
 			"nombre": "Martín",
@@ -1221,7 +1235,11 @@
 				"pos": "F"
 			},
 			"retiroAConfirmar": true,
-			"ovrAntesProgresion": 51
+			"ovrAntesProgresion": 51,
+			"rasgos": [
+				"aereo",
+				"goleador"
+			]
 		},
 		{
 			"nombre": "Cristian",
@@ -1360,7 +1378,7 @@
 				"puesto": "Lateral derecho",
 				"bianual": false
 			},
-			"ovr": 65,
+			"ovr": 64,
 			"pos": "GF",
 			"altura": 175,
 			"draft": {
@@ -1371,7 +1389,9 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "GF"
-			}
+			},
+			"ovrPropuesto": 65,
+			"ovrUsuario": 64
 		},
 		{
 			"nombre": "Kevin",
@@ -1806,7 +1826,13 @@
 				"ovr": 45,
 				"pos": "G"
 			},
-			"ovrAntesProgresion": 48
+			"ovrAntesProgresion": 48,
+			"rasgos": [
+				"lento+",
+				"potente+",
+				"recuperador",
+				"patadura"
+			]
 		},
 		{
 			"nombre": "Gustavo",
@@ -1838,7 +1864,11 @@
 				"ovr": 45,
 				"pos": "G"
 			},
-			"ovrAntesProgresion": 48
+			"ovrAntesProgresion": 48,
+			"rasgos": [
+				"recuperador",
+				"pulmon"
+			]
 		},
 		{
 			"nombre": "Luis Miguel",
@@ -1859,7 +1889,16 @@
 				"ovr": 45,
 				"pos": "F"
 			},
-			"ovrAntesProgresion": 48
+			"ovrAntesProgresion": 48,
+			"rasgos": [
+				"pelota parada",
+				"larga distancia",
+				"habilidoso",
+				"lento+",
+				"flojo de arriba+",
+				"sin aire+",
+				"gambeta"
+			]
 		},
 		{
 			"nombre": "Bruno",
@@ -2085,14 +2124,16 @@
 				"puesto": "Delantero centro",
 				"bianual": false
 			},
-			"ovr": 70,
+			"ovr": 69,
 			"pos": "F",
 			"altura": 181,
 			"capitan": true,
 			"antes": {
 				"ovr": 44,
 				"pos": "F"
-			}
+			},
+			"ovrPropuesto": 70,
+			"ovrUsuario": 69
 		},
 		{
 			"nombre": "José Manuel",
@@ -2196,7 +2237,11 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "SF"
-			}
+			},
+			"rasgos": [
+				"veloz+",
+				"erratico"
+			]
 		}
 	]
 }
