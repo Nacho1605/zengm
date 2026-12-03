@@ -1,0 +1,9 @@
+{
+	"_nota": "Datos de las ligas del exterior que da el usuario, para ubicar a los libres (valoración por el nivel del club; CLAUDE.md, 'Lectura del usuario sobre las ligas').",
+	"Brasil": {
+		"temporada": 2026,
+		"descendieron": ["Botafogo", "Internacional", "Remo", "Chapecoense"],
+		"seSalvaronPorUnPunto": ["Gremio", "Mirassol", "Vitória"],
+		"fuente": "el usuario, 03/12/2026 ('se confirmaron los descensos en Brasil')"
+	}
+}

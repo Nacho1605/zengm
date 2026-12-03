@@ -30,11 +30,20 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
-2. **Libres:** cuando avise, leer la planilla (conector Claude Docs), valorar
-   las filas nuevas y armar versión. Pendiente de esta sesión: en la
-   planilla, "OVR oficial" y "Aplicado en" de Garro (69), Calleri (69) y
-   Benavídez (64), que bajaron en la v3.3.1 (no se tocó porque el usuario la
-   estaba editando).
+2. **Libres (03/12):** el usuario cargó 15 filas nuevas (62 a 76, Merolla a
+   Bernardi, con Bianchi retirado y sus capturas); copia tal cual en
+   `libres-planilla-tanda-8-2026-12-03.json`, carrera de Bianchi en
+   `carreras/bianchi.json` (cuadra con la fila Total). Se le preguntó si las
+   valora ya (tanda 8): con la respuesta, valorar y armar versión. En esa
+   versión, también el dato del Pulga Rodríguez (510 titularidades de 542
+   partidos, `titularidadesTotal` en `carreras/rodriguez.json`; hoy el juego
+   las estima con la misma proporción, 94 %, pero 2008 queda con 0). Hecho
+   el 03/12 en la planilla: "OVR oficial" y "Aplicado en" de Garro (69),
+   Calleri (69) y Benavídez (64), v3.3.1; columna nueva AI "Temp. pasada:
+   club (2025)", llenada por Claude donde las notas lo dejaban claro (49
+   filas). Brasil 2026: descendieron Botafogo, Internacional, Remo y
+   Chapecoense (`ligas-exterior-2026.json`); Carbonero (68) y Villagra (65),
+   del Inter, se valoraron con "peleó el descenso": no se tocaron.
 3. **Históricos (fase 3), dudas abiertas sin respuesta** (no insistir):
    Salón de la Fama para la tanda 1 (las 32 leyendas de la base ya están);
    nombres (Rinaldo Martino, etc.); qué tanda sigue (la lista de los 674 en
@@ -121,7 +130,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
      "numero") y el draft antes que el College: "Club de debut en Primera",
      "Año de debut", "Inferiores (College)" (AB, AC, AD). Lo de abajo
      describe las columnas antes de ese cambio: de L en adelante, una letra
-     más (AQ pid).
+     más (AQ pid). Ojo: en la hoja el orden es AB club de debut, AC
+     Inferiores, AD año de debut.
+   - **Desde el 03/12 (revisión 1971, pedido del usuario):** AI "Temp.
+     pasada: club (2025)", el club del año anterior, primera del grupo de la
+     temporada pasada (AI a AO); desde AI, una letra más que lo de arriba
+     (Selección AP, Notas AQ, pid AR). "Cómo cargar", punto 8, actualizado.
    - Columnas (A a AO): A–C y H–I grises (archivo); D "OVR en el archivo"
      (el de la última versión, escala abierta); **E "OVR modelo", F "OVR
      oficial", G "Aplicado en"** (encabezado verde: los llena Claude); J
@@ -929,6 +943,40 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**03/12/2026 (sin versión nueva): sesión nueva, datos del usuario y planilla.**
+- **Arranque:** la v3.3.1 armada desde la v2.0 da la misma huella
+  (f6914a8b); esquema 0 errores; auditoría 56 controles, las 5 alertas de
+  siempre; `control-carrera.ts`: 315 temporadas de 24 retirados, todas
+  cuadran.
+- **Datos del usuario (guardados):**
+  - Brasil 2026: descendieron Botafogo, Internacional, Remo y Chapecoense;
+    Gremio, Mirassol y Vitória se salvaron por un punto
+    (`ligas-exterior-2026.json`, CLAUDE.md).
+  - Pulga Rodríguez: 510 titularidades en Transfermarkt
+    (`carreras/rodriguez.json`, "titularidadesTotal"; se aplica con la
+    versión siguiente).
+  - Bruno Bianchi (fila 75, retirado el 11/03/2026 en Douglas Haig):
+    rendimiento de toda la carrera, fichajes y Sofascore por año
+    (`carreras/bianchi.json`; las sumas dan exacto contra la fila Total, con
+    la fila "2016 Copa Argentina" repetida en el corte contada una vez; la
+    planilla dice 455 convocados y la captura 458). Dudoso: a qué club va
+    la Copa Argentina 2018 de 3 partidos (Newell's, por el Sofascore).
+  - Filas 62 a 76 de la planilla, tal cual:
+    `libres-planilla-tanda-8-2026-12-03.json`.
+- **Planilla:** columna nueva AI "Temp. pasada: club (2025)" (pedido del
+  usuario), llenada en 49 filas con las notas, la fecha de llegada y las
+  carreras de los retirados, solo donde estaba claro (en blanco: Retegui,
+  Varela, Batalla, Barco, Nardoni, Vegetti, Hezze, Andrada, Gattoni, Funes
+  Mori, Merolla, Frías, entre otros); "Cómo cargar" punto 8; F y G de
+  Garro, Calleri y Benavídez.
+- **El usuario:** "en el traspaso se borró información valiosa de jugadores
+  ya cargados" (no dijo cuál). Se comparó la planilla con las copias de las
+  tandas 1 a 7 (notas, llegada, club anterior, temporada pasada, selección,
+  lesión): coinciden; en el repositorio, el último traspaso solo reescribió
+  el encabezado viejo. Regla nueva en CLAUDE.md: nunca borrar información de
+  jugadores. Pedido nuevo: cada mensaje termina con los links de la
+  planilla y de la escalera.
 
 **03/12/2026 (v3.3.1): lista de la escalera del 03/12.**
 - `escalera/listas/2026-12-03.txt`, aplicada con `aplicar-listas.ts` (0

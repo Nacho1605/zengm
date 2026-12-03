@@ -28,6 +28,16 @@ oficial.
   (no programa). Pide brevedad cuando lo dice. El 03/12 se abrumó ("el
   proyecto avanzó más rápido de lo que puedo comprender"): mensajes cortos,
   una decisión por vez, sin cuadros largos salvo que los pida.
+- **Cada mensaje termina con los dos links** (pedido del usuario, 03/12): la
+  planilla de libres (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX) y la
+  escalera por puesto (https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U).
+- **Nunca borrar información de jugadores** (el usuario, 03/12: "en el
+  traspaso se borró información valiosa de jugadores ya cargados"; no dijo
+  cuál, y la planilla coincidía con las copias de las tandas). Al rehacer
+  TRASPASO.md, CLAUDE.md o la planilla, lo viejo se mueve a la historia, no se
+  borra; de cada lectura de la planilla se guarda una copia tal cual en el
+  repositorio (`libres-planilla-tanda-N-FECHA.json`); en la planilla, Claude
+  solo escribe en sus columnas (D, E, F, G y las que el usuario le pida).
 - No confía en pruebas que no puede ver: no correr simulaciones ni pruebas
   ocultas; decir siempre qué se verificó y cómo (validación de esquema,
   auditoría, comparación con la versión anterior, y contarlas).
@@ -502,7 +512,8 @@ v2.14.1 → v2.14.2).
   por libre con su `pid`; se lee con el conector Claude Docs, proyecto
   `7743c5b9-fa04-43f8-a229-d6db5604a380`). Desde el 01/12, hasta terminar los
   libres: **cada respuesta de Claude termina con el link de la planilla**
-  (como el de la escalera), para que el usuario la tenga siempre a mano.
+  (desde el 03/12, con el de la escalera también), para que el usuario la
+  tenga siempre a mano.
   Desde el 01/12 (pedido del usuario), cada libre ya aplicado queda **en
   verde** con "OVR modelo", "OVR oficial" y "Aplicado en" (columnas E, F y
   G; detalle de las columnas en TRASPASO): llenarlas con cada versión.
@@ -517,7 +528,12 @@ v2.14.1 → v2.14.2).
   archivo, si el usuario lo corrige, como Javier Báez; desde la v2.34.10,
   "numero": la camiseta, columna "Número" de la planilla, que el juego le
   deja al firmar si está libre). Planilla desde el 01/12: L "Número" y el
-  draft antes que el College (AB club de debut, AC año, AD inferiores).
+  draft antes que el College (AB club de debut, AC inferiores, AD año).
+  Desde el 03/12 (revisión 1971, pedido del usuario): AI "Temp. pasada: club
+  (2025)", el club del año anterior, primera columna del grupo de la
+  temporada pasada (AI a AO); Claude la llenó en las filas 2 a 75 con las
+  notas y la fecha de llegada, solo donde estaba claro. Selección AP, Notas
+  AQ, pid AR.
   Tabla de la Primera Nacional 2026 (para ubicar a los del ascenso):
   `tablas-primera-nacional-2026.json`. Retirados en la planilla
   (convención del usuario, 30/11; ej.: Andujar): valor de mercado más alto
@@ -551,6 +567,9 @@ v2.14.1 → v2.14.2).
       Uruguay (salvo Peñarol y Nacional) > Perú / Bolivia > Venezuela.
     - Portugal, la sexta del mundo. Rusia, menor desde la exclusión de la
       UEFA. En Brasil, los de abajo son mejores que muchos de acá.
+    - Brasil 2026 (el usuario, 03/12): descendieron Botafogo, Internacional,
+      Remo y Chapecoense; Gremio, Mirassol y Vitória se salvaron por un punto
+      (`ligas-exterior-2026.json`).
     - "Estamos sobrevalorando a los de ligas chicas": sus números valen menos.
       Comparar también con los pares de la liga argentina, más allá de la liga
       (Vegetti 63 → 60 en la v2.32.10).
