@@ -448,6 +448,6 @@
   "valor": 510,
   "partidos": 542,
   "fuente": "Transfermarkt, dato del usuario (03/12/2026): 'los GS del Pulga Rodríguez son 510'.",
-  "nota": "Toda la carrera (542 partidos en la captura): entró desde el banco 32 veces. Las filas no lo traen ('sinTitularidades'); en la v3.3.1 el juego las estima (627 titularidades de 667 partidos en la escala del motor, la misma proporción: 94 %). Pendiente: usarlo en la versión siguiente (510/542 por fila)."
+  "nota": "Toda la carrera (542 partidos en la captura): entró desde el banco 32 veces. Las filas no lo traen ('sinTitularidades'); en la v3.3.1 el juego las estima (627 titularidades de 667 partidos en la escala del motor, la misma proporción: 94 %). Desde la v3.3.2, libres.ts lo reparte en las filas en la misma proporción (510/542), con la suma exacta."
  }
 }

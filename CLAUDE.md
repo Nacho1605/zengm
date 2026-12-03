@@ -549,7 +549,10 @@ v2.14.1 → v2.14.2).
   - Temporadas partidas: el año en que terminan (09/10 → 2010).
   - Por ahora, carrera solo para los retirados (cargar los años reales de
     un activo le cierra el Salón de la Fama). Una fila puede ir solo con
-    partidos y titularidades; las columnas que faltan se ven vacías.
+    partidos y titularidades; las columnas que faltan se ven vacías. Si las
+    filas no traen titularidades pero se sabe el total de la carrera,
+    `"titularidadesTotal": {valor, partidos}` en la carrera: `libres.ts` lo
+    reparte en la misma proporción (desde la v3.3.2; el Pulga, 510 de 542).
 
   Valoración de los libres del exterior (el usuario, 30/11): **por el nivel
   del club, no de la liga**. Las ligas no son parejas: con los mismos

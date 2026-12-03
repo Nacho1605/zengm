@@ -82,8 +82,30 @@ const anioTemporada = (t: string) => {
 
 // Carrera de un retirado: una fila por temporada y club del archivo
 const carrera = (archivo: string) => {
-	const { filas } = JSON.parse(readFileSync(new URL(`carreras/${archivo}.json`, dir), "utf8"));
+	const { filas, titularidadesTotal } = JSON.parse(readFileSync(new URL(`carreras/${archivo}.json`, dir), "utf8"));
 	const abbrevs = new Set(league.teams.map((t: any) => t.abbrev));
+	// Desde la v3.3.2: si las filas no traen las titularidades pero se sabe el
+	// total de la carrera ("titularidadesTotal": {valor, partidos}; el Pulga,
+	// 510 de 542), se reparten en la misma proporción en cada fila, con los
+	// restos al mayor resto para que la suma dé exacto el total.
+	const gsRepartido = new Map<any, number>();
+	if (titularidadesTotal) {
+		const sin = filas.filter((f: any) => f.pj && f.sinTitularidades);
+		const conGs = filas.filter((f: any) => f.pj && !f.sinTitularidades).reduce((a: number, f: any) => a + f.pj - (f.entro ?? 0), 0);
+		const pjSin = sin.reduce((a: number, f: any) => a + f.pj, 0);
+		const objetivo = titularidadesTotal.valor - conGs;
+		const partes = sin.map((f: any) => ({ f, x: (f.pj * objetivo) / pjSin }));
+		for (const p of partes) gsRepartido.set(p.f, Math.floor(p.x));
+		let resto = objetivo - partes.reduce((a: number, p: any) => a + Math.floor(p.x), 0);
+		for (const p of [...partes].sort((a: any, b: any) => (b.x - Math.floor(b.x)) - (a.x - Math.floor(a.x)))) {
+			if (resto-- <= 0) break;
+			gsRepartido.set(p.f, gsRepartido.get(p.f)! + 1);
+		}
+		const pjTotal = filas.reduce((a: number, f: any) => a + (f.pj ?? 0), 0);
+		if (pjTotal !== titularidadesTotal.partidos) {
+			throw new Error(`${archivo}: los partidos de las filas (${pjTotal}) no dan ${titularidadesTotal.partidos}`);
+		}
+	}
 	const porClave = new Map<
 		string,
 		{ season: number; club: string; gp: number; gs: number; min: number; sinGs: boolean; sinMin: boolean; goles: number; asist: number | null }
@@ -111,8 +133,8 @@ const carrera = (archivo: string) => {
 			season: s, club: f.club, gp: 0, gs: 0, min: 0, sinGs: false, sinMin: false, goles: 0, asist: conAsist ? 0 : null,
 		};
 		fila.gp += f.pj;
-		fila.gs += f.pj - (f.entro ?? 0);
-		fila.sinGs ||= !!f.sinTitularidades;
+		fila.gs += gsRepartido.get(f) ?? f.pj - (f.entro ?? 0);
+		fila.sinGs ||= !!f.sinTitularidades && !gsRepartido.has(f);
 		fila.min += f.minutos ?? 0;
 		// Desde la v2.35: goles, asistencias y si se saben los minutos, para la
 		// conversión a la escala del motor (conversion/escala.ts)

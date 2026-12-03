@@ -1111,7 +1111,7 @@
 				"puesto": "Pivote",
 				"bianual": false
 			},
-			"ovr": 65,
+			"ovr": 64,
 			"pos": "G",
 			"altura": 178,
 			"antes": {
@@ -1122,7 +1122,11 @@
 			"ovrEscalaAnterior": 65,
 			"rasgos": [
 				"desordenado"
-			]
+			],
+			"ovrUsuarioAntes": [
+				65
+			],
+			"ovrUsuario": 64
 		},
 		{
 			"nombre": "Santiago",
@@ -2096,7 +2100,7 @@
 				"puesto": "Extremo izquierdo",
 				"bianual": false
 			},
-			"ovr": 67,
+			"ovr": 66,
 			"pos": "SF",
 			"altura": 170,
 			"antes": {
@@ -2104,7 +2108,10 @@
 				"pos": "SF"
 			},
 			"ovrPropuesto": 68,
-			"ovrUsuario": 67
+			"ovrUsuario": 66,
+			"ovrUsuarioAntes": [
+				67
+			]
 		},
 		{
 			"nombre": "Jonathan",
@@ -2242,6 +2249,444 @@
 				"veloz+",
 				"erratico"
 			]
+		},
+		{
+			"nombre": "Lucas",
+			"apellido": "Merolla",
+			"nacimiento": 1995,
+			"planilla": {
+				"club": "Cerro Porteño (antes Mazatlán)",
+				"pais": "Paraguay",
+				"min": 2650,
+				"goles": 1,
+				"pj": 39,
+				"entro": 7,
+				"asist": 2,
+				"sofa": 6.81,
+				"valor": 1000000,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 59,
+			"pos": "PF",
+			"altura": 190,
+			"numero": 6,
+			"draft": {
+				"club": "CDE",
+				"anio": 2016
+			},
+			"college": "Club Atlético Huracán",
+			"antes": {
+				"ovr": 44,
+				"pos": "PF"
+			},
+			"ovrPropuesto": 59
+		},
+		{
+			"nombre": "Luis",
+			"apellido": "Advíncula",
+			"nacimiento": 1990,
+			"planilla": {
+				"club": "Alianza Lima",
+				"pais": "Perú",
+				"min": 2860,
+				"goles": 1,
+				"pj": 33,
+				"entro": 0,
+				"asist": 1,
+				"sofa": 6.78,
+				"valor": 125000,
+				"puesto": "Lateral derecho",
+				"bianual": false
+			},
+			"ovr": 56,
+			"pos": "GF",
+			"altura": 178,
+			"numero": 17,
+			"draft": {
+				"club": null,
+				"anio": 2010
+			},
+			"college": "Club Juan Aurich",
+			"antes": {
+				"ovr": 44,
+				"pos": "GF"
+			},
+			"ovrPropuesto": 56
+		},
+		{
+			"nombre": "Luís",
+			"apellido": "Leal",
+			"nacimiento": 1988,
+			"nuevoNacimiento": 1987,
+			"planilla": {
+				"club": "Cova da Piedade",
+				"pais": "Portugal (liga regional de Setúbal, amateur)",
+				"min": null,
+				"goles": null,
+				"pj": null,
+				"entro": null,
+				"asist": null,
+				"sofa": null,
+				"valor": null,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 36,
+			"pos": "F",
+			"altura": 176,
+			"numero": 9,
+			"draft": {
+				"club": null,
+				"anio": 2006
+			},
+			"college": "Clube Desportivo Cova da Piedade",
+			"antes": {
+				"ovr": 44,
+				"pos": "F"
+			},
+			"ovrPropuesto": 36
+		},
+		{
+			"nombre": "Mauricio",
+			"apellido": "Cuero",
+			"nacimiento": 1993,
+			"planilla": {
+				"club": "Chacarita (antes Dep. Madryn)",
+				"pais": "Argentina (Primera Nacional)",
+				"min": 1278,
+				"goles": 2,
+				"pj": 25,
+				"entro": 10,
+				"asist": 1,
+				"sofa": 6.8,
+				"valor": null,
+				"puesto": "Extremo derecho",
+				"bianual": false
+			},
+			"ovr": 45,
+			"pos": "SF",
+			"altura": 178,
+			"numero": 7,
+			"college": "Club Deportivo La Equidad",
+			"antes": {
+				"ovr": 44,
+				"pos": "F"
+			},
+			"ovrPropuesto": 45
+		},
+		{
+			"nombre": "Maximiliano",
+			"apellido": "Romero",
+			"nacimiento": 1999,
+			"planilla": {
+				"club": "Colo-Colo",
+				"pais": "Chile",
+				"min": 2598,
+				"goles": 21,
+				"pj": 40,
+				"entro": 11,
+				"asist": 3,
+				"sofa": 6.86,
+				"valor": 2500000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 66,
+			"pos": "F",
+			"altura": 180,
+			"numero": 19,
+			"antes": {
+				"ovr": 44,
+				"pos": "F"
+			},
+			"ovrPropuesto": 66
+		},
+		{
+			"nombre": "Miguel",
+			"apellido": "Torrén",
+			"nacimiento": 1989,
+			"nuevoNacimiento": 1988,
+			"planilla": {
+				"club": "Sin club (2025 en Bolívar)",
+				"pais": "Bolivia",
+				"min": 0,
+				"goles": 0,
+				"pj": 0,
+				"entro": 0,
+				"asist": 0,
+				"sofa": null,
+				"valor": null,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 47,
+			"pos": "FC",
+			"altura": 179,
+			"draft": {
+				"club": "NOB",
+				"anio": 2008
+			},
+			"antes": {
+				"ovr": 44,
+				"pos": "FC"
+			},
+			"ovrPropuesto": 47
+		},
+		{
+			"nombre": "Renzo",
+			"apellido": "Saravia",
+			"nacimiento": 1994,
+			"nuevoNacimiento": 1993,
+			"planilla": {
+				"club": "Sin club (jugó en el Valencia)",
+				"pais": "España",
+				"min": 354,
+				"goles": 0,
+				"pj": 5,
+				"entro": 1,
+				"asist": 0,
+				"sofa": 6.44,
+				"valor": 1200000,
+				"puesto": "Lateral derecho",
+				"bianual": true
+			},
+			"ovr": 52,
+			"pos": "GF",
+			"altura": 178,
+			"antes": {
+				"ovr": 44,
+				"pos": "GF"
+			},
+			"ovrPropuesto": 52
+		},
+		{
+			"nombre": "Sebastián",
+			"apellido": "Sosa Sánchez",
+			"nacimiento": 1995,
+			"nuevoNacimiento": 1994,
+			"planilla": {
+				"club": "Sin club (jugó en Everton de Viña del Mar)",
+				"pais": "Chile",
+				"min": 19,
+				"goles": 0,
+				"pj": 1,
+				"entro": 1,
+				"asist": 0,
+				"sofa": null,
+				"valor": 300000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 53,
+			"pos": "F",
+			"altura": 187,
+			"draft": {
+				"club": null,
+				"anio": 2011
+			},
+			"college": "Cerro Largo Fútbol Club",
+			"antes": {
+				"ovr": 44,
+				"pos": "F"
+			},
+			"ovrPropuesto": 53
+		},
+		{
+			"nombre": "Adonis",
+			"apellido": "Frías",
+			"nacimiento": 1999,
+			"nuevoNacimiento": 1998,
+			"planilla": {
+				"club": "Atlas",
+				"pais": "México",
+				"min": 754,
+				"goles": 0,
+				"pj": 9,
+				"entro": 0,
+				"asist": 0,
+				"sofa": 6.55,
+				"valor": 2500000,
+				"puesto": "Defensa central",
+				"bianual": true
+			},
+			"ovr": 58,
+			"pos": "FC",
+			"altura": 189,
+			"numero": 19,
+			"antes": {
+				"ovr": 43,
+				"pos": "FC"
+			},
+			"ovrPropuesto": 58
+		},
+		{
+			"nombre": "Agustín",
+			"apellido": "Giay",
+			"nacimiento": 2004,
+			"planilla": {
+				"club": "Palmeiras",
+				"pais": "Brasil",
+				"min": 3639,
+				"goles": 4,
+				"pj": 49,
+				"entro": 7,
+				"asist": 2,
+				"sofa": 7.01,
+				"valor": 11000000,
+				"puesto": "Lateral derecho",
+				"bianual": false
+			},
+			"ovr": 69,
+			"pos": "GF",
+			"altura": 180,
+			"numero": 4,
+			"college": "Club Atlético Argentino (San Carlos)",
+			"antes": {
+				"ovr": 43,
+				"pos": "GF"
+			},
+			"ovrPropuesto": 69
+		},
+		{
+			"nombre": "Alan",
+			"apellido": "Franco",
+			"nacimiento": 1999,
+			"nuevoNacimiento": 1998,
+			"planilla": {
+				"club": "Atlético-MG",
+				"pais": "Brasil",
+				"min": 4214,
+				"goles": 0,
+				"pj": 52,
+				"entro": 4,
+				"asist": 2,
+				"sofa": 6.75,
+				"valor": 4500000,
+				"puesto": "Mediocentro",
+				"bianual": false
+			},
+			"ovr": 65,
+			"pos": "SG",
+			"altura": 175,
+			"numero": 21,
+			"draft": {
+				"club": null,
+				"anio": 2017
+			},
+			"college": "Club Independiente del Valle",
+			"antes": {
+				"ovr": 43,
+				"pos": "SG"
+			},
+			"ovrPropuesto": 65
+		},
+		{
+			"nombre": "Alexander",
+			"apellido": "Barboza",
+			"nacimiento": 1996,
+			"nuevoNacimiento": 1995,
+			"planilla": {
+				"club": "Palmeiras",
+				"pais": "Brasil",
+				"min": 4225,
+				"goles": 3,
+				"pj": 51,
+				"entro": 3,
+				"asist": 4,
+				"sofa": 7.12,
+				"valor": 4500000,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 70,
+			"pos": "PF",
+			"altura": 193,
+			"numero": 2,
+			"college": "Club Atlético River Plate",
+			"antes": {
+				"ovr": 43,
+				"pos": "FC"
+			},
+			"ovrPropuesto": 70
+		},
+		{
+			"nombre": "Baldomero",
+			"apellido": "Perlaza",
+			"nacimiento": 1993,
+			"nuevoNacimiento": 1992,
+			"planilla": {
+				"club": "DIM",
+				"pais": "Colombia",
+				"min": 1829,
+				"goles": 2,
+				"pj": 35,
+				"entro": 19,
+				"asist": 0,
+				"sofa": 6.79,
+				"valor": 300000,
+				"puesto": "Mediocentro",
+				"bianual": false
+			},
+			"ovr": 54,
+			"pos": "SG",
+			"altura": 187,
+			"numero": 14,
+			"college": "Internacional Fútbol Club de Palmira",
+			"antes": {
+				"ovr": 43,
+				"pos": "PG"
+			},
+			"ovrPropuesto": 54
+		},
+		{
+			"nombre": "Bruno",
+			"apellido": "Bianchi",
+			"nacimiento": 1989,
+			"ovr": 48,
+			"pos": "FC",
+			"altura": 183,
+			"retirado": 2025,
+			"carrera": "bianchi",
+			"nota": "Retirado el 11/03/2026, después de jugar para Douglas Haig en el Torneo Federal A (2025). Carrera (Transfermarkt): 416 partidos (458 convocatorias), 11 goles, 6 asistencias y 36.276 minutos. Importante jugador de Atlético Tucumán (2014-2019 y 2022-2023: los ascensos y la Libertadores 2018) y campeón con Colón en 2021. También Estudiantes (debut, 2007), Unión, Newell's, Independiente Rivadavia y Douglas Haig. En el exterior: Unión San Martín (Perú, 2008), Palestino (Chile, 2009) y Lemona (España, 2009/10). Valor de mercado más alto: 750 mil € (17/12/2018).",
+			"antes": {
+				"ovr": 43,
+				"pos": "FC"
+			},
+			"ovrAntesProgresion": 43
+		},
+		{
+			"nombre": "Christian",
+			"apellido": "Bernardi",
+			"nacimiento": 1991,
+			"nuevoNacimiento": 1990,
+			"planilla": {
+				"club": "Atlanta",
+				"pais": "Argentina (Primera Nacional)",
+				"min": 989,
+				"goles": 1,
+				"pj": 26,
+				"entro": 14,
+				"asist": 1,
+				"sofa": 6.69,
+				"valor": 75000,
+				"puesto": "Extremo derecho",
+				"bianual": false
+			},
+			"ovr": 48,
+			"pos": "SF",
+			"altura": 177,
+			"numero": 23,
+			"draft": {
+				"club": "GCU",
+				"anio": 2011
+			},
+			"college": "Instituto Atlético Central Córdoba",
+			"antes": {
+				"ovr": 43,
+				"pos": "SF"
+			},
+			"ovrPropuesto": 48
 		}
 	]
 }

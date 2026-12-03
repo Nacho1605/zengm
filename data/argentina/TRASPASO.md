@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 03/12/2026. Última versión: **v3.3.1**
-(`data/argentina/BBGM_Argentina_2026_v.3.3.1_futbol.json`, sha256
-`f6914a8b178ccbd6765935d11275768d5b7e89cc4960eb21fb6a08df3beb66c4`). Fase 3
+Estado al 03/12/2026. Última versión: **v3.3.2**
+(`data/argentina/BBGM_Argentina_2026_v.3.3.2_futbol.json`, sha256
+`051afcc35fab64cfc2f8a32752f178ba0ea4d7cd96210a1d50669b0e1c739396`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -15,46 +15,50 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   planilla con carrera completa; 64 leyendas de la base; desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
   carrera y OVR por temporada.
-- **Comprobado** el 03/12 (v3.3.1): armada dos veces desde la v2.0, misma
+- **Comprobado** el 03/12 (v3.3.2): armada dos veces desde la v2.0, misma
   huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
-  de siempre); `control-carrera.ts`: 315 temporadas de 24 retirados, todas
-  cuadran.
+  de siempre; altura 301 → 287); `control-carrera.ts`: todas las temporadas
+  cuadran; contra la v3.3.1 cambian solo los 18 esperados.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.3.1 (retirados e históricos en RET, solo rasgos).
+  con la v3.3.2 (retirados e históricos en RET, solo rasgos).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.2.1, v3.3 y
-  v3.3.1); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3, v3.3.1 y
+  v3.3.2); todas las demás en `versiones.md`.
 
 **Lo que sigue (03/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
-2. **Libres (03/12):** el usuario cargó 15 filas nuevas (62 a 76, Merolla a
-   Bernardi, con Bianchi retirado y sus capturas); copia tal cual en
-   `libres-planilla-tanda-8-2026-12-03.json`, carrera de Bianchi en
-   `carreras/bianchi.json` (cuadra con la fila Total). Se le preguntó si las
-   valora ya (tanda 8): con la respuesta, valorar y armar versión. En esa
-   versión, también el dato del Pulga Rodríguez (510 titularidades de 542
-   partidos, `titularidadesTotal` en `carreras/rodriguez.json`; hoy el juego
-   las estima con la misma proporción, 94 %, pero 2008 queda con 0). Hecho
-   el 03/12 en la planilla: "OVR oficial" y "Aplicado en" de Garro (69),
-   Calleri (69) y Benavídez (64), v3.3.1; columna nueva AI "Temp. pasada:
-   club (2025)", llenada por Claude donde las notas lo dejaban claro (49
-   filas). Brasil 2026: descendieron Botafogo, Internacional, Remo y
-   Chapecoense (`ligas-exterior-2026.json`); Carbonero (68) y Villagra (65),
-   del Inter, se valoraron con "peleó el descenso": no se tocaron.
-3. **Históricos (fase 3), dudas abiertas sin respuesta** (no insistir):
+2. **Libres (03/12):** tanda 8 (filas 62 a 76) valorada y aplicada en la
+   v3.3.2 con los valores de Claude (`libres-planilla-tanda-8-2026-12-03.md`):
+   esperar las correcciones del usuario. También en la v3.3.2: Inter −1
+   (Carbonero 66, Villagra 64, pedido del usuario) y las 510 titularidades
+   del Pulga. Lo que decía este punto antes, en la bitácora (03/12, sin
+   versión nueva).
+3. **Partidos de los retirados e históricos — decisión pendiente del
+   usuario (03/12).** Preguntó: "¿no estamos manteniendo los partidos exactos
+   a través de los anuarios? ¿Qué pasará con los jugadores con muchísimos
+   partidos como Hugo Gatti?". Desde la v2.35 los partidos se multiplican
+   ×43/34 con tope de 43 por temporada (`escala.ts`, `temporadaEnMotor`),
+   contra su decisión del 30/11 ("partidos y titularidades, tal cual").
+   Fillol: 529 reales → 563 en el juego (669 sin el tope; 8 temporadas
+   topeadas, las de Metropolitano + Nacional). Gatti (leyenda de la base,
+   todavía sin carrera): solo en 1967-1989 tiene 699. Propuesta: volver a
+   los partidos y titularidades exactos, sin multiplicar ni topear; los
+   puntos y minutos siguen por partido. Se le preguntó; con la respuesta,
+   versión nueva.
+4. **Históricos (fase 3), dudas abiertas sin respuesta** (no insistir):
    Salón de la Fama para la tanda 1 (las 32 leyendas de la base ya están);
    nombres (Rinaldo Martino, etc.); qué tanda sigue (la lista de los 674 en
    `fase3/historicos-lista.md`; el usuario dijo "por ahora nada con esa
    lista" antes de aceptar la tanda 1).
-4. **Anuarios:** el usuario manda al proyecto el pedido de la parte 3 (goles y
+5. **Anuarios:** el usuario manda al proyecto el pedido de la parte 3 (goles y
    formaciones de 1967-1989, para los puestos; fichas y Selección si las
    hay; 1931): `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
    Cuando llegue: control propio, puestos por el orden de la formación y la
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
-5. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
+6. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
 
@@ -944,6 +948,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**03/12/2026 (v3.3.2): tanda 8 de libres, Inter −1, titularidades del Pulga.**
+Huella: `051afcc35fab64cfc2f8a32752f178ba0ea4d7cd96210a1d50669b0e1c739396`.
+- **Pedido del usuario:** "1. Valora las 15 filas nuevas 2. Dale −1 a los dos
+  jugadores del Inter 3. ¿A qué te refieres con 'proporción de partidos'?
+  ¿No estamos manteniendo los partidos exactos a través de los anuarios?
+  ¿Qué pasará con los jugadores con muchísimos partidos como Hugo Gatti?"
+- **Tanda 8** (`libres-planilla-tanda-8-2026-12-03.md`): Barboza 70, Giay
+  69, Romero 66, Franco 65, Merolla 59, Frías 58, Advíncula 56, Perlaza 54,
+  Sosa Sánchez 53, Saravia 52, Bernardi 48, Torrén 47, Cuero 45, Leal 36;
+  Bianchi retirado (retiro 2025, OVR 48 de su última temporada, pico 66 en
+  2017; `progresion-retirados.json`: solo se agregó Bianchi, los demás quedan
+  como estaban porque el modelo, reajustado con el D.json de la v3.3.1, movía
+  décimas y la propuesta de Aued 2012 de 57 a 56).
+- **Inter −1:** Carbonero 67 → 66, Villagra 65 → 64 ("ovrUsuarioAntes" guarda
+  el anterior).
+- **Pulga:** `libres.ts` reparte "titularidadesTotal" de la carrera (510 de
+  542) en las filas sin titularidades, en la misma proporción y con la suma
+  exacta: 630 de 667 en el juego (antes 627, con 2008 en 0).
+- **Planilla** (revisión 1974): D, E, F y G de las filas 62 a 76, y D, F y G
+  de Carbonero (56) y Villagra (20).
+- **Comprobado:** armada dos veces desde la v2.0, misma huella; validación 0
+  errores; auditoría: las mismas 5 alertas (altura 301 → 287, por las alturas
+  de la planilla); `control-carrera.ts`: 0 temporadas que no cuadran; contra
+  la v3.3.1 cambian 18 jugadores: los 15 de la tanda, Carbonero, Villagra y
+  las titularidades del Pulga. Escalera republicada en el mismo link.
+- **Carpeta:** sale la v3.2.1.
+
 **03/12/2026 (sin versión nueva): sesión nueva, datos del usuario y planilla.**
 - **Arranque:** la v3.3.1 armada desde la v2.0 da la misma huella
   (f6914a8b); esquema 0 errores; auditoría 56 controles, las 5 alertas de
@@ -952,7 +983,9 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
 - **Datos del usuario (guardados):**
   - Brasil 2026: descendieron Botafogo, Internacional, Remo y Chapecoense;
     Gremio, Mirassol y Vitória se salvaron por un punto
-    (`ligas-exterior-2026.json`, CLAUDE.md).
+    (`ligas-exterior-2026.json`, CLAUDE.md); Carbonero (68) y Villagra (65), del
+    Inter, se habían valorado con "peleó el descenso": no se tocaron (después,
+    el −1 que pidió el usuario, v3.3.2).
   - Pulga Rodríguez: 510 titularidades en Transfermarkt
     (`carreras/rodriguez.json`, "titularidadesTotal"; se aplica con la
     versión siguiente).
@@ -3917,7 +3950,7 @@ Mensaje sugerido del usuario (03/12):
 > Primero traé la rama de GitHub (liga-profesional-ar-2026-json), que tu
 > copia puede estar atrasada. Leé CLAUDE.md y data/argentina/TRASPASO.md
 > (sobre todo el encabezado y "Lo que sigue"). La última versión es la
-> v3.3.1. Armala desde cero, comprobá que da la misma huella, corré la
+> v3.3.2. Armala desde cero, comprobá que da la misma huella, corré la
 > validación y la auditoría, y confirmame el estado en pocas líneas. Ojo: me
 > abrumé con tanta información; hablame corto y de a una decisión por vez.
 > Después te digo con qué seguimos.
