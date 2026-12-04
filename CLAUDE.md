@@ -86,7 +86,7 @@ node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posi
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
-python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx  # OVR por temporada de los históricos (cuadros)
+python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json  # una tanda de históricos para cargar
 ```
@@ -186,7 +186,10 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     vacíos: el puesto sale del Orden de la formación (numeración clásica: 1
     arquero, 2 y 5 laterales, 3 y 4 centrales, 6 volante derecho, 7 volante
     central, 8 enganche, 9 y 11 punteros, 10 centrodelantero); informe en
-    `fase3/anuarios-1967-1989-parte3.md`.
+    `fase3/anuarios-1967-1989-parte3.md`. OVR por temporada de los de
+    campo de 1967-1989 (04/12, propuesta sin cargar, con la jerarquía de las
+    leyendas de esos años): `fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md`;
+    ahí la edad no cuenta (todos con 27).
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →

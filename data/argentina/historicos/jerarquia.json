@@ -1,5 +1,5 @@
 {
-  "_nota": "Jerarquía de los históricos: lo que los números de la planilla no ven (juego, Selección, ídolo, el lugar que le da la historia), en puntos de OVR que se suman a cada temporada. Es lo mismo que pasa en 2026: Paredes y Montiel tienen unos 10 puntos más de lo que dicen sus números, Almada y Retegui unos 6, Di María y Correa casi nada. PROPUESTA de Claude del 02/12/2026; el usuario la aceptó sin correcciones por ahora (02/12), salvo Zárate ('Sanfilippo es justo, Zárate no tanto') (fase3/historicos-ovr-propuesta-2026-12-02.md). Los que no figuran, 0. Lo usa tools/argentina/historicos-ovr-temporada.py.",
+  "_nota": "Jerarquía de los históricos: lo que los números de la planilla no ven (juego, Selección, ídolo, el lugar que le da la historia), en puntos de OVR que se suman a cada temporada. Es lo mismo que pasa en 2026: Paredes y Montiel tienen unos 10 puntos más de lo que dicen sus números, Almada y Retegui unos 6, Di María y Correa casi nada. PROPUESTA de Claude del 02/12/2026; el usuario la aceptó sin correcciones por ahora (02/12), salvo Zárate ('Sanfilippo es justo, Zárate no tanto') (fase3/historicos-ovr-propuesta-2026-12-02.md). Los que no figuran, 0. Lo usa tools/argentina/historicos-ovr-temporada.py. Desde el 04/12/2026, también la PROPUESTA de Claude para los grandes de 1967-1989 (los que tienen \"estado\"), sin respuesta del usuario todavía (fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md).",
   "estado": "aceptada por el usuario (02/12), sin correcciones por ahora",
   "jugadores": {
     "MORENO, José Manuel": {
@@ -53,6 +53,66 @@
     "FILLOL, Ubaldo Matildo": {
       "jerarquia": 8,
       "por": "el usuario: 'Carrizo y Fillol son los dos mejores arqueros de la historia de la liga'; sus números lo dejan en 73 (1979 y 1988), a la par de Gatti, Roma, Andrada o Biasutto (75); con +8 llega a 81, como Carrizo"
+    },
+    "MARADONA, Diego Armando": {
+      "jerarquia": 10,
+      "por": "el más grande de la liga; con +10 su 1980 (43 goles en 45 partidos, con 19 años y un Argentinos de mitad de tabla) queda en 88, el techo de la historia que te propuse el 02/12 (lo mismo que Paredes y Montiel tienen hoy)",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "BOCHINI, Ricardo Enrique": {
+      "jerarquia": 9,
+      "por": "el enganche del que salían los goles de Independiente: sus números solo ven sus goles (nunca más de 15 en un año) y en su mejor año queda 10.º de su línea; es el caso más claro de juego que no se ve (Moreno y Pedernera tienen +7)",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "PASSARELLA, Daniel Alberto": {
+      "jerarquia": 8,
+      "por": "defensor, como Salomón (+8): los números ya lo ponen primero de su línea en 1979, pero no ven al capitán de River y de la Selección campeona de 1978",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "PERFUMO, Roberto Alfredo": {
+      "jerarquia": 6,
+      "por": "defensor, el Mariscal: los números solo dicen titular fijo de Racing y River",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "RUGGERI, Oscar Alfredo": {
+      "jerarquia": 4,
+      "por": "defensor; los números lo ponen primero en 1986, con River campeón, y nada más",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "ALONSO, Norberto Osvaldo": {
+      "jerarquia": 3,
+      "por": "ídolo de River; sus números ya lo ponen arriba (1975, primero de su línea con 28 goles)",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "BRINDISI, Miguel Angel": {
+      "jerarquia": 3,
+      "por": "el conductor del Huracán de 1973 y del Boca campeón de 1981; sus goles ya cuentan",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "VERON, Juan Ramón": {
+      "jerarquia": 3,
+      "por": "la Bruja, figura del Estudiantes campeón de 1967 y de América y del mundo después",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "REDONDO, Fernando Carlos": {
+      "jerarquia": 3,
+      "por": "una sola temporada completa acá (1989) con 20 años; lo grande de su carrera fue afuera",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "KEMPES, Mario Alberto": {
+      "jerarquia": 2,
+      "por": "su 1974 (29 goles en 34) ya es de los mejores años del período; lo grande de su carrera (Valencia, el Mundial 78) fue afuera, como Di Stéfano (+6), pero acá sus números ya hablan",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "FRANCESCOLI, Enzo": {
+      "jerarquia": 2,
+      "por": "su 1986 con River campeón es el mejor año del período por sus números; lo demás de su carrera fue afuera o después de 1989",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
+    },
+    "BURRUCHAGA, Jorge Luis": {
+      "jerarquia": 2,
+      "por": "figura del Independiente campeón de 1983; lo grande de su carrera fue afuera (y el gol del Mundial 86)",
+      "estado": "propuesta de Claude del 04/12/2026, sin respuesta"
     }
   }
 }

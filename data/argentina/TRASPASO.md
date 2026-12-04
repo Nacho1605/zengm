@@ -79,7 +79,19 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    nombres (Rinaldo Martino, etc.); qué tanda sigue (la lista de los 674 en
    `fase3/historicos-lista.md`; el usuario dijo "por ahora nada con esa
    lista" antes de aceptar la tanda 1).
-6. **Anuarios (04/12):** llegó la parte 3 (goles y formaciones de
+6. **OVR por temporada de los de campo 1967-1989 (04/12, propuesta, sin
+   cargar):** `fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md` y
+   los cuadros (`historicos-ovr-1967-1989-cuadros.md`). Puestos por el Orden
+   de la parte 3; la edad no cuenta (todos con 27). Jerarquía propuesta en
+   `historicos/jerarquia.json` (las entradas con "estado"): Maradona +10 (88
+   en 1980 y 1981), Bochini +9, Passarella +8, Perfumo +6, Ruggeri +4,
+   Alonso, Brindisi, Verón y Redondo +3, Kempes, Francescoli y Burruchaga +2.
+   Se le preguntó si le cierran: con eso, la tanda 2 (las 34 leyendas de la
+   base que jugaron en 1967-1989), pasando `historicos-tanda.py` a este
+   cálculo. Duda anotada para más adelante (no preguntada): en 1932-1966 la
+   edad sí cuenta; sacarla ahí cambia valores ya aceptados (Carrizo 1960 81 →
+   77, Martino 1942 81 → 84).
+   Antes decía (04/12, a la mañana): llegó la parte 3 (goles y formaciones de
    1967-1989; sin fichas, Selección ni 1931) y cierra con la parte 2
    (bitácora del 04/12). Los puestos salen del Orden de la formación
    (`fase3/anuarios-1967-1989-parte3.md`). Sigue: el OVR por temporada de
@@ -986,6 +998,23 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (sin versión): OVR por temporada de los de campo 1967-1989.**
+- El usuario: "Avanza." (a "¿Sigo con el OVR por temporada de los de
+  1967-1989 usando estos puestos?"). `historicos-ovr-temporada.py` con
+  `--formaciones`: puesto de cada temporada por el Orden de las formaciones
+  de los campeonatos; líneas: defensores (centrales y laterales), medios (6
+  y 7), atacantes (8, punteros y 10); como 1932-1966, contra los de su línea
+  ese año a la escala de hoy, más la jerarquía.
+- La edad no cuenta (todos con 27): el modelo de 2026 baja unos 5 puntos a
+  los de 19 o 20 (el descuento de los juveniles de hoy) y dejaba a Maradona
+  1980 (43 goles en 45) segundo de su línea con 71; sin la edad, 78 y
+  primero. En 1932-1966 queda como está (cambiaría valores ya aceptados).
+- Por los números: Francescoli 1986 80, Kempes 1974 79, Maradona 1980 y
+  1981 78. Jerarquía propuesta para 12 leyendas (TRASPASO, Lo que sigue 6).
+- Comprobado: la tanda 1 da los mismos OVR con el script nuevo
+  (`historicos-tanda.py`, comparado con la salida de antes del cambio).
+  Propuesta: `fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md`.
 
 **04/12/2026 (sin versión): parte 3 de los anuarios 1967-1989.**
 - Llegó `tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx` (Goles,

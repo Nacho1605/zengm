@@ -5,6 +5,11 @@
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-ovr-temporada.py D.json JUGADORES_1932_1966.xlsx SALIDA.md \
 #       [--anuarios ANUARIOS_1967_1989.xlsx] [--temporadas 1937,1938,1945] [--jugadores "APELLIDO, Nombre;..."]
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx]
+#
+# Con --anuarios y --formaciones (desde el 04/12/2026), también los de campo
+# de 1967-1989, con el puesto de cada temporada por el Orden de las
+# formaciones (parte 3 de los anuarios) y sin la edad (ver más abajo).
 #
 # El usuario (02/12): los grandes deben pasar el 81 ("no es serio que grandes
 # del fútbol mundial, como Maradona, Moreno o Erico, queden por debajo de
@@ -373,6 +378,147 @@ if opcion("--anuarios"):
             L.append(f"| {s} | {d['club']}{' (campeón)' if d['campeon'] else ''} | {d['pj']} | {lugar} | {d['base']:.0f} | {d['jer']:+d} | **{round(d['prop'])}** |")
         L.append(f"| **Mejor** | | | | | | **{round(max(d['prop'] for _, d in serie))}** |")
         L.append("")
+
+# 1967-1989, los de campo (desde el 04/12/2026, con la parte 3 de los
+# anuarios, --formaciones): el puesto de cada temporada sale del Orden que más
+# usó en las formaciones de los campeonatos ese año (numeración clásica;
+# fase3/anuarios-1967-1989-parte3.md); si ese año no fue titular, el de toda
+# su carrera. Las líneas: en 1967-1989 los laterales defienden (en 1932-1966
+# los "halves" iban con los medios) y el enganche (8) va con los atacantes,
+# como los insiders de antes. El resto, como 1932-1966, salvo la edad: acá
+# no cuenta (todos con 27). El modelo de 2026 baja a los de 19 o 20 unos 5
+# puntos porque copia el descuento por edad de los juveniles de hoy, que
+# compensa lo que el juego los hace crecer; en una temporada ya jugada no
+# corresponde (Maradona 1980, con 19 años y 43 goles, quedaba segundo).
+det67 = {}
+if opcion("--anuarios") and opcion("--formaciones"):
+    ORDEN = {1: "C", 2: "GF", 3: "FC", 4: "PF", 5: "GF", 6: "SG", 7: "G", 8: "PG", 9: "SF", 10: "F", 11: "SF"}
+    GRUPO67 = {"ARQ": "ARQ", "CEN": "DEF", "LAT": "DEF", "MED": "MED", "OFE": "ATA", "DEL": "ATA"}
+    REF67 = {}
+    for gr in LINEA:
+        o = np.array([d["ovr"] for d in D if GRUPO67[d["g"]] == gr and d["pj"] >= REGULAR], float)
+        REF67[gr] = (o.mean(), o.std(), o.max(), len(o))
+    wf = openpyxl.load_workbook(opcion("--formaciones"), read_only=True, data_only=True)
+    orden_t = defaultdict(Counter)
+    orden_c = defaultdict(Counter)
+    for r in wf["Formaciones"].iter_rows(min_row=2, values_only=True):
+        if not r or r[0] is None or r[7] != "Titular" or r[13] not in ORDEN:
+            continue
+        orden_c[r[6]][r[13]] += 1
+        if campeonato(r[1]):
+            orden_t[(temporada(r[0], campeonato(r[1])), r[6])][r[13]] += 1
+    tf = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter()})
+    for r in JA:
+        if campeonato(r[1]) and r[3] not in arqueros:
+            t = tf[(temporada(r[0], campeonato(r[1])), r[3])]
+            t["pj"] += r[6] or 0
+            t["tit"] += r[7] or 0
+            t["entro"] += r[8] or 0
+            t["goles"] += r[9] or 0
+            t["clubes"][r[2]] += r[6] or 0
+    val67 = defaultdict(list)
+    sin_puesto = Counter()
+    for (s, nombre), t in tf.items():
+        veces = orden_t.get((s, nombre)) or orden_c.get(nombre)
+        if not veces:
+            sin_puesto["nunca titular"] += 1
+            continue
+        o = veces.most_common(1)[0][0]
+        if o == 1:
+            sin_puesto["arquero en la formación, sin la marca de la parte 2"] += 1
+            continue
+        pos = ORDEN[o]
+        g = G[pos]
+        ley = leyendas.get(nombre)
+        nac = ley["nacimiento"] if ley else debut[nombre] - 20
+        club = t["clubes"].most_common(1)[0][0]
+        tit = min(t["tit"], 34)
+        entro = min(t["entro"], max(34 - tit, 0))
+        factor = (tit + entro) / max(t["pj"], 1)
+        goles = t["goles"] * factor * gpm26 / gpm.get(s, gpm26)
+        c = camp.get(s, {})
+        copa = 0.8 if c.get("campeon") == CLUBES.get(club) else 0.2 if CLUBES.get(club) in c.get("subcampeon", []) else 0.0
+        x = dict(g=g, edad=27, pj=tit + entro, min=tit * 90 + entro * 25, entro=entro, goles=goles, medio=False, ppg=ppg.get((s, club), 1.38), copa=copa)
+        v = modelo(x)
+        gr = GRUPO67[g]
+        val67[(s, gr)].append((v, nombre, t["pj"]))
+        det67[(s, nombre)] = dict(pos=pos, orden=o, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
+    for (s, gr), xs in val67.items():
+        reg = sorted((v for v, _, pj in xs if pj >= REGULAR), reverse=True)
+        if len(reg) < 3:
+            continue
+        mu, sd = np.mean(reg), np.std(reg) or 1
+        m26, s26, _, _ = REF67[gr]
+        for v, nombre, pj in xs:
+            d = det67[(s, nombre)]
+            d["z"] = (v - mu) / sd
+            d["base"] = m26 + d["z"] * s26
+            d["lugar"] = reg.index(v) + 1 if pj >= REGULAR else None
+            d["de"] = len(reg)
+            d["jer"] = JER.get(nombre, {}).get("jerarquia", 0)
+            d["prop"] = d["base"] + d["jer"]
+
+    PUESTO_TXT = {"GF": "lateral", "FC": "central", "PF": "central", "SG": "volante", "G": "volante central", "PG": "enganche", "SF": "puntero", "F": "centrodelantero"}
+    L.append("## 1967-1989: los de campo (con la parte 3 de los anuarios)")
+    L.append("")
+    L.append("El puesto de cada temporada, el que más ocupó en las formaciones de los")
+    L.append("campeonatos ese año (sin la jerarquía, salvo que se diga).")
+    L.append(f"Temporadas de jugadores de campo: {len(det67)}; sin puesto: " + ", ".join(f"{n} ({k})" for k, n in sin_puesto.items()) + ".")
+    L.append("")
+    L.append("Las líneas de 1967-1989 en la escala de hoy (2026, 15 partidos o más):")
+    L.append("")
+    L.append("| Línea | Jugadores | Promedio | Desvío | El mejor |")
+    L.append("|---|---|---|---|---|")
+    for gr, (m, sd, mx, n) in REF67.items():
+        if gr != "ARQ":
+            L.append(f"| {LINEA[gr]} (laterales con los defensores) | {n} | {m:.1f} | {sd:.1f} | {mx:.0f} |" if gr == "DEF" else f"| {LINEA[gr]} | {n} | {m:.1f} | {sd:.1f} | {mx:.0f} |")
+    L.append("")
+    L.append("### El mejor de cada línea, año por año")
+    L.append("")
+    L.append("| Año | Defensor | Medio | Atacante |")
+    L.append("|---|---|---|---|")
+    for s in sorted({s for s, _ in det67}):
+        celdas = []
+        for gr in ("DEF", "MED", "ATA"):
+            xs = [(d["base"], n, d) for (ss, n), d in det67.items() if ss == s and d["gr"] == gr and d.get("lugar") == 1]
+            celdas.append(f"{nombre_corto(xs[0][1])} ({xs[0][2]['club']}, {PUESTO_TXT[xs[0][2]['pos']]}) {xs[0][0]:.0f}" if xs else "—")
+        L.append(f"| {s} | " + " | ".join(celdas) + " |")
+    L.append("")
+    L.append("### Las 30 temporadas que más se despegaron de su año")
+    L.append("")
+    L.append("| Año | Jugador | Puesto | Club | PJ | Goles | Lugar | Desvíos | Base |")
+    L.append("|---|---|---|---|---|---|---|---|---|")
+    for (s, n), d in sorted(((k, d) for k, d in det67.items() if "z" in d and d["pj"] >= REGULAR), key=lambda kd: -kd[1]["z"])[:30]:
+        L.append(f"| {s} | {nombre_corto(n)} | {PUESTO_TXT[d['pos']]} | {d['club']}{' (campeón)' if d['campeon'] else ''} | {d['pj']} | {d['goles']} | {d['lugar']}.º de {d['de']} | {d['z']:+.2f} | {d['base']:.0f} |")
+    L.append("")
+    L.append("### Leyendas de la base que jugaron en 1967-1989")
+    L.append("")
+    L.append("Su OVR en tu liga de 2023 contra su mejor temporada por sus números")
+    L.append("(15 partidos o más; si no tiene ninguna, la de más partidos), y la")
+    L.append("serie de todas sus temporadas de 5 partidos o más.")
+    L.append("")
+    L.append("| Leyenda | Puesto | OVR 2023 | Mejor temporada | Lugar | Base | Jer. | Propuesta | Entre los 3 mejores de su línea |")
+    L.append("|---|---|---|---|---|---|---|---|---|")
+    series = []
+    PUESTO_TXT["C"] = "arquero"
+    for n, e in sorted(leyendas.items(), key=lambda ne: -ne[1]["ovr"]):
+        fuente = arq if n in arqueros else det67
+        serie = sorted((s, dict(d, pos=d.get("pos", "C"), goles=d.get("goles", 0))) for (s, nn), d in fuente.items() if nn == n and "base" in d and d["pj"] >= 5)
+        if not serie:
+            continue
+        regs = [x for x in serie if x[1]["pj"] >= REGULAR] or [max(serie, key=lambda x: x[1]["pj"])]
+        s, d = max(regs, key=lambda x: x[1]["base"])
+        arriba = sum(1 for _, x in serie if x.get("lugar") and x["lugar"] <= 3)
+        puesto = Counter(x["pos"] for _, x in serie).most_common(1)[0][0]
+        jer = JER.get(n, {}).get("jerarquia", 0)
+        goles = "" if puesto == "C" else f", {d['goles']} goles"
+        L.append(f"| {nombre_corto(n)} | {PUESTO_TXT[puesto]} | {e['ovr']} | {s} ({d['club']}{', campeón' if d['campeon'] else ''}; {d['pj']} PJ{goles}) | {f'{d['lugar']}.º de {d['de']}' if d.get('lugar') else '—'} | {d['base']:.0f} | {jer:+d} | **{round(d['base'] + jer)}** | {arriba} |")
+        series.append(f"- **{nombre_corto(n)}** ({jer:+d}): " + " · ".join(f"{s} {d['base'] + jer:.0f}{'' if d['pj'] >= REGULAR else '*'}" for s, d in serie))
+    L.append("")
+    L.append("Series (base + jerarquía de cada temporada; * menos de 15 partidos, que al cargarlas se suavizan con sus vecinas):")
+    L.append("")
+    L.extend(series)
+    L.append("")
 
 open(SALIDA, "w").write("\n".join(L) + "\n")
 print(f"{len(detalle)} temporadas de jugadores; informe en {SALIDA}")
