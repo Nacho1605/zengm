@@ -999,6 +999,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**04/12/2026 (sin versión): pregunta del usuario sobre todos los planteles 1932-1989.**
+- "¿Se pueden analizar y agregar los OVR de todos los planteles de
+  1932-1989 con la información que tenemos desde ahora? Es pregunta, no
+  solicitud." Respuesta: sí, con límites (no se hizo nada).
+  - Datos (medidos ese día): 10.449 jugadores contando cada planilla aparte
+    (unos 9.900 personas) y 32.666 temporadas; el 43 % jugó menos de 10
+    partidos en toda su carrera (28 %, menos de 5): su OVR sería casi
+    adivinado. Puesto: de las formaciones (1932-1966) y de la parte 3
+    (1967-1989); 488 de 1967-1989 nunca fueron titulares (sin puesto).
+  - Inventado para todos: nacimiento, altura, país (salvo los goleadores de
+    la tabla del usuario), draft y College. Jerarquía solo para los grandes;
+    los defensores y medios, casi solo por minutos y por el club.
+  - Tamaño: con lo que ocupa la tanda 1 en la v3.3.4 (975 bytes fijos por
+    jugador, 709 por temporada), el archivo pasaría de 9,6 MB a unos 43 MB
+    (el .gz, de 1 MB a unos 5) y de 4.974 a unos 14.900 jugadores: como una
+    liga que ya jugó unas 35 temporadas.
+  - Los que siguieron después de 1989, con la carrera cortada ahí; homónimos
+    a revisar (el mismo nombre en dos planillas se une si sus temporadas se
+    tocan).
+
 **04/12/2026 (sin versión): OVR por temporada de los de campo 1967-1989.**
 - El usuario: "Avanza." (a "¿Sigo con el OVR por temporada de los de
   1967-1989 usando estos puestos?"). `historicos-ovr-temporada.py` con
