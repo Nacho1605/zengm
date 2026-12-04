@@ -308,6 +308,9 @@ for (const e of leyendas) {
 // las planillas y sus rasgos de historicos/rasgos.json
 const dirHist = new URL("historicos/", dir);
 const rasgosHist = leer(new URL("rasgos.json", dirHist)).jugadores;
+// Desde la v3.3.4: lo que el usuario corrigió en el juego (nacimiento y demás;
+// historicos/desde-juego.json, por nombre) manda sobre la tanda
+const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
 		if (e.pid !== undefined) {
@@ -317,9 +320,10 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 			Object.assign(r, { pj: tot.pj, pjClub: tot.pj, ...(e.pos === "C" ? {} : { gol: tot.gol }) });
 			continue;
 		}
-		const ps = L.players.filter((p: any) => p.firstName === e.nombre && p.lastName === e.apellido && p.born.year === e.nacimiento && p.tid === -3);
+		const nac = desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento;
+		const ps = L.players.filter((p: any) => p.firstName === e.nombre && p.lastName === e.apellido && p.born.year === nac && p.tid === -3);
 		if (ps.length !== 1) {
-			throw new Error(`Histórico ${e.nombre} ${e.apellido} (${e.nacimiento}): ${ps.length} en el archivo`);
+			throw new Error(`Histórico ${e.nombre} ${e.apellido} (${nac}): ${ps.length} en el archivo`);
 		}
 		const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
 		agregarRetirado(ps[0], e.nombre, e.apellido, e.pos, rasgosHist[`${e.nombre} ${e.apellido}`] ?? [], null, tot);

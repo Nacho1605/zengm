@@ -1,0 +1,66 @@
+{
+	"jugador": "Diego Godín",
+	"pid": 128,
+	"fuente": "Planilla de libres, fila 77 (revisión 2547, 04/12/2026). Por pedido del usuario, para Godín cambia la carga: no hay capturas de toda su carrera (más de 717 partidos desde 2003, casi 400 en el Atlético de Madrid; solo 22 en la Argentina), sino sus dos años en Vélez, puestos en la planilla en lugar de 2026 (2023) y de la temporada pasada (2022). Un renglón por año, con los totales que dio el usuario (sin desglose por competición). Lo de afuera (Cerro, Nacional, Villarreal, Atlético de Madrid, Inter, Cagliari, Athletico Paranaense y Porongos) son clubes que no están en el archivo (hiato).",
+	"retiro": "01/10/2024, después de jugar en Porongos, de la Liga Departamental de Fútbol de Flores (regional amateur del interior uruguayo; planilla).",
+	"columnas": [
+		"temporada",
+		"competicion",
+		"club",
+		"division",
+		"pj",
+		"goles",
+		"asistencias",
+		"entro",
+		"minutos"
+	],
+	"filas": [
+		{
+			"temporada": "2022",
+			"competicion": "Total del año (planilla: temporada pasada)",
+			"club": "VEL",
+			"division": "1.ª",
+			"pj": 8,
+			"goles": 1,
+			"asistencias": 0,
+			"entro": 0,
+			"minutos": 433
+		},
+		{
+			"temporada": "2023",
+			"competicion": "Total del año (planilla: 2026)",
+			"club": "VEL",
+			"division": "1.ª",
+			"pj": 14,
+			"goles": 0,
+			"asistencias": 0,
+			"entro": 0,
+			"minutos": 1245
+		}
+	],
+	"sofascore": {
+		"2022": 7.0,
+		"2023": 7.17
+	},
+	"valorMaximo": "40 M€ (14/07/2016)",
+	"seleccion": "161 partidos y 8 goles con la selección uruguaya (récord).",
+	"ovrFijado": {
+		"2022": {
+			"ovr": 59,
+			"origen": "Claude",
+			"nota": "llegó a Vélez a mitad de año, a los 36: 8 partidos de titular, 433', un gol, 7,00. El modelo, que premia los minutos, da 47; con algo de peso por el talento probado (uno de los mejores defensores de la historia), dos menos que en 2023. A confirmar por el usuario."
+		},
+		"2023": {
+			"ovr": 61,
+			"origen": "Claude",
+			"nota": "titular en Vélez, que peleó el descenso: 14 partidos, 1245', 7,17. El modelo da 54,5 (53 con el de los libres, Vélez como Riestra) y se queda corto con los que juegan poco y bien (Rak, BAR: 21 partidos, 1581', 7,19, modelo 58, OVR 62); al lado de Rak, con algo de peso por el talento probado. A confirmar por el usuario."
+		},
+		"2024": {
+			"ovr": 45,
+			"origen": "Claude",
+			"sinDatos": true,
+			"club": "Porongos (Liga Departamental de Flores, amateur, Uruguay)",
+			"nota": "se retiró el 01/10/2024 en un club amateur del interior uruguayo, a los 38; sin números. Un poco abajo de Bou (48, retiro en un club amateur a los 35)."
+		}
+	}
+}

@@ -169,6 +169,9 @@ const PAISES = {
 	banderas: {
 		Syria:
 			"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/1280px-Flag_of_Syria_%282025-%29.svg.png",
+		// La que puso el usuario en el juego (04/12/2026; antes, la de 1200px)
+		"Sao Tome and Principe":
+			"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/960px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png",
 	} as Record<string, string>,
 };
 const bio = ga.playerBioInfo;

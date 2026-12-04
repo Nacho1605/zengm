@@ -217,6 +217,10 @@ for ruta in sorted(glob.glob(str(DATOS / "carreras/*.json"))):
                     prop[j] = tope(prop[j] + delta / 2)
         prop[i] = v["ovr"]
         rep[i] = True
+    # Sin ninguna temporada de 20 partidos o más (Godín: 8 y 14 en Vélez), la
+    # primera fijada hace de primera (desde la v3.3.4; a los demás no los toca)
+    if prim is None:
+        prim = next((i for i, r in enumerate(rep) if r), None)
     mx = 0
     for i in range(0, prim if prim is not None else len(filas)):
         mx = max(mx, filas[i]["modelo"])

@@ -116,7 +116,7 @@ juego lo acepta. Commit + push de cada versión
 Versiones en la carpeta (desde el 28/11, pedido del usuario): solo la v2.0
 (base) y las tres últimas. Al armar una nueva, la más vieja de las tres sale de
 la carpeta (`git rm`) y se anota en `data/argentina/versiones.md` (versión,
-fecha, huella, commit, qué cambió). Ahí están todas (159 fuera de la carpeta
+fecha, huella, commit, qué cambió). Ahí están todas (168 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
@@ -168,6 +168,11 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   - Altura y nacimiento estimados (el usuario, 02/12: las alturas "no las
     podré conseguir"): la altura de hoy de su puesto, −5 cm hasta 1966 y −3
     después, ±3 cm fijos por nombre; nacimiento, debut a los 20.
+  - Lo que el usuario corrige en el juego (04/12: nacimiento, muerte, College,
+    draft, foto y personalidad de los 14) va a `historicos/desde-juego.json`
+    (por nombre; manda sobre la tanda en `historicos.ts` y `escalera-web.ts`).
+    Draft: el año anterior al debut (así los puso él; `historicos-tanda.py`
+    desde el 04/12).
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Pedido de la parte 3 (goles y formaciones de 1967-1989, para los puestos)
     y de 1931: `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
@@ -532,7 +537,9 @@ v2.14.1 → v2.14.2).
   draft; desde la v2.34.9, "nombreArchivo": el nombre de pila que tenía en el
   archivo, si el usuario lo corrige, como Javier Báez; desde la v2.34.10,
   "numero": la camiseta, columna "Número" de la planilla, que el juego le
-  deja al firmar si está libre). Planilla desde el 01/12: L "Número" y el
+  deja al firmar si está libre; desde la v3.3.4, "pais" (la bandera que puso
+  el usuario en el juego) y "apellidoArchivo" (Kaku, "Kaku Romero Gamarra" en
+  el archivo: un solo nombre, como Rick)). Planilla desde el 01/12: L "Número" y el
   draft antes que el College (AB club de debut, AC inferiores, AD año).
   Desde el 03/12 (revisión 1971, pedido del usuario): AI "Temp. pasada: club
   (2025)", el club del año anterior, primera columna del grupo de la

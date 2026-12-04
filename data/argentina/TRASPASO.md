@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 03/12/2026. Última versión: **v3.3.3**
-(`data/argentina/BBGM_Argentina_2026_v.3.3.3_futbol.json`, sha256
-`1ce1fdc9aa9d4d58dcef93feafaf036d17cca0d136b14cc61b10564cbba0884e`). Fase 3
+Estado al 04/12/2026. Última versión: **v3.3.4**
+(`data/argentina/BBGM_Argentina_2026_v.3.3.4_futbol.json`, sha256
+`7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1`; la anterior, v3.3.3, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -11,26 +11,36 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 - **OVR:** escala abierta de 17 a 81 (Paredes 80, Di María 78, Montiel 76);
   los históricos pueden pasar el 81 (Erico y Sanfilippo 85).
 - **Historia en el archivo:** tablas, partidos (cara a cara), campeones y
-  llaves de 1932-1989; 29 clubes históricos (tid 169-197); 10 retirados de la
-  planilla con carrera completa; 64 leyendas de la base; desde la v3.3, la
+  llaves de 1932-1989; 29 clubes históricos (tid 169-197); 12 retirados de la
+  planilla con carrera completa (Godín, solo sus dos años en Vélez); 64 leyendas de la base; desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
   carrera y OVR por temporada.
-- **Comprobado** el 03/12 (v3.3.3): armada dos veces desde la v2.0, misma
+- **Comprobado** el 04/12 (v3.3.4): armada dos veces desde la v2.0, misma
   huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
   de siempre); `control-carrera.ts`: todas las temporadas cuadran; contra
-  la v3.3.2 cambian solo las carreras de 19 retirados e históricos.
+  la v3.3.3 cambian los de la tanda 9 de libres y lo que el usuario cambió en
+  el juego (bitácora del 04/12).
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.3.3 (retirados e históricos en RET, solo rasgos).
+  con la v3.3.4 (retirados e históricos en RET, solo rasgos).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.1, v3.3.2
-  y v3.3.3); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.2, v3.3.3
+  y v3.3.4); todas las demás en `versiones.md`.
 
-**Lo que sigue (03/12):**
+**Lo que sigue (04/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
-2. **Libres (03/12):** tanda 8 (filas 62 a 76) valorada y aplicada en la
+2. **Libres (04/12):** tanda 9 (filas 77 a 95) valorada y aplicada en la
+   v3.3.4 con los valores de Claude (`libres-planilla-tanda-9-2026-12-04.md`):
+   esperar las correcciones del usuario. Para confirmar: Paradela 70 (tres
+   menos que el modelo por su nota sobre la Liga MX), los rasgos que puso
+   Claude por sus notas (Cardona lento, sin aire y faltero; Servio pies y
+   pelota parada) y Godín (59 y 61 en Vélez, 45 al retirarse; el modelo daba
+   47 y 54,5). **Matías Suárez** (fila 92, retirado el 15/01/2026 → retiro
+   2025): sin aplicar, faltan las capturas de su carrera (como las de
+   Bianchi); se le pidieron. Ponce y Tenaglia, fuera (LaLiga).
+   Antes (03/12): tanda 8 (filas 62 a 76) valorada y aplicada en la
    v3.3.2 con los valores de Claude (`libres-planilla-tanda-8-2026-12-03.md`):
    esperar las correcciones del usuario. También en la v3.3.2: Inter −1
    (Carbonero 66, Villagra 64, pedido del usuario) y las 510 titularidades
@@ -963,6 +973,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (v3.3.4): tanda 9 de libres y lo que el usuario cambió en el juego.**
+Huella: `7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1`.
+- **Liga del usuario** (`BBGM_Argentina_2026_preseason.json.gz`, huella del
+  json `2a5c8ea70b82f01e0af8c96325f416b45ae27ee361dd26bf69f24098a94f620f`, sobre la v3.3.3: "Actualicé un poco los retirados y los libres"). `desde-juego.ts`:
+  sin cambios en los planteles. Lo que sí cambió, traído a mano:
+  - fotos de 29 libres y del Pulga (`"foto"` en `libres-2026.json`; las de
+    antes en `"fotosAntes"`);
+  - país de Zapelli (Argentina) y Barboza (Uruguay): `"pais"`, nuevo en
+    `libres.ts`;
+  - Leal 36 → **32** (`ovrUsuario`; el 36 en `ovrUsuarioAntes`);
+  - la lesión de Chaves, con el nombre en inglés ("Not authorized to play",
+    como la dejó el juego);
+  - los 14 históricos de la tanda 1 (13 nuevos y Fillol): nacimiento, año de
+    muerte, College, año de draft, foto (sin los parámetros de seguimiento) y
+    rasgos de personalidad, en `historicos/desde-juego.json` (los lee
+    `historicos.ts` y `escalera-web.ts`; mandan sobre la tanda). El usuario
+    puso el draft un año antes del debut: `historicos-tanda.py` lo hace así
+    desde ahora;
+  - bandera de Santo Tomé y Príncipe (Leal) en `cargar-plantel.ts`.
+  - No se traen: las camisetas que puso el juego, la cara y los rasgos de
+    los prospectos, ni lo que el juego recalcula solo.
+- **Tanda 9 de la planilla** (filas 77 a 95, revisión 2547; datos en
+  `libres-planilla-tanda-9-2026-12-04.json`, valoración en
+  `libres-planilla-tanda-9-2026-12-04.md`). Valores de Claude: Paradela 70,
+  Kaku 67, Lucas Romero 67 (lesionado 2 partidos, estimado), Cardona 65,
+  Orellano 64, Reasco 62, Velázquez 62 (capitán), Jorge Rodríguez 61, Robert
+  Rojas 57 (pasa a central), Servio 55, Leguizamón 55, Cañete 52 (ahora
+  "Ezequiel"), Soñora 49, Vecchio 37, Silvio Romero 30. Godín retirado (2024)
+  con sus dos años en Vélez (`carreras/godin.json`, OVR fijados por Claude:
+  59, 61 y 45). Ponce y Tenaglia fuera. Matías Suárez, sin aplicar (faltan
+  las capturas de su carrera).
+- **Herramientas:** `libres.ts` acepta `"apellidoArchivo"` (Kaku, con el
+  apellido vacío como Rick) y `"pais"`; `progresion-retirados.py` admite un
+  retirado sin ninguna temporada de 20 partidos si tiene OVR fijados (a los
+  demás no los toca; solo se agregó la entrada de Godín, las otras quedan como
+  estaban); `escalera-web.ts` busca a los históricos con el nacimiento del
+  juego.
+- **Planilla:** filas 77 a 91 y 93 a 95 en verde (D a G); la 92 (Suárez), sin
+  pintar; la 64 (Leal) con 32. Las filas 62 a 76 no cambiaron desde la copia
+  de la tanda 8.
+- **Comprobado:** armada dos veces desde la v2.0, misma huella; validación 0
+  errores; auditoría con las mismas 5 alertas (arqueros sin tiro 22 → 21,
+  altura 287 → 275); `control-carrera.ts`: 0 temporadas que no cuadran;
+  contra la liga del usuario, los 99 datos que cambió en libres, retirados e
+  históricos están (9 fotos, sin los parámetros de seguimiento); contra la
+  v3.3.3 cambian 60 jugadores: los 16 de la tanda, 29 libres (fotos, país,
+  Leal, Chaves), el Pulga (foto) y los 14 históricos (sus carreras se mueven
+  un poco con el nacimiento nuevo; los puntos y partidos, iguales); salen
+  Ponce y Tenaglia (4974 jugadores); la bandera nueva en la configuración;
+  equipos y cara a cara, iguales.
+- **Carpeta:** sale la v3.3.1.
 
 **03/12/2026 (v3.3.3): cada gol un 7 % menos; la "herencia" del analizador.**
 Huella: `1ce1fdc9aa9d4d58dcef93feafaf036d17cca0d136b14cc61b10564cbba0884e`.

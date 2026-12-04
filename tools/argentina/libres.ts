@@ -30,7 +30,14 @@
 // - College: si la entrada no lo trae y el jugador no tiene, el del club de su
 //   draft, con el nombre oficial (desde la v2.33.0);
 // - "foto": la que el usuario le puso en el juego (desde la v2.32.11; las de
-//   los planteles las trae desde-juego.ts a los planteles).
+//   los planteles las trae desde-juego.ts a los planteles). "fotosAntes": las
+//   que tenía antes (no se usan; para no perderlas).
+// - "pais": el país (la bandera) que le puso el usuario en el juego (desde la
+//   v3.3.4).
+// - "nombreArchivo" (desde la v2.34.9) y "apellidoArchivo" (desde la v3.3.4):
+//   el nombre o el apellido que tiene en el archivo, si el usuario lo corrigió
+//   (Javier Báez, antes Cristian; Kaku, antes "Kaku Romero Gamarra", con el
+//   apellido vacío como Rick). Con ese se lo busca y es la semilla de su forma.
 // - Desde la v2.34.1: "secundarias" (con "pie"), "capitan" (arquetipo y rasgo
 //   W, como en los planteles) y "draft" con club null (sin draft: debutó en
 //   un club que no está en el archivo).
@@ -162,7 +169,9 @@ for (const e of jugadores) {
 	// "nombreArchivo" (desde la v2.34.9): el nombre de pila que tiene en el
 	// archivo, si el usuario lo corrigió (Javier Báez, antes Cristian). Con ese
 	// se lo busca y es la semilla de su forma; en el juego queda "nombre".
-	const nombreArchivo = `${e.nombreArchivo ?? e.nombre} ${e.apellido}`;
+	// "apellidoArchivo" (desde la v3.3.4): lo mismo con el apellido (Kaku,
+	// "Kaku Romero Gamarra" en el archivo: un solo nombre, como Rick)
+	const nombreArchivo = `${e.nombreArchivo ?? e.nombre} ${e.apellidoArchivo ?? e.apellido}`;
 	const ps = league.players.filter(
 		(p: any) => p.tid === -1 && norm(`${p.firstName} ${p.lastName}`) === norm(nombreArchivo) && p.born.year === e.nacimiento,
 	);
@@ -178,9 +187,14 @@ for (const e of jugadores) {
 	if (e.nuevoNacimiento) {
 		p.born.year = e.nuevoNacimiento;
 	}
-	if (e.nombreArchivo) {
+	// País (bandera) que le puso el usuario en el juego (desde la v3.3.4)
+	if (e.pais) {
+		p.born.loc = e.pais;
+	}
+	if (e.nombreArchivo || e.apellidoArchivo != null) {
 		p.firstName = e.nombre;
-		console.log(`Nombre: ${nombreArchivo} → ${nombre}`);
+		p.lastName = e.apellido;
+		console.log(`Nombre: ${nombreArchivo} → ${nombre.trim()}`);
 	}
 	// Número de camiseta (desde la v2.34.10, columna "Número" de la planilla):
 	// el juego se lo deja al firmar con un club si ahí está libre
@@ -221,7 +235,7 @@ for (const e of jugadores) {
 	// "capitan" (arquetipo de capitán según el puesto), como en los planteles
 	const j = {
 		nombre: e.nombreArchivo ?? e.nombre,
-		apellido: e.apellido,
+		apellido: e.apellidoArchivo ?? e.apellido,
 		nac: `libre ${e.nacimiento}`,
 		altura: cm / 100,
 		min: numeros.min,

@@ -44,6 +44,34 @@ const campeonDe = new Map<number, string>(
 // leyendas.json
 const RASGOS: Record<string, string[]> = JSON.parse(readFileSync(new URL("historicos/rasgos.json", dir), "utf8")).jugadores;
 const LEYENDAS: any[] = JSON.parse(readFileSync(new URL("leyendas.json", dir), "utf8")).jugadores;
+// Lo que el usuario les cambió en el juego (desde la v3.3.4,
+// historicos/desde-juego.json, por nombre): nacimiento, país, año de muerte,
+// College, año del draft, foto y personalidad. Manda sobre la tanda y sobre la
+// base (leyendas). El azar de los ratings sigue con el año de la tanda.
+const DESDE_JUEGO: Record<string, any> = JSON.parse(readFileSync(new URL("historicos/desde-juego.json", dir), "utf8")).jugadores;
+const aplicarDesdeJuego = (p: any, o: any) => {
+	if (o.nacimiento !== undefined) {
+		p.born.year = o.nacimiento;
+	}
+	if (o.pais !== undefined) {
+		p.born.loc = o.pais;
+	}
+	if (o.muerte !== undefined) {
+		p.diedYear = o.muerte;
+	}
+	if (o.college !== undefined) {
+		p.college = o.college;
+	}
+	if (o.draftAnio !== undefined) {
+		p.draft.year = o.draftAnio;
+	}
+	if (o.foto !== undefined) {
+		p.imgURL = o.foto;
+	}
+	if (o.personalidad !== undefined) {
+		p.moodTraits = [...o.personalidad];
+	}
+};
 const PICKS_POR_RONDA = 30;
 const tidDe = (abbrev: string) => {
 	const t = league.teams.find((x: any) => x.abbrev === abbrev);
@@ -64,17 +92,21 @@ for (const archivo of tandas) {
 	const { jugadores } = JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8"));
 	for (const e of jugadores) {
 		const nombre = `${e.nombre} ${e.apellido}`;
+		const o = DESDE_JUEGO[nombre] ?? {};
 		let p: any;
 		if (e.pid !== undefined) {
 			p = league.players.find((x: any) => x.pid === e.pid);
 			if (!p || p.tid !== -3 || p.lastName !== e.apellido) {
 				throw new Error(`${nombre}: la leyenda (pid ${e.pid}) no coincide con el archivo`);
 			}
+			aplicarDesdeJuego(p, o);
 			leyendas += 1;
 		} else {
-			if (league.players.some((x: any) => x.firstName === e.nombre && x.lastName === e.apellido && x.born.year === e.nacimiento)) {
-				throw new Error(`${nombre} (${e.nacimiento}): ya hay un jugador con ese nombre y año`);
+			const nacimiento = o.nacimiento ?? e.nacimiento;
+			if (league.players.some((x: any) => x.firstName === e.nombre && x.lastName === e.apellido && x.born.year === nacimiento)) {
+				throw new Error(`${nombre} (${nacimiento}): ya hay un jugador con ese nombre y año`);
 			}
+			const anioDraft = o.draftAnio ?? e.draft.anio;
 			const cm = e.altura as number;
 			pid += 1;
 			p = {
@@ -84,7 +116,7 @@ for (const archivo of tandas) {
 				lastName: e.apellido,
 				born: { year: e.nacimiento, loc: e.pais },
 				college: "",
-				draft: { round: 0, pick: 0, tid: -2, originalTid: -2, year: e.draft.anio, pot: 0, ovr: 0, skills: [] },
+				draft: { round: 0, pick: 0, tid: -2, originalTid: -2, year: anioDraft, pot: 0, ovr: 0, skills: [] },
 				hgt: Math.round(cm / 2.54),
 				// Peso estimado: índice de masa corporal de 23 (en libras)
 				weight: Math.round(23 * (cm / 100) ** 2 * 2.20462),
@@ -110,7 +142,7 @@ for (const archivo of tandas) {
 			if (e.draft.club !== null) {
 				const tid = tidDe(e.draft.club);
 				const usados = league.players
-					.filter((x: any) => x.draft.year === e.draft.anio && x.draft.round > 0)
+					.filter((x: any) => x.draft.year === anioDraft && x.draft.round > 0)
 					.map((x: any) => (x.draft.round - 1) * PICKS_POR_RONDA + x.draft.pick);
 				const n = Math.max(0, ...usados) + 1;
 				Object.assign(p.draft, { round: Math.ceil(n / PICKS_POR_RONDA), pick: ((n - 1) % PICKS_POR_RONDA) + 1, tid, originalTid: tid });
@@ -120,6 +152,7 @@ for (const archivo of tandas) {
 				}
 				p.college = club;
 			}
+			aplicarDesdeJuego(p, o);
 			league.players.push(p);
 			creados += 1;
 		}

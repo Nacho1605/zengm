@@ -2107,6 +2107,66 @@
 				}
 			],
 			"ovrFinal": 48
+		},
+		"godin": {
+			"jugador": "Diego Godín",
+			"pid": 128,
+			"pos": "FC",
+			"retirado": 2024,
+			"filas": [
+				{
+					"temporada": 2022,
+					"clubes": "VEL 8",
+					"division": "1.ª",
+					"ubicacion": "Primera",
+					"edad": 36,
+					"pj": 8,
+					"min": 433,
+					"minEstimados": false,
+					"entro": 0,
+					"goles": 1,
+					"asist": 0,
+					"sofa": 7.0,
+					"modelo": 46.7,
+					"propuesta": 59,
+					"fijado": "Claude"
+				},
+				{
+					"temporada": 2023,
+					"clubes": "VEL 14",
+					"division": "1.ª",
+					"ubicacion": "Primera",
+					"edad": 37,
+					"pj": 14,
+					"min": 1245,
+					"minEstimados": false,
+					"entro": 0,
+					"goles": 0,
+					"asist": 0,
+					"sofa": 7.17,
+					"modelo": 54.5,
+					"propuesta": 61,
+					"fijado": "Claude"
+				},
+				{
+					"temporada": 2024,
+					"clubes": "Porongos (Liga Departamental de Flores, amateur, Uruguay)",
+					"division": "sin datos",
+					"ubicacion": "",
+					"edad": 38,
+					"pj": 0,
+					"min": 0,
+					"minEstimados": false,
+					"entro": 0,
+					"goles": 0,
+					"asist": 0,
+					"sofa": null,
+					"modelo": null,
+					"propuesta": 45,
+					"fijado": "Claude"
+				}
+			],
+			"ovrFinal": 45
 		}
 	}
 }

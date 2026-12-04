@@ -1,0 +1,130 @@
+{
+	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda.",
+	"jugadores": {
+		"Arsenio Erico": {
+			"nacimiento": 1915,
+			"muerte": 1977,
+			"college": "Club Nacional",
+			"draftAnio": 1930,
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Arsenio_Erico_1934.jpeg/250px-Arsenio_Erico_1934.jpeg",
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"José Manuel Moreno": {
+			"nacimiento": 1916,
+			"muerte": 1978,
+			"draftAnio": 1934,
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jose_M_Moreno_1941.jpeg/960px-Jose_M_Moreno_1941.jpeg",
+			"personalidad": [
+				"$",
+				"F"
+			]
+		},
+		"Ángel Labruna": {
+			"nacimiento": 1918,
+			"muerte": 1984,
+			"draftAnio": 1938,
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Angel_Labruna_1940.jpg/960px-Angel_Labruna_1940.jpg",
+			"personalidad": [
+				"L"
+			]
+		},
+		"Adolfo Pedernera": {
+			"nacimiento": 1912,
+			"muerte": 1995,
+			"draftAnio": 1934,
+			"foto": "https://www.footballdatabase.eu/images/photos/players/a_91/91698.jpg",
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"René Pontoni": {
+			"nacimiento": 1920,
+			"muerte": 1983,
+			"college": "Club Atlético Gimnasia y Esgrima (Santa Fe)",
+			"draftAnio": 1940,
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ren%C3%A9_Pontoni_Tapa_El_Gr%C3%A1fico_N%C2%B0_1207.jpg/250px-Ren%C3%A9_Pontoni_Tapa_El_Gr%C3%A1fico_N%C2%B0_1207.jpg",
+			"personalidad": [
+				"$"
+			]
+		},
+		"Rinaldo Martino": {
+			"muerte": 2000,
+			"college": "Club Atlético Belgrano (Rosario)",
+			"draftAnio": 1940,
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0G3UJXij14RzKwow8S-9Plz41OEj_MDz2jbuAGD4bdIEbTjkpBOREYaFx&s=10"
+		},
+		"Alfredo Di Stéfano": {
+			"nacimiento": 1926,
+			"muerte": 2013,
+			"college": "Club Social y Deportivo Unión Progresista",
+			"draftAnio": 1944,
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Di_stefano_argentina_%28cropped%29.jpg",
+			"personalidad": [
+				"$",
+				"F"
+			]
+		},
+		"José Sanfilippo": {
+			"nacimiento": 1935,
+			"muerte": 2026,
+			"draftAnio": 1952,
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Ax17gsLuU3wBaOBso_rDh93Q0sgTQJA93lcwxZ43AptdtI0rPf7JDL_G&s=10",
+			"personalidad": [
+				"$",
+				"W"
+			]
+		},
+		"Roberto Zárate": {
+			"nacimiento": 1932,
+			"muerte": 2013,
+			"draftAnio": 1950,
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/4/40/Monitozarate.jpeg",
+			"personalidad": [
+				"F",
+				"W"
+			]
+		},
+		"José Salomón": {
+			"nacimiento": 1916,
+			"muerte": 1990,
+			"draftAnio": 1933,
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9k8xb2TGTo8Y5_vbDHEhpf-7ucsgLwyOzr25emH9MPifKdYnClf3iMfA&s=10"
+		},
+		"Carlos Sosa": {
+			"muerte": 2009,
+			"draftAnio": 1938,
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Carlos_Sosa_%28Boca%29._-_El_Gr%C3%A1fico_1299.jpg/250px-Carlos_Sosa_%28Boca%29._-_El_Gr%C3%A1fico_1299.jpg",
+			"personalidad": [
+				"$",
+				"L"
+			]
+		},
+		"Natalio Pescia": {
+			"muerte": 1989,
+			"draftAnio": 1941,
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pescia_cover_1953.jpg",
+			"personalidad": [
+				"L"
+			]
+		},
+		"Amadeo Carrizo": {
+			"nacimiento": 1926,
+			"muerte": 2020,
+			"draftAnio": 1944,
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/0/0a/AmadeoCarrizo.jpg",
+			"personalidad": [
+				"$",
+				"L"
+			]
+		},
+		"Ubaldo Fillol": {
+			"nacimiento": 1950,
+			"college": "Quilmes Atlético Club",
+			"draftAnio": 1968
+		}
+	}
+}

@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v3.2.1, v3.3 y v3.3.1): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v3.3.2, v3.3.3 y v3.3.4): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -193,6 +193,6 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v3.2 | 2026-12-02 | `35e4d8f93460abf6cf49a81a5ab79c9d6fa3265d6cb6dc3d9b908c0173d70bf6` | `bc8986e8` | los 29 clubes históricos que creó el usuario (tablas y cara a cara de 1967-1989), cruces de ida y vuelta con el promedio de sus partidos (no sumados), techo de carrera +2 % (cada gol 59,82) | no |
 | v3.2.1 | 2026-12-02 | `790bfdebe7cfd404f3b04b0d72bca27853829e4ced19a4c13e8241b7d8e858c0` | `ca98380c` | Paredes 80 y Di María 78 (pedido del usuario; estaban en 81 y 79) | no |
 | v3.3 | 2026-12-02 | `c8ea2f3f04f285428ff1de8f9046fa7e685eec141261adcd063721519a051713` | `f563e8a1` | primera tanda de históricos de los anuarios como retirados con carrera completa y OVR por temporada: Erico, Moreno, Labruna, Pedernera, Pontoni, Martino, Di Stéfano, Sanfilippo, Zárate, Salomón, Sosa, Pescia y Carrizo (nuevos) y Fillol (leyenda) | no |
-| v3.3.1 | 2026-12-03 | `f6914a8b178ccbd6765935d11275768d5b7e89cc4960eb21fb6a08df3beb66c4` | `fa1fe773` | lista de la escalera del 03/12: Garro 69, Calleri 69 y Benavídez 64 (libres); rasgos de 20 retirados (los 13 históricos, Fillol y 8 de la planilla) | sí |
+| v3.3.1 | 2026-12-03 | `f6914a8b178ccbd6765935d11275768d5b7e89cc4960eb21fb6a08df3beb66c4` | `fa1fe773` | lista de la escalera del 03/12: Garro 69, Calleri 69 y Benavídez 64 (libres); rasgos de 20 retirados (los 13 históricos, Fillol y 8 de la planilla) | no |
 | v3.3.2 | 2026-12-03 | `051afcc35fab64cfc2f8a32752f178ba0ea4d7cd96210a1d50669b0e1c739396` | `dcb1d9a9` | tanda 8 de libres (filas 62-76 de la planilla: 14 valorados y Bianchi retirado con su carrera), Carbonero 66 y Villagra 64 (pedido del usuario), las 510 titularidades del Pulga | sí |
 | v3.3.3 | 2026-12-03 | `1ce1fdc9aa9d4d58dcef93feafaf036d17cca0d136b14cc61b10564cbba0884e` | `f8179004` | cada gol vale un 7 % menos en las carreras convertidas (59,82 → 55,63; pedido del usuario: Erico 1938 de 67,7 a 62,9 puntos por partido); partidos ×43/34 como antes | sí |

@@ -26,7 +26,8 @@
 #   planteles 2026), menos 5 cm si debutó hasta 1966 y 3 cm si después, más
 #   una diferencia fija de cada uno de -3 a +3 cm (de su nombre); las leyendas
 #   que ya están en el archivo conservan la suya;
-# - draft: el club y el año de su debut en Primera; los extranjeros (país en la
+# - draft: el club de su debut en Primera y el año de antes (desde el 04/12/2026;
+#   antes, el año del debut); los extranjeros (país en la
 #   tabla de goleadores históricos del usuario), sin draft.
 import hashlib
 import json
@@ -213,7 +214,11 @@ for anuario, nombre, apellido in TANDA:
         entrada["altura"] = round(ALTURA[pos] - (5 if deb <= 1966 else 3) + diferencia(anuario))
         entrada["alturaEstimada"] = True
         primera = min(filas, key=lambda f: (f["temporada"], -f["pj"]))
-        entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": deb}
+        # Draft: el año de antes del debut, como la regla del archivo (debut en
+        # 2026 → draft 2025); el usuario corrigió así los 14 de la tanda 1 en el
+        # juego (04/12/2026, historicos/desde-juego.json). Hasta la tanda 1, el
+        # año del debut.
+        entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": deb - 1}
     tanda.append(entrada)
     serie = ", ".join(f"{t['temporada']} {t['ovr']}{'*' if t.get('suavizada') else ''}" for t in entrada["temporadas"])
     print(f"{nombre} {apellido} ({pos}, {nac}{'?' if not ley else ''}, {entrada.get('altura', 'altura del archivo')} cm): {serie}")

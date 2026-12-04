@@ -117,7 +117,8 @@
 				"pos": "G"
 			},
 			"nuevoNacimiento": 1994,
-			"ovrEscalaAnterior": 61
+			"ovrEscalaAnterior": 61,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/376710-1721143691.png?lm=4711"
 		},
 		{
 			"nombre": "Marcelo",
@@ -1158,7 +1159,8 @@
 				"ovr": 52,
 				"pos": "SG"
 			},
-			"ovrEscalaAnterior": 64
+			"ovrEscalaAnterior": 64,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/742803-1784901727.png?lm=4711"
 		},
 		{
 			"nombre": "Sergio",
@@ -1305,7 +1307,8 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "C"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/105888-1779143068.jpg?lm=4711"
 		},
 		{
 			"nombre": "Federico",
@@ -1330,7 +1333,8 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "PF"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/660735-1721919385.png?lm=4711"
 		},
 		{
 			"nombre": "Gabriel",
@@ -1362,7 +1366,8 @@
 				"veloz",
 				"sin aire",
 				"flojo de arriba"
-			]
+			],
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/54845-1694004068.JPG?lm=4711"
 		},
 		{
 			"nombre": "Gastón",
@@ -1395,7 +1400,8 @@
 				"pos": "GF"
 			},
 			"ovrPropuesto": 65,
-			"ovrUsuario": 64
+			"ovrUsuario": 64,
+			"foto": "https://i.imgur.com/0edqxrO.png"
 		},
 		{
 			"nombre": "Kevin",
@@ -1430,7 +1436,8 @@
 			},
 			"rasgos": [
 				"tactico"
-			]
+			],
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/428920-1789480822.jpg?lm=4711"
 		},
 		{
 			"nombre": "Luca",
@@ -1455,7 +1462,8 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/1022383-1771708269.jpg?lm=4711"
 		},
 		{
 			"nombre": "Lucas",
@@ -1481,14 +1489,16 @@
 			"pos": "C",
 			"altura": 182,
 			"lesion": {
-				"tipo": "Sin autorización para jugar",
+				"tipo": "Not authorized to play",
 				"partidos": 4,
-				"nota": "Dato de la planilla (01/12)"
+				"nota": "Dato de la planilla (01/12)",
+				"tipoAntes": "Sin autorización para jugar"
 			},
 			"antes": {
 				"ovr": 46,
 				"pos": "C"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/360791-1785511743.png?lm=4711"
 		},
 		{
 			"nombre": "Lucas",
@@ -1519,7 +1529,8 @@
 			"rasgos": [
 				"potente+",
 				"lento+"
-			]
+			],
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/59596-1773429131.png?lm=4711"
 		},
 		{
 			"nombre": "Luciano",
@@ -1545,7 +1556,8 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/851111-1789567482.png?lm=4711"
 		},
 		{
 			"nombre": "Nicolás",
@@ -1576,7 +1588,8 @@
 			"antes": {
 				"ovr": 46,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/440688-1745526445.jpg?lm=4711"
 		},
 		{
 			"nombre": "Pablo",
@@ -1603,7 +1616,8 @@
 				"pos": "SF"
 			},
 			"ovrPropuesto": 69,
-			"ovrUsuario": 68
+			"ovrUsuario": 68,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/756991-1789563775.png?lm=4711"
 		},
 		{
 			"nombre": "Ricardo",
@@ -1659,7 +1673,8 @@
 			"antes": {
 				"ovr": 45,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/54590-1751718057.jpg?lm=4711"
 		},
 		{
 			"nombre": "Gonzalo",
@@ -1690,7 +1705,8 @@
 			"rasgos": [
 				"pase",
 				"tactico"
-			]
+			],
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/284120-1694003846.JPG?lm=4711"
 		},
 		{
 			"nombre": "Lucas",
@@ -1752,7 +1768,8 @@
 				"habilidoso",
 				"liviano",
 				"sin aire"
-			]
+			],
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/417327-1725258410.jpg?lm=4711"
 		},
 		{
 			"nombre": "Rogelio",
@@ -1902,7 +1919,8 @@
 				"flojo de arriba+",
 				"sin aire+",
 				"gambeta"
-			]
+			],
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/87497-1724864613.jpg?lm=4711"
 		},
 		{
 			"nombre": "Bruno",
@@ -1928,7 +1946,9 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "SG"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/711600-1719452866.jpg?lm=4711",
+			"pais": "Argentina"
 		},
 		{
 			"nombre": "Javier",
@@ -1988,7 +2008,8 @@
 				"ovr": 44,
 				"pos": "GF"
 			},
-			"ovrPropuesto": 57
+			"ovrPropuesto": 57,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/540458-1770910488.jpg?lm=4711"
 		},
 		{
 			"nombre": "Facundo",
@@ -2019,7 +2040,8 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "GF"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/642759-1771694797.jpg?lm=4711"
 		},
 		{
 			"nombre": "Gonzalo",
@@ -2045,7 +2067,8 @@
 				"ovr": 44,
 				"pos": "GF"
 			},
-			"ovrPropuesto": 57
+			"ovrPropuesto": 57,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/896536-1771694673.jpg?lm=4711"
 		},
 		{
 			"nombre": "Guillermo",
@@ -2140,7 +2163,8 @@
 				"pos": "F"
 			},
 			"ovrPropuesto": 70,
-			"ovrUsuario": 69
+			"ovrUsuario": 69,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/284727-1738840512.jpg?lm=4711"
 		},
 		{
 			"nombre": "José Manuel",
@@ -2167,7 +2191,8 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "F"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/844797-1739618753.jpg?lm=4711"
 		},
 		{
 			"nombre": "Juan",
@@ -2228,7 +2253,8 @@
 			"antes": {
 				"ovr": 44,
 				"pos": "G"
-			}
+			},
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/259246-1727449341.jpg?lm=4711"
 		},
 		{
 			"nombre": "Lautaro",
@@ -2312,7 +2338,8 @@
 				"ovr": 44,
 				"pos": "GF"
 			},
-			"ovrPropuesto": 56
+			"ovrPropuesto": 56,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/103890-1776885334.jpg?lm=4711"
 		},
 		{
 			"nombre": "Luís",
@@ -2332,7 +2359,7 @@
 				"puesto": "Delantero centro",
 				"bianual": false
 			},
-			"ovr": 36,
+			"ovr": 32,
 			"pos": "F",
 			"altura": 176,
 			"numero": 9,
@@ -2345,7 +2372,12 @@
 				"ovr": 44,
 				"pos": "F"
 			},
-			"ovrPropuesto": 36
+			"ovrPropuesto": 36,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/158419-1445962508.jpg?lm=4711",
+			"ovrUsuarioAntes": [
+				36
+			],
+			"ovrUsuario": 32
 		},
 		{
 			"nombre": "Mauricio",
@@ -2458,7 +2490,8 @@
 				"ovr": 44,
 				"pos": "GF"
 			},
-			"ovrPropuesto": 52
+			"ovrPropuesto": 52,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/268642-1744822164.JPG?lm=4711"
 		},
 		{
 			"nombre": "Sebastián",
@@ -2546,7 +2579,8 @@
 				"ovr": 43,
 				"pos": "GF"
 			},
-			"ovrPropuesto": 69
+			"ovrPropuesto": 69,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/849582-1746578372.jpg?lm=4711"
 		},
 		{
 			"nombre": "Alan",
@@ -2579,7 +2613,8 @@
 				"ovr": 43,
 				"pos": "SG"
 			},
-			"ovrPropuesto": 65
+			"ovrPropuesto": 65,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/400960-1719230549.jpg?lm=4711"
 		},
 		{
 			"nombre": "Alexander",
@@ -2608,7 +2643,9 @@
 				"ovr": 43,
 				"pos": "FC"
 			},
-			"ovrPropuesto": 70
+			"ovrPropuesto": 70,
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/379752-1680009523.jpg?lm=4711",
+			"pais": "Uruguay"
 		},
 		{
 			"nombre": "Baldomero",
@@ -2687,6 +2724,507 @@
 				"pos": "SF"
 			},
 			"ovrPropuesto": 48
+		},
+		{
+			"nombre": "Djorkaeff",
+			"apellido": "Reasco",
+			"nacimiento": 1999,
+			"planilla": {
+				"club": "Independiente del Valle",
+				"pais": "Ecuador",
+				"min": 2065,
+				"goles": 13,
+				"pj": 43,
+				"entro": 19,
+				"asist": 4,
+				"sofa": 6.75,
+				"valor": 1200000,
+				"puesto": "Delantero centro",
+				"bianual": false
+			},
+			"ovr": 62,
+			"pos": "F",
+			"altura": 174,
+			"numero": 99,
+			"college": "Liga Deportiva Universitaria (Quito)",
+			"antes": {
+				"ovr": 43,
+				"pos": "F"
+			},
+			"ovrPropuesto": 62
+		},
+		{
+			"nombre": "Edwin",
+			"apellido": "Cardona",
+			"nacimiento": 1993,
+			"nuevoNacimiento": 1992,
+			"planilla": {
+				"club": "Atlético Nacional",
+				"pais": "Colombia",
+				"min": 2106,
+				"goles": 10,
+				"pj": 42,
+				"entro": 17,
+				"asist": 6,
+				"sofa": 7.24,
+				"valor": 450000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
+			},
+			"ovr": 65,
+			"pos": "PG",
+			"altura": 183,
+			"numero": 10,
+			"draft": {
+				"club": null,
+				"anio": 2010
+			},
+			"rasgos": [
+				"lento",
+				"sin aire",
+				"faltero"
+			],
+			"rasgosNota": "Claude, de la nota del usuario en la planilla (04/12): sobrepeso y mucha lentitud; no puede terminar los partidos; 35 amarillas en dos años. A confirmar en la escalera.",
+			"antes": {
+				"ovr": 43,
+				"pos": "SG"
+			},
+			"ovrPropuesto": 65
+		},
+		{
+			"nombre": "Emiliano",
+			"apellido": "Vecchio",
+			"nacimiento": 1989,
+			"nuevoNacimiento": 1988,
+			"planilla": {
+				"club": "Somisa (Regional Amateur; sin club hasta el 25/08)",
+				"pais": "Argentina (Regional Amateur)",
+				"min": 0,
+				"goles": 0,
+				"pj": 0,
+				"entro": 0,
+				"asist": 0,
+				"sofa": null,
+				"valor": null,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false,
+				"sinDatos": true,
+				"pasada": {
+					"club": "Defensores de Belgrano (Primera Nacional) y Regatas de San Nicolás (Regional Amateur)",
+					"pj": 21,
+					"goles": 1,
+					"asist": 0,
+					"entro": 12,
+					"min": 1019,
+					"sofa": 6.94
+				}
+			},
+			"ovr": 37,
+			"pos": "PG",
+			"altura": 177,
+			"numero": 10,
+			"draft": {
+				"club": "ROS",
+				"anio": 2005
+			},
+			"antes": {
+				"ovr": 43,
+				"pos": "PG"
+			},
+			"ovrPropuesto": 37
+		},
+		{
+			"nombre": "Ezequiel",
+			"apellido": "Ponce",
+			"nacimiento": 1998,
+			"fuera": "juega en el Elche, de LaLiga, una de las cinco grandes ligas (planilla, 04/12)"
+		},
+		{
+			"nombre": "Gaspar",
+			"apellido": "Servio",
+			"nacimiento": 1993,
+			"nuevoNacimiento": 1992,
+			"planilla": {
+				"club": "Sin club desde el 03/09 (jugó en Guaraní)",
+				"pais": "Paraguay",
+				"min": 2430,
+				"goles": 0,
+				"pj": 27,
+				"entro": 0,
+				"asist": null,
+				"sofa": 7.09,
+				"valor": 150000,
+				"puesto": "Portero",
+				"bianual": false,
+				"vallas": 11,
+				"golesRecibidos": 26
+			},
+			"ovr": 55,
+			"pos": "C",
+			"altura": 185,
+			"numero": 1,
+			"college": "Club Atlético River Plate",
+			"rasgos": [
+				"pies",
+				"pelota parada"
+			],
+			"rasgosNota": "Claude, de la nota del usuario (04/12): arquero pateador de penales, como Diego Rodríguez (BAN: pies+ y pelota parada). A confirmar en la escalera.",
+			"antes": {
+				"ovr": 43,
+				"pos": "C"
+			},
+			"ovrPropuesto": 55
+		},
+		{
+			"nombre": "Gustavo",
+			"apellido": "Velázquez",
+			"nacimiento": 1992,
+			"nuevoNacimiento": 1991,
+			"planilla": {
+				"club": "Cerro Porteño",
+				"pais": "Paraguay",
+				"min": 3141,
+				"goles": 0,
+				"pj": 38,
+				"entro": 1,
+				"asist": 0,
+				"sofa": 6.92,
+				"valor": 400000,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 62,
+			"pos": "FC",
+			"altura": 179,
+			"numero": 23,
+			"college": "Sportivo Luqueño",
+			"capitan": true,
+			"antes": {
+				"ovr": 43,
+				"pos": "PF"
+			},
+			"ovrPropuesto": 62
+		},
+		{
+			"nombre": "Iván",
+			"apellido": "Leguizamón",
+			"nacimiento": 2002,
+			"planilla": {
+				"club": "Olimpia",
+				"pais": "Paraguay",
+				"min": 886,
+				"goles": 2,
+				"pj": 20,
+				"entro": 11,
+				"asist": 1,
+				"sofa": 6.72,
+				"valor": 1500000,
+				"puesto": "Extremo izquierdo",
+				"bianual": false
+			},
+			"ovr": 55,
+			"pos": "SF",
+			"altura": 175,
+			"numero": 29,
+			"antes": {
+				"ovr": 43,
+				"pos": "SF"
+			},
+			"ovrPropuesto": 55
+		},
+		{
+			"nombre": "Joel",
+			"apellido": "Soñora",
+			"nacimiento": 1997,
+			"nuevoNacimiento": 1996,
+			"planilla": {
+				"club": "Miami FC",
+				"pais": "Estados Unidos (USL Championship, segunda división)",
+				"min": 1807,
+				"goles": 0,
+				"pj": 27,
+				"entro": 4,
+				"asist": 3,
+				"sofa": 6.75,
+				"valor": 125000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": false
+			},
+			"ovr": 49,
+			"pos": "PG",
+			"altura": 173,
+			"numero": 9,
+			"draft": {
+				"club": "TAL",
+				"anio": 2018
+			},
+			"antes": {
+				"ovr": 43,
+				"pos": "SG"
+			},
+			"ovrPropuesto": 49
+		},
+		{
+			"nombre": "Jorge",
+			"apellido": "Rodríguez",
+			"nacimiento": 1996,
+			"nuevoNacimiento": 1995,
+			"planilla": {
+				"club": "Monterrey",
+				"pais": "México",
+				"min": 623,
+				"goles": 1,
+				"pj": 12,
+				"entro": 6,
+				"asist": 0,
+				"sofa": 7.12,
+				"valor": 2500000,
+				"puesto": "Pivote",
+				"bianual": true
+			},
+			"ovr": 61,
+			"pos": "G",
+			"altura": 176,
+			"numero": 30,
+			"antes": {
+				"ovr": 43,
+				"pos": "G"
+			},
+			"ovrPropuesto": 61
+		},
+		{
+			"nombre": "José",
+			"apellido": "Paradela",
+			"nacimiento": 1999,
+			"nuevoNacimiento": 1998,
+			"planilla": {
+				"club": "Cruz Azul",
+				"pais": "México",
+				"min": 1012,
+				"goles": 5,
+				"pj": 14,
+				"entro": 3,
+				"asist": 5,
+				"sofa": 7.24,
+				"valor": 9000000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": true
+			},
+			"ovr": 70,
+			"pos": "PG",
+			"altura": 179,
+			"numero": 20,
+			"college": "Club Rivadavia (Lincoln)",
+			"antes": {
+				"ovr": 43,
+				"pos": "PG"
+			},
+			"ovrPropuesto": 70
+		},
+		{
+			"nombre": "Kaku",
+			"apellido": "",
+			"apellidoArchivo": "Romero Gamarra",
+			"nacimiento": 1995,
+			"planilla": {
+				"club": "Al-Ain",
+				"pais": "Emiratos Árabes Unidos",
+				"min": 1286,
+				"goles": 3,
+				"pj": 15,
+				"entro": 0,
+				"asist": 5,
+				"sofa": 7.55,
+				"valor": 4500000,
+				"puesto": "Mediocentro ofensivo",
+				"bianual": true
+			},
+			"ovr": 67,
+			"pos": "PG",
+			"altura": 171,
+			"numero": 10,
+			"antes": {
+				"ovr": 43,
+				"pos": "PG"
+			},
+			"ovrPropuesto": 67
+		},
+		{
+			"nombre": "Luca",
+			"apellido": "Orellano",
+			"nacimiento": 2001,
+			"nuevoNacimiento": 2000,
+			"planilla": {
+				"club": "Monterrey",
+				"pais": "México",
+				"min": 909,
+				"goles": 4,
+				"pj": 17,
+				"entro": 8,
+				"asist": 0,
+				"sofa": 7.15,
+				"valor": 7500000,
+				"puesto": "Extremo derecho",
+				"bianual": true
+			},
+			"ovr": 64,
+			"pos": "SF",
+			"altura": 173,
+			"numero": 10,
+			"antes": {
+				"ovr": 43,
+				"pos": "SF"
+			},
+			"ovrPropuesto": 64
+		},
+		{
+			"nombre": "Lucas",
+			"apellido": "Romero",
+			"nacimiento": 1995,
+			"nuevoNacimiento": 1994,
+			"planilla": {
+				"club": "Cruzeiro",
+				"pais": "Brasil",
+				"min": 3393,
+				"goles": 4,
+				"pj": 44,
+				"entro": 3,
+				"asist": 6,
+				"sofa": 7.13,
+				"valor": 2500000,
+				"puesto": "Pivote",
+				"bianual": false
+			},
+			"ovr": 67,
+			"pos": "G",
+			"altura": 167,
+			"numero": 29,
+			"lesion": {
+				"tipo": "Molestia en los gemelos",
+				"partidos": 2,
+				"nota": "Planilla (04/12): vuelta desconocida. Estimado por Claude: unas dos semanas (1 partido ≈ 1 semana)."
+			},
+			"antes": {
+				"ovr": 43,
+				"pos": "G"
+			},
+			"ovrPropuesto": 67
+		},
+		{
+			"nombre": "Ezequiel",
+			"nombreArchivo": "Martín",
+			"apellido": "Cañete",
+			"nacimiento": 2000,
+			"nuevoNacimiento": 1999,
+			"planilla": {
+				"club": "Huachipato",
+				"pais": "Chile",
+				"min": 1737,
+				"goles": 1,
+				"pj": 37,
+				"entro": 17,
+				"asist": 3,
+				"sofa": 6.77,
+				"valor": 375000,
+				"puesto": "Mediocentro",
+				"bianual": false
+			},
+			"ovr": 52,
+			"pos": "SG",
+			"altura": 175,
+			"numero": 10,
+			"college": "Club Atlético Boca Juniors",
+			"antes": {
+				"ovr": 43,
+				"pos": "SG"
+			},
+			"ovrPropuesto": 52
+		},
+		{
+			"nombre": "Nahuel",
+			"apellido": "Tenaglia",
+			"nacimiento": 1996,
+			"fuera": "juega en el Alavés, de LaLiga, una de las cinco grandes ligas (planilla, 04/12)"
+		},
+		{
+			"nombre": "Robert",
+			"apellido": "Rojas",
+			"nacimiento": 1996,
+			"planilla": {
+				"club": "Libertad",
+				"pais": "Paraguay",
+				"min": 2092,
+				"goles": 1,
+				"pj": 28,
+				"entro": 2,
+				"asist": 1,
+				"sofa": 6.79,
+				"valor": 1000000,
+				"puesto": "Defensa central",
+				"bianual": false
+			},
+			"ovr": 57,
+			"pos": "FC",
+			"altura": 177,
+			"numero": 3,
+			"antes": {
+				"ovr": 43,
+				"pos": "GF"
+			},
+			"ovrPropuesto": 57
+		},
+		{
+			"nombre": "Silvio",
+			"apellido": "Romero",
+			"nacimiento": 1989,
+			"nuevoNacimiento": 1988,
+			"planilla": {
+				"club": "Sin club desde el 01/07/2025",
+				"pais": "Argentina",
+				"min": 0,
+				"goles": 0,
+				"pj": 0,
+				"entro": 0,
+				"asist": 0,
+				"sofa": null,
+				"valor": null,
+				"puesto": "Delantero centro",
+				"bianual": false,
+				"pasada": {
+					"club": "Instituto",
+					"pj": 9,
+					"goles": 0,
+					"asist": 0,
+					"entro": 9,
+					"min": 126,
+					"sofa": 6.53
+				}
+			},
+			"ovr": 30,
+			"pos": "F",
+			"altura": 177,
+			"numero": 9,
+			"antes": {
+				"ovr": 43,
+				"pos": "F"
+			},
+			"ovrPropuesto": 30
+		},
+		{
+			"nombre": "Diego",
+			"apellido": "Godín",
+			"nacimiento": 1986,
+			"ovr": 45,
+			"pos": "FC",
+			"altura": 187,
+			"retirado": 2024,
+			"carrera": "godin",
+			"nota": "Retirado el 01/10/2024, después de jugar en Porongos (Liga Departamental de Fútbol de Flores, amateur del interior uruguayo). Uno de los mejores defensores de la historia: más de 717 partidos desde 2003, casi 400 en el Atlético de Madrid; 161 partidos y 8 goles con la selección uruguaya (récord). En la Argentina, solo Vélez (2022 y 2023: 22 partidos, 1 gol). Valor de mercado más alto: 40 M€ (14/07/2016).",
+			"antes": {
+				"ovr": 43,
+				"pos": "FC"
+			},
+			"ovrAntesProgresion": 43
 		}
 	]
 }
