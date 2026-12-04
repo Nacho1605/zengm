@@ -123,6 +123,9 @@ temporadas de 1.426 jugadores; el valor de antes queda guardado en la tanda
 
 Las tandas 1 y 2 no cambian (su temporada más baja es 32).
 
+**Confirmado por el usuario** (04/12, con la v3.5.1 en la mano): "Dejalo en
+10". El piso suave queda así.
+
 **POT:** el archivo no traía el POT de ningún jugador. El juego lo calcula al
 importar, pero el analizador del usuario lee el archivo tal cual y veía 0.
 Desde la v3.5.1, `historicos.ts` se lo escribe a cada temporada de todos los

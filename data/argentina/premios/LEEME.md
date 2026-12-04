@@ -1,0 +1,91 @@
+# Premios a mano (desde la v3.5.2, 04/12/2026)
+
+Pedido del usuario (04/12): "borra todos los Awards de los jugadores. Es
+momento de ponerlos a mano. Necesito que me digas los Awards que tenemos
+disponibles para darle a cada jugador y qué tengo que decirte, temporada por
+temporada. Si quieres, haz un artefacto."
+
+## Qué se borró y qué quedó
+
+- **Borrados:** los 1.180 premios que traía la base v2.0 (de 90 jugadores:
+  62 retirados y 28 libres): All-Star, MVP, All-League, All-Defensive, ROY,
+  "Equipo Ideal de América", los "Goleador ..." y los "Mejor ...". Copia
+  completa, jugador por jugador: `borrados-v3.5.1.json`.
+- **Quedan:** los anillos ("Won Championship", que salen de los campeones y
+  las carreras: `titulos.ts` e `historicos.ts`) y el Salón de la Fama
+  ("Inducted into the Hall of Fame", va con `hof`). Si el usuario quiere
+  sacarlos también, es un cambio de una línea en `premios-a-mano.ts`
+  (`QUEDAN`).
+- Las páginas de temporada del juego (`awards` de la liga, de `titulos.ts`)
+  quedan, sin premios.
+
+## Qué premios hay
+
+Los de la gala (`tools/argentina/premios.ts`, explicados en `../premios.md`),
+los mismos que el juego da desde 2026:
+
+| Corto | En el juego | Qué es |
+|---|---|---|
+| BDO | Ballon d'Or | el mejor del año (para el juego, el MVP) |
+| Golden Boot | Golden Boot | el goleador |
+| Playmaker Award | Playmaker of the Year | el asistidor |
+| Golden Glove | Golden Glove | el mejor arquero |
+| DPOY | Defender of the Year | el mejor defensor |
+| ROY | Breakthrough of the Year | la revelación (para el juego, el ROY) |
+| SUB | Super Sub of the Year | el mejor suplente |
+| MIP | Most Improved Player | el que más mejoró |
+| STR | Striker of the Year | el mejor delantero centro |
+| WNG | Winger of the Year | el mejor extremo |
+| N10 | Number 10 of the Year | el mejor enganche |
+| MID | Midfielder of the Year | el mejor volante |
+| FB | Full-Back of the Year | el mejor lateral |
+| CB | Center-Back of the Year | el mejor central |
+| LMVP | Liguilla MVP | la figura de la liguilla (solo 1967-1985, con llave) |
+| FMVP | Finals MVP | la figura de la final |
+| TOTS-D | All-Defense | equipo ideal: 5 de la defensa |
+| TOTS-M | All-Midfield | equipo ideal: 5 del medio |
+| TOTS-A | All-Attack | equipo ideal: 5 del ataque |
+| All-Rookie | All-Rookie | las 5 revelaciones |
+
+El de cada zona (ZPOY, "Metropolitano/Federal Player of the Year") existe
+desde 2026: antes había una sola zona. Los equipos ideales no tienen arquero
+(el arquero del año es el Golden Glove).
+
+**Premios libres:** cualquier otro nombre ("Goleador Metropolitano", "Once
+de Oro", "Olimpia de Oro"...). Se ven solo en la ficha del jugador (el juego
+no los muestra en la página de la temporada).
+
+Dónde se ven:
+
+- en la ficha del jugador, sumados con los que da el juego ("3x Ballon d'Or");
+- en la página de la temporada del juego, si la tiene. Hoy la tienen 1931-1991
+  y 2013-2024; 1992-2012 y 2025 esperan los campeones (recuento del usuario).
+
+## Cómo se cargan
+
+1. El usuario los anota en la página de premios por temporada
+   (`index.html` + `premios.json`, de `tools/argentina/premios-web.ts`). Al
+   tipear un nombre aparecen primero los que jugaron ese año, con club, PJ y
+   goles reales. Copia la lista y la pega en el chat:
+
+   ```
+   PREMIOS 1975
+   BDO: Héctor Scotta (SLO)
+   TOTS-A: Héctor Scotta (SLO); Mario Alberto Kempes (ROS)
+   Otro · Goleador Metropolitano: Héctor Scotta (SLO)
+   Quitar · BDO
+   ```
+
+   También vale escrita a mano: la temporada, y una línea por premio con
+   "Nombre (CLUB)". Si hay dos con el mismo nombre, va el año de nacimiento:
+   "Bernabé Ferreyra (1912) (RIV)".
+2. La lista se guarda tal cual en `listas/FECHA.txt` y se pasa con
+   `node tools/argentina/premios-lista.ts listas/FECHA.txt`, que escribe
+   `a-mano.json`.
+3. `premios-a-mano.ts` (en `armar-v2.sh`, después de `cara-a-cara.ts`) los
+   carga al armar. Frena si un nombre no está en el archivo (con sugerencias
+   de nombres parecidos), si hay dos con ese nombre sin el año, si el club no
+   coincide con su carrera de ese año, o si falta el club de un premio de la
+   gala.
+4. La auditoría lo controla: "Premios: antes de la temporada, solo anillos,
+   Salón de la Fama y los de a mano".

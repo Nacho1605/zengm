@@ -1,0 +1,179 @@
+// Datos de la página de premios por temporada (desde la v3.5.2; pedido del
+// usuario del 04/12/2026: "dime los Awards que tenemos disponibles para darle
+// a cada jugador y qué tengo que decirte, temporada por temporada"). Escribe
+// data/argentina/premios/premios.json, que la página lee. Uso:
+//
+//   node tools/argentina/premios-web.ts ARCHIVO.json
+//
+// De cada temporada anterior a 2026: campeón y subcampeón, si tuvo llave
+// (1967-1985) o final, los jugadores que la jugaron (con PJ y goles reales de
+// las planillas, si se conocen), los premios ya cargados (premios/a-mano.json)
+// y los que traía la base hasta la v3.5.1 (premios/borrados-v3.5.1.json), como
+// referencia. Más todos los jugadores del archivo (menos los prospectos del
+// draft), para los que no tienen carrera cargada esa temporada.
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+
+const [archivo] = process.argv.slice(2);
+if (!archivo) {
+	throw new Error("Uso: node premios-web.ts ARCHIVO.json");
+}
+const dir = new URL("../../data/argentina/", import.meta.url);
+const leer = (ruta: string | URL) => JSON.parse(readFileSync(ruta, "utf8"));
+const L = leer(archivo);
+const version = (archivo.match(/v\.([\d.]+)_futbol/) ?? [])[1] ?? "";
+const ga = Array.isArray(L.gameAttributes)
+	? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value]))
+	: L.gameAttributes;
+const TEMPORADA: number = ga.startingSeason ?? ga.season;
+const norm = (s: string) =>
+	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
+const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
+
+// Los premios de la gala que se pueden dar antes de 2026 (sin el de cada zona:
+// hasta 2025 hubo una sola)
+const ES: Record<string, [string, string?]> = {
+	BDO: ["El mejor jugador del año (para el juego, el MVP)"],
+	"Golden Boot": ["El goleador"],
+	"Playmaker Award": ["El mejor asistidor, el que más hizo jugar"],
+	"Golden Glove": ["El mejor arquero"],
+	DPOY: ["El mejor defensor (centrales, laterales y volantes de marca)"],
+	ROY: ["La revelación: el mejor en su primera temporada (para el juego, el ROY)"],
+	SUB: ["El mejor suplente (el que entraba desde el banco)"],
+	MIP: ["El que más mejoró contra el año anterior"],
+	STR: ["El mejor delantero centro"],
+	WNG: ["El mejor extremo o puntero"],
+	N10: ["El mejor enganche o mediapunta"],
+	MID: ["El mejor volante (central o mediocampista)"],
+	FB: ["El mejor lateral"],
+	CB: ["El mejor central"],
+	LMVP: ["La figura de la liguilla", "llave"],
+	FMVP: ["La figura de la final", "final"],
+	"TOTS-D": ["Equipo ideal: los 5 de la defensa (centrales y laterales)"],
+	"TOTS-M": ["Equipo ideal: los 5 del medio"],
+	"TOTS-A": ["Equipo ideal: los 5 del ataque (extremos y delanteros)"],
+	"All-Rookie": ["Las 5 revelaciones del año"],
+};
+const premios = (ga.awards as any[])
+	.filter((a) => !a.group)
+	.map((a) => {
+		if (!ES[a.shortName]) {
+			throw new Error(`Premio ${a.shortName} sin descripción en premios-web.ts`);
+		}
+		return { k: a.shortName, n: a.name, es: ES[a.shortName][0], cuando: ES[a.shortName][1] ?? "", eq: a.numTeams ? 5 : 1 };
+	});
+
+// Temporadas
+const campeones = leer(new URL("campeones.json", dir)).temporadas;
+const llaves = new Set(leer(new URL("playoffs-historicos.json", dir)).llaves.map((x: any) => x.temporada));
+const finales = new Set(leer(new URL("finales-historicas.json", dir)).finales.map((x: any) => x.temporada));
+const conPagina = new Set((L.awards ?? []).map((e: any) => e.season));
+
+// Jugadores: todos menos los prospectos del draft. "id" = el nombre, o con el
+// año de nacimiento si hay otro igual (así lo escribe la lista)
+const jugs = L.players.filter((p: any) => p.tid !== -2);
+const veces = new Map<string, number>();
+for (const p of jugs) {
+	veces.set(norm(nombreDe(p)), (veces.get(norm(nombreDe(p))) ?? 0) + 1);
+}
+const estadoDe = (p: any) => (p.tid === -3 ? "RET" : p.tid === -1 ? "LIB" : abbrevDe.get(p.tid));
+const idx = new Map<number, number>();
+const jug = jugs.map((p: any, i: number) => {
+	idx.set(p.pid, i);
+	const ult = p.ratings.at(-1);
+	return [nombreDe(p), p.born.year, veces.get(norm(nombreDe(p)))! > 1 ? 1 : 0, ult?.pos ?? "", estadoDe(p)];
+});
+
+// PJ y goles reales: las carreras de las tandas de históricos (por nombre,
+// temporada y club)
+const reales = new Map<string, { pj: number; gol: number; arq: boolean }>();
+const dirHist = new URL("historicos/", dir);
+for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
+	for (const e of leer(new URL(f, dirHist)).jugadores) {
+		for (const c of e.carrera) {
+			const k = `${norm(`${e.nombre} ${e.apellido}`)}|${c.temporada}|${c.club}`;
+			const r = reales.get(k) ?? { pj: 0, gol: 0, arq: e.pos === "C" };
+			r.pj += c.pj;
+			r.gol += c.goles;
+			reales.set(k, r);
+		}
+	}
+}
+
+// Los que jugaron cada temporada (en el archivo)
+const cand: Record<number, (number | string | null)[][]> = {};
+for (const p of jugs) {
+	const vistos = new Set<string>();
+	for (const r of p.stats ?? []) {
+		if (r.playoffs || !(r.gp > 0) || r.season >= TEMPORADA) {
+			continue;
+		}
+		const eq = abbrevDe.get(r.tid)!;
+		const k = `${r.season}|${eq}`;
+		if (vistos.has(k)) {
+			continue;
+		}
+		vistos.add(k);
+		const re = reales.get(`${norm(nombreDe(p))}|${r.season}|${eq}`);
+		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, re?.pj ?? null, re && !re.arq ? re.gol : null]);
+	}
+}
+
+// Ya cargados y los de la base (referencia)
+const aMano = leer(new URL("premios/a-mano.json", dir)).temporadas;
+const borrados = leer(new URL("premios/borrados-v3.5.1.json", dir));
+const antes: Record<number, [string, string][]> = {};
+const BASQUET = /^(All-Star|(First|Second|Third) Team All-(League|Defensive)|Most Valuable Player|Defensive Player of the Year|Rookie of the Year)$/;
+const libresVistos = new Set<string>();
+for (const e of borrados.jugadores) {
+	for (const x of e.premios) {
+		(antes[x.temporada] ??= []).push([e.nombre, x.premio]);
+		if (!BASQUET.test(x.premio)) {
+			libresVistos.add(x.premio);
+		}
+	}
+}
+for (const s of Object.keys(aMano)) {
+	for (const x of aMano[s]) {
+		if (!premios.some((p) => norm(p.k) === norm(x.premio) || norm(p.n) === norm(x.premio))) {
+			libresVistos.add(x.premio);
+		}
+	}
+}
+
+const temporadas = [];
+const primera = Math.min(...campeones.map((c: any) => c.temporada));
+for (let s = primera; s < TEMPORADA; s += 1) {
+	const c = campeones.find((x: any) => x.temporada === s);
+	temporadas.push({
+		s,
+		camp: c?.campeon ?? "",
+		sub: c?.subcampeon ?? [],
+		llave: llaves.has(s),
+		final: finales.has(s),
+		pagina: conPagina.has(s),
+	});
+}
+const equipos = L.teams
+	.map((t: any) => ({ eq: t.abbrev, nombre: `${t.region} ${t.name}`.trim() }))
+	.sort((a: any, b: any) => a.eq.localeCompare(b.eq));
+const hoy = new Date();
+writeFileSync(
+	new URL("premios/premios.json", dir),
+	JSON.stringify({
+		version: `v${version}`,
+		fecha: `${hoy.getDate()}/${hoy.getMonth() + 1}/${hoy.getFullYear()}`,
+		premios,
+		libres: [...libresVistos].sort((a, b) => a.localeCompare(b, "es")),
+		equipos,
+		temporadas,
+		jug,
+		cand,
+		antes,
+		hechos: aMano,
+	}),
+);
+const filas = Object.values(cand).reduce((n, xs) => n + xs.length, 0);
+console.log(
+	`premios.json: ${premios.length} premios de la gala, ${temporadas.length} temporadas (${temporadas[0].s}-${temporadas.at(-1)!.s}), ${jug.length} jugadores, ${filas} filas de temporada, ${Object.keys(aMano).length} temporadas con premios a mano`,
+);

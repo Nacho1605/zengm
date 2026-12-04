@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premios por temporada</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE: hermana de la escalera y de la página de retirados; planilla de trabajo, tranquila.
+   IDEA: la gala de cada temporada: una tarjeta por premio, con su lugar para el ganador.
+   PICTURE: la grilla de tarjetas; abajo, los que jugaron esa temporada como referencia.
+   COLOUR and TYPE: los de la escalera (verde de cancha, Barlow Condensed y Barlow).
+   LAYOUT: cabecera, selector de temporada, tarjetas de premios, otros premios, referencia, lista para copiar. */
+:root {
+	--bg: #f4f6f3; --surface: #ffffff; --fg: #18211c; --muted: #5b6960; --line: #dde3dd; --rung: #e9efe9;
+	--accent: #1d6b47; --accent-soft: #dcefe4; --down: #b4442f; --warn: #9a6a00;
+	--display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+	--body: "Barlow", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #0f1411; --surface: #161d19; --fg: #e4ebe6; --muted: #95a39a; --line: #27322b; --rung: #1b241f;
+		--accent: #63c28f; --accent-soft: #1d3327; --down: #ec8a74; --warn: #e0b54a; color-scheme: dark;
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #0f1411; --surface: #161d19; --fg: #e4ebe6; --muted: #95a39a; --line: #27322b; --rung: #1b241f;
+	--accent: #63c28f; --accent-soft: #1d3327; --down: #ec8a74; --warn: #e0b54a; color-scheme: dark;
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.4; padding: 20px max(16px, 3vw) 48px; overflow-x: clip; }
+.wrap { max-width: 1400px; margin: 0 auto; display: grid; gap: 16px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 2.2rem; margin: 0; line-height: 1.05; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.35rem; margin: 0; }
+.sub { color: var(--muted); margin: 4px 0 0; max-width: 80ch; }
+.label { font-family: var(--display); font-weight: 600; letter-spacing: 0.04em; font-size: 0.85rem; color: var(--muted); }
+input, select { font: inherit; font-size: 16px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); }
+input:focus-visible, button:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn { font: inherit; font-weight: 600; padding: 6px 12px; min-height: 36px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--surface); cursor: pointer; }
+.btn.sec { background: transparent; color: var(--accent); }
+.btn.chico { padding: 2px 10px; min-height: 30px; font-size: 0.85rem; }
+.btn[disabled] { opacity: 0.4; cursor: default; }
+.temporada { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; position: sticky; top: 0; z-index: 3; }
+.temporada .anio { font-family: var(--display); font-weight: 700; font-size: 1.9rem; line-height: 1; }
+.temporada select { font-family: var(--display); font-weight: 600; }
+.info { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: 0.9rem; }
+.info b { color: var(--fg); font-weight: 600; }
+.marca { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0 6px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); }
+.marca.si { color: var(--accent); border-color: var(--accent); }
+.marca.aviso { color: var(--warn); border-color: var(--warn); }
+.grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+.premio { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px 12px; display: grid; gap: 6px; align-content: start; }
+.premio.cambio { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.premio-cab { display: flex; gap: 8px; align-items: baseline; justify-content: space-between; }
+.premio h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 0; }
+.premio .es { color: var(--muted); font-size: 0.85rem; margin: 0; }
+.corto { font-family: var(--display); font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.slot { display: grid; grid-template-columns: 1fr auto; gap: 6px; align-items: center; position: relative; }
+.slot input { width: 100%; }
+.slot select { max-width: 7.5em; font-size: 0.9rem; padding: 6px; }
+.slot.ok input { border-color: var(--accent); }
+.slot.mal input { border-color: var(--down); }
+.slot .det { grid-column: 1 / -1; font-size: 0.78rem; color: var(--muted); margin-top: -3px; }
+.slot .det.mal { color: var(--down); }
+.slot .det.aviso { color: var(--warn); }
+.sug { position: absolute; left: 0; right: 0; top: 100%; z-index: 5; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 20px rgb(0 0 0 / 0.15); max-height: 320px; overflow: auto; margin-top: 2px; }
+.sug[hidden] { display: none; }
+.sug button { display: grid; grid-template-columns: 1fr auto; gap: 8px; width: 100%; text-align: left; font: inherit; font-size: 0.92rem; background: none; border: 0; border-bottom: 1px solid var(--line); color: inherit; padding: 6px 10px; cursor: pointer; }
+.sug button:hover, .sug button.activo { background: var(--accent-soft); }
+.sug small { color: var(--muted); }
+.sug .sep { font-size: 0.75rem; color: var(--muted); padding: 4px 10px; background: var(--rung); }
+.otro-cab { display: grid; grid-template-columns: 1fr auto; gap: 6px; }
+.otro-cab input { width: 100%; font-weight: 600; }
+.acciones { display: flex; gap: 6px; flex-wrap: wrap; }
+.aplicado { font-size: 0.8rem; color: var(--muted); }
+.aplicado b { color: var(--accent); font-weight: 600; }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+summary { cursor: pointer; font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
+summary small { font-family: var(--body); font-weight: 400; font-size: 0.85rem; color: var(--muted); margin-left: 6px; }
+.controles { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 10px 0; }
+.tabla-caja { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th { position: sticky; top: 0; background: var(--surface); text-align: right; font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.78rem; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none; }
+th.izq, td.izq { text-align: left; }
+th[aria-sort="descending"]::after { content: " ▼"; color: var(--accent); }
+td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.pos { color: var(--muted); font-size: 0.82rem; }
+.panel { display: grid; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.panel-cab { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+#lista { margin: 0; font-family: var(--body); white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.92rem; max-height: 320px; overflow: auto; }
+.nota { color: var(--muted); font-size: 0.85rem; max-width: 85ch; margin: 0; }
+.vacio { color: var(--muted); }
+ul.antes { margin: 6px 0 0; padding-left: 18px; columns: 2 300px; font-size: 0.9rem; }
+@media (max-width: 640px) { h1 { font-size: 1.8rem; } .temporada { position: static; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+	<header>
+		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
+		<h1>Premios por temporada</h1>
+		<p class="sub">Elegí la temporada y escribí el ganador de cada premio: al tipear aparecen primero los que jugaron ese año (con su club, partidos y goles de las planillas) y después todos los demás del archivo. Si el jugador no tiene carrera cargada ese año, elegí su club. Los premios de la gala quedan en la ficha del jugador y en la página de la temporada del juego, igual que los que el juego da desde 2026. En <b>Otros premios</b> va cualquier otro nombre (por ejemplo "Goleador Metropolitano"): esos se ven solo en la ficha del jugador. Al final, copiá la lista y pegámela en el chat.</p>
+	</header>
+
+	<div class="temporada" aria-label="Temporada">
+		<button class="btn sec chico" type="button" id="ant" aria-label="Temporada anterior">◀</button>
+		<span class="anio" id="anio">…</span>
+		<button class="btn sec chico" type="button" id="sig" aria-label="Temporada siguiente">▶</button>
+		<select id="sel" aria-label="Elegir temporada"></select>
+		<div class="info" id="info"></div>
+	</div>
+
+	<section aria-label="Premios de la gala">
+		<div class="grilla" id="grilla"></div>
+	</section>
+
+	<section class="panel" aria-label="Otros premios">
+		<div class="panel-cab">
+			<h2>Otros premios</h2>
+			<button class="btn sec chico" type="button" id="otro-mas">+ Otro premio</button>
+		</div>
+		<p class="nota">Cualquier nombre (en la lista aparecen los que traía la base). Pueden tener varios ganadores, como un goleador compartido.</p>
+		<div class="grilla" id="otros"></div>
+	</section>
+
+	<details id="ref-jugaron">
+		<summary>Los que jugaron esta temporada <small id="n-jugaron"></small></summary>
+		<div class="controles">
+			<input type="search" id="buscar" placeholder="Buscar" aria-label="Buscar jugador">
+			<select id="f-club" aria-label="Club"><option value="">Todos los clubes</option></select>
+			<select id="f-pos" aria-label="Puesto"><option value="">Todos los puestos</option></select>
+		</div>
+		<div class="tabla-caja"><table><thead><tr id="cab"></tr></thead><tbody id="cuerpo"></tbody></table></div>
+		<p class="nota">PJ y goles reales, de las planillas de los anuarios (los goles de los arqueros no se muestran). Los que no tienen carrera cargada ese año no figuran acá, pero se pueden buscar igual en cada premio.</p>
+	</details>
+
+	<details id="ref-antes">
+		<summary>Lo que traía la base <small id="n-antes"></small></summary>
+		<p class="nota">Los premios que tenían los jugadores hasta la v3.5.1 (venían de la base v2.0, con nombres del básquet como All-Star o MVP) y que se borraron en la v3.5.2. Solo como referencia: no vuelven si no los anotás.</p>
+		<ul class="antes" id="antes"></ul>
+	</details>
+
+	<section class="panel" aria-label="Tu lista">
+		<div class="panel-cab">
+			<h2>Tu lista <span id="cuantos" class="label"></span></h2>
+			<div class="acciones">
+				<button class="btn" id="copiar" type="button">Copiar la lista</button>
+				<button class="btn sec" id="borrar" type="button">Borrar todo</button>
+			</div>
+		</div>
+		<pre id="lista">Todavía no anotaste ningún premio.</pre>
+		<p class="nota" id="aviso">Lo que anotás queda guardado en este navegador, de todas las temporadas. Cuando llega la versión nueva con tus premios, se borran solos de la lista.</p>
+	</section>
+</div>
+
+<script>
+{
+const GRUPOS = { C: "Arquero", FC: "Central", PF: "Central", GF: "Lateral", G: "Volante", SG: "Volante", PG: "Enganche", SF: "Extremo", F: "Delantero" };
+const CLAVE = "premios-anotados-v1";
+let D = null;
+let anot = {};
+try { anot = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anot = {}; }
+const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(anot)); } catch {} };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const norm = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+const estado = { s: null, orden: "gol", buscar: "", club: "", pos: "" };
+let J = []; // jugadores: {i, n, nac, rep, pos, est, id, q}
+let POR_ID = new Map();
+let CAND = new Map(); // temporada -> Map(i -> [{eq, pj, gol}])
+
+const idDe = (j) => (j.rep ? `${j.n} (${j.nac})` : j.n);
+const texto = (g) => (g && g.id ? `${g.id}${g.club ? ` (${g.club})` : ""}` : "");
+const nombreEq = (eq) => D.equipos.find((e) => e.eq === eq)?.nombre ?? eq;
+const filasDe = (s, j) => CAND.get(s)?.get(j.i) ?? [];
+const premiosDe = (s) => D.premios.filter((p) => (p.cuando === "llave" ? s.llave : p.cuando === "final" ? s.final : true));
+const esGala = (nombre) => D.premios.find((p) => norm(p.k) === norm(nombre) || norm(p.n) === norm(nombre));
+
+// Lo ya cargado (a-mano.json) en el formato de la página
+function aplicado(s, clave) {
+	const lista = D.hechos[s] ?? [];
+	const x = lista.find((e) => { const g = esGala(e.premio); return g ? g.k === clave : norm(e.premio) === norm(clave); });
+	if (!x) return null;
+	return x.ganadores.map((g) => {
+		const j = J.find((y) => norm(y.n) === norm(g.nombre) && (g.nac ? y.nac === g.nac : true) && (y.rep ? (g.nac ? true : filasDe(s, y).some((f) => f.eq === g.club)) : true));
+		return { id: j ? j.id : g.nombre, club: g.club ?? "" };
+	});
+}
+const otrosAplicados = (s) => (D.hechos[s] ?? []).filter((e) => !esGala(e.premio)).map((e) => e.premio);
+const igualLista = (a, b) => JSON.stringify((a ?? []).filter((g) => g.id)) === JSON.stringify((b ?? []).filter((g) => g.id));
+
+// Valor actual de un premio en una temporada: lo anotado o lo aplicado
+function valor(s, clave) {
+	const a = anot[s]?.gala?.[clave];
+	return a ?? aplicado(s, clave) ?? [];
+}
+function anotarGala(s, clave, lista) {
+	const t = (anot[s] ??= {});
+	t.gala ??= {};
+	if (igualLista(lista, aplicado(s, clave) ?? [])) delete t.gala[clave]; else t.gala[clave] = lista;
+	limpiar(s);
+}
+function limpiar(s) {
+	const t = anot[s];
+	if (!t) return;
+	if (t.gala && !Object.keys(t.gala).length) delete t.gala;
+	if (t.otros && !t.otros.length) delete t.otros;
+	if (!Object.keys(t).length) delete anot[s];
+	guardar();
+}
+// Otros premios: la lista que se ve (aplicados + anotados)
+function otrosDe(s) {
+	if (anot[s]?.otros) return anot[s].otros;
+	return otrosAplicados(s).map((n) => ({ nombre: n, ganadores: aplicado(s, n) }));
+}
+function anotarOtros(s, lista) {
+	const t = (anot[s] ??= {});
+	const base = otrosAplicados(s).map((n) => ({ nombre: n, ganadores: aplicado(s, n) }));
+	const limpio = (xs) => JSON.stringify(xs.map((o) => ({ nombre: o.nombre.trim(), ganadores: o.ganadores.filter((g) => g.id) })).filter((o) => o.nombre || o.ganadores.length));
+	if (limpio(lista) === limpio(base)) delete t.otros; else t.otros = lista;
+	limpiar(s);
+}
+
+// Un lugar para un ganador: buscador con sugerencias y club
+function slotHtml(s, g, donde) {
+	const j = g?.id ? POR_ID.get(g.id) : null;
+	const filas = j ? filasDe(s.s, j) : [];
+	let det = "";
+	let cls = "";
+	if (g?.id && !j) { cls = "mal"; det = `<span class="det mal">No está en el archivo: elegilo de la lista</span>`; }
+	else if (j) {
+		cls = "ok";
+		if (filas.length) det = `<span class="det">${filas.map((f) => `${esc(f.eq)}: ${f.pj ?? "?"} PJ${f.gol != null ? `, ${f.gol} goles` : ""}`).join(" · ")} · ${esc(GRUPOS[j.pos] ?? j.pos)}</span>`;
+		else det = `<span class="det aviso">Sin carrera cargada en ${s.s} (${esc(GRUPOS[j.pos] ?? j.pos)}, hoy ${esc(j.est)}): ${g.club ? "club elegido" : "elegí el club"}</span>`;
+	}
+	const clubes = filas.length ? filas.map((f) => f.eq) : D.equipos.map((e) => e.eq);
+	const opts = (filas.length ? "" : `<option value="">Club</option>`) + clubes.map((c) => `<option value="${esc(c)}"${g?.club === c ? " selected" : ""}>${esc(c)}</option>`).join("");
+	return `<div class="slot ${cls}" data-donde="${esc(donde)}">
+		<input type="text" value="${esc(g?.id ?? "")}" placeholder="Jugador" aria-label="Jugador" autocomplete="off" data-q>
+		<select aria-label="Club" data-club ${j ? "" : "disabled"}>${opts}</select>
+		${det}
+		<div class="sug" hidden></div>
+	</div>`;
+}
+
+function render() {
+	const s = D.temporadas.find((x) => x.s === estado.s);
+	document.getElementById("anio").textContent = s.s;
+	document.getElementById("sel").value = String(s.s);
+	const i = D.temporadas.indexOf(s);
+	document.getElementById("ant").disabled = i === 0;
+	document.getElementById("sig").disabled = i === D.temporadas.length - 1;
+	const info = [];
+	if (s.camp) info.push(`<span>Campeón <b>${esc(nombreEq(s.camp))}</b> (${esc(s.camp)})</span>`);
+	if (s.sub.length) info.push(`<span>Subcampeón <b>${s.sub.map((x) => `${esc(nombreEq(x))}</b> (${esc(x)})<b>`).join(" y ")}</b></span>`);
+	if (s.llave) info.push(`<span class="marca si">llave de 8</span>`);
+	else if (s.final) info.push(`<span class="marca si">final</span>`);
+	if (!s.pagina) info.push(`<span class="marca aviso">sin página de temporada en el juego todavía: el premio se ve solo en la ficha</span>`);
+	const n = CAND.get(s.s)?.size ?? 0;
+	info.push(`<span>${n ? `${n} jugadores con carrera ese año` : "ningún jugador con carrera cargada ese año"}</span>`);
+	document.getElementById("info").innerHTML = info.join("");
+
+	// Premios de la gala
+	document.getElementById("grilla").innerHTML = premiosDe(s).map((p) => {
+		const v = valor(s.s, p.k);
+		const cambio = anot[s.s]?.gala && p.k in anot[s.s].gala;
+		const lugares = Array.from({ length: p.eq }, (_, k) => slotHtml(s, v[k], `gala|${p.k}|${k}`)).join("");
+		const ap = aplicado(s.s, p.k);
+		return `<article class="premio${cambio ? " cambio" : ""}">
+			<div class="premio-cab"><h3>${esc(p.n)}</h3><span class="corto">${esc(p.k)}</span></div>
+			<p class="es">${esc(p.es)}</p>
+			${lugares}
+			${ap ? `<span class="aplicado"><b>En el archivo:</b> ${esc(ap.map(texto).join("; "))}</span>` : ""}
+		</article>`;
+	}).join("");
+
+	// Otros premios
+	const otros = otrosDe(s.s);
+	document.getElementById("otros").innerHTML = otros.length ? otros.map((o, k) => {
+		const lugares = o.ganadores.map((g, m) => slotHtml(s, g, `otro|${k}|${m}`)).join("");
+		return `<article class="premio">
+			<div class="otro-cab"><input type="text" list="libres" value="${esc(o.nombre)}" placeholder="Nombre del premio" aria-label="Nombre del premio" data-otro-nombre="${k}"><button class="btn sec chico" type="button" data-otro-quitar="${k}" aria-label="Quitar este premio">×</button></div>
+			${lugares}
+			<div class="acciones"><button class="btn sec chico" type="button" data-otro-ganador="${k}" ${o.ganadores.length >= 5 ? "disabled" : ""}>+ ganador</button></div>
+		</article>`;
+	}).join("") : `<p class="vacio">Ninguno en ${s.s}.</p>`;
+
+	renderRef(s);
+	renderLista();
+}
+
+function renderRef(s) {
+	const filas = [];
+	for (const [i, fs] of CAND.get(s.s) ?? []) for (const f of fs) filas.push({ j: J[i], ...f });
+	document.getElementById("n-jugaron").textContent = filas.length ? `(${new Set(filas.map((f) => f.j.i)).size})` : "(ninguno)";
+	const clubes = [...new Set(filas.map((f) => f.eq))].sort((a, b) => nombreEq(a).localeCompare(nombreEq(b)));
+	const selClub = document.getElementById("f-club");
+	if (!clubes.includes(estado.club)) estado.club = "";
+	selClub.innerHTML = `<option value="">Todos los clubes</option>` + clubes.map((c) => `<option value="${esc(c)}"${c === estado.club ? " selected" : ""}>${esc(nombreEq(c))} (${esc(c)})</option>`).join("");
+	let xs = filas;
+	if (estado.club) xs = xs.filter((f) => f.eq === estado.club);
+	if (estado.pos) xs = xs.filter((f) => GRUPOS[f.j.pos] === estado.pos);
+	if (estado.buscar) { const q = norm(estado.buscar); xs = xs.filter((f) => f.j.q.includes(q)); }
+	const clave = { gol: (f) => f.gol ?? -1, pj: (f) => f.pj ?? -1, nombre: (f) => f.j.n, eq: (f) => f.eq };
+	const k = clave[estado.orden];
+	xs.sort((a, b) => { const x = k(a), y = k(b); return (typeof x === "string" ? x.localeCompare(y) : y - x) || (b.pj ?? 0) - (a.pj ?? 0); });
+	const cols = [["nombre", "Jugador", true], ["pos", "Puesto", true, false], ["eq", "Club", true], ["pj", "PJ"], ["gol", "Goles"]];
+	document.getElementById("cab").innerHTML = cols.map(([c, t, izq, ord]) => `<th class="${izq ? "izq" : ""}" ${ord === false ? "" : `data-orden="${c}"`} ${estado.orden === c ? 'aria-sort="descending"' : ""}>${t}</th>`).join("");
+	document.getElementById("cuerpo").innerHTML = xs.slice(0, 300).map((f) => `<tr><td class="izq">${esc(f.j.id)}</td><td class="izq pos">${esc(GRUPOS[f.j.pos] ?? f.j.pos)}</td><td class="izq">${esc(f.eq)}</td><td>${f.pj ?? ""}</td><td>${f.gol ?? ""}</td></tr>`).join("")
+		+ (xs.length > 300 ? `<tr><td class="izq vacio" colspan="5">… y ${xs.length - 300} más: usá el buscador o los filtros</td></tr>` : "")
+		+ (xs.length === 0 ? `<tr><td class="izq vacio" colspan="5">Nadie.</td></tr>` : "");
+	const antes = D.antes[s.s] ?? [];
+	document.getElementById("n-antes").textContent = antes.length ? `(${antes.length} en ${s.s})` : `(nada en ${s.s})`;
+	document.getElementById("antes").innerHTML = antes.map(([n, p]) => `<li>${esc(p)}: ${esc(n)}</li>`).join("") || `<li class="vacio">Nada en ${s.s}.</li>`;
+}
+
+// La lista para copiar, de todas las temporadas
+function renderLista() {
+	const lineas = [];
+	let cuantos = 0;
+	let sinClub = 0;
+	// Solo los jugadores elegidos de la lista, con su club
+	const listos = (gs) => gs.filter((g) => { if (!POR_ID.has(g.id)) return false; if (!g.club) { sinClub += 1; return false; } return true; });
+	for (const s of Object.keys(anot).map(Number).sort((a, b) => a - b)) {
+		const t = anot[s];
+		const ls = [];
+		for (const p of D.premios) {
+			if (!(t.gala && p.k in t.gala)) continue;
+			const gs = listos(t.gala[p.k]);
+			if (!gs.length && t.gala[p.k].some((g) => g.id)) continue;
+			ls.push(gs.length ? `${p.k}: ${gs.map(texto).join("; ")}` : `Quitar · ${p.k}`);
+		}
+		if (t.otros) {
+			const ahora = t.otros.filter((o) => o.nombre.trim());
+			for (const o of ahora) {
+				const gs = listos(o.ganadores);
+				const antes = aplicado(s, o.nombre.trim());
+				if (gs.length && !(antes && igualLista(gs, antes))) ls.push(`Otro · ${o.nombre.trim()}: ${gs.map(texto).join("; ")}`);
+			}
+			for (const n of otrosAplicados(s)) {
+				if (!ahora.some((o) => norm(o.nombre) === norm(n) && o.ganadores.some((g) => g.id))) ls.push(`Quitar · ${n}`);
+			}
+		}
+		if (ls.length) { lineas.push(`PREMIOS ${s}`, ...ls, ""); cuantos += ls.length; }
+	}
+	document.getElementById("lista").textContent = (lineas.length ? lineas.join("\n").trim() : "Todavía no anotaste ningún premio.")
+		+ (sinClub ? `\n\n(Falta elegir el club de ${sinClub} ${sinClub === 1 ? "jugador" : "jugadores"}: no entran en la lista hasta que lo elijas.)` : "");
+	document.getElementById("cuantos").textContent = cuantos ? `(${cuantos} ${cuantos === 1 ? "línea" : "líneas"})` : "";
+}
+
+// Sugerencias al tipear
+function sugerencias(s, q) {
+	const nq = norm(q);
+	if (nq.length < 2) return { jugaron: [], otros: [] };
+	const jugaron = [];
+	const otros = [];
+	for (const j of J) {
+		if (!j.q.includes(nq)) continue;
+		if (filasDe(s, j).length) jugaron.push(j); else if (otros.length < 40) otros.push(j);
+	}
+	const goles = (j) => Math.max(...filasDe(s, j).map((f) => (f.pj ?? 0) * 100 + (f.gol ?? 0)));
+	jugaron.sort((a, b) => goles(b) - goles(a));
+	return { jugaron: jugaron.slice(0, 12), otros: otros.slice(0, 8) };
+}
+function mostrarSug(slot) {
+	const input = slot.querySelector("[data-q]");
+	const caja = slot.querySelector(".sug");
+	const { jugaron, otros } = sugerencias(estado.s, input.value);
+	if (!jugaron.length && !otros.length) { caja.hidden = true; caja.innerHTML = ""; return; }
+	const boton = (j) => {
+		const fs = filasDe(estado.s, j);
+		const d = fs.length ? fs.map((f) => `${f.eq} ${f.pj ?? "?"} PJ${f.gol != null ? ` ${f.gol} G` : ""}`).join(" · ") : `hoy ${j.est}`;
+		return `<button type="button" data-elegir="${esc(j.id)}"><span>${esc(j.id)} <small>${esc(GRUPOS[j.pos] ?? j.pos)}</small></span><small>${esc(d)}</small></button>`;
+	};
+	caja.innerHTML = (jugaron.length ? `<div class="sep">Jugaron en ${estado.s}</div>${jugaron.map(boton).join("")}` : "")
+		+ (otros.length ? `<div class="sep">Sin carrera cargada en ${estado.s}</div>${otros.map(boton).join("")}` : "");
+	caja.hidden = false;
+}
+
+// Guardar un lugar
+function poner(donde, g) {
+	const [tipo, a, b] = donde.split("|");
+	const s = estado.s;
+	if (tipo === "gala") {
+		const p = D.premios.find((x) => x.k === a);
+		const lista = Array.from({ length: p.eq }, (_, k) => ({ ...(valor(s, a)[k] ?? { id: "", club: "" }) }));
+		lista[Number(b)] = g;
+		while (lista.length && !lista.at(-1).id) lista.pop();
+		anotarGala(s, a, lista);
+	} else {
+		const otros = structuredClone(otrosDe(s));
+		otros[Number(a)].ganadores[Number(b)] = g;
+		anotarOtros(s, otros);
+	}
+}
+function elegir(slot, id) {
+	const j = POR_ID.get(id);
+	const fs = filasDe(estado.s, j);
+	poner(slot.dataset.donde, { id, club: fs.length ? fs[0].eq : "" });
+	render();
+}
+
+const grillas = [document.getElementById("grilla"), document.getElementById("otros")];
+for (const g of grillas) {
+	g.addEventListener("input", (ev) => {
+		const slot = ev.target.closest(".slot");
+		if (slot && ev.target.matches("[data-q]")) mostrarSug(slot);
+	});
+	g.addEventListener("click", (ev) => {
+		const b = ev.target.closest("[data-elegir]");
+		if (b) elegir(b.closest(".slot"), b.dataset.elegir);
+	});
+	g.addEventListener("keydown", (ev) => {
+		if (!ev.target.matches("[data-q]")) return;
+		const slot = ev.target.closest(".slot");
+		const bs = [...slot.querySelectorAll("[data-elegir]")];
+		const i = bs.findIndex((x) => x.classList.contains("activo"));
+		if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+			ev.preventDefault();
+			bs.forEach((x) => x.classList.remove("activo"));
+			const k = bs.length ? (i + (ev.key === "ArrowDown" ? 1 : -1) + bs.length) % bs.length : -1;
+			if (k >= 0) { bs[k].classList.add("activo"); bs[k].scrollIntoView({ block: "nearest" }); }
+		} else if (ev.key === "Enter" && bs.length) {
+			ev.preventDefault();
+			elegir(slot, (bs[i] ?? bs[0]).dataset.elegir);
+		} else if (ev.key === "Escape") {
+			slot.querySelector(".sug").hidden = true;
+		}
+	});
+	g.addEventListener("change", (ev) => {
+		const slot = ev.target.closest(".slot");
+		if (slot && ev.target.matches("[data-q]")) {
+			// Texto escrito a mano: si coincide con un jugador, se toma; vacío, se borra
+			const v = ev.target.value.trim();
+			setTimeout(() => {
+				if (!document.body.contains(slot)) return;
+				if (!v) { poner(slot.dataset.donde, { id: "", club: "" }); render(); return; }
+				const j = POR_ID.get(v) ?? J.find((x) => norm(x.id) === norm(v));
+				if (j) elegir(slot, j.id); else { poner(slot.dataset.donde, { id: v, club: "" }); render(); }
+			}, 150);
+		} else if (slot && ev.target.matches("[data-club]")) {
+			const id = slot.querySelector("[data-q]").value.trim();
+			poner(slot.dataset.donde, { id, club: ev.target.value });
+			render();
+		}
+	});
+}
+document.addEventListener("click", (ev) => {
+	if (!ev.target.closest(".slot")) document.querySelectorAll(".sug").forEach((c) => { c.hidden = true; });
+});
+document.getElementById("otros").addEventListener("change", (ev) => {
+	const k = ev.target.dataset.otroNombre;
+	if (k === undefined) return;
+	const otros = structuredClone(otrosDe(estado.s));
+	otros[Number(k)].nombre = ev.target.value;
+	anotarOtros(estado.s, otros);
+	render();
+});
+document.getElementById("otros").addEventListener("click", (ev) => {
+	const q = ev.target.closest("[data-otro-quitar]");
+	const m = ev.target.closest("[data-otro-ganador]");
+	if (!q && !m) return;
+	const otros = structuredClone(otrosDe(estado.s));
+	if (q) otros.splice(Number(q.dataset.otroQuitar), 1);
+	else otros[Number(m.dataset.otroGanador)].ganadores.push({ id: "", club: "" });
+	anotarOtros(estado.s, otros);
+	render();
+});
+document.getElementById("otro-mas").addEventListener("click", () => {
+	const otros = structuredClone(otrosDe(estado.s));
+	otros.push({ nombre: "", ganadores: [{ id: "", club: "" }] });
+	(anot[estado.s] ??= {}).otros = otros;
+	guardar();
+	render();
+	document.querySelector(`[data-otro-nombre="${otros.length - 1}"]`)?.focus();
+});
+
+const irA = (s) => { estado.s = s; estado.buscar = ""; document.getElementById("buscar").value = ""; render(); };
+document.getElementById("sel").addEventListener("change", (ev) => irA(Number(ev.target.value)));
+document.getElementById("ant").addEventListener("click", () => { const i = D.temporadas.findIndex((x) => x.s === estado.s); if (i > 0) irA(D.temporadas[i - 1].s); });
+document.getElementById("sig").addEventListener("click", () => { const i = D.temporadas.findIndex((x) => x.s === estado.s); if (i < D.temporadas.length - 1) irA(D.temporadas[i + 1].s); });
+document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; renderRef(D.temporadas.find((x) => x.s === estado.s)); });
+document.getElementById("f-club").addEventListener("change", (ev) => { estado.club = ev.target.value; renderRef(D.temporadas.find((x) => x.s === estado.s)); });
+document.getElementById("f-pos").addEventListener("change", (ev) => { estado.pos = ev.target.value; renderRef(D.temporadas.find((x) => x.s === estado.s)); });
+document.getElementById("cab").addEventListener("click", (ev) => { const th = ev.target.closest("[data-orden]"); if (th) { estado.orden = th.dataset.orden; renderRef(D.temporadas.find((x) => x.s === estado.s)); } });
+document.getElementById("borrar").addEventListener("click", () => {
+	const b = document.getElementById("borrar");
+	if (b.dataset.confirmar !== "1") { b.dataset.confirmar = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.confirmar = ""; b.textContent = "Borrar todo"; }, 3000); return; }
+	anot = {}; guardar(); b.dataset.confirmar = ""; b.textContent = "Borrar todo"; render();
+});
+document.getElementById("copiar").addEventListener("click", () => {
+	const lista = document.getElementById("lista");
+	const aviso = document.getElementById("aviso");
+	navigator.clipboard.writeText(lista.textContent).then(
+		() => { aviso.textContent = "Lista copiada. Pegala en el chat."; },
+		() => { const r = document.createRange(); r.selectNodeContents(lista); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); aviso.textContent = "No se pudo copiar solo: la lista quedó seleccionada, copiala a mano."; },
+	);
+});
+
+fetch("premios.json").then((r) => r.json()).then((d) => {
+	D = d;
+	J = d.jug.map(([n, nac, rep, pos, est], i) => ({ i, n, nac, rep, pos, est }));
+	for (const j of J) { j.id = idDe(j); j.q = norm(j.id); POR_ID.set(j.id, j); }
+	for (const [s, filas] of Object.entries(d.cand)) {
+		const m = new Map();
+		for (const [i, eq, pj, gol] of filas) m.set(i, [...(m.get(i) ?? []), { eq, pj, gol }]);
+		CAND.set(Number(s), m);
+	}
+	// Lo que ya llegó al archivo deja de figurar como anotado
+	for (const s of Object.keys(anot).map(Number)) {
+		const t = anot[s];
+		for (const k of Object.keys(t.gala ?? {})) if (igualLista(t.gala[k], aplicado(s, k) ?? [])) delete t.gala[k];
+		if (t.otros) anotarOtros(s, t.otros);
+		limpiar(s);
+	}
+	guardar();
+	document.getElementById("version").textContent = `${d.version} · ${d.fecha}`;
+	document.getElementById("sel").innerHTML = d.temporadas.map((s) => `<option value="${s.s}">${s.s}${s.camp ? ` · ${esc(s.camp)}` : ""}</option>`).join("");
+	document.getElementById("f-pos").insertAdjacentHTML("beforeend", [...new Set(Object.values(GRUPOS))].map((g) => `<option value="${g}">${g}</option>`).join(""));
+	const dl = document.createElement("datalist");
+	dl.id = "libres";
+	dl.innerHTML = d.libres.map((p) => `<option value="${esc(p)}">`).join("");
+	document.body.appendChild(dl);
+	// Empieza en la primera temporada con algo anotado, o en la primera
+	const anotadas = Object.keys(anot).map(Number).sort((a, b) => a - b);
+	estado.s = anotadas[0] ?? d.temporadas[0].s;
+	render();
+}).catch((e) => {
+	document.getElementById("grilla").innerHTML = `<p class="vacio">No se pudo cargar la página. Recargá.</p>`;
+	console.error(e);
+});
+}
+</script>
+</body>
+</html>

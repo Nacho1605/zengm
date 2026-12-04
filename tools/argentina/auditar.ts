@@ -781,6 +781,62 @@ control(
 		.map(nombre),
 );
 
+// Premios a mano (desde la v3.5.2, premios-a-mano.ts): antes de la temporada,
+// solo anillos, Salón de la Fama (con hof) y los de premios/a-mano.json; cada
+// premio de la gala en la página de la temporada, con el mismo ganador
+{
+	const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
+	const aMano = JSON.parse(
+		readFileSync(new URL("../../data/argentina/premios/a-mano.json", import.meta.url), "utf8"),
+	).temporadas as Record<string, { premio: string; ganadores: unknown[] }[]>;
+	const esperado = new Map<number, number>();
+	for (const [s, premios] of Object.entries(aMano)) {
+		esperado.set(Number(s), premios.reduce((n, x) => n + x.ganadores.length, 0));
+	}
+	const problemas: string[] = [];
+	const hay = new Map<number, number>();
+	let total = 0;
+	for (const p of P) {
+		for (const a of p.awards ?? []) {
+			if (a.season >= SEASON || QUEDAN.has(a.type)) {
+				if (a.type === "Inducted into the Hall of Fame" && !p.hof) {
+					problemas.push(`${nombre(p)}: Salón de la Fama sin hof`);
+				}
+				continue;
+			}
+			hay.set(a.season, (hay.get(a.season) ?? 0) + 1);
+			total += 1;
+			if (a.type === undefined) {
+				const e = (L.awards ?? []).find((x: any) => x.season === a.season);
+				const premio = e?.awards.find((x: any) => x.shortName === a.shortName);
+				if (e && !(premio?.winner.flat().some((w: any) => w.pid === p.pid))) {
+					problemas.push(`${nombre(p)}: ${a.name} ${a.season}, no está en la página de la temporada`);
+				}
+			}
+		}
+	}
+	for (const s of new Set([...hay.keys(), ...esperado.keys()])) {
+		if ((hay.get(s) ?? 0) !== (esperado.get(s) ?? 0)) {
+			problemas.push(`${s}: ${hay.get(s) ?? 0} premios en los jugadores, ${esperado.get(s) ?? 0} en a-mano.json`);
+		}
+	}
+	for (const e of L.awards ?? []) {
+		for (const a of e.season < SEASON ? e.awards : []) {
+			for (const w of a.winner.flat()) {
+				const p = P.find((x) => x.pid === w.pid);
+				if (!p?.awards.some((x: any) => x.season === e.season && x.shortName === a.shortName)) {
+					problemas.push(`${e.season} ${a.name}: el ganador (pid ${w.pid}) no lo tiene en su ficha`);
+				}
+			}
+		}
+	}
+	control(
+		"Premios: antes de la temporada, solo anillos, Salón de la Fama y los de a mano",
+		problemas,
+		`${total} a mano en ${esperado.size} temporadas`,
+	);
+}
+
 // ---------------------------------------------------------------- Resumen
 console.log(
 	`\nRESUMEN: ${controles} controles, ${alertas.length} con alertas${alertas.length ? `: ${alertas.join("; ")}` : ""}`,

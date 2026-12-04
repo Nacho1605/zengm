@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 04/12/2026. Última versión: **v3.5.1**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.1_futbol.json`, sha256
-`f059b1a33cba620f20c2e508cc840973f955edd3eb2c660cc7c5cb77382087c4`; la anterior, v3.5.0, en la bitácora). Fase 3
+Estado al 04/12/2026. Última versión: **v3.5.2**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.2_futbol.json`, sha256
+`c680c54b9480344c1ccc5028b12f5d59e251ecab7b62c7a4511abd630b8afa17`; las anteriores, v3.5.1 y v3.5.0, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -20,26 +20,39 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   la base retiradas hasta 1990: Passarella, Perfumo, Alonso, Gatti...);
   desde la v3.5.0, la tanda 3: los otros 9.666 jugadores de las planillas
   1932-1989, sin techo de OVR (pedido del usuario) y, desde la v3.5.1, con
-  piso suave en 10; desde la v3.5.1, todos los retirados con su POT por
-  temporada. Faltan las 24 leyendas que siguieron después de 1990.
-- **Comprobado** el 04/12 (v3.5.1): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría idéntica a la v3.5.0;
-  `control-carrera.ts`: las 33.115 temporadas cuadran; contra la v3.5.0
-  cambian solo los retirados (POT en todas sus temporadas; 1.426 con el piso
-  suave, con sus estadísticas) y ningún activo (bitácora del 04/12).
-  Lo de la v3.5.0 y antes, en la bitácora.
+  piso suave en 10 (el usuario: "Dejalo en 10"); desde la v3.5.1, todos los
+  retirados con su POT por temporada. Faltan las 24 leyendas que siguieron
+  después de 1990.
+- **Premios** (desde la v3.5.2, pedido del usuario: "es momento de ponerlos
+  a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
+  Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`);
+  todavía ninguno.
+- **Comprobado** el 04/12 (v3.5.2): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría con un control más (premios), el
+  resto igual a la v3.5.1; `control-carrera.ts`: las 33.115 temporadas
+  cuadran; contra la v3.5.1 cambian solo los premios de 90 jugadores
+  (bitácora del 04/12). Lo de la v3.5.1 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.1 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.2 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.1:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.2:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
-  jerarquía).
+  jerarquía). **Premios por temporada** (nueva, v3.5.2):
+  https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796407046-6733`).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.4, v3.5.0
-  y v3.5.1); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.0, v3.5.1
+  y v3.5.2); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
+0. **Premios a mano (v3.5.2):** esperar su primera lista (de la página de
+   premios o escrita en el chat): guardarla tal cual en
+   `premios/listas/FECHA.txt`, pasarla con `premios-lista.ts`, armar,
+   republicar las páginas (también la de premios, con `premios-web.ts`).
+   Ofrecido y sin respuesta: borrar también los anillos y el Salón de la
+   Fama (hoy quedan). Si no quiere la página de premios en los links del
+   final de cada mensaje, sacarla.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -141,7 +154,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796405464-b6eb`, v3.5.1; antes `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
+   `1796407042-2e41`, v3.5.2; antes `1796405464-b6eb`, v3.5.1; antes `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
    `1796372264-e4fe`, v3.3.5; con el campo de jerarquía desde
    `1796371770-7251`; antes `1796367333-30b0`), como la escalera, con los
    9.755 retirados del archivo desde la v3.5.0 (9.690 de los anuarios, 11 de
@@ -150,7 +163,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    club y época; los homónimos de la tanda 3, con el año de nacimiento en la
    clave (los 89 de antes conservan la suya). Antes decía: con los 89
    retirados del archivo (24 de los anuarios). Escalera publicada:
-   `1796405466-6e84` (v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
+   `1796407044-0ce7` (v3.5.2; antes `1796405466-6e84`, v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
@@ -1042,6 +1055,49 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (v3.5.2): premios borrados, para cargarlos a mano.**
+- El usuario: "Dejalo en 10" (el piso suave de la v3.5.1 queda así). "Ahora,
+  por favor, borra todos los Awards de los jugadores. Es momento de ponerlos
+  a mano. Necesito que me digas los Awards que tenemos disponibles para darle
+  a cada jugador y qué tengo que decirte, temporada por temporada. Si
+  quieres, haz un artefacto. (Si es necesario)".
+- Borrados los 1.180 premios que traía la base v2.0 (90 jugadores: 62
+  retirados y 28 libres; All-Star 528, All-League 231, All-Defensive 178,
+  MVP 54, DPOY 45, "Equipo Ideal de América" 73, los "Goleador ..." y "Mejor
+  ...", ROY...). Copia completa en `premios/borrados-v3.5.1.json` (nunca
+  borrar información de jugadores). Quedan los anillos (1.435) y el Salón de
+  la Fama (32): decisión de Claude, ofrecida al usuario.
+- Nuevo: `premios-a-mano.ts` (en `armar-v2.sh` después de `cara-a-cara.ts`)
+  borra y carga `premios/a-mano.json`; `premios-lista.ts` pasa la lista del
+  usuario a ese archivo; `premios-web.ts` y la página de premios por
+  temporada (https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g). Premios
+  disponibles: los 20 de la gala sin el de cada zona (existe desde 2026), más
+  libres con cualquier nombre (solo en la ficha). Detalle y formato:
+  `premios/LEEME.md`. Auditoría: un control nuevo (57).
+- Probado antes de armar (sobre la v3.5.1, archivos de prueba en el
+  scratchpad, no en el repositorio): una lista de ejemplo (BDO y TOTS-A de
+  1975, Golden Boot de Bernabé Ferreyra 1938 con el año de nacimiento, un
+  premio libre) pasa al archivo en la ficha del jugador y en la página de la
+  temporada; un nombre mal escrito ("Mario Kempes") frena con sugerencias.
+  La página, en un navegador sin pantalla: buscar, elegir, club de los que
+  no tienen carrera ese año, otros premios, quitar, lista y recarga.
+- **Verificado:**
+  - armada dos veces desde la v2.0 con la misma huella (c680c54b);
+  - esquema: 0 errores; auditoría: igual a la v3.5.1 más el control de
+    premios en OK (la v3.5.1 lo da en alerta: 59 temporadas con premios
+    viejos);
+  - `control-carrera.ts` (contra la v3.5.1): 33.115 temporadas, todas
+    cuadran; misma salida que la de la v3.5.1 (salvo la columna "antes",
+    que ahora compara con la v3.5.1);
+  - contra la v3.5.1 (mismos 14.640 jugadores): fuera de los premios,
+    ningún jugador cambia; 90 pierden los 1.180 premios; a 9 se les
+    reordenan los que quedan (el Salón de la Fama 2023 después de los
+    anillos, por temporada); el resto del archivo, idéntico (las 73 páginas
+    de temporada siguen, sin premios).
+- Páginas: retirados (solo cambia "antes", el OVR de la versión anterior) y
+  escalera (solo la versión), republicadas en sus links.
+- Sale de la carpeta la v3.4 (`versiones.md`).
 
 **04/12/2026 (v3.5.1): POT de los retirados y piso suave de los históricos.**
 - El usuario, con un gráfico de su analizador ("Did early potential predict

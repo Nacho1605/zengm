@@ -33,7 +33,10 @@ oficial.
   escalera por puesto (https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U);
   desde el 04/12, también la página de retirados e históricos
   (https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4: el usuario la pidió "al
-  mismo nivel" que las otras dos).
+  mismo nivel" que las otras dos). Desde la v3.5.2 (04/12), mientras carga
+  los premios, también la de premios por temporada
+  (https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g; propuesta de Claude,
+  el usuario no lo pidió: si no la quiere ahí, sacarla).
 - **Nunca borrar información de jugadores** (el usuario, 03/12: "en el
   traspaso se borró información valiosa de jugadores ya cargados"; no dijo
   cuál, y la planilla coincidía con las copias de las tandas). Al rehacer
@@ -85,6 +88,8 @@ node tools/argentina/retirados-web.ts ARCHIVO.json ANTERIOR.json  # datos de la 
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
+node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
+node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
@@ -108,7 +113,9 @@ de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo),
 `historicos.ts` (los jugadores históricos de `historicos/tanda-*.json`, como
 retirados con su carrera; desde la v3.3),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
-v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
+v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `premios-a-mano.ts` (borra
+los premios de la base y carga los de `premios/a-mano.json`; desde la
+v3.5.2), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
 (el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
@@ -181,7 +188,7 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     de 0 a 9, casi todos de uno o dos partidos) y, desde la v3.5.1 (el
     usuario: "arreglaremos el piso"), piso suave: igual de 20 para arriba;
     abajo se acerca a 10 sin llegar, conservando el orden ("sinPiso" en la
-    tanda guarda el valor de antes); nombres con las tildes de los
+    tanda guarda el valor de antes; el usuario, 04/12: "Dejalo en 10"); nombres con las tildes de los
     nombres que ya hay ("Angel" → "Ángel"); el mismo nombre con un hueco de
     10 años o más = dos jugadores (169, con el año de nacimiento en la
     página); College = la "Procedencia" (club del archivo o el texto); país
@@ -296,6 +303,18 @@ v2.14.1 → v2.14.2).
   usuario, con sus dos ligas simuladas: no llegaban al nivel de la Primera y la
   liga se desinflaba; ver `simulacion-2042-analisis.md`). `SUBA_DRAFT=N` arma
   con otra suba (0 = como la v2.27.7, 8 = como la v2.27.8).
+- **Premios a mano** (desde la v3.5.2; el usuario, 04/12: "borra todos los
+  Awards de los jugadores. Es momento de ponerlos a mano"): se borraron los
+  1.180 de la base (copia en `premios/borrados-v3.5.1.json`); quedan los
+  anillos y el Salón de la Fama. Antes de 2026 se dan a mano, temporada por
+  temporada: los de la gala (BDO, Golden Boot, TOTS-A...; sin el de cada
+  zona, que existe desde 2026) o premios libres con cualquier nombre (solo en
+  la ficha). Página para anotarlos:
+  https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`; copia en `data/argentina/premios/`;
+  republicar en el mismo link con `premios-web.ts` en cada versión). El
+  usuario pega la lista ("PREMIOS 1975 / BDO: Héctor Scotta (SLO)"): se guarda
+  tal cual en `premios/listas/FECHA.txt` y se pasa con `premios-lista.ts`.
+  Detalle: `data/argentina/premios/LEEME.md`.
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
   escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug

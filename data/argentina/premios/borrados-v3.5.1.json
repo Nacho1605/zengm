@@ -1,0 +1,5477 @@
+{
+ "_nota": "Premios que tenían los jugadores en la v3.5.1 (todos venían de la base v2.0) y que se borraron en la v3.5.2, pedido del usuario del 04/12/2026: 'borra todos los Awards de los jugadores. Es momento de ponerlos a mano'. Quedaron los anillos (Won Championship) y el Salón de la Fama. Copia para no perder información; sirven de referencia para cargarlos a mano (data/argentina/premios/a-mano.json).",
+ "total": 1180,
+ "porPremio": {
+  "All-Star": 528,
+  "First Team All-League": 161,
+  "First Team All-Defensive": 133,
+  "Equipo Ideal de América": 73,
+  "Most Valuable Player": 54,
+  "Second Team All-League": 54,
+  "Defensive Player of the Year": 45,
+  "Second Team All-Defensive": 31,
+  "Third Team All-League": 16,
+  "Third Team All-Defensive": 14,
+  "Goleador Apertura": 11,
+  "Goleador Primera": 10,
+  "Rookie of the Year": 7,
+  "Goleador Metropolitano": 7,
+  "Once de Oro": 5,
+  "Goleador Nacional": 4,
+  "Goleador B Nacional": 4,
+  "Mejor Arquero del Mundo": 3,
+  "Goleador Clausura": 3,
+  "Mejor Arquero": 3,
+  "Mejor Delantero": 3,
+  "Mejor Defensor": 3,
+  "Jugador Sudamericano del Año": 2,
+  "Mejor Jugador del Mundo": 1,
+  "Goleador Inicial": 1,
+  "Goleador Final": 1,
+  "Futbolista Sudamericano del Año": 1,
+  "Goleador B Metropolitana": 1,
+  "Goleador Superliga": 1
+ },
+ "jugadores": [
+  {
+   "pid": 824,
+   "nombre": "Diego Maradona",
+   "nacimiento": 1960,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1977,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1978,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1979,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Goleador Nacional"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Jugador Sudamericano del Año"
+    },
+    {
+     "temporada": 1979,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Goleador Nacional"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Jugador Sudamericano del Año"
+    },
+    {
+     "temporada": 1980,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1985,
+     "premio": "Once de Oro"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Mejor Jugador del Mundo"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Once de Oro"
+    },
+    {
+     "temporada": 1987,
+     "premio": "Once de Oro"
+    },
+    {
+     "temporada": 1988,
+     "premio": "Once de Oro"
+    },
+    {
+     "temporada": 1993,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Third Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2076,
+   "nombre": "Ricardo Bochini",
+   "nacimiento": 1954,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1973,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1979,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1983,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1984,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2061,
+   "nombre": "José Luis Félix Chilavert",
+   "nacimiento": 1966,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1994,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1994,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1994,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1994,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1995,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Mejor Arquero del Mundo"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1996,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1996,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1996,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Mejor Arquero del Mundo"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Mejor Arquero del Mundo"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Second Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2131,
+   "nombre": "Juan Román Riquelme",
+   "nacimiento": 1982,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1996,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2000,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2000,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2001,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2001,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Third Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2069,
+   "nombre": "Daniel Alberto Passarella",
+   "nacimiento": 1954,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1974,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1975,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1976,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1976,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1979,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1979,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1980,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Third Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2072,
+   "nombre": "Norberto Alonso",
+   "nacimiento": 1953,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1971,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 1971,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1971,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1972,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1973,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1979,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1979,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2088,
+   "nombre": "Juan Sebastián Verón",
+   "nacimiento": 1975,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2070,
+   "nombre": "Oscar Ruggeri",
+   "nacimiento": 1962,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1985,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1985,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1986,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1991,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1991,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Second Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2127,
+   "nombre": "Martín Palermo",
+   "nacimiento": 1974,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2000,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Goleador Clausura"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Second Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2135,
+   "nombre": "Rolando Schiavi",
+   "nacimiento": 1973,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2003,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2003,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "First Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2063,
+   "nombre": "Ubaldo Fillol",
+   "nacimiento": 1950,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1971,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1973,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1977,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1977,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1978,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1983,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2139,
+   "nombre": "Hugo Ibarra",
+   "nacimiento": 1975,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2077,
+   "nombre": "Enzo Francescoli",
+   "nacimiento": 1962,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1984,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1985,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1985,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1985,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1986,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1994,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1994,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1996,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 2073,
+   "nombre": "Miguel Ángel Brindisi",
+   "nacimiento": 1950,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1969,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1971,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1971,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1972,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1973,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1973,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Second Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2132,
+   "nombre": "Carlos Tévez",
+   "nacimiento": 1984,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2003,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2003,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2015,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2016,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2020,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2021,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2065,
+   "nombre": "Hugo Orlando Gatti",
+   "nacimiento": 1945,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1966,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1971,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1971,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1982,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1982,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2083,
+   "nombre": "Sergio Batista",
+   "nacimiento": 1963,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1984,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1985,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1985,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1985,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1986,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1986,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1987,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1988,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "Second Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2084,
+   "nombre": "Juan Simón",
+   "nacimiento": 1960,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1979,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1990,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2068,
+   "nombre": "Roberto Perfumo",
+   "nacimiento": 1942,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1964,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1965,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1965,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1966,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1966,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1967,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1967,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1967,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1967,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1968,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1968,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1968,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1969,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1975,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1977,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1977,
+     "premio": "First Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 332,
+   "nombre": "Jonatan Maidana",
+   "nacimiento": 1985,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2015,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2015,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2017,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Third Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2140,
+   "nombre": "Leandro Desábato",
+   "nacimiento": 1979,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2145,
+   "nombre": "Maxi Rodríguez",
+   "nacimiento": 1982,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2015,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2017,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2062,
+   "nombre": "Roberto Abbondanzieri",
+   "nacimiento": 1973,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2003,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2005,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Second Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2146,
+   "nombre": "Agustín Orión",
+   "nacimiento": 1982,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Third Team All-Defensive"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2012,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2012,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2144,
+   "nombre": "Ignacio Scocco",
+   "nacimiento": 1986,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2012,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Goleador Inicial"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Goleador Final"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2017,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2126,
+   "nombre": "Jorge Bermúdez",
+   "nacimiento": 1972,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2000,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2141,
+   "nombre": "Claudio Morel Rodríguez",
+   "nacimiento": 1979,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2008,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2138,
+   "nombre": "Fernando Gago",
+   "nacimiento": 1987,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2005,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 2005,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 828,
+   "nombre": "Juan Ramón Verón",
+   "nacimiento": 1945,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1965,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1966,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1966,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1967,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1967,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1968,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1968,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1968,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1969,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1969,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1971,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1971,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1971,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2091,
+   "nombre": "Luis Islas",
+   "nacimiento": 1966,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1985,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1985,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1992,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "First Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2142,
+   "nombre": "Santiago Silva",
+   "nacimiento": 1981,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2090,
+   "nombre": "Alberto Acosta",
+   "nacimiento": 1968,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1992,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1992,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 1992,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 184,
+   "nombre": "Lucas Pratto",
+   "nacimiento": 1988,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2022,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2074,
+   "nombre": "Mario Alberto Kempes",
+   "nacimiento": 1955,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1973,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 1973,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1974,
+     "premio": "Goleador Nacional"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1974,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1976,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1976,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1976,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Futbolista Sudamericano del Año"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Once de Oro"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 1674,
+   "nombre": "Rodrigo Braña",
+   "nacimiento": 1979,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Third Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2080,
+   "nombre": "Antonio Alzamendi",
+   "nacimiento": 1957,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1978,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1978,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1979,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1979,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1980,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1980,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1981,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1981,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1986,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1987,
+     "premio": "Most Valuable Player"
+    }
+   ]
+  },
+  {
+   "pid": 2136,
+   "nombre": "Rodrigo Palacio",
+   "nacimiento": 1983,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2005,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2005,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2006,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2006,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2086,
+   "nombre": "Rubén Da Silva",
+   "nacimiento": 1969,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1990,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "Goleador Clausura"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Goleador Apertura"
+    }
+   ]
+  },
+  {
+   "pid": 2089,
+   "nombre": "Rubén Paz",
+   "nacimiento": 1960,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1988,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 814,
+   "nombre": "Jorge Burruchaga",
+   "nacimiento": 1963,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1982,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1985,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Third Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2124,
+   "nombre": "Roberto Trotta",
+   "nacimiento": 1969,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1995,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1995,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1995,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 2147,
+   "nombre": "Sebastián Torrico",
+   "nacimiento": 1980,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2006,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2007,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 1494,
+   "nombre": "Héctor Enrique",
+   "nacimiento": 1963,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1982,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1985,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1985,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1986,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1986,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2125,
+   "nombre": "Marcelo Salas",
+   "nacimiento": 1975,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1996,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1996,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1997,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2004,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2005,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2075,
+   "nombre": "Héctor Scotta",
+   "nacimiento": 1951,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1973,
+     "premio": "Third Team All-League"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1975,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1975,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1975,
+     "premio": "Goleador Metropolitano"
+    },
+    {
+     "temporada": 1975,
+     "premio": "Goleador Nacional"
+    },
+    {
+     "temporada": 1986,
+     "premio": "Goleador B Metropolitana"
+    }
+   ]
+  },
+  {
+   "pid": 2130,
+   "nombre": "Javier Saviola",
+   "nacimiento": 1982,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "Rookie of the Year"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2071,
+   "nombre": "José Pastoriza",
+   "nacimiento": 1942,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1966,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1967,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1967,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1968,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1971,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1971,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1971,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1972,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1972,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2082,
+   "nombre": "Néstor Fabbri",
+   "nacimiento": 1969,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1987,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1987,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1987,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1988,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1988,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2133,
+   "nombre": "Gabriel Milito",
+   "nacimiento": 1981,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2002,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2002,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2002,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2002,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2012,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2143,
+   "nombre": "Juan Manuel Martínez",
+   "nacimiento": 1986,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2008,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2009,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2010,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2010,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2010,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2011,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2011,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2129,
+   "nombre": "Óscar Córdoba",
+   "nacimiento": 1970,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1997,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2001,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2001,
+     "premio": "Defensive Player of the Year"
+    }
+   ]
+  },
+  {
+   "pid": 823,
+   "nombre": "Carlos Mac Allister",
+   "nacimiento": 1969,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1992,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2134,
+   "nombre": "Diego Milito",
+   "nacimiento": 1980,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2002,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2003,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2092,
+   "nombre": "Ramón Ismael Medina Bello",
+   "nacimiento": 1969,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "Second Team All-League"
+    },
+    {
+     "temporada": 1992,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2128,
+   "nombre": "Walter Samuel",
+   "nacimiento": 1978,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1998,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1998,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1999,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1999,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1999,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2000,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2000,
+     "premio": "First Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 167,
+   "nombre": "Franco Armani",
+   "nacimiento": 1987,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2016,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Mejor Arquero"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2019,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2021,
+     "premio": "Mejor Arquero"
+    }
+   ]
+  },
+  {
+   "pid": 148,
+   "nombre": "Luis Miguel Rodríguez",
+   "nacimiento": 1985,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2009,
+     "premio": "Goleador B Nacional"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Goleador B Nacional"
+    },
+    {
+     "temporada": 2020,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2021,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2021,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2021,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2021,
+     "premio": "Mejor Delantero"
+    },
+    {
+     "temporada": 2021,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2093,
+   "nombre": "Sergio Goycochea",
+   "nacimiento": 1963,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1993,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1993,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 1993,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 1994,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 404,
+   "nombre": "Lisandro López",
+   "nacimiento": 1984,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2004,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2019,
+     "premio": "Mejor Delantero"
+    },
+    {
+     "temporada": 2019,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 1673,
+   "nombre": "Santiago García",
+   "nacimiento": 1990,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2015,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2016,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2016,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Goleador Superliga"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Mejor Delantero"
+    }
+   ]
+  },
+  {
+   "pid": 553,
+   "nombre": "Carlos Sánchez",
+   "nacimiento": 1985,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2014,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2014,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2015,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2015,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2015,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 818,
+   "nombre": "Darío Benedetto",
+   "nacimiento": 1990,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2017,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 2018,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2022,
+     "premio": "Most Valuable Player"
+    }
+   ]
+  },
+  {
+   "pid": 548,
+   "nombre": "Esteban Andrada",
+   "nacimiento": 1991,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2020,
+     "premio": "Mejor Arquero"
+    },
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2020,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2020,
+     "premio": "First Team All-Defensive"
+    }
+   ]
+  },
+  {
+   "pid": 820,
+   "nombre": "Fernando Redondo",
+   "nacimiento": 1970,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1988,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1989,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1989,
+     "premio": "Second Team All-Defensive"
+    },
+    {
+     "temporada": 1989,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 2078,
+   "nombre": "Héctor Yazalde",
+   "nacimiento": 1946,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1968,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1969,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1970,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1970,
+     "premio": "Most Valuable Player"
+    }
+   ]
+  },
+  {
+   "pid": 93,
+   "nombre": "José Sand",
+   "nacimiento": 1981,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2008,
+     "premio": "Goleador Clausura"
+    },
+    {
+     "temporada": 2009,
+     "premio": "Goleador Apertura"
+    },
+    {
+     "temporada": 2016,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2017,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2021,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 1495,
+   "nombre": "Carlos Enrique",
+   "nacimiento": 1964,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1983,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1984,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1990,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1991,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 305,
+   "nombre": "Enzo Pérez",
+   "nacimiento": 1986,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2019,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2020,
+     "premio": "Equipo Ideal de América"
+    },
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 4,
+   "nombre": "Lucas Merolla",
+   "nacimiento": 1995,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2022,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2022,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2022,
+     "premio": "Mejor Defensor"
+    },
+    {
+     "temporada": 2022,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 335,
+   "nombre": "Mateo Retegui",
+   "nacimiento": 1999,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2022,
+     "premio": "Goleador Primera"
+    },
+    {
+     "temporada": 2022,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2022,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2022,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 2079,
+   "nombre": "Néstor Scotta",
+   "nacimiento": 1948,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1973,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1974,
+     "premio": "First Team All-League"
+    },
+    {
+     "temporada": 1975,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 209,
+   "nombre": "Paolo Goltz",
+   "nacimiento": 1986,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2013,
+     "premio": "Defensive Player of the Year"
+    },
+    {
+     "temporada": 2013,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2013,
+     "premio": "First Team All-Defensive"
+    },
+    {
+     "temporada": 2013,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 512,
+   "nombre": "Cristian Pavón",
+   "nacimiento": 1996,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2018,
+     "premio": "Most Valuable Player"
+    },
+    {
+     "temporada": 2018,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2018,
+     "premio": "First Team All-League"
+    }
+   ]
+  },
+  {
+   "pid": 346,
+   "nombre": "Enzo Díaz",
+   "nacimiento": 1995,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2021,
+     "premio": "Mejor Defensor"
+    },
+    {
+     "temporada": 2021,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 811,
+   "nombre": "Julio Cruz",
+   "nacimiento": 1975,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 1996,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 1997,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 130,
+   "nombre": "Pablo Vegetti",
+   "nacimiento": 1988,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2019,
+     "premio": "Goleador B Nacional"
+    },
+    {
+     "temporada": 2021,
+     "premio": "Goleador B Nacional"
+    }
+   ]
+  },
+  {
+   "pid": 193,
+   "nombre": "Paulo Díaz",
+   "nacimiento": 1995,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "All-Star"
+    },
+    {
+     "temporada": 2021,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 291,
+   "nombre": "Alejandro Donatti",
+   "nacimiento": 1987,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2018,
+     "premio": "Mejor Defensor"
+    }
+   ]
+  },
+  {
+   "pid": 400,
+   "nombre": "Brahian Alemán",
+   "nacimiento": 1989,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2022,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 540,
+   "nombre": "Damián Batallini",
+   "nacimiento": 1997,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 266,
+   "nombre": "Diego Braghieri",
+   "nacimiento": 1987,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 390,
+   "nombre": "Esequiel Barco",
+   "nacimiento": 1999,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 47,
+   "nombre": "Frank Fabra",
+   "nacimiento": 1991,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2022,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 69,
+   "nombre": "Joaquín Pereyra",
+   "nacimiento": 1999,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2022,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 94,
+   "nombre": "Lautaro Acosta",
+   "nacimiento": 1988,
+   "estado": "retirado",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 120,
+   "nombre": "Matías Rojas",
+   "nacimiento": 1995,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2019,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 812,
+   "nombre": "Miguel Borja",
+   "nacimiento": 1993,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2016,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 409,
+   "nombre": "Milton Casco",
+   "nacimiento": 1988,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    }
+   ]
+  },
+  {
+   "pid": 222,
+   "nombre": "Paolo Guerrero",
+   "nacimiento": 1984,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2017,
+     "premio": "Equipo Ideal de América"
+    }
+   ]
+  },
+  {
+   "pid": 564,
+   "nombre": "Silvio Romero",
+   "nacimiento": 1988,
+   "estado": "libre",
+   "premios": [
+    {
+     "temporada": 2020,
+     "premio": "All-Star"
+    }
+   ]
+  }
+ ]
+}

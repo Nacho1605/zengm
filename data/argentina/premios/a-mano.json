@@ -1,0 +1,4 @@
+{
+	"_nota": "Premios a mano, temporada por temporada (desde la v3.5.2; los aplica tools/argentina/premios-a-mano.ts). Cada premio: el nombre corto o largo de la gala (BDO, Golden Boot, TOTS-A...) o cualquier otro nombre (premio libre, solo en la ficha del jugador). Cada ganador: nombre, club (abreviatura del archivo) y, si hay dos con el mismo nombre, nac (año de nacimiento). Las listas del usuario se guardan tal cual en premios/listas/FECHA.txt.",
+	"temporadas": {}
+}
