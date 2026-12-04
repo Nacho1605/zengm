@@ -59,9 +59,12 @@
 #   tabla de goleadores históricos del usuario), sin draft.
 import hashlib
 import json
+import math
 import os
+import re
 import runpy
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -114,11 +117,14 @@ TANDA_2 = [
     ("SCOTTA, Héctor Horacio", "Héctor", "Scotta"),
     ("PASSARELLA, Daniel Alberto", "Daniel Alberto", "Passarella"),
 ]
+TANDA_1 = TANDA
 if NUMERO == 2:
     TANDA = TANDA_2
-elif NUMERO != 1:
+elif NUMERO == 3 and not FORMACIONES:
+    raise SystemExit("La tanda 3 va con --formaciones")
+elif NUMERO not in (1, 3):
     raise SystemExit(f"No hay tanda {NUMERO}")
-PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú"}
+PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú", "ESP": "España", "COL": "Colombia", "BOL": "Bolivia", "ECU": "Ecuador", "ITA": "Italia", "VEN": "Venezuela"}
 
 argv = sys.argv
 sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B] + (["--formaciones", FORMACIONES] if FORMACIONES else [])
@@ -201,32 +207,219 @@ def diferencia(nombre):
     return int(hashlib.sha256(nombre.encode()).hexdigest(), 16) % 7 - 3
 
 
-# 1966 por línea: para los de campo en 1967-1989 (sin puestos)
+# Índices por jugador (desde la tanda 3: con 9.600 jugadores, recorrer las
+# planillas una vez por jugador es muy lento). Mismas filas que antes: 1932-1966
+# todos los torneos; 1967-1989 solo los campeonatos
+CAMPEONATO = g["campeonato"]
+FILAS_DE = defaultdict(list)  # nombre del anuario -> [(temporada, club, fila)]
+for r in JUG:
+    FILAS_DE[r[3]].append((r[0], r[2], r))
+for r in JA:
+    c = CAMPEONATO(r[1])
+    if c:
+        FILAS_DE[r[3]].append((temporada(r[0], c), r[2], r))
+ARQ_JA = {r[3] for r in JA if r[5] == "Arquero"}
+DET67_DE = defaultdict(dict)
+for (s, n), d in det67.items():
+    DET67_DE[n][s] = d
+val67, por_anio, REF67, GRUPO67 = g.get("val67", {}), g.get("por_anio", {}), g.get("REF67", {}), g.get("GRUPO67", {})
+# 1966 por línea: sin --formaciones (--metodo-02-12), los de campo en
+# 1967-1989 se comparan con los de 1966 (no había puestos)
 ref1966 = {}
 for (s, gr), xs in valores.items():
     if s == 1966:
         reg = [v for v, _, pj in xs if pj >= REGULAR]
         ref1966[gr] = (float(np.mean(reg)), float(np.std(reg)))
+HUECO = 10  # años sin jugar a partir de los cuales es otro jugador (homónimo)
+
+
+def referencia(s, gr):
+    """Promedio y desvío de los regulares de una línea en un año (15 partidos o
+    la mitad de lo que jugó el que más jugó, si fue un año corto como 1985).
+    Si ese año no hay 3, el año más cercano de la misma época que sí."""
+    for d in (0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5):
+        t = s + d
+        if (t <= 1966) != (s <= 1966):
+            continue
+        if t <= 1966:
+            xs = valores.get((t, gr), [])
+        elif gr == "ARQ":
+            xs = [(v, n, pj) for v, n, pj, _, _ in por_anio.get(t, [])]
+        else:
+            xs = val67.get((t, gr), [])
+        if not xs:
+            continue
+        umbral = min(REGULAR, 0.5 * max(pj for _, _, pj in xs))
+        reg = [v for v, _, pj in xs if pj >= umbral]
+        if len(reg) >= 3:
+            return float(np.mean(reg)), float(np.std(reg)) or 1.0
+    raise SystemExit(f"Sin referencia para {gr} en {s}")
+
+
+def sin_acento(x):
+    return "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn")
+
+
+# Nombres para el juego (tanda 3): la planilla escribe los apellidos en
+# mayúsculas y sin tildes ("GONZALEZ, Angel"). Cada palabra va con la forma más
+# común en los nombres que ya hay (el archivo, los planteles, las leyendas, los
+# goleadores y los nombres de pila de las mismas planillas): "González",
+# "Ángel". Partículas en minúscula (de, del, la, las, los, y). Las planillas
+# ponen bien las tildes de los nombres de pila (José, Héctor, Félix), salvo la
+# de la mayúscula inicial ("Angel"): ahí manda la forma de los nombres de fuera
+# de las planillas ("Carlos Angel" → "Carlos Ángel").
+PARTICULAS = {"de", "del", "la", "las", "los", "y"}
+FORMAS = defaultdict(Counter)
+FORMAS_FUERA = defaultdict(Counter)
+
+
+def contar_formas(texto, planillas=False):
+    for w in re.split(r"[\s,]+", texto or ""):
+        if len(w) > 1 and w[0].isupper() and not w.isupper():
+            FORMAS[sin_acento(w).lower()][w] += 1
+            if not planillas:
+                FORMAS_FUERA[sin_acento(w).lower()][w] += 1
+
+
+def forma(w):
+    clave = sin_acento(w).lower()
+    if clave in PARTICULAS:
+        return clave
+    if FORMAS.get(clave):
+        f = FORMAS[clave].most_common(1)[0][0]
+        fuera = FORMAS_FUERA[clave].most_common(1)[0][0] if FORMAS_FUERA.get(clave) else f
+        return fuera if fuera[1:] == f[1:] else f
+    return "'".join(x[:1].upper() + x[1:].lower() for x in w.split("'"))
+
+
+def nombre_juego(anuario):
+    """(nombre, apellido) del juego. Los que la planilla da sin coma (apodos de
+    brasileños, como "ADROALDO Giordano Martins", o solo el apellido): un solo
+    nombre, como Rick (nombre, sin apellido)."""
+    if ", " in anuario or anuario.endswith(","):
+        ap, _, no = anuario.partition(",")
+        ap = " ".join(forma(w) for w in ap.split())
+        no = " ".join(forma(w) if w.lower() not in PARTICULAS else w.lower() for w in no.split())
+        if not no:
+            return ap[:1].upper() + ap[1:], ""
+        return no, ap
+    apodo = [w for w in anuario.split() if w.isupper()]
+    n = " ".join(forma(w) for w in (apodo or anuario.split()))
+    return n[:1].upper() + n[1:], ""
+
+
+# País por la procedencia (tanda 3): si llegó de un club del exterior
+PAIS_DE = [
+    ("Uruguay", r"Uruguay|Montevideo|Montev\.|\(Mont\.\)|Rampla|Danubio|Defensor \(|Huracán Buceo|Peñarol(?! \((Mar|Cba|Córdoba|Rosario))|Wanderers \(Montevideo\)|Montevideo Wanderers|Cerro \(Mont|Cerro de Montevideo|Sud América"),
+    ("Paraguay", r"Paraguay|Asunción|Cerro Porteño|Olimpia \(As|Guaraní \(As|Libertad \(As"),
+    ("Brasil", r"Brasil|\(Río\)|Río de Janeiro|Sao Paulo|São Paulo|Porto Alegre|Flamengo|Palmeiras|Gremio|Grêmio|Fluminense|Corinthians|Vasco da Gama|Botafogo|Santos \(Br|Cruzeiro|Bahía \(Br"),
+    ("Chile", r"\bChile\b|Colo Colo|Valparaíso|Santiago \(Chile\)|Universidad de Chile|Univ\. de Chile|Unión Española|Audax Italiano|Everton \(Viña|Viña del Mar"),
+    ("Perú", r"\bPerú\b|\(Lima\)|Alianza Lima|Sporting Cristal|Dep\. Municipal \(Perú\)"),
+    ("Bolivia", r"Bolivia|\(La Paz\)|Bolívar \(La Paz\)|The Strongest|Cochabamba"),
+    ("Colombia", r"Colombia|Bogotá|Millonarios|Medellín|\bCali\b|Barranquilla"),
+    ("Ecuador", r"Ecuador|Guayaquil|Quito"),
+    ("Venezuela", r"Venezuela|Caracas"),
+    ("México", r"México|Mexico"),
+    ("España", r"España|Bilbao|Barcelona|Madrid|Valencia \(Esp|Sevilla|Zaragoza|Español \(Esp"),
+    ("Italia", r"Italia|Juventus|Torino|\bMilan\b|Internazionale|\bRoma\b|Napoli|Genoa|Lazio|Fiorentina|Bologna"),
+    ("Francia", r"Francia|Marsella|Olympique|Nantes|Mónaco|Monaco"),
+    ("Portugal", r"Portugal|Lisboa|Oporto|Porto \(Por|Benfica|Sporting \(Lis"),
+]
+
+
+def pais_por_procedencia(proc):
+    for pais, patron in PAIS_DE:
+        if re.search(patron, proc or ""):
+            return pais
+    return None
+
+
+SUST = defaultdict(Counter)  # tanda 3: puesto de los que solo entraron (el del titular que salió)
+if NUMERO == 3:
+    import openpyxl
+
+    for e in LEY:
+        contar_formas(f"{e['nombre']} {e['apellido']}")
+    for gl in GOLEADORES:
+        contar_formas(gl)
+    for f in (DATOS / "planteles").glob("*.json"):
+        for j in json.load(open(f))["jugadores"]:
+            contar_formas(f"{j.get('nombre', '')} {j.get('apellido', '')}")
+    for p in json.load(open(DATOS / "BBGM_Argentina_2026_v.2.0_futbol.json"))["players"]:
+        contar_formas(f"{p.get('firstName', '')} {p.get('lastName', '')}")
+    for n in FILAS_DE:
+        contar_formas(n.partition(",")[2], planillas=True)
+    wf = openpyxl.load_workbook(FORMACIONES, read_only=True, data_only=True)
+    ORDEN = g["ORDEN"]
+    sale = defaultdict(list)
+    entra = []
+    for r in wf["Formaciones"].iter_rows(min_row=2, values_only=True):
+        if not r or r[0] is None:
+            continue
+        clave = (r[0], r[1], r[2], r[3], r[4], r[5])
+        if r[7] == "Titular" and r[9] is not None and r[13] in ORDEN:
+            sale[clave + (r[9],)].append(r[13])
+        elif r[7] != "Titular" and r[8] is not None:
+            entra.append((clave + (r[8],), r[6]))
+    for k, n in entra:
+        for o in sale.get(k, []):
+            SUST[n][ORDEN[o]] += 1
+
+    # Todos los de las planillas con partidos, menos los de las tandas 1 y 2 y
+    # las leyendas de la base que siguieron jugando después de 1990 (esperan:
+    # los anuarios llegan hasta 1989). Un hueco de 10 años o más sin jugar
+    # separa a dos jugadores con el mismo nombre (Bernabé Ferreyra, 1932-1939
+    # y 1978)
+    ya = {a for a, _, _ in TANDA_1 + TANDA_2}
+    pendientes = {e["nombreAnuario"] for e in LEY if e.get("nombreAnuario")} - ya
+    TANDA = []
+    for n in sorted(FILAS_DE):
+        anios = sorted({s for s, _, r in FILAS_DE[n] if (r[6] or 0) > 0})
+        if not anios:
+            continue
+        segs = [[anios[0]]]
+        for a, b in zip(anios, anios[1:]):
+            if b - a >= HUECO:
+                segs.append([])
+            segs[-1].append(b)
+        if n in ya or n in pendientes:
+            if len(segs) > 1:
+                print(f"AVISO: {n} ({'tanda 1 o 2' if n in ya else 'leyenda que sigue después de 1990'}) tiene un hueco de {HUECO} años o más: {segs}")
+            continue
+        no, ap = nombre_juego(n)
+        for k, seg in enumerate(segs):
+            TANDA.append((n, no, ap, {"anios": set(seg), "homonimo": k + 1 if len(segs) > 1 else None}))
+
+# Goleadores históricos del usuario (país): por apellido y año de debut
+def clave_goleador(texto):
+    return sin_acento(texto).lower().replace("-", " ")
+
+
+GOL_DEBUT = defaultdict(list)
+for gl in GOLEADORES.values():
+    GOL_DEBUT[gl["debut"]].append(gl)
 
 tanda = []
-for anuario, nombre, apellido in TANDA:
-    es_arquero = any(r[3] == anuario and r[5] == "Arquero" for r in JA)
+sin_puesto = []
+for item in TANDA:
+    anuario, nombre, apellido = item[:3]
+    extra = item[3] if len(item) > 3 else {}
+    anios = extra.get("anios")
+    tres = NUMERO == 3
+    filas_j = [x for x in FILAS_DE[anuario] if anios is None or x[0] in anios]
+    if tres:
+        pj_arq = sum(r[6] or 0 for _, _, r in filas_j if r[5] == "Arquero")
+        es_arquero = pj_arq * 2 >= sum(r[6] or 0 for _, _, r in filas_j) and pj_arq > 0
+    else:
+        es_arquero = anuario in ARQ_JA
     # Carrera: temporada y club
     carrera = defaultdict(lambda: {"pj": 0, "titular": 0, "entro": 0, "goles": 0})
-    for r in JUG:
-        if r[3] == anuario:
-            c = carrera[(r[0], r[2])]
-            c["pj"] += r[6] or 0
-            c["titular"] += r[7] or 0
-            c["entro"] += r[8] or 0
-            c["goles"] += r[9] or 0
-    for r in JA:
-        if r[3] == anuario and g["campeonato"](r[1]):
-            c = carrera[(temporada(r[0], g["campeonato"](r[1])), r[2])]
-            c["pj"] += r[6] or 0
-            c["titular"] += r[7] or 0
-            c["entro"] += r[8] or 0
-            c["goles"] += r[9] or 0
+    for s, club, r in filas_j:
+        c = carrera[(s, club)]
+        c["pj"] += r[6] or 0
+        c["titular"] += r[7] or 0
+        c["entro"] += r[8] or 0
+        c["goles"] += r[9] or 0
     filas = []
     for (s, club), c in sorted(carrera.items()):
         if c["pj"] == 0:
@@ -236,60 +429,96 @@ for anuario, nombre, apellido in TANDA:
         filas.append({"temporada": s, "club": CLUBES[club], "clubAnuario": club, **c})
     if not filas:
         raise SystemExit(f"{anuario}: sin carrera en las planillas")
+    anios_j = {f["temporada"] for f in filas}
 
     # Puesto
-    if es_arquero:
+    pos_estimado = False
+    if tres:
+        # El lugar que más ocupó en las formaciones de toda su carrera:
+        # 1932-1966 por partidos de titular, 1967-1989 por partidos de cada
+        # temporada (el puesto de la parte 3); si nunca fue titular, el del
+        # titular que salió cuando entró él
+        cuenta = Counter()
+        if min(anios_j) <= 1966:
+            for lugar, k in lugares.get(anuario, {}).items():
+                cuenta[PUESTO[lugar]] += k
+        for s in anios_j:
+            d = DET67_DE[anuario].get(s)
+            if d and d.get("pos"):
+                cuenta[d["pos"]] += d["pj"]
+        if not cuenta and max(anios_j) >= 1967:
+            cuenta = SUST.get(anuario, Counter())
+        if es_arquero or (cuenta and cuenta.most_common(1)[0][0] == "C"):
+            es_arquero, pos = True, "C"
+        elif cuenta:
+            pos = cuenta.most_common(1)[0][0]
+        else:
+            pos, pos_estimado = "SG", True
+            sin_puesto.append(anuario)
+    elif es_arquero:
         pos = "C"
     elif anuario in lugares:
         pos = PUESTO[lugares[anuario].most_common(1)[0][0]]
     else:
         # Solo 1967-1989: el puesto que más ocupó en la parte 3, por partidos
         cuenta = Counter()
-        for (s, n), d in det67.items():
-            if n == anuario and d.get("pos"):
+        for s, d in DET67_DE[anuario].items():
+            if d.get("pos"):
                 cuenta[d["pos"]] += d["pj"]
         if not cuenta:
             raise SystemExit(f"{anuario}: sin puesto (falta --formaciones o nunca fue titular)")
         pos = cuenta.most_common(1)[0][0]
-    ley = next((e for e in LEY if e.get("nombreAnuario") == anuario), None)
+    ley = next((e for e in LEY if e.get("nombreAnuario") == anuario), None) if not tres else None
     # Las leyendas de la base conservan su puesto (el del archivo del usuario;
     # desde la tanda 2): el de las planillas puede ser el de los "halves" de
     # 1932-1966 o el lugar de la formación, no el que jugaba
     pos_anuarios = pos
     if ley:
         pos = ley["pos"]
-    gr = GRUPO[G[pos]]
-    deb = min(f["temporada"] for f in filas)
+    deb = min(anios_j)
     nac = ley["nacimiento"] if ley else deb - 20
 
     # OVR por temporada
     temporadas = {}
-    for s in sorted({f["temporada"] for f in filas}):
+    for s in sorted(anios_j):
         pj = sum(f["pj"] for f in filas if f["temporada"] == s)
         tit = sum(f["titular"] for f in filas if f["temporada"] == s)
         entro = sum(f["entro"] for f in filas if f["temporada"] == s)
         goles = sum(f["goles"] for f in filas if f["temporada"] == s)
-        jer = JER.get(anuario, {}).get("jerarquia", 0)
+        jer = JER.get(anuario, {}).get("jerarquia", 0) if not extra.get("homonimo") or extra["homonimo"] == 1 else 0
         como = "contra los de su línea ese año"
-        if (s, anuario) in detalle and "base" in detalle[(s, anuario)]:
-            base = detalle[(s, anuario)]["base"]
-        elif es_arquero and (s, anuario) in arq:
-            base = arq[(s, anuario)]["base"]
-        elif (s, anuario) in det67 and "base" in det67[(s, anuario)]:
-            base = det67[(s, anuario)]["base"]
+        d32 = detalle.get((s, anuario), {})
+        da = arq.get((s, anuario), {})
+        d67 = det67.get((s, anuario), {})
+        if "base" in d32 and (not tres or (d32["gr"] == "ARQ") == es_arquero):
+            base = d32["base"]
+        elif es_arquero and "base" in da and math.isfinite(da["base"]):
+            base = da["base"]
+        elif "base" in d67 and not es_arquero:
+            base = d67["base"]
             como = "contra los de su línea ese año (puesto de la parte 3)"
         else:
-            # De campo en 1967-1989: su valor contra los de su línea de 1966
+            # Sin formación completa, o su línea no tiene 3 regulares ese año
+            # (1985, torneo corto): el mismo cálculo, aparte
             club = max((f for f in filas if f["temporada"] == s), key=lambda f: f["pj"])["clubAnuario"]
             t34 = min(tit, 34)
             e34 = min(entro, max(34 - t34, 0))
             gol = goles * (t34 + e34) / max(pj, 1) * gpm26 / gpm.get(s, gpm26)
             c = camp.get(s, {})
             copa = 0.8 if c.get("campeon") == CLUBES.get(club) else 0.2 if CLUBES.get(club) in c.get("subcampeon", []) else 0.0
-            v = modelo(dict(g=G[pos], edad=s - nac, pj=t34 + e34, min=t34 * 90 + e34 * 25, entro=e34, goles=gol, medio=False, ppg=ppg.get((s, club), 1.38), copa=copa))
-            mu, sd = ref1966[gr]
-            base = REF[gr][0] + (v - mu) / sd * REF[gr][1]
-            como = "contra los de su línea de 1966 (sin puestos en 1967-1989)"
+            gg = "ARQ" if es_arquero else G[pos]
+            v = modelo(dict(g=gg, edad=s - nac if s <= 1966 or not FORMACIONES else 27, pj=t34 + e34, min=t34 * 90 + e34 * 25, entro=e34, goles=0 if es_arquero else gol, medio=False, ppg=ppg.get((s, club), 1.38), copa=copa))
+            if not FORMACIONES and s >= 1967:
+                gr_s = GRUPO[G[pos]]
+                mu, sd = ref1966[gr_s]
+                base = REF[gr_s][0] + (v - mu) / sd * REF[gr_s][1]
+                como = "contra los de su línea de 1966 (sin puestos en 1967-1989)"
+            else:
+                gr_s = "ARQ" if es_arquero else GRUPO[gg] if s <= 1966 else GRUPO67[gg]
+                mu, sd = referencia(s, gr_s)
+                r26 = REF if s <= 1966 else REF67
+                base = r26[gr_s][0] + (v - mu) / sd * r26[gr_s][1]
+                como = "contra los de su línea ese año (aparte: sin formación completa o año corto)"
         t34 = min(tit, 34)
         e34 = min(entro, max(34 - t34, 0))
         temporadas[s] = {
@@ -311,27 +540,37 @@ for anuario, nombre, apellido in TANDA:
             t = temporadas[s]
             t["suavizado"] = round(y, 1)
             t["carrera"] = round(L, 1)
-            t["ovr"] = max(round(y + L), 25)
+            # Sin piso ni techo (el usuario, 04/12/2026: "para los históricos NO
+            # hay ni piso ni techo"; hasta la v3.4, piso de 25): solo el 0 del
+            # juego, que no tiene OVR negativos
+            t["ovr"] = max(round(y + L), 0)
     # Hasta la tanda 1 (02/12): suavizado de las temporadas con menos de 15
-    # partidos, sin la carrera
+    # partidos, sin la carrera, y piso de 25
     completas = [s for s, t in temporadas.items() if t["pj"] >= REGULAR]
     for s, t in temporadas.items():
         if not METODO_0212:
             continue
         if t["pj"] >= REGULAR or not completas:
-            t["ovr"] = round(t["calculado"])
+            t["ovr"] = max(round(t["calculado"]), 25)
             continue
         antes = [x for x in completas if x < s]
         despues = [x for x in completas if x > s]
         vecinas = ([temporadas[max(antes)]["calculado"]] if antes else []) + ([temporadas[min(despues)]["calculado"]] if despues else [])
         w = t["pj"] / REGULAR
-        t["ovr"] = round(w * t["calculado"] + (1 - w) * float(np.mean(vecinas)))
+        t["ovr"] = max(round(w * t["calculado"] + (1 - w) * float(np.mean(vecinas))), 25)
         t["suavizada"] = True
-    for t in temporadas.values():
-        t["ovr"] = max(t["ovr"], 25)
 
     gol = GOLEADORES.get(f"{nombre} {apellido}")
-    pais = PAISES[gol["pais"]] if gol else "Argentina"
+    if tres and not gol:
+        ap_n = clave_goleador(apellido or nombre)
+        cand = [x for d in (0, -1, 1) for x in GOL_DEBUT.get(deb + d, []) if clave_goleador(x["jugador"]).endswith(" " + ap_n)]
+        if len(cand) == 1:
+            gol = cand[0]
+    proc = None
+    if tres:
+        primeras = [r for s, _, r in sorted(filas_j, key=lambda x: str(x[0])) if s == deb]
+        proc = next((r[14] for r in primeras if r[14]), None)
+    pais = PAISES[gol["pais"]] if gol else (pais_por_procedencia(proc) if tres else None) or "Argentina"
     entrada = {
         "anuario": anuario,
         "nombre": nombre,
@@ -343,6 +582,10 @@ for anuario, nombre, apellido in TANDA:
         "carrera": filas,
         "retiro": max(temporadas),
     }
+    if extra.get("homonimo"):
+        entrada["homonimo"] = extra["homonimo"]
+    if pos_estimado:
+        entrada["puestoEstimado"] = True
     if pos_anuarios != pos:
         entrada["posAnuarios"] = pos_anuarios
     if ley:
@@ -363,11 +606,35 @@ for anuario, nombre, apellido in TANDA:
         # juego (04/12/2026, historicos/desde-juego.json). Hasta la tanda 1, el
         # año del debut.
         entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": deb - 1}
+        if tres:
+            # College (tanda 3): el club de donde llegó a su primer club de
+            # Primera, según la planilla ("Procedencia"; así corrigió el
+            # usuario a Erico, Pontoni y Martino en el juego); si no dice, su
+            # club de debut
+            if proc:
+                entrada["procedencia"] = proc
+                if proc in CLUBES:
+                    entrada["collegeClub"] = CLUBES[proc]
+                else:
+                    entrada["college"] = proc
+            else:
+                entrada["collegeClub"] = primera["club"]
+            if gol is None and pais != "Argentina":
+                entrada["paisEstimado"] = True
     tanda.append(entrada)
-    serie = ", ".join(f"{t['temporada']} {t['ovr']}{'*' if t.get('suavizada') else ''}" for t in entrada["temporadas"])
-    print(f"{nombre} {apellido} ({pos}, {nac}{'?' if not ley else ''}, {entrada.get('altura', 'altura del archivo')} cm): {serie}")
+    if not tres:
+        serie = ", ".join(f"{t['temporada']} {t['ovr']}{'*' if t.get('suavizada') else ''}" for t in entrada["temporadas"])
+        print(f"{nombre} {apellido} ({pos}, {nac}{'?' if not ley else ''}, {entrada.get('altura', 'altura del archivo')} cm): {serie}")
+if NUMERO == 3:
+    ovrs = [t["ovr"] for e in tanda for t in e["temporadas"]]
+    mejores = [max(t["ovr"] for t in e["temporadas"]) for e in tanda]
+    print(f"Tanda 3: {len(tanda)} jugadores ({sum(1 for e in tanda if e.get('homonimo'))} de nombres repetidos, separados por un hueco de {HUECO} años); "
+          f"{len(ovrs)} temporadas; OVR de {min(ovrs)} a {max(ovrs)}; mejor OVR de cada uno: {min(mejores)} a {max(mejores)}; "
+          f"sin puesto en las formaciones: {len(sin_puesto)}; arqueros: {sum(1 for e in tanda if e['pos'] == 'C')}; "
+          f"del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}")
 
 NOTA_TANDA = {
+    3: " Tercera tanda (04/12/2026, el usuario: 'quiero que carguemos en la v3.5.0 los 9.000+ jugadores'; 'para los históricos NO hay ni piso ni techo'): todos los de las planillas, menos los de las tandas 1 y 2 y las leyendas de la base que siguieron después de 1990. Nombre con las tildes más comunes; 'homonimo': el mismo nombre separado por un hueco de 10 años o más; 'procedencia': de dónde llegó a su primer club (College); 'paisEstimado': por la procedencia; 'puestoEstimado': sin formaciones.",
     2: " Segunda tanda (04/12/2026, el usuario: 'Sí, carga solo a los que se retiraron hasta 1990'): las leyendas de la base retiradas hasta 1990, con su puesto del archivo ('posAnuarios': el de las planillas, si es otro).",
 }
 json.dump(
@@ -380,6 +647,6 @@ json.dump(
     },
     open(SALIDA, "w"),
     ensure_ascii=False,
-    indent="\t",
+    **({"separators": (",", ":")} if NUMERO == 3 else {"indent": "\t"}),
 )
 print(f"{len(tanda)} jugadores en {SALIDA}")

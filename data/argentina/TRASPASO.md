@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 04/12/2026. Última versión: **v3.4**
-(`data/argentina/BBGM_Argentina_2026_v.3.4_futbol.json`, sha256
-`3ba3fd9e22444d12a532ed472646c9a5bf4eedc67077afe8895c1191c897402d`; la anterior, v3.3.5, en la bitácora). Fase 3
+Estado al 04/12/2026. Última versión: **v3.5.0**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.0_futbol.json`, sha256
+`9e1515a20ecfedcff93d35ae5207d2c3128d110fc2d2af88d58ce9c725c3df24`; la anterior, v3.4, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -17,21 +17,26 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   planilla con carrera completa (Godín, solo sus dos años en Vélez); 64 leyendas de la base; desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
   carrera y OVR por temporada; desde la v3.4, la tanda 2 (las 10 leyendas de
-  la base retiradas hasta 1990: Passarella, Perfumo, Alonso, Gatti...).
-- **Comprobado** el 04/12 (v3.4): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
-  de siempre, iguales a la v3.3.5); `control-carrera.ts`: todas las
-  temporadas cuadran; contra la v3.3.5 cambian solo las 10 leyendas de la
-  tanda 2 y los puntos de 8 carreras con temporadas topeadas (bitácora del
-  04/12).
+  la base retiradas hasta 1990: Passarella, Perfumo, Alonso, Gatti...);
+  desde la v3.5.0, la tanda 3: los otros 9.666 jugadores de las planillas
+  1932-1989, sin piso ni techo de OVR (pedido del usuario). Faltan las 24
+  leyendas que siguieron después de 1990.
+- **Comprobado** el 04/12 (v3.5.0): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría 56 controles, igual a la v3.4
+  salvo el número de retirados; `control-carrera.ts`: las 33.115 temporadas
+  cuadran; contra la v3.4, los 4.974 jugadores de antes y el resto del
+  archivo idénticos, y 9.666 retirados nuevos (bitácora del 04/12). Lo de
+  la v3.4, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.4 (retirados e históricos en RET, solo rasgos). **Retirados e
-  históricos:** https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con
-  la v3.4 (con el campo de jerarquía).
+  con la v3.5.0 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  está). **Retirados e históricos:**
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.0:
+  los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
+  jerarquía).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.4, v3.3.5
-  y v3.4); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.5, v3.4
+  y v3.5.0); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
@@ -107,9 +112,14 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    (`fase3/historicos-tanda-2-2026-12-04.md`). Las que siguieron después
    (Bochini 1991, Maradona, Kempes, Francescoli, Redondo, Chilavert,
    Simón...) esperan: los anuarios llegan hasta 1989.
-   El usuario se inclina por cargar todos los planteles de 1932-1989
-   (respondió los límites sin objeciones de fondo), pero no lo pidió
-   todavía. Antes decía: para la tanda 2 (las leyendas de la base de
+   **Tanda 3 en la v3.5.0** (el usuario, 04/12: "carguemos en la v3.5.0 los
+   9.000+ jugadores... Para los históricos NO hay ni piso ni techo"): los
+   otros 9.666 de las planillas (`fase3/historicos-tanda-3-2026-12-04.md`).
+   **Pregunta abierta:** la cola sin piso (132 en OVR 0 y 445 de 1 a 9, casi
+   todos de 1 o 2 partidos): ¿así o con un piso para los de pocos partidos?
+   Antes decía: el usuario se inclina por cargar todos los planteles de
+   1932-1989 (respondió los límites sin objeciones de fondo), pero no lo
+   pidió todavía. Antes decía: para la tanda 2 (las leyendas de la base de
    1967-1989) hay una duda: muchas siguieron jugando después de 1989 (Mac
    Allister, Redondo, Chilavert, Simón...); cargarles solo hasta 1989 les
    cambia el OVR de la base por el de sus primeros años. Duda anotada para más adelante (no preguntada): en 1932-1966 la
@@ -128,11 +138,16 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796373320-ca40`, v3.4; antes `1796372264-e4fe`, v3.3.5; con el campo
-   de jerarquía desde `1796371770-7251`; antes `1796367333-30b0`), como la
-   escalera, con los 89 retirados del archivo (24 de los anuarios, 11 de
+   `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
+   `1796372264-e4fe`, v3.3.5; con el campo de jerarquía desde
+   `1796371770-7251`; antes `1796367333-30b0`), como la escalera, con los
+   9.755 retirados del archivo desde la v3.5.0 (9.690 de los anuarios, 11 de
    ellos leyendas de la base; 64 leyendas de la base; 12 de la planilla) por
-   su mejor OVR. Esperar su primera lista: el aplicador se escribe con ella
+   su mejor OVR; de a 200, con buscador (también por el nombre del anuario),
+   club y época; los homónimos de la tanda 3, con el año de nacimiento en la
+   clave (los 89 de antes conservan la suya). Antes decía: con los 89
+   retirados del archivo (24 de los anuarios). Escalera publicada:
+   `1796383167-30dc` (v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
@@ -1024,6 +1039,47 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (v3.5.0): tanda 3 de históricos, los 9.666 de las planillas.**
+- El usuario: "Para mañana quiero que carguemos en la v3.5.0 los 9.000+
+  jugadores en el archivo con su respectivo OVR y que sean guardados en la
+  página de 'retirados e históricos'. Para los históricos NO hay ni piso ni
+  techo." Informe: `fase3/historicos-tanda-3-2026-12-04.md`.
+- `historicos-tanda.py --tanda 3` (con `--formaciones`, D.json de la
+  v3.3.4) → `historicos/tanda-3.json` (12 MB, en una línea): todos los de las
+  planillas menos las tandas 1 y 2 y las 24 leyendas que siguieron después
+  de 1990. Sin piso (solo el 0 del juego; hasta la v3.4, 25) ni techo. Las
+  tandas 1 y 2 salen idénticas con el programa nuevo.
+- Nombres: el apellido de la planilla con las tildes de los nombres que ya
+  hay; "Angel" → "Ángel" (394; las planillas escriben bien las demás tildes
+  de los nombres de pila). Homónimos: el mismo nombre con un hueco de 10
+  años o más son dos jugadores (84 nombres, 169 jugadores). Puesto: el más
+  repetido (el suplente toma el del titular que salía); 11 sin datos, SG.
+  College: la "Procedencia" (club del archivo o el texto de la planilla); sin
+  ella, el club del debut. País: por la procedencia (571 del exterior, sin
+  draft).
+- Mejor OVR: de 0 a 79 (Bernabé Ferreyra y Simes 79; Artime y Oscar Más
+  77). La cola: 132 en 0 y 445 de 1 a 9, casi todos de 1 o 2 partidos. Se le
+  pregunta al usuario si lo deja así.
+- `historicos.ts`: más rápido (último pick por draft y nombres de antes en
+  mapas), College de la tanda 3, homónimos permitidos entre los históricos
+  (no con los de antes), un solo nombre sin espacio. `retirados-web.ts`:
+  índice por nombre y nacimiento, homónimos de la tanda 3 con "(año)" en la
+  clave (los de antes conservan la suya), sin los campos vacíos (3,9 MB).
+  La página: de a 200, buscador también por el nombre del anuario, club y
+  época. `escalera-web.ts`: solo las tandas 1 y 2 en RET.
+- **Verificado:**
+  - armada dos veces desde la v2.0 con la misma huella (9e1515a20ecfedcff93d35ae5207d2c3128d110fc2d2af88d58ce9c725c3df24);
+  - esquema: 0 errores; auditoría: 56 controles, igual a la v3.4 salvo el
+    número de retirados (89 → 9.755);
+  - `control-carrera.ts` (contra la v3.4): 9.702 retirados con carrera,
+    33.115 temporadas, todas cuadran (nuevo arriba del récord: 10 temporadas
+    de tapas de centrales);
+  - contra la v3.4: los 4.974 jugadores de antes idénticos (mismo pid y
+    datos), el resto del archivo idéntico, 9.666 nuevos (todos retirados);
+  - la página, probada en un navegador: carga en 1 segundo, sin errores.
+- 38,6 MB (6,3 comprimido); el armado tarda unos 7 minutos. Sale de la
+  carpeta la v3.3.4 (`versiones.md`).
 
 **04/12/2026 (v3.4): tanda 2 de históricos.**
 - El usuario: "Sí, carga solo a los que se retiraron hasta 1990." Las 10

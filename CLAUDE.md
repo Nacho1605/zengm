@@ -88,7 +88,7 @@ node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
-python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990)
+python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -174,7 +174,17 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     hasta 1990, con su puesto de la base y el retiro de la base (o su
     última temporada en los anuarios, si es después: Gatti 1989). Las que
     siguieron después de 1990 (Bochini, Maradona...) esperan: los anuarios
-    llegan hasta 1989.
+    llegan hasta 1989. **Tanda 3 (v3.5.0, `--tanda 3`; el usuario: "carguemos
+    en la v3.5.0 los 9.000+ jugadores... Para los históricos NO hay ni piso
+    ni techo"):** los otros 9.666 de las planillas, sin piso (solo el 0 del
+    juego; hasta la v3.4, piso de 25) ni techo; nombres con las tildes de los
+    nombres que ya hay ("Angel" → "Ángel"); el mismo nombre con un hueco de
+    10 años o más = dos jugadores (169, con el año de nacimiento en la
+    página); College = la "Procedencia" (club del archivo o el texto); país
+    por la procedencia; los del exterior, sin draft. Van solo a la página de
+    retirados (en la escalera, RET sigue con los de antes). Con ellos el
+    archivo pesa 38,6 MB (6,3 comprimido) y el armado tarda unos 7 minutos.
+    Informe: `fase3/historicos-tanda-3-2026-12-04.md`.
   - Altura y nacimiento estimados (el usuario, 02/12: las alturas "no las
     podré conseguir"): la altura de hoy de su puesto, −5 cm hasta 1966 y −3
     después, ±3 cm fijos por nombre; nacimiento, debut a los 20.

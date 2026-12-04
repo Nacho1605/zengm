@@ -35,8 +35,17 @@ const nombre = (p: any) => (p.firstName ? `${p.firstName} ${p.lastName}`.trim() 
 
 // Origen de cada retirado y sus números reales
 const origen = new Map<number, { o: string; pj: number | null; gol: number | null; cm: number | null }>();
+// Índice de los retirados por nombre y año de nacimiento (desde la v3.5.0, con
+// 9.700 retirados: buscarlos uno por uno era lento)
+const indice = new Map<string, any[]>();
+for (const p of L.players) {
+	if (p.tid === -3) {
+		const k = `${norm(`${p.firstName} ${p.lastName}`)}|${p.born.year}`;
+		indice.set(k, [...(indice.get(k) ?? []), p]);
+	}
+}
 const buscar = (n: string, a: string, nac: number) => {
-	const ps = L.players.filter((p: any) => p.tid === -3 && norm(`${p.firstName} ${p.lastName}`) === norm(`${n} ${a}`) && p.born.year === nac);
+	const ps = indice.get(`${norm(`${n} ${a}`)}|${nac}`) ?? [];
 	if (ps.length !== 1) {
 		throw new Error(`${n} ${a} (${nac}): ${ps.length} retirados en el archivo`);
 	}
@@ -62,6 +71,8 @@ for (const e of leer(new URL("leyendas.json", dir)).jugadores) {
 	origen.set(p.pid, { o: "base", pj: null, gol: null, cm: null });
 }
 const dirHist = new URL("historicos/", dir);
+// Tanda de cada histórico (la 3, desde la v3.5.0: los 9.666 de las planillas)
+const tandaDe = new Map<number, number>();
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
@@ -69,6 +80,7 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento);
 		const antes = origen.get(p.pid);
 		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: e.altura ?? null });
+		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
 	}
 }
 
@@ -92,35 +104,61 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 
 // Rasgos de cada uno, de donde los toma el armado
 const rasgosHist = leer(new URL("rasgos.json", dirHist)).jugadores;
+const LEYENDAS = leer(new URL("leyendas.json", dir)).jugadores;
+const LIBRES_RET = (libres.jugadores ?? libres).filter((e: any) => e.retirado);
 const rasgosDe = (p: any) => {
-	const ley = leer(new URL("leyendas.json", dir)).jugadores.find((x: any) => x.pid === p.pid);
+	const ley = LEYENDAS.find((x: any) => x.pid === p.pid);
 	if (ley) {
 		return ley.rasgos ?? [];
 	}
-	const lib = (libres.jugadores ?? libres).find((e: any) => e.retirado && norm(`${e.nombre} ${e.apellido}`) === norm(`${p.firstName} ${p.lastName}`));
+	const lib = LIBRES_RET.find((e: any) => norm(`${e.nombre} ${e.apellido}`) === norm(`${p.firstName} ${p.lastName}`));
 	if (lib) {
 		return lib.rasgos ?? [];
 	}
 	return rasgosHist[`${p.firstName} ${p.lastName}`] ?? [];
 };
 
+// OVR en la versión anterior: por nombre y año de nacimiento; si no está (le
+// cambiaron el nacimiento), por el nombre solo, cuando no se repite (ni
+// antes ni ahora)
 const ovrAntes = new Map<string, number>();
+const nombresAntes = new Map<string, number>();
 for (const p of base?.players ?? []) {
 	if (p.tid === -3) {
-		ovrAntes.set(norm(nombre(p)), Math.max(...p.ratings.map((r: any) => r.ovr)));
+		const mejor = p.ratings.reduce((m: number, r: any) => Math.max(m, r.ovr), -Infinity);
+		ovrAntes.set(`${norm(nombre(p))}|${p.born.year}`, mejor);
+		ovrAntes.set(norm(nombre(p)), mejor);
+		nombresAntes.set(norm(nombre(p)), (nombresAntes.get(norm(nombre(p))) ?? 0) + 1);
 	}
 }
+const antesDe = (p: any) =>
+	ovrAntes.get(`${norm(nombre(p))}|${p.born.year}`) ?? (nombresAntes.get(norm(nombre(p))) === 1 && veces.get(norm(nombre(p))) === 1 ? ovrAntes.get(norm(nombre(p))) : undefined) ?? null;
 
+// Los campos que se omiten cuando valen esto (la página los repone)
+const VACIOS: Record<string, unknown> = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, college: "", pais: "" };
 const jugadores: any[] = [];
 const vistos = new Set<string>();
-for (const p of L.players.filter((x: any) => x.tid === -3)) {
+const retirados = L.players.filter((x: any) => x.tid === -3);
+// La página identifica a cada uno por su nombre (lo que el usuario anota queda
+// guardado con esa clave). Desde la v3.5.0 hay nombres repetidos (homónimos de
+// las planillas, o un histórico con el nombre de otro retirado): a los de la
+// tanda 3 con el nombre de otro se les suma el año de nacimiento; los de antes
+// conservan su clave
+const veces = new Map<string, number>();
+for (const p of retirados) {
+	veces.set(norm(nombre(p)), (veces.get(norm(nombre(p))) ?? 0) + 1);
+}
+let conAnio = 0;
+for (const p of retirados) {
 	const o = origen.get(p.pid);
 	if (!o) {
 		throw new Error(`${nombre(p)} (pid ${p.pid}): retirado sin origen conocido`);
 	}
-	const id = nombre(p);
+	const repetido = veces.get(norm(nombre(p)))! > 1 && (tandaDe.get(p.pid) ?? 0) >= 3;
+	const id = repetido ? `${nombre(p)} (${p.born.year})` : nombre(p);
+	conAnio += repetido ? 1 : 0;
 	if (vistos.has(norm(id))) {
-		throw new Error(`${id}: dos retirados con el mismo nombre (la página los identifica por nombre)`);
+		throw new Error(`${id}: dos retirados con el mismo nombre y año (la página los identifica por nombre)`);
 	}
 	vistos.add(norm(id));
 	const pos = p.ratings.at(-1).pos ?? p.pos;
@@ -133,8 +171,10 @@ for (const p of L.players.filter((x: any) => x.tid === -3)) {
 	const temporadas = p.ratings.map((r: any) => [r.season, r.ovr, club.get(r.season) ?? ""]);
 	const mejor = temporadas.reduce((m: any, t: any) => (t[1] > m[1] ? t : m));
 	const clubes = [...new Set((p.stats ?? []).filter((s: any) => !s.playoffs).map((s: any) => abbrevDe.get(s.tid)))];
-	jugadores.push({
+	const j: any = {
 		id,
+		...(id === nombre(p) ? {} : { nom: nombre(p) }),
+		...(anuarioDe.get(p.pid) && norm(anuarioDe.get(p.pid)!) !== norm(nombre(p)) ? { an: anuarioDe.get(p.pid) } : {}),
 		n: p.firstName,
 		a: p.lastName,
 		o: o.o,
@@ -142,7 +182,7 @@ for (const p of L.players.filter((x: any) => x.tid === -3)) {
 		g: GRUPO[pos],
 		ovr: mejor[1],
 		ovrAnio: mejor[0],
-		antes: ovrAntes.get(norm(id)) ?? null,
+		antes: antesDe(p),
 		temporadas,
 		nac: p.born.year,
 		muerte: p.diedYear ?? null,
@@ -163,7 +203,15 @@ for (const p of L.players.filter((x: any) => x.tid === -3)) {
 		jerPor: JER[anuarioDe.get(p.pid) ?? ""]?.por ?? "",
 		anillos: (p.awards ?? []).filter((a: any) => a.type === "Won Championship").length,
 		hof: !!p.hof,
-	});
+	};
+	// Desde la v3.5.0 (9.700 retirados), sin los campos vacíos: la página les
+	// pone el valor de siempre al cargar
+	for (const [k, vacio] of Object.entries(VACIOS)) {
+		if (JSON.stringify(j[k]) === JSON.stringify(vacio)) {
+			delete j[k];
+		}
+	}
+	jugadores.push(j);
 }
 jugadores.sort((a, b) => b.ovr - a.ovr || a.a.localeCompare(b.a));
 const equipos = L.teams
@@ -189,4 +237,6 @@ writeFileSync(
 	}),
 );
 const cuenta = (o: string) => jugadores.filter((j) => j.o.split("+").includes(o)).length;
-console.log(`${jugadores.length} retirados: ${cuenta("anuarios")} de los anuarios, ${cuenta("base")} leyendas de la base, ${cuenta("planilla")} de la planilla de libres`);
+console.log(
+	`${jugadores.length} retirados: ${cuenta("anuarios")} de los anuarios, ${cuenta("base")} leyendas de la base, ${cuenta("planilla")} de la planilla de libres; ${conAnio} con el año de nacimiento en el nombre (nombre repetido)`,
+);

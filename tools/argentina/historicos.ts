@@ -84,14 +84,31 @@ const tidDe = (abbrev: string) => {
 const tandas = readdirSync(new URL("historicos/", dir))
 	.filter((f) => /^tanda-\d+\.json$/.test(f))
 	.sort((a, b) => Number(a.match(/\d+/)![0]) - Number(b.match(/\d+/)![0]));
-let pid = Math.max(...league.players.map((p: any) => p.pid));
+let pid = league.players.reduce((a: number, p: any) => Math.max(a, p.pid), 0);
+// Los que ya estaban (nombre y año de nacimiento): un histórico nuevo no puede
+// repetir a uno de ellos. Entre los históricos sí puede haber nombres
+// repetidos (homónimos de las planillas, desde la tanda 3)
+const yaEstaban = new Set(league.players.map((x: any) => `${x.firstName}|${x.lastName}|${x.born.year}`));
+// Último pick usado en cada draft (desde la tanda 3, con 9.600 jugadores:
+// contarlo cada vez era lento)
+const ultimoPick = new Map<number, number>();
+for (const x of league.players) {
+	if (x.draft.round > 0) {
+		const n = (x.draft.round - 1) * PICKS_POR_RONDA + x.draft.pick;
+		ultimoPick.set(x.draft.year, Math.max(ultimoPick.get(x.draft.year) ?? 0, n));
+	}
+}
+let repetidos = 0;
 let creados = 0;
 let leyendas = 0;
 let anillos = 0;
 for (const archivo of tandas) {
 	const { jugadores } = JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8"));
+	// Con muchos jugadores (tanda 3), un resumen en lugar de una línea por jugador
+	const detallar = jugadores.length <= 100;
 	for (const e of jugadores) {
-		const nombre = `${e.nombre} ${e.apellido}`;
+		// Un solo nombre (apodos de brasileños, como Rick): sin apellido
+		const nombre = [e.nombre, e.apellido].filter(Boolean).join(" ");
 		const o = DESDE_JUEGO[nombre] ?? {};
 		let p: any;
 		if (e.pid !== undefined) {
@@ -110,7 +127,7 @@ for (const archivo of tandas) {
 			leyendas += 1;
 		} else {
 			const nacimiento = o.nacimiento ?? e.nacimiento;
-			if (league.players.some((x: any) => x.firstName === e.nombre && x.lastName === e.apellido && x.born.year === nacimiento)) {
+			if (yaEstaban.has(`${e.nombre}|${e.apellido}|${nacimiento}`)) {
 				throw new Error(`${nombre} (${nacimiento}): ya hay un jugador con ese nombre y año`);
 			}
 			const anioDraft = o.draftAnio ?? e.draft.anio;
@@ -148,10 +165,8 @@ for (const archivo of tandas) {
 			};
 			if (e.draft.club !== null) {
 				const tid = tidDe(e.draft.club);
-				const usados = league.players
-					.filter((x: any) => x.draft.year === anioDraft && x.draft.round > 0)
-					.map((x: any) => (x.draft.round - 1) * PICKS_POR_RONDA + x.draft.pick);
-				const n = Math.max(0, ...usados) + 1;
+				const n = (ultimoPick.get(anioDraft) ?? 0) + 1;
+				ultimoPick.set(anioDraft, n);
 				Object.assign(p.draft, { round: Math.ceil(n / PICKS_POR_RONDA), pick: ((n - 1) % PICKS_POR_RONDA) + 1, tid, originalTid: tid });
 				const club = NOMBRE_COMPLETO[e.draft.club];
 				if (!club) {
@@ -159,9 +174,24 @@ for (const archivo of tandas) {
 				}
 				p.college = club;
 			}
+			// College de la tanda 3: el club de donde llegó a su primer club de
+			// Primera ("Procedencia" de la planilla): uno del archivo, con su
+			// nombre oficial, o el texto de la planilla
+			if (e.collegeClub !== undefined) {
+				const club = NOMBRE_COMPLETO[e.collegeClub];
+				if (!club) {
+					throw new Error(`${nombre}: falta el nombre completo del club de su College (${e.collegeClub})`);
+				}
+				p.college = club;
+			} else if (e.college !== undefined) {
+				p.college = e.college;
+			}
 			aplicarDesdeJuego(p, o);
 			league.players.push(p);
 			creados += 1;
+			if (e.homonimo) {
+				repetidos += 1;
+			}
 		}
 
 		// Ratings por temporada (la del retiro, con el OVR de su última temporada)
@@ -220,10 +250,15 @@ for (const archivo of tandas) {
 			}
 		}
 		const tot = p.stats.reduce((a: any, x: any) => ({ gp: a.gp + x.gp, pts: a.pts + x.pts }), { gp: 0, pts: 0 });
+		if (!detallar) {
+			continue;
+		}
 		console.log(
 			`${nombre} (${e.pos}, ${p.born.year}, ${cm} cm): mejor OVR ${mejor}; ${e.carrera.length} filas de carrera, ${tot.gp} PJ y ${tot.pts} puntos en el motor; anillos: ${p.awards.filter((a: any) => a.type === "Won Championship").map((a: any) => a.season).join(", ") || "ninguno"}`,
 		);
 	}
 }
-console.log(`Históricos: ${creados} creados y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`);
+console.log(
+	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`,
+);
 writeFileSync(salida, JSON.stringify(league));

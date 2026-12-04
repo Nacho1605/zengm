@@ -311,7 +311,10 @@ const rasgosHist = leer(new URL("rasgos.json", dirHist)).jugadores;
 // Desde la v3.3.4: lo que el usuario corrigió en el juego (nacimiento y demás;
 // historicos/desde-juego.json, por nombre) manda sobre la tanda
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
-for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
+// La tanda 3 (los 9.666 de las planillas, v3.5.0) va solo a la página de
+// retirados e históricos (pedido del usuario del 04/12/2026): en la escalera,
+// RET sigue con los de antes
+for (const f of readdirSync(dirHist).filter((f) => /^tanda-[12]\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
 		if (e.pid !== undefined) {
 			// Leyenda de la base con su carrera de los anuarios: sus partidos y goles

@@ -106,6 +106,8 @@ input:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-
 #lista { margin: 0; font-family: var(--body); white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.92rem; max-height: 260px; overflow: auto; }
 .nota { color: var(--muted); font-size: 0.85rem; max-width: 80ch; margin: 0; }
 .vacio { color: var(--muted); }
+.mas { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: center; color: var(--muted); font-size: 0.9rem; }
+.mas[hidden] { display: none; }
 a { color: var(--accent); }
 @media (max-width: 640px) { h1 { font-size: 1.8rem; } td, th { padding: 5px 6px; } }
 </style>
@@ -115,7 +117,7 @@ a { color: var(--accent); }
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Retirados e históricos</h1>
-		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera. Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club o la época para encontrar a uno. Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="pills" id="origenes" aria-label="Origen"></div>
@@ -123,6 +125,8 @@ a { color: var(--accent); }
 
 	<div class="controles">
 		<input type="search" id="buscar" placeholder="Buscar jugador" aria-label="Buscar jugador">
+		<select id="club" aria-label="Club"><option value="">Todos los clubes</option></select>
+		<select id="epoca" aria-label="Época (su primera temporada)"><option value="">Todas las épocas</option></select>
 		<label class="chk"><input type="checkbox" id="solo"> Solo los que anoté</label>
 	</div>
 
@@ -132,6 +136,7 @@ a { color: var(--accent); }
 		<span><b>PJ y G</b> reales (anuarios o capturas de su carrera), cuando se conocen</span>
 		<span><b>Debut</b> club y año del draft (el año antes de su primera temporada: si coinciden, el juego da error)</span>
 		<span>Las fotos no se pueden ver en esta página (no abre imágenes de afuera): va el link</span>
+		<span><b>(1912)</b> junto al nombre: hay otro jugador con el mismo nombre en las planillas (separados porque jugaron con 10 años o más de diferencia); va el año de nacimiento para distinguirlos</span>
 		<span>Rasgos: tocá el nombre para la versión fuerte (+), la × para quitarlo · <span style="color:var(--down)">en rojo, los defectos</span></span>
 	</div>
 
@@ -141,6 +146,7 @@ a { color: var(--accent); }
 			<tbody id="cuerpo"><tr><td class="izq vacio" colspan="15">Cargando…</td></tr></tbody>
 		</table>
 	</div>
+	<div class="mas" id="mas" hidden><span id="mas-txt"></span><button class="btn sec chico" type="button" id="mas-btn">Mostrar 200 más</button></div>
 
 	<div class="fondo" id="fondo" hidden><div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-titulo"></div></div>
 
@@ -187,7 +193,12 @@ const CAMPOS = [
 	["nota", "nota", () => "", "nota"],
 ];
 let D = null;
-const estado = { grupo: "TODOS", origen: "", orden: "ovr", dir: -1, buscar: "", solo: false, abierto: "" };
+const estado = { grupo: "TODOS", origen: "", orden: "ovr", dir: -1, buscar: "", solo: false, abierto: "", club: "", epoca: "", cuantos: 200 };
+// De a cuántos se muestran (desde la v3.5.0, con casi 10.000 retirados)
+const TANDA = 200;
+// Lo que se omite en retirados.json cuando está vacío (desde la v3.5.0)
+const VACIOS = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, college: "", pais: "" };
+let POR_ID = new Map();
 const CLAVE = "retirados-anotados-v1";
 let anot = {};
 try { anot = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anot = {}; }
@@ -196,7 +207,8 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const sinAcento = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const base = (r) => r.replace(/\+$/, "");
 const nombreEq = (eq) => D.equipos.find((e) => e.eq === eq)?.nombre ?? eq;
-const porId = (id) => D.jugadores.find((j) => j.id === id);
+const porId = (id) => POR_ID.get(id);
+const epocaDe = (j) => { const s = j.temporadas[0]?.[0] ?? j.retiro; return s >= 1990 ? "1990" : String(Math.floor(s / 10) * 10); };
 const rasgosDe = (j) => anot[j.id]?.rasgos ?? j.r;
 const valorDe = (j, k) => { const c = CAMPOS.find((x) => x[0] === k); const a = anot[j.id]; return a && k in a ? a[k] : c[2](j); };
 const igual = (a, b) => String(a ?? "") === String(b ?? "");
@@ -227,7 +239,9 @@ function filas() {
 	if (estado.grupo !== "TODOS") xs = xs.filter((j) => j.g === estado.grupo);
 	if (estado.origen) xs = xs.filter((j) => j.o.split("+").includes(estado.origen));
 	if (estado.solo) xs = xs.filter((j) => anot[j.id]);
-	if (estado.buscar) { const q = sinAcento(estado.buscar); xs = xs.filter((j) => sinAcento(j.id).includes(q)); }
+	if (estado.club) xs = xs.filter((j) => j.clubes.includes(estado.club));
+	if (estado.epoca) xs = xs.filter((j) => epocaDe(j) === estado.epoca);
+	if (estado.buscar) { const q = sinAcento(estado.buscar.trim()); xs = xs.filter((j) => j._q.includes(q)); }
 	const clave = (j) => ({ nombre: j.a + " " + j.n, debut: (j.draft.eq || "~") + (j.draft.anio ?? ""), rasgos: rasgosDe(j).join(","), editar: anot[j.id] ? 0 : 1 })[estado.orden] ?? j[estado.orden] ?? (estado.dir < 0 ? -1 : 9999);
 	xs.sort((a, b) => {
 		const x = clave(a), y = clave(b);
@@ -282,7 +296,7 @@ function ficha(j) {
 		: `<div class="barras">${j.temporadas.map(([s, o, c]) => `<div class="barra" title="${s}${c ? " · " + esc(c) : ""}: ${o + dj}"><b>${o + dj}</b><i style="height:${Math.round(((o + dj) / max) * 80)}px"></i><small>${String(s).slice(2)}</small></div>`).join("")}</div>`;
 	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr + dj}${dj ? ` (antes ${j.ovr})` : ""} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
 		<div class="botones"><button class="btn sec chico" type="button" data-deshacer="${id}">Deshacer sus cambios</button><button class="btn chico" type="button" data-cerrar="1">Listo</button></div></div>
-		<p class="nota">Lo que cambies queda marcado en verde y pasa a la lista de abajo.${linkFoto}</p>
+		<p class="nota">${j.an ? `En el anuario: <b>${esc(j.an)}</b>. ` : ""}Lo que cambies queda marcado en verde y pasa a la lista de abajo.${linkFoto}</p>
 		<div class="ficha-grid">${CAMPOS.map(campo).join("")}</div>
 		<div class="carrera"><span class="label">OVR por temporada${j.o === "base" ? "" : " (el número de abajo es el año)"}</span>${barras}</div>
 		${celdaRasgos(j).replace(/^<td class="([^"]*)">/, '<div class="$1"><span class="label">Rasgos</span>').replace(/<\/td>$/, "</div>")}`;
@@ -298,10 +312,11 @@ function render() {
 		return `<button class="tab" role="tab" aria-selected="${estado.grupo === k}" data-g="${k}">${t}<span>${n}</span></button>`;
 	}).join("");
 	document.getElementById("cab").innerHTML = COLS.map((c) => `<th class="${c.izq ? "izq" : ""}" data-k="${c.k}" ${estado.orden === c.k ? `aria-sort="${estado.dir < 0 ? "descending" : "ascending"}"` : ""}>${c.t}</th>`).join("");
-	const xs = filas();
+	const todos = filas();
+	const xs = todos.slice(0, estado.cuantos);
 	const porOvr = estado.orden === "ovr";
 	const cuenta = {};
-	if (porOvr) for (const j of xs) cuenta[j.ovr] = (cuenta[j.ovr] || 0) + 1;
+	if (porOvr) for (const j of todos) cuenta[j.ovr] = (cuenta[j.ovr] || 0) + 1;
 	let html = "";
 	let ultimo = null;
 	for (const j of xs) {
@@ -339,6 +354,10 @@ function render() {
 	}
 	if (!xs.length) html = `<tr><td class="izq vacio" colspan="${COLS.length}">No hay jugadores con ese filtro.</td></tr>`;
 	document.getElementById("cuerpo").innerHTML = html;
+	const resto = todos.length - xs.length;
+	document.getElementById("mas").hidden = !resto;
+	document.getElementById("mas-txt").textContent = `Se ven ${xs.length} de ${todos.length}.`;
+	document.getElementById("mas-btn").textContent = `Mostrar ${Math.min(TANDA, resto)} más`;
 	const fondo = document.getElementById("fondo");
 	const hoja = document.getElementById("hoja");
 	const j = estado.abierto && porId(estado.abierto);
@@ -374,14 +393,14 @@ function renderLista() {
 			if (mas.length || menos.length) partes.push([...mas, ...menos].join(", "));
 		}
 		if (a.nota) partes.push(`nota: ${a.nota.trim().replace(/\s*\n\s*/g, " / ")}`);
-		return `RET ${j.id} (${j.nac}): ${partes.join("; ")}`;
+		return `RET ${j.nom ?? j.id} (${j.nac}): ${partes.join("; ")}`;
 	}).join("\n") : "Todavía no anotaste ningún cambio.";
 }
 
 document.addEventListener("click", (ev) => {
 	const t = ev.target;
-	const tab = t.closest(".tab"); if (tab) { estado.grupo = tab.dataset.g; render(); return; }
-	const pill = t.closest("[data-origen]"); if (pill) { estado.origen = pill.dataset.origen; render(); return; }
+	const tab = t.closest(".tab"); if (tab) { estado.grupo = tab.dataset.g; estado.cuantos = TANDA; render(); return; }
+	const pill = t.closest("[data-origen]"); if (pill) { estado.origen = pill.dataset.origen; estado.cuantos = TANDA; render(); return; }
 	const ed = t.closest("[data-editar]"); if (ed) { estado.abierto = ed.dataset.editar; render(); document.querySelector("#hoja [data-cerrar]")?.focus(); return; }
 	if (t.closest("[data-cerrar]")) { cerrar(); return; }
 	const dh = t.closest("[data-deshacer]"); if (dh) { delete anot[dh.dataset.deshacer]; guardar(); render(); return; }
@@ -389,7 +408,7 @@ document.addEventListener("click", (ev) => {
 	const al = t.closest("[data-alternar]");
 	if (al) { const j = porId(al.dataset.id); const r = al.dataset.alternar; const otro = r.endsWith("+") ? r.slice(0, -1) : r + "+"; setRasgos(j, rasgosDe(j).map((x) => (x === r ? otro : x))); return; }
 	const th = t.closest("th[data-k]");
-	if (th && th.dataset.k !== "editar") { const c = COLS.find((x) => x.k === th.dataset.k); if (estado.orden === c.k) estado.dir *= -1; else { estado.orden = c.k; estado.dir = c.d; } render(); }
+	if (th && th.dataset.k !== "editar") { const c = COLS.find((x) => x.k === th.dataset.k); if (estado.orden === c.k) estado.dir *= -1; else { estado.orden = c.k; estado.dir = c.d; } estado.cuantos = TANDA; render(); }
 });
 const cerrar = () => { const id = estado.abierto; estado.abierto = ""; render(); document.querySelector(`[data-editar="${CSS.escape(id)}"]`)?.focus(); };
 document.getElementById("fondo").addEventListener("click", (ev) => { if (ev.target.id === "fondo") cerrar(); });
@@ -420,8 +439,11 @@ const alCambiar = (ev) => {
 };
 document.getElementById("cuerpo").addEventListener("change", alCambiar);
 document.getElementById("hoja").addEventListener("change", alCambiar);
-document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; render(); });
-document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; render(); });
+document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; estado.cuantos = TANDA; render(); });
+document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; estado.cuantos = TANDA; render(); });
+document.getElementById("club").addEventListener("change", (ev) => { estado.club = ev.target.value; estado.cuantos = TANDA; render(); });
+document.getElementById("epoca").addEventListener("change", (ev) => { estado.epoca = ev.target.value; estado.cuantos = TANDA; render(); });
+document.getElementById("mas-btn").addEventListener("click", () => { estado.cuantos += TANDA; render(); });
 document.getElementById("borrar").addEventListener("click", () => {
 	const b = document.getElementById("borrar");
 	if (b.dataset.confirmar !== "1") { b.dataset.confirmar = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.confirmar = ""; b.textContent = "Borrar todo"; }, 3000); return; }
@@ -438,6 +460,15 @@ document.getElementById("copiar").addEventListener("click", () => {
 
 fetch("retirados.json").then((r) => r.json()).then((d) => {
 	D = d;
+	for (const j of D.jugadores) {
+		for (const [k, v] of Object.entries(VACIOS)) if (!(k in j)) j[k] = Array.isArray(v) ? [] : v;
+		j._q = sinAcento(`${j.id} ${j.an ?? ""}`);
+		POR_ID.set(j.id, j);
+	}
+	const clubes = [...new Set(D.jugadores.flatMap((j) => j.clubes))].filter(Boolean).sort((a, b) => nombreEq(a).localeCompare(nombreEq(b)));
+	document.getElementById("club").insertAdjacentHTML("beforeend", clubes.map((c) => `<option value="${esc(c)}">${esc(nombreEq(c))} (${esc(c)})</option>`).join(""));
+	const epocas = [...new Set(D.jugadores.map(epocaDe))].sort();
+	document.getElementById("epoca").insertAdjacentHTML("beforeend", epocas.map((e) => `<option value="${e}">${e === "1990" ? "Desde 1990" : `Años ${e.slice(2)} (${e}-${Number(e) + 9})`}</option>`).join(""));
 	// Lo que ya llegó al archivo deja de figurar como cambio
 	for (const [id, a] of Object.entries(anot)) {
 		const j = porId(id);
