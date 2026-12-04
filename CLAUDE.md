@@ -28,9 +28,12 @@ oficial.
   (no programa). Pide brevedad cuando lo dice. El 03/12 se abrumó ("el
   proyecto avanzó más rápido de lo que puedo comprender"): mensajes cortos,
   una decisión por vez, sin cuadros largos salvo que los pida.
-- **Cada mensaje termina con los dos links** (pedido del usuario, 03/12): la
+- **Cada mensaje termina con los links** (pedido del usuario, 03/12): la
   planilla de libres (https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX) y la
-  escalera por puesto (https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U).
+  escalera por puesto (https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U);
+  desde el 04/12, también la página de retirados e históricos
+  (https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4: el usuario la pidió "al
+  mismo nivel" que las otras dos).
 - **Nunca borrar información de jugadores** (el usuario, 03/12: "en el
   traspaso se borró información valiosa de jugadores ya cargados"; no dijo
   cuál, y la planilla coincidía con las copias de las tandas). Al rehacer
@@ -78,6 +81,7 @@ node tools/argentina/desde-juego.ts LIGA_DEL_USUARIO.json VERSION_QUE_USÓ.json 
 node tools/argentina/equipos-csv.ts ARCHIVO.json # regenera equipos.csv desde una versión (conserva "club" y "revisar")
 node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de un plantel ya cargado (datos en data/argentina/rendimiento/)
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
+node tools/argentina/retirados-web.ts ARCHIVO.json ANTERIOR.json  # datos de la página de retirados e históricos
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
@@ -261,6 +265,26 @@ v2.14.1 → v2.14.2).
   usuario, con sus dos ligas simuladas: no llegaban al nivel de la Primera y la
   liga se desinflaba; ver `simulacion-2042-analisis.md`). `SUBA_DRAFT=N` arma
   con otra suba (0 = como la v2.27.7, 8 = como la v2.27.8).
+- **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
+  "solo será sobre jugadores retirados/históricos", con el formato de la
+  escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug
+  `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`; copia en `data/argentina/retirados/`).
+  Todos los retirados del archivo por su mejor OVR; el usuario anota foto,
+  puesto, país, nacimiento, muerte, altura, peso, College, draft (club y año),
+  personalidad, rasgos y una nota, y pega la lista en el chat
+  ("RET Nombre (nacimiento): campo viejo → nuevo; + rasgo, − rasgo; foto →
+  link; nota: ..."). Las listas se guardan tal cual en
+  `retirados/listas/FECHA.txt`; el aplicador se escribe con la primera lista
+  (libres retirados → `libres-2026.json`; leyendas e históricos →
+  `historicos/desde-juego.json`, que `historicos.ts` aplica por nombre, y sus
+  rasgos a `leyendas.json` o `historicos/rasgos.json`; lo que hoy no se
+  aplique —altura, peso, puesto o club de draft de las leyendas— hay que
+  sumarlo a `aplicarDesdeJuego`). Con cada versión: `retirados-web.ts` y
+  republicar en el MISMO link (publish_files con slug y base_version; si no,
+  el usuario pierde lo que anotó, que queda en su navegador). La página no
+  puede mostrar las fotos (no abre imágenes de afuera): da el link. Los rasgos
+  de los retirados también se pueden anotar en la escalera (RET): las dos
+  listas se aplican igual.
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
   https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U (copia en

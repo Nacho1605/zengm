@@ -90,11 +90,13 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    hay; 1931): `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
    Cuando llegue: control propio, puestos por el orden de la formación y la
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
-8. **Página de retirados e históricos (04/12, pedido del usuario):** como la
-   escalera (no como la planilla de libres), solo con los retirados y los
-   históricos, ordenados por su mejor OVR, para anotarles foto, puesto,
-   College y draft, altura, peso, nacimiento, muerte y rasgos; él copia la
-   lista y la pega en el chat. Link propio (no el de la escalera).
+8. **Página de retirados e históricos (04/12, pedido del usuario):**
+   https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
+   `1796367333-30b0`), como la escalera, con los 89 retirados del archivo
+   (14 de los anuarios, 64 leyendas de la base, 12 de la planilla) por su
+   mejor OVR. Esperar su primera lista: el aplicador se escribe con ella
+   (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
+   `retirados-web.ts` y republicar en el mismo link.
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
@@ -998,8 +1000,16 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   sigue la numeración clásica (1 arquero, 2 y 5 laterales, 3 y 4 centrales,
   6 volante derecho, 7 volante central, 8 enganche, 9 y 11 punteros, 10
   centrodelantero). Informe y propuesta: `fase3/anuarios-1967-1989-parte3.md`.
-- El usuario eligió el formato de la escalera para la página de retirados e
-  históricos (solo ellos, no los 10.000; "no el de la planilla de libres").
+- **Página de retirados e históricos** (el usuario eligió el formato de la
+  escalera: "solo será sobre jugadores retirados/históricos"):
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, con
+  `tools/argentina/retirados-web.ts` (datos) y `data/argentina/retirados/`
+  (copia de la página). Los 89 retirados de la v3.3.4 por su mejor OVR, con
+  una ficha para anotar foto, puesto, país, nacimiento, muerte, altura, peso,
+  College, draft, personalidad, rasgos y una nota, y la lista para copiar.
+  Probada en un navegador local (Playwright, solo Claude la vio): sin
+  errores; una edición de prueba sale en la lista y sigue después de
+  recargar. Las fotos no se ven en la página (no abre imágenes de afuera).
 
 **04/12/2026 (v3.3.4): tanda 9 de libres y lo que el usuario cambió en el juego.**
 Huella: `7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1`.
@@ -4108,4 +4118,5 @@ Con cada versión nueva:
 - En la carpeta quedan la v2.0 y las tres últimas. La más vieja de las tres
   sale de la carpeta (`git rm`) y se anota en `versiones.md`.
 - Republicar la escalera en el mismo link.
+- Republicar la página de retirados en el mismo link (`retirados-web.ts`).
 - Agregar la entrada en la bitácora y actualizar el encabezado.

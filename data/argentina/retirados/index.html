@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retirados e históricos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE: hermana de la escalera por puesto; tranquila, de planilla de trabajo.
+   IDEA: la vitrina del club, de mayor a menor: peldaños por el mejor OVR de la carrera.
+   PICTURE: la tabla misma; al abrir un jugador, su carrera año por año en barras.
+   COLOUR and TYPE: los de la escalera (verde de cancha, Barlow Condensed y Barlow).
+   LAYOUT: cabecera, filtros por origen y puesto, tabla-escalera, panel con la lista para copiar. */
+:root {
+	--bg: #f4f6f3; --surface: #ffffff; --fg: #18211c; --muted: #5b6960; --line: #dde3dd; --rung: #e9efe9;
+	--accent: #1d6b47; --accent-soft: #dcefe4; --up: #1d6b47; --down: #b4442f; --warn: #9a6a00;
+	--display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+	--body: "Barlow", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #0f1411; --surface: #161d19; --fg: #e4ebe6; --muted: #95a39a; --line: #27322b; --rung: #1b241f;
+		--accent: #63c28f; --accent-soft: #1d3327; --up: #63c28f; --down: #ec8a74; --warn: #e0b54a; color-scheme: dark;
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #0f1411; --surface: #161d19; --fg: #e4ebe6; --muted: #95a39a; --line: #27322b; --rung: #1b241f;
+	--accent: #63c28f; --accent-soft: #1d3327; --up: #63c28f; --down: #ec8a74; --warn: #e0b54a; color-scheme: dark;
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.4; padding: 20px max(16px, 3vw) 48px; overflow-x: clip; }
+.wrap { max-width: 1400px; margin: 0 auto; display: grid; gap: 16px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 2.2rem; margin: 0; line-height: 1.05; text-wrap: balance; }
+.sub { color: var(--muted); margin: 4px 0 0; max-width: 75ch; }
+.label { font-family: var(--display); font-weight: 600; letter-spacing: 0.04em; font-size: 0.85rem; color: var(--muted); }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill { font: inherit; border: 1px solid var(--line); background: var(--surface); color: inherit; border-radius: 999px; padding: 5px 12px; cursor: pointer; min-height: 36px; }
+.pill[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.pill small { color: var(--muted); margin-left: 4px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 2px solid var(--line); }
+.tab { font-family: var(--display); font-weight: 600; font-size: 1.05rem; background: none; border: 0; color: var(--muted); padding: 8px 12px; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; }
+.tab[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent); }
+.tab span { font-family: var(--body); font-size: 0.8rem; color: var(--muted); margin-left: 4px; }
+.controles { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+input, select, textarea { font: inherit; font-size: 16px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); cursor: pointer; }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: 0.85rem; }
+.tabla-caja { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th { position: sticky; top: 0; background: var(--surface); z-index: 1; text-align: right; font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.78rem; color: var(--muted); padding: 8px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none; }
+th.izq, td.izq { text-align: left; }
+th[aria-sort="descending"]::after { content: " ▼"; color: var(--accent); }
+th[aria-sort="ascending"]::after { content: " ▲"; color: var(--accent); }
+td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; vertical-align: middle; }
+tr.peldano td { background: var(--rung); padding: 4px 8px; text-align: left; }
+tr.peldano b { font-family: var(--display); font-size: 1.25rem; font-weight: 700; margin-right: 8px; }
+tr.peldano small { color: var(--muted); }
+td.ovr { font-family: var(--display); font-weight: 700; font-size: 1.2rem; }
+td.ovr small { display: block; font-family: var(--body); font-weight: 400; font-size: 0.72rem; color: var(--muted); }
+.delta { font-size: 0.8rem; margin-left: 4px; }
+.delta.sube { color: var(--up); } .delta.baja { color: var(--down); }
+.nombre { font-weight: 600; }
+.enlace { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline dotted var(--muted); text-underline-offset: 3px; }
+.pos { color: var(--muted); font-size: 0.82rem; }
+.marca { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 0 5px; border-radius: 4px; margin-left: 4px; border: 1px solid var(--line); color: var(--muted); vertical-align: 1px; }
+.marca.cap { color: var(--accent); border-color: var(--accent); }
+td.cambio, .cambio { background: var(--accent-soft); }
+.rasgos { text-align: left; white-space: normal; min-width: 190px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.chip { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 0 0 0 7px; font-size: 0.8rem; background: var(--surface); white-space: nowrap; }
+.chip.nuevo { border-color: var(--accent); }
+.chip.defecto { color: var(--down); }
+.chip .nom, .chip .x { font: inherit; border: 0; background: none; color: inherit; cursor: pointer; padding: 1px 0; }
+.chip .x { color: var(--muted); padding: 1px 6px; }
+.quitado { text-decoration: line-through; color: var(--muted); font-size: 0.8rem; }
+select.add-rasgo { font-size: 0.78rem; padding: 1px 2px; border-style: dashed; border-radius: 999px; background: transparent; color: var(--muted); max-width: 8em; }
+.btn { font: inherit; font-weight: 600; padding: 6px 12px; min-height: 36px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--surface); cursor: pointer; }
+.btn.sec { background: transparent; color: var(--accent); }
+.btn.chico { padding: 3px 10px; min-height: 30px; font-size: 0.85rem; }
+input:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.fondo { position: fixed; inset: 0; z-index: 10; background: rgb(0 0 0 / 0.4); display: grid; place-items: center; padding: 16px; }
+.fondo[hidden] { display: none; }
+.hoja { background: var(--surface); color: var(--fg); width: min(980px, 100%); max-height: 90vh; overflow: auto; border-radius: 12px; border: 1px solid var(--line); padding: 16px 18px 20px; display: grid; gap: 12px; }
+.hoja-cab { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; justify-content: space-between; }
+.hoja h2 { font-family: var(--display); font-weight: 700; font-size: 1.5rem; margin: 0; }
+@media (max-width: 600px) { .fondo { padding: 0; place-items: end stretch; } .hoja { border-radius: 12px 12px 0 0; max-height: 92vh; } }
+.ficha-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 10px 14px; }
+.campo { display: grid; gap: 3px; }
+.campo > span { font-size: 0.8rem; color: var(--muted); }
+.campo > span b { color: var(--accent); font-weight: 600; }
+.campo.ancho { grid-column: 1 / -1; }
+.campo input, .campo select, .campo textarea { width: 100%; }
+.campo.cambio input, .campo.cambio select, .campo.cambio textarea { border-color: var(--accent); background: var(--accent-soft); }
+.pers { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.carrera { display: grid; gap: 6px; margin-top: 14px; }
+.barras { display: flex; align-items: flex-end; gap: 3px; height: 120px; padding-top: 16px; overflow-x: auto; }
+.barra { flex: 0 0 auto; width: 26px; display: grid; justify-items: center; align-content: end; gap: 2px; height: 100%; }
+.barra i { display: block; width: 100%; background: var(--accent); border-radius: 3px 3px 0 0; opacity: 0.85; }
+.barra b { font-family: var(--display); font-size: 0.8rem; }
+.barra small { font-size: 0.68rem; color: var(--muted); }
+.panel { display: grid; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.panel-cab { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.panel h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 0; }
+.botones { display: flex; gap: 8px; flex-wrap: wrap; }
+#lista { margin: 0; font-family: var(--body); white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.92rem; max-height: 260px; overflow: auto; }
+.nota { color: var(--muted); font-size: 0.85rem; max-width: 80ch; margin: 0; }
+.vacio { color: var(--muted); }
+a { color: var(--accent); }
+@media (max-width: 640px) { h1 { font-size: 1.8rem; } td, th { padding: 5px 6px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+	<header>
+		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
+		<h1>Retirados e históricos</h1>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera. Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+	</header>
+
+	<div class="pills" id="origenes" aria-label="Origen"></div>
+	<div class="tabs" role="tablist" id="tabs"></div>
+
+	<div class="controles">
+		<input type="search" id="buscar" placeholder="Buscar jugador" aria-label="Buscar jugador">
+		<label class="chk"><input type="checkbox" id="solo"> Solo los que anoté</label>
+	</div>
+
+	<div class="leyenda">
+		<span><b>OVR</b> el mejor de su carrera en el archivo, con el año (las leyendas de la base tienen uno solo, el de tu liga de 2023)</span>
+		<span><span class="marca cap">HOF</span> Salón de la Fama · <span class="marca">×3</span> campeonatos</span>
+		<span><b>PJ y G</b> reales (anuarios o capturas de su carrera), cuando se conocen</span>
+		<span><b>Debut</b> club y año del draft (el año antes de su primera temporada: si coinciden, el juego da error)</span>
+		<span>Las fotos no se pueden ver en esta página (no abre imágenes de afuera): va el link</span>
+		<span>Rasgos: tocá el nombre para la versión fuerte (+), la × para quitarlo · <span style="color:var(--down)">en rojo, los defectos</span></span>
+	</div>
+
+	<div class="tabla-caja">
+		<table>
+			<thead><tr id="cab"></tr></thead>
+			<tbody id="cuerpo"><tr><td class="izq vacio" colspan="15">Cargando…</td></tr></tbody>
+		</table>
+	</div>
+
+	<div class="fondo" id="fondo" hidden><div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-titulo"></div></div>
+
+	<section class="panel" aria-label="Tus cambios">
+		<div class="panel-cab">
+			<h2>Tus cambios <span id="cuantos" class="label"></span></h2>
+			<div class="botones">
+				<button class="btn" id="copiar" type="button">Copiar la lista</button>
+				<button class="btn sec" id="borrar" type="button">Borrar todo</button>
+			</div>
+		</div>
+		<pre id="lista">Todavía no anotaste ningún cambio.</pre>
+		<p class="nota" id="aviso">Lo que anotás queda guardado en este navegador. Cuando llega la versión nueva con tus cambios, se borran solos de la lista.</p>
+	</section>
+</div>
+
+<script>
+{
+const GRUPOS = [["TODOS", "Todos"], ["ARQ", "Arqueros"], ["CEN", "Centrales"], ["LAT", "Laterales"], ["MED", "Volantes"], ["OFE", "Ofensivos"], ["DEL", "Delanteros"]];
+const ORIGENES = [["", "Todos"], ["anuarios", "Anuarios"], ["base", "Leyendas de la base"], ["planilla", "Planilla de libres"]];
+const PUESTOS = { C: "Arquero", FC: "Central (derecho)", PF: "Central (izquierdo)", GF: "Lateral", G: "Pivote / volante central", SG: "Mediocentro / interior", PG: "Mediapunta / enganche", SF: "Extremo / puntero", F: "Delantero centro" };
+const PERS = [["F", "Fama"], ["L", "Lealtad"], ["$", "Dinero"], ["W", "Ganador"]];
+const COLS = [
+	{ k: "ovr", t: "OVR", d: -1 }, { k: "nombre", t: "Jugador", izq: true, d: 1 }, { k: "o", t: "Origen", izq: true, d: 1 },
+	{ k: "nac", t: "Nació", d: 1 }, { k: "muerte", t: "Murió", d: 1 }, { k: "cm", t: "Altura", d: -1 }, { k: "kg", t: "Peso", d: -1 },
+	{ k: "pais", t: "País", izq: true, d: 1 }, { k: "debut", t: "Debut", izq: true, d: 1 }, { k: "college", t: "College", izq: true, d: 1 },
+	{ k: "retiro", t: "Carrera", izq: true, d: 1 }, { k: "pj", t: "PJ", d: -1 }, { k: "gol", t: "G", d: -1 },
+	{ k: "rasgos", t: "Rasgos", izq: true, d: 1 }, { k: "editar", t: "", d: 1 },
+];
+const CAMPOS = [
+	// clave, etiqueta en la lista, valor actual, tipo
+	["foto", "foto", (j) => j.foto, "url"],
+	["pos", "puesto", (j) => j.pos, "pos"],
+	["pais", "país", (j) => j.pais, "texto"],
+	["nac", "nacimiento", (j) => j.nac, "anio"],
+	["muerte", "muerte", (j) => j.muerte, "anio"],
+	["cm", "altura", (j) => j.cm, "num"],
+	["kg", "peso", (j) => j.kg, "num"],
+	["college", "college", (j) => j.college, "texto"],
+	["draftEq", "draft (club)", (j) => j.draft.eq, "equipo"],
+	["draftAnio", "draft (año)", (j) => j.draft.anio, "anio"],
+	["pers", "personalidad", (j) => j.pers.slice().sort().join(" "), "pers"],
+	["nota", "nota", () => "", "nota"],
+];
+let D = null;
+const estado = { grupo: "TODOS", origen: "", orden: "ovr", dir: -1, buscar: "", solo: false, abierto: "" };
+const CLAVE = "retirados-anotados-v1";
+let anot = {};
+try { anot = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anot = {}; }
+const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(anot)); } catch {} };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const sinAcento = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const base = (r) => r.replace(/\+$/, "");
+const nombreEq = (eq) => D.equipos.find((e) => e.eq === eq)?.nombre ?? eq;
+const porId = (id) => D.jugadores.find((j) => j.id === id);
+const rasgosDe = (j) => anot[j.id]?.rasgos ?? j.r;
+const valorDe = (j, k) => { const c = CAMPOS.find((x) => x[0] === k); const a = anot[j.id]; return a && k in a ? a[k] : c[2](j); };
+const igual = (a, b) => String(a ?? "") === String(b ?? "");
+const orden = (xs) => xs.slice().sort().join("|");
+const esDefecto = (r) => D.rasgos.some((x) => x.defecto && x.k === base(r));
+const origenTxt = (o) => o.split("+").map((x) => ({ anuarios: "anuarios", base: "base", planilla: "planilla" })[x]).join(" + ");
+
+function anotar(j, k, v) {
+	const a = anot[j.id] ?? {};
+	const c = CAMPOS.find((x) => x[0] === k);
+	if (k === "nota" ? !String(v).trim() : igual(v, c[2](j))) delete a[k]; else a[k] = v;
+	if (Object.keys(a).length) anot[j.id] = a; else delete anot[j.id];
+	guardar();
+}
+function setRasgos(j, lista) {
+	const a = anot[j.id] ?? {};
+	if (orden(lista) === orden(j.r)) delete a.rasgos; else a.rasgos = lista;
+	if (Object.keys(a).length) anot[j.id] = a; else delete anot[j.id];
+	guardar();
+	render();
+}
+
+function filas() {
+	let xs = D.jugadores.slice();
+	if (estado.grupo !== "TODOS") xs = xs.filter((j) => j.g === estado.grupo);
+	if (estado.origen) xs = xs.filter((j) => j.o.split("+").includes(estado.origen));
+	if (estado.solo) xs = xs.filter((j) => anot[j.id]);
+	if (estado.buscar) { const q = sinAcento(estado.buscar); xs = xs.filter((j) => sinAcento(j.id).includes(q)); }
+	const clave = (j) => ({ nombre: j.a + " " + j.n, debut: (j.draft.eq || "~") + (j.draft.anio ?? ""), rasgos: rasgosDe(j).join(","), editar: anot[j.id] ? 0 : 1 })[estado.orden] ?? j[estado.orden] ?? (estado.dir < 0 ? -1 : 9999);
+	xs.sort((a, b) => {
+		const x = clave(a), y = clave(b);
+		const c = typeof x === "string" ? x.localeCompare(y) : x - y;
+		return c * estado.dir || b.ovr - a.ovr || a.a.localeCompare(b.a);
+	});
+	return xs;
+}
+
+function celdaRasgos(j) {
+	const fin = rasgosDe(j);
+	const id = esc(j.id);
+	const chips = fin.map((r) => `<span class="chip${j.r.includes(r) ? "" : " nuevo"}${esDefecto(r) ? " defecto" : ""}"><button class="nom" type="button" data-alternar="${esc(r)}" data-id="${id}" title="Alternar la versión fuerte (+)">${esc(r)}</button><button class="x" type="button" data-quitar="${esc(r)}" data-id="${id}" aria-label="Quitar ${esc(r)}">×</button></span>`).join("");
+	const quitados = j.r.filter((r) => !fin.includes(r)).map((r) => `<span class="quitado">${esc(r)}</span>`).join("");
+	const usados = new Set(fin.map(base));
+	const pos = valorDe(j, "pos");
+	const posibles = D.rasgos.filter((x) => (pos === "C" ? x.arquero !== false : !x.arquero) && !usados.has(x.k));
+	const grupo = (xs, t) => xs.length ? `<optgroup label="${t}">${xs.map((x) => `<option value="${esc(x.k)}">${esc(x.k)}</option>`).join("")}</optgroup>` : "";
+	const opciones = grupo(posibles.filter((x) => !x.defecto), "Rasgos") + grupo(posibles.filter((x) => x.defecto), "Defectos");
+	const sel = opciones ? `<select class="add-rasgo" data-agregar="1" data-id="${id}" aria-label="Agregar rasgo a ${id}"><option value="">+ rasgo</option>${opciones}</select>` : "";
+	return `<td class="rasgos${anot[j.id]?.rasgos ? " cambio" : ""}"><div class="chips">${chips}${quitados}${sel}</div></td>`;
+}
+
+function ficha(j) {
+	const a = anot[j.id] ?? {};
+	const id = esc(j.id);
+	const campo = ([k, etq, actual, tipo]) => {
+		const v = valorDe(j, k);
+		const cambio = k in a ? " cambio" : "";
+		const ahora = actual(j);
+		const nota = tipo === "nota" ? "" : ` <b>${k in a ? "antes: " + esc(ahora === "" || ahora == null ? "–" : tipo === "equipo" ? ahora || "sin draft" : ahora) : ""}</b>`;
+		let input;
+		if (tipo === "pos") input = `<select data-campo="${k}" data-id="${id}">${Object.entries(PUESTOS).map(([c, t]) => `<option value="${c}"${v === c ? " selected" : ""}>${c} · ${t}</option>`).join("")}</select>`;
+		else if (tipo === "equipo") input = `<select data-campo="${k}" data-id="${id}"><option value="">Sin draft (debut afuera)</option>${D.equipos.map((e) => `<option value="${esc(e.eq)}"${v === e.eq ? " selected" : ""}>${esc(e.eq)} · ${esc(e.nombre)}</option>`).join("")}</select>`;
+		else if (tipo === "pers") { const set = new Set(String(v).split(" ").filter(Boolean)); input = `<div class="pers">${PERS.map(([c, t]) => `<label class="chk"><input type="checkbox" data-pers="${c}" data-id="${id}"${set.has(c) ? " checked" : ""}> ${c} ${t}</label>`).join("")}</div>`; }
+		else if (tipo === "nota") input = `<textarea rows="2" data-campo="${k}" data-id="${id}" placeholder="Lo que no entra en los otros campos">${esc(v)}</textarea>`;
+		else input = `<input ${tipo === "texto" || tipo === "url" ? `type="${tipo === "url" ? "url" : "text"}"${k === "pais" ? ' list="paises"' : ""}` : 'type="number" inputmode="numeric"'} data-campo="${k}" data-id="${id}" value="${esc(v)}">`;
+		const ancho = tipo === "url" || tipo === "nota" || tipo === "pers" ? " ancho" : "";
+		const etiqueta = { foto: "Foto (link)", pos: "Puesto", pais: "País", nac: "Año de nacimiento", muerte: "Año de muerte", cm: "Altura (cm)", kg: "Peso (kg)", college: "College (inferiores)", draftEq: "Draft: club", draftAnio: "Draft: año", pers: "Personalidad", nota: "Nota" }[k];
+		return `<label class="campo${ancho}${cambio}"><span>${etiqueta}${nota}</span>${input}</label>`;
+	};
+	const linkFoto = /^https?:\/\//.test(j.foto) ? ` · <a href="${esc(j.foto)}" target="_blank" rel="noopener">ver la foto actual</a>` : j.foto ? "" : " · sin foto";
+	const max = Math.max(...j.temporadas.map((t) => t[1]), 1);
+	const barras = j.o === "base" ? `<p class="nota">Leyenda de la base: un solo OVR (${j.ovr}), el de tu liga de 2023; su carrera se carga con los anuarios.</p>`
+		: `<div class="barras">${j.temporadas.map(([s, o, c]) => `<div class="barra" title="${s}${c ? " · " + esc(c) : ""}: ${o}"><b>${o}</b><i style="height:${Math.round((o / max) * 80)}px"></i><small>${String(s).slice(2)}</small></div>`).join("")}</div>`;
+	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
+		<div class="botones"><button class="btn sec chico" type="button" data-deshacer="${id}">Deshacer sus cambios</button><button class="btn chico" type="button" data-cerrar="1">Listo</button></div></div>
+		<p class="nota">Lo que cambies queda marcado en verde y pasa a la lista de abajo.${linkFoto}</p>
+		<div class="ficha-grid">${CAMPOS.map(campo).join("")}</div>
+		<div class="carrera"><span class="label">OVR por temporada${j.o === "base" ? "" : " (el número de abajo es el año)"}</span>${barras}</div>
+		${celdaRasgos(j).replace(/^<td class="([^"]*)">/, '<div class="$1"><span class="label">Rasgos</span>').replace(/<\/td>$/, "</div>")}`;
+}
+
+function render() {
+	document.getElementById("origenes").innerHTML = ORIGENES.map(([k, t]) => {
+		const n = k ? D.jugadores.filter((j) => j.o.split("+").includes(k)).length : D.jugadores.length;
+		return `<button class="pill" type="button" aria-pressed="${estado.origen === k}" data-origen="${k}">${t}<small>${n}</small></button>`;
+	}).join("");
+	document.getElementById("tabs").innerHTML = GRUPOS.map(([k, t]) => {
+		const n = k === "TODOS" ? D.jugadores.length : D.jugadores.filter((j) => j.g === k).length;
+		return `<button class="tab" role="tab" aria-selected="${estado.grupo === k}" data-g="${k}">${t}<span>${n}</span></button>`;
+	}).join("");
+	document.getElementById("cab").innerHTML = COLS.map((c) => `<th class="${c.izq ? "izq" : ""}" data-k="${c.k}" ${estado.orden === c.k ? `aria-sort="${estado.dir < 0 ? "descending" : "ascending"}"` : ""}>${c.t}</th>`).join("");
+	const xs = filas();
+	const porOvr = estado.orden === "ovr";
+	const cuenta = {};
+	if (porOvr) for (const j of xs) cuenta[j.ovr] = (cuenta[j.ovr] || 0) + 1;
+	let html = "";
+	let ultimo = null;
+	for (const j of xs) {
+		if (porOvr && j.ovr !== ultimo) {
+			ultimo = j.ovr;
+			html += `<tr class="peldano"><td colspan="${COLS.length}"><b>${j.ovr}</b><small>${cuenta[j.ovr]} ${cuenta[j.ovr] === 1 ? "jugador" : "jugadores"}</small></td></tr>`;
+		}
+		const a = anot[j.id] ?? {};
+		const cel = (k, txt, izq) => `<td class="${izq ? "izq" : ""}${k.some((x) => x in a) ? " cambio" : ""}">${txt}</td>`;
+		const d = j.antes == null ? null : j.ovr - j.antes;
+		const delta = d ? `<span class="delta ${d > 0 ? "sube" : "baja"}">${d > 0 ? "+" : "−"}${Math.abs(d)}</span>` : j.antes == null && D.versionBase ? `<span class="delta">nuevo</span>` : "";
+		const pos = valorDe(j, "pos");
+		const draftEq = valorDe(j, "draftEq");
+		const draftAnio = valorDe(j, "draftAnio");
+		const marcas = (j.hof ? `<span class="marca cap" title="Salón de la Fama">HOF</span>` : "") + (j.anillos ? `<span class="marca" title="Campeonatos">×${j.anillos}</span>` : "");
+		html += `<tr>
+			<td class="ovr">${j.ovr}${delta}<small>${j.o === "base" ? "base" : j.ovrAnio}</small></td>
+			<td class="izq${a.pos ? " cambio" : ""}"><button class="nombre enlace" type="button" data-editar="${esc(j.id)}" title="Editar">${esc(j.id)}</button>${marcas}<br><span class="pos">${esc(PUESTOS[pos] ?? pos)}</span></td>
+			<td class="izq pos">${esc(origenTxt(j.o))}</td>
+			${cel(["nac"], esc(valorDe(j, "nac") ?? "–"))}
+			${cel(["muerte"], esc(valorDe(j, "muerte") || "–"))}
+			${cel(["cm"], valorDe(j, "cm") ? esc(valorDe(j, "cm")) + " cm" : "–")}
+			${cel(["kg"], valorDe(j, "kg") ? esc(valorDe(j, "kg")) + " kg" : "–")}
+			${cel(["pais"], esc(valorDe(j, "pais") || "–"), true)}
+			${cel(["draftEq", "draftAnio"], `${draftEq ? `<span title="${esc(nombreEq(draftEq))}">${esc(draftEq)}</span>` : `<span class="pos">sin draft</span>`} ${esc(draftAnio ?? "")}`, true)}
+			${cel(["college"], `<span class="pos">${esc(valorDe(j, "college") || "–")}</span>`, true)}
+			<td class="izq"><span class="pos">${j.clubes.length ? esc(j.clubes.join(", ")) + " · " : ""}retiro ${esc(j.retiro)}</span></td>
+			<td>${j.pj ?? "–"}</td>
+			<td>${j.gol ?? "–"}</td>
+			${celdaRasgos(j)}
+			<td><button class="btn ${estado.abierto === j.id ? "" : "sec "}chico" type="button" data-editar="${esc(j.id)}" aria-expanded="${estado.abierto === j.id}">${anot[j.id] && Object.keys(anot[j.id]).some((k) => k !== "rasgos") ? "Editado" : "Editar"}</button></td>
+		</tr>`;
+	}
+	if (!xs.length) html = `<tr><td class="izq vacio" colspan="${COLS.length}">No hay jugadores con ese filtro.</td></tr>`;
+	document.getElementById("cuerpo").innerHTML = html;
+	const fondo = document.getElementById("fondo");
+	const hoja = document.getElementById("hoja");
+	const j = estado.abierto && porId(estado.abierto);
+	if (j) {
+		const y = hoja.scrollTop;
+		const foco = document.activeElement && hoja.contains(document.activeElement) ? document.activeElement.dataset.campo || document.activeElement.dataset.pers : null;
+		hoja.innerHTML = ficha(j);
+		fondo.hidden = false;
+		hoja.scrollTop = y;
+		if (foco) hoja.querySelector(`[data-campo="${foco}"],[data-pers="${foco}"]`)?.focus({ preventScroll: true });
+	} else {
+		fondo.hidden = true;
+		hoja.innerHTML = "";
+	}
+	renderLista();
+}
+
+function renderLista() {
+	const xs = D.jugadores.filter((j) => anot[j.id]).sort((a, b) => b.ovr - a.ovr || a.a.localeCompare(b.a));
+	document.getElementById("cuantos").textContent = xs.length ? `· ${xs.length} ${xs.length === 1 ? "jugador" : "jugadores"}` : "";
+	document.getElementById("lista").textContent = xs.length ? xs.map((j) => {
+		const a = anot[j.id];
+		const partes = [];
+		for (const [k, etq, actual, tipo] of CAMPOS) {
+			if (!(k in a) || k === "nota") continue;
+			const antes = actual(j);
+			const txt = (v) => (v === "" || v == null ? "–" : tipo === "equipo" ? v || "sin draft" : v);
+			partes.push(tipo === "url" ? `foto → ${a[k]}` : `${etq} ${txt(antes)} → ${txt(a[k])}`);
+		}
+		if (a.rasgos) {
+			const mas = a.rasgos.filter((r) => !j.r.includes(r)).map((r) => "+ " + r);
+			const menos = j.r.filter((r) => !a.rasgos.includes(r)).map((r) => "− " + r);
+			if (mas.length || menos.length) partes.push([...mas, ...menos].join(", "));
+		}
+		if (a.nota) partes.push(`nota: ${a.nota.trim().replace(/\s*\n\s*/g, " / ")}`);
+		return `RET ${j.id} (${j.nac}): ${partes.join("; ")}`;
+	}).join("\n") : "Todavía no anotaste ningún cambio.";
+}
+
+document.addEventListener("click", (ev) => {
+	const t = ev.target;
+	const tab = t.closest(".tab"); if (tab) { estado.grupo = tab.dataset.g; render(); return; }
+	const pill = t.closest("[data-origen]"); if (pill) { estado.origen = pill.dataset.origen; render(); return; }
+	const ed = t.closest("[data-editar]"); if (ed) { estado.abierto = ed.dataset.editar; render(); document.querySelector("#hoja [data-cerrar]")?.focus(); return; }
+	if (t.closest("[data-cerrar]")) { cerrar(); return; }
+	const dh = t.closest("[data-deshacer]"); if (dh) { delete anot[dh.dataset.deshacer]; guardar(); render(); return; }
+	const q = t.closest("[data-quitar]"); if (q) { const j = porId(q.dataset.id); setRasgos(j, rasgosDe(j).filter((r) => r !== q.dataset.quitar)); return; }
+	const al = t.closest("[data-alternar]");
+	if (al) { const j = porId(al.dataset.id); const r = al.dataset.alternar; const otro = r.endsWith("+") ? r.slice(0, -1) : r + "+"; setRasgos(j, rasgosDe(j).map((x) => (x === r ? otro : x))); return; }
+	const th = t.closest("th[data-k]");
+	if (th && th.dataset.k !== "editar") { const c = COLS.find((x) => x.k === th.dataset.k); if (estado.orden === c.k) estado.dir *= -1; else { estado.orden = c.k; estado.dir = c.d; } render(); }
+});
+const cerrar = () => { const id = estado.abierto; estado.abierto = ""; render(); document.querySelector(`[data-editar="${CSS.escape(id)}"]`)?.focus(); };
+document.getElementById("fondo").addEventListener("click", (ev) => { if (ev.target.id === "fondo") cerrar(); });
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && estado.abierto) cerrar(); });
+const alCambiar = (ev) => {
+	const t = ev.target;
+	const ag = t.closest("select[data-agregar]");
+	if (ag) { if (ag.value) { const j = porId(ag.dataset.id); setRasgos(j, [...rasgosDe(j), ag.value]); } return; }
+	const pe = t.closest("input[data-pers]");
+	if (pe) {
+		const j = porId(pe.dataset.id);
+		const set = new Set(String(valorDe(j, "pers")).split(" ").filter(Boolean));
+		if (pe.checked) set.add(pe.dataset.pers); else set.delete(pe.dataset.pers);
+		anotar(j, "pers", [...set].sort().join(" "));
+		render();
+		return;
+	}
+	const c = t.closest("[data-campo]");
+	if (!c) return;
+	const j = porId(c.dataset.id);
+	const tipo = CAMPOS.find((x) => x[0] === c.dataset.campo)[3];
+	let v = c.value.trim();
+	if (tipo === "anio" || tipo === "num") v = v === "" ? null : Math.round(Number(v));
+	if (typeof v === "number" && Number.isNaN(v)) return;
+	anotar(j, c.dataset.campo, v);
+	render();
+};
+document.getElementById("cuerpo").addEventListener("change", alCambiar);
+document.getElementById("hoja").addEventListener("change", alCambiar);
+document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; render(); });
+document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; render(); });
+document.getElementById("borrar").addEventListener("click", () => {
+	const b = document.getElementById("borrar");
+	if (b.dataset.confirmar !== "1") { b.dataset.confirmar = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.confirmar = ""; b.textContent = "Borrar todo"; }, 3000); return; }
+	anot = {}; guardar(); b.dataset.confirmar = ""; b.textContent = "Borrar todo"; render();
+});
+document.getElementById("copiar").addEventListener("click", () => {
+	const lista = document.getElementById("lista");
+	const aviso = document.getElementById("aviso");
+	navigator.clipboard.writeText(lista.textContent).then(
+		() => { aviso.textContent = "Lista copiada. Pegala en el chat."; },
+		() => { const r = document.createRange(); r.selectNodeContents(lista); const s = getSelection(); s.removeAllRanges(); s.addRange(r); aviso.textContent = "No se pudo copiar solo: la lista quedó seleccionada, copiala a mano."; },
+	);
+});
+
+fetch("retirados.json").then((r) => r.json()).then((d) => {
+	D = d;
+	// Lo que ya llegó al archivo deja de figurar como cambio
+	for (const [id, a] of Object.entries(anot)) {
+		const j = porId(id);
+		if (!j) continue;
+		for (const [k, , actual] of CAMPOS) if (k in a && k !== "nota" && igual(a[k], actual(j))) delete a[k];
+		if (a.rasgos && orden(a.rasgos) === orden(j.r)) delete a.rasgos;
+		if (!Object.keys(a).length) delete anot[id];
+	}
+	guardar();
+	document.getElementById("version").textContent = `${d.version} · ${d.fecha}`;
+	document.getElementById("n-ret").textContent = d.jugadores.length;
+	const dl = document.createElement("datalist");
+	dl.id = "paises";
+	dl.innerHTML = d.paises.map((p) => `<option value="${esc(p)}">`).join("");
+	document.body.appendChild(dl);
+	render();
+}).catch(() => {
+	document.getElementById("cuerpo").innerHTML = `<tr><td class="izq vacio" colspan="15">No se pudo cargar la lista. Recargá la página.</td></tr>`;
+});
+}
+</script>
+</body>
+</html>
