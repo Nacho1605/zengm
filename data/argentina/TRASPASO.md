@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 04/12/2026. Última versión: **v3.3.5**
-(`data/argentina/BBGM_Argentina_2026_v.3.3.5_futbol.json`, sha256
-`08db2d5a71282661d955264a267ab3015308445e727a004e4e3d2595590d9eb8`; la anterior, v3.3.4, en la bitácora). Fase 3
+Estado al 04/12/2026. Última versión: **v3.4**
+(`data/argentina/BBGM_Argentina_2026_v.3.4_futbol.json`, sha256
+`3ba3fd9e22444d12a532ed472646c9a5bf4eedc67077afe8895c1191c897402d`; la anterior, v3.3.5, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -16,20 +16,22 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   llaves de 1932-1989; 29 clubes históricos (tid 169-197); 12 retirados de la
   planilla con carrera completa (Godín, solo sus dos años en Vélez); 64 leyendas de la base; desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
-  carrera y OVR por temporada.
-- **Comprobado** el 04/12 (v3.3.5): armada dos veces desde la v2.0, misma
+  carrera y OVR por temporada; desde la v3.4, la tanda 2 (las 10 leyendas de
+  la base retiradas hasta 1990: Passarella, Perfumo, Alonso, Gatti...).
+- **Comprobado** el 04/12 (v3.4): armada dos veces desde la v2.0, misma
   huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
-  de siempre, iguales a la v3.3.4); `control-carrera.ts`: todas las
-  temporadas cuadran; contra la v3.3.4 cambian solo los 14 históricos de la
-  tanda 1 (bitácora del 04/12).
+  de siempre, iguales a la v3.3.5); `control-carrera.ts`: todas las
+  temporadas cuadran; contra la v3.3.5 cambian solo las 10 leyendas de la
+  tanda 2 y los puntos de 8 carreras con temporadas topeadas (bitácora del
+  04/12).
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.3.5 (retirados e históricos en RET, solo rasgos). **Retirados e
+  con la v3.4 (retirados e históricos en RET, solo rasgos). **Retirados e
   históricos:** https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con
-  la v3.3.5 (con el campo de jerarquía).
+  la v3.4 (con el campo de jerarquía).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.3, v3.3.4
-  y v3.3.5); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.4, v3.3.5
+  y v3.4); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
@@ -68,6 +70,9 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 4. **Partidos de los retirados e históricos — resuelto el 03/12:** se
    mantienen ×43/34 con tope de 43 ("mantenemos los partidos y titulares
    multiplicados por 1,26"); a cambio, cada gol vale un 7 % menos (v3.3.3).
+   Desde la v3.4, con el tope, los goles bajan en la misma proporción (el
+   promedio por partido queda real; Héctor Scotta 1975 daba 77,6 puntos por
+   partido): `fase3/historicos-tanda-2-2026-12-04.md`.
    Lo que decía este punto: preguntó "¿no estamos manteniendo los partidos exactos
    a través de los anuarios? ¿Qué pasará con los jugadores con muchísimos
    partidos como Hugo Gatti?". Desde la v2.35 los partidos se multiplican
@@ -97,12 +102,17 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    (`fase3/historicos-suavizado-carrera-2026-12-04.md`). **"Acepto todo"
    (04/12): aplicado a la tanda 1 en la v3.3.5, y las jerarquías de
    1967-1989 aceptadas** (antes decía: "esperar si se aplica a la tanda 1").
+   **Tanda 2 en la v3.4** (el usuario, 04/12: "Sí, carga solo a los que se
+   retiraron hasta 1990"): las 10 leyendas de la base retiradas hasta 1990
+   (`fase3/historicos-tanda-2-2026-12-04.md`). Las que siguieron después
+   (Bochini 1991, Maradona, Kempes, Francescoli, Redondo, Chilavert,
+   Simón...) esperan: los anuarios llegan hasta 1989.
    El usuario se inclina por cargar todos los planteles de 1932-1989
    (respondió los límites sin objeciones de fondo), pero no lo pidió
-   todavía. Para la tanda 2 (las leyendas de la base de 1967-1989) hay una
-   duda: muchas siguieron jugando después de 1989 (Mac Allister, Redondo,
-   Chilavert, Simón...); cargarles solo hasta 1989 les cambia el OVR de la
-   base por el de sus primeros años. Duda anotada para más adelante (no preguntada): en 1932-1966 la
+   todavía. Antes decía: para la tanda 2 (las leyendas de la base de
+   1967-1989) hay una duda: muchas siguieron jugando después de 1989 (Mac
+   Allister, Redondo, Chilavert, Simón...); cargarles solo hasta 1989 les
+   cambia el OVR de la base por el de sus primeros años. Duda anotada para más adelante (no preguntada): en 1932-1966 la
    edad sí cuenta; sacarla ahí cambia valores ya aceptados (Carrizo 1960 81 →
    77, Martino 1942 81 → 84).
    Antes decía (04/12, a la mañana): llegó la parte 3 (goles y formaciones de
@@ -118,10 +128,11 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796372264-e4fe`, v3.3.5; con el campo de jerarquía desde
-   `1796371770-7251`; antes `1796367333-30b0`), como la escalera, con los 89 retirados del archivo
-   (14 de los anuarios, 64 leyendas de la base, 12 de la planilla) por su
-   mejor OVR. Esperar su primera lista: el aplicador se escribe con ella
+   `1796373320-ca40`, v3.4; antes `1796372264-e4fe`, v3.3.5; con el campo
+   de jerarquía desde `1796371770-7251`; antes `1796367333-30b0`), como la
+   escalera, con los 89 retirados del archivo (24 de los anuarios, 11 de
+   ellos leyendas de la base; 64 leyendas de la base; 12 de la planilla) por
+   su mejor OVR. Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
@@ -1013,6 +1024,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (v3.4): tanda 2 de históricos.**
+- El usuario: "Sí, carga solo a los que se retiraron hasta 1990." Las 10
+  leyendas de la base retiradas hasta 1990 (Fillol ya estaba): Passarella,
+  Perfumo, Alonso, Gatti, Yazalde, Brindisi, Héctor y Néstor Scotta, Verón y
+  Pastoriza. Informe: `fase3/historicos-tanda-2-2026-12-04.md`.
+- `historicos-tanda.py --tanda 2` → `historicos/tanda-2.json` (D.json de la
+  v3.3.4 y `--formaciones`). La tanda 1 sale idéntica (comparada archivo
+  contra archivo). Las leyendas conservan su puesto de la base (las
+  planillas daban otro a Pastoriza, Perfumo, Brindisi y Héctor Scotta:
+  "posAnuarios"). Gatti: retiro 1988 → 1989 (un partido en 1988/89;
+  `historicos.ts` ahora pone el retiro de la tanda a las leyendas).
+- Mejor año: Passarella 78, Perfumo 76, Alonso 75, Gatti 74, Yazalde,
+  Brindisi y Héctor Scotta 73, Verón 69, Néstor Scotta 67, Pastoriza 65.
+- Corrección en `conversion/escala.ts`: con el tope de 43 partidos, los
+  goles bajan en la misma proporción (Héctor Scotta 1975, 60 goles en 57
+  partidos, daba 77,6 puntos por partido; ahora 46,3). Cambian también los
+  puntos de 7 retirados de la planilla (Pérez, Acosta, el Pulga, Lema,
+  Bianchi, Boselli y Bou) y de Sanfilippo 1966.
+- **Verificado:**
+  - armada dos veces desde la v2.0 con la misma huella (3ba3fd9e);
+  - esquema: 0 errores; auditoría: 56 controles, idéntica a la v3.3.5;
+  - `control-carrera.ts` (contra la v3.3.5): todas las temporadas cuadran;
+  - contra la v3.3.5 cambian solo las 10 leyendas (ratings, carrera,
+    anillos agregados sin sacar ningún premio, retiro de Gatti) y los puntos
+    de esas 8 carreras.
+- Escalera y página de retirados regeneradas y republicadas en sus mismos
+  links. Sale de la carpeta la v3.3.3 (`versiones.md`).
 
 **04/12/2026 (v3.3.5): el método del 04/12 en la tanda 1.**
 - El usuario: "Acepto todo." (a "¿aplico este método a los 14 que ya están

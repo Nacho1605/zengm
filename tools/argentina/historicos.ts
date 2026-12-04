@@ -99,6 +99,13 @@ for (const archivo of tandas) {
 			if (!p || p.tid !== -3 || p.lastName !== e.apellido) {
 				throw new Error(`${nombre}: la leyenda (pid ${e.pid}) no coincide con el archivo`);
 			}
+			// El retiro de la tanda (desde la v3.4: si jugó en las planillas después
+			// del año de retiro de la base, el de su última temporada; Gatti, 1988/89
+			// → 1989)
+			if (p.retiredYear !== e.retiro) {
+				console.log(`${nombre}: retiro ${p.retiredYear} → ${e.retiro} (su última temporada en las planillas)`);
+				p.retiredYear = e.retiro;
+			}
 			aplicarDesdeJuego(p, o);
 			leyendas += 1;
 		} else {

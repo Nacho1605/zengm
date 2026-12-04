@@ -88,7 +88,7 @@ node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
-python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1)
+python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990)
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -169,7 +169,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     completa (una fila por temporada y club, en la escala del motor), un OVR
     por temporada (las de menos de 15 partidos, suavizadas con sus vecinas) y
     los anillos. Tanda 1: los 14 grandes (13 nuevos y Fillol, que ya era
-    leyenda).
+    leyenda). Tanda 2 (v3.4, `--tanda 2`; el usuario: "Sí, carga solo a los
+    que se retiraron hasta 1990"): las 10 leyendas de la base retiradas
+    hasta 1990, con su puesto de la base y el retiro de la base (o su
+    última temporada en los anuarios, si es después: Gatti 1989). Las que
+    siguieron después de 1990 (Bochini, Maradona...) esperan: los anuarios
+    llegan hasta 1989.
   - Altura y nacimiento estimados (el usuario, 02/12: las alturas "no las
     podré conseguir"): la altura de hoy de su puesto, −5 cm hasta 1966 y −3
     después, ±3 cm fijos por nombre; nacimiento, debut a los 20.
@@ -487,7 +492,9 @@ v2.14.1 → v2.14.2).
     empate queda empate y la época se ve.
   - **Jugadores:**
     - partidos ×43/34 (hasta 43; el usuario lo confirmó el 03/12: "mantenemos
-      los partidos y titulares multiplicados por 1,26");
+      los partidos y titulares multiplicados por 1,26"); desde la v3.4, si
+      llegan al tope, los goles bajan en la misma proporción (el promedio
+      por partido queda real; Héctor Scotta 1975 daba 77,6);
     - cada gol vale 55,63 desde la v3.3.3: un 7 % menos que los 59,82 de la
       v3.2 (pedido del usuario del 03/12, por promedios irreales como Erico,
       67 puntos por partido en 1938; `REBAJA_GOLES` en `calibrar.py`, que con

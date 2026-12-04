@@ -5,7 +5,10 @@
 #
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-tanda.py D.json JUGADORES_1932_1966.xlsx ANUARIOS_1967_1989.xlsx SALIDA.json \
-#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12]
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12] [--tanda 2]
+#
+# --tanda 2: las leyendas de la base retiradas hasta 1990 (sin la opción, la
+# tanda 1: los 14 grandes).
 #
 # Desde el 04/12/2026 (pedido del usuario, sin aplicar todavía a la tanda 1):
 # - con --formaciones, los de campo de 1967-1989 se comparan con los de su
@@ -72,6 +75,7 @@ FORMACIONES = _ARGS[_ARGS.index("--formaciones") + 1] if "--formaciones" in _ARG
 METODO_0212 = "--metodo-02-12" in _ARGS
 if METODO_0212 and FORMACIONES:
     raise SystemExit("--metodo-02-12 va sin --formaciones")
+NUMERO = int(_ARGS[_ARGS.index("--tanda") + 1]) if "--tanda" in _ARGS else 1
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
 # tabla de goleadores históricos del usuario cuando están; los demás, como los
@@ -92,6 +96,28 @@ TANDA = [
     ("CARRIZO, Amadeo Raúl", "Amadeo", "Carrizo"),
     ("FILLOL, Ubaldo Matildo", "Ubaldo", "Fillol"),
 ]
+# Tanda 2 (04/12/2026, el usuario: "Sí, carga solo a los que se retiraron
+# hasta 1990"): las leyendas de la base retiradas hasta 1990 (Fillol ya está
+# en la tanda 1), con el nombre del juego (leyendas.json). Bochini (1991),
+# Maradona, Kempes, Francescoli y los demás que siguieron después de 1990
+# esperan: su carrera de los anuarios termina en 1989 y en el archivo
+# quedarían sin sus últimos años.
+TANDA_2 = [
+    ("PASTORIZA, José Omar", "José", "Pastoriza"),
+    ("PERFUMO, Roberto Alfredo", "Roberto", "Perfumo"),
+    ("VERON, Juan Ramón", "Juan Ramón", "Verón"),
+    ("YAZALDE, Héctor Casimiro", "Héctor", "Yazalde"),
+    ("BRINDISI, Miguel Angel", "Miguel Ángel", "Brindisi"),
+    ("SCOTTA, Néstor Leonel", "Néstor", "Scotta"),
+    ("ALONSO, Norberto Osvaldo", "Norberto", "Alonso"),
+    ("GATTI, Hugo Orlando", "Hugo Orlando", "Gatti"),
+    ("SCOTTA, Héctor Horacio", "Héctor", "Scotta"),
+    ("PASSARELLA, Daniel Alberto", "Daniel Alberto", "Passarella"),
+]
+if NUMERO == 2:
+    TANDA = TANDA_2
+elif NUMERO != 1:
+    raise SystemExit(f"No hay tanda {NUMERO}")
 PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú"}
 
 argv = sys.argv
@@ -225,8 +251,14 @@ for anuario, nombre, apellido in TANDA:
         if not cuenta:
             raise SystemExit(f"{anuario}: sin puesto (falta --formaciones o nunca fue titular)")
         pos = cuenta.most_common(1)[0][0]
-    gr = GRUPO[G[pos]]
     ley = next((e for e in LEY if e.get("nombreAnuario") == anuario), None)
+    # Las leyendas de la base conservan su puesto (el del archivo del usuario;
+    # desde la tanda 2): el de las planillas puede ser el de los "halves" de
+    # 1932-1966 o el lugar de la formación, no el que jugaba
+    pos_anuarios = pos
+    if ley:
+        pos = ley["pos"]
+    gr = GRUPO[G[pos]]
     deb = min(f["temporada"] for f in filas)
     nac = ley["nacimiento"] if ley else deb - 20
 
@@ -311,9 +343,16 @@ for anuario, nombre, apellido in TANDA:
         "carrera": filas,
         "retiro": max(temporadas),
     }
+    if pos_anuarios != pos:
+        entrada["posAnuarios"] = pos_anuarios
     if ley:
         entrada["pid"] = ley["pid"]
-        entrada["retiro"] = ley["retiro"]
+        # El retiro del archivo, salvo que haya jugado después en las planillas
+        # (temporadas partidas: el año en que terminan; Gatti, 1 partido en
+        # 1988/89, retiro 1988 en la base → 1989)
+        entrada["retiro"] = max(ley["retiro"], max(temporadas))
+        if entrada["retiro"] != ley["retiro"]:
+            entrada["retiroBase"] = ley["retiro"]
     else:
         entrada["nacimientoEstimado"] = True
         entrada["altura"] = round(ALTURA[pos] - (5 if deb <= 1966 else 3) + diferencia(anuario))
@@ -328,11 +367,15 @@ for anuario, nombre, apellido in TANDA:
     serie = ", ".join(f"{t['temporada']} {t['ovr']}{'*' if t.get('suavizada') else ''}" for t in entrada["temporadas"])
     print(f"{nombre} {apellido} ({pos}, {nac}{'?' if not ley else ''}, {entrada.get('altura', 'altura del archivo')} cm): {serie}")
 
+NOTA_TANDA = {
+    2: " Segunda tanda (04/12/2026, el usuario: 'Sí, carga solo a los que se retiraron hasta 1990'): las leyendas de la base retiradas hasta 1990, con su puesto del archivo ('posAnuarios': el de las planillas, si es otro).",
+}
 json.dump(
     {
         "_nota": "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. Primera tanda (02/12/2026): los 14 grandes de la propuesta de OVR por temporada (fase3/historicos-ovr-propuesta-2026-12-02.md). 'ovr' de cada temporada: base contra los de su línea ese año + jerarquía; '*suavizada': menos de 15 partidos. Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen)."
         if METODO_0212
-        else "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. 'ovr' de cada temporada (método del 04/12/2026): 'calculado' (base contra los de su línea ese año + jerarquía), 'suavizado' (sin montaña rusa: pesa cada temporada por sus partidos) y 'carrera' (lo que suman o restan los partidos de toda la carrera). Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen).",
+        else "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. 'ovr' de cada temporada (método del 04/12/2026): 'calculado' (base contra los de su línea ese año + jerarquía), 'suavizado' (sin montaña rusa: pesa cada temporada por sus partidos) y 'carrera' (lo que suman o restan los partidos de toda la carrera). Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen)."
+        + NOTA_TANDA.get(NUMERO, ""),
         "jugadores": tanda,
     },
     open(SALIDA, "w"),

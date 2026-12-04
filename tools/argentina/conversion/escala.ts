@@ -94,7 +94,11 @@ export const golesPorDivision = (division?: string) => {
 // por partido según el puesto) y asistencias (como en el motor, por puesto).
 // Desde la v3.0, libres.ts no le pasa las asistencias: van por ranking
 // (carrera.ts, asistenciasEnMotor), y el resto de la temporada sale de
-// completarTemporada
+// completarTemporada. Desde la v3.4, si los partidos llegan al tope (más de 34
+// en el año: los de dos campeonatos, como 1967-1985), los goles bajan en la
+// misma proporción, así el promedio por partido es el real (Héctor Scotta
+// 1975, 60 goles en 57 partidos: daba 77,6 puntos por partido, más que Erico;
+// las asistencias de libres.ts ya iban por partido)
 export const temporadaEnMotor = (
 	pos: string,
 	x: { pj: number; gs?: number; min?: number; goles?: number | null; asist?: number | null },
@@ -103,12 +107,14 @@ export const temporadaEnMotor = (
 	if (!(g in J.basePorPartido)) {
 		throw new Error(`Puesto sin escala: ${pos}`);
 	}
-	const gp = Math.min(Math.round(x.pj * J.factorPartidos), J.maxPartidosTemporada);
+	const sinTope = x.pj * J.factorPartidos;
+	const gp = Math.min(Math.round(sinTope), J.maxPartidosTemporada);
+	const proporcion = Math.round(sinTope) > J.maxPartidosTemporada ? gp / sinTope : 1;
 	const minPorPJ = x.min !== undefined && x.pj > 0 ? x.min / x.pj : J.minutosPorPJFutbol[g];
 	const fila: Record<string, number> = {
 		gp,
 		min: Math.round(gp * J.minutosTitular[g] * Math.min(minPorPJ, 90) / 90),
-		pts: Math.round(J.puntosPorGol * (x.goles ?? 0) + J.basePorPartido[g] * gp),
+		pts: Math.round(J.puntosPorGol * (x.goles ?? 0) * proporcion + J.basePorPartido[g] * gp),
 	};
 	if (x.gs !== undefined) {
 		fila.gs = Math.min(Math.round((x.gs * gp) / Math.max(x.pj, 1)), gp);
