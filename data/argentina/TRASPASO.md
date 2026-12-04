@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 04/12/2026. Última versión: **v3.5.0**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.0_futbol.json`, sha256
-`9e1515a20ecfedcff93d35ae5207d2c3128d110fc2d2af88d58ce9c725c3df24`; la anterior, v3.4, en la bitácora). Fase 3
+Estado al 04/12/2026. Última versión: **v3.5.1**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.1_futbol.json`, sha256
+`f059b1a33cba620f20c2e508cc840973f955edd3eb2c660cc7c5cb77382087c4`; la anterior, v3.5.0, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -19,24 +19,25 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   carrera y OVR por temporada; desde la v3.4, la tanda 2 (las 10 leyendas de
   la base retiradas hasta 1990: Passarella, Perfumo, Alonso, Gatti...);
   desde la v3.5.0, la tanda 3: los otros 9.666 jugadores de las planillas
-  1932-1989, sin piso ni techo de OVR (pedido del usuario). Faltan las 24
-  leyendas que siguieron después de 1990.
-- **Comprobado** el 04/12 (v3.5.0): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría 56 controles, igual a la v3.4
-  salvo el número de retirados; `control-carrera.ts`: las 33.115 temporadas
-  cuadran; contra la v3.4, los 4.974 jugadores de antes y el resto del
-  archivo idénticos, y 9.666 retirados nuevos (bitácora del 04/12). Lo de
-  la v3.4, en la bitácora.
+  1932-1989, sin techo de OVR (pedido del usuario) y, desde la v3.5.1, con
+  piso suave en 10; desde la v3.5.1, todos los retirados con su POT por
+  temporada. Faltan las 24 leyendas que siguieron después de 1990.
+- **Comprobado** el 04/12 (v3.5.1): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría idéntica a la v3.5.0;
+  `control-carrera.ts`: las 33.115 temporadas cuadran; contra la v3.5.0
+  cambian solo los retirados (POT en todas sus temporadas; 1.426 con el piso
+  suave, con sus estadísticas) y ningún activo (bitácora del 04/12).
+  Lo de la v3.5.0 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.0 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.1 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.0:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.1:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.5, v3.4
-  y v3.5.0); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.4, v3.5.0
+  y v3.5.1); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
@@ -115,8 +116,10 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    **Tanda 3 en la v3.5.0** (el usuario, 04/12: "carguemos en la v3.5.0 los
    9.000+ jugadores... Para los históricos NO hay ni piso ni techo"): los
    otros 9.666 de las planillas (`fase3/historicos-tanda-3-2026-12-04.md`).
-   **Pregunta abierta:** la cola sin piso (132 en OVR 0 y 445 de 1 a 9, casi
-   todos de 1 o 2 partidos): ¿así o con un piso para los de pocos partidos?
+   La cola sin piso (132 en OVR 0 y 445 de 1 a 9, casi todos de 1 o 2
+   partidos): el usuario, "arreglaremos el piso" → piso suave en 10 en la
+   v3.5.1 (decisión de Claude sobre el cómo; puede pedir otro piso). Antes
+   decía: pregunta abierta, ¿así o con un piso para los de pocos partidos?
    Antes decía: el usuario se inclina por cargar todos los planteles de
    1932-1989 (respondió los límites sin objeciones de fondo), pero no lo
    pidió todavía. Antes decía: para la tanda 2 (las leyendas de la base de
@@ -138,7 +141,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
+   `1796405464-b6eb`, v3.5.1; antes `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
    `1796372264-e4fe`, v3.3.5; con el campo de jerarquía desde
    `1796371770-7251`; antes `1796367333-30b0`), como la escalera, con los
    9.755 retirados del archivo desde la v3.5.0 (9.690 de los anuarios, 11 de
@@ -147,7 +150,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    club y época; los homónimos de la tanda 3, con el año de nacimiento en la
    clave (los 89 de antes conservan la suya). Antes decía: con los 89
    retirados del archivo (24 de los anuarios). Escalera publicada:
-   `1796383167-30dc` (v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
+   `1796405466-6e84` (v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
@@ -1039,6 +1042,36 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (v3.5.1): POT de los retirados y piso suave de los históricos.**
+- El usuario, con un gráfico de su analizador ("Did early potential predict
+  the peak?": POT 0 en todos): "Ahora corregiremos POT que da cero en todos
+  los jugadores y arreglaremos el piso de los 587 jugadores entre 0 y 9" (en
+  el archivo, 577). Informe: `fase3/historicos-tanda-3-2026-12-04.md`
+  (sección v3.5.1).
+- POT: el archivo no traía el de ningún jugador (el juego lo calcula al
+  importar; el analizador lee el archivo tal cual). `historicos.ts` lo
+  escribe en cada temporada de los retirados con la estimación del juego
+  para temporadas pasadas, sin el ±2 al azar; el draft de los históricos,
+  con el OVR y el POT de su primera temporada. Activos: sin tocar.
+- Piso suave (`historicos-tanda.py`, `piso_suave`): igual de 20 para arriba;
+  abajo, se acerca a 10 sin llegar, con el orden de antes. Cambian 1.664
+  temporadas de 1.426 jugadores ("sinPiso" guarda el valor de antes).
+  Mejor OVR de 10 a 79 (10 a 19: 1.827, unos 200 por valor). Tandas 1 y 2
+  idénticas.
+- **Verificado:**
+  - armada dos veces desde la v2.0 con la misma huella (f059b1a3);
+  - esquema: 0 errores; auditoría: idéntica a la v3.5.0;
+  - `control-carrera.ts` (contra la v3.5.0): 33.115 temporadas, todas
+    cuadran (tiros de campo arriba del récord: 912, uno más);
+  - contra la v3.5.0 (mismos 14.640 jugadores): ningún activo cambia; los
+    retirados, POT en las 32.339 temporadas (ninguno menor que el OVR; 53
+    ya lo tenían); 1.664 temporadas suben de OVR (1.426 jugadores, con sus
+    estadísticas y su valor); el draft de los 9.679 históricos, con OVR y
+    POT; nada más del archivo.
+  - Ejemplos: Labruna 1939 (21 años) OVR 62, POT 75; Erico 1937 (22) 83,
+    POT 90; Abal 1972 (un partido) 9 → 13, POT 37.
+- Sale de la carpeta la v3.3.5 (`versiones.md`).
 
 **04/12/2026 (v3.5.0): tanda 3 de históricos, los 9.666 de las planillas.**
 - El usuario: "Para mañana quiero que carguemos en la v3.5.0 los 9.000+

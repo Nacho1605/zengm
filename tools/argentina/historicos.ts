@@ -99,6 +99,7 @@ for (const x of league.players) {
 	}
 }
 let repetidos = 0;
+const creadosPids = new Set<number>();
 let creados = 0;
 let leyendas = 0;
 let anillos = 0;
@@ -188,6 +189,7 @@ for (const archivo of tandas) {
 			}
 			aplicarDesdeJuego(p, o);
 			league.players.push(p);
+			creadosPids.add(p.pid);
 			creados += 1;
 			if (e.homonimo) {
 				repetidos += 1;
@@ -261,4 +263,38 @@ for (const archivo of tandas) {
 console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`,
 );
+
+// POT de los retirados (desde la v3.5.1; el usuario, 04/12/2026: "corregiremos
+// POT que da cero en todos los jugadores"). El archivo no lo traía: el juego lo
+// calcula al importar, pero quien lee el archivo tal cual (el analizador del
+// usuario) veía 0. Va la misma estimación que usa el juego para las temporadas
+// pasadas (potEstimatorBasketballWithoutNoise, sin su ±2 al azar): desde los 29
+// años, el OVR; antes, 72,31 − 2,33 × edad + 0,83 × OVR, nunca menos que el OVR.
+// Con el POT escrito (y no menor que el OVR), el juego no lo recalcula. A los
+// activos no se les pone: el juego les calcula el suyo al importar, con sus
+// carreras simuladas.
+const potDe = (ovr: number, edad: number) =>
+	edad >= 29 ? ovr : Math.min(100, Math.max(ovr, Math.round(72.31428908571982 - 2.33062761 * edad + 0.83308748 * ovr)));
+let conPot = 0;
+let draftConPot = 0;
+for (const p of league.players) {
+	if (p.tid !== -3) {
+		continue;
+	}
+	for (const r of p.ratings) {
+		if (r.pot === undefined) {
+			r.pot = potDe(r.ovr, r.season - p.born.year);
+			conPot += 1;
+		}
+	}
+	// El draft de los históricos creados acá (ovr y pot en 0): los de su
+	// primera temporada
+	if (creadosPids.has(p.pid) && p.draft.pot === 0 && p.draft.ovr === 0) {
+		const r = p.ratings[0];
+		p.draft.ovr = r.ovr;
+		p.draft.pot = r.pot;
+		draftConPot += 1;
+	}
+}
+console.log(`POT: ${conPot} temporadas de retirados que no lo tenían; draft de ${draftConPot} históricos con el OVR y el POT de su primera temporada`);
 writeFileSync(salida, JSON.stringify(league));

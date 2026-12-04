@@ -176,8 +176,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     siguieron después de 1990 (Bochini, Maradona...) esperan: los anuarios
     llegan hasta 1989. **Tanda 3 (v3.5.0, `--tanda 3`; el usuario: "carguemos
     en la v3.5.0 los 9.000+ jugadores... Para los históricos NO hay ni piso
-    ni techo"):** los otros 9.666 de las planillas, sin piso (solo el 0 del
-    juego; hasta la v3.4, piso de 25) ni techo; nombres con las tildes de los
+    ni techo"):** los otros 9.666 de las planillas, sin techo; sin piso en
+    la v3.5.0 (solo el 0 del juego; hasta la v3.4, piso de 25: quedaban 577
+    de 0 a 9, casi todos de uno o dos partidos) y, desde la v3.5.1 (el
+    usuario: "arreglaremos el piso"), piso suave: igual de 20 para arriba;
+    abajo se acerca a 10 sin llegar, conservando el orden ("sinPiso" en la
+    tanda guarda el valor de antes); nombres con las tildes de los
     nombres que ya hay ("Angel" → "Ángel"); el mismo nombre con un hueco de
     10 años o más = dos jugadores (169, con el año de nacimiento en la
     página); College = la "Procedencia" (club del archivo o el texto); país
@@ -185,6 +189,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     retirados (en la escalera, RET sigue con los de antes). Con ellos el
     archivo pesa 38,6 MB (6,3 comprimido) y el armado tarda unos 7 minutos.
     Informe: `fase3/historicos-tanda-3-2026-12-04.md`.
+  - **POT de los retirados** (desde la v3.5.1; el analizador del usuario veía
+    0 porque el archivo no lo traía): `historicos.ts` se lo escribe a cada
+    temporada de todos los retirados, con la estimación del juego para las
+    temporadas pasadas sin el azar (OVR desde los 29; antes, 72,31 − 2,33 ×
+    edad + 0,83 × OVR, nunca menos que el OVR). A los activos NO: el juego les
+    calcula el suyo al importar.
   - Altura y nacimiento estimados (el usuario, 02/12: las alturas "no las
     podré conseguir"): la altura de hoy de su puesto, −5 cm hasta 1966 y −3
     después, ±3 cm fijos por nombre; nacimiento, debut a los 20.

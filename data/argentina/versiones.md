@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v3.3.5, v3.4 y v3.5.0): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v3.4, v3.5.0 y v3.5.1): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -197,6 +197,6 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v3.3.2 | 2026-12-03 | `051afcc35fab64cfc2f8a32752f178ba0ea4d7cd96210a1d50669b0e1c739396` | `dcb1d9a9` | tanda 8 de libres (filas 62-76 de la planilla: 14 valorados y Bianchi retirado con su carrera), Carbonero 66 y Villagra 64 (pedido del usuario), las 510 titularidades del Pulga | no |
 | v3.3.3 | 2026-12-03 | `1ce1fdc9aa9d4d58dcef93feafaf036d17cca0d136b14cc61b10564cbba0884e` | `f8179004` | cada gol vale un 7 % menos en las carreras convertidas (59,82 → 55,63; pedido del usuario: Erico 1938 de 67,7 a 62,9 puntos por partido); partidos ×43/34 como antes | no |
 | v3.3.4 | 2026-12-04 | `7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1` | `6a4a1128` | tanda 9 de libres (filas 77-95: 15 valorados, Godín retirado con sus dos años en Vélez, Ponce y Tenaglia fuera); lo que el usuario cambió en el juego (fotos y país de libres, Leal 32, datos de los 14 históricos) | no |
-| v3.3.5 | 2026-12-04 | `08db2d5a71282661d955264a267ab3015308445e727a004e4e3d2595590d9eb8` | `5156cd7` | tanda 1 de históricos sin "montaña rusa" y con el peso de los partidos de la carrera (aceptado por el usuario: "Acepto todo"); jerarquías de 1967-1989 aceptadas | sí |
+| v3.3.5 | 2026-12-04 | `08db2d5a71282661d955264a267ab3015308445e727a004e4e3d2595590d9eb8` | `5156cd7` | tanda 1 de históricos sin "montaña rusa" y con el peso de los partidos de la carrera (aceptado por el usuario: "Acepto todo"); jerarquías de 1967-1989 aceptadas | no |
 | v3.4 | 2026-12-04 | `3ba3fd9e22444d12a532ed472646c9a5bf4eedc67077afe8895c1191c897402d` | `b8c6ef0` | tanda 2 de históricos: las 10 leyendas de la base retiradas hasta 1990 (Passarella, Perfumo, Alonso, Gatti, Yazalde, Brindisi, Héctor y Néstor Scotta, Verón, Pastoriza) con carrera y OVR por temporada; con el tope de partidos, los goles en la misma proporción (8 carreras ya cargadas cambian sus puntos) | sí |
 | v3.5.0 | 2026-12-04 | `9e1515a20ecfedcff93d35ae5207d2c3128d110fc2d2af88d58ce9c725c3df24` | `7dbbe4a` | tanda 3 de históricos: los otros 9.666 jugadores de las planillas 1932-1989 como retirados con carrera y OVR por temporada, sin piso ni techo (pedido del usuario); homónimos separados por un hueco de 10 años; College y país por la procedencia; 38,6 MB | sí |

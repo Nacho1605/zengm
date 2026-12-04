@@ -88,8 +88,56 @@ Obberti, los Onega, Peucelle, Potente y Prado 74.
 **Abajo, la cola sin piso:** los de 0 a 9 son casi todos de uno o dos
 partidos (de los 132 con 0, 95 jugaron uno solo). Con tan pocos minutos, su
 temporada queda muy por debajo de los regulares de su línea, más abajo que el
-17 de hoy. Es lo que pidió el usuario ("ni piso ni techo"); se le pregunta si
-lo deja así.
+17 de hoy. Es lo que pidió el usuario ("ni piso ni techo"); se le preguntó si
+lo deja así. Respuesta: "arreglaremos el piso" (abajo, v3.5.1).
+
+## v3.5.1: piso suave y POT
+
+El usuario (04/12), con un gráfico de su analizador: "Ahora corregiremos POT
+que da cero en todos los jugadores y arreglaremos el piso de los 587
+jugadores entre 0 y 9" (en el archivo eran 577: 132 en 0 y 445 de 1 a 9).
+
+**Piso suave** (`piso_suave` en `historicos-tanda.py`): de 20 para arriba
+no cambia nada; abajo, cada punto vale cada vez menos y nadie baja de 10. Se
+conserva el orden (el que estaba más abajo sigue más abajo) y no se forma un
+montón en el piso:
+
+| Antes | 0 | 3 | 5 | 9 | 10 | 12 | 15 | 17 | 19 | 20 o más |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ahora | 10-11 | 12 | 12 | 13 | 13-14 | 14-15 | 16 | 17-18 | 19-20 | igual |
+
+(Los negativos, que antes quedaban en 0, van a 10 u 11.) Para no desordenar,
+también suben un poco los que estaban entre 10 y 19. Cambian 1.664
+temporadas de 1.426 jugadores; el valor de antes queda guardado en la tanda
+("sinPiso"). Mejor OVR de cada uno, ahora:
+
+| OVR | Jugadores |
+|---|---|
+| 70 a 79 | 196 |
+| 60 a 69 | 1.364 |
+| 50 a 59 | 1.291 |
+| 40 a 49 | 1.348 |
+| 30 a 39 | 1.747 |
+| 20 a 29 | 1.893 |
+| 10 a 19 | 1.827 (unos 200 por valor; 9 en 10) |
+
+Las tandas 1 y 2 no cambian (su temporada más baja es 32).
+
+**POT:** el archivo no traía el POT de ningún jugador. El juego lo calcula al
+importar, pero el analizador del usuario lee el archivo tal cual y veía 0.
+Desde la v3.5.1, `historicos.ts` se lo escribe a cada temporada de todos los
+retirados (los de las planillas, las leyendas y los de la planilla de
+libres), con la misma estimación que usa el juego para las temporadas
+pasadas, sin su ±2 al azar:
+
+- desde los 29 años, el POT es el OVR;
+- antes, 72,31 − 2,33 × edad + 0,83 × OVR, nunca menos que el OVR.
+
+Con el POT escrito, el juego lo respeta (solo lo recalcula si falta o si es
+menor que el OVR). El draft de los históricos (que tenía OVR y POT en 0)
+lleva el OVR y el POT de su primera temporada. A los activos no se les
+escribe: el juego les calcula el suyo al importar, con sus carreras
+simuladas, como siempre (CLAUDE.md, juveniles).
 
 ## En la página de retirados e históricos
 

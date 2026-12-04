@@ -233,6 +233,15 @@ for (s, gr), xs in valores.items():
 HUECO = 10  # años sin jugar a partir de los cuales es otro jugador (homónimo)
 
 
+# Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se
+# acerca a 10 sin llegar (19 → 19, 15 → 16, 10 → 14, 5 → 12, 0 → 11)
+PISO, DESDE = 10, 20
+
+
+def piso_suave(v):
+    return v if v >= DESDE else PISO + (DESDE - PISO) * math.exp((v - DESDE) / (DESDE - PISO))
+
+
 def referencia(s, gr):
     """Promedio y desvío de los regulares de una línea en un año (15 partidos o
     la mitad de lo que jugó el que más jugó, si fue un año corto como 1985).
@@ -540,10 +549,17 @@ for item in TANDA:
             t = temporadas[s]
             t["suavizado"] = round(y, 1)
             t["carrera"] = round(L, 1)
-            # Sin piso ni techo (el usuario, 04/12/2026: "para los históricos NO
-            # hay ni piso ni techo"; hasta la v3.4, piso de 25): solo el 0 del
-            # juego, que no tiene OVR negativos
-            t["ovr"] = max(round(y + L), 0)
+            # Sin techo (el usuario, 04/12/2026: "para los históricos NO hay ni
+            # piso ni techo"; hasta la v3.4, piso de 25). Piso suave desde la
+            # v3.5.1 (el usuario, 04/12: "arreglaremos el piso de los ...
+            # jugadores entre 0 y 9"; en la v3.5.0, 577 de uno o dos partidos
+            # en su mayoría): de 20 para abajo, cada punto vale cada vez menos
+            # y nadie baja de 10; de 20 para arriba no cambia nada. Se conserva
+            # el orden. "sinPiso": el valor de antes
+            v = y + L
+            if v < 20:
+                t["sinPiso"] = round(v, 1)
+            t["ovr"] = round(piso_suave(v))
     # Hasta la tanda 1 (02/12): suavizado de las temporadas con menos de 15
     # partidos, sin la carrera, y piso de 25
     completas = [s for s, t in temporadas.items() if t["pj"] >= REGULAR]
