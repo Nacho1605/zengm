@@ -115,7 +115,7 @@ a { color: var(--accent); }
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Retirados e históricos</h1>
-		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera. Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera. Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="pills" id="origenes" aria-label="Origen"></div>
@@ -128,7 +128,7 @@ a { color: var(--accent); }
 
 	<div class="leyenda">
 		<span><b>OVR</b> el mejor de su carrera en el archivo, con el año (las leyendas de la base tienen uno solo, el de tu liga de 2023)</span>
-		<span><span class="marca cap">HOF</span> Salón de la Fama · <span class="marca">×3</span> campeonatos</span>
+		<span><span class="marca cap">HOF</span> Salón de la Fama · <span class="marca">×3</span> campeonatos · <span class="marca">jer +6</span> jerarquía (con "?", propuesta mía sin tu respuesta)</span>
 		<span><b>PJ y G</b> reales (anuarios o capturas de su carrera), cuando se conocen</span>
 		<span><b>Debut</b> club y año del draft (el año antes de su primera temporada: si coinciden, el juego da error)</span>
 		<span>Las fotos no se pueden ver en esta página (no abre imágenes de afuera): va el link</span>
@@ -174,6 +174,7 @@ const CAMPOS = [
 	// clave, etiqueta en la lista, valor actual, tipo
 	["foto", "foto", (j) => j.foto, "url"],
 	["pos", "puesto", (j) => j.pos, "pos"],
+	["jer", "jerarquía", (j) => j.jer ?? 0, "jer"],
 	["pais", "país", (j) => j.pais, "texto"],
 	["nac", "nacimiento", (j) => j.nac, "anio"],
 	["muerte", "muerte", (j) => j.muerte, "anio"],
@@ -199,6 +200,9 @@ const porId = (id) => D.jugadores.find((j) => j.id === id);
 const rasgosDe = (j) => anot[j.id]?.rasgos ?? j.r;
 const valorDe = (j, k) => { const c = CAMPOS.find((x) => x[0] === k); const a = anot[j.id]; return a && k in a ? a[k] : c[2](j); };
 const igual = (a, b) => String(a ?? "") === String(b ?? "");
+const conSigno = (n) => (Number(n) > 0 ? "+" : Number(n) < 0 ? "−" : "") + Math.abs(Number(n) || 0);
+// Lo que cambia el OVR de cada temporada con la jerarquía anotada
+const difJer = (j) => (anot[j.id] && "jer" in anot[j.id] ? Number(anot[j.id].jer) - (j.jer ?? 0) : 0);
 const orden = (xs) => xs.slice().sort().join("|");
 const esDefecto = (r) => D.rasgos.some((x) => x.defecto && x.k === base(r));
 const origenTxt = (o) => o.split("+").map((x) => ({ anuarios: "anuarios", base: "base", planilla: "planilla" })[x]).join(" + ");
@@ -254,22 +258,29 @@ function ficha(j) {
 		const v = valorDe(j, k);
 		const cambio = k in a ? " cambio" : "";
 		const ahora = actual(j);
-		const nota = tipo === "nota" ? "" : ` <b>${k in a ? "antes: " + esc(ahora === "" || ahora == null ? "–" : tipo === "equipo" ? ahora || "sin draft" : ahora) : ""}</b>`;
+		const nota = tipo === "nota" ? "" : ` <b>${k in a ? "antes: " + esc(ahora === "" || ahora == null ? "–" : tipo === "equipo" ? ahora || "sin draft" : tipo === "jer" ? conSigno(ahora) : ahora) : ""}</b>`;
 		let input;
 		if (tipo === "pos") input = `<select data-campo="${k}" data-id="${id}">${Object.entries(PUESTOS).map(([c, t]) => `<option value="${c}"${v === c ? " selected" : ""}>${c} · ${t}</option>`).join("")}</select>`;
 		else if (tipo === "equipo") input = `<select data-campo="${k}" data-id="${id}"><option value="">Sin draft (debut afuera)</option>${D.equipos.map((e) => `<option value="${esc(e.eq)}"${v === e.eq ? " selected" : ""}>${esc(e.eq)} · ${esc(e.nombre)}</option>`).join("")}</select>`;
 		else if (tipo === "pers") { const set = new Set(String(v).split(" ").filter(Boolean)); input = `<div class="pers">${PERS.map(([c, t]) => `<label class="chk"><input type="checkbox" data-pers="${c}" data-id="${id}"${set.has(c) ? " checked" : ""}> ${c} ${t}</label>`).join("")}</div>`; }
+		else if (tipo === "jer") input = `<input type="number" inputmode="numeric" min="-15" max="15" step="1" data-campo="${k}" data-id="${id}" value="${esc(v)}">`;
 		else if (tipo === "nota") input = `<textarea rows="2" data-campo="${k}" data-id="${id}" placeholder="Lo que no entra en los otros campos">${esc(v)}</textarea>`;
 		else input = `<input ${tipo === "texto" || tipo === "url" ? `type="${tipo === "url" ? "url" : "text"}"${k === "pais" ? ' list="paises"' : ""}` : 'type="number" inputmode="numeric"'} data-campo="${k}" data-id="${id}" value="${esc(v)}">`;
 		const ancho = tipo === "url" || tipo === "nota" || tipo === "pers" ? " ancho" : "";
+		if (tipo === "jer") {
+			const estadoJer = j.jerEst === "propuesta" ? `propuesta mía, sin tu respuesta: ${conSigno(j.jer)}` : j.jerEst === "aceptada" ? `aceptada: ${conSigno(j.jer)}` : "sin jerarquía todavía";
+			const donde = j.o === "base" ? "Se aplica cuando se cargue su carrera de los anuarios." : "Se suma a cada temporada de su carrera; las barras de abajo ya la muestran.";
+			return `<label class="campo ancho${cambio}"><span>Jerarquía: lo que los números no ven, de −15 a +15 (${esc(estadoJer)})${nota}</span>${input}<small class="nota">${esc(donde)}${j.jerPor ? " Por qué: " + esc(j.jerPor) + "." : ""}</small></label>`;
+		}
 		const etiqueta = { foto: "Foto (link)", pos: "Puesto", pais: "País", nac: "Año de nacimiento", muerte: "Año de muerte", cm: "Altura (cm)", kg: "Peso (kg)", college: "College (inferiores)", draftEq: "Draft: club", draftAnio: "Draft: año", pers: "Personalidad", nota: "Nota" }[k];
 		return `<label class="campo${ancho}${cambio}"><span>${etiqueta}${nota}</span>${input}</label>`;
 	};
 	const linkFoto = /^https?:\/\//.test(j.foto) ? ` · <a href="${esc(j.foto)}" target="_blank" rel="noopener">ver la foto actual</a>` : j.foto ? "" : " · sin foto";
-	const max = Math.max(...j.temporadas.map((t) => t[1]), 1);
+	const dj = j.o === "base" ? 0 : difJer(j);
+	const max = Math.max(...j.temporadas.map((t) => t[1] + dj), 1);
 	const barras = j.o === "base" ? `<p class="nota">Leyenda de la base: un solo OVR (${j.ovr}), el de tu liga de 2023; su carrera se carga con los anuarios.</p>`
-		: `<div class="barras">${j.temporadas.map(([s, o, c]) => `<div class="barra" title="${s}${c ? " · " + esc(c) : ""}: ${o}"><b>${o}</b><i style="height:${Math.round((o / max) * 80)}px"></i><small>${String(s).slice(2)}</small></div>`).join("")}</div>`;
-	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
+		: `<div class="barras">${j.temporadas.map(([s, o, c]) => `<div class="barra" title="${s}${c ? " · " + esc(c) : ""}: ${o + dj}"><b>${o + dj}</b><i style="height:${Math.round(((o + dj) / max) * 80)}px"></i><small>${String(s).slice(2)}</small></div>`).join("")}</div>`;
+	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr + dj}${dj ? ` (antes ${j.ovr})` : ""} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
 		<div class="botones"><button class="btn sec chico" type="button" data-deshacer="${id}">Deshacer sus cambios</button><button class="btn chico" type="button" data-cerrar="1">Listo</button></div></div>
 		<p class="nota">Lo que cambies queda marcado en verde y pasa a la lista de abajo.${linkFoto}</p>
 		<div class="ficha-grid">${CAMPOS.map(campo).join("")}</div>
@@ -305,7 +316,9 @@ function render() {
 		const pos = valorDe(j, "pos");
 		const draftEq = valorDe(j, "draftEq");
 		const draftAnio = valorDe(j, "draftAnio");
-		const marcas = (j.hof ? `<span class="marca cap" title="Salón de la Fama">HOF</span>` : "") + (j.anillos ? `<span class="marca" title="Campeonatos">×${j.anillos}</span>` : "");
+		const jerV = Number(valorDe(j, "jer")) || 0;
+		const marcas = (j.hof ? `<span class="marca cap" title="Salón de la Fama">HOF</span>` : "") + (j.anillos ? `<span class="marca" title="Campeonatos">×${j.anillos}</span>` : "")
+			+ (jerV || "jer" in a ? `<span class="marca${"jer" in a ? " cap" : ""}" title="Jerarquía${"jer" in a ? " (la anotaste)" : j.jerEst === "propuesta" ? " (propuesta mía)" : ""}">jer ${conSigno(jerV)}${!("jer" in a) && j.jerEst === "propuesta" ? "?" : ""}</span>` : "");
 		html += `<tr>
 			<td class="ovr">${j.ovr}${delta}<small>${j.o === "base" ? "base" : j.ovrAnio}</small></td>
 			<td class="izq${a.pos ? " cambio" : ""}"><button class="nombre enlace" type="button" data-editar="${esc(j.id)}" title="Editar">${esc(j.id)}</button>${marcas}<br><span class="pos">${esc(PUESTOS[pos] ?? pos)}</span></td>
@@ -352,7 +365,7 @@ function renderLista() {
 		for (const [k, etq, actual, tipo] of CAMPOS) {
 			if (!(k in a) || k === "nota") continue;
 			const antes = actual(j);
-			const txt = (v) => (v === "" || v == null ? "–" : tipo === "equipo" ? v || "sin draft" : v);
+			const txt = (v) => (v === "" || v == null ? "–" : tipo === "equipo" ? v || "sin draft" : tipo === "jer" ? conSigno(v) : v);
 			partes.push(tipo === "url" ? `foto → ${a[k]}` : `${etq} ${txt(antes)} → ${txt(a[k])}`);
 		}
 		if (a.rasgos) {
@@ -400,6 +413,7 @@ const alCambiar = (ev) => {
 	const tipo = CAMPOS.find((x) => x[0] === c.dataset.campo)[3];
 	let v = c.value.trim();
 	if (tipo === "anio" || tipo === "num") v = v === "" ? null : Math.round(Number(v));
+	if (tipo === "jer") v = v === "" ? 0 : Math.max(-15, Math.min(15, Math.round(Number(v))));
 	if (typeof v === "number" && Number.isNaN(v)) return;
 	anotar(j, c.dataset.campo, v);
 	render();

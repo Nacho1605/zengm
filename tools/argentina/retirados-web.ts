@@ -10,7 +10,7 @@
 // (historicos/tanda-*.json), las leyendas de la base (leyendas.json) y los
 // retirados de la planilla de libres (libres-2026.json, "retirado"). De cada
 // uno, lo que el usuario puede corregir (foto, puesto, país, nacimiento,
-// muerte, altura, peso, College, draft, personalidad y rasgos), tal como
+// muerte, altura, peso, College, draft, personalidad, jerarquía y rasgos), tal como
 // está en el archivo, y su carrera (OVR por temporada y clubes). PJ y goles:
 // los reales (planillas de los anuarios o capturas de la carrera), si se
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
@@ -69,6 +69,24 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento);
 		const antes = origen.get(p.pid);
 		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: e.altura ?? null });
+	}
+}
+
+// Jerarquía (historicos/jerarquia.json, por el nombre del anuario): lo que se
+// suma a cada temporada de los históricos. La página la muestra y deja
+// anotarla (pedido del usuario del 04/12/2026: "un apartado que permita
+// agregar jerarquía a los jugadores").
+const JER = leer(new URL("jerarquia.json", dirHist)).jugadores;
+const anuarioDe = new Map<number, string>();
+for (const e of leer(new URL("leyendas.json", dir)).jugadores) {
+	if (e.nombreAnuario) {
+		anuarioDe.set(e.pid, e.nombreAnuario);
+	}
+}
+for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
+	for (const e of leer(new URL(f, dirHist)).jugadores) {
+		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento);
+		anuarioDe.set(p.pid, e.anuario);
 	}
 }
 
@@ -140,6 +158,9 @@ for (const p of L.players.filter((x: any) => x.tid === -3)) {
 		clubes,
 		pj: o.pj,
 		gol: o.gol,
+		jer: JER[anuarioDe.get(p.pid) ?? ""]?.jerarquia ?? 0,
+		jerEst: JER[anuarioDe.get(p.pid) ?? ""] ? (JER[anuarioDe.get(p.pid)!].estado ? "propuesta" : "aceptada") : "",
+		jerPor: JER[anuarioDe.get(p.pid) ?? ""]?.por ?? "",
 		anillos: (p.awards ?? []).filter((a: any) => a.type === "Won Championship").length,
 		hof: !!p.hof,
 	});

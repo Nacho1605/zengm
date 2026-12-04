@@ -88,7 +88,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    Alonso, Brindisi, Verón y Redondo +3, Kempes, Francescoli y Burruchaga +2.
    Se le preguntó si le cierran: con eso, la tanda 2 (las 34 leyendas de la
    base que jugaron en 1967-1989), pasando `historicos-tanda.py` a este
-   cálculo. Duda anotada para más adelante (no preguntada): en 1932-1966 la
+   cálculo (hecho el 04/12 con `--formaciones`). Después (04/12): método sin
+   montaña rusa y con el peso de la carrera
+   (`fase3/historicos-suavizado-carrera-2026-12-04.md`): esperar si se
+   aplica a la tanda 1. El usuario se inclina por cargar todos los planteles
+   de 1932-1989 (respondió los límites sin objeciones de fondo), pero no lo
+   pidió todavía. Duda anotada para más adelante (no preguntada): en 1932-1966 la
    edad sí cuenta; sacarla ahí cambia valores ya aceptados (Carrizo 1960 81 →
    77, Martino 1942 81 → 84).
    Antes decía (04/12, a la mañana): llegó la parte 3 (goles y formaciones de
@@ -104,7 +109,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796367333-30b0`), como la escalera, con los 89 retirados del archivo
+   `1796371770-7251`, con el campo de jerarquía; antes `1796367333-30b0`), como la escalera, con los 89 retirados del archivo
    (14 de los anuarios, 64 leyendas de la base, 12 de la planilla) por su
    mejor OVR. Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
@@ -998,6 +1003,29 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (sin versión): sin "montaña rusa", la carrera pesa y jerarquía en la página.**
+- Respuesta del usuario a los límites de cargar todos los planteles (citada
+  en `fase3/historicos-suavizado-carrera-2026-12-04.md`): la carrera debe
+  pesar en el OVR "hasta cierto punto"; draft y College como los retirados
+  ya cargados (de los anuarios, corregibles en la página); un apartado de
+  jerarquía en la página; el tamaño no es problema; lo de después de 1989,
+  más adelante. PD: "evitemos el efecto rollercoaster" (Zárate 60, 79, 56).
+- `historicos-tanda.py` (propuesta, sin cargar): serie suavizada por
+  partidos con castigo al zigzag y tope de 8 por año; carrera de −4 a +2
+  (1,5 por cada vez que se duplican los partidos sobre 150; sin descuento si
+  toca 1932 o 1989); 1967-1989 con los puestos de la parte 3
+  (`--formaciones`). `--metodo-02-12` arma como la tanda 1 (comprobado: los
+  mismos OVR). En los 14: Di Stéfano 81 → 73 y Zárate 79 → 71 en su mejor
+  año; Martino 81 → 77, Pontoni 76 → 73, Pedernera 81 → 79; los demás ±1.
+  Se le preguntó si se aplica a los 14 (versión nueva).
+- **Página de retirados e históricos:** campo "Jerarquía" (−15 a +15) en la
+  ficha, con la actual (aceptada o propuesta) y el porqué; las barras
+  muestran el efecto; en la lista, "jerarquía −4 → 0". Datos:
+  `retirados-web.ts` (jer, jerEst, jerPor, por el nombre del anuario).
+  Probada en un navegador local (solo Claude la vio): sin errores, la lista
+  sale bien, sigue después de recargar y se borra al volver al valor de
+  antes. Republicada en el mismo link (versión `1796371770-7251`).
 
 **04/12/2026 (sin versión): pregunta del usuario sobre todos los planteles 1932-1989.**
 - "¿Se pueden analizar y agregar los OVR de todos los planteles de

@@ -88,7 +88,7 @@ node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
-python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json  # una tanda de históricos para cargar
+python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1)
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -189,7 +189,9 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     `fase3/anuarios-1967-1989-parte3.md`. OVR por temporada de los de
     campo de 1967-1989 (04/12, propuesta sin cargar, con la jerarquía de las
     leyendas de esos años): `fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md`;
-    ahí la edad no cuenta (todos con 27).
+    ahí la edad no cuenta (todos con 27). Sin "montaña rusa" y con el peso
+    de los partidos de la carrera (pedido del usuario del 04/12; propuesta
+    sin aplicar a la tanda 1): `fase3/historicos-suavizado-carrera-2026-12-04.md`.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
@@ -274,7 +276,8 @@ v2.14.1 → v2.14.2).
   `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`; copia en `data/argentina/retirados/`).
   Todos los retirados del archivo por su mejor OVR; el usuario anota foto,
   puesto, país, nacimiento, muerte, altura, peso, College, draft (club y año),
-  personalidad, rasgos y una nota, y pega la lista en el chat
+  personalidad, jerarquía (desde el 04/12, pedido suyo: va a
+  `historicos/jerarquia.json`), rasgos y una nota, y pega la lista en el chat
   ("RET Nombre (nacimiento): campo viejo → nuevo; + rasgo, − rasgo; foto →
   link; nota: ..."). Las listas se guardan tal cual en
   `retirados/listas/FECHA.txt`; el aplicador se escribe con la primera lista

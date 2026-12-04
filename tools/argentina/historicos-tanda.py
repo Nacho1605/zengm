@@ -4,7 +4,32 @@
 # carga tools/argentina/historicos.ts. Uso:
 #
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
-#   python3 tools/argentina/historicos-tanda.py D.json JUGADORES_1932_1966.xlsx ANUARIOS_1967_1989.xlsx SALIDA.json
+#   python3 tools/argentina/historicos-tanda.py D.json JUGADORES_1932_1966.xlsx ANUARIOS_1967_1989.xlsx SALIDA.json \
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12]
+#
+# Desde el 04/12/2026 (pedido del usuario, sin aplicar todavía a la tanda 1):
+# - con --formaciones, los de campo de 1967-1989 se comparan con los de su
+#   línea ese año, con el puesto de la parte 3 (como los cuadros de
+#   historicos-ovr-temporada.py), en lugar de contra los de 1966;
+# - sin "montaña rusa" (el usuario: "no me molesta la fluctuación de OVR,
+#   pero evitemos el efecto rollercoaster"; Zárate 60, 79 y 56 en tres
+#   años): la serie se suaviza con un ajuste por mínimos cuadrados que pesa
+#   cada temporada por sus partidos (al cuadrado, sobre 30), castiga poco los
+#   saltos (0,1, dividido por los años entre una temporada y otra) y más el
+#   zigzag, subir y bajar (o bajar y subir) seguido (0,3); y ningún salto
+#   pasa de 8 puntos por año (8 + 3 por año de hueco, hasta 20). Las
+#   temporadas con pocos partidos siguen a sus vecinas; los picos de las
+#   temporadas completas bajan poco y los años buenos de a varios (dos picos,
+#   como Bochini) quedan. En los 9.137 jugadores de 1932-1989, las subidas y
+#   bajadas seguidas de más de 6 puntos pasan de 4.528 a 10. Reemplaza el
+#   suavizado de las de menos de 15 partidos;
+# - la carrera pesa (el usuario: "si un jugador puede mantenerse por años en
+#   la liga, debe ser mejor que aquel que solo se mantiene 10 partidos"):
+#   1,5 puntos por cada vez que se duplican los partidos de la carrera (en las
+#   planillas) sobre 150, de -4 a +2. Sin descuento si la carrera toca un
+#   borde de las planillas (jugó en 1932 o en 1989: puede seguir afuera de
+#   ellas).
+# --metodo-02-12 arma como la tanda 1 (02/12): sin nada de esto.
 #
 # De cada jugador:
 # - carrera: una fila por temporada y club, de las planillas de los anuarios
@@ -42,6 +67,11 @@ import numpy as np
 RAIZ = Path(__file__).resolve().parents[2]
 DATOS = RAIZ / "data/argentina"
 D_JSON, PLANILLA_A, PLANILLA_B, SALIDA = sys.argv[1:5]
+_ARGS = sys.argv[5:]
+FORMACIONES = _ARGS[_ARGS.index("--formaciones") + 1] if "--formaciones" in _ARGS else None
+METODO_0212 = "--metodo-02-12" in _ARGS
+if METODO_0212 and FORMACIONES:
+    raise SystemExit("--metodo-02-12 va sin --formaciones")
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
 # tabla de goleadores históricos del usuario cuando están; los demás, como los
@@ -65,13 +95,64 @@ TANDA = [
 PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú"}
 
 argv = sys.argv
-sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B]
+sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B] + (["--formaciones", FORMACIONES] if FORMACIONES else [])
 g = runpy.run_path(str(RAIZ / "tools/argentina/historicos-ovr-temporada.py"))
 sys.argv = argv
 detalle, arq, JUG, JA, CAMP = g["detalle"], g["arq"], g["JUG"], g["JA"], g["CAMP"]
 temporada, valores, REF, GRUPO, G, PUESTO = g["temporada"], g["valores"], g["REF"], g["GRUPO"], g["G"], g["PUESTO"]
 modelo, gpm, gpm26, ppg, camp, CLUBES = g["modelo"], g["gpm"], g["gpm26"], g["ppg"], g["camp"], g["CLUBES"]
 lugares, leyendas, debut, JER, REGULAR = g["lugares"], g["leyendas"], g["debut"], g["JER"], g["REGULAR"]
+det67 = g.get("det67", {})
+
+
+def suavizar(serie, lam=0.1, zigzag=0.3, salto=8, plena=30):
+    """Serie [(temporada, valor, partidos)] → valores sin "montaña rusa".
+
+    Mínimos cuadrados: cada temporada pesa (partidos/30)² (tope 1, piso
+    0,05²); cada salto entre temporadas cuesta lam/años de distancia y cada
+    zigzag (subir y bajar seguido), zigzag/años. Después, ningún salto pasa
+    de `salto` puntos por año (+3 por año de hueco, hasta 20): se acercan las
+    dos puntas, más la de menos partidos."""
+    n = len(serie)
+    if n < 2:
+        return [float(v) for _, v, _ in serie]
+    ss = np.array([x[0] for x in serie])
+    v = np.array([x[1] for x in serie], float)
+    w = np.clip(np.array([x[2] for x in serie], float) / plena, 0.05, 1.0) ** 2
+    A = np.diag(w)
+    for i in range(n - 1):
+        c = lam / (ss[i + 1] - ss[i])
+        A[i, i] += c
+        A[i + 1, i + 1] += c
+        A[i, i + 1] -= c
+        A[i + 1, i] -= c
+    for i in range(1, n - 1):
+        r = np.zeros(n)
+        r[i - 1], r[i], r[i + 1] = 1, -2, 1
+        A += zigzag / max(ss[i] - ss[i - 1], ss[i + 1] - ss[i]) * np.outer(r, r)
+    x = np.linalg.solve(A, w * v)
+    for _ in range(1000):
+        listo = True
+        for i in range(n - 1):
+            tope = min(salto + 3 * (ss[i + 1] - ss[i] - 1), 20)
+            d = x[i + 1] - x[i]
+            if abs(d) > tope + 1e-9:
+                listo = False
+                e = (abs(d) - tope) * np.sign(d)
+                x[i] += e * w[i + 1] / (w[i] + w[i + 1])
+                x[i + 1] -= e * w[i] / (w[i] + w[i + 1])
+        if listo:
+            break
+    return [float(y) for y in x]
+
+
+def por_carrera(pj_total, primera, ultima):
+    """Lo que suma la carrera: 1,5 por cada vez que se duplican sus partidos
+    sobre 150, de -4 a +2; sin descuento si toca un borde de las planillas."""
+    L = 1.5 * np.log2(max(pj_total, 1) / 150)
+    if primera <= 1932 or ultima >= 1989:
+        L = max(L, 0.0)
+    return float(min(max(L, -4.0), 2.0))
 LEY = json.load(open(DATOS / "leyendas.json"))["jugadores"]
 GOLEADORES = {gl["jugador"]: gl for gl in json.load(open(DATOS / "conversion/goleadores-historicos.json"))["goleadores"]}
 
@@ -133,8 +214,17 @@ for anuario, nombre, apellido in TANDA:
     # Puesto
     if es_arquero:
         pos = "C"
-    else:
+    elif anuario in lugares:
         pos = PUESTO[lugares[anuario].most_common(1)[0][0]]
+    else:
+        # Solo 1967-1989: el puesto que más ocupó en la parte 3, por partidos
+        cuenta = Counter()
+        for (s, n), d in det67.items():
+            if n == anuario and d.get("pos"):
+                cuenta[d["pos"]] += d["pj"]
+        if not cuenta:
+            raise SystemExit(f"{anuario}: sin puesto (falta --formaciones o nunca fue titular)")
+        pos = cuenta.most_common(1)[0][0]
     gr = GRUPO[G[pos]]
     ley = next((e for e in LEY if e.get("nombreAnuario") == anuario), None)
     deb = min(f["temporada"] for f in filas)
@@ -153,6 +243,9 @@ for anuario, nombre, apellido in TANDA:
             base = detalle[(s, anuario)]["base"]
         elif es_arquero and (s, anuario) in arq:
             base = arq[(s, anuario)]["base"]
+        elif (s, anuario) in det67 and "base" in det67[(s, anuario)]:
+            base = det67[(s, anuario)]["base"]
+            como = "contra los de su línea ese año (puesto de la parte 3)"
         else:
             # De campo en 1967-1989: su valor contra los de su línea de 1966
             club = max((f for f in filas if f["temporada"] == s), key=lambda f: f["pj"])["clubAnuario"]
@@ -178,9 +271,21 @@ for anuario, nombre, apellido in TANDA:
             "min": t34 * 90 + e34 * 25,
             "golesForma": round(goles * (t34 + e34) / max(pj, 1) * gpm26 / gpm.get(s, gpm26)),
         }
-    # Suavizado de las temporadas con menos de 15 partidos
+    if not METODO_0212:
+        orden = sorted(temporadas)
+        suave = suavizar([(s, temporadas[s]["calculado"], temporadas[s]["pj"]) for s in orden])
+        L = por_carrera(sum(f["pj"] for f in filas), min(orden), max(orden))
+        for s, y in zip(orden, suave):
+            t = temporadas[s]
+            t["suavizado"] = round(y, 1)
+            t["carrera"] = round(L, 1)
+            t["ovr"] = max(round(y + L), 25)
+    # Hasta la tanda 1 (02/12): suavizado de las temporadas con menos de 15
+    # partidos, sin la carrera
     completas = [s for s, t in temporadas.items() if t["pj"] >= REGULAR]
     for s, t in temporadas.items():
+        if not METODO_0212:
+            continue
         if t["pj"] >= REGULAR or not completas:
             t["ovr"] = round(t["calculado"])
             continue
@@ -225,7 +330,9 @@ for anuario, nombre, apellido in TANDA:
 
 json.dump(
     {
-        "_nota": "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. Primera tanda (02/12/2026): los 14 grandes de la propuesta de OVR por temporada (fase3/historicos-ovr-propuesta-2026-12-02.md). 'ovr' de cada temporada: base contra los de su línea ese año + jerarquía; '*suavizada': menos de 15 partidos. Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen).",
+        "_nota": "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. Primera tanda (02/12/2026): los 14 grandes de la propuesta de OVR por temporada (fase3/historicos-ovr-propuesta-2026-12-02.md). 'ovr' de cada temporada: base contra los de su línea ese año + jerarquía; '*suavizada': menos de 15 partidos. Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen)."
+        if METODO_0212
+        else "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. 'ovr' de cada temporada (método del 04/12/2026): 'calculado' (base contra los de su línea ese año + jerarquía), 'suavizado' (sin montaña rusa: pesa cada temporada por sus partidos) y 'carrera' (lo que suman o restan los partidos de toda la carrera). Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen).",
         "jugadores": tanda,
     },
     open(SALIDA, "w"),
