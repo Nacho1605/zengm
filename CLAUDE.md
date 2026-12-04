@@ -83,6 +83,7 @@ node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt 
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx  # OVR por temporada de los históricos (cuadros)
+python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json  # una tanda de históricos para cargar
 ```
 
@@ -176,6 +177,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Pedido de la parte 3 (goles y formaciones de 1967-1989, para los puestos)
     y de 1931: `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
+    Llegó el 04/12 (sin 1931): `tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx`,
+    control con `anuarios-parte3-verificar.py`. Puesto y Esquema vienen
+    vacíos: el puesto sale del Orden de la formación (numeración clásica: 1
+    arquero, 2 y 5 laterales, 3 y 4 centrales, 6 volante derecho, 7 volante
+    central, 8 enganche, 9 y 11 punteros, 10 centrodelantero); informe en
+    `fase3/anuarios-1967-1989-parte3.md`.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →

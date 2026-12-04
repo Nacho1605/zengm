@@ -79,11 +79,22 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    nombres (Rinaldo Martino, etc.); qué tanda sigue (la lista de los 674 en
    `fase3/historicos-lista.md`; el usuario dijo "por ahora nada con esa
    lista" antes de aceptar la tanda 1).
-6. **Anuarios:** el usuario manda al proyecto el pedido de la parte 3 (goles y
-   formaciones de 1967-1989, para los puestos; fichas y Selección si las
+6. **Anuarios (04/12):** llegó la parte 3 (goles y formaciones de
+   1967-1989; sin fichas, Selección ni 1931) y cierra con la parte 2
+   (bitácora del 04/12). Los puestos salen del Orden de la formación
+   (`fase3/anuarios-1967-1989-parte3.md`). Sigue: el OVR por temporada de
+   1967-1989 con esos puestos (la base de los de campo; Maradona, provisorio
+   88 en 1980) y la próxima tanda de históricos, cuando el usuario diga.
+   Antes decía: el usuario manda al proyecto el pedido de la parte 3 (goles
+   y formaciones de 1967-1989, para los puestos; fichas y Selección si las
    hay; 1931): `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
    Cuando llegue: control propio, puestos por el orden de la formación y la
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
+8. **Página de retirados e históricos (04/12, pedido del usuario):** como la
+   escalera (no como la planilla de libres), solo con los retirados y los
+   históricos, ordenados por su mejor OVR, para anotarles foto, puesto,
+   College y draft, altura, peso, nacimiento, muerte y rasgos; él copia la
+   lista y la pega en el chat. Link propio (no el de la escalera).
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
@@ -973,6 +984,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (sin versión): parte 3 de los anuarios 1967-1989.**
+- Llegó `tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx` (Goles,
+  Formaciones, Controles y Resumen; sin fichas, Selección ni 1931). Control
+  propio nuevo: `tools/argentina/anuarios-parte3-verificar.py` (contra la
+  parte 2). Cierra: lo que no cuadra es lo del anuario, y coincide con los
+  controles del proyecto (22 partidos cuyos goles no dan el resultado, 11 sin
+  detalle, 2 sin formación, 12 con más o menos de 11 titulares, 124 goles sin
+  autor). Una duda nueva, sin efecto: San Telmo-All Boys 1976, fecha 7, dos
+  partidos con la misma fecha.
+- **Puestos:** Puesto y Esquema llegaron vacíos; el Orden de la formación
+  sigue la numeración clásica (1 arquero, 2 y 5 laterales, 3 y 4 centrales,
+  6 volante derecho, 7 volante central, 8 enganche, 9 y 11 punteros, 10
+  centrodelantero). Informe y propuesta: `fase3/anuarios-1967-1989-parte3.md`.
+- El usuario eligió el formato de la escalera para la página de retirados e
+  históricos (solo ellos, no los 10.000; "no el de la planilla de libres").
 
 **04/12/2026 (v3.3.4): tanda 9 de libres y lo que el usuario cambió en el juego.**
 Huella: `7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1`.
