@@ -1,31 +1,35 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 04/12/2026. Última versión: **v3.3.4**
-(`data/argentina/BBGM_Argentina_2026_v.3.3.4_futbol.json`, sha256
-`7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1`; la anterior, v3.3.3, en la bitácora). Fase 3
+Estado al 04/12/2026. Última versión: **v3.3.5**
+(`data/argentina/BBGM_Argentina_2026_v.3.3.5_futbol.json`, sha256
+`08db2d5a71282661d955264a267ab3015308445e727a004e4e3d2595590d9eb8`; la anterior, v3.3.4, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
 - **OVR:** escala abierta de 17 a 81 (Paredes 80, Di María 78, Montiel 76);
-  los históricos pueden pasar el 81 (Erico y Sanfilippo 85).
+  los históricos pueden pasar el 81 (Erico y Labruna 85, Moreno y
+  Sanfilippo 84; desde la v3.3.5, sin "montaña rusa" y con el peso de la
+  carrera).
 - **Historia en el archivo:** tablas, partidos (cara a cara), campeones y
   llaves de 1932-1989; 29 clubes históricos (tid 169-197); 12 retirados de la
   planilla con carrera completa (Godín, solo sus dos años en Vélez); 64 leyendas de la base; desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
   carrera y OVR por temporada.
-- **Comprobado** el 04/12 (v3.3.4): armada dos veces desde la v2.0, misma
+- **Comprobado** el 04/12 (v3.3.5): armada dos veces desde la v2.0, misma
   huella; validación 0 errores; auditoría 56 controles, 5 con alertas (las
-  de siempre); `control-carrera.ts`: todas las temporadas cuadran; contra
-  la v3.3.3 cambian los de la tanda 9 de libres y lo que el usuario cambió en
-  el juego (bitácora del 04/12).
+  de siempre, iguales a la v3.3.4); `control-carrera.ts`: todas las
+  temporadas cuadran; contra la v3.3.4 cambian solo los 14 históricos de la
+  tanda 1 (bitácora del 04/12).
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.3.4 (retirados e históricos en RET, solo rasgos).
+  con la v3.3.5 (retirados e históricos en RET, solo rasgos). **Retirados e
+  históricos:** https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con
+  la v3.3.5 (con el campo de jerarquía).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.2, v3.3.3
-  y v3.3.4); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.3.3, v3.3.4
+  y v3.3.5); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
@@ -90,10 +94,15 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base que jugaron en 1967-1989), pasando `historicos-tanda.py` a este
    cálculo (hecho el 04/12 con `--formaciones`). Después (04/12): método sin
    montaña rusa y con el peso de la carrera
-   (`fase3/historicos-suavizado-carrera-2026-12-04.md`): esperar si se
-   aplica a la tanda 1. El usuario se inclina por cargar todos los planteles
-   de 1932-1989 (respondió los límites sin objeciones de fondo), pero no lo
-   pidió todavía. Duda anotada para más adelante (no preguntada): en 1932-1966 la
+   (`fase3/historicos-suavizado-carrera-2026-12-04.md`). **"Acepto todo"
+   (04/12): aplicado a la tanda 1 en la v3.3.5, y las jerarquías de
+   1967-1989 aceptadas** (antes decía: "esperar si se aplica a la tanda 1").
+   El usuario se inclina por cargar todos los planteles de 1932-1989
+   (respondió los límites sin objeciones de fondo), pero no lo pidió
+   todavía. Para la tanda 2 (las leyendas de la base de 1967-1989) hay una
+   duda: muchas siguieron jugando después de 1989 (Mac Allister, Redondo,
+   Chilavert, Simón...); cargarles solo hasta 1989 les cambia el OVR de la
+   base por el de sus primeros años. Duda anotada para más adelante (no preguntada): en 1932-1966 la
    edad sí cuenta; sacarla ahí cambia valores ya aceptados (Carrizo 1960 81 →
    77, Martino 1942 81 → 84).
    Antes decía (04/12, a la mañana): llegó la parte 3 (goles y formaciones de
@@ -109,7 +118,8 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796371770-7251`, con el campo de jerarquía; antes `1796367333-30b0`), como la escalera, con los 89 retirados del archivo
+   `1796372264-e4fe`, v3.3.5; con el campo de jerarquía desde
+   `1796371770-7251`; antes `1796367333-30b0`), como la escalera, con los 89 retirados del archivo
    (14 de los anuarios, 64 leyendas de la base, 12 de la planilla) por su
    mejor OVR. Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
@@ -1003,6 +1013,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**04/12/2026 (v3.3.5): el método del 04/12 en la tanda 1.**
+- El usuario: "Acepto todo." (a "¿aplico este método a los 14 que ya están
+  en el archivo?"). Tomado también como el sí a las jerarquías de 1967-1989
+  que esperaban respuesta (se le dijo; las corrige en la página):
+  `historicos/jerarquia.json`, "aceptada" en lugar de "estado".
+- `historicos/tanda-1.json` rehecha con `historicos-tanda.py` y
+  `--formaciones` (D.json de la v3.3.4; con el de la v3.3.1 da lo mismo,
+  comprobado): sin montaña rusa, con el peso de la carrera y las
+  temporadas de 1967 en adelante con los puestos de la parte 3. Es
+  exactamente lo que se le mostró (comparado archivo contra archivo). La de
+  antes: `git show 6a4a1128:data/argentina/historicos/tanda-1.json`.
+- Mejor año de cada uno (antes → ahora): Erico 85 → 85, Labruna 84 → 85,
+  Moreno 84 → 84, Sanfilippo 85 → 84, Carrizo 81 → 80, Fillol 81 → 81,
+  Pedernera 81 → 79, Martino 81 → 77, Salomón 76 → 76, Sosa 74 → 74,
+  Pescia 73 → 73, Pontoni 76 → 73, Di Stéfano 81 → 73, Zárate 79 → 71.
+- **Verificado:**
+  - armada dos veces desde la v2.0 con la misma huella (08db2d5a);
+  - esquema: 0 errores; auditoría: 56 controles, las mismas 5 alertas que
+    la v3.3.4;
+  - `control-carrera.ts` (contra la v3.3.4): todas las temporadas cuadran;
+  - contra la v3.3.4 cambian solo los 14 de la tanda 1: sus ratings, su
+    valor y las columnas inventadas de sus estadísticas (rebotes, robos,
+    asistencias, etc.: dependen del OVR); partidos, titularidades, puntos,
+    club y temporada, iguales. Draft, nacimiento y lo que el usuario
+    cambió en el juego, iguales.
+- Escalera y página de retirados regeneradas con la v3.3.5 y republicadas
+  en sus mismos links. Sale de la carpeta la v3.3.2 (`versiones.md`).
 
 **04/12/2026 (sin versión): sin "montaña rusa", la carrera pesa y jerarquía en la página.**
 - Respuesta del usuario a los límites de cargar todos los planteles (citada

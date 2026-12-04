@@ -190,8 +190,9 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     campo de 1967-1989 (04/12, propuesta sin cargar, con la jerarquía de las
     leyendas de esos años): `fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md`;
     ahí la edad no cuenta (todos con 27). Sin "montaña rusa" y con el peso
-    de los partidos de la carrera (pedido del usuario del 04/12; propuesta
-    sin aplicar a la tanda 1): `fase3/historicos-suavizado-carrera-2026-12-04.md`.
+    de los partidos de la carrera (pedido del usuario del 04/12; aceptado,
+    en la tanda 1 desde la v3.3.5, con las jerarquías de 1967-1989):
+    `fase3/historicos-suavizado-carrera-2026-12-04.md`.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
