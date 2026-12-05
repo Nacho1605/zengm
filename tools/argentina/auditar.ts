@@ -7,6 +7,7 @@
 // control con OK o ALERTA, y al final un resumen.
 
 import { readdirSync, readFileSync } from "node:fs";
+import { nombresCompletos } from "./equipos-csv.ts";
 
 const [file, oficial = new URL("../..", import.meta.url).pathname] =
 	process.argv.slice(2);
@@ -834,6 +835,38 @@ control(
 		"Premios: antes de la temporada, solo anillos, Salón de la Fama y los de a mano",
 		problemas,
 		`${total} a mano en ${esperado.size} temporadas`,
+	);
+}
+
+// College con los nombres de equipos.csv (desde la v3.5.3, colleges.ts):
+// ninguno en una de las formas que se cambian (colleges.json) ni con el nombre
+// de hoy de un equipo ("Núñez Millionaires"); con club de draft, nunca vacío
+{
+	const mapa = JSON.parse(
+		readFileSync(new URL("../../data/argentina/colleges.json", import.meta.url), "utf8"),
+	);
+	const oficiales = new Set(Object.values(nombresCompletos()));
+	const viejos = new Set<string>([
+		...Object.keys(mapa.club),
+		...Object.keys(mapa.texto),
+		...T.map((t) => `${t.region} ${t.name}`.trim()),
+	]);
+	const problemas: string[] = [];
+	let deClub = 0;
+	for (const p of P) {
+		const c: string = p.college ?? "";
+		if (oficiales.has(c)) {
+			deClub += 1;
+		} else if (viejos.has(c)) {
+			problemas.push(`${nombre(p)}: "${c}"`);
+		} else if (c === "" && p.draft?.tid >= 0) {
+			problemas.push(`${nombre(p)}: sin College, con club de draft`);
+		}
+	}
+	control(
+		"College: con los nombres de equipos.csv",
+		problemas,
+		`${deClub} con el nombre oficial de un club del archivo`,
 	);
 }
 

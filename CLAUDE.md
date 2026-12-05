@@ -67,7 +67,7 @@ oficial.
 export PATH=/opt/node24/bin:$PATH   # Node 24 (los .ts corren directo)
 tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json
 node tools/argentina/validar.ts ARCHIVO.json     # esquema oficial: 0 errores
-node tools/argentina/auditar.ts ARCHIVO.json     # 56 controles
+node tools/argentina/auditar.ts ARCHIVO.json     # 58 controles
 node tools/argentina/escalera.ts ARCHIVO.json 52 EQUIPO   # OVR por posición
 node tools/argentina/ver-equipo.ts EQUIPO [...]  # plantel por línea con datos
 node tools/argentina/cruces.ts                   # jugadores con números en dos clubes
@@ -90,6 +90,7 @@ node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt 
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
+node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nombres de equipos.csv (lo corre armar-v2.sh; equivalencias en colleges.json)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
@@ -115,7 +116,8 @@ retirados con su carrera; desde la v3.3),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `premios-a-mano.ts` (borra
 los premios de la base y carga los de `premios/a-mano.json`; desde la
-v3.5.2), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
+v3.5.2), `colleges.ts` (College con los nombres de `equipos.csv`; desde la
+v3.5.3), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
 (el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
@@ -443,6 +445,17 @@ v2.14.1 → v2.14.2).
   Independiente Rivadavia). Debut fuera de la base o en el exterior: sin draft
   y ese club como College, con el nombre que da el usuario. Ante la duda con
   un nombre, buscar si otro jugador ya tiene ese College y usar el mismo.
+  **Desde la v3.5.3** (el usuario, 05/12: "que los nombres de los equipos
+  sean iguales para todos, retirados y no retirados, siguiendo las normas de
+  equipos.csv"), `colleges.ts` lo hace al armar, para todos: club del
+  archivo → su nombre oficial (columna "club"); clubes de afuera, ligas y
+  lugares con varias formas → una sola (la que ya había escrito el usuario
+  completa, o con las abreviaturas escritas: "Andes Talleres (Mendoza)"); con
+  dos clubes ("Boca / Vélez"), cada uno con el suyo; College vacío con club
+  de draft → el de ese club. Las equivalencias, en
+  `data/argentina/colleges.json` (sumar ahí cada forma nueva; la auditoría
+  avisa si queda una vieja). Los planteles y las tandas no se tocan. El
+  draft ya iba por club (el juego muestra la abreviatura): no cambia.
 - Club sin localidad: el más importante (Estudiantes = La Plata, Talleres =
   Córdoba, Gimnasia = La Plata), salvo que el usuario diga otra cosa.
   Abreviaturas y nombres completos de los clubes: en `data/argentina/equipos.csv`

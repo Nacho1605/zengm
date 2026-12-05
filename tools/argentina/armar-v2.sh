@@ -48,8 +48,12 @@ node "$dir/tools/argentina/cara-a-cara.ts" "$tmp/titulos.json" "$tmp/caracara.js
 # la base (desde la v3.5.2)
 node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/caracara.json" "$tmp/premios.json"
 
+# College con los nombres de equipos.csv, para todos (colleges.json; desde la
+# v3.5.3)
+node "$dir/tools/argentina/colleges.ts" "$tmp/premios.json" "$tmp/colleges.json"
+
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-node "$dir/tools/argentina/eventos-programados.ts" "$tmp/premios.json" "$tmp/eventos.json"
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/colleges.json" "$tmp/eventos.json"
 
 # pid para las camadas futuras, después de todos los demás jugadores
 node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$salida"

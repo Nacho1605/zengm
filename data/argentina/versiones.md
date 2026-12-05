@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v3.5.0, v3.5.1 y v3.5.2): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v3.5.1, v3.5.2 y v3.5.3): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -199,6 +199,7 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v3.3.4 | 2026-12-04 | `7e088268ba11934d628e51033335fcf08979511be0a82165b6e308781e173ef1` | `6a4a1128` | tanda 9 de libres (filas 77-95: 15 valorados, Godín retirado con sus dos años en Vélez, Ponce y Tenaglia fuera); lo que el usuario cambió en el juego (fotos y país de libres, Leal 32, datos de los 14 históricos) | no |
 | v3.3.5 | 2026-12-04 | `08db2d5a71282661d955264a267ab3015308445e727a004e4e3d2595590d9eb8` | `5156cd7` | tanda 1 de históricos sin "montaña rusa" y con el peso de los partidos de la carrera (aceptado por el usuario: "Acepto todo"); jerarquías de 1967-1989 aceptadas | no |
 | v3.4 | 2026-12-04 | `3ba3fd9e22444d12a532ed472646c9a5bf4eedc67077afe8895c1191c897402d` | `b8c6ef0` | tanda 2 de históricos: las 10 leyendas de la base retiradas hasta 1990 (Passarella, Perfumo, Alonso, Gatti, Yazalde, Brindisi, Héctor y Néstor Scotta, Verón, Pastoriza) con carrera y OVR por temporada; con el tope de partidos, los goles en la misma proporción (8 carreras ya cargadas cambian sus puntos) | no |
-| v3.5.0 | 2026-12-04 | `9e1515a20ecfedcff93d35ae5207d2c3128d110fc2d2af88d58ce9c725c3df24` | `7dbbe4a` | tanda 3 de históricos: los otros 9.666 jugadores de las planillas 1932-1989 como retirados con carrera y OVR por temporada, sin piso ni techo (pedido del usuario); homónimos separados por un hueco de 10 años; College y país por la procedencia; 38,6 MB | sí |
+| v3.5.0 | 2026-12-04 | `9e1515a20ecfedcff93d35ae5207d2c3128d110fc2d2af88d58ce9c725c3df24` | `7dbbe4a` | tanda 3 de históricos: los otros 9.666 jugadores de las planillas 1932-1989 como retirados con carrera y OVR por temporada, sin piso ni techo (pedido del usuario); homónimos separados por un hueco de 10 años; College y país por la procedencia; 38,6 MB | no |
 | v3.5.1 | 2026-12-04 | `f059b1a33cba620f20c2e508cc840973f955edd3eb2c660cc7c5cb77382087c4` | `26b62c6` | POT en todas las temporadas de los retirados (el analizador del usuario veía 0) y piso suave de los históricos en 10 (los 577 de 0 a 9; cambian 1.664 temporadas de 1.426 jugadores) | sí |
 | v3.5.2 | 2026-12-04 | `c680c54b9480344c1ccc5028b12f5d59e251ecab7b62c7a4511abd630b8afa17` | `7be763d` | premios borrados para cargarlos a mano (los 1.180 de la base, copia en premios/borrados-v3.5.1.json; quedan anillos y Salón de la Fama); premios-a-mano.ts, premios-lista.ts y la página de premios por temporada | sí |
+| v3.5.3 | 2026-12-05 | `33f1ce879b30b9395afc0e881786a3d9c478827dade2fc0ad23a665f862ef936` | (este commit) | College con los nombres de equipos.csv para todos (colleges.ts y colleges.json): 3.907 al nombre oficial de su club, 989 de clubes de afuera a una sola forma, 285 vacíos con el club de su draft; el draft no cambia | sí |

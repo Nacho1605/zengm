@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 04/12/2026. Última versión: **v3.5.2**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.2_futbol.json`, sha256
-`c680c54b9480344c1ccc5028b12f5d59e251ecab7b62c7a4511abd630b8afa17`; las anteriores, v3.5.1 y v3.5.0, en la bitácora). Fase 3
+Estado al 05/12/2026. Última versión: **v3.5.3**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.3_futbol.json`, sha256
+`33f1ce879b30b9395afc0e881786a3d9c478827dade2fc0ad23a665f862ef936`; las anteriores, v3.5.2 y v3.5.1, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -27,23 +27,27 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
   Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`);
   todavía ninguno.
-- **Comprobado** el 04/12 (v3.5.2): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría con un control más (premios), el
-  resto igual a la v3.5.1; `control-carrera.ts`: las 33.115 temporadas
-  cuadran; contra la v3.5.1 cambian solo los premios de 90 jugadores
-  (bitácora del 04/12). Lo de la v3.5.1 y antes, en la bitácora.
+- **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
+  los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
+  los clubes de afuera, a una sola forma. El draft ya iba por club.
+- **Comprobado** el 05/12 (v3.5.3): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría con un control más (College), el
+  resto igual a la v3.5.2; `control-carrera.ts`: las 33.115 temporadas
+  cuadran, igual que en la v3.5.2; contra la v3.5.2 cambia solo el College
+  de 5.181 jugadores (bitácora del 05/12). Lo de la v3.5.2 y antes, en la
+  bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.2 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.3 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.2:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.3:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796407046-6733`).
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796462085-1bb2`, v3.5.3).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.0, v3.5.1
-  y v3.5.2); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.1, v3.5.2
+  y v3.5.3); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 0. **Premios a mano (v3.5.2):** esperar su primera lista (de la página de
@@ -154,7 +158,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    base de los de campo de 1967-1989 (Maradona, provisorio 88 en 1980).
 8. **Página de retirados e históricos (04/12, pedido del usuario):**
    https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (versión publicada
-   `1796407042-2e41`, v3.5.2; antes `1796405464-b6eb`, v3.5.1; antes `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
+   `1796462081-8db8`, v3.5.3; antes `1796407042-2e41`, v3.5.2; antes `1796405464-b6eb`, v3.5.1; antes `1796383165-6d63`, v3.5.0; antes `1796373320-ca40`, v3.4, y
    `1796372264-e4fe`, v3.3.5; con el campo de jerarquía desde
    `1796371770-7251`; antes `1796367333-30b0`), como la escalera, con los
    9.755 retirados del archivo desde la v3.5.0 (9.690 de los anuarios, 11 de
@@ -163,7 +167,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    club y época; los homónimos de la tanda 3, con el año de nacimiento en la
    clave (los 89 de antes conservan la suya). Antes decía: con los 89
    retirados del archivo (24 de los anuarios). Escalera publicada:
-   `1796407044-0ce7` (v3.5.2; antes `1796405466-6e84`, v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
+   `1796462083-6b4d` (v3.5.3; antes `1796407044-0ce7`, v3.5.2; antes `1796405466-6e84`, v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
 7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
@@ -1055,6 +1059,67 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**05/12/2026 (v3.5.3): College con los nombres de equipos.csv.**
+- El usuario: "Ahora me gustaría que corrigieras los College/Draft para que
+  los nombres de los equipos sean iguales para todos, retirados y no
+  retirados, siguiendo las normas de 'equipos.csv'".
+- Draft: ya iba por club (tid) y el juego muestra la abreviatura de ese club;
+  los 198 equipos y las 1.303 filas de temporada de equipo coinciden con
+  `equipos.csv`. No cambia (queda la alerta vieja de Andrés Desábato).
+- College: era texto libre, con 1.383 formas distintas (apodos de las
+  versiones 2023 y de la v2.0 en los prospectos inventados y los jugadores
+  de la base: "Núñez Millionaires", "Mendoza Winemakers"; abreviaturas de los
+  anuarios: "Gimnasia (LP)", "Sp. Dock Sud"; mayúsculas: "Liga cordobesa").
+  Nuevo `colleges.ts` (en `armar-v2.sh` después de `premios-a-mano.ts`) con
+  `colleges.json` (256 formas → club del archivo; 413 formas → una sola
+  forma). Los apodos viejos se identificaron con las versiones 1.65 a 1.69
+  del historial (`git fetch --deepen=3000`). Resultado: 3.907 jugadores al
+  nombre oficial de su club; 989 de clubes de afuera, ligas y lugares a una
+  sola forma (la que el usuario ya había escrito completa: "Club Atlético
+  Peñarol", "Club Nacional de Football", "Club Cerro Porteño"; si no, con
+  las abreviaturas escritas: "Andes Talleres (Mendoza)"); 285 vacíos con el
+  club de su draft (norma: 236 libres de la base y 49 leyendas, como
+  Maradona → Argentinos Juniors). 1.383 → 965 formas.
+- Decisiones de Claude (a revisar si el usuario quiere):
+  - Clubes con nombre actual, como los del archivo: "Defensor (Montevideo)"
+    (los de antes de 1989) → "Defensor Sporting Club".
+  - "Mendoza Gauchos" = Andes Talleres, "Ludueña Tyroleans" = Tiro Federal
+    (Rosario), "Tres Arroyos Globes" = Huracán (Tres Arroyos): sus equipos de
+    2023, que ya no están en el archivo.
+  - Quedan como estaban los dudosos: lugares ("Córdoba", "Tucumán",
+    "Uruguay", "Paraná", "Liniers", "San Miguel", "Luján"), "San Martín",
+    "Bella Vista", "General Mitre", "Club Sportivo Estudiantes" (Murillo y
+    Matías Gómez), y en los de dos clubes, "Racing" junto a la Liga
+    cordobesa, "Huracán" junto a la Liga santafesina, "Quilmes" junto a la
+    Federación Tucumana y "Racing" junto a Uruguay.
+  - "Ferro" (1934-35) → Ferro Carril Oeste; "Racing" → Racing Club; "Arsenal
+    F.C." (1971-77) → Arsenal de Sarandí; "Club River Plate" (Ramón Sosa) y
+    "Club Sol de América" (Bruno Valdez y prospectos paraguayos) → los de
+    Paraguay; "Club Nacional" = Nacional de Asunción (Erico, Espínola).
+  - Errores de tipeo corregidos: "Esruduiantes", "Taleres", "Moorning",
+    "Chivilicoy", "Veintincinqueña", "Clodormira", "Pettirosi".
+- Los planteles, las tandas y `libres-2026.json` no se tocan (se corrige al
+  armar). Las correcciones del usuario en el juego (`desde-juego.json`:
+  Erico, Pontoni, Martino, Di Stéfano, Fillol) ya tenían la forma elegida.
+- Auditoría: control nuevo "College: con los nombres de equipos.csv" (58):
+  ningún College en una forma vieja ni con el nombre de hoy de un equipo; con
+  club de draft, nunca vacío.
+- **Verificado:**
+  - armada dos veces desde la v2.0 con la misma huella (33f1ce87);
+  - esquema: 0 errores; auditoría: igual a la v3.5.2 más el control nuevo en
+    OK (la v3.5.2 lo da en alerta: 5.181);
+  - `control-carrera.ts` (contra la v3.5.2): 33.115 temporadas, todas
+    cuadran, misma salida;
+  - contra la v3.5.2 (mismos 14.640 jugadores): cambia solo el College de
+    5.181 (3.289 prospectos inventados, 1.646 retirados, 240 libres y 6 de
+    los planteles: Gho, Martínez Quarta, Gastón Hernández, Tomás Palacios,
+    Leonardo Morales y Arturia, a nombres oficiales); el resto del archivo,
+    idéntico. Ningún cambio en la lealtad (se calcula al cargar los
+    planteles y esos 6 no juegan en su club de College).
+- Páginas: retirados (College), escalera y premios (la versión), republicadas
+  en sus links.
+- Sale de la carpeta la v3.5.0 (`versiones.md`).
 
 **04/12/2026 (v3.5.2): premios borrados, para cargarlos a mano.**
 - El usuario: "Dejalo en 10" (el piso suave de la v3.5.1 queda así). "Ahora,
