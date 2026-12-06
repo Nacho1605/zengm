@@ -111,7 +111,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    en las dos (1940 Salomón, 1943 Sosa, 1955 Vairo, 1964 Rattin), después
    de que el usuario preguntara "¿Y no cambian los MVP/DPOY? ¿Y los FMVP?".
    El FMVP no se toca (excepciones contra la lista: 1952 Vernazza, 1964
-   Roma). 26 cambios
+   Roma). El usuario: "Aplica momentáneamente las 26 propuestas en el
+   artefacto 'premios por temporada' y yo editaré algunas a mano": ya están
+   en `premios/a-mano.json` (`premios/listas/2026-12-06-8-lista-mundial.txt`)
+   y en la página, SIN versión armada (la última sigue siendo la v3.5.10).
+   Esperar su lista con los retoques, aplicarla encima y armar la v3.5.11.
+   26 cambios
    (`premios/propuesta-lista-mundial-2026-12-06.md`, lista en
    `premios/listas/propuesta-2026-12-06-lista-mundial.txt`). Duda abierta:
    Erico 1941 y 1945 y Farro 1946 salen del equipo ideal con mejores
