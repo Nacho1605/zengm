@@ -1064,6 +1064,17 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**06/12/2026 (después de la v3.5.5): pases de gol 1932-1966.**
+- El usuario mandó `maximos_asistentes_1932_1989.xlsx` sin comentario
+  (copia en `tablas-historicas/fuente/`). Control propio
+  (`asistencias-verificar.py`): las hojas cuadran entre sí y 5.621 de 5.624
+  filas cruzan con las tandas; 0 problemas. Cobertura real: 1932-1966.
+- Playmaker 1932-1954: 15 de 23 son el máximo asistente del año; los otros
+  8, en `fase3/asistencias-1932-1966-2026-12-06.md` (D'Alessandro 1932, 0
+  pases).
+- Propuesta al usuario (sin aplicar): asistencias de 1932-1966 con los pases
+  reales y el Playmaker sin subir a mano.
+
 **06/12/2026 (v3.5.5): revisión de los premios, goles −3 %, más azar y valores acordes a los premios.**
 - Lista de premios (`premios/listas/2026-12-06-2.txt`, tal cual): 1943 sin
   FB (el usuario: Sarlanga era delantero y los laterales de ese tipo

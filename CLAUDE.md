@@ -97,6 +97,7 @@ node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nom
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
+python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
 ```
 
@@ -240,6 +241,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     de los partidos de la carrera (pedido del usuario del 04/12; aceptado,
     en la tanda 1 desde la v3.3.5, con las jerarquías de 1967-1989):
     `fase3/historicos-suavizado-carrera-2026-12-04.md`.
+  - Pases de gol 1932-1966 (planilla del usuario del 06/12, sacada del texto
+    de cada gol; cobertura del 43 al 65 %; 1967-1989 sin datos):
+    `tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx`, control
+    con `asistencias-verificar.py` (0 problemas). Informe y propuesta de uso
+    (asistencias reales en las carreras, Playmaker sin subir a mano):
+    `fase3/asistencias-1932-1966-2026-12-06.md`; pendiente del usuario.
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
