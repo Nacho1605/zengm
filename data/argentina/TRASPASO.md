@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.14**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.14_futbol.json`, sha256
-`c3ab5eb4624097aa2db7383bb9a4fa24df577cba1aad038bafa7e9e57c5f1ecd`; las anteriores, v3.5.13 y v3.5.12, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.15**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.15_futbol.json`, sha256
+`fed2614035b78a989cc4a130e7e69ad1093f817d7f67badea8e3d7738c0ef724`; las anteriores, v3.5.14 y v3.5.13, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -67,8 +67,8 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.12, v3.5.13
-  y v3.5.14); todas las demás en `versiones.md`. Resumen breve para el
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.13, v3.5.14
+  y v3.5.15); todas las demás en `versiones.md`. Resumen breve para el
   usuario de la v3.5.8 y la v3.5.9: `cambios-v3.5.8-v3.5.9.md`.
 
 - **Puntos de los retirados** (desde la v3.5.14): goles "efectivos" en las
@@ -1146,6 +1146,39 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.15): los arqueros fuera del TOTS-D; pregunta del Playmaker 1967-1989.**
+- El usuario (tal cual en `premios/listas/2026-12-06-14-arqueros-tots-d.txt`):
+  "¿Cómo podemos proseguir para el período 1967-1989 considerando que no
+  tenemos los Playmaker Awards disponibles? Por cierto: recuerda que los
+  arqueros no forman parte del TOTS-D (porque vi que le anotaste un par a
+  Carrizo y compañía)".
+- Los 6 arqueros DPOY habían entrado al TOTS-D en la v3.5.12 (regla "el DPOY
+  va en el TOTS-D", aplicada sin excluir a los arqueros). Vuelve cada
+  defensor que había salido: 1938 Valussi (por Bello), 1953 Huss, 1954
+  Alfredo Ricardo Pérez, 1956 Mousegne, 1960 Etchegaray y 1963 Varacka (por
+  Carrizo). Ninguno tenía otro equipo ideal ese año; ningún club pasa de 2.
+  Bello y Carrizo conservan DPOY y Golden Glove. Desde ahora
+  `premios-a-mano.ts` frena el armado si un arquero queda en un TOTS
+  (probado: con la lista de la v3.5.14 se frena en esos 6). `galaDe` acepta
+  también los nombres cortos nuevos en la configuración (en el armado no
+  cambia nada).
+- Playmaker 1967-1989: sin pases de gol en esas planillas (solo autor y forma
+  del gol); las asistencias de esos años son estimadas por puesto y goles
+  (arriba quedan extremos goleadores). Propuesto al usuario: a su criterio,
+  como el BDO, con las asistencias estimadas acomodadas para que el ganador
+  sea el mejor del año; o dejarlo vacío. Esperando su respuesta.
+- Comprobado: los dos armados dan la misma huella (`fed2614035b78a989cc4a130e7e69ad1093f817d7f67badea8e3d7738c0ef724`);
+  validación con 0 errores; auditoría igual a la de la v3.5.14; carreras que
+  no cuadran: 0; los 14.652 jugadores con el mismo pid. Contra la v3.5.14
+  cambian 16 jugadores: 8 en sus premios (los 6 que vuelven, Bello y
+  Carrizo) y 14 en algún OVR de esas temporadas (`premios-valores.ts`, la
+  regla de siempre: suben Huss 1953 63→66, Mousegne 1956 63→67, Etchegaray
+  1960 66→68, Valussi 1938 66→69...; bajan apenas Allegri 1956, Basso y
+  Soria 1953); mejor OVR: 5 suben 1 punto y Allegri baja 1. GOAT: Carrizo
+  154,3 → 144,3 (sigue 2.º); desvío del reparto 0,151. Páginas republicadas
+  (escalera 1796597642-eb1d, retirados 1796597644-8d21, premios
+  1796597646-1359).
 
 **06/12/2026 (v3.5.14): puntos por partido de las muestras chicas, base variable, nombres cortos de premios y GOAT avanzado.**
 - El usuario (tal cual en `fase3/pedido-usuario-2026-12-06-goat-y-puntos.md`,

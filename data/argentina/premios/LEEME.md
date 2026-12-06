@@ -59,7 +59,11 @@ fórmula del GOAT: `awards.GoldenGlove`, `awards.TOTSD`...
 
 El de cada zona (ZPOY, "Metropolitano/Federal Player of the Year") existe
 desde 2026: antes había una sola zona. Los equipos ideales no tienen arquero
-(el arquero del año es el Golden Glove).
+(el arquero del año es el Golden Glove; el usuario, 06/12: "recuerda que los
+arqueros no forman parte del TOTS-D"). Desde la v3.5.15 el armado se frena si
+un arquero queda en un TOTS (`premios-a-mano.ts`): en la v3.5.12 habían
+entrado los 6 arqueros DPOY (Bello 1938 y Carrizo 1953, 1954, 1956, 1960 y
+1963), con la regla "el DPOY va en el TOTS-D".
 
 **Premios libres:** cualquier otro nombre ("Goleador Metropolitano", "Once
 de Oro", "Olimpia de Oro"...). Se ven solo en la ficha del jugador (el juego

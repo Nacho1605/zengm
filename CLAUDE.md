@@ -419,7 +419,10 @@ v2.14.1 → v2.14.2).
   Glove; central: CB; medio, y lateral antes de 1962 (GF/G "cuentan como
   MID", v3.5.13): MID, salvo los años del MID de Sastre; lateral: FB desde
   1962) y va en el TOTS-D (salvo Rattin 1964 y 1965, en el TOTS-M: el
-  usuario, v3.5.13); el FMVP es el mejor del equipo campeón, y si el BDO es
+  usuario, v3.5.13; y salvo los arqueros: "los arqueros no forman parte del
+  TOTS-D", el usuario después de la v3.5.14; desde la v3.5.15,
+  `premios-a-mano.ts` frena el armado si un arquero queda en un equipo
+  ideal); el FMVP es el mejor del equipo campeón, y si el BDO es
   del campeón, el FMVP es el BDO (aparte: 1936 Bernabé Ferreyra, pedido del
   usuario, y 1948 Veiga). **GOAT** (desde la v3.5.13; el usuario: "paritaria
   entre posiciones"; desde la v3.5.14, "más avanzada y compleja. Mientras

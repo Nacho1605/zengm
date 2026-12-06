@@ -78,7 +78,7 @@ const tidDe = new Map<string, number>(L.teams.map((t: any) => [t.abbrev, t.tid])
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 const GALA: any[] = ga.awards;
 const galaDe = (premio: string) =>
-	GALA.find((a) => norm(a.shortName) === norm(cortoInterno(premio)) || norm(a.name) === norm(premio));
+	GALA.find((a) => norm(cortoInterno(a.shortName)) === norm(cortoInterno(premio)) || norm(a.name) === norm(premio));
 const clubesEn = (p: any, s: number) =>
 	[...new Set((p.stats ?? []).filter((r: any) => r.season === s && !r.playoffs && r.gp > 0).map((r: any) => r.tid))] as number[];
 
@@ -173,6 +173,19 @@ for (const s of temporadas) {
 		if (new Set(gs.map((g: any) => g.p)).size !== gs.length) {
 			errores.push(`${s}: ${premio}: un jugador repetido`);
 			continue;
+		}
+		// Los equipos ideales (TOTS-D, TOTS-M, TOTS-A) no tienen arquero: el
+		// arquero del año es el Golden Glove (el usuario, 06/12, después de la
+		// v3.5.14: "recuerda que los arqueros no forman parte del TOTS-D"; en
+		// la v3.5.12 habían entrado los 6 arqueros DPOY)
+		if (gala && /^TOTS/i.test(cortoInterno(gala.shortName))) {
+			const arqueros = gs.filter(
+				({ p }: any) => ((p.ratings ?? []).find((r: any) => r.season === s)?.pos ?? p.pos) === "C",
+			);
+			if (arqueros.length > 0) {
+				errores.push(`${s}: ${premio}: los equipos ideales no tienen arquero (${arqueros.map((g: any) => g.texto).join(", ")})`);
+				continue;
+			}
 		}
 		if (!gala) {
 			for (const { p } of gs) {
