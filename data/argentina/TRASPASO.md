@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.10**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.10_futbol.json`, sha256
-`848e332c00f5ac302f673897d70d65456f44e113dec17ad7215c5c2aeb8d027b`; las anteriores, v3.5.9 y v3.5.8, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.11**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.11_futbol.json`, sha256
+`1aeff22603e06026d39c50c1780fe3b539445b43c1b06270e9d00f08a493c5e3`; las anteriores, v3.5.10 y v3.5.9, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -114,13 +114,16 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    Roma). El usuario: "Aplica momentáneamente las 26 propuestas en el
    artefacto 'premios por temporada' y yo editaré algunas a mano": ya están
    en `premios/a-mano.json` (`premios/listas/2026-12-06-8-lista-mundial.txt`)
-   y en la página, SIN versión armada (la última sigue siendo la v3.5.10).
-   Esperar su lista con los retoques, aplicarla encima y armar la v3.5.11.
-   26 cambios
+   y en la página; armadas en la v3.5.11 con la lista de retoques del
+   usuario encima (bitácora). 26 cambios
    (`premios/propuesta-lista-mundial-2026-12-06.md`, lista en
    `premios/listas/propuesta-2026-12-06-lista-mundial.txt`). Duda abierta:
    Erico 1941 y 1945 y Farro 1946 salen del equipo ideal con mejores
    números que el nominado.
+   Desde la v3.5.11, la lista del usuario manda (67 lugares, "sujeto a
+   revisión"); la revisión objetiva no coincide en 38 premios, que quedan
+   como dudas para él: `premios/revision-lista-9-2026-12-06.md` (los BDO
+   1963 Carrizo y 1952 Loustau, los que más se alejan). Esperar su respuesta.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1124,6 +1127,40 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.11): lista de retoques del usuario y All-Rookie estrictos.**
+- El usuario mandó su lista de premios 1932-1966 encima de las 26 de la
+  lista mundial: "Creo que debería quedar algo más o menos así (sujeto a
+  revisión)" (tal cual en `premios/listas/2026-12-06-9.txt`; se aplicó una
+  copia sin el texto libre, que `premios-lista.ts` no lee): 67 lugares
+  cambiados. Todos los nombres corresponden a un jugador de ese club en esa
+  temporada y todos los premios (menos ROY, All-Rookie, SUB y MIP) son de
+  titulares, salvo el FMVP 1948 de Veiga (la huelga).
+- "Se solicita, además, que se solucionen los problemas con los All-Rookie
+  que no son debutantes estrictos en la liga en los años de selección": en
+  1941 salían Julio Barrios y Avelino Cadilla, con un partido en 1939; entran
+  Waldino Aguirre (ROS, 28 PJ, 10 goles) y José Valle (ATL, 23 PJ, 4 goles),
+  los dos mejores debutantes que quedaban sin un tercero de Newell's
+  (`premios/listas/2026-12-06-10-all-rookie.txt`). Ningún otro ROY ni
+  All-Rookie había jugado antes. `premios-objetivos.py` ya no deja pasar a
+  los que jugaron hasta 3 partidos antes: debutante = primera temporada en
+  la liga.
+- Revisión objetiva de la lista (`--nominados`): no coincide en 38 premios
+  (los cambios que se anulaban entre sí y las líneas sin nadie para sacar,
+  fuera). NO aplicados: son dudas para el usuario
+  (`premios/revision-lista-9-2026-12-06.md`). Los que más se alejan: BDO 1963
+  Carrizo (Artime, 24 goles), BDO 1952 Loustau (6 goles; Ricagni, 28), BDO
+  1947 Moreno (Di Stéfano, 28), BDO 1944 y 1945 (Labruna, 25 cada año).
+- Comprobado: los dos armados dan la misma huella (`1aeff22603e06026d39c50c1780fe3b539445b43c1b06270e9d00f08a493c5e3`);
+  validación con 0 errores; auditoría igual a la de la v3.5.10 (58
+  controles, las mismas 5 alertas de siempre); carreras de los retirados que
+  no cuadran: 0; los 14.652 jugadores conservan su pid, nombre y año de
+  nacimiento. Contra la v3.5.10 cambian 354 jugadores: 95 en sus premios,
+  83 en algún OVR de temporada (por `premios-valores.ts`; mejor OVR: 19
+  suben y 27 bajan), 19 en el OVR de su draft (el de su primera temporada) y
+  1 en el puesto de una temporada (un premio de puesto). Los avisos de
+  Playmaker del armado (1954, 1961, 1964, 1965) ya estaban en la v3.5.10:
+  las asistencias no cambiaron.
 
 **06/12/2026 (v3.5.10): homónimos separados.**
 - El usuario: "Acepto todos los cambios a los Awards pero te comunico que

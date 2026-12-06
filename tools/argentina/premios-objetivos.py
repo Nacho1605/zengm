@@ -33,11 +33,13 @@
 # - BDO, ROY y All-Rookie (todas las líneas): los puntos sobre el titular
 #   promedio de su línea (en la escala de hoy el arquero titular promedio
 #   tiene 63 y el atacante 56; sin esto, los arqueros ganarían solos).
-# - ROY y All-Rookie: los que debutaron en Primera ese año (el elegido también
-#   vale si había jugado 3 partidos o menos, como en la v3.5.8; también los que
+# - ROY y All-Rookie: los que debutaron en Primera ese año (también los que
 #   llegaron del exterior: es su primera temporada en la liga, como los eligió
 #   el usuario) con un cuarto de los partidos del que más jugó en su club;
-#   1932, sin revisar (no hay 1931).
+#   1932, sin revisar (no hay 1931). Debutantes estrictos desde la v3.5.11
+#   (el usuario: "que se solucionen los problemas con los All-Rookie que no
+#   son debutantes estrictos en la liga en los años de selección"); hasta la
+#   v3.5.10, el elegido también valía con 3 partidos o menos antes.
 # - MIP: el elegido se queda si es titular, ya había jugado y mejoró 3 puntos
 #   o más contra su temporada anterior; si no, el que más mejoró contra su
 #   última temporada de titular (sin eso, gana el que pasó de suplente a
@@ -255,11 +257,10 @@ revisados = Counter()
 for s in range(1932, 1967):
     xs = [h for h in H if s in h["pj"]]
     reg = [h for h in xs if titular(h, s)]
-    # Debutantes: los que debutaron ese año; el elegido también vale si había
-    # jugado 3 partidos o menos (como en la v3.5.8: Liztherman, Barrios y
-    # Cadilla, con uno antes)
+    # Debutantes: los que debutaron ese año (estrictos desde la v3.5.11; el
+    # elegido vale aunque haya jugado menos de un cuarto de los partidos)
     deb = [h for h in xs if h["debut"] == s and h["pj"][s] >= TOPE[s][club(h, s)] / 4]
-    deb_ok = lambda h: h in deb or (sum(v for k, v in h["pj"].items() if k < s) <= 3 and h["pj"][s] >= TOPE[s][club(h, s)] / 4)
+    deb_ok = lambda h: h in deb or h["debut"] == s
     # Cada jugador, en un solo equipo ideal por año (el PG va en TOTS-M y TOTS-A
     # desde 1962)
     en_equipo = {x["premio"]: [buscar(gn, s) for gn in x["ganadores"]] for x in AM.get(str(s), []) if x["premio"].startswith("TOTS")}

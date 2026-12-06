@@ -99,7 +99,7 @@ python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xl
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
 python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json]  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
 python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/historicos/puestos-por-temporada.json  # puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
-python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts
+python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md [--nominados]  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts; con --nominados, también la lista mundial de BigSoccer (premios/fuente/lista-mundial-1920-1994.json)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
 ```
 
@@ -404,7 +404,17 @@ v2.14.1 → v2.14.2).
   atrás (arqueros: la valla menos vencida; defensores: además, su club
   recibió menos goles; MIP: solo si no mejoró; un jugador en un solo equipo
   ideal por año); 122 de 1.048 cambiaron (`premios/revision-objetiva-2026-12-06.md`).
-  Pasar por ahí cada lista nueva del usuario. SUB antes de 1950 = "mejor
+  Pasar por ahí cada lista nueva del usuario. Desde el 06/12, con
+  `--nominados` también cuenta la lista mundial de los 23 mejores de cada
+  año que mandó el usuario (BigSoccer; la lista N cubre la segunda mitad de
+  la temporada N−1 y la primera de la N): empujón al puntaje, equipo ideal
+  al que está en las dos listas de su temporada, BDO al podio de las dos y
+  DPOY al defensor de las dos; el FMVP no se toca
+  (`premios/propuesta-lista-mundial-2026-12-06.md`). ROY y All-Rookie, solo
+  debutantes estrictos (primera temporada en la liga; pedido del usuario,
+  v3.5.11). Desde la v3.5.11, la lista del usuario manda: lo que la revisión
+  no comparte se le muestra como dudas, sin aplicar
+  (`premios/revision-lista-9-2026-12-06.md`). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
