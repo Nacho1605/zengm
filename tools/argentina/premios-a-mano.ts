@@ -1,6 +1,7 @@
 // Premios de los jugadores, a mano (desde la v3.5.2; pedido del usuario del
 // 04/12/2026: "borra todos los Awards de los jugadores. Es momento de
-// ponerlos a mano"). Uso (lo corre armar-v2.sh después de cara-a-cara.ts):
+// ponerlos a mano"). Uso (lo corre armar-v2.sh al final, después de
+// camadas-futuras.ts pid, desde la v3.5.4):
 //
 //   node tools/argentina/premios-a-mano.ts ENTRADA.json SALIDA.json
 //
@@ -19,6 +20,11 @@
 //    "nac" (año de nacimiento). El club es la abreviatura del archivo; si el
 //    jugador tiene carrera cargada esa temporada, se toma de ahí y tiene que
 //    coincidir.
+// Va al final del armado (desde la v3.5.4): la página de la temporada guarda
+// el pid de cada ganador, y los históricos (historicos.ts) y las camadas
+// futuras reciben el suyo recién en camadas-futuras.ts pid. Antes de eso
+// todos tenían el pid vacío (con la primera lista, del 06/12, el armado frenó
+// con "un jugador repetido" en cada equipo ideal).
 import { readFileSync, writeFileSync } from "node:fs";
 
 const [entrada, salida] = process.argv.slice(2);
@@ -35,6 +41,15 @@ const ga = Array.isArray(L.gameAttributes)
 	: L.gameAttributes;
 const TEMPORADA = ga.startingSeason ?? ga.season;
 const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
+const sinPid = L.players.filter((p: any) => typeof p.pid !== "number" || Number.isNaN(p.pid));
+if (sinPid.length > 0) {
+	throw new Error(
+		`${sinPid.length} jugadores sin pid (${nombreSinPid(sinPid[0])}...): premios-a-mano.ts va después de camadas-futuras.ts pid`,
+	);
+}
+function nombreSinPid(p: any) {
+	return [p.firstName, p.lastName].filter(Boolean).join(" ");
+}
 
 // 1. Borrar
 let borrados = 0;
@@ -154,7 +169,7 @@ for (const s of temporadas) {
 		if (gs.some((g: any) => g === null)) {
 			continue;
 		}
-		if (new Set(gs.map((g: any) => g.p.pid)).size !== gs.length) {
+		if (new Set(gs.map((g: any) => g.p)).size !== gs.length) {
 			errores.push(`${s}: ${premio}: un jugador repetido`);
 			continue;
 		}

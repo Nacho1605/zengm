@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 05/12/2026. Última versión: **v3.5.3**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.3_futbol.json`, sha256
-`33f1ce879b30b9395afc0e881786a3d9c478827dade2fc0ad23a665f862ef936`; las anteriores, v3.5.2 y v3.5.1, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.4**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.4_futbol.json`, sha256
+`7ff6df2731cf61a71577e73d28b019d9085d50518704b8e25043f975a5170b87`; las anteriores, v3.5.3 y v3.5.2, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -26,35 +26,37 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   después de 1990.
 - **Premios** (desde la v3.5.2, pedido del usuario: "es momento de ponerlos
   a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
-  Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`);
-  todavía ninguno.
+  Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`):
+  desde la v3.5.4, 1932 a 1954 (781 premios, primera lista del usuario).
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 05/12 (v3.5.3): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría con un control más (College), el
-  resto igual a la v3.5.2; `control-carrera.ts`: las 33.115 temporadas
-  cuadran, igual que en la v3.5.2; contra la v3.5.2 cambia solo el College
-  de 5.181 jugadores (bitácora del 05/12). Lo de la v3.5.2 y antes, en la
-  bitácora.
+- **Comprobado** el 06/12 (v3.5.4): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.3 salvo el
+  control de premios (781 a mano en 23 temporadas, OK); `control-carrera.ts`
+  igual a la v3.5.3; contra la v3.5.3 cambian solo los ratings de Paredes,
+  Di María y Montiel (−1 parejo) y los premios de 283 jugadores (bitácora
+  del 06/12). Lo de la v3.5.3 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.3 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.4 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.3:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.4:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796462085-1bb2`, v3.5.3).
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796528951-5e4f`, v3.5.4).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.1, v3.5.2
-  y v3.5.3); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.2, v3.5.3
+  y v3.5.4); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
-0. **Premios a mano (v3.5.2):** esperar su primera lista (de la página de
-   premios o escrita en el chat): guardarla tal cual en
-   `premios/listas/FECHA.txt`, pasarla con `premios-lista.ts`, armar,
-   republicar las páginas (también la de premios, con `premios-web.ts`).
+0. **Premios a mano (v3.5.2; 1932-1954 cargados en la v3.5.4):** con cada
+   lista nueva (de la página de premios o escrita en el chat): guardarla tal
+   cual en `premios/listas/FECHA.txt`, pasarla con `premios-lista.ts`,
+   probarla con `premios-a-mano.ts` sobre la última versión (frena si un
+   nombre o un club no cuadra), armar, republicar las páginas (también la de
+   premios, con `premios-web.ts`).
    Ofrecido y sin respuesta: borrar también los anillos y el Salón de la
    Fama (hoy quedan). Si no quiere la página de premios en los links del
    final de cada mensaje, sacarla.
@@ -1074,7 +1076,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   clubes cuadraron con las carreras sin tocar nada (los homónimos, con el
   año que dio el usuario: Bernabé Ferreyra (1912), Antonio Sastre (1912),
   etc.).
-- Comprobado: en curso (armado de la v3.5.4).
+- El primer armado frenó en `premios-a-mano.ts` con "un jugador repetido"
+  en cada equipo ideal: en ese paso los 9.679 históricos todavía no tenían
+  pid (`historicos.ts` les daba NaN, porque las camadas futuras van sin pid
+  hasta el final, y recibían el suyo en `camadas-futuras.ts pid`). No era
+  solo el control: la página de cada temporada guarda el pid de los
+  ganadores y habría quedado vacía. Arreglo: `premios-a-mano.ts` pasa a ser
+  el último paso de `armar-v2.sh` (después del pid; el orden de los demás no
+  cambia y ningún pid cambia) y frena si algún jugador no tiene pid. La
+  prueba sobre la v3.5.3 había pasado porque ahí ya tenían todos su pid.
+- Comprobado: armada dos veces desde la v2.0, misma huella (`7ff6df27…`);
+  validación 0 errores; auditoría igual a la v3.5.3 salvo el control de
+  premios ("781 a mano en 23 temporadas", OK); `control-carrera.ts` igual a
+  la v3.5.3; contra la v3.5.3: mismos 14.640 jugadores y pid; cambian solo
+  los ratings de Paredes, Di María y Montiel (−1 parejo; algunos −2 por
+  redondeo: fuerza de Di María 60 → 58) y los premios de 283 jugadores
+  (781 nuevos, ninguno perdido) y de las páginas de temporada 1932-1954
+  (los 781 ganadores apuntan a jugadores que existen; 1932: BDO Bernabé
+  Ferreyra, RIV).
+- El usuario (06/12): el mensaje anterior no terminaba con los links (regla
+  de CLAUDE.md) y no le gustó que el armado quedara "en segundo plano" con
+  el mensaje cerrado; "Avísame cuando esté la v3.5.4, pero me gustó esta
+  nueva metodología" (queda la duda de qué parte le gustó: se le preguntó).
+  Desde ahora, el armado y sus controles se esperan dentro del mismo
+  mensaje.
+- Páginas republicadas en los mismos links: escalera `1796528947-f20b`,
+  retirados `1796528949-6e04`, premios `1796528951-5e4f`.
 
 **05/12/2026 (v3.5.3): College con los nombres de equipos.csv.**
 - El usuario: "Ahora me gustaría que corrigieras los College/Draft para que

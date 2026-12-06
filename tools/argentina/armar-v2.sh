@@ -44,16 +44,19 @@ node "$dir/tools/argentina/titulos.ts" "$tmp/historicos.json" "$tmp/titulos.json
 # (desde la v2.34.12)
 node "$dir/tools/argentina/cara-a-cara.ts" "$tmp/titulos.json" "$tmp/caracara.json"
 
-# Premios de los jugadores, a mano (premios/a-mano.json); borra los que traía
-# la base (desde la v3.5.2)
-node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/caracara.json" "$tmp/premios.json"
-
 # College con los nombres de equipos.csv, para todos (colleges.json; desde la
 # v3.5.3)
-node "$dir/tools/argentina/colleges.ts" "$tmp/premios.json" "$tmp/colleges.json"
+node "$dir/tools/argentina/colleges.ts" "$tmp/caracara.json" "$tmp/colleges.json"
 
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
 node "$dir/tools/argentina/eventos-programados.ts" "$tmp/colleges.json" "$tmp/eventos.json"
 
-# pid para las camadas futuras, después de todos los demás jugadores
-node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$salida"
+# pid para las camadas futuras (y los históricos), después de todos los demás
+# jugadores
+node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$tmp/pid.json"
+
+# Premios de los jugadores, a mano (premios/a-mano.json); borra los que traía
+# la base (desde la v3.5.2). Al final desde la v3.5.4: la página de cada
+# temporada guarda el pid de los ganadores, y los históricos lo reciben en el
+# paso anterior
+node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "$salida"

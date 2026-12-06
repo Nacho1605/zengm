@@ -82,7 +82,8 @@ Dónde se ven:
 2. La lista se guarda tal cual en `listas/FECHA.txt` y se pasa con
    `node tools/argentina/premios-lista.ts listas/FECHA.txt`, que escribe
    `a-mano.json`.
-3. `premios-a-mano.ts` (en `armar-v2.sh`, después de `cara-a-cara.ts`) los
+3. `premios-a-mano.ts` (último paso de `armar-v2.sh` desde la v3.5.4, después
+   de que todos los jugadores tienen su pid; antes, después de `cara-a-cara.ts`) los
    carga al armar. Frena si un nombre no está en el archivo (con sugerencias
    de nombres parecidos), si hay dos con ese nombre sin el año, si el club no
    coincide con su carrera de ese año, o si falta el club de un premio de la

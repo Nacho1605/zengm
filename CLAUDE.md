@@ -44,6 +44,9 @@ oficial.
   borra; de cada lectura de la planilla se guarda una copia tal cual en el
   repositorio (`libres-planilla-tanda-N-FECHA.json`); en la planilla, Claude
   solo escribe en sus columnas (D, E, F, G y las que el usuario le pida).
+- Armar y comprobar cada versión dentro del mismo mensaje (06/12: no le
+  gustó que el mensaje se cerrara con el armado "en segundo plano"): los dos
+  armados corren a la vez, pero se espera a que terminen antes de responder.
 - No confía en pruebas que no puede ver: no correr simulaciones ni pruebas
   ocultas; decir siempre qué se verificó y cómo (validación de esquema,
   auditoría, comparación con la versión anterior, y contarlas).
@@ -114,11 +117,14 @@ de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo),
 `historicos.ts` (los jugadores históricos de `historicos/tanda-*.json`, como
 retirados con su carrera; desde la v3.3),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
-v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `premios-a-mano.ts` (borra
-los premios de la base y carga los de `premios/a-mano.json`; desde la
-v3.5.2), `colleges.ts` (College con los nombres de `equipos.csv`; desde la
-v3.5.3), y al final `eventos-programados.ts` (ascensos y descensos) y `camadas-futuras.ts pid`
-(el pid de las camadas futuras, después de todos). Al cargar un equipo nuevo:
+v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `colleges.ts` (College con
+los nombres de `equipos.csv`; desde la v3.5.3), y al final
+`eventos-programados.ts` (ascensos y descensos), `camadas-futuras.ts pid`
+(el pid de las camadas futuras y de los históricos, después de todos) y
+`premios-a-mano.ts` (borra los premios de la base y carga los de
+`premios/a-mano.json`; desde la v3.5.2; último desde la v3.5.4, porque la
+página de cada temporada guarda el pid de los ganadores y los históricos lo
+reciben en el paso anterior). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
