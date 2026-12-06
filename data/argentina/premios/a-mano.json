@@ -1039,7 +1039,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Moreno",
+						"nombre": "Bernabé Ferreyra",
 						"club": "RIV"
 					}
 				]
@@ -2637,7 +2637,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Ernesto Lazzatti",
+						"nombre": "Carlos Sosa",
 						"club": "BOC"
 					}
 				]
@@ -4008,8 +4008,8 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Juan Carlos Fonda",
-						"club": "RAC"
+						"nombre": "Norberto Antonio Yacono",
+						"club": "RIV"
 					}
 				]
 			},
@@ -5840,7 +5840,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Néstor Raúl Rossi",
+						"nombre": "Oscar Hernán Mantegari",
 						"club": "RIV"
 					}
 				]
@@ -7500,22 +7500,26 @@
 						"club": "BOC"
 					},
 					{
+						"nombre": "Carmelo Simeone",
+						"club": "BOC"
+					},
+					{
 						"nombre": "Roberto Oscar Ferreiro",
 						"club": "IND"
 					},
 					{
 						"nombre": "José Rafael Albrecht",
 						"club": "SLO"
-					},
-					{
-						"nombre": "Antonio Ubaldo Rattin",
-						"club": "BOC"
 					}
 				]
 			},
 			{
 				"premio": "TOTS-M",
 				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
 					{
 						"nombre": "Roberto Matosas",
 						"club": "RIV"
@@ -7531,10 +7535,6 @@
 					{
 						"nombre": "Roberto Telch",
 						"club": "SLO"
-					},
-					{
-						"nombre": "Norberto Santiago Raffo",
-						"club": "BAN"
 					}
 				]
 			},
@@ -7737,22 +7737,26 @@
 						"club": "BOC"
 					},
 					{
+						"nombre": "José María Silvero",
+						"club": "BOC"
+					},
+					{
 						"nombre": "Roberto Matosas",
 						"club": "RIV"
 					},
 					{
 						"nombre": "Roberto Perfumo",
 						"club": "RAC"
-					},
-					{
-						"nombre": "Antonio Ubaldo Rattin",
-						"club": "BOC"
 					}
 				]
 			},
 			{
 				"premio": "TOTS-M",
 				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
 					{
 						"nombre": "Eduardo Raúl Flores",
 						"club": "EST"
@@ -7768,10 +7772,6 @@
 					{
 						"nombre": "José Pastoriza",
 						"club": "RAC"
-					},
-					{
-						"nombre": "Daniel Alberto Willington",
-						"club": "VEL"
 					}
 				]
 			},

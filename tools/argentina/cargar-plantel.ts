@@ -118,6 +118,20 @@ for (const a of ga.awards ?? []) {
 // HOF_FACTOR=1.2 arma como la v2.27.9. Desde la v2.30.8, 0,46 (umbral 39,6):
 // lo cambió el usuario en el juego (liga del 30/11)
 ga.hofFactor = Number(process.env.HOF_FACTOR ?? 0.46);
+// Fórmula del GOAT (v3.5.13; el usuario, 06/12: "una BUENA fórmula... que
+// sea relativamente paritaria entre posiciones"). La de la base era de básquet
+// (estadísticas por partido, que favorecen a los atacantes, y el título ×24,37
+// que tapaba todo). Esta cuenta premios (cada premio de puesto con un peso
+// parecido, según cuántos compiten por él), títulos y titularidades (6 cada
+// 100), que valen igual para todos los puestos. El lector de fórmulas del
+// juego no puede leer los premios con espacio o guion en el nombre corto
+// (Golden Glove, Golden Boot, Playmaker Award, TOTS-*, All-Rookie): quedan
+// afuera. GOAT=base arma con la de antes. Detalle: premios/goat-2026-12-06.md
+const GOAT =
+	"2*champ + 10*awards.BDO + 8*awards.DPOY + 6*(awards.FB + awards.MID) + 5*(awards.CB + awards.N10 + awards.WNG) + 4*awards.STR + 2*awards.FMVP + awards.ROY + 6*gs/100";
+if (process.env.GOAT !== "base") {
+	ga.goatFormula = GOAT;
+}
 // Traspasos de la IA ×1,15 (el usuario en el juego, liga del 30/11; lo dejó
 // a análisis de Claude y se mantiene: con 43 partidos y el cierre de pases a
 // mitad de año, la IA intenta un traspaso por día de partido antes del cierre

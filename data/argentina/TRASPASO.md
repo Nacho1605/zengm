@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.12**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.12_futbol.json`, sha256
-`fd9f9cfc5e7919478ca0191373fc1532fb4f043fc87c1cf876103aae2a1126a3`; las anteriores, v3.5.11 y v3.5.10, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.13**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.13_futbol.json`, sha256
+`bb65335ea24d68c5a565aceb5a8faca3fb0f22b997e34902d4f8eced60d1b39f`; las anteriores, v3.5.12 y v3.5.11, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -131,9 +131,13 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    `premios/revision-dpoy-y-dudas-2026-12-06.md`, con la lectura de Claude
    (20 cambios en las dudas, 12 en el DPOY). Resuelto en la v3.5.12 (el
    usuario decidió cada uno; bitácora). Reglas que quedan: el DPOY es el
-   mejor de su puesto (premio del puesto) y va en el TOTS-D; el FMVP es el
-   mejor del campeón, y el BDO si el BDO es del campeón
-   (`premios/revision-dpoy-y-dudas-2026-12-06.md`, parte 3).
+   mejor de su puesto (premio del puesto; antes de 1962, laterales y medios
+   cuentan como MID, corrección del usuario en la v3.5.13) y va en el TOTS-D
+   (salvo Rattin 1964 y 1965, en el TOTS-M); el FMVP es el mejor del
+   campeón, y el BDO si el BDO es del campeón (aparte: 1936 Bernabé
+   Ferreyra y 1948 Veiga) (`premios/revision-dpoy-y-dudas-2026-12-06.md`,
+   parte 3). GOAT con fórmula propia desde la v3.5.13
+   (`premios/goat-2026-12-06.md`).
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1137,6 +1141,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.13): MID de los laterales antes de 1962, Rattin, FMVP 1936 y fórmula del GOAT.**
+- El usuario (tal cual en `premios/listas/2026-12-06-13-mid-rattin.txt`):
+  "Dejá el FMVP de Bernabé Ferreyra en 1936 y corrijo: Hubo una pequeña
+  confusión: los GF/G antes de 1961 cuentan como MID, así que –salvo que
+  dicho año lo haya ganado A. Sastre– Malazzo, Sosa, Yácono y Mantegari
+  deberían ser, además de DPOY, los ganadores del MID. Cometí un error con
+  Rossi en 1957. En 1964 Rattin tiene que estar en el TOTS-M, no TOTS-D".
+  Cambios (8 líneas de premios): FMVP 1936 Bernabé Ferreyra (por Moreno);
+  MID 1943 Carlos Sosa (por Lazzatti), 1949 Yacono (por Fonda), 1957
+  Mantegari (por Rossi); 1937 Malazzo sigue sin MID (es de Sastre). 1964:
+  Rattin vuelve al TOTS-M (sale Raffo) y Simeone al TOTS-D (sale Rattin);
+  1965, lo mismo por decisión de Claude (mismo caso: Rattin al TOTS-M, sale
+  Willington; Silvero vuelve al TOTS-D): los dos años quedan como en la
+  v3.5.11. `chequear.py`: sin avisos nuevos (solo el FMVP 1948 de Veiga).
+- Fórmula del GOAT (el usuario: "una BUENA fórmula... relativamente
+  paritaria entre posiciones, sin inflar a una más que a la otra"): premios,
+  títulos y titularidades, sin estadísticas; en `cargar-plantel.ts`
+  (`ga.goatFormula`; `GOAT=base` arma con la de antes). El lector de
+  fórmulas del juego no lee los nombres cortos con espacio o guion (Golden
+  Glove, Golden Boot, Playmaker Award, TOTS-*, All-Rookie). Detalle, top 30
+  y reparto por línea: `premios/goat-2026-12-06.md` (los mejores de cada
+  línea quedan entre los 11 primeros: Labruna, Carrizo, Vaghi, Rattin,
+  Erico, Loustau, Sosa).
+- Comprobado: los dos armados dan la misma huella (`bb65335ea24d68c5a565aceb5a8faca3fb0f22b997e34902d4f8eced60d1b39f`);
+  validación con 0 errores; auditoría igual a la de la v3.5.12; carreras de
+  los retirados que no cuadran: 0; los 14.652 jugadores conservan su pid.
+  Contra la v3.5.12 cambian 17 jugadores: 13 en sus premios, 9 en algún OVR
+  de temporada (por `premios-valores.ts`: Raffo, Curia y González bajan;
+  Silvero, Simeone y Pianetti suben) y en la configuración solo la fórmula
+  del GOAT. Páginas republicadas en los mismos links (escalera
+  1796592843-0ddd, retirados 1796592838-3149, premios 1796592840-b5ba).
 
 **06/12/2026 (v3.5.12): DPOY con coherencia y FMVP del campeón.**
 - El usuario decidió el DPOY de cada año y las 31 dudas (mensaje tal cual
