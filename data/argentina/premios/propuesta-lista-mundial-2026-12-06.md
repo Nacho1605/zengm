@@ -20,7 +20,7 @@ sentidos:
 
 De los 129 nominados de clubes argentinos de las listas 1932-1967, se
 encontraron los 129 en nuestras planillas. Los 35 BDO cargados (1932-1966)
-están todos en la lista de su temporada: el BDO no cambia.
+están todos en alguna de las dos listas de su temporada.
 
 ## Cómo se usa (propuesta)
 
@@ -33,8 +33,24 @@ están todos en la lista de su temporada: el BDO no cambia.
    del mundo todo el año) y fueron titulares van al equipo ideal de su
    línea. Sale el más flojo de su mismo puesto que no está en ninguna lista,
    respetando el reparto por club.
+3. **BDO** (agregado después de la pregunta del usuario: "¿Y no cambian los
+   MVP/DPOY?"): el de acá que fue podio en las dos listas de su temporada.
+   Cambian dos: 1941 (Moreno, 1.º en las dos; estaba Canteli, de la revisión
+   objetiva: el usuario había elegido a Moreno) y 1945 (Martino, 1.º y 2.º;
+   estaba Labruna). Con el empujón solo no alcanzaba: el podio suma poco y
+   el BDO se mide con todos los goles del año.
+4. **DPOY:** el defensor (central, lateral o volante central) que está en
+   las dos listas de su temporada. Cambian cuatro: 1940 Salomón, 1943 Sosa,
+   1955 Vairo y 1964 Rattin. Con el empujón solo no alcanzaba: a los
+   defensores, además, se les pide que su club haya recibido menos goles.
 
-Con las dos cosas cambian 20 premios:
+El FMVP no se toca: es el de la final (inventada, salvo 1932, 1936 y 1951) y
+ninguna regla lo mide. Contra la lista coincide casi siempre (el FMVP es un
+nominado del campeón); las excepciones fuertes son 1952 (Vernazza; River
+tenía a Walter Gómez en las dos listas) y 1964 (Roma; Boca tenía a Rattin en
+las dos).
+
+Con todo, cambian 26 premios:
 
 | Año | Premio | Cambio | |
 |---|---|---|---|
@@ -44,22 +60,28 @@ Con las dos cosas cambian 20 premios:
 | 1937 | TOTS-M | Raúl Osvaldo Leguizamón (IND) 65.6 → Antonio Sastre (1912) (IND) 68.9 (30 PJ, 8 goles, SG; en las dos listas mundiales de su temporada: lista 1937, lista 1938) | |
 | 1939 | TOTS-M | Ángel Perucca (NOB) 67.0 → Antonio Sastre (1912) (IND) 74.7 (31 PJ, 16 goles, SG; en las dos listas mundiales de su temporada: lista 1939, lista 1940) | |
 | 1939 | TOTS-A | Luis Eduardo Arrieta (LAN) 65.6 → Enrique García (RAC) 69.3 (34 PJ, 16 goles, SF; en las dos listas mundiales de su temporada: lista 1939, lista 1940) | |
+| 1940 | DPOY | Segundo Gregorio Ibáñez (BOC) (31 PJ, 0 goles, FC) → José Salomón (RAC) (32 PJ, 0 goles, FC: lista 1940, lista 1941; en las dos listas mundiales de su temporada) | |
 | 1940 | TOTS-D | Ricardo Alfredo Vaghi (RIV) 59.6 → José Salomón (RAC) 69.5 (32 PJ, 0 goles, FC; en las dos listas mundiales de su temporada: lista 1940, lista 1941) | |
 | 1940 | TOTS-M | Ángel Perucca (NOB) 66.4 → Antonio Sastre (1912) (IND) 68.0 (30 PJ, 9 goles, SG; en las dos listas mundiales de su temporada: lista 1940, lista 1941) | |
-| 1941 | TOTS-A | Arsenio Erico (IND) 68.5 → Adolfo Pedernera (RIV) 64.4 (21 PJ, 13 goles, SF; en las dos listas mundiales de su temporada: lista 1941, lista 1942 (podio)) | |
+| 1941 | BDO | José Belermino Canteli (NOB) (30 PJ, 31 goles, PG) → José Manuel Moreno (RIV) (29 PJ, 14 goles, PG: lista 1941 (1.º), lista 1942 (1.º); podio en las dos listas mundiales de su temporada) | |
+| 1941 | TOTS-A | Arsenio Erico (IND) 68.5 → Adolfo Pedernera (RIV) 64.4 (21 PJ, 13 goles, SF; en las dos listas mundiales de su temporada: lista 1941, lista 1942 (2.º)) | |
+| 1943 | DPOY | Luis Antonio Ferreyra (RIV) (28 PJ, 0 goles, PF) → Carlos Sosa (BOC) (29 PJ, 0 goles, GF: lista 1943, lista 1944 (2.º); en las dos listas mundiales de su temporada) | |
 | 1943 | TOTS-A | Raúl Frutos (PLA) 68.4 → Mario Emilio Heriberto Boyé (BOC) 72.5 (24 PJ, 14 goles, SF; en las dos listas mundiales de su temporada: lista 1943, lista 1944) | |
 | 1944 | TOTS-A | Juan Carlos Muñoz (RIV) 67.1 → Manuel Gregorio Pelegrina (EST) 71.5 (30 PJ, 13 goles, SF) | |
+| 1945 | BDO | Ángel Labruna (RIV) (29 PJ, 25 goles, PG: lista 1945, lista 1946) → Rinaldo Martino (SLO) (30 PJ, 19 goles, PG: lista 1945 (1.º), lista 1946 (2.º); podio en las dos listas mundiales de su temporada) | |
 | 1945 | TOTS-A | Arsenio Erico (IND) 68.9 → Félix Loustau (RIV) 72.0 (29 PJ, 10 goles, SF; en las dos listas mundiales de su temporada: lista 1945, lista 1946) | |
 | 1945 | TOTS-A | René Pontoni (SLO) está en las dos listas pero no hay a quién sacar | |
 | 1945 | TOTS-A | Norberto Doroteo Méndez (HUR) está en las dos listas pero no hay a quién sacar | |
 | 1946 | TOTS-A | Manuel Gregorio Pelegrina (EST) 67.4 → Félix Loustau (RIV) 70.9 (30 PJ, 9 goles, SF; en las dos listas mundiales de su temporada: lista 1946, lista 1947) | |
 | 1946 | TOTS-A | Armando Farro (SLO) 75.7 → Norberto Doroteo Méndez (HUR) 60.0 (25 PJ, 8 goles, PG; en las dos listas mundiales de su temporada: lista 1946, lista 1947) | |
-| 1949 | TOTS-A | Juan José Pizzuti (BAN) 73.1 → Norberto Doroteo Méndez (RAC) 76.4 (31 PJ, 14 goles, PG; en las dos listas mundiales de su temporada: lista 1949 (podio), lista 1950) | |
+| 1949 | TOTS-A | Juan José Pizzuti (BAN) 73.1 → Norberto Doroteo Méndez (RAC) 76.4 (31 PJ, 14 goles, PG; en las dos listas mundiales de su temporada: lista 1949 (3.º), lista 1950) | |
 | 1952 | TOTS-A | Oscar Coll (PLA) 72.1 → Walter Gómez (RIV) 65.9 (24 PJ, 12 goles, PG; en las dos listas mundiales de su temporada: lista 1952, lista 1953) | |
 | 1955 | TOTS-A | José Sanfilippo (SLO) 68.4 → Ángel Labruna (RIV) 73.0 (25 PJ, 10 goles, PG) | |
+| 1955 | DPOY | Pedro Rodolfo Dellacha (RAC) (25 PJ, 0 goles, FC: lista 1955) → Federico Vairo (RIV) (18 PJ, 1 goles, PF: lista 1955, lista 1956; en las dos listas mundiales de su temporada) | |
 | 1955 | TOTS-D | José Manuel García Pérez (RAC) 64.2 → Federico Vairo (RIV) 61.4 (18 PJ, 1 goles, PF; en las dos listas mundiales de su temporada: lista 1955, lista 1956) | |
 | 1956 | TOTS-A | Ernesto Grillo (IND) 70.4 → Enrique Omar Sivori (RIV) 70.1 (23 PJ, 10 goles, PG; en las dos listas mundiales de su temporada: lista 1956, lista 1957) | |
 | 1964 | N10 | Héctor Rodolfo Veira (SLO): puntaje 72.9, 22 PJ, 17 goles, PG | Ermindo Ángel Onega (RIV): puntaje 77.1, 29 PJ, 15 goles, PG |
+| 1964 | DPOY | Orlando (BOC) (30 PJ, 0 goles, PF) → Antonio Ubaldo Rattin (BOC) (23 PJ, 2 goles, G: lista 1964, lista 1965; en las dos listas mundiales de su temporada) | |
 
 Lectura: puntaje de esa temporada (el del OVR, sin jerarquía, suavizado ni
 edad), partidos, goles y puesto. "En las dos listas mundiales" = la regla 2.

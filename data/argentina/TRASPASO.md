@@ -106,7 +106,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    factor importante por fuera"). La lista N cubre la segunda mitad de
    nuestra temporada N-1 y la primera de la N. `premios-objetivos.py
    --nominados`: empujón al puntaje y, al que está en las dos listas de su
-   temporada, el equipo ideal de su línea. 20 cambios
+   temporada, el equipo ideal de su línea; BDO al de acá que fue podio en
+   las dos listas (1941 Moreno, 1945 Martino) y DPOY al defensor que está
+   en las dos (1940 Salomón, 1943 Sosa, 1955 Vairo, 1964 Rattin), después
+   de que el usuario preguntara "¿Y no cambian los MVP/DPOY? ¿Y los FMVP?".
+   El FMVP no se toca (excepciones contra la lista: 1952 Vernazza, 1964
+   Roma). 26 cambios
    (`premios/propuesta-lista-mundial-2026-12-06.md`, lista en
    `premios/listas/propuesta-2026-12-06-lista-mundial.txt`). Duda abierta:
    Erico 1941 y 1945 y Farro 1946 salen del equipo ideal con mejores

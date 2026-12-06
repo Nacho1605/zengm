@@ -198,7 +198,8 @@ DEFENSA = {"DPOY", "CB", "FB", "TOTS-D"}
 # puntaje, no un premio (el que no rindió esa temporada no lo aprovecha).
 NOMINADO, PODIO = 2.0, 2.0  # por lista; en las dos listas, 4 (y 4 más si fue podio en las dos)
 EMPUJON = defaultdict(Counter)  # (temporada) -> h id -> puntos
-DE_LISTA = defaultdict(list)  # (temporada, id) -> ["lista 1955", "podio 1955"...]
+DE_LISTA = defaultdict(list)  # (temporada, id) -> ["lista 1955", "lista 1956 (2.º)"...]
+PODIOS = defaultdict(list)  # (temporada, id) -> [1, 2]: su lugar en el podio de cada lista
 if NOMINADOS:
     CL = {"Argentinos Juniors": "ARG", "Boca Juniors": "BOC", "Estudiantes de La Plata": "EST", "Huracán": "HUR", "Independiente": "IND",
           "Newell's Old Boys": "NOB", "Racing Club": "RAC", "River Plate": "RIV", "Rosario Central": "ROS", "San Lorenzo": "SLO", "Vélez Sarsfield": "VEL"}
@@ -226,11 +227,13 @@ if NOMINADOS:
                 sin_encontrar.append(f"{N} {x['apellido']}, {x['nombre']} ({x['club']})")
                 continue
             h = c[0]
-            podio = any(norm(x["apellido"]).split()[0] in norm(pp).split() and (not pn or pn[0] in norm(pp).split()) for pp in v["podio"])
+            puesto = next((i + 1 for i, pp in enumerate(v["podio"]) if norm(x["apellido"]).split()[0] in norm(pp).split() and (not pn or pn[0] in norm(pp).split())), None)
             for t in (N - 1, N):
                 if 1932 <= t <= 1966 and titular(h, t):
-                    EMPUJON[t][id(h)] += NOMINADO / 2 + (PODIO / 2 if podio else 0)
-                    DE_LISTA[(t, id(h))].append(f"lista {N}" + (" (podio)" if podio else ""))
+                    EMPUJON[t][id(h)] += NOMINADO / 2 + (PODIO / 2 if puesto else 0)
+                    DE_LISTA[(t, id(h))].append(f"lista {N}" + (f" ({puesto}.º)" if puesto else ""))
+                    if puesto:
+                        PODIOS[(t, id(h))].append(puesto)
     for t, xs in EMPUJON.items():
         for h in H:
             if id(h) in xs:
@@ -380,6 +383,24 @@ for s in range(1932, 1967):
     # línea), sin pasar el reparto por club (si su club ya tiene el cupo, sale
     # el más flojo de su club).
     if NOMINADOS:
+        # BDO: el de acá que fue podio en las dos listas de su temporada (el
+        # mejor del mundo, o casi, todo el año). DPOY: el defensor (central,
+        # lateral o volante central) que está en las dos listas. Si hay más de
+        # uno, el de mejor podio o puntaje; si el elegido ya cumple, se queda.
+        for q, quien in (("BDO", lambda y: len(PODIOS.get((s, id(y)), [])) == 2),
+                         ("DPOY", lambda y: len(DE_LISTA.get((s, id(y)), [])) == 2 and not y["arquero"] and y["pos"].get(s) in grupo("DPOY", s))):
+            x = next((x for x in AM.get(str(s), []) if x["premio"] == q), None)
+            c = [y for y in reg if quien(y)]
+            if not x or not c:
+                continue
+            h = buscar(x["ganadores"][0], s)
+            if h in c:
+                continue
+            b = min(c, key=lambda y: (sum(PODIOS.get((s, id(y)), [9, 9])), -y["sc"][s]))
+            cuenta[q] += 1
+            lista[s] = [l for l in lista[s] if not l.startswith(q + ":")] + [f"{q}: {txt(b, s)}"]
+            dato = lambda y: f"{y['pj'][s]} PJ, {y['goles'][s]} goles, {y['pos'].get(s)}" + (f": {', '.join(DE_LISTA[(s, id(y))])}" if DE_LISTA.get((s, id(y))) else "")
+            informe.append(f"| {s} | {q} | {txt(h, s)} ({dato(h)}) → {txt(b, s)} ({dato(b)}; {'podio en' if q == 'BDO' else 'en'} las dos listas mundiales de su temporada) | |")
         fuertes = [h for h in reg if len(DE_LISTA.get((s, id(h)), [])) == 2]
         for h in sorted(fuertes, key=lambda y: -y["sc"][s]):
             if any(h in t for t, _ in final.values() if t):
