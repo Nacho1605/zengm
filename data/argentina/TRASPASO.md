@@ -8,7 +8,8 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
-- **OVR:** escala abierta de 17 a 81 (Paredes 80, Di María 78, Montiel 76);
+- **OVR:** escala abierta de 17 a 81 (Paredes 79, Di María 77, Montiel 75,
+  desde la v3.5.4);
   los históricos pueden pasar el 81 (Erico y Labruna 85, Moreno y
   Sanfilippo 84; desde la v3.3.5, sin "montaña rusa" y con el peso de la
   carrera).
@@ -595,9 +596,10 @@ Transfermarkt: `pie` null (un central sin pie va de #6). Sin fecha de fichaje
 
 **Desde la v2.34.0, escala abierta (17 a 81):**
 - de 50 a 80 se estiró ×7/6, anclada en 82; de 20 a 50 bajó 3;
-- punta del usuario: Paredes 80, Di María 78 (81 y 79 hasta la v3.2; el
-  usuario, 02/12), Montiel 76, Almada y Retegui 75, Correa 74, Varela 73,
-  Arce y los cinco de 71 en 71;
+- punta del usuario: Paredes 79, Di María 77, Montiel 75 (desde la v3.5.4,
+  lista del 06/12; 80, 78 y 76 hasta la v3.5.3; Paredes 81 y Di María 79
+  hasta la v3.2), Almada y Retegui 75, Correa 74, Varela 73, Arce y los
+  cinco de 71 en 71;
 - prospectos y retirados sin curva.
 
 Ver `escala-abierta-valores-2026-12-01.md`. Lo que sigue es de la escala
@@ -1059,6 +1061,20 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.4): punta −1 y premios de 1932 a 1954.**
+- Lista de la escalera del usuario (`escalera/listas/2026-12-06.txt`):
+  Paredes 80 → 79, Di María 78 → 77, Montiel 76 → 75. Aplicada con
+  `aplicar-listas.ts`, que también reescribía el formato de los rasgos en los
+  tres planteles: se dejó solo el cambio de la línea del `ovr`. Los tres
+  conservan su sueldo (`ovrSueldo` 80, 78 y 76).
+- Primera lista de premios (`premios/listas/2026-12-06.txt`, tal cual, 23
+  temporadas: 1932 a 1954): 413 líneas de la gala (781 premios contando cada
+  jugador de los equipos ideales), ningún premio libre. Todos los nombres y
+  clubes cuadraron con las carreras sin tocar nada (los homónimos, con el
+  año que dio el usuario: Bernabé Ferreyra (1912), Antonio Sastre (1912),
+  etc.).
+- Comprobado: en curso (armado de la v3.5.4).
 
 **05/12/2026 (v3.5.3): College con los nombres de equipos.csv.**
 - El usuario: "Ahora me gustaría que corrigieras los College/Draft para que

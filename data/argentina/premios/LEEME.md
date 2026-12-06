@@ -89,3 +89,9 @@ Dónde se ven:
    gala.
 4. La auditoría lo controla: "Premios: antes de la temporada, solo anillos,
    Salón de la Fama y los de a mano".
+
+## Cargados
+
+| Lista | Temporadas | Versión | Premios |
+|---|---|---|---|
+| `listas/2026-12-06.txt` | 1932 a 1954 (23) | v3.5.4 | 413 líneas de la gala (781 premios contando cada jugador de los equipos ideales); ningún premio libre |
