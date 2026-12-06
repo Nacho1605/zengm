@@ -161,7 +161,9 @@ for (const p of retirados) {
 		throw new Error(`${id}: dos retirados con el mismo nombre y año (la página los identifica por nombre)`);
 	}
 	vistos.add(norm(id));
-	const pos = p.ratings.at(-1).pos ?? p.pos;
+	// Los históricos, el puesto de su carrera (desde la v3.5.8 cada temporada
+	// tiene el suyo: el de la última no siempre es el que más jugó)
+	const pos = (tandaDe.has(p.pid) && p.pos) || (p.ratings.at(-1).pos ?? p.pos);
 	const club = new Map<number, string>();
 	for (const s of p.stats ?? []) {
 		if (!s.playoffs && s.gp > 0) {

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.7**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.7_futbol.json`, sha256
-`ab68c5e132a1bc10e64963504a14f405e1cbebd67be9f260abd11c082da67f12`; las anteriores, v3.5.6 y v3.5.5, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.8**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.8_futbol.json`, sha256
+`5b2f5c4c2495d475aa9671bf98e120ab91201ef7575ca51d3b7e647dd519b5d4`; las anteriores, v3.5.7 y v3.5.6, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -35,29 +35,37 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   premios son ayudas para dar buffs y nerfs"), con los Playmaker, el DPOY
   1943 y el TOTS-A 1953 corregidos y el puesto de 4 jugadores
   (`historicos/puestos.json`); desde la v3.5.7, sin frenos para las
-  leyendas (pedido del usuario).
+  leyendas (pedido del usuario); desde la v3.5.8, con el puesto de cada
+  temporada y 8 correcciones (Reynoso 1959, reparto por club de los equipos
+  ideales, 3 All-Rookie que ya habían jugado).
+- **Puesto por temporada** (desde la v3.5.8; archivo del proyecto "Anuarios"
+  del usuario, `tablas-historicas/fuente/puestos_1932_1989.xlsx`): cada
+  temporada de los históricos con su puesto, el segundo como secundaria;
+  informe en `fase3/puestos-por-temporada-2026-12-06.md`.
 - **Asistencias de los históricos** (desde la v3.5.6): de 1932 a 1966, con
   los pases de gol reales de la planilla del usuario; de 1967 a 1989,
   estimadas por puesto y goles (`conversion/asistencias-historicas.ts`).
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 06/12 (v3.5.7): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.6 (salvo la cuenta
-  de premios a mano); `control-carrera.ts`: 0 temporadas que no cuadran
-  (bitácora del 06/12). Lo de la v3.5.6 y antes, en la bitácora.
+- **Comprobado** el 06/12 (v3.5.8): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.7;
+  `control-carrera.ts`: 0 temporadas que no cuadran; 0 premios de un puesto
+  fuera de su puesto (bitácora del 06/12). Lo de la v3.5.7 y antes, en la
+  bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.7 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.8 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.7:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.8:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796539546-7ff8`, v3.5.7).
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796544483-2257`, v3.5.8;
+  desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.5, v3.5.6
-  y v3.5.7); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.6, v3.5.7
+  y v3.5.8); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 0. **Premios a mano (v3.5.2; 1932-1966 cargados desde la v3.5.7):** con cada
@@ -69,12 +77,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    Ofrecido y sin respuesta: borrar también los anillos y el Salón de la
    Fama (hoy quedan). Si no quiere la página de premios en los links del
    final de cada mensaje, sacarla.
-   Esperan respuesta (06/12, v3.5.7): Reynoso 1959 en dos equipos ideales;
-   la regla de reparto por club y sus 4 cambios (más Lazzatti 1941,
-   opcional), en `premios/revision-1955-1966-2026-12-06.md`; si manda el
-   pedido de puestos por temporada al proyecto "Anuarios"
-   (`tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md`), y los
-   All-Rookie de 1932-1954 que ya habían jugado.
+   Resuelto en la v3.5.8 (el usuario: "Libertad creativa para corregir los
+   errores"): Reynoso 1959, el reparto por club, los All-Rookie y el puesto
+   por temporada (`premios/revision-1955-1966-2026-12-06.md`, al final).
+   Pregunta abierta (06/12, v3.5.8): Luis Villa va de G en todas sus
+   temporadas (`historicos/puestos.json`), pero el archivo de puestos lo pone
+   de zaguero (FC) hasta 1938: ¿G en todas o FC esas temporadas?
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1078,6 +1086,46 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.8): puesto por temporada y correcciones de premios.**
+- El usuario mandó el archivo de puestos de su proyecto "Anuarios"
+  (`tablas-historicas/fuente/puestos_1932_1989.xlsx`, respuesta al pedido del
+  06/12) y escribió: "Libertad creativa para corregir los errores".
+- `puestos-temporada.py` (con `python3 -I`) → `historicos/puestos-por-temporada.json`:
+  el puesto de cada temporada por el lugar en las formaciones publicadas
+  (2-3-5, 4-2-4 en 1962-1966, 4-3-3, sin líneas desde 1985/86), el segundo
+  si ocupó un cuarto o más y el de la carrera. Cruzan todas las filas de los
+  campeonatos menos las de las leyendas que siguieron después de 1990 y 5
+  sueltas; en 1962-1966 cambia la mitad (la tanda leía la 4-2-4 con la
+  numeración de la 2-3-5). Informe: `fase3/puestos-por-temporada-2026-12-06.md`.
+- `historicos.ts`: cada fila de ratings con el puesto de su temporada (forma,
+  estadísticas y asistencias estimadas lo siguen; el segundo puesto como
+  secundaria); el de la carrera, el que más jugó (593 cambian; las leyendas
+  de la base, el suyo). `puestos.json` manda en todas las temporadas salvo
+  "temporadas" (nuevo): Pedernera F/PG de falso nueve en 1942-1946 y 1948,
+  carrera F; Di Stéfano F en River y Huracán, carrera PG. Un premio de un
+  puesto manda sobre el puesto de ese año (`puestosPorPremios` en
+  `premios-valores.ts`: Sastre 1934, Di Stéfano 1947, Menotti 1963, Veira
+  1964 y Rojas 1965). `premios-valores.ts` mide con el puesto de cada año.
+- Premios (`premios/listas/2026-12-06-5-correcciones.txt`, 8): Reynoso 1959
+  sale del TOTS-A (entra Facundo, WNG ese año); reparto por club (1938
+  Scavone por Minella, 1963 Martín por Sainz, 1965 Perfumo por Matosas,
+  1966 Matosas por Basile; Lazzatti 1941 no); All-Rookie 1940 Battagliero,
+  1943 Livingstone y 1948 Jaime por tres que ya habían jugado temporadas
+  enteras (Liztherman, Barrios y Cadilla, con un partido antes, quedan).
+- `control-carrera.ts` compara cada temporada con el récord del motor del
+  puesto de esa temporada. La página de premios muestra el puesto de cada
+  temporada; la de retirados y la escalera, el de la carrera.
+- Comprobado: armada dos veces desde la v2.0, misma huella (`5b2f5c4c…`);
+  validación 0 errores; auditoría igual a la v3.5.7; `control-carrera.ts`: 0
+  temporadas que no cuadran; los 180 premios de un puesto, todos en su
+  puesto. Contra la v3.5.7: mismos 14.640 jugadores y pid; cambian 5.138
+  retirados (2.611 con el puesto de alguna temporada distinto, 5.134 con
+  estadísticas, 133 con algún OVR de temporada movido por los premios,
+  15 con premios); mejor OVR: 39 suben y 26 bajan (Mura −5: su TOTS-M de
+  1964 ahora se mide entre los volantes, no entre los ofensivos).
+  `premios-valores.ts`: 1.272 temporadas movidas (459 suben, 218 bajan, 595
+  de al lado).
 
 **06/12/2026 (v3.5.7): premios 1955-1966 y sin frenos para las leyendas.**
 - El usuario: "Sin frenos para las leyendas. En el caso de Moreno, por

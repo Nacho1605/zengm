@@ -121,7 +121,11 @@ Dónde se ven:
      existió Arsenio Erico");
    - las temporadas de al lado se mueven la mitad (sin "montaña rusa"); un
      año con premio no baja por estar al lado de un freno (desde la v3.5.7).
-   Un premio con un puesto que no corresponde o un All-Rookie a uno que ya
+   Desde la v3.5.8 cada temporada tiene su puesto (archivo de puestos del
+   proyecto "Anuarios", `../fase3/puestos-por-temporada-2026-12-06.md`) y
+   cada premiado se mide con los de su puesto o su línea de ese año; un
+   premio de un puesto (N10, WNG, STR, CB, FB, MID) manda sobre el puesto de
+   ese año ("Puesto por premio" en el armado). Un All-Rookie a uno que ya
    había jugado no mueve nada: sale como aviso en el armado ("Premios → OVR
    (aviso)"). SUB, Golden Boot, Playmaker, FMVP y LMVP no mueven el OVR (sí
    cuentan como premio para el freno).
@@ -142,7 +146,9 @@ Dónde se ven:
 | `listas/2026-12-06-2.txt` | 1943 | v3.5.5 | sin FB (en 1943 no había laterales de ese tipo: desde 1962) y FMVP Jaime Sarlanga (BOC) |
 | `listas/2026-12-06-3-correcciones.txt` | 1932-1953 | v3.5.6 | correcciones de Claude pedidas por el usuario: 8 Playmaker al que más pases de gol dio, DPOY 1943 Luis Antonio Ferreyra (RIV) y TOTS-A 1953 con Raúl Francisco Gutiérrez (GIM) en lugar de Ernesto Gutiérrez (RAC) |
 | `listas/2026-12-06-4.txt` | 1955 a 1966 (12) | v3.5.7 | 221 líneas de la gala (413 premios contando cada jugador de los equipos ideales); FB desde 1962; ningún premio libre |
+| `listas/2026-12-06-5-correcciones.txt` | 1938-1966 | v3.5.8 | correcciones de Claude ("Libertad creativa para corregir los errores"): Reynoso 1959 sale del TOTS-A (entra Facundo), 4 cambios de reparto por club en los equipos ideales y 3 All-Rookie que ya habían jugado temporadas enteras (1940, 1943 y 1948) |
 
 Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.
 Revisión de 1955-1966 y reparto por club de los equipos ideales (06/12):
-`revision-1955-1966-2026-12-06.md`.
+`revision-1955-1966-2026-12-06.md` (con las correcciones de la v3.5.8 al
+final).

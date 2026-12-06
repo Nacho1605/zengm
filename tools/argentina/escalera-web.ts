@@ -330,8 +330,10 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-[12]\.json$/.test(f))
 			throw new Error(`Histórico ${e.nombre} ${e.apellido} (${nac}): ${ps.length} en el archivo`);
 		}
 		const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
-		// Desde la v3.5.6, el puesto que corrigió el usuario (historicos/puestos.json)
-		const pos = puestosHist[`${e.nombre} ${e.apellido} (${nac})`] ?? e.pos;
+		// Desde la v3.5.6, el puesto que corrigió el usuario (historicos/puestos.json);
+		// desde la v3.5.8, el de su carrera en el archivo (historicos.ts: el que
+		// más jugó según el archivo de puestos, o el del usuario)
+		const pos = ps[0].pos ?? puestosHist[`${e.nombre} ${e.apellido} (${nac})`] ?? e.pos;
 		agregarRetirado(ps[0], e.nombre, e.apellido, pos, rasgosHist[`${e.nombre} ${e.apellido}`] ?? [], null, tot);
 	}
 }

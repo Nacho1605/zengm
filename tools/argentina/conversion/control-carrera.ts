@@ -10,7 +10,8 @@
 //   suman los tiros de 2 (intentados y convertidos); nada negativo; DD, TD y
 //   QD en orden y no más que los partidos; titularidades no más que los
 //   partidos;
-// - por partido, contra las 37.007 temporadas del motor de su puesto
+// - por partido, contra las 37.007 temporadas del motor de su puesto (el de
+//   esa temporada, desde la v3.5.8)
 //   (motor-temporadas.json.gz): cuántas quedan por encima del récord del
 //   motor (los puntos, a propósito con la opción C, aparte).
 // Con ANTERIOR: asistencias y minutos por partido de antes y de ahora.
@@ -64,6 +65,9 @@ const lineas: string[] = [];
 for (const p of retirados) {
 	const nombre = `${p.firstName} ${p.lastName}`;
 	const pos = p.ratings.at(-1).pos;
+	// El puesto de cada temporada (desde la v3.5.8 los históricos tienen uno
+	// por temporada): el de su fila de ratings
+	const posEn = new Map<number, string>(p.ratings.map((r: any) => [r.season, r.pos]));
 	for (const s of p.stats) {
 		temporadas += 1;
 		const t = `${nombre} ${s.season} ${abbrev.get(s.tid)}`;
@@ -90,8 +94,9 @@ for (const p of retirados) {
 		mal(s.ba <= s.fga - s.tpa, "más tapas recibidas que tiros de 2");
 		mal(!Object.keys(s).some((k) => k.endsWith("Max")), "tiene récords de un partido");
 		for (const [k, f] of Object.entries(POR_PARTIDO)) {
-			if (s.gp >= 10 && f(s) > recordMotor.get(`${pos}|${k}`)!) {
-				arriba.set(k, [...(arriba.get(k) ?? []), `${t} (${f(s).toFixed(1)}; récord ${recordMotor.get(`${pos}|${k}`)!.toFixed(1)})`]);
+			const ps = posEn.get(s.season) ?? pos;
+			if (s.gp >= 10 && f(s) > recordMotor.get(`${ps}|${k}`)!) {
+				arriba.set(k, [...(arriba.get(k) ?? []), `${t}${ps === pos ? "" : ` [${ps}]`} (${f(s).toFixed(1)}; récord ${recordMotor.get(`${ps}|${k}`)!.toFixed(1)})`]);
 			}
 		}
 	}

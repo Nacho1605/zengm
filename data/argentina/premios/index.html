@@ -232,7 +232,7 @@ function slotHtml(s, g, donde) {
 	if (g?.id && !j) { cls = "mal"; det = `<span class="det mal">No está en el archivo: elegilo de la lista</span>`; }
 	else if (j) {
 		cls = "ok";
-		if (filas.length) det = `<span class="det">${filas.map((f) => `${esc(f.eq)}: ${f.pj ?? "?"} PJ${f.gol != null ? `, ${f.gol} goles` : ""}${pasesTxt(f)}`).join(" · ")} · ${esc(GRUPOS[j.pos] ?? j.pos)}</span>`;
+		if (filas.length) det = `<span class="det">${filas.map((f) => `${esc(f.eq)}: ${f.pj ?? "?"} PJ${f.gol != null ? `, ${f.gol} goles` : ""}${pasesTxt(f)}`).join(" · ")} · ${esc(GRUPOS[filas[0].pos ?? j.pos] ?? filas[0].pos ?? j.pos)}</span>`;
 		else det = `<span class="det aviso">Sin carrera cargada en ${s.s} (${esc(GRUPOS[j.pos] ?? j.pos)}, hoy ${esc(j.est)}): ${g.club ? "club elegido" : "elegí el club"}</span>`;
 	}
 	// ROY y All-Rookie: aviso si no es su primera temporada (desde la v3.5.6)
@@ -307,14 +307,14 @@ function renderRef(s) {
 	selClub.innerHTML = `<option value="">Todos los clubes</option>` + clubes.map((c) => `<option value="${esc(c)}"${c === estado.club ? " selected" : ""}>${esc(nombreEq(c))} (${esc(c)})</option>`).join("");
 	let xs = filas;
 	if (estado.club) xs = xs.filter((f) => f.eq === estado.club);
-	if (estado.pos) xs = xs.filter((f) => GRUPOS[f.j.pos] === estado.pos);
+	if (estado.pos) xs = xs.filter((f) => GRUPOS[f.pos ?? f.j.pos] === estado.pos);
 	if (estado.buscar) { const q = norm(estado.buscar); xs = xs.filter((f) => f.j.q.includes(q)); }
 	const clave = { gol: (f) => f.gol ?? -1, pas: (f) => f.pas ?? -1, pj: (f) => f.pj ?? -1, deb: (f) => (f.j.deb === s.s ? 1 : 0), nombre: (f) => f.j.n, eq: (f) => f.eq };
 	const k = clave[estado.orden];
 	xs.sort((a, b) => { const x = k(a), y = k(b); return (typeof x === "string" ? x.localeCompare(y) : y - x) || (b.pj ?? 0) - (a.pj ?? 0); });
 	const cols = [["nombre", "Jugador", true], ["pos", "Puesto", true, false], ["eq", "Club", true], ["pj", "PJ"], ["gol", "Goles"], ["pas", "Pases"], ["deb", "Debut"]];
 	document.getElementById("cab").innerHTML = cols.map(([c, t, izq, ord]) => `<th class="${izq ? "izq" : ""}" ${ord === false ? "" : `data-orden="${c}"`} ${estado.orden === c ? 'aria-sort="descending"' : ""}>${t}</th>`).join("");
-	document.getElementById("cuerpo").innerHTML = xs.slice(0, 300).map((f) => `<tr><td class="izq">${esc(f.j.id)}</td><td class="izq pos">${esc(GRUPOS[f.j.pos] ?? f.j.pos)}</td><td class="izq">${esc(f.eq)}</td><td>${f.pj ?? ""}</td><td>${f.gol ?? ""}</td><td>${f.pas ?? ""}</td><td>${f.j.deb === s.s ? "sí" : ""}</td></tr>`).join("")
+	document.getElementById("cuerpo").innerHTML = xs.slice(0, 300).map((f) => `<tr><td class="izq">${esc(f.j.id)}</td><td class="izq pos">${esc(GRUPOS[f.pos ?? f.j.pos] ?? f.pos ?? f.j.pos)}</td><td class="izq">${esc(f.eq)}</td><td>${f.pj ?? ""}</td><td>${f.gol ?? ""}</td><td>${f.pas ?? ""}</td><td>${f.j.deb === s.s ? "sí" : ""}</td></tr>`).join("")
 		+ (xs.length > 300 ? `<tr><td class="izq vacio" colspan="7">… y ${xs.length - 300} más: usá el buscador o los filtros</td></tr>` : "")
 		+ (xs.length === 0 ? `<tr><td class="izq vacio" colspan="7">Nadie.</td></tr>` : "");
 	const antes = D.antes[s.s] ?? [];
@@ -378,7 +378,8 @@ function mostrarSug(slot) {
 	const boton = (j) => {
 		const fs = filasDe(estado.s, j);
 		const d = (fs.length ? fs.map((f) => `${f.eq} ${f.pj ?? "?"} PJ${f.gol != null ? ` ${f.gol} G` : ""}${pasesTxt(f, true)}`).join(" · ") : `hoy ${j.est}`) + (j.deb === estado.s ? " · debut" : "");
-		return `<button type="button" data-elegir="${esc(j.id)}"><span>${esc(j.id)} <small>${esc(GRUPOS[j.pos] ?? j.pos)}</small></span><small>${esc(d)}</small></button>`;
+		const pp = fs[0]?.pos ?? j.pos;
+		return `<button type="button" data-elegir="${esc(j.id)}"><span>${esc(j.id)} <small>${esc(GRUPOS[pp] ?? pp)}</small></span><small>${esc(d)}</small></button>`;
 	};
 	caja.innerHTML = (jugaron.length ? `<div class="sep">Jugaron en ${estado.s}</div>${jugaron.map(boton).join("")}` : "")
 		+ (otros.length ? `<div class="sep">Sin carrera cargada en ${estado.s}</div>${otros.map(boton).join("")}` : "");
@@ -511,7 +512,7 @@ fetch("premios.json").then((r) => r.json()).then((d) => {
 	for (const j of J) { j.id = idDe(j); j.q = norm(j.id); POR_ID.set(j.id, j); }
 	for (const [s, filas] of Object.entries(d.cand)) {
 		const m = new Map();
-		for (const [i, eq, pj, gol, pas] of filas) m.set(i, [...(m.get(i) ?? []), { eq, pj, gol, pas }]);
+		for (const [i, eq, pj, gol, pas, pos] of filas) m.set(i, [...(m.get(i) ?? []), { eq, pj, gol, pas, pos }]);
 		CAND.set(Number(s), m);
 	}
 	// Lo que ya llegó al archivo deja de figurar como anotado

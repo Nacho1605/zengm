@@ -27,7 +27,7 @@ import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ra
 import { nombresCompletos } from "./equipos-csv.ts";
 import { temporadaEnMotor } from "./conversion/escala.ts";
 import { completarTemporada } from "./conversion/carrera.ts";
-import { ajustarPorPremios, type Historico } from "./premios-valores.ts";
+import { ajustarPorPremios, puestosPorPremios, type Historico } from "./premios-valores.ts";
 import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 
 const [entrada, salida] = process.argv.slice(2);
@@ -127,9 +127,59 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento, leyenda };
 	}),
 );
+// Nombre de Transfermarkt de cada puesto, para pasar el segundo puesto de una
+// temporada como posición secundaria (ratings-futbol.ts: "posicion")
+const NOMBRE_TM: Record<string, string> = {
+	FC: "Defensa central",
+	PF: "Defensa central",
+	GF: "Lateral derecho",
+	G: "Pivote",
+	SG: "Mediocentro",
+	PG: "Mediapunta",
+	SF: "Extremo derecho",
+	F: "Delantero centro",
+};
+// Puesto de cada temporada (desde la v3.5.8; historicos/puestos-por-temporada.json,
+// del archivo de puestos del proyecto "Anuarios" del usuario, con
+// puestos-temporada.py): "posTemp" (temporada -> puesto) y "posOtro" (el
+// segundo, si alternó; va como posición secundaria). El puesto de la carrera
+// (e.pos: el que se ve en las páginas y en la fila del retiro) es el que más
+// jugó; las leyendas de la base conservan el suyo
+const PPT: Record<string, { carrera: string; temporadas: Record<string, { pos: string; otro?: string }> }> = JSON.parse(
+	readFileSync(new URL("historicos/puestos-por-temporada.json", dir), "utf8"),
+).jugadores;
+for (const h of historicos) {
+	const pt = PPT[`${h.e.anuario}|${h.e.nacimiento}`];
+	if (!pt) {
+		throw new Error(`${h.nombre}: falta en historicos/puestos-por-temporada.json`);
+	}
+	h.e.posTemp = {};
+	h.e.posOtro = {};
+	for (const t of h.e.temporadas) {
+		const x = pt.temporadas[t.temporada];
+		if (!x) {
+			throw new Error(`${h.nombre} ${t.temporada}: falta en historicos/puestos-por-temporada.json`);
+		}
+		h.e.posTemp[t.temporada] = x.pos;
+		if (x.otro) {
+			h.e.posOtro[t.temporada] = x.otro;
+		}
+	}
+	if (h.e.pid === undefined && pt.carrera !== h.e.pos) {
+		h.e.posAnuarios = h.e.pos;
+		h.e.pos = pt.carrera;
+	}
+}
 // Puestos que corrigió el usuario (desde la v3.5.6, historicos/puestos.json,
-// por nombre y año de nacimiento): mandan sobre el de la tanda
-const PUESTOS_USUARIO: Record<string, string> = JSON.parse(readFileSync(new URL("historicos/puestos.json", dir), "utf8")).jugadores;
+// por nombre y año de nacimiento): mandan sobre el de la tanda y, desde la
+// v3.5.8, sobre el archivo de puestos en todas sus temporadas, salvo las que
+// él mismo describió ("temporadas": Pedernera de falso nueve, Di Stéfano de 9
+// en River y Huracán)
+const PUESTOS_JSON = JSON.parse(readFileSync(new URL("historicos/puestos.json", dir), "utf8"));
+const PUESTOS_USUARIO: Record<string, string> = PUESTOS_JSON.jugadores;
+const PUESTOS_TEMPORADAS: Record<string, Record<string, string>> = Object.fromEntries(
+	Object.entries(PUESTOS_JSON.temporadas ?? {}).filter(([k]) => !k.startsWith("_")),
+) as any;
 {
 	const usados = new Set<string>();
 	for (const h of historicos) {
@@ -141,15 +191,75 @@ const PUESTOS_USUARIO: Record<string, string> = JSON.parse(readFileSync(new URL(
 			}
 			usados.add(k);
 			h.e.posAnuarios ??= h.e.pos;
-			console.log(`Puesto del usuario: ${k} ${h.e.pos} → ${pos}`);
+			console.log(`Puesto del usuario: ${k} ${h.e.pos} → ${pos} (y en todas sus temporadas: ${Object.values(h.e.posTemp).join(" ")})`);
 			h.e.pos = pos;
+			for (const s of Object.keys(h.e.posTemp)) {
+				h.e.posTemp[s] = pos;
+				delete h.e.posOtro[s];
+			}
+		}
+		const porTemp = PUESTOS_TEMPORADAS[k];
+		if (porTemp) {
+			usados.add(k);
+			// "F/PG": puesto y segundo puesto
+			for (const [rango, valor] of Object.entries(porTemp)) {
+				if (rango === "carrera") {
+					continue;
+				}
+				const [a, b] = rango.split("-").map(Number);
+				const [pos, otro] = valor.split("/");
+				for (let s = a!; s <= (b ?? a)!; s++) {
+					if (h.e.posTemp[s] !== undefined) {
+						console.log(`Puesto del usuario: ${k} ${s} ${h.e.posTemp[s]}${h.e.posOtro[s] ? `/${h.e.posOtro[s]}` : ""} → ${valor}`);
+						h.e.posTemp[s] = pos;
+						if (otro) {
+							h.e.posOtro[s] = otro;
+						} else {
+							delete h.e.posOtro[s];
+						}
+					}
+				}
+			}
+			// El de su carrera: el que dio el usuario ("carrera") o, si no dio
+			// ninguno, el de más partidos, de nuevo
+			if (porTemp.carrera && !PUESTOS_USUARIO[k]) {
+				if (porTemp.carrera !== h.e.pos) {
+					console.log(`Puesto del usuario: ${k} carrera ${h.e.pos} → ${porTemp.carrera}`);
+					h.e.posAnuarios ??= h.e.pos;
+					h.e.pos = porTemp.carrera;
+				}
+			} else if (!PUESTOS_USUARIO[k] && h.e.pid === undefined) {
+				const pj = new Map<string, number>();
+				for (const c of h.e.carrera) {
+					const p = h.e.posTemp[c.temporada];
+					pj.set(p, (pj.get(p) ?? 0) + c.pj);
+				}
+				const pos = [...pj].sort((x, y) => y[1] - x[1])[0]![0];
+				if (pos !== h.e.pos) {
+					console.log(`Puesto del usuario: ${k} carrera ${h.e.pos} → ${pos}`);
+					h.e.posAnuarios ??= h.e.pos;
+					h.e.pos = pos;
+				}
+			}
 		}
 	}
-	for (const k of Object.keys(PUESTOS_USUARIO)) {
+	for (const k of [...Object.keys(PUESTOS_USUARIO), ...Object.keys(PUESTOS_TEMPORADAS)]) {
 		if (!usados.has(k)) {
 			throw new Error(`historicos/puestos.json: "${k}" no está en las tandas`);
 		}
 	}
+}
+{
+	const cambian = historicos.filter((h) => h.e.posAnuarios !== undefined && h.e.posAnuarios !== h.e.pos).length;
+	const temporadasDistintas = historicos.reduce((a, h) => a + Object.values(h.e.posTemp).filter((p) => p !== h.e.pos).length, 0);
+	console.log(
+		`Puestos por temporada: ${historicos.length} históricos; ${cambian} cambian el puesto de su carrera; ${temporadasDistintas} temporadas en otro puesto que el de su carrera; ${historicos.reduce((a, h) => a + Object.keys(h.e.posOtro).length, 0)} con un segundo puesto`,
+	);
+}
+// Un premio de un puesto dice dónde jugó ese año (desde la v3.5.8): si el
+// archivo de puestos lo pone en otro, manda el premio
+for (const c of puestosPorPremios(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), (Array.isArray(league.gameAttributes) ? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value])) : league.gameAttributes).awards)) {
+	console.log(`Puesto por premio: ${c}`);
 }
 const GA = Array.isArray(league.gameAttributes)
 	? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value]))
@@ -173,7 +283,7 @@ const asistencias = asistenciasHistoricas(
 		h.e.carrera.map((f: any) => ({
 			clave: f,
 			temporada: f.temporada,
-			pos: h.e.pos,
+			pos: h.e.posTemp[f.temporada] ?? h.e.pos,
 			pj: f.pj,
 			goles: f.goles,
 			...(f.temporada <= ULTIMO_REAL ? { pases: PASES[`${h.e.anuario}|${f.temporada}|${f.clubAnuario}`] ?? 0 } : {}),
@@ -336,6 +446,13 @@ for (const { jugadores } of cargadas) {
 		const cm = e.altura ?? Math.round(p.hgt * 2.54);
 		const rasgos: string[] = (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[nombre]) ?? [];
 		const j = { nombre: e.nombre, apellido: e.apellido, nac: `historico ${e.nacimiento}`, altura: cm / 100, ...(rasgos.length ? { rasgos } : {}) };
+		// Puesto de cada temporada (desde la v3.5.8; la fila del retiro, el de su
+		// carrera) y el segundo, como posición secundaria
+		const posEn = (s: number): string => e.posTemp?.[s] ?? e.pos;
+		const secundariaEn = (s: number) => {
+			const otro = e.posOtro?.[s];
+			return otro && otro !== "C" && posEn(s) !== "C" ? { secundarias: [NOMBRE_TM[otro]], ...(otro === "FC" ? { pie: "Derecho" } : {}) } : {};
+		};
 		const filas: { s: number; ovr: number; min: number; goles: number }[] = e.temporadas.map((t: any) => ({
 			s: t.temporada,
 			ovr: t.ovr,
@@ -350,8 +467,8 @@ for (const { jugadores } of cargadas) {
 		}
 		const variacion = variacionPorTemporada(`${nombre} ${e.nacimiento} variación`, filas.length);
 		p.ratings = filas.map((f, i) => {
-			const gs = generarRatings({ ...j, min: f.min, goles: f.goles, ajusteTemporada: variacion[i] }, e.pos, f.s - p.born.year, f.ovr, FORMA_VIGENTE);
-			const fila: any = { season: f.s, pos: e.pos, fuzz: 0 };
+			const gs = generarRatings({ ...j, ...secundariaEn(f.s), min: f.min, goles: f.goles, ajusteTemporada: variacion[i] }, posEn(f.s), f.s - p.born.year, f.ovr, FORMA_VIGENTE);
+			const fila: any = { season: f.s, pos: posEn(f.s), fuzz: 0 };
 			for (const k of KEYS) {
 				fila[k] = gs[k];
 			}
@@ -371,8 +488,8 @@ for (const { jugadores } of cargadas) {
 		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
 		jugadorDe.set(e, p);
 		p.stats = e.carrera.map((f: any) => {
-			const base = temporadaEnMotor(e.pos, { pj: f.pj, gs: f.titular, goles: f.goles });
-			const armado = { pos: e.pos, gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla: `${nombre}|${f.temporada}|${f.club}` };
+			const base = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: f.goles });
+			const armado = { pos: posEn(f.temporada), gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla: `${nombre}|${f.temporada}|${f.club}` };
 			const a = asistencias.apg.get(f);
 			const ast = a === undefined ? undefined : Math.round(a.apg * base.gp);
 			const fila = {
@@ -380,7 +497,7 @@ for (const { jugadores } of cargadas) {
 				season: f.temporada,
 				tid: tidDe(f.club),
 				...completarTemporada(
-					e.pos,
+					posEn(f.temporada),
 					{ gp: armado.gp, pts: armado.pts, ...(armado.gs === undefined ? {} : { gs: armado.gs }), ...(ast === undefined ? {} : { ast }) },
 					armado.ratings,
 					armado.semilla,

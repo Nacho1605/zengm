@@ -123,7 +123,10 @@ for (const p of jugs) {
 		}
 		vistos.add(k);
 		const re = reales.get(`${norm(nombreDe(p))}|${r.season}|${eq}`);
-		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, re?.pj ?? null, re && !re.arq ? re.gol : null, re ? re.pas : null]);
+		// El puesto de esa temporada (desde la v3.5.8 los históricos tienen uno
+		// por temporada; la página lo muestra en lugar del de la carrera)
+		const posTemp = p.ratings.find((x: any) => x.season === r.season)?.pos ?? null;
+		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, re?.pj ?? null, re && !re.arq ? re.gol : null, re ? re.pas : null, posTemp]);
 	}
 }
 

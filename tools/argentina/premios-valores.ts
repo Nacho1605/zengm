@@ -18,7 +18,9 @@
 //     arqueros; DPOY, centrales, laterales y volantes centrales; CB, centrales;
 //     FB, laterales; MID, volantes y, hasta 1961, los medios de la pirámide,
 //     que están como laterales; N10, enganches; WNG, extremos; STR,
-//     centrodelanteros). Si el ganador figura en otro puesto, no se acomoda:
+//     centrodelanteros). Desde la v3.5.8 cada temporada tiene su puesto (archivo
+//     de puestos del proyecto "Anuarios") y el premio de un puesto manda sobre
+//     él (puestosPorPremios); si aun así figura en otro (DPOY), no se acomoda:
 //     queda como aviso, para el usuario;
 //   - equipos ideales (TOTS-D, TOTS-M, TOTS-A): entre los 5 mejores de su línea;
 //   - ROY: entre los 3 mejores de los que debutaron; All-Rookie, entre los 8
@@ -89,15 +91,75 @@ export const PUESTOS = (premio: string, s: number): { pos: string[]; texto: stri
 // las leyendas"; Moreno no ganó el de 1938 "solo porque existió Arsenio Erico")
 export type Historico = { e: any; nombre: string; nac: number; leyenda?: boolean };
 
-export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: string; shortName: string }[]) => {
-	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
+// Puesto de una temporada (desde la v3.5.8: "posTemp", del archivo de puestos
+// del proyecto "Anuarios"; si no, el de la carrera)
+export const posDe = (h: Historico, s: number): string => h.e.posTemp?.[s] ?? h.e.pos;
+const filaDe = (h: Historico, s: number) => h.e.temporadas.find((t: any) => t.temporada === s);
+const clubesDe = (h: Historico, s: number) => new Set(h.e.carrera.filter((c: any) => c.temporada === s).map((c: any) => c.club));
+const indice = (hs: Historico[]) => {
 	const porNombre = new Map<string, Historico[]>();
 	for (const h of hs) {
 		const k = norm(h.nombre);
 		porNombre.set(k, [...(porNombre.get(k) ?? []), h]);
 	}
-	const fila = (h: Historico, s: number) => h.e.temporadas.find((t: any) => t.temporada === s);
-	const clubes = (h: Historico, s: number) => new Set(h.e.carrera.filter((c: any) => c.temporada === s).map((c: any) => c.club));
+	return porNombre;
+};
+// El histórico de un ganador de la lista (por nombre, año y club); undefined
+// si no es uno solo
+const ganadorDe = (porNombre: Map<string, Historico[]>, g: { nombre: string; club?: string; nac?: number }, s: number) => {
+	let cands = (porNombre.get(norm(g.nombre)) ?? []).filter((h) => !g.nac || h.nac === g.nac);
+	if (cands.length > 1 && g.club) {
+		const ahi = cands.filter((h) => clubesDe(h, s).has(g.club));
+		if (ahi.length > 0) {
+			cands = ahi;
+		}
+	}
+	if (cands.length > 1) {
+		cands = cands.filter((h) => filaDe(h, s));
+	}
+	return cands.length === 1 ? cands[0] : undefined;
+};
+
+// Un premio de un puesto dice dónde jugó el ganador ese año (desde la v3.5.8):
+// si el archivo de puestos lo pone en otro, la temporada pasa al puesto del
+// premio (el segundo puesto de ese año, si es uno del premio; si no, el
+// principal del premio) y el de antes queda como segundo puesto. Los arqueros
+// no se mueven
+const PUESTO_DEL_PREMIO: Record<string, string> = { CB: "FC", FB: "GF", MID: "SG", N10: "PG", WNG: "SF", STR: "F" };
+export const puestosPorPremios = (hs: Historico[], aMano: any, gala: { name: string; shortName: string }[]) => {
+	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
+	const porNombre = indice(hs);
+	const cambios: string[] = [];
+	for (const s of Object.keys(aMano.temporadas ?? {}).map(Number).sort((a, b) => a - b)) {
+		for (const { premio, ganadores } of aMano.temporadas[s]) {
+			const sn = corto(premio);
+			if (!sn || !PUESTO_DEL_PREMIO[sn]) {
+				continue;
+			}
+			const ps = PUESTOS(sn, s)!;
+			for (const g of ganadores) {
+				const h = ganadorDe(porNombre, g, s);
+				if (!h || !filaDe(h, s) || ps.pos.includes(posDe(h, s)) || posDe(h, s) === "C") {
+					continue;
+				}
+				const otro = h.e.posOtro?.[s];
+				const antes = posDe(h, s);
+				const pos = otro && ps.pos.includes(otro) ? otro : PUESTO_DEL_PREMIO[sn]!;
+				cambios.push(`${s} ${sn}: ${h.nombre} (${h.nac}) ${antes}${otro ? `/${otro}` : ""} → ${pos}/${antes}`);
+				h.e.posTemp[s] = pos;
+				// El de antes queda como segundo puesto de ese año
+				h.e.posOtro ??= {};
+				h.e.posOtro[s] = antes;
+			}
+		}
+	}
+	return cambios;
+};
+
+export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: string; shortName: string }[]) => {
+	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
+	const porNombre = indice(hs);
+	const fila = filaDe;
 	const debut = (h: Historico) => Math.min(...h.e.carrera.map((c: any) => c.temporada));
 	// OVR de la tanda, antes de los premios
 	const original = new Map<any, number>();
@@ -126,24 +188,14 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 				continue; // premio libre
 			}
 			for (const g of ganadores) {
-				let cands = (porNombre.get(norm(g.nombre)) ?? []).filter((h) => !g.nac || h.nac === g.nac);
-				if (cands.length > 1 && g.club) {
-					const ahi = cands.filter((h) => clubes(h, s).has(g.club));
-					if (ahi.length > 0) {
-						cands = ahi;
-					}
-				}
-				if (cands.length > 1) {
-					cands = cands.filter((h) => fila(h, s));
-				}
-				if (cands.length !== 1) {
+				const h = ganadorDe(porNombre, g, s);
+				if (!h) {
 					avisos.push(`${s} ${sn}: ${g.nombre} no es un histórico de las tandas (no se acomoda)`);
 					continue;
 				}
-				const h = cands[0]!;
 				premiadosDe.set(s, (premiadosDe.get(s) ?? new Set()).add(h));
 				if (sn.startsWith("TOTS-") || sn === "Golden Glove") {
-					const k = sn === "Golden Glove" ? `${s}|Golden Glove` : `${s}|${LINEA[h.e.pos]}`;
+					const k = sn === "Golden Glove" ? `${s}|Golden Glove` : `${s}|${LINEA[posDe(h, s)]}`;
 					idealesDe.set(k, [...(idealesDe.get(k) ?? []), h]);
 				}
 				const t = fila(h, s);
@@ -167,15 +219,15 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 					pedidos.push({ h, t, s, sn, grupo: jugaron, clave: `${s}|temporada`, puesto: regla.puesto, texto: "de la temporada" });
 				} else if (regla.entre === "puesto") {
 					const ps = PUESTOS(sn, s)!;
-					if (!ps.pos.includes(h.e.pos)) {
-						avisos.push(`${s} ${sn}: ${h.nombre} figura como ${h.e.pos}, fuera de los ${ps.texto} (no se acomoda)`);
+					if (!ps.pos.includes(posDe(h, s))) {
+						avisos.push(`${s} ${sn}: ${h.nombre} figura como ${posDe(h, s)}, fuera de los ${ps.texto} (no se acomoda)`);
 						continue;
 					}
-					const grupo = jugaron.filter((x) => ps.pos.includes(x.e.pos));
+					const grupo = jugaron.filter((x) => ps.pos.includes(posDe(x, s)));
 					pedidos.push({ h, t, s, sn, grupo, clave: `${s}|${ps.pos.join(",")}`, puesto: regla.puesto, texto: `de los ${ps.texto}` });
 				} else if (regla.entre === "linea") {
-					const lin = LINEA[h.e.pos]!;
-					const grupo = jugaron.filter((x) => LINEA[x.e.pos] === lin);
+					const lin = LINEA[posDe(h, s)]!;
+					const grupo = jugaron.filter((x) => LINEA[posDe(x, s)] === lin);
 					pedidos.push({ h, t, s, sn, grupo, clave: `${s}|${lin}`, puesto: regla.puesto, texto: `de los ${NOMBRE_LINEA[lin]}` });
 				} else {
 					if (debut(h) !== s) {
@@ -251,7 +303,7 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 			}
 			const ref = Math.min(...premiados.map(finalDe));
 			for (const h of jugaron) {
-				if (LINEA[h.e.pos] !== lin || conPremio.has(h) || h.leyenda || pj(h) < maxPj / 2) {
+				if (LINEA[posDe(h, s)] !== lin || conPremio.has(h) || h.leyenda || pj(h) < maxPj / 2) {
 					continue;
 				}
 				const t = fila(h, s);

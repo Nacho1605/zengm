@@ -98,6 +98,7 @@ node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  #
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
 python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json]  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
+python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/historicos/puestos-por-temporada.json  # puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
 ```
 
@@ -230,11 +231,20 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
     por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y
     único", Di Stéfano PG, Villa G); mandan sobre la tanda en `historicos.ts`
-    y `escalera-web.ts`. El OVR de cada temporada no cambia. Puesto por
-    temporada (ofrecido por el usuario el 06/12: desde 1960 cambian las
-    formaciones): pedido al proyecto "Anuarios" en
-    `tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md` (sin
-    mandar todavía).
+    y `escalera-web.ts`. El OVR de cada temporada no cambia. **Puesto por
+    temporada desde la v3.5.8** (archivo del proyecto "Anuarios", pedido en
+    `tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md`; el
+    usuario: "Libertad creativa para corregir los errores"):
+    `tablas-historicas/fuente/puestos_1932_1989.xlsx` →
+    `puestos-temporada.py` → `historicos/puestos-por-temporada.json` (lugar
+    en cada formación publicada: 2-3-5 hasta 1961, 4-2-4 en 1962-1966, 4-3-3
+    después, sin líneas desde 1985/86). Cada fila de ratings lleva su puesto
+    (y el segundo, como secundaria); el de la carrera es el que más jugó (las
+    leyendas de la base, el suyo). `puestos.json` manda en todas las
+    temporadas, salvo "temporadas" (Pedernera F/PG de falso nueve 1942-1948,
+    carrera F; Di Stéfano F en River y Huracán); un premio de un puesto
+    manda sobre el puesto de ese año (`puestosPorPremios`). Informe:
+    `fase3/puestos-por-temporada-2026-12-06.md`.
   - Pedido de la parte 3 (goles y formaciones de 1967-1989, para los puestos)
     y de 1931: `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
     Llegó el 04/12 (sin 1931): `tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx`,
@@ -370,8 +380,11 @@ v2.14.1 → v2.14.2).
   Revisión con cada lista nueva (como
   `premios/revision-1932-1954-2026-12-06.md` y `revision-1955-1966-2026-12-06.md`;
   cargados 1932-1966 desde la v3.5.7). Equipos ideales más repartidos por
-  club (pedido del usuario, 06/12; propuesta de regla en la revisión de
-  1955-1966, sin respuesta). SUB antes de 1950 = "mejor
+  club (pedido del usuario, 06/12; desde la v3.5.8, con su "libertad
+  creativa"): 3 del mismo club solo si fue campeón con la mejor línea, 4
+  nunca (`premios/revision-1955-1966-2026-12-06.md`, con las correcciones de
+  la v3.5.8: Reynoso 1959, el reparto y los All-Rookie que ya habían jugado
+  temporadas enteras). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
