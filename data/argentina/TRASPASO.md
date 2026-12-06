@@ -98,6 +98,19 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    otros se separaron (`SEPARAR` en `historicos-tanda.py`; bitácora). El
    usuario va a cambiar a mano algunos premios de la revisión objetiva
    cuando los estudie: esperar su lista.
+   Propuesta sin aplicar (06/12, después de la v3.5.10): la lista mundial
+   de los 23 mejores de cada año que mandó el usuario
+   (`premios/fuente/lista-mundial-*`; el usuario: "creo que es un muy buen
+   artefacto para mejorar nuestra selección de awards, la cual ahora mismo
+   está basada en matemáticas y estadísticas y puede dejar algún que otro
+   factor importante por fuera"). La lista N cubre la segunda mitad de
+   nuestra temporada N-1 y la primera de la N. `premios-objetivos.py
+   --nominados`: empujón al puntaje y, al que está en las dos listas de su
+   temporada, el equipo ideal de su línea. 20 cambios
+   (`premios/propuesta-lista-mundial-2026-12-06.md`, lista en
+   `premios/listas/propuesta-2026-12-06-lista-mundial.txt`). Duda abierta:
+   Erico 1941 y 1945 y Farro 1946 salen del equipo ideal con mejores
+   números que el nominado.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.

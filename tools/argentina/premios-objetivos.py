@@ -62,8 +62,10 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 D = RAIZ / "data/argentina"
-D_JSON, XLSX, LISTA, INFORME = sys.argv[1:5]
-MARGEN = float(sys.argv[5]) if len(sys.argv) > 5 else 4.0
+NOMINADOS = "--nominados" in sys.argv
+ARGS = [a for a in sys.argv[1:] if a != "--nominados"]
+D_JSON, XLSX, LISTA, INFORME = ARGS[:4]
+MARGEN = float(ARGS[4]) if len(ARGS) > 4 else 4.0
 MARGEN_VALLA = 0.15
 
 # Puntaje con la edad fija en 27: el mismo script, con esa sola diferencia
@@ -121,6 +123,7 @@ for j in js:
         sx={t["temporada"]: (lambda b: b[0] - MEDIA[b[1] if len(b) > 1 else LINEA_CARRERA[j["pos"]]])(B27.get((t["temporada"], j["anuario"]), (t.get("base", t["ovr"]),))) for t in j["temporadas"]},
         pj=Counter(), goles=Counter(), cpj=defaultdict(Counter),
         debut=min(c["temporada"] for c in j["carrera"]), exterior=not (j.get("draft") or {}).get("club"),
+        anuario=j["anuario"], carrera=j["carrera"],
     )
     for c in j["carrera"]:
         h["pj"][c["temporada"]] += c["pj"]
@@ -182,6 +185,59 @@ for h in H:
 titular = lambda h, s: s in h["pj"] and h["pj"][s] >= TOPE[s][club(h, s)] / 2
 DEFENSA = {"DPOY", "CB", "FB", "TOTS-D"}
 
+# Con --nominados (v3.5.11; el usuario, 06/12/2026: la lista mundial "es un
+# muy buen artefacto para mejorar nuestra selección de awards, la cual ahora
+# mismo está basada en matemáticas y estadísticas y puede dejar algún que otro
+# factor importante por fuera"): los 23 mejores del mundo de cada año
+# (premios/fuente/lista-mundial-1920-1994.json). Sus años son de temporada
+# europea: la lista N cubre la segunda mitad de nuestra temporada N-1 y la
+# primera de la N (Micheli, en la de 1955 por sus 17 goles de 1954; Minella,
+# en la de 1941 por sus 29 partidos de 1940; Alcalde, Sarlanga, Varela y Di
+# Stéfano, en la del año en que llegaron). Cada lista suma media porción a
+# cada una de las dos temporadas, solo si fue titular en ella: un empujón al
+# puntaje, no un premio (el que no rindió esa temporada no lo aprovecha).
+NOMINADO, PODIO = 2.0, 2.0  # por lista; en las dos listas, 4 (y 4 más si fue podio en las dos)
+EMPUJON = defaultdict(Counter)  # (temporada) -> h id -> puntos
+DE_LISTA = defaultdict(list)  # (temporada, id) -> ["lista 1955", "podio 1955"...]
+if NOMINADOS:
+    CL = {"Argentinos Juniors": "ARG", "Boca Juniors": "BOC", "Estudiantes de La Plata": "EST", "Huracán": "HUR", "Independiente": "IND",
+          "Newell's Old Boys": "NOB", "Racing Club": "RAC", "River Plate": "RIV", "Rosario Central": "ROS", "San Lorenzo": "SLO", "Vélez Sarsfield": "VEL"}
+    MUNDIAL = json.load(open(D / "premios/fuente/lista-mundial-1920-1994.json"))["anios"]
+    por_ap = defaultdict(list)
+    for h in H:
+        por_ap[norm(h["anuario"].partition(",")[0])].append(h)
+    # Nombres que la lista escribe de otra forma que las planillas
+    OTRO_NOMBRE = {("DOMINGOS da Guia", ""): ("DA GUIA", "Domingos"), ("ARICO SUÁREZ", "Pedro"): ("SUAREZ", "Pedro"),
+                   ("CORBATTA", "Omar"): ("CORBATTA", "Oreste")}
+    sin_encontrar = []
+    for k, v in MUNDIAL.items():
+        N = int(k)
+        if not 1932 <= N <= 1967:
+            continue
+        for x in v["jugadores"]:
+            if x["liga"] != "ARG":
+                continue
+            club_x = CL[x["club"]]
+            ap_x, no_x = OTRO_NOMBRE.get((x["apellido"], x["nombre"]), (x["apellido"], x["nombre"]))
+            pn = norm(no_x).split()
+            c = [h for h in por_ap.get(norm(ap_x), []) if not pn or pn[0] in norm(h["anuario"].partition(",")[2]).split()]
+            c = [h for h in c if any(f["club"] == club_x and N - 1 <= f["temporada"] <= N for f in h["carrera"])]
+            if len(c) != 1:
+                sin_encontrar.append(f"{N} {x['apellido']}, {x['nombre']} ({x['club']})")
+                continue
+            h = c[0]
+            podio = any(norm(x["apellido"]).split()[0] in norm(pp).split() and (not pn or pn[0] in norm(pp).split()) for pp in v["podio"])
+            for t in (N - 1, N):
+                if 1932 <= t <= 1966 and titular(h, t):
+                    EMPUJON[t][id(h)] += NOMINADO / 2 + (PODIO / 2 if podio else 0)
+                    DE_LISTA[(t, id(h))].append(f"lista {N}" + (" (podio)" if podio else ""))
+    for t, xs in EMPUJON.items():
+        for h in H:
+            if id(h) in xs:
+                h["sc"][t] += xs[id(h)]
+                h["sx"][t] += xs[id(h)]
+    print(f"Nominados de clubes argentinos en la lista mundial 1932-1967: {sum(len(xs) for xs in EMPUJON.values())} temporadas con empujón; sin encontrar: {sin_encontrar}")
+
 
 def mejor_defensa(b, h, s):
     """Premios de defensores: además del puntaje (que para ellos casi solo
@@ -211,6 +267,7 @@ for s in range(1932, 1967):
         a = [t for t in h["sc"] if t < s and titular(h, t)]
         return h["sc"][s] - h["sc"][max(a)] if a else None
 
+    final = {}
     for x in AM.get(str(s), []):
         p = x["premio"]
         if p in NOMBRE:
@@ -310,10 +367,43 @@ for s in range(1932, 1967):
                     en_equipo[p] = team
                 nota = "" if vale_ya(h) else (" (no era titular)" if p != "All-Rookie" else " (no era debutante de acá o jugó poco)")
                 cambios.append(f"{txt(h, s)}{nota} {h[m][s]:+.1f} → {txt(b, s)} {b[m][s]:+.1f} ({b['pj'][s]} PJ, {b['goles'][s]} goles, {b['pos'].get(s)})" if m == "sx" else f"{txt(h, s)}{nota} {h[m][s]:.1f} → {txt(b, s)} {b[m][s]:.1f} ({b['pj'][s]} PJ, {b['goles'][s]} goles, {b['pos'].get(s)})")
+            final[p] = (team, orig)
             if team != orig:
                 cuenta[p] += len(cambios)
                 lista[s].append(f"{p}: " + "; ".join(txt(y, s) for y in team))
                 informe.append(f"| {s} | {p} | {'; '.join(cambios)} | |")
+
+    # Con --nominados: el que está en las dos listas que cubren su temporada
+    # (entre los 23 mejores del mundo todo el año) y fue titular va al equipo
+    # ideal de su línea. Sale el más flojo de su mismo puesto que no está en
+    # ninguna de las dos listas (si no hay de su puesto, el más flojo de la
+    # línea), sin pasar el reparto por club (si su club ya tiene el cupo, sale
+    # el más flojo de su club).
+    if NOMINADOS:
+        fuertes = [h for h in reg if len(DE_LISTA.get((s, id(h)), [])) == 2]
+        for h in sorted(fuertes, key=lambda y: -y["sc"][s]):
+            if any(h in t for t, _ in final.values() if t):
+                continue
+            ps = [q for q in ("TOTS-D", "TOTS-M", "TOTS-A") if q in final and h["pos"].get(s) in grupo(q, s)]
+            if not ps:
+                continue
+            q = ps[0]
+            team, orig = final[q]
+            libres = [y for y in team if not DE_LISTA.get((s, id(y)))]
+            cupo = 3 if club(h, s) == camp.get(s) else 2
+            if sum(1 for y in team if club(y, s) == club(h, s)) >= cupo:
+                libres = [y for y in libres if club(y, s) == club(h, s)]
+            mismo = [y for y in libres if y["pos"].get(s) == h["pos"].get(s)]
+            if not (mismo or libres):
+                informe.append(f"| {s} | {q} | {txt(h, s)} está en las dos listas pero no hay a quién sacar | |")
+                continue
+            sale = min(mismo or libres, key=lambda y: y["sc"][s])
+            team = [h if y is sale else y for y in team]
+            final[q] = (team, orig)
+            en_equipo[q] = team
+            cuenta[q] += 1
+            lista[s] = [l for l in lista[s] if not l.startswith(q + ":")] + [f"{q}: " + "; ".join(txt(y, s) for y in team)]
+            informe.append(f"| {s} | {q} | {txt(sale, s)} {sale['sc'][s]:.1f} → {txt(h, s)} {h['sc'][s]:.1f} ({h['pj'][s]} PJ, {h['goles'][s]} goles, {h['pos'].get(s)}; en las dos listas mundiales de su temporada: {', '.join(DE_LISTA[(s, id(h))])}) | |")
 
 with open(LISTA, "w") as f:
     f.write("\n\n".join(f"PREMIOS {s}\n" + "\n".join(v) for s, v in sorted(lista.items())) + "\n")
