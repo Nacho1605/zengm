@@ -94,25 +94,41 @@ Dónde se ven:
    "los valores (tanto de OVR como internos y estadísticas) tendrán que
    seguir una cierta lógica con lo que estamos evaluando en los awards"):
    `tools/argentina/premios-valores.ts`, desde `historicos.ts`, antes de
-   armar los ratings. Solo sube, nunca baja:
-   - BDO: entre los 3 mejores OVR de la temporada;
-   - Golden Glove, DPOY, CB, FB, MID, N10, WNG, STR: entre los 2 mejores de
-     su puesto (DPOY: centrales, laterales y volantes centrales; MID: volantes
-     centrales y mediocampistas, y hasta 1961 también los medios GF);
-   - TOTS-D, TOTS-M, TOTS-A: entre los 5 mejores de su línea;
-   - ROY: entre los 3 mejores de los que debutaron; All-Rookie, entre los 8;
-   - MIP: 3 más que el año anterior;
-   - siempre un punto arriba del que ocupa ese lugar entre los no premiados;
-     se repite hasta que nada cambia;
-   - las temporadas de al lado suben la mitad (sin "montaña rusa");
-   - Playmaker: el primero en asistencias por partido de su año (3 % arriba
-     del que más daba, entre los que jugaron al menos la mitad de los
-     partidos), en `historicos.ts`.
-   Un premio con un puesto que no corresponde (N10 a un centrodelantero) o
-   un All-Rookie a uno que ya había jugado no mueve nada: sale como aviso en
-   el armado ("Premios → OVR (aviso)") para revisarlo con el usuario.
-   SUB, Golden Boot y FMVP no mueven valores (el goleador ya sale de los
-   goles reales).
+   armar los ratings. Desde la v3.5.6, empujones y frenos, no pisos (el
+   usuario: "no debe ser una cuestión tan rígida como 'TOTS-D = cinco
+   mejores defensores'... Los premios son ayudas para dar buffs y nerfs, no
+   una lista de reglas talladas en cemento"). Todo con los OVR de la tanda:
+   - **empujón:** cada premio marca dónde "debería" estar el ganador y sube
+     la mitad de lo que le falta, sin tope:
+     - BDO: entre los 3 mejores OVR de la temporada;
+     - Golden Glove, DPOY, CB, FB, MID, N10, WNG, STR: entre los 2 mejores de
+       su puesto (DPOY: centrales, laterales y volantes centrales; MID:
+       volantes centrales y mediocampistas, y hasta 1961 también los medios
+       GF);
+     - TOTS-D, TOTS-M, TOTS-A: entre los 5 mejores de su línea;
+     - ROY: entre los 3 mejores de los que debutaron; All-Rookie, entre los 8;
+     - MIP: 3 más que el año anterior (y nunca menos de uno más: el premio
+       dice que mejoró);
+     - "entre los N mejores" = un punto arriba del que ocupa ese lugar entre
+       los no premiados; con varios premios el mismo año, cuenta el que más
+       pide;
+   - **freno:** el titular (al menos la mitad de los partidos del que más
+     jugó) sin ningún premio ese año que estaba por encima de los premiados
+     de su línea en los equipos ideales (arqueros: del Golden Glove) baja la
+     mitad de lo que se pasaba, como mucho 4;
+   - las temporadas de al lado se mueven la mitad (sin "montaña rusa").
+   Un premio con un puesto que no corresponde o un All-Rookie a uno que ya
+   había jugado no mueve nada: sale como aviso en el armado ("Premios → OVR
+   (aviso)"). SUB, Golden Boot, Playmaker, FMVP y LMVP no mueven el OVR (sí
+   cuentan como premio para el freno).
+6. Desde la v3.5.6, las asistencias de 1932-1966 son los pases de gol reales
+   (`conversion/asistencias-historicas.ts`; 1967-1989, estimadas por puesto y
+   goles). El Playmaker no se acomoda: el armado avisa si el ganador no es el
+   que más asistencias tiene ese año ("Premios → asistencias (aviso)"). En la
+   v3.5.5 se le subían a mano.
+7. La página avisa, en el ROY y los All-Rookie, si el elegido ya había jugado
+   antes (columna "Debut" en la tabla de los que jugaron), y muestra los
+   pases de gol de 1932-1966.
 
 ## Cargados
 
@@ -120,5 +136,6 @@ Dónde se ven:
 |---|---|---|---|
 | `listas/2026-12-06.txt` | 1932 a 1954 (23) | v3.5.4 | 413 líneas de la gala (781 premios contando cada jugador de los equipos ideales); ningún premio libre |
 | `listas/2026-12-06-2.txt` | 1943 | v3.5.5 | sin FB (en 1943 no había laterales de ese tipo: desde 1962) y FMVP Jaime Sarlanga (BOC) |
+| `listas/2026-12-06-3-correcciones.txt` | 1932-1953 | v3.5.6 | correcciones de Claude pedidas por el usuario: 8 Playmaker al que más pases de gol dio, DPOY 1943 Luis Antonio Ferreyra (RIV) y TOTS-A 1953 con Raúl Francisco Gutiérrez (GIM) en lugar de Ernesto Gutiérrez (RAC) |
 
 Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.

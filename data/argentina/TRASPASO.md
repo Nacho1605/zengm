@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.5**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.5_futbol.json`, sha256
-`6539d9d9af2599b68a246e22458b089bed1a15ca9a436fd438b11b13b1808696`; las anteriores, v3.5.4 y v3.5.3, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.6**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.6_futbol.json`, sha256
+`6b4637a7992b10a18b192d20bce4b77b58591b145cef8733a6a508d29059be69`; las anteriores, v3.5.5 y v3.5.4, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -29,26 +29,33 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`):
   desde la v3.5.4, 1932 a 1954 (781 premios, primera lista del usuario);
   desde la v3.5.5, los OVR de los históricos premiados siguen a sus premios
-  (`premios-valores.ts`; revisión en `premios/revision-1932-1954-2026-12-06.md`).
+  (`premios-valores.ts`; revisión en `premios/revision-1932-1954-2026-12-06.md`);
+  desde la v3.5.6, como empujones y frenos, no pisos (el usuario: "Los
+  premios son ayudas para dar buffs y nerfs"), con los Playmaker, el DPOY
+  1943 y el TOTS-A 1953 corregidos y el puesto de 4 jugadores
+  (`historicos/puestos.json`).
+- **Asistencias de los históricos** (desde la v3.5.6): de 1932 a 1966, con
+  los pases de gol reales de la planilla del usuario; de 1967 a 1989,
+  estimadas por puesto y goles (`conversion/asistencias-historicas.ts`).
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 06/12 (v3.5.5): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.4;
+- **Comprobado** el 06/12 (v3.5.6): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.5;
   `control-carrera.ts`: 0 temporadas que no cuadran (bitácora del 06/12).
-  Lo de la v3.5.4 y antes, en la bitácora.
+  Lo de la v3.5.5 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.4 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.6 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.4:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.6:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796528951-5e4f`, v3.5.4).
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796536427-9806`, v3.5.6).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.2, v3.5.3
-  y v3.5.4); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.4, v3.5.5
+  y v3.5.6); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
 0. **Premios a mano (v3.5.2; 1932-1954 cargados en la v3.5.4):** con cada
@@ -1063,6 +1070,65 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.6): pases de gol reales, Playmaker corregidos, puestos de 4 jugadores y premios como empujones.**
+- El usuario (06/12), sobre las asistencias: "Armalas con los pases de gol
+  reales", "Corrige los Playmaker Awards mal asignados" y, para 1967-1989,
+  "un análisis de asistencias por posición en conjunto con el ya realizado
+  análisis de goles por partido" con estadísticas "inventadas estimadas".
+  Sobre la revisión de premios: SUB = "mejor jugador de rotación" antes de
+  1950; Seoane PG, Sastre SG ("caso particular y único"), Di Stéfano PG,
+  Villa G; "el 1943 DPOY y el 1953-M están asignados a jugadores
+  incorrectos"; los All-Rookie los corrige él (quizás con ayuda); el FMVP de
+  Veiga 1948 es la huelga (cinco fechas con suplentes). Sobre los valores:
+  "Los premios son ayudas para dar buffs y nerfs, no una lista de reglas
+  talladas en cemento."
+- Asistencias (`conversion/asistencias-historicas.ts`, desde
+  `historicos.ts`): 1932-1966, los pases de gol por partido de la planilla
+  (`historicos/pases-de-gol-1932-1966.json`, que escribe
+  `asistencias-verificar.py`), relativos al promedio de su año, por el
+  promedio de campo del motor (1,35), con un freno suave hasta el récord
+  (13,3); con menos de 15 partidos se acercan al promedio de su puesto ese
+  año. 1967-1989: estimadas por puesto y goles con lo que dicen 1932-1966
+  (más azar de semilla fija). Las leyendas que daban 10 o más por partido
+  bajan (Labruna 10,8 → 3,1, Moreno 10,8 → 2,6, Sanfilippo 11,6 → 3,4,
+  Sastre 7,5 → 2,6); Pedernera sube (2,7 → 5,2). En 1967-1989, Alonso 7,5 →
+  2,3 y Brindisi 6,6 → 0,9 (como G: en los años viejos el 5 casi no daba
+  pases de gol). El OVR no entró en la estimación (explicaba 1 a 9 % de las
+  diferencias).
+- Premios (lista `premios/listas/2026-12-06-3-correcciones.txt`, de Claude,
+  10 cambios): los 8 Playmaker al que más pases dio (empates: el que asistió
+  una parte mayor de los goles de su equipo, Infante 1932 y Beristain 1933;
+  en 1953, Cruz, el de menos partidos; 1954 queda Prado, empatado con
+  Pentrelli y Massei); DPOY 1943 Luis Antonio Ferreyra (RIV); TOTS-A 1953
+  Raúl Francisco Gutiérrez (GIM) (deducidos: a confirmar por el usuario).
+- Puestos del usuario: `historicos/puestos.json` (por nombre y año de
+  nacimiento; `historicos.ts` y `escalera-web.ts`).
+- Valores (`premios-valores.ts`, reescrito): el premiado sube la mitad de lo
+  que le falta para estar donde dice su premio; el titular sin premios que
+  estaba por encima de los premiados de su línea baja la mitad de lo que se
+  pasaba (como mucho 4); las temporadas de al lado, la mitad; MIP al menos
+  +1 sobre el año anterior. 858 temporadas movidas: 279 suben, 164 bajan y
+  415 de al lado. Contra la v3.5.5 (pisos fijos), 205 retirados bajan su
+  mejor OVR (Walter Gómez 80 → 68, Sastre y Enrique García 83 → 71, de la
+  Mata 84 → 74; Moreno 84 → 82 por el freno de 1938); contra la v3.5.4 (sin
+  premios en los valores), 160 suben y 30 bajan. Labruna (85) y Erico (85)
+  conservan su mejor año; los frenos les bajan años sin premio (Labruna
+  1946-1948, 1950, 1951 y 1954; Erico 1943-1944).
+- Página de premios: pases de gol de 1932-1966 en las sugerencias y la
+  tabla; columna "Debut" y aviso en el ROY y los All-Rookie si el elegido ya
+  había jugado; el SUB dice "mejor suplente o jugador de rotación".
+- Avisos del armado: el N10 1934 de Sastre (ahora SG), los 6 All-Rookie que
+  ya habían jugado y el Playmaker 1954 (Prado, 2.º en el total por 4).
+- Comprobado: armada dos veces desde la v2.0, misma huella
+  (`6b4637a7…`); validación 0 errores; auditoría igual a la v3.5.5;
+  `control-carrera.ts`: 0 temporadas que no cuadran; por encima del récord
+  del motor de su puesto, asistencias 34 (eran 97), tiros de campo 651
+  (824), triples 84 (128), pérdidas 39 (64), tapas 7 (3), puntos 787 (igual,
+  a propósito). Contra la v3.5.5: mismos 14.640 jugadores y pid; cambian
+  solo 8.900 retirados (estadísticas, 257 con ratings, 116 con OVR y POT de
+  draft, 20 con premios, 4 con puesto) y las 9 páginas de temporada con
+  premios corregidos.
 
 **06/12/2026 (después de la v3.5.5): pases de gol 1932-1966.**
 - El usuario mandó `maximos_asistentes_1932_1989.xlsx` sin comentario

@@ -311,6 +311,7 @@ const rasgosHist = leer(new URL("rasgos.json", dirHist)).jugadores;
 // Desde la v3.3.4: lo que el usuario corrigió en el juego (nacimiento y demás;
 // historicos/desde-juego.json, por nombre) manda sobre la tanda
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
+const puestosHist: Record<string, string> = leer(new URL("puestos.json", dirHist)).jugadores;
 // La tanda 3 (los 9.666 de las planillas, v3.5.0) va solo a la página de
 // retirados e históricos (pedido del usuario del 04/12/2026): en la escalera,
 // RET sigue con los de antes
@@ -329,7 +330,9 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-[12]\.json$/.test(f))
 			throw new Error(`Histórico ${e.nombre} ${e.apellido} (${nac}): ${ps.length} en el archivo`);
 		}
 		const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
-		agregarRetirado(ps[0], e.nombre, e.apellido, e.pos, rasgosHist[`${e.nombre} ${e.apellido}`] ?? [], null, tot);
+		// Desde la v3.5.6, el puesto que corrigió el usuario (historicos/puestos.json)
+		const pos = puestosHist[`${e.nombre} ${e.apellido} (${nac})`] ?? e.pos;
+		agregarRetirado(ps[0], e.nombre, e.apellido, pos, rasgosHist[`${e.nombre} ${e.apellido}`] ?? [], null, tot);
 	}
 }
 if (new Set(ret.map((j) => `${j.n}|${j.a}`)).size !== ret.length) {

@@ -1,12 +1,14 @@
 """Control de la planilla de pases de gol 1932-1989 del usuario (06/12/2026).
 
-Uso: python3 -I tools/argentina/asistencias-verificar.py PLANILLA.xlsx
+Uso: python3 -I tools/argentina/asistencias-verificar.py PLANILLA.xlsx [SALIDA.json]
 
 Controla que las hojas cuadren entre sí (Detalle → Por temporada → Máximos;
 Detalle → Cobertura), que asistente y goleador sean distintos y del club que
 hizo el gol, y que cada asistente esté en las tandas de históricos con ese
 club esa temporada (por el nombre del anuario). Escribe el resumen por
-pantalla; no cambia nada.
+pantalla. Con SALIDA.json (desde la v3.5.6) escribe los pases de cada jugador
+por temporada y club ("NOMBRE DEL ANUARIO|AÑO|CLUB DEL ANUARIO"), que usa
+historicos.ts para las asistencias: data/argentina/historicos/pases-de-gol-1932-1966.json.
 """
 
 import collections
@@ -130,3 +132,18 @@ for a in sorted(porAnio):
     linea.append(f"{a} {100 * p / g:.0f}%")
 print("   " + ", ".join(linea))
 print(f"Problemas: {problemas}")
+if len(sys.argv) > 2:
+    if problemas:
+        raise SystemExit("No se escribe la salida: la planilla tiene problemas")
+    pases = collections.Counter()
+    for f in porTemp:
+        pases[f"{f['Jugador']}|{f['Año']}|{f['Club']}"] += f["Pases de gol"]
+    anios = sorted({f["Año"] for f in porTemp})
+    salida = {
+        "_nota": "Pases de gol de la planilla del usuario (maximos_asistentes_1932_1989.xlsx, 06/12/2026), por jugador (nombre del anuario), temporada y club (como en las tandas de históricos). Salen del texto con que el anuario describe cada gol; no son todos los que hubo (cobertura por año en 'cobertura', % de los goles de jugada). De 1967 a 1989 no hay. Lo escribe tools/argentina/asistencias-verificar.py; lo usa historicos.ts (asistencias de 1932-1966, desde la v3.5.6).",
+        "anios": [anios[0], anios[-1]],
+        "cobertura": {str(a): round(100 * porAnio[a][1] / porAnio[a][0], 1) for a in sorted(porAnio) if porAnio[a][0] and porAnio[a][1]},
+        "pases": dict(sorted(pases.items())),
+    }
+    pathlib.Path(sys.argv[2]).write_text(json.dumps(salida, ensure_ascii=False, indent="\t") + "\n")
+    print(f"Escrito {sys.argv[2]}: {len(pases)} filas, {sum(pases.values())} pases, {anios[0]}-{anios[-1]}")

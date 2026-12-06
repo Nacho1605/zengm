@@ -84,6 +84,28 @@ const cuantilMotor = (pos: string, u: number) => {
 	const b = Math.min(a + 1, xs.length - 1);
 	return xs[a]! + (xs[b]! - xs[a]!) * (i - a);
 };
+// Desde la v3.5.6, para las asistencias de los históricos
+// (asistencias-historicas.ts): las asistencias por partido de todos los de
+// campo del motor juntos (sin arqueros), en promedio (total de asistencias
+// sobre total de partidos), y el récord de las 4 ligas (temporadas de 10
+// partidos o más, cualquier puesto)
+export const motorCampo = (() => {
+	let ast = 0;
+	let gp = 0;
+	let record = 0;
+	for (const [pos, fs] of porPuesto) {
+		for (const f of fs) {
+			if (pos !== "C") {
+				ast += f.ast;
+				gp += f.gp;
+			}
+			if (f.gp >= 10) {
+				record = Math.max(record, f.apg);
+			}
+		}
+	}
+	return { media: ast / gp, record };
+})();
 export const asistenciasEnMotor = (pos: string, asistPorPJ: number) => {
 	const xs: number[] | undefined = datos.asistenciasFutbol[pos];
 	if (!xs) {

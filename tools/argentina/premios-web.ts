@@ -7,7 +7,9 @@
 //
 // De cada temporada anterior a 2026: campeón y subcampeón, si tuvo llave
 // (1967-1985) o final, los jugadores que la jugaron (con PJ y goles reales de
-// las planillas, si se conocen), los premios ya cargados (premios/a-mano.json)
+// las planillas, si se conocen, y desde la v3.5.6 los pases de gol de
+// 1932-1966 y el año de debut de cada jugador, para avisar en ROY y
+// All-Rookie), los premios ya cargados (premios/a-mano.json)
 // y los que traía la base hasta la v3.5.1 (premios/borrados-v3.5.1.json), como
 // referencia. Más todos los jugadores del archivo (menos los prospectos del
 // draft), para los que no tienen carrera cargada esa temporada.
@@ -39,7 +41,7 @@ const ES: Record<string, [string, string?]> = {
 	"Golden Glove": ["El mejor arquero"],
 	DPOY: ["El mejor defensor (centrales, laterales y volantes de marca)"],
 	ROY: ["La revelación: el mejor en su primera temporada (para el juego, el ROY)"],
-	SUB: ["El mejor suplente (el que entraba desde el banco)"],
+	SUB: ["El mejor suplente o jugador de rotación (antes de 1950 no había cambios: el que jugaba cuando faltaba un titular)"],
 	MIP: ["El que más mejoró contra el año anterior"],
 	STR: ["El mejor delantero centro"],
 	WNG: ["El mejor extremo o puntero"],
@@ -81,20 +83,26 @@ const idx = new Map<number, number>();
 const jug = jugs.map((p: any, i: number) => {
 	idx.set(p.pid, i);
 	const ult = p.ratings.at(-1);
-	return [nombreDe(p), p.born.year, veces.get(norm(nombreDe(p)))! > 1 ? 1 : 0, ult?.pos ?? "", estadoDe(p)];
+	// Debut: su primera temporada con partidos en el archivo (null si no tiene)
+	const debut = Math.min(...(p.stats ?? []).filter((r: any) => !r.playoffs && r.gp > 0).map((r: any) => r.season));
+	return [nombreDe(p), p.born.year, veces.get(norm(nombreDe(p)))! > 1 ? 1 : 0, ult?.pos ?? "", estadoDe(p), Number.isFinite(debut) ? debut : null];
 });
 
 // PJ y goles reales: las carreras de las tandas de históricos (por nombre,
-// temporada y club)
-const reales = new Map<string, { pj: number; gol: number; arq: boolean }>();
+// temporada y club); pases de gol de 1932-1966 (desde la v3.5.6)
+const PASES: Record<string, number> = leer(new URL("historicos/pases-de-gol-1932-1966.json", dir)).pases;
+const reales = new Map<string, { pj: number; gol: number; arq: boolean; pas: number | null }>();
 const dirHist = new URL("historicos/", dir);
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
 		for (const c of e.carrera) {
 			const k = `${norm(`${e.nombre} ${e.apellido}`)}|${c.temporada}|${c.club}`;
-			const r = reales.get(k) ?? { pj: 0, gol: 0, arq: e.pos === "C" };
+			const r = reales.get(k) ?? { pj: 0, gol: 0, arq: e.pos === "C", pas: c.temporada <= 1966 ? 0 : null };
 			r.pj += c.pj;
 			r.gol += c.goles;
+			if (r.pas !== null) {
+				r.pas += PASES[`${e.anuario}|${c.temporada}|${c.clubAnuario}`] ?? 0;
+			}
 			reales.set(k, r);
 		}
 	}
@@ -115,7 +123,7 @@ for (const p of jugs) {
 		}
 		vistos.add(k);
 		const re = reales.get(`${norm(nombreDe(p))}|${r.season}|${eq}`);
-		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, re?.pj ?? null, re && !re.arq ? re.gol : null]);
+		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, re?.pj ?? null, re && !re.arq ? re.gol : null, re ? re.pas : null]);
 	}
 }
 

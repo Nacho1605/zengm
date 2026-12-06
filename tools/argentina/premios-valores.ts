@@ -5,29 +5,42 @@
 // la carrera de cada temporada, así los ratings (internos) y las estadísticas
 // salen del OVR ya acomodado.
 //
-// El premio pone un piso al OVR de esa temporada (nunca lo baja): el ganador
-// queda, como mínimo, un punto por encima del que ocupa ese puesto entre los
-// demás (de a rondas: si otro sube por su premio, se vuelve a mirar):
-// - Ballon d'Or: entre los 3 mejores de la temporada (todas las líneas);
-// - los de un puesto: entre los 2 mejores de ese puesto (Golden Glove, los
-//   arqueros; DPOY, centrales, laterales y volantes centrales; CB, centrales;
-//   FB, laterales; MID, volantes y, hasta 1961, los medios de la pirámide, que
-//   están como laterales; N10, enganches; WNG, extremos; STR,
-//   centrodelanteros). Si el ganador figura en otro puesto (Ferreyra, extremo,
-//   DPOY 1943), no se acomoda: queda en la revisión, para el usuario;
-// - equipos ideales (TOTS-D, TOTS-M, TOTS-A): entre los 5 mejores de su línea
-//   (arqueros, centrales, laterales, volantes, ofensivos, delanteros, como en
-//   historicos-ovr-temporada.py);
-// - ROY: entre los 3 mejores de los que debutaron esa temporada; All-Rookie,
-//   entre los 8 mejores (si no debutó ese año según su carrera, no hay piso:
-//   queda en la revisión);
-// - MIP: 3 más que la temporada anterior.
-// Las temporadas de al lado (año anterior y siguiente) suben la mitad, como el
-// "ovrFijado" de los retirados de la planilla (sin "montaña rusa"); el MIP,
-// solo la siguiente.
-// Las asistencias del Playmaker Award (el más asistidor de la temporada) las
-// acomoda historicos.ts con las estadísticas ya armadas. Golden Boot (los
-// goles son los reales), FMVP, LMVP, SUB y los premios libres no tocan nada.
+// Desde la v3.5.6, empujones y no pisos (el usuario, 06/12: "no debe ser una
+// cuestión tan rígida como 'TOTS-D = cinco mejores defensores'. Hay veces que
+// grandes jugadores no tienen temporadas merecedoras de premios All-League o
+// que jugadores menores tienen grandes años. Los premios son ayudas para dar
+// buffs y nerfs, no una lista de reglas talladas en cemento"). Todo se mide
+// con los OVR de la tanda, antes de los premios (una sola pasada):
+// - Empujón (buff): cada premio marca dónde "debería" estar el ganador y sube
+//   la MITAD de lo que le falta (sin tope: el premio lo dio el usuario):
+//   - Ballon d'Or: entre los 3 mejores de la temporada (todas las líneas);
+//   - los de un puesto: entre los 2 mejores de ese puesto (Golden Glove, los
+//     arqueros; DPOY, centrales, laterales y volantes centrales; CB, centrales;
+//     FB, laterales; MID, volantes y, hasta 1961, los medios de la pirámide,
+//     que están como laterales; N10, enganches; WNG, extremos; STR,
+//     centrodelanteros). Si el ganador figura en otro puesto, no se acomoda:
+//     queda como aviso, para el usuario;
+//   - equipos ideales (TOTS-D, TOTS-M, TOTS-A): entre los 5 mejores de su línea;
+//   - ROY: entre los 3 mejores de los que debutaron; All-Rookie, entre los 8
+//     (si no debutó ese año, aviso);
+//   - MIP: 3 más que la temporada anterior (y, al final, nunca menos de uno
+//     más: el premio dice que mejoró).
+//   "Entre los N mejores" = un punto arriba del que ocupa ese lugar entre los
+//   que no tienen ese premio. Con varios premios el mismo año, cuenta el que
+//   más pide.
+// - Freno (nerf): el titular (al menos la mitad de los partidos del que más
+//   jugó ese año) sin ningún premio que estaba por encima de los premiados de
+//   su línea en los equipos ideales (los arqueros: del Golden Glove) baja la
+//   mitad de lo que se pasaba, como mucho 4 (la falta de premio dice menos que
+//   un premio).
+// - Las temporadas de al lado (año anterior y siguiente) se mueven la mitad,
+//   como el "ovrFijado" de los retirados de la planilla (sin "montaña rusa");
+//   el MIP, solo la siguiente.
+// Solo en las temporadas con premios a mano. Golden Boot (los goles son los
+// reales), Playmaker (las asistencias son los pases de gol reales desde la
+// v3.5.6), FMVP, LMVP, SUB y los premios libres no mueven el OVR (sí cuentan
+// como premio para el freno).
+export const FRENO_TOPE = 4;
 
 const norm = (s: string) =>
 	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
@@ -81,14 +94,13 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 	const fila = (h: Historico, s: number) => h.e.temporadas.find((t: any) => t.temporada === s);
 	const clubes = (h: Historico, s: number) => new Set(h.e.carrera.filter((c: any) => c.temporada === s).map((c: any) => c.club));
 	const debut = (h: Historico) => Math.min(...h.e.carrera.map((c: any) => c.temporada));
-	// OVR de la tanda, antes de los pisos, y el de ahora (sube de a rondas)
+	// OVR de la tanda, antes de los premios
 	const original = new Map<any, number>();
 	for (const h of hs) {
 		for (const t of h.e.temporadas) {
 			original.set(t, t.ovr);
 		}
 	}
-	const actual = new Map(original);
 	const motivo = new Map<any, string>();
 	const avisos: string[] = [];
 	const playmaker: { h: Historico; temporada: number }[] = [];
@@ -96,6 +108,10 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 	// 1. Cada premio, con su ganador y lo que pide
 	type Pide = { h: Historico; t: any; s: number; sn: string; grupo?: Historico[]; clave?: string; puesto?: number; texto?: string };
 	const pedidos: Pide[] = [];
+	// Quién tuvo algún premio cada temporada (para el freno) y los premiados de
+	// los equipos ideales por línea (y el Golden Glove)
+	const premiadosDe = new Map<number, Set<Historico>>();
+	const idealesDe = new Map<string, Historico[]>();
 	const temporadas = Object.keys(aMano.temporadas ?? {}).map(Number).sort((a, b) => a - b);
 	for (const s of temporadas) {
 		const jugaron = hs.filter((h) => fila(h, s));
@@ -120,6 +136,11 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 					continue;
 				}
 				const h = cands[0]!;
+				premiadosDe.set(s, (premiadosDe.get(s) ?? new Set()).add(h));
+				if (sn.startsWith("TOTS-") || sn === "Golden Glove") {
+					const k = sn === "Golden Glove" ? `${s}|Golden Glove` : `${s}|${LINEA[h.e.pos]}`;
+					idealesDe.set(k, [...(idealesDe.get(k) ?? []), h]);
+				}
 				const t = fila(h, s);
 				if (!t) {
 					avisos.push(`${s} ${sn}: ${g.nombre} no tiene esa temporada en su carrera`);
@@ -163,69 +184,120 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 		}
 	}
 
-	// 2. Pisos, de a rondas hasta que nada cambia: cuando uno sube, los
-	// umbrales de los demás se miran con los OVR de ahora (Lacasia, STR 1950,
-	// quedaba 5.º de los centrodelanteros porque subían otros con sus premios).
-	// Cada ganador se compara con los que no tienen premio en ese grupo: tiene
-	// que quedar un punto arriba del que ocupa su lugar entre ellos, descontando
-	// los lugares de los otros premiados del grupo (con seis medios en los
-	// equipos ideales no entran todos entre los 5 mejores: quedan arriba de
-	// todos los demás). Así los premiados no se empujan entre ellos
+	// 2. Empujones, con los OVR de la tanda. Cada ganador se compara con los que
+	// no tienen ese premio en ese grupo: un punto arriba del que ocupa su lugar
+	// entre ellos, descontando los lugares de los otros premiados del grupo
 	const ganadores = new Map<string, Set<Historico>>();
 	for (const x of pedidos) {
 		if (x.clave) {
 			ganadores.set(x.clave, (ganadores.get(x.clave) ?? new Set()).add(x.h));
 		}
 	}
-	const subir = (t: any, ovr: number, texto: string) => {
-		if (ovr > actual.get(t)!) {
-			actual.set(t, ovr);
+	const propio = new Map<any, number>(); // cambio de la temporada por sus premios
+	const mover = (t: any, d: number, texto: string) => {
+		if (d !== 0 && Math.abs(d) > Math.abs(propio.get(t) ?? 0)) {
+			propio.set(t, d);
 			motivo.set(t, texto);
-			return true;
 		}
-		return false;
 	};
-	let ronda = 0;
-	for (let cambio = true; cambio && ronda < 50; ronda++) {
-		cambio = false;
-		for (const x of pedidos) {
-			if (x.sn === "MIP") {
-				const antes = x.h.e.temporadas.filter((y: any) => y.temporada < x.s).at(-1);
-				if (antes) {
-					cambio = subir(x.t, actual.get(antes)! + MIP_SUBA, `MIP ${x.s}: ${MIP_SUBA} más que en ${antes.temporada} (${actual.get(antes)})`) || cambio;
-				}
+	for (const x of pedidos) {
+		let meta: number | undefined;
+		let texto: string;
+		if (x.sn === "MIP") {
+			const antes = x.h.e.temporadas.filter((y: any) => y.temporada < x.s).at(-1);
+			if (!antes) {
 				continue;
 			}
+			meta = original.get(antes)! + MIP_SUBA;
+			texto = `MIP ${x.s}: ${MIP_SUBA} más que en ${antes.temporada} (${meta})`;
+		} else {
 			const premiados = ganadores.get(x.clave!)!;
 			const otros = x
 				.grupo!.filter((y) => !premiados.has(y))
-				.map((y) => actual.get(fila(y, x.s))!)
+				.map((y) => original.get(fila(y, x.s))!)
 				.sort((a, b) => b - a);
-			// Un punto más que el que ocupa ese lugar (empatado, en las listas del
-			// juego podía quedar 5.º)
 			const lugar = Math.max(1, x.puesto! - (premiados.size - 1));
 			const umbral = otros[lugar - 1];
-			if (umbral !== undefined) {
-				cambio = subir(x.t, umbral + 1, `${x.sn} ${x.s}: entre los ${x.puesto} mejores ${x.texto} (${umbral + 1})`) || cambio;
-			}
-		}
-		// Las temporadas de al lado, la mitad de lo que subió la del premio (el
-		// MIP, solo la siguiente)
-		for (const x of pedidos) {
-			const d = actual.get(x.t)! - original.get(x.t)!;
-			if (d <= 0) {
+			if (umbral === undefined) {
 				continue;
 			}
-			for (const dif of x.sn === "MIP" ? [1] : [-1, 1]) {
-				const v = fila(x.h, x.s + dif);
-				if (v) {
-					cambio = subir(v, original.get(v)! + Math.round(d / 2), `al lado de ${x.s} (${x.sn}), la mitad`) || cambio;
+			meta = umbral + 1;
+			texto = `${x.sn} ${x.s}: entre los ${x.puesto} mejores ${x.texto} sería ${meta}`;
+		}
+		const falta = meta - original.get(x.t)!;
+		if (falta > 0) {
+			mover(x.t, Math.ceil(falta / 2), `${texto}; sube la mitad`);
+		}
+	}
+
+	// 3. Frenos: titulares sin ningún premio por encima de los premiados de su
+	// línea en los equipos ideales (arqueros: el Golden Glove)
+	let frenos = 0;
+	for (const s of temporadas) {
+		const jugaron = hs.filter((h) => fila(h, s));
+		const pj = (h: Historico) => h.e.carrera.filter((c: any) => c.temporada === s).reduce((a: number, c: any) => a + c.pj, 0);
+		const maxPj = Math.max(...jugaron.map(pj));
+		const conPremio = premiadosDe.get(s) ?? new Set();
+		const finalDe = (h: Historico) => original.get(fila(h, s))! + (propio.get(fila(h, s)) ?? 0);
+		for (const lin of Object.keys(NOMBRE_LINEA)) {
+			const premiados = (lin === "ARQ" ? idealesDe.get(`${s}|Golden Glove`) : idealesDe.get(`${s}|${lin}`)) ?? [];
+			if (premiados.length === 0) {
+				continue;
+			}
+			const ref = Math.min(...premiados.map(finalDe));
+			for (const h of jugaron) {
+				if (LINEA[h.e.pos] !== lin || conPremio.has(h) || pj(h) < maxPj / 2) {
+					continue;
+				}
+				const t = fila(h, s);
+				const exceso = original.get(t)! - ref;
+				if (exceso > 0) {
+					const d = -Math.min(FRENO_TOPE, Math.ceil(exceso / 2));
+					mover(t, d, `sin premios en ${s} y por encima de los premiados de su línea (${ref}); baja la mitad, como mucho ${FRENO_TOPE}`);
+					frenos += 1;
 				}
 			}
 		}
 	}
-	if (ronda >= 50) {
-		throw new Error("premios-valores: los pisos no se estabilizan");
+
+	// 4. Las temporadas de al lado, la mitad (el MIP, solo la siguiente); si
+	// tienen su propio cambio, queda el suyo
+	const actual = new Map(original);
+	for (const [t, d] of propio) {
+		actual.set(t, original.get(t)! + d);
+	}
+	const alLado = new Map<any, number>();
+	for (const h of hs) {
+		for (const t of h.e.temporadas) {
+			const d = propio.get(t);
+			if (!d) {
+				continue;
+			}
+			const esMip = motivo.get(t)!.startsWith("MIP");
+			for (const dif of esMip ? [1] : [-1, 1]) {
+				const v = fila(h, t.temporada + dif);
+				const m = Math.round(d / 2);
+				if (v && !propio.has(v) && m !== 0 && Math.abs(m) > Math.abs(alLado.get(v) ?? 0)) {
+					alLado.set(v, m);
+					motivo.set(v, `al lado de ${t.temporada} (${d > 0 ? "+" : ""}${d}), la mitad`);
+				}
+			}
+		}
+	}
+	for (const [v, m] of alLado) {
+		actual.set(v, original.get(v)! + m);
+	}
+	// El MIP tiene que mostrar una mejora: al menos un punto más que el año
+	// anterior, con los valores ya movidos
+	for (const x of pedidos) {
+		if (x.sn !== "MIP") {
+			continue;
+		}
+		const antes = x.h.e.temporadas.filter((y: any) => y.temporada < x.s).at(-1);
+		if (antes && actual.get(x.t)! <= actual.get(antes)!) {
+			actual.set(x.t, actual.get(antes)! + 1);
+			motivo.set(x.t, `MIP ${x.s}: al menos uno más que en ${antes.temporada} (${actual.get(antes)})`);
+		}
 	}
 	const cambios: string[] = [];
 	for (const h of hs) {
@@ -237,5 +309,13 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 			}
 		}
 	}
-	return { cambios, avisos, playmaker, rondas: ronda };
+	return {
+		cambios,
+		avisos,
+		playmaker,
+		frenos,
+		subidas: [...propio.values()].filter((d) => d > 0).length,
+		bajadas: [...propio.values()].filter((d) => d < 0).length,
+		alLado: alLado.size,
+	};
 };

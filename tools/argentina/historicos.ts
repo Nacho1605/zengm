@@ -28,6 +28,7 @@ import { nombresCompletos } from "./equipos-csv.ts";
 import { temporadaEnMotor } from "./conversion/escala.ts";
 import { completarTemporada } from "./conversion/carrera.ts";
 import { ajustarPorPremios, type Historico } from "./premios-valores.ts";
+import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -117,16 +118,69 @@ const historicos: Historico[] = cargadas.flatMap(({ jugadores }) =>
 		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento };
 	}),
 );
+// Puestos que corrigió el usuario (desde la v3.5.6, historicos/puestos.json,
+// por nombre y año de nacimiento): mandan sobre el de la tanda
+const PUESTOS_USUARIO: Record<string, string> = JSON.parse(readFileSync(new URL("historicos/puestos.json", dir), "utf8")).jugadores;
+{
+	const usados = new Set<string>();
+	for (const h of historicos) {
+		const k = `${h.nombre} (${h.nac})`;
+		const pos = PUESTOS_USUARIO[k];
+		if (pos) {
+			if (usados.has(k)) {
+				throw new Error(`historicos/puestos.json: "${k}" es más de un jugador`);
+			}
+			usados.add(k);
+			h.e.posAnuarios ??= h.e.pos;
+			console.log(`Puesto del usuario: ${k} ${h.e.pos} → ${pos}`);
+			h.e.pos = pos;
+		}
+	}
+	for (const k of Object.keys(PUESTOS_USUARIO)) {
+		if (!usados.has(k)) {
+			throw new Error(`historicos/puestos.json: "${k}" no está en las tandas`);
+		}
+	}
+}
 const GA = Array.isArray(league.gameAttributes)
 	? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value]))
 	: league.gameAttributes;
 const porPremios = ajustarPorPremios(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), GA.awards);
-console.log(`Premios → OVR: ${porPremios.cambios.length} temporadas acomodadas a los premios a mano (${porPremios.rondas} rondas)`);
+console.log(
+	`Premios → OVR: ${porPremios.cambios.length} temporadas movidas por los premios a mano: ${porPremios.subidas} suben por sus premios, ${porPremios.bajadas} bajan (titulares sin premio por encima de los premiados) y ${porPremios.alLado} de al lado`,
+);
 for (const c of porPremios.cambios) {
 	console.log(`Premios → OVR: ${c}`);
 }
 for (const a of porPremios.avisos) {
 	console.log(`Premios → OVR (aviso): ${a}`);
+}
+
+// Asistencias (desde la v3.5.6, conversion/asistencias-historicas.ts): los
+// pases de gol reales en 1932-1966, estimadas por puesto y goles en 1967-1989
+const PASES: Record<string, number> = JSON.parse(readFileSync(new URL("historicos/pases-de-gol-1932-1966.json", dir), "utf8")).pases;
+const asistencias = asistenciasHistoricas(
+	historicos.flatMap((h) =>
+		h.e.carrera.map((f: any) => ({
+			clave: f,
+			temporada: f.temporada,
+			pos: h.e.pos,
+			pj: f.pj,
+			goles: f.goles,
+			...(f.temporada <= ULTIMO_REAL ? { pases: PASES[`${h.e.anuario}|${f.temporada}|${f.clubAnuario}`] ?? 0 } : {}),
+			semilla: `${h.nombre}|${f.temporada}|${f.club}|asistencias`,
+		})),
+	),
+);
+{
+	const usados = new Set(historicos.flatMap((h) => h.e.carrera.map((f: any) => `${h.e.anuario}|${f.temporada}|${f.clubAnuario}`)));
+	const sinJugador = Object.entries(PASES).filter(([k]) => Number(k.split("|")[1]) <= ULTIMO_REAL && !usados.has(k));
+	console.log(
+		`Asistencias: ${[...asistencias.apg.values()].filter((x) => x.real).length} temporadas de campo con los pases de gol reales (1932-${ULTIMO_REAL}) y ${[...asistencias.apg.values()].filter((x) => !x.real).length} estimadas; pases sin jugador en las tandas: ${sinJugador.length} (${sinJugador.reduce((a, [, v]) => a + v, 0)} pases); escala: ${asistencias.media.toFixed(2)} por partido el promedio de campo del motor, récord ${asistencias.record.toFixed(1)}`,
+	);
+	for (const [pos, aj] of asistencias.ajustes) {
+		console.log(`Asistencias, ajuste 1932-${ULTIMO_REAL} ${pos} (${aj.de}, ${aj.n} temporadas): ${aj.a.toFixed(2)} + ${aj.b.toFixed(2)} × goles, desvío ${aj.sd.toFixed(2)}`);
+	}
 }
 
 // Variación de los ratings de una temporada a otra (desde la v3.5.5; el
@@ -173,9 +227,6 @@ const variacionPorTemporada = (semilla: string, n: number) => {
 
 let repetidos = 0;
 const jugadorDe = new Map<any, any>();
-// Lo que necesita completarTemporada para rehacer una fila (asistencias del
-// Playmaker Award)
-const armadoDe = new Map<any, { pos: string; gp: number; pts: number; gs?: number; ratings: any; semilla: string }>();
 const creadosPids = new Set<number>();
 let creados = 0;
 let leyendas = 0;
@@ -313,13 +364,19 @@ for (const { jugadores } of cargadas) {
 		p.stats = e.carrera.map((f: any) => {
 			const base = temporadaEnMotor(e.pos, { pj: f.pj, gs: f.titular, goles: f.goles });
 			const armado = { pos: e.pos, gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla: `${nombre}|${f.temporada}|${f.club}` };
+			const a = asistencias.apg.get(f);
+			const ast = a === undefined ? undefined : Math.round(a.apg * base.gp);
 			const fila = {
 				playoffs: false,
 				season: f.temporada,
 				tid: tidDe(f.club),
-				...completarTemporada(e.pos, { gp: armado.gp, pts: armado.pts, ...(armado.gs === undefined ? {} : { gs: armado.gs }) }, armado.ratings, armado.semilla),
+				...completarTemporada(
+					e.pos,
+					{ gp: armado.gp, pts: armado.pts, ...(armado.gs === undefined ? {} : { gs: armado.gs }), ...(ast === undefined ? {} : { ast }) },
+					armado.ratings,
+					armado.semilla,
+				),
 			};
-			armadoDe.set(fila, armado);
 			return fila;
 		});
 		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
@@ -345,21 +402,15 @@ console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`,
 );
 
-// Playmaker Award (desde la v3.5.5, premios-valores.ts): el ganador queda como
-// el que más asistencias da por partido entre los que jugaron al menos la mitad
-// de los partidos de la temporada (un 3 % más que el que más daba); se rehace
-// su fila de ese año con esas asistencias (las demás columnas acompañan). Por
-// partido y no en total: con el total, uno de pocos partidos quedaba con
-// números imposibles (casi 20 por partido)
+// Playmaker Award: desde la v3.5.6 no se acomoda (las asistencias son los
+// pases de gol reales); se controla que el ganador sea el que más asistencias
+// tiene en su temporada (si no, aviso)
 const asistenciasEn = (s: number) => {
-	const total = new Map<any, { ast: number; gp: number }>();
+	const total = new Map<any, number>();
 	for (const x of league.players) {
 		for (const r of x.stats ?? []) {
 			if (r.season === s && !r.playoffs) {
-				const t = total.get(x) ?? { ast: 0, gp: 0 };
-				t.ast += r.ast ?? 0;
-				t.gp += r.gp ?? 0;
-				total.set(x, t);
+				total.set(x, (total.get(x) ?? 0) + (r.ast ?? 0));
 			}
 		}
 	}
@@ -369,22 +420,11 @@ for (const { h, temporada } of porPremios.playmaker) {
 	const p = jugadorDe.get(h.e);
 	const total = asistenciasEn(temporada);
 	const propias = total.get(p)!;
-	const maxGp = Math.max(...[...total.values()].map((t) => t.gp));
-	const otros = [...total].filter(([x, t]) => x !== p && t.gp >= maxGp / 2).map(([, t]) => t.ast / t.gp);
-	const mejor = Math.max(0, ...otros);
-	const meta = Math.round(mejor * 1.03 * propias.gp);
-	const texto = `${h.nombre} ${temporada}: ${propias.ast} en ${propias.gp} partidos (${(propias.ast / propias.gp).toFixed(1)} por partido)`;
-	if (meta <= propias.ast) {
-		console.log(`Premios → asistencias: ${texto}; ya era el que más daba por partido (el siguiente, ${mejor.toFixed(1)})`);
-		continue;
-	}
-	const fila = p.stats.filter((r: any) => r.season === temporada && !r.playoffs).sort((a: any, b: any) => b.gp - a.gp)[0];
-	const a = armadoDe.get(fila)!;
-	Object.assign(
-		fila,
-		completarTemporada(a.pos, { gp: a.gp, pts: a.pts, ...(a.gs === undefined ? {} : { gs: a.gs }), ast: fila.ast + meta - propias.ast }, a.ratings, a.semilla),
+	const lugar = 1 + [...total.values()].filter((v) => v > propias).length;
+	const mejor = [...total].filter(([x]) => x !== p).sort((a, b) => b[1] - a[1])[0]!;
+	console.log(
+		`Premios → asistencias${lugar === 1 ? "" : " (aviso)"}: Playmaker ${temporada} ${h.nombre}, ${propias} asistencias, ${lugar}.º del año (el mejor de los demás: ${mejor[0].firstName} ${mejor[0].lastName}, ${mejor[1]})`,
 	);
-	console.log(`Premios → asistencias: ${texto} → ${meta} (${(meta / propias.gp).toFixed(1)} por partido; el que más daba, ${mejor.toFixed(1)})`);
 }
 
 // POT de los retirados (desde la v3.5.1; el usuario, 04/12/2026: "corregiremos

@@ -97,7 +97,7 @@ node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nom
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
-python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas)
+python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json]  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
 ```
 
@@ -227,6 +227,10 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     Draft: el año anterior al debut (así los puso él; `historicos-tanda.py`
     desde el 04/12).
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
+  - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
+    por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y
+    único", Di Stéfano PG, Villa G); mandan sobre la tanda en `historicos.ts`
+    y `escalera-web.ts`. El OVR de cada temporada no cambia.
   - Pedido de la parte 3 (goles y formaciones de 1967-1989, para los puestos)
     y de 1931: `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
     Llegó el 04/12 (sin 1931): `tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx`,
@@ -244,9 +248,16 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   - Pases de gol 1932-1966 (planilla del usuario del 06/12, sacada del texto
     de cada gol; cobertura del 43 al 65 %; 1967-1989 sin datos):
     `tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx`, control
-    con `asistencias-verificar.py` (0 problemas). Informe y propuesta de uso
-    (asistencias reales en las carreras, Playmaker sin subir a mano):
-    `fase3/asistencias-1932-1966-2026-12-06.md`; pendiente del usuario.
+    con `asistencias-verificar.py` (0 problemas; con un segundo argumento
+    escribe `historicos/pases-de-gol-1932-1966.json`). Informe:
+    `fase3/asistencias-1932-1966-2026-12-06.md`. **Desde la v3.5.6** (el
+    usuario: "Armalas con los pases de gol reales"), las asistencias de los
+    históricos salen de ahí (`conversion/asistencias-historicas.ts`): los
+    pases por partido relativos al promedio de su año, por el promedio de
+    campo del motor (1,35), con un freno sin pasar el récord (13,3); en
+    1967-1989, estimadas por puesto y goles con lo que dicen 1932-1966, más
+    azar de semilla fija (pedido del usuario). Los Playmaker 1932-1954 van al
+    que más pases dio (8 corregidos).
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
@@ -339,13 +350,20 @@ v2.14.1 → v2.14.2).
   tal cual en `premios/listas/FECHA.txt` y se pasa con `premios-lista.ts`.
   Detalle: `data/argentina/premios/LEEME.md`. Desde la v3.5.5 (el usuario,
   06/12: "los valores... tendrán que seguir una cierta lógica con lo que
-  estamos evaluando en los awards"), `premios-valores.ts` sube el OVR de los
-  premiados históricos lo necesario (BDO entre los 3 mejores del año, los de
-  puesto entre los 2 mejores de su puesto, equipos ideales entre los 5 de su
-  línea, MIP +3, temporadas de al lado la mitad) y el Playmaker queda primero
-  en asistencias por partido; los premios con puesto distinto o All-Rookie
-  que ya había jugado quedan como avisos. Revisión con cada lista nueva
-  (como `premios/revision-1932-1954-2026-12-06.md`).
+  estamos evaluando en los awards"), `premios-valores.ts` mueve el OVR de
+  los históricos según los premios; desde la v3.5.6, como empujones y
+  frenos, no pisos (el usuario: "Los premios son ayudas para dar buffs y
+  nerfs, no una lista de reglas talladas en cemento"): el premiado sube la
+  mitad de lo que le falta para estar donde dice su premio (BDO entre los 3
+  mejores del año, los de puesto entre los 2 de su puesto, equipos ideales
+  entre los 5 de su línea, MIP +3); el titular sin ningún premio que estaba
+  por encima de los premiados de su línea baja la mitad de lo que se pasaba
+  (como mucho 4); las temporadas de al lado, la mitad. Los premios con
+  puesto distinto o All-Rookie que ya había jugado quedan como avisos.
+  Revisión con cada lista nueva (como
+  `premios/revision-1932-1954-2026-12-06.md`). SUB antes de 1950 = "mejor
+  jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
+  1948 (las últimas cinco fechas, con suplentes).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
   escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug

@@ -1,0 +1,9 @@
+{
+	"_nota": "Puestos que corrigió el usuario (06/12/2026, en el chat, sobre la revisión de premios: 'Hay jugadores a los que el sistema les otorgó posiciones diferentes a las propias: entre ellos, Manuel Seoane (PG), Antonio Sastre (SG), Alfredo Di Stéfano (PG) y Luis Villa (G). Antonio Sastre como SG es un caso particular y único'). Por nombre y año de nacimiento (el que se ve en el juego). Mandan sobre el de la tanda (que salía del número de la formación); los aplican historicos.ts y escalera-web.ts. El OVR de cada temporada no cambia (se calculó con el lugar que ocupaba en la formación); cambian la forma de los ratings, las estadísticas que dependen del puesto y el grupo con que se miden sus premios. El de la tanda queda en 'posAnuarios'.",
+	"jugadores": {
+		"Manuel Seoane (1912)": "PG",
+		"Antonio Sastre (1912)": "SG",
+		"Alfredo Di Stéfano (1926)": "PG",
+		"Luis Villa (1912)": "G"
+	}
+}

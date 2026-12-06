@@ -26,7 +26,7 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Salvador D'Alessandro",
+						"nombre": "Nicolás Infante",
 						"club": "FCO"
 					}
 				]
@@ -248,9 +248,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Tomás González",
-						"nac": 1912,
-						"club": "GIM"
+						"nombre": "Tomás Francisco Beristain",
+						"club": "PLA"
 					}
 				]
 			},
@@ -710,8 +709,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Arturo Arrieta",
-						"club": "SLO"
+						"nombre": "Miguel Ángel Lauri",
+						"club": "EST"
 					}
 				]
 			},
@@ -939,8 +938,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Enrique García",
-						"club": "RAC"
+						"nombre": "Adolfo Pedernera",
+						"club": "RIV"
 					}
 				]
 			},
@@ -2317,8 +2316,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "René Pontoni",
-						"club": "NOB"
+						"nombre": "Alberto Edmundo Belen",
+						"club": "PLA"
 					}
 				]
 			},
@@ -2563,8 +2562,8 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Juan Silvano Ferreyra",
-						"club": "NOB"
+						"nombre": "Luis Antonio Ferreyra",
+						"club": "RIV"
 					}
 				]
 			},
@@ -3917,8 +3916,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Rubén Norberto Bravo",
-						"club": "RAC"
+						"nombre": "Enrique Marcelo Pesarini",
+						"club": "CHA"
 					}
 				]
 			},
@@ -4145,8 +4144,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Ezra Sued",
-						"club": "RAC"
+						"nombre": "Herminio Antonio González",
+						"club": "BOC"
 					}
 				]
 			},
@@ -4836,8 +4835,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Ángel Labruna",
-						"club": "RIV"
+						"nombre": "Osvaldo Héctor Cruz",
+						"club": "IND"
 					}
 				]
 			},
@@ -5006,8 +5005,8 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Ernesto Gutiérrez",
-						"club": "RAC"
+						"nombre": "Raúl Francisco Gutiérrez",
+						"club": "GIM"
 					},
 					{
 						"nombre": "Juan José Pizzuti",
