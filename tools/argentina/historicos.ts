@@ -27,6 +27,8 @@ import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ra
 import { nombresCompletos } from "./equipos-csv.ts";
 import { temporadaEnMotor } from "./conversion/escala.ts";
 import { completarTemporada } from "./conversion/carrera.ts";
+import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles-efectivos.ts";
+import { puntosBase } from "./conversion/puntos-base.ts";
 import { ajustarPorPremios, puestosPorPremios, type Historico } from "./premios-valores.ts";
 import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 
@@ -313,6 +315,30 @@ const asistencias = asistenciasHistoricas(
 	}
 }
 
+// Goles efectivos (desde la v3.5.14, conversion/goles-efectivos.ts; el
+// usuario: "ante la rigidez de la norma '1 gol = ~50 puntos' quedan con
+// estadísticas por partido totalmente irrisorias"): en pocos partidos, los
+// goles se acercan a lo normal del jugador o de su puesto en su época
+const temporadasGoles = (h: Historico) =>
+	h.e.carrera.map((f: any) => ({ pos: h.e.posTemp[f.temporada] ?? h.e.pos, temporada: f.temporada, pj: f.pj, titular: f.titular, goles: f.goles }));
+const previasGoles = calcularPrevias(historicos.map(temporadasGoles));
+const golesEf = new Map<any, number>();
+{
+	let antes = 0;
+	let despues = 0;
+	for (const h of historicos) {
+		const ef = golesEfectivos(temporadasGoles(h), previasGoles);
+		h.e.carrera.forEach((f: any, i: number) => {
+			golesEf.set(f, ef[i]!);
+			antes += f.goles;
+			despues += ef[i]!;
+		});
+	}
+	console.log(
+		`Goles efectivos (k = ${K_TEMPORADA} partidos por temporada): ${antes} goles reales, ${despues.toFixed(0)} efectivos; partidos de lo normal en la carrera (Kc): ${[...previasGoles.Kc].map(([p, k]) => `${p} ${k.toFixed(1)}`).join(", ")}`,
+	);
+}
+
 // Variación de los ratings de una temporada a otra (desde la v3.5.5; el
 // usuario, 06/12: "muchos números quedan estáticos a lo largo de todas sus
 // carreras"): a cada rating (menos la altura) se le suma un desvío que va
@@ -499,8 +525,18 @@ for (const { jugadores } of cargadas) {
 		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
 		jugadorDe.set(e, p);
 		p.stats = e.carrera.map((f: any) => {
-			const base = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: f.goles });
-			const armado = { pos: posEn(f.temporada), gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla: `${nombre}|${f.temporada}|${f.club}` };
+			// Puntos: los de los goles efectivos más los de base (desde la
+			// v3.5.14, conversion/puntos-base.ts: con el OVR, la titularidad y
+			// azar de semilla fija)
+			const deGoles = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: golesEf.get(f)!, base: 0 });
+			const semilla = `${nombre}|${f.temporada}|${f.club}`;
+			const base = {
+				...deGoles,
+				pts:
+					deGoles.pts +
+					puntosBase(posEn(f.temporada), { gp: deGoles.gp, titularidad: f.pj > 0 ? f.titular / f.pj : 1, ovr: ratingsDe(f.temporada).ovr }, `${nombre} ${e.nacimiento}`, semilla),
+			};
+			const armado = { pos: posEn(f.temporada), gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla };
 			const a = asistencias.apg.get(f);
 			const ast = a === undefined ? undefined : Math.round(a.apg * base.gp);
 			const fila = {

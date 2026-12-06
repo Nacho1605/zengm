@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.13**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.13_futbol.json`, sha256
-`bb65335ea24d68c5a565aceb5a8faca3fb0f22b997e34902d4f8eced60d1b39f`; las anteriores, v3.5.12 y v3.5.11, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.14**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.14_futbol.json`, sha256
+`c3ab5eb4624097aa2db7383bb9a4fa24df577cba1aad038bafa7e9e57c5f1ecd`; las anteriores, v3.5.13 y v3.5.12, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -67,10 +67,15 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.7, v3.5.8
-  y v3.5.9); todas las demás en `versiones.md`. Resumen breve para el
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.12, v3.5.13
+  y v3.5.14); todas las demás en `versiones.md`. Resumen breve para el
   usuario de la v3.5.8 y la v3.5.9: `cambios-v3.5.8-v3.5.9.md`.
 
+- **Puntos de los retirados** (desde la v3.5.14): goles "efectivos" en las
+  temporadas cortas y base por partido variable
+  (`fase3/puntos-por-partido-2026-12-06.md`). **GOAT** con 38 variables y
+  premios con nombres cortos sin espacios ni guiones
+  (`premios/goat-2026-12-06.md`).
 - **Países** (desde la v3.5.9): los históricos con el nombre del país en
   inglés, como lo pide el juego para la bandera (`PAIS_JUEGO` en
   `historicos.ts`: Brazil, Peru, Spain, Italy, Mexico, France).
@@ -1141,6 +1146,46 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.14): puntos por partido de las muestras chicas, base variable, nombres cortos de premios y GOAT avanzado.**
+- El usuario (tal cual en `fase3/pedido-usuario-2026-12-06-goat-y-puntos.md`,
+  capturas en `fase3/capturas/`): "Solicito que modifiques las abreviaturas
+  de los premios, reemplazando los guiones o espacios por caracteres
+  legibles para el juego. Asimismo, me gustaría una fórmula más avanzada y
+  compleja. Mientras más variables y funciones utilices, mejor... Carrizo no
+  tiene 2.7 PPG [en 22 de 23 temporadas]... jugadores que ante la rigidez de
+  la norma '1 gol = ~50 puntos' quedan con estadísticas por partido
+  totalmente irrisorias... debe corregirse urgentemente".
+- Goles "efectivos" (`conversion/goles-efectivos.ts`) y base por partido
+  variable (`conversion/puntos-base.ts`), en `historicos.ts` y `libres.ts`;
+  `escala.ts` acepta la base aparte. Temporadas de 1 partido: máximo 162 → 42
+  puntos por partido; de 4 a 9: 110 → 60; las de 25 o más, sin cambios
+  grandes; Carrizo, de 0,7 a 4,8 según el año. Detalle y cuadro:
+  `fase3/puntos-por-partido-2026-12-06.md`.
+- Nombres cortos: GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD, TOTSM,
+  TOTSA, AllRookie (`premios-cortos.ts`; los cambia `premios-a-mano.ts` al
+  armar: 1.057 premios; `premios-lista.ts` y `premios-web.ts` aceptan las
+  dos formas; `premios-para-importar.json` con los nuevos). La página de
+  premios muestra los nuevos.
+- GOAT: 38 variables (21 premios, títulos y nivel × titularidades, con un
+  nivel estimado con 13 estadísticas, la misma cuenta para todos los
+  puestos), `max`, `min` y `^`; sin WS. Desvío del reparto por línea 0,154
+  (0,172 con la de la v3.5.13). `GOAT=v3.5.13` arma con la anterior.
+  Detalle, top 30 y comprobación: `premios/goat-2026-12-06.md`. Pendiente
+  de cuando lleguen los premios de 1967-1989: hoy esos jugadores suben solo
+  por títulos y nivel (Telch 33.º, Fillol 42.º, Passarella 99.º).
+- Comprobado: los dos armados dan la misma huella (`c3ab5eb4624097aa2db7383bb9a4fa24df577cba1aad038bafa7e9e57c5f1ecd`);
+  validación con 0 errores; auditoría igual a la de la v3.5.13 (los 58
+  controles); carreras que no cuadran: 0 (por encima del récord del motor:
+  puntos 777 → 745, tiros de campo 666 → 610, pérdidas 38 → 28; cuentas de
+  la v3.5.9 y de esta); los 14.652 jugadores con el mismo pid y el mismo
+  mejor OVR. Contra la v3.5.13 cambian las estadísticas de 9.507 retirados y
+  el nombre corto de los premios de 407 jugadores (solo el nombre: nada más
+  cambia) y de las 35 temporadas; en la configuración, la fórmula del GOAT
+  y los nombres de la gala. La fórmula del archivo, leída con una copia del
+  lector del juego: mismo resultado que la probada. Páginas republicadas en
+  los mismos links (escalera 1796596094-ad1b, retirados 1796596096-8f8f,
+  premios 1796596098-4591, con su index.html).
 
 **06/12/2026 (v3.5.13): MID de los laterales antes de 1962, Rattin, FMVP 1936 y fórmula del GOAT.**
 - El usuario (tal cual en `premios/listas/2026-12-06-13-mid-rattin.txt`):

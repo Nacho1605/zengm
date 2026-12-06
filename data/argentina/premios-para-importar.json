@@ -39,19 +39,19 @@
 				}
 			},
 			{
-				"shortName": "Golden Boot",
+				"shortName": "GoldenBoot",
 				"name": "Golden Boot",
 				"showStats": "offense",
 				"formula": "pts*gp*(0.85 + 0.3*tsp/100)"
 			},
 			{
-				"shortName": "Playmaker Award",
+				"shortName": "PlaymakerAward",
 				"name": "Playmaker of the Year",
 				"showStats": "offense",
 				"formula": "ast*gp*(1 + astp/100) - 0.25*tov*gp"
 			},
 			{
-				"shortName": "Golden Glove",
+				"shortName": "GoldenGlove",
 				"name": "Golden Glove",
 				"showStats": "defense",
 				"formula": "-1000 + 0*gp",
@@ -267,7 +267,7 @@
 				}
 			},
 			{
-				"shortName": "TOTS-D",
+				"shortName": "TOTSD",
 				"name": "All-Defense",
 				"showStats": "defense",
 				"numTeams": 1,
@@ -285,7 +285,7 @@
 				}
 			},
 			{
-				"shortName": "TOTS-M",
+				"shortName": "TOTSM",
 				"name": "All-Midfield",
 				"showStats": "offense",
 				"numTeams": 1,
@@ -303,7 +303,7 @@
 				}
 			},
 			{
-				"shortName": "TOTS-A",
+				"shortName": "TOTSA",
 				"name": "All-Attack",
 				"showStats": "offense",
 				"numTeams": 1,
@@ -321,7 +321,7 @@
 				}
 			},
 			{
-				"shortName": "All-Rookie",
+				"shortName": "AllRookie",
 				"name": "All-Rookie",
 				"showStats": "offense",
 				"numTeams": 1,

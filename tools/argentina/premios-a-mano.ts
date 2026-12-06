@@ -26,6 +26,7 @@
 // todos tenían el pid vacío (con la primera lista, del 06/12, el armado frenó
 // con "un jugador repetido" en cada equipo ideal).
 import { readFileSync, writeFileSync } from "node:fs";
+import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -77,7 +78,7 @@ const tidDe = new Map<string, number>(L.teams.map((t: any) => [t.abbrev, t.tid])
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 const GALA: any[] = ga.awards;
 const galaDe = (premio: string) =>
-	GALA.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio));
+	GALA.find((a) => norm(a.shortName) === norm(cortoInterno(premio)) || norm(a.name) === norm(premio));
 const clubesEn = (p: any, s: number) =>
 	[...new Set((p.stats ?? []).filter((r: any) => r.season === s && !r.playoffs && r.gp > 0).map((r: any) => r.tid))] as number[];
 
@@ -217,6 +218,24 @@ if (errores.length > 0) {
 for (const p of L.players) {
 	p.awards.sort((a: any, b: any) => a.season - b.season);
 }
+// Nombres cortos sin espacios ni guiones (desde la v3.5.14, premios-cortos.ts):
+// en la gala, en los premios de cada jugador y en las páginas de las
+// temporadas. Va al final: todo lo de antes usa los de siempre
+let renombrados = 0;
+const renombrar = (a: any) => {
+	if (a && typeof a.shortName === "string" && cortoJuego(a.shortName) !== a.shortName) {
+		a.shortName = cortoJuego(a.shortName);
+		renombrados += 1;
+	}
+};
+GALA.forEach(renombrar);
+for (const p of L.players) {
+	(p.awards ?? []).forEach(renombrar);
+}
+for (const e of L.awards ?? []) {
+	(e.awards ?? []).forEach(renombrar);
+}
+console.log(`Premios: ${renombrados} nombres cortos cambiados a los del juego, sin espacios ni guiones (GoldenGlove, TOTSD...)`);
 writeFileSync(salida, JSON.stringify(L));
 console.log(
 	`Premios: ${borrados} borrados (quedan los anillos y el Salón de la Fama); a mano, ${temporadas.length} temporadas: ${cargados} de la gala y ${libres} libres`,

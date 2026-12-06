@@ -47,6 +47,16 @@ los mismos que el juego da desde 2026:
 | TOTS-A | All-Attack | equipo ideal: 5 del ataque |
 | All-Rookie | All-Rookie | las 5 revelaciones |
 
+**Nombres cortos en el juego (desde la v3.5.14,** pedido del usuario: "reemplazando
+los guiones o espacios por caracteres legibles para el juego"): el lector de
+fórmulas del juego (GOAT) no lee nombres con espacio o guion, así que en el
+archivo van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD, TOTSM, TOTSA y
+AllRookie (`tools/argentina/premios-cortos.ts`; los cambia
+`premios-a-mano.ts` al armar). En las listas, en `a-mano.json` y en las
+herramientas se sigue usando la forma de la tabla; valen las dos. En la
+fórmula del GOAT: `awards.GoldenGlove`, `awards.TOTSD`...
+(`goat-2026-12-06.md`).
+
 El de cada zona (ZPOY, "Metropolitano/Federal Player of the Year") existe
 desde 2026: antes había una sola zona. Los equipos ideales no tienen arquero
 (el arquero del año es el Golden Glove).

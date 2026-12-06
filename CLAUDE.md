@@ -422,10 +422,18 @@ v2.14.1 → v2.14.2).
   usuario, v3.5.13); el FMVP es el mejor del equipo campeón, y si el BDO es
   del campeón, el FMVP es el BDO (aparte: 1936 Bernabé Ferreyra, pedido del
   usuario, y 1948 Veiga). **GOAT** (desde la v3.5.13; el usuario: "paritaria
-  entre posiciones"): fórmula propia en `cargar-plantel.ts` (premios,
-  títulos y titularidades; `premios/goat-2026-12-06.md`). El lector de
-  fórmulas del juego no lee nombres cortos con espacio o guion (Golden
-  Glove, TOTS-D...). El D.json de estas revisiones y de
+  entre posiciones"; desde la v3.5.14, "más avanzada y compleja. Mientras
+  más variables y funciones utilices, mejor"): fórmula propia en
+  `cargar-plantel.ts`, con 38 variables (21 premios, títulos y "nivel ×
+  titularidades": el nivel de la carrera estimado con 13 estadísticas, la
+  misma cuenta para todos los puestos, freno a los arqueros con
+  `max(drbp − 11, 0)`; sin WS) y `max`, `min` y `^`
+  (`premios/goat-2026-12-06.md`; `GOAT=v3.5.13` arma con la anterior). El
+  lector de fórmulas del juego no lee nombres cortos con espacio o guion:
+  desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,
+  TOTSM, TOTSA y AllRookie (pedido del usuario; `premios-cortos.ts`, los
+  cambia `premios-a-mano.ts` al armar; en las listas y en `a-mano.json`
+  siguen los de antes). El D.json de estas revisiones y de
   `historicos-tanda.py` sale de la v3.3.4: con el de una versión nueva los
   puntajes se mueven ±0,1 (TRASPASO, bitácora de la v3.5.12). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
@@ -669,6 +677,17 @@ v2.14.1 → v2.14.2).
       arriba del techo de carrera del motor, 15.727 + 2 % (v3.2, pedido del
       usuario; 58,64 hasta la v3.1). Más una base por partido según el puesto
       (sin cambios en la v3.3.3: los que casi no hacen goles quedan igual);
+    - **desde la v3.5.14** (el usuario: con "1 gol = ~50 puntos" quedaban
+      "estadísticas por partido totalmente irrisorias", 110 puntos en un
+      partido; y Carrizo con 2,7 en 22 de 23 temporadas): goles "efectivos"
+      (`conversion/goles-efectivos.ts`: en pocos partidos se acercan a lo
+      normal de su puesto, época y largo de carrera; las carreras largas no
+      cambian; sin azar) y base por partido variable
+      (`conversion/puntos-base.ts`: OVR del año, titular o suplente, lo del
+      jugador, lo del año y el azar de los partidos, con semilla fija; el
+      titular típico queda en la base de su puesto). En `historicos.ts` y
+      `libres.ts`. Temporadas de 1 partido: máximo 162 → 42 puntos
+      (`fase3/puntos-por-partido-2026-12-06.md`);
     - el ascenso vale menos;
     - minutos como en el motor; asistencias por ranking desde la v3.0;
     - desde la v3.0, carrera completa de los retirados

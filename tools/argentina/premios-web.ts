@@ -14,6 +14,7 @@
 // referencia. Más todos los jugadores del archivo (menos los prospectos del
 // draft), para los que no tienen carrera cargada esa temporada.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
 
 const [archivo] = process.argv.slice(2);
 if (!archivo) {
@@ -59,10 +60,13 @@ const ES: Record<string, [string, string?]> = {
 const premios = (ga.awards as any[])
 	.filter((a) => !a.group)
 	.map((a) => {
-		if (!ES[a.shortName]) {
+		// Desde la v3.5.14 el archivo trae los nombres cortos del juego
+		// (premios-cortos.ts); la página muestra esos
+		const interno = cortoInterno(a.shortName);
+		if (!ES[interno]) {
 			throw new Error(`Premio ${a.shortName} sin descripción en premios-web.ts`);
 		}
-		return { k: a.shortName, n: a.name, es: ES[a.shortName][0], cuando: ES[a.shortName][1] ?? "", eq: a.numTeams ? 5 : 1 };
+		return { k: cortoJuego(a.shortName), n: a.name, es: ES[interno][0], cuando: ES[interno][1] ?? "", eq: a.numTeams ? 5 : 1 };
 	});
 
 // Temporadas
@@ -131,7 +135,13 @@ for (const p of jugs) {
 }
 
 // Ya cargados y los de la base (referencia)
-const aMano = leer(new URL("premios/a-mano.json", dir)).temporadas;
+// Con los nombres cortos del juego (en a-mano.json van los de siempre)
+const aMano = Object.fromEntries(
+	Object.entries(leer(new URL("premios/a-mano.json", dir)).temporadas).map(([s, xs]: [string, any]) => [
+		s,
+		xs.map((x: any) => ({ ...x, premio: cortoJuego(x.premio) })),
+	]),
+);
 const borrados = leer(new URL("premios/borrados-v3.5.1.json", dir));
 const antes: Record<number, [string, string][]> = {};
 const BASQUET = /^(All-Star|(First|Second|Third) Team All-(League|Defensive)|Most Valuable Player|Defensive Player of the Year|Rookie of the Year)$/;

@@ -168,7 +168,7 @@ const estado = { s: null, orden: "gol", buscar: "", club: "", pos: "" };
 let J = []; // jugadores: {i, n, nac, rep, pos, est, deb, id, q}
 let POR_ID = new Map();
 let CAND = new Map(); // temporada -> Map(i -> [{eq, pj, gol, pas}])
-const DEBUTANTES = new Set(["ROY", "All-Rookie"]);
+const DEBUTANTES = new Set(["ROY", "All-Rookie", "AllRookie"]);
 const pasesTxt = (f, corto) => (f.pas != null ? (corto ? ` ${f.pas} P` : `, ${f.pas} pases`) : "");
 
 const idDe = (j) => (j.rep ? `${j.n} (${j.nac})` : j.n);

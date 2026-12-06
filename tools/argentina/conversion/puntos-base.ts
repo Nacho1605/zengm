@@ -1,0 +1,115 @@
+// Puntos "de base" de una temporada (los que no salen de los goles), desde la
+// v3.5.14.
+//
+// El usuario, 06/12, con la carrera de Amadeo Carrizo: "en solo una de sus
+// veintitrés temporadas Carrizo no tiene 2.7 PPG". Hasta la v3.5.13 cada
+// partido sumaba la base fija de su puesto (escala.json, basePorPartido: 2,7
+// el arquero), así que el que no hace goles tenía siempre el mismo promedio.
+// En el motor no es así (37.007 temporadas de las 4 ligas simuladas,
+// motor-temporadas.json.gz; arqueros de 25 partidos o más: de 0,7 a 4,2 entre
+// el 5 % y el 95 %, desvío 39 % del promedio), y lo que más pesa es:
+// - el OVR: +20 % por cada desvío de OVR de su puesto (regresión del motor,
+//   arqueros: 0,199 en logaritmo);
+// - ser titular: el que entra desde el banco hace un 36 % menos por partido
+//   (0,445 en logaritmo);
+// - lo propio del jugador (estable en su carrera) y lo de cada año: el resto
+//   del desvío del motor (0,38 en logaritmo, menos el azar de los partidos),
+//   repartido en 0,2 del jugador y 0,29 de la temporada.
+// Y después, el azar de los partidos: los puntos salen de a 2, como canastas
+// al azar (Poisson) con ese promedio. Con semilla fija por jugador y temporada:
+// armar dos veces da lo mismo. El promedio de un titular típico queda en la
+// base de su puesto, como antes.
+import { readFileSync } from "node:fs";
+
+const dir = new URL("../../../data/argentina/", import.meta.url);
+const BASE: Record<string, number> = JSON.parse(readFileSync(new URL("conversion/escala.json", dir), "utf8")).jugadores.basePorPartido;
+
+const BETA_OVR = 0.199;
+const BETA_TITULAR = 0.445;
+const SIGMA_JUGADOR = 0.2;
+const SIGMA_TEMPORADA = 0.29;
+
+// Azar con semilla: FNV-1a del texto y mulberry32 (como escala.ts)
+const azar = (texto: string) => {
+	let h = 0x811c9dc5;
+	for (let i = 0; i < texto.length; i++) {
+		h ^= texto.charCodeAt(i);
+		h = Math.imul(h, 0x01000193) >>> 0;
+	}
+	let a = h || 1;
+	return () => {
+		a = (a + 0x6d2b79f5) >>> 0;
+		let t = a;
+		t = Math.imul(t ^ (t >>> 15), t | 1);
+		t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+		return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+	};
+};
+const normalEstandar = (r: () => number) => {
+	const u = Math.max(r(), 1e-12);
+	return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * r());
+};
+const poisson = (r: () => number, lambda: number) => {
+	if (lambda <= 0) {
+		return 0;
+	}
+	const u = r();
+	let p = Math.exp(-lambda);
+	let F = p;
+	let k = 0;
+	while (u > F && k < 1000) {
+		k += 1;
+		p *= lambda / k;
+		F += p;
+	}
+	return k;
+};
+
+// OVR de referencia de cada puesto: las temporadas de 15 partidos o más de
+// los históricos de las tandas (los mismos de siempre, con el OVR de la tanda)
+let referencia: Map<string, { media: number; desvio: number }> | undefined;
+const ovrReferencia = (pos: string) => {
+	if (!referencia) {
+		const xs = new Map<string, number[]>();
+		for (const k of [1, 2, 3]) {
+			const t = JSON.parse(readFileSync(new URL(`historicos/tanda-${k}.json`, dir), "utf8"));
+			for (const e of t.jugadores) {
+				const pj = new Map<number, number>();
+				for (const f of e.carrera) {
+					pj.set(f.temporada, (pj.get(f.temporada) ?? 0) + f.pj);
+				}
+				for (const s of e.temporadas ?? []) {
+					if ((pj.get(s.temporada) ?? 0) >= 15) {
+						xs.set(e.pos, [...(xs.get(e.pos) ?? []), s.ovr]);
+					}
+				}
+			}
+		}
+		referencia = new Map();
+		for (const [p, v] of xs) {
+			const media = v.reduce((a, b) => a + b, 0) / v.length;
+			const desvio = Math.sqrt(v.reduce((a, b) => a + (b - media) ** 2, 0) / v.length) || 1;
+			referencia.set(p, { media, desvio });
+		}
+	}
+	return referencia.get(pos) ?? { media: 55, desvio: 10 };
+};
+
+// Puntos de base de una temporada: gp partidos (escala del motor), proporción
+// de titularidades, OVR de esa temporada
+export const puntosBase = (pos: string, x: { gp: number; titularidad: number; ovr: number }, semillaJugador: string, semillaTemporada: string) => {
+	const B = BASE[pos];
+	if (B === undefined) {
+		throw new Error(`Puesto sin base: ${pos}`);
+	}
+	const ref = ovrReferencia(pos);
+	const z = Math.min(Math.max((x.ovr - ref.media) / ref.desvio, -3), 3);
+	const zj = normalEstandar(azar(`${semillaJugador}|base`));
+	const r = azar(`${semillaTemporada}|base`);
+	const zt = normalEstandar(r);
+	const varianza = BETA_OVR ** 2 + SIGMA_JUGADOR ** 2 + SIGMA_TEMPORADA ** 2;
+	const factor = Math.exp(
+		BETA_OVR * z + BETA_TITULAR * (Math.min(Math.max(x.titularidad, 0), 1) - 1) + SIGMA_JUGADOR * zj + SIGMA_TEMPORADA * zt - varianza / 2,
+	);
+	return 2 * poisson(r, (x.gp * B * factor) / 2);
+};

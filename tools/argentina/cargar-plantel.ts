@@ -119,18 +119,40 @@ for (const a of ga.awards ?? []) {
 // lo cambió el usuario en el juego (liga del 30/11)
 ga.hofFactor = Number(process.env.HOF_FACTOR ?? 0.46);
 // Fórmula del GOAT (v3.5.13; el usuario, 06/12: "una BUENA fórmula... que
-// sea relativamente paritaria entre posiciones"). La de la base era de básquet
-// (estadísticas por partido, que favorecen a los atacantes, y el título ×24,37
-// que tapaba todo). Esta cuenta premios (cada premio de puesto con un peso
-// parecido, según cuántos compiten por él), títulos y titularidades (6 cada
-// 100), que valen igual para todos los puestos. El lector de fórmulas del
-// juego no puede leer los premios con espacio o guion en el nombre corto
-// (Golden Glove, Golden Boot, Playmaker Award, TOTS-*, All-Rookie): quedan
-// afuera. GOAT=base arma con la de antes. Detalle: premios/goat-2026-12-06.md
-const GOAT =
-	"2*champ + 10*awards.BDO + 8*awards.DPOY + 6*(awards.FB + awards.MID) + 5*(awards.CB + awards.N10 + awards.WNG) + 4*awards.STR + 2*awards.FMVP + awards.ROY + 6*gs/100";
+// sea relativamente paritaria entre posiciones"; desde la v3.5.14, "más
+// avanzada y compleja. Mientras más variables y funciones utilices, mejor.
+// (Incluyendo las nuevas abreviaturas de los premios customizables)"). Tres
+// partes, todas con la misma vara para todos los puestos:
+// - premios: el Balón de Oro arriba; los de puesto, más los que se ganan
+//   contra dos titulares por equipo (CB, FB, MID, WNG: 7) que contra uno
+//   (Golden Glove, N10, STR: 4); equipos ideales, finales y los chicos;
+// - títulos (3 cada uno);
+// - nivel × titularidades: el nivel de su carrera estimado con 13
+//   estadísticas del juego (ajuste contra el OVR de los históricos, la misma
+//   cuenta para todos; el arquero lleva un freno por rebotes, max(drbp − 11,
+//   0), porque si no salía inflado), lo que pase de 45 elevado a 1,5 (el
+//   crack vale más que dos buenos), por las titularidades (hasta 700).
+// Sin WS (el motor las infla con 11 en cancha). Detalle y comprobación:
+// premios/goat-2026-12-06.md. GOAT=base arma con la de la base del juego y
+// GOAT=v3.5.13 con la de la v3.5.13.
+const NIVEL =
+	"56.73 + 0.074*ptsPerGame + 0.48*astPerGame + 1.39*drbPerGame + 0.17*orbPerGame + 6.39*stlPerGame - 2.06*blkPerGame - 4.48*tovPerGame + 0.29*minPerGame - 0.037*drtg - 0.17*ortg + 0.29*pm100 - 0.18*onOff100 + 1.4*per - 2.76*max(drbp - 11, 0)";
+const GOAT = {
+	"v3.5.13":
+		"2*champ + 10*awards.BDO + 8*awards.DPOY + 6*(awards.FB + awards.MID) + 5*(awards.CB + awards.N10 + awards.WNG) + 4*awards.STR + 2*awards.FMVP + awards.ROY + 6*gs/100",
+	"v3.5.14": [
+		"10*awards.BDO + 8*awards.DPOY + 7*(awards.CB + awards.FB + awards.MID + awards.WNG) + 6*awards.ZPOY + 4*(awards.GoldenGlove + awards.N10 + awards.STR)",
+		"3*awards.TOTSM + 2*(awards.TOTSD + awards.TOTSA + awards.FMVP + awards.LMVP)",
+		"awards.GoldenBoot + awards.PlaymakerAward + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		"3*champ",
+		`0.05*max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100`,
+	].join(" + "),
+};
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT;
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.5.14") as keyof typeof GOAT];
+	if (ga.goatFormula === undefined) {
+		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
+	}
 }
 // Traspasos de la IA ×1,15 (el usuario en el juego, liga del 30/11; lo dejó
 // a análisis de Claude y se mantiene: con 43 partidos y el cierre de pases a

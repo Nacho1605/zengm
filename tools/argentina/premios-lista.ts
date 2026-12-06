@@ -20,6 +20,7 @@
 // Una línea de un premio que ya estaba lo reemplaza. A quién corresponde cada
 // nombre lo controla premios-a-mano.ts al armar (si algo no cuadra, frena).
 import { readFileSync, writeFileSync } from "node:fs";
+import { cortoInterno } from "./premios-cortos.ts";
 
 const [lista] = process.argv.slice(2);
 if (!lista) {
@@ -84,8 +85,8 @@ for (const crudo of readFileSync(lista, "utf8").split("\n")) {
 	const lista = (aMano.temporadas[temporada] ??= []);
 	const quitar = l.match(/^quitar\s*[·:-]\s*(.+)$/i);
 	if (quitar) {
-		const g = GALA.find((x) => norm(x.k) === norm(quitar[1]) || norm(x.n) === norm(quitar[1]));
-		const clave = g ? g.k : quitar[1].trim();
+		const g = GALA.find((x) => norm(cortoInterno(x.k)) === norm(cortoInterno(quitar[1])) || norm(x.n) === norm(quitar[1]));
+		const clave = g ? cortoInterno(g.k) : quitar[1].trim();
 		const i = lista.findIndex((x: any) => norm(x.premio) === norm(clave));
 		if (i < 0) {
 			throw new Error(`${temporada}: no hay "${clave}" para quitar`);
@@ -98,8 +99,10 @@ for (const crudo of readFileSync(lista, "utf8").split("\n")) {
 	if (!m) {
 		throw new Error(`${temporada}: no entiendo "${l}"`);
 	}
-	const g = GALA.find((x) => norm(x.k) === norm(m[1]) || norm(x.n) === norm(m[1]));
-	const premio = g ? g.k : m[1].trim();
+	// En a-mano.json, el nombre de siempre (premios-cortos.ts): la lista puede
+	// traer el del juego (GoldenGlove, TOTSD...) o el de antes
+	const g = GALA.find((x) => norm(cortoInterno(x.k)) === norm(cortoInterno(m[1].trim())) || norm(x.n) === norm(m[1]));
+	const premio = g ? cortoInterno(g.k) : m[1].trim();
 	if (!g) {
 		libres.add(premio);
 	}
@@ -118,8 +121,8 @@ for (const [s, xs] of Object.entries(aMano.temporadas)) {
 	} else {
 		// Orden: los de la gala como en la gala, después los libres
 		(xs as any[]).sort((a, b) => {
-			const ia = GALA.findIndex((x) => x.k === a.premio);
-			const ib = GALA.findIndex((x) => x.k === b.premio);
+			const ia = GALA.findIndex((x) => cortoInterno(x.k) === a.premio);
+			const ib = GALA.findIndex((x) => cortoInterno(x.k) === b.premio);
 			return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.premio.localeCompare(b.premio, "es");
 		});
 	}

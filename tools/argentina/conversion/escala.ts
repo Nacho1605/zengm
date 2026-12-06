@@ -99,9 +99,12 @@ export const golesPorDivision = (division?: string) => {
 // misma proporción, así el promedio por partido es el real (Héctor Scotta
 // 1975, 60 goles en 57 partidos: daba 77,6 puntos por partido, más que Erico;
 // las asistencias de libres.ts ya iban por partido)
+// Desde la v3.5.14: "goles" pueden ser los efectivos (goles-efectivos.ts, con
+// decimales) y "base", los puntos de base de la temporada (puntos-base.ts, con
+// el OVR, la titularidad y azar); sin "base", la de siempre (fija por puesto)
 export const temporadaEnMotor = (
 	pos: string,
-	x: { pj: number; gs?: number; min?: number; goles?: number | null; asist?: number | null },
+	x: { pj: number; gs?: number; min?: number; goles?: number | null; asist?: number | null; base?: number },
 ) => {
 	const g = pos;
 	if (!(g in J.basePorPartido)) {
@@ -109,12 +112,15 @@ export const temporadaEnMotor = (
 	}
 	const sinTope = x.pj * J.factorPartidos;
 	const gp = Math.min(Math.round(sinTope), J.maxPartidosTemporada);
-	const proporcion = Math.round(sinTope) > J.maxPartidosTemporada ? gp / sinTope : 1;
+	// Desde la v3.5.14, los goles se reparten en los partidos del motor que
+	// quedan (gp / sinTope, también sin llegar al tope): con 1 partido real
+	// (1,26 → 1) el gol valía un 26 % más por partido, y con 2 (2,53 → 3), menos
+	const proporcion = x.base === undefined ? (Math.round(sinTope) > J.maxPartidosTemporada ? gp / sinTope : 1) : sinTope > 0 ? gp / sinTope : 1;
 	const minPorPJ = x.min !== undefined && x.pj > 0 ? x.min / x.pj : J.minutosPorPJFutbol[g];
 	const fila: Record<string, number> = {
 		gp,
 		min: Math.round(gp * J.minutosTitular[g] * Math.min(minPorPJ, 90) / 90),
-		pts: Math.round(J.puntosPorGol * (x.goles ?? 0) * proporcion + J.basePorPartido[g] * gp),
+		pts: Math.round(J.puntosPorGol * (x.goles ?? 0) * proporcion + (x.base ?? J.basePorPartido[g] * gp)),
 	};
 	if (x.gs !== undefined) {
 		fila.gs = Math.min(Math.round((x.gs * gp) / Math.max(x.pj, 1)), gp);

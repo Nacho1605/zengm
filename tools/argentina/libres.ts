@@ -53,6 +53,8 @@ import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ra
 import { nombresCompletos } from "./equipos-csv.ts";
 import { golesPorDivision, temporadaEnMotor } from "./conversion/escala.ts";
 import { asistenciasEnMotor, completarTemporada } from "./conversion/carrera.ts";
+import { golesEfectivos, previasDeTandas } from "./conversion/goles-efectivos.ts";
+import { puntosBase } from "./conversion/puntos-base.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -163,6 +165,7 @@ const PROGRESION: Record<string, any> = JSON.parse(readFileSync(new URL("progres
 let collegeDraft = 0;
 let cambiados = 0;
 let retirados = 0;
+let previas: ReturnType<typeof previasDeTandas> | undefined;
 const fuera = new Set<number>();
 for (const e of jugadores) {
 	const nombre = `${e.nombre} ${e.apellido}`;
@@ -369,13 +372,33 @@ for (const e of jugadores) {
 		// de esa temporada (los de la progresión: su forma y sus rasgos)
 		const ratingsDe = (s: number) =>
 			p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
-		p.stats = hist!.filas.map((f) => {
-			const base = temporadaEnMotor(e.pos, {
+		// Desde la v3.5.14: goles efectivos (en pocos partidos, acercados a lo
+		// normal; conversion/goles-efectivos.ts) y puntos de base con el OVR, la
+		// titularidad y azar (conversion/puntos-base.ts)
+		previas ??= previasDeTandas();
+		const efectivos = golesEfectivos(
+			hist!.filas.map((f) => ({ pos: e.pos, temporada: f.season, pj: f.gp, ...(f.sinGs ? {} : { titular: f.gs }), goles: f.goles })),
+			previas,
+		);
+		p.stats = hist!.filas.map((f, i) => {
+			const deGoles = temporadaEnMotor(e.pos, {
 				pj: f.gp,
 				...(f.sinGs ? {} : { gs: f.gs }),
 				...(f.sinMin ? {} : { min: f.min }),
-				goles: f.goles,
+				goles: efectivos[i]!,
+				base: 0,
 			});
+			const base = {
+				...deGoles,
+				pts:
+					deGoles.pts +
+					puntosBase(
+						e.pos,
+						{ gp: deGoles.gp, titularidad: f.sinGs || !(f.gp > 0) ? 1 : f.gs / f.gp, ovr: ratingsDe(f.season).ovr },
+						`${e.nombre} ${e.apellido}`,
+						`${e.nombre} ${e.apellido}|${f.season}|${f.club}`,
+					),
+			};
 			const ast = f.asist === null ? undefined : Math.round(asistenciasEnMotor(e.pos, f.asist / f.gp) * base.gp);
 			return {
 				playoffs: false,
