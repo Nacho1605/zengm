@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.6**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.6_futbol.json`, sha256
-`6b4637a7992b10a18b192d20bce4b77b58591b145cef8733a6a508d29059be69`; las anteriores, v3.5.5 y v3.5.4, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.7**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.7_futbol.json`, sha256
+`ab68c5e132a1bc10e64963504a14f405e1cbebd67be9f260abd11c082da67f12`; las anteriores, v3.5.6 y v3.5.5, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -28,37 +28,39 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
   Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`):
   desde la v3.5.4, 1932 a 1954 (781 premios, primera lista del usuario);
+  desde la v3.5.7, también 1955 a 1966 (413 más: 1.194 en 35 temporadas);
   desde la v3.5.5, los OVR de los históricos premiados siguen a sus premios
   (`premios-valores.ts`; revisión en `premios/revision-1932-1954-2026-12-06.md`);
   desde la v3.5.6, como empujones y frenos, no pisos (el usuario: "Los
   premios son ayudas para dar buffs y nerfs"), con los Playmaker, el DPOY
   1943 y el TOTS-A 1953 corregidos y el puesto de 4 jugadores
-  (`historicos/puestos.json`).
+  (`historicos/puestos.json`); desde la v3.5.7, sin frenos para las
+  leyendas (pedido del usuario).
 - **Asistencias de los históricos** (desde la v3.5.6): de 1932 a 1966, con
   los pases de gol reales de la planilla del usuario; de 1967 a 1989,
   estimadas por puesto y goles (`conversion/asistencias-historicas.ts`).
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 06/12 (v3.5.6): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.5;
-  `control-carrera.ts`: 0 temporadas que no cuadran (bitácora del 06/12).
-  Lo de la v3.5.5 y antes, en la bitácora.
+- **Comprobado** el 06/12 (v3.5.7): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.6 (salvo la cuenta
+  de premios a mano); `control-carrera.ts`: 0 temporadas que no cuadran
+  (bitácora del 06/12). Lo de la v3.5.6 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.6 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.7 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.6:
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.7:
   los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796536427-9806`, v3.5.6).
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796539546-7ff8`, v3.5.7).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.4, v3.5.5
-  y v3.5.6); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.5, v3.5.6
+  y v3.5.7); todas las demás en `versiones.md`.
 
 **Lo que sigue (04/12):**
-0. **Premios a mano (v3.5.2; 1932-1954 cargados en la v3.5.4):** con cada
+0. **Premios a mano (v3.5.2; 1932-1966 cargados desde la v3.5.7):** con cada
    lista nueva (de la página de premios o escrita en el chat): guardarla tal
    cual en `premios/listas/FECHA.txt`, pasarla con `premios-lista.ts`,
    probarla con `premios-a-mano.ts` sobre la última versión (frena si un
@@ -67,6 +69,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    Ofrecido y sin respuesta: borrar también los anillos y el Salón de la
    Fama (hoy quedan). Si no quiere la página de premios en los links del
    final de cada mensaje, sacarla.
+   Esperan respuesta (06/12, v3.5.7): Reynoso 1959 en dos equipos ideales;
+   la regla de reparto por club y sus 4 cambios (más Lazzatti 1941,
+   opcional), en `premios/revision-1955-1966-2026-12-06.md`; si manda el
+   pedido de puestos por temporada al proyecto "Anuarios"
+   (`tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md`), y los
+   All-Rookie de 1932-1954 que ya habían jugado.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1070,6 +1078,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.7): premios 1955-1966 y sin frenos para las leyendas.**
+- El usuario: "Sin frenos para las leyendas. En el caso de Moreno, por
+  ejemplo, no ganó el MVP en 1938 solo porque existió Arsenio Erico; algo
+  parecido a la temporada 1961/62 de la NBA". Mandó los premios de 1955 a
+  1966 (`premios/listas/2026-12-06-4.txt`, tal cual; 221 líneas, 413
+  premios) y pidió revisar errores y contradicciones; quiere los equipos
+  ideales "un poco más repartidos entre equipos a no ser que realmente se
+  merezca que haya 3+ jugadores de un mismo equipo" ("Acepto sugerencias");
+  ofreció pedirle a su proyecto "Anuarios" el puesto de cada jugador en cada
+  año (desde 1960 cambian las formaciones; ejemplos: Pedernera de puntero a
+  "falso nueve", Di Stéfano de centrodelantero a "todocampista" afuera).
+- `premios-valores.ts`: las leyendas (tandas 1 y 2 y las de
+  `historicos/jerarquia.json`) no tienen frenos; y un año con premio no baja
+  por estar al lado de un freno (error de la v3.5.6 que apareció con los
+  premios nuevos: Rattín, MID 1962 y 1964, bajaba por el freno de 1963).
+  1.280 temporadas movidas: 446 suben, 238 bajan y 596 de al lado. Moreno
+  vuelve a 84 en 1937 y 82 en 1938; Labruna, Erico y los demás, sin frenos.
+- Revisión: `premios/revision-1955-1966-2026-12-06.md`. Bien: Golden Boot
+  (goleador real), FMVP (del campeón), Playmaker (el que más pases dio, solo
+  o empatado), ROY y All-Rookie (debutantes), MIP. Error: Reynoso 1959 en el
+  TOTS-M y el TOTS-A (se carga igual; decide el usuario). 11 premios de
+  puesto con un puesto distinto en el archivo (avisos; se arreglan con el
+  puesto por temporada). Reparto por club: 11 de 105 equipos ideales
+  (1932-1966) con 3 o más del mismo club; propuesta de regla (3 solo si fue
+  campeón con la mejor línea; 4 nunca) y 4 cambios (1938 TOTS-M, 1963,
+  1965 y 1966 TOTS-D), más uno opcional (Lazzatti 1941), sin aplicar.
+- Pedido redactado para el proyecto "Anuarios":
+  `tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md`.
+- Comprobado: armada dos veces desde la v2.0, misma huella (`ab68c5e1…`);
+  validación 0 errores; auditoría igual a la v3.5.6 salvo "1194 a mano en 35
+  temporadas"; `control-carrera.ts`: 0 temporadas que no cuadran. Contra la
+  v3.5.6: mismos 14.640 jugadores y pid; cambian 216 retirados (199 con
+  estadísticas y ratings, 162 con premios: 413 premios nuevos) y las 12
+  páginas de temporada de 1955-1966; mejor OVR: 101 suben y 21 bajan.
 
 **06/12/2026 (v3.5.6): pases de gol reales, Playmaker corregidos, puestos de 4 jugadores y premios como empujones.**
 - El usuario (06/12), sobre las asistencias: "Armalas con los pases de gol

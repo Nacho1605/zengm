@@ -230,7 +230,11 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
     por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y
     único", Di Stéfano PG, Villa G); mandan sobre la tanda en `historicos.ts`
-    y `escalera-web.ts`. El OVR de cada temporada no cambia.
+    y `escalera-web.ts`. El OVR de cada temporada no cambia. Puesto por
+    temporada (ofrecido por el usuario el 06/12: desde 1960 cambian las
+    formaciones): pedido al proyecto "Anuarios" en
+    `tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md` (sin
+    mandar todavía).
   - Pedido de la parte 3 (goles y formaciones de 1967-1989, para los puestos)
     y de 1931: `tablas-historicas/pedido-anuarios-parte3-1967-1989.md`.
     Llegó el 04/12 (sin 1931): `tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx`,
@@ -358,10 +362,16 @@ v2.14.1 → v2.14.2).
   mejores del año, los de puesto entre los 2 de su puesto, equipos ideales
   entre los 5 de su línea, MIP +3); el titular sin ningún premio que estaba
   por encima de los premiados de su línea baja la mitad de lo que se pasaba
-  (como mucho 4); las temporadas de al lado, la mitad. Los premios con
+  (como mucho 4); las temporadas de al lado, la mitad. Desde la v3.5.7, las
+  leyendas no tienen frenos (el usuario: "Sin frenos para las leyendas";
+  Moreno no ganó en 1938 "solo porque existió Arsenio Erico") y un año con
+  premio no baja por estar al lado de un freno. Los premios con
   puesto distinto o All-Rookie que ya había jugado quedan como avisos.
   Revisión con cada lista nueva (como
-  `premios/revision-1932-1954-2026-12-06.md`). SUB antes de 1950 = "mejor
+  `premios/revision-1932-1954-2026-12-06.md` y `revision-1955-1966-2026-12-06.md`;
+  cargados 1932-1966 desde la v3.5.7). Equipos ideales más repartidos por
+  club (pedido del usuario, 06/12; propuesta de regla en la revisión de
+  1955-1966, sin respuesta). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:

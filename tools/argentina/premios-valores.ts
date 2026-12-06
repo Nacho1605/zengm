@@ -33,7 +33,10 @@
 //   su línea en los equipos ideales (los arqueros: del Golden Glove) baja la
 //   mitad de lo que se pasaba, como mucho 4 (la falta de premio dice menos que
 //   un premio).
-// - Las temporadas de al lado (año anterior y siguiente) se mueven la mitad,
+//   Las leyendas (tandas 1 y 2 y las de jerarquia.json) no tienen freno
+//   (desde la v3.5.7).
+// - Las temporadas de al lado (año anterior y siguiente) se mueven la mitad
+//   (un año con premio no baja por estar al lado de un freno, desde la v3.5.7),
 //   como el "ovrFijado" de los retirados de la planilla (sin "montaña rusa");
 //   el MIP, solo la siguiente.
 // Solo en las temporadas con premios a mano. Golden Boot (los goles son los
@@ -82,7 +85,9 @@ export const PUESTOS = (premio: string, s: number): { pos: string[]; texto: stri
 
 // Un histórico de las tandas, con el nombre y el año de nacimiento que tiene en
 // el archivo (los que usa la lista de premios)
-export type Historico = { e: any; nombre: string; nac: number };
+// "leyenda": sin frenos (desde la v3.5.7; el usuario, 06/12: "Sin frenos para
+// las leyendas"; Moreno no ganó el de 1938 "solo porque existió Arsenio Erico")
+export type Historico = { e: any; nombre: string; nac: number; leyenda?: boolean };
 
 export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: string; shortName: string }[]) => {
 	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
@@ -246,7 +251,7 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 			}
 			const ref = Math.min(...premiados.map(finalDe));
 			for (const h of jugaron) {
-				if (LINEA[h.e.pos] !== lin || conPremio.has(h) || pj(h) < maxPj / 2) {
+				if (LINEA[h.e.pos] !== lin || conPremio.has(h) || h.leyenda || pj(h) < maxPj / 2) {
 					continue;
 				}
 				const t = fila(h, s);
@@ -277,6 +282,11 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 			for (const dif of esMip ? [1] : [-1, 1]) {
 				const v = fila(h, t.temporada + dif);
 				const m = Math.round(d / 2);
+				// Un año con premio no baja por estar al lado de un freno (desde la
+				// v3.5.7: Rattín, MID 1962 y 1964, bajaba por el freno de 1963)
+				if (m < 0 && premiadosDe.get(t.temporada + dif)?.has(h)) {
+					continue;
+				}
 				if (v && !propio.has(v) && m !== 0 && Math.abs(m) > Math.abs(alLado.get(v) ?? 0)) {
 					alLado.set(v, m);
 					motivo.set(v, `al lado de ${t.temporada} (${d > 0 ? "+" : ""}${d}), la mitad`);

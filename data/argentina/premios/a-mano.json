@@ -5270,6 +5270,2787 @@
 					}
 				]
 			}
+		],
+		"1955": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Humberto Dionisio Maschio",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Oscar Alberto Massei",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Osvaldo Héctor Cruz",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Rogelio Antonio Domínguez",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Pedro Rodolfo Dellacha",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Julio Héctor Ravelli",
+						"club": "CHA"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Mario Alfredo Pavez",
+						"club": "CHA"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Francisco Ramón Loiacono",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Francisco Ramón Loiacono",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Luis Pentrelli",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Humberto Dionisio Maschio",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "José Varacka",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Pedro Rodolfo Dellacha",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Ángel Labruna",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Juan Pío Barraza",
+						"club": "IND"
+					},
+					{
+						"nombre": "Pedro Rodolfo Dellacha",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Federico Vairo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Manuel García Pérez",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Federico Roberto Edwards",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "José Varacka",
+						"club": "IND"
+					},
+					{
+						"nombre": "Oscar Hernán Mantegari",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Néstor Raúl Rossi",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Juan Héctor Guidi",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Francisco Juan Lombardo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Humberto Dionisio Maschio",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Oscar Alberto Massei",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Benito Cejas",
+						"club": "LAN"
+					},
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Francisco Ramón Loiacono",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Julio Héctor Ravelli",
+						"club": "CHA"
+					},
+					{
+						"nombre": "Eugenio Aguilar",
+						"club": "TIG"
+					},
+					{
+						"nombre": "Héctor Abraham Molina",
+						"club": "EST"
+					},
+					{
+						"nombre": "Antonio Roma",
+						"club": "FCO"
+					},
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			}
+		],
+		"1956": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Antonio Valentín Angelillo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Juan Alberto Castro",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Juan Antonio Portaluppi",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Rogelio Antonio Domínguez",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Federico Vairo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Juan Alberto Castro",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "LAN"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Antonio Valentín Angelillo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Ernesto Grillo",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Juan Héctor Guidi",
+						"club": "LAN"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Federico Vairo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Federico Vairo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Federico Vairo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Pedro Rodolfo Dellacha",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Alfredo Ricardo Pérez",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Federico Roberto Edwards",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Jorge Carlos Mousegne",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Juan Héctor Guidi",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Néstor Raúl Rossi",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Vladislao Cap",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Nicolás Daponte",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Oscar Hernán Mantegari",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Antonio Valentín Angelillo",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Ernesto Grillo",
+						"club": "IND"
+					},
+					{
+						"nombre": "Dante Homérico Lugo",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Humberto Dionisio Maschio",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Juan Alberto Castro",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Miguel Antonio Juárez",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Ricardo Fortunato Giménez",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Juan Carlos Nakwacki",
+						"club": "ARG"
+					}
+				]
+			}
+		],
+		"1957": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Roberto Zárate",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Roberto Zárate",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Julio Adolfo Cozzi",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Alfredo Ricardo Pérez",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Rubén Carlos Koroch",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Osvaldo Lorenzo Biaggio",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Roberto Zárate",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Norberto Menéndez",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Roberto Zárate",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Oscar Hernán Mantegari",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Alfredo Ricardo Pérez",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Roberto Zárate",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Alfredo Ricardo Pérez",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Juan Alberto Bendazzi",
+						"club": "IND"
+					},
+					{
+						"nombre": "Federico Vairo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Federico Roberto Edwards",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Pedro Rodolfo Dellacha",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Oscar Hernán Mantegari",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
+					{
+						"nombre": "José Varacka",
+						"club": "IND"
+					},
+					{
+						"nombre": "Néstor Raúl Rossi",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Guilermo César Reynoso",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Roberto Zárate",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Ángel Labruna",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Norberto Menéndez",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Rubén Carlos Koroch",
+						"club": "EST"
+					},
+					{
+						"nombre": "Roberto Francisco Bellomo",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Eugenio Calla",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Guilermo César Reynoso",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Norberto Santiago Raffo",
+						"club": "IND"
+					}
+				]
+			}
+		],
+		"1958": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Eduardo Pascual Federico",
+						"club": "CCR"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Amadeo Carrizo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"club": "ATL"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Eduardo Pascual Federico",
+						"club": "CCR"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Pedro Enrique Mansilla",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Ángel Osvaldo Nardiello",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Pedro Waldemar Manfredini",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Ángel Osvaldo Nardiello",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Carlos Timoteo Griguol",
+						"club": "ATL"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"club": "ATL"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Juan Carlos Murua",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Oscar Alejo Claria",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Pedro Rodolfo Dellacha",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Néstor Lucas Cardoso",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Vladislao Cap",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Carlos Timoteo Griguol",
+						"club": "ATL"
+					},
+					{
+						"nombre": "José Miguel Minni",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Eliseo Victor Mouriño",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Juan Eulogio Urriolabeitia",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Pedro Waldemar Manfredini",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Ángel Osvaldo Nardiello",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Eduardo Pascual Federico",
+						"club": "CCR"
+					},
+					{
+						"nombre": "Javier Ambrois",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Rubén Héctor Sosa",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Indalecio Antonio López",
+						"club": "CCR"
+					},
+					{
+						"nombre": "Fernando Alberto Bertral",
+						"club": "CCR"
+					}
+				]
+			}
+		],
+		"1959": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Héctor Osvaldo Facundo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Vladimiro Tarnawsky",
+						"club": "NOB"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Rubén Marino Navarro",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Julio Orfilio Acosta",
+						"club": "FCO"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Manuel Alberto Murua",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Héctor Osvaldo Facundo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Oscar Pablo Rossi",
+						"club": "HUR"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Héctor Osvaldo Facundo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Guilermo César Reynoso",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Rubén Marino Navarro",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Rubén Marino Navarro",
+						"club": "IND"
+					},
+					{
+						"nombre": "Oscar Alejo Claria",
+						"club": "ATL"
+					},
+					{
+						"nombre": "David Carmelo Iñigo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Agustín Pedro Ambrosich",
+						"club": "NOB"
+					},
+					{
+						"nombre": "Alberto Arcangel Britos",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Guilermo César Reynoso",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Federico Sacchi",
+						"club": "NOB"
+					},
+					{
+						"nombre": "José Varacka",
+						"club": "IND"
+					},
+					{
+						"nombre": "Carlos Timoteo Griguol",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Arnaldo Balay",
+						"club": "FCO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Guilermo César Reynoso",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Rubén Héctor Sosa",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Juan José Pizzuti",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Oscar Pablo Rossi",
+						"club": "HUR"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Julio Orfilio Acosta",
+						"club": "FCO"
+					},
+					{
+						"nombre": "Luis Artime",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Agustín Pedro Ambrosich",
+						"club": "NOB"
+					},
+					{
+						"nombre": "Anacleto Peano",
+						"club": "NOB"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "FCO"
+					}
+				]
+			}
+		],
+		"1960": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Martín Roberto Canseco",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Amadeo Carrizo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Hugo Osvaldo González",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "José Yudica",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Urbano Agustín Reynoso",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Osvaldo Carceo",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Rubén Marino Navarro",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Rubén Marino Navarro",
+						"club": "IND"
+					},
+					{
+						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Tomás Rolan",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Jorge Alberto Maldonado",
+						"club": "IND"
+					},
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
+					{
+						"nombre": "José Varacka",
+						"club": "IND"
+					},
+					{
+						"nombre": "Ricardo José María Ramacciotti",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Victor Benítez",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Osvaldo Carceo",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Rubén Héctor Sosa",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Eugenio Calla",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Hugo Osvaldo González",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Edgardo Jorge D'Ascenzo",
+						"club": "IND"
+					},
+					{
+						"nombre": "Eduardo Restivo",
+						"club": "CHA"
+					},
+					{
+						"nombre": "Francisco Rodrigues",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Paulo Ángelo Valentim",
+						"club": "BOC"
+					}
+				]
+			}
+		],
+		"1961": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Amadeo Carrizo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Moacir",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Airton Diogo",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Paulo Ángelo Valentim",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "ATL"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Federico Sacchi",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Oscar Alejo Claria",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Humberto Indalecio Cancino",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Federico Sacchi",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Carlos Timoteo Griguol",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Guilermo César Reynoso",
+						"club": "SLO"
+					},
+					{
+						"nombre": "José Varacka",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Paulo Ángelo Valentim",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Luis Artime",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Oreste Osmar Corbatta",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Rubén Héctor Sosa",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Moacir",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Luis Eduardo Suárez",
+						"club": "IND"
+					},
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Pepillo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Carlos Luis Borges",
+						"club": "RAC"
+					}
+				]
+			}
+		],
+		"1962": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Vladem Lázaro Ruiz Quevedo Delem",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Antonio Roma",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Adalberto Horacio Marchesi",
+						"club": "HUR"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Adalberto Horacio Marchesi",
+						"club": "HUR"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Martín Roberto Canseco",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "César Luis Menotti",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Paulo Ángelo Valentim",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Jorge Alberto Maldonado",
+						"club": "IND"
+					},
+					{
+						"nombre": "Tomás Rolan",
+						"club": "IND"
+					},
+					{
+						"nombre": "Pedro Ladislao Galeano",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
+					{
+						"nombre": "César Luis Menotti",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Vladislao Cap",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Martín Esteban Pando",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Ernesto Grillo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Vladem Lázaro Ruiz Quevedo Delem",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Sanfilippo",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Paulo Ángelo Valentim",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Adalberto Horacio Marchesi",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Hugo Orlando Gatti",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Daniel Alberto Willington",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Federico Horster",
+						"club": "EST"
+					},
+					{
+						"nombre": "Jorge Hugo Fernández",
+						"club": "ATL"
+					}
+				]
+			}
+		],
+		"1963": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Ermindo Ángel Onega",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Amadeo Carrizo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Julio Héctor San Lorenzo",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Néstor Gilberto Subiat",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Pedro Prospitti",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Ermindo Ángel Onega",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Pedro Prospitti",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "César Luis Menotti",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Roberto Oscar Ferreiro",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Mario Rodríguez",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Rubén Marino Navarro",
+						"club": "IND"
+					},
+					{
+						"nombre": "Roberto Oscar Ferreiro",
+						"club": "IND"
+					},
+					{
+						"nombre": "Alberto Sainz",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Varacka",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Pedro Prospitti",
+						"club": "EST"
+					},
+					{
+						"nombre": "César Luis Menotti",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Vladislao Cap",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Tomás Rolan",
+						"club": "IND"
+					},
+					{
+						"nombre": "Jorge Raúl Solari",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Ermindo Ángel Onega",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Mario Rodríguez",
+						"club": "IND"
+					},
+					{
+						"nombre": "Juan José Rodríguez",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Norberto Santiago Raffo",
+						"club": "BAN"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Julio Héctor San Lorenzo",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Ángel Clemente Rojas",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Oscar Osvaldo Calics",
+						"club": "BAN"
+					},
+					{
+						"nombre": "Adolfo Vázquez",
+						"club": "BAN"
+					},
+					{
+						"nombre": "Horacio Florencio Troche",
+						"club": "HUR"
+					}
+				]
+			}
+		],
+		"1964": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Antonio Roma",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Héctor Rodolfo Veira",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Luis Alberto Cubilla",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Antonio Roma",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Fernando José Arean",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Eugenio Calla",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Cardenas",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Carone",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Héctor Rodolfo Veira",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Antonio Roma",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Orlando",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Carmelo Simeone",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Roberto Oscar Ferreiro",
+						"club": "IND"
+					},
+					{
+						"nombre": "José Rafael Albrecht",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Alberto Rendo",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Osvaldo Luis Mura",
+						"club": "IND"
+					},
+					{
+						"nombre": "Carlos Timoteo Griguol",
+						"club": "ATL"
+					},
+					{
+						"nombre": "Roberto Telch",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Héctor Rodolfo Veira",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Ermindo Ángel Onega",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Luis Artime",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Eduardo Curia",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Juan Carlos Carone",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Fernando José Arean",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Roberto Matosas",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Luis Alberto Cubilla",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Pastoriza",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Néstor José Borgogno",
+						"club": "ROS"
+					}
+				]
+			}
+		],
+		"1965": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Carone",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Cardenas",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Amadeo Carrizo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Enrique José Topini",
+						"club": "PLA"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Norberto Menéndez",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Oscar Más",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Carone",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Ángel Clemente Rojas",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "José Manuel Ramos Delgado",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					},
+					{
+						"nombre": "José María Silvero",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Alberto Sainz",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Roberto Matosas",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Eduardo Raúl Flores",
+						"club": "EST"
+					},
+					{
+						"nombre": "Vladislao Cap",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Héctor Rubén Beron",
+						"club": "FCO"
+					},
+					{
+						"nombre": "José Pastoriza",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Carone",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Alfredo Hugo Rojas",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Eladio Zarate",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Oscar Más",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Ángel Clemente Rojas",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Enrique José Topini",
+						"club": "PLA"
+					},
+					{
+						"nombre": "Bernardo Acosta",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Rolando Hugo Irusta",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Olindo Baudilio Guzmán",
+						"club": "PLA"
+					},
+					{
+						"nombre": "Ricardo Elbio Pavoni",
+						"club": "IND"
+					}
+				]
+			}
+		],
+		"1966": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Roberto Perfumo",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Jaime Donald Martinoli",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Amadeo Carrizo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Roberto Perfumo",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Osvaldo Alberto Sosa",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Lallana",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Roberto Marcelo Salomone",
+						"club": "ATL"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Luis Artime",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Luis Alberto Cubilla",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Sarnari",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Rulli",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Roberto Perfumo",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Roberto Perfumo",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Alfio Basile",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Roberto Perfumo",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Rubén Osvaldo Díaz",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Oscar Raimundo Martín",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Silvio Marzolini",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Rulli",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Juan Carlos Sarnari",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Roberto Telch",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Antonio Ubaldo Rattin",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Alberto Ríos",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Jaime Donald Martinoli",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Ángel Clemente Rojas",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Luis Artime",
+						"club": "IND"
+					},
+					{
+						"nombre": "Luis Alberto Cubilla",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Juan José Rodríguez",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Osvaldo Alberto Sosa",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Daniel Germán Onega",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Juan Miguel Echecopar",
+						"club": "EST"
+					},
+					{
+						"nombre": "Jorge Héctor Olmedo",
+						"club": "CHA"
+					},
+					{
+						"nombre": "Alberto Ríos",
+						"club": "VEL"
+					}
+				]
+			}
 		]
 	}
 }

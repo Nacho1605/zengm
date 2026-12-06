@@ -107,15 +107,24 @@ const cargadas = tandas.map((archivo) => ({
 	archivo,
 	jugadores: JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8")).jugadores as any[],
 }));
-const historicos: Historico[] = cargadas.flatMap(({ jugadores }) =>
+// Leyendas (desde la v3.5.7; el usuario, 06/12: "Sin frenos para las
+// leyendas"): las de las tandas 1 y 2 y las que tienen jerarquía en
+// historicos/jerarquia.json. Los premios les dan empujones, nunca frenos.
+const CON_JERARQUIA = new Set(
+	Object.entries(JSON.parse(readFileSync(new URL("historicos/jerarquia.json", dir), "utf8")).jugadores as Record<string, any>)
+		.filter(([, v]) => v.jerarquia > 0)
+		.map(([k]) => k),
+);
+const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 	jugadores.map((e) => {
 		const nombreTanda = [e.nombre, e.apellido].filter(Boolean).join(" ");
 		const o = DESDE_JUEGO[nombreTanda] ?? {};
+		const leyenda = /^tanda-[12]\.json$/.test(archivo) || CON_JERARQUIA.has(e.anuario);
 		if (e.pid !== undefined) {
 			const p = league.players.find((x: any) => x.pid === e.pid);
-			return { e, nombre: [p?.firstName, p?.lastName].filter(Boolean).join(" "), nac: o.nacimiento ?? p?.born.year };
+			return { e, nombre: [p?.firstName, p?.lastName].filter(Boolean).join(" "), nac: o.nacimiento ?? p?.born.year, leyenda };
 		}
-		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento };
+		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento, leyenda };
 	}),
 );
 // Puestos que corrigió el usuario (desde la v3.5.6, historicos/puestos.json,

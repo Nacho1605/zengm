@@ -115,8 +115,12 @@ Dónde se ven:
    - **freno:** el titular (al menos la mitad de los partidos del que más
      jugó) sin ningún premio ese año que estaba por encima de los premiados
      de su línea en los equipos ideales (arqueros: del Golden Glove) baja la
-     mitad de lo que se pasaba, como mucho 4;
-   - las temporadas de al lado se mueven la mitad (sin "montaña rusa").
+     mitad de lo que se pasaba, como mucho 4; las leyendas (tandas 1 y 2 y
+     las de `historicos/jerarquia.json`), nunca (desde la v3.5.7; el usuario:
+     "Sin frenos para las leyendas", Moreno no ganó en 1938 "solo porque
+     existió Arsenio Erico");
+   - las temporadas de al lado se mueven la mitad (sin "montaña rusa"); un
+     año con premio no baja por estar al lado de un freno (desde la v3.5.7).
    Un premio con un puesto que no corresponde o un All-Rookie a uno que ya
    había jugado no mueve nada: sale como aviso en el armado ("Premios → OVR
    (aviso)"). SUB, Golden Boot, Playmaker, FMVP y LMVP no mueven el OVR (sí
@@ -137,5 +141,8 @@ Dónde se ven:
 | `listas/2026-12-06.txt` | 1932 a 1954 (23) | v3.5.4 | 413 líneas de la gala (781 premios contando cada jugador de los equipos ideales); ningún premio libre |
 | `listas/2026-12-06-2.txt` | 1943 | v3.5.5 | sin FB (en 1943 no había laterales de ese tipo: desde 1962) y FMVP Jaime Sarlanga (BOC) |
 | `listas/2026-12-06-3-correcciones.txt` | 1932-1953 | v3.5.6 | correcciones de Claude pedidas por el usuario: 8 Playmaker al que más pases de gol dio, DPOY 1943 Luis Antonio Ferreyra (RIV) y TOTS-A 1953 con Raúl Francisco Gutiérrez (GIM) en lugar de Ernesto Gutiérrez (RAC) |
+| `listas/2026-12-06-4.txt` | 1955 a 1966 (12) | v3.5.7 | 221 líneas de la gala (413 premios contando cada jugador de los equipos ideales); FB desde 1962; ningún premio libre |
 
 Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.
+Revisión de 1955-1966 y reparto por club de los equipos ideales (06/12):
+`revision-1955-1966-2026-12-06.md`.
