@@ -406,3 +406,72 @@ Para cada año: el DPOY de hoy y los dos mejores titulares de cada línea.
 - Laterales: Rubén Osvaldo Díaz (RAC, 1.º, recibió 0,63) +15,2 · Oscar Raimundo Martín (RAC, 1.º, recibió 0,63) +13,2
 - Medios: Juan Carlos Rulli (RAC, 1.º, recibió 0,63) +14,8 · Alberto Ríos (VEL, 5.º, recibió 1,00) +8,6
 - **Mi lectura:** Mantener.
+
+## 3. Lo que decidió el usuario (aplicado en la v3.5.12)
+
+Su mensaje, tal cual: `premios/listas/2026-12-06-12-decisiones-usuario.txt`; la lista aplicada: `premios/listas/2026-12-06-12-dpoy.txt` (54 premios). Reglas que pidió:
+- el DPOY tiene que ser el mejor de su puesto ese año (arquero: Golden Glove; central: CB; medio: MID, salvo los años del MID de Sastre; lateral: FB desde 1962; antes de 1962 no hay premio de laterales, así que Malazzo 1937, Sosa 1943, Yacono 1949 y Mantegari 1957 no llevan otro premio, como pidió con "1957 MID: Rossi") y estar en el TOTS-D;
+- el FMVP es el mejor del campeón; si el BDO es del campeón, el FMVP es el BDO (salvo 1948, Veiga, la huelga).
+
+Para meter al DPOY en el TOTS-D sale el más flojo del TOTS-D (nunca el CB ni el FB, y con el tope de 3 del mismo club solo para el campeón con la mejor valla); si estaba en el TOTS-M, entra al TOTS-M el mejor medio que no estaba en ningún equipo.
+
+- 1937 DPOY: Luis Vasini → Esteban Malazzo
+- 1938 DPOY: Sabino Coletta → Blas Fernando Bello
+- 1939 DPOY: Sabino Coletta → Raúl Osvaldo Leguizamón
+- 1940 DPOY: José Salomón → Jorge Héctor Alberti
+- 1941 DPOY: Jorge Héctor Alberti → Ricardo Alfredo Vaghi
+- 1943 DPOY: José Manuel Marante → Carlos Sosa
+- 1944 DPOY: José Manuel Marante → Carlos Sosa
+- 1945 DPOY: José Salomón → Ricardo Alfredo Vaghi
+- 1947 DPOY: Ricardo Alfredo Vaghi → Néstor Raúl Rossi
+- 1949 DPOY: Ricardo Alfredo Vaghi → Norberto Antonio Yacono
+- 1953 DPOY: Alfredo Ricardo Pérez → Amadeo Carrizo
+- 1954 DPOY: Juan Carlos Colman → Amadeo Carrizo
+- 1956 DPOY: Federico Vairo → Amadeo Carrizo
+- 1957 DPOY: Pedro Rodolfo Dellacha → Oscar Hernán Mantegari
+- 1960 DPOY: José Manuel Ramos Delgado → Amadeo Carrizo
+- 1963 DPOY: José Manuel Ramos Delgado → Amadeo Carrizo
+- 1965 DPOY: José Manuel Ramos Delgado → Antonio Ubaldo Rattin
+- 1941 CB: Jorge Héctor Alberti → Ricardo Alfredo Vaghi
+- 1941 MID: Antonio Sastre → Ángel Perucca
+- 1945 CB: José Salomón → Ricardo Alfredo Vaghi
+- 1945 MID: Ángel Perucca → Ernesto Lazzatti
+- 1945 TOTS-M: Ángel Perucca → Eusebio Videla
+- 1945 TOTS-M: Natalio Pescia → Oscar Carlos Sastre
+- 1954 TOTS-A: Raúl Francisco Gutiérrez → Ricardo Segundo Bonelli
+- 1937 TOTS-M: sale Esteban Malazzo (pasa al TOTS-D), entra Jorge Geist (GIM, G, +8,9)
+- 1937 TOTS-D: entra Esteban Malazzo (DPOY), sale Alberto Cuello (RIV, +5,4)
+- 1938 TOTS-D: entra Blas Fernando Bello (DPOY), sale Victor Miguel Valussi (BOC, +6,2)
+- 1939 TOTS-M: sale Raúl Osvaldo Leguizamón (pasa al TOTS-D), entra Ángel Perucca (NOB, G, +9,7)
+- 1939 TOTS-D: entra Raúl Osvaldo Leguizamón (DPOY), sale José Salomón (RAC, +6,4)
+- 1940 CB: José Salomón → Jorge Héctor Alberti (por el DPOY)
+- 1943 TOTS-M: sale Carlos Sosa (pasa al TOTS-D), entra Jorge Antonio Titonell (HUR, GF, +5,9)
+- 1943 TOTS-D: entra Carlos Sosa (DPOY), sale Victor Miguel Valussi (BOC, +9,9)
+- 1944 TOTS-M: sale Carlos Sosa (pasa al TOTS-D), entra Manuel José Giudice (HUR, G, +7,5)
+- 1944 TOTS-D: entra Carlos Sosa (DPOY), sale Eduardo Enrique Rodríguez (EST, +2,9)
+- 1947 TOTS-M: sale Néstor Raúl Rossi (pasa al TOTS-D), entra Roberto Eugenio Dutruel (CHA, G, +7,6)
+- 1947 TOTS-D: entra Néstor Raúl Rossi (DPOY), sale Juan Carlos Violini (EST, +3,4)
+- 1949 TOTS-M: sale Norberto Antonio Yacono (pasa al TOTS-D), entra Roberto José Puissegur (NOB, GF, +6,5)
+- 1949 TOTS-D: entra Norberto Antonio Yacono (DPOY), sale Oscar Antonio Huss (VEL, +5,8)
+- 1953 Golden Glove: Julio Elías Musimessi → Amadeo Carrizo (por el DPOY)
+- 1953 TOTS-D: entra Amadeo Carrizo (DPOY), sale Oscar Antonio Huss (VEL, +3,0)
+- 1954 Golden Glove: Julio Elías Musimessi → Amadeo Carrizo (por el DPOY)
+- 1954 TOTS-D: entra Amadeo Carrizo (DPOY), sale Alfredo Ricardo Pérez (RIV, +4,6)
+- 1956 Golden Glove: Rogelio Antonio Domínguez → Amadeo Carrizo (por el DPOY)
+- 1956 TOTS-D: entra Amadeo Carrizo (DPOY), sale Jorge Carlos Mousegne (IND, +2,5)
+- 1957 TOTS-M: sale Oscar Hernán Mantegari (pasa al TOTS-D), entra Guilermo César Reynoso (SLO, G, +11,5)
+- 1957 TOTS-D: entra Oscar Hernán Mantegari (DPOY), sale Federico Vairo (RIV, +8,5)
+- 1960 TOTS-D: entra Amadeo Carrizo (DPOY), sale Marcelo Edmundo Oscar Etchegaray (RIV, +8,8)
+- 1963 TOTS-D: entra Amadeo Carrizo (DPOY), sale José Varacka (RIV, +13,4)
+- 1964 TOTS-M: sale Antonio Ubaldo Rattin (pasa al TOTS-D), entra Norberto Santiago Raffo (BAN, PG, +10,3)
+- 1964 TOTS-D: entra Antonio Ubaldo Rattin (DPOY), sale Carmelo Simeone (BOC, +13,6)
+- 1965 TOTS-M: sale Antonio Ubaldo Rattin (pasa al TOTS-D), entra Daniel Alberto Willington (VEL, PG, +11,8)
+- 1965 TOTS-D: entra Antonio Ubaldo Rattin (DPOY), sale José María Silvero (BOC, +11,7)
+- 1936 FMVP: Bernabé Ferreyra → José Manuel Moreno (el BDO es del campeón)
+- 1947 FMVP: José Manuel Moreno → Alfredo Di Stéfano (el BDO es del campeón)
+- 1952 FMVP: Santiago Julio Vernazza → Félix Loustau (el BDO es del campeón)
+- 1937: Esteban Malazzo es lateral (medio de costado) y antes de 1962 no hay premio de laterales
+- 1939: el MID es de Sastre: Raúl Osvaldo Leguizamón queda sin él (excepción del usuario)
+- 1943: Carlos Sosa es lateral (medio de costado) y antes de 1962 no hay premio de laterales
+- 1949: Norberto Antonio Yacono es lateral (medio de costado) y antes de 1962 no hay premio de laterales
+- 1957: Oscar Hernán Mantegari es lateral (medio de costado) y antes de 1962 no hay premio de laterales

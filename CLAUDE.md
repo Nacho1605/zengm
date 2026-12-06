@@ -414,7 +414,14 @@ v2.14.1 → v2.14.2).
   debutantes estrictos (primera temporada en la liga; pedido del usuario,
   v3.5.11). Desde la v3.5.11, la lista del usuario manda: lo que la revisión
   no comparte se le muestra como dudas, sin aplicar
-  (`premios/revision-lista-9-2026-12-06.md`). SUB antes de 1950 = "mejor
+  (`premios/revision-lista-9-2026-12-06.md`). Coherencia desde la v3.5.12
+  (el usuario): el DPOY es el mejor de su puesto ese año (arquero: Golden
+  Glove; central: CB; medio: MID, salvo los años del MID de Sastre;
+  lateral: FB desde 1962, antes no hay) y va en el TOTS-D; el FMVP es el
+  mejor del equipo campeón, y si el BDO es del campeón, el FMVP es el BDO
+  (1948, Veiga, aparte). El D.json de estas revisiones y de
+  `historicos-tanda.py` sale de la v3.3.4: con el de una versión nueva los
+  puntajes se mueven ±0,1 (TRASPASO, bitácora de la v3.5.12). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:

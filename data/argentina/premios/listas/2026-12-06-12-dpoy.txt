@@ -1,0 +1,75 @@
+(Decisiones del usuario del 06/12/2026 sobre revision-dpoy-y-dudas-2026-12-06.md y la coherencia que pidió: "si un jugador es DPOY, también debe ser el mejor jugador del año en su posición, sea cual sea (salvo los años en los que Sastre es el MID) y aparecer en el TOTS-D"; "el FMVP representa al mejor jugador del equipo campeón... Cuando el MVP ya es del equipo campeón, se repite MVP/FMVP". Armada con coherencia.py)
+PREMIOS 1936
+FMVP: José Manuel Moreno (RIV)
+PREMIOS 1937
+DPOY: Esteban Malazzo (RIV)
+TOTS-D: Luis Vasini (RIV); Sabino Coletta (IND); Fermín Díaz de Lecea (IND); Carlos Armando Wilson (BOC); Esteban Malazzo (RIV)
+TOTS-M: Victorio Luis Spinetto (VEL); Celestino Martínez (IND); Antonio Sastre (1912) (IND); Pedro Bonifacio "arico" Suárez (BOC); Jorge Geist (GIM)
+PREMIOS 1938
+DPOY: Blas Fernando Bello (IND)
+TOTS-D: Sabino Coletta (IND); Fermín Díaz de Lecea (IND); Ricardo Alfredo Vaghi (RIV); Alberto Cuello (RIV); Blas Fernando Bello (IND)
+PREMIOS 1939
+DPOY: Raúl Osvaldo Leguizamón (IND)
+TOTS-D: Sabino Coletta (IND); Fermín Díaz de Lecea (IND); Victor Miguel Valussi (BOC); Néstor Gilli (NOB); Raúl Osvaldo Leguizamón (IND)
+TOTS-M: Antonio Sastre (1912) (IND); Celestino Martínez (IND); Manuel José Giudice (HUR); Jorge Antonio Titonell (HUR); Ángel Perucca (NOB)
+PREMIOS 1940
+DPOY: Jorge Héctor Alberti (HUR)
+CB: Jorge Héctor Alberti (HUR)
+PREMIOS 1941
+DPOY: Ricardo Alfredo Vaghi (RIV)
+MID: Ángel Perucca (NOB)
+CB: Ricardo Alfredo Vaghi (RIV)
+PREMIOS 1943
+DPOY: Carlos Sosa (BOC)
+TOTS-D: Luis Antonio Ferreyra (RIV); José Manuel Marante (BOC); Ricardo Alfredo Vaghi (RIV); Jorge Héctor Alberti (HUR); Carlos Sosa (BOC)
+TOTS-M: Ernesto Lazzatti (BOC); Bruno Victorio Rodolfi (RIV); Norberto Antonio Yacono (RIV); Ángel Zubieta (SLO); Jorge Antonio Titonell (HUR)
+PREMIOS 1944
+DPOY: Carlos Sosa (BOC)
+TOTS-D: José Manuel Marante (BOC); Victor Miguel Valussi (BOC); Ricardo Alfredo Vaghi (RIV); Ángel Zubieta (SLO); Carlos Sosa (BOC)
+TOTS-M: Natalio Pescia (BOC); José Ramos (RIV); Luis Villa (EST); Ángel Perucca (NOB); Manuel José Giudice (HUR)
+PREMIOS 1945
+DPOY: Ricardo Alfredo Vaghi (RIV)
+MID: Ernesto Lazzatti (BOC)
+CB: Ricardo Alfredo Vaghi (RIV)
+TOTS-M: José Ramos (RIV); Norberto Antonio Yacono (RIV); Ernesto Lazzatti (BOC); Oscar Carlos Sastre (IND); Eusebio Videla (HUR)
+PREMIOS 1947
+DPOY: Néstor Raúl Rossi (RIV)
+FMVP: Alfredo Di Stéfano (RIV)
+TOTS-D: Ricardo Alfredo Vaghi (RIV); Ángel Natalio Allegri (VEL); José Manuel Marante (BOC); Juan Pío Barraza (IND); Néstor Raúl Rossi (RIV)
+TOTS-M: José Ramos (RIV); Luis Villa (EST); Oscar Carlos Sastre (IND); Norberto Antonio Yacono (RIV); Roberto Eugenio Dutruel (CHA)
+PREMIOS 1949
+DPOY: Norberto Antonio Yacono (RIV)
+TOTS-D: Ricardo Alfredo Vaghi (RIV); Higinio Florentino García (RAC); Ángel Natalio Allegri (VEL); Juan Carlos Menéndez (PLA); Norberto Antonio Yacono (RIV)
+TOTS-M: Juan Carlos Fonda (RAC); Manuel Rodríguez (PLA); Ernesto Gutiérrez (RAC); Luis Villa (EST); Roberto José Puissegur (NOB)
+PREMIOS 1952
+FMVP: Félix Loustau (RIV)
+PREMIOS 1953
+Golden Glove: Amadeo Carrizo (RIV)
+DPOY: Amadeo Carrizo (RIV)
+TOTS-D: Alfredo Ricardo Pérez (RIV); Oscar Alberto Américo Basso (SLO); Pedro Rodolfo Dellacha (RAC); Ángel Natalio Allegri (VEL); Amadeo Carrizo (RIV)
+PREMIOS 1954
+Golden Glove: Amadeo Carrizo (RIV)
+DPOY: Amadeo Carrizo (RIV)
+TOTS-D: Juan Carlos Colman (1925) (BOC); Juan Pío Barraza (IND); Juan Carlos Violini (IND); Héctor Raúl Otero (BOC); Amadeo Carrizo (RIV)
+TOTS-A: José Borello (BOC); Norberto Conde (VEL); Ricardo Segundo Bonelli (IND); Ángel Antonio Berni (SLO); Rodolfo Joaquín Micheli (IND)
+PREMIOS 1956
+Golden Glove: Amadeo Carrizo (RIV)
+DPOY: Amadeo Carrizo (RIV)
+TOTS-D: Federico Vairo (RIV); Pedro Rodolfo Dellacha (RAC); Alfredo Ricardo Pérez (RIV); Federico Roberto Edwards (BOC); Amadeo Carrizo (RIV)
+PREMIOS 1957
+DPOY: Oscar Hernán Mantegari (RIV)
+TOTS-D: Alfredo Ricardo Pérez (RIV); Juan Alberto Bendazzi (IND); Federico Roberto Edwards (BOC); Orlando José Peloso (HUR); Oscar Hernán Mantegari (RIV)
+TOTS-M: Antonio Ubaldo Rattin (BOC); Rafael José García Fierro (VEL); Jorge Ismael Ruiz (HUR); Néstor Raúl Rossi (RIV); Guilermo César Reynoso (SLO)
+PREMIOS 1960
+DPOY: Amadeo Carrizo (RIV)
+TOTS-D: José Manuel Ramos Delgado (RIV); Rubén Marino Navarro (IND); Silvio Marzolini (BOC); Tomás Rolan (IND); Amadeo Carrizo (RIV)
+PREMIOS 1963
+DPOY: Amadeo Carrizo (RIV)
+TOTS-D: José Manuel Ramos Delgado (RIV); Rubén Marino Navarro (IND); Roberto Oscar Ferreiro (IND); Oscar Raimundo Martín (RAC); Amadeo Carrizo (RIV)
+PREMIOS 1964
+TOTS-D: Orlando (BOC); Silvio Marzolini (BOC); Roberto Oscar Ferreiro (IND); José Rafael Albrecht (SLO); Antonio Ubaldo Rattin (BOC)
+TOTS-M: Roberto Matosas (RIV); Osvaldo Luis Mura (IND); Carlos Timoteo Griguol (ATL); Roberto Telch (SLO); Norberto Santiago Raffo (BAN)
+PREMIOS 1965
+DPOY: Antonio Ubaldo Rattin (BOC)
+TOTS-D: José Manuel Ramos Delgado (RIV); Silvio Marzolini (BOC); Roberto Matosas (RIV); Roberto Perfumo (RAC); Antonio Ubaldo Rattin (BOC)
+TOTS-M: Eduardo Raúl Flores (EST); Vladislao Cap (RIV); Juan Carlos Sarnari (RIV); José Pastoriza (RAC); Daniel Alberto Willington (VEL)

@@ -1,0 +1,72 @@
+(Mensaje del usuario del 06/12/2026, tal cual, sobre revision-dpoy-y-dudas-2026-12-06.md. Se aplicó con la lista 2026-12-06-12-dpoy.txt)
+DPOY:
+
+1932: Mantener
+1933: Mantener
+1934: Mantener
+1935: Mantener
+1936: Mantener
+1937: Malazzo
+1938: Bello
+1939: Leguizamón
+1940: Alberti
+1941: Vaghi
+1942: Mantener
+1943: Sosa
+1944: Sosa
+1945: Vaghi
+1946: Basso
+1947: Rossi
+1948: Mantener
+1949: Yácono
+1950: Mantener
+1951: Mantener
+1952: Mantener
+1953: Carrizo
+1954: Carrizo
+1955: Mantener
+1956: Carrizo
+1957: Mantegari
+1958: Mantener
+1959: Mantener
+1960: Carrizo
+1961: Mantener
+1962: Mantener
+1963: Carrizo
+1964: Mantener
+1965: Rattin
+1966: Mantener
+
+Recordemos mantener la coherencia: si un jugador es DPOY, también debe ser el mejor jugador del año en su posición, sea cual sea (salvo los años en los que Sastre es el MID) y aparecer en el TOTS-D. 
+
+Sobre las 31 dudas (sin contar DPOY):
+
+1939 WNG: García
+1941 CB: Vaghi
+1941 TOTS-D: Alberti
+1941 MID: Perucca
+1944 TOTS-A: Varela
+1945 CB: Vaghi
+1945 TOTS-D: Salomón
+1945 MID: Lazzatti
+1945 TOTS-M: Videla y Sastre
+1950 BDO: Méndez
+1950 N10: Méndez
+1951 BDO: Gómez
+1952 BDO: Loustau
+1952 WNG: Loustau
+1954 TOTS-A: Bonelli
+1956 BDO: Sívori
+1956 N10: Sívori
+1957 CB: Dellacha
+1957 MID: Rossi
+1957 TOTS-M: Rossi
+1958 ROY: Federico
+1963 BDO: Carrizo
+1963 MID: Rattin
+1964 STR: Artime
+1966 BDO: Perfumo
+
+Sobre los FMVP:
+
+No sé si te habías dado cuenta, pero naturalmente el FMVP representa al mejor jugador del equipo campeón – o por lo menos eso es lo que estaba intentando hacer. Cuando el MVP ya es del equipo campeón, se repite MVP/FMVP.

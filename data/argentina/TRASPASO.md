@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.11**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.11_futbol.json`, sha256
-`1aeff22603e06026d39c50c1780fe3b539445b43c1b06270e9d00f08a493c5e3`; las anteriores, v3.5.10 y v3.5.9, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.12**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.12_futbol.json`, sha256
+`fd9f9cfc5e7919478ca0191373fc1532fb4f043fc87c1cf876103aae2a1126a3`; las anteriores, v3.5.11 y v3.5.10, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -129,8 +129,11 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    y el DPOY de 1932-1966 (los dos mejores de cada línea por año; él: "hago
    un particular énfasis en el DPOY"), en
    `premios/revision-dpoy-y-dudas-2026-12-06.md`, con la lectura de Claude
-   (20 cambios en las dudas, 12 en el DPOY). Esperar su respuesta y armar
-   la v3.5.12.
+   (20 cambios en las dudas, 12 en el DPOY). Resuelto en la v3.5.12 (el
+   usuario decidió cada uno; bitácora). Reglas que quedan: el DPOY es el
+   mejor de su puesto (premio del puesto) y va en el TOTS-D; el FMVP es el
+   mejor del campeón, y el BDO si el BDO es del campeón
+   (`premios/revision-dpoy-y-dudas-2026-12-06.md`, parte 3).
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1134,6 +1137,46 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.12): DPOY con coherencia y FMVP del campeón.**
+- El usuario decidió el DPOY de cada año y las 31 dudas (mensaje tal cual
+  en `premios/listas/2026-12-06-12-decisiones-usuario.txt`): 17 DPOY nuevos
+  (Malazzo 1937, Bello 1938, Leguizamón 1939, Alberti 1940, Vaghi 1941 y
+  1945, Sosa 1943 y 1944, Rossi 1947, Yacono 1949, Carrizo 1953, 1954,
+  1956, 1960 y 1963, Mantegari 1957, Rattin 1965); de las dudas cambian 1941
+  CB Vaghi y MID Perucca, 1945 CB Vaghi, MID Lazzatti y TOTS-M Videla y
+  Oscar Sastre, y 1954 TOTS-A Bonelli; el resto se mantiene.
+- Coherencia que pidió: "si un jugador es DPOY, también debe ser el mejor
+  jugador del año en su posición, sea cual sea (salvo los años en los que
+  Sastre es el MID) y aparecer en el TOTS-D". Arquero → Golden Glove
+  (Carrizo 1953, 1954 y 1956; Bello 1938 y Carrizo 1960 y 1963 ya lo
+  tenían); central → CB (Alberti 1940); medio → MID (Leguizamón 1939 no:
+  es de Sastre); lateral → FB desde 1962. Antes de 1962 no hay premio de
+  laterales: Malazzo, Sosa 1943, Yacono y Mantegari quedan sin otro premio
+  (así lo pidió con "1957 MID: Rossi"). Para meter al DPOY en el TOTS-D
+  sale el más flojo (nunca el CB ni el FB; tope de club); si estaba en el
+  TOTS-M, entra el mejor medio libre. Rattin 1964 (que ya era DPOY) también
+  pasó al TOTS-D. Detalle de cada movimiento: parte 3 del MD.
+- FMVP (el usuario: "naturalmente el FMVP representa al mejor jugador del
+  equipo campeón... Cuando el MVP ya es del equipo campeón, se repite
+  MVP/FMVP"): 1936 Moreno (por Bernabé Ferreyra), 1947 Di Stéfano (por
+  Moreno) y 1952 Loustau (por Vernazza); 1948 sigue Veiga (la huelga).
+  En total, 54 premios cambiados (`premios/listas/2026-12-06-12-dpoy.txt`,
+  hecha con un script de la sesión que usa los datos de
+  `premios-objetivos.py`).
+- Ojo: `premios-objetivos.py` y `historicos-tanda.py` usan el D.json de
+  `revision-datos.py` sobre la v3.3.4 (con el de una versión nueva, los
+  puntajes se mueven ±0,1 y la tanda no daría igual). Para rehacerlo:
+  `git show` de la v3.3.4 (versiones.md) y `revision-datos.py`.
+- Comprobado: los dos armados dan la misma huella (`fd9f9cfc5e7919478ca0191373fc1532fb4f043fc87c1cf876103aae2a1126a3`);
+  validación con 0 errores; auditoría igual a la de la v3.5.11; carreras de
+  los retirados que no cuadran: 0; los 14.652 jugadores conservan pid,
+  nombre y nacimiento. Contra la v3.5.11 cambian 87 jugadores: 61 en sus
+  premios, 66 en algún OVR de temporada (por `premios-valores.ts`; mejor
+  OVR: 12 suben y 25 bajan) y 8 en el OVR del draft. Avisos nuevos del
+  armado: los DPOY arqueros (Bello 1938, Carrizo) no se acomodan como
+  defensores en `premios-valores.ts` (ya tienen el empujón del Golden
+  Glove). Páginas republicadas (premios 1796590820-1298).
 
 **06/12/2026 (sin versión): 7 dudas aceptadas y revisión del DPOY.**
 - El usuario: "cada tanto algún defensor, mediocampista o arquero debería
