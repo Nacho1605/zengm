@@ -1812,8 +1812,9 @@
 						"club": "HUR"
 					},
 					{
-						"nombre": "José Manuel Moreno",
-						"club": "RIV"
+						"nombre": "Vicente de la Mata",
+						"nac": 1917,
+						"club": "IND"
 					}
 				]
 			},
@@ -1837,8 +1838,8 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Jorge Félix Alcalde",
-						"club": "RIV"
+						"nombre": "Manuel José Giudice",
+						"club": "HUR"
 					}
 				]
 			}
@@ -2767,8 +2768,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Carlos Sosa",
-						"club": "BOC"
+						"nombre": "Ángel Labruna",
+						"club": "RIV"
 					}
 				]
 			},
@@ -2995,8 +2996,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Rinaldo Martino",
-						"club": "SLO"
+						"nombre": "Ángel Labruna",
+						"club": "RIV"
 					}
 				]
 			},
@@ -3451,7 +3452,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Moreno",
+						"nombre": "Alfredo Di Stéfano",
 						"club": "RIV"
 					}
 				]
@@ -5012,8 +5013,8 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Ernesto Grillo",
-						"club": "IND"
+						"nombre": "Norberto Conde",
+						"club": "VEL"
 					},
 					{
 						"nombre": "Raúl Francisco Gutiérrez",
@@ -6052,8 +6053,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Oreste Osmar Corbatta",
-						"club": "RAC"
+						"nombre": "Ángel Osvaldo Nardiello",
+						"club": "BOC"
 					}
 				]
 			},

@@ -123,7 +123,14 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    Desde la v3.5.11, la lista del usuario manda (67 lugares, "sujeto a
    revisión"); la revisión objetiva no coincide en 38 premios, que quedan
    como dudas para él: `premios/revision-lista-9-2026-12-06.md` (los BDO
-   1963 Carrizo y 1952 Loustau, los que más se alejan). Esperar su respuesta.
+   1963 Carrizo y 1952 Loustau, los que más se alejan). El usuario aceptó 7
+   (1939 TOTS-A y All-Rookie, BDO 1944, 1945 y 1947, 1953 TOTS-A, 1958 WNG):
+   en `premios/a-mano.json` y en la página, SIN versión armada. Las otras 31
+   y el DPOY de 1932-1966 (los dos mejores de cada línea por año; él: "hago
+   un particular énfasis en el DPOY"), en
+   `premios/revision-dpoy-y-dudas-2026-12-06.md`, con la lectura de Claude
+   (20 cambios en las dudas, 12 en el DPOY). Esperar su respuesta y armar
+   la v3.5.12.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1127,6 +1134,24 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (sin versión): 7 dudas aceptadas y revisión del DPOY.**
+- El usuario: "cada tanto algún defensor, mediocampista o arquero debería
+  ganar el MVP del torneo – es raro, pero tiene sentido: Yashin ganó el BDO
+  en 1963. Asimismo, una gran parte del MVP tiene que ver con la calidad del
+  equipo: es lógico que un jugador de mitad de tabla tenga un usage mucho
+  más alto que uno de un equipo grande, pero eso no significa que sea
+  mejor." Aceptó 7 de las 38 dudas (`premios/listas/2026-12-06-11-aceptados.txt`,
+  aplicadas; `chequear.py`: sin problemas salvo el FMVP 1948 de Veiga, ya
+  conocido). Para el resto pidió "una revisión un poco más desarrollada (sin
+  gasto grande de tokens)" y, para el DPOY (hasta ahora casi todos
+  centrales), los dos mejores arqueros, centrales, laterales y medios de
+  cada año.
+- `premios/revision-dpoy-y-dudas-2026-12-06.md`: las 31 dudas con el
+  contexto (club, puesto en la tabla, valla, lista mundial) y una lectura de
+  Claude con sus dos criterios, y el DPOY año por año. Propuesta destacada:
+  el MID de Perucca de 1945 (+3,0) parece de 1941 (+10,0). Página de
+  premios republicada con los 7 (versión 1796588642-91e2).
 
 **06/12/2026 (v3.5.11): lista de retoques del usuario y All-Rookie estrictos.**
 - El usuario mandó su lista de premios 1932-1966 encima de las 26 de la
