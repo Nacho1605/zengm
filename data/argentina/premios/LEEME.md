@@ -147,8 +147,13 @@ Dónde se ven:
 | `listas/2026-12-06-3-correcciones.txt` | 1932-1953 | v3.5.6 | correcciones de Claude pedidas por el usuario: 8 Playmaker al que más pases de gol dio, DPOY 1943 Luis Antonio Ferreyra (RIV) y TOTS-A 1953 con Raúl Francisco Gutiérrez (GIM) en lugar de Ernesto Gutiérrez (RAC) |
 | `listas/2026-12-06-4.txt` | 1955 a 1966 (12) | v3.5.7 | 221 líneas de la gala (413 premios contando cada jugador de los equipos ideales); FB desde 1962; ningún premio libre |
 | `listas/2026-12-06-5-correcciones.txt` | 1938-1966 | v3.5.8 | correcciones de Claude ("Libertad creativa para corregir los errores"): Reynoso 1959 sale del TOTS-A (entra Facundo), 4 cambios de reparto por club en los equipos ideales y 3 All-Rookie que ya habían jugado temporadas enteras (1940, 1943 y 1948) |
+| `listas/2026-12-06-6-objetiva.txt` | 1933-1966 | v3.5.9 | revisión objetiva de Claude (el usuario: "es mucho más probable que YO cometa un error que lo cometas vos... acá debería premiar la objetividad"), con `tools/argentina/premios-objetivos.py`: 122 de 1.048 premios cambian (BDO 11, ROY 12, All-Rookie 37, TOTS-M 21, TOTS-A 12...) |
 
 Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.
 Revisión de 1955-1966 y reparto por club de los equipos ideales (06/12):
 `revision-1955-1966-2026-12-06.md` (con las correcciones de la v3.5.8 al
 final).
+Revisión objetiva de 1932-1966 (06/12, v3.5.9): `revision-objetiva-2026-12-06.md`
+(la regla y cada cambio). Cada lista nueva del usuario se pasa también por
+`premios-objetivos.py` (con 1967-1989 habrá que sumar esos años: hoy mide
+1932-1966).

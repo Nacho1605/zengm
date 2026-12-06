@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.8**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.8_futbol.json`, sha256
-`5b2f5c4c2495d475aa9671bf98e120ab91201ef7575ca51d3b7e647dd519b5d4`; las anteriores, v3.5.7 y v3.5.6, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.9**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.9_futbol.json`, sha256
+`3c594f02911736541ead2a64f76548ea1bc3d833341c3853718958fa2d485ed3`; las anteriores, v3.5.8 y v3.5.7, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -37,7 +37,9 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   (`historicos/puestos.json`); desde la v3.5.7, sin frenos para las
   leyendas (pedido del usuario); desde la v3.5.8, con el puesto de cada
   temporada y 8 correcciones (Reynoso 1959, reparto por club de los equipos
-  ideales, 3 All-Rookie que ya habían jugado).
+  ideales, 3 All-Rookie que ya habían jugado); desde la v3.5.9, revisión
+  objetiva (el usuario: "acá debería premiar la objetividad"): 122 de 1.048
+  cambian (`premios-objetivos.py`, `premios/revision-objetiva-2026-12-06.md`).
 - **Puesto por temporada** (desde la v3.5.8; archivo del proyecto "Anuarios"
   del usuario, `tablas-historicas/fuente/puestos_1932_1989.xlsx`): cada
   temporada de los históricos con su puesto, el segundo como secundaria;
@@ -48,24 +50,30 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 06/12 (v3.5.8): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.7;
-  `control-carrera.ts`: 0 temporadas que no cuadran; 0 premios de un puesto
-  fuera de su puesto (bitácora del 06/12). Lo de la v3.5.7 y antes, en la
-  bitácora.
+- **Comprobado** el 06/12 (v3.5.9): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.8 salvo los 3
+  jugadores nuevos (los Rodríguez separados); `control-carrera.ts`: 0
+  temporadas que no cuadran; los 180 premios de un puesto, en su puesto;
+  todos los pid de la v3.5.8 con el mismo jugador (bitácora del 06/12). Lo
+  de la v3.5.8 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.8 (retirados e históricos en RET, solo rasgos; la tanda 3 no
+  con la v3.5.9 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.8:
-  los 9.755 retirados, de a 200, con buscador, club y época (y el campo de
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.9:
+  los 9.758 retirados, de a 200, con buscador, club y época (y el campo de
   jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796544483-2257`, v3.5.8;
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796547276-9d48`, v3.5.9;
   desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.6, v3.5.7
-  y v3.5.8); todas las demás en `versiones.md`.
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.7, v3.5.8
+  y v3.5.9); todas las demás en `versiones.md`. Resumen breve para el
+  usuario de la v3.5.8 y la v3.5.9: `cambios-v3.5.8-v3.5.9.md`.
+
+- **Países** (desde la v3.5.9): los históricos con el nombre del país en
+  inglés, como lo pide el juego para la bandera (`PAIS_JUEGO` en
+  `historicos.ts`: Brazil, Peru, Spain, Italy, Mexico, France).
 
 **Lo que sigue (04/12):**
 0. **Premios a mano (v3.5.2; 1932-1966 cargados desde la v3.5.7):** con cada
@@ -83,6 +91,16 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    Pregunta abierta (06/12, v3.5.8): Luis Villa va de G en todas sus
    temporadas (`historicos/puestos.json`), pero el archivo de puestos lo pone
    de zaguero (FC) hasta 1938: ¿G en todas o FC esas temporadas?
+   Desde la v3.5.9, cada lista nueva se pasa también por
+   `premios-objetivos.py` (hoy mide 1932-1966: sumar 1967-1989 cuando lleguen
+   esas listas). Pregunta abierta (v3.5.9): otros nombres con carreras de
+   más de 20 años, que pueden ser dos jugadores como Miguel Ángel Rodríguez:
+   Raúl Martínez (1934-1957), Antonio Ángel Martínez (1933-1955), Jorge
+   Domínguez (1962-1984), Oscar Más (1964-1985), Roberto Rodríguez
+   (1935-1955), Francisco Rodríguez (1932-1952), Juan José Eufemio Negri
+   (1938-1958) y Miguel Ángel López (1964-1984). Se separan con `SEPARAR` en
+   `historicos-tanda.py` (por clubes; los nuevos van al final de la tanda,
+   para no mover el pid de nadie).
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1086,6 +1104,54 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.9): países en inglés, los cuatro Miguel Ángel Rodríguez y revisión objetiva de los premios.**
+- El usuario: "Quiero que me armes un MD breve con los cambios realizados
+  sin gastar muchos tokens" (`cambios-v3.5.8-v3.5.9.md`); "Los jugadores
+  brasileños salen sin bandera porque pusiste el nombre del país en español.
+  Debe leerse 'Brazil'"; "Son cuatro Miguel Ángel Rodríguez distintos. Uno
+  con carrera en RIV, BOC, FCO y PLA, otro con carrera solo en INS, otro con
+  carrera solo en AJA, y el último en GEM, INR y CAE"; "es mucho más
+  probable que YO cometa un error que lo cometas vos. Tenés libertad
+  creativa para solucionar todos los problemas que encuentres con respecto a
+  la asignación de awards... acá debería premiar la objetividad".
+- Países: `PAIS_JUEGO` en `historicos.ts` (Brasil, Perú, España, Italia,
+  México, Francia → el nombre en inglés del juego). 149 históricos; en el
+  archivo no queda ningún país en español (66 Brazil). Los libres ya tenían
+  el país en inglés (el "pais" de su "planilla" es el de la liga de su club,
+  no la bandera).
+- Rodríguez: `SEPARAR` en `historicos-tanda.py` (por clubes, dentro del
+  tramo de años). El de 1957-1986 pasa a ser cuatro: RIV-BOC-FCO-PLA
+  (1957-1966, conserva su pid), INS 1979-1986 con CAR 1978 (los dos de
+  Córdoba, años seguidos), AJA 1975 y GEM-INR-CAE 1981-1982. El de FCO
+  1938-1943 ya estaba aparte. Los tres nuevos van al final de la tanda
+  (pid 16600-16602): el primer armado los ponía en el medio y corría el pid
+  de los históricos de después (las anotaciones de la página de retirados y
+  `desde-juego.ts` van por pid); se corrigió antes de entregar.
+- Premios: `premios-objetivos.py` (nuevo) mide cada premio 1932-1966 con el
+  puntaje de la temporada (el del OVR, sin jerarquía, suavizado ni edad) y
+  lo pasa al mejor si el elegido estaba 4 puntos o más atrás; arqueros por
+  la valla menos vencida; defensores, además, con menos goles recibidos; MIP
+  solo si no mejoró; un jugador en un solo equipo ideal por año; reparto
+  por club también en los All-Rookie. 122 de 1.048 cambian
+  (`premios/listas/2026-12-06-6-objetiva.txt`, informe en
+  `premios/revision-objetiva-2026-12-06.md`): BDO 11 (Walter Gómez 1950 →
+  Simes; Moreno 1941 → Canteli; Pedernera 1942 → Martino...), ROY 12,
+  All-Rookie 37, TOTS-M 21, TOTS-A 12, WNG 8, N10 6, MID 5, Golden Glove 4,
+  TOTS-D 3, MIP, STR y FB 1. Los All-Rookie con un partido antes (v3.5.8)
+  siguen valiendo.
+- Comprobado: armada dos veces desde la v2.0, misma huella (`3c594f02…`);
+  validación 0 errores; auditoría igual a la v3.5.8 salvo 14.643 jugadores
+  (3 más) y 12.032 College; `control-carrera.ts`: 0 temporadas que no
+  cuadran (por encima del récord del motor, como antes: puntos 777,
+  asistencias 26, triples 103, pérdidas 38, tapas 5); los 180 premios de un
+  puesto, en su puesto. Contra la v3.5.8: todos los pid con el mismo jugador
+  y 3 nuevos; cambian 843 (203 con algún OVR de temporada, 199 con premios,
+  149 con el país; mejor OVR: 54 suben y 63 bajan); 472 sin otro cambio
+  tienen estadísticas de 1963 y 1967-1989 un poco movidas (asistencias
+  estimadas de 1967-1989, mediana 0,07 por partido: el modelo se recalcula
+  con 1932-1966). `premios-valores.ts`: 1.200 temporadas movidas (1.272 en
+  la v3.5.8). Páginas republicadas en los mismos links.
 
 **06/12/2026 (v3.5.8): puesto por temporada y correcciones de premios.**
 - El usuario mandó el archivo de puestos de su proyecto "Anuarios"

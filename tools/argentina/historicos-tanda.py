@@ -231,6 +231,16 @@ for (s, gr), xs in valores.items():
         reg = [v for v, _, pj in xs if pj >= REGULAR]
         ref1966[gr] = (float(np.mean(reg)), float(np.std(reg)))
 HUECO = 10  # años sin jugar a partir de los cuales es otro jugador (homónimo)
+# Homónimos que el hueco no separa, por grupos de clubes (abreviaturas del
+# archivo). El usuario, 06/12/2026: "Son cuatro Miguel Ángel Rodríguez
+# distintos. Uno con carrera en RIV, BOC, FCO y PLA, otro con carrera solo en
+# INS, otro con carrera solo en AJA, y el último en GEM, INR y CAE". CAR
+# (Racing de Córdoba, 1978, que no nombró) va con el de Instituto: misma
+# ciudad y el año anterior a su llegada
+AL_FINAL = []
+SEPARAR = {
+    "RODRIGUEZ, Miguel Angel": [{"RIV", "BOC", "FCO", "PLA"}, {"INS", "CAR"}, {"AJA"}, {"GEM", "INR", "CAE"}],
+}
 
 
 # Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se
@@ -396,8 +406,38 @@ if NUMERO == 3:
                 print(f"AVISO: {n} ({'tanda 1 o 2' if n in ya else 'leyenda que sigue después de 1990'}) tiene un hueco de {HUECO} años o más: {segs}")
             continue
         no, ap = nombre_juego(n)
-        for k, seg in enumerate(segs):
-            TANDA.append((n, no, ap, {"anios": set(seg), "homonimo": k + 1 if len(segs) > 1 else None}))
+        partes = [{"anios": set(seg)} for seg in segs]
+        # Homónimos que el hueco no separa (desde la v3.5.9, los que marca el
+        # usuario): por los clubes de cada uno, dentro del tramo de esos años
+        if n in SEPARAR:
+            nuevas = []
+            for parte in partes:
+                anios_p = parte["anios"]
+                clubes_p = {CLUBES[c] for s_, c, r in FILAS_DE[n] if s_ in anios_p and (r[6] or 0) > 0}
+                grupos = [g for g in SEPARAR[n] if g & clubes_p]
+                if len(grupos) <= 1:
+                    nuevas.append(parte)
+                    continue
+                sobran = clubes_p - set().union(*grupos)
+                if sobran:
+                    raise SystemExit(f"SEPARAR {n}: clubes sin grupo {sorted(sobran)}")
+                for g in grupos:
+                    nuevas.append({"anios": {s_ for s_, c, r in FILAS_DE[n] if s_ in anios_p and CLUBES[c] in g and (r[6] or 0) > 0}, "clubes": g})
+            partes = nuevas
+            print(f"Separados por club: {n} en {len(partes)} jugadores: " + "; ".join(f"{sorted(x.get('clubes', []))} {sorted(x['anios'])}" for x in partes))
+        primera = True
+        for k, parte in enumerate(partes):
+            fila = (n, no, ap, {**parte, "homonimo": k + 1 if len(partes) > 1 else None})
+            # Los que agrega SEPARAR van al final de la tanda: así ningún otro
+            # histórico cambia de pid (las anotaciones del usuario en la página
+            # de retirados y desde-juego.ts van por pid); el primero queda en el
+            # lugar (y con el pid) del jugador que se separó
+            if "clubes" in parte and not primera:
+                AL_FINAL.append(fila)
+            else:
+                TANDA.append(fila)
+            primera = primera and "clubes" not in parte
+TANDA += AL_FINAL
 
 # Goleadores históricos del usuario (país): por apellido y año de debut
 def clave_goleador(texto):
@@ -415,7 +455,7 @@ for item in TANDA:
     extra = item[3] if len(item) > 3 else {}
     anios = extra.get("anios")
     tres = NUMERO == 3
-    filas_j = [x for x in FILAS_DE[anuario] if anios is None or x[0] in anios]
+    filas_j = [x for x in FILAS_DE[anuario] if (anios is None or x[0] in anios) and ("clubes" not in extra or CLUBES[x[1]] in extra["clubes"])]
     if tres:
         pj_arq = sum(r[6] or 0 for _, _, r in filas_j if r[5] == "Arquero")
         es_arquero = pj_arq * 2 >= sum(r[6] or 0 for _, _, r in filas_j) and pj_arq > 0

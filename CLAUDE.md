@@ -99,6 +99,7 @@ python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xl
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
 python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json]  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
 python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/historicos/puestos-por-temporada.json  # puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
+python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
 ```
 
@@ -202,8 +203,13 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     tanda guarda el valor de antes; el usuario, 04/12: "Dejalo en 10"); nombres con las tildes de los
     nombres que ya hay ("Angel" → "Ángel"); el mismo nombre con un hueco de
     10 años o más = dos jugadores (169, con el año de nacimiento en la
-    página); College = la "Procedencia" (club del archivo o el texto); país
-    por la procedencia; los del exterior, sin draft. Van solo a la página de
+    página) y, desde la v3.5.9, los que el usuario separa por club
+    (`SEPARAR` en `historicos-tanda.py`: los cuatro Miguel Ángel Rodríguez,
+    "uno con carrera en RIV, BOC, FCO y PLA, otro solo en INS, otro solo en
+    AJA, y el último en GEM, INR y CAE"; CAR 1978 va con el de INS); College = la "Procedencia" (club del archivo o el texto); país
+    por la procedencia (en el archivo, con el nombre en inglés del juego, o
+    no hay bandera: `PAIS_JUEGO` en `historicos.ts`, desde la v3.5.9;
+    "Brasil" → "Brazil", el usuario); los del exterior, sin draft. Van solo a la página de
     retirados (en la escalera, RET sigue con los de antes). Con ellos el
     archivo pesa 38,6 MB (6,3 comprimido) y el armado tarda unos 7 minutos.
     Informe: `fase3/historicos-tanda-3-2026-12-04.md`.
@@ -384,7 +390,15 @@ v2.14.1 → v2.14.2).
   creativa"): 3 del mismo club solo si fue campeón con la mejor línea, 4
   nunca (`premios/revision-1955-1966-2026-12-06.md`, con las correcciones de
   la v3.5.8: Reynoso 1959, el reparto y los All-Rookie que ya habían jugado
-  temporadas enteras). SUB antes de 1950 = "mejor
+  temporadas enteras). **Revisión objetiva desde la v3.5.9** (el usuario,
+  06/12: "es mucho más probable que YO cometa un error que lo cometas vos...
+  acá debería premiar la objetividad"): `premios-objetivos.py` mide cada
+  premio con el puntaje de esa temporada (el del OVR, sin jerarquía,
+  suavizado ni edad) y lo pasa al mejor si el elegido estaba 4 puntos o más
+  atrás (arqueros: la valla menos vencida; defensores: además, su club
+  recibió menos goles; MIP: solo si no mejoró; un jugador en un solo equipo
+  ideal por año); 122 de 1.048 cambiaron (`premios/revision-objetiva-2026-12-06.md`).
+  Pasar por ahí cada lista nueva del usuario. SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:

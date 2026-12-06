@@ -127,6 +127,17 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento, leyenda };
 	}),
 );
+// País con el nombre del juego (en inglés: con el de la tanda, en castellano,
+// el juego no muestra la bandera; el usuario, 06/12: "Los jugadores
+// brasileños salen sin bandera... Debe leerse 'Brazil'"; desde la v3.5.9)
+const PAIS_JUEGO: Record<string, string> = {
+	Brasil: "Brazil",
+	Perú: "Peru",
+	España: "Spain",
+	Italia: "Italy",
+	México: "Mexico",
+	Francia: "France",
+};
 // Nombre de Transfermarkt de cada puesto, para pasar el segundo puesto de una
 // temporada como posición secundaria (ratings-futbol.ts: "posicion")
 const NOMBRE_TM: Record<string, string> = {
@@ -385,7 +396,7 @@ for (const { jugadores } of cargadas) {
 				tid: -3,
 				firstName: e.nombre,
 				lastName: e.apellido,
-				born: { year: e.nacimiento, loc: e.pais },
+				born: { year: e.nacimiento, loc: PAIS_JUEGO[e.pais] ?? e.pais },
 				college: "",
 				draft: { round: 0, pick: 0, tid: -2, originalTid: -2, year: anioDraft, pot: 0, ovr: 0, skills: [] },
 				hgt: Math.round(cm / 2.54),
