@@ -27,6 +27,7 @@ import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ra
 import { nombresCompletos } from "./equipos-csv.ts";
 import { temporadaEnMotor } from "./conversion/escala.ts";
 import { completarTemporada } from "./conversion/carrera.ts";
+import { ajustarPorPremios, type Historico } from "./premios-valores.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -98,13 +99,88 @@ for (const x of league.players) {
 		ultimoPick.set(x.draft.year, Math.max(ultimoPick.get(x.draft.year) ?? 0, n));
 	}
 }
+// Las tandas, todas antes de empezar: los premios a mano acomodan el OVR de
+// cada temporada mirando a todos los de ese año (desde la v3.5.5,
+// premios-valores.ts)
+const cargadas = tandas.map((archivo) => ({
+	archivo,
+	jugadores: JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8")).jugadores as any[],
+}));
+const historicos: Historico[] = cargadas.flatMap(({ jugadores }) =>
+	jugadores.map((e) => {
+		const nombreTanda = [e.nombre, e.apellido].filter(Boolean).join(" ");
+		const o = DESDE_JUEGO[nombreTanda] ?? {};
+		if (e.pid !== undefined) {
+			const p = league.players.find((x: any) => x.pid === e.pid);
+			return { e, nombre: [p?.firstName, p?.lastName].filter(Boolean).join(" "), nac: o.nacimiento ?? p?.born.year };
+		}
+		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento };
+	}),
+);
+const GA = Array.isArray(league.gameAttributes)
+	? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value]))
+	: league.gameAttributes;
+const porPremios = ajustarPorPremios(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), GA.awards);
+console.log(`Premios → OVR: ${porPremios.cambios.length} temporadas acomodadas a los premios a mano (${porPremios.rondas} rondas)`);
+for (const c of porPremios.cambios) {
+	console.log(`Premios → OVR: ${c}`);
+}
+for (const a of porPremios.avisos) {
+	console.log(`Premios → OVR (aviso): ${a}`);
+}
+
+// Variación de los ratings de una temporada a otra (desde la v3.5.5; el
+// usuario, 06/12: "muchos números quedan estáticos a lo largo de todas sus
+// carreras"): a cada rating (menos la altura) se le suma un desvío que va
+// cambiando de a poco (cada año conserva el 70 % del anterior, más uno nuevo;
+// unos ±2 puntos en promedio), con azar de semilla fija por jugador. El OVR de
+// cada temporada no cambia
+const azarDe = (texto: string) => {
+	let h = 0x811c9dc5;
+	for (let i = 0; i < texto.length; i++) {
+		h ^= texto.charCodeAt(i);
+		h = Math.imul(h, 0x01000193) >>> 0;
+	}
+	let a = h || 1;
+	return () => {
+		a = (a + 0x6d2b79f5) >>> 0;
+		let x = a;
+		x = Math.imul(x ^ (x >>> 15), x | 1);
+		x ^= x + Math.imul(x ^ (x >>> 7), x | 61);
+		return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+	};
+};
+const VARIACION = { conserva: 0.7, nuevo: 1.6 };
+const variacionPorTemporada = (semilla: string, n: number) => {
+	const r = azarDe(semilla);
+	// Casi normal (media 0, desvío 1): suma de cuatro uniformes
+	const z = () => (r() + r() + r() + r() - 2) * Math.sqrt(3);
+	const estable = VARIACION.nuevo / Math.sqrt(1 - VARIACION.conserva ** 2);
+	const filas: Record<string, number>[] = [];
+	let actual: Record<string, number> = {};
+	for (let i = 0; i < n; i++) {
+		const nueva: Record<string, number> = {};
+		for (const k of KEYS) {
+			if (k !== "hgt") {
+				nueva[k] = i === 0 ? estable * z() : VARIACION.conserva * actual[k]! + VARIACION.nuevo * z();
+			}
+		}
+		actual = nueva;
+		filas.push(nueva);
+	}
+	return filas;
+};
+
 let repetidos = 0;
+const jugadorDe = new Map<any, any>();
+// Lo que necesita completarTemporada para rehacer una fila (asistencias del
+// Playmaker Award)
+const armadoDe = new Map<any, { pos: string; gp: number; pts: number; gs?: number; ratings: any; semilla: string }>();
 const creadosPids = new Set<number>();
 let creados = 0;
 let leyendas = 0;
 let anillos = 0;
-for (const archivo of tandas) {
-	const { jugadores } = JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8"));
+for (const { jugadores } of cargadas) {
 	// Con muchos jugadores (tanda 3), un resumen en lugar de una línea por jugador
 	const detallar = jugadores.length <= 100;
 	for (const e of jugadores) {
@@ -212,8 +288,9 @@ for (const archivo of tandas) {
 		} else if (ultima.s > e.retiro) {
 			throw new Error(`${nombre}: juega en ${ultima.s}, después de su retiro (${e.retiro})`);
 		}
-		p.ratings = filas.map((f) => {
-			const gs = generarRatings({ ...j, min: f.min, goles: f.goles }, e.pos, f.s - p.born.year, f.ovr, FORMA_VIGENTE);
+		const variacion = variacionPorTemporada(`${nombre} ${e.nacimiento} variación`, filas.length);
+		p.ratings = filas.map((f, i) => {
+			const gs = generarRatings({ ...j, min: f.min, goles: f.goles, ajusteTemporada: variacion[i] }, e.pos, f.s - p.born.year, f.ovr, FORMA_VIGENTE);
 			const fila: any = { season: f.s, pos: e.pos, fuzz: 0 };
 			for (const k of KEYS) {
 				fila[k] = gs[k];
@@ -232,14 +309,18 @@ for (const archivo of tandas) {
 
 		// Carrera en la escala del motor, con los ratings de cada temporada
 		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
+		jugadorDe.set(e, p);
 		p.stats = e.carrera.map((f: any) => {
 			const base = temporadaEnMotor(e.pos, { pj: f.pj, gs: f.titular, goles: f.goles });
-			return {
+			const armado = { pos: e.pos, gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla: `${nombre}|${f.temporada}|${f.club}` };
+			const fila = {
 				playoffs: false,
 				season: f.temporada,
 				tid: tidDe(f.club),
-				...completarTemporada(e.pos, { gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }) }, ratingsDe(f.temporada), `${nombre}|${f.temporada}|${f.club}`),
+				...completarTemporada(e.pos, { gp: armado.gp, pts: armado.pts, ...(armado.gs === undefined ? {} : { gs: armado.gs }) }, armado.ratings, armado.semilla),
 			};
+			armadoDe.set(fila, armado);
+			return fila;
 		});
 		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
 
@@ -263,6 +344,48 @@ for (const archivo of tandas) {
 console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`,
 );
+
+// Playmaker Award (desde la v3.5.5, premios-valores.ts): el ganador queda como
+// el que más asistencias da por partido entre los que jugaron al menos la mitad
+// de los partidos de la temporada (un 3 % más que el que más daba); se rehace
+// su fila de ese año con esas asistencias (las demás columnas acompañan). Por
+// partido y no en total: con el total, uno de pocos partidos quedaba con
+// números imposibles (casi 20 por partido)
+const asistenciasEn = (s: number) => {
+	const total = new Map<any, { ast: number; gp: number }>();
+	for (const x of league.players) {
+		for (const r of x.stats ?? []) {
+			if (r.season === s && !r.playoffs) {
+				const t = total.get(x) ?? { ast: 0, gp: 0 };
+				t.ast += r.ast ?? 0;
+				t.gp += r.gp ?? 0;
+				total.set(x, t);
+			}
+		}
+	}
+	return total;
+};
+for (const { h, temporada } of porPremios.playmaker) {
+	const p = jugadorDe.get(h.e);
+	const total = asistenciasEn(temporada);
+	const propias = total.get(p)!;
+	const maxGp = Math.max(...[...total.values()].map((t) => t.gp));
+	const otros = [...total].filter(([x, t]) => x !== p && t.gp >= maxGp / 2).map(([, t]) => t.ast / t.gp);
+	const mejor = Math.max(0, ...otros);
+	const meta = Math.round(mejor * 1.03 * propias.gp);
+	const texto = `${h.nombre} ${temporada}: ${propias.ast} en ${propias.gp} partidos (${(propias.ast / propias.gp).toFixed(1)} por partido)`;
+	if (meta <= propias.ast) {
+		console.log(`Premios → asistencias: ${texto}; ya era el que más daba por partido (el siguiente, ${mejor.toFixed(1)})`);
+		continue;
+	}
+	const fila = p.stats.filter((r: any) => r.season === temporada && !r.playoffs).sort((a: any, b: any) => b.gp - a.gp)[0];
+	const a = armadoDe.get(fila)!;
+	Object.assign(
+		fila,
+		completarTemporada(a.pos, { gp: a.gp, pts: a.pts, ...(a.gs === undefined ? {} : { gs: a.gs }), ast: fila.ast + meta - propias.ast }, a.ratings, a.semilla),
+	);
+	console.log(`Premios → asistencias: ${texto} → ${meta} (${(meta / propias.gp).toFixed(1)} por partido; el que más daba, ${mejor.toFixed(1)})`);
+}
 
 // POT de los retirados (desde la v3.5.1; el usuario, 04/12/2026: "corregiremos
 // POT que da cero en todos los jugadores"). El archivo no lo traía: el juego lo

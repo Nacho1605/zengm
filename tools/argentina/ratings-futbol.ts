@@ -543,6 +543,13 @@ export const generarRatings = (
 			sumar(k, (rand() - 0.5) * 6);
 		}
 	}
+	// Variación de una temporada a otra (desde la v3.5.5, solo los históricos:
+	// historicos.ts la calcula por temporada; el usuario, 06/12: "muchos
+	// números quedan estáticos a lo largo de todas sus carreras"). El OVR no
+	// cambia: el nivel base se busca después
+	for (const [k, v] of Object.entries(j.ajusteTemporada ?? {})) {
+		sumar(k as Key, v as number);
+	}
 
 	const construir = (base: number): Ratings => {
 		const r = { hgt: hgtRating(cm) } as Ratings;

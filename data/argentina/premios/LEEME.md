@@ -90,9 +90,35 @@ Dónde se ven:
    gala.
 4. La auditoría lo controla: "Premios: antes de la temporada, solo anillos,
    Salón de la Fama y los de a mano".
+5. Desde la v3.5.5, los valores siguen a los premios (el usuario, 06/12:
+   "los valores (tanto de OVR como internos y estadísticas) tendrán que
+   seguir una cierta lógica con lo que estamos evaluando en los awards"):
+   `tools/argentina/premios-valores.ts`, desde `historicos.ts`, antes de
+   armar los ratings. Solo sube, nunca baja:
+   - BDO: entre los 3 mejores OVR de la temporada;
+   - Golden Glove, DPOY, CB, FB, MID, N10, WNG, STR: entre los 2 mejores de
+     su puesto (DPOY: centrales, laterales y volantes centrales; MID: volantes
+     centrales y mediocampistas, y hasta 1961 también los medios GF);
+   - TOTS-D, TOTS-M, TOTS-A: entre los 5 mejores de su línea;
+   - ROY: entre los 3 mejores de los que debutaron; All-Rookie, entre los 8;
+   - MIP: 3 más que el año anterior;
+   - siempre un punto arriba del que ocupa ese lugar entre los no premiados;
+     se repite hasta que nada cambia;
+   - las temporadas de al lado suben la mitad (sin "montaña rusa");
+   - Playmaker: el primero en asistencias por partido de su año (3 % arriba
+     del que más daba, entre los que jugaron al menos la mitad de los
+     partidos), en `historicos.ts`.
+   Un premio con un puesto que no corresponde (N10 a un centrodelantero) o
+   un All-Rookie a uno que ya había jugado no mueve nada: sale como aviso en
+   el armado ("Premios → OVR (aviso)") para revisarlo con el usuario.
+   SUB, Golden Boot y FMVP no mueven valores (el goleador ya sale de los
+   goles reales).
 
 ## Cargados
 
 | Lista | Temporadas | Versión | Premios |
 |---|---|---|---|
 | `listas/2026-12-06.txt` | 1932 a 1954 (23) | v3.5.4 | 413 líneas de la gala (781 premios contando cada jugador de los equipos ideales); ningún premio libre |
+| `listas/2026-12-06-2.txt` | 1943 | v3.5.5 | sin FB (en 1943 no había laterales de ese tipo: desde 1962) y FMVP Jaime Sarlanga (BOC) |
+
+Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.

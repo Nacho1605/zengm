@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.4**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.4_futbol.json`, sha256
-`7ff6df2731cf61a71577e73d28b019d9085d50518704b8e25043f975a5170b87`; las anteriores, v3.5.3 y v3.5.2, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.5**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.5_futbol.json`, sha256
+`6539d9d9af2599b68a246e22458b089bed1a15ca9a436fd438b11b13b1808696`; las anteriores, v3.5.4 y v3.5.3, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -27,16 +27,16 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 - **Premios** (desde la v3.5.2, pedido del usuario: "es momento de ponerlos
   a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
   Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`):
-  desde la v3.5.4, 1932 a 1954 (781 premios, primera lista del usuario).
+  desde la v3.5.4, 1932 a 1954 (781 premios, primera lista del usuario);
+  desde la v3.5.5, los OVR de los históricos premiados siguen a sus premios
+  (`premios-valores.ts`; revisión en `premios/revision-1932-1954-2026-12-06.md`).
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 06/12 (v3.5.4): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.3 salvo el
-  control de premios (781 a mano en 23 temporadas, OK); `control-carrera.ts`
-  igual a la v3.5.3; contra la v3.5.3 cambian solo los ratings de Paredes,
-  Di María y Montiel (−1 parejo) y los premios de 283 jugadores (bitácora
-  del 06/12). Lo de la v3.5.3 y antes, en la bitácora.
+- **Comprobado** el 06/12 (v3.5.5): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.4;
+  `control-carrera.ts`: 0 temporadas que no cuadran (bitácora del 06/12).
+  Lo de la v3.5.4 y antes, en la bitácora.
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
   con la v3.5.4 (retirados e históricos en RET, solo rasgos; la tanda 3 no
   está). **Retirados e históricos:**
@@ -1063,6 +1063,50 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.5): revisión de los premios, goles −3 %, más azar y valores acordes a los premios.**
+- Lista de premios (`premios/listas/2026-12-06-2.txt`, tal cual): 1943 sin
+  FB (el usuario: Sarlanga era delantero y los laterales de ese tipo
+  aparecen recién en 1962) y FMVP Jaime Sarlanga (BOC).
+- Revisión de las 23 temporadas cargadas, pedida por el usuario:
+  `premios/revision-1932-1954-2026-12-06.md`. Bien: todos los premios en
+  cada año, Golden Boot = goleador real, FMVP del campeón, ningún FB antes
+  de 1962. Dudas para el usuario: SUB (no hay cambios en los datos hasta
+  1950: los 23 ganadores fueron titulares en todos sus partidos), 6 premios
+  con un puesto distinto, 6 All-Rookie que ya habían jugado, Veiga FMVP 1948
+  con 6 partidos.
+- Pedido del usuario: "1. Se bajará un 3% el valor de los goles. 2. Se
+  implementará un poco más la randomización de números a lo largo de
+  distintas carreras... 3. Los valores (tanto de OVR como internos y
+  estadísticas) tendrán que seguir una cierta lógica con lo que estamos
+  evaluando en los awards."
+  1. Gol: 55,63 → 53,96 (`REBAJA_GOLES` = 0,93 × 0,97 en `calibrar.py`,
+     `--desde-escala`). Las carreras goleadoras bajan un 2,7 % (Erico 16.245
+     → 15.756 puntos; mediana de las de más de 2.000 puntos ×0,973).
+  2. Azar: la forma de los ratings de los retirados se mueve temporada a
+     temporada (`variacionPorTemporada` en `historicos.ts` y
+     `ajusteTemporada` en `ratings-futbol.ts`; el OVR queda igual); los
+     minutos por partido ya no quedan clavados en el tope del puesto (antes
+     el 6,8 % de las temporadas daba 57,9; ahora ningún valor pasa del 1 %)
+     y los tiros libres al 100 % bajan del 68 % al 52 % de las temporadas
+     (`carrera.ts`).
+  3. `premios-valores.ts` (desde `historicos.ts`): 291 temporadas premiadas
+     suben (mediana +6) y 434 de al lado la mitad (mediana +3); reglas en
+     `premios/LEEME.md`. El Playmaker queda primero en asistencias por
+     partido de su año. Primera prueba: con "un punto arriba del que ocupa
+     el lugar" contando a los otros premiados, no se estabilizaba (los
+     premiados del mismo grupo se empujaban entre ellos); arreglo: se miden
+     contra los no premiados.
+- Comprobado: armada dos veces desde la v2.0, misma huella (`6539d9d9…`);
+  validación 0 errores; auditoría igual a la v3.5.4; `control-carrera.ts`:
+  0 temporadas que no cuadran; arriba del récord del motor: puntos 867 →
+  787, asistencias 79 → 97 (los Playmaker), triples 106 → 128, tiros de
+  campo 912 → 824, pérdidas 100 → 64, tapas 10 → 3, robos 0 → 1. Contra la
+  v3.5.4: mismos 14.640 jugadores y pid; cambian solo los 9.699 retirados
+  (carrera y ratings; el draft de 119 premiados guarda su OVR del primer
+  año) y los premios de Sarlanga.
+- Páginas republicadas en los mismos links: escalera `1796533423-3716`,
+  retirados `1796533424-e335`, premios `1796533426-043f`.
 
 **06/12/2026 (v3.5.4): punta −1 y premios de 1932 a 1954.**
 - Lista de la escalera del usuario (`escalera/listas/2026-12-06.txt`):

@@ -289,8 +289,19 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 
 	// Primero, los datos reales que faltan
 	const base = ["ppg", "gp", ...ratingsVars];
+	// Variación de cada temporada (desde la v3.5.5; el usuario, 06/12: "muchos
+	// números quedan estáticos a lo largo de todas sus carreras"): con otra
+	// semilla, así el gemelo no cambia
+	const variar = azar(`${semilla}|variación`);
 	if (yo.mpg === undefined) {
-		yo.mpg = Math.min(estimar("mpg", [...base, ...(yo.gsr !== undefined ? ["gsr"] : []), ...(yo.apg !== undefined ? ["apg"] : [])]), MIN_TITULAR[pos]!);
+		// Los minutos estimados llegaban casi siempre al techo de un titular de
+		// 90' (57,9 por partido todos los años): ahora el techo de cada temporada
+		// está entre el 93 % y el 100 % (partidos que no terminó: lesiones sin
+		// cambio, expulsiones)
+		const techo = MIN_TITULAR[pos]! * (0.93 + 0.07 * variar());
+		yo.mpg = Math.min(estimar("mpg", [...base, ...(yo.gsr !== undefined ? ["gsr"] : []), ...(yo.apg !== undefined ? ["apg"] : [])]), techo);
+	} else {
+		variar();
 	}
 	if (yo.gsr === undefined) {
 		yo.gsr = estimar("gsr", [...base, "mpg", ...(yo.apg !== undefined ? ["apg"] : [])]);
@@ -305,6 +316,10 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 			x[y] = estimar(y, todo);
 		}
 	}
+	// Tiros libres (penales): con pocos intentos daban 100 % casi todos los años
+	// (dos de cada tres temporadas con 4 o más); desde la v3.5.5, el techo de
+	// cada temporada está entre el 78 % y el 98 %
+	x.ftp = Math.min(x.ftp!, 0.78 + 0.2 * variar());
 
 	// Totales enteros
 	const gp = e.gp;

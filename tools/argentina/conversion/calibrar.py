@@ -50,8 +50,10 @@ TECHO_CARRERA = 15727 * 1.02
 # estaba (pedido del usuario del 03/12: "solicito que se rebajen los totales en
 # un 7%... quedan promedios bastante irreales como Arsenio Erico, 67 puntos por
 # partido en 1938"): bajan un 7 % los puntos de los goles; los que casi no
-# hacen goles (defensores, arqueros) quedan igual
-REBAJA_GOLES = 0.93
+# hacen goles (defensores, arqueros) quedan igual. Desde la v3.5.5, otro 3 %
+# menos (pedido del usuario del 06/12: "Se bajará un 3% el valor de los
+# goles"): 0,93 × 0,97; la base por puesto, igual
+REBAJA_GOLES = 0.93 * 0.97
 ARRIBA_DEL_TECHO = 1.10
 PJ_TEMPORADA_FUTBOL = 34
 PJ_TEMPORADA_MOTOR = 43

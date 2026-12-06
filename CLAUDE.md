@@ -115,7 +115,8 @@ mkdir -p node_modules && ln -sfn /tmp/ajv/node_modules/* node_modules/
 el orden de carga (de ese orden dependen los picks), `libres.ts` (los libres
 de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo),
 `historicos.ts` (los jugadores históricos de `historicos/tanda-*.json`, como
-retirados con su carrera; desde la v3.3),
+retirados con su carrera; desde la v3.3; desde la v3.5.5, con los OVR
+acomodados a los premios a mano por `premios-valores.ts`),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `colleges.ts` (College con
 los nombres de `equipos.csv`; desde la v3.5.3), y al final
@@ -210,6 +211,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     temporadas pasadas sin el azar (OVR desde los 29; antes, 72,31 − 2,33 ×
     edad + 0,83 × OVR, nunca menos que el OVR). A los activos NO: el juego les
     calcula el suyo al importar.
+  - **Más azar a lo largo de la carrera** (desde la v3.5.5; el usuario,
+    06/12: "muchos números quedan estáticos a lo largo de todas sus
+    carreras"): la forma de los ratings se mueve de temporada a temporada
+    (`variacionPorTemporada` en `historicos.ts`, semilla fija por jugador;
+    el OVR no cambia), los minutos por partido no quedan clavados en el tope
+    del puesto y los tiros libres no van todos al 100 % (`carrera.ts`).
   - Altura y nacimiento estimados (el usuario, 02/12: las alturas "no las
     podré conseguir"): la altura de hoy de su puesto, −5 cm hasta 1966 y −3
     después, ±3 cm fijos por nombre; nacimiento, debut a los 20.
@@ -323,7 +330,15 @@ v2.14.1 → v2.14.2).
   republicar en el mismo link con `premios-web.ts` en cada versión). El
   usuario pega la lista ("PREMIOS 1975 / BDO: Héctor Scotta (SLO)"): se guarda
   tal cual en `premios/listas/FECHA.txt` y se pasa con `premios-lista.ts`.
-  Detalle: `data/argentina/premios/LEEME.md`.
+  Detalle: `data/argentina/premios/LEEME.md`. Desde la v3.5.5 (el usuario,
+  06/12: "los valores... tendrán que seguir una cierta lógica con lo que
+  estamos evaluando en los awards"), `premios-valores.ts` sube el OVR de los
+  premiados históricos lo necesario (BDO entre los 3 mejores del año, los de
+  puesto entre los 2 mejores de su puesto, equipos ideales entre los 5 de su
+  línea, MIP +3, temporadas de al lado la mitad) y el Playmaker queda primero
+  en asistencias por partido; los premios con puesto distinto o All-Rookie
+  que ya había jugado quedan como avisos. Revisión con cada lista nueva
+  (como `premios/revision-1932-1954-2026-12-06.md`).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
   escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug
@@ -554,6 +569,8 @@ v2.14.1 → v2.14.2).
       los partidos y titulares multiplicados por 1,26"); desde la v3.4, si
       llegan al tope, los goles bajan en la misma proporción (el promedio
       por partido queda real; Héctor Scotta 1975 daba 77,6);
+    - cada gol vale 53,96 desde la v3.5.5 (un 3 % menos, pedido del usuario
+      del 06/12; `REBAJA_GOLES` = 0,93 × 0,97);
     - cada gol vale 55,63 desde la v3.3.3: un 7 % menos que los 59,82 de la
       v3.2 (pedido del usuario del 03/12, por promedios irreales como Erico,
       67 puntos por partido en 1938; `REBAJA_GOLES` en `calibrar.py`, que con

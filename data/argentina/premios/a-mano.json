@@ -2632,20 +2632,20 @@
 				]
 			},
 			{
-				"premio": "FB",
-				"ganadores": [
-					{
-						"nombre": "Jaime Sarlanga",
-						"club": "BOC"
-					}
-				]
-			},
-			{
 				"premio": "CB",
 				"ganadores": [
 					{
 						"nombre": "Luis Antonio Ferreyra",
 						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Jaime Sarlanga",
+						"club": "BOC"
 					}
 				]
 			},
