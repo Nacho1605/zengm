@@ -236,10 +236,28 @@ HUECO = 10  # años sin jugar a partir de los cuales es otro jugador (homónimo)
 # distintos. Uno con carrera en RIV, BOC, FCO y PLA, otro con carrera solo en
 # INS, otro con carrera solo en AJA, y el último en GEM, INR y CAE". CAR
 # (Racing de Córdoba, 1978, que no nombró) va con el de Instituto: misma
-# ciudad y el año anterior a su llegada
+# ciudad y el año anterior a su llegada.
+# Desde la v3.5.10 (el usuario, 06/12/2026, sobre los ocho candidatos que le
+# pasó Claude: "No hace falta aclarar dónde hacer el corte para los que 'son
+# dos'. Es bastante intuitivo"), cada grupo puede ser un conjunto de clubes o
+# un dict con "clubes" o "anios" (años de ese jugador) y, si hace falta, el
+# "nombre" de pila con que va al archivo. Oscar Más y Juan José Negri son el
+# mismo jugador (el usuario). Los cortes por año, en el hueco más largo de la
+# carrera: Raúl Martínez (1942-1949), Antonio Ángel Martínez (1938-1944),
+# Francisco Rodríguez (1933-1939) y Miguel Ángel López (1975-1984; el arquero
+# de 1939-1945 ya estaba aparte por el hueco de 10 años)
 AL_FINAL = []
 SEPARAR = {
     "RODRIGUEZ, Miguel Angel": [{"RIV", "BOC", "FCO", "PLA"}, {"INS", "CAR"}, {"AJA"}, {"GEM", "INR", "CAE"}],
+    "MARTINEZ, Raúl": [{"anios": set(range(1934, 1943))}, {"anios": set(range(1949, 1958))}],
+    "MARTINEZ, Antonio Angel": [{"anios": set(range(1933, 1939))}, {"anios": set(range(1944, 1956))}],
+    # "Jorge Domínguez RIV/ATL/FCO/BAN/RAC, Jorge Antonio Domínguez EBA y
+    # Jorge Carlos Domínguez BOC"
+    "DOMINGUEZ, Jorge": [{"RIV", "ATL", "FCO", "BAN", "RAC"}, {"clubes": {"EBA"}, "nombre": "Jorge Antonio"}, {"clubes": {"BOC"}, "nombre": "Jorge Carlos"}],
+    # "QUI, CHA, FCO/GIM y EST/HUR/RAC" (el de Andes 1969 ya estaba aparte)
+    "RODRIGUEZ, Roberto": [{"QUI"}, {"CHA"}, {"FCO", "GIM"}, {"EST", "HUR", "RAC"}],
+    "RODRIGUEZ, Francisco": [{"anios": set(range(1932, 1934))}, {"anios": set(range(1939, 1953))}],
+    "LOPEZ, Miguel Angel": [{"anios": set(range(1964, 1976))}, {"anios": {1984}}],
 }
 
 
@@ -409,34 +427,57 @@ if NUMERO == 3:
         partes = [{"anios": set(seg)} for seg in segs]
         # Homónimos que el hueco no separa (desde la v3.5.9, los que marca el
         # usuario): por los clubes de cada uno, dentro del tramo de esos años
+        # Cada parte: (tramo del hueco, primera de su tramo)
+        partes = [(i, True, parte) for i, parte in enumerate(partes)]
         if n in SEPARAR:
             nuevas = []
-            for parte in partes:
+            for i, _, parte in partes:
                 anios_p = parte["anios"]
-                clubes_p = {CLUBES[c] for s_, c, r in FILAS_DE[n] if s_ in anios_p and (r[6] or 0) > 0}
-                grupos = [g for g in SEPARAR[n] if g & clubes_p]
+                filas_p = sorted({(s_, CLUBES[c]) for s_, c, r in FILAS_DE[n] if s_ in anios_p and (r[6] or 0) > 0})
+                grupos = []
+                for g in SEPARAR[n]:
+                    g = g if isinstance(g, dict) else {"clubes": g}
+                    if "clubes" in g:
+                        mias = [(s_, c) for s_, c in filas_p if c in g["clubes"]]
+                    else:
+                        mias = [(s_, c) for s_, c in filas_p if s_ in g["anios"]]
+                    if mias:
+                        grupos.append((g, mias))
                 if len(grupos) <= 1:
-                    nuevas.append(parte)
+                    nuevas.append((i, True, parte))
                     continue
-                sobran = clubes_p - set().union(*grupos)
-                if sobran:
-                    raise SystemExit(f"SEPARAR {n}: clubes sin grupo {sorted(sobran)}")
-                for g in grupos:
-                    nuevas.append({"anios": {s_ for s_, c, r in FILAS_DE[n] if s_ in anios_p and CLUBES[c] in g and (r[6] or 0) > 0}, "clubes": g})
+                tomadas = [x for _, mias in grupos for x in mias]
+                sobran = set(filas_p) - set(tomadas)
+                if sobran or len(tomadas) != len(set(tomadas)):
+                    raise SystemExit(f"SEPARAR {n}: filas sin grupo {sorted(sobran)} o en dos grupos")
+                for k, (g, mias) in enumerate(grupos):
+                    nueva = {"anios": {s_ for s_, _ in mias}}
+                    if "clubes" in g:
+                        nueva["clubes"] = g["clubes"]
+                    if "nombre" in g:
+                        nueva["nombre"] = g["nombre"]
+                    nuevas.append((i, k == 0, nueva))
             partes = nuevas
-            print(f"Separados por club: {n} en {len(partes)} jugadores: " + "; ".join(f"{sorted(x.get('clubes', []))} {sorted(x['anios'])}" for x in partes))
-        primera = True
-        for k, parte in enumerate(partes):
-            fila = (n, no, ap, {**parte, "homonimo": k + 1 if len(partes) > 1 else None})
-            # Los que agrega SEPARAR van al final de la tanda: así ningún otro
-            # histórico cambia de pid (las anotaciones del usuario en la página
-            # de retirados y desde-juego.ts van por pid); el primero queda en el
-            # lugar (y con el pid) del jugador que se separó
-            if "clubes" in parte and not primera:
-                AL_FINAL.append(fila)
+            print(f"Separados: {n} en {len(partes)} jugadores: " + "; ".join(f"{x.get('nombre', '')} {sorted(x.get('clubes', []))} {sorted(x['anios'])}" for _, _, x in partes))
+        # El número de homónimo: la primera parte de cada tramo del hueco
+        # conserva el del tramo; las que agrega SEPARAR siguen después.
+        # Las que agrega SEPARAR van al final de la tanda: así ningún otro
+        # histórico cambia de pid (las anotaciones del usuario en la página
+        # de retirados y desde-juego.ts van por pid); la primera de cada tramo
+        # queda en el lugar (y con el pid) del jugador que se separó
+        siguiente = len(segs) + 1
+        for i, primera, parte in partes:
+            if primera:
+                numero = i + 1
             else:
-                TANDA.append(fila)
-            primera = primera and "clubes" not in parte
+                numero = siguiente
+                siguiente += 1
+            extra = {x: v for x, v in parte.items() if x != "nombre"}
+            fila = (n, parte.get("nombre", no), ap, {**extra, "homonimo": numero if len(partes) > 1 else None})
+            (TANDA if primera else AL_FINAL).append(fila)
+# En el orden de SEPARAR (los de cada versión nueva, después de los de antes):
+# así tampoco cambia el pid de los que ya se habían separado
+AL_FINAL.sort(key=lambda fila: list(SEPARAR).index(fila[0]))
 TANDA += AL_FINAL
 
 # Goleadores históricos del usuario (país): por apellido y año de debut

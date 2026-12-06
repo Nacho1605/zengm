@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.9**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.9_futbol.json`, sha256
-`3c594f02911736541ead2a64f76548ea1bc3d833341c3853718958fa2d485ed3`; las anteriores, v3.5.8 y v3.5.7, en la bitácora). Fase 3
+Estado al 06/12/2026. Última versión: **v3.5.10**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.10_futbol.json`, sha256
+`848e332c00f5ac302f673897d70d65456f44e113dec17ad7215c5c2aeb8d027b`; las anteriores, v3.5.9 y v3.5.8, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -93,14 +93,11 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    de zaguero (FC) hasta 1938: ¿G en todas o FC esas temporadas?
    Desde la v3.5.9, cada lista nueva se pasa también por
    `premios-objetivos.py` (hoy mide 1932-1966: sumar 1967-1989 cuando lleguen
-   esas listas). Pregunta abierta (v3.5.9): otros nombres con carreras de
-   más de 20 años, que pueden ser dos jugadores como Miguel Ángel Rodríguez:
-   Raúl Martínez (1934-1957), Antonio Ángel Martínez (1933-1955), Jorge
-   Domínguez (1962-1984), Oscar Más (1964-1985), Roberto Rodríguez
-   (1935-1955), Francisco Rodríguez (1932-1952), Juan José Eufemio Negri
-   (1938-1958) y Miguel Ángel López (1964-1984). Se separan con `SEPARAR` en
-   `historicos-tanda.py` (por clubes; los nuevos van al final de la tanda,
-   para no mover el pid de nadie).
+   esas listas). Resuelto en la v3.5.10 (el usuario): de los ocho nombres
+   con carreras de más de 20 años, Oscar Más y Juan José Negri son uno; los
+   otros se separaron (`SEPARAR` en `historicos-tanda.py`; bitácora). El
+   usuario va a cambiar a mano algunos premios de la revisión objetiva
+   cuando los estudie: esperar su lista.
 1. **El usuario está abrumado** ("overwhelmed: el proyecto avanzó más rápido
    de lo que puedo comprender"). Mensajes cortos, una decisión por vez, sin
    listas largas de datos; no apurar las dudas abiertas.
@@ -1104,6 +1101,46 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**06/12/2026 (v3.5.10): homónimos separados.**
+- El usuario: "Acepto todos los cambios a los Awards pero te comunico que
+  igualmente les haré cambios manuales a unos pocos una vez que pueda
+  estudiarlos". Sobre los ocho nombres de la pregunta abierta: "1. Raúl
+  Martínez – son dos. 2. Antonio Ángel Martínez – son dos. 3. Jorge
+  Domínguez – son tres. Jorge Domínguez RIV/ATL/FCO/BAN/RAC, Jorge Antonio
+  Domínguez EBA y Jorge Carlos Domínguez BOC. 4. Oscar Más – es el mismo.
+  5. Roberto Rodríguez – son cuatro. QUI, CHA, FCO/GIM y EST/HUR/RAC. 6.
+  Francisco Rodríguez – son dos. 7. Juan José Negri – es el mismo. 8. Miguel
+  Ángel López – son dos. No hace falta aclarar dónde hacer el corte para los
+  que 'son dos'. Es bastante intuitivo."
+- `SEPARAR` acepta grupos por años y otro nombre de pila. Cortes por año, en
+  el hueco más largo: Raúl Martínez 1934-1942 / 1949-1957, Antonio Ángel
+  Martínez 1933-1938 / 1944-1955, Francisco Rodríguez 1932-1933 / 1939-1952,
+  Miguel Ángel López 1964-1975 / 1984 (el arquero de 1939-1945 ya estaba
+  aparte). Por club: Jorge Domínguez (1962-1972), Jorge Antonio Domínguez
+  (EBA 1977-1978) y Jorge Carlos Domínguez (BOC 1978-1984); Roberto
+  Rodríguez QUI 1935-1937, CHA 1938-1944, GIM-FCO 1943-1946 y EST-HUR-RAC
+  1947-1955 (el de Andes 1969 ya estaba aparte). Los puestos por temporada
+  de cada uno salen distintos (por ejemplo, Raúl Martínez lateral y después
+  enganche; Antonio Ángel Martínez lateral y después central), lo que
+  acompaña la separación.
+- La primera parte de cada uno conserva su lugar y su pid; los 9 nuevos van
+  al final de la tanda, en el orden de `SEPARAR` (pid 16603-16611): las
+  anotaciones de la página de retirados y `desde-juego.ts` siguen en su
+  lugar. Los anillos van con quien jugó: el de San Lorenzo 1946, al Antonio
+  Ángel Martínez de 1944-1955; el de River 1947, al Francisco Rodríguez de
+  1939-1952. Ninguno tenía premios, jerarquía, rasgos ni datos del usuario.
+- `premios-objetivos.py` con los separados: cambia un premio, All-Rookie
+  1938, Stagi (ALM) → Roberto Rodríguez de Chacarita (debutante ahora;
+  `premios/listas/2026-12-06-7-homonimos.txt`), aplicado como el resto.
+- Comprobado: armada dos veces desde la v2.0, misma huella (`848e332c…`);
+  validación 0 errores; auditoría igual a la v3.5.9 salvo 14.652 jugadores
+  (9 más) y 12.039 College; `control-carrera.ts`: 0 temporadas que no
+  cuadran. Contra la v3.5.9: todos los pid con el mismo jugador (nombre y
+  nacimiento) y 9 nuevos; cambian 7 (los 6 separados y Stagi, que pierde el
+  All-Rookie y baja de 52 a 50 de mejor OVR por `premios-valores.ts`); en la
+  página de 1938, el All-Rookie apunta al pid nuevo. Páginas republicadas en
+  los mismos links.
 
 **06/12/2026 (v3.5.9): países en inglés, los cuatro Miguel Ángel Rodríguez y revisión objetiva de los premios.**
 - El usuario: "Quiero que me armes un MD breve con los cambios realizados

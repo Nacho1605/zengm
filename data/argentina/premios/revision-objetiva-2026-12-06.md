@@ -195,3 +195,14 @@ equipos ideales, el que sale y el que entra.
 | 1966 | FB | Silvio Marzolini (BOC): puntaje 64.8, 31 PJ, 1 goles, GF, su club recibió 0.84 por partido | Rubén Osvaldo Díaz (RAC): puntaje 72.5, 38 PJ, 6 goles, GF, su club recibió 0.63 por partido |
 | 1966 | TOTS-A | Ángel Clemente Rojas (BOC) 55.8 → Héctor Rodolfo Veira (SLO) 73.3 (32 PJ, 18 goles, F) | |
 | 1966 | All-Rookie | Jorge Héctor Olmedo (CHA) +0.3 → Idalino Monges (IND) +6.7 (33 PJ, 0 goles, FC); Daniel Germán Onega (RIV) +0.7 → Héctor Enrique Notaris (ARG) +6.4 (38 PJ, 0 goles, FC) | |
+
+## Después, en la v3.5.10 (homónimos separados)
+
+Con los homónimos que separó el usuario, la misma revisión
+(`premios-objetivos.py`, margen 4) cambia un solo premio
+(`premios/listas/2026-12-06-7-homonimos.txt`):
+
+| 1938 | All-Rookie | Ricardo Octavio Stagi (ALM) −3,1 → Roberto Rodríguez (1918) (CHA) +2,0 (29 PJ, 8 goles, SF) | |
+
+Antes, el Roberto Rodríguez de Chacarita era el mismo jugador que el de
+Quilmes de 1935: no contaba como debutante en 1938.

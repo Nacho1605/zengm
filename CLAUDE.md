@@ -206,7 +206,13 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     página) y, desde la v3.5.9, los que el usuario separa por club
     (`SEPARAR` en `historicos-tanda.py`: los cuatro Miguel Ángel Rodríguez,
     "uno con carrera en RIV, BOC, FCO y PLA, otro solo en INS, otro solo en
-    AJA, y el último en GEM, INR y CAE"; CAR 1978 va con el de INS); College = la "Procedencia" (club del archivo o el texto); país
+    AJA, y el último en GEM, INR y CAE"; CAR 1978 va con el de INS; desde
+    la v3.5.10, por clubes o por años y con otro nombre de pila si hace
+    falta: Raúl Martínez, Antonio Ángel Martínez, Francisco Rodríguez y
+    Miguel Ángel López son dos, Jorge Domínguez tres, con Jorge Antonio EBA
+    y Jorge Carlos BOC, y Roberto Rodríguez cuatro, QUI, CHA, FCO/GIM y
+    EST/HUR/RAC; Oscar Más y Juan José Negri son uno; los nuevos van al
+    final de la tanda, en el orden de `SEPARAR`, para no mover ningún pid); College = la "Procedencia" (club del archivo o el texto); país
     por la procedencia (en el archivo, con el nombre en inglés del juego, o
     no hay bandera: `PAIS_JUEGO` en `historicos.ts`, desde la v3.5.9;
     "Brasil" → "Brazil", el usuario); los del exterior, sin draft. Van solo a la página de
