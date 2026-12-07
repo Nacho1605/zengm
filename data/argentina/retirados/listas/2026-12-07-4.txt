@@ -1,0 +1,30 @@
+RET Enzo Francescoli (1961): jerarquía +2 → 0
+RET Daniel Alberto Passarella (1953): jerarquía +11 → +12
+RET Roberto Perfumo (1942): jerarquía +9 → +8
+RET Llamil Simes (1923): jerarquía −3 → −4
+RET Oscar Más (1946): jerarquía 0 → −1
+RET Héctor Scotta (1950): jerarquía 0 → −2
+RET Raúl Roque Alfaro (1955): nombre Raúl Roque → Roque; foto → https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zAh9BHhgJr_EIIsLPblDBV-d0VD_VrrZnJ7w-YecB7EnaacEeaahwdQ&s=10; dorsal – → 11; jerarquía 0 → −3; nacimiento 1955 → 1956; altura 169 → 168; peso 66 → 68; personalidad – → F W
+RET Rodolfo Fischer (1944): jerarquía 0 → −1
+RET Héctor Yazalde (1946): jerarquía 0 → −1
+RET Roberto Zárate (1932): jerarquía −4 → −6
+RET Carlos Alfaro Moreno (1964): jerarquía −3 → −5
+RET Fernando Bello (1910): jerarquía −1 → −3
+RET Antonio Rattín (1937): jerarquía +4 → +5
+RET Alberto Máximo Zozaya (1912): nombre Alberto Máximo → Alberto; foto → https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Albertozozaya.jpg/250px-Albertozozaya.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail; dorsal – → 9; nacimiento 1912 → 1908; muerte – → 1981; altura 173 → 178; peso 69 → 76; personalidad – → F L; + goleador, + aereo, + lento, + patadura
+RET Pedro Dellacha (1926): jerarquía +4 → +6
+RET Alberto José Marcico (1960): nombre Alberto José → Alberto
+RET Julio Meléndez (1942): jerarquía +4 → +5
+RET Néstor Raúl Rossi (1925): jerarquía +6 → +9
+RET Domingos Da Guia (1912): jerarquía +6 → +9
+RET José Hipólito Fossa (1912): foto → https://upload.wikimedia.org/wikipedia/commons/b/bd/Jose_fossa_futbolista.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original; dorsal – → 3; jerarquía 0 → −2; nacimiento 1912 → 1904; muerte – → 1967; altura 177 → 174; peso 72 → 71; personalidad – → L W; + potente, + larga distancia, + lento
+RET Higinio Florentino García (1923): jerarquía −2 → −4
+RET Rodolfo Micheli (1930): jerarquía −4 → −5
+RET Miguel Ángel López (1942): jerarquía +3 → +5
+RET Oscar Mantegari (1928): jerarquía −3 → −4
+RET Fermín Díaz de Lecea (1905): jerarquía −4 → −5
+RET Marcelo Echegaray (1935): jerarquía −1 → −2
+RET Luis Vasini (1910): jerarquía −5 → −6
+RET Oscar Malbernat (1944): jerarquía 0 → +3
+RET José Della Torre (1906): jerarquía +2 → +3
+RET Almir Moraes (1941): personalidad – → F

@@ -1195,6 +1195,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**07/12/2026 (sin versión nueva): CB 1931 Fossa; cuarta lista de retirados (jerarquías de los DPOY y otras); la página de retirados ya no pierde lo anotado; páginas al día sin armar versión.**
+- Premios: "Me confundí con Fossa e Iribarren. En realidad, Fossa es el
+  DPOY/CB" (`premios/listas/2026-12-07-25-cb-1931-fossa.txt`).
+- El usuario: "Tampoco se guardaron bien unas jerarquías que habíamos
+  trabajado en la sesión, particularmente las de DPOY. Actualiza el
+  artefacto... Hay cosas acá que yo no escribí y otras que escribí que no
+  están". Mandó la lista dos veces (tal cual en
+  `retirados/listas-tal-cual/2026-12-07-4.txt`; la primera, de 21 líneas,
+  está entera dentro de la segunda, de 32). Se aplicó la segunda
+  (`retirados/listas/2026-12-07-4.txt`, 30 líneas) sin los 5 drafts antes de
+  1931 (Cuello, Díaz de Lecea, Malazzo, Vasini y Della Torre: eran los años
+  que el usuario había anotado antes de la v3.6.0, iguales a su
+  "draftAnioAntes"; lo que él "no escribió"). 25 jerarquías, Zozaya
+  ("Alberto"), Roque Alfaro y Alberto Marcico con nombre nuevo (15 premios
+  pasan al nombre nuevo), datos y rasgos de Zozaya, Fossa y Alfaro,
+  personalidad de Moraes y, al azar, la de Sergio Batista (de una lista
+  anterior). Tandas rehechas: cambian solo esos 29 jugadores.
+- **Por qué la página perdía cosas** (`retirados/index.html`): al cargar
+  una versión nueva borraba lo anotado con un nombre que ya no existía si
+  ese nombre estaba en una lista aplicada, aunque se hubiera escrito después
+  de mandar esa lista (los DPOY renombrados en la v3.5.19: Bello, Rattín,
+  Dellacha, Meléndez, Da Guia...). Ahora `retirados-web.ts` da a cada uno
+  sus nombres de antes ("ant": el id de la versión anterior, por pid, y la
+  "semilla" de la tanda) y la página pasa lo anotado al nombre nuevo; lo que
+  no encuentra queda y la lista lo avisa ("ATENCIÓN", que
+  `retirados-lista.ts` muestra). Un draft anotado antes de 1931 se descarta
+  al cargar. El OVR "antes" de un renombrado sale por pid (no figura como
+  "nuevo"). Comprobado: la sintaxis de la página; no se probó en un
+  navegador.
+- **Páginas al día sin versión** (pedido del usuario): borrador armado en el
+  scratchpad (42 s; validación 0 errores; control de la lista: 62 cambios
+  mirados, 0 sin aplicar) y las tres páginas regeneradas con él, rotuladas
+  "v3.6.2 + tu lista de retirados del 07/12 (borrador, sin versión nueva)".
+  La próxima versión se arma igual desde cero.
+
 **07/12/2026 (v3.6.2): premios de 1931 completos (escritos a mano por el usuario); MIP y All-Rookie de 1932; arreglo de la página de premios.**
 - El usuario: "La transcripción de awards en el artefacto por alguna razón
   anda mal: no es la primera vez. Te lo transcribiré a mano". Su lista, tal

@@ -512,16 +512,6 @@
 			],
 			"numero": "6"
 		},
-		"Alberto José Marcico": {
-			"foto": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/01/04132737/Alberto-Marcico-Ferro-SF.jpg",
-			"altura": 178,
-			"peso": 73,
-			"personalidad": [
-				"F",
-				"L"
-			],
-			"numero": "9"
-		},
 		"Rubén Paz": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ruben_paz_racing_80s.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
 			"nacimiento": 1959,
@@ -830,7 +820,12 @@
 		"Sergio Batista": {
 			"nacimiento": 1962,
 			"altura": 186,
-			"peso": 82
+			"peso": 82,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Daniel Buglione": {
 			"foto": "https://i.imgur.com/3HPNDqZ.png",
@@ -924,6 +919,56 @@
 			"personalidad": [
 				"L",
 				"W"
+			]
+		},
+		"Roque Alfaro": {
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zAh9BHhgJr_EIIsLPblDBV-d0VD_VrrZnJ7w-YecB7EnaacEeaahwdQ&s=10",
+			"numero": "11",
+			"nacimiento": 1956,
+			"altura": 168,
+			"peso": 68,
+			"personalidad": [
+				"F",
+				"W"
+			]
+		},
+		"Alberto Zozaya": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Albertozozaya.jpg/250px-Albertozozaya.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+			"numero": "9",
+			"nacimiento": 1908,
+			"muerte": 1981,
+			"altura": 178,
+			"peso": 76,
+			"personalidad": [
+				"F",
+				"L"
+			]
+		},
+		"Alberto Marcico": {
+			"foto": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/01/04132737/Alberto-Marcico-Ferro-SF.jpg",
+			"altura": 178,
+			"peso": 73,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"numero": "9"
+		},
+		"José Hipólito Fossa": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jose_fossa_futbolista.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+			"numero": "3",
+			"nacimiento": 1904,
+			"muerte": 1967,
+			"altura": 174,
+			"peso": 71,
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"Almir Moraes": {
+			"personalidad": [
+				"F"
 			]
 		}
 	}

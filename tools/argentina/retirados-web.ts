@@ -79,6 +79,9 @@ const tandaDe = new Map<number, number>();
 // con el nacimiento de la tanda; desde la v3.5.18) y los homónimos que no
 // llevan la jerarquía del nombre del anuario (el segundo y los que siguen)
 const claveDe = new Map<number, string>();
+// El nombre de antes de los que se renombraron (desde la v3.6.3, para que la
+// página pase lo anotado con ese nombre al nuevo)
+const semillaDe = new Map<number, string>();
 const homonimoSinJer = new Map<number, string>();
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
@@ -91,6 +94,9 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: o.altura ?? e.altura ?? null });
 		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
 		claveDe.set(p.pid, claveHistorico(e));
+		if (e.semilla) {
+			semillaDe.set(p.pid, e.semilla);
+		}
 		if ((e.homonimo ?? 1) > 1) {
 			homonimoSinJer.set(p.pid, `${e.anuario}#${e.homonimo}`);
 		}
@@ -144,8 +150,16 @@ for (const p of base?.players ?? []) {
 		nombresAntes.set(norm(nombre(p)), (nombresAntes.get(norm(nombre(p))) ?? 0) + 1);
 	}
 }
+// (desde la v3.6.3, si no aparece por el nombre, el de la versión anterior
+// con el mismo pid, que no cambia: así el renombrado no figura como "nuevo")
+const ovrAntesPid = new Map<number, number>();
+for (const p of base?.players ?? []) {
+	if (p.tid === -3) {
+		ovrAntesPid.set(p.pid, p.ratings.reduce((m: number, r: any) => Math.max(m, r.ovr), -Infinity));
+	}
+}
 const antesDe = (p: any) =>
-	ovrAntes.get(`${norm(nombre(p))}|${p.born.year}`) ?? (nombresAntes.get(norm(nombre(p))) === 1 && veces.get(norm(nombre(p))) === 1 ? ovrAntes.get(norm(nombre(p))) : undefined) ?? null;
+	ovrAntes.get(`${norm(nombre(p))}|${p.born.year}`) ?? (nombresAntes.get(norm(nombre(p))) === 1 && veces.get(norm(nombre(p))) === 1 ? ovrAntes.get(norm(nombre(p))) : undefined) ?? ovrAntesPid.get(p.pid) ?? null;
 
 // Premios de la gala de cada uno, con los años (desde la v3.5.17, para el
 // filtro por premio; el usuario, 07/12: "un filtro por award, para que pueda
@@ -190,6 +204,27 @@ for (const p of retirados) {
 // su nombre y "fuera"
 const parientesDe = (p: any) =>
 	(p.relatives ?? []).map((r: any) => (idDe.has(r.pid) ? { t: r.type, id: idDe.get(r.pid) } : { t: r.type, id: r.name, fuera: 1 }));
+// Los ids que tenía cada uno antes (desde la v3.6.3; el usuario, 07/12: "Hay
+// cosas acá que yo no escribí y otras que escribí que no están"): la página
+// borraba lo anotado con un id que ya no existía, aunque se hubiera escrito
+// después de mandar la lista. Ahora lo pasa al id nuevo: el de la versión
+// anterior (por pid) y el nombre de antes de la tanda ("semilla")
+const idsAntes = new Map<number, string[]>();
+{
+	const retAntes = (base?.players ?? []).filter((x: any) => x.tid === -3);
+	const vecesAntes = new Map<string, number>();
+	for (const p of retAntes) {
+		vecesAntes.set(norm(nombre(p)), (vecesAntes.get(norm(nombre(p))) ?? 0) + 1);
+	}
+	for (const p of retAntes) {
+		const idViejo = vecesAntes.get(norm(nombre(p)))! > 1 && tandaDe.get(p.pid) === 3 ? `${nombre(p)} (${p.born.year})` : nombre(p);
+		idsAntes.set(p.pid, [idViejo]);
+	}
+}
+const antDe = (p: any, id: string) => {
+	const xs = [...(idsAntes.get(p.pid) ?? []), ...(semillaDe.has(p.pid) ? [semillaDe.get(p.pid)!] : [])];
+	return [...new Set(xs)].filter((x) => norm(x) !== norm(id));
+};
 let conAnio = 0;
 for (const p of retirados) {
 	const o = origen.get(p.pid);
@@ -223,6 +258,7 @@ for (const p of retirados) {
 	const j: any = {
 		id,
 		...(id === nombre(p) ? {} : { nom: nombre(p) }),
+		...(antDe(p, id).length ? { ant: antDe(p, id) } : {}),
 		...(anuarioDe.get(p.pid) && norm(anuarioDe.get(p.pid)!) !== norm(nombre(p)) ? { an: anuarioDe.get(p.pid) } : {}),
 		n: p.firstName,
 		a: p.lastName,

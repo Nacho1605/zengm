@@ -56,8 +56,11 @@
       "por": "arquero de River por 18 años; los números de los arqueros solo ven partidos y el equipo"
     },
     "ZARATE, Roberto Héctor": {
-      "jerarquia": -4,
-      "por": "el usuario: 'Sanfilippo es justo, Zárate no tanto'; su 1957 (22 goles en 28 con River campeón) baja de 83 a 79"
+      "jerarquia": -6,
+      "por": "el usuario: 'Sanfilippo es justo, Zárate no tanto'; su 1957 (22 goles en 28 con River campeón) baja de 83 a 79",
+      "cambios": [
+        "07/12/2026: −4 → −6 (el usuario, en la página de retirados)"
+      ]
     },
     "FILLOL, Ubaldo Matildo": {
       "jerarquia": 8,
@@ -77,20 +80,22 @@
       ]
     },
     "PASSARELLA, Daniel Alberto": {
-      "jerarquia": 11,
+      "jerarquia": 12,
       "por": "defensor, como Salomón (+8): los números ya lo ponen primero de su línea en 1979, pero no ven al capitán de River y de la Selección campeona de 1978",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
-        "07/12/2026: +8 → +11 (el usuario, en la página de retirados)"
+        "07/12/2026: +8 → +11 (el usuario, en la página de retirados)",
+        "07/12/2026: +11 → +12 (el usuario, en la página de retirados)"
       ]
     },
     "PERFUMO, Roberto Alfredo": {
-      "jerarquia": 9,
+      "jerarquia": 8,
       "por": "defensor, el Mariscal: los números solo dicen titular fijo de Racing y River",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
         "07/12/2026: +6 → +10 (el usuario, en la página de retirados)",
-        "07/12/2026: +10 → +9 (el usuario, en la página de retirados)"
+        "07/12/2026: +10 → +9 (el usuario, en la página de retirados)",
+        "07/12/2026: +9 → +8 (el usuario, en la página de retirados)"
       ]
     },
     "RUGGERI, Oscar Alfredo": {
@@ -130,9 +135,12 @@
       "aceptada": "04/12/2026 ('Acepto todo')"
     },
     "FRANCESCOLI, Enzo": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "su 1986 con River campeón es el mejor año del período por sus números; lo demás de su carrera fue afuera o después de 1989",
-      "aceptada": "04/12/2026 ('Acepto todo')"
+      "aceptada": "04/12/2026 ('Acepto todo')",
+      "cambios": [
+        "07/12/2026: +2 → 0 (el usuario, en la página de retirados)"
+      ]
     },
     "BURRUCHAGA, Jorge Luis": {
       "jerarquia": 2,
@@ -144,11 +152,12 @@
       ]
     },
     "SIMES, Llamil": {
-      "jerarquia": -3,
+      "jerarquia": -4,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
-        "07/12/2026: −2 → −3 (el usuario, en la página de retirados)"
+        "07/12/2026: −2 → −3 (el usuario, en la página de retirados)",
+        "07/12/2026: −3 → −4 (el usuario, en la página de retirados)"
       ]
     },
     "FERREYRA, Bernabé": {
@@ -159,11 +168,12 @@
       ]
     },
     "ALFARO MORENO, Carlos Alejandro": {
-      "jerarquia": -3,
+      "jerarquia": -5,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
-        "07/12/2026: −1 → −3 (el usuario, en la página de retirados)"
+        "07/12/2026: −1 → −3 (el usuario, en la página de retirados)",
+        "07/12/2026: −3 → −5 (el usuario, en la página de retirados)"
       ]
     },
     "BIANCHI, Carlos": {
@@ -188,11 +198,12 @@
       ]
     },
     "MICHELI, Rodolfo Joaquín": {
-      "jerarquia": -4,
+      "jerarquia": -5,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −3 (el usuario, en la página de retirados)",
-        "07/12/2026: −3 → −4 (el usuario, en la página de retirados)"
+        "07/12/2026: −3 → −4 (el usuario, en la página de retirados)",
+        "07/12/2026: −4 → −5 (el usuario, en la página de retirados)"
       ]
     },
     "SASTRE, Antonio": {
@@ -254,24 +265,27 @@
       ]
     },
     "BELLO, Blas Fernando": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (07/12/2026)",
-      "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "GARCIA, Higinio Florentino": {
-      "jerarquia": -2,
-      "por": "el usuario, en la página de retirados (07/12/2026)",
-      "cambios": [
-        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
-      ]
-    },
-    "MANTEGARI, Oscar Hernán": {
       "jerarquia": -3,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "07/12/2026: −1 → −3 (el usuario, en la página de retirados)"
+      ]
+    },
+    "GARCIA, Higinio Florentino": {
+      "jerarquia": -4,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "07/12/2026: −2 → −4 (el usuario, en la página de retirados)"
+      ]
+    },
+    "MANTEGARI, Oscar Hernán": {
+      "jerarquia": -4,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −3 (el usuario, en la página de retirados)",
+        "07/12/2026: −3 → −4 (el usuario, en la página de retirados)"
       ]
     },
     "ALBERTI, Jorge Héctor": {
@@ -282,10 +296,11 @@
       ]
     },
     "LECEA, Fermín Díaz de": {
-      "jerarquia": -4,
+      "jerarquia": -5,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "07/12/2026: −4 → −5 (el usuario, en la página de retirados)"
       ]
     },
     "LEGUIZAMON, Raúl Osvaldo": {
@@ -303,17 +318,19 @@
       ]
     },
     "RATTIN, Antonio Ubaldo": {
-      "jerarquia": 4,
+      "jerarquia": 5,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "07/12/2026: +4 → +5 (el usuario, en la página de retirados)"
       ]
     },
     "VASINI, Luis": {
-      "jerarquia": -5,
+      "jerarquia": -6,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −5 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −5 (el usuario, en la página de retirados)",
+        "07/12/2026: −5 → −6 (el usuario, en la página de retirados)"
       ]
     },
     "YACONO, Norberto Antonio": {
@@ -331,10 +348,11 @@
       ]
     },
     "DELLACHA, Pedro Rodolfo": {
-      "jerarquia": 4,
+      "jerarquia": 6,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "07/12/2026: +4 → +6 (el usuario, en la página de retirados)"
       ]
     },
     "RAMOS DELGADO, José Manuel": {
@@ -359,17 +377,19 @@
       ]
     },
     "ETCHEGARAY, Marcelo Edmundo Oscar": {
-      "jerarquia": -1,
+      "jerarquia": -2,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "07/12/2026: −1 → −2 (el usuario, en la página de retirados)"
       ]
     },
     "MELENDEZ, Julio Guillermo": {
-      "jerarquia": 4,
+      "jerarquia": 5,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "07/12/2026: +4 → +5 (el usuario, en la página de retirados)"
       ]
     },
     "PAUTASSO, Jorge Remigio": {
@@ -380,10 +400,11 @@
       ]
     },
     "ROSSI, Néstor Raúl": {
-      "jerarquia": 6,
+      "jerarquia": 9,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +6 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +6 (el usuario, en la página de retirados)",
+        "07/12/2026: +6 → +9 (el usuario, en la página de retirados)"
       ]
     },
     "BATISTA, Sergio Daniel": {
@@ -394,10 +415,11 @@
       ]
     },
     "DA GUIA, Domingos Antonio": {
-      "jerarquia": 6,
+      "jerarquia": 9,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +6 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +6 (el usuario, en la página de retirados)",
+        "07/12/2026: +6 → +9 (el usuario, en la página de retirados)"
       ]
     },
     "MADURGA, Norberto Rubén": {
@@ -415,18 +437,69 @@
       ]
     },
     "DELLA TORRE, José": {
-      "jerarquia": 2,
-      "por": "el usuario, en la página de retirados (07/12/2026)",
-      "cambios": [
-        "07/12/2026: 0 → +2 (el usuario, en la página de retirados)"
-      ]
-    },
-    "LOPEZ, Miguel Angel#2": {
       "jerarquia": 3,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
+        "07/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "07/12/2026: +2 → +3 (el usuario, en la página de retirados)"
+      ]
+    },
+    "LOPEZ, Miguel Angel#2": {
+      "jerarquia": 5,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
         "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
-        "07/12/2026: era del López de 1944 (homónimo 2), no del arquero de 1919: pasa a \"LOPEZ, Miguel Angel#2\" (v3.5.19)"
+        "07/12/2026: era del López de 1944 (homónimo 2), no del arquero de 1919: pasa a \"LOPEZ, Miguel Angel#2\" (v3.5.19)",
+        "07/12/2026: +3 → +5 (el usuario, en la página de retirados)"
+      ]
+    },
+    "MAS, Oscar": {
+      "jerarquia": -1,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+      ]
+    },
+    "SCOTTA, Héctor Horacio": {
+      "jerarquia": -2,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+      ]
+    },
+    "ALFARO, Raúl Roque": {
+      "jerarquia": -3,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −3 (el usuario, en la página de retirados)"
+      ]
+    },
+    "FISCHER, Rodolfo José": {
+      "jerarquia": -1,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+      ]
+    },
+    "YAZALDE, Héctor Casimiro": {
+      "jerarquia": -1,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+      ]
+    },
+    "FOSSA, José Hipólito": {
+      "jerarquia": -2,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+      ]
+    },
+    "MALBERNAT, Oscar Miguel": {
+      "jerarquia": 3,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
       ]
     }
   }

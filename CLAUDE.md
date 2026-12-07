@@ -70,7 +70,19 @@ oficial.
   2. Cada lista (retirados, premios, escalera): guardarla tal cual en su
      carpeta (`retirados/listas`, `premios/listas`, `escalera/listas`) y
      aplicarla con su herramienta (`retirados-lista.ts`, `premios-lista.ts`,
-     `aplicar-listas.ts`), sin armar. Respuesta corta: qué se aplicó y avisos.
+     `aplicar-listas.ts`), sin armar versión. Respuesta corta: qué se aplicó
+     y avisos. **Desde el 07/12 (el usuario: "Estaría bueno que el OVR y/o
+     los datos se actualizaran en el artefacto a medida que los vamos
+     cambiando"), después de aplicar una lista de retirados o de premios:**
+     rehacer las tandas si cambió una jerarquía o un nombre, armar un
+     borrador en el scratchpad (`..._v.3.6.2.1_futbol.json`: sin versión
+     nueva ni archivo en la carpeta), regenerar las páginas con él
+     (`retirados-web.ts BORRADOR ULTIMA_VERSION`, `escalera-web.ts`,
+     `premios-web.ts`), rotular su "version" como "vX + tu lista ...
+     (borrador, sin versión nueva)" y republicarlas en los mismos links.
+     Si la lista trae algo prohibido (un draft antes de 1931: lo viejo que
+     vuelve a aparecer), se saca y se guarda la lista tal cual en
+     `retirados/listas-tal-cual/` (no en `listas/`, que lee el aplicador).
   3. Nota que las herramientas no hacen (temporadas nuevas, nombres,
      parientes, cosas raras): preguntar antes de construir nada. Ya resuelto:
      `historicos/temporadas-usuario.json`, `NOMBRE_CORREGIDO` (y

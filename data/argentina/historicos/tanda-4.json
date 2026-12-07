@@ -1178,53 +1178,53 @@
 					"temporada": 1983,
 					"pj": 28,
 					"base": 60.5,
-					"jerarquia": 2,
-					"calculado": 62.5,
+					"jerarquia": 0,
+					"calculado": 60.5,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 2520,
 					"golesForma": 9,
-					"suavizado": 63.2,
+					"suavizado": 61.2,
 					"carrera": -0.6,
-					"ovr": 63
+					"ovr": 61
 				},
 				{
 					"temporada": 1984,
 					"pj": 49,
 					"base": 67.3,
-					"jerarquia": 2,
-					"calculado": 69.3,
+					"jerarquia": 0,
+					"calculado": 67.3,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 3060,
 					"golesForma": 18,
-					"suavizado": 68.9,
+					"suavizado": 66.9,
 					"carrera": -0.6,
-					"ovr": 68
+					"ovr": 66
 				},
 				{
 					"temporada": 1985,
 					"pj": 5,
 					"base": 45.4,
-					"jerarquia": 2,
-					"calculado": 47.4,
+					"jerarquia": 0,
+					"calculado": 45.4,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 450,
 					"golesForma": 2,
-					"suavizado": 74.6,
+					"suavizado": 72.6,
 					"carrera": -0.6,
-					"ovr": 74
+					"ovr": 72
 				},
 				{
 					"temporada": 1986,
 					"pj": 32,
 					"base": 80.2,
-					"jerarquia": 2,
-					"calculado": 82.2,
+					"jerarquia": 0,
+					"calculado": 80.2,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 2880,
 					"golesForma": 24,
-					"suavizado": 81.2,
+					"suavizado": 79.2,
 					"carrera": -0.6,
-					"ovr": 81
+					"ovr": 79
 				}
 			],
 			"carrera": [

@@ -471,6 +471,14 @@ function renderLista() {
 		if (a.nota) partes.push(`nota: ${a.nota.trim().replace(/\s*\n\s*/g, " / ")}`);
 		return `RET ${j.nom ?? j.id} (${j.nac}): ${partes.join("; ")}`;
 	}).join("\n") : "Todavía no anotaste ningún cambio.";
+	// Lo anotado con un nombre que no está en esta versión (desde la v3.6.3: antes
+	// se perdía sin aviso)
+	const perdidos = Object.keys(anot).filter((id) => !porId(id));
+	if (perdidos.length) {
+		const txt = perdidos.map((id) => `${id}: ${Object.entries(anot[id]).map(([k, v]) => `${k} → ${Array.isArray(v) ? v.map((x) => x.id ?? x).join(", ") : v}`).join("; ")}`).join(" / ");
+		const lista = document.getElementById("lista");
+		lista.textContent = (xs.length ? lista.textContent + "\n\n" : "") + `(ATENCIÓN, anotado con un nombre que no está en esta versión: decime quién es cada uno. ${txt})`;
+	}
 }
 
 // Lo que está escrito en un campo de la ficha se guarda antes de cualquier botón
@@ -589,12 +597,26 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 	// corrigió con tu lista
 	const notaTxt = (t) => String(t ?? "").trim().replace(/\s*\n\s*/g, " / ");
 	const aplicadas = d.aplicadas ?? [];
+	// Desde la v3.6.3: lo anotado con un nombre que cambió pasa al nombre nuevo
+	// ("ant": sus nombres de antes); antes se borraba, aunque lo hubieras
+	// escrito después de mandar la lista. Lo que no se encuentra queda y se
+	// avisa al final de la lista
+	for (const [id, a] of Object.entries(anot)) {
+		if (porId(id)) continue;
+		const n1 = sinAcento(id);
+		const n2 = sinAcento(id.replace(/ \(\d{4}\)$/, ""));
+		const cand = D.jugadores.filter((x) => (x.ant ?? []).some((n) => sinAcento(n) === n1 || sinAcento(n) === n2));
+		if (cand.length === 1) {
+			anot[cand[0].id] = { ...a, ...(anot[cand[0].id] ?? {}) };
+			delete anot[id];
+		}
+	}
 	for (const [id, a] of Object.entries(anot)) {
 		const j = porId(id);
-		if (!j) {
-			if (aplicadas.some(([n]) => sinAcento(n) === sinAcento(id.replace(/ \(\d{4}\)$/, "")))) delete anot[id];
-			continue;
-		}
+		if (!j) continue;
+		// La liga empieza en 1931: un draft anotado antes no va (desde la v3.6.0
+		// el archivo los pasa a 1931)
+		if ("draftAnio" in a && a.draftAnio !== "" && a.draftAnio != null && Number(a.draftAnio) < 1931) delete a.draftAnio;
 		if (a.nota && aplicadas.some(([n, t]) => sinAcento(n) === sinAcento(j.nom ?? j.id) && t && t === notaTxt(a.nota))) delete a.nota;
 		for (const [k, , actual] of CAMPOS) if (k in a && k !== "nota" && igual(a[k], actual(j))) delete a[k];
 		if (a.rasgos && orden(a.rasgos) === orden(j.r)) delete a.rasgos;

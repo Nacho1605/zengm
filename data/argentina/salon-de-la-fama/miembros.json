@@ -308,7 +308,7 @@
 			"linea": "DEL",
 			"puerta": "carrera",
 			"por": "2.º de su línea",
-			"puntaje": 85.0,
+			"puntaje": 85,
 			"induccion": 1959
 		},
 		{
@@ -318,7 +318,7 @@
 			"linea": "DEL",
 			"puerta": "carrera",
 			"por": "5.º de su línea",
-			"puntaje": 57.0,
+			"puntaje": 57,
 			"induccion": 1959
 		},
 		{
@@ -358,7 +358,7 @@
 			"linea": "EXT",
 			"puerta": "carrera",
 			"por": "6.º de su línea",
-			"puntaje": 61.0,
+			"puntaje": 61,
 			"induccion": 1961
 		},
 		{
@@ -388,7 +388,7 @@
 			"linea": "LAT",
 			"puerta": "carrera",
 			"por": "8.º de su línea",
-			"puntaje": 51.0,
+			"puntaje": 51,
 			"induccion": 1961
 		},
 		{
@@ -738,7 +738,7 @@
 			"linea": "MED",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 63",
-			"puntaje": 30.0,
+			"puntaje": 30,
 			"induccion": 1981
 		},
 		{
@@ -912,7 +912,7 @@
 			"induccion": 1990
 		},
 		{
-			"nombre": "Alberto José Marcico",
+			"nombre": "Alberto Marcico",
 			"nacimiento": 1960,
 			"puesto": "F",
 			"linea": "DEL",
@@ -1008,7 +1008,7 @@
 			"linea": "LAT",
 			"puerta": "carrera",
 			"por": "16.º de su línea",
-			"puntaje": 39.0,
+			"puntaje": 39,
 			"induccion": 1993
 		},
 		{
@@ -1058,7 +1058,7 @@
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "4.º de su línea",
-			"puntaje": 75.0,
+			"puntaje": 75,
 			"induccion": 1994
 		},
 		{
@@ -1068,7 +1068,7 @@
 			"linea": "MED",
 			"puerta": "carrera",
 			"por": "14.º de su línea",
-			"puntaje": 44.0,
+			"puntaje": 44,
 			"induccion": 1994
 		},
 		{
@@ -1138,7 +1138,7 @@
 			"linea": "CEN",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 62",
-			"puntaje": 29.0,
+			"puntaje": 29,
 			"induccion": 1999
 		},
 		{
@@ -1208,7 +1208,7 @@
 			"linea": "MED",
 			"puerta": "carrera",
 			"por": "10.º de su línea",
-			"puntaje": 53.0,
+			"puntaje": 53,
 			"induccion": 2004
 		},
 		{
@@ -1278,7 +1278,7 @@
 			"linea": "CEN",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 64",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2012
 		},
 		{
@@ -1288,7 +1288,7 @@
 			"linea": "DEL",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 64",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2013
 		},
 		{
@@ -1298,7 +1298,7 @@
 			"linea": "ARQ",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 64",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2014
 		},
 		{
@@ -1308,7 +1308,7 @@
 			"linea": "ARQ",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 64",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2015
 		},
 		{
@@ -1318,7 +1318,7 @@
 			"linea": "DEL",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 66",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2016
 		},
 		{
@@ -1328,7 +1328,7 @@
 			"linea": "CEN",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 62",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2017
 		},
 		{
@@ -1338,7 +1338,7 @@
 			"linea": "MED-OF",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 72",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2019
 		},
 		{
@@ -1348,7 +1348,7 @@
 			"linea": "CEN",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 62",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2021
 		},
 		{
@@ -1358,7 +1358,7 @@
 			"linea": "MED",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 69",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2022
 		},
 		{
@@ -1368,7 +1368,7 @@
 			"linea": "DEL",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 66",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2025
 		},
 		{
@@ -1378,7 +1378,7 @@
 			"linea": "MED",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 63",
-			"puntaje": 0.0,
+			"puntaje": 0,
 			"induccion": 2025
 		},
 		{

@@ -192,6 +192,12 @@ const lineas = readFileSync(archivoLista, "utf8")
 	.split("\n")
 	.map((l) => l.trim())
 	.filter((l) => l.startsWith("RET "));
+// Lo que la página no encontró en su versión (desde la v3.6.3): se avisa
+for (const l of readFileSync(archivoLista, "utf8").split("\n")) {
+	if (l.trim().startsWith("(ATENCIÓN")) {
+		console.log(`AVISO DE LA PÁGINA (resolver a mano): ${l.trim()}`);
+	}
+}
 
 const avisos: string[] = [];
 // Nacimientos que cambia la lista: los parientes anotados con el año viejo
