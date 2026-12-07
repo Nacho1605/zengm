@@ -1271,6 +1271,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   años de antes (15): `retirados-lista.ts` ahora los pasa solo. El Salón
   cambió (entran Da Guia, Della Torre, Meléndez, M. Á. López 1919, Madurga,
   Peçanha, Giusti y Santamaría; sale Carone): `--escribir` y armado de nuevo.
+- **Después de la v3.5.19, para que un error no rehaga la carga** (el
+  usuario: "Antes, una carga no tardaba más de diez minutos. Ahora, todo
+  tarda más de una hora. Es una LO-CU-RA"):
+  - Salón de la Fama en pausa (el usuario: "para que no de más errores"):
+    `salon-de-la-fama.ts` solo avisa si falta un miembro; no se corre
+    `salon-de-la-fama.py`.
+  - `control-previo.ts` (menos de un segundo; lo corre `armar-v2.sh`
+    primero): premios a mano, puestos por temporada, parientes y lo anotado
+    contra las tandas. Si falla, no arma.
+  - `armar-v2.sh` guarda los intermedios en `/tmp/armado-argentina/`: si un
+    paso falla, se arregla y se sigue con `DESDE=paso`.
+  - **Armado de 9 minutos a 42 segundos** (el usuario: "¿cómo podemos
+    economizar lo máximo posible el tiempo...?"): 8 de los 9 minutos eran
+    los históricos, y casi todo, la búsqueda de los 25 "gemelos del motor"
+    de cada temporada (`conversion/carrera.ts`, unas 32.000 temporadas).
+    Ahora guarda lo que se repite (la escala de cada puesto y los modelos) y
+    mide las distancias sobre una tabla de números, sin ordenar todas:
+    mismo resultado. Comprobado: 1.500 temporadas de prueba con la misma
+    huella antes y después, y el armado completo de la v3.5.19 da la misma
+    huella que la entregada (98a2a3fd...); los históricos, 25 segundos.
 
 **07/12/2026 (v3.5.18): primera lista de la página de retirados (42 jugadores) y Francescoli al TOTS-M 1985.**
 - El usuario mandó su primera lista de la página de retirados ("Prestar

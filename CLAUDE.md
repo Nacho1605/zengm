@@ -94,7 +94,9 @@ oficial.
      los intermedios: si un paso falla, se arregla y se sigue con
      `DESDE=paso` (ver el encabezado de `armar-v2.sh`). Antes de armar,
      correr `node tools/argentina/control-previo.ts` sirve para ver los
-     problemas sin esperar.
+     problemas sin esperar. Desde el 07/12 el armado completo tarda unos 42
+     segundos (eran 9 minutos; 8 eran los históricos: `carrera.ts` busca los
+     gemelos más rápido, con la misma huella).
 
 ## Cómo se arma el archivo
 
@@ -269,7 +271,9 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     no hay bandera: `PAIS_JUEGO` en `historicos.ts`, desde la v3.5.9;
     "Brasil" → "Brazil", el usuario); los del exterior, sin draft. Van solo a la página de
     retirados (en la escalera, RET sigue con los de antes). Con ellos el
-    archivo pesa 38,6 MB (6,3 comprimido) y el armado tarda unos 7 minutos.
+    archivo pesa 38,6 MB (6,3 comprimido) y el armado tardaba unos 7 minutos
+    (desde el 07/12, menos de un minuto: `carrera.ts` busca los gemelos más
+    rápido, mismo resultado).
     Informe: `fase3/historicos-tanda-3-2026-12-04.md`.
   - **POT de los retirados** (desde la v3.5.1; el analizador del usuario veía
     0 porque el archivo no lo traía): `historicos.ts` se lo escribe a cada

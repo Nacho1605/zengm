@@ -129,6 +129,7 @@ export const asistenciasEnMotor = (pos: string, asistPorPJ: number) => {
 // estandarizadas), por puesto, variables y objetivo; se guarda
 type Modelo = { medias: number[]; desvios: number[]; beta: number[] };
 const modelos = new Map<string, Modelo>();
+const clavesXs = new WeakMap<string[], string>();
 const resolver = (A: number[][], b: number[]) => {
 	const n = b.length;
 	const M = A.map((fila, i) => [...fila, b[i]!]);
@@ -153,15 +154,21 @@ const resolver = (A: number[][], b: number[]) => {
 };
 const vars = (f: Fila, xs: string[]) => xs.map((x) => f[x]!);
 const modelo = (pos: string, xs: string[], y: string, valida: (f: Fila) => boolean, valor: (f: Fila) => number): Modelo => {
-	const clave = `${pos}|${xs.join(",")}|${y}`;
+	let k = clavesXs.get(xs);
+	if (k === undefined) {
+		k = xs.join(",");
+		clavesXs.set(xs, k);
+	}
+	const clave = `${pos}|${k}|${y}`;
 	const hecho = modelos.get(clave);
 	if (hecho) {
 		return hecho;
 	}
 	const filas = porPuesto.get(pos)!.filter(valida);
 	const p = xs.length;
-	const medias = xs.map((_, j) => filas.reduce((s, f) => s + vars(f, xs)[j]!, 0) / filas.length);
-	const desvios = xs.map((_, j) => Math.sqrt(filas.reduce((s, f) => s + (vars(f, xs)[j]! - medias[j]!) ** 2, 0) / filas.length) || 1);
+	// (las mismas cuentas, sin armar un arreglo por fila y por dato; v3.5.19)
+	const medias = xs.map((x) => filas.reduce((s, f) => s + f[x]!, 0) / filas.length);
+	const desvios = xs.map((x, j) => Math.sqrt(filas.reduce((s, f) => s + (f[x]! - medias[j]!) ** 2, 0) / filas.length) || 1);
 	const A = Array.from({ length: p + 1 }, () => new Array(p + 1).fill(0));
 	const b = new Array(p + 1).fill(0);
 	for (const f of filas) {
@@ -256,6 +263,29 @@ export type Entrada = {
 	ast?: number; // asistencias, si se saben (escala del motor)
 };
 
+// Escala (desvío) de cada dato en las temporadas del motor de un puesto: la
+// misma cuenta de siempre, guardada por puesto y datos
+// (y los datos de cada temporada en una tabla de números, para medir rápido
+// las distancias)
+const escalas = new Map<string, { escala: Map<string, number>; matriz: Float64Array }>();
+const escalaDe = (pos: string, conocidas: string[], filas: Fila[]) => {
+	const clave = `${pos}|${conocidas.join(",")}`;
+	let hecho = escalas.get(clave);
+	if (!hecho) {
+		const escala = new Map<string, number>();
+		for (const k of conocidas) {
+			const vs = filas.map((f) => f[k]!);
+			const m = vs.reduce((s, v) => s + v, 0) / vs.length;
+			escala.set(k, Math.sqrt(vs.reduce((s, v) => s + (v - m) ** 2, 0) / vs.length) || 1);
+		}
+		const matriz = new Float64Array(filas.length * conocidas.length);
+		filas.forEach((f, n) => conocidas.forEach((k, i) => (matriz[n * conocidas.length + i] = f[k]!)));
+		hecho = { escala, matriz };
+		escalas.set(clave, hecho);
+	}
+	return hecho;
+};
+
 // Una temporada completa: todas las columnas que guarda el juego, menos los
 // récords de un partido
 export const completarTemporada = (pos: string, e: Entrada, ratings: Record<string, number>, semilla: string) => {
@@ -283,18 +313,36 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 
 	// El gemelo: una de las 25 temporadas más parecidas en lo que se sabe
 	const conocidas = ["ppg", "gp", ...["mpg", "gsr", "apg"].filter((k) => yo[k] !== undefined), ...ratingsVars];
-	const escala = new Map<string, number>();
-	for (const k of conocidas) {
-		const vs = filas.map((f) => f[k]!);
-		const m = vs.reduce((s, v) => s + v, 0) / vs.length;
-		escala.set(k, Math.sqrt(vs.reduce((s, v) => s + (v - m) ** 2, 0) / vs.length) || 1);
+	// (desde la v3.5.19, más rápido y con el mismo resultado: la escala de
+	// cada puesto se calcula una sola vez, y de las temporadas del motor se
+	// guardan las 25 más cercanas en lugar de ordenarlas todas; el armado
+	// tardaba 8 minutos en este paso)
+	const { escala, matriz } = escalaDe(pos, conocidas, filas);
+	const nk = conocidas.length;
+	const pesos = conocidas.map((k) => PESO[k] ?? 0.5);
+	const yoV = conocidas.map((k) => yo[k]!);
+	const escV = conocidas.map((k) => escala.get(k)!);
+	// Las 25 más cercanas, en el mismo orden que daba ordenarlas todas (por
+	// distancia y, si empatan, la que viene antes)
+	const cercanos: { f: Fila; d: number }[] = [];
+	for (let n = 0; n < filas.length; n++) {
+		const f = filas[n]!;
+		let d = 0;
+		for (let i = 0; i < nk; i++) {
+			d = d + pesos[i]! * ((matriz[n * nk + i]! - yoV[i]!) / escV[i]!) ** 2;
+		}
+		if (cercanos.length === GEMELOS && !(d < cercanos[GEMELOS - 1]!.d)) {
+			continue;
+		}
+		let i = cercanos.length;
+		while (i > 0 && cercanos[i - 1]!.d > d) {
+			i--;
+		}
+		cercanos.splice(i, 0, { f, d });
+		if (cercanos.length > GEMELOS) {
+			cercanos.pop();
+		}
 	}
-	const dist = (f: Fila) =>
-		conocidas.reduce((s, k) => s + (PESO[k] ?? 0.5) * ((f[k]! - yo[k]!) / escala.get(k)!) ** 2, 0);
-	const cercanos = filas
-		.map((f) => ({ f, d: dist(f) }))
-		.sort((a, b) => a.d - b.d)
-		.slice(0, GEMELOS);
 	const r = azar(semilla);
 	const gemelo = cercanos[Math.floor(r() * cercanos.length)]!.f;
 
