@@ -944,16 +944,6 @@
 				"L"
 			]
 		},
-		"Alberto Marcico": {
-			"foto": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/01/04132737/Alberto-Marcico-Ferro-SF.jpg",
-			"altura": 178,
-			"peso": 73,
-			"personalidad": [
-				"F",
-				"L"
-			],
-			"numero": "9"
-		},
 		"José Hipólito Fossa": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jose_fossa_futbolista.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
 			"numero": "3",
@@ -970,6 +960,16 @@
 			"personalidad": [
 				"F"
 			]
+		},
+		"Alberto Márcico": {
+			"foto": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/01/04132737/Alberto-Marcico-Ferro-SF.jpg",
+			"altura": 178,
+			"peso": 73,
+			"personalidad": [
+				"F"
+			],
+			"numero": "9",
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

@@ -137,11 +137,28 @@ const cargadas = tandas.map((archivo) => ({
 // leyendas"): las de las tandas 1 y 2, las de la base (con "pid"; desde la
 // v3.5.16, también las de la tanda 4) y las que tienen jerarquía en
 // historicos/jerarquia.json. Los premios les dan empujones, nunca frenos.
+// (desde el 07/12/2026, con la jerarquía de referencia: ver más abajo)
+const JER_ACTUAL = JSON.parse(readFileSync(new URL("historicos/jerarquia.json", dir), "utf8")).jugadores as Record<string, { jerarquia: number }>;
+const JER_REFERENCIA = JSON.parse(readFileSync(new URL("historicos/jerarquia-referencia.json", dir), "utf8")).jugadores as Record<string, number>;
 const CON_JERARQUIA = new Set(
-	Object.entries(JSON.parse(readFileSync(new URL("historicos/jerarquia.json", dir), "utf8")).jugadores as Record<string, any>)
-		.filter(([, v]) => v.jerarquia > 0)
+	Object.entries(JER_REFERENCIA)
+		.filter(([, v]) => v > 0)
 		.map(([k]) => k),
 );
+// Jerarquía exacta (desde el 07/12/2026; el usuario: "bajo o subo la jerarquía
+// y no me devuelve el OVR esperado... No podemos estar subiendo o bajando la
+// jerarquía de los jugadores ad infinitum para modificarle tan solo uno o dos
+// puntos de OVR"). Los premios a mano (premios-valores.ts) acomodan el OVR
+// mirando a los demás: con la jerarquía adentro, el empujón de un premiado
+// devolvía la mitad de lo que se le bajaba, y cambiar a uno movía a otros
+// (Colman). Ahora los premios miran la jerarquía de referencia
+// (historicos/jerarquia-referencia.json, la de los OVR que vio el usuario) y
+// lo que jerarquia.json se aparta de ella se suma al final, igual en todas las
+// temporadas: un punto de jerarquía = un punto de OVR, sin mover a nadie más
+// (la tanda ya es lineal en la jerarquía). Mismo criterio de clave que
+// historicos-tanda.py: el homónimo que no es el primero, "ANUARIO#N".
+const claveJer = (e: any) => ((e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario);
+const deltaJer = (e: any) => (JER_ACTUAL[claveJer(e)]?.jerarquia ?? 0) - (JER_REFERENCIA[claveJer(e)] ?? 0);
 const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 	jugadores.map((e) => {
 		const nombreTanda = [e.nombre, e.apellido].filter(Boolean).join(" ");
@@ -156,6 +173,14 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento, leyenda };
 	}),
 );
+// La tanda a la jerarquía de referencia, para los premios (la diferencia vuelve
+// al final, en todas las temporadas, también las puestas a mano)
+const conDeltaJer = historicos.filter((h) => deltaJer(h.e) !== 0);
+for (const h of conDeltaJer) {
+	for (const t of h.e.temporadas) {
+		t.ovr -= deltaJer(h.e);
+	}
+}
 // OVR de una temporada puesto a mano (desde la v3.5.18,
 // historicos/temporadas-usuario.json, "ovr": Perfumo 1966 y 1967, Burruchaga
 // 1985): manda sobre la tanda, antes de los premios
@@ -344,6 +369,13 @@ for (const c of porPremios.cambios) {
 for (const a of porPremios.avisos) {
 	console.log(`Premios → OVR (aviso): ${a}`);
 }
+for (const h of conDeltaJer) {
+	const d = deltaJer(h.e);
+	for (const t of h.e.temporadas) {
+		t.ovr += d;
+	}
+	console.log(`Jerarquía exacta: ${h.nombre} (${h.nac}) ${d > 0 ? "+" : ""}${d} en todas sus temporadas (jerarquía ${JER_REFERENCIA[claveJer(h.e)] ?? 0} → ${JER_ACTUAL[claveJer(h.e)]?.jerarquia ?? 0})`);
+}
 
 // Asistencias (desde la v3.5.6, conversion/asistencias-historicas.ts): los
 // pases de gol reales en 1932-1966, estimadas por puesto y goles en 1967-1989
@@ -431,7 +463,8 @@ for (const h of historicos) {
 		}
 		const antes = h.e.temporadas.filter((x: any) => x.temporada < t.temporada).at(-1);
 		const despues = h.e.temporadas.find((x: any) => x.temporada > t.temporada);
-		const ovr = t.ovr ?? Math.round(((antes ?? despues).ovr + (despues ?? antes).ovr) / 2);
+		// (la puesta a mano, con la jerarquía exacta como las demás: desde el 07/12)
+		const ovr = t.ovr !== undefined ? t.ovr + deltaJer(h.e) : Math.round(((antes ?? despues).ovr + (despues ?? antes).ovr) / 2);
 		const t34 = Math.min(t.titular, 34);
 		const e34 = Math.min(t.pj - t.titular, Math.max(34 - t34, 0));
 		h.e.temporadas.push({ temporada: t.temporada, pj: t.pj, ovr, min: t34 * 90 + e34 * 25, golesForma: t.pj > 0 ? Math.round((t.goles * (t34 + e34)) / t.pj) : 0, usuario: true });

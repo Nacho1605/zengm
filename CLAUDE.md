@@ -334,6 +334,18 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     `temporadas-usuario.json`, "suma" en lugar de "ovr" suma a la tanda (Da
     Guia +3).
     Hermanos entre históricos: "parientes" en `desde-juego.json`.
+  - **Jerarquía exacta (desde el 07/12; el usuario: "bajo o subo la
+    jerarquía y no me devuelve el OVR esperado... No podemos estar subiendo
+    o bajando la jerarquía de los jugadores ad infinitum")**: los premios a
+    mano (`premios-valores.ts`) acomodan el OVR mirando la jerarquía de
+    `historicos/jerarquia-referencia.json` (la de los OVR que vio el
+    usuario el 07/12) y `historicos.ts` suma al final lo que
+    `jerarquia.json` se aparta de ella, igual en todas las temporadas: un
+    punto de jerarquía = un punto de OVR, sin mover a nadie más. Las
+    leyendas sin freno también salen de la referencia. No tocar la
+    referencia (movería los OVR de muchos). Antes, el empujón de un premio
+    devolvía la mitad de lo que se le bajaba y cambiar a uno movía a otros
+    (Colman).
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
     por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y

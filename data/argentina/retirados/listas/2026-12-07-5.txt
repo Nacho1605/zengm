@@ -1,0 +1,10 @@
+RET Llamil Simes (1923): jerarquía −4 → −5
+RET Roque Alfaro (1956): jerarquía −3 → −6
+RET Héctor Yazalde (1946): jerarquía −1 → −2
+RET Carlos Alfaro Moreno (1964): jerarquía −5 → −7
+RET Pedro Dellacha (1926): jerarquía +6 → +8
+RET Alberto Marcico (1960): apellido Marcico → Márcico
+RET Rodolfo Micheli (1930): jerarquía −5 → −6
+RET Juan Carlos Colman (1922): jerarquía 0 → −1
+RET Fermín Díaz de Lecea (1905): jerarquía −5 → −6
+RET Marcelo Echegaray (1935): jerarquía −2 → −3

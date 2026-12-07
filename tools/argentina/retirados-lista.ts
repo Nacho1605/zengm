@@ -475,7 +475,10 @@ for (const f of readdirSync(new URL("retirados/listas/", dir)).sort()) {
 			continue;
 		}
 		const e = es[0];
-		const claveV = claveHistorico(e);
+		// (desde el 07/12: si esta misma lista le cambió el nombre, la clave del
+		// nombre nuevo; antes quedaba con la vieja y el control previo frenaba)
+		const ren = NOMBRES.jugadores[(e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario];
+		const claveV = ren ? claveHistorico({ ...e, nombre: ren.nombre, apellido: ren.apellido }) : claveHistorico(e);
 		// Con nombre corregido: la clave ya es la del nombre nuevo
 		conPersonalidad(e, claveV, m[1]!, Number(m[2]));
 	}

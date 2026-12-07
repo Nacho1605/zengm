@@ -605,7 +605,7 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 		if (porId(id)) continue;
 		const n1 = sinAcento(id);
 		const n2 = sinAcento(id.replace(/ \(\d{4}\)$/, ""));
-		const cand = D.jugadores.filter((x) => (x.ant ?? []).some((n) => sinAcento(n) === n1 || sinAcento(n) === n2));
+		const cand = D.jugadores.filter((x) => (x.ant ?? []).some((n) => n === id || sinAcento(n) === n1 || sinAcento(n) === n2));
 		if (cand.length === 1) {
 			anot[cand[0].id] = { ...a, ...(anot[cand[0].id] ?? {}) };
 			delete anot[id];

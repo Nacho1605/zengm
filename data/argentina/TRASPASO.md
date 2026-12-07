@@ -1195,6 +1195,39 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**07/12/2026 (sin versión nueva): jerarquía exacta; quinta lista de retirados.**
+- El usuario: "bajo o subo la jerarquía y no me devuelve el OVR esperado...
+  bajé la jerarquía de Yazalde de 0 a -1 para tener el OVR 73, pero en la
+  actual seguía teniendo 74... En el caso de Colman incluso se subió el OVR en
+  un punto sin haber tocado la jerarquía. Esto debe ser corregido de
+  inmediato... Si no se pueden respetar los valores de las jerarquías vamos a
+  borrarlas por completo y empezar a basarnos en un sistema de OVR simple".
+- Causa: la tanda es exacta (Yazalde −1 en todas sus temporadas), pero
+  `premios-valores.ts` empuja al premiado la mitad de lo que le falta para
+  estar donde dice su premio, midiendo con la jerarquía adentro: al bajarla,
+  el empujón crecía medio punto por cada punto (1970: 73 → 74 con 0; 72 → 74
+  con −1). Y como compara con los demás, cambiar a uno movía a otros
+  (Colman, 69 → 70, por los defensores de su época de la lista anterior).
+  Además, poner jerarquía positiva a uno que no la tenía le sacaba el freno.
+- Arreglo: `historicos/jerarquia-referencia.json` (la de jerarquia.json de
+  las páginas del 07/12, 72 jugadores). `historicos.ts` lleva la tanda a esa
+  jerarquía antes de los premios (también las temporadas puestas a mano) y
+  después suma la diferencia en todas las temporadas; las leyendas sin freno,
+  por la referencia. Comprobado: sin la lista nueva, el armado da la misma
+  huella que el borrador anterior (`f76942c4…`); con la lista, de los 9.967
+  retirados cambian solo los 9 de la jerarquía, cada uno en todas sus
+  temporadas exactamente lo que se le movió (Yazalde 74 → 73, Colman 70 →
+  69, Dellacha 73 → 75, Roque Alfaro 74 → 71...).
+- Quinta lista (`retirados/listas/2026-12-07-5.txt`, tal cual): 9
+  jerarquías y "Márcico" con tilde (5 premios pasan al nombre nuevo).
+  Arreglos de paso: `retirados-lista.ts` dejaba la personalidad al azar de
+  un renombrado en la misma lista con la clave vieja (el control previo
+  frenó; pasada a mano a "Alberto Márcico"); la página de retirados también
+  reconoce el nombre inmediatamente anterior (`nombres.json`) y un cambio
+  solo de tilde.
+- Borrador `v.3.6.2.2` (validación 0 errores; control de la lista: 13
+  cambios mirados, 0 sin aplicar) y páginas republicadas.
+
 **07/12/2026 (sin versión nueva): CB 1931 Fossa; cuarta lista de retirados (jerarquías de los DPOY y otras); la página de retirados ya no pierde lo anotado; páginas al día sin armar versión.**
 - Premios: "Me confundí con Fossa e Iribarren. En realidad, Fossa es el
   DPOY/CB" (`premios/listas/2026-12-07-25-cb-1931-fossa.txt`).

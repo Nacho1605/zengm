@@ -82,6 +82,8 @@ const claveDe = new Map<number, string>();
 // El nombre de antes de los que se renombraron (desde la v3.6.3, para que la
 // página pase lo anotado con ese nombre al nuevo)
 const semillaDe = new Map<number, string>();
+const antesNombreDe = new Map<number, string>();
+const NOMBRES_HIST = leer(new URL("nombres.json", dirHist)).jugadores as Record<string, { antes?: string }>;
 const homonimoSinJer = new Map<number, string>();
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
@@ -96,6 +98,12 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		claveDe.set(p.pid, claveHistorico(e));
 		if (e.semilla) {
 			semillaDe.set(p.pid, e.semilla);
+		}
+		// (y el nombre inmediatamente anterior, de historicos/nombres.json: el
+		// de un borrador que no llegó a ser versión)
+		const ren = NOMBRES_HIST[(e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario];
+		if (ren?.antes) {
+			antesNombreDe.set(p.pid, ren.antes);
 		}
 		if ((e.homonimo ?? 1) > 1) {
 			homonimoSinJer.set(p.pid, `${e.anuario}#${e.homonimo}`);
@@ -222,8 +230,10 @@ const idsAntes = new Map<number, string[]>();
 	}
 }
 const antDe = (p: any, id: string) => {
-	const xs = [...(idsAntes.get(p.pid) ?? []), ...(semillaDe.has(p.pid) ? [semillaDe.get(p.pid)!] : [])];
-	return [...new Set(xs)].filter((x) => norm(x) !== norm(id));
+	const xs = [...(idsAntes.get(p.pid) ?? []), ...(semillaDe.has(p.pid) ? [semillaDe.get(p.pid)!] : []), ...(antesNombreDe.has(p.pid) ? [antesNombreDe.get(p.pid)!] : [])];
+	// (comparado tal cual: un cambio solo de tilde, Marcico → Márcico, también es
+	// otro id para la página)
+	return [...new Set(xs)].filter((x) => x !== id);
 };
 let conAnio = 0;
 for (const p of retirados) {
