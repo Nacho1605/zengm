@@ -1,0 +1,87 @@
+(Huecos de las leyendas, 07/12/2026: el usuario armó su lista de 1967-1989 sobre la propuesta de Claude y dejó vacíos los lugares de los que "no están cargados en el archivo (cárgalos)": las leyendas de la base que siguieron después de 1990, que desde la v3.5.16 tienen su carrera (tanda 4). Acá vuelven a esos lugares, tal como estaban en la propuesta (premios/listas/propuesta-2026-12-07-1967-1989.txt); nada más cambia. 1983: el lugar libre del TOTS-M es para Bochini, el primero de ese quinteto en la propuesta; Francescoli completa el All-Rookie. 1978 TOTS-M y 1983 TOTS-A tenían dos lugares libres: uno es de la leyenda (Maradona, Burruchaga), el otro queda vacío como lo dejó el usuario. LMVP 1981 (Maradona) y 1983 (Burruchaga): el usuario pasó el FMVP de la propuesta a LMVP en 1967-1985 y dejó vacíos esos dos; el de 1978 (Outes, que no es leyenda) lo sacó él y queda vacío. 1985 TOTS-M: Héctor Enrique no entra (serían 3 de River, que no salió campeón ese año: la regla del reparto del usuario); el lugar queda vacío.)
+
+PREMIOS 1974
+GoldenBoot: Mario Alberto Kempes (ROS)
+TOTSA: Héctor Scotta (SLO); Roberto Cecilio Raúl Cabral (ROS); Ricardo Daniel Bertoni (IND); Carlos María García Cambon (BOC); Mario Alberto Kempes (ROS)
+WNG: Mario Alberto Kempes (ROS)
+TOTSM: Eduardo Miguel Solari (ROS); Osvaldo Rubén Potente (BOC); Miguel Ángel Raimondo (IND); Carlos Alberto Babington (HUR); Ricardo Bochini (IND)
+
+PREMIOS 1975
+TOTSA: Héctor Scotta (SLO); Carlos Manuel Morete (RIV); Oscar Más (RIV); René Orlando Houseman (HUR); Mario Alberto Kempes (ROS)
+
+PREMIOS 1977
+PlaymakerAward: Ricardo Bochini (IND)
+
+PREMIOS 1978
+AllRookie: Omar Orlando Atondo (ATL); Raúl Modesto Bianchi (ARG); Mario Jesús Marinich (ATL); Daniel José Valencia (TAL); Antonio Alzamendi (IND)
+N10: Diego Maradona (ARG)
+TOTSM: Norberto Alonso (RIV); Edgardo Roberto Di Meola (COL); Roberto Telch (UNI); Diego Maradona (ARG)
+BDO: Diego Maradona (ARG)
+ROY: Antonio Alzamendi (IND)
+
+PREMIOS 1979
+GoldenBoot: Diego Maradona (ARG)
+TOTSA: Guillermo José Trama (ROS); Félix Lorenzo Orte (ROS); Norberto Daniel Outes (IND); Leopoldo Jacinto Luque (RIV); Antonio Alzamendi (IND)
+N10: Diego Maradona (ARG)
+TOTSM: Carlos Luis Ischia (VEL); Juan José López (RIV); Pedro Larraquy (VEL); Norberto Alonso (RIV); Diego Maradona (ARG)
+BDO: Diego Maradona (ARG)
+
+PREMIOS 1980
+GoldenBoot: Diego Maradona (ARG)
+TOTSA: Dante Adrián Sanabria (HUR); Santiago Santamaría (NOB); Ramón Ángel Díaz (RIV); Hugo Ernesto Gottardi (EST); Antonio Alzamendi (IND)
+N10: Diego Maradona (ARG)
+TOTSM: Norberto Alonso (RIV); Juan José López (RIV); Carlos Alberto Vidal (ARG); Patricio José Hernandez (EST); Diego Maradona (ARG)
+BDO: Diego Maradona (ARG)
+
+PREMIOS 1981
+LMVP: Diego Maradona (BOC)
+GoldenBoot: Diego Maradona (BOC)
+TOTSA: Miguel Ángel Juárez (FCO); Hugo Osmar Perotti (BOC); Raúl de la Cruz Chaparro (INS); Claudio Crocco (FCO); Antonio Alzamendi (IND)
+N10: Diego Maradona (BOC)
+TOTSM: Adolfino Cañete (FCO); Gerónimo Luis Saccardi (FCO); Juan Ramón Carrasco (RAC); Carlos Alberto Arregui (FCO); Diego Maradona (BOC)
+BDO: Diego Maradona (BOC)
+
+PREMIOS 1982
+AllRookie: Marcos Alberto Capocetti (UNI); Carlos Alberto Acuña (NCH); Roque Erba (NCH); Gustavo Adolfo Costas (RAC); Jorge Burruchaga (IND)
+N10: Jorge Burruchaga (IND)
+TOTSM: Roberto Daniel Gasparini (CAR); Miguel Ángel Russo (EST); Ricardo Omar Giusti (IND); José Daniel Ponce (EST); Jorge Burruchaga (IND)
+ROY: Jorge Burruchaga (IND)
+
+PREMIOS 1983
+LMVP: Jorge Burruchaga (IND)
+AllRookie: Osvaldo René Biain (SLO); Rubens Enrique Navarro (SLO); Hugo Mario Noremberg (FCO); Marcelo Alberto Aldape (TEM); Enzo Francescoli (RIV)
+TOTSA: José Raúl Iglesias (ROS); Carlos Bianchi (VEL); Armando Mario Husillos (LOM); Jorge Burruchaga (IND)
+WNG: Jorge Burruchaga (IND)
+TOTSM: Norberto Alonso (VEL); Claudio Oscar Marangoni (IND); Rubén Darío Insúa (SLO); Carlos Alberto Arregui (FCO); Ricardo Bochini (IND)
+BDO: Jorge Burruchaga (IND)
+
+PREMIOS 1984
+TOTSM: Raúl Roque Alfaro (RIV); José Daniel Ponce (ATU); Roberto Daniel Gasparini (CAR); Enzo Francescoli (RIV); Sergio Batista (ARG)
+
+PREMIOS 1985
+MID: Sergio Batista (ARG)
+DPOY: Sergio Batista (ARG)
+TOTSM: Américo Rubén Gallego (RIV); Mario Hernán Videla (ARG); Norberto Alonso (RIV); Sergio Batista (ARG)
+TOTSD: Héctor Raúl Cuper (FCO); Jorge Mario Olguin (ARG); Alejandro Alfredo Montenegro (RIV); Jorge Walter Theiler (NOB); Oscar Ruggeri (RIV)
+
+PREMIOS 1986
+STR: Enzo Francescoli (RIV)
+CB: Oscar Ruggeri (RIV)
+GoldenBoot: Enzo Francescoli (RIV)
+TOTSA: Luis Antonio Amuchastegui (RIV); Walter Osvaldo Perazzo (SLO); Sergio Omar Almiron (NOB); José Luis Rodríguez (CDE); Enzo Francescoli (RIV)
+DPOY: Oscar Ruggeri (RIV)
+TOTSM: Claudio Alberto Morresi (HUR); Carlos Daniel Tapia (BOC); Américo Rubén Gallego (RIV); Héctor Enrique (RIV); Ricardo Bochini (IND)
+BDO: Enzo Francescoli (RIV)
+FMVP: Enzo Francescoli (RIV)
+TOTSD: Alejandro Alfredo Montenegro (RIV); Jorge Manuel Gordillo (RIV); Norberto Horacio D'Angelo (CDE); Jorge Walter Theiler (NOB); Oscar Ruggeri (RIV)
+
+PREMIOS 1987
+AllRookie: Miguel Ángel Colombatti (RAC); Franco Enrique Navarro (IND); Rafael Alberto Luongo (SLO); Hernán Edgardo Díaz (ROS); Néstor Fabbri (RAC)
+
+PREMIOS 1988
+AllRookie: Toribio Daniel Aquino (BAN); Jorge Manuel Díaz (ROS); José Luis Villarreal (BOC); Jorge Da Silva (RIV); Rubén Paz (RAC)
+ROY: Jorge Da Silva (RIV)
+
+PREMIOS 1989
+TOTSA: Carlos Alejandro Alfaro Moreno (IND); Alfredo Oscar Graciani (BOC); Oscar Alberto Dertycia (ARG); Juan Ramón Comas (CAR); Alberto Acosta (SLO)
+TOTSD: Pedro Damián Monzon (IND); Guillermo Daniel Ríos (IND); Sergio Ariel Zanetti (CDE); Mario Alfonso Ballarino (TAL); Juan Simón (BOC)

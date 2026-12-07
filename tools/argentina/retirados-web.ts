@@ -154,7 +154,8 @@ for (const p of retirados) {
 	if (!o) {
 		throw new Error(`${nombre(p)} (pid ${p.pid}): retirado sin origen conocido`);
 	}
-	const repetido = veces.get(norm(nombre(p)))! > 1 && (tandaDe.get(p.pid) ?? 0) >= 3;
+	// (las leyendas de la tanda 4, desde la v3.5.16, ya estaban: conservan su clave)
+	const repetido = veces.get(norm(nombre(p)))! > 1 && tandaDe.get(p.pid) === 3;
 	const id = repetido ? `${nombre(p)} (${p.born.year})` : nombre(p);
 	conAnio += repetido ? 1 : 0;
 	if (vistos.has(norm(id))) {

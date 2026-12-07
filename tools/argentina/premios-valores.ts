@@ -35,7 +35,7 @@
 //   su línea en los equipos ideales (los arqueros: del Golden Glove) baja la
 //   mitad de lo que se pasaba, como mucho 4 (la falta de premio dice menos que
 //   un premio).
-//   Las leyendas (tandas 1 y 2 y las de jerarquia.json) no tienen freno
+//   Las leyendas (tandas 1 y 2, las de la base y las de jerarquia.json) no tienen freno
 //   (desde la v3.5.7).
 // - Las temporadas de al lado (año anterior y siguiente) se mueven la mitad
 //   (un año con premio no baja por estar al lado de un freno, desde la v3.5.7),

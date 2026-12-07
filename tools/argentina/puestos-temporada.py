@@ -113,7 +113,9 @@ def lugares(r):
 
 
 js = []
-for n in (1, 2, 3):
+# Todas las tandas (la 4, las leyendas que siguieron después de 1990, desde el
+# 07/12/2026); cada jugador se decide solo con sus filas
+for n in sorted(int(f.stem.split("-")[1]) for f in (D / "historicos").glob("tanda-*.json")):
     js += json.load(open(D / "historicos" / f"tanda-{n}.json"))["jugadores"]
 
 usadas = set()

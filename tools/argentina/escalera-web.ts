@@ -314,8 +314,9 @@ const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 const puestosHist: Record<string, string> = leer(new URL("puestos.json", dirHist)).jugadores;
 // La tanda 3 (los 9.666 de las planillas, v3.5.0) va solo a la página de
 // retirados e históricos (pedido del usuario del 04/12/2026): en la escalera,
-// RET sigue con los de antes
-for (const f of readdirSync(dirHist).filter((f) => /^tanda-[12]\.json$/.test(f)).sort()) {
+// RET sigue con los de antes (y las leyendas de la base de la tanda 4, desde
+// la v3.5.16: ya estaban, se les suman sus partidos y goles)
+for (const f of readdirSync(dirHist).filter((f) => /^tanda-[124]\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
 		if (e.pid !== undefined) {
 			// Leyenda de la base con su carrera de los anuarios: sus partidos y goles

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 06/12/2026. Última versión: **v3.5.15**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.15_futbol.json`, sha256
-`fed2614035b78a989cc4a130e7e69ad1093f817d7f67badea8e3d7738c0ef724`; las anteriores, v3.5.14 y v3.5.13, en la bitácora). Fase 3
+Estado al 07/12/2026. Última versión: **v3.5.16**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.16_futbol.json`, sha256
+`89c62328da9e18c5b457fe33d4cab3d882a69c4e4af6b604629e23676e7456b0`; las anteriores, v3.5.15 y v3.5.14, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -22,8 +22,12 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   desde la v3.5.0, la tanda 3: los otros 9.666 jugadores de las planillas
   1932-1989, sin techo de OVR (pedido del usuario) y, desde la v3.5.1, con
   piso suave en 10 (el usuario: "Dejalo en 10"); desde la v3.5.1, todos los
-  retirados con su POT por temporada. Faltan las 24 leyendas que siguieron
-  después de 1990.
+  retirados con su POT por temporada. Desde la v3.5.16, la tanda 4: las 23
+  leyendas de la base que siguieron después de 1990 (Bochini, Maradona,
+  Francescoli...), con su carrera de los anuarios hasta 1989 (el usuario:
+  "hay jugadores que no están cargados en el archivo (cárgalos)"; Rubén Da
+  Silva no jugó en Primera hasta 1989 y queda como estaba). Antes decía:
+  "Faltan las 24 leyendas que siguieron después de 1990".
 - **Premios** (desde la v3.5.2, pedido del usuario: "es momento de ponerlos
   a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
   Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`):
@@ -40,6 +44,11 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   ideales, 3 All-Rookie que ya habían jugado); desde la v3.5.9, revisión
   objetiva (el usuario: "acá debería premiar la objetividad"): 122 de 1.048
   cambian (`premios-objetivos.py`, `premios/revision-objetiva-2026-12-06.md`).
+  Desde la v3.5.16, también 1967 a 1989 (778 más: 1.972 en 58 temporadas):
+  la lista del usuario, armada sobre la propuesta por algoritmo
+  (`premios/propuesta-1967-1989-2026-12-07.md`), con LMVP en 1967-1985 y
+  FMVP en 1986-1989, más los 59 lugares que dejó para las leyendas sin
+  cargar; revisión en `premios/revision-lista-1967-1989-2026-12-07.md`.
 - **Puesto por temporada** (desde la v3.5.8; archivo del proyecto "Anuarios"
   del usuario, `tablas-historicas/fuente/puestos_1932_1989.xlsx`): cada
   temporada de los históricos con su puesto, el segundo como secundaria;
@@ -50,25 +59,26 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 06/12 (v3.5.9): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.8 salvo los 3
-  jugadores nuevos (los Rodríguez separados); `control-carrera.ts`: 0
-  temporadas que no cuadran; los 180 premios de un puesto, en su puesto;
-  todos los pid de la v3.5.8 con el mismo jugador (bitácora del 06/12). Lo
-  de la v3.5.8 y antes, en la bitácora.
+- **Comprobado** el 07/12 (v3.5.16): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría igual a la v3.5.15 salvo el
+  control de premios (OK); `control-carrera.ts`: 0 temporadas que no
+  cuadran; todos los pid de la v3.5.15 con el mismo jugador (bitácora del
+  07/12). Lo de la v3.5.15 y antes, en la bitácora (antes decía "Comprobado
+  el 06/12 (v3.5.9)").
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.9 (retirados e históricos en RET, solo rasgos; la tanda 3 no
-  está). **Retirados e históricos:**
-  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4, al día con la v3.5.9:
-  los 9.758 retirados, de a 200, con buscador, club y época (y el campo de
-  jerarquía). **Premios por temporada** (nueva, v3.5.2):
+  con la v3.5.16 (versión `1796620761-5991`; retirados e históricos en RET,
+  solo rasgos; la tanda 3 no está). **Retirados e históricos:**
+  https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug
+  `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`, versión `1796620762-d53a`), al día
+  con la v3.5.16: los 9.767 retirados, de a 200, con buscador, club y época
+  (y el campo de jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796547276-9d48`, v3.5.9;
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796620764-028a`, v3.5.16;
   desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.13, v3.5.14
-  y v3.5.15); todas las demás en `versiones.md`. Resumen breve para el
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.14, v3.5.15
+  y v3.5.16); todas las demás en `versiones.md`. Resumen breve para el
   usuario de la v3.5.8 y la v3.5.9: `cambios-v3.5.8-v3.5.9.md`.
 
 - **Puntos de los retirados** (desde la v3.5.14): goles "efectivos" en las
@@ -1146,6 +1156,51 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**07/12/2026 (v3.5.16): premios 1967-1989 del usuario, tanda 4 y Pedro Alexis.**
+- El usuario mandó su lista completa de 1967 a 1989, armada sobre la
+  propuesta (tal cual en `premios/listas/2026-12-07-15-1967-1989.txt`), con
+  "¿Opiniones?" y cuatro PD (tal cual en
+  `fase3/pedido-usuario-2026-12-06-premios-1967-1989.md`): cargar a los que
+  no están en el archivo; "Pedro Alexi González es en realidad Pedro
+  Alexis"; "hacé una revisión, por las dudas"; los BDO vienen casi todos del
+  Olimpia de Plata (salvo 1987, Fabbri, "no le encontré sentido").
+- Tanda 4 (`historicos-tanda.py --tanda 4`, con `--formaciones`): las 23
+  leyendas de la base que siguieron después de 1990, con su carrera de los
+  anuarios hasta 1989 y el retiro de la base (los años de después, sin
+  filas). Rubén Da Silva no tiene partidos en las planillas: queda como
+  estaba. Las leyendas de la tanda 4 cuentan como leyendas (sin frenos) en
+  `historicos.ts`; `puestos-temporada.py` lee todas las tandas
+  (`puestos-por-temporada.json`: 9.702 claves iguales, 23 nuevas); la
+  escalera las muestra en RET y la página de retirados conserva su nombre.
+  `goles-efectivos.ts` y `puntos-base.ts` siguen con las tandas 1 a 3 de
+  referencia (a propósito: la referencia no cambia).
+- Pedro Alexis González: `NOMBRE_CORREGIDO` en `historicos-tanda.py`, con
+  "semilla" = el nombre viejo (`historicos.ts` la usa para todo su azar);
+  en la tanda 3 cambia solo esa entrada; en `a-mano.json`, sus 3 Playmaker.
+- Los lugares que el usuario dejó vacíos eran los de las leyendas sin
+  cargar: 59 vuelven como estaban en la propuesta
+  (`premios/listas/2026-12-07-16-huecos-leyendas.txt`, con LMVP 1981
+  Maradona y 1983 Burruchaga); fuera: Héctor Enrique en el TOTS-M 1985 (3
+  de River sin ser campeón) y el LMVP 1978 (el usuario sacó a Outes).
+- Revisión (`premios-1967-1989.py --revisar`,
+  `premios/revision-lista-1967-1989-2026-12-07.md`): de 328 premios
+  individuales, 238 son el primero del algoritmo, 72 del 2.º al 5.º, 14
+  más atrás y 4 fuera de su grupo; de 450 lugares en equipos, 385 en el
+  quinteto titular, 53 en el suplente, 5 menciones y 7 más atrás; 10
+  reglas sin cumplir (FB 1967 Malbernat, SUB 1968 Carrizo, DPOY 1970
+  Madurga, 1974 Raimondo y 1985 Batista, 3 de un club no campeón en TOTS-D
+  1974, TOTS-M 1981 y All-Rookie 1984, STR 1986 Francescoli); 26 huecos.
+  Olimpia de Plata: año calendario, igual a la temporada hasta 1984; desde
+  1985/86 cubre media temporada de cada lado. Fabbri: 78.º en 1987.
+- Armado: `Premios → OVR`: 1.990 temporadas movidas (699 suben, 340 bajan,
+  951 de al lado); dos puestos por premio (FB 1967 Malbernat, STR 1986
+  Francescoli).
+- Comprobado: armada dos veces desde la v2.0, misma huella; validación 0
+  errores; auditoría igual a la v3.5.15 salvo el control de premios (OK, 1.972
+  a mano en 58 temporadas); `control-carrera.ts`: 0 temporadas que no
+  cuadran; los 14.652 pid de la v3.5.15 con el mismo jugador (cambian 1.640:
+  ratings de 304, estadísticas de 1.572, premios de 359, el nombre de 1).
 
 **07/12/2026 (sin versión): propuesta de premios 1967-1989 por algoritmo.**
 - El usuario no puede elegir el Playmaker y Gemini no llega a leer los

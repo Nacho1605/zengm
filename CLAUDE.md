@@ -100,8 +100,8 @@ python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx 
 python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json]  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
 python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/historicos/puestos-por-temporada.json  # puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
 python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md [--nominados]  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts; con --nominados, también la lista mundial de BigSoccer (premios/fuente/lista-mundial-1920-1994.json)
-python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md)
-python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas, con --formaciones; tarda 1 minuto)
+python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
+python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); todas con --formaciones; tarda 1 minuto)
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -193,8 +193,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     que se retiraron hasta 1990"): las 10 leyendas de la base retiradas
     hasta 1990, con su puesto de la base y el retiro de la base (o su
     última temporada en los anuarios, si es después: Gatti 1989). Las que
-    siguieron después de 1990 (Bochini, Maradona...) esperan: los anuarios
-    llegan hasta 1989. **Tanda 3 (v3.5.0, `--tanda 3`; el usuario: "carguemos
+    siguieron después de 1990 (Bochini, Maradona...) esperaron hasta la
+    **tanda 4 (v3.5.16, `--tanda 4`; el usuario, 07/12: "hay jugadores que no
+    están cargados en el archivo (cárgalos)")**: 23 leyendas con su carrera
+    de los anuarios hasta 1989 y el retiro de la base (los años de después,
+    sin filas; Rubén Da Silva no jugó en Primera hasta 1989: queda como
+    estaba). **Tanda 3 (v3.5.0, `--tanda 3`; el usuario: "carguemos
     en la v3.5.0 los 9.000+ jugadores... Para los históricos NO hay ni piso
     ni techo"):** los otros 9.666 de las planillas, sin techo; sin piso en
     la v3.5.0 (solo el 0 del juego; hasta la v3.4, piso de 25: quedaban 577
@@ -213,7 +217,10 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     Miguel Ángel López son dos, Jorge Domínguez tres, con Jorge Antonio EBA
     y Jorge Carlos BOC, y Roberto Rodríguez cuatro, QUI, CHA, FCO/GIM y
     EST/HUR/RAC; Oscar Más y Juan José Negri son uno; los nuevos van al
-    final de la tanda, en el orden de `SEPARAR`, para no mover ningún pid); College = la "Procedencia" (club del archivo o el texto); país
+    final de la tanda, en el orden de `SEPARAR`, para no mover ningún pid);
+    nombres mal escritos en la planilla, en `NOMBRE_CORREGIDO` (desde la
+    v3.5.16: Pedro Alexis González, el usuario), con el de antes como
+    "semilla" (el azar no cambia); College = la "Procedencia" (club del archivo o el texto); país
     por la procedencia (en el archivo, con el nombre en inglés del juego, o
     no hay bandera: `PAIS_JUEGO` en `historicos.ts`, desde la v3.5.9;
     "Brasil" → "Brazil", el usuario); los del exterior, sin draft. Van solo a la página de
@@ -392,7 +399,11 @@ v2.14.1 → v2.14.2).
   puesto distinto o All-Rookie que ya había jugado quedan como avisos.
   Revisión con cada lista nueva (como
   `premios/revision-1932-1954-2026-12-06.md` y `revision-1955-1966-2026-12-06.md`;
-  cargados 1932-1966 desde la v3.5.7). Equipos ideales más repartidos por
+  cargados 1932-1966 desde la v3.5.7; **1967-1989 desde la v3.5.16**, lista
+  del usuario armada sobre la propuesta por algoritmo, con LMVP en 1967-1985
+  y FMVP en 1986-1989; sus BDO salen casi todos del Olimpia de Plata, del
+  año calendario: desde 1985/86 cubre media temporada de cada lado;
+  revisión con `premios-1967-1989.py --revisar`). Equipos ideales más repartidos por
   club (pedido del usuario, 06/12; desde la v3.5.8, con su "libertad
   creativa"): 3 del mismo club solo si fue campeón con la mejor línea, 4
   nunca (`premios/revision-1955-1966-2026-12-06.md`, con las correcciones de

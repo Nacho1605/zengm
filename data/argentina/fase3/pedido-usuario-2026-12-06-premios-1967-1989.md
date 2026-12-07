@@ -35,3 +35,22 @@ Tal cual:
 > 5. Hacer la comparación con estadísticas duras (anuarios) y la lista mundial de BigSoccer (1966-1994).
 >
 > Buena suerte.
+
+## La lista del usuario (07/12/2026)
+
+Después de la propuesta, el usuario mandó su lista completa de 1967 a 1989
+(armada sobre la propuesta). Copiada tal cual, con su comentario, en
+`premios/listas/2026-12-07-15-1967-1989.txt`. El comentario, tal cual:
+
+> ¿Opiniones?
+>
+> PD1: hay jugadores que no están cargados en el archivo (cárgalos).
+> PD2: Pedro Alexi González es en realidad Pedro Alexis –con "s"–; está mal escrito.
+> PD3: hacé una revisión, por las dudas.
+> PD4: la mayoría de los BDO –salvo el de 1987 porque no le encontré sentido (Néstor Fabbri)– vienen del premio Olimpia de Plata al Mejor Futbolista del año en Argentina. Puede haber errores metodológicos como los que hubo con la lista de Tom Stevens.
+
+Qué se hizo (v3.5.16): las leyendas de la base que siguieron después de 1990,
+cargadas con su carrera de los anuarios (tanda 4); Pedro Alexis con "s" (el
+azar de antes, por la semilla); los lugares que había dejado vacíos para
+ellas, como estaban en la propuesta (`premios/listas/2026-12-07-16-huecos-leyendas.txt`);
+y la revisión en `premios/revision-lista-1967-1989-2026-12-07.md`.

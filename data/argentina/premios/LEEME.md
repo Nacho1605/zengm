@@ -162,6 +162,8 @@ Dónde se ven:
 | `listas/2026-12-06-4.txt` | 1955 a 1966 (12) | v3.5.7 | 221 líneas de la gala (413 premios contando cada jugador de los equipos ideales); FB desde 1962; ningún premio libre |
 | `listas/2026-12-06-5-correcciones.txt` | 1938-1966 | v3.5.8 | correcciones de Claude ("Libertad creativa para corregir los errores"): Reynoso 1959 sale del TOTS-A (entra Facundo), 4 cambios de reparto por club en los equipos ideales y 3 All-Rookie que ya habían jugado temporadas enteras (1940, 1943 y 1948) |
 | `listas/2026-12-06-6-objetiva.txt` | 1933-1966 | v3.5.9 | revisión objetiva de Claude (el usuario: "es mucho más probable que YO cometa un error que lo cometas vos... acá debería premiar la objetividad"), con `tools/argentina/premios-objetivos.py`: 122 de 1.048 premios cambian (BDO 11, ROY 12, All-Rookie 37, TOTS-M 21, TOTS-A 12...) |
+| `listas/2026-12-07-15-1967-1989.txt` | 1967 a 1989 (23) | v3.5.16 | la lista del usuario, armada sobre la propuesta por algoritmo (`propuesta-1967-1989-2026-12-07.md`): LMVP en 1967-1985 (la llave) y FMVP en 1986-1989; casi todos los BDO, del Olimpia de Plata; sin premios libres |
+| `listas/2026-12-07-16-huecos-leyendas.txt` | 1974-1989 | v3.5.16 | los 59 lugares que el usuario dejó vacíos para las leyendas que no estaban cargadas ("cárgalos"), como estaban en la propuesta (Maradona, Kempes, Bochini, Burruchaga, Francescoli, Ruggeri, Batista...) |
 
 Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.
 Revisión de 1955-1966 y reparto por club de los equipos ideales (06/12):
@@ -171,3 +173,9 @@ Revisión objetiva de 1932-1966 (06/12, v3.5.9): `revision-objetiva-2026-12-06.m
 (la regla y cada cambio). Cada lista nueva del usuario se pasa también por
 `premios-objetivos.py` (con 1967-1989 habrá que sumar esos años: hoy mide
 1932-1966).
+
+Revisión de la lista de 1967-1989 (07/12, v3.5.16):
+`revision-lista-1967-1989-2026-12-07.md` (`premios-1967-1989.py --revisar`):
+el lugar de cada elegido en el ranking del algoritmo, las reglas de
+1932-1966 que no se cumplen, los huecos y el Olimpia de Plata (año
+calendario contra las temporadas europeas desde 1985/86).

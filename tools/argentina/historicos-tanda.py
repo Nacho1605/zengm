@@ -5,10 +5,12 @@
 #
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-tanda.py D.json JUGADORES_1932_1966.xlsx ANUARIOS_1967_1989.xlsx SALIDA.json \
-#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12] [--tanda 2]
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12] [--tanda 2|3|4]
 #
 # --tanda 2: las leyendas de la base retiradas hasta 1990 (sin la opción, la
 # tanda 1: los 14 grandes).
+# --tanda 4 (07/12/2026): las leyendas de la base que siguieron después de 1990
+# (Bochini, Maradona, Kempes...), con su carrera de los anuarios hasta 1989.
 #
 # Desde el 04/12/2026 (pedido del usuario, sin aplicar todavía a la tanda 1):
 # - con --formaciones, los de campo de 1967-1989 se comparan con los de su
@@ -117,12 +119,52 @@ TANDA_2 = [
     ("SCOTTA, Héctor Horacio", "Héctor", "Scotta"),
     ("PASSARELLA, Daniel Alberto", "Daniel Alberto", "Passarella"),
 ]
+# Tanda 4 (07/12/2026; el usuario, con su lista de premios 1967-1989: "hay
+# jugadores que no están cargados en el archivo (cárgalos)"): las leyendas de
+# la base que siguieron jugando después de 1990, que esperaban desde la tanda 2.
+# Su carrera de las planillas llega hasta 1989; conservan el retiro de la base
+# (los años de después quedan sin filas, como los de afuera)
+TANDA_4 = [
+    ("BOCHINI, Ricardo Enrique", "Ricardo", "Bochini"),
+    ("KEMPES, Mario Alberto", "Mario Alberto", "Kempes"),
+    ("ALZAMENDI, Antonio", "Antonio", "Alzamendi"),
+    ("MARADONA, Diego Armando", "Diego", "Maradona"),
+    ("PAZ, Rubén Walter", "Rubén", "Paz"),
+    ("SIMON, Juan Ernesto", "Juan", "Simón"),
+    ("DA SILVA, Jorge Orosman", "Jorge", "Da Silva"),
+    ("FRANCESCOLI, Enzo", "Enzo", "Francescoli"),
+    ("RUGGERI, Oscar Alfredo", "Oscar", "Ruggeri"),
+    ("BATISTA, Sergio Daniel", "Sergio", "Batista"),
+    ("BURRUCHAGA, Jorge Luis", "Jorge", "Burruchaga"),
+    ("ENRIQUE, Héctor Adolfo", "Héctor", "Enrique"),
+    ("GOYCOCHEA, Sergio Javier", "Sergio", "Goycochea"),
+    ("ENRIQUE, Carlos Alberto", "Carlos", "Enrique"),
+    ("CHILAVERT, José Luis Félix", "José Luis Félix", "Chilavert"),
+    ("ISLAS, Luis Alberto", "Luis", "Islas"),
+    ("SOÑORA, Diego Luis", "Diego", "Soñora"),
+    ("ACOSTA, Alberto Federico", "Alberto", "Acosta"),
+    ("DA SILVA, Rubén Fernando", "Rubén", "Da Silva"),
+    ("FABBRI, Néstor Ariel", "Néstor", "Fabbri"),
+    ("MAC ALLISTER, Carlos Javier", "Carlos", "Mac Allister"),
+    ("MEDINA BELLO, Ramón Ismael", "Ramón Ismael", "Medina Bello"),
+    ("TROTTA, Roberto Luis", "Roberto", "Trotta"),
+    ("REDONDO, Fernando Carlos", "Fernando", "Redondo"),
+]
+# Nombres mal escritos en la planilla (tanda 3; el usuario, 07/12/2026: "Pedro
+# Alexi González es en realidad Pedro Alexis –con "s"–; está mal escrito"): el
+# nombre de pila corregido. El de antes queda como "semilla" (el azar de sus
+# ratings y sus números no cambia, como los nombres corregidos de los planteles)
+NOMBRE_CORREGIDO = {
+    "GONZALEZ, Pedro Alexi": "Pedro Alexis",
+}
 TANDA_1 = TANDA
 if NUMERO == 2:
     TANDA = TANDA_2
+elif NUMERO == 4:
+    TANDA = TANDA_4
 elif NUMERO == 3 and not FORMACIONES:
     raise SystemExit("La tanda 3 va con --formaciones")
-elif NUMERO not in (1, 3):
+elif NUMERO not in (1, 3, 4):
     raise SystemExit(f"No hay tanda {NUMERO}")
 PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú", "ESP": "España", "COL": "Colombia", "BOL": "Bolivia", "ECU": "Ecuador", "ITA": "Italia", "VEN": "Venezuela"}
 
@@ -403,11 +445,11 @@ if NUMERO == 3:
             SUST[n][ORDEN[o]] += 1
 
     # Todos los de las planillas con partidos, menos los de las tandas 1 y 2 y
-    # las leyendas de la base que siguieron jugando después de 1990 (esperan:
-    # los anuarios llegan hasta 1989). Un hueco de 10 años o más sin jugar
-    # separa a dos jugadores con el mismo nombre (Bernabé Ferreyra, 1932-1939
-    # y 1978)
-    ya = {a for a, _, _ in TANDA_1 + TANDA_2}
+    # las leyendas de la base que siguieron jugando después de 1990 (esperaban:
+    # los anuarios llegan hasta 1989; desde el 07/12, en la tanda 4). Un hueco
+    # de 10 años o más sin jugar separa a dos jugadores con el mismo nombre
+    # (Bernabé Ferreyra, 1932-1939 y 1978)
+    ya = {a for a, _, _ in TANDA_1 + TANDA_2 + TANDA_4}
     pendientes = {e["nombreAnuario"] for e in LEY if e.get("nombreAnuario")} - ya
     TANDA = []
     for n in sorted(FILAS_DE):
@@ -424,6 +466,10 @@ if NUMERO == 3:
                 print(f"AVISO: {n} ({'tanda 1 o 2' if n in ya else 'leyenda que sigue después de 1990'}) tiene un hueco de {HUECO} años o más: {segs}")
             continue
         no, ap = nombre_juego(n)
+        semilla = None
+        if n in NOMBRE_CORREGIDO:
+            semilla = " ".join(x for x in (no, ap) if x)
+            no = NOMBRE_CORREGIDO[n]
         partes = [{"anios": set(seg)} for seg in segs]
         # Homónimos que el hueco no separa (desde la v3.5.9, los que marca el
         # usuario): por los clubes de cada uno, dentro del tramo de esos años
@@ -473,7 +519,7 @@ if NUMERO == 3:
                 numero = siguiente
                 siguiente += 1
             extra = {x: v for x, v in parte.items() if x != "nombre"}
-            fila = (n, parte.get("nombre", no), ap, {**extra, "homonimo": numero if len(partes) > 1 else None})
+            fila = (n, parte.get("nombre", no), ap, {**extra, "homonimo": numero if len(partes) > 1 else None, **({"semilla": semilla} if semilla else {})})
             (TANDA if primera else AL_FINAL).append(fila)
 # En el orden de SEPARAR (los de cada versión nueva, después de los de antes):
 # así tampoco cambia el pid de los que ya se habían separado
@@ -518,6 +564,11 @@ for item in TANDA:
             raise SystemExit(f"{anuario}: club sin abreviatura: {club}")
         filas.append({"temporada": s, "club": CLUBES[club], "clubAnuario": club, **c})
     if not filas:
+        # Tanda 4: una leyenda que no jugó en Primera hasta 1989 queda como
+        # está en la base (sin carrera)
+        if NUMERO == 4:
+            print(f"{nombre} {apellido}: sin partidos en las planillas (1932-1989): queda como está en la base")
+            continue
         raise SystemExit(f"{anuario}: sin carrera en las planillas")
     anios_j = {f["temporada"] for f in filas}
 
@@ -681,6 +732,8 @@ for item in TANDA:
     }
     if extra.get("homonimo"):
         entrada["homonimo"] = extra["homonimo"]
+    if extra.get("semilla"):
+        entrada["semilla"] = extra["semilla"]
     if pos_estimado:
         entrada["puestoEstimado"] = True
     if pos_anuarios != pos:
@@ -732,6 +785,7 @@ if NUMERO == 3:
 
 NOTA_TANDA = {
     3: " Tercera tanda (04/12/2026, el usuario: 'quiero que carguemos en la v3.5.0 los 9.000+ jugadores'; 'para los históricos NO hay ni piso ni techo'): todos los de las planillas, menos los de las tandas 1 y 2 y las leyendas de la base que siguieron después de 1990. Nombre con las tildes más comunes; 'homonimo': el mismo nombre separado por un hueco de 10 años o más; 'procedencia': de dónde llegó a su primer club (College); 'paisEstimado': por la procedencia; 'puestoEstimado': sin formaciones.",
+    4: " Cuarta tanda (07/12/2026, el usuario, con su lista de premios 1967-1989: 'hay jugadores que no están cargados en el archivo (cárgalos)'): las leyendas de la base que siguieron jugando después de 1990, con su carrera de las planillas (hasta 1989), su puesto del archivo ('posAnuarios': el de las planillas, si es otro) y el retiro de la base.",
     2: " Segunda tanda (04/12/2026, el usuario: 'Sí, carga solo a los que se retiraron hasta 1990'): las leyendas de la base retiradas hasta 1990, con su puesto del archivo ('posAnuarios': el de las planillas, si es otro).",
 }
 json.dump(

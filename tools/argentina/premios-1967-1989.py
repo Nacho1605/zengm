@@ -35,6 +35,14 @@ import openpyxl
 RAIZ = Path(__file__).resolve().parents[2]
 D = RAIZ / "data/argentina"
 F = D / "tablas-historicas/fuente"
+# --revisar LISTA_USUARIO.txt REVISION.md (desde el 07/12/2026): revisa una
+# lista de premios del usuario contra el algoritmo (puesto de cada elegido en
+# su ranking, reglas acordadas, huecos y el Olimpia de Plata)
+REVISAR = None
+if "--revisar" in sys.argv:
+    _i = sys.argv.index("--revisar")
+    REVISAR = (sys.argv[_i + 1], sys.argv[_i + 2])
+    del sys.argv[_i:_i + 3]
 D_JSON, SALIDA = sys.argv[1], sys.argv[2]
 LISTA = sys.argv[3] if len(sys.argv) > 3 else None
 P67 = F / "anuarios_1967_1989_parte2.xlsx"
@@ -172,7 +180,9 @@ for k, v in CLUBES.items():
 # separados), las leyendas de la base que siguieron después de 1990 y, si
 # falta alguno, el nombre del anuario solo
 js = []
-for n in (1, 2, 3):
+# (la tanda 4, las leyendas de la base que siguieron después de 1990, desde el
+# 07/12/2026: con su puesto de cada temporada)
+for n in sorted(int(f.stem.split("-")[1]) for f in (D / "historicos").glob("tanda-*.json")):
     js += json.load(open(D / f"historicos/tanda-{n}.json"))["jugadores"]
 dj = json.load(open(D / "historicos/desde-juego.json"))["jugadores"]
 ppt = json.load(open(D / "historicos/puestos-por-temporada.json"))["jugadores"]
@@ -956,3 +966,317 @@ if LISTA:
             out.append(f"{prem}: " + "; ".join(txt(x) for x in r[prem][0][0]))
         out.append("")
     open(LISTA, "w").write("\n".join(out))
+
+
+# 9. Revisión de una lista del usuario (--revisar LISTA REVISION.md; desde el
+# 07/12/2026, con su lista de 1967-1989: "¿Opiniones?... hacé una revisión,
+# por las dudas"). Para cada premio: el lugar de su elegido en el ranking del
+# algoritmo y la distancia al primero; las reglas acordadas en 1932-1966
+# (reparto por club, un solo equipo ideal por año, debutantes estrictos,
+# coherencia del DPOY y del FMVP, arqueros fuera de los equipos ideales); los
+# huecos, con los candidatos del algoritmo; y el Olimpia de Plata (año
+# calendario) contra las temporadas europeas de 1985/86 en adelante.
+if REVISAR:
+    import re
+
+    LISTA_U, SALIDA_R = REVISAR
+    CANON = {"bdo": "BDO", "goldenboot": "Golden Boot", "playmakeraward": "Playmaker Award", "goldenglove": "Golden Glove", "dpoy": "DPOY", "roy": "ROY",
+             "sub": "SUB", "mip": "MIP", "str": "STR", "wng": "WNG", "n10": "N10", "mid": "MID", "fb": "FB", "cb": "CB", "lmvp": "LMVP", "fmvp": "FMVP",
+             "totsd": "TOTS-D", "totsm": "TOTS-M", "totsa": "TOTS-A", "allrookie": "All-Rookie"}
+    # Nombres corregidos después de la lista (el usuario, 07/12: "Pedro Alexi
+    # González es en realidad Pedro Alexis")
+    ALIAS = {"pedro alexi gonzalez": "Pedro Alexis González"}
+    U = defaultdict(dict)
+    temp = None
+    for l in open(LISTA_U, encoding="utf-8"):
+        l = l.strip()
+        if not l or l.startswith("("):
+            continue
+        m = re.match(r"^PREMIOS\s+(\d{4})$", l, re.I)
+        if m:
+            temp = int(m.group(1))
+            continue
+        k, _, v = l.partition(":")
+        prem = CANON[norm(k).replace(" ", "").replace("-", "")]
+        gs = []
+        for t in v.split(";"):
+            t = t.strip()
+            if t:
+                m = re.match(r"^(.*?)\s*(?:\((\d{4})\))?\s*\(([A-Z0-9]+)\)$", t)
+                gs.append((ALIAS.get(norm(m.group(1)), m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)))
+        U[temp][prem] = gs
+
+    TANDA4 = {norm(" ".join(x for x in (e["nombre"], e["apellido"]) if x)) for e in json.load(open(D / "historicos/tanda-4.json"))["jugadores"]}
+    IDX = defaultdict(list)
+    for x in J:
+        IDX[(x["s"], norm(x["p"].nombre))].append(x)
+
+    def buscar(s, nom, nac, ab):
+        c = [x for x in IDX[(s, norm(nom))] if nac is None or x["p"].nac == nac]
+        if len(c) > 1:
+            c = [x for x in c if x["ab"] == ab or any(CLUBES.get(k) == ab for k in x["todos_clubes"])] or c
+        return c[0] if c else None
+
+    def quien(x):
+        return f"{nombre(x)} ({x['ab']})" + (" [recién cargado]" if norm(x["p"].nombre) in TANDA4 else "")
+
+    def pjs(s, nom):
+        ps = [p for p in PERS if norm(p.nombre) == norm(nom) and s in p.temporadas]
+        return ps
+
+    def clave_de(prem, s):
+        if prem in ("LMVP", "FMVP"):
+            return R[s]["r"]["FMVP"][1]
+        return R[s]["r"][prem][1]
+
+    def orden_de(prem, s):
+        if prem in ("LMVP", "FMVP"):
+            return R[s]["r"]["FMVP"][0]
+        return R[s]["r"][prem][0]
+
+    def num(prem, v):
+        if prem == "Golden Glove":
+            return f"{f2(abs(v))} goles en contra cada 90'"
+        if prem == "Golden Boot":
+            return f"{round(v)} goles"
+        if prem == "Playmaker Award":
+            return f"{f1(v * PM_ESCALA)} pases estimados"
+        return f"{f1(v)} puntos"
+
+    def por_que_no(prem, s, x):
+        reg = x["titular"]
+        if prem == "ROY":
+            return f"no debutaba (debut: {x['debut']})" if x["debut"] != s else "debutó con menos de un cuarto de los partidos de su club"
+        if prem == "SUB":
+            return f"fue titular (entró desde el banco en {x['p2']['entro']} de {x['p2']['pj']})" if x["p2"]["entro"] * 2 < x["p2"]["pj"] else "jugó menos de 8 partidos"
+        if not reg:
+            return f"no fue titular ({x['pj']} PJ; el que más jugó en su club, {TOPE[(s, x['club'])]})"
+        if prem in GRUPO and x["pos"] not in GRUPO[prem]:
+            return f"su puesto ese año es {PUESTO_TXT[x['pos']]}"
+        if prem == "Golden Glove":
+            return "menos de la mitad de los minutos del arquero que más jugó" if x["arquero"] else "no es arquero"
+        if prem == "MIP":
+            return "no mejoró contra su última temporada de titular (o no tenía una antes)"
+        if prem == "DPOY":
+            return f"su puesto ese año es {PUESTO_TXT[x['pos']]}"
+        if prem in ("LMVP", "FMVP"):
+            return "no fue titular del campeón de la temporada"
+        return "fuera del grupo del premio"
+
+    INDIV = ["BDO", "Golden Boot", "Playmaker Award", "Golden Glove", "DPOY", "ROY", "SUB", "MIP", "STR", "WNG", "N10", "MID", "FB", "CB", "LMVP", "FMVP"]
+    cuenta = Counter()
+    reglas = []
+    huecos = []
+    detalle_s = defaultdict(list)
+    no_encontrados = []
+    for s in TEMPORADAS:
+        u = U.get(s, {})
+        r = R[s]["r"]
+        campeones = {c for _, c in CAMP_TORNEO[s]}
+        campeon_pl = ABREV_A_PLANILLA.get(CAMPEON.get(s), set())
+        X = {}
+        for prem, gs in u.items():
+            xs = []
+            for nom, nac, ab in gs:
+                x = buscar(s, nom, nac, ab)
+                if x is None:
+                    no_encontrados.append(f"{s} {prem}: {nom} ({ab})")
+                xs.append((nom, ab, x))
+            X[prem] = xs
+        # Individuales
+        for prem in INDIV:
+            if prem == "LMVP" and s > 1985 or prem == "FMVP" and s <= 1985:
+                continue
+            orden = orden_de(prem, s)
+            clave = clave_de(prem, s)
+            if prem not in u:
+                if orden:
+                    # En el orden natural del puntaje (sin los empujones de la
+                    # propuesta: la lista mundial o el DPOY del algoritmo)
+                    nat = sorted(orden, key=lambda x: -clave(x)) if prem != "Golden Boot" else orden
+                    sug = ", ".join(f"{quien(x)}: {num(prem, clave(x))}" for x in nat[:3])
+                    huecos.append((s, prem, sug))
+                continue
+            nom, ab, x = X[prem][0]
+            if x is None:
+                cuenta["sin puntaje"] += 1
+                detalle_s[s].append(f"{prem} {nom} ({ab}): sin puntaje ese año (jugó poco o sin formación publicada)")
+                continue
+            if x in orden:
+                k = orden.index(x)
+                if k == 0:
+                    cuenta["el primero"] += 1
+                    continue
+                cuenta["del 2.º al 5.º" if k < 5 else "del 6.º para abajo"] += 1
+                d = clave(orden[0]) - clave(x)
+                detalle_s[s].append(f"{prem}: {quien(x)} es {k + 1}.º de {len(orden)} ({num(prem, clave(x))}; el primero, {quien(orden[0])}, {num(prem, clave(orden[0]))})")
+            else:
+                cuenta["fuera del grupo del algoritmo"] += 1
+                detalle_s[s].append(f"{prem}: {quien(x)} queda fuera del grupo del algoritmo: {por_que_no(prem, s, x)}" + (f" (el primero, {quien(orden[0])})" if orden else ""))
+        # Reglas de los individuales
+        for prem in ("STR", "WNG", "N10", "MID", "FB", "CB"):
+            for nom, ab, x in X.get(prem, []):
+                if x is not None and x["pos"] not in GRUPO[prem]:
+                    reglas.append(f"{s} {prem} {quien(x)}: su puesto ese año es {PUESTO_TXT[x['pos']]}; con el premio, el archivo lo pasa a {PUESTO_TXT[min(GRUPO[prem])]} ese año")
+        for nom, ab, x in X.get("SUB", []):
+            if x is not None and x["arquero"]:
+                reglas.append(f"{s} SUB {quien(x)}: es arquero (en 1932-1966 ningún arquero ganó el SUB)")
+        for prem in ("ROY", "All-Rookie"):
+            for nom, ab, x in X.get(prem, []):
+                if x is not None and x["debut"] != s:
+                    reglas.append(f"{s} {prem} {quien(x)}: no es debutante estricto (debut: {x['debut']})")
+        if "ROY" in u and "All-Rookie" in u and X["ROY"][0][2] is not None and all(y is not X["ROY"][0][2] for _, _, y in X["All-Rookie"]):
+            reglas.append(f"{s}: el ROY ({quien(X['ROY'][0][2])}) no está en el All-Rookie")
+        for nom, ab, x in X.get("MIP", []):
+            if x is not None:
+                antes = [t for t in x["p"].temporadas if t < s and DATOS.get((t, x["a"]), {}).get("titular") and DATOS[(t, x["a"])]["base"] is not None]
+                if antes and x["base"] - DATOS[(max(antes), x["a"])]["base"] <= 0:
+                    reglas.append(f"{s} MIP {quien(x)}: no mejoró contra {max(antes)} ({f1(x['base'] - DATOS[(max(antes), x['a'])]['base'])} puntos)")
+        if "DPOY" in u and X["DPOY"][0][2] is not None:
+            x = X["DPOY"][0][2]
+            de_puesto = "Golden Glove" if x["arquero"] else PREMIO_DEL_PUESTO.get(x["pos"])
+            ganador = X.get(de_puesto, [(None, None, None)])[0][2] if de_puesto in X else None
+            # Un premio de puesto le da ese puesto ese año (puestosPorPremios):
+            # con cualquiera de ellos, el DPOY es el mejor de su puesto
+            con_puesto = any(X.get(pp) and X[pp][0][2] is x for pp in ("CB", "FB", "MID", "N10", "WNG", "STR", "Golden Glove"))
+            if de_puesto and ganador is not x and not con_puesto:
+                reglas.append(f"{s} DPOY {quien(x)} ({PUESTO_TXT[x['pos']]}): no ganó el premio de su puesto ({de_puesto}" + (f": {quien(ganador)})" if ganador else ": vacío)"))
+            if not x["arquero"] and all(y is not x for _, _, y in X.get("TOTS-D", [])):
+                otro = next((L for L in ("TOTS-M", "TOTS-A") if any(y is x for _, _, y in X.get(L, []))), None)
+                reglas.append(f"{s} DPOY {quien(x)}: no está en el TOTS-D" + (f" (está en el {otro}; en 1932-1966, solo Rattin 1964 y 1965)" if otro else ""))
+        if "BDO" in u and X["BDO"][0][2] is not None:
+            b = X["BDO"][0][2]
+            mv = "LMVP" if s <= 1985 else "FMVP"
+            if b["club"] in campeon_pl and mv in u and X[mv][0][2] is not None and X[mv][0][2] is not b:
+                reglas.append(f"{s}: el BDO ({quien(b)}) es del campeón de la temporada y el {mv} es otro ({quien(X[mv][0][2])})")
+            if not b["arquero"] and all(y is not b for L in ("TOTS-D", "TOTS-M", "TOTS-A") for _, _, y in X.get(L, [])):
+                reglas.append(f"{s}: el BDO ({quien(b)}) no está en ningún equipo ideal")
+        if s > 1985 and "FMVP" in u and X["FMVP"][0][2] is not None and X["FMVP"][0][2]["club"] not in campeon_pl:
+            reglas.append(f"{s} FMVP {quien(X['FMVP'][0][2])}: no es del campeón de la temporada ({CAMPEON.get(s)})")
+        if "Golden Boot" in u and X["Golden Boot"][0][2] is not None:
+            gb = r["Golden Boot"][0]
+            x = X["Golden Boot"][0][2]
+            if gb and x["p2"]["goles"] < gb[0]["p2"]["goles"]:
+                reglas.append(f"{s} Golden Boot {quien(x)}: {x['p2']['goles']} goles en la temporada; el que más hizo, {quien(gb[0])}, {gb[0]['p2']['goles']} (si es el goleador de un torneo, está bien: avisame)")
+        # Equipos ideales
+        vistos = defaultdict(list)
+        for L in EQUIPOS:
+            if L not in u:
+                continue
+            (t, sup), clave, men = r[L]
+            pool = sorted([x for x in J if x["s"] == s and x["titular"]] if L != "All-Rookie" else [x for x in J if x["s"] == s and x["deb"]], key=lambda x: -clave(x))
+            cc = Counter(ab for _, ab, _ in X[L])
+            for c, n in cc.items():
+                pl = ABREV_A_PLANILLA.get(c, set())
+                if n >= 4 or (n == 3 and not (pl & campeones)):
+                    reglas.append(f"{s} {L}: {n} de {c}" + ("" if n >= 4 else f" ({c} no salió campeón ese año; 3 del mismo club, solo el campeón con la mejor línea)"))
+            for nom, ab, x in X[L]:
+                if x is None:
+                    continue
+                if L != "All-Rookie":
+                    vistos[id(x["p"])].append(L)
+                if x["arquero"] and L != "All-Rookie":
+                    reglas.append(f"{s} {L} {quien(x)}: es arquero (los arqueros no van a los equipos ideales; el armado se frena)")
+                if x in t:
+                    cuenta["quinteto: en el titular del algoritmo"] += 1
+                elif x in sup:
+                    cuenta["quinteto: en el suplente del algoritmo"] += 1
+                    detalle_s[s].append(f"{L}: {quien(x)} está en el quinteto suplente del algoritmo")
+                elif x in men:
+                    cuenta["quinteto: mención del algoritmo"] += 1
+                    detalle_s[s].append(f"{L}: {quien(x)} es mención del algoritmo")
+                elif x in pool:
+                    cuenta["quinteto: más atrás"] += 1
+                    linea = [y for y in pool if (L == "All-Rookie") or LINEA_CARRERA.get(y["pos"]) == LINEA_CARRERA.get(x["pos"])]
+                    k = linea.index(x) if x in linea else None
+                    detalle_s[s].append(f"{L}: {quien(x)} ({PUESTO_TXT[x['pos']]}) queda {k + 1}.º de su línea" if k is not None else f"{L}: {quien(x)} ({PUESTO_TXT[x['pos']]})")
+                else:
+                    cuenta["quinteto: fuera del grupo"] += 1
+                    detalle_s[s].append(f"{L}: {quien(x)} queda fuera del grupo ({por_que_no('ROY' if L == 'All-Rookie' else 'BDO', s, x)})")
+            if len(u[L]) < 5:
+                ya = {id(y["p"]) for LL in EQUIPOS for _, _, y in X.get(LL, []) if y is not None}
+                sug = sorted([x for x in list(t) + list(sup) + list(men) if id(x["p"]) not in ya and not x["arquero"]], key=lambda x: -clave(x))
+                # Con el reparto por club (2; 3 si salió campeón ese año)
+                sug = [x for x in sug if cc[x["ab"]] < (3 if x["club"] in campeones else 2)]
+                huecos.append((s, f"{L} ({len(u[L])} de 5)", ", ".join(f"{quien(x)}: {f1(clave(x))}" for x in sug[:3]) or "sin candidatos"))
+        for pid, ls in vistos.items():
+            if len(ls) > 1:
+                x = next(y for L in ls for _, _, y in X[L] if y is not None and id(y["p"]) == pid)
+                reglas.append(f"{s}: {quien(x)} está en dos equipos ideales ({' y '.join(ls)})")
+
+    # El Olimpia de Plata (año calendario) contra las temporadas
+    oli = []
+    for s in range(1984, 1990):
+        orden, clave = R[s]["r"]["BDO"][0], R[s]["r"]["BDO"][1]
+        top = ", ".join(f"{quien(x)} {f1(clave(x))}" for x in orden[:3])
+        b = U.get(s, {}).get("BDO")
+        linea = f"- **{s}**" + (" (Nacional 1985)" if s == 1985 else f" ({s - 1}/{str(s)[2:]})" if s >= 1986 else "") + f": los tres primeros del algoritmo, {top}."
+        if b:
+            nom, nac, ab = b[0]
+            for t in (s, s + 1):
+                if t in R:
+                    x = buscar(t, nom, nac, None)
+                    o = R[t]["r"]["BDO"][0]
+                    if x is not None and x in o:
+                        linea += f" Tu BDO, {quien(x)}: {o.index(x) + 1}.º en {t}."
+        else:
+            linea += " Sin BDO en tu lista."
+        oli.append(linea)
+    fab = []
+    for t in (1987, 1988, 1989):
+        x = buscar(t, "Néstor Fabbri", None, None)
+        if x is not None:
+            o = R[t]["r"]["BDO"][0]
+            fab.append(f"{t}: {o.index(x) + 1}.º de {len(o)} ({f1(x['sx'])} puntos; {PUESTO_TXT[x['pos']]}, {x['p2']['pj']} PJ)" if x in o else f"{t}: no fue titular")
+
+    W = []
+    w2 = W.append
+    w2("# Revisión de tu lista de premios 1967-1989 (07/12/2026)")
+    w2("")
+    w2(f"Lista revisada: `{Path(LISTA_U).name}`. La arma")
+    w2("`tools/argentina/premios-1967-1989.py --revisar` con el mismo puntaje que")
+    w2("la propuesta (`propuesta-1967-1989-2026-12-07.md`), con las leyendas que")
+    w2("siguieron después de 1990 ya cargadas (marcadas \"recién cargado\"). Tu")
+    w2("lista manda: esto son dudas para que decidas, nada se cambió.")
+    w2("")
+    w2("## Resumen")
+    w2("")
+    tot_ind = sum(v for k, v in cuenta.items() if not k.startswith("quinteto"))
+    w2(f"- Premios individuales: {tot_ind}. " + "; ".join(f"{k}: {v}" for k, v in cuenta.items() if not k.startswith("quinteto")) + ".")
+    w2(f"- Lugares en los equipos ideales: {sum(v for k, v in cuenta.items() if k.startswith('quinteto'))}. " + "; ".join(f"{k.split(': ')[1]}: {v}" for k, v in cuenta.items() if k.startswith("quinteto")) + ".")
+    w2(f"- Nombres que no encontré en las planillas con puntaje ese año: {len(no_encontrados)}" + (": " + "; ".join(no_encontrados) if no_encontrados else "."))
+    w2("")
+    w2("## Reglas que no se cumplen (las de 1932-1966)")
+    w2("")
+    for x in reglas:
+        w2(f"- {x}")
+    w2("")
+    w2("## Huecos (lo que dejaste vacío), con los tres primeros del algoritmo")
+    w2("")
+    for s, prem, sug in huecos:
+        w2(f"- {s} {prem}: {sug}")
+    w2("")
+    w2("## El Olimpia de Plata (PD4)")
+    w2("")
+    w2("El Olimpia es del año calendario. Hasta 1984 nuestras temporadas también")
+    w2("(Metropolitano y Nacional del mismo año), así que coinciden. Desde 1985/86")
+    w2("las temporadas son europeas: el Olimpia de un año cubre la segunda mitad de")
+    w2("una temporada y la primera de la siguiente (el mismo corrimiento que la")
+    w2("lista mundial). El Olimpia 1985 cubre el Nacional 1985 y medio 1985/86.")
+    w2("")
+    for x in oli:
+        w2(x)
+    w2("")
+    w2("Néstor Fabbri (Olimpia 1987 según vos): " + "; ".join(fab) + ".")
+    w2("")
+    w2("## Premio por premio (solo donde tu elegido no es el primero del algoritmo)")
+    w2("")
+    for s in TEMPORADAS:
+        if detalle_s[s]:
+            w2(f"**{s}**")
+            w2("")
+            for x in detalle_s[s]:
+                w2(f"- {x}")
+            w2("")
+    open(SALIDA_R, "w").write("\n".join(W) + "\n")
+    print("revisión:", dict(cuenta), "reglas:", len(reglas), "huecos:", len(huecos), "sin encontrar:", len(no_encontrados))

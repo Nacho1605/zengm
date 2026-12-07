@@ -110,7 +110,8 @@ const cargadas = tandas.map((archivo) => ({
 	jugadores: JSON.parse(readFileSync(new URL(`historicos/${archivo}`, dir), "utf8")).jugadores as any[],
 }));
 // Leyendas (desde la v3.5.7; el usuario, 06/12: "Sin frenos para las
-// leyendas"): las de las tandas 1 y 2 y las que tienen jerarquía en
+// leyendas"): las de las tandas 1 y 2, las de la base (con "pid"; desde la
+// v3.5.16, también las de la tanda 4) y las que tienen jerarquía en
 // historicos/jerarquia.json. Los premios les dan empujones, nunca frenos.
 const CON_JERARQUIA = new Set(
 	Object.entries(JSON.parse(readFileSync(new URL("historicos/jerarquia.json", dir), "utf8")).jugadores as Record<string, any>)
@@ -121,7 +122,7 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 	jugadores.map((e) => {
 		const nombreTanda = [e.nombre, e.apellido].filter(Boolean).join(" ");
 		const o = DESDE_JUEGO[nombreTanda] ?? {};
-		const leyenda = /^tanda-[12]\.json$/.test(archivo) || CON_JERARQUIA.has(e.anuario);
+		const leyenda = /^tanda-[12]\.json$/.test(archivo) || e.pid !== undefined || CON_JERARQUIA.has(e.anuario);
 		if (e.pid !== undefined) {
 			const p = league.players.find((x: any) => x.pid === e.pid);
 			return { e, nombre: [p?.firstName, p?.lastName].filter(Boolean).join(" "), nac: o.nacimiento ?? p?.born.year, leyenda };
@@ -300,7 +301,7 @@ const asistencias = asistenciasHistoricas(
 			pj: f.pj,
 			goles: f.goles,
 			...(f.temporada <= ULTIMO_REAL ? { pases: PASES[`${h.e.anuario}|${f.temporada}|${f.clubAnuario}`] ?? 0 } : {}),
-			semilla: `${h.nombre}|${f.temporada}|${f.club}|asistencias`,
+			semilla: `${h.e.semilla ?? h.nombre}|${f.temporada}|${f.club}|asistencias`,
 		})),
 	),
 );
@@ -482,7 +483,17 @@ for (const { jugadores } of cargadas) {
 		// Ratings por temporada (la del retiro, con el OVR de su última temporada)
 		const cm = e.altura ?? Math.round(p.hgt * 2.54);
 		const rasgos: string[] = (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[nombre]) ?? [];
-		const j = { nombre: e.nombre, apellido: e.apellido, nac: `historico ${e.nacimiento}`, altura: cm / 100, ...(rasgos.length ? { rasgos } : {}) };
+		// "semilla" (desde la v3.5.16): el nombre de antes, si se corrigió (Pedro
+		// Alexis González): el azar de sus ratings y sus números no cambia
+		const semillaNombre: string = e.semilla ?? nombre;
+		const j = {
+			nombre: e.nombre,
+			apellido: e.apellido,
+			...(e.semilla ? { semilla: e.semilla } : {}),
+			nac: `historico ${e.nacimiento}`,
+			altura: cm / 100,
+			...(rasgos.length ? { rasgos } : {}),
+		};
 		// Puesto de cada temporada (desde la v3.5.8; la fila del retiro, el de su
 		// carrera) y el segundo, como posición secundaria
 		const posEn = (s: number): string => e.posTemp?.[s] ?? e.pos;
@@ -502,7 +513,7 @@ for (const { jugadores } of cargadas) {
 		} else if (ultima.s > e.retiro) {
 			throw new Error(`${nombre}: juega en ${ultima.s}, después de su retiro (${e.retiro})`);
 		}
-		const variacion = variacionPorTemporada(`${nombre} ${e.nacimiento} variación`, filas.length);
+		const variacion = variacionPorTemporada(`${semillaNombre} ${e.nacimiento} variación`, filas.length);
 		p.ratings = filas.map((f, i) => {
 			const gs = generarRatings({ ...j, ...secundariaEn(f.s), min: f.min, goles: f.goles, ajusteTemporada: variacion[i] }, posEn(f.s), f.s - p.born.year, f.ovr, FORMA_VIGENTE);
 			const fila: any = { season: f.s, pos: posEn(f.s), fuzz: 0 };
@@ -529,12 +540,12 @@ for (const { jugadores } of cargadas) {
 			// v3.5.14, conversion/puntos-base.ts: con el OVR, la titularidad y
 			// azar de semilla fija)
 			const deGoles = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: golesEf.get(f)!, base: 0 });
-			const semilla = `${nombre}|${f.temporada}|${f.club}`;
+			const semilla = `${semillaNombre}|${f.temporada}|${f.club}`;
 			const base = {
 				...deGoles,
 				pts:
 					deGoles.pts +
-					puntosBase(posEn(f.temporada), { gp: deGoles.gp, titularidad: f.pj > 0 ? f.titular / f.pj : 1, ovr: ratingsDe(f.temporada).ovr }, `${nombre} ${e.nacimiento}`, semilla),
+					puntosBase(posEn(f.temporada), { gp: deGoles.gp, titularidad: f.pj > 0 ? f.titular / f.pj : 1, ovr: ratingsDe(f.temporada).ovr }, `${semillaNombre} ${e.nacimiento}`, semilla),
 			};
 			const armado = { pos: posEn(f.temporada), gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla };
 			const a = asistencias.apg.get(f);
