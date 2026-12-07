@@ -3715,7 +3715,7 @@
 				"ganadores": [
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "NOB"
 					}
 				]
@@ -3788,7 +3788,7 @@
 				"ganadores": [
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "NOB"
 					}
 				]
@@ -3807,7 +3807,7 @@
 				"ganadores": [
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "NOB"
 					},
 					{
@@ -4268,7 +4268,7 @@
 					},
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "BOC"
 					},
 					{
@@ -4510,7 +4510,7 @@
 					},
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "BOC"
 					}
 				]
@@ -5164,7 +5164,7 @@
 				"ganadores": [
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "BOC"
 					}
 				]
@@ -5183,7 +5183,7 @@
 				"ganadores": [
 					{
 						"nombre": "Juan Carlos Colman",
-						"nac": 1925,
+						"nac": 1922,
 						"club": "BOC"
 					},
 					{
@@ -7675,8 +7675,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Juan Carlos Carone",
-						"club": "VEL"
+						"nombre": "Oscar Más",
+						"club": "RIV"
 					}
 				]
 			},
@@ -8191,7 +8191,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Juan Ramón Verón",
@@ -8428,7 +8428,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Rodolfo Fischer",
@@ -8656,7 +8656,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Ángel Clemente Rojas",
@@ -8893,7 +8893,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Norberto Madurga",
@@ -9044,7 +9044,7 @@
 				"ganadores": [
 					{
 						"nombre": "Miguel Ángel López",
-						"nac": 1944,
+						"nac": 1942,
 						"club": "IND"
 					}
 				]
@@ -9126,13 +9126,13 @@
 				"ganadores": [
 					{
 						"nombre": "Miguel Ángel López",
-						"nac": 1944,
+						"nac": 1942,
 						"club": "IND"
 					}
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "José Pastoriza",
@@ -9145,7 +9145,7 @@
 				"ganadores": [
 					{
 						"nombre": "Miguel Ángel López",
-						"nac": 1944,
+						"nac": 1942,
 						"club": "IND"
 					},
 					{
@@ -9370,7 +9370,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Rubén Hugo Ayala",
@@ -9607,7 +9607,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Miguel Ángel Brindisi",
@@ -9844,7 +9844,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Mario Nicasio Zanabria",
@@ -10081,7 +10081,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Norberto Alonso",
@@ -10318,7 +10318,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Darío Luis Felman",
@@ -10555,7 +10555,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Ricardo Daniel Bertoni",
@@ -10792,7 +10792,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Ricardo Bochini",
@@ -11029,7 +11029,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Daniel Alberto Passarella",
@@ -11266,7 +11266,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Norberto Alonso",
@@ -11503,7 +11503,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Diego Maradona",
@@ -11740,7 +11740,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "José Daniel Ponce",
@@ -11977,10 +11977,10 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Jorge Burruchaga",
+						"nombre": "Ricardo Bochini",
 						"club": "IND"
 					}
 				]
@@ -12214,7 +12214,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Alberto José Marcico",
@@ -12451,7 +12451,7 @@
 				]
 			},
 			{
-				"premio": "LMVP",
+				"premio": "FMVP",
 				"ganadores": [
 					{
 						"nombre": "Claudio Daniel Borghi",

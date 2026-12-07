@@ -40,7 +40,7 @@ los mismos que el juego da desde 2026:
 | MID | Midfielder of the Year | el mejor volante |
 | FB | Full-Back of the Year | el mejor lateral |
 | CB | Center-Back of the Year | el mejor central |
-| LMVP | Liguilla MVP | la figura de la liguilla (solo 1967-1985, con llave) |
+| LMVP | Liguilla MVP | la figura de la liguilla (solo 1967-1985, con llave); desde la v3.5.19 ya no se usa: el juego no lo muestra en la historia y los 19 de 1967-1985 pasaron a FMVP (el usuario, 07/12) |
 | FMVP | Finals MVP | la figura de la final |
 | TOTS-D | All-Defense | equipo ideal: 5 de la defensa |
 | TOTS-M | All-Midfield | equipo ideal: 5 del medio |

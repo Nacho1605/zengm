@@ -2,6 +2,26 @@
 	"_nota": "Salón de la Fama propio (desde la v3.5.17; el usuario, 07/12/2026: 'armar tu propio Hall of Fame con los jugadores que tenemos cargados en el archivo hasta el momento. Te doy libertad creativa'). Lo arma tools/argentina/salon-de-la-fama.py y lo aplica tools/argentina/salon-de-la-fama.ts al armar (borra el que había y pone hof y el premio 'Inducted into the Hall of Fame' con la temporada de 'induccion'). Reglas en salon-de-la-fama/LEEME.md. Se busca por nombre y año de nacimiento; para sumar a alguien a mano, una entrada con nombre, nacimiento, induccion y puerta 'usuario'.",
 	"miembros": [
 		{
+			"nombre": "Domingos Da Guia",
+			"nacimiento": 1912,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +6",
+			"puntaje": 24.9,
+			"induccion": 1942
+		},
+		{
+			"nombre": "José Della Torre",
+			"nacimiento": 1906,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +2",
+			"puntaje": 19.6,
+			"induccion": 1942
+		},
+		{
 			"nombre": "Bernabé Ferreyra",
 			"nacimiento": 1909,
 			"puesto": "F",
@@ -27,27 +47,27 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "8.º de su línea",
+			"por": "9.º de su línea",
 			"puntaje": 56.4,
 			"induccion": 1946
 		},
 		{
 			"nombre": "Fermín Díaz de Lecea",
-			"nacimiento": 1912,
+			"nacimiento": 1905,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "10.º de su línea",
-			"puntaje": 55.3,
+			"por": "11.º de su línea",
+			"puntaje": 52.6,
 			"induccion": 1946
 		},
 		{
 			"nombre": "Alberto Cuello",
-			"nacimiento": 1912,
+			"nacimiento": 1908,
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "16.º de su línea",
+			"por": "17.º de su línea",
 			"puntaje": 47.7,
 			"induccion": 1946
 		},
@@ -58,7 +78,7 @@
 			"linea": "ARQ",
 			"puerta": "carrera",
 			"por": "9.º de su línea",
-			"puntaje": 36.1,
+			"puntaje": 35.9,
 			"induccion": 1946
 		},
 		{
@@ -67,8 +87,8 @@
 			"puesto": "SG",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "1.º de su línea",
-			"puntaje": 115.5,
+			"por": "2.º de su línea",
+			"puntaje": 117.2,
 			"induccion": 1947
 		},
 		{
@@ -77,7 +97,7 @@
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "17.º de su línea",
+			"por": "18.º de su línea",
 			"puntaje": 47.3,
 			"induccion": 1948
 		},
@@ -92,13 +112,13 @@
 			"induccion": 1949
 		},
 		{
-			"nombre": "Blas Fernando Bello",
-			"nacimiento": 1913,
+			"nombre": "Fernando Bello",
+			"nacimiento": 1910,
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "carrera",
 			"por": "6.º de su línea",
-			"puntaje": 51.5,
+			"puntaje": 50.9,
 			"induccion": 1949
 		},
 		{
@@ -118,7 +138,7 @@
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "9.º de su línea",
-			"puntaje": 55.5,
+			"puntaje": 55.2,
 			"induccion": 1950
 		},
 		{
@@ -129,6 +149,16 @@
 			"puerta": "jerarquía",
 			"por": "jerarquía +8",
 			"puntaje": 42.2,
+			"induccion": 1950
+		},
+		{
+			"nombre": "Miguel Ángel López",
+			"nacimiento": 1919,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "jerarquía",
+			"por": "jerarquía +3",
+			"puntaje": 8.4,
 			"induccion": 1950
 		},
 		{
@@ -162,23 +192,23 @@
 			"induccion": 1952
 		},
 		{
-			"nombre": "Jorge Héctor Alberti",
+			"nombre": "Jorge Alberti",
 			"nacimiento": 1912,
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "12.º de su línea",
-			"puntaje": 49.9,
+			"por": "14.º de su línea",
+			"puntaje": 48.4,
 			"induccion": 1952
 		},
 		{
 			"nombre": "Ricardo Alfredo Vaghi",
-			"nacimiento": 1915,
+			"nacimiento": 1916,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "2.º de su línea",
-			"puntaje": 124.4,
+			"puntaje": 123.4,
 			"induccion": 1954
 		},
 		{
@@ -223,12 +253,12 @@
 		},
 		{
 			"nombre": "Higinio Florentino García",
-			"nacimiento": 1920,
+			"nacimiento": 1923,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "7.º de su línea",
-			"puntaje": 62.8,
+			"puntaje": 61.2,
 			"induccion": 1957
 		},
 		{
@@ -267,18 +297,18 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "carrera",
-			"por": "3.º de su línea",
+			"por": "4.º de su línea",
 			"puntaje": 113.9,
 			"induccion": 1958
 		},
 		{
-			"nombre": "Norberto Antonio Yacono",
+			"nombre": "Norberto Yácono",
 			"nacimiento": 1919,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
-			"por": "2.º de su línea",
-			"puntaje": 84.5,
+			"por": "1.º de su línea",
+			"puntaje": 90.6,
 			"induccion": 1958
 		},
 		{
@@ -358,7 +388,7 @@
 			"linea": "MED-OF",
 			"puerta": "carrera",
 			"por": "9.º de su línea",
-			"puntaje": 60.0,
+			"puntaje": 59.2,
 			"induccion": 1961
 		},
 		{
@@ -398,16 +428,16 @@
 			"linea": "MED-OF",
 			"puerta": "carrera",
 			"por": "7.º de su línea",
-			"puntaje": 83.8,
+			"puntaje": 83.4,
 			"induccion": 1963
 		},
 		{
 			"nombre": "Juan Carlos Colman",
-			"nacimiento": 1925,
+			"nacimiento": 1922,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "11.º de su línea",
+			"por": "10.º de su línea",
 			"puntaje": 53.6,
 			"induccion": 1963
 		},
@@ -422,13 +452,13 @@
 			"induccion": 1964
 		},
 		{
-			"nombre": "Pedro Rodolfo Dellacha",
-			"nacimiento": 1930,
+			"nombre": "Pedro Dellacha",
+			"nacimiento": 1926,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "5.º de su línea",
-			"puntaje": 68.7,
+			"puntaje": 71.1,
 			"induccion": 1964
 		},
 		{
@@ -438,7 +468,7 @@
 			"linea": "LAT",
 			"puerta": "carrera",
 			"por": "4.º de su línea",
-			"puntaje": 58.6,
+			"puntaje": 59.2,
 			"induccion": 1964
 		},
 		{
@@ -447,18 +477,18 @@
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
-			"por": "16.º de su línea",
-			"puntaje": 36.7,
+			"por": "17.º de su línea",
+			"puntaje": 35.9,
 			"induccion": 1964
 		},
 		{
-			"nombre": "Oscar Hernán Mantegari",
-			"nacimiento": 1929,
+			"nombre": "Oscar Mantegari",
+			"nacimiento": 1928,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
 			"por": "5.º de su línea",
-			"puntaje": 55.4,
+			"puntaje": 52.7,
 			"induccion": 1965
 		},
 		{
@@ -467,7 +497,7 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "10.º de su línea",
+			"por": "11.º de su línea",
 			"puntaje": 50.3,
 			"induccion": 1965
 		},
@@ -477,8 +507,8 @@
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "14.º de su línea",
-			"puntaje": 48.1,
+			"por": "16.º de su línea",
+			"puntaje": 48.4,
 			"induccion": 1965
 		},
 		{
@@ -487,8 +517,8 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "9.º de su línea",
-			"puntaje": 54.0,
+			"por": "8.º de su línea",
+			"puntaje": 58.3,
 			"induccion": 1966
 		},
 		{
@@ -500,6 +530,16 @@
 			"por": "12.º de su línea",
 			"puntaje": 47.3,
 			"induccion": 1968
+		},
+		{
+			"nombre": "Orlando Peçanha",
+			"nacimiento": 1935,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +3",
+			"puntaje": 39.4,
+			"induccion": 1969
 		},
 		{
 			"nombre": "Oreste Osmar Corbatta",
@@ -518,17 +558,17 @@
 			"linea": "MED",
 			"puerta": "carrera",
 			"por": "12.º de su línea",
-			"puntaje": 47.1,
+			"puntaje": 47.4,
 			"induccion": 1971
 		},
 		{
-			"nombre": "José Manuel Ramos Delgado",
-			"nacimiento": 1936,
+			"nombre": "José Ramos Delgado",
+			"nacimiento": 1935,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "6.º de su línea",
-			"puntaje": 64.0,
+			"puntaje": 66.1,
 			"induccion": 1972
 		},
 		{
@@ -562,23 +602,23 @@
 			"induccion": 1973
 		},
 		{
-			"nombre": "Antonio Ubaldo Rattin",
-			"nacimiento": 1936,
+			"nombre": "Antonio Rattín",
+			"nacimiento": 1937,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "2.º de su línea",
-			"puntaje": 115.3,
+			"por": "1.º de su línea",
+			"puntaje": 119.6,
 			"induccion": 1975
 		},
 		{
 			"nombre": "José Rafael Albrecht",
-			"nacimiento": 1940,
+			"nacimiento": 1941,
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "carrera",
-			"por": "18.º de su línea",
-			"puntaje": 46.7,
+			"por": "12.º de su línea",
+			"puntaje": 50.1,
 			"induccion": 1975
 		},
 		{
@@ -592,22 +632,12 @@
 			"induccion": 1975
 		},
 		{
-			"nombre": "Juan Carlos Carone",
-			"nacimiento": 1942,
-			"puesto": "SF",
-			"linea": "EXT",
-			"puerta": "carrera",
-			"por": "15.º de su línea",
-			"puntaje": 36.7,
-			"induccion": 1975
-		},
-		{
 			"nombre": "José Sanfilippo",
 			"nacimiento": 1935,
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "carrera",
-			"por": "2.º de su línea",
+			"por": "3.º de su línea",
 			"puntaje": 127.3,
 			"induccion": 1977
 		},
@@ -617,7 +647,7 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
-			"por": "1.º de su línea",
+			"por": "2.º de su línea",
 			"puntaje": 85.7,
 			"induccion": 1977
 		},
@@ -648,7 +678,17 @@
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "15.º de su línea",
-			"puntaje": 47.9,
+			"puntaje": 48.4,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Julio Meléndez",
+			"nacimiento": 1942,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +4",
+			"puntaje": 34.7,
 			"induccion": 1977
 		},
 		{
@@ -662,13 +702,23 @@
 			"induccion": 1979
 		},
 		{
+			"nombre": "Norberto Madurga",
+			"nacimiento": 1944,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +1",
+			"puntaje": 24.4,
+			"induccion": 1980
+		},
+		{
 			"nombre": "Miguel Ángel Raimondo",
 			"nacimiento": 1943,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
 			"por": "6.º de su línea",
-			"puntaje": 70.3,
+			"puntaje": 69.1,
 			"induccion": 1981
 		},
 		{
@@ -708,7 +758,7 @@
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "3.º de su línea",
-			"puntaje": 94.7,
+			"puntaje": 94.1,
 			"induccion": 1983
 		},
 		{
@@ -747,7 +797,7 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
-			"por": "13.º de su línea",
+			"por": "12.º de su línea",
 			"puntaje": 40.7,
 			"induccion": 1985
 		},
@@ -758,7 +808,7 @@
 			"linea": "MED-OF",
 			"puerta": "carrera",
 			"por": "8.º de su línea",
-			"puntaje": 60.4,
+			"puntaje": 61.9,
 			"induccion": 1986
 		},
 		{
@@ -767,8 +817,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
-			"por": "12.º de su línea",
-			"puntaje": 41.2,
+			"por": "13.º de su línea",
+			"puntaje": 40.5,
 			"induccion": 1986
 		},
 		{
@@ -832,6 +882,16 @@
 			"induccion": 1989
 		},
 		{
+			"nombre": "René Orlando Houseman",
+			"nacimiento": 1953,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 50.2,
+			"induccion": 1989
+		},
+		{
 			"nombre": "Carlos Bianchi",
 			"nacimiento": 1949,
 			"puesto": "F",
@@ -842,13 +902,13 @@
 			"induccion": 1989
 		},
 		{
-			"nombre": "René Orlando Houseman",
-			"nacimiento": 1953,
+			"nombre": "Santiago Santamaría",
+			"nacimiento": 1951,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
-			"por": "9.º de su línea",
-			"puntaje": 49.0,
+			"por": "16.º de su línea",
+			"puntaje": 36.5,
 			"induccion": 1989
 		},
 		{
@@ -858,7 +918,7 @@
 			"linea": "EXT",
 			"puerta": "carrera",
 			"por": "1.º de su línea",
-			"puntaje": 110.2,
+			"puntaje": 118.1,
 			"induccion": 1990
 		},
 		{
@@ -868,7 +928,7 @@
 			"linea": "DEL",
 			"puerta": "jerarquía",
 			"por": "jerarquía +1",
-			"puntaje": 28.3,
+			"puntaje": 28.6,
 			"induccion": 1990
 		},
 		{
@@ -908,7 +968,7 @@
 			"linea": "MED-OF",
 			"puerta": "carrera",
 			"por": "6.º de su línea",
-			"puntaje": 89.8,
+			"puntaje": 92.6,
 			"induccion": 1992
 		},
 		{
@@ -928,7 +988,7 @@
 			"linea": "DEL",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 62",
-			"puntaje": 45.6,
+			"puntaje": 46.2,
 			"induccion": 1993
 		},
 		{
@@ -937,8 +997,18 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "14.º de su línea",
-			"puntaje": 44.1,
+			"por": "13.º de su línea",
+			"puntaje": 44.4,
+			"induccion": 1993
+		},
+		{
+			"nombre": "José Antonio Castro",
+			"nacimiento": 1955,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "13.º de su línea",
+			"puntaje": 39.3,
 			"induccion": 1993
 		},
 		{
@@ -952,13 +1022,13 @@
 			"induccion": 1993
 		},
 		{
-			"nombre": "José Antonio Castro",
-			"nacimiento": 1955,
+			"nombre": "Hugo Ernesto Gottardi",
+			"nacimiento": 1953,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
-			"por": "13.º de su línea",
-			"puntaje": 38.0,
+			"por": "15.º de su línea",
+			"puntaje": 37.2,
 			"induccion": 1993
 		},
 		{
@@ -969,16 +1039,6 @@
 			"puerta": "carrera",
 			"por": "18.º de su línea",
 			"puntaje": 37.1,
-			"induccion": 1993
-		},
-		{
-			"nombre": "Hugo Ernesto Gottardi",
-			"nacimiento": 1953,
-			"puesto": "SF",
-			"linea": "EXT",
-			"puerta": "carrera",
-			"por": "17.º de su línea",
-			"puntaje": 35.8,
 			"induccion": 1993
 		},
 		{
@@ -998,17 +1058,37 @@
 			"linea": "ARQ",
 			"puerta": "carrera",
 			"por": "3.º de su línea",
-			"puntaje": 89.5,
+			"puntaje": 88.9,
 			"induccion": 1994
 		},
 		{
-			"nombre": "Héctor Raúl Cuper",
-			"nacimiento": 1956,
+			"nombre": "Héctor Cúper",
+			"nacimiento": 1955,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
 			"por": "4.º de su línea",
-			"puntaje": 74.4,
+			"puntaje": 75.0,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Ricardo Omar Giusti",
+			"nacimiento": 1954,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "14.º de su línea",
+			"puntaje": 44.0,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Jorge Alberto Comas",
+			"nacimiento": 1958,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "11.º de su línea",
+			"puntaje": 43.9,
 			"induccion": 1994
 		},
 		{
@@ -1019,16 +1099,6 @@
 			"puerta": "carrera",
 			"por": "9.º de su línea",
 			"puntaje": 43.9,
-			"induccion": 1994
-		},
-		{
-			"nombre": "Jorge Alberto Comas",
-			"nacimiento": 1958,
-			"puesto": "SF",
-			"linea": "EXT",
-			"puerta": "carrera",
-			"por": "11.º de su línea",
-			"puntaje": 43.1,
 			"induccion": 1994
 		},
 		{
@@ -1057,8 +1127,8 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "carrera",
-			"por": "4.º de su línea",
-			"puntaje": 113.2,
+			"por": "2.º de su línea",
+			"puntaje": 136.5,
 			"induccion": 1996
 		},
 		{
@@ -1068,7 +1138,7 @@
 			"linea": "DEL",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 63",
-			"puntaje": 29.2,
+			"puntaje": 30.6,
 			"induccion": 1998
 		},
 		{
@@ -1078,7 +1148,7 @@
 			"linea": "CEN",
 			"puerta": "leyenda",
 			"por": "leyenda de la base, 62",
-			"puntaje": 28.7,
+			"puntaje": 29.0,
 			"induccion": 1999
 		},
 		{
@@ -1088,7 +1158,7 @@
 			"linea": "DEL",
 			"puerta": "jerarquía",
 			"por": "jerarquía +2",
-			"puntaje": 27.4,
+			"puntaje": 27.9,
 			"induccion": 2001
 		},
 		{
@@ -1107,8 +1177,8 @@
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "jerarquía",
-			"por": "jerarquía +4",
-			"puntaje": 42.4,
+			"por": "jerarquía +8",
+			"puntaje": 46.8,
 			"induccion": 2002
 		},
 		{
@@ -1122,33 +1192,33 @@
 			"induccion": 2002
 		},
 		{
-			"nombre": "Jorge Burruchaga",
-			"nacimiento": 1962,
-			"puesto": "SG",
-			"linea": "MED",
-			"puerta": "carrera",
-			"por": "11.º de su línea",
-			"puntaje": 48.4,
-			"induccion": 2003
-		},
-		{
 			"nombre": "Enzo Francescoli",
 			"nacimiento": 1961,
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "jerarquía",
 			"por": "jerarquía +2",
-			"puntaje": 47.7,
+			"puntaje": 48.1,
+			"induccion": 2003
+		},
+		{
+			"nombre": "Jorge Burruchaga",
+			"nacimiento": 1962,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +2",
+			"puntaje": 35.8,
 			"induccion": 2003
 		},
 		{
 			"nombre": "Sergio Batista",
-			"nacimiento": 1963,
+			"nacimiento": 1962,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
-			"por": "13.º de su línea",
-			"puntaje": 45.4,
+			"por": "10.º de su línea",
+			"puntaje": 53.0,
 			"induccion": 2004
 		},
 		{
@@ -1178,7 +1248,7 @@
 			"linea": "EXT",
 			"puerta": "carrera",
 			"por": "12.º de su línea",
-			"puntaje": 42.7,
+			"puntaje": 42.3,
 			"induccion": 2007
 		},
 		{
@@ -1327,7 +1397,7 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "después de 1989",
-			"por": "28.º de la historia en nivel por titularidades",
+			"por": "29.º de la historia en nivel por titularidades",
 			"puntaje": 31.6,
 			"induccion": 2026
 		}

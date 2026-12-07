@@ -1,0 +1,4 @@
+{
+	"_nota": "Nombres que corrige el usuario en la página de retirados e históricos (desde la v3.5.19; el usuario, 07/12/2026: 'A partir de ahora podremos editar directamente el nombre y apellido del jugador sin tener que anotarlo en notas'). Los escribe retirados-lista.ts; los usa historicos-tanda.py (hay que rehacer las tandas): por el nombre del anuario o, si es uno solo de los homónimos, 'ANUARIO#N' (N: su 'homonimo' en la tanda). El nombre de antes queda como 'semilla' (su azar no cambia). Los corregidos antes, por nota, siguen en NOMBRE_CORREGIDO de historicos-tanda.py.",
+	"jugadores": {}
+}

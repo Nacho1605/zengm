@@ -1190,7 +1190,7 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
-**07/12/2026 (para la v3.5.19, sin armar todavía; modo lote): dorsal, parientes y las dos fotos en la página de retirados; segunda lista (dorsales de BDO y DPOY).**
+**07/12/2026 (v3.5.19): dorsal, parientes, nombre y apellido y las dos fotos en la página de retirados; segunda lista (dorsales de BDO y DPOY); LMVP → FMVP; Bochini y Maradona con más asistencias.**
 - El usuario: "agregar al artefacto 'retirados e históricos' un apartado para
   seleccionar parientes y otro para asignar a cada jugador un número al
   editarlo... un botón, como el de 'ver foto actual', pero que se actualice
@@ -1233,6 +1233,44 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
 - **Premios:** BDO 1983 Bochini por Burruchaga
   (`premios/listas/2026-12-07-19-bdo-1983.txt`); el LMVP 1983 sigue
   Burruchaga (el LMVP es la figura de la llave, sin regla con el BDO).
+  Resuelto después (abajo): LMVP 1983 Bochini.
+- **Respuestas del usuario y su mensaje siguiente** (07/12, "Es momento de
+  la carga"):
+  - Artime vive; Vasini murió en 1972; Díaz de Lecea usa la #2
+    (`retirados/listas/2026-12-07-3.txt`, escrita por Claude en el formato de
+    la página). Altura y peso: avisarle solo si no anotó ninguno de los dos
+    ("si anoté uno solo, suele significar que el otro está bien").
+  - Los 7 partidos de Miguel Ángel López (1944) en UNI 1970 y SMT 1971, a
+    otro jugador: `SEPARAR` (un grupo ahora puede llevar "clubes" y "anios"),
+    nuevo Miguel Ángel López (1950) al final de la tanda 3 (ningún pid se
+    mueve); `puestos-temporada.py` rehecho: cambian solo él y el 1964 de López
+    (1944), PG → G.
+  - LMVP 1983 Bochini y Óscar Más WNG 1965 (era de Carone: el BDO tiene que
+    ser el mejor de su puesto): `premios/listas/2026-12-07-20-...txt`. Los 19
+    LMVP de 1967-1985 pasan a FMVP (el juego no los muestra en la historia;
+    el usuario: "borrar ese premio y otorgarles el FMVP"):
+    `2026-12-07-21-lmvp-a-fmvp.txt`. Otros BDO sin el premio de su puesto,
+    para preguntarle: 1940 Baldonedo, 1985 Francescoli, 1988 Rubén Paz.
+  - Bochini y Maradona con más asistencias en toda su carrera: "lider" en
+    `temporadas-usuario.json` (`historicos.ts`): cada temporada, al menos las
+    por partido del primero del año por su OVR contra el mejor de su carrera;
+    los años de su Playmaker, 5 % arriba del primero. Antes, Bochini daba 0 en
+    1976, 1981 y 1985 (estimadas por puesto y goles).
+  - Nombre y apellido editables en la página (solo los de los anuarios):
+    `retirados-lista.ts` → `historicos/nombres.json` (por anuario, o
+    "ANUARIO#N" para un homónimo) y lo anotado pasa al nombre nuevo
+    (desde-juego, rasgos, puestos, parientes, premios a mano y el Salón).
+  - Personalidad al azar (como el juego, semilla fija) para todo jugador de
+    las listas que no tenga: 13 (Vasini, Díaz de Lecea, Loustau...;
+    "personalidadAzar" en `desde-juego.json`).
+- **Armado:** cuatro tropiezos, corregidos: López sin puestos por temporada;
+  padre e hijo con el mismo nombre (Ferreyra, Sastre): el pid de los
+  históricos es NaN hasta el final y el pariente iba sin nacimiento
+  (`historicos.ts` usa `Number.isInteger`); premios a mano con el nacimiento
+  de antes (Colman 1925 → 1922, López 1944 → 1942) y el Salón con nombres y
+  años de antes (15): `retirados-lista.ts` ahora los pasa solo. El Salón
+  cambió (entran Da Guia, Della Torre, Meléndez, M. Á. López 1919, Madurga,
+  Peçanha, Giusti y Santamaría; sale Carone): `--escribir` y armado de nuevo.
 
 **07/12/2026 (v3.5.18): primera lista de la página de retirados (42 jugadores) y Francescoli al TOTS-M 1985.**
 - El usuario mandó su primera lista de la página de retirados ("Prestar

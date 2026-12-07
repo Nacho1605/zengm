@@ -123,7 +123,7 @@ a.btn { text-decoration: none; display: inline-flex; align-items: center; }
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Retirados e históricos</h1>
-		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir foto, puesto, dorsal, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía, parientes o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir nombre y apellido (los de los anuarios), foto, puesto, dorsal, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía, parientes o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="pills" id="origenes" aria-label="Origen"></div>
@@ -187,6 +187,8 @@ const COLS = [
 ];
 const CAMPOS = [
 	// clave, etiqueta en la lista, valor actual, tipo
+	["n", "nombre", (j) => j.n ?? "", "nombre"],
+	["a", "apellido", (j) => j.a ?? "", "nombre"],
 	["foto", "foto", (j) => j.foto, "url"],
 	["pos", "puesto", (j) => j.pos, "pos"],
 	["num", "dorsal", (j) => j.num, "dorsal"],
@@ -339,6 +341,7 @@ function ficha(j) {
 		if (tipo === "pos") input = `<select data-campo="${k}" data-id="${id}">${Object.entries(PUESTOS).map(([c, t]) => `<option value="${c}"${v === c ? " selected" : ""}>${c} · ${t}</option>`).join("")}</select>`;
 		else if (tipo === "equipo") input = `<select data-campo="${k}" data-id="${id}"><option value="">Sin draft (debut afuera)</option>${D.equipos.map((e) => `<option value="${esc(e.eq)}"${v === e.eq ? " selected" : ""}>${esc(e.eq)} · ${esc(e.nombre)}</option>`).join("")}</select>`;
 		else if (tipo === "pers") { const set = new Set(String(v).split(" ").filter(Boolean)); input = `<div class="pers">${PERS.map(([c, t]) => `<label class="chk"><input type="checkbox" data-pers="${c}" data-id="${id}"${set.has(c) ? " checked" : ""}> ${c} ${t}</label>`).join("")}</div>`; }
+		else if (tipo === "nombre") input = j.o === "anuarios" ? `<input type="text" data-campo="${k}" data-id="${id}" value="${esc(v)}"${k === "a" ? ' placeholder="Sin apellido (un solo nombre)"' : ""}>` : `<input type="text" value="${esc(v)}" disabled title="Por ahora, solo los de los anuarios">`;
 		else if (tipo === "dorsal") input = `<input type="number" inputmode="numeric" min="1" max="99" step="1" data-campo="${k}" data-id="${id}" value="${esc(v)}" placeholder="Sin número">`;
 		else if (tipo === "jer") input = `<input type="number" inputmode="numeric" min="-15" max="15" step="1" data-campo="${k}" data-id="${id}" value="${esc(v)}">`;
 		else if (tipo === "nota") input = `<textarea rows="2" data-campo="${k}" data-id="${id}" placeholder="Lo que no entra en los otros campos">${esc(v)}</textarea>`;
@@ -349,7 +352,7 @@ function ficha(j) {
 			const donde = j.o === "base" ? "Se aplica cuando se cargue su carrera de los anuarios." : "Se suma a cada temporada de su carrera; las barras de abajo ya la muestran.";
 			return `<label class="campo ancho${cambio}"><span>Jerarquía: lo que los números no ven, de −15 a +15 (${esc(estadoJer)})${nota}</span>${input}<small class="nota">${esc(donde)}${j.jerPor ? " Por qué: " + esc(j.jerPor) + "." : ""}</small></label>`;
 		}
-		const etiqueta = { foto: "Foto (link)", pos: "Puesto", num: "Dorsal (camiseta, 1 a 99)", pais: "País", nac: "Año de nacimiento", muerte: "Año de muerte", cm: "Altura (cm)", kg: "Peso (kg)", college: "College (inferiores)", draftEq: "Draft: club", draftAnio: "Draft: año", pers: "Personalidad", nota: "Nota" }[k];
+		const etiqueta = { n: "Nombre", a: "Apellido", foto: "Foto (link)", pos: "Puesto", num: "Dorsal (camiseta, 1 a 99)", pais: "País", nac: "Año de nacimiento", muerte: "Año de muerte", cm: "Altura (cm)", kg: "Peso (kg)", college: "College (inferiores)", draftEq: "Draft: club", draftAnio: "Draft: año", pers: "Personalidad", nota: "Nota" }[k];
 		return `<label class="campo${ancho}${cambio}"><span>${etiqueta}${nota}</span>${input}</label>`;
 	};
 	const dj = j.o === "base" ? 0 : difJer(j);

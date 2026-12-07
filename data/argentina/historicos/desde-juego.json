@@ -169,7 +169,12 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_116072_123_2014_01_02_1.jpg?lm=4711",
 			"nacimiento": 1961,
 			"peso": 73,
-			"college": "Montevideo Wanderers Fútbol Club"
+			"college": "Montevideo Wanderers Fútbol Club",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Llamil Simes": {
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Llamil_Simes_%28Racing%29_-_El_Gr%C3%A1fico_1500.jpg/960px-Llamil_Simes_%28Racing%29_-_El_Gr%C3%A1fico_1500.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -207,7 +212,12 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/116735-1544094883.jpg?lm=4711",
 			"nacimiento": 1953,
 			"altura": 174,
-			"peso": 71
+			"peso": 71,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Luis Artime": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Artime_palmeiras.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
@@ -272,7 +282,12 @@
 			"muerte": 2003,
 			"altura": 168,
 			"college": "Racing Club",
-			"numero": "11"
+			"numero": "11",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Ermindo Onega": {
 			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSylV9y4-h3jKABmGhpN7LM8dOeN5g1UvSK6TZX67KSAjLsS-cJ6skEtW9E&s=10",
@@ -297,7 +312,11 @@
 			"nacimiento": 1950,
 			"altura": 184,
 			"peso": 74,
-			"numero": "7"
+			"numero": "7",
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Emilio Baldonedo": {
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Emilio_Baldonedo_%28Selecci%C3%B3n_Argentina%29._-_El_Gr%C3%A1fico_1081.jpg/960px-Emilio_Baldonedo_%28Selecci%C3%B3n_Argentina%29._-_El_Gr%C3%A1fico_1081.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
@@ -317,13 +336,21 @@
 			"altura": 167,
 			"peso": 67,
 			"draftAnio": 1927,
-			"numero": "9"
+			"numero": "9",
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Jorge Burruchaga": {
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_106972_123_2012_1.jpg?lm=4711",
 			"nacimiento": 1962,
 			"altura": 174,
-			"peso": 70
+			"peso": 70,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Rodolfo Fischer": {
 			"nacimiento": 1944,
@@ -369,7 +396,12 @@
 			"college": "Club Atlético Arsenal (Llavallol)",
 			"draftClub": "QUI",
 			"draftAnio": 1952,
-			"numero": "10"
+			"numero": "10",
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Rodolfo Micheli": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Rodolfo_micheli_argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20220122201239",
@@ -490,7 +522,11 @@
 			"nacimiento": 1959,
 			"altura": 173,
 			"peso": 71,
-			"college": "Club Atlético Peñarol"
+			"college": "Club Atlético Peñarol",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Ricardo Bochini": {
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/116684-1630589253.jpg?lm=4711",
@@ -563,7 +599,11 @@
 			"nacimiento": 1922,
 			"muerte": 2007,
 			"altura": 175,
-			"peso": 77
+			"peso": 77,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Fermín Díaz de Lecea": {
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Fermin_lecea_futbolista.jpg/960px-Fermin_lecea_futbolista.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -572,7 +612,12 @@
 			"muerte": 1989,
 			"college": "Club Atlético Calzada (Rosario)",
 			"draftClub": "NOB",
-			"draftAnio": 1927
+			"draftAnio": 1927,
+			"numero": "2",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Raúl Leguizamón": {
 			"foto": "https://i.imgur.com/jWRK71U.png",
@@ -608,7 +653,13 @@
 			"foto": "https://i.imgur.com/10ukAkR.jpeg",
 			"numero": "2",
 			"nacimiento": 1910,
-			"draftAnio": 1928
+			"draftAnio": 1928,
+			"muerte": 1972,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Norberto Yácono": {
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Yacono_1942.jpeg/250px-Yacono_1942.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
@@ -788,7 +839,11 @@
 			"muerte": 1999,
 			"altura": 178,
 			"peso": 76,
-			"college": "Club Atlético Libertad (Concordia)"
+			"college": "Club Atlético Libertad (Concordia)",
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Domingos Da Guia": {
 			"foto": "https://historiadeboca.com.ar/Fotos/Jugadores/58.jpg",
@@ -798,7 +853,11 @@
 			"altura": 182,
 			"peso": 78,
 			"college": "Bangu Atlético Clube",
-			"draftAnio": 1929
+			"draftAnio": 1929,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Miguel Ángel López (1944)": {
 			"foto": "https://i.imgur.com/C1GUt4k.jpg",

@@ -65,6 +65,14 @@
 				"1936": { "suma": 3, "nota": "el usuario, 07/12/2026 (segunda lista de la página de retirados): 'Darle +3 a las temporadas 1936 y 1937'; se suma a lo de la tanda, que ya trae su jerarquía (+6)" },
 				"1937": { "suma": 3, "nota": "el usuario, 07/12/2026 (segunda lista de la página de retirados): 'Darle +3 a las temporadas 1936 y 1937'; se suma a lo de la tanda, que ya trae su jerarquía (+6)" }
 			}
+		},
+		"BOCHINI, Ricardo Enrique|1954": {
+			"nombre": "Ricardo Bochini",
+			"asistencias": { "lider": true, "nota": "el usuario, 07/12/2026: 'se deberán aumentar sus estadísticas de asistencias a lo largo de toda su carrera. Las de Maradona también'. En cada temporada, al menos las por partido del que más dio ese año, en proporción a su OVR contra el mejor de su carrera; los años de su Playmaker Award, primero" }
+		},
+		"MARADONA, Diego Armando|1960": {
+			"nombre": "Diego Maradona",
+			"asistencias": { "lider": true, "nota": "el usuario, 07/12/2026: 'se deberán aumentar sus estadísticas de asistencias a lo largo de toda su carrera. Las de Maradona también'. En cada temporada, al menos las por partido del que más dio ese año, en proporción a su OVR contra el mejor de su carrera; los años de su Playmaker Award, primero" }
 		}
 	}
 }

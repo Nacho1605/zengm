@@ -190,6 +190,15 @@ NOMBRE_CORREGIDO = {
     "MAZZONI, Carlos Alberto Santos": {"nombre": "Carlos", "apellido": "Mazzoni"},
     "MALBERNAT, Oscar Miguel": {"nombre": "Oscar", "apellido": "Malbernat"},
 }
+# Desde la v3.5.19 (el usuario, 07/12/2026: "A partir de ahora podremos editar
+# directamente el nombre y apellido del jugador sin tener que anotarlo en
+# notas"): los que corrige en la página de retirados, en historicos/nombres.json
+# (los escribe retirados-lista.ts), por el nombre del anuario o, si es uno solo
+# de los homónimos, "ANUARIO#N" (N: su "homonimo" en la tanda)
+NOMBRES_USUARIO = json.load(open(RAIZ / "data/argentina/historicos/nombres.json"))["jugadores"]
+for _k, _v in NOMBRES_USUARIO.items():
+    if "#" not in _k:
+        NOMBRE_CORREGIDO[_k] = {"nombre": _v["nombre"], "apellido": _v["apellido"]}
 TANDA_1 = TANDA
 if NUMERO == 2:
     TANDA = TANDA_2
@@ -332,7 +341,10 @@ SEPARAR = {
     # "QUI, CHA, FCO/GIM y EST/HUR/RAC" (el de Andes 1969 ya estaba aparte)
     "RODRIGUEZ, Roberto": [{"QUI"}, {"CHA"}, {"FCO", "GIM"}, {"EST", "HUR", "RAC"}],
     "RODRIGUEZ, Francisco": [{"anios": set(range(1932, 1934))}, {"anios": set(range(1939, 1953))}],
-    "LOPEZ, Miguel Angel": [{"anios": set(range(1964, 1976))}, {"anios": {1984}}],
+    # Desde la v3.5.19 (el usuario, 07/12/2026: "Los siete partidos de ese
+    # Miguel Ángel López deben ser traspasados a otro jugador"): UNI 1970 y SMT
+    # 1971, aparte del de 1964-1975 (un grupo puede llevar "clubes" y "anios")
+    "LOPEZ, Miguel Angel": [{"clubes": {"EST", "FCO", "RIV", "IND"}, "anios": set(range(1964, 1976))}, {"anios": {1984}}, {"UNI", "SMT"}],
 }
 
 
@@ -517,10 +529,7 @@ if NUMERO == 3:
                 grupos = []
                 for g in SEPARAR[n]:
                     g = g if isinstance(g, dict) else {"clubes": g}
-                    if "clubes" in g:
-                        mias = [(s_, c) for s_, c in filas_p if c in g["clubes"]]
-                    else:
-                        mias = [(s_, c) for s_, c in filas_p if s_ in g["anios"]]
+                    mias = [(s_, c) for s_, c in filas_p if c in g.get("clubes", {c}) and s_ in g.get("anios", {s_})]
                     if mias:
                         grupos.append((g, mias))
                 if len(grupos) <= 1:
@@ -553,7 +562,14 @@ if NUMERO == 3:
                 numero = siguiente
                 siguiente += 1
             extra = {x: v for x, v in parte.items() if x != "nombre"}
-            fila = (n, parte.get("nombre", no), ap, {**extra, "homonimo": numero if len(partes) > 1 else None, **({"semilla": semilla} if semilla else {})})
+            no_f, ap_f, semilla_f = parte.get("nombre", no), ap, semilla
+            # El nombre que corrige el usuario para uno solo de los homónimos
+            # (historicos/nombres.json, "ANUARIO#N"; desde la v3.5.19)
+            c = NOMBRES_USUARIO.get(f"{n}#{numero}") if len(partes) > 1 else None
+            if c:
+                semilla_f = semilla_f or " ".join(x for x in (no_f, ap_f) if x)
+                no_f, ap_f = c["nombre"], c["apellido"]
+            fila = (n, no_f, ap_f, {**extra, "homonimo": numero if len(partes) > 1 else None, **({"semilla": semilla_f} if semilla_f else {})})
             (TANDA if primera else AL_FINAL).append(fila)
 # En el orden de SEPARAR (los de cada versión nueva, después de los de antes):
 # así tampoco cambia el pid de los que ya se habían separado

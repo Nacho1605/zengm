@@ -542,7 +542,12 @@ v2.14.1 → v2.14.2).
   usuario, 07/12): dorsal ("numero" en `desde-juego.json`; va al jugador y a
   todas sus temporadas), parientes entre retirados ("parientes" y
   "parientesQuitar") y, con una foto nueva, los dos links (la que se
-  reemplaza y la nueva).
+  reemplaza y la nueva). También nombre y apellido (solo los de los
+  anuarios; `historicos/nombres.json`, rehacer las tandas) y personalidad al
+  azar para todo jugador de las listas que no tenga (el usuario: "si no le
+  fue asignada una manualmente, se hará lo propio de manera aleatoria").
+  Altura y peso: avisarle solo si no anotó ninguno de los dos. LMVP: desde la
+  v3.5.19 no hay (el juego no lo muestra): los de 1967-1985 son FMVP.
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
   https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U (copia en

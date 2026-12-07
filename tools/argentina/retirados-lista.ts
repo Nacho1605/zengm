@@ -19,15 +19,25 @@
 //   estaba, "parientesQuitar"; "parientes: + hermano Nombre (1946), − padre
 //   Nombre (1920)") → historicos/desde-juego.json (desde la v3.5.19; los
 //   aplica historicos.ts);
+// - nombre y apellido (desde la v3.5.19, solo los de los anuarios) →
+//   historicos/nombres.json (lo usa historicos-tanda.py: hay que rehacer las
+//   tandas); lo anotado con el nombre de antes (desde-juego.json, rasgos.json,
+//   puestos.json, los parientes y premios/a-mano.json) pasa al nuevo;
 // - rasgos → historicos/rasgos.json (históricos) o leyendas.json (leyendas de
 //   la base);
 // - nota → se muestra al final: se resuelve a mano (temporadas que faltan,
 //   nombres, parientes...).
+// Personalidad (desde la v3.5.19; el usuario, 07/12/2026: "nos aseguraremos
+// de que todos los jugadores en los que trabajemos tengan personalidad: si no
+// le fue asignada una manualmente, se hará lo propio de manera aleatoria"): a
+// cada jugador de esta lista y de las anteriores (retirados/listas/) que no
+// tenga, una al azar, como la da el juego (un rasgo y, la mitad de las veces,
+// otro), con semilla fija por jugador ("personalidadAzar" en desde-juego.json).
 // Cada valor viejo se controla contra la página (retirados/retirados.json, la
 // versión que vio el usuario): si no coincide, avisa.
 // Los retirados de la planilla de libres (libres-2026.json) todavía no: frena.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { claveHistorico } from "./historicos-usuario.ts";
+import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
 
 const [archivoLista] = process.argv.slice(2);
 if (!archivoLista) {
@@ -57,12 +67,124 @@ const PUESTOS = leer(rutaPuestos);
 const rutaLeyendas = new URL("leyendas.json", dir);
 const LEYENDAS = leer(rutaLeyendas);
 const LIBRES = leer(new URL("libres-2026.json", dir));
+const rutaNombres = new URL("nombres.json", dirHist);
+const NOMBRES = leer(rutaNombres);
+const rutaAMano = new URL("premios/a-mano.json", dir);
+const AMANO = leer(rutaAMano);
+const rutaSalon = new URL("salon-de-la-fama/miembros.json", dir);
+const SALON = leer(rutaSalon);
+let nombresCambiados = false;
+let salonCambiado = false;
+let premiosRenombrados = 0;
 let puestosCambiados = false;
 let leyendasCambiadas = false;
 const tandas = readdirSync(dirHist)
 	.filter((f) => /^tanda-\d+\.json$/.test(f))
 	.flatMap((f) => leer(new URL(f, dirHist)).jugadores as any[]);
 const nombreDe = (e: any) => [e.nombre, e.apellido].filter(Boolean).join(" ");
+
+// En las tandas: por su nombre (o el de antes, "semilla") y su nacimiento (el
+// de ahora o, si una lista ya lo cambió y la página todavía no se rehízo, el de
+// la tanda)
+const enTandas = (nombre: string, nac: number) =>
+	tandas.filter((e) => {
+		const nombres = [nombreDe(e), e.semilla].filter(Boolean).map(norm);
+		if (!nombres.includes(norm(nombre))) {
+			return false;
+		}
+		const ley = e.pid !== undefined ? LEYENDAS.jugadores.find((x: any) => x.pid === e.pid) : null;
+		const o = DJ.jugadores[claveHistorico(e)] ?? (e.semilla ? DJ.jugadores[e.semilla] : undefined) ?? {};
+		return (o.nacimiento ?? ley?.nacimiento ?? e.nacimiento) === nac || e.nacimiento === nac;
+	});
+
+// Personalidad al azar, como genMoodTraits del juego, con semilla fija
+const azar = (texto: string) => {
+	let h = 2166136261;
+	for (const ch of texto) {
+		h = Math.imul(h ^ ch.codePointAt(0)!, 16777619);
+	}
+	return () => {
+		h = (h + 0x6d2b79f5) | 0;
+		let t = Math.imul(h ^ (h >>> 15), 1 | h);
+		t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+		return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+	};
+};
+const PERSONALIDADES = ["F", "L", "$", "W"];
+const personalidades: string[] = [];
+const conPersonalidad = (e: any, clave: string, nombre: string, nac: number) => {
+	const o = DJ.jugadores[clave] ?? {};
+	if (o.personalidad !== undefined && o.personalidad.length > 0) {
+		return;
+	}
+	if (o.personalidad === undefined) {
+		// Lo que tiene en el archivo (las leyendas de la base, la suya)
+		const j = pagina.jugadores.find((x: any) => [norm(x.nom ?? x.id), norm([x.n, x.a].filter(Boolean).join(" "))].includes(norm(nombre)) && x.nac === nac);
+		if (j?.pers?.length) {
+			return;
+		}
+	}
+	const r = azar(`${e.semilla ?? nombreDe(e)}|${e.nacimiento}|personalidad`);
+	const p = [PERSONALIDADES[Math.floor(r() * 4)]!];
+	if (r() < 0.5) {
+		const otras = PERSONALIDADES.filter((x) => x !== p[0]);
+		p.push(otras[Math.floor(r() * 3)]!);
+	}
+	p.sort();
+	DJ.jugadores[clave] = { ...o, personalidad: p, personalidadAzar: `al azar (el usuario, 07/12/2026: "si no le fue asignada una manualmente, se hará lo propio de manera aleatoria")` };
+	personalidades.push(`${nombre} (${nac}): ${p.join(" ")}`);
+};
+
+// Nombre y apellido nuevos de un histórico de los anuarios: a nombres.json, y lo
+// anotado con el nombre de antes pasa al nuevo
+const renombrar = (e: any, claveVieja: string, nac: number, no: string, ap: string) => {
+	const viejo = nombreDe(e);
+	const nuevo = [no, ap].filter(Boolean).join(" ");
+	const k = e.homonimo ? `${e.anuario}#${e.homonimo}` : e.anuario;
+	NOMBRES.jugadores[k] = { nombre: no, apellido: ap, antes: viejo, por: `el usuario, ${fechaTexto}, en la página de retirados` };
+	nombresCambiados = true;
+	const claveNueva = claveHistorico({ ...e, nombre: no, apellido: ap });
+	for (const obj of [DJ.jugadores, RASGOS.jugadores]) {
+		if (obj[claveVieja] !== undefined && claveVieja !== claveNueva) {
+			obj[claveNueva] = obj[claveVieja];
+			delete obj[claveVieja];
+		}
+	}
+	for (const kk of Object.keys(PUESTOS.jugadores)) {
+		if (kk.startsWith(`${claveVieja} (`) && claveVieja !== claveNueva) {
+			PUESTOS.jugadores[claveNueva + kk.slice(claveVieja.length)] = PUESTOS.jugadores[kk];
+			delete PUESTOS.jugadores[kk];
+			puestosCambiados = true;
+		}
+	}
+	for (const o of Object.values(DJ.jugadores) as any[]) {
+		for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {
+			if (norm(r.nombre) === norm(viejo) && (r.nacimiento === nac || r.nacimiento === e.nacimiento)) {
+				r.nombre = nuevo;
+			}
+		}
+	}
+	// Salón de la Fama (miembros.json va por nombre y nacimiento)
+	for (const m of SALON.miembros) {
+		if (norm(m.nombre) === norm(viejo) && (m.nacimiento === nac || m.nacimiento === e.nacimiento)) {
+			m.nombre = nuevo;
+			salonCambiado = true;
+		}
+	}
+	// Premios a mano: los de sus temporadas y clubes
+	const suyas = new Set(carreraConUsuario(e).map((f: any) => `${f.temporada}|${f.club}`));
+	for (const [s, xs] of Object.entries(AMANO.temporadas) as [string, any[]][]) {
+		for (const p of xs) {
+			for (const g of p.ganadores) {
+				if (norm(g.nombre) === norm(viejo) && (!g.club || suyas.has(`${s}|${g.club}`))) {
+					g.nombre = nuevo;
+					premiosRenombrados += 1;
+				}
+			}
+		}
+	}
+	return claveNueva;
+};
 
 const fecha = (archivoLista.match(/(\d{4}-\d{2}-\d{2})/) ?? [])[1] ?? "";
 const fechaTexto = fecha ? fecha.split("-").reverse().join("/") : "";
@@ -107,16 +229,7 @@ for (const linea of lineas) {
 	if (LIBRES.jugadores.some((e: any) => e.retirado && norm(`${e.nombre} ${e.apellido}`) === norm(nombre!))) {
 		throw new Error(`${nombre}: es un retirado de la planilla de libres (falta escribir cómo se aplican)`);
 	}
-	// En las tandas: por su nombre (o el de antes, "semilla") y su nacimiento
-	const es = tandas.filter((e) => {
-		const nombres = [nombreDe(e), e.semilla].filter(Boolean).map(norm);
-		if (!nombres.includes(norm(nombre!))) {
-			return false;
-		}
-		const ley = e.pid !== undefined ? LEYENDAS.jugadores.find((x: any) => x.pid === e.pid) : null;
-		const o = DJ.jugadores[claveHistorico(e)] ?? (e.semilla ? DJ.jugadores[e.semilla] : undefined) ?? {};
-		return (o.nacimiento ?? ley?.nacimiento ?? e.nacimiento) === nac;
-	});
+	const es = enTandas(nombre!, nac);
 	if (es.length !== 1) {
 		throw new Error(`${nombre} (${nac}): ${es.length} en las tandas de históricos`);
 	}
@@ -138,7 +251,9 @@ for (const linea of lineas) {
 		}
 	};
 	let nacNuevo = nac;
-	for (const parte of resto!.split(/;\s*(?=(?:foto|puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|parientes:|nota:|[+−] ))/)) {
+	let nombreNuevo: string | undefined;
+	let apellidoNuevo: string | undefined;
+	for (const parte of resto!.split(/;\s*(?=(?:nombre|apellido|foto|puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|parientes:|nota:|[+−] ))/)) {
 		const p = parte.trim();
 		if (p.startsWith("nota:")) {
 			notas.push(`${nombre} (${nac}): ${p.slice(5).trim()}`);
@@ -221,12 +336,25 @@ for (const linea of lineas) {
 			hechos.push("foto");
 			continue;
 		}
-		const c = p.match(/^(puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad) (.*?) → (.*)$/);
+		const c = p.match(/^(nombre|apellido|puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad) (.*?) → (.*)$/);
 		if (!c) {
 			throw new Error(`${nombre}: no entiendo "${p}"`);
 		}
 		const [, campo, viejo, nuevo] = c as unknown as [string, string, string, string];
 		switch (campo) {
+			case "nombre":
+			case "apellido":
+				controlar(campo, viejo, campo === "nombre" ? j.n : j.a);
+				if (ley || j.o !== "anuarios") {
+					avisos.push(`${nombre} (${nac}): ${campo} ${viejo} → ${nuevo}, sin aplicar (por ahora, solo los de los anuarios)`);
+					break;
+				}
+				if (campo === "nombre") {
+					nombreNuevo = texto(nuevo);
+				} else {
+					apellidoNuevo = texto(nuevo);
+				}
+				break;
 			case "jerarquía": {
 				controlar(campo, viejo === "0" ? "0" : viejo.replace("+", "").replace("−", "-"), j.jer ?? 0);
 				const v = numero(nuevo) ?? 0;
@@ -302,6 +430,7 @@ for (const linea of lineas) {
 			case "personalidad":
 				controlar(campo, viejo, j.pers ?? []);
 				o.personalidad = texto(nuevo) ? texto(nuevo).split(/\s+/) : [];
+				delete o.personalidadAzar;
 				hechos.push(`personalidad ${viejo} → ${nuevo}`);
 				break;
 		}
@@ -309,7 +438,37 @@ for (const linea of lineas) {
 	if (Object.keys(o).length === 0) {
 		delete DJ.jugadores[clave];
 	}
+	let claveFin = clave;
+	if (nombreNuevo !== undefined || apellidoNuevo !== undefined) {
+		const no = nombreNuevo ?? e.nombre;
+		const ap = apellidoNuevo ?? e.apellido;
+		claveFin = renombrar(e, clave, nacNuevo, no, ap);
+		hechos.push(`nombre ${nombreDe(e)} → ${[no, ap].filter(Boolean).join(" ")} (historicos/nombres.json, "${e.homonimo ? `${e.anuario}#${e.homonimo}` : e.anuario}")`);
+	}
+	conPersonalidad(e, claveFin, nombre!, nac);
 	resumen.push(`${nombre} (${nac})${clave !== nombre ? ` [clave: ${clave}]` : ""}: ${hechos.join("; ") || "solo nota"}`);
+}
+
+// Personalidad de los de las listas anteriores
+for (const f of readdirSync(new URL("retirados/listas/", dir)).sort()) {
+	if (archivoLista.endsWith(f)) {
+		continue;
+	}
+	for (const l of readFileSync(new URL(`retirados/listas/${f}`, dir), "utf8").split("\n")) {
+		const m = l.trim().match(/^RET (.+?) \((\d{4})\): /);
+		if (!m) {
+			continue;
+		}
+		const es = enTandas(m[1]!, Number(m[2]));
+		if (es.length !== 1) {
+			avisos.push(`${m[1]} (${m[2]}), de ${f}: ${es.length} en las tandas (personalidad sin revisar)`);
+			continue;
+		}
+		const e = es[0];
+		const claveV = claveHistorico(e);
+		// Con nombre corregido: la clave ya es la del nombre nuevo
+		conPersonalidad(e, claveV, m[1]!, Number(m[2]));
+	}
 }
 
 // Parientes anotados con un nacimiento que la misma lista cambió
@@ -321,8 +480,38 @@ for (const o of Object.values(DJ.jugadores) as any[]) {
 		}
 	}
 }
+// El Salón de la Fama, lo mismo
+for (const m of SALON.miembros) {
+	const nuevo = nacCambiado.get(`${norm(m.nombre)}|${m.nacimiento}`);
+	if (nuevo !== undefined) {
+		m.nacimiento = nuevo;
+		salonCambiado = true;
+	}
+}
+// Y los premios a mano con el nacimiento de antes (desde la v3.5.19: Colman y
+// López, de la segunda lista, frenaron el armado)
+for (const xs of Object.values(AMANO.temporadas) as any[][]) {
+	for (const p of xs) {
+		for (const g of p.ganadores) {
+			const nuevo = g.nac !== undefined ? nacCambiado.get(`${norm(g.nombre)}|${g.nac}`) : undefined;
+			if (nuevo !== undefined) {
+				g.nac = nuevo;
+				premiosRenombrados += 1;
+			}
+		}
+	}
+}
 escribir(rutaDJ, DJ);
 escribir(rutaJer, JER);
+if (nombresCambiados) {
+	escribir(rutaNombres, NOMBRES);
+}
+if (salonCambiado) {
+	writeFileSync(rutaSalon, `${JSON.stringify(SALON, null, "\t")}\n`);
+}
+if (premiosRenombrados) {
+	writeFileSync(rutaAMano, `${JSON.stringify(AMANO, null, "\t")}\n`);
+}
 escribir(rutaRasgos, RASGOS);
 // puestos.json, solo si cambió (con claves como "1948", JavaScript cambia el
 // orden al escribirlo)
@@ -338,6 +527,13 @@ if (leyendasCambiadas) {
 console.log(`${lineas.length} líneas aplicadas:`);
 for (const r of resumen) {
 	console.log(`- ${r}`);
+}
+console.log(`\nPersonalidad al azar (${personalidades.length}):`);
+for (const x of personalidades) {
+	console.log(`- ${x}`);
+}
+if (nombresCambiados) {
+	console.log(`\nNombres nuevos: ${premiosRenombrados} premios pasados al nombre nuevo. Hay que rehacer las tandas (historicos-tanda.py)`);
 }
 console.log(`\nAvisos (${avisos.length}):`);
 for (const a of avisos) {

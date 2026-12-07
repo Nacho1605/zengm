@@ -13,7 +13,10 @@ nuevo) y mira cada campo donde lo guarda el juego:
   y la altura del juego (pulgadas enteras: la más cercana);
 - peso: weight (libras); College: college; draft: draft.tid y draft.year;
 - personalidad: moodTraits; jerarquía: historicos/jerarquia.json;
-- rasgos: los de la página (los que usa el armado).
+- rasgos: los de la página (los que usa el armado);
+- desde la v3.5.19: dorsal (jerseyNumber del jugador y de todas sus
+  temporadas), parientes (relatives, de los dos lados), nombre y apellido
+  (firstName y lastName) y la personalidad al azar de los que no tenían.
 Las notas se listan aparte: se resuelven a mano.
 """
 import json
@@ -74,8 +77,10 @@ for linea in open(LISTA, encoding="utf-8"):
         cand = [e for e in cand if not e.get("homonimo") or e["homonimo"] == 1]
     assert len(cand) == 1, (nombre, nac, len(cand))
     e = cand[0]
-    partes = re.split(r";\s*(?=(?:foto|puesto|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|nota:|[+−] ))", resto)
-    nac_nuevo = nac
+    partes = re.split(r";\s*(?=(?:nombre|apellido|foto|puesto|dorsal|parientes:|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|nota:|[+−] ))", resto)
+    # El nacimiento de hoy: el de la lista o, si otra lista lo cambió, el de
+    # desde-juego.json
+    nac_nuevo = dj.get(clave(e), {}).get("nacimiento") or nac
     for x in partes:
         mm = re.match(r"^nacimiento .*? → (\d{4})$", x.strip())
         if mm:
@@ -99,6 +104,10 @@ for linea in open(LISTA, encoding="utf-8"):
 
     if norm(nombre_hoy) != norm(nombre):
         fila("nombre", "(nota)", nombre_hoy, True)
+    o = dj.get(clave(e), {})
+    if o.get("personalidadAzar"):
+        hay = " ".join(sorted(p.get("moodTraits", [])))
+        fila("personalidad (al azar)", " ".join(sorted(o["personalidad"])), hay or "–", hay == " ".join(sorted(o["personalidad"])))
     for x in partes:
         x = x.strip()
         if x.startswith("nota:"):
@@ -115,9 +124,30 @@ for linea in open(LISTA, encoding="utf-8"):
             ok = all(r in rs for r in mas) and not any(r in rs for r in menos)
             fila("rasgos", x, ", ".join(rs), ok)
             continue
-        mm = re.match(r"^(puesto|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad) (.*?) → (.*)$", x)
+        if x.startswith("parientes:"):
+            tipos = {"hermano": "brother", "padre": "father", "hijo": "son"}
+            for signo, tipo, nom_par, nac_par in re.findall(r"([+−]) (hermano|padre|hijo) (.+?) \((\d{4})\)(?=,\s*[+−] |\s*$)", x[len("parientes:"):]):
+                b = [q for q in L["players"] if q["tid"] == -3 and norm(f"{q['firstName']} {q['lastName']}") == norm(nom_par) and q["born"]["year"] == int(nac_par)]
+                if len(b) != 1:
+                    b = [q for q in L["players"] if q["tid"] == -3 and norm(f"{q['firstName']} {q['lastName']}") == norm(nom_par)]
+                    b = [q for q in b if any(r["pid"] == q["pid"] for r in p.get("relatives", []))] or b
+                ok = len(b) == 1
+                if ok:
+                    ida = any(r["type"] == tipos[tipo] and r["pid"] == b[0]["pid"] for r in p.get("relatives", []))
+                    vuelta = any(r["pid"] == p["pid"] for r in b[0].get("relatives", []))
+                    ok = (ida and vuelta) if signo == "+" else (not ida and not vuelta)
+                hay = "; ".join(f"{r['type']} {r['name']} (pid {r['pid']})" for r in p.get("relatives", [])) or "ninguno"
+                fila("parientes", f"{signo} {tipo} {nom_par} ({nac_par})", hay, ok)
+            continue
+        mm = re.match(r"^(nombre|apellido|dorsal|puesto|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad) (.*?) → (.*)$", x)
         campo, nuevo = mm.group(1), mm.group(3).strip()
-        if campo == "nacimiento":
+        if campo in ("nombre", "apellido"):
+            hay = p["firstName"] if campo == "nombre" else p["lastName"]
+            fila(campo, nuevo, hay or "–", hay == ("" if nuevo == "–" else nuevo))
+        elif campo == "dorsal":
+            nums = {r.get("jerseyNumber") for r in p.get("stats", [])}
+            fila(campo, nuevo, f"{p.get('jerseyNumber', '–')} (temporadas: {', '.join(sorted(str(n) for n in nums)) or 'ninguna'})", p.get("jerseyNumber") == nuevo and nums <= {nuevo})
+        elif campo == "nacimiento":
             fila(campo, nuevo, p["born"]["year"], p["born"]["year"] == int(nuevo))
         elif campo == "muerte":
             fila(campo, nuevo, p.get("diedYear", "–"), str(p.get("diedYear", "–")) == nuevo)

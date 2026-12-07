@@ -470,6 +470,53 @@ for (const h of historicos) {
 		}
 	}
 }
+// Grandes pasadores (desde la v3.5.19, "asistencias": {"lider": true} en
+// historicos/temporadas-usuario.json; el usuario, 07/12/2026, de Bochini y
+// Maradona: "se deberán aumentar sus estadísticas de asistencias a lo largo de
+// toda su carrera"): en cada temporada estimada, al menos las por partido del
+// que más dio ese año (de los demás, con 10 partidos o más), en proporción a su
+// OVR de ese año contra el mejor de su carrera; el año de su Playmaker Award,
+// un 5 % arriba del primero (por partido y en el total del año)
+for (const h of historicos) {
+	if (!usuarioDe(h.e)?.asistencias?.lider) {
+		continue;
+	}
+	const ovrDe = (s: number) => h.e.temporadas.find((t: any) => t.temporada === s).ovr;
+	const ovrMax = Math.max(...h.e.carrera.map((f: any) => ovrDe(f.temporada)));
+	for (const f of h.e.carrera) {
+		const a = asistencias.apg.get(f);
+		if (a === undefined || a.real || f.pj === 0) {
+			continue;
+		}
+		let apgMax = 0;
+		let quien = "";
+		const totales = new Map<Historico, number>();
+		for (const o of historicos) {
+			if (o === h) {
+				continue;
+			}
+			for (const g of o.e.carrera) {
+				const b = g.temporada === f.temporada ? asistencias.apg.get(g) : undefined;
+				if (b === undefined) {
+					continue;
+				}
+				if (g.pj >= 10 && b.apg > apgMax) {
+					apgMax = b.apg;
+					quien = o.nombre;
+				}
+				totales.set(o, (totales.get(o) ?? 0) + b.apg * g.pj);
+			}
+		}
+		const playmaker = porPremios.playmaker.some((x: any) => x.h === h && x.temporada === f.temporada);
+		const piso = playmaker ? 1.05 * Math.max(apgMax, Math.max(0, ...totales.values()) / f.pj) : (apgMax * ovrDe(f.temporada)) / ovrMax;
+		if (piso > a.apg) {
+			console.log(
+				`Asistencias del usuario: ${h.nombre} ${f.temporada} ${f.club} ${a.apg.toFixed(2)} → ${piso.toFixed(2)} por partido (${playmaker ? "Playmaker: 5 % arriba del primero" : `el primero, ${apgMax.toFixed(2)} (${quien}), por su OVR ${ovrDe(f.temporada)} de ${ovrMax}`})`,
+			);
+			asistencias.apg.set(f, { ...a, apg: piso });
+		}
+	}
+}
 
 // Variación de los ratings de una temporada a otra (desde la v3.5.5; el
 // usuario, 06/12: "muchos números quedan estáticos a lo largo de todas sus
@@ -766,14 +813,15 @@ console.log(
 	const vincular = (a: any, b: any, tipo: string) => {
 		a.relatives ??= [];
 		const name = [b.firstName, b.lastName].filter(Boolean).join(" ");
-		if (!a.relatives.some((r: any) => r.name === name)) {
-			a.relatives.push(typeof b.pid === "number" ? { type: tipo, pid: b.pid, name } : { type: tipo, pid: null, name, _nac: b.born.year });
+		if (!a.relatives.some((r: any) => r.name === name && (r._nac === undefined || r._nac === b.born.year))) {
+			// (el pid de los históricos es NaN hasta entonces: va como null)
+			a.relatives.push(Number.isInteger(b.pid) ? { type: tipo, pid: b.pid, name } : { type: tipo, pid: null, name, _nac: b.born.year });
 		}
 	};
 	// Sacar un pariente (desde la v3.5.19, "parientesQuitar"), de los dos lados
 	const desvincular = (a: any, b: any) => {
 		const name = [b.firstName, b.lastName].filter(Boolean).join(" ");
-		a.relatives = (a.relatives ?? []).filter((r: any) => !(typeof r.pid === "number" && typeof b.pid === "number" ? r.pid === b.pid : r.name === name));
+		a.relatives = (a.relatives ?? []).filter((r: any) => !(Number.isInteger(r.pid) && Number.isInteger(b.pid) ? r.pid === b.pid : r.name === name && (r._nac === undefined || r._nac === b.born.year)));
 	};
 	for (const [clave, o] of Object.entries(DESDE_JUEGO)) {
 		// La clave puede llevar el nacimiento de la tanda (homónimos)

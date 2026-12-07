@@ -11,7 +11,7 @@ export type Usuario = {
 	retiro?: number;
 	temporadas?: TemporadaUsuario[];
 	ovr?: Record<string, { ovr?: number; suma?: number; nota?: string }>;
-	asistencias?: { referencia: number; nota?: string };
+	asistencias?: { referencia?: number; lider?: boolean; nota?: string };
 };
 
 export const USUARIO: Record<string, Usuario> = JSON.parse(
