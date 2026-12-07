@@ -12,6 +12,15 @@
 				]
 			},
 			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Alberto Máximo Zozaya",
+						"club": "EST"
+					}
+				]
+			},
+			{
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
@@ -58,10 +67,28 @@
 				]
 			},
 			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Alberto Máximo Zozaya",
+						"club": "EST"
+					}
+				]
+			},
+			{
 				"premio": "WNG",
 				"ganadores": [
 					{
 						"nombre": "Enrique Guaita",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Alejandro Scopelli",
 						"club": "EST"
 					}
 				]
@@ -82,6 +109,15 @@
 						"nombre": "Juan Carlos Iribarren",
 						"nac": 1912,
 						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Francisco Varallo",
+						"club": "BOC"
 					}
 				]
 			},
@@ -139,6 +175,18 @@
 			{
 				"premio": "TOTS-A",
 				"ganadores": [
+					{
+						"nombre": "Alberto Máximo Zozaya",
+						"club": "EST"
+					},
+					{
+						"nombre": "Francisco Varallo",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Alejandro Scopelli",
+						"club": "EST"
+					},
 					{
 						"nombre": "Herminio Masantonio",
 						"club": "HUR"
@@ -238,6 +286,15 @@
 				"ganadores": [
 					{
 						"nombre": "Juan Raúl Echevarrieta",
+						"club": "GIM"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Arturo Naón",
 						"club": "GIM"
 					}
 				]
@@ -382,20 +439,20 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Arturo Naón",
-						"club": "GIM"
-					},
-					{
 						"nombre": "Genaro Canteli",
 						"club": "SLO"
 					},
 					{
-						"nombre": "Nicolás Infante",
-						"club": "FCO"
+						"nombre": "Fermín Díaz de Lecea",
+						"club": "IND"
 					},
 					{
 						"nombre": "Juan Elías Yustrich",
 						"club": "BOC"
+					},
+					{
+						"nombre": "Andrés Stagnaro",
+						"club": "RAC"
 					}
 				]
 			}

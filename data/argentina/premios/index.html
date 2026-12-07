@@ -327,13 +327,18 @@ function renderLista() {
 	const lineas = [];
 	let cuantos = 0;
 	let sinClub = 0;
-	// Solo los jugadores elegidos de la lista, con su club
-	const listos = (gs) => gs.filter((g) => { if (!POR_ID.has(g.id)) return false; if (!g.club) { sinClub += 1; return false; } return true; });
+	const sinElegir = [];
+	let donde = "";
+	// Solo los jugadores elegidos de la lista, con su club; los demás se avisan
+	// abajo (desde la v3.6.2: antes quedaban afuera sin aviso)
+	const listos = (gs) => gs.filter((g) => { if (!g.id) return false; if (!POR_ID.has(g.id)) { sinElegir.push(`${donde}: «${g.id}»`); return false; } if (!g.club) { sinClub += 1; return false; } return true; });
 	for (const s of Object.keys(anot).map(Number).sort((a, b) => a - b)) {
 		const t = anot[s];
+		donde = String(s);
 		const ls = [];
 		for (const p of D.premios) {
 			if (!(t.gala && p.k in t.gala)) continue;
+			donde = `${s} ${p.k}`;
 			const gs = listos(t.gala[p.k]);
 			if (!gs.length && t.gala[p.k].some((g) => g.id)) continue;
 			ls.push(gs.length ? `${p.k}: ${gs.map(texto).join("; ")}` : `Quitar · ${p.k}`);
@@ -341,6 +346,7 @@ function renderLista() {
 		if (t.otros) {
 			const ahora = t.otros.filter((o) => o.nombre.trim());
 			for (const o of ahora) {
+				donde = `${s} ${o.nombre.trim()}`;
 				const gs = listos(o.ganadores);
 				const antes = aplicado(s, o.nombre.trim());
 				if (gs.length && !(antes && igualLista(gs, antes))) ls.push(`Otro · ${o.nombre.trim()}: ${gs.map(texto).join("; ")}`);
@@ -352,7 +358,8 @@ function renderLista() {
 		if (ls.length) { lineas.push(`PREMIOS ${s}`, ...ls, ""); cuantos += ls.length; }
 	}
 	document.getElementById("lista").textContent = (lineas.length ? lineas.join("\n").trim() : "Todavía no anotaste ningún premio.")
-		+ (sinClub ? `\n\n(Falta elegir el club de ${sinClub} ${sinClub === 1 ? "jugador" : "jugadores"}: no entran en la lista hasta que lo elijas.)` : "");
+		+ (sinClub ? `\n\n(Falta elegir el club de ${sinClub} ${sinClub === 1 ? "jugador" : "jugadores"}: no entran en la lista hasta que lo elijas.)` : "")
+		+ (sinElegir.length ? `\n\n(ATENCIÓN: ${sinElegir.length === 1 ? "este nombre no entra" : `estos ${sinElegir.length} nombres no entran`} en la lista porque no se ${sinElegir.length === 1 ? "eligió" : "eligieron"} de las sugerencias (en la página, en rojo): ${sinElegir.join("; ")}. Elegilos de la lista que aparece al escribir.)` : "");
 	document.getElementById("cuantos").textContent = cuantos ? `(${cuantos} ${cuantos === 1 ? "línea" : "líneas"})` : "";
 }
 
@@ -411,6 +418,10 @@ function elegir(slot, id) {
 
 const grillas = [document.getElementById("grilla"), document.getElementById("otros")];
 for (const g of grillas) {
+	// Al tocar una sugerencia el buscador no pierde el foco: antes, el texto a
+	// medio escribir se guardaba primero y la sugerencia tocada se perdía
+	// (desde la v3.6.2, como en la página de retirados)
+	g.addEventListener("mousedown", (ev) => { if (ev.target.closest("[data-elegir]")) ev.preventDefault(); });
 	g.addEventListener("input", (ev) => {
 		const slot = ev.target.closest(".slot");
 		if (slot && ev.target.matches("[data-q]")) mostrarSug(slot);
@@ -444,7 +455,11 @@ for (const g of grillas) {
 			setTimeout(() => {
 				if (!document.body.contains(slot)) return;
 				if (!v) { poner(slot.dataset.donde, { id: "", club: "" }); render(); return; }
-				const j = POR_ID.get(v) ?? J.find((x) => norm(x.id) === norm(v));
+				const nv = norm(v);
+				const deEseAnio = J.filter((x) => x.q.includes(nv) && filasDe(estado.s, x).length);
+				const todos = J.filter((x) => x.q.includes(nv));
+				const j = POR_ID.get(v) ?? J.find((x) => norm(x.id) === nv)
+					?? (deEseAnio.length === 1 ? deEseAnio[0] : !deEseAnio.length && todos.length === 1 ? todos[0] : null);
 				if (j) elegir(slot, j.id); else { poner(slot.dataset.donde, { id: v, club: "" }); render(); }
 			}, 150);
 		} else if (slot && ev.target.matches("[data-club]")) {

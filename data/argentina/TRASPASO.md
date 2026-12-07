@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 07/12/2026. Última versión: **v3.6.1**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.1_futbol.json`, sha256
-`9b796b041168bba9aa0016d5fb7696231bbe7cd05acb23cf0b1f671ae418e132`; las anteriores, v3.6.0 y v3.5.19, en la bitácora y en `versiones.md`). Fase 3
+Estado al 07/12/2026. Última versión: **v3.6.2**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.2_futbol.json`, sha256
+`5de1566da31bf02ce90b491a781ed702ba1a6ab45c46a4a05afd579803b5a813`; las anteriores, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**07/12/2026 (v3.6.2): premios de 1931 completos (escritos a mano por el usuario); MIP y All-Rookie de 1932; arreglo de la página de premios.**
+- El usuario: "La transcripción de awards en el artefacto por alguna razón
+  anda mal: no es la primera vez. Te lo transcribiré a mano". Su lista, tal
+  cual, en `premios/listas/2026-12-07-24-1931-1932-usuario.txt` (apellidos
+  solos); con nombres completos y club, en `2026-12-07-24-1931-1932.txt`
+  (aplicada con `premios-lista.ts`, 19 cambios). 1931: TOTS-A de 5 (Zozaya,
+  Varallo, Scopelli, Masantonio, Guaita), FMVP Varallo (Boca, el campeón),
+  N10 Scopelli, STR y Golden Boot Zozaya, y lo de la lista anterior. 1932:
+  MIP Arturo Naón (jugó 1 partido en 1931: ya no es debutante) y All-Rookie
+  Magan, Canteli, Díaz de Lecea, Yustrich y Stagnaro (ninguno jugó en
+  1931). Queda sin preguntar (la lista manda): TOTS-A 1931 con tres de
+  Estudiantes, que no fue campeón; DPOY Fossa con el CB de Juan Carlos
+  Iribarren.
+- **Página de premios** (lo que perdía nombres): un nombre que no se elegía
+  de las sugerencias quedaba en rojo y la lista para copiar lo salteaba sin
+  avisar; además, al tocar una sugerencia el buscador perdía el foco antes y
+  podía guardar el texto a medio escribir en lugar del jugador. Ahora: tocar
+  una sugerencia no saca el foco (como en la página de retirados desde la
+  v3.5.19), el apellido solo alcanza si hay uno solo así ese año (o en todo
+  el archivo, si ese año no hay ninguno) y la lista avisa "ATENCIÓN" con
+  cada nombre que no entra. Comprobado: la sintaxis de la página (node
+  --check); no se probó en un navegador.
+- Armado: unos 45 segundos. Validación: 0 errores. Control de las tres listas
+  de retirados: igual que en la v3.6.1 (sin aplicar, solo los 11 drafts que
+  pasaron a 1931 y 7 jerarquías que cambiaron las listas siguientes). En el
+  archivo, los 17 premios de 1931 con sus ganadores y el MIP y los
+  All-Rookie de 1932.
 
 **07/12/2026 (v3.6.1): premios de 1931; Playmaker 1932 Morgada; BDO 1988 Alfaro.**
 - Lista del usuario ("Esto ya está listo para la carga."), tal cual en
