@@ -1291,6 +1291,14 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
     mismo resultado. Comprobado: 1.500 temporadas de prueba con la misma
     huella antes y después, y el armado completo de la v3.5.19 da la misma
     huella que la entregada (98a2a3fd...); los históricos, 25 segundos.
+- **Los tres BDO con el premio de su puesto** (el usuario: "sí, los tres BDO
+  tienen que tener el premio de su puesto y aparecer en su respectivo
+  TOTS"; `premios/listas/2026-12-07-22-bdo-puesto.txt`, sin armar): N10 1940
+  Baldonedo (antes Gandulla) y N10 1985 Francescoli (antes Alonso), que ya
+  estaban en su equipo ideal; WNG 1988 Rubén Paz (antes José Luis
+  Rodríguez), puntero ese año: pasa del TOTS-M al TOTS-A (sale Iglesias,
+  RAC) y en el TOTS-M entra Juan José Rossi (NOB; tres de Newell's, el
+  campeón con la mejor línea). Control previo: sin problemas.
 
 **07/12/2026 (v3.5.18): primera lista de la página de retirados (42 jugadores) y Francescoli al TOTS-M 1985.**
 - El usuario mandó su primera lista de la página de retirados ("Prestar
