@@ -154,8 +154,19 @@ TANDA_4 = [
 # Alexi González es en realidad Pedro Alexis –con "s"–; está mal escrito"): el
 # nombre de pila corregido. El de antes queda como "semilla" (el azar de sus
 # ratings y sus números no cambia, como los nombres corregidos de los planteles)
+# Desde la v3.5.18 (el usuario, 07/12/2026, en su lista de la página de
+# retirados: "Cambiar el nombre a 'Norberto Méndez'", "sin 'Alejandro'", "sin
+# 'Ángel'", "sin 'José'", "sin 'Dionisio'", "sin 'Joaquín'", "sin 'Antonio'"):
+# el nombre de pila con el que se lo conoce.
 NOMBRE_CORREGIDO = {
     "GONZALEZ, Pedro Alexi": "Pedro Alexis",
+    "MENDEZ, Norberto Doroteo": "Norberto",
+    "ALFARO MORENO, Carlos Alejandro": "Carlos",
+    "ONEGA, Ermindo Angel": "Ermindo",
+    "FISCHER, Rodolfo José": "Rodolfo",
+    "MASCHIO, Humberto Dionisio": "Humberto",
+    "MICHELI, Rodolfo Joaquín": "Rodolfo",
+    "VARALLO, Francisco Antonio": "Francisco",
 }
 TANDA_1 = TANDA
 if NUMERO == 2:

@@ -491,10 +491,19 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 	document.getElementById("premio").insertAdjacentHTML("beforeend", `<option value="HOF">Salón de la Fama (${nHof})</option><option value="CAMP">Campeones (${nCamp})</option>` + (D.premios ?? []).map((p) => `<option value="${esc(p.k)}">${esc(p.k)} · ${esc(p.nombre)} (${p.n})</option>`).join(""));
 	const epocas = [...new Set(D.jugadores.map(epocaDe))].sort();
 	document.getElementById("epoca").insertAdjacentHTML("beforeend", epocas.map((e) => `<option value="${e}">${e === "1990" ? "Desde 1990" : `Años ${e.slice(2)} (${e}-${Number(e) + 9})`}</option>`).join(""));
-	// Lo que ya llegó al archivo deja de figurar como cambio
+	// Lo que ya llegó al archivo deja de figurar como cambio. Desde la v3.5.18,
+	// también las notas que ya se aplicaron (las de las listas que mandaste,
+	// "aplicadas") y lo anotado con un nombre que ya no existe porque se
+	// corrigió con tu lista
+	const notaTxt = (t) => String(t ?? "").trim().replace(/\s*\n\s*/g, " / ");
+	const aplicadas = d.aplicadas ?? [];
 	for (const [id, a] of Object.entries(anot)) {
 		const j = porId(id);
-		if (!j) continue;
+		if (!j) {
+			if (aplicadas.some(([n]) => sinAcento(n) === sinAcento(id.replace(/ \(\d{4}\)$/, "")))) delete anot[id];
+			continue;
+		}
+		if (a.nota && aplicadas.some(([n, t]) => sinAcento(n) === sinAcento(j.nom ?? j.id) && t && t === notaTxt(a.nota))) delete a.nota;
 		for (const [k, , actual] of CAMPOS) if (k in a && k !== "nota" && igual(a[k], actual(j))) delete a[k];
 		if (a.rasgos && orden(a.rasgos) === orden(j.r)) delete a.rasgos;
 		if (!Object.keys(a).length) delete anot[id];

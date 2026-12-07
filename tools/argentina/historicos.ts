@@ -31,6 +31,7 @@ import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles
 import { puntosBase } from "./conversion/puntos-base.ts";
 import { ajustarPorPremios, puestosPorPremios, type Historico } from "./premios-valores.ts";
 import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
+import { claveHistorico, claveUsuario, filasUsuario, USUARIO, usuarioDe } from "./historicos-usuario.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -52,6 +53,11 @@ const LEYENDAS: any[] = JSON.parse(readFileSync(new URL("leyendas.json", dir), "
 // historicos/desde-juego.json, por nombre): nacimiento, país, año de muerte,
 // College, año del draft, foto y personalidad. Manda sobre la tanda y sobre la
 // base (leyendas). El azar de los ratings sigue con el año de la tanda.
+// Desde la v3.5.18 (la lista de la página de retirados, retirados-lista.ts):
+// también altura (cm; el rating de altura sale de los centímetros exactos y la
+// del juego, en pulgadas enteras), peso (kg; el juego lo guarda en libras),
+// club del draft ("draftClub", null = sin draft; el de los históricos nuevos
+// se resuelve al crearlos) y "parientes" (al final, cuando todos tienen pid).
 const DESDE_JUEGO: Record<string, any> = JSON.parse(readFileSync(new URL("historicos/desde-juego.json", dir), "utf8")).jugadores;
 const aplicarDesdeJuego = (p: any, o: any) => {
 	if (o.nacimiento !== undefined) {
@@ -60,8 +66,16 @@ const aplicarDesdeJuego = (p: any, o: any) => {
 	if (o.pais !== undefined) {
 		p.born.loc = o.pais;
 	}
-	if (o.muerte !== undefined) {
+	if (o.muerte === null) {
+		delete p.diedYear;
+	} else if (o.muerte !== undefined) {
 		p.diedYear = o.muerte;
+	}
+	if (o.altura !== undefined) {
+		p.hgt = Math.round(o.altura / 2.54);
+	}
+	if (o.peso !== undefined) {
+		p.weight = Math.round(o.peso * 2.20462);
 	}
 	if (o.college !== undefined) {
 		p.college = o.college;
@@ -121,8 +135,10 @@ const CON_JERARQUIA = new Set(
 const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 	jugadores.map((e) => {
 		const nombreTanda = [e.nombre, e.apellido].filter(Boolean).join(" ");
-		const o = DESDE_JUEGO[nombreTanda] ?? {};
-		const leyenda = /^tanda-[12]\.json$/.test(archivo) || e.pid !== undefined || CON_JERARQUIA.has(e.anuario);
+		const o = DESDE_JUEGO[claveHistorico(e)] ?? {};
+		// (el homónimo que no es el primero no lleva la jerarquía del nombre del
+		// anuario, como en historicos-tanda.py; desde la v3.5.18)
+		const leyenda = /^tanda-[12]\.json$/.test(archivo) || e.pid !== undefined || (CON_JERARQUIA.has(e.anuario) && (e.homonimo ?? 1) === 1);
 		if (e.pid !== undefined) {
 			const p = league.players.find((x: any) => x.pid === e.pid);
 			return { e, nombre: [p?.firstName, p?.lastName].filter(Boolean).join(" "), nac: o.nacimiento ?? p?.born.year, leyenda };
@@ -130,6 +146,33 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento, leyenda };
 	}),
 );
+// OVR de una temporada puesto a mano (desde la v3.5.18,
+// historicos/temporadas-usuario.json, "ovr": Perfumo 1966 y 1967, Burruchaga
+// 1985): manda sobre la tanda, antes de los premios
+{
+	const usados = new Set<string>();
+	for (const h of historicos) {
+		const u = usuarioDe(h.e);
+		if (!u) {
+			continue;
+		}
+		usados.add(claveUsuario(h.e));
+		for (const [s, x] of Object.entries(u.ovr ?? {})) {
+			const t = h.e.temporadas.find((t: any) => t.temporada === Number(s));
+			if (!t) {
+				throw new Error(`historicos/temporadas-usuario.json: ${u.nombre} no tiene ${s} en la tanda`);
+			}
+			console.log(`OVR del usuario: ${u.nombre} ${s} ${t.ovr} → ${x.ovr}`);
+			t.ovrTanda = t.ovr;
+			t.ovr = x.ovr;
+		}
+	}
+	for (const k of Object.keys(USUARIO)) {
+		if (!usados.has(k)) {
+			throw new Error(`historicos/temporadas-usuario.json: "${k}" no está en las tandas`);
+		}
+	}
+}
 // País con el nombre del juego (en inglés: con el de la tanda, en castellano,
 // el juego no muestra la bandera; el usuario, 06/12: "Los jugadores
 // brasileños salen sin bandera... Debe leerse 'Brazil'"; desde la v3.5.9)
@@ -340,6 +383,81 @@ const golesEf = new Map<any, number>();
 	);
 }
 
+// Temporadas que agregó el usuario (desde la v3.5.18,
+// historicos/temporadas-usuario.json): las que no están en los anuarios
+// (después de 1989, o de 0 partidos para que no quede un hueco). Van después
+// de los premios, las asistencias y lo normal de cada puesto y época, así no
+// mueven a nadie más: sus goles efectivos salen de su propia carrera y sus
+// asistencias por partido son las de sus temporadas de los anuarios
+for (const h of historicos) {
+	const u = usuarioDe(h.e);
+	if (!u) {
+		continue;
+	}
+	if (u.retiro !== undefined && u.retiro !== h.e.retiro) {
+		console.log(`Retiro del usuario: ${u.nombre} ${h.e.retiro} → ${u.retiro}`);
+		h.e.retiro = u.retiro;
+	}
+	if (!u.temporadas?.length) {
+		continue;
+	}
+	// Asistencias por partido de su carrera en los anuarios
+	let ast = 0;
+	let pjAst = 0;
+	for (const f of h.e.carrera) {
+		const a = asistencias.apg.get(f);
+		if (a !== undefined && f.pj > 0) {
+			ast += a.apg * f.pj;
+			pjAst += f.pj;
+		}
+	}
+	const filas = filasUsuario(h.e);
+	u.temporadas.forEach((t, i) => {
+		if (h.e.carrera.some((f: any) => f.temporada === t.temporada)) {
+			throw new Error(`${u.nombre} ${t.temporada}: ya está en los anuarios`);
+		}
+		const antes = h.e.temporadas.filter((x: any) => x.temporada < t.temporada).at(-1);
+		const despues = h.e.temporadas.find((x: any) => x.temporada > t.temporada);
+		const ovr = t.ovr ?? Math.round(((antes ?? despues).ovr + (despues ?? antes).ovr) / 2);
+		const t34 = Math.min(t.titular, 34);
+		const e34 = Math.min(t.pj - t.titular, Math.max(34 - t34, 0));
+		h.e.temporadas.push({ temporada: t.temporada, pj: t.pj, ovr, min: t34 * 90 + e34 * 25, golesForma: t.pj > 0 ? Math.round((t.goles * (t34 + e34)) / t.pj) : 0, usuario: true });
+		h.e.carrera.push(filas[i]);
+		h.e.posTemp[t.temporada] = t.pos ?? h.e.pos;
+		if (pjAst > 0 && t.pj > 0) {
+			asistencias.apg.set(filas[i], { apg: ast / pjAst, relativo: Number.NaN, real: false });
+		}
+		console.log(`Temporada del usuario: ${u.nombre} ${t.temporada} ${t.club}, ${t.pj} PJ (${t.titular} de titular), ${t.goles} goles, OVR ${ovr}${t.ovr === undefined ? " (el promedio de las de al lado)" : ""}`);
+	});
+	h.e.temporadas.sort((a: any, b: any) => a.temporada - b.temporada);
+	h.e.carrera.sort((a: any, b: any) => a.temporada - b.temporada);
+	const ef = golesEfectivos(temporadasGoles(h), previasGoles);
+	h.e.carrera.forEach((f: any, i: number) => golesEf.set(f, ef[i]!));
+}
+// Piso de asistencias (desde la v3.5.18, "asistencias" en
+// historicos/temporadas-usuario.json; Palma): en cada temporada estimada, al
+// menos las de su temporada de referencia por partido, en proporción a su OVR
+for (const h of historicos) {
+	const ref = usuarioDe(h.e)?.asistencias?.referencia;
+	if (ref === undefined) {
+		continue;
+	}
+	const filaRef = h.e.carrera.filter((f: any) => f.temporada === ref);
+	const ovrDe = (s: number) => h.e.temporadas.find((t: any) => t.temporada === s).ovr;
+	const apgRef = filaRef.reduce((a: number, f: any) => a + asistencias.apg.get(f)!.apg * f.pj, 0) / filaRef.reduce((a: number, f: any) => a + f.pj, 0);
+	for (const f of h.e.carrera) {
+		const a = asistencias.apg.get(f);
+		if (f.temporada === ref || a === undefined || a.real || f.pj === 0) {
+			continue;
+		}
+		const piso = (apgRef * ovrDe(f.temporada)) / ovrDe(ref);
+		if (piso > a.apg) {
+			console.log(`Asistencias del usuario: ${h.nombre} ${f.temporada} ${f.club} ${a.apg.toFixed(2)} → ${piso.toFixed(2)} por partido (piso: las de ${ref}, ${apgRef.toFixed(2)}, por su OVR ${ovrDe(f.temporada)} de ${ovrDe(ref)})`);
+			asistencias.apg.set(f, { ...a, apg: piso });
+		}
+	}
+}
+
 // Variación de los ratings de una temporada a otra (desde la v3.5.5; el
 // usuario, 06/12: "muchos números quedan estáticos a lo largo de todas sus
 // carreras"): a cada rating (menos la altura) se le suma un desvío que va
@@ -394,7 +512,7 @@ for (const { jugadores } of cargadas) {
 	for (const e of jugadores) {
 		// Un solo nombre (apodos de brasileños, como Rick): sin apellido
 		const nombre = [e.nombre, e.apellido].filter(Boolean).join(" ");
-		const o = DESDE_JUEGO[nombre] ?? {};
+		const o = DESDE_JUEGO[claveHistorico(e)] ?? {};
 		let p: any;
 		if (e.pid !== undefined) {
 			p = league.players.find((x: any) => x.pid === e.pid);
@@ -409,6 +527,10 @@ for (const { jugadores } of cargadas) {
 				p.retiredYear = e.retiro;
 			}
 			aplicarDesdeJuego(p, o);
+			if (o.draftClub !== undefined) {
+				const tid = o.draftClub === null ? -2 : tidDe(o.draftClub);
+				Object.assign(p.draft, { tid, originalTid: tid, ...(tid === -2 ? { round: 0, pick: 0 } : {}) });
+			}
 			leyendas += 1;
 		} else {
 			const nacimiento = o.nacimiento ?? e.nacimiento;
@@ -416,6 +538,7 @@ for (const { jugadores } of cargadas) {
 				throw new Error(`${nombre} (${nacimiento}): ya hay un jugador con ese nombre y año`);
 			}
 			const anioDraft = o.draftAnio ?? e.draft.anio;
+			const clubDraft: string | null = o.draftClub !== undefined ? o.draftClub : e.draft.club;
 			const cm = e.altura as number;
 			pid += 1;
 			p = {
@@ -448,14 +571,14 @@ for (const { jugadores } of cargadas) {
 				contracts: [],
 				pos: e.pos,
 			};
-			if (e.draft.club !== null) {
-				const tid = tidDe(e.draft.club);
+			if (clubDraft !== null) {
+				const tid = tidDe(clubDraft);
 				const n = (ultimoPick.get(anioDraft) ?? 0) + 1;
 				ultimoPick.set(anioDraft, n);
 				Object.assign(p.draft, { round: Math.ceil(n / PICKS_POR_RONDA), pick: ((n - 1) % PICKS_POR_RONDA) + 1, tid, originalTid: tid });
-				const club = NOMBRE_COMPLETO[e.draft.club];
+				const club = NOMBRE_COMPLETO[clubDraft];
 				if (!club) {
-					throw new Error(`${nombre}: falta el nombre completo del club de su draft (${e.draft.club})`);
+					throw new Error(`${nombre}: falta el nombre completo del club de su draft (${clubDraft})`);
 				}
 				p.college = club;
 			}
@@ -481,8 +604,8 @@ for (const { jugadores } of cargadas) {
 		}
 
 		// Ratings por temporada (la del retiro, con el OVR de su última temporada)
-		const cm = e.altura ?? Math.round(p.hgt * 2.54);
-		const rasgos: string[] = (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[nombre]) ?? [];
+		const cm = o.altura ?? e.altura ?? Math.round(p.hgt * 2.54);
+		const rasgos: string[] = (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[claveHistorico(e)]) ?? [];
 		// "semilla" (desde la v3.5.16): el nombre de antes, si se corrigió (Pedro
 		// Alexis González): el azar de sus ratings y sus números no cambia
 		const semillaNombre: string = e.semilla ?? nombre;
@@ -501,11 +624,12 @@ for (const { jugadores } of cargadas) {
 			const otro = e.posOtro?.[s];
 			return otro && otro !== "C" && posEn(s) !== "C" ? { secundarias: [NOMBRE_TM[otro]], ...(otro === "FC" ? { pie: "Derecho" } : {}) } : {};
 		};
-		const filas: { s: number; ovr: number; min: number; goles: number }[] = e.temporadas.map((t: any) => ({
+		const filas: { s: number; ovr: number; min: number; goles: number; usuario?: boolean }[] = e.temporadas.map((t: any) => ({
 			s: t.temporada,
 			ovr: t.ovr,
 			min: t.min,
 			goles: t.golesForma,
+			...(t.usuario ? { usuario: true } : {}),
 		}));
 		const ultima = filas.at(-1)!;
 		if (ultima.s < e.retiro) {
@@ -513,7 +637,14 @@ for (const { jugadores } of cargadas) {
 		} else if (ultima.s > e.retiro) {
 			throw new Error(`${nombre}: juega en ${ultima.s}, después de su retiro (${e.retiro})`);
 		}
-		const variacion = variacionPorTemporada(`${semillaNombre} ${e.nacimiento} variación`, filas.length);
+		// Las temporadas que agregó el usuario (temporadas-usuario.json) llevan su
+		// propio azar, así las de los anuarios conservan el suyo (desde la v3.5.18:
+		// la 1947 de Carrizo corría un lugar la variación de todas las siguientes)
+		const propias = filas.filter((f) => !f.usuario);
+		const variacionPropias = variacionPorTemporada(`${semillaNombre} ${e.nacimiento} variación`, propias.length);
+		const variacion = filas.map((f) =>
+			f.usuario ? variacionPorTemporada(`${semillaNombre} ${e.nacimiento} variación ${f.s}`, 1)[0]! : variacionPropias[propias.indexOf(f)]!,
+		);
 		p.ratings = filas.map((f, i) => {
 			const gs = generarRatings({ ...j, ...secundariaEn(f.s), min: f.min, goles: f.goles, ajusteTemporada: variacion[i] }, posEn(f.s), f.s - p.born.year, f.ovr, FORMA_VIGENTE);
 			const fila: any = { season: f.s, pos: posEn(f.s), fuzz: 0 };
@@ -536,6 +667,9 @@ for (const { jugadores } of cargadas) {
 		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
 		jugadorDe.set(e, p);
 		p.stats = e.carrera.map((f: any) => {
+			if (f.pj === 0) {
+				return null; // se completa abajo, todo en cero
+			}
 			// Puntos: los de los goles efectivos más los de base (desde la
 			// v3.5.14, conversion/puntos-base.ts: con el OVR, la titularidad y
 			// azar de semilla fija)
@@ -563,6 +697,21 @@ for (const { jugadores } of cargadas) {
 			};
 			return fila;
 		});
+		// Temporadas de 0 partidos (desde la v3.5.18, las que pidió el usuario
+		// para que no quede un hueco: Carrizo 1947, Méndez 1940): la fila del
+		// club, con todo en cero (el juego no las muestra en las tablas de
+		// estadísticas, pero sí el club en la de ratings)
+		e.carrera.forEach((f: any, i: number) => {
+			if (f.pj === 0) {
+				const otra = p.stats.find((x: any) => x !== null);
+				const cero: any = {};
+				for (const k of Object.keys(otra)) {
+					cero[k] = typeof otra[k] === "number" ? 0 : otra[k];
+				}
+				Object.assign(cero, { playoffs: false, season: f.temporada, tid: tidDe(f.club) });
+				p.stats[i] = cero;
+			}
+		});
 		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
 
 		// Anillos: las temporadas en que jugó el torneo de liga con el campeón
@@ -585,6 +734,44 @@ for (const { jugadores } of cargadas) {
 console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`,
 );
+
+// Parientes (desde la v3.5.18, "parientes" en historicos/desde-juego.json; el
+// usuario: Ermindo Onega, "Hermano de Daniel Onega"): el juego solo vincula
+// padre, hijo y hermano; se pone de los dos lados
+{
+	const RECIPROCO: Record<string, string> = { brother: "brother", father: "son", son: "father" };
+	const retirado = (nombre: string, nac?: number) => {
+		const ps = league.players.filter((x: any) => x.tid === -3 && [x.firstName, x.lastName].filter(Boolean).join(" ") === nombre && (nac === undefined || x.born.year === nac));
+		if (ps.length !== 1) {
+			throw new Error(`Parientes: ${nombre}${nac ? ` (${nac})` : ""}: ${ps.length} retirados con ese nombre`);
+		}
+		return ps[0];
+	};
+	// Los históricos todavía no tienen pid (lo reciben al final del armado,
+	// camadas-futuras.ts pid, que completa el del pariente por el nombre y
+	// "_nac")
+	const vincular = (a: any, b: any, tipo: string) => {
+		a.relatives ??= [];
+		const name = [b.firstName, b.lastName].filter(Boolean).join(" ");
+		if (!a.relatives.some((r: any) => r.name === name)) {
+			a.relatives.push(typeof b.pid === "number" ? { type: tipo, pid: b.pid, name } : { type: tipo, pid: null, name, _nac: b.born.year });
+		}
+	};
+	for (const [clave, o] of Object.entries(DESDE_JUEGO)) {
+		// La clave puede llevar el nacimiento de la tanda (homónimos)
+		const nombre = clave.replace(/ \(\d{4}\)$/, "");
+		for (const r of o.parientes ?? []) {
+			if (!RECIPROCO[r.tipo]) {
+				throw new Error(`Parientes: ${nombre}: tipo "${r.tipo}" (el juego solo tiene brother, father y son)`);
+			}
+			const a = retirado(nombre, o.nacimiento);
+			const b = retirado(r.nombre, r.nacimiento);
+			vincular(a, b, r.tipo);
+			vincular(b, a, RECIPROCO[r.tipo]);
+			console.log(`Parientes: ${nombre} y ${r.nombre} (${r.tipo})`);
+		}
+	}
+}
 
 // Playmaker Award: desde la v3.5.6 no se acomoda (las asistencias son los
 // pases de gol reales); se controla que el ganador sea el que más asistencias

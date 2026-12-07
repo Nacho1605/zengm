@@ -16,6 +16,7 @@
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno } from "./premios-cortos.ts";
+import { carreraConUsuario, claveHistorico, usuarioDe } from "./historicos-usuario.ts";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
 
 const [archivo, baseArchivo] = process.argv.slice(2);
@@ -74,14 +75,25 @@ for (const e of leer(new URL("leyendas.json", dir)).jugadores) {
 const dirHist = new URL("historicos/", dir);
 // Tanda de cada histórico (la 3, desde la v3.5.0: los 9.666 de las planillas)
 const tandaDe = new Map<number, number>();
+// Clave de cada histórico en desde-juego.json y rasgos.json (con homónimos,
+// con el nacimiento de la tanda; desde la v3.5.18) y los homónimos que no
+// llevan la jerarquía del nombre del anuario (el segundo y los que siguen)
+const claveDe = new Map<number, string>();
+const homonimoSinJer = new Set<number>();
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
-		const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
-		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento);
+		// Con las temporadas que agregó el usuario (desde la v3.5.18)
+		const tot = carreraConUsuario(e).reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
+		const o = desdeJuegoHist[claveHistorico(e)] ?? {};
+		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, o.nacimiento ?? e.nacimiento);
 		const antes = origen.get(p.pid);
-		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: e.altura ?? null });
+		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: o.altura ?? e.altura ?? null });
 		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
+		claveDe.set(p.pid, claveHistorico(e));
+		if ((e.homonimo ?? 1) > 1) {
+			homonimoSinJer.add(p.pid);
+		}
 	}
 }
 
@@ -98,7 +110,7 @@ for (const e of leer(new URL("leyendas.json", dir)).jugadores) {
 }
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
-		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento);
+		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[claveHistorico(e)]?.nacimiento ?? e.nacimiento);
 		anuarioDe.set(p.pid, e.anuario);
 	}
 }
@@ -116,7 +128,7 @@ const rasgosDe = (p: any) => {
 	if (lib) {
 		return lib.rasgos ?? [];
 	}
-	return rasgosHist[`${p.firstName} ${p.lastName}`] ?? [];
+	return rasgosHist[claveDe.get(p.pid) ?? `${p.firstName} ${p.lastName}`] ?? [];
 };
 
 // OVR en la versión anterior: por nombre y año de nacimiento; si no está (le
@@ -192,6 +204,9 @@ for (const p of retirados) {
 	const temporadas = p.ratings.map((r: any) => [r.season, r.ovr, club.get(r.season) ?? ""]);
 	const mejor = temporadas.reduce((m: any, t: any) => (t[1] > m[1] ? t : m));
 	const clubes = [...new Set((p.stats ?? []).filter((s: any) => !s.playoffs).map((s: any) => abbrevDe.get(s.tid)))];
+	// La jerarquía va por el nombre del anuario; el homónimo (el segundo y los
+	// que siguen) no la lleva (desde la v3.5.18, como historicos-tanda.py)
+	const jerDe = homonimoSinJer.has(p.pid) ? undefined : JER[anuarioDe.get(p.pid) ?? ""];
 	const j: any = {
 		id,
 		...(id === nombre(p) ? {} : { nom: nombre(p) }),
@@ -219,9 +234,9 @@ for (const p of retirados) {
 		clubes,
 		pj: o.pj,
 		gol: o.gol,
-		jer: JER[anuarioDe.get(p.pid) ?? ""]?.jerarquia ?? 0,
-		jerEst: JER[anuarioDe.get(p.pid) ?? ""] ? (JER[anuarioDe.get(p.pid)!].estado ? "propuesta" : "aceptada") : "",
-		jerPor: JER[anuarioDe.get(p.pid) ?? ""]?.por ?? "",
+		jer: jerDe?.jerarquia ?? 0,
+		jerEst: jerDe ? (jerDe.estado ? "propuesta" : "aceptada") : "",
+		jerPor: jerDe?.por ?? "",
 		anillos: (p.awards ?? []).filter((a: any) => a.type === "Won Championship").length,
 		hof: !!p.hof,
 		hofAnio: (p.awards ?? []).find((a: any) => a.type === "Inducted into the Hall of Fame")?.season ?? null,
@@ -240,6 +255,21 @@ jugadores.sort((a, b) => b.ovr - a.ovr || a.a.localeCompare(b.a));
 const equipos = L.teams
 	.map((t: any) => ({ eq: t.abbrev, nombre: `${t.region} ${t.name}`.trim(), activo: !t.disabled }))
 	.sort((a: any, b: any) => a.eq.localeCompare(b.eq));
+// Lo que ya se aplicó de las listas del usuario (desde la v3.5.18): cada línea
+// "RET Nombre (nacimiento): ...; nota: texto" de retirados/listas/*.txt, como
+// [nombre, nota]. La página borra de lo anotado las notas que ya están acá y
+// las anotaciones de un nombre que ya no existe (el que se corrigió: "Norberto
+// Doroteo Méndez" → "Norberto Méndez"), así la lista del usuario queda limpia
+const aplicadas: [string, string][] = [];
+for (const f of readdirSync(new URL("retirados/listas/", dir)).filter((x) => x.endsWith(".txt")).sort()) {
+	for (const linea of readFileSync(new URL(`retirados/listas/${f}`, dir), "utf8").split("\n")) {
+		const m = linea.trim().match(/^RET (.+?) \(\d{4}\): (.*)$/);
+		if (m) {
+			const nota = m[2]!.match(/(?:^|; )nota: (.*)$/);
+			aplicadas.push([m[1]!, nota ? nota[1]!.trim() : ""]);
+		}
+	}
+}
 const hoy = new Date();
 writeFileSync(
 	new URL("retirados/retirados.json", dir),
@@ -257,6 +287,7 @@ writeFileSync(
 				defecto: DEFECTOS.includes(k),
 			})),
 		premios: GALA.map((g) => ({ ...g, n: jugadores.filter((j) => j.prem?.[g.k]).length })).filter((g) => g.n > 0),
+		aplicadas,
 		jugadores,
 	}),
 );

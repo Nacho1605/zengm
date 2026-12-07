@@ -1,27 +1,28 @@
 {
-	"_nota": "Rasgos (arquetipos y defectos) de los jugadores históricos de los anuarios (historicos/tanda-*.json), por nombre en el juego. Los anota el usuario en la escalera (equipo RET) y los pasa aplicar-listas.ts; los usa historicos.ts para la forma de sus ratings. Los que ya eran leyendas de la base tienen sus rasgos en leyendas.json.",
+	"_nota": "Rasgos (arquetipos y defectos) de los jugadores históricos de los anuarios (historicos/tanda-*.json), por nombre en el juego. Los anota el usuario en la escalera (equipo RET) y los pasa aplicar-listas.ts; los usa historicos.ts para la forma de sus ratings. Los que ya eran leyendas de la base tienen sus rasgos en leyendas.json. Desde la v3.5.18, con homónimos en las tandas (Bernabé Ferreyra, Antonio Sastre), la clave lleva el nacimiento de la tanda: 'Antonio Sastre (1912)'. Los de Sastre los eligió Claude (el usuario, 07/12/2026: 'No sé qué rasgos ponerle: si por mí fuera, le pondría todos. Es el jugador más completo y todoterreno de la historia del fútbol argentino por un amplísimo margen').",
 	"jugadores": {
 		"Arsenio Erico": [
 			"goleador+",
 			"aereo+"
 		],
 		"José Sanfilippo": [
-			"goleador",
 			"gambeta",
-			"morfon"
+			"morfon",
+			"goleador+"
 		],
 		"José Manuel Moreno": [
 			"habilidoso+",
-			"gambeta",
 			"cerebro",
-			"lento"
+			"lento",
+			"aereo+"
 		],
 		"Ángel Labruna": [
 			"goleador",
 			"sin aire+"
 		],
 		"Adolfo Pedernera": [
-			"cerebro"
+			"cerebro",
+			"flojo de arriba"
 		],
 		"Rinaldo Martino": [
 			"gambeta",
@@ -36,12 +37,90 @@
 			"estatico"
 		],
 		"René Pontoni": [
-			"goleador+"
+			"goleador+",
+			"lento",
+			"liviano"
 		],
 		"José Salomón": [
 			"lento"
 		],
 		"Carlos Sosa": [
+			"llegada"
+		],
+		"Bernabé Ferreyra (1912)": [
+			"patadura",
+			"goleador+",
+			"lento",
+			"morfon",
+			"flojo de arriba",
+			"larga distancia"
+		],
+		"Luis Artime": [
+			"goleador"
+		],
+		"Oscar Más": [
+			"llegada+",
+			"veloz",
+			"liviano"
+		],
+		"Carlos Bianchi": [
+			"goleador+"
+		],
+		"Félix Loustau": [
+			"gambeta",
+			"veloz+",
+			"liviano+"
+		],
+		"Ermindo Onega": [
+			"habilidoso"
+		],
+		"Delfín Benítez Cáceres": [
+			"goleador",
+			"veloz",
+			"sin aire"
+		],
+		"Humberto Maschio": [
+			"lento",
+			"pase"
+		],
+		"Francisco Varallo": [
+			"goleador+",
+			"larga distancia",
+			"flojo de arriba"
+		],
+		"Omar Arnaldo Palma": [
+			"pelota parada+",
+			"pase",
+			"habilidoso",
+			"liviano+",
+			"sin aire",
+			"flojo de arriba+",
+			"gambeta"
+		],
+		"Miguel Ángel Raimondo": [
+			"pase",
+			"lento",
+			"recuperador"
+		],
+		"Walter Gómez": [
+			"pase",
+			"gambeta",
+			"liviano",
+			"sin aire",
+			"flojo de arriba"
+		],
+		"Enrique Omar Sivori": [
+			"gambeta+"
+		],
+		"Alberto José Marcico": [
+			"gambeta"
+		],
+		"Antonio Sastre (1912)": [
+			"cerebro+",
+			"pulmon+",
+			"tactico",
+			"recuperador",
+			"pase",
 			"llegada"
 		]
 	}

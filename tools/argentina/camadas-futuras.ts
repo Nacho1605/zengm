@@ -60,6 +60,24 @@ if (modo === "agregar") {
 		}
 	}
 	console.log(`pid asignado a ${n} prospectos de las camadas futuras`);
+	// Parientes entre históricos (desde la v3.5.18): historicos.ts los vincula
+	// antes de que tengan pid; acá se completa, por el nombre y el nacimiento
+	// ("_nac", que se borra)
+	for (const p of league.players) {
+		for (const r of p.relatives ?? []) {
+			if (typeof r.pid !== "number") {
+				const ps = league.players.filter(
+					(x: any) => x.tid === -3 && [x.firstName, x.lastName].filter(Boolean).join(" ") === r.name && (r._nac === undefined || x.born.year === r._nac),
+				);
+				if (ps.length !== 1) {
+					throw new Error(`Pariente de ${p.firstName} ${p.lastName}: ${r.name} (${r._nac}): ${ps.length} retirados con ese nombre`);
+				}
+				r.pid = ps[0].pid;
+				delete r._nac;
+				console.log(`Pariente con pid: ${p.firstName} ${p.lastName} → ${r.name} (pid ${r.pid})`);
+			}
+		}
+	}
 	writeFileSync(salida, JSON.stringify(league));
 } else {
 	throw new Error("Modo: agregar o pid");

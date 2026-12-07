@@ -3,7 +3,8 @@
 		"College con los nombres de equipos.csv (desde la v3.5.3; pedido del usuario del 05/12/2026: que los nombres de los equipos sean iguales para todos, retirados y no retirados, siguiendo las normas de equipos.csv). Lo aplica tools/argentina/colleges.ts al armar.",
 		"club: texto que aparece en el archivo → abreviatura del club en equipos.csv; queda el nombre oficial (columna club). Incluye los apodos viejos de los equipos (v1.65-v1.69 y la v2.0: 'Mendoza Winemakers' → GOD), los nombres de los anuarios con abreviaturas ('Gimnasia (LP)' → GIM) y los de la tanda 3 de históricos.",
 		"texto: clubes que no están en equipos.csv (del exterior, del interior, ligas y lugares) → una sola forma. Si el usuario ya había escrito el nombre completo de un club, va ese ('Peñarol (Montevideo)' → 'Club Atlético Peñarol'); si no, la variante con las abreviaturas escritas completas ('Andes Talleres (Mza.)' → 'Andes Talleres (Mendoza)'). Con dos clubes ('Boca / Vélez'), cada uno con su nombre.",
-		"Lo que no está en ninguna de las dos listas queda como está (lugares como 'Córdoba', clubes de afuera con una sola forma). Los nombres de hoy de los equipos del archivo ('Núñez Millionaires') y los College vacíos de los que tienen club de draft (el nombre oficial de ese club, norma de CLAUDE.md) los resuelve colleges.ts solo."
+		"Lo que no está en ninguna de las dos listas queda como está (lugares como 'Córdoba', clubes de afuera con una sola forma). Los nombres de hoy de los equipos del archivo ('Núñez Millionaires') y los College vacíos de los que tienen club de draft (el nombre oficial de ese club, norma de CLAUDE.md) los resuelve colleges.ts solo.",
+		"Desde la v3.5.18 (lista de la página de retirados del usuario, 07/12/2026), los nombres completos que escribió el usuario para tres clubes van para todos: 'Club Atlético Independiente (Junín)' (Artime), 'Club Atlético Oberá' (Fischer) y 'Club Atlético San Lorenzo (Córdoba)' (Simes)."
 	],
 	"club": {
 		"9 de Julio (Rafaela)": "NDJ",
@@ -461,6 +462,7 @@
 		"Indep'te (Mar del Plata)": "Independiente (Mar del Plata)",
 		"Indep'te / Almagro": "Club Atlético Independiente / Club Almagro",
 		"Indep. Santa Fe (Col.)": "Club Independiente Santa Fe",
+		"Independiente (Junín)": "Club Atlético Independiente (Junín)",
 		"Independiente (MDP)": "Independiente (Mar del Plata)",
 		"Independiente Medellín": "Deportivo Independiente Medellín",
 		"Independiente Santa Fe": "Club Independiente Santa Fe",
@@ -543,7 +545,7 @@
 		"Nueva Chicago (SF)": "Nueva Chicago (Santa Fe)",
 		"Nueva Chicago (Sta. Fe)": "Nueva Chicago (Santa Fe)",
 		"O'Higgins (Rancagua)": "Club Deportivo O'Higgins",
-		"Oberá": "Oberá (Misiones)",
+		"Oberá": "Club Atlético Oberá",
 		"Obras Sanitarias (Tuc.)": "Obras Sanitarias (Tucumán)",
 		"Oeste Jrs. (C. Rivadavia)": "Oeste Juniors (Comodoro Rivadavia)",
 		"Olavarría/Atlanta": "Olavarría / Club Atlético Atlanta",
@@ -599,7 +601,8 @@
 		"San Francisco, Cba.": "San Francisco (Córdoba)",
 		"San Lor. / Argentino (Ros.)": "Club Atlético San Lorenzo de Almagro / Club Atlético Argentino (Rosario)",
 		"San Lor. / Dep. Huracán": "Club Atlético San Lorenzo de Almagro / Deportivo Huracán",
-		"San Lorenzo (Cba)": "San Lorenzo (Córdoba)",
+		"San Lorenzo (Cba)": "Club Atlético San Lorenzo (Córdoba)",
+		"San Lorenzo (Córdoba)": "Club Atlético San Lorenzo (Córdoba)",
 		"San Lorenzo (Maipú, Mza.)": "San Lorenzo (Maipú, Mendoza)",
 		"San Lorenzo (R. Saenz Peña)": "San Lorenzo (Roque Sáenz Peña)",
 		"San Lorenzo / Del Plata": "Club Atlético San Lorenzo de Almagro / Del Plata",

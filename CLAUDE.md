@@ -88,6 +88,8 @@ node tools/argentina/equipos-csv.ts ARCHIVO.json # regenera equipos.csv desde un
 node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de un plantel ya cargado (datos en data/argentina/rendimiento/)
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
 node tools/argentina/retirados-web.ts ARCHIVO.json ANTERIOR.json  # datos de la página de retirados e históricos
+node tools/argentina/retirados-lista.ts data/argentina/retirados/listas/FECHA.txt  # aplica la lista de la página de retirados (v3.5.18): datos, jerarquía, puesto y rasgos; las notas, a mano; después rehacer las tandas
+python3 tools/argentina/retirados-lista-control.py LISTA.txt ARCHIVO.json data/argentina/retirados/retirados.json SALIDA.md  # control: cada cambio de la lista contra el archivo armado
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
@@ -255,7 +257,19 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     draft, foto y personalidad de los 14) va a `historicos/desde-juego.json`
     (por nombre; manda sobre la tanda en `historicos.ts` y `escalera-web.ts`).
     Draft: el año anterior al debut (así los puso él; `historicos-tanda.py`
-    desde el 04/12).
+    desde el 04/12). Desde la v3.5.18 también altura (cm), peso (kg), país,
+    club de draft y muerte vacía, para todos (leyendas incluidas); si el
+    nombre se repite en las tandas ("homonimo": Bernabé Ferreyra y Antonio
+    Sastre), la clave lleva el nacimiento de la tanda: "Bernabé Ferreyra
+    (1912)" (`claveHistorico` en `historicos-usuario.ts`; lo mismo en
+    `rasgos.json`). Temporadas que faltan en los anuarios, retiro, OVR de una
+    temporada y piso de asistencias que pide el usuario:
+    `historicos/temporadas-usuario.json` (por anuario y nacimiento de la
+    tanda; OVR de las temporadas nuevas estimado por Claude; las de 0
+    partidos, el promedio de las de al lado: el juego no muestra filas de 0
+    partidos en las estadísticas, solo en los ratings). Nombres corregidos:
+    `NOMBRE_CORREGIDO` en `historicos-tanda.py` (y en `premios/a-mano.json`).
+    Hermanos entre históricos: "parientes" en `desde-juego.json`.
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
     por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y
@@ -476,12 +490,22 @@ v2.14.1 → v2.14.2).
   `historicos/jerarquia.json`), rasgos y una nota, y pega la lista en el chat
   ("RET Nombre (nacimiento): campo viejo → nuevo; + rasgo, − rasgo; foto →
   link; nota: ..."). Las listas se guardan tal cual en
-  `retirados/listas/FECHA.txt`; el aplicador se escribe con la primera lista
-  (libres retirados → `libres-2026.json`; leyendas e históricos →
-  `historicos/desde-juego.json`, que `historicos.ts` aplica por nombre, y sus
-  rasgos a `leyendas.json` o `historicos/rasgos.json`; lo que hoy no se
-  aplique —altura, peso, puesto o club de draft de las leyendas— hay que
-  sumarlo a `aplicarDesdeJuego`). Con cada versión: `retirados-web.ts` y
+  `retirados/listas/FECHA.txt` y se aplican con `retirados-lista.ts` (desde
+  la v3.5.18, primera lista: 42 jugadores; controla cada valor viejo contra
+  la página): leyendas e históricos → `historicos/desde-juego.json`, que
+  `historicos.ts` aplica por nombre (con altura, peso y club de draft también
+  a las leyendas), la jerarquía a `historicos/jerarquia.json` (rehacer las
+  tandas), el puesto a `historicos/puestos.json` y los rasgos a
+  `leyendas.json` o `historicos/rasgos.json`; las notas, a mano (nombres,
+  temporadas, parientes). Los libres retirados (`libres-2026.json`) todavía
+  no: el aplicador frena. Después de armar, `retirados-lista-control.py`
+  mira cada cambio en el archivo (`retirados/aplicado-FECHA.md`). La página
+  borra sola lo ya aplicado: los valores que ya coinciden y, desde la
+  v3.5.18, las notas de las listas guardadas y lo anotado con un nombre que
+  se corrigió ("aplicadas" en `retirados.json`, de `retirados/listas/`). Antes
+  decía: "el aplicador se escribe con la primera lista (libres retirados →
+  `libres-2026.json`...; lo que hoy no se aplique —altura, peso, puesto o
+  club de draft de las leyendas— hay que sumarlo a `aplicarDesdeJuego`)". Con cada versión: `retirados-web.ts` y
   republicar en el MISMO link (publish_files con slug y base_version; si no,
   el usuario pierde lo que anotó, que queda en su navegador). La página no
   puede mostrar las fotos (no abre imágenes de afuera): da el link. Los rasgos

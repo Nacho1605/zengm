@@ -893,27 +893,27 @@
 					"temporada": 1988,
 					"pj": 22,
 					"base": 62.0,
-					"jerarquia": 0,
-					"calculado": 62.0,
+					"jerarquia": 5,
+					"calculado": 67.0,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 1915,
 					"golesForma": 9,
-					"suavizado": 62.0,
+					"suavizado": 67.0,
 					"carrera": 0.0,
-					"ovr": 62
+					"ovr": 67
 				},
 				{
 					"temporada": 1989,
 					"pj": 27,
 					"base": 62.2,
-					"jerarquia": 0,
-					"calculado": 62.2,
+					"jerarquia": 5,
+					"calculado": 67.2,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 2300,
 					"golesForma": 6,
-					"suavizado": 62.2,
+					"suavizado": 67.2,
 					"carrera": 0.0,
-					"ovr": 62
+					"ovr": 67
 				}
 			],
 			"carrera": [
@@ -1706,53 +1706,53 @@
 					"temporada": 1982,
 					"pj": 52,
 					"base": 70.3,
-					"jerarquia": 2,
-					"calculado": 72.3,
+					"jerarquia": 4,
+					"calculado": 74.3,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 3060,
 					"golesForma": 9,
-					"suavizado": 73.1,
+					"suavizado": 75.1,
 					"carrera": -0.1,
-					"ovr": 73
+					"ovr": 75
 				},
 				{
 					"temporada": 1983,
 					"pj": 55,
 					"base": 70.4,
-					"jerarquia": 2,
-					"calculado": 72.4,
+					"jerarquia": 4,
+					"calculado": 74.4,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 3060,
 					"golesForma": 12,
-					"suavizado": 70.4,
+					"suavizado": 72.4,
 					"carrera": -0.1,
-					"ovr": 70
+					"ovr": 72
 				},
 				{
 					"temporada": 1984,
 					"pj": 29,
 					"base": 62.4,
-					"jerarquia": 2,
-					"calculado": 64.4,
+					"jerarquia": 4,
+					"calculado": 66.4,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 2610,
 					"golesForma": 9,
-					"suavizado": 64.0,
+					"suavizado": 66.0,
 					"carrera": -0.1,
-					"ovr": 64
+					"ovr": 66
 				},
 				{
 					"temporada": 1985,
 					"pj": 10,
 					"base": 40.5,
-					"jerarquia": 2,
-					"calculado": 42.5,
+					"jerarquia": 4,
+					"calculado": 44.5,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 900,
 					"golesForma": 2,
-					"suavizado": 56.0,
+					"suavizado": 58.0,
 					"carrera": -0.1,
-					"ovr": 56
+					"ovr": 58
 				}
 			],
 			"carrera": [

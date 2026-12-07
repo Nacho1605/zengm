@@ -1,5 +1,5 @@
 {
-	"_nota": "Premios a mano, temporada por temporada (desde la v3.5.2; los aplica tools/argentina/premios-a-mano.ts). Cada premio: el nombre corto o largo de la gala (BDO, Golden Boot, TOTS-A...) o cualquier otro nombre (premio libre, solo en la ficha del jugador). Cada ganador: nombre, club (abreviatura del archivo) y, si hay dos con el mismo nombre, nac (año de nacimiento). Las listas del usuario se guardan tal cual en premios/listas/FECHA.txt.",
+	"_nota": "Premios a mano, temporada por temporada (desde la v3.5.2; los aplica tools/argentina/premios-a-mano.ts). Cada premio: el nombre corto o largo de la gala (BDO, Golden Boot, TOTS-A...) o cualquier otro nombre (premio libre, solo en la ficha del jugador). Cada ganador: nombre, club (abreviatura del archivo) y, si hay dos con el mismo nombre, nac (año de nacimiento). Las listas del usuario se guardan tal cual en premios/listas/FECHA.txt. Desde la v3.5.18 (lista de la página de retirados del 07/12/2026), los ganadores con el nombre que les corrigió el usuario (Norberto Méndez, Carlos Alfaro Moreno, Ermindo Onega, Rodolfo Fischer, Humberto Maschio, Rodolfo Micheli, Francisco Varallo) y el año de nacimiento nuevo de Bernabé Ferreyra (1909) y Antonio Sastre (1911); en las listas guardadas siguen como las escribió.",
 	"temporadas": {
 		"1932": [
 			{
@@ -7,7 +7,7 @@
 				"ganadores": [
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					}
 				]
@@ -17,7 +17,7 @@
 				"ganadores": [
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					}
 				]
@@ -72,7 +72,7 @@
 				"ganadores": [
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					}
 				]
@@ -118,7 +118,7 @@
 				"ganadores": [
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					}
 				]
@@ -178,7 +178,7 @@
 				"ganadores": [
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					},
 					{
@@ -186,7 +186,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					},
 					{
@@ -230,7 +230,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					}
 				]
@@ -239,7 +239,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					}
 				]
@@ -302,7 +302,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					}
 				]
@@ -406,7 +406,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					},
 					{
@@ -415,7 +415,7 @@
 					},
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					},
 					{
@@ -460,7 +460,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -551,7 +551,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -625,7 +625,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					},
 					{
@@ -647,7 +647,7 @@
 					},
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					},
 					{
@@ -791,7 +791,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -860,7 +860,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -877,12 +877,12 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					},
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					},
 					{
@@ -1090,7 +1090,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -1108,11 +1108,11 @@
 					},
 					{
 						"nombre": "Bernabé Ferreyra",
-						"nac": 1912,
+						"nac": 1909,
 						"club": "RIV"
 					},
 					{
-						"nombre": "Francisco Antonio Varallo",
+						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					},
 					{
@@ -1253,7 +1253,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -1318,7 +1318,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					},
 					{
@@ -1485,7 +1485,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -1538,7 +1538,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					},
 					{
@@ -1717,7 +1717,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -1774,7 +1774,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					},
 					{
@@ -1949,7 +1949,7 @@
 				"ganadores": [
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -2018,7 +2018,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					}
 				]
@@ -2241,7 +2241,7 @@
 					},
 					{
 						"nombre": "Antonio Sastre",
-						"nac": 1912,
+						"nac": 1911,
 						"club": "IND"
 					},
 					{
@@ -3410,7 +3410,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "HUR"
 					},
 					{
@@ -3678,7 +3678,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -3696,7 +3696,7 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -3769,7 +3769,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -3857,7 +3857,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					},
 					{
@@ -4101,7 +4101,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -4137,7 +4137,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -4227,7 +4227,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -4254,7 +4254,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -4326,7 +4326,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Norberto Doroteo Méndez",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					},
 					{
@@ -4642,7 +4642,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo Joaquín Micheli",
+						"nombre": "Rodolfo Micheli",
 						"club": "IND"
 					}
 				]
@@ -4808,7 +4808,7 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Rodolfo Joaquín Micheli",
+						"nombre": "Rodolfo Micheli",
 						"club": "IND"
 					},
 					{
@@ -4908,7 +4908,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo Joaquín Micheli",
+						"nombre": "Rodolfo Micheli",
 						"club": "IND"
 					}
 				]
@@ -5055,7 +5055,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo Joaquín Micheli",
+						"nombre": "Rodolfo Micheli",
 						"club": "IND"
 					}
 				]
@@ -5136,7 +5136,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo Joaquín Micheli",
+						"nombre": "Rodolfo Micheli",
 						"club": "IND"
 					}
 				]
@@ -5249,7 +5249,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Rodolfo Joaquín Micheli",
+						"nombre": "Rodolfo Micheli",
 						"club": "IND"
 					}
 				]
@@ -5285,7 +5285,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Humberto Dionisio Maschio",
+						"nombre": "Humberto Maschio",
 						"club": "RAC"
 					}
 				]
@@ -5375,7 +5375,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Humberto Dionisio Maschio",
+						"nombre": "Humberto Maschio",
 						"club": "RAC"
 					}
 				]
@@ -5461,7 +5461,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Humberto Dionisio Maschio",
+						"nombre": "Humberto Maschio",
 						"club": "RAC"
 					},
 					{
@@ -5705,7 +5705,7 @@
 						"club": "LAN"
 					},
 					{
-						"nombre": "Humberto Dionisio Maschio",
+						"nombre": "Humberto Maschio",
 						"club": "RAC"
 					}
 				]
@@ -7138,7 +7138,7 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					}
 				]
@@ -7201,7 +7201,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					}
 				]
@@ -7309,7 +7309,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					},
 					{
@@ -7357,7 +7357,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					}
 				]
@@ -7447,7 +7447,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					}
 				]
@@ -7546,7 +7546,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					},
 					{
@@ -8305,7 +8305,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo José Fischer",
+						"nombre": "Rodolfo Fischer",
 						"club": "SLO"
 					}
 				]
@@ -8377,7 +8377,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo José Fischer",
+						"nombre": "Rodolfo Fischer",
 						"club": "SLO"
 					}
 				]
@@ -8395,7 +8395,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					}
 				]
@@ -8431,7 +8431,7 @@
 				"premio": "LMVP",
 				"ganadores": [
 					{
-						"nombre": "Rodolfo José Fischer",
+						"nombre": "Rodolfo Fischer",
 						"club": "SLO"
 					}
 				]
@@ -8473,7 +8473,7 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Ermindo Ángel Onega",
+						"nombre": "Ermindo Onega",
 						"club": "RIV"
 					},
 					{
@@ -8494,7 +8494,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Rodolfo José Fischer",
+						"nombre": "Rodolfo Fischer",
 						"club": "SLO"
 					},
 					{
@@ -8726,7 +8726,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Rodolfo José Fischer",
+						"nombre": "Rodolfo Fischer",
 						"club": "SLO"
 					},
 					{
@@ -9203,7 +9203,7 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Rodolfo José Fischer",
+						"nombre": "Rodolfo Fischer",
 						"club": "SLO"
 					},
 					{
@@ -12488,7 +12488,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Américo Rubén Gallego",
+						"nombre": "Enzo Francescoli",
 						"club": "RIV"
 					},
 					{
@@ -13277,7 +13277,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alejandro Alfaro Moreno",
+						"nombre": "Carlos Alfaro Moreno",
 						"club": "IND"
 					}
 				]
@@ -13358,7 +13358,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alejandro Alfaro Moreno",
+						"nombre": "Carlos Alfaro Moreno",
 						"club": "IND"
 					}
 				]
@@ -13403,7 +13403,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alejandro Alfaro Moreno",
+						"nombre": "Carlos Alfaro Moreno",
 						"club": "IND"
 					}
 				]
@@ -13462,7 +13462,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alejandro Alfaro Moreno",
+						"nombre": "Carlos Alfaro Moreno",
 						"club": "IND"
 					},
 					{

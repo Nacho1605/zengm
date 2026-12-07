@@ -112,8 +112,12 @@ ULTIMA = temporada - 1
 leyendas = {e["pid"]: e for e in json.load(open(DATOS / "leyendas.json"))["jugadores"]}
 
 # Jerarquía: por el nombre del anuario; las leyendas, por su pid, y los
-# demás, por el nombre y el apellido de su tanda
+# demás, por el nombre y el apellido de su tanda y su nacimiento (desde la
+# v3.5.18: el de historicos/desde-juego.json, si el usuario lo cambió; el
+# homónimo que no es el primero no lleva la jerarquía, como en
+# historicos-tanda.py)
 jer = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
+desde_juego = json.load(open(DATOS / "historicos/desde-juego.json"))["jugadores"]
 jer_pid = {}
 jer_nombre = {}
 for e in leyendas.values():
@@ -122,8 +126,11 @@ for e in leyendas.values():
 for f in sorted((DATOS / "historicos").glob("tanda-*.json")):
     t = json.load(open(f))
     for e in t if isinstance(t, list) else t["jugadores"]:
-        if e.get("anuario") in jer and "pid" not in e:
-            jer_nombre[sin_tildes(f'{e["nombre"]} {e["apellido"]}'.strip())] = jer[e["anuario"]]["jerarquia"]
+        if e.get("anuario") in jer and "pid" not in e and (e.get("homonimo") or 1) == 1:
+            n = " ".join(x for x in (e["nombre"], e["apellido"]) if x)
+            clave = f"{n} ({e['nacimiento']})" if e.get("homonimo") else n
+            nac = desde_juego.get(clave, {}).get("nacimiento", e["nacimiento"])
+            jer_nombre[(sin_tildes(n), nac)] = jer[e["anuario"]]["jerarquia"]
 
 ret = []
 for p in d["players"]:
@@ -157,8 +164,8 @@ for p in d["players"]:
     o["puntaje"] = o["p_premios"] + o["p_titulos"] + o["p_nivel"]
     if p["pid"] in jer_pid:
         o["jerarquia"] = jer_pid[p["pid"]]
-    elif o["leyenda"] is None and sin_tildes(nombre) in jer_nombre:
-        o["jerarquia"] = jer_nombre[sin_tildes(nombre)]
+    elif o["leyenda"] is None and (sin_tildes(nombre), p["born"]["year"]) in jer_nombre:
+        o["jerarquia"] = jer_nombre[(sin_tildes(nombre), p["born"]["year"])]
     ret.append(o)
 
 claves = Counter((o["nombre"], o["nacimiento"]) for o in ret)

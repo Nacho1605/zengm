@@ -1,5 +1,5 @@
 {
-	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda.",
+	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda. Desde la v3.5.18, también lo que el usuario anota en la página de retirados (lo pasa tools/argentina/retirados-lista.ts): altura (cm), peso (kg), club del draft ('draftClub', abreviatura; null = sin draft), país y parientes ('parientes': hermano, padre o hijo; historicos.ts los vincula de los dos lados).",
 	"jugadores": {
 		"Arsenio Erico": {
 			"nacimiento": 1915,
@@ -10,7 +10,9 @@
 			"personalidad": [
 				"L",
 				"W"
-			]
+			],
+			"altura": 170,
+			"peso": 62
 		},
 		"José Manuel Moreno": {
 			"nacimiento": 1916,
@@ -20,7 +22,9 @@
 			"personalidad": [
 				"$",
 				"F"
-			]
+			],
+			"altura": 174,
+			"peso": 78
 		},
 		"Ángel Labruna": {
 			"nacimiento": 1918,
@@ -29,17 +33,21 @@
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Angel_Labruna_1940.jpg/960px-Angel_Labruna_1940.jpg",
 			"personalidad": [
 				"L"
-			]
+			],
+			"altura": 175,
+			"peso": 74
 		},
 		"Adolfo Pedernera": {
-			"nacimiento": 1912,
+			"nacimiento": 1918,
 			"muerte": 1995,
 			"draftAnio": 1934,
 			"foto": "https://www.footballdatabase.eu/images/photos/players/a_91/91698.jpg",
 			"personalidad": [
 				"L",
 				"W"
-			]
+			],
+			"altura": 172,
+			"peso": 68
 		},
 		"René Pontoni": {
 			"nacimiento": 1920,
@@ -49,7 +57,9 @@
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ren%C3%A9_Pontoni_Tapa_El_Gr%C3%A1fico_N%C2%B0_1207.jpg/250px-Ren%C3%A9_Pontoni_Tapa_El_Gr%C3%A1fico_N%C2%B0_1207.jpg",
 			"personalidad": [
 				"$"
-			]
+			],
+			"altura": 172,
+			"peso": 72
 		},
 		"Rinaldo Martino": {
 			"muerte": 2000,
@@ -59,14 +69,15 @@
 		},
 		"Alfredo Di Stéfano": {
 			"nacimiento": 1926,
-			"muerte": 2013,
+			"muerte": 2014,
 			"college": "Club Social y Deportivo Unión Progresista",
 			"draftAnio": 1944,
-			"foto": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Di_stefano_argentina_%28cropped%29.jpg",
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alfredo_Di_Stefano_River_Plate.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
 			"personalidad": [
 				"$",
 				"F"
-			]
+			],
+			"peso": 71
 		},
 		"José Sanfilippo": {
 			"nacimiento": 1935,
@@ -76,17 +87,20 @@
 			"personalidad": [
 				"$",
 				"W"
-			]
+			],
+			"altura": 168,
+			"peso": 71
 		},
 		"Roberto Zárate": {
 			"nacimiento": 1932,
 			"muerte": 2013,
 			"draftAnio": 1950,
-			"foto": "https://upload.wikimedia.org/wikipedia/commons/4/40/Monitozarate.jpeg",
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Roberto_Z%C3%A1rate_-_El_Gr%C3%A1fico_1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
 			"personalidad": [
 				"F",
 				"W"
-			]
+			],
+			"altura": 170
 		},
 		"José Salomón": {
 			"nacimiento": 1916,
@@ -119,12 +133,312 @@
 			"personalidad": [
 				"$",
 				"L"
-			]
+			],
+			"altura": 185,
+			"peso": 86
 		},
 		"Ubaldo Fillol": {
 			"nacimiento": 1950,
 			"college": "Quilmes Atlético Club",
-			"draftAnio": 1968
+			"draftAnio": 1968,
+			"altura": 183,
+			"peso": 80
+		},
+		"Diego Maradona": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/8024-1763715267.jpg?lm=4711",
+			"altura": 165,
+			"peso": 67,
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"Enzo Francescoli": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_116072_123_2014_01_02_1.jpg?lm=4711",
+			"nacimiento": 1961,
+			"peso": 73,
+			"college": "Montevideo Wanderers Fútbol Club"
+		},
+		"Llamil Simes": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Llamil_Simes_%28Racing%29_-_El_Gr%C3%A1fico_1500.jpg/960px-Llamil_Simes_%28Racing%29_-_El_Gr%C3%A1fico_1500.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+			"muerte": 1980,
+			"college": "Club Atlético San Lorenzo (Córdoba)",
+			"personalidad": [
+				"F",
+				"L"
+			]
+		},
+		"Bernabé Ferreyra (1912)": {
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPyB9-TPy3y_8vUpe2Oc4ZPm9uXNyIG80lv2euKJMZe_n1awAW9rsGaqO96fbAysnBzMZ5-shhz1YRFmaeFAJpNiIs90hcYzqPBF13xaA&s=10",
+			"nacimiento": 1909,
+			"muerte": 1972,
+			"altura": 172,
+			"college": "Club Atlético Jorge Newbery (Rufino)",
+			"draftClub": "TIG",
+			"draftAnio": 1928,
+			"personalidad": [
+				"$",
+				"F"
+			]
+		},
+		"Daniel Alberto Passarella": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/116735-1544094883.jpg?lm=4711",
+			"nacimiento": 1953,
+			"altura": 174,
+			"peso": 71
+		},
+		"Luis Artime": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Artime_palmeiras.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1938,
+			"altura": 181,
+			"college": "Club Atlético Independiente (Junín)",
+			"personalidad": [
+				"$",
+				"W"
+			]
+		},
+		"Oscar Más": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/9/92/Oscar_Mas_1969.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1946,
+			"peso": 66,
+			"personalidad": [
+				"$",
+				"L"
+			]
+		},
+		"Norberto Méndez": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Norberto_M%C3%A9ndez%2C_Estadio%2C_1945-02-23_%2893%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1923,
+			"muerte": 1998,
+			"altura": 165,
+			"peso": 63,
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"Roberto Perfumo": {
+			"altura": 179,
+			"peso": 72
+		},
+		"Carlos Alfaro Moreno": {
+			"foto": "https://www.eluniverso.com/resizer/v2/2JFBVBSDP5GJVEMR25LPGIQPKI.jpg?auth=070ab08f08cdbdfbfccec95d752e720c111d559b710a53a3a4a9d3340467cc40&width=670&height=912&quality=75&smart=true",
+			"nacimiento": 1964,
+			"altura": 176,
+			"peso": 86,
+			"personalidad": [
+				"$",
+				"F"
+			]
+		},
+		"Carlos Bianchi": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bianchi_velez.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1949,
+			"peso": 70,
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"Félix Loustau": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/1/18/F%C3%A9lix_Loustau_El_Gr%C3%A1fico_%28redise%C3%B1ada%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"muerte": 2003,
+			"altura": 168,
+			"college": "Racing Club"
+		},
+		"Ermindo Onega": {
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSylV9y4-h3jKABmGhpN7LM8dOeN5g1UvSK6TZX67KSAjLsS-cJ6skEtW9E&s=10",
+			"nacimiento": 1940,
+			"muerte": 1979,
+			"altura": 175,
+			"peso": 70,
+			"personalidad": [
+				"L"
+			],
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Daniel Germán Onega",
+					"nacimiento": 1946,
+					"nota": "el usuario, 07/12/2026: 'Hermano de Daniel Onega'"
+				}
+			]
+		},
+		"Héctor Scotta": {
+			"nacimiento": 1950,
+			"altura": 184,
+			"peso": 74
+		},
+		"Emilio Baldonedo": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Emilio_Baldonedo_%28Selecci%C3%B3n_Argentina%29._-_El_Gr%C3%A1fico_1081.jpg/960px-Emilio_Baldonedo_%28Selecci%C3%B3n_Argentina%29._-_El_Gr%C3%A1fico_1081.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+			"nacimiento": 1916,
+			"muerte": 1999,
+			"altura": 172,
+			"peso": 66,
+			"personalidad": [
+				"L"
+			]
+		},
+		"Delfín Benítez Cáceres": {
+			"foto": "https://i.imgur.com/l62Psea.jpg",
+			"nacimiento": 1910,
+			"muerte": 2004,
+			"altura": 167,
+			"peso": 67,
+			"draftAnio": 1927
+		},
+		"Jorge Burruchaga": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_106972_123_2012_1.jpg?lm=4711",
+			"nacimiento": 1962,
+			"altura": 174,
+			"peso": 70
+		},
+		"Rodolfo Fischer": {
+			"nacimiento": 1944,
+			"muerte": 2020,
+			"altura": 184,
+			"peso": 78,
+			"college": "Club Atlético Oberá",
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"Hugo Orlando Gatti": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hugo_gatti_en_1987.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1944,
+			"muerte": 2025,
+			"altura": 182,
+			"peso": 73,
+			"personalidad": [
+				"$",
+				"F"
+			]
+		},
+		"Héctor Yazalde": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/143514-1772229191.png?lm=4711",
+			"peso": 72
+		},
+		"Miguel Ángel Brindisi": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/143492-1585819528.jpg?lm=4711",
+			"altura": 176,
+			"personalidad": [
+				"$",
+				"L"
+			]
+		},
+		"Humberto Maschio": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Maschio_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"muerte": 2024,
+			"altura": 174,
+			"peso": 73,
+			"college": "Club Atlético Arsenal (Llavallol)",
+			"draftClub": "QUI",
+			"draftAnio": 1952
+		},
+		"Rodolfo Micheli": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Rodolfo_micheli_argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20220122201239",
+			"nacimiento": 1930,
+			"muerte": 2022,
+			"draftClub": "AQU",
+			"draftAnio": 1949,
+			"personalidad": [
+				"$"
+			]
+		},
+		"Antonio Sastre (1912)": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Antonio_Sastre_%28Selecci%C3%B3n_Argentina%29._-_El_Gr%C3%A1fico_1078.jpg/960px-Antonio_Sastre_%28Selecci%C3%B3n_Argentina%29._-_El_Gr%C3%A1fico_1078.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+			"nacimiento": 1911,
+			"muerte": 1987,
+			"altura": 177,
+			"peso": 72,
+			"draftAnio": 1930,
+			"personalidad": [
+				"F",
+				"W"
+			]
+		},
+		"Francisco Varallo": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Varallo_boca.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1910,
+			"muerte": 2010,
+			"altura": 165,
+			"peso": 70,
+			"college": "Club de Gimnasia y Esgrima La Plata",
+			"draftClub": "GIM",
+			"draftAnio": 1927,
+			"personalidad": [
+				"L",
+				"W"
+			]
+		},
+		"Omar Arnaldo Palma": {
+			"foto": "https://www.lanacion.com.ar/resizer/v2/omar-palma-figura-de-rosario-central-en-la-LOAK2GFJS5AZJLD62LSOYMEH3A.JPG?auth=02540ce648c998e84136ac7143d74ad97e11c49bff368eaa5cf69bb93497b3eb&width=420&height=632&quality=70&smart=true",
+			"nacimiento": 1958,
+			"muerte": 2024,
+			"altura": 165,
+			"peso": 64,
+			"personalidad": [
+				"$",
+				"L"
+			]
+		},
+		"Miguel Ángel Raimondo": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Miguel_Angel_Raimondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1943,
+			"altura": 173,
+			"peso": 68,
+			"personalidad": [
+				"L"
+			]
+		},
+		"Walter Gómez": {
+			"foto": "https://i.imgur.com/kmxUZSS.jpeg",
+			"nacimiento": 1927,
+			"muerte": 2004,
+			"altura": 170,
+			"peso": 70,
+			"college": "Central Español Fútbol Club",
+			"draftAnio": 1944,
+			"personalidad": [
+				"$"
+			]
+		},
+		"Enrique Omar Sivori": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/50816-1461759754.jpg?lm=4711",
+			"nacimiento": 1935,
+			"muerte": 2005,
+			"altura": 171,
+			"peso": 70,
+			"college": "Club Atlético River Plate",
+			"personalidad": [
+				"$"
+			]
+		},
+		"Ángel Hugo Bargas": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/9/94/%C3%81ngel_Bargas.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1946,
+			"altura": 174,
+			"peso": 70,
+			"personalidad": [
+				"$"
+			]
+		},
+		"Alberto José Marcico": {
+			"foto": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/01/04132737/Alberto-Marcico-Ferro-SF.jpg",
+			"altura": 178,
+			"peso": 73,
+			"personalidad": [
+				"F",
+				"L"
+			]
+		},
+		"Rubén Paz": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ruben_paz_racing_80s.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+			"nacimiento": 1959,
+			"altura": 173,
+			"peso": 71,
+			"college": "Club Atlético Peñarol"
 		}
 	}
 }

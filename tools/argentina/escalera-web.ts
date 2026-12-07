@@ -17,6 +17,7 @@
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
+import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
 
 const [archivo, baseArchivo] = process.argv.slice(2);
 if (!archivo) {
@@ -321,21 +322,22 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-[124]\.json$/.test(f)
 		if (e.pid !== undefined) {
 			// Leyenda de la base con su carrera de los anuarios: sus partidos y goles
 			const r = ret.find((x) => x.n === e.nombre && x.a === e.apellido);
-			const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
+			// (con las temporadas que agregó el usuario, desde la v3.5.18)
+			const tot = carreraConUsuario(e).reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
 			Object.assign(r, { pj: tot.pj, pjClub: tot.pj, ...(e.pos === "C" ? {} : { gol: tot.gol }) });
 			continue;
 		}
-		const nac = desdeJuegoHist[`${e.nombre} ${e.apellido}`]?.nacimiento ?? e.nacimiento;
+		const nac = desdeJuegoHist[claveHistorico(e)]?.nacimiento ?? e.nacimiento;
 		const ps = L.players.filter((p: any) => p.firstName === e.nombre && p.lastName === e.apellido && p.born.year === nac && p.tid === -3);
 		if (ps.length !== 1) {
 			throw new Error(`Histórico ${e.nombre} ${e.apellido} (${nac}): ${ps.length} en el archivo`);
 		}
-		const tot = e.carrera.reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
+		const tot = carreraConUsuario(e).reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
 		// Desde la v3.5.6, el puesto que corrigió el usuario (historicos/puestos.json);
 		// desde la v3.5.8, el de su carrera en el archivo (historicos.ts: el que
 		// más jugó según el archivo de puestos, o el del usuario)
 		const pos = ps[0].pos ?? puestosHist[`${e.nombre} ${e.apellido} (${nac})`] ?? e.pos;
-		agregarRetirado(ps[0], e.nombre, e.apellido, pos, rasgosHist[`${e.nombre} ${e.apellido}`] ?? [], null, tot);
+		agregarRetirado(ps[0], e.nombre, e.apellido, pos, rasgosHist[claveHistorico(e)] ?? [], null, tot);
 	}
 }
 if (new Set(ret.map((j) => `${j.n}|${j.a}`)).size !== ret.length) {
