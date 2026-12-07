@@ -1,0 +1,168 @@
+# Salón de la Fama: los miembros
+
+Lo escribe `tools/argentina/salon-de-la-fama.py --escribir` (reglas en `LEEME.md`). Por línea, de mayor a menor puntaje. "Nivel" = promedio de sus 5 mejores OVR.
+
+## ARQ (13)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Amadeo Carrizo (1926) | 1945-1968 | carrera | 170.1 | 1973 | DPOY 5, Golden Glove 9, BDO, SUB; 6 títulos; 657 titularidades, nivel 79.0 |
+| Ubaldo Fillol (1950) | 1969-1989 | carrera | 104.2 | 1995 | Golden Glove 5, BDO, DPOY; 3 títulos; 562 titularidades, nivel 79.6 |
+| Hugo Orlando Gatti (1945) | 1962-1989 | carrera | 85.0 | 1994 | BDO, Golden Glove 2, DPOY; 2 títulos; 826 titularidades, nivel 73.4 |
+| Antonio Roma (1935) | 1955-1972 | carrera | 65.3 | 1977 | Golden Glove 3, FMVP, All-Rookie; 5 títulos; 494 titularidades, nivel 72.6 |
+| Carlos Ángel Biasutto (1945) | 1965-1986 | carrera | 62.7 | 1991 | Golden Glove 3; 1 título; 637 titularidades, nivel 73.2 |
+| Blas Fernando Bello (1913) | 1933-1944 | carrera | 51.5 | 1949 | Golden Glove 3, DPOY, All-Rookie; 2 títulos; 377 titularidades, nivel 71.0 |
+| Edgardo Norberto Andrada (1940) | 1960-1982 | carrera | 40.7 | 1987 | Golden Glove; 495 titularidades, nivel 73.0 |
+| Miguel Ángel Santoro (1942) | 1962-1974 | carrera | 39.5 | 1979 | Golden Glove; 2 títulos; 407 titularidades, nivel 72.6 |
+| Juan Elías Yustrich (1912) | 1932-1941 | carrera | 36.1 | 1946 | Golden Glove 2, All-Rookie; 2 títulos; 346 titularidades, nivel 70.0 |
+| José Luis Félix Chilavert (1966) | 1985-1988 | leyenda | 5.1 | 2009 | 137 titularidades, nivel 62.8; leyenda de la base, 67 |
+| Sergio Goycochea (1963) | 1983-1988 | leyenda | 3.1 | 2004 | 1 título; 69 titularidades, nivel 47.6; leyenda de la base, 63 |
+| Óscar Córdoba (1970) | sin carrera en el archivo | leyenda | 0.0 | 2014 | leyenda de la base, 64 |
+| Roberto Abbondanzieri (1973) | sin carrera en el archivo | leyenda | 0.0 | 2015 | leyenda de la base, 64 |
+
+## CEN (24)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Daniel Alberto Passarella (1954) | 1974-1989 | carrera | 127.1 | 1994 | CB 5, DPOY 4, BDO, TOTS-D 5, LMVP; 3 títulos; 316 titularidades, nivel 77.4 |
+| Ricardo Alfredo Vaghi (1915) | 1935-1949 | carrera | 124.4 | 1954 | CB 5, DPOY 3, TOTS-D 9; 6 títulos; 410 titularidades, nivel 72.4 |
+| Roberto Perfumo (1942) | 1964-1978 | carrera | 87.2 | 1983 | DPOY 2, CB 2, TOTS-D 5, BDO, FMVP; 2 títulos; 374 titularidades, nivel 74.0 |
+| Héctor Raúl Cuper (1956) | 1976-1989 | carrera | 74.4 | 1994 | CB 3, DPOY 2, TOTS-D 5; 1 título; 415 titularidades, nivel 69.0 |
+| Pedro Rodolfo Dellacha (1930) | 1950-1959 | carrera | 68.7 | 1964 | CB 3, DPOY 2, TOTS-D 5, All-Rookie; 1 título; 314 titularidades, nivel 68.8 |
+| José Manuel Ramos Delgado (1936) | 1956-1967 | carrera | 64.0 | 1972 | CB 4, TOTS-D 4, DPOY; 353 titularidades, nivel 68.4 |
+| Higinio Florentino García (1920) | 1940-1952 | carrera | 62.8 | 1957 | DPOY 2, CB 2, TOTS-D 4; 3 títulos; 230 titularidades, nivel 71.6 |
+| José Manuel Marante (1914) | 1934-1950 | carrera | 57.8 | 1955 | CB 2, TOTS-D 5; 4 títulos; 344 titularidades, nivel 70.2 |
+| Victor Miguel Valussi (1913) | 1933-1945 | carrera | 55.5 | 1950 | TOTS-D 8; 4 títulos; 406 titularidades, nivel 71.4 |
+| Fermín Díaz de Lecea (1912) | 1932-1941 | carrera | 55.3 | 1946 | TOTS-D 7, DPOY, CB; 2 títulos; 328 titularidades, nivel 69.8 |
+| Juan Carlos Colman (1925) | 1945-1958 | carrera | 53.6 | 1963 | CB 2, DPOY, TOTS-D 4; 1 título; 400 titularidades, nivel 67.0 |
+| Jorge Héctor Alberti (1912) | 1932-1947 | carrera | 49.9 | 1952 | DPOY, CB, TOTS-D 3; 485 titularidades, nivel 69.2 |
+| José Luis Pavoni (1953) | 1973-1988 | carrera | 49.6 | 1993 | TOTS-D 4; 4 títulos; 510 titularidades, nivel 68.8 |
+| Alfredo Ricardo Pérez (1929) | 1949-1960 | carrera | 48.1 | 1965 | TOTS-D 4, CB; 5 títulos; 301 titularidades, nivel 69.4 |
+| Ángel Hugo Bargas (1945) | 1965-1972 | carrera | 47.9 | 1977 | CB 2, BDO, DPOY, TOTS-D 2; 241 titularidades, nivel 66.4 |
+| Alberto Cuello (1912) | 1932-1941 | carrera | 47.7 | 1946 | TOTS-D 4, DPOY, CB; 4 títulos; 246 titularidades, nivel 67.0 |
+| Sabino Coletta (1913) | 1933-1943 | carrera | 47.3 | 1948 | CB 2, TOTS-D 4; 2 títulos; 321 titularidades, nivel 69.4 |
+| José Rafael Albrecht (1940) | 1960-1970 | carrera | 46.7 | 1975 | TOTS-D 4, DPOY, CB; 1 título; 376 titularidades, nivel 68.0 |
+| Oscar Ruggeri (1962) | 1980-1988 | jerarquía | 42.4 | 2002 | DPOY, CB, TOTS-D 2; 2 títulos; 279 titularidades, nivel 70.0; jerarquía +4 |
+| José Salomón (1916) | 1934-1945 | jerarquía | 42.2 | 1950 | TOTS-D 5; 392 titularidades, nivel 75.0; jerarquía +8 |
+| Juan Simón (1960) | 1977-1989 | leyenda | 28.7 | 1999 | DPOY, CB, TOTS-D; 229 titularidades, nivel 66.8; leyenda de la base, 62 |
+| Jorge Bermúdez (1972) | sin carrera en el archivo | leyenda | 0.0 | 2012 | leyenda de la base, 64 |
+| Gabriel Milito (1981) | sin carrera en el archivo | leyenda | 0.0 | 2017 | leyenda de la base, 62 |
+| Walter Samuel (1978) | sin carrera en el archivo | leyenda | 0.0 | 2021 | leyenda de la base, 62 |
+
+## LAT (19)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Silvio Marzolini (1939) | 1959-1972 | carrera | 85.7 | 1977 | FB 4, TOTS-D 7; 5 títulos; 482 titularidades, nivel 69.2 |
+| Norberto Antonio Yacono (1919) | 1939-1953 | carrera | 84.5 | 1958 | TOTS-M 7, DPOY, MID; 6 títulos; 494 titularidades, nivel 69.8 |
+| Carlos Sosa (1919) | 1939-1951 | carrera | 78.7 | 1956 | DPOY 2, MID 2, TOTS-M 4, FMVP; 2 títulos; 391 titularidades, nivel 72.8 |
+| Ernesto Gutiérrez (1924) | 1944-1959 | carrera | 58.6 | 1964 | TOTS-M 5, MID 2; 3 títulos; 351 titularidades, nivel 69.0 |
+| Oscar Hernán Mantegari (1929) | 1949-1960 | carrera | 55.4 | 1965 | TOTS-M 3, DPOY, MID; 4 títulos; 357 titularidades, nivel 67.8 |
+| Ángel Zubieta (1919) | 1939-1952 | carrera | 52.6 | 1957 | TOTS-M 5, MID, TOTS-D; 1 título; 446 titularidades, nivel 68.6 |
+| José Ramos (1919) | 1939-1952 | carrera | 51.4 | 1957 | TOTS-M 4; 5 títulos; 421 titularidades, nivel 68.8 |
+| Natalio Pescia (1922) | 1942-1956 | carrera | 51.0 | 1961 | TOTS-M 4; 3 títulos; 438 titularidades, nivel 71.6 |
+| Oscar Alfredo Garré (1956) | 1976-1989 | carrera | 43.9 | 1994 | FB 2, TOTS-D; 1 título; 477 titularidades, nivel 67.2 |
+| Jorge Carrascosa (1949) | 1969-1979 | carrera | 43.3 | 1984 | FB 2, TOTS-D 2; 1 título; 427 titularidades, nivel 67.2 |
+| Aaron Wergifker (1912) | 1932-1946 | carrera | 42.7 | 1951 | TOTS-M 3; 4 títulos; 383 titularidades, nivel 68.4 |
+| Rubén José Suñe (1947) | 1967-1981 | carrera | 41.2 | 1986 | TOTS-M; 4 títulos; 482 titularidades, nivel 67.8 |
+| José Jorge González (1946) | 1966-1980 | carrera | 40.7 | 1985 | FB, TOTS-D; 623 titularidades, nivel 66.8 |
+| Ricardo Elbio Pavoni (1945) | 1965-1976 | carrera | 40.4 | 1981 | FB, TOTS-D 2; 1 título; 492 titularidades, nivel 67.6 |
+| Antonio Rosl (1943) | 1963-1976 | carrera | 39.6 | 1981 | FB, TOTS-D; 2 títulos; 491 titularidades, nivel 66.6 |
+| Abel Ernesto Herrera (1954) | 1974-1988 | carrera | 39.0 | 1993 | FB, TOTS-D 2; 1 título; 498 titularidades, nivel 66.6 |
+| Roberto Oscar Ferreiro (1938) | 1958-1970 | carrera | 37.3 | 1975 | FB, TOTS-D 3; 2 títulos; 359 titularidades, nivel 66.8 |
+| Eduardo Omar Saporiti (1956) | 1976-1988 | carrera | 37.1 | 1993 | FB, TOTS-D; 3 títulos; 392 titularidades, nivel 66.2 |
+| Sergio Bismark Villar (1948) | 1968-1981 | carrera | 36.9 | 1986 | TOTS-D 2, ROY, All-Rookie; 2 títulos; 480 titularidades, nivel 67.4 |
+
+## MED (21)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Antonio Ubaldo Rattin (1936) | 1956-1970 | carrera | 115.3 | 1975 | MID 5, TOTS-M 7, DPOY 2, FMVP; 5 títulos; 441 titularidades, nivel 69.2 |
+| Antonio Sastre (1912) | 1932-1942 | carrera | 106.1 | 1947 | MID 5, TOTS-M 8, BDO, N10; 2 títulos; 399 titularidades, nivel 71.4 |
+| Juan José López (1948) | 1968-1986 | carrera | 81.8 | 1991 | MID 3, TOTS-M 4, SUB; 4 títulos; 602 titularidades, nivel 69.2 |
+| Miguel Ángel Brindisi (1950) | 1968-1983 | carrera | 72.1 | 1989 | MID 2, BDO, TOTS-M 3, LMVP; 2 títulos; 464 titularidades, nivel 71.2 |
+| Miguel Ángel Raimondo (1945) | 1965-1976 | carrera | 71.6 | 1981 | TOTS-M 5, BDO, DPOY, MID; 2 títulos; 430 titularidades, nivel 69.2 |
+| Roberto Telch (1942) | 1962-1980 | carrera | 71.1 | 1985 | MID 2, TOTS-M 4; 2 títulos; 709 titularidades, nivel 68.2 |
+| Ernesto Lazzatti (1914) | 1934-1947 | carrera | 68.7 | 1952 | TOTS-M 6, MID, All-Rookie; 5 títulos; 440 titularidades, nivel 70.4 |
+| José María Minella (1912) | 1932-1941 | carrera | 56.2 | 1946 | TOTS-M 5, MID 2; 3 títulos; 321 titularidades, nivel 68.4 |
+| Néstor Raúl Rossi (1925) | 1945-1961 | carrera | 54.0 | 1966 | TOTS-M 4, DPOY, MID; 5 títulos; 264 titularidades, nivel 65.2 |
+| Eliseo Victor Mouriño (1928) | 1948-1960 | carrera | 50.3 | 1965 | TOTS-M 5, MID 2; 1 título; 350 titularidades, nivel 67.2 |
+| Américo Rubén Gallego (1954) | 1974-1988 | carrera | 47.4 | 1993 | TOTS-M 3, MID; 2 títulos; 480 titularidades, nivel 67.4 |
+| José Varacka (1932) | 1952-1966 | carrera | 47.1 | 1971 | TOTS-M 3, MID, TOTS-D; 1 título; 461 titularidades, nivel 68.4 |
+| Sergio Batista (1963) | 1981-1989 | carrera | 45.4 | 2004 | MID 2, DPOY, TOTS-M 2; 1 título; 303 titularidades, nivel 65.8 |
+| Ricardo Omar Giusti (1954) | 1974-1989 | carrera | 44.0 | 1994 | MID, TOTS-M 2; 3 títulos; 421 titularidades, nivel 67.2 |
+| Jorge Burruchaga (1963) | 1982-1985 | jerarquía | 39.3 | 2003 | BDO, WNG, N10, TOTS-M, LMVP, TOTS-A, ROY, Playmaker, All-Rookie; 1 título; 134 titularidades, nivel 64.6; jerarquía +2 |
+| José Pastoriza (1942) | 1964-1972 | leyenda | 30.0 | 1981 | MID, TOTS-M 2, LMVP, All-Rookie; 1 título; 281 titularidades, nivel 63.8; leyenda de la base, 63 |
+| Rubén Paz (1960) | 1988-1989 | leyenda | 16.3 | 2006 | BDO, TOTS-M, All-Rookie; 58 titularidades, nivel 66.0; leyenda de la base, 64 |
+| Héctor Enrique (1963) | 1983-1989 | leyenda | 9.8 | 2002 | TOTS-M; 1 título; 118 titularidades, nivel 61.2; leyenda de la base, 63 |
+| Fernando Redondo (1970) | 1986-1989 | jerarquía | 1.5 | 2009 | 55 titularidades, nivel 59.2; jerarquía +3 |
+| Juan Sebastián Verón (1975) | sin carrera en el archivo | leyenda | 0.0 | 2022 | leyenda de la base, 69 |
+| Maxi Rodríguez (1982) | sin carrera en el archivo | leyenda | 0.0 | 2025 | leyenda de la base, 63 |
+
+## MED-OF (16)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Ángel Labruna (1918) | 1939-1959 | carrera | 182.8 | 1964 | BDO 4, TOTS-A 8, N10 4, FMVP 3, Golden Boot 2; 9 títulos; 652 titularidades, nivel 82.8 |
+| José Sanfilippo (1935) | 1953-1972 | carrera | 127.3 | 1977 | BDO 4, N10 5, TOTS-A 6, Golden Boot 4, FMVP, Playmaker, SUB; 2 títulos; 392 titularidades, nivel 80.4 |
+| José Manuel Moreno (1916) | 1935-1953 | carrera | 113.9 | 1958 | BDO 2, N10 3, TOTS-A 6, FMVP 2, MIP; 5 títulos; 454 titularidades, nivel 81.4 |
+| Ricardo Bochini (1954) | 1972-1989 | carrera | 113.7 | 1996 | TOTS-M 8, N10 3, Playmaker 3, LMVP; 4 títulos; 635 titularidades, nivel 78.2 |
+| Diego Maradona (1960) | 1976-1981 | carrera | 108.8 | 2002 | BDO 4, N10 4, TOTS-M 4, Playmaker 4, Golden Boot 3, LMVP; 1 título; 213 titularidades, nivel 86.8 |
+| Norberto Alonso (1953) | 1971-1987 | carrera | 89.8 | 1992 | TOTS-M 7, N10 3, LMVP 2; 4 títulos; 496 titularidades, nivel 75.0 |
+| Norberto Doroteo Méndez (1919) | 1939-1958 | carrera | 84.6 | 1963 | BDO 2, TOTS-A 4, N10 2, FMVP, Playmaker; 3 títulos; 494 titularidades, nivel 73.0 |
+| Llamil Simes (1923) | 1943-1956 | carrera | 62.7 | 1961 | BDO, TOTS-A 3, N10, FMVP 2; 3 títulos; 365 titularidades, nivel 74.8 |
+| Omar Rubén Larrosa (1947) | 1967-1981 | carrera | 60.4 | 1986 | MID, TOTS-M 2, TOTS-A, Playmaker; 4 títulos; 473 titularidades, nivel 71.6 |
+| Ermindo Ángel Onega (1937) | 1957-1972 | carrera | 56.2 | 1977 | BDO, N10 2, WNG, TOTS-A 2, TOTS-M, Playmaker; 1 título; 309 titularidades, nivel 70.8 |
+| Vicente de la Mata (1917) | 1937-1952 | carrera | 48.6 | 1957 | N10, TOTS-A 2, ROY, All-Rookie; 3 títulos; 487 titularidades, nivel 69.8 |
+| Juan José Pizzuti (1927) | 1947-1963 | carrera | 47.3 | 1968 | TOTS-A 2, Golden Boot 2, MIP; 3 títulos; 441 titularidades, nivel 72.2 |
+| Rinaldo Martino (1921) | 1941-1951 | carrera | 47.1 | 1956 | N10 2, TOTS-A 3, Golden Boot, MIP, All-Rookie; 1 título; 302 titularidades, nivel 77.2 |
+| Alfredo Di Stéfano (1926) | 1945-1949 | jerarquía | 32.1 | 1954 | BDO, N10, FMVP, TOTS-A, Golden Boot, MIP; 2 títulos; 115 titularidades, nivel 67.4; jerarquía +6 |
+| Luis Miguel Rodríguez (1985) | 2008-2025 | después de 1989 | 31.6 | 2026 | 630 titularidades, nivel 66.6; 24.º de la historia en nivel por titularidades |
+| Juan Román Riquelme (1982) | sin carrera en el archivo | leyenda | 0.0 | 2019 | leyenda de la base, 72 |
+
+## EXT (19)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Oscar Más (1944) | 1964-1985 | carrera | 110.2 | 1990 | WNG 4, BDO 2, TOTS-A 8, MIP; 1 título; 504 titularidades, nivel 75.4 |
+| Félix Loustau (1922) | 1942-1958 | carrera | 100.8 | 1963 | WNG 3, BDO, TOTS-A 4, FMVP; 8 títulos; 473 titularidades, nivel 73.4 |
+| Mario Emilio Heriberto Boyé (1921) | 1941-1955 | carrera | 73.6 | 1960 | WNG 3, TOTS-A 5, Golden Boot; 4 títulos; 395 titularidades, nivel 73.2 |
+| Carlos Desiderio Peucelle (1912) | 1932-1941 | carrera | 73.1 | 1946 | WNG 4, TOTS-A 4, Playmaker; 4 títulos; 348 titularidades, nivel 71.8 |
+| Roberto Zárate (1932) | 1951-1967 | carrera | 62.8 | 1972 | WNG 2, BDO, TOTS-A 2, FMVP, Golden Boot, MIP; 4 títulos; 345 titularidades, nivel 67.8 |
+| Manuel Gregorio Pelegrina (1918) | 1938-1956 | carrera | 61.0 | 1961 | WNG 2, TOTS-A 2, ROY, Playmaker, All-Rookie; 618 titularidades, nivel 70.8 |
+| Santiago Julio Vernazza (1927) | 1947-1956 | carrera | 60.2 | 1961 | WNG 2, TOTS-A 3, Golden Boot; 4 títulos; 345 titularidades, nivel 74.2 |
+| Oreste Osmar Corbatta (1935) | 1955-1965 | carrera | 54.9 | 1970 | WNG 2, TOTS-A 4, FMVP 2, MIP, Playmaker; 4 títulos; 248 titularidades, nivel 69.4 |
+| René Orlando Houseman (1953) | 1973-1984 | carrera | 49.0 | 1989 | WNG 2, TOTS-A 4, ROY, All-Rookie; 1 título; 297 titularidades, nivel 73.4 |
+| Pedro Alexis González (1946) | 1966-1983 | carrera | 44.9 | 1988 | Playmaker 3; 4 títulos; 479 titularidades, nivel 70.0 |
+| Jorge Alberto Comas (1958) | 1978-1989 | carrera | 43.6 | 1994 | WNG 2, TOTS-A 3, Golden Boot; 341 titularidades, nivel 71.0 |
+| Rodolfo Joaquín Micheli (1932) | 1952-1959 | carrera | 38.0 | 1964 | WNG 2, BDO, TOTS-A, ROY, All-Rookie; 216 titularidades, nivel 66.2 |
+| José Antonio Castro (1955) | 1975-1988 | carrera | 38.0 | 1993 | WNG, TOTS-A, Playmaker; 1 título; 453 titularidades, nivel 68.0 |
+| Ezra Sued (1923) | 1943-1954 | carrera | 37.6 | 1959 | WNG, All-Rookie; 3 títulos; 388 titularidades, nivel 67.8 |
+| Juan Carlos Carone (1942) | 1962-1970 | carrera | 36.7 | 1975 | WNG 2, TOTS-A 3, Golden Boot; 246 titularidades, nivel 70.4 |
+| Hugo Ernesto Gottardi (1953) | 1973-1988 | carrera | 35.8 | 1993 | TOTS-A 2; 1 título; 450 titularidades, nivel 70.4 |
+| Enrique García (1916) | 1936-1944 | carrera | 35.5 | 1949 | WNG 2, TOTS-A, Playmaker, All-Rookie; 303 titularidades, nivel 69.2 |
+| Santiago Santamaría (1951) | 1971-1984 | carrera | 34.8 | 1989 | WNG, TOTS-A 2, ROY, All-Rookie; 1 título; 320 titularidades, nivel 69.4 |
+| Juan Ramón Verón (1945) | 1962-1981 | jerarquía | 25.5 | 1986 | LMVP, TOTS-A; 1 título; 339 titularidades, nivel 67.8; jerarquía +3 |
+
+## DEL (18)
+
+| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |
+|---|---|---|---|---|---|
+| Arsenio Erico (1915) | 1934-1947 | carrera | 114.3 | 1952 | BDO 3, STR 4, TOTS-A 4, FMVP 2, Golden Boot 3; 2 títulos; 424 titularidades, nivel 81.8 |
+| Luis Artime (1939) | 1959-1968 | carrera | 81.3 | 1973 | STR 6, BDO 2, TOTS-A 6, Golden Boot 3; 277 titularidades, nivel 74.6 |
+| Adolfo Pedernera (1912) | 1935-1954 | carrera | 79.6 | 1959 | TOTS-A 5, BDO, STR, FMVP, Playmaker; 5 títulos; 423 titularidades, nivel 76.6 |
+| Delfín Benítez Cáceres (1912) | 1932-1944 | carrera | 61.9 | 1949 | BDO, TOTS-A 3, FMVP 2, N10, STR, Golden Boot; 2 títulos; 396 titularidades, nivel 71.4 |
+| René Pontoni (1920) | 1941-1954 | carrera | 55.1 | 1959 | STR 3, BDO, TOTS-A 4, Playmaker 2, FMVP, All-Rookie; 1 título; 266 titularidades, nivel 71.0 |
+| Bernabé Ferreyra (1912) | 1932-1939 | carrera | 54.8 | 1944 | BDO, TOTS-A 5, STR, FMVP 2, Golden Boot; 3 títulos; 232 titularidades, nivel 72.6 |
+| Carlos Manuel Morete (1950) | 1970-1986 | carrera | 52.9 | 1991 | STR 3, TOTS-A 3, Golden Boot; 4 títulos; 347 titularidades, nivel 70.2 |
+| Carlos Bianchi (1947) | 1967-1984 | carrera | 49.1 | 1989 | BDO, STR 2, TOTS-A 4, Golden Boot; 329 titularidades, nivel 71.2 |
+| Rodolfo José Fischer (1945) | 1965-1978 | carrera | 48.5 | 1983 | BDO, TOTS-A 3, STR, LMVP; 2 títulos; 317 titularidades, nivel 70.6 |
+| Héctor Scotta (1951) | 1970-1982 | leyenda | 45.6 | 1993 | BDO, WNG, TOTS-A 3, Golden Boot; 1 título; 277 titularidades, nivel 71.2; leyenda de la base, 62 |
+| Enzo Francescoli (1962) | 1983-1986 | jerarquía | 44.7 | 2003 | BDO 2, N10, TOTS-M, FMVP, TOTS-A, Golden Boot, All-Rookie; 1 título; 122 titularidades, nivel 73.4; jerarquía +2 |
+| Héctor Yazalde (1946) | 1967-1982 | leyenda | 35.5 | 1987 | BDO, TOTS-A 2, STR, SUB, All-Rookie; 283 titularidades, nivel 68.4; leyenda de la base, 62 |
+| Antonio Alzamendi (1957) | 1978-1988 | leyenda | 29.2 | 1998 | TOTS-A 3, ROY, All-Rookie; 1 título; 269 titularidades, nivel 71.8; leyenda de la base, 63 |
+| Mario Alberto Kempes (1955) | 1973-1981 | jerarquía | 27.4 | 2001 | WNG, TOTS-A 2, TOTS-M, Golden Boot; 167 titularidades, nivel 73.0; jerarquía +2 |
+| Alberto Acosta (1968) | 1987-1989 | leyenda | 7.3 | 2009 | TOTS-A; 115 titularidades, nivel 65.5; leyenda de la base, 62 |
+| Marcelo Salas (1975) | sin carrera en el archivo | leyenda | 0.0 | 2013 | leyenda de la base, 64 |
+| Martín Palermo (1974) | sin carrera en el archivo | leyenda | 0.0 | 2016 | leyenda de la base, 66 |
+| Carlos Tévez (1984) | sin carrera en el archivo | leyenda | 0.0 | 2025 | leyenda de la base, 66 |

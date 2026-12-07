@@ -15,6 +15,7 @@
 // los reales (planillas de los anuarios o capturas de la carrera), si se
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { cortoInterno } from "./premios-cortos.ts";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
 
 const [archivo, baseArchivo] = process.argv.slice(2);
@@ -134,8 +135,25 @@ for (const p of base?.players ?? []) {
 const antesDe = (p: any) =>
 	ovrAntes.get(`${norm(nombre(p))}|${p.born.year}`) ?? (nombresAntes.get(norm(nombre(p))) === 1 && veces.get(norm(nombre(p))) === 1 ? ovrAntes.get(norm(nombre(p))) : undefined) ?? null;
 
+// Premios de la gala de cada uno, con los años (desde la v3.5.17, para el
+// filtro por premio; el usuario, 07/12: "un filtro por award, para que pueda
+// editar en conjunto todos los MVP, todos los DPOY, etcétera"), con los
+// nombres cortos de siempre (BDO, DPOY, TOTS-D...)
+const GALA: { k: string; nombre: string }[] = (L.gameAttributes.awards ?? []).map((a: any) => ({ k: cortoInterno(a.shortName), nombre: a.name }));
+const cortoDe = new Map(GALA.map((g) => [g.nombre, g.k]));
+const premiosDe = (p: any) => {
+	const o: Record<string, number[]> = {};
+	for (const a of p.awards ?? []) {
+		const k = a.name && cortoDe.get(a.name);
+		if (k) {
+			o[k] = [...(o[k] ?? []), a.season];
+		}
+	}
+	return o;
+};
+
 // Los campos que se omiten cuando valen esto (la página los repone)
-const VACIOS: Record<string, unknown> = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, college: "", pais: "" };
+const VACIOS: Record<string, unknown> = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "" };
 const jugadores: any[] = [];
 const vistos = new Set<string>();
 const retirados = L.players.filter((x: any) => x.tid === -3);
@@ -206,6 +224,8 @@ for (const p of retirados) {
 		jerPor: JER[anuarioDe.get(p.pid) ?? ""]?.por ?? "",
 		anillos: (p.awards ?? []).filter((a: any) => a.type === "Won Championship").length,
 		hof: !!p.hof,
+		hofAnio: (p.awards ?? []).find((a: any) => a.type === "Inducted into the Hall of Fame")?.season ?? null,
+		prem: premiosDe(p),
 	};
 	// Desde la v3.5.0 (9.700 retirados), sin los campos vacíos: la página les
 	// pone el valor de siempre al cargar
@@ -236,6 +256,7 @@ writeFileSync(
 				arquero: RASGOS_ARQUERO.includes(k) ? true : RASGOS_AMBOS.includes(k) ? undefined : false,
 				defecto: DEFECTOS.includes(k),
 			})),
+		premios: GALA.map((g) => ({ ...g, n: jugadores.filter((j) => j.prem?.[g.k]).length })).filter((g) => g.n > 0),
 		jugadores,
 	}),
 );

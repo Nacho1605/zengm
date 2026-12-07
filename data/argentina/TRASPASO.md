@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 07/12/2026. Última versión: **v3.5.16**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.16_futbol.json`, sha256
-`89c62328da9e18c5b457fe33d4cab3d882a69c4e4af6b604629e23676e7456b0`; las anteriores, v3.5.15 y v3.5.14, en la bitácora). Fase 3
+Estado al 07/12/2026. Última versión: **v3.5.17**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.17_futbol.json`, sha256
+`f1507f861512c0dcb75b504c021aa7470cdf1168cefde77de116a3fa24d29faf`; las anteriores, v3.5.16 y v3.5.15, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -49,6 +49,22 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   (`premios/propuesta-1967-1989-2026-12-07.md`), con LMVP en 1967-1985 y
   FMVP en 1986-1989, más los 59 lugares que dejó para las leyendas sin
   cargar; revisión en `premios/revision-lista-1967-1989-2026-12-07.md`.
+  Desde la v3.5.17, las correcciones del usuario sobre esa revisión
+  (`premios/listas/2026-12-07-17-correcciones.txt`, 45 cambios): todo DPOY
+  mediocampista va al TOTS-M (el armado se frena si no), reparto por club
+  de 1974, 1981 y 1984, Francescoli enganche en 1986 y los 26 premios que
+  no llegaron desde la página (1.998 premios en 58 temporadas).
+- **Salón de la Fama propio** (desde la v3.5.17; el usuario: "armar tu
+  propio Hall of Fame... Te doy libertad creativa"): 130 miembros por cuatro
+  puertas, inducidos cinco años después del retiro
+  (`salon-de-la-fama/LEEME.md`); los 32 de la base, en
+  `salon-de-la-fama/salon-de-la-base-2023.md`.
+- **Puesto oficial de los retirados** (desde la v3.5.17): el que muestra el
+  juego es el de su carrera (`puesto-oficial.ts`; Juan José López, SG). Las
+  9 leyendas de la base cuyo puesto no aparece en ninguna de sus temporadas
+  de los anuarios muestran el de sus temporadas.
+- **Números de camiseta por puesto** (desde la v3.5.17, ajuste Jersey
+  Numbers del juego): `camisetas.json` (§5).
 - **Puesto por temporada** (desde la v3.5.8; archivo del proyecto "Anuarios"
   del usuario, `tablas-historicas/fuente/puestos_1932_1989.xlsx`): cada
   temporada de los históricos con su puesto, el segundo como secundaria;
@@ -59,26 +75,27 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 07/12 (v3.5.16): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores; auditoría igual a la v3.5.15 salvo el
-  control de premios (OK); `control-carrera.ts`: 0 temporadas que no
-  cuadran; todos los pid de la v3.5.15 con el mismo jugador (bitácora del
-  07/12). Lo de la v3.5.15 y antes, en la bitácora (antes decía "Comprobado
-  el 06/12 (v3.5.9)").
+- **Comprobado** el 07/12 (v3.5.17): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores (con el esquema oficial nuevo); auditoría
+  (60 controles) igual a la v3.5.16 salvo el Salón de la Fama, las
+  camisetas y los premios (OK); `control-carrera.ts`: 0 temporadas que no
+  cuadran; todos los pid de la v3.5.16 con el mismo jugador (bitácora del
+  07/12). Lo de la v3.5.16 y antes, en la bitácora (antes decía "Comprobado
+  el 07/12 (v3.5.16)").
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.16 (versión `1796620761-5991`; retirados e históricos en RET,
+  con la v3.5.17 (versión `1796625522-9b12`; retirados e históricos en RET,
   solo rasgos; la tanda 3 no está). **Retirados e históricos:**
   https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug
-  `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`, versión `1796620762-d53a`), al día
-  con la v3.5.16: los 9.767 retirados, de a 200, con buscador, club y época
-  (y el campo de jerarquía). **Premios por temporada** (nueva, v3.5.2):
+  `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`, versión `1796625524-2546`), al día
+  con la v3.5.17: los 9.767 retirados, de a 200, con buscador, club, época
+  y, desde la v3.5.17, premio (y el campo de jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796620764-028a`, v3.5.16;
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796625526-d94b`, v3.5.17;
   desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.14, v3.5.15
-  y v3.5.16); todas las demás en `versiones.md`. Resumen breve para el
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.15, v3.5.16
+  y v3.5.17); todas las demás en `versiones.md`. Resumen breve para el
   usuario de la v3.5.8 y la v3.5.9: `cambios-v3.5.8-v3.5.9.md`.
 
 - **Puntos de los retirados** (desde la v3.5.14): goles "efectivos" en las
@@ -98,7 +115,10 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
    nombre o un club no cuadra), armar, republicar las páginas (también la de
    premios, con `premios-web.ts`).
    Ofrecido y sin respuesta: borrar también los anillos y el Salón de la
-   Fama (hoy quedan). Si no quiere la página de premios en los links del
+   Fama (hoy quedan). El Salón de la Fama, resuelto en la v3.5.17 (el
+   usuario lo pidió borrar y armar uno propio); los anillos quedan.
+   Pregunta abierta (07/12, v3.5.17): el BDO 1985 (Francescoli) no está en
+   ningún equipo ideal: ¿al TOTS-M 1985 en lugar de Gallego (RIV)? Si no quiere la página de premios en los links del
    final de cada mensaje, sacarla.
    Resuelto en la v3.5.8 (el usuario: "Libertad creativa para corregir los
    errores"): Reynoso 1959, el reparto por club, los All-Rookie y el puesto
@@ -838,7 +858,16 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
   - Draft generado (3570 prospectos ficticios de 2026-2076; 2056-2076 desde la v2.32.5): +12 de OVR parejo
     después de la escala nueva. `SUBA_DRAFT=N` arma con otra suba.
   - Salón de la Fama: `hofFactor` 0,46 (umbral 39,6; el usuario, 30/11).
-    `HOF_FACTOR=N` arma con otro (0,5 = como la v2.30.7).
+    `HOF_FACTOR=N` arma con otro (0,5 = como la v2.30.7). Desde la v3.5.17,
+    el Salón de los retirados es el propio (`salon-de-la-fama.ts`;
+    `SALON=base` arma con el de la base); el `hofFactor` decide los que
+    entren al retirarse de acá en adelante.
+- Desde la v3.5.17, números de camiseta por puesto (`jerseyNumbers`, de
+  `data/argentina/camisetas.json`, que arma `camisetas.py`): el número del
+  puesto 2 de cada 3 veces si está libre (arquero 1, central 2 o 6, lateral
+  3 o 4, pivote 5, mediocentro 8, mediapunta 10, extremo 7 u 11, delantero
+  9), el resto como los usan los reales en ese puesto, del 51 al 99 casi
+  nunca (a lo sumo 0,8 % en un puesto), sin el 0 ni el 00. `CAMISETAS=no` arma sin él.
   - Traspasos de la IA ×1,15 (el usuario, 30/11). Expansión automática
     apagada (v2.30.9): ver la bitácora.
   - Lesiones en inglés al armar: `EN_INGLES` en `lesiones.ts`; los datos siguen
@@ -1156,6 +1185,77 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**07/12/2026 (v3.5.17): correcciones de premios, puesto oficial, Salón de la Fama propio, camisetas por puesto y filtro por premio.**
+- El usuario respondió la revisión de la v3.5.16 punto por punto y pidió
+  cuatro cosas nuevas (tal cual en
+  `fase3/pedido-usuario-2026-12-07-v3.5.17.md`, con dos capturas de Juan
+  José López en `fase3/capturas/`). "Mucha suerte."
+- **Premios** (`premios/listas/2026-12-07-17-correcciones.txt`, 45 cambios;
+  revisión en `premios/revision-correcciones-2026-12-07.md`):
+  - "Si el DPOY es mediocampista, va a TOTS-M, no a TOTS-D... Corregir todos
+    los errores entre 1932 y 1989": 7 años (1937 Malazzo, 1939 Leguizamón,
+    1943 y 1944 Sosa, 1947 Rossi, 1949 Yacono, 1957 Mantegari) pasan al
+    TOTS-M; vuelve al TOTS-D el que estaba antes de la v3.5.12 y sale del
+    TOTS-M el de menos puntaje. `premios-a-mano.ts` frena el armado si un
+    DPOY mediocampista queda en el TOTS-D.
+  - Madurga 1970 sin el MID, aceptado ("por el mismo motivo que Malazzo no
+    ganó el MID de 1937"); Carrizo SUB 1968, se mantiene.
+  - Reparto por club: 1974 TOTS-D Killer → Nicolau (BOC); 1981 TOTS-M
+    Arregui → Kempes (RIV); 1984 All-Rookie Guillermo Rodríguez →
+    Erramuspe (ATL).
+  - Francescoli enganche en 1986 ("los premios deben ser corregidos"): N10
+    1986 de Tapia a Francescoli y STR a Walter Osvaldo Perazzo (SLO).
+  - Malbernat lateral (GF) en todas sus temporadas ("No acepto el pase de
+    Malbernat a central (FC), aparentemente hubo un error en el anuario";
+    `historicos/puestos.json`).
+  - Los 26 que el usuario había puesto en la página y no llegaron ("eso no
+    sucedió, aparentemente hubo un problema en la carga del artefacto").
+  - Queda una pregunta: el BDO 1985 (Francescoli) no está en ningún equipo
+    ideal; propuesta: al TOTS-M 1985 en lugar de Gallego (RIV).
+- **Puesto oficial** (`puesto-oficial.ts`, en `armar-v2.sh` después de
+  `colleges.ts`): el juego muestra a un retirado con el puesto de las
+  temporadas que más EWA suman (código del juego del 06/12: la ficha y el
+  Salón de la Fama usan la misma cuenta), y en fútbol el EWA es casi siempre
+  negativo: el puesto que más jugó perdía (López: GF en la liga del
+  usuario, PG en la v3.5.16). Se sube lo justo el EWA de las temporadas del
+  puesto de carrera (1.692 retirados, como mucho 0,383 por partido; el EWA
+  no se usa en premios, GOAT, OVR ni Salón). A 71 históricos de pocos
+  partidos cuyo puesto de carrera no estaba en ninguna temporada se les
+  pone el de más partidos. Las 9 leyendas de la base en ese caso
+  (Burruchaga, Héctor Enrique, Brindisi, Héctor Scotta, Francescoli, Fabbri,
+  Rubén Paz, Trotta, Soñora) conservan su puesto y el juego muestra el de
+  sus temporadas. Control con la cuenta del juego: 9.737 retirados con
+  temporadas, solo esas 9 con otro puesto (en la v3.5.16, 1.768).
+- **Salón de la Fama propio** (`salon-de-la-fama/`): los 32 de la base,
+  borrados y anotados en `salon-de-la-base-2023.md` (siguen 30: salen Islas
+  e Ibarra); 130 miembros nuevos por cuatro puertas (`LEEME.md`): 100 por
+  carrera con lugares por línea según las titularidades, 8 por jerarquía,
+  21 leyendas de la base con 62 o más, 1 después de 1989 (Luis Miguel
+  Rodríguez). Inducción cinco años después del retiro (2025 como mucho).
+  `salon-de-la-fama.py` elige; `salon-de-la-fama.ts` aplica al final del
+  armado. Dudas para el usuario en el LEEME (Goycochea, Islas, Ibarra, los
+  primeros afuera).
+- **Camisetas** (https://zengm.com/blog/2026/12/jersey-numbers-setting/;
+  la red del entorno sumó zengm.com y play.basketball-gm.com para leerlo y
+  bajar el esquema oficial): `camisetas.py` → `camisetas.json` →
+  `cargar-plantel.ts` (`jerseyNumbers`). `league-schema.json` actualizado
+  con el del juego (la única diferencia era este ajuste).
+- **Página de retirados:** filtro por premio (cada premio de la gala, el
+  Salón de la Fama y los campeones), con la columna de los años y los
+  premios en la ficha.
+- Auditoría: dos controles nuevos (Salón de la Fama y camisetas): 60.
+- **Comprobado:** armada dos veces desde la v2.0, misma huella
+  (`f1507f86…9faf`); validación 0 errores; auditoría igual a la v3.5.16
+  salvo esos dos controles y el de premios (todos OK; las 5 alertas de
+  siempre); `control-carrera.ts`: 0 temporadas que no cuadran; contra la
+  v3.5.16, los 14.652 pid con el mismo jugador; cambian el EWA de 1.501
+  (solo eso), los premios de 155, el Salón de 100, el OVR de 72 por los
+  premios (39 cambian su mejor OVR: 20 suben, 19 bajan) y, con eso, ±1 a 2
+  puntos en las estadísticas de 588 de esas temporadas (las de los
+  compañeros de línea y de época, que se calculan juntas); el draft de 6
+  (el OVR y el POT al draft siguen al de su primera temporada).
+  `salon-de-la-fama.py` sobre el archivo: la misma lista (0 cambios).
 
 **07/12/2026 (v3.5.16): premios 1967-1989 del usuario, tanda 4 y Pedro Alexis.**
 - El usuario mandó su lista completa de 1967 a 1989, armada sobre la

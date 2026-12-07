@@ -117,7 +117,7 @@ a { color: var(--accent); }
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Retirados e históricos</h1>
-		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club o la época para encontrar a uno. Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="pills" id="origenes" aria-label="Origen"></div>
@@ -127,12 +127,14 @@ a { color: var(--accent); }
 		<input type="search" id="buscar" placeholder="Buscar jugador" aria-label="Buscar jugador">
 		<select id="club" aria-label="Club"><option value="">Todos los clubes</option></select>
 		<select id="epoca" aria-label="Época (su primera temporada)"><option value="">Todas las épocas</option></select>
+		<select id="premio" aria-label="Premio"><option value="">Todos (con o sin premios)</option></select>
 		<label class="chk"><input type="checkbox" id="solo"> Solo los que anoté</label>
 	</div>
 
 	<div class="leyenda">
 		<span><b>OVR</b> el mejor de su carrera en el archivo, con el año (las leyendas de la base tienen uno solo, el de tu liga de 2023)</span>
-		<span><span class="marca cap">HOF</span> Salón de la Fama · <span class="marca">×3</span> campeonatos · <span class="marca">jer +6</span> jerarquía (con "?", propuesta mía sin tu respuesta)</span>
+		<span><span class="marca cap">HOF</span> Salón de la Fama (con el año de su inducción al pasar el mouse) · <span class="marca">×3</span> campeonatos · <span class="marca">jer +6</span> jerarquía (con "?", propuesta mía sin tu respuesta)</span>
+		<span><b>Premio</b>: elegí uno arriba y se ven todos sus ganadores, con los años en la columna "Años" (de la primera vez a la última)</span>
 		<span><b>PJ y G</b> reales (anuarios o capturas de su carrera), cuando se conocen</span>
 		<span><b>Debut</b> club y año del draft (el año antes de su primera temporada: si coinciden, el juego da error)</span>
 		<span>Las fotos no se pueden ver en esta página (no abre imágenes de afuera): va el link</span>
@@ -193,11 +195,11 @@ const CAMPOS = [
 	["nota", "nota", () => "", "nota"],
 ];
 let D = null;
-const estado = { grupo: "TODOS", origen: "", orden: "ovr", dir: -1, buscar: "", solo: false, abierto: "", club: "", epoca: "", cuantos: 200 };
+const estado = { grupo: "TODOS", origen: "", orden: "ovr", dir: -1, buscar: "", solo: false, abierto: "", club: "", epoca: "", premio: "", cuantos: 200 };
 // De a cuántos se muestran (desde la v3.5.0, con casi 10.000 retirados)
 const TANDA = 200;
 // Lo que se omite en retirados.json cuando está vacío (desde la v3.5.0)
-const VACIOS = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, college: "", pais: "" };
+const VACIOS = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "" };
 let POR_ID = new Map();
 const CLAVE = "retirados-anotados-v1";
 let anot = {};
@@ -217,6 +219,12 @@ const conSigno = (n) => (Number(n) > 0 ? "+" : Number(n) < 0 ? "−" : "") + Mat
 const difJer = (j) => (anot[j.id] && "jer" in anot[j.id] ? Number(anot[j.id].jer) - (j.jer ?? 0) : 0);
 const orden = (xs) => xs.slice().sort().join("|");
 const esDefecto = (r) => D.rasgos.some((x) => x.defecto && x.k === base(r));
+// Filtro por premio (desde la v3.5.17): "HOF" el Salón de la Fama, "CAMP"
+// los campeones, o un premio de la gala (BDO, DPOY, TOTS-D...)
+const anios = (j) => (estado.premio === "HOF" ? (j.hofAnio ? [j.hofAnio] : []) : estado.premio === "CAMP" ? [] : j.prem[estado.premio] ?? []);
+const conPremio = (j) => (estado.premio === "HOF" ? j.hof : estado.premio === "CAMP" ? j.anillos > 0 : !!j.prem[estado.premio]);
+const columnas = () => (estado.premio && estado.premio !== "CAMP" ? [COLS[0], COLS[1], { k: "premio", t: estado.premio === "HOF" ? "Inducción" : "Años", izq: true, d: 1 }, ...COLS.slice(2)] : COLS);
+const premiosTxt = (j) => Object.entries(j.prem).map(([k, xs]) => `${k} ${xs.join(", ")}`).join(" · ");
 const origenTxt = (o) => o.split("+").map((x) => ({ anuarios: "anuarios", base: "base", planilla: "planilla" })[x]).join(" + ");
 
 function anotar(j, k, v) {
@@ -241,8 +249,9 @@ function filas() {
 	if (estado.solo) xs = xs.filter((j) => anot[j.id]);
 	if (estado.club) xs = xs.filter((j) => j.clubes.includes(estado.club));
 	if (estado.epoca) xs = xs.filter((j) => epocaDe(j) === estado.epoca);
+	if (estado.premio) xs = xs.filter(conPremio);
 	if (estado.buscar) { const q = sinAcento(estado.buscar.trim()); xs = xs.filter((j) => j._q.includes(q)); }
-	const clave = (j) => ({ nombre: j.a + " " + j.n, debut: (j.draft.eq || "~") + (j.draft.anio ?? ""), rasgos: rasgosDe(j).join(","), editar: anot[j.id] ? 0 : 1 })[estado.orden] ?? j[estado.orden] ?? (estado.dir < 0 ? -1 : 9999);
+	const clave = (j) => ({ premio: anios(j)[0] ?? 9999, nombre: j.a + " " + j.n, debut: (j.draft.eq || "~") + (j.draft.anio ?? ""), rasgos: rasgosDe(j).join(","), editar: anot[j.id] ? 0 : 1 })[estado.orden] ?? j[estado.orden] ?? (estado.dir < 0 ? -1 : 9999);
 	xs.sort((a, b) => {
 		const x = clave(a), y = clave(b);
 		const c = typeof x === "string" ? x.localeCompare(y) : x - y;
@@ -297,6 +306,7 @@ function ficha(j) {
 	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr + dj}${dj ? ` (antes ${j.ovr})` : ""} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
 		<div class="botones"><button class="btn sec chico" type="button" data-deshacer="${id}">Deshacer sus cambios</button><button class="btn chico" type="button" data-cerrar="1">Listo</button></div></div>
 		<p class="nota">${j.an ? `En el anuario: <b>${esc(j.an)}</b>. ` : ""}Lo que cambies queda marcado en verde y pasa a la lista de abajo.${linkFoto}</p>
+		${Object.keys(j.prem).length || j.hof ? `<p class="nota"><b>Premios:</b> ${esc(premiosTxt(j) || "ninguno")}${j.hof ? ` · Salón de la Fama${j.hofAnio ? " (" + j.hofAnio + ")" : ""}` : ""}</p>` : ""}
 		<div class="ficha-grid">${CAMPOS.map(campo).join("")}</div>
 		<div class="carrera"><span class="label">OVR por temporada${j.o === "base" ? "" : " (el número de abajo es el año)"}</span>${barras}</div>
 		${celdaRasgos(j).replace(/^<td class="([^"]*)">/, '<div class="$1"><span class="label">Rasgos</span>').replace(/<\/td>$/, "</div>")}`;
@@ -311,7 +321,8 @@ function render() {
 		const n = k === "TODOS" ? D.jugadores.length : D.jugadores.filter((j) => j.g === k).length;
 		return `<button class="tab" role="tab" aria-selected="${estado.grupo === k}" data-g="${k}">${t}<span>${n}</span></button>`;
 	}).join("");
-	document.getElementById("cab").innerHTML = COLS.map((c) => `<th class="${c.izq ? "izq" : ""}" data-k="${c.k}" ${estado.orden === c.k ? `aria-sort="${estado.dir < 0 ? "descending" : "ascending"}"` : ""}>${c.t}</th>`).join("");
+	const cols = columnas();
+	document.getElementById("cab").innerHTML = cols.map((c) => `<th class="${c.izq ? "izq" : ""}" data-k="${c.k}" ${estado.orden === c.k ? `aria-sort="${estado.dir < 0 ? "descending" : "ascending"}"` : ""}>${c.t}</th>`).join("");
 	const todos = filas();
 	const xs = todos.slice(0, estado.cuantos);
 	const porOvr = estado.orden === "ovr";
@@ -322,7 +333,7 @@ function render() {
 	for (const j of xs) {
 		if (porOvr && j.ovr !== ultimo) {
 			ultimo = j.ovr;
-			html += `<tr class="peldano"><td colspan="${COLS.length}"><b>${j.ovr}</b><small>${cuenta[j.ovr]} ${cuenta[j.ovr] === 1 ? "jugador" : "jugadores"}</small></td></tr>`;
+			html += `<tr class="peldano"><td colspan="${cols.length}"><b>${j.ovr}</b><small>${cuenta[j.ovr]} ${cuenta[j.ovr] === 1 ? "jugador" : "jugadores"}</small></td></tr>`;
 		}
 		const a = anot[j.id] ?? {};
 		const cel = (k, txt, izq) => `<td class="${izq ? "izq" : ""}${k.some((x) => x in a) ? " cambio" : ""}">${txt}</td>`;
@@ -332,11 +343,12 @@ function render() {
 		const draftEq = valorDe(j, "draftEq");
 		const draftAnio = valorDe(j, "draftAnio");
 		const jerV = Number(valorDe(j, "jer")) || 0;
-		const marcas = (j.hof ? `<span class="marca cap" title="Salón de la Fama">HOF</span>` : "") + (j.anillos ? `<span class="marca" title="Campeonatos">×${j.anillos}</span>` : "")
+		const marcas = (j.hof ? `<span class="marca cap" title="Salón de la Fama${j.hofAnio ? " (" + j.hofAnio + ")" : ""}">HOF</span>` : "") + (j.anillos ? `<span class="marca" title="Campeonatos">×${j.anillos}</span>` : "")
 			+ (jerV || "jer" in a ? `<span class="marca${"jer" in a ? " cap" : ""}" title="Jerarquía${"jer" in a ? " (la anotaste)" : j.jerEst === "propuesta" ? " (propuesta mía)" : ""}">jer ${conSigno(jerV)}${!("jer" in a) && j.jerEst === "propuesta" ? "?" : ""}</span>` : "");
 		html += `<tr>
 			<td class="ovr">${j.ovr}${delta}<small>${j.o === "base" ? "base" : j.ovrAnio}</small></td>
 			<td class="izq${a.pos ? " cambio" : ""}"><button class="nombre enlace" type="button" data-editar="${esc(j.id)}" title="Editar">${esc(j.id)}</button>${marcas}<br><span class="pos">${esc(PUESTOS[pos] ?? pos)}</span></td>
+			${cols[2].k === "premio" ? `<td class="izq">${esc(anios(j).join(", "))}${anios(j).length > 1 ? ` <span class="marca">×${anios(j).length}</span>` : ""}</td>` : ""}
 			<td class="izq pos">${esc(origenTxt(j.o))}</td>
 			${cel(["nac"], esc(valorDe(j, "nac") ?? "–"))}
 			${cel(["muerte"], esc(valorDe(j, "muerte") || "–"))}
@@ -352,7 +364,7 @@ function render() {
 			<td><button class="btn ${estado.abierto === j.id ? "" : "sec "}chico" type="button" data-editar="${esc(j.id)}" aria-expanded="${estado.abierto === j.id}">${anot[j.id] && Object.keys(anot[j.id]).some((k) => k !== "rasgos") ? "Editado" : "Editar"}</button></td>
 		</tr>`;
 	}
-	if (!xs.length) html = `<tr><td class="izq vacio" colspan="${COLS.length}">No hay jugadores con ese filtro.</td></tr>`;
+	if (!xs.length) html = `<tr><td class="izq vacio" colspan="${cols.length}">No hay jugadores con ese filtro.</td></tr>`;
 	document.getElementById("cuerpo").innerHTML = html;
 	const resto = todos.length - xs.length;
 	document.getElementById("mas").hidden = !resto;
@@ -408,7 +420,7 @@ document.addEventListener("click", (ev) => {
 	const al = t.closest("[data-alternar]");
 	if (al) { const j = porId(al.dataset.id); const r = al.dataset.alternar; const otro = r.endsWith("+") ? r.slice(0, -1) : r + "+"; setRasgos(j, rasgosDe(j).map((x) => (x === r ? otro : x))); return; }
 	const th = t.closest("th[data-k]");
-	if (th && th.dataset.k !== "editar") { const c = COLS.find((x) => x.k === th.dataset.k); if (estado.orden === c.k) estado.dir *= -1; else { estado.orden = c.k; estado.dir = c.d; } estado.cuantos = TANDA; render(); }
+	if (th && th.dataset.k !== "editar") { const c = columnas().find((x) => x.k === th.dataset.k); if (estado.orden === c.k) estado.dir *= -1; else { estado.orden = c.k; estado.dir = c.d; } estado.cuantos = TANDA; render(); }
 });
 const cerrar = () => { const id = estado.abierto; estado.abierto = ""; render(); document.querySelector(`[data-editar="${CSS.escape(id)}"]`)?.focus(); };
 document.getElementById("fondo").addEventListener("click", (ev) => { if (ev.target.id === "fondo") cerrar(); });
@@ -443,6 +455,13 @@ document.getElementById("buscar").addEventListener("input", (ev) => { estado.bus
 document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; estado.cuantos = TANDA; render(); });
 document.getElementById("club").addEventListener("change", (ev) => { estado.club = ev.target.value; estado.cuantos = TANDA; render(); });
 document.getElementById("epoca").addEventListener("change", (ev) => { estado.epoca = ev.target.value; estado.cuantos = TANDA; render(); });
+document.getElementById("premio").addEventListener("change", (ev) => {
+	estado.premio = ev.target.value;
+	// Con un premio, de la primera vez que lo ganaron a la última; sin premio, por OVR
+	if (estado.premio && estado.premio !== "CAMP") { estado.orden = "premio"; estado.dir = 1; } else if (estado.orden === "premio") { estado.orden = "ovr"; estado.dir = -1; }
+	estado.cuantos = TANDA;
+	render();
+});
 document.getElementById("mas-btn").addEventListener("click", () => { estado.cuantos += TANDA; render(); });
 document.getElementById("borrar").addEventListener("click", () => {
 	const b = document.getElementById("borrar");
@@ -461,12 +480,15 @@ document.getElementById("copiar").addEventListener("click", () => {
 fetch("retirados.json").then((r) => r.json()).then((d) => {
 	D = d;
 	for (const j of D.jugadores) {
-		for (const [k, v] of Object.entries(VACIOS)) if (!(k in j)) j[k] = Array.isArray(v) ? [] : v;
+		for (const [k, v] of Object.entries(VACIOS)) if (!(k in j)) j[k] = Array.isArray(v) ? [] : v && typeof v === "object" ? {} : v;
 		j._q = sinAcento(`${j.id} ${j.an ?? ""}`);
 		POR_ID.set(j.id, j);
 	}
 	const clubes = [...new Set(D.jugadores.flatMap((j) => j.clubes))].filter(Boolean).sort((a, b) => nombreEq(a).localeCompare(nombreEq(b)));
 	document.getElementById("club").insertAdjacentHTML("beforeend", clubes.map((c) => `<option value="${esc(c)}">${esc(nombreEq(c))} (${esc(c)})</option>`).join(""));
+	const nHof = D.jugadores.filter((j) => j.hof).length;
+	const nCamp = D.jugadores.filter((j) => j.anillos > 0).length;
+	document.getElementById("premio").insertAdjacentHTML("beforeend", `<option value="HOF">Salón de la Fama (${nHof})</option><option value="CAMP">Campeones (${nCamp})</option>` + (D.premios ?? []).map((p) => `<option value="${esc(p.k)}">${esc(p.k)} · ${esc(p.nombre)} (${p.n})</option>`).join(""));
 	const epocas = [...new Set(D.jugadores.map(epocaDe))].sort();
 	document.getElementById("epoca").insertAdjacentHTML("beforeend", epocas.map((e) => `<option value="${e}">${e === "1990" ? "Desde 1990" : `Años ${e.slice(2)} (${e}-${Number(e) + 9})`}</option>`).join(""));
 	// Lo que ya llegó al archivo deja de figurar como cambio

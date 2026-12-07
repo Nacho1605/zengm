@@ -1139,11 +1139,17 @@ if REVISAR:
             # Un premio de puesto le da ese puesto ese año (puestosPorPremios):
             # con cualquiera de ellos, el DPOY es el mejor de su puesto
             con_puesto = any(X.get(pp) and X[pp][0][2] is x for pp in ("CB", "FB", "MID", "N10", "WNG", "STR", "Golden Glove"))
-            if de_puesto and ganador is not x and not con_puesto:
+            # 1970 Madurga sin el MID (Landucci): el usuario, 07/12, "por el
+            # mismo motivo que Malazzo no ganó el MID de 1937" (Sastre)
+            if de_puesto and ganador is not x and not con_puesto and s not in (1970,):
                 reglas.append(f"{s} DPOY {quien(x)} ({PUESTO_TXT[x['pos']]}): no ganó el premio de su puesto ({de_puesto}" + (f": {quien(ganador)})" if ganador else ": vacío)"))
-            if not x["arquero"] and all(y is not x for _, _, y in X.get("TOTS-D", [])):
-                otro = next((L for L in ("TOTS-M", "TOTS-A") if any(y is x for _, _, y in X.get(L, []))), None)
-                reglas.append(f"{s} DPOY {quien(x)}: no está en el TOTS-D" + (f" (está en el {otro}; en 1932-1966, solo Rattin 1964 y 1965)" if otro else ""))
+            # El DPOY va al equipo ideal de su línea: el mediocampista, al TOTS-M
+            # (el usuario, 07/12: "Si el DPOY es mediocampista, va a TOTS-M, no a
+            # TOTS-D: eso ya lo habíamos establecido con Antonio Rattín")
+            linea = "TOTS-M" if x["pos"] in ("G", "SG") else "TOTS-D"
+            if not x["arquero"] and all(y is not x for _, _, y in X.get(linea, [])):
+                otro = next((L for L in ("TOTS-D", "TOTS-M", "TOTS-A") if L != linea and any(y is x for _, _, y in X.get(L, []))), None)
+                reglas.append(f"{s} DPOY {quien(x)}: no está en el {linea}" + (f" (está en el {otro})" if otro else ""))
         if "BDO" in u and X["BDO"][0][2] is not None:
             b = X["BDO"][0][2]
             mv = "LMVP" if s <= 1985 else "FMVP"

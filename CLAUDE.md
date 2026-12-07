@@ -70,7 +70,7 @@ oficial.
 export PATH=/opt/node24/bin:$PATH   # Node 24 (los .ts corren directo)
 tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json
 node tools/argentina/validar.ts ARCHIVO.json     # esquema oficial: 0 errores
-node tools/argentina/auditar.ts ARCHIVO.json     # 58 controles
+node tools/argentina/auditar.ts ARCHIVO.json     # 60 controles
 node tools/argentina/escalera.ts ARCHIVO.json 52 EQUIPO   # OVR por posición
 node tools/argentina/ver-equipo.ts EQUIPO [...]  # plantel por línea con datos
 node tools/argentina/cruces.ts                   # jugadores con números en dos clubes
@@ -101,6 +101,9 @@ python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/max
 python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/historicos/puestos-por-temporada.json  # puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
 python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md [--nominados]  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts; con --nominados, también la lista mundial de BigSoccer (premios/fuente/lista-mundial-1920-1994.json)
 python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
+python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
+node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
+python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); todas con --formaciones; tarda 1 minuto)
 ```
 
@@ -123,13 +126,19 @@ retirados con su carrera; desde la v3.3; desde la v3.5.5, con los OVR
 acomodados a los premios a mano por `premios-valores.ts`),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `colleges.ts` (College con
-los nombres de `equipos.csv`; desde la v3.5.3), y al final
+los nombres de `equipos.csv`; desde la v3.5.3), `puesto-oficial.ts` (desde
+la v3.5.17: el puesto que el juego muestra a un retirado es el de las
+temporadas que más EWA suman, y en fútbol el EWA es casi siempre negativo;
+sube lo justo el EWA de las temporadas de su puesto de carrera, que el EWA no
+se usa en nada más), y al final
 `eventos-programados.ts` (ascensos y descensos), `camadas-futuras.ts pid`
-(el pid de las camadas futuras y de los históricos, después de todos) y
+(el pid de las camadas futuras y de los históricos, después de todos),
 `premios-a-mano.ts` (borra los premios de la base y carga los de
-`premios/a-mano.json`; desde la v3.5.2; último desde la v3.5.4, porque la
+`premios/a-mano.json`; desde la v3.5.2; al final desde la v3.5.4, porque la
 página de cada temporada guarda el pid de los ganadores y los históricos lo
-reciben en el paso anterior). Al cargar un equipo nuevo:
+reciben en el paso anterior) y `salon-de-la-fama.ts` (desde la v3.5.17:
+borra el Salón de la Fama de la base y pone el propio,
+`salon-de-la-fama/miembros.json`). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
@@ -250,7 +259,8 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
     por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y
-    único", Di Stéfano PG, Villa G); mandan sobre la tanda en `historicos.ts`
+    único", Di Stéfano PG, Villa G; Malbernat GF desde la v3.5.17, "hubo un
+    error en el anuario"); mandan sobre la tanda en `historicos.ts`
     y `escalera-web.ts`. El OVR de cada temporada no cambia. **Puesto por
     temporada desde la v3.5.8** (archivo del proyecto "Anuarios", pedido en
     `tablas-historicas/pedido-puestos-por-temporada-2026-12-06.md`; el
@@ -431,7 +441,10 @@ v2.14.1 → v2.14.2).
   Glove; central: CB; medio, y lateral antes de 1962 (GF/G "cuentan como
   MID", v3.5.13): MID, salvo los años del MID de Sastre; lateral: FB desde
   1962) y va en el TOTS-D (salvo Rattin 1964 y 1965, en el TOTS-M: el
-  usuario, v3.5.13; y salvo los arqueros: "los arqueros no forman parte del
+  usuario, v3.5.13; **desde la v3.5.17, todo DPOY mediocampista va al
+  TOTS-M**, el usuario: "Si el DPOY es mediocampista, va a TOTS-M, no a
+  TOTS-D... Corregir todos los errores entre 1932 y 1989", y
+  `premios-a-mano.ts` frena el armado si no; y salvo los arqueros: "los arqueros no forman parte del
   TOTS-D", el usuario después de la v3.5.14; desde la v3.5.15,
   `premios-a-mano.ts` frena el armado si un arquero queda en un equipo
   ideal); el FMVP es el mejor del equipo campeón, y si el BDO es
@@ -473,7 +486,11 @@ v2.14.1 → v2.14.2).
   el usuario pierde lo que anotó, que queda en su navegador). La página no
   puede mostrar las fotos (no abre imágenes de afuera): da el link. Los rasgos
   de los retirados también se pueden anotar en la escalera (RET): las dos
-  listas se aplican igual.
+  listas se aplican igual. Desde la v3.5.17 (el usuario: "un filtro por
+  award, para que pueda editar en conjunto todos los MVP, todos los DPOY,
+  etcétera"), filtro por premio (cada premio de la gala, el Salón de la Fama
+  y los campeones): muestra a todos sus ganadores, por año, con una columna
+  de años; la ficha de cada uno lista sus premios.
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
   https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U (copia en
@@ -724,7 +741,16 @@ v2.14.1 → v2.14.2).
   Settings → Import settings). Salón de la Fama: `hofFactor` 0,46 desde la
   v2.30.8 (umbral 39,6; lo puso el usuario en el juego). Antes 0,5 desde la
   v2.27.10 (con el 1,2 de la base no entraba nadie en 20 temporadas
-  simuladas); `HOF_FACTOR=N` arma con otro.
+  simuladas); `HOF_FACTOR=N` arma con otro. **Salón de la Fama propio
+  desde la v3.5.17** (el usuario, 07/12: "Borrar el Hall of Fame de todos
+  los jugadores que lo tienen... armar tu propio Hall of Fame... Te doy
+  libertad creativa"): los 32 de la base, en
+  `salon-de-la-fama/salon-de-la-base-2023.md` (`SALON=base` arma con ese);
+  130 miembros por cuatro puertas (100 por carrera con lugares por línea
+  según las titularidades, jerarquía positiva, leyendas de la base con 62
+  o más, y después de 1989 por nivel por titularidades), inducidos cinco
+  años después del retiro; reglas y dudas en `salon-de-la-fama/LEEME.md`.
+  Con cada versión: `salon-de-la-fama.py ARCHIVO` tiene que dar 0 cambios.
 - Configuración de la liga que el usuario cambia en el juego (Salón de la
   Fama, traspasos de la IA, expansión, etc.): `desde-juego.ts` la muestra al
   final ("configuración") y NO la escribe: pasarla a mano a
@@ -865,7 +891,19 @@ v2.14.1 → v2.14.2).
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
   juego le da uno al azar en cada carga. Los números que pone el juego NO se
   guardan (el usuario, 30/11). Solo se guardan los de las capturas o los que
-  pida el usuario (ej.: Mendoza #23 y López Muñoz #10, ARG).
+  pida el usuario (ej.: Mendoza #23 y López Muñoz #10, ARG). **Números por
+  puesto desde la v3.5.17** (ajuste "Jersey Numbers" del juego,
+  `gameAttributes.jerseyNumbers`; el usuario, 07/12: arqueros #1, laterales
+  #3 y #4, centrales #2 y #6, pivotes #5, mediocentros #8, mediapuntas #10,
+  extremos #7 y #11, delanteros #9; "prohibidos el #0 y el #00"; "limitar
+  los números mayores a cincuenta"; "la lógica de la numeración del fútbol
+  argentino tradicional"): pesos en `data/argentina/camisetas.json` (los
+  arma `camisetas.py`: el número de su puesto, si está libre, 2 de cada 3
+  veces; el resto como los usan hoy los 847 reales con número en ese
+  puesto; del 51 al 99, casi nunca; el 0 y el 00 no están). Solo cuenta
+  cuando el juego tiene que dar un número (el que ya tiene uno libre lo
+  conserva). `CAMISETAS=no` arma sin el ajuste. El esquema oficial
+  (`league-schema.json`) se actualizó con este ajuste.
 - Dos equipos a la vez (cada uno es su versión: v2.16 HUR y v2.17 TAL, se
   arman y comprueban por separado y se manda la última): el usuario manda las capturas de cada equipo por
   separado (límite de 5 imágenes por mensaje) y el comentario después.

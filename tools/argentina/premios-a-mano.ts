@@ -142,6 +142,8 @@ const quien = (g: any, s: number) => {
 
 let cargados = 0;
 let libres = 0;
+// Ganadores de cada premio de la gala, por temporada (para los controles de abajo)
+const resueltos = new Map<string, any[]>();
 const temporadas = Object.keys(datos.temporadas ?? {}).map(Number).sort((a, b) => a - b);
 for (const s of temporadas) {
 	if (!(s < TEMPORADA)) {
@@ -198,6 +200,7 @@ for (const s of temporadas) {
 			errores.push(`${s}: ${premio}: falta el club de ${gs.filter((g: any) => g.tid === undefined).map((g: any) => g.texto).join(", ")}`);
 			continue;
 		}
+		resueltos.set(`${s}|${cortoInterno(gala.shortName)}`, gs);
 		const index = GALA.indexOf(gala);
 		for (const { p } of gs) {
 			p.awards.push({
@@ -223,6 +226,21 @@ for (const s of temporadas) {
 			(a: any, b: any) =>
 				GALA.findIndex((x) => x.shortName === a.shortName) - GALA.findIndex((x) => x.shortName === b.shortName),
 		);
+	}
+}
+// El DPOY mediocampista va al TOTS-M, no al TOTS-D (desde la v3.5.17; el
+// usuario, 07/12/2026: "Si el DPOY es mediocampista, va a TOTS-M, no a TOTS-D:
+// eso ya lo habíamos establecido con Antonio Rattín"). Mediocampista: pivote o
+// volante (G, SG) y, hasta 1961, también el medio de la 2-3-5 (GF).
+for (const s of temporadas) {
+	const dpoy = resueltos.get(`${s}|DPOY`)?.[0];
+	if (!dpoy) {
+		continue;
+	}
+	const pos = (dpoy.p.ratings ?? []).find((r: any) => r.season === s)?.pos;
+	const medio = s < 1962 ? ["G", "SG", "GF"] : ["G", "SG"];
+	if (medio.includes(pos) && (resueltos.get(`${s}|TOTS-D`) ?? []).some((g: any) => g.p === dpoy.p)) {
+		errores.push(`${s}: DPOY ${dpoy.texto} es mediocampista (${pos}): va al TOTS-M, no al TOTS-D`);
 	}
 }
 if (errores.length > 0) {

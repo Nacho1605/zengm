@@ -4,7 +4,8 @@
 //   node tools/argentina/validar.ts ARCHIVO.json [ESQUEMA.json]
 //
 // El esquema por defecto es tools/argentina/league-schema.json, copiado del
-// juego oficial (build/files/league-schema.json, commit ac109bb).
+// juego oficial (build/files/league-schema.json, commit ac109bb; desde la
+// v3.5.17, el de play.basketball-gm.com del 07/12/2026, con jerseyNumbers).
 
 import { readFileSync } from "node:fs";
 import Ajv from "ajv";

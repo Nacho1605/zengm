@@ -48,8 +48,12 @@ node "$dir/tools/argentina/cara-a-cara.ts" "$tmp/titulos.json" "$tmp/caracara.js
 # v3.5.3)
 node "$dir/tools/argentina/colleges.ts" "$tmp/caracara.json" "$tmp/colleges.json"
 
+# Puesto oficial de los retirados: el juego muestra el de las temporadas que
+# más EWA suman; acá gana el de su carrera (desde la v3.5.17)
+node "$dir/tools/argentina/puesto-oficial.ts" "$tmp/colleges.json" "$tmp/puesto.json"
+
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-node "$dir/tools/argentina/eventos-programados.ts" "$tmp/colleges.json" "$tmp/eventos.json"
+node "$dir/tools/argentina/eventos-programados.ts" "$tmp/puesto.json" "$tmp/eventos.json"
 
 # pid para las camadas futuras (y los históricos), después de todos los demás
 # jugadores
@@ -59,4 +63,8 @@ node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.json" "$tmp/pid
 # la base (desde la v3.5.2). Al final desde la v3.5.4: la página de cada
 # temporada guarda el pid de los ganadores, y los históricos lo reciben en el
 # paso anterior
-node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "$salida"
+node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "$tmp/premios.json"
+
+# Salón de la Fama propio (salon-de-la-fama/miembros.json): borra el de la
+# base y pone el nuevo (desde la v3.5.17)
+node "$dir/tools/argentina/salon-de-la-fama.ts" "$tmp/premios.json" "$salida"

@@ -773,6 +773,53 @@ control(
 	P.filter((p) => p.tid === -3 && !(p.retiredYear <= SEASON)).map(nombre),
 	`${P.filter((p) => p.tid === -3 && p.hof).length} en el Salón de la Fama`,
 );
+// Salón de la Fama propio (desde la v3.5.17, salon-de-la-fama.ts): solo
+// retirados, cada uno con su premio de inducción (uno solo)
+control(
+	"Salón de la Fama: retirados, con un premio de inducción cada uno",
+	P.filter((p) => {
+		const n = (p.awards ?? []).filter((a: any) => a.type === "Inducted into the Hall of Fame").length;
+		return p.hof ? p.tid !== -3 || n !== 1 : n > 0;
+	}).map(nombre),
+	`${P.filter((p) => p.hof).length} miembros`,
+);
+// Números de camiseta por puesto (desde la v3.5.17, camisetas.json): sin el
+// 0 ni el 00 (el usuario: "quedan prohibidos"), los 9 puestos, y el número de
+// cada puesto, el más probable
+{
+	const jn = ga.jerseyNumbers;
+	const PRIMERO: Record<string, string> = { C: "1", FC: "2", PF: "6", GF: "3", G: "5", SG: "8", PG: "10", SF: "7", F: "9" };
+	const problemas: string[] = [];
+	if (!jn) {
+		problemas.push("sin jerseyNumbers");
+	} else {
+		for (const [lista, pesos] of [["default", jn.default], ...Object.entries(jn.positions ?? {})] as [string, Record<string, number>][]) {
+			for (const k of ["0", "00"]) {
+				if ((pesos[k] ?? 0) > 0) {
+					problemas.push(`${lista}: el ${k} puede salir`);
+				}
+			}
+		}
+		for (const [pos, n] of Object.entries(PRIMERO)) {
+			const pesos = jn.positions?.[pos];
+			const max = pesos ? Math.max(...Object.values(pesos as Record<string, number>)) : undefined;
+			if (!pesos || pesos[n] !== max) {
+				problemas.push(`${pos}: el ${n} no es el más probable`);
+			}
+		}
+	}
+	const mas50 = jn
+		? Object.values(jn.positions ?? {}).map((w: any) => {
+				const tot = Object.values(w as Record<string, number>).reduce((a, b) => a + b, 0);
+				return Object.entries(w as Record<string, number>).filter(([k]) => Number(k) > 50).reduce((a, [, v]) => a + v, 0) / tot;
+			})
+		: [];
+	control(
+		"Camisetas por puesto: sin 0 ni 00 y el número de cada puesto primero",
+		problemas,
+		mas50.length ? `del 51 al 99, a lo sumo ${(100 * Math.max(...mas50)).toFixed(1)} % en un puesto` : "",
+	);
+}
 control(
 	"Estadísticas de 2026 en blanco (pretemporada)",
 	vivos

@@ -118,6 +118,19 @@ for (const a of ga.awards ?? []) {
 // HOF_FACTOR=1.2 arma como la v2.27.9. Desde la v2.30.8, 0,46 (umbral 39,6):
 // lo cambió el usuario en el juego (liga del 30/11)
 ga.hofFactor = Number(process.env.HOF_FACTOR ?? 0.46);
+// Números de camiseta por puesto (v3.5.17; el usuario, 07/12: "Prioridad
+// arqueros: #1... laterales: #3, #4... centrales: #2, #6... pivotes: #5...
+// mediocentros: #8... mediocentros ofensivos: #10... extremos: #7, #11...
+// delanteros centro: #9", "quedan prohibidos el #0 y el #00, y se intentará
+// limitar los números mayores a cincuenta"). Los pesos los arma
+// tools/argentina/camisetas.py en data/argentina/camisetas.json. CAMISETAS=no
+// arma sin el ajuste (como la v3.5.16)
+if (process.env.CAMISETAS !== "no") {
+	const { _nota, ...camisetas } = JSON.parse(
+		readFileSync(new URL("../../data/argentina/camisetas.json", import.meta.url), "utf8"),
+	);
+	ga.jerseyNumbers = camisetas;
+}
 // Fórmula del GOAT (v3.5.13; el usuario, 06/12: "una BUENA fórmula... que
 // sea relativamente paritaria entre posiciones"; desde la v3.5.14, "más
 // avanzada y compleja. Mientras más variables y funciones utilices, mejor.
