@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 07/12/2026. Última versión: **v3.5.17**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.17_futbol.json`, sha256
-`f1507f861512c0dcb75b504c021aa7470cdf1168cefde77de116a3fa24d29faf`; las anteriores, v3.5.16 y v3.5.15, en la bitácora). Fase 3
+Estado al 07/12/2026. Última versión: **v3.5.18**
+(`data/argentina/BBGM_Argentina_2026_v.3.5.18_futbol.json`, sha256
+`4db26e7b7dec6d6a0a4c215f6b642e979ee67480eaec8387c1499f15d715b76c`; las anteriores, v3.5.17 y v3.5.16, en la bitácora). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -75,27 +75,31 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 - **College** (desde la v3.5.3, pedido del usuario del 05/12): todos con
   los nombres de `equipos.csv` (`colleges.ts` y `colleges.json`, al armar);
   los clubes de afuera, a una sola forma. El draft ya iba por club.
-- **Comprobado** el 07/12 (v3.5.17): armada dos veces desde la v2.0, misma
-  huella; validación 0 errores (con el esquema oficial nuevo); auditoría
-  (60 controles) igual a la v3.5.16 salvo el Salón de la Fama, las
-  camisetas y los premios (OK); `control-carrera.ts`: 0 temporadas que no
-  cuadran; todos los pid de la v3.5.16 con el mismo jugador (bitácora del
-  07/12). Lo de la v3.5.16 y antes, en la bitácora (antes decía "Comprobado
-  el 07/12 (v3.5.16)").
+- **Página de retirados, primera lista** (v3.5.18, 42 jugadores): datos,
+  jerarquía, rasgos, nombres corregidos y temporadas que faltaban
+  (`retirados-lista.ts`, `historicos/temporadas-usuario.json`); control
+  cambio por cambio en `retirados/aplicado-2026-12-07.md` (242, todos
+  aplicados).
+- **Comprobado** el 07/12 (v3.5.18): armada dos veces desde la v2.0, misma
+  huella; validación 0 errores; auditoría (60 controles) igual a la v3.5.17
+  salvo el Salón de la Fama (133) y un College; `control-carrera.ts`: 0
+  temporadas que no cuadran; todos los pid de la v3.5.17 con el mismo
+  jugador (bitácora del 07/12). Lo de la v3.5.17 y antes, en la bitácora
+  (antes decía "Comprobado el 07/12 (v3.5.17)").
 - **Escalera:** https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U, al día
-  con la v3.5.17 (versión `1796625522-9b12`; retirados e históricos en RET,
+  con la v3.5.18 (versión `1796638422-56c8`; retirados e históricos en RET,
   solo rasgos; la tanda 3 no está). **Retirados e históricos:**
   https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug
-  `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`, versión `1796625524-2546`), al día
-  con la v3.5.17: los 9.767 retirados, de a 200, con buscador, club, época
+  `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`, versión `1796638424-b69e`), al día
+  con la v3.5.18 (desde la v3.5.18 borra sola las notas ya aplicadas): los 9.767 retirados, de a 200, con buscador, club, época
   y, desde la v3.5.17, premio (y el campo de jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
-  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796625526-d94b`, v3.5.17;
+  `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796638426-382d`, v3.5.18;
   desde la v3.5.8 muestra el puesto de cada temporada).
 - **Planilla de libres:** https://claude.ai/artifact/FjBhUbTKH3inXnvN22VWCX
   (el usuario la está actualizando).
-- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.15, v3.5.16
-  y v3.5.17); todas las demás en `versiones.md`. Resumen breve para el
+- **Repositorio:** en la carpeta, la v2.0 y las tres últimas (v3.5.16, v3.5.17
+  y v3.5.18); todas las demás en `versiones.md`. Resumen breve para el
   usuario de la v3.5.8 y la v3.5.9: `cambios-v3.5.8-v3.5.9.md`.
 
 - **Puntos de los retirados** (desde la v3.5.14): goles "efectivos" en las
@@ -1185,6 +1189,86 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**07/12/2026 (v3.5.18): primera lista de la página de retirados (42 jugadores) y Francescoli al TOTS-M 1985.**
+- El usuario mandó su primera lista de la página de retirados ("Prestar
+  MUCHA atención a TODOS los cambios, sin saltarte ninguno. ¿Te sirve este
+  formato?"; el formato sirve) y aceptó a Francescoli en el TOTS-M 1985. Tal
+  cual en `retirados/listas/2026-12-07.txt` y
+  `fase3/pedido-usuario-2026-12-07-v3.5.18.md`.
+- **Aplicador nuevo** `retirados-lista.ts`: controla cada valor viejo contra
+  la página (0 avisos en las 42 líneas) y escribe foto, nacimiento, muerte,
+  altura, peso, College, draft y personalidad en `historicos/desde-juego.json`;
+  jerarquía en `historicos/jerarquia.json` (21: 7 que cambian y 14 nuevas,
+  con su historia en "cambios"); puesto en `puestos.json`; rasgos en
+  `historicos/rasgos.json` o `leyendas.json`. `historicos.ts` ahora aplica
+  también altura (rating de altura y la del juego), peso, club de draft y
+  muerte vacía, a todos (leyendas incluidas).
+- **Homónimos:** "Bernabé Ferreyra" y "Antonio Sastre" eran también el de
+  1958 y el de 1945: desde ahora la clave lleva el nacimiento de la tanda
+  ("Bernabé Ferreyra (1912)", `claveHistorico`), y la jerarquía, la página y
+  el Salón de la Fama solo cuentan para el de "homonimo" 1.
+- **Notas, a mano:**
+  - nombres (`NOMBRE_CORREGIDO` en `historicos-tanda.py`, con el de antes
+    como semilla, y en `premios/a-mano.json`): Norberto Méndez, Carlos
+    Alfaro Moreno, Ermindo Onega, Rodolfo Fischer, Humberto Maschio, Rodolfo
+    Micheli y Francisco Varallo;
+  - temporadas que faltaban (`historicos/temporadas-usuario.json`, nuevo):
+    Carrizo RIV 1947 y Méndez HUR 1940 con 0 partidos (el juego no muestra
+    filas de 0 partidos en las estadísticas: se ven en los ratings); Alfaro
+    Moreno IND 1990, 1991 y 1993 y FCO 2000, retiro 2002; Burruchaga IND
+    1995-1998 y su 1985 con el año en Francia (58 → 68); Paz RAC 1991-1993,
+    retiro 2000. OVR de las temporadas nuevas, estimados por Claude;
+  - Perfumo: 1966 81, 1967 80, 1975 79 ("Sus mejores temporadas tienen que
+    ser 1966 y 1967 – no 1975");
+  - Palma: piso de asistencias con su 1987 de referencia ("no 1973": no
+    tiene 1973; duda para el usuario);
+  - hermanos Onega (`parientes` en `desde-juego.json`); los Scotta ya
+    estaban unidos en la base;
+  - Sastre: rasgos elegidos por Claude ("No sé qué rasgos ponerle");
+  - College: Oberá y San Lorenzo (Córdoba) e Independiente (Junín) con su
+    nombre oficial en `colleges.json`;
+  - informativas, sin cambio: Ferreyra llegó a River en 1932, Benítez
+    Cáceres desde Libertad en 1932, Varallo a Boca en 1931 (los anuarios
+    empiezan en 1932).
+- **Premios:** Francescoli al TOTS-M 1985 por Gallego
+  (`premios/listas/2026-12-07-18-francescoli.txt`).
+- **Arreglos en el armado:** las temporadas que agrega el usuario llevan su
+  propio azar de forma (la 1947 de Carrizo corría un lugar la variación de
+  todas sus temporadas siguientes); los hermanos entre históricos reciben
+  el pid del otro al final (`camadas-futuras.ts pid`; la primera prueba dio
+  2 errores de validación: pid vacío); `colleges.json` sin la forma "Oberá
+  (Misiones)", que ya nadie usaba.
+- **Página de retirados:** borra sola de lo anotado las notas ya aplicadas y
+  lo anotado con un nombre corregido ("aplicadas" en `retirados.json`, de
+  `retirados/listas/`); lo demás ya se borraba al coincidir con el archivo.
+- **Salón de la Fama** (`salon-de-la-fama/LEEME.md`): 133 (130). Entran
+  Sivori, Walter Gómez, Marcico y Palma (jerarquía) y Alfaro Moreno
+  (carrera); salen Giusti y Santamaría (primeros afuera de su línea);
+  Burruchaga pasa a la carrera y Paz a la jerarquía.
+- **Lo que se movió solo, por las reglas:** con Francescoli en el TOTS-M
+  1985, la vara de ese equipo bajó (antes contaba él como "el mejor sin el
+  premio"): Videla 1985 71 → 68, Comas 72 → 69, Bochini 74 → 73, Alonso
+  71 → 70, Gallego 69 → 68 (sin el premio); con las jerarquías y Burruchaga
+  1985, otros 1985-1986. En total, 31 jugadores fuera de la lista con 1 a 3
+  puntos menos o más en alguna temporada. Las selecciones del draft de 1931,
+  1949, 1951, 1952 y 1953 se renumeran (475: entraron o salieron los de la
+  lista).
+- **Comprobado:** armada dos veces desde la v2.0, misma huella
+  (`4db26e7b…b76c`; la primera vuelta dio 2 errores de validación, los
+  hermanos Onega sin pid, y se rearmó); validación 0 errores; auditoría
+  igual a la v3.5.17 salvo el Salón (133) y un College menos con nombre de
+  club del archivo (Bernabé Ferreyra: Jorge Newbery de Rufino, de la
+  lista); `control-carrera.ts`: 0 temporadas que no cuadran; contra la
+  v3.5.17, los 14.652 pid con el mismo jugador: cambian 845, 43 de la lista
+  (con Daniel Onega), 8 por el College generalizado (Independiente de
+  Junín, Oberá, San Lorenzo de Córdoba), 475 solo el número de selección
+  del draft, 31 con OVR (arriba) y 331 con estadísticas de 574 temporadas,
+  como mucho 0,7 puntos por partido (los compañeros de línea y de época);
+  premios de Gallego (TOTS-M 1985) y el Salón. `retirados-lista-control.py`
+  sobre el archivo: 242 cambios de la lista mirados, 0 sin aplicar
+  (`retirados/aplicado-2026-12-07.md`, con cómo se resolvió cada nota).
+  `salon-de-la-fama.py`: 0 cambios.
 
 **07/12/2026 (v3.5.17): correcciones de premios, puesto oficial, Salón de la Fama propio, camisetas por puesto y filtro por premio.**
 - El usuario respondió la revisión de la v3.5.16 punto por punto y pidió
