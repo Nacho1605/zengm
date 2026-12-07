@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 07/12/2026. Última versión: **v3.5.18**
-(`data/argentina/BBGM_Argentina_2026_v.3.5.18_futbol.json`, sha256
-`4db26e7b7dec6d6a0a4c215f6b642e979ee67480eaec8387c1499f15d715b76c`; las anteriores, v3.5.17 y v3.5.16, en la bitácora). Fase 3
+Estado al 07/12/2026. Última versión: **v3.6.1**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.1_futbol.json`, sha256
+`9b796b041168bba9aa0016d5fb7696231bbe7cd05acb23cf0b1f671ae418e132`; las anteriores, v3.6.0 y v3.5.19, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**07/12/2026 (v3.6.1): premios de 1931; Playmaker 1932 Morgada; BDO 1988 Alfaro.**
+- Lista del usuario ("Esto ya está listo para la carga."), tal cual en
+  `premios/listas/2026-12-07-23-1931-y-correcciones.txt`, aplicada con
+  `premios-lista.ts` (15 cambios): 1931 con BDO Zozaya, Playmaker
+  Campilongo, Golden Glove Jorge Iribarren, DPOY Fossa, ROY Masantonio, SUB
+  Bernabé Ferreyra (1909), WNG Guaita, MID Malazzo, CB Juan Carlos Iribarren
+  (1912), TOTS-D, TOTS-M, TOTS-A (2) y All-Rookie; 1932 Playmaker Morgada
+  (antes otro); 1988 BDO Alfaro (antes Paz; Alfaro ya tenía N10, TOTS-M y
+  FMVP).
+- Dudas que quedan para el usuario (la lista manda, no se tocaron): Zozaya
+  BDO sin STR (1931 no tiene) y fuera del TOTS-A, que tiene 2 (la regla de
+  los tres BDO del 07/12); DPOY Fossa (central) con el CB de Juan Carlos
+  Iribarren; 1931 sin Golden Boot, STR, N10 ni FMVP (campeón Boca).
+- Armado: 46 segundos. Validación: 0 errores. Control de las tres listas de
+  retirados: 600 cambios mirados; sin aplicar, solo los 11 drafts que pasaron
+  a 1931 y 7 jerarquías que cambiaron las listas siguientes (como en la
+  v3.6.0). En el archivo: los premios de 1931 en las fichas (BDO Zozaya, DPOY
+  Fossa, Golden Glove Jorge Iribarren...), Playmaker 1932 Morgada y BDO 1988
+  Alfaro. Salón de la Fama en pausa (lista guardada).
 
 **07/12/2026 (v3.6.0): el anuario de 1931, la primera temporada de la liga.**
 - El usuario: "te dejo el anuario de 1931. Este es, oficialmente, el

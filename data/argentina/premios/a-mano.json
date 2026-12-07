@@ -1,6 +1,181 @@
 {
 	"_nota": "Premios a mano, temporada por temporada (desde la v3.5.2; los aplica tools/argentina/premios-a-mano.ts). Cada premio: el nombre corto o largo de la gala (BDO, Golden Boot, TOTS-A...) o cualquier otro nombre (premio libre, solo en la ficha del jugador). Cada ganador: nombre, club (abreviatura del archivo) y, si hay dos con el mismo nombre, nac (año de nacimiento). Las listas del usuario se guardan tal cual en premios/listas/FECHA.txt. Desde la v3.5.18 (lista de la página de retirados del 07/12/2026), los ganadores con el nombre que les corrigió el usuario (Norberto Méndez, Carlos Alfaro Moreno, Ermindo Onega, Rodolfo Fischer, Humberto Maschio, Rodolfo Micheli, Francisco Varallo) y el año de nacimiento nuevo de Bernabé Ferreyra (1909) y Antonio Sastre (1911); en las listas guardadas siguen como las escribió.",
 	"temporadas": {
+		"1931": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Alberto Máximo Zozaya",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Antonio Campilongo",
+						"club": "PLA"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Jorge Iribarren",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "José Hipólito Fossa",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Herminio Masantonio",
+						"club": "HUR"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Bernabé Ferreyra",
+						"nac": 1909,
+						"club": "TIG"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Enrique Guaita",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Esteban Malazzo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Iribarren",
+						"nac": 1912,
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Juan Carlos Iribarren",
+						"nac": 1912,
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Hipólito Fossa",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Ramón Alfredo Mutis",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Ludovico Bidoglio",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Armando Nery",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Esteban Malazzo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Manuel Dañil",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Ernesto Closas",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Francisco Corsetti",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Máximo Federici",
+						"club": "HUR"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Herminio Masantonio",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Enrique Guaita",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Alberto Fassora",
+						"club": "RAC"
+					},
+					{
+						"nombre": "Herminio Masantonio",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Oscar José Sciarra",
+						"club": "FCO"
+					},
+					{
+						"nombre": "Félix Venancio Pacheco",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Antonio Sastre",
+						"nac": 1911,
+						"club": "IND"
+					}
+				]
+			}
+		],
 		"1932": [
 			{
 				"premio": "BDO",
@@ -26,8 +201,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Nicolás Infante",
-						"club": "FCO"
+						"nombre": "Ismael Morgada",
+						"club": "GIM"
 					}
 				]
 			},
@@ -13040,8 +13215,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Rubén Paz",
-						"club": "RAC"
+						"nombre": "Raúl Roque Alfaro",
+						"club": "NOB"
 					}
 				]
 			},
