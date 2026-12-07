@@ -63,6 +63,26 @@ oficial.
 - Decide él. Quiere que Claude analice por su cuenta (no por reglas escritas
   ni fórmulas) y le devuelva sus dudas; él corrige.
 - Usa esfuerzo alto (xHigh) mientras se afinan los procedimientos.
+- **Modo lote desde el 07/12** (la sesión anterior consumió demasiado tiempo
+  y uso; donde choque con lo de arriba, manda esto):
+  1. Al empezar, sin auditoría, validación ni armado: confirmar la última
+     versión en dos líneas y esperar sus listas.
+  2. Cada lista (retirados, premios, escalera): guardarla tal cual en su
+     carpeta (`retirados/listas`, `premios/listas`, `escalera/listas`) y
+     aplicarla con su herramienta (`retirados-lista.ts`, `premios-lista.ts`,
+     `aplicar-listas.ts`), sin armar. Respuesta corta: qué se aplicó y avisos.
+  3. Nota que las herramientas no hacen (temporadas nuevas, nombres,
+     parientes, cosas raras): preguntar antes de construir nada. Ya resuelto:
+     `historicos/temporadas-usuario.json`, `NOMBRE_CORREGIDO` (y
+     `premios/a-mano.json`), "parientes" en `historicos/desde-juego.json`; si
+     cambia una jerarquía o un nombre, rehacer las tandas.
+  4. Solo con "armá": UN armado, validación, control de las listas
+     (`retirados-lista-control.py`) y `salon-de-la-fama.py` (si cambia,
+     `--escribir` y rearmar solo si hace falta); commit, push, las páginas en
+     los mismos links, el `.json.gz` y un resumen corto. Los dos armados con
+     la misma huella, solo si los pide.
+  5. Nada de controles, informes ni herramientas extra sin pedido; el armado
+     se espera en un solo paso. Esfuerzo medio para las listas de rutina.
 
 ## Cómo se arma el archivo
 
