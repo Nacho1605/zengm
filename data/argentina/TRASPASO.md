@@ -91,7 +91,7 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   solo rasgos; la tanda 3 no está). **Retirados e históricos:**
   https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug
   `d0b434ee-bd48-4d35-b10b-3e9c56caceeb`, versión `1796638424-b69e`), al día
-  con la v3.5.18 (desde la v3.5.18 borra sola las notas ya aplicadas): los 9.767 retirados, de a 200, con buscador, club, época
+  con la v3.5.18 (desde la v3.5.18 borra sola las notas ya aplicadas; desde el 07/12, versión `1796640925-91eb`, dorsal, parientes y las dos fotos): los 9.767 retirados, de a 200, con buscador, club, época
   y, desde la v3.5.17, premio (y el campo de jerarquía). **Premios por temporada** (nueva, v3.5.2):
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug
   `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`, versión `1796638426-382d`, v3.5.18;
@@ -1190,6 +1190,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**07/12/2026 (para la v3.5.19, sin armar todavía; modo lote): dorsal, parientes y las dos fotos en la página de retirados.**
+- El usuario: "agregar al artefacto 'retirados e históricos' un apartado para
+  seleccionar parientes y otro para asignar a cada jugador un número al
+  editarlo... un botón, como el de 'ver foto actual', pero que se actualice
+  cuando aprietes 'listo', para ver ambas fotos". Viene después: los dorsales
+  de los ~40 MVP y, luego, los DPOY.
+- **Página** (republicada en el mismo link, con los datos de la v3.5.18):
+  en la ficha, "Dorsal (camiseta, 1 a 99)" y "Parientes" (hermano, padre o
+  hijo, elegidos de los retirados de la página; los en actividad, en la nota;
+  "Padre: Fulano" = Fulano es su padre); en la tabla, el dorsal como "#10".
+  Fotos: la página no puede mostrar imágenes de afuera, así que con una foto
+  nueva van dos links, "la que se reemplaza" y "la nueva", en la ficha
+  (cambian mientras se escribe) y en la fila. Arreglo: lo escrito en un campo
+  se guarda al tocar cualquier botón de la ficha (antes "Listo" a veces solo
+  guardaba y había que tocarlo de nuevo). Líneas nuevas de la lista:
+  "dorsal – → 10" y "parientes: + hermano Nombre (1946), − padre Nombre
+  (1920)".
+- **Datos** (`retirados-web.ts`): "num" (el dorsal que muestra el juego: 73
+  retirados lo tienen hoy, los de la base y la planilla) y "par" (20 con
+  parientes). Sin otro cambio en los 9.767.
+- **Aplicador** (`retirados-lista.ts`): dorsal → "numero" y parientes →
+  "parientes" o "parientesQuitar" (uno de la base que se saca), en
+  `historicos/desde-juego.json`. **Armado** (`historicos.ts`): el dorsal va al
+  jugador y a todas sus temporadas (el juego mira esas para retirar una
+  camiseta); "parientesQuitar" los separa de los dos lados.
+- Palma: el usuario confirmó la referencia de 1987 (arriba, v3.5.18).
+- Sin probar todavía con el armado (se prueba con el próximo "armá").
+
 **07/12/2026 (v3.5.18): primera lista de la página de retirados (42 jugadores) y Francescoli al TOTS-M 1985.**
 - El usuario mandó su primera lista de la página de retirados ("Prestar
   MUCHA atención a TODOS los cambios, sin saltarte ninguno. ¿Te sirve este
@@ -1222,7 +1250,8 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   - Perfumo: 1966 81, 1967 80, 1975 79 ("Sus mejores temporadas tienen que
     ser 1966 y 1967 – no 1975");
   - Palma: piso de asistencias con su 1987 de referencia ("no 1973": no
-    tiene 1973; duda para el usuario);
+    tiene 1973; duda para el usuario; confirmado el 07/12: "sí, la
+    temporada de referencia debía ser 1987, no 1973");
   - hermanos Onega (`parientes` en `desde-juego.json`); los Scotta ya
     estaban unidos en la base;
   - Sastre: rasgos elegidos por Claude ("No sé qué rasgos ponerle");

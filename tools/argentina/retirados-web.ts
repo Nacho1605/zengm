@@ -10,8 +10,8 @@
 // (historicos/tanda-*.json), las leyendas de la base (leyendas.json) y los
 // retirados de la planilla de libres (libres-2026.json, "retirado"). De cada
 // uno, lo que el usuario puede corregir (foto, puesto, país, nacimiento,
-// muerte, altura, peso, College, draft, personalidad, jerarquía y rasgos), tal como
-// está en el archivo, y su carrera (OVR por temporada y clubes). PJ y goles:
+// muerte, altura, peso, College, draft, personalidad, jerarquía, rasgos y,
+// desde la v3.5.19, dorsal y parientes), tal como está en el archivo, y su carrera (OVR por temporada y clubes). PJ y goles:
 // los reales (planillas de los anuarios o capturas de la carrera), si se
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -165,7 +165,7 @@ const premiosDe = (p: any) => {
 };
 
 // Los campos que se omiten cuando valen esto (la página los repone)
-const VACIOS: Record<string, unknown> = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "" };
+const VACIOS: Record<string, unknown> = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "", num: "", par: [] };
 const jugadores: any[] = [];
 const vistos = new Set<string>();
 const retirados = L.players.filter((x: any) => x.tid === -3);
@@ -178,6 +178,18 @@ const veces = new Map<string, number>();
 for (const p of retirados) {
 	veces.set(norm(nombre(p)), (veces.get(norm(nombre(p))) ?? 0) + 1);
 }
+// El id de cada uno en la página (desde la v3.5.19 se calcula antes, para los
+// parientes)
+const idDe = new Map<number, string>();
+for (const p of retirados) {
+	idDe.set(p.pid, veces.get(norm(nombre(p)))! > 1 && tandaDe.get(p.pid) === 3 ? `${nombre(p)} (${p.born.year})` : nombre(p));
+}
+// Parientes (desde la v3.5.19; el usuario, 07/12: "un apartado para
+// seleccionar parientes"): el juego solo tiene padre, hijo y hermano. Con el id
+// de la página si el pariente es retirado; si no (un jugador en actividad),
+// su nombre y "fuera"
+const parientesDe = (p: any) =>
+	(p.relatives ?? []).map((r: any) => (idDe.has(r.pid) ? { t: r.type, id: idDe.get(r.pid) } : { t: r.type, id: r.name, fuera: 1 }));
 let conAnio = 0;
 for (const p of retirados) {
 	const o = origen.get(p.pid);
@@ -185,8 +197,8 @@ for (const p of retirados) {
 		throw new Error(`${nombre(p)} (pid ${p.pid}): retirado sin origen conocido`);
 	}
 	// (las leyendas de la tanda 4, desde la v3.5.16, ya estaban: conservan su clave)
-	const repetido = veces.get(norm(nombre(p)))! > 1 && tandaDe.get(p.pid) === 3;
-	const id = repetido ? `${nombre(p)} (${p.born.year})` : nombre(p);
+	const id = idDe.get(p.pid)!;
+	const repetido = id !== nombre(p);
 	conAnio += repetido ? 1 : 0;
 	if (vistos.has(norm(id))) {
 		throw new Error(`${id}: dos retirados con el mismo nombre y año (la página los identifica por nombre)`);
@@ -241,6 +253,10 @@ for (const p of retirados) {
 		hof: !!p.hof,
 		hofAnio: (p.awards ?? []).find((a: any) => a.type === "Inducted into the Hall of Fame")?.season ?? null,
 		prem: premiosDe(p),
+		// Dorsal (desde la v3.5.19): el que muestra el juego (el del jugador o,
+		// si no tiene, el de su última temporada)
+		num: (p.jerseyNumber ?? p.stats?.at(-1)?.jerseyNumber) || "",
+		par: parientesDe(p),
 	};
 	// Desde la v3.5.0 (9.700 retirados), sin los campos vacíos: la página les
 	// pone el valor de siempre al cargar

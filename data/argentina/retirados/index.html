@@ -109,6 +109,12 @@ input:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-
 .mas { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: center; color: var(--muted); font-size: 0.9rem; }
 .mas[hidden] { display: none; }
 a { color: var(--accent); }
+a.btn { text-decoration: none; display: inline-flex; align-items: center; }
+.fotos { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.fila-fotos { font-size: 0.8rem; }
+.par-alta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; }
+.par-alta input { flex: 1 1 220px; }
+.chip .tipo { color: var(--muted); margin-right: 4px; }
 @media (max-width: 640px) { h1 { font-size: 1.8rem; } td, th { padding: 5px 6px; } }
 </style>
 </head>
@@ -117,7 +123,7 @@ a { color: var(--accent); }
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Retirados e históricos</h1>
-		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir foto, puesto, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir foto, puesto, dorsal, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía, parientes o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="pills" id="origenes" aria-label="Origen"></div>
@@ -137,7 +143,8 @@ a { color: var(--accent); }
 		<span><b>Premio</b>: elegí uno arriba y se ven todos sus ganadores, con los años en la columna "Años" (de la primera vez a la última)</span>
 		<span><b>PJ y G</b> reales (anuarios o capturas de su carrera), cuando se conocen</span>
 		<span><b>Debut</b> club y año del draft (el año antes de su primera temporada: si coinciden, el juego da error)</span>
-		<span>Las fotos no se pueden ver en esta página (no abre imágenes de afuera): va el link</span>
+		<span>Las fotos no se pueden ver en esta página (no abre imágenes de afuera): va el link; si anotaste una nueva, van los dos, la que se reemplaza y la nueva (en la ficha y en su fila)</span>
+		<span><span class="marca">#10</span> dorsal (el número de camiseta que muestra el juego)</span>
 		<span><b>(1912)</b> junto al nombre: hay otro jugador con el mismo nombre en las planillas (separados porque jugaron con 10 años o más de diferencia); va el año de nacimiento para distinguirlos</span>
 		<span>Rasgos: tocá el nombre para la versión fuerte (+), la × para quitarlo · <span style="color:var(--down)">en rojo, los defectos</span></span>
 	</div>
@@ -182,6 +189,7 @@ const CAMPOS = [
 	// clave, etiqueta en la lista, valor actual, tipo
 	["foto", "foto", (j) => j.foto, "url"],
 	["pos", "puesto", (j) => j.pos, "pos"],
+	["num", "dorsal", (j) => j.num, "dorsal"],
 	["jer", "jerarquía", (j) => j.jer ?? 0, "jer"],
 	["pais", "país", (j) => j.pais, "texto"],
 	["nac", "nacimiento", (j) => j.nac, "anio"],
@@ -199,7 +207,7 @@ const estado = { grupo: "TODOS", origen: "", orden: "ovr", dir: -1, buscar: "", 
 // De a cuántos se muestran (desde la v3.5.0, con casi 10.000 retirados)
 const TANDA = 200;
 // Lo que se omite en retirados.json cuando está vacío (desde la v3.5.0)
-const VACIOS = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "" };
+const VACIOS = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "", num: "", par: [] };
 let POR_ID = new Map();
 const CLAVE = "retirados-anotados-v1";
 let anot = {};
@@ -225,6 +233,51 @@ const anios = (j) => (estado.premio === "HOF" ? (j.hofAnio ? [j.hofAnio] : []) :
 const conPremio = (j) => (estado.premio === "HOF" ? j.hof : estado.premio === "CAMP" ? j.anillos > 0 : !!j.prem[estado.premio]);
 const columnas = () => (estado.premio && estado.premio !== "CAMP" ? [COLS[0], COLS[1], { k: "premio", t: estado.premio === "HOF" ? "Inducción" : "Años", izq: true, d: 1 }, ...COLS.slice(2)] : COLS);
 const premiosTxt = (j) => Object.entries(j.prem).map(([k, xs]) => `${k} ${xs.join(", ")}`).join(" · ");
+// Parientes (desde la v3.5.19): el juego solo tiene padre, hijo y hermano. Cada
+// uno, { t: tipo, id: su nombre en esta página } ("fuera": un jugador en
+// actividad, que no está acá)
+const TIPOS = { brother: "hermano", father: "padre", son: "hijo" };
+const kPar = (r) => r.t + "|" + r.id;
+const parDe = (j) => anot[j.id]?.par ?? j.par;
+function setPar(j, lista) {
+	const a = anot[j.id] ?? {};
+	if (orden(lista.map(kPar)) === orden(j.par.map(kPar))) delete a.par; else a.par = lista;
+	if (Object.keys(a).length) anot[j.id] = a; else delete anot[j.id];
+	guardar();
+	render();
+}
+// Los links de las fotos: la de hoy y, si anotaste otra, la que se reemplaza y
+// la nueva (la página no puede mostrar imágenes de afuera)
+const esLink = (u) => /^https?:\/\//.test(String(u ?? ""));
+function fotosHtml(j, nueva, chico) {
+	const vieja = j.foto;
+	const a = (u, t) => chico ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : `<a class="btn sec chico" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+	if (nueva === undefined || igual(nueva, vieja)) return esLink(vieja) ? a(vieja, "Ver la foto actual") : `<span class="pos">${vieja ? "La foto actual no es un link" : "Sin foto"}</span>`;
+	const antes = esLink(vieja) ? a(vieja, chico ? "foto anterior" : "Ver la foto que se reemplaza") : `<span class="pos">${chico ? "sin foto antes" : "Antes no tenía foto"}</span>`;
+	const ahora = esLink(nueva) ? a(nueva, chico ? "foto nueva" : "Ver la foto nueva") : `<span class="pos">${nueva ? "el link nuevo no empieza con http" : "sin foto nueva (se borra)"}</span>`;
+	return `${antes}${chico ? " · " : " "}${ahora}`;
+}
+// Los nombres para elegir un pariente (se arma la primera vez que se abre una ficha)
+function listaNombres() {
+	if (document.getElementById("nombres-ret")) return;
+	const dl = document.createElement("datalist");
+	dl.id = "nombres-ret";
+	dl.innerHTML = D.jugadores.map((x) => `<option value="${esc(x.id)}" label="${esc(x.nac)} · ${esc(x.pos)} · ${esc(x.ovr)}">`).join("");
+	document.body.appendChild(dl);
+}
+function parientesHtml(j) {
+	const fin = parDe(j);
+	const id = esc(j.id);
+	const antes = new Set(j.par.map(kPar));
+	const chips = fin.map((r) => `<span class="chip${antes.has(kPar(r)) ? "" : " nuevo"}"><span class="tipo">${esc(TIPOS[r.t] ?? r.t)}</span>${r.fuera ? `<span>${esc(r.id)}&nbsp;<small class="pos">(en actividad)</small>&nbsp;</span>` : `<button class="nom" type="button" data-editar="${esc(r.id)}" title="Abrir su ficha">${esc(r.id)}</button><button class="x" type="button" data-par-quitar="${esc(kPar(r))}" data-id="${id}" aria-label="Quitar a ${esc(r.id)}">×</button>`}</span>`).join("");
+	const quitados = j.par.filter((r) => !fin.some((x) => kPar(x) === kPar(r))).map((r) => `<span class="quitado">${esc(TIPOS[r.t] ?? r.t)} ${esc(r.id)}</span>`).join("");
+	return `<div class="campo ancho${anot[j.id]?.par ? " cambio" : ""}"><span class="label">Parientes</span>
+		<div class="chips">${chips || quitados ? chips + quitados : '<span class="pos">Ninguno</span>'}</div>
+		<div class="par-alta"><select id="par-tipo" aria-label="Parentesco"><option value="brother">Hermano</option><option value="father">Padre</option><option value="son">Hijo</option></select>
+		<input type="search" id="par-nombre" list="nombres-ret" placeholder="Nombre, como figura en esta página" aria-label="Nombre del pariente" autocomplete="off">
+		<button class="btn sec chico" type="button" data-par-agregar="${id}">Agregar</button></div>
+		<small class="nota" id="par-aviso">"Padre: Fulano" quiere decir que Fulano es su padre. El juego solo une padre, hijo y hermano, y los pone de los dos lados. Un pariente en actividad, en la nota.</small></div>`;
+}
 const origenTxt = (o) => o.split("+").map((x) => ({ anuarios: "anuarios", base: "base", planilla: "planilla" })[x]).join(" + ");
 
 function anotar(j, k, v) {
@@ -286,6 +339,7 @@ function ficha(j) {
 		if (tipo === "pos") input = `<select data-campo="${k}" data-id="${id}">${Object.entries(PUESTOS).map(([c, t]) => `<option value="${c}"${v === c ? " selected" : ""}>${c} · ${t}</option>`).join("")}</select>`;
 		else if (tipo === "equipo") input = `<select data-campo="${k}" data-id="${id}"><option value="">Sin draft (debut afuera)</option>${D.equipos.map((e) => `<option value="${esc(e.eq)}"${v === e.eq ? " selected" : ""}>${esc(e.eq)} · ${esc(e.nombre)}</option>`).join("")}</select>`;
 		else if (tipo === "pers") { const set = new Set(String(v).split(" ").filter(Boolean)); input = `<div class="pers">${PERS.map(([c, t]) => `<label class="chk"><input type="checkbox" data-pers="${c}" data-id="${id}"${set.has(c) ? " checked" : ""}> ${c} ${t}</label>`).join("")}</div>`; }
+		else if (tipo === "dorsal") input = `<input type="number" inputmode="numeric" min="1" max="99" step="1" data-campo="${k}" data-id="${id}" value="${esc(v)}" placeholder="Sin número">`;
 		else if (tipo === "jer") input = `<input type="number" inputmode="numeric" min="-15" max="15" step="1" data-campo="${k}" data-id="${id}" value="${esc(v)}">`;
 		else if (tipo === "nota") input = `<textarea rows="2" data-campo="${k}" data-id="${id}" placeholder="Lo que no entra en los otros campos">${esc(v)}</textarea>`;
 		else input = `<input ${tipo === "texto" || tipo === "url" ? `type="${tipo === "url" ? "url" : "text"}"${k === "pais" ? ' list="paises"' : ""}` : 'type="number" inputmode="numeric"'} data-campo="${k}" data-id="${id}" value="${esc(v)}">`;
@@ -295,19 +349,19 @@ function ficha(j) {
 			const donde = j.o === "base" ? "Se aplica cuando se cargue su carrera de los anuarios." : "Se suma a cada temporada de su carrera; las barras de abajo ya la muestran.";
 			return `<label class="campo ancho${cambio}"><span>Jerarquía: lo que los números no ven, de −15 a +15 (${esc(estadoJer)})${nota}</span>${input}<small class="nota">${esc(donde)}${j.jerPor ? " Por qué: " + esc(j.jerPor) + "." : ""}</small></label>`;
 		}
-		const etiqueta = { foto: "Foto (link)", pos: "Puesto", pais: "País", nac: "Año de nacimiento", muerte: "Año de muerte", cm: "Altura (cm)", kg: "Peso (kg)", college: "College (inferiores)", draftEq: "Draft: club", draftAnio: "Draft: año", pers: "Personalidad", nota: "Nota" }[k];
+		const etiqueta = { foto: "Foto (link)", pos: "Puesto", num: "Dorsal (camiseta, 1 a 99)", pais: "País", nac: "Año de nacimiento", muerte: "Año de muerte", cm: "Altura (cm)", kg: "Peso (kg)", college: "College (inferiores)", draftEq: "Draft: club", draftAnio: "Draft: año", pers: "Personalidad", nota: "Nota" }[k];
 		return `<label class="campo${ancho}${cambio}"><span>${etiqueta}${nota}</span>${input}</label>`;
 	};
-	const linkFoto = /^https?:\/\//.test(j.foto) ? ` · <a href="${esc(j.foto)}" target="_blank" rel="noopener">ver la foto actual</a>` : j.foto ? "" : " · sin foto";
 	const dj = j.o === "base" ? 0 : difJer(j);
 	const max = Math.max(...j.temporadas.map((t) => t[1] + dj), 1);
 	const barras = j.o === "base" ? `<p class="nota">Leyenda de la base: un solo OVR (${j.ovr}), el de tu liga de 2023; su carrera se carga con los anuarios.</p>`
 		: `<div class="barras">${j.temporadas.map(([s, o, c]) => `<div class="barra" title="${s}${c ? " · " + esc(c) : ""}: ${o + dj}"><b>${o + dj}</b><i style="height:${Math.round(((o + dj) / max) * 80)}px"></i><small>${String(s).slice(2)}</small></div>`).join("")}</div>`;
 	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr + dj}${dj ? ` (antes ${j.ovr})` : ""} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
 		<div class="botones"><button class="btn sec chico" type="button" data-deshacer="${id}">Deshacer sus cambios</button><button class="btn chico" type="button" data-cerrar="1">Listo</button></div></div>
-		<p class="nota">${j.an ? `En el anuario: <b>${esc(j.an)}</b>. ` : ""}Lo que cambies queda marcado en verde y pasa a la lista de abajo.${linkFoto}</p>
+		<p class="nota">${j.an ? `En el anuario: <b>${esc(j.an)}</b>. ` : ""}Lo que cambies queda marcado en verde y pasa a la lista de abajo.</p>
+		<div class="fotos"><span class="label">Fotos</span><span class="fotos" id="fotos-hoja">${fotosHtml(j, anot[j.id]?.foto)}</span></div>
 		${Object.keys(j.prem).length || j.hof ? `<p class="nota"><b>Premios:</b> ${esc(premiosTxt(j) || "ninguno")}${j.hof ? ` · Salón de la Fama${j.hofAnio ? " (" + j.hofAnio + ")" : ""}` : ""}</p>` : ""}
-		<div class="ficha-grid">${CAMPOS.map(campo).join("")}</div>
+		<div class="ficha-grid">${CAMPOS.map(campo).join("")}${parientesHtml(j)}</div>
 		<div class="carrera"><span class="label">OVR por temporada${j.o === "base" ? "" : " (el número de abajo es el año)"}</span>${barras}</div>
 		${celdaRasgos(j).replace(/^<td class="([^"]*)">/, '<div class="$1"><span class="label">Rasgos</span>').replace(/<\/td>$/, "</div>")}`;
 }
@@ -344,10 +398,11 @@ function render() {
 		const draftAnio = valorDe(j, "draftAnio");
 		const jerV = Number(valorDe(j, "jer")) || 0;
 		const marcas = (j.hof ? `<span class="marca cap" title="Salón de la Fama${j.hofAnio ? " (" + j.hofAnio + ")" : ""}">HOF</span>` : "") + (j.anillos ? `<span class="marca" title="Campeonatos">×${j.anillos}</span>` : "")
+			+ (valorDe(j, "num") ? `<span class="marca${"num" in a ? " cap" : ""}" title="Dorsal${"num" in a ? " (lo anotaste)" : ""}">#${esc(valorDe(j, "num"))}</span>` : "")
 			+ (jerV || "jer" in a ? `<span class="marca${"jer" in a ? " cap" : ""}" title="Jerarquía${"jer" in a ? " (la anotaste)" : j.jerEst === "propuesta" ? " (propuesta mía)" : ""}">jer ${conSigno(jerV)}${!("jer" in a) && j.jerEst === "propuesta" ? "?" : ""}</span>` : "");
 		html += `<tr>
 			<td class="ovr">${j.ovr}${delta}<small>${j.o === "base" ? "base" : j.ovrAnio}</small></td>
-			<td class="izq${a.pos ? " cambio" : ""}"><button class="nombre enlace" type="button" data-editar="${esc(j.id)}" title="Editar">${esc(j.id)}</button>${marcas}<br><span class="pos">${esc(PUESTOS[pos] ?? pos)}</span></td>
+			<td class="izq${a.pos || "num" in a || "foto" in a || a.par ? " cambio" : ""}"><button class="nombre enlace" type="button" data-editar="${esc(j.id)}" title="Editar">${esc(j.id)}</button>${marcas}<br><span class="pos">${esc(PUESTOS[pos] ?? pos)}</span>${"foto" in a ? `<br><span class="fila-fotos">${fotosHtml(j, a.foto, true)}</span>` : ""}${a.par ? `<br><span class="pos">parientes: ${esc(parDe(j).map((r) => `${TIPOS[r.t] ?? r.t} ${r.id}`).join(", ") || "ninguno")}</span>` : ""}</td>
 			${cols[2].k === "premio" ? `<td class="izq">${esc(anios(j).join(", "))}${anios(j).length > 1 ? ` <span class="marca">×${anios(j).length}</span>` : ""}</td>` : ""}
 			<td class="izq pos">${esc(origenTxt(j.o))}</td>
 			${cel(["nac"], esc(valorDe(j, "nac") ?? "–"))}
@@ -404,16 +459,44 @@ function renderLista() {
 			const menos = j.r.filter((r) => !a.rasgos.includes(r)).map((r) => "− " + r);
 			if (mas.length || menos.length) partes.push([...mas, ...menos].join(", "));
 		}
+		if (a.par) {
+			const nomNac = (r) => { const x = porId(r.id); return x ? `${x.nom ?? x.id} (${x.nac})` : r.id; };
+			const mas = a.par.filter((r) => !j.par.some((x) => kPar(x) === kPar(r))).map((r) => `+ ${TIPOS[r.t]} ${nomNac(r)}`);
+			const menos = j.par.filter((r) => !a.par.some((x) => kPar(x) === kPar(r))).map((r) => `− ${TIPOS[r.t]} ${nomNac(r)}`);
+			if (mas.length || menos.length) partes.push(`parientes: ${[...mas, ...menos].join(", ")}`);
+		}
 		if (a.nota) partes.push(`nota: ${a.nota.trim().replace(/\s*\n\s*/g, " / ")}`);
 		return `RET ${j.nom ?? j.id} (${j.nac}): ${partes.join("; ")}`;
 	}).join("\n") : "Todavía no anotaste ningún cambio.";
 }
 
+// Lo que está escrito en un campo de la ficha se guarda antes de cualquier botón
+// (así "Listo" guarda y cierra con un solo toque)
+const confirmarActivo = () => {
+	const act = document.activeElement;
+	if (act && act.dataset && act.dataset.campo && document.getElementById("hoja").contains(act)) alCambiar({ target: act });
+};
+document.getElementById("hoja").addEventListener("mousedown", (ev) => { if (ev.target.closest("button")) ev.preventDefault(); });
 document.addEventListener("click", (ev) => {
 	const t = ev.target;
+	if (t.closest("#hoja button")) confirmarActivo();
+	const pq = t.closest("[data-par-quitar]"); if (pq) { const j = porId(pq.dataset.id); setPar(j, parDe(j).filter((r) => kPar(r) !== pq.dataset.parQuitar)); return; }
+	const pa = t.closest("[data-par-agregar]");
+	if (pa) {
+		const j = porId(pa.dataset.parAgregar);
+		const nom = document.getElementById("par-nombre").value.trim();
+		const tipo = document.getElementById("par-tipo").value;
+		const aviso = document.getElementById("par-aviso");
+		const r = porId(nom) ?? D.jugadores.find((x) => sinAcento(x.id) === sinAcento(nom));
+		if (!r) { aviso.textContent = nom ? `"${nom}" no está en esta página: elegilo de la lista que aparece al escribir (un jugador en actividad va en la nota).` : "Escribí el nombre del pariente."; return; }
+		if (r.id === j.id) { aviso.textContent = "Es el mismo jugador."; return; }
+		if (parDe(j).some((x) => x.id === r.id)) { aviso.textContent = `${r.id} ya figura como pariente.`; return; }
+		setPar(j, [...parDe(j), { t: tipo, id: r.id }]);
+		return;
+	}
 	const tab = t.closest(".tab"); if (tab) { estado.grupo = tab.dataset.g; estado.cuantos = TANDA; render(); return; }
 	const pill = t.closest("[data-origen]"); if (pill) { estado.origen = pill.dataset.origen; estado.cuantos = TANDA; render(); return; }
-	const ed = t.closest("[data-editar]"); if (ed) { estado.abierto = ed.dataset.editar; render(); document.querySelector("#hoja [data-cerrar]")?.focus(); return; }
+	const ed = t.closest("[data-editar]"); if (ed) { estado.abierto = ed.dataset.editar; listaNombres(); render(); document.querySelector("#hoja [data-cerrar]")?.focus(); return; }
 	if (t.closest("[data-cerrar]")) { cerrar(); return; }
 	const dh = t.closest("[data-deshacer]"); if (dh) { delete anot[dh.dataset.deshacer]; guardar(); render(); return; }
 	const q = t.closest("[data-quitar]"); if (q) { const j = porId(q.dataset.id); setRasgos(j, rasgosDe(j).filter((r) => r !== q.dataset.quitar)); return; }
@@ -422,7 +505,7 @@ document.addEventListener("click", (ev) => {
 	const th = t.closest("th[data-k]");
 	if (th && th.dataset.k !== "editar") { const c = columnas().find((x) => x.k === th.dataset.k); if (estado.orden === c.k) estado.dir *= -1; else { estado.orden = c.k; estado.dir = c.d; } estado.cuantos = TANDA; render(); }
 });
-const cerrar = () => { const id = estado.abierto; estado.abierto = ""; render(); document.querySelector(`[data-editar="${CSS.escape(id)}"]`)?.focus(); };
+const cerrar = () => { confirmarActivo(); const id = estado.abierto; estado.abierto = ""; render(); document.querySelector(`[data-editar="${CSS.escape(id)}"]`)?.focus(); };
 document.getElementById("fondo").addEventListener("click", (ev) => { if (ev.target.id === "fondo") cerrar(); });
 document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && estado.abierto) cerrar(); });
 const alCambiar = (ev) => {
@@ -444,6 +527,7 @@ const alCambiar = (ev) => {
 	const tipo = CAMPOS.find((x) => x[0] === c.dataset.campo)[3];
 	let v = c.value.trim();
 	if (tipo === "anio" || tipo === "num") v = v === "" ? null : Math.round(Number(v));
+	if (tipo === "dorsal" && v !== "") { const n = Math.round(Number(v)); if (!(n >= 1 && n <= 99)) return; v = String(n); }
 	if (tipo === "jer") v = v === "" ? 0 : Math.max(-15, Math.min(15, Math.round(Number(v))));
 	if (typeof v === "number" && Number.isNaN(v)) return;
 	anotar(j, c.dataset.campo, v);
@@ -451,6 +535,11 @@ const alCambiar = (ev) => {
 };
 document.getElementById("cuerpo").addEventListener("change", alCambiar);
 document.getElementById("hoja").addEventListener("change", alCambiar);
+document.getElementById("hoja").addEventListener("input", (ev) => {
+	const c = ev.target.closest('[data-campo="foto"]');
+	const caja = document.getElementById("fotos-hoja");
+	if (c && caja) caja.innerHTML = fotosHtml(porId(c.dataset.id), c.value.trim());
+});
 document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; estado.cuantos = TANDA; render(); });
 document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; estado.cuantos = TANDA; render(); });
 document.getElementById("club").addEventListener("change", (ev) => { estado.club = ev.target.value; estado.cuantos = TANDA; render(); });
@@ -506,6 +595,7 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 		if (a.nota && aplicadas.some(([n, t]) => sinAcento(n) === sinAcento(j.nom ?? j.id) && t && t === notaTxt(a.nota))) delete a.nota;
 		for (const [k, , actual] of CAMPOS) if (k in a && k !== "nota" && igual(a[k], actual(j))) delete a[k];
 		if (a.rasgos && orden(a.rasgos) === orden(j.r)) delete a.rasgos;
+		if (a.par && orden(a.par.map(kPar)) === orden(j.par.map(kPar))) delete a.par;
 		if (!Object.keys(a).length) delete anot[id];
 	}
 	guardar();

@@ -58,8 +58,18 @@ const LEYENDAS: any[] = JSON.parse(readFileSync(new URL("leyendas.json", dir), "
 // del juego, en pulgadas enteras), peso (kg; el juego lo guarda en libras),
 // club del draft ("draftClub", null = sin draft; el de los históricos nuevos
 // se resuelve al crearlos) y "parientes" (al final, cuando todos tienen pid).
+// Desde la v3.5.19 (pedido del usuario del 07/12): "numero" (el dorsal; null =
+// sin número) y "parientesQuitar" (parientes de la base que el usuario saca).
 const DESDE_JUEGO: Record<string, any> = JSON.parse(readFileSync(new URL("historicos/desde-juego.json", dir), "utf8")).jugadores;
-const aplicarDesdeJuego = (p: any, o: any) => {
+// Cada jugador por su clave de desde-juego.json, y los dorsales, que van al
+// final (cuando ya tiene sus temporadas)
+const pDeClave = new Map<string, any>();
+const dorsales: [any, string | null][] = [];
+const aplicarDesdeJuego = (p: any, o: any, clave: string) => {
+	pDeClave.set(clave, p);
+	if (o.numero !== undefined) {
+		dorsales.push([p, o.numero]);
+	}
 	if (o.nacimiento !== undefined) {
 		p.born.year = o.nacimiento;
 	}
@@ -526,7 +536,7 @@ for (const { jugadores } of cargadas) {
 				console.log(`${nombre}: retiro ${p.retiredYear} → ${e.retiro} (su última temporada en las planillas)`);
 				p.retiredYear = e.retiro;
 			}
-			aplicarDesdeJuego(p, o);
+			aplicarDesdeJuego(p, o, claveHistorico(e));
 			if (o.draftClub !== undefined) {
 				const tid = o.draftClub === null ? -2 : tidDe(o.draftClub);
 				Object.assign(p.draft, { tid, originalTid: tid, ...(tid === -2 ? { round: 0, pick: 0 } : {}) });
@@ -594,7 +604,7 @@ for (const { jugadores } of cargadas) {
 			} else if (e.college !== undefined) {
 				p.college = e.college;
 			}
-			aplicarDesdeJuego(p, o);
+			aplicarDesdeJuego(p, o, claveHistorico(e));
 			league.players.push(p);
 			creadosPids.add(p.pid);
 			creados += 1;
@@ -757,20 +767,53 @@ console.log(
 			a.relatives.push(typeof b.pid === "number" ? { type: tipo, pid: b.pid, name } : { type: tipo, pid: null, name, _nac: b.born.year });
 		}
 	};
+	// Sacar un pariente (desde la v3.5.19, "parientesQuitar"), de los dos lados
+	const desvincular = (a: any, b: any) => {
+		const name = [b.firstName, b.lastName].filter(Boolean).join(" ");
+		a.relatives = (a.relatives ?? []).filter((r: any) => !(typeof r.pid === "number" && typeof b.pid === "number" ? r.pid === b.pid : r.name === name));
+	};
 	for (const [clave, o] of Object.entries(DESDE_JUEGO)) {
 		// La clave puede llevar el nacimiento de la tanda (homónimos)
 		const nombre = clave.replace(/ \(\d{4}\)$/, "");
+		for (const r of o.parientesQuitar ?? []) {
+			const a = pDeClave.get(clave) ?? retirado(nombre, o.nacimiento);
+			const b = retirado(r.nombre, r.nacimiento);
+			desvincular(a, b);
+			desvincular(b, a);
+			console.log(`Parientes: ${nombre} y ${r.nombre} dejan de estar unidos`);
+		}
 		for (const r of o.parientes ?? []) {
 			if (!RECIPROCO[r.tipo]) {
 				throw new Error(`Parientes: ${nombre}: tipo "${r.tipo}" (el juego solo tiene brother, father y son)`);
 			}
-			const a = retirado(nombre, o.nacimiento);
+			const a = pDeClave.get(clave) ?? retirado(nombre, o.nacimiento);
 			const b = retirado(r.nombre, r.nacimiento);
 			vincular(a, b, r.tipo);
 			vincular(b, a, RECIPROCO[r.tipo]);
 			console.log(`Parientes: ${nombre} y ${r.nombre} (${r.tipo})`);
 		}
 	}
+}
+
+// Dorsales (desde la v3.5.19; el usuario, 07/12: "asignar a cada jugador un
+// número"): el del jugador (el que muestra el juego) y el de todas sus
+// temporadas (el que el juego mira para retirar una camiseta)
+for (const [p, n] of dorsales) {
+	if (n === null) {
+		delete p.jerseyNumber;
+	} else {
+		p.jerseyNumber = n;
+	}
+	for (const s of p.stats ?? []) {
+		if (n === null) {
+			delete s.jerseyNumber;
+		} else {
+			s.jerseyNumber = n;
+		}
+	}
+}
+if (dorsales.length) {
+	console.log(`Dorsales: ${dorsales.length} (historicos/desde-juego.json)`);
 }
 
 // Playmaker Award: desde la v3.5.6 no se acomoda (las asistencias son los

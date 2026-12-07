@@ -534,7 +534,11 @@ v2.14.1 → v2.14.2).
   award, para que pueda editar en conjunto todos los MVP, todos los DPOY,
   etcétera"), filtro por premio (cada premio de la gala, el Salón de la Fama
   y los campeones): muestra a todos sus ganadores, por año, con una columna
-  de años; la ficha de cada uno lista sus premios.
+  de años; la ficha de cada uno lista sus premios. Desde la v3.5.19 (el
+  usuario, 07/12): dorsal ("numero" en `desde-juego.json`; va al jugador y a
+  todas sus temporadas), parientes entre retirados ("parientes" y
+  "parientesQuitar") y, con una foto nueva, los dos links (la que se
+  reemplaza y la nueva).
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
   https://claude.ai/artifact/QBmdQXyJf4kKCSxMxTAa3U (copia en

@@ -15,6 +15,10 @@
 // - jerarquía → historicos/jerarquia.json, por el nombre del anuario (la usa
 //   historicos-tanda.py: hay que rehacer las tandas);
 // - puesto → historicos/puestos.json, por nombre y nacimiento;
+// - dorsal ("numero") y parientes ("parientes" y, para sacar uno que ya
+//   estaba, "parientesQuitar"; "parientes: + hermano Nombre (1946), − padre
+//   Nombre (1920)") → historicos/desde-juego.json (desde la v3.5.19; los
+//   aplica historicos.ts);
 // - rasgos → historicos/rasgos.json (históricos) o leyendas.json (leyendas de
 //   la base);
 // - nota → se muestra al final: se resuelve a mano (temporadas que faltan,
@@ -68,6 +72,10 @@ const lineas = readFileSync(archivoLista, "utf8")
 	.filter((l) => l.startsWith("RET "));
 
 const avisos: string[] = [];
+// Nacimientos que cambia la lista: los parientes anotados con el año viejo
+// pasan al nuevo (al final)
+const nacCambiado = new Map<string, number>();
+const TIPO_PARIENTE: Record<string, string> = { hermano: "brother", padre: "father", hijo: "son" };
 const notas: string[] = [];
 const resumen: string[] = [];
 const numero = (s: string) => {
@@ -130,7 +138,7 @@ for (const linea of lineas) {
 		}
 	};
 	let nacNuevo = nac;
-	for (const parte of resto!.split(/;\s*(?=(?:foto|puesto|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|nota:|[+−] ))/)) {
+	for (const parte of resto!.split(/;\s*(?=(?:foto|puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|parientes:|nota:|[+−] ))/)) {
 		const p = parte.trim();
 		if (p.startsWith("nota:")) {
 			notas.push(`${nombre} (${nac}): ${p.slice(5).trim()}`);
@@ -167,12 +175,53 @@ for (const linea of lineas) {
 			hechos.push(`rasgos [${antes.join(", ")}] → [${fin.join(", ")}] (${ley ? "leyendas.json" : "historicos/rasgos.json"})`);
 			continue;
 		}
+		if (p.startsWith("parientes:")) {
+			const items = [...p.slice("parientes:".length).matchAll(/([+−]) (hermano|padre|hijo) (.+?) \((\d{4})\)(?=,\s*[+−] |\s*$)/g)];
+			if (!items.length) {
+				throw new Error(`${nombre}: no entiendo "${p}"`);
+			}
+			for (const [, signo, tipoEs, nomPar, nacPar] of items) {
+				const tipo = TIPO_PARIENTE[tipoEs!]!;
+				const pj = pagina.jugadores.find((x: any) => norm(x.nom ?? x.id) === norm(nomPar!) && x.nac === Number(nacPar));
+				if (!pj) {
+					throw new Error(`${nombre}: el pariente ${nomPar} (${nacPar}) no está en la página`);
+				}
+				const tenia = (j.par ?? []).some((r: any) => r.t === tipo && r.id === pj.id);
+				if (signo === "+" && tenia) {
+					avisos.push(`${nombre}: ${tipoEs} ${nomPar} ya figuraba en la página`);
+				}
+				if (signo === "−" && !tenia) {
+					avisos.push(`${nombre}: quita a ${tipoEs} ${nomPar}, que no figuraba en la página`);
+				}
+				const ent = { tipo, nombre: pj.nom ?? pj.id, nacimiento: pj.nac, nota: `el usuario, ${fechaTexto}, en la página de retirados` };
+				const mismo = (r: any) => r.tipo === ent.tipo && norm(r.nombre) === norm(ent.nombre) && r.nacimiento === ent.nacimiento;
+				if (signo === "+") {
+					o.parientesQuitar = (o.parientesQuitar ?? []).filter((r: any) => !mismo(r));
+					if (!(o.parientes ?? []).some(mismo)) {
+						(o.parientes ??= []).push(ent);
+					}
+				} else {
+					const antes = (o.parientes ?? []).length;
+					o.parientes = (o.parientes ?? []).filter((r: any) => !mismo(r));
+					if (o.parientes.length === antes) {
+						(o.parientesQuitar ??= []).push(ent);
+					}
+				}
+				for (const k of ["parientes", "parientesQuitar"]) {
+					if (o[k]?.length === 0) {
+						delete o[k];
+					}
+				}
+				hechos.push(`${signo === "+" ? "pariente nuevo" : "pariente quitado"}: ${tipoEs} ${ent.nombre} (${ent.nacimiento})`);
+			}
+			continue;
+		}
 		if (p.startsWith("foto → ")) {
 			o.foto = p.slice("foto → ".length).trim();
 			hechos.push("foto");
 			continue;
 		}
-		const c = p.match(/^(puesto|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad) (.*?) → (.*)$/);
+		const c = p.match(/^(puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad) (.*?) → (.*)$/);
 		if (!c) {
 			throw new Error(`${nombre}: no entiendo "${p}"`);
 		}
@@ -198,6 +247,16 @@ for (const linea of lineas) {
 				puestosCambiados = true;
 				hechos.push(`puesto ${viejo} → ${nuevo} (historicos/puestos.json)`);
 				break;
+			case "dorsal": {
+				controlar(campo, viejo, j.num);
+				const n = numero(nuevo);
+				if (n !== null && !(Number.isInteger(n) && n >= 1 && n <= 99)) {
+					throw new Error(`${nombre}: dorsal "${nuevo}" (va de 1 a 99)`);
+				}
+				o.numero = n === null ? null : String(n);
+				hechos.push(`dorsal ${viejo} → ${nuevo}`);
+				break;
+			}
 			case "país":
 				controlar(campo, viejo, j.pais);
 				o.pais = texto(nuevo);
@@ -207,6 +266,7 @@ for (const linea of lineas) {
 				controlar(campo, viejo, j.nac);
 				o.nacimiento = numero(nuevo);
 				nacNuevo = o.nacimiento;
+				nacCambiado.set(`${norm(nombre!)}|${nac}`, o.nacimiento);
 				hechos.push(`nacimiento ${viejo} → ${nuevo}`);
 				break;
 			case "muerte":
@@ -252,6 +312,15 @@ for (const linea of lineas) {
 	resumen.push(`${nombre} (${nac})${clave !== nombre ? ` [clave: ${clave}]` : ""}: ${hechos.join("; ") || "solo nota"}`);
 }
 
+// Parientes anotados con un nacimiento que la misma lista cambió
+for (const o of Object.values(DJ.jugadores) as any[]) {
+	for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {
+		const nuevo = nacCambiado.get(`${norm(r.nombre)}|${r.nacimiento}`);
+		if (nuevo !== undefined) {
+			r.nacimiento = nuevo;
+		}
+	}
+}
 escribir(rutaDJ, DJ);
 escribir(rutaJer, JER);
 escribir(rutaRasgos, RASGOS);
