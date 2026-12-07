@@ -167,6 +167,28 @@ NOMBRE_CORREGIDO = {
     "MASCHIO, Humberto Dionisio": "Humberto",
     "MICHELI, Rodolfo Joaquín": "Rodolfo",
     "VARALLO, Francisco Antonio": "Francisco",
+    # Lista de la página de retirados del 07/12 (la segunda): desde la v3.5.19,
+    # con el apellido si cambia (tilde, grafía o el anuario lo cortó mal)
+    "BELLO, Blas Fernando": {"nombre": "Fernando", "apellido": "Bello"},
+    "MANTEGARI, Oscar Hernán": {"nombre": "Oscar", "apellido": "Mantegari"},
+    "ALBERTI, Jorge Héctor": {"nombre": "Jorge", "apellido": "Alberti"},
+    "BASSO, Oscar Alberto Américo": {"nombre": "Oscar", "apellido": "Basso"},
+    "LECEA, Fermín Díaz de": {"nombre": "Fermín", "apellido": "Díaz de Lecea"},
+    "LEGUIZAMON, Raúl Osvaldo": {"nombre": "Raúl", "apellido": "Leguizamón"},
+    "RATTIN, Antonio Ubaldo": {"nombre": "Antonio", "apellido": "Rattín"},
+    "YACONO, Norberto Antonio": {"nombre": "Norberto", "apellido": "Yácono"},
+    "CUPER, Héctor Raúl": {"nombre": "Héctor", "apellido": "Cúper"},
+    "DELLACHA, Pedro Rodolfo": {"nombre": "Pedro", "apellido": "Dellacha"},
+    "RAMOS DELGADO, José Manuel": {"nombre": "José", "apellido": "Ramos Delgado"},
+    "THEILER, Jorge Walter": {"nombre": "Jorge", "apellido": "Theiler"},
+    "ORLANDO Pecanha de Carvalho": {"nombre": "Orlando", "apellido": "Peçanha"},
+    "ETCHEGARAY, Marcelo Edmundo Oscar": {"nombre": "Marcelo", "apellido": "Echegaray"},
+    "MELENDEZ, Julio Guillermo": {"nombre": "Julio", "apellido": "Meléndez"},
+    "PAUTASSO, Jorge Remigio": {"nombre": "Jorge", "apellido": "Pautasso"},
+    "DA GUIA, Domingos Antonio": {"nombre": "Domingos", "apellido": "Da Guia"},
+    "MADURGA, Norberto Rubén": {"nombre": "Norberto", "apellido": "Madurga"},
+    "MAZZONI, Carlos Alberto Santos": {"nombre": "Carlos", "apellido": "Mazzoni"},
+    "MALBERNAT, Oscar Miguel": {"nombre": "Oscar", "apellido": "Malbernat"},
 }
 TANDA_1 = TANDA
 if NUMERO == 2:
@@ -480,7 +502,8 @@ if NUMERO == 3:
         semilla = None
         if n in NOMBRE_CORREGIDO:
             semilla = " ".join(x for x in (no, ap) if x)
-            no = NOMBRE_CORREGIDO[n]
+            c = NOMBRE_CORREGIDO[n]
+            no, ap = (c, ap) if isinstance(c, str) else (c["nombre"], c["apellido"])
         partes = [{"anios": set(seg)} for seg in segs]
         # Homónimos que el hueco no separa (desde la v3.5.9, los que marca el
         # usuario): por los clubes de cada uno, dentro del tramo de esos años

@@ -1,0 +1,77 @@
+Acá tengo dorsales de los MVP y actualización de los DPOY.
+
+Revisar que ningún MVP/DPOY se quede sin todos sus datos completos.
+
+--------------
+
+RET Arsenio Erico (1915): dorsal – → 9
+RET Ángel Labruna (1918): dorsal – → 10
+RET José Manuel Moreno (1916): dorsal – → 8
+RET José Sanfilippo (1935): dorsal – → 10
+RET Adolfo Pedernera (1918): dorsal – → 9
+RET Roberto Perfumo (1942): jerarquía +10 → +9
+RET Amadeo Carrizo (1926): dorsal – → 1
+RET Bernabé Ferreyra (1909): dorsal – → 9; parientes: + hijo Bernabé Ferreyra (1958)
+RET Ricardo Bochini (1954): foto → https://img.a.transfermarkt.technology/portrait/big/116684-1630589253.jpg?lm=4711; jerarquía +9 → +13; peso 65 → 64; + pase+, + gambeta, + cerebro, + habilidoso
+RET Antonio Sastre (1911): dorsal – → 8; jerarquía +6 → +7; parientes: + hijo Antonio Sastre (1945)
+RET Llamil Simes (1923): dorsal – → 10; jerarquía −2 → −3
+RET Luis Artime (1938): dorsal – → 9
+RET Oscar Más (1946): dorsal – → 11
+RET Jorge Burruchaga (1962): jerarquía +4 → +2
+RET Alfredo Di Stéfano (1926): dorsal – → 8
+RET Félix Loustau (1922): dorsal – → 11
+RET Norberto Méndez (1923): dorsal – → 8; + gambeta+
+RET René Pontoni (1920): dorsal – → 9
+RET Carlos Bianchi (1949): dorsal – → 9
+RET Ermindo Onega (1940): dorsal – → 10
+RET Héctor Scotta (1950): dorsal 9 → 7
+RET Carlos Alfaro Moreno (1964): dorsal – → 11; jerarquía −1 → −3
+RET Emilio Baldonedo (1916): dorsal – → 8
+RET Delfín Benítez Cáceres (1910): dorsal – → 9
+RET Rodolfo Fischer (1944): foto → https://i.imgur.com/1o5pds4.png; dorsal – → 9
+RET Enrique Omar Sivori (1935): dorsal – → 8
+RET Carlos Sosa (1919): dorsal – → 4; altura 170 → 174; peso 67 → 70; + llegada+, − llegada
+RET Ricardo Alfredo Vaghi (1915): foto → https://i.imgur.com/mIev7JU.png; dorsal – → 2; jerarquía 0 → −1; nacimiento 1915 → 1916; muerte – → 1990; altura 179 → 183; peso 73 → 78; personalidad – → L; + tactico
+RET Roberto Zárate (1932): dorsal – → 11
+RET Blas Fernando Bello (1913): foto → https://i.imgur.com/TrOeT9Q.jpg; dorsal – → 1; jerarquía 0 → −1; nacimiento 1913 → 1910; muerte – → 1974; altura 183 → 175; peso 77 → 76; college Pergamino → Club Atlético Argentino (Pergamino); personalidad – → W; + estatico; nota: Cambiar el nombre a "Fernando Bello", sin "Blas".
+RET Higinio Florentino García (1920): foto → https://numerosracing.com.ar/media/imagenes/h-garcia.jpg; dorsal – → 2; jerarquía 0 → −2; nacimiento 1920 → 1923; muerte – → 1992; personalidad – → L; + potente, + faltero
+RET Walter Gómez (1927): dorsal – → 9
+RET Humberto Maschio (1934): dorsal – → 10
+RET Omar Arnaldo Palma (1958): dorsal – → 1
+RET Oscar Ruggeri (1962): foto → https://img.a.transfermarkt.technology/portrait/big/s_102214_123_2012_1.jpg?lm=4711; jerarquía +4 → +8; altura 185 → 183; peso 75 → 76; personalidad L W → $ W; + aereo, + recuperador, + faltero
+RET Francisco Varallo (1910): dorsal – → 9
+RET Oscar Hernán Mantegari (1929): foto → https://i.imgur.com/YZz3eUI.png; dorsal – → 6; jerarquía 0 → −3; nacimiento 1929 → 1928; muerte – → 2008; personalidad – → F L; nota: Cambiar nombre a "Oscar Mantegari", sin "Hernán".
+RET Rodolfo Micheli (1930): dorsal – → 7; jerarquía −3 → −4
+RET Miguel Ángel Raimondo (1943): dorsal – → 5; jerarquía −2 → −3
+RET Jorge Héctor Alberti (1912): foto → https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jorge_H._Alberti_%28Hurac%C3%A1n%29._-_El_Gr%C3%A1fico_1077.jpg/250px-Jorge_H._Alberti_%28Hurac%C3%A1n%29._-_El_Gr%C3%A1fico_1077.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail; dorsal – → 3; jerarquía 0 → −1; muerte – → 1985; altura 181 → 180; draft (año) 1931 → 1929; personalidad – → L; nota: Cambiar el nombre a "Jorge Alberti", sin "Héctor".
+RET Oscar Alberto Américo Basso (1921): foto → https://www.museodesanlorenzo.com.ar/contenido/jugadores/fotos/1940/basso.jpg; dorsal – → 3; nacimiento 1921 → 1922; muerte – → 2007; altura 180 → 175; peso 74 → 77; nota: Cambiar nombre a "Oscar Basso", sin "Alberto Américo".
+RET Fermín Díaz de Lecea (1912): foto → https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Fermin_lecea_futbolista.jpg/960px-Fermin_lecea_futbolista.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail; jerarquía 0 → −4; país Argentina → Spain; nacimiento 1912 → 1905; muerte – → 1989; college Club Atlético Newell's Old Boys → Club Atlético Calzada (Rosario); draft (club) IND → NOB; draft (año) 1931 → 1927; nota: Su "APELLIDO, Nombre" no es "LECEA, Fermín Díaz de" como dice el anuario; es "DÍAZ DE LECEA, Fermín". Llegó a IND en 1932.
+RET Raúl Osvaldo Leguizamón (1916): foto → https://i.imgur.com/jWRK71U.png; dorsal – → 5; jerarquía 0 → −3; muerte – → 1990; personalidad – → L; + recuperador; nota: Cambiar nombre a "Raúl Leguizamón", sin "Osvaldo".
+RET Esteban Malazzo (1912): foto → https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwH2vu0RdVE4oBpubOSdkTBlbl9igEfvENXXlHT9N-lYwgG-adrpvLgv9opZlDBbpisWKk2fMATL8qqcB1Ckk1bdDQNlYx8UdMsuGeGhU4w3jqSuP3Rl5yTLSC86R5W94XjR6P7V3JNn8/s1600/river+esteban+malazzo+38.jpg; dorsal – → 6; jerarquía 0 → −4; nacimiento 1912 → 1909; muerte – → 1990; college Club Atlético River Plate → Club Atlético Boca Alumni; draft (año) 1931 → 1927; personalidad – → $
+RET Alberto José Marcico (1960): dorsal – → 9
+RET Antonio Ubaldo Rattin (1936): foto → https://upload.wikimedia.org/wikipedia/commons/9/9e/Rattin_waving_crowd.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170130112911; dorsal – → 5; jerarquía 0 → +4; nacimiento 1936 → 1937; muerte – → 2026; altura 170 → 189; peso 67 → 88; personalidad – → L; + potente, + recuperador, + lento; nota: Cambiar nombre a "Antonio Rattín", sin "Ubaldo" y "Rattín" con tilde.
+RET Luis Vasini (1912): foto → https://i.imgur.com/10ukAkR.jpeg; dorsal – → 2; jerarquía 0 → −5; nacimiento 1912 → 1910; draft (año) 1931 → 1928
+RET Norberto Antonio Yacono (1919): foto → https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Yacono_1942.jpeg/250px-Yacono_1942.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail; dorsal – → 4; jerarquía 0 → +3; muerte – → 1985; altura 170 → 162; peso 67 → 60; personalidad – → F L; + veloz, + liviano+, + flojo de arriba; nota: Cambiar nombre a "Norberto Yácono", sin "Antonio" y "Yácono" con tilde.
+RET José Rafael Albrecht (1940): foto → https://i.imgur.com/QpQNdSu.png; dorsal – → 6; jerarquía 0 → +3; nacimiento 1940 → 1941; muerte – → 2021; altura 175 → 177; peso 70 → 76; draft (club) EST → ATU; draft (año) 1959 → 1957; personalidad – → F W; + tactico
+RET Ángel Hugo Bargas (1946): dorsal – → 6
+RET Héctor Raúl Cuper (1956): foto → https://i.imgur.com/ewg7Sec.jpg; dorsal – → 2; nacimiento 1956 → 1955; altura 184 → 179; peso 78 → 76; college Club Ferro Carril Oeste → Club Atlético Huracán (Chabás); personalidad – → L; + aereo; nota: Cambiar nombre a "Héctor Cúper", sin "Raúl" y "Cúper" con tilde.
+RET Pedro Rodolfo Dellacha (1930): foto → https://upload.wikimedia.org/wikipedia/commons/5/54/Dellacha2.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled; dorsal – → 2; jerarquía 0 → +4; nacimiento 1930 → 1926; muerte – → 2010; draft (año) 1949 → 1946; personalidad – → L W; + recuperador, + potente; nota: Cambiar nombre a "Pedro Dellacha", sin "Rodolfo".
+RET José Manuel Ramos Delgado (1936): foto → https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/4c/f9/4cf965002bed8.jpg; dorsal – → 2; jerarquía 0 → +1; nacimiento 1936 → 1935; muerte – → 2010; altura 179 → 181; peso 73 → 81; college Club Atlético Lanús → Quilmes Atlético Club; personalidad – → $ W; + tactico+, + lento; nota: Cambiar nombre a "RAMOS DELGADO, José", no "RAMOS DELGADO, José Manuel".
+RET Juan Simón (1960): foto → https://img.a.transfermarkt.technology/portrait/big/106980-1630588377.jpg?lm=4711; altura 183 → 180; peso 73 → 71; + potente
+RET Jorge Walter Theiler (1963): foto → https://www.museodesanlorenzo.com.ar/contenido/jugadores/fotos/1990/theiler.jpg; dorsal – → 2; jerarquía 0 → −2; nacimiento 1963 → 1964; altura 183 → 189; peso 77 → 83; personalidad – → F L; + aereo; nota: Cambiar nombre a "Jorge Theiler", sin "Walter".
+RET Orlando (1941): foto → https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Orlando_Pe%C3%A7anha.jpg/250px-Orlando_Pe%C3%A7anha.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail; dorsal – → 6; jerarquía 0 → +3; nacimiento 1941 → 1935; muerte – → 2010; altura 170 → 177; peso 67 → 73; college Vasco da Gama → Clube de Regatas Vasco da Gama; personalidad – → $ W; + tactico; nota: Cambiar nombre a "PEÇANHA, Orlando", no únicamente "ORLANDO".
+RET Alberto Cuello (1912): foto → https://i.imgur.com/ZLF59kg.png; dorsal – → 3; nacimiento 1912 → 1908; muerte – → 1990; altura 179 → 178; peso 73 → 76; draft (club) RIV → TIG; draft (año) 1931 → 1928; personalidad – → $ W
+RET Marcelo Edmundo Oscar Etchegaray (1937): foto → https://i.imgur.com/DydYYYW.jpeg; dorsal – → 6; jerarquía 0 → −1; nacimiento 1937 → 1935; muerte – → 2021; personalidad – → $ F; nota: Cambiar nombre a "Marcelo Echegaray", sin "Edmundo Oscar" y reemplazando la grafía "Etchegaray".
+RET Julio Guillermo Melendez (1948): foto → https://i.imgur.com/s7OvRIR.jpg; dorsal – → 2; jerarquía 0 → +4; nacimiento 1948 → 1942; altura 183 → 180; peso 77 → 73; college Deportivo Arica (Perú) → Club Atlético Defensor Lima; draft (año) 1967 → 1961; personalidad – → L W; + tactico; nota: Cambiar nombre a "Julio Meléndez", sin "Guillermo".
+RET Rubén Marino Navarro (1934): foto → https://i.imgur.com/z67N6aB.png; dorsal – → 2; nacimiento 1934 → 1933; muerte – → 2003; personalidad – → F; + faltero+
+RET Jorge Remigio Pautasso (1960): foto → https://i.imgur.com/e7xqZNz.png; dorsal – → 6; jerarquía 0 → −1; nacimiento 1960 → 1962; college Peñarol (Rafaela) → Club Atlético Peñarol (Rafaela); draft (club) – → NOB; personalidad – → L; nota: Cambiar nombre a "Jorge Pautasso", sin "Remigio".
+RET Néstor Raúl Rossi (1925): foto → https://upload.wikimedia.org/wikipedia/commons/5/53/Argentina%27s_national_team%2C_June_1958_-_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled; dorsal – → 5; jerarquía 0 → +6; muerte – → 2007; altura 170 → 185; peso 67 → 83; personalidad – → $ L; + potente+, + pase, + lento, + cerebro
+RET Sergio Batista (1963): jerarquía 0 → +8; nacimiento 1963 → 1962; altura 185 → 186; peso 77 → 82; + potente, + pase, + lento+
+RET Daniel Buglione (1949): foto → https://i.imgur.com/3HPNDqZ.png; dorsal – → 2; nacimiento 1949 → 1947; muerte – → 2025; altura 184 → 180; personalidad – → L
+RET Juan Carlos Colman (1925): foto → https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Juan_Carlos_Colman.jpg/250px-Juan_Carlos_Colman.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail; dorsal – → 2; nacimiento 1925 → 1922; muerte – → 1999; altura 179 → 178; peso 73 → 76; college Libertad (Concordia) → Club Atlético Libertad (Concordia); + recuperador
+RET Domingos Antonio Da Guia (1915): foto → https://historiadeboca.com.ar/Fotos/Jugadores/58.jpg; dorsal – → 2; jerarquía 0 → +6; nacimiento 1915 → 1912; muerte – → 2000; altura 180 → 182; peso 74 → 78; college Vasco da Gama → Bangu Atlético Clube; draft (año) 1934 → 1929; + habilidoso, + tactico; nota: Cambiar nombre a "DA GUIA, Domingos", sin "Antônio". Darle +3 a las temporadas 1936 y 1937.
+RET Miguel Ángel López (1944): foto → https://i.imgur.com/C1GUt4k.jpg; dorsal – → 2; jerarquía 0 → +3; nacimiento 1944 → 1942; altura 178 → 177; college Universitario (Córdoba) → Club Atlético Universitario (Córdoba); draft (club) EST → SAR; personalidad – → L; nota: Los seis partidos en 1970 UNI y 1971 SMT corresponden a otro jugador.
+RET Norberto Rubén Madurga (1946): foto → https://upload.wikimedia.org/wikipedia/commons/3/3e/Madurga_boca_verano_1970.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original; dorsal – → 5; jerarquía 0 → +1; nacimiento 1946 → 1944; altura 174 → 173; personalidad – → $ W; + llegada, + habilidoso; nota: Cambiar nombre a "Norberto Madurga", sin "Rubén".
+RET Carlos Alberto Santos Mazzoni (1956): foto → https://i.imgur.com/rKMR1QX.png; dorsal – → 2; jerarquía 0 → −2; nacimiento 1956 → 1951; draft (año) 1975 → 1972; personalidad – → $ L; nota: Cambiar nombre a "Carlos Mazzoni", sin "Alberto" ni "Santos".
+RET José Della Torre (1912): foto → https://i.imgur.com/8PUMb7u.jpg; dorsal – → 2; jerarquía 0 → +2; nacimiento 1912 → 1906; muerte – → 1979; altura 182 → 176; peso 76 → 80; college Racing Club → Club Atlético San Isidro; draft (año) 1931 → 1926; personalidad – → F L
+RET Oscar Miguel Malbernat (1944): foto → https://i.imgur.com/R1dCRuh.png; dorsal – → 3; muerte – → 2019; altura 173 → 165; personalidad – → L W; + recuperador; nota: Cambiar nombre a "Oscar Malbernat", sin "Miguel".

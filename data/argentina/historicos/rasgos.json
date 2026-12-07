@@ -45,7 +45,7 @@
 			"lento"
 		],
 		"Carlos Sosa": [
-			"llegada"
+			"llegada+"
 		],
 		"Bernabé Ferreyra (1912)": [
 			"patadura",
@@ -122,6 +122,78 @@
 			"recuperador",
 			"pase",
 			"llegada"
+		],
+		"Norberto Méndez": [
+			"gambeta+"
+		],
+		"Ricardo Alfredo Vaghi": [
+			"tactico"
+		],
+		"Fernando Bello": [
+			"estatico"
+		],
+		"Higinio Florentino García": [
+			"potente",
+			"faltero"
+		],
+		"Raúl Leguizamón": [
+			"recuperador"
+		],
+		"Antonio Rattín": [
+			"potente",
+			"recuperador",
+			"lento"
+		],
+		"Norberto Yácono": [
+			"veloz",
+			"liviano+",
+			"flojo de arriba"
+		],
+		"José Rafael Albrecht": [
+			"tactico"
+		],
+		"Héctor Cúper": [
+			"aereo"
+		],
+		"Pedro Dellacha": [
+			"recuperador",
+			"potente"
+		],
+		"José Ramos Delgado": [
+			"tactico+",
+			"lento"
+		],
+		"Jorge Theiler": [
+			"aereo"
+		],
+		"Orlando Peçanha": [
+			"tactico"
+		],
+		"Julio Meléndez": [
+			"tactico"
+		],
+		"Rubén Marino Navarro": [
+			"faltero+"
+		],
+		"Néstor Raúl Rossi": [
+			"potente+",
+			"pase",
+			"lento",
+			"cerebro"
+		],
+		"Juan Carlos Colman (1925)": [
+			"recuperador"
+		],
+		"Domingos Da Guia": [
+			"habilidoso",
+			"tactico"
+		],
+		"Norberto Madurga": [
+			"llegada",
+			"habilidoso"
+		],
+		"Oscar Malbernat": [
+			"recuperador"
 		]
 	}
 }

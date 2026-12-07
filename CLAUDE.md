@@ -288,7 +288,11 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     tanda; OVR de las temporadas nuevas estimado por Claude; las de 0
     partidos, el promedio de las de al lado: el juego no muestra filas de 0
     partidos en las estadísticas, solo en los ratings). Nombres corregidos:
-    `NOMBRE_CORREGIDO` en `historicos-tanda.py` (y en `premios/a-mano.json`).
+    `NOMBRE_CORREGIDO` en `historicos-tanda.py` (y en `premios/a-mano.json`;
+    desde la v3.5.19 también el apellido, y las claves de `desde-juego.json`,
+    `rasgos.json` y `puestos.json` pasan al nombre nuevo). En
+    `temporadas-usuario.json`, "suma" en lugar de "ovr" suma a la tanda (Da
+    Guia +3).
     Hermanos entre históricos: "parientes" en `desde-juego.json`.
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,

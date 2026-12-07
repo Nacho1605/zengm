@@ -1190,7 +1190,7 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
-**07/12/2026 (para la v3.5.19, sin armar todavía; modo lote): dorsal, parientes y las dos fotos en la página de retirados.**
+**07/12/2026 (para la v3.5.19, sin armar todavía; modo lote): dorsal, parientes y las dos fotos en la página de retirados; segunda lista (dorsales de BDO y DPOY).**
 - El usuario: "agregar al artefacto 'retirados e históricos' un apartado para
   seleccionar parientes y otro para asignar a cada jugador un número al
   editarlo... un botón, como el de 'ver foto actual', pero que se actualice
@@ -1217,6 +1217,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   camiseta); "parientesQuitar" los separa de los dos lados.
 - Palma: el usuario confirmó la referencia de 1987 (arriba, v3.5.18).
 - Sin probar todavía con el armado (se prueba con el próximo "armá").
+- **Segunda lista de la página de retirados** (07/12, 71 jugadores: dorsales
+  de los BDO y los DPOY; tal cual en `retirados/listas/2026-12-07-2.txt`):
+  `retirados-lista.ts`, 0 avisos. Notas: 20 nombres corregidos en
+  `NOMBRE_CORREGIDO` (desde ahora acepta también el apellido: Rattín,
+  Yácono, Cúper, Meléndez, Echegaray, Díaz de Lecea, Peçanha...), con las
+  claves pasadas al nombre nuevo en `desde-juego.json`, `rasgos.json`,
+  `puestos.json` y `premios/a-mano.json` (115 premios); Da Guia +3 en 1936 y
+  1937 ("suma" en `temporadas-usuario.json`, nuevo: se suma a la tanda);
+  padre e hijo Bernabé Ferreyra y Antonio Sastre, por la lista. Tandas
+  rehechas (D.json de la v3.3.4): cambian solo los 37 de la lista con
+  jerarquía o nombre. Pendiente del usuario: los partidos de Miguel Ángel
+  López (1944) en UNI 1970 (5) y SMT 1971 (2), "corresponden a otro
+  jugador" (¿un cuarto Miguel Ángel López con `SEPARAR`, o borrarlos?).
+- **Premios:** BDO 1983 Bochini por Burruchaga
+  (`premios/listas/2026-12-07-19-bdo-1983.txt`); el LMVP 1983 sigue
+  Burruchaga (el LMVP es la figura de la llave, sin regla con el BDO).
 
 **07/12/2026 (v3.5.18): primera lista de la página de retirados (42 jugadores) y Francescoli al TOTS-M 1985.**
 - El usuario mandó su primera lista de la página de retirados ("Prestar

@@ -10,7 +10,7 @@ export type Usuario = {
 	nombre: string;
 	retiro?: number;
 	temporadas?: TemporadaUsuario[];
-	ovr?: Record<string, { ovr: number; nota?: string }>;
+	ovr?: Record<string, { ovr?: number; suma?: number; nota?: string }>;
 	asistencias?: { referencia: number; nota?: string };
 };
 

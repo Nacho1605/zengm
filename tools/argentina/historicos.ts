@@ -172,9 +172,12 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 			if (!t) {
 				throw new Error(`historicos/temporadas-usuario.json: ${u.nombre} no tiene ${s} en la tanda`);
 			}
-			console.log(`OVR del usuario: ${u.nombre} ${s} ${t.ovr} → ${x.ovr}`);
+			// "suma" (desde la v3.5.19; Da Guia 1936 y 1937, +3): lo que se suma a
+			// la tanda; "ovr", el valor
+			const nuevo = x.suma !== undefined ? t.ovr + x.suma : x.ovr;
+			console.log(`OVR del usuario: ${u.nombre} ${s} ${t.ovr} → ${nuevo}`);
 			t.ovrTanda = t.ovr;
-			t.ovr = x.ovr;
+			t.ovr = nuevo;
 		}
 	}
 	for (const k of Object.keys(USUARIO)) {

@@ -448,7 +448,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Blas Fernando Bello",
+						"nombre": "Fernando Bello",
 						"club": "IND"
 					}
 				]
@@ -487,7 +487,7 @@
 				"premio": "Golden Glove",
 				"ganadores": [
 					{
-						"nombre": "Blas Fernando Bello",
+						"nombre": "Fernando Bello",
 						"club": "IND"
 					}
 				]
@@ -727,7 +727,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Domingos Antonio Da Guia",
+						"nombre": "Domingos Da Guia",
 						"club": "BOC"
 					}
 				]
@@ -736,7 +736,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Domingos Antonio Da Guia",
+						"nombre": "Domingos Da Guia",
 						"club": "BOC"
 					}
 				]
@@ -800,7 +800,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Domingos Antonio Da Guia",
+						"nombre": "Domingos Da Guia",
 						"club": "BOC"
 					}
 				]
@@ -818,7 +818,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Domingos Antonio Da Guia",
+						"nombre": "Domingos Da Guia",
 						"club": "BOC"
 					},
 					{
@@ -895,7 +895,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Domingos Antonio Da Guia",
+						"nombre": "Domingos Da Guia",
 						"club": "BOC"
 					},
 					{
@@ -1411,7 +1411,7 @@
 				"premio": "Golden Glove",
 				"ganadores": [
 					{
-						"nombre": "Blas Fernando Bello",
+						"nombre": "Fernando Bello",
 						"club": "IND"
 					}
 				]
@@ -1420,7 +1420,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Blas Fernando Bello",
+						"nombre": "Fernando Bello",
 						"club": "IND"
 					}
 				]
@@ -1644,7 +1644,7 @@
 				"premio": "Golden Glove",
 				"ganadores": [
 					{
-						"nombre": "Blas Fernando Bello",
+						"nombre": "Fernando Bello",
 						"club": "IND"
 					}
 				]
@@ -1653,7 +1653,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Raúl Osvaldo Leguizamón",
+						"nombre": "Raúl Leguizamón",
 						"club": "IND"
 					}
 				]
@@ -1769,7 +1769,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Raúl Osvaldo Leguizamón",
+						"nombre": "Raúl Leguizamón",
 						"club": "IND"
 					},
 					{
@@ -1884,7 +1884,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Jorge Héctor Alberti",
+						"nombre": "Jorge Alberti",
 						"club": "HUR"
 					}
 				]
@@ -1958,7 +1958,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Jorge Héctor Alberti",
+						"nombre": "Jorge Alberti",
 						"club": "HUR"
 					}
 				]
@@ -1992,7 +1992,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Jorge Héctor Alberti",
+						"nombre": "Jorge Alberti",
 						"club": "HUR"
 					}
 				]
@@ -2223,7 +2223,7 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Jorge Héctor Alberti",
+						"nombre": "Jorge Alberti",
 						"club": "HUR"
 					}
 				]
@@ -2249,7 +2249,7 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					}
 				]
@@ -2465,7 +2465,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					},
 					{
@@ -2680,7 +2680,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Jorge Héctor Alberti",
+						"nombre": "Jorge Alberti",
 						"club": "HUR"
 					}
 				]
@@ -2701,7 +2701,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					},
 					{
@@ -3149,7 +3149,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					},
 					{
@@ -3258,7 +3258,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Oscar Alberto Américo Basso",
+						"nombre": "Oscar Basso",
 						"club": "SLO"
 					}
 				]
@@ -3330,7 +3330,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Oscar Alberto Américo Basso",
+						"nombre": "Oscar Basso",
 						"club": "SLO"
 					}
 				]
@@ -3352,7 +3352,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Oscar Alberto Américo Basso",
+						"nombre": "Oscar Basso",
 						"club": "SLO"
 					},
 					{
@@ -3381,7 +3381,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					},
 					{
@@ -3617,7 +3617,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					}
 				]
@@ -3945,7 +3945,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					}
 				]
@@ -4008,7 +4008,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					}
 				]
@@ -4064,7 +4064,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Norberto Antonio Yacono",
+						"nombre": "Norberto Yácono",
 						"club": "RIV"
 					},
 					{
@@ -4351,7 +4351,7 @@
 						"club": "CHA"
 					},
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "QUI"
 					},
 					{
@@ -4633,7 +4633,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					}
 				]
@@ -4706,7 +4706,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					}
 				]
@@ -4724,7 +4724,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					},
 					{
@@ -4740,7 +4740,7 @@
 						"club": "BAN"
 					},
 					{
-						"nombre": "Oscar Alberto Américo Basso",
+						"nombre": "Oscar Basso",
 						"club": "SLO"
 					}
 				]
@@ -4957,11 +4957,11 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Oscar Alberto Américo Basso",
+						"nombre": "Oscar Basso",
 						"club": "SLO"
 					},
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					},
 					{
@@ -5321,7 +5321,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					}
 				]
@@ -5393,7 +5393,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					}
 				]
@@ -5415,7 +5415,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					},
 					{
@@ -5440,7 +5440,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Oscar Hernán Mantegari",
+						"nombre": "Oscar Mantegari",
 						"club": "RIV"
 					},
 					{
@@ -5643,7 +5643,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					},
 					{
@@ -5680,7 +5680,7 @@
 						"club": "LAN"
 					},
 					{
-						"nombre": "Oscar Hernán Mantegari",
+						"nombre": "Oscar Mantegari",
 						"club": "RIV"
 					}
 				]
@@ -5777,7 +5777,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Oscar Hernán Mantegari",
+						"nombre": "Oscar Mantegari",
 						"club": "RIV"
 					}
 				]
@@ -5840,7 +5840,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Oscar Hernán Mantegari",
+						"nombre": "Oscar Mantegari",
 						"club": "RIV"
 					}
 				]
@@ -5849,7 +5849,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					}
 				]
@@ -5892,11 +5892,11 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Oscar Hernán Mantegari",
+						"nombre": "Oscar Mantegari",
 						"club": "RIV"
 					},
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					},
 					{
@@ -6005,7 +6005,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"nombre": "Marcelo Echegaray",
 						"club": "ATL"
 					}
 				]
@@ -6077,7 +6077,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"nombre": "Marcelo Echegaray",
 						"club": "ATL"
 					}
 				]
@@ -6095,7 +6095,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"nombre": "Marcelo Echegaray",
 						"club": "ATL"
 					},
 					{
@@ -6107,7 +6107,7 @@
 						"club": "ATL"
 					},
 					{
-						"nombre": "Pedro Rodolfo Dellacha",
+						"nombre": "Pedro Dellacha",
 						"club": "RAC"
 					},
 					{
@@ -6526,7 +6526,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -6535,7 +6535,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					}
 				]
@@ -6553,7 +6553,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					},
 					{
@@ -6569,7 +6569,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"nombre": "Marcelo Echegaray",
 						"club": "RIV"
 					}
 				]
@@ -6582,7 +6582,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					},
 					{
@@ -6691,7 +6691,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					}
 				]
@@ -6763,7 +6763,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					}
 				]
@@ -6781,7 +6781,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					},
 					{
@@ -6789,7 +6789,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Marcelo Edmundo Oscar Etchegaray",
+						"nombre": "Marcelo Echegaray",
 						"club": "RIV"
 					},
 					{
@@ -6864,7 +6864,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Orlando",
+						"nombre": "Orlando Peçanha",
 						"club": "BOC"
 					},
 					{
@@ -6919,7 +6919,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Orlando",
+						"nombre": "Orlando Peçanha",
 						"club": "BOC"
 					}
 				]
@@ -6982,7 +6982,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7000,7 +7000,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Orlando",
+						"nombre": "Orlando Peçanha",
 						"club": "BOC"
 					}
 				]
@@ -7018,7 +7018,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Orlando",
+						"nombre": "Orlando Peçanha",
 						"club": "BOC"
 					},
 					{
@@ -7043,7 +7043,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					},
 					{
@@ -7219,7 +7219,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7237,7 +7237,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					}
 				]
@@ -7255,7 +7255,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					},
 					{
@@ -7393,7 +7393,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7456,7 +7456,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7474,7 +7474,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Orlando",
+						"nombre": "Orlando Peçanha",
 						"club": "BOC"
 					}
 				]
@@ -7492,7 +7492,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Orlando",
+						"nombre": "Orlando Peçanha",
 						"club": "BOC"
 					},
 					{
@@ -7517,7 +7517,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					},
 					{
@@ -7630,7 +7630,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7693,7 +7693,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7711,7 +7711,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					}
 				]
@@ -7720,7 +7720,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -7729,7 +7729,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "José Manuel Ramos Delgado",
+						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					},
 					{
@@ -7754,7 +7754,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					},
 					{
@@ -8003,7 +8003,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					},
 					{
@@ -8104,7 +8104,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Oscar Miguel Malbernat",
+						"nombre": "Oscar Malbernat",
 						"club": "EST"
 					}
 				]
@@ -8176,7 +8176,7 @@
 				"premio": "FB",
 				"ganadores": [
 					{
-						"nombre": "Oscar Miguel Malbernat",
+						"nombre": "Oscar Malbernat",
 						"club": "EST"
 					}
 				]
@@ -8203,7 +8203,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Oscar Miguel Malbernat",
+						"nombre": "Oscar Malbernat",
 						"club": "EST"
 					},
 					{
@@ -8456,7 +8456,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Julio Guillermo Melendez",
+						"nombre": "Julio Meléndez",
 						"club": "BOC"
 					}
 				]
@@ -8481,7 +8481,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Antonio Ubaldo Rattin",
+						"nombre": "Antonio Rattín",
 						"club": "BOC"
 					}
 				]
@@ -8527,7 +8527,7 @@
 						"club": "HUR"
 					},
 					{
-						"nombre": "Julio Guillermo Melendez",
+						"nombre": "Julio Meléndez",
 						"club": "BOC"
 					},
 					{
@@ -8578,7 +8578,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Julio Guillermo Melendez",
+						"nombre": "Julio Meléndez",
 						"club": "BOC"
 					}
 				]
@@ -8650,7 +8650,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Julio Guillermo Melendez",
+						"nombre": "Julio Meléndez",
 						"club": "BOC"
 					}
 				]
@@ -8668,7 +8668,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Julio Guillermo Melendez",
+						"nombre": "Julio Meléndez",
 						"club": "BOC"
 					},
 					{
@@ -8806,7 +8806,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Norberto Rubén Madurga",
+						"nombre": "Norberto Madurga",
 						"club": "BOC"
 					}
 				]
@@ -8896,7 +8896,7 @@
 				"premio": "LMVP",
 				"ganadores": [
 					{
-						"nombre": "Norberto Rubén Madurga",
+						"nombre": "Norberto Madurga",
 						"club": "BOC"
 					}
 				]
@@ -8930,7 +8930,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Norberto Rubén Madurga",
+						"nombre": "Norberto Madurga",
 						"club": "BOC"
 					},
 					{
@@ -10705,7 +10705,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alberto Santos Mazzoni",
+						"nombre": "Carlos Mazzoni",
 						"club": "UNI"
 					}
 				]
@@ -10786,7 +10786,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alberto Santos Mazzoni",
+						"nombre": "Carlos Mazzoni",
 						"club": "UNI"
 					}
 				]
@@ -10804,7 +10804,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alberto Santos Mazzoni",
+						"nombre": "Carlos Mazzoni",
 						"club": "UNI"
 					},
 					{
@@ -11523,7 +11523,7 @@
 						"club": "FCO"
 					},
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					},
 					{
@@ -11854,7 +11854,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Jorge Burruchaga",
+						"nombre": "Ricardo Bochini",
 						"club": "IND"
 					}
 				]
@@ -11890,7 +11890,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					}
 				]
@@ -11971,7 +11971,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					}
 				]
@@ -11989,7 +11989,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					},
 					{
@@ -12127,7 +12127,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					}
 				]
@@ -12208,7 +12208,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					}
 				]
@@ -12226,7 +12226,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					},
 					{
@@ -12445,7 +12445,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					}
 				]
@@ -12463,7 +12463,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					},
 					{
@@ -12475,7 +12475,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Jorge Walter Theiler",
+						"nombre": "Jorge Theiler",
 						"club": "NOB"
 					},
 					{
@@ -12712,7 +12712,7 @@
 						"club": "CDE"
 					},
 					{
-						"nombre": "Jorge Walter Theiler",
+						"nombre": "Jorge Theiler",
 						"club": "NOB"
 					},
 					{
@@ -12839,7 +12839,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Jorge Walter Theiler",
+						"nombre": "Jorge Theiler",
 						"club": "NOB"
 					}
 				]
@@ -12920,7 +12920,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Jorge Walter Theiler",
+						"nombre": "Jorge Theiler",
 						"club": "NOB"
 					}
 				]
@@ -12938,7 +12938,7 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Jorge Walter Theiler",
+						"nombre": "Jorge Theiler",
 						"club": "NOB"
 					},
 					{
@@ -12950,7 +12950,7 @@
 						"club": "FCO"
 					},
 					{
-						"nombre": "Héctor Raúl Cuper",
+						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					},
 					{
@@ -13076,7 +13076,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Jorge Remigio Pautasso",
+						"nombre": "Jorge Pautasso",
 						"club": "NOB"
 					}
 				]
@@ -13157,7 +13157,7 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Jorge Remigio Pautasso",
+						"nombre": "Jorge Pautasso",
 						"club": "NOB"
 					}
 				]
@@ -13175,11 +13175,11 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Jorge Remigio Pautasso",
+						"nombre": "Jorge Pautasso",
 						"club": "NOB"
 					},
 					{
-						"nombre": "Jorge Walter Theiler",
+						"nombre": "Jorge Theiler",
 						"club": "NOB"
 					},
 					{
