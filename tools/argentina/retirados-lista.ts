@@ -150,9 +150,9 @@ const renombrar = (e: any, claveVieja: string, nac: number, no: string, ap: stri
 			delete obj[claveVieja];
 		}
 	}
-	for (const kk of Object.keys(PUESTOS.jugadores)) {
-		if (kk.startsWith(`${claveVieja} (`) && claveVieja !== claveNueva) {
-			PUESTOS.jugadores[claveNueva + kk.slice(claveVieja.length)] = PUESTOS.jugadores[kk];
+	for (const kk of [`${viejo} (${nac})`, `${viejo} (${e.nacimiento})`]) {
+		if (PUESTOS.jugadores[kk] !== undefined && viejo !== nuevo) {
+			PUESTOS.jugadores[nuevo + kk.slice(viejo.length)] = PUESTOS.jugadores[kk];
 			delete PUESTOS.jugadores[kk];
 			puestosCambiados = true;
 		}
@@ -358,20 +358,24 @@ for (const linea of lineas) {
 			case "jerarquía": {
 				controlar(campo, viejo === "0" ? "0" : viejo.replace("+", "").replace("−", "-"), j.jer ?? 0);
 				const v = numero(nuevo) ?? 0;
-				const actual = JER.jugadores[e.anuario];
+				// El homónimo que no es el primero, con su propia clave (desde la v3.5.19)
+				const kJer = (e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario;
+				const actual = JER.jugadores[kJer];
 				const cambio = `${fechaTexto}: ${viejo} → ${nuevo} (el usuario, en la página de retirados)`;
 				if (actual) {
 					actual.jerarquia = v;
 					actual.cambios = [...(actual.cambios ?? []), cambio];
 				} else {
-					JER.jugadores[e.anuario] = { jerarquia: v, por: `el usuario, en la página de retirados (${fechaTexto})`, cambios: [cambio] };
+					JER.jugadores[kJer] = { jerarquia: v, por: `el usuario, en la página de retirados (${fechaTexto})`, cambios: [cambio] };
 				}
-				hechos.push(`jerarquía ${viejo} → ${nuevo} (historicos/jerarquia.json, "${e.anuario}")`);
+				hechos.push(`jerarquía ${viejo} → ${nuevo} (historicos/jerarquia.json, "${kJer}")`);
 				break;
 			}
 			case "puesto":
 				controlar(campo, viejo, j.pos);
-				PUESTOS.jugadores[`${clave} (${nacNuevo})`] = nuevo.trim();
+				// (por nombre y nacimiento, sin el de la tanda de los homónimos:
+				// como lo busca historicos.ts)
+				PUESTOS.jugadores[`${nombreDe(e)} (${nacNuevo})`] = nuevo.trim();
 				puestosCambiados = true;
 				hechos.push(`puesto ${viejo} → ${nuevo} (historicos/puestos.json)`);
 				break;
@@ -478,6 +482,16 @@ for (const o of Object.values(DJ.jugadores) as any[]) {
 		if (nuevo !== undefined) {
 			r.nacimiento = nuevo;
 		}
+	}
+}
+// puestos.json (va por nombre y nacimiento), lo mismo
+for (const kk of Object.keys(PUESTOS.jugadores)) {
+	const m = kk.match(/^(.*) \((\d{4})\)$/);
+	const nuevo = m ? nacCambiado.get(`${norm(m[1]!)}|${m[2]}`) : undefined;
+	if (nuevo !== undefined) {
+		PUESTOS.jugadores[`${m![1]} (${nuevo})`] = PUESTOS.jugadores[kk];
+		delete PUESTOS.jugadores[kk];
+		puestosCambiados = true;
 	}
 }
 // El Salón de la Fama, lo mismo

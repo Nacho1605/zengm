@@ -60,8 +60,12 @@ for (const m of miembros) {
 	p.awards = [...(p.awards ?? []), { season: m.induccion, type: TIPO }];
 	porPuerta.set(m.puerta, (porPuerta.get(m.puerta) ?? 0) + 1);
 }
+// En pausa desde la v3.5.19 (el usuario, 07/12/2026: "vamos a poner en pausa
+// la actualización constante del Salón de la Fama para que no de más
+// errores"): el que no se encuentra (cambió su nombre o su nacimiento) queda
+// afuera con un aviso, sin frenar el armado
 if (errores.length > 0) {
-	throw new Error(`Salón de la Fama:\n${errores.join("\n")}`);
+	console.log(`Salón de la Fama, aviso (${errores.length} sin encontrar, quedan afuera):\n${errores.join("\n")}`);
 }
 console.log(
 	`Salón de la Fama: ${borrados} borrados (los de la base); ${miembros.length} miembros propios (${[...porPuerta].map(([k, v]) => `${k} ${v}`).join(", ")})`,

@@ -72,7 +72,7 @@ for linea in open(LISTA, encoding="utf-8"):
     # En las tandas: por el nombre de la lista (el de antes o el de hoy)
     cand = [e for e in tandas if norm(nombre) in (norm(nombre_tanda(e)), norm(e.get("semilla", "")))]
     if len(cand) > 1:
-        cand = [e for e in cand if (dj.get(clave(e), {}).get("nacimiento") is not None and e["nacimiento"] == nac) or e["nacimiento"] == nac or e.get("pid") is not None]
+        cand = [e for e in cand if dj.get(clave(e), {}).get("nacimiento") == nac or e["nacimiento"] == nac or e.get("pid") is not None]
     if len(cand) != 1:
         cand = [e for e in cand if not e.get("homonimo") or e["homonimo"] == 1]
     assert len(cand) == 1, (nombre, nac, len(cand))
@@ -173,8 +173,9 @@ for linea in open(LISTA, encoding="utf-8"):
             fila(campo, nuevo, hay or "–", hay == " ".join(sorted(nuevo.split())) or (nuevo == "–" and not hay))
         elif campo == "jerarquía":
             v = int(nuevo.replace("−", "-").replace("+", ""))
-            hay = jer.get(e["anuario"], {}).get("jerarquia", 0)
-            fila(campo, nuevo, f"{hay:+d} ({e['anuario']}); página {j.get('jer', 0):+d}", hay == v and j.get("jer", 0) == v)
+            k_jer = f"{e['anuario']}#{e['homonimo']}" if (e.get("homonimo") or 1) > 1 else e["anuario"]
+            hay = jer.get(k_jer, {}).get("jerarquia", 0)
+            fila(campo, nuevo, f"{hay:+d} ({k_jer}); página {j.get('jer', 0):+d}", hay == v and j.get("jer", 0) == v)
         elif campo == "puesto":
             fila(campo, nuevo, p["pos"], p["pos"] == nuevo)
         elif campo == "país":

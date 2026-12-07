@@ -77,18 +77,31 @@ oficial.
      `premios/a-mano.json`), "parientes" en `historicos/desde-juego.json`; si
      cambia una jerarquía o un nombre, rehacer las tandas.
   4. Solo con "armá": UN armado, validación, control de las listas
-     (`retirados-lista-control.py`) y `salon-de-la-fama.py` (si cambia,
-     `--escribir` y rearmar solo si hace falta); commit, push, las páginas en
-     los mismos links, el `.json.gz` y un resumen corto. Los dos armados con
-     la misma huella, solo si los pide.
+     (`retirados-lista-control.py`); commit, push, las páginas en los mismos
+     links, el `.json.gz` y un resumen corto. Los dos armados con la misma
+     huella, solo si los pide. **Salón de la Fama en pausa desde la v3.5.19**
+     (el usuario, 07/12: "para que no de más errores"): no correr
+     `salon-de-la-fama.py`; el armado usa la lista guardada y no frena.
+     Antes decía: "y `salon-de-la-fama.py` (si cambia, `--escribir` y
+     rearmar solo si hace falta)".
   5. Nada de controles, informes ni herramientas extra sin pedido; el armado
      se espera en un solo paso. Esfuerzo medio para las listas de rutina.
+  6. **Un error no rehace la carga** (desde la v3.5.19; la v3.5.19 tardó más
+     de una hora por cuatro errores al final del armado, 9 minutos cada uno;
+     el usuario: "Es una LO-CU-RA"): `armar-v2.sh` corre primero
+     `control-previo.ts` (segundos: premios, puestos por temporada,
+     parientes y lo anotado contra las tandas; si falla, no arma) y guarda
+     los intermedios: si un paso falla, se arregla y se sigue con
+     `DESDE=paso` (ver el encabezado de `armar-v2.sh`). Antes de armar,
+     correr `node tools/argentina/control-previo.ts` sirve para ver los
+     problemas sin esperar.
 
 ## Cómo se arma el archivo
 
 ```bash
 export PATH=/opt/node24/bin:$PATH   # Node 24 (los .ts corren directo)
-tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json
+node tools/argentina/control-previo.ts             # segundos: lo que frenaría el armado (lo corre armar-v2.sh primero)
+tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json   # si un paso falla: DESDE=paso (encabezado del script)
 node tools/argentina/validar.ts ARCHIVO.json     # esquema oficial: 0 errores
 node tools/argentina/auditar.ts ARCHIVO.json     # 60 controles
 node tools/argentina/escalera.ts ARCHIVO.json 52 EQUIPO   # OVR por posición

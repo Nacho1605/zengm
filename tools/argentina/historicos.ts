@@ -148,7 +148,7 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 		const o = DESDE_JUEGO[claveHistorico(e)] ?? {};
 		// (el homónimo que no es el primero no lleva la jerarquía del nombre del
 		// anuario, como en historicos-tanda.py; desde la v3.5.18)
-		const leyenda = /^tanda-[12]\.json$/.test(archivo) || e.pid !== undefined || (CON_JERARQUIA.has(e.anuario) && (e.homonimo ?? 1) === 1);
+		const leyenda = /^tanda-[12]\.json$/.test(archivo) || e.pid !== undefined || (CON_JERARQUIA.has(e.anuario) && (e.homonimo ?? 1) === 1) || CON_JERARQUIA.has(`${e.anuario}#${e.homonimo}`);
 		if (e.pid !== undefined) {
 			const p = league.players.find((x: any) => x.pid === e.pid);
 			return { e, nombre: [p?.firstName, p?.lastName].filter(Boolean).join(" "), nac: o.nacimiento ?? p?.born.year, leyenda };

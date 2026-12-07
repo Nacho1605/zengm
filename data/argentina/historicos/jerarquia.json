@@ -400,13 +400,6 @@
         "07/12/2026: 0 → +6 (el usuario, en la página de retirados)"
       ]
     },
-    "LOPEZ, Miguel Angel": {
-      "jerarquia": 3,
-      "por": "el usuario, en la página de retirados (07/12/2026)",
-      "cambios": [
-        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
-      ]
-    },
     "MADURGA, Norberto Rubén": {
       "jerarquia": 1,
       "por": "el usuario, en la página de retirados (07/12/2026)",
@@ -426,6 +419,14 @@
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+      ]
+    },
+    "LOPEZ, Miguel Angel#2": {
+      "jerarquia": 3,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
+        "07/12/2026: era del López de 1944 (homónimo 2), no del arquero de 1919: pasa a \"LOPEZ, Miguel Angel#2\" (v3.5.19)"
       ]
     }
   }

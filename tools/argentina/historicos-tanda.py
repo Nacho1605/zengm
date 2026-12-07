@@ -676,7 +676,10 @@ for item in TANDA:
         tit = sum(f["titular"] for f in filas if f["temporada"] == s)
         entro = sum(f["entro"] for f in filas if f["temporada"] == s)
         goles = sum(f["goles"] for f in filas if f["temporada"] == s)
-        jer = JER.get(anuario, {}).get("jerarquia", 0) if not extra.get("homonimo") or extra["homonimo"] == 1 else 0
+        # El homónimo que no es el primero, solo con la suya ("ANUARIO#N", desde
+        # la v3.5.19: la +3 de Miguel Ángel López de 1944 había ido al de 1919)
+        hom = extra.get("homonimo")
+        jer = JER.get(f"{anuario}#{hom}", {}).get("jerarquia", 0) if hom and hom > 1 else JER.get(anuario, {}).get("jerarquia", 0)
         como = "contra los de su línea ese año"
         d32 = detalle.get((s, anuario), {})
         da = arq.get((s, anuario), {})

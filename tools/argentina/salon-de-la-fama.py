@@ -126,11 +126,12 @@ for e in leyendas.values():
 for f in sorted((DATOS / "historicos").glob("tanda-*.json")):
     t = json.load(open(f))
     for e in t if isinstance(t, list) else t["jugadores"]:
-        if e.get("anuario") in jer and "pid" not in e and (e.get("homonimo") or 1) == 1:
+        k_jer = f"{e.get('anuario')}#{e['homonimo']}" if (e.get("homonimo") or 1) > 1 else e.get("anuario")
+        if k_jer in jer and "pid" not in e:
             n = " ".join(x for x in (e["nombre"], e["apellido"]) if x)
             clave = f"{n} ({e['nacimiento']})" if e.get("homonimo") else n
             nac = desde_juego.get(clave, {}).get("nacimiento", e["nacimiento"])
-            jer_nombre[(sin_tildes(n), nac)] = jer[e["anuario"]]["jerarquia"]
+            jer_nombre[(sin_tildes(n), nac)] = jer[k_jer]["jerarquia"]
 
 ret = []
 for p in d["players"]:

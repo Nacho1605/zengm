@@ -15,7 +15,6 @@ Lo escribe `tools/argentina/salon-de-la-fama.py --escribir` (reglas en `LEEME.md
 | Edgardo Norberto Andrada (1940) | 1960-1982 | carrera | 40.7 | 1987 | Golden Glove; 495 titularidades, nivel 73.0 |
 | Miguel Ángel Santoro (1942) | 1962-1974 | carrera | 39.5 | 1979 | Golden Glove; 2 títulos; 407 titularidades, nivel 72.6 |
 | Juan Elías Yustrich (1912) | 1932-1941 | carrera | 35.9 | 1946 | Golden Glove 2, All-Rookie; 2 títulos; 346 titularidades, nivel 69.8 |
-| Miguel Ángel López (1919) | 1939-1945 | jerarquía | 8.4 | 1950 | 183 titularidades, nivel 65.4; jerarquía +3 |
 | José Luis Félix Chilavert (1966) | 1985-1988 | leyenda | 5.1 | 2009 | 137 titularidades, nivel 62.8; leyenda de la base, 67 |
 | Sergio Goycochea (1963) | 1983-1988 | leyenda | 3.1 | 2004 | 1 título; 69 titularidades, nivel 47.6; leyenda de la base, 63 |
 | Óscar Córdoba (1970) | sin carrera en el archivo | leyenda | 0.0 | 2014 | leyenda de la base, 64 |

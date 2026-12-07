@@ -79,7 +79,7 @@ const tandaDe = new Map<number, number>();
 // con el nacimiento de la tanda; desde la v3.5.18) y los homónimos que no
 // llevan la jerarquía del nombre del anuario (el segundo y los que siguen)
 const claveDe = new Map<number, string>();
-const homonimoSinJer = new Set<number>();
+const homonimoSinJer = new Map<number, string>();
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
@@ -92,7 +92,7 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
 		claveDe.set(p.pid, claveHistorico(e));
 		if ((e.homonimo ?? 1) > 1) {
-			homonimoSinJer.add(p.pid);
+			homonimoSinJer.set(p.pid, `${e.anuario}#${e.homonimo}`);
 		}
 	}
 }
@@ -218,7 +218,8 @@ for (const p of retirados) {
 	const clubes = [...new Set((p.stats ?? []).filter((s: any) => !s.playoffs).map((s: any) => abbrevDe.get(s.tid)))];
 	// La jerarquía va por el nombre del anuario; el homónimo (el segundo y los
 	// que siguen) no la lleva (desde la v3.5.18, como historicos-tanda.py)
-	const jerDe = homonimoSinJer.has(p.pid) ? undefined : JER[anuarioDe.get(p.pid) ?? ""];
+	// (desde la v3.5.19, el homónimo con la suya: "ANUARIO#N")
+	const jerDe = homonimoSinJer.has(p.pid) ? JER[homonimoSinJer.get(p.pid)!] : JER[anuarioDe.get(p.pid) ?? ""];
 	const j: any = {
 		id,
 		...(id === nombre(p) ? {} : { nom: nombre(p) }),
