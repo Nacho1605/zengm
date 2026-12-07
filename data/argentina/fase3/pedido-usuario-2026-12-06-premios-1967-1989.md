@@ -19,3 +19,19 @@ parte 3 ya están cargadas: no hace falta leer los anuarios), las reglas de
 coherencia de 1932-1966 y la lista mundial de BigSoccer (llega a 1994).
 Playmaker: el mejor creador (enganches y punteros de la formación, por su
 puntaje y los goles de su club), avisando que es una estimación; o vacío.
+
+## Respuesta del usuario (07/12/2026)
+
+Tal cual:
+
+> Me parece una buena metodología.
+>
+> Tengo las siguientes peticiones:
+>
+> 1. Dejar bien en claro cuál es el algoritmo usado para elegir cada premio
+> 2. Devolver el resultado en un MD para poder debatir
+> 3. En el caso de Golden Glove, BDO, DPOY, ROY, MIP, Playmaker Award y premios por puesto, dar cinco nombres posibles y una cantidad indeterminada de menciones honoríficas (dependiendo de qué tan ajustada es esa camada). Para el FMVP dar solo tres nombres.
+> 4. Para los equipos ideales (por puesto) y All-Rookie dar dos quintetos ideales, el titular y el suplente. También utilizaremos menciones honoríficas.
+> 5. Hacer la comparación con estadísticas duras (anuarios) y la lista mundial de BigSoccer (1966-1994).
+>
+> Buena suerte.

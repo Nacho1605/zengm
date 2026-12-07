@@ -1147,6 +1147,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**07/12/2026 (sin versión): propuesta de premios 1967-1989 por algoritmo.**
+- El usuario no puede elegir el Playmaker y Gemini no llega a leer los
+  anuarios de 1967-1989 enteros: "¿Crees que podríamos trabajarlos nosotros
+  mismos a través de un algoritmo?". Aceptó la metodología y pidió: el
+  algoritmo de cada premio bien claro, un MD para debatir, cinco nombres y
+  menciones (FMVP, tres), dos quintetos (titular y suplente) en los equipos
+  ideales y el All-Rookie, y la comparación con los anuarios y la lista
+  mundial 1966-1994 (tal cual en
+  `fase3/pedido-usuario-2026-12-06-premios-1967-1989.md`).
+- `tools/argentina/premios-1967-1989.py` (D.json de la v3.3.4) →
+  `premios/propuesta-1967-1989-2026-12-07.md` (el algoritmo, un resumen y
+  cada temporada) y `premios/listas/propuesta-2026-12-07-1967-1989.txt` (los
+  propuestos, con el formato de premios-lista.ts; SIN aplicar).
+- Medidas: el puntaje de los históricos (edad 27, sin jerarquía; en 1985, un
+  solo torneo, referencia = 8 partidos o más), los goles en contra con él en
+  cancha (parte 3, con los minutos de goles, cambios y expulsiones), la
+  lista mundial como empujón (como en 1932-1966, con la cobertura de cada
+  lista: hasta 1984, media temporada; desde 1986, la temporada entera) y las
+  reglas de coherencia de 1932-1966. Playmaker estimado con una fórmula
+  ajustada en 1932-1966 (puesto y goles de jugada de los compañeros con él en
+  cancha): su elegido estuvo entre los 5 que más pases dieron en 22 de 35
+  años.
+- Comprobado: dos corridas dan el mismo MD y la misma lista; los 802
+  nombres de la lista existen en la v3.5.15 con esa temporada y ese club (14
+  leyendas de la base sin carrera esos años, que premios-a-mano.ts acepta por
+  nombre); sin arqueros en los TOTS, nadie en dos quintetos, ningún club con
+  más de 3 por quinteto, DPOY con su premio de puesto y en el TOTS titular,
+  ROY en el All-Rookie y BDO en un quinteto titular. Parte 3 contra parte 2:
+  partidos iguales en 17.528 de 17.913 (jugador, temporada y club).
+- Pendiente del usuario: corregir la propuesta; duda abierta, si el Playmaker
+  se limita a los enganches.
+
 **06/12/2026 (v3.5.15): los arqueros fuera del TOTS-D; pregunta del Playmaker 1967-1989.**
 - El usuario (tal cual en `premios/listas/2026-12-06-14-arqueros-tots-d.txt`):
   "¿Cómo podemos proseguir para el período 1967-1989 considerando que no
