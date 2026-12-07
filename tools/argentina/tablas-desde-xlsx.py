@@ -3,7 +3,7 @@
 #
 #   python3 tools/argentina/tablas-desde-xlsx.py data/argentina/tablas-historicas/fuente/ARCHIVO.xlsx
 #
-# Lee la hoja "Todas" (Año, Torneo, Pos, Equipo, general, local, visitante y
+# Lee la hoja "Todas" ("Tabla" en el anuario de 1931; Año, Torneo, Pos, Equipo, general, local, visitante y
 # Observaciones) y la hoja "Notas anuario", y escribe un archivo por temporada
 # en data/argentina/tablas-historicas/AÑO.json (lo lee titulos.ts). Si el
 # archivo ya existe (1932 y 1936, copiados a mano de las capturas), comprueba
@@ -37,9 +37,13 @@ CLUBES = json.load(open(Path(__file__).resolve().parents[2] / "data/argentina/cl
 CLAVES = ["pj", "g", "e", "p", "gf", "gc", "pts"]
 
 wb = openpyxl.load_workbook(sys.argv[1], data_only=True)
-filas = list(wb["Todas"].iter_rows(min_row=2, values_only=True))
+# El anuario de 1931 (07/12/2026) trae la tabla en la hoja "Tabla" y la
+# página en las notas; lo demás, igual
+ANUARIO_1931 = "Todas" not in wb.sheetnames
+filas = list(wb["Tabla" if ANUARIO_1931 else "Todas"].iter_rows(min_row=2, values_only=True))
 notas = {}
-for anio, torneo, nota in wb["Notas anuario"].iter_rows(min_row=2, values_only=True):
+for r in wb["Notas anuario"].iter_rows(min_row=2, values_only=True):
+    anio, torneo, nota = r[0], r[1], r[-1]
     if nota:
         notas.setdefault((anio, torneo), []).append(nota)
 
@@ -89,6 +93,8 @@ if problemas:
     raise SystemExit("\n".join(problemas))
 
 FUENTE = "Planilla del usuario (01/12/2026), tablas de posiciones 1932-1966 de los anuarios 'Fútbol Argentino: Crónicas y Estadísticas' (hoja 'Todas'; notas de la hoja 'Notas anuario')."
+if ANUARIO_1931:
+    FUENTE = "Anuario 1931 del proyecto 'Anuarios' del usuario (07/12/2026, tablas-historicas/fuente/anuario_1931.xlsx): la primera temporada de la liga (hoja 'Tabla'; notas de la hoja 'Notas anuario')."
 escritos = []
 for anio, torneos in por_anio.items():
     ruta = DIR / f"{anio}.json"

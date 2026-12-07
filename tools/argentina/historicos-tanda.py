@@ -5,7 +5,18 @@
 #
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-tanda.py D.json JUGADORES_1932_1966.xlsx ANUARIOS_1967_1989.xlsx SALIDA.json \
-#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12] [--tanda 2|3|4]
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12] [--tanda 2|3|4|5]
+#       [--1931 ANUARIO_1931.xlsx]
+#
+# --1931 (07/12/2026; el usuario: "Este es, oficialmente, el COMIENZO de la
+# historia de la liga: la primera temporada"): el anuario de 1931, con las
+# mismas hojas que la planilla de 1932-1966. A los que siguieron jugando se
+# les suma la temporada 1931 (conservan su nacimiento estimado y su puesto de
+# carrera: el debut a los 20 cuenta desde 1932); los que solo jugaron en 1931
+# (o en 1931 y, después de un hueco de 10 años, otro con el mismo nombre)
+# van a la tanda 5 (--tanda 5), al final: así ningún pid cambia. Draft: nunca
+# antes de 1931 (el usuario: "no tiene que haber ningún jugador real ni nada
+# por el estilo que esté fuera del rango 1931–2026").
 #
 # --tanda 2: las leyendas de la base retiradas hasta 1990 (sin la opción, la
 # tanda 1: los 14 grandes).
@@ -81,6 +92,8 @@ METODO_0212 = "--metodo-02-12" in _ARGS
 if METODO_0212 and FORMACIONES:
     raise SystemExit("--metodo-02-12 va sin --formaciones")
 NUMERO = int(_ARGS[_ARGS.index("--tanda") + 1]) if "--tanda" in _ARGS else 1
+A1931 = _ARGS[_ARGS.index("--1931") + 1] if "--1931" in _ARGS else None
+PRIMERA = 1931  # la primera temporada de la liga
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
 # tabla de goleadores históricos del usuario cuando están; los demás, como los
@@ -204,14 +217,16 @@ if NUMERO == 2:
     TANDA = TANDA_2
 elif NUMERO == 4:
     TANDA = TANDA_4
-elif NUMERO == 3 and not FORMACIONES:
-    raise SystemExit("La tanda 3 va con --formaciones")
-elif NUMERO not in (1, 3, 4):
+elif NUMERO in (3, 5) and not FORMACIONES:
+    raise SystemExit("Las tandas 3 y 5 van con --formaciones")
+elif NUMERO == 5 and not A1931:
+    raise SystemExit("La tanda 5 va con --1931")
+elif NUMERO not in (1, 3, 4, 5):
     raise SystemExit(f"No hay tanda {NUMERO}")
 PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú", "ESP": "España", "COL": "Colombia", "BOL": "Bolivia", "ECU": "Ecuador", "ITA": "Italia", "VEN": "Venezuela"}
 
 argv = sys.argv
-sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B] + (["--formaciones", FORMACIONES] if FORMACIONES else [])
+sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B] + (["--formaciones", FORMACIONES] if FORMACIONES else []) + (["--1931", A1931] if A1931 else [])
 g = runpy.run_path(str(RAIZ / "tools/argentina/historicos-ovr-temporada.py"))
 sys.argv = argv
 detalle, arq, JUG, JA, CAMP = g["detalle"], g["arq"], g["JUG"], g["JA"], g["CAMP"]
@@ -219,6 +234,7 @@ temporada, valores, REF, GRUPO, G, PUESTO = g["temporada"], g["valores"], g["REF
 modelo, gpm, gpm26, ppg, camp, CLUBES = g["modelo"], g["gpm"], g["gpm26"], g["ppg"], g["camp"], g["CLUBES"]
 lugares, leyendas, debut, JER, REGULAR = g["lugares"], g["leyendas"], g["debut"], g["JER"], g["REGULAR"]
 det67 = g.get("det67", {})
+LUGARES31 = g.get("lugares31", {})
 
 
 def suavizar(serie, lam=0.1, zigzag=0.3, salto=8, plena=30):
@@ -315,6 +331,15 @@ for (s, gr), xs in valores.items():
         reg = [v for v, _, pj in xs if pj >= REGULAR]
         ref1966[gr] = (float(np.mean(reg)), float(np.std(reg)))
 HUECO = 10  # años sin jugar a partir de los cuales es otro jugador (homónimo)
+
+
+def anios_con_pj(n):
+    return sorted({s for s, _, r in FILAS_DE[n] if (r[6] or 0) > 0})
+
+
+# --1931: los que solo jugaron en 1931, o en 1931 y después de un hueco (otro
+# jugador con el mismo nombre): la tanda 5. Las otras tandas no toman su 1931
+SOLO31 = {n for n in FILAS_DE if (a := anios_con_pj(n)) and a[0] == PRIMERA and (len(a) == 1 or a[1] - PRIMERA >= HUECO)}
 # Homónimos que el hueco no separa, por grupos de clubes (abreviaturas del
 # archivo). El usuario, 06/12/2026: "Son cuatro Miguel Ángel Rodríguez
 # distintos. Uno con carrera en RIV, BOC, FCO y PLA, otro con carrera solo en
@@ -340,7 +365,8 @@ SEPARAR = {
     "DOMINGUEZ, Jorge": [{"RIV", "ATL", "FCO", "BAN", "RAC"}, {"clubes": {"EBA"}, "nombre": "Jorge Antonio"}, {"clubes": {"BOC"}, "nombre": "Jorge Carlos"}],
     # "QUI, CHA, FCO/GIM y EST/HUR/RAC" (el de Andes 1969 ya estaba aparte)
     "RODRIGUEZ, Roberto": [{"QUI"}, {"CHA"}, {"FCO", "GIM"}, {"EST", "HUR", "RAC"}],
-    "RODRIGUEZ, Francisco": [{"anios": set(range(1932, 1934))}, {"anios": set(range(1939, 1953))}],
+    # (el de 1932-1933 jugó también en 1931, en Huracán, como en 1932)
+    "RODRIGUEZ, Francisco": [{"anios": set(range(1931, 1934))}, {"anios": set(range(1939, 1953))}],
     # Desde la v3.5.19 (el usuario, 07/12/2026: "Los siete partidos de ese
     # Miguel Ángel López deben ser traspasados a otro jugador"): UNI 1970 y SMT
     # 1971, aparte del de 1964-1975 (un grupo puede llevar "clubes" y "anios")
@@ -459,7 +485,7 @@ def pais_por_procedencia(proc):
 
 
 SUST = defaultdict(Counter)  # tanda 3: puesto de los que solo entraron (el del titular que salió)
-if NUMERO == 3:
+if NUMERO in (3, 5):
     import openpyxl
 
     for e in LEY:
@@ -497,8 +523,25 @@ if NUMERO == 3:
     ya = {a for a, _, _ in TANDA_1 + TANDA_2 + TANDA_4}
     pendientes = {e["nombreAnuario"] for e in LEY if e.get("nombreAnuario")} - ya
     TANDA = []
-    for n in sorted(FILAS_DE):
-        anios = sorted({s for s, _, r in FILAS_DE[n] if (r[6] or 0) > 0})
+    for n in sorted(SOLO31) if NUMERO == 5 else []:
+        # Tanda 5 (anuario de 1931): uno por nombre; si el nombre sigue
+        # después del hueco, este es el último de sus homónimos
+        otros = [s for s in anios_con_pj(n) if s != PRIMERA]
+        tramos = sum(1 for a, b in zip([None] + otros, otros) if a is None or b - a >= HUECO)
+        no, ap = nombre_juego(n)
+        semilla = None
+        if n in NOMBRE_CORREGIDO:
+            semilla = " ".join(x for x in (no, ap) if x)
+            c = NOMBRE_CORREGIDO[n]
+            no, ap = (c, ap) if isinstance(c, str) else (c["nombre"], c["apellido"])
+        numero = tramos + 1 if otros else None
+        c = NOMBRES_USUARIO.get(f"{n}#{numero}") if numero else None
+        if c:
+            semilla = semilla or " ".join(x for x in (no, ap) if x)
+            no, ap = c["nombre"], c["apellido"]
+        TANDA.append((n, no, ap, {"anios": {PRIMERA}, "homonimo": numero, **({"semilla": semilla} if semilla else {})}))
+    for n in sorted(FILAS_DE) if NUMERO == 3 else []:
+        anios = sorted({s for s, _, r in FILAS_DE[n] if (r[6] or 0) > 0 and not (s == PRIMERA and n in SOLO31)})
         if not anios:
             continue
         segs = [[anios[0]]]
@@ -591,8 +634,12 @@ for item in TANDA:
     anuario, nombre, apellido = item[:3]
     extra = item[3] if len(item) > 3 else {}
     anios = extra.get("anios")
-    tres = NUMERO == 3
-    filas_j = [x for x in FILAS_DE[anuario] if (anios is None or x[0] in anios) and ("clubes" not in extra or CLUBES[x[1]] in extra["clubes"])]
+    tres = NUMERO in (3, 5)
+    filas_j = [
+        x
+        for x in FILAS_DE[anuario]
+        if (anios is None or x[0] in anios) and ("clubes" not in extra or CLUBES[x[1]] in extra["clubes"]) and not (x[0] == PRIMERA and anuario in SOLO31 and NUMERO != 5)
+    ]
     if tres:
         pj_arq = sum(r[6] or 0 for _, _, r in filas_j if r[5] == "Arquero")
         es_arquero = pj_arq * 2 >= sum(r[6] or 0 for _, _, r in filas_j) and pj_arq > 0
@@ -631,7 +678,7 @@ for item in TANDA:
         # titular que salió cuando entró él
         cuenta = Counter()
         if min(anios_j) <= 1966:
-            for lugar, k in lugares.get(anuario, {}).items():
+            for lugar, k in (LUGARES31 if NUMERO == 5 else lugares).get(anuario, {}).items():
                 cuenta[PUESTO[lugar]] += k
         for s in anios_j:
             d = DET67_DE[anuario].get(s)
@@ -667,7 +714,10 @@ for item in TANDA:
     if ley:
         pos = ley["pos"]
     deb = min(anios_j)
-    nac = ley["nacimiento"] if ley else deb - 20
+    # Nacimiento estimado: debut a los 20, sin contar 1931 si siguió jugando
+    # (los que ya estaban antes del anuario de 1931 conservan el suyo)
+    deb_nac = min((s for s in anios_j if s != PRIMERA), default=deb)
+    nac = ley["nacimiento"] if ley else deb_nac - 20
 
     # OVR por temporada
     temporadas = {}
@@ -764,7 +814,7 @@ for item in TANDA:
     gol = GOLEADORES.get(f"{nombre} {apellido}")
     if tres and not gol:
         ap_n = clave_goleador(apellido or nombre)
-        cand = [x for d in (0, -1, 1) for x in GOL_DEBUT.get(deb + d, []) if clave_goleador(x["jugador"]).endswith(" " + ap_n)]
+        cand = [x for d in (0, -1, 1) for x in GOL_DEBUT.get(deb_nac + d, []) if clave_goleador(x["jugador"]).endswith(" " + ap_n)]
         if len(cand) == 1:
             gol = cand[0]
     proc = None
@@ -808,7 +858,9 @@ for item in TANDA:
         # 2026 → draft 2025); el usuario corrigió así los 14 de la tanda 1 en el
         # juego (04/12/2026, historicos/desde-juego.json). Hasta la tanda 1, el
         # año del debut.
-        entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": deb - 1}
+        # Nunca antes de 1931 (el usuario, 07/12/2026: nada "fuera del rango
+        # 1931–2026"): los que debutaron en 1931, draft 1931
+        entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": max(deb - 1, PRIMERA)}
         if tres:
             # College (tanda 3): el club de donde llegó a su primer club de
             # Primera, según la planilla ("Procedencia"; así corrigió el
@@ -828,15 +880,16 @@ for item in TANDA:
     if not tres:
         serie = ", ".join(f"{t['temporada']} {t['ovr']}{'*' if t.get('suavizada') else ''}" for t in entrada["temporadas"])
         print(f"{nombre} {apellido} ({pos}, {nac}{'?' if not ley else ''}, {entrada.get('altura', 'altura del archivo')} cm): {serie}")
-if NUMERO == 3:
+if NUMERO in (3, 5):
     ovrs = [t["ovr"] for e in tanda for t in e["temporadas"]]
     mejores = [max(t["ovr"] for t in e["temporadas"]) for e in tanda]
-    print(f"Tanda 3: {len(tanda)} jugadores ({sum(1 for e in tanda if e.get('homonimo'))} de nombres repetidos, separados por un hueco de {HUECO} años); "
+    print(f"Tanda {NUMERO}: {len(tanda)} jugadores ({sum(1 for e in tanda if e.get('homonimo'))} de nombres repetidos, separados por un hueco de {HUECO} años); "
           f"{len(ovrs)} temporadas; OVR de {min(ovrs)} a {max(ovrs)}; mejor OVR de cada uno: {min(mejores)} a {max(mejores)}; "
           f"sin puesto en las formaciones: {len(sin_puesto)}; arqueros: {sum(1 for e in tanda if e['pos'] == 'C')}; "
           f"del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}")
 
 NOTA_TANDA = {
+    5: " Quinta tanda (07/12/2026, el anuario de 1931 del usuario: 'Este es, oficialmente, el COMIENZO de la historia de la liga: la primera temporada'): los que solo jugaron en 1931 (o en 1931 y, después de un hueco de 10 años, otro con el mismo nombre: 'homonimo', el último), como la tercera tanda; draft 1931.",
     3: " Tercera tanda (04/12/2026, el usuario: 'quiero que carguemos en la v3.5.0 los 9.000+ jugadores'; 'para los históricos NO hay ni piso ni techo'): todos los de las planillas, menos los de las tandas 1 y 2 y las leyendas de la base que siguieron después de 1990. Nombre con las tildes más comunes; 'homonimo': el mismo nombre separado por un hueco de 10 años o más; 'procedencia': de dónde llegó a su primer club (College); 'paisEstimado': por la procedencia; 'puestoEstimado': sin formaciones.",
     4: " Cuarta tanda (07/12/2026, el usuario, con su lista de premios 1967-1989: 'hay jugadores que no están cargados en el archivo (cárgalos)'): las leyendas de la base que siguieron jugando después de 1990, con su carrera de las planillas (hasta 1989), su puesto del archivo ('posAnuarios': el de las planillas, si es otro) y el retiro de la base.",
     2: " Segunda tanda (04/12/2026, el usuario: 'Sí, carga solo a los que se retiraron hasta 1990'): las leyendas de la base retiradas hasta 1990, con su puesto del archivo ('posAnuarios': el de las planillas, si es otro).",
@@ -851,6 +904,6 @@ json.dump(
     },
     open(SALIDA, "w"),
     ensure_ascii=False,
-    **({"separators": (",", ":")} if NUMERO == 3 else {"indent": "\t"}),
+    **({"separators": (",", ":")} if NUMERO in (3, 5) else {"indent": "\t"}),
 )
 print(f"{len(tanda)} jugadores en {SALIDA}")

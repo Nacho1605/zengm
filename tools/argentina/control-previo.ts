@@ -11,6 +11,7 @@
 // - lo anotado (desde-juego.json, rasgos.json, puestos.json,
 //   temporadas-usuario.json) llega a un jugador de las tandas: si no, se
 //   perdería sin aviso (pasa cuando cambia un nombre o un nacimiento);
+// - nada antes de 1931 (drafts y temporadas; desde el 07/12/2026);
 // - Salón de la Fama (en pausa desde la v3.5.19): solo avisa.
 // Uso: node tools/argentina/control-previo.ts (lo corre armar-v2.sh primero;
 // si encuentra un problema, el armado no arranca).
@@ -130,6 +131,20 @@ for (const [k, o] of Object.entries(DJ)) {
 		if (es.length !== 1) {
 			errores.push(`Parientes de ${k}: ${r.nombre} (${r.nacimiento}): ${es.length === 0 ? "no está" : `hay ${es.length}`}`);
 		}
+	}
+}
+
+// Nada antes de 1931, la primera temporada de la liga (el usuario, 07/12/2026:
+// "no tiene que haber ningún jugador real ni nada por el estilo que esté
+// fuera del rango 1931–2026"): ni drafts ni temporadas
+for (const [k, o] of Object.entries(DJ)) {
+	if (o.draftAnio !== undefined && o.draftAnio !== null && o.draftAnio < 1931) {
+		errores.push(`desde-juego.json: ${k}, draft ${o.draftAnio} (antes de 1931)`);
+	}
+}
+for (const e of tandas) {
+	if (e.draft?.anio < 1931 || e.temporadas.some((t: any) => t.temporada < 1931)) {
+		errores.push(`Tandas: ${nombreTanda(e)} tiene un draft o una temporada antes de 1931`);
 	}
 }
 

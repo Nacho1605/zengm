@@ -5,7 +5,7 @@
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-ovr-temporada.py D.json JUGADORES_1932_1966.xlsx SALIDA.md \
 #       [--anuarios ANUARIOS_1967_1989.xlsx] [--temporadas 1937,1938,1945] [--jugadores "APELLIDO, Nombre;..."]
-#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx]
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--1931 ANUARIO_1931.xlsx]
 #
 # Con --anuarios y --formaciones (desde el 04/12/2026), también los de campo
 # de 1967-1989, con el puesto de cada temporada por el Orden de las
@@ -124,6 +124,7 @@ JER = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
 wb = openpyxl.load_workbook(sys.argv[2], read_only=True, data_only=True)
 JUG = [r for r in list(wb["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
 lugares = defaultdict(Counter)
+lugares31 = {}  # --1931: el lugar en las formaciones de 1931
 orden = defaultdict(list)
 for r in list(wb["Formaciones"].iter_rows(values_only=True))[1:]:
     if r and r[0] is not None and r[7] == "Titular":
@@ -135,6 +136,32 @@ for v in orden.values():
 debut = {}
 for r in JUG:
     debut[r[3]] = min(debut.get(r[3], 9999), r[0])
+# --1931 (07/12/2026): el anuario de 1931, la primera temporada de la liga
+# (el usuario: "Este es, oficialmente, el COMIENZO de la historia de la liga"),
+# con las mismas hojas que la planilla de 1932-1966. Sus filas se suman a las
+# de los jugadores; los que ya estaban conservan su puesto de carrera (el
+# lugar en las formaciones de 1932-1966) y su debut para el nacimiento
+# estimado (así no cambian sus claves ni sus otras temporadas); los que solo
+# jugaron en 1931 toman los de 1931.
+if opcion("--1931"):
+    w31 = openpyxl.load_workbook(opcion("--1931"), read_only=True, data_only=True)
+    J31 = [r for r in list(w31["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+    if {r[0] for r in J31} != {1931}:
+        raise SystemExit("--1931: la hoja Jugadores trae otros años")
+    JUG += J31
+    orden31 = defaultdict(list)
+    for r in list(w31["Formaciones"].iter_rows(values_only=True))[1:]:
+        if r and r[0] is not None and r[7] == "Titular":
+            orden31[(r[0], r[1], r[2], r[3], r[4], r[5])].append((r[13], r[6]))
+    for v in orden31.values():
+        if len(v) == 11:
+            for i, (_, j) in enumerate(sorted(v)):
+                lugares31.setdefault(j, Counter())[i + 1] += 1
+    for j, c in lugares31.items():
+        if j not in lugares:
+            lugares[j] = c
+    for r in J31:
+        debut.setdefault(r[3], 1931)
 
 # Temporadas de cada jugador
 tem = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter()})
@@ -148,12 +175,16 @@ for r in JUG:
 valores = defaultdict(list)  # (temporada, línea) -> [(valor, nombre, pj)]
 detalle = {}
 for (s, nombre), t in tem.items():
-    if not lugares.get(nombre):
+    # 1931 y después de un hueco de 10 años o más: otro jugador con el mismo
+    # nombre (la tanda 5), con su lugar y su debut de 1931
+    otro31 = s == 1931 and debut[nombre] - 1931 >= 10
+    lug = lugares31.get(nombre) if otro31 else lugares.get(nombre)
+    if not lug:
         continue
-    pos = PUESTO[lugares[nombre].most_common(1)[0][0]]
+    pos = PUESTO[lug.most_common(1)[0][0]]
     g = G[pos]
     ley = leyendas.get(nombre)
-    nac = ley["nacimiento"] if ley else debut[nombre] - 20
+    nac = ley["nacimiento"] if ley else (1931 if otro31 else debut[nombre]) - 20
     club = t["clubes"].most_common(1)[0][0]
     tit = min(t["tit"], 34)
     entro = min(t["entro"], max(34 - tit, 0))

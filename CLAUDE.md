@@ -134,14 +134,14 @@ node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nom
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
 python3 -I tools/argentina/anuarios-parte3-verificar.py PARTE3.xlsx PARTE2.xlsx  # control de goles y formaciones 1967-1989 contra la parte 2
-python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json]  # control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
-python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/historicos/puestos-por-temporada.json  # puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
+python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/maximos_asistentes_1932_1989.xlsx [data/argentina/historicos/pases-de-gol-1932-1966.json] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # (desde la v3.6.0, con 1931) control de los pases de gol 1932-1966 (hojas entre sí y contra las tandas); con la salida, el archivo que usa historicos.ts
+python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/tablas-historicas/fuente/anuario_1931.xlsx data/argentina/historicos/puestos-por-temporada.json  # (con 1931 desde la v3.6.0) puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
 python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md [--nominados]  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts; con --nominados, también la lista mundial de BigSoccer (premios/fuente/lista-mundial-1920-1994.json)
 python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
 python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
 node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
 python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17)
-python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4]  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); todas con --formaciones; tarda 1 minuto)
+python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4|5] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); --tanda 5, los que solo jugaron en 1931 (v3.6.0); todas con --formaciones y, desde la v3.6.0, con --1931; tarda 1 minuto; las cinco a la vez, en paralelo)
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -191,6 +191,17 @@ fecha, huella, commit, qué cambió). Ahí están todas (168 fuera de la carpeta
 desde la v2.32.2), recuperables con `git show COMMIT:data/argentina/ARCHIVO.json > ARCHIVO.json`
 (si el clon de la sesión es corto, antes `git fetch --deepen=1500 origin
 liga-profesional-ar-2026-json`).
+
+**1931, la primera temporada de la liga (desde la v3.6.0;** el usuario,
+07/12: "Este es, oficialmente, el COMIENZO de la historia de la liga... no
+tiene que haber ningún jugador real ni nada por el estilo que esté fuera del
+rango 1931–2026"): `tablas-historicas/fuente/anuario_1931.xlsx` (tabla,
+partidos, jugadores, formaciones, puestos y pases de gol) → `1931.json` de
+tablas y partidos, `--1931` en `historicos-tanda.py` (los que siguieron
+conservan nacimiento y puesto de carrera; los 199 que solo jugaron en 1931,
+tanda 5), puestos y pases de gol. Ningún draft ni temporada antes de 1931
+(`control-previo.ts` frena; los 12 drafts anteriores del usuario pasaron a
+1931, con "draftAnioAntes"). Detalle: TRASPASO, bitácora de la v3.6.0.
 
 **Fase 3 desde el 02/12/2026** (historia; los libres quedan pendientes, en
 pausa): versiones v3.x. Inventario de lo que se puede agregar y orden
@@ -294,7 +305,7 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     draft, foto y personalidad de los 14) va a `historicos/desde-juego.json`
     (por nombre; manda sobre la tanda en `historicos.ts` y `escalera-web.ts`).
     Draft: el año anterior al debut (así los puso él; `historicos-tanda.py`
-    desde el 04/12). Desde la v3.5.18 también altura (cm), peso (kg), país,
+    desde el 04/12), nunca antes de 1931 (desde la v3.6.0). Desde la v3.5.18 también altura (cm), peso (kg), país,
     club de draft y muerte vacía, para todos (leyendas incluidas); si el
     nombre se repite en las tandas ("homonimo": Bernabé Ferreyra y Antonio
     Sastre), la clave lleva el nacimiento de la tanda: "Bernabé Ferreyra

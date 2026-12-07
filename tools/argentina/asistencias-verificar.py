@@ -1,6 +1,9 @@
 """Control de la planilla de pases de gol 1932-1989 del usuario (06/12/2026).
 
-Uso: python3 -I tools/argentina/asistencias-verificar.py PLANILLA.xlsx [SALIDA.json]
+Uso: python3 -I tools/argentina/asistencias-verificar.py PLANILLA.xlsx [SALIDA.json] [--1931 ANUARIO_1931.xlsx]
+
+Con --1931 (07/12/2026), también los pases de gol del anuario de 1931 (hojas
+"Asistencias" y "Asistencias detalle"; la cobertura, con la hoja "Goles").
 
 Controla que las hojas cuadren entre sí (Detalle → Por temporada → Máximos;
 Detalle → Cobertura), que asistente y goleador sean distintos y del club que
@@ -19,11 +22,18 @@ import sys
 import openpyxl
 
 raiz = pathlib.Path(__file__).resolve().parents[2]
+ARGS = sys.argv[1:]
+A1931 = None
+if "--1931" in ARGS:
+    i = ARGS.index("--1931")
+    A1931 = ARGS[i + 1]
+    ARGS = ARGS[:i] + ARGS[i + 2 :]
+sys.argv = [sys.argv[0]] + ARGS
 wb = openpyxl.load_workbook(sys.argv[1], data_only=True, read_only=True)
 
 
-def filas(hoja):
-    it = wb[hoja].iter_rows(values_only=True)
+def filas(hoja, libro=None):
+    it = (libro or wb)[hoja].iter_rows(values_only=True)
     cab = next(it)
     return [dict(zip(cab, f)) for f in it if any(v is not None for v in f)]
 
@@ -32,6 +42,16 @@ detalle = filas("Detalle")
 porTemp = filas("Por temporada")
 maximos = filas(wb.sheetnames[0])
 cobertura = filas("Cobertura")
+porTempPlanilla = list(porTemp)
+if A1931:
+    w31 = openpyxl.load_workbook(A1931, data_only=True, read_only=True)
+    det31, pt31 = filas("Asistencias detalle", w31), filas("Asistencias", w31)
+    goles31 = filas("Goles", w31)
+    detalle += det31
+    porTemp += pt31
+    for k in sorted({(g["Año"], g["Torneo"]) for g in goles31}):
+        cobertura.append({"Año": k[0], "Torneo": k[1], "Goles de jugada": sum(1 for g in goles31 if (g["Año"], g["Torneo"]) == k and g["Tipo"] == "jugada"), "Goles con pase de gol identificado": sum(1 for d in det31 if (d["Año"], d["Torneo"]) == k)})
+    print(f"Anuario de 1931: {len(det31)} pases en el detalle, {len(pt31)} filas por jugador")
 print(f"Hojas: {wb.sheetnames}")
 print(f"Detalle {len(detalle)} pases; Por temporada {len(porTemp)} filas; Máximos {len(maximos)} jugadores; Cobertura {len(cobertura)} torneos")
 
@@ -68,7 +88,7 @@ for k, fs in porTorneo.items():
 total = collections.Counter()
 temporadas = collections.defaultdict(set)
 clubes = collections.defaultdict(collections.Counter)
-for f in porTemp:
+for f in porTempPlanilla:  # (la hoja Máximos no tiene el anuario de 1931)
     total[f["Jugador"]] += f["Pases de gol"]
     temporadas[f["Jugador"]].add(f["Año"])
     clubes[f["Jugador"]][f["Club"]] += f["Pases de gol"]
@@ -140,7 +160,7 @@ if len(sys.argv) > 2:
         pases[f"{f['Jugador']}|{f['Año']}|{f['Club']}"] += f["Pases de gol"]
     anios = sorted({f["Año"] for f in porTemp})
     salida = {
-        "_nota": "Pases de gol de la planilla del usuario (maximos_asistentes_1932_1989.xlsx, 06/12/2026), por jugador (nombre del anuario), temporada y club (como en las tandas de históricos). Salen del texto con que el anuario describe cada gol; no son todos los que hubo (cobertura por año en 'cobertura', % de los goles de jugada). De 1967 a 1989 no hay. Lo escribe tools/argentina/asistencias-verificar.py; lo usa historicos.ts (asistencias de 1932-1966, desde la v3.5.6).",
+        "_nota": "Pases de gol de la planilla del usuario (maximos_asistentes_1932_1989.xlsx, 06/12/2026), por jugador (nombre del anuario), temporada y club (como en las tandas de históricos). Salen del texto con que el anuario describe cada gol; no son todos los que hubo (cobertura por año en 'cobertura', % de los goles de jugada). De 1967 a 1989 no hay. Desde el 07/12/2026, también 1931 (anuario de 1931 del usuario, hojas 'Asistencias' y 'Asistencias detalle'). Lo escribe tools/argentina/asistencias-verificar.py; lo usa historicos.ts (asistencias de 1932-1966, desde la v3.5.6).",
         "anios": [anios[0], anios[-1]],
         "cobertura": {str(a): round(100 * porAnio[a][1] / porAnio[a][0], 1) for a in sorted(porAnio) if porAnio[a][0] and porAnio[a][1]},
         "pases": dict(sorted(pases.items())),

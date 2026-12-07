@@ -1,11 +1,11 @@
 {
-	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda. Desde la v3.5.18, también lo que el usuario anota en la página de retirados (lo pasa tools/argentina/retirados-lista.ts): altura (cm), peso (kg), club del draft ('draftClub', abreviatura; null = sin draft), país y parientes ('parientes': hermano, padre o hijo; historicos.ts los vincula de los dos lados).",
+	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda. Desde la v3.5.18, también lo que el usuario anota en la página de retirados (lo pasa tools/argentina/retirados-lista.ts): altura (cm), peso (kg), club del draft ('draftClub', abreviatura; null = sin draft), país y parientes ('parientes': hermano, padre o hijo; historicos.ts los vincula de los dos lados). Desde el 07/12/2026 (el usuario, con el anuario de 1931: 'no tiene que haber ningún jugador real ni nada por el estilo que esté fuera del rango 1931–2026'), ningún draft antes de 1931: los que tenían uno anterior pasaron a 1931 ('draftAnioAntes': el de antes).",
 	"jugadores": {
 		"Arsenio Erico": {
 			"nacimiento": 1915,
 			"muerte": 1977,
 			"college": "Club Nacional",
-			"draftAnio": 1930,
+			"draftAnio": 1931,
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Arsenio_Erico_1934.jpeg/250px-Arsenio_Erico_1934.jpeg",
 			"personalidad": [
 				"L",
@@ -13,7 +13,8 @@
 			],
 			"altura": 170,
 			"peso": 62,
-			"numero": "9"
+			"numero": "9",
+			"draftAnioAntes": 1930
 		},
 		"José Manuel Moreno": {
 			"nacimiento": 1916,
@@ -193,7 +194,7 @@
 			"altura": 172,
 			"college": "Club Atlético Jorge Newbery (Rufino)",
 			"draftClub": "TIG",
-			"draftAnio": 1928,
+			"draftAnio": 1931,
 			"personalidad": [
 				"$",
 				"F"
@@ -206,7 +207,8 @@
 					"nacimiento": 1958,
 					"nota": "el usuario, 07/12/2026, en la página de retirados"
 				}
-			]
+			],
+			"draftAnioAntes": 1928
 		},
 		"Daniel Alberto Passarella": {
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/116735-1544094883.jpg?lm=4711",
@@ -335,12 +337,13 @@
 			"muerte": 2004,
 			"altura": 167,
 			"peso": 67,
-			"draftAnio": 1927,
+			"draftAnio": 1931,
 			"numero": "9",
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"draftAnioAntes": 1927
 		},
 		"Jorge Burruchaga": {
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_106972_123_2012_1.jpg?lm=4711",
@@ -420,7 +423,7 @@
 			"muerte": 1987,
 			"altura": 177,
 			"peso": 72,
-			"draftAnio": 1930,
+			"draftAnio": 1931,
 			"personalidad": [
 				"F",
 				"W"
@@ -433,7 +436,8 @@
 					"nacimiento": 1945,
 					"nota": "el usuario, 07/12/2026, en la página de retirados"
 				}
-			]
+			],
+			"draftAnioAntes": 1930
 		},
 		"Francisco Varallo": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Varallo_boca.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
@@ -443,12 +447,13 @@
 			"peso": 70,
 			"college": "Club de Gimnasia y Esgrima La Plata",
 			"draftClub": "GIM",
-			"draftAnio": 1927,
+			"draftAnio": 1931,
 			"personalidad": [
 				"L",
 				"W"
 			],
-			"numero": "9"
+			"numero": "9",
+			"draftAnioAntes": 1927
 		},
 		"Omar Arnaldo Palma": {
 			"foto": "https://www.lanacion.com.ar/resizer/v2/omar-palma-figura-de-rosario-central-en-la-LOAK2GFJS5AZJLD62LSOYMEH3A.JPG?auth=02540ce648c998e84136ac7143d74ad97e11c49bff368eaa5cf69bb93497b3eb&width=420&height=632&quality=70&smart=true",
@@ -588,10 +593,11 @@
 			"numero": "3",
 			"muerte": 1985,
 			"altura": 180,
-			"draftAnio": 1929,
+			"draftAnio": 1931,
 			"personalidad": [
 				"L"
-			]
+			],
+			"draftAnioAntes": 1929
 		},
 		"Oscar Basso": {
 			"foto": "https://www.museodesanlorenzo.com.ar/contenido/jugadores/fotos/1940/basso.jpg",
@@ -612,12 +618,13 @@
 			"muerte": 1989,
 			"college": "Club Atlético Calzada (Rosario)",
 			"draftClub": "NOB",
-			"draftAnio": 1927,
+			"draftAnio": 1931,
 			"numero": "2",
 			"personalidad": [
 				"F"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"draftAnioAntes": 1927
 		},
 		"Raúl Leguizamón": {
 			"foto": "https://i.imgur.com/jWRK71U.png",
@@ -633,10 +640,11 @@
 			"nacimiento": 1909,
 			"muerte": 1990,
 			"college": "Club Atlético Boca Alumni",
-			"draftAnio": 1927,
+			"draftAnio": 1931,
 			"personalidad": [
 				"$"
-			]
+			],
+			"draftAnioAntes": 1927
 		},
 		"Antonio Rattín": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Rattin_waving_crowd.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20170130112911",
@@ -653,13 +661,14 @@
 			"foto": "https://i.imgur.com/10ukAkR.jpeg",
 			"numero": "2",
 			"nacimiento": 1910,
-			"draftAnio": 1928,
+			"draftAnio": 1931,
 			"muerte": 1972,
 			"personalidad": [
 				"F",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"draftAnioAntes": 1928
 		},
 		"Norberto Yácono": {
 			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Yacono_1942.jpeg/250px-Yacono_1942.jpeg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
@@ -758,11 +767,12 @@
 			"altura": 178,
 			"peso": 76,
 			"draftClub": "TIG",
-			"draftAnio": 1928,
+			"draftAnio": 1931,
 			"personalidad": [
 				"$",
 				"W"
-			]
+			],
+			"draftAnioAntes": 1928
 		},
 		"Marcelo Echegaray": {
 			"foto": "https://i.imgur.com/DydYYYW.jpeg",
@@ -853,11 +863,12 @@
 			"altura": 182,
 			"peso": 78,
 			"college": "Bangu Atlético Clube",
-			"draftAnio": 1929,
+			"draftAnio": 1931,
 			"personalidad": [
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"draftAnioAntes": 1929
 		},
 		"Miguel Ángel López (1944)": {
 			"foto": "https://i.imgur.com/C1GUt4k.jpg",
@@ -898,11 +909,12 @@
 			"altura": 176,
 			"peso": 80,
 			"college": "Club Atlético San Isidro",
-			"draftAnio": 1926,
+			"draftAnio": 1931,
 			"personalidad": [
 				"F",
 				"L"
-			]
+			],
+			"draftAnioAntes": 1926
 		},
 		"Oscar Malbernat": {
 			"foto": "https://i.imgur.com/R1dCRuh.png",

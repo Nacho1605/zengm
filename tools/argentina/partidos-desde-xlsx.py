@@ -86,7 +86,9 @@ for r in filas:
         estado=estado,
     )
     if oficial:
-        m = re.match(r"Ganado por (.+?) \(puntos asignados", oficial)
+        # (el anuario de 1931 también trae "Ganado por Estudiantes (LP)", sin
+        # "puntos asignados": el club puede llevar paréntesis)
+        m = re.match(r"Ganado por (.+?)(?: \(puntos asignados.*\))?$", oficial)
         if not m:
             raise SystemExit(f"{anio} {local}-{visita}: resultado oficial que no entiendo: {oficial}")
         g = abbrev(m.group(1))
@@ -151,6 +153,8 @@ if problemas:
 
 SALIDA.mkdir(exist_ok=True)
 FUENTE = "Planilla del proyecto 'Anuarios' del usuario (01/12/2026): todos los partidos de Primera División 1932-1966 de los anuarios 'Fútbol Argentino: Crónicas y Estadísticas' (hoja 'Partidos'; criterios en su hoja 'Notas'). Controlados contra las tablas ya cargadas con partidos-desde-xlsx.py."
+if "Tabla" in wb.sheetnames:
+    FUENTE = "Anuario 1931 del proyecto 'Anuarios' del usuario (07/12/2026, tablas-historicas/fuente/anuario_1931.xlsx): todos los partidos de la primera temporada de la liga (hoja 'Partidos'). Controlados contra la tabla ya cargada con partidos-desde-xlsx.py."
 resumen = []
 for anio, ps in por_anio.items():
     # Un partido por línea (los archivos quedan chicos y se leen como tabla)

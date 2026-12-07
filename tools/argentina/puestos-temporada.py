@@ -5,7 +5,9 @@
 # ("Observaciones": "Titular 20: 8 como 4 de 5 en la línea 3 (2-3-5); ...").
 #
 # Uso:
-#   python3 -I tools/argentina/puestos-temporada.py PUESTOS.xlsx data/argentina/historicos/puestos-por-temporada.json
+#   python3 -I tools/argentina/puestos-temporada.py PUESTOS.xlsx [ANUARIO_1931.xlsx] data/argentina/historicos/puestos-por-temporada.json
+#
+# (desde el 07/12/2026, también la hoja "Puestos" del anuario de 1931, igual)
 #
 # Cómo se decide el puesto de una temporada (todas las filas de ese año, de
 # todos sus clubes y torneos, sumadas):
@@ -40,7 +42,7 @@ from pathlib import Path
 
 import openpyxl
 
-xlsx, salida = sys.argv[1], sys.argv[2]
+*planillas, salida = sys.argv[1:]
 D = Path(__file__).resolve().parents[2] / "data" / "argentina"
 
 DEF4 = {1: "GF", 2: "FC", 3: "PF", 4: "GF"}
@@ -85,14 +87,15 @@ def temporada(anio, torneo):
 
 
 # Planilla: filas por (jugador, temporada, club)
-wb = openpyxl.load_workbook(xlsx, read_only=True)
 filas = defaultdict(list)
 n_filas = 0
-for r in list(wb["Puestos"].iter_rows(values_only=True))[1:]:
-    if r[0] is None:
-        continue
-    n_filas += 1
-    filas[(r[3], temporada(r[0], r[1]), r[2])].append(r)
+for xlsx in planillas:
+    wb = openpyxl.load_workbook(xlsx, read_only=True)
+    for r in list(wb["Puestos"].iter_rows(values_only=True))[1:]:
+        if r[0] is None:
+            continue
+        n_filas += 1
+        filas[(r[3], temporada(r[0], r[1]), r[2])].append(r)
 print(f"Planilla: {n_filas} filas")
 
 
@@ -207,7 +210,7 @@ print(
 )
 json.dump(
     {
-        "_nota": "Puesto de cada histórico en cada temporada (y el de su carrera), de la planilla del proyecto 'Anuarios' del usuario (06/12/2026, tablas-historicas/fuente/puestos_1932_1989.xlsx), con tools/argentina/puestos-temporada.py (ahí, cómo se decide). Clave: 'ANUARIO|NACIMIENTO' de la tanda. 'como': planilla (el lugar en las formaciones), tendencia (lugar dudoso: el puesto de sus otras temporadas), numeracion (lugar dudoso: la numeración clásica), goles (delantero del medio de la 1-4-2-4: F o PG por goles) o 'sin formacion' (el de su carrera). Lo usa historicos.ts desde la v3.5.8; historicos/puestos.json (el usuario) manda.",
+        "_nota": "Puesto de cada histórico en cada temporada (y el de su carrera), de la planilla del proyecto 'Anuarios' del usuario (06/12/2026, tablas-historicas/fuente/puestos_1932_1989.xlsx; desde el 07/12/2026, también 1931, del anuario de 1931: anuario_1931.xlsx), con tools/argentina/puestos-temporada.py (ahí, cómo se decide). Clave: 'ANUARIO|NACIMIENTO' de la tanda. 'como': planilla (el lugar en las formaciones), tendencia (lugar dudoso: el puesto de sus otras temporadas), numeracion (lugar dudoso: la numeración clásica), goles (delantero del medio de la 1-4-2-4: F o PG por goles) o 'sin formacion' (el de su carrera). Lo usa historicos.ts desde la v3.5.8; historicos/puestos.json (el usuario) manda.",
         "jugadores": resultado,
     },
     open(salida, "w"),

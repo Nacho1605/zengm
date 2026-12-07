@@ -28,6 +28,11 @@ Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
   "hay jugadores que no están cargados en el archivo (cárgalos)"; Rubén Da
   Silva no jugó en Primera hasta 1989 y queda como estaba). Antes decía:
   "Faltan las 24 leyendas que siguieron después de 1990".
+  **Desde la v3.6.0, 1931, la primera temporada** (anuario del usuario,
+  07/12/2026: "Este es, oficialmente, el COMIENZO de la historia de la
+  liga"): tabla, partidos, jugadores, puestos y pases de gol de 1931; los
+  199 que solo jugaron ese año, en la tanda 5; nada antes de 1931 (ni
+  drafts ni temporadas).
 - **Premios** (desde la v3.5.2, pedido del usuario: "es momento de ponerlos
   a mano"): borrados los 1.180 que traía la base; quedan los anillos y el
   Salón de la Fama. Se cargan a mano por temporada (`premios/LEEME.md`):
@@ -1189,6 +1194,54 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**07/12/2026 (v3.6.0): el anuario de 1931, la primera temporada de la liga.**
+- El usuario: "te dejo el anuario de 1931. Este es, oficialmente, el
+  COMIENZO de la historia de la liga: la primera temporada, así que todos
+  los jugadores arrancan acá... no tiene que haber ningún jugador real ni
+  nada por el estilo que esté fuera del rango 1931–2026".
+- Fuente: `tablas-historicas/fuente/anuario_1931.xlsx` (tal cual; las mismas
+  hojas que las planillas de 1932-1966, más "Tabla", "Puestos",
+  "Asistencias" y "Asistencias detalle"; sus controles: todo cierra salvo 2
+  de 550 jugadores con un partido de diferencia, Truffa y De Saa).
+- Tabla (`tablas-desde-xlsx.py`, que ahora lee también la hoja "Tabla"):
+  `tablas-historicas/1931.json`, controles cerrados (Boca campeón, 50
+  puntos; San Lorenzo segundo, como ya estaba en `campeones.json`).
+- Partidos (`partidos-desde-xlsx.py`, que ahora entiende "Ganado por
+  Estudiantes (LP)" sin "puntos asignados"): 306, cierran contra la tabla;
+  1932-1966 rehechos sin ningún cambio.
+- Jugadores (`historicos-tanda.py` y `historicos-ovr-temporada.py` con
+  `--1931`): 534 jugaron en 1931. A los 335 que siguieron se les suma la
+  temporada 1931 (conservan su nacimiento estimado y su puesto de carrera,
+  así no cambian sus claves; draft 1931 con su club de 1931 y College de su
+  procedencia de 1931; 6 cambian de país estimado por esa procedencia). Los
+  199 que solo jugaron en 1931 (4 de ellos homónimos de otros de después de
+  un hueco de 10 años: Carlos Medina, Antonio García, Juan Carlos González y
+  José Luis Rodríguez) van a la tanda 5 (`--tanda 5`), al final: ningún pid
+  cambia. Francisco Rodríguez: su 1931 (HUR, 1 partido) va con el de
+  1932-1933 (`SEPARAR`). Comprobado: con el código nuevo y sin `--1931`, las
+  cuatro tandas salen idénticas. Con 1931, cambian otras temporadas de 306
+  de los 335, casi siempre las de pocos partidos que ahora siguen a su 1931
+  (Santiago Martín: 1 partido en 1932, de 23 a 66; jugó 28 en 1931 con 67).
+- Puestos por temporada (`puestos-temporada.py`, ahora con varias
+  planillas) y pases de gol (`asistencias-verificar.py --1931`; 156 filas,
+  424 pases, cobertura 41 %): 1931 sumado sin cambiar nada de lo demás (25
+  cambian de puesto de carrera por los partidos de 1931). Las asistencias
+  estimadas de 1967-1989 se mueven cerca de un 1 % (la escala de los pases
+  reales ahora incluye 1931).
+- **Nada antes de 1931:** el draft de los históricos nunca antes de 1931
+  (`historicos-tanda.py`); los 12 que el usuario había puesto antes (Erico
+  1930, Varallo 1927, Bernabé Ferreyra 1928, Sastre 1930, Della Torre
+  1926...) pasan a 1931, con el de antes en "draftAnioAntes"
+  (`desde-juego.json`); `control-previo.ts` frena si vuelve a aparecer un
+  draft o una temporada antes de 1931.
+- Armado: 49 segundos. Validación: 0 errores. Contra la v3.5.19: los 14.653
+  jugadores conservan pid, nombre y nacimiento; 199 nuevos (pid 16613 a
+  16811); estadísticas y ratings desde 1931; 18 equipos con su temporada
+  1931. Control de las tres listas de retirados: solo los 12 drafts (por la
+  regla nueva) y las jerarquías de la primera lista que cambiaron las
+  siguientes (como en la v3.5.19). Incluye la lista de los tres BDO
+  (`premios/listas/2026-12-07-22-bdo-puesto.txt`).
 
 **07/12/2026 (v3.5.19): dorsal, parientes, nombre y apellido y las dos fotos en la página de retirados; segunda lista (dorsales de BDO y DPOY); LMVP → FMVP; Bochini y Maradona con más asistencias.**
 - El usuario: "agregar al artefacto 'retirados e históricos' un apartado para
