@@ -1195,6 +1195,17 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): Playmaker 1983 a Bochini.**
+- El usuario: "hay que cambiar el 1983 Playmaker Award de Burruchaga y
+  dárselo a Bochini" (`premios/listas/2026-12-08-26-playmaker-1983-bochini.txt`).
+  Borrador `v.3.6.2.6` (validación 0 errores; contra el `v.3.6.2.5` cambian
+  los premios de los dos y la temporada 1983 de Bochini: el Playmaker es el
+  que más asistencias da, 277 → 309; ningún OVR) y páginas republicadas.
+- Próximo (el usuario: "Mañana continuaremos con los 46 Playmakers del
+  año"): con el cambio son 45. Ya completos los 7 que también ganaron BDO o
+  Golden Boot (Pedernera, Pontoni, Méndez, Sanfilippo, Onega, Bochini y
+  Maradona); los otros 38, sin tocar.
+
 **08/12/2026 (sin versión nueva): revisión de las fichas de los ganadores de BDO, DPOY y Golden Boot; Márcico.**
 - El usuario: "Ya actualicé todos los BDO, DPOY y Golden Boot. Por favor,
   revisar que todos los jugadores tengan toda la información correspondiente
