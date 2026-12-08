@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges puesto eventos pid premios salon)
+PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios estrellas puesto salon)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -83,12 +83,8 @@ corre caracara && node "$dir/tools/argentina/cara-a-cara.ts" "$tmp/titulos.json"
 # v3.5.3)
 corre colleges && node "$dir/tools/argentina/colleges.ts" "$tmp/caracara.json" "$tmp/colleges.json"
 
-# Puesto oficial de los retirados: el juego muestra el de las temporadas que
-# más EWA suman; acá gana el de su carrera (desde la v3.5.17)
-corre puesto && node "$dir/tools/argentina/puesto-oficial.ts" "$tmp/colleges.json" "$tmp/puesto.json"
-
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
-corre eventos && node "$dir/tools/argentina/eventos-programados.ts" "$tmp/puesto.json" "$tmp/eventos.json"
+corre eventos && node "$dir/tools/argentina/eventos-programados.ts" "$tmp/colleges.json" "$tmp/eventos.json"
 
 # pid para las camadas futuras (y los históricos), después de todos los demás
 # jugadores
@@ -100,6 +96,18 @@ corre pid && node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.js
 # paso anterior
 corre premios && node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "$tmp/premios.json"
 
+# Estrellas (All-Star) de 1931-1989 (desde el 08/12/2026): los ganadores de
+# BDO, FMVP, equipos ideales, Golden Boot, Golden Glove y Playmaker, y el
+# resto hasta 36 con la cuenta del juego (2,5 × EWA + WS). Antes del puesto
+# oficial, que retoca el EWA
+corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/premios.json" "$tmp/estrellas.json"
+
+# Puesto oficial de los retirados: el juego muestra el de las temporadas que
+# más EWA suman; acá gana el de su carrera (desde la v3.5.17; después de las
+# Estrellas desde el 08/12/2026: antes iba después de colleges, y ningún paso
+# del medio usa el EWA ni el puesto de la carrera)
+corre puesto && node "$dir/tools/argentina/puesto-oficial.ts" "$tmp/estrellas.json" "$tmp/puesto.json"
+
 # Salón de la Fama propio (salon-de-la-fama/miembros.json): borra el de la
 # base y pone el nuevo (desde la v3.5.17)
-corre salon && node "$dir/tools/argentina/salon-de-la-fama.ts" "$tmp/premios.json" "$salida"
+corre salon && node "$dir/tools/argentina/salon-de-la-fama.ts" "$tmp/puesto.json" "$salida"

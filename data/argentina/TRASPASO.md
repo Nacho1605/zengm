@@ -1195,6 +1195,31 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): Estrellas (All-Star) de 1931-1989 en el archivo.**
+- El usuario: "Vamos a darles All-Star a todos los BDO, FMVP, TOTS-A,
+  TOTS-M, TOTS-D, Golden Boot, Golden Glove y Playmaker Award. (Salvo el
+  1948 FMVP que fue elegido por motivos especiales – ese no es All-Star)
+  Luego, rellenaremos cada año con la fórmula tradicional hasta llegar al
+  límite."
+- `tools/argentina/estrellas.ts`, paso "estrellas" de `armar-v2.sh`, después
+  de `premios-a-mano.ts`: 36 por temporada (2 × allStarNum, el límite del
+  juego con una sola zona), {season, type: "All-Star"} en la ficha; cuentan
+  en el GOAT (allStar). 987 por los premios y 1.137 por la cuenta del juego
+  (2,5 × EWA + WS, desempate por OVR). Veiga 1948 (solo FMVP), sin Estrella,
+  tampoco por la cuenta.
+- `puesto-oficial.ts` pasó de después de `colleges.ts` a después de las
+  Estrellas (retoca el EWA solo para el puesto de la ficha; la cuenta usa el
+  de la carrera). Comprobado: el borrador `v.3.6.2.9` sin las Estrellas es
+  idéntico al `v.3.6.2.8`. Validación: 0 errores.
+- Reparto: arqueros 8 %, centrales 12 %, laterales 6 %, mediocampistas 9 %,
+  ofensivos 46 %, delanteros 19 % (con la cuenta sola: 10, 1, 0, 4, 60 y
+  26). Más veces: Labruna 19, Bochini 16, Carrizo 15, Alonso 14, Pelegrina
+  13. Lista: `fase3/estrellas-cargadas-1931-1989-2026-12-08.md`.
+- GOAT: Labruna, Sanfilippo, Erico, Bochini, Carrizo, Maradona, Moreno, Más,
+  Alonso, Pedernera (123,8); Fillol 11.º (123,5).
+- Las páginas no muestran las Estrellas (regeneradas, sin cambios: no se
+  republicaron).
+
 **08/12/2026 (sin versión nueva): minutos, rebotes, tapones, robos y asistencias de los históricos; Estrellas 1931-1989.**
 - El usuario: "Corregir el punto tres y analizar quiénes serían los All-Star
   en cada temporada cargada entre 1931 y 1989" (la propuesta de

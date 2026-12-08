@@ -152,6 +152,7 @@ python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/max
 python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/tablas-historicas/fuente/anuario_1931.xlsx data/argentina/historicos/puestos-por-temporada.json  # (con 1931 desde la v3.6.0) puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
 python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md [--nominados]  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts; con --nominados, también la lista mundial de BigSoccer (premios/fuente/lista-mundial-1920-1994.json)
 python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
+node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json  # (08/12) All-Star de 1931-1989: los de los premios y el resto hasta 36 con la cuenta del juego (lo corre armar-v2.sh, antes de puesto-oficial.ts)
 python3 tools/argentina/estrellas-historicas.py PRE.json ARCHIVO.json SALIDA.json [INFORME.md]  # (08/12) Estrellas que el juego elegiría en 1931-1989 (2,5 × EWA + WS, los 36 mejores); PRE = colleges.json del armado (antes de puesto-oficial.ts)
 python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
 node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
@@ -178,17 +179,22 @@ retirados con su carrera; desde la v3.3; desde la v3.5.5, con los OVR
 acomodados a los premios a mano por `premios-valores.ts`),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `colleges.ts` (College con
-los nombres de `equipos.csv`; desde la v3.5.3), `puesto-oficial.ts` (desde
-la v3.5.17: el puesto que el juego muestra a un retirado es el de las
-temporadas que más EWA suman, y en fútbol el EWA es casi siempre negativo;
-sube lo justo el EWA de las temporadas de su puesto de carrera, que el EWA no
-se usa en nada más), y al final
+los nombres de `equipos.csv`; desde la v3.5.3), y al final
 `eventos-programados.ts` (ascensos y descensos), `camadas-futuras.ts pid`
 (el pid de las camadas futuras y de los históricos, después de todos),
 `premios-a-mano.ts` (borra los premios de la base y carga los de
 `premios/a-mano.json`; desde la v3.5.2; al final desde la v3.5.4, porque la
 página de cada temporada guarda el pid de los ganadores y los históricos lo
-reciben en el paso anterior) y `salon-de-la-fama.ts` (desde la v3.5.17:
+reciben en el paso anterior), `estrellas.ts` (desde el 08/12: All-Star de
+1931-1989 a los ganadores de BDO, FMVP, TOTS-A, TOTS-M, TOTS-D, Golden Boot,
+Golden Glove y Playmaker, salvo Veiga 1948, y el resto hasta 36 por año con
+la cuenta del juego, 2,5 × EWA + WS), `puesto-oficial.ts` (desde la v3.5.17:
+el puesto que el juego muestra a un retirado es el de las temporadas que más
+EWA suman, y en fútbol el EWA es casi siempre negativo; sube lo justo el EWA
+de las temporadas de su puesto de carrera, que el EWA no se usa en nada más;
+iba después de `colleges.ts` y desde el 08/12 va después de las Estrellas,
+que usan el EWA sin ese retoque; el archivo, sin las Estrellas, dio igual) y
+`salon-de-la-fama.ts` (desde la v3.5.17:
 borra el Salón de la Fama de la base y pone el propio,
 `salon-de-la-fama/miembros.json`). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
