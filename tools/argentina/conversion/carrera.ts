@@ -250,6 +250,55 @@ const OBJETIVOS: Record<string, Objetivo> = {
 	apg: { valor: (f) => f.apg!, valida: siempre, min: 0 },
 };
 
+// Históricos (desde el 08/12/2026; el usuario: "Me gustaría revisar también
+// la asignación de asistencias, robos y tapones en la liga. Creo que hay que
+// inflarlas mínimamente. También le daría más valor a los rebotes de las
+// posiciones 'menos reboteras' como los delanteros"; aceptó la propuesta:
+// fase3/ewa-rebotes-2026-12-08.md):
+// - minutos: cada partido de titular, lo que juega un titular del motor de su
+//   puesto (MIN_TITULAR), y cada uno que entró de suplente, lo que juega un
+//   suplente del motor (SUPLENTE: los de 0 titularidades, 10 partidos o más);
+//   la regresión miraba los goles y al defensor titular le daba minutos de
+//   suplente (FC 43 por partido; el motor, 56);
+// - rebotes y tapones por minuto, al nivel de los titulares del motor de cada
+//   puesto (REB_HISTORICO y TAP_HISTORICO: lo que les faltaba, medido con los
+//   titulares de 20 partidos o más; la altura estimada los dejaba abajo), y el
+//   rasgo aéreo pesa más (opciones.aereo: ×1,2 y ×1,3 con "+");
+// - robos +10 % (ROBOS_HISTORICO); las asistencias, +15 %, en
+//   asistencias-historicas.ts
+export const SUPLENTE: Record<string, number> = {};
+for (const [pos, fs] of porPuesto) {
+	const sup = fs.filter((f) => f.gp >= 10 && f.gs === 0);
+	SUPLENTE[pos] = sup.reduce((a, f) => a + f.min, 0) / sup.reduce((a, f) => a + f.gp, 0);
+}
+// (medidos el 08/12/2026 con los minutos nuevos y sin el rasgo aéreo: total
+// por minuto de los titulares del motor sobre el de los históricos, 90 % de
+// titularidades y 20 partidos o más; nunca menos de 1)
+export const REB_HISTORICO: Record<string, number> = { C: 1.082, FC: 1.16, PF: 1.127, GF: 1.112, G: 1.183, SG: 1.14, PG: 1.076, SF: 1.039, F: 1.402 };
+export const TAP_HISTORICO: Record<string, number> = { C: 1.197, FC: 1.68, PF: 1.293, GF: 1.089, G: 1.256, SG: 1.22, PG: 1.116, SF: 1, F: 2.266 };
+export const ROBOS_HISTORICO = 1.1;
+// Freno: rebotes, robos, tapones y pérdidas por partido no pasan el récord del
+// motor de su puesto (el de control-carrera.ts); arriba del 75 % se le acercan
+// de a poco, como las asistencias (asistencias-historicas.ts). Con los minutos
+// nuevos, 19 temporadas pasaban el de rebotes, 98 el de robos, 65 el de tapones
+// y 145 el de pérdidas
+const RECORD_PUESTO = new Map<string, Record<string, number>>();
+for (const [pos, fs] of porPuesto) {
+	const r = { reb: 0, stl: 0, blk: 0, tov: 0 };
+	for (const f of fs) {
+		r.reb = Math.max(r.reb, (f.orb! + f.drb!) / f.gp!);
+		r.stl = Math.max(r.stl, f.stl! / f.gp!);
+		r.blk = Math.max(r.blk, f.blk! / f.gp!);
+		r.tov = Math.max(r.tov, f.tov! / f.gp!);
+	}
+	RECORD_PUESTO.set(pos, r);
+}
+const frenarAlRecord = (x: number, record: number) => {
+	const desde = 0.75 * record;
+	return x <= desde ? x : desde + (record - desde) * (1 - Math.exp(-(x - desde) / (record - desde)));
+};
+export type Opciones = { historico?: { aereo: number } };
+
 // Peso de cada dato para buscar los gemelos (la producción manda; los
 // ratings desempatan)
 const PESO: Record<string, number> = { ppg: 3, apg: 2, mpg: 2, gsr: 1, gp: 1, ovr: 1 };
@@ -288,7 +337,7 @@ const escalaDe = (pos: string, conocidas: string[], filas: Fila[]) => {
 
 // Una temporada completa: todas las columnas que guarda el juego, menos los
 // récords de un partido
-export const completarTemporada = (pos: string, e: Entrada, ratings: Record<string, number>, semilla: string) => {
+export const completarTemporada = (pos: string, e: Entrada, ratings: Record<string, number>, semilla: string, opciones: Opciones = {}) => {
 	const filas = porPuesto.get(pos);
 	if (!filas) {
 		throw new Error(`Puesto sin temporadas del motor: ${pos}`);
@@ -363,7 +412,12 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 	// números quedan estáticos a lo largo de todas sus carreras"): con otra
 	// semilla, así el gemelo no cambia
 	const variar = azar(`${semilla}|variación`);
-	if (yo.mpg === undefined) {
+	const hist = opciones.historico;
+	if (yo.mpg === undefined && hist && yo.gsr !== undefined) {
+		// Históricos (desde el 08/12/2026): titular y suplente como en el motor,
+		// ±3,5 % por temporada (partidos que no terminó, o que jugó de más)
+		yo.mpg = (yo.gsr * MIN_TITULAR[pos]! + (1 - yo.gsr) * SUPLENTE[pos]!) * (0.965 + 0.07 * variar());
+	} else if (yo.mpg === undefined) {
 		// Los minutos estimados llegaban casi siempre al techo de un titular de
 		// 90' (57,9 por partido todos los años): ahora el techo de cada temporada
 		// está entre el 93 % y el 100 % (partidos que no terminó: lesiones sin
@@ -390,6 +444,35 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 	// (dos de cada tres temporadas con 4 o más); desde la v3.5.5, el techo de
 	// cada temporada está entre el 78 % y el 98 %
 	x.ftp = Math.min(x.ftp!, 0.78 + 0.2 * variar());
+	if (hist) {
+		const reb = REB_HISTORICO[pos]! * hist.aereo;
+		const tap = TAP_HISTORICO[pos]! * hist.aereo;
+		for (const k of ["orb", "drb", "orbp", "drbp", "trbp"]) {
+			x[k]! *= reb;
+		}
+		x.blk! *= tap;
+		x.blkp! *= tap;
+		x.stl! *= ROBOS_HISTORICO;
+		x.stlp! *= ROBOS_HISTORICO;
+		// Freno al récord (por partido); los porcentajes, en la misma proporción
+		const rec = RECORD_PUESTO.get(pos)!;
+		const frenar = (ks: string[], record: number, pcts: string[]) => {
+			const porPartido = ks.reduce((a, k) => a + x[k]!, 0) * yo.mpg!;
+			if (porPartido > 0) {
+				const f = frenarAlRecord(porPartido, record) / porPartido;
+				for (const k of [...ks, ...pcts]) {
+					x[k]! *= f;
+				}
+			}
+		};
+		frenar(["orb", "drb"], rec.reb!, ["orbp", "drbp", "trbp"]);
+		frenar(["stl"], rec.stl!, ["stlp"]);
+		frenar(["blk"], rec.blk!, ["blkp"]);
+		frenar(["tov"], rec.tov!, []);
+		for (const k of ["orbp", "drbp", "trbp", "blkp", "stlp"]) {
+			x[k] = Math.min(x[k]!, 100);
+		}
+	}
 
 	// Totales enteros
 	const gp = e.gp;

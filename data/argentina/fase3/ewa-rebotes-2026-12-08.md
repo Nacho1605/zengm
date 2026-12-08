@@ -1,4 +1,4 @@
-# EWA negativo y rebotes bajos (08/12/2026, diagnóstico; sin cambios)
+# EWA negativo y rebotes bajos (08/12/2026, diagnóstico; la propuesta, aplicada el mismo día)
 
 El usuario (08/12): "me parece una locura que haya tantos jugadores con EWA
 negativo. ¿La particularidad? Son casi todos en su totalidad defensores,
@@ -99,3 +99,25 @@ usuario, el 5 % de arriba (aproximado, solo EWA): mediapuntas 43 %,
 extremos 17 %, arqueros 16 %, delanteros 10 %, pivotes 5 %, mediocentros
 4 %, centrales 3 %, laterales 2 %. Los concursos de volcadas y de triples
 ya están apagados.
+
+## Aplicado (08/12)
+
+El usuario: "Corregir el punto tres". Detalle en TRASPASO (bitácora del
+08/12) y en `conversion/carrera.ts`. Con el borrador v3.6.2.8, titulares
+(90 % de titularidades, 20 partidos o más), motor → históricos:
+
+| Puesto | Minutos | Rebotes | Tapones | Robos | Asistencias |
+|---|---|---|---|---|---|
+| C | 56,6 → 56,6 | 7,08 → 7,08 | 2,01 → 2,01 | 0,75 → 1,15 | 0,92 → 0,99 |
+| FC | 56,4 → 56,3 | 4,82 → 4,84 | 1,10 → 1,10 | 0,67 → 0,79 | 0,89 → 0,14 |
+| PF | 56,4 → 56,2 | 4,27 → 4,26 | 0,94 → 0,94 | 0,68 → 0,82 | 0,97 → 0,27 |
+| GF | 57,4 → 57,3 | 2,48 → 2,48 | 0,29 → 0,29 | 0,72 → 0,87 | 1,28 → 0,56 |
+| G | 58,1 → 57,9 | 2,80 → 2,79 | 0,35 → 0,34 | 0,73 → 0,83 | 1,92 → 0,73 |
+| SG | 57,9 → 57,4 | 2,51 → 2,49 | 0,31 → 0,31 | 0,50 → 0,59 | 1,93 → 1,96 |
+| PG | 57,9 → 57,7 | 1,74 → 1,75 | 0,25 → 0,24 | 0,33 → 0,40 | 5,22 → 2,41 |
+| SF | 57,3 → 57,1 | 1,64 → 1,64 | 0,25 → 0,25 | 0,41 → 0,43 | 2,90 → 3,81 |
+| F | 56,6 → 56,4 | 2,42 → 2,43 | 0,50 → 0,50 | 0,28 → 0,35 | 1,21 → 2,65 |
+
+Los robos quedan arriba del motor: ya iban un poco arriba por minuto y se
+sumó el 10 %. Las asistencias siguen los pases de gol reales (a los
+delanteros y extremos más que el motor; al mediapunta, menos).

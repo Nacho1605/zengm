@@ -152,6 +152,7 @@ python3 -I tools/argentina/asistencias-verificar.py tablas-historicas/fuente/max
 python3 -I tools/argentina/puestos-temporada.py data/argentina/tablas-historicas/fuente/puestos_1932_1989.xlsx data/argentina/tablas-historicas/fuente/anuario_1931.xlsx data/argentina/historicos/puestos-por-temporada.json  # (con 1931 desde la v3.6.0) puesto de cada histórico en cada temporada (archivo del proyecto "Anuarios"; v3.5.8)
 python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-historicas/fuente/jugadores_1932_1966.xlsx LISTA.txt INFORME.md [--nominados]  # revisión objetiva de los premios a mano 1932-1966 (v3.5.9): la lista de cambios, para premios-lista.ts; con --nominados, también la lista mundial de BigSoccer (premios/fuente/lista-mundial-1920-1994.json)
 python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
+python3 tools/argentina/estrellas-historicas.py PRE.json ARCHIVO.json SALIDA.json [INFORME.md]  # (08/12) Estrellas que el juego elegiría en 1931-1989 (2,5 × EWA + WS, los 36 mejores); PRE = colleges.json del armado (antes de puesto-oficial.ts)
 python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
 node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
 python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17)
@@ -851,7 +852,7 @@ v2.14.1 → v2.14.2).
     - el ascenso vale menos;
     - minutos como en el motor; asistencias por ranking desde la v3.0;
     - desde la v3.0, carrera completa de los retirados
-      (`conversion/carrera.ts`): todas las columnas del juego menos los
+      (`conversion/carrera.ts`; desde el 08/12, en los históricos: minutos por titularidades como en el motor, rebotes y tapones al nivel del motor de cada puesto con el aéreo ×1,2, robos +10 %, asistencias +15 % y freno al récord del puesto): todas las columnas del juego menos los
       récords de un partido (el usuario, 02/12: sin Game Highs), con lo
       típico del motor más el desvío de un "gemelo" (base: las 37.007
       temporadas de las 4 ligas simuladas, `motor-temporadas.json.gz`, de

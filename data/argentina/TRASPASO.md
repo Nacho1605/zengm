@@ -1195,6 +1195,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): minutos, rebotes, tapones, robos y asistencias de los históricos; Estrellas 1931-1989.**
+- El usuario: "Corregir el punto tres y analizar quiénes serían los All-Star
+  en cada temporada cargada entre 1931 y 1989" (la propuesta de
+  `fase3/ewa-rebotes-2026-12-08.md`). En `conversion/carrera.ts`, solo para
+  los históricos (`{ historico: { aereo } }` desde `historicos.ts`):
+  - minutos: cada partido de titular, lo que juega un titular del motor de
+    su puesto; cada uno de suplente, lo que juega un suplente del motor
+    (±3,5 % por temporada). FC 42,7 → 56,3 por partido (motor 56,4);
+  - rebotes y tapones por minuto al nivel de los titulares del motor de cada
+    puesto (`REB_HISTORICO`, `TAP_HISTORICO`, medidos con un armado de
+    prueba sin el rasgo aéreo; quedan entre 0,98 y 1,00 del motor); el rasgo
+    aéreo, ×1,2 (×1,3 con "+"); los porcentajes, en la misma proporción;
+  - robos +10 % (`ROBOS_HISTORICO`); asistencias +15 %
+    (`SUBA_ASISTENCIAS` en `asistencias-historicas.ts`; el "lider" de
+    Bochini y Alonso sigue la misma vara);
+  - freno: rebotes, robos, tapones y pérdidas por partido no pasan el récord
+    del motor de su puesto (con los minutos nuevos, 19, 98, 65 y 145
+    temporadas lo pasaban; quedan 17 al ras, una décima por redondeo).
+  Erico: 1,8 → 3,4 rebotes por partido. Borrador `v.3.6.2.8`: validación 0
+  errores; `control-carrera.ts`: 0 temporadas que no cuadran. GOAT: Fillol
+  10.º → 12.º (la fórmula resta por tapones y por rebotes de arquero, que
+  subieron), Alonso 11.º → 10.º, Bochini 6.º → 4.º. En la página de
+  retirados cambia el puesto de Hugo Luis Álvarez (1951), SF → PG (empate de
+  partidos, que se define por el EWA). Las tres páginas, republicadas.
+- Estrellas: `tools/argentina/estrellas-historicas.py` (la cuenta del juego,
+  2,5 × EWA + WS, los 36 mejores por temporada; EWA sin el retoque de
+  `puesto-oficial.ts`), informe en `fase3/estrellas-1931-1989-2026-12-08.md`
+  y la lista en `fase3/estrellas-1931-1989.json`. Ofensivos 60 %,
+  delanteros 26 %, arqueros 10 %, mediocampistas 4 %, defensores 1 %; de
+  los 295 del TOTS-D, 10 serían Estrellas. No cambia el archivo. Pendiente
+  del usuario: qué hacer con eso.
+
 **08/12/2026 (sin versión nueva): asistencias de Alonso; corrección de 1984 (Hernández y Fernández, VEL); Estrellas.**
 - El usuario: "Me gustaría también aumentar las asistencias de Alonso como
   hicimos con las de Bochini": "lider" en `temporadas-usuario.json` (sin

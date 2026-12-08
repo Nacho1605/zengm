@@ -30,6 +30,7 @@ export const K_PARTIDOS = 5;
 export const SIN_ACERCAR = 15;
 const k = (pj: number) => K_PARTIDOS * Math.max(0, 1 - pj / SIN_ACERCAR);
 export const ULTIMO_REAL = 1966;
+export const SUBA_ASISTENCIAS = 1.15;
 const LINEA: Record<string, string> = { FC: "CEN", PF: "CEN", GF: "LAT", G: "MED", SG: "MED", PG: "OFE", SF: "OFE", F: "DEL" };
 
 export type FilaAst = { clave: unknown; temporada: number; pos: string; pj: number; goles: number; pases?: number; semilla: string };
@@ -131,8 +132,11 @@ export const asistenciasHistoricas = (filas: FilaAst[]) => {
 	}
 
 	// Escala del motor: el promedio de los de campo del motor, con el freno
-	// arriba del 75 % del récord
-	const { media, record } = motorCampo;
+	// arriba del 75 % del récord; desde el 08/12/2026, un 15 % más (el
+	// usuario: "Creo que hay que inflarlas mínimamente"; en un equipo de once,
+	// los históricos daban un 27 % menos que el motor)
+	const { record } = motorCampo;
+	const media = motorCampo.media * SUBA_ASISTENCIAS;
 	const desde = 0.75 * record;
 	const frenar = (x: number) => (x <= desde ? x : desde + (record - desde) * (1 - Math.exp(-(x - desde) / (record - desde))));
 	const apg = new Map<unknown, { apg: number; relativo: number; real: boolean }>();

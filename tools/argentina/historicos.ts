@@ -397,7 +397,7 @@ const asistencias = asistenciasHistoricas(
 	const usados = new Set(historicos.flatMap((h) => h.e.carrera.map((f: any) => `${h.e.anuario}|${f.temporada}|${f.clubAnuario}`)));
 	const sinJugador = Object.entries(PASES).filter(([k]) => Number(k.split("|")[1]) <= ULTIMO_REAL && !usados.has(k));
 	console.log(
-		`Asistencias: ${[...asistencias.apg.values()].filter((x) => x.real).length} temporadas de campo con los pases de gol reales (1931-${ULTIMO_REAL}) y ${[...asistencias.apg.values()].filter((x) => !x.real).length} estimadas; pases sin jugador en las tandas: ${sinJugador.length} (${sinJugador.reduce((a, [, v]) => a + v, 0)} pases); escala: ${asistencias.media.toFixed(2)} por partido el promedio de campo del motor, récord ${asistencias.record.toFixed(1)}`,
+		`Asistencias: ${[...asistencias.apg.values()].filter((x) => x.real).length} temporadas de campo con los pases de gol reales (1931-${ULTIMO_REAL}) y ${[...asistencias.apg.values()].filter((x) => !x.real).length} estimadas; pases sin jugador en las tandas: ${sinJugador.length} (${sinJugador.reduce((a, [, v]) => a + v, 0)} pases); escala: ${asistencias.media.toFixed(2)} por partido (el promedio de campo del motor, +15 %), récord ${asistencias.record.toFixed(1)}`,
 	);
 	for (const [pos, aj] of asistencias.ajustes) {
 		console.log(`Asistencias, ajuste 1931-${ULTIMO_REAL} ${pos} (${aj.de}, ${aj.n} temporadas): ${aj.a.toFixed(2)} + ${aj.b.toFixed(2)} × goles, desvío ${aj.sd.toFixed(2)}`);
@@ -793,6 +793,10 @@ for (const { jugadores } of enOrden) {
 					{ gp: armado.gp, pts: armado.pts, ...(armado.gs === undefined ? {} : { gs: armado.gs }), ...(ast === undefined ? {} : { ast }) },
 					armado.ratings,
 					armado.semilla,
+					// (desde el 08/12/2026: minutos, rebotes, tapones y robos de los
+					// históricos, conversion/carrera.ts; el rasgo aéreo, ×1,2, y ×1,3
+					// con "+")
+					{ historico: { aereo: rasgos.includes("aereo+") ? 1.3 : rasgos.includes("aereo") ? 1.2 : 1 } },
 				),
 			};
 			return fila;
