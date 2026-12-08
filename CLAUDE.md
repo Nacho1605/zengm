@@ -95,7 +95,9 @@ oficial.
      (el usuario, 07/12: "para que no de más errores"): no correr
      `salon-de-la-fama.py`; el armado usa la lista guardada y no frena.
      Antes decía: "y `salon-de-la-fama.py` (si cambia, `--escribir` y
-     rearmar solo si hace falta)".
+     rearmar solo si hace falta)". El usuario, 08/12: "lo rearmaremos en
+     otro momento, no hay problema si desaparecen jugadores de él. No
+     gastemos tokens en eso todavía a no ser que sean errores muy graves".
   5. Nada de controles, informes ni herramientas extra sin pedido; el armado
      se espera en un solo paso. Esfuerzo medio para las listas de rutina.
   6. **Un error no rehace la carga** (desde la v3.5.19; la v3.5.19 tardó más
@@ -337,6 +339,9 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     `temporadas-usuario.json`, "suma" en lugar de "ovr" suma a la tanda (Da
     Guia +3).
     Hermanos entre históricos: "parientes" en `desde-juego.json`.
+  - El usuario usa la jerarquía como corrector de OVR, no como jerarquía real
+    (08/12). Fuera del OVR solo pesa en el Salón de la Fama (jerarquía
+    positiva = una puerta; decidir al rearmarlo).
   - **Jerarquía exacta (desde el 07/12; el usuario: "bajo o subo la
     jerarquía y no me devuelve el OVR esperado... No podemos estar subiendo
     o bajando la jerarquía de los jugadores ad infinitum")**: los premios a

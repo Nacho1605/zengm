@@ -970,10 +970,10 @@
 			"altura": 178,
 			"peso": 73,
 			"personalidad": [
-				"F"
+				"F",
+				"L"
 			],
-			"numero": "9",
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"numero": "9"
 		},
 		"Santiago Vernazza": {
 			"numero": "7",

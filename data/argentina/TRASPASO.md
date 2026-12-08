@@ -1195,6 +1195,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): revisión de las fichas de los ganadores de BDO, DPOY y Golden Boot; Márcico.**
+- El usuario: "Ya actualicé todos los BDO, DPOY y Golden Boot. Por favor,
+  revisar que todos los jugadores tengan toda la información correspondiente
+  a sus fichas". Informe: `retirados/revision-fichas-bdo-dpoy-gb-2026-12-08.md`.
+- `retirados-lista-control.py` con las seis listas guardadas contra el
+  borrador: 928 cambios mirados; lo único perdido, la personalidad "F L" de
+  Alberto Márcico (lista del 07/12), que quedaba "F" al azar: al pasar su
+  ficha a mano al nombre con tilde (el 07/12), Claude dejó la del azar.
+  Corregida en `desde-juego.json`. Lo demás "sin aplicar" es lo que una
+  lista posterior volvió a cambiar, los drafts antes de 1931 y los dos
+  homónimos separados.
+- De los 111 ganadores, 25 tienen la ficha completa; a los demás les falta
+  lo que nunca se anotó (muerte, rasgos, personalidad, altura y peso).
+- Boyé: el usuario contestó "Fue un error: Boyé falleció en 1922", el mismo
+  año de su nacimiento nuevo (jugó de 1941 a 1955): no se cargó; se le
+  pregunta si es 1992.
+- Salón de la Fama (el usuario): "lo rearmaremos en otro momento, no hay
+  problema si desaparecen jugadores de él. No gastemos tokens en eso todavía
+  a no ser que sean errores muy graves".
+- Jerarquía: el usuario la usa como corrector de OVR, no como jerarquía real
+  entre jugadores. Hoy, fuera del OVR (y lo que sale del OVR: forma de los
+  ratings, POT, puntos por partido y las demás columnas de la carrera), solo
+  pesa en el Salón de la Fama (jerarquía positiva = una de las puertas);
+  las leyendas sin freno salen de la jerarquía de referencia, fija desde el
+  07/12; las revisiones de premios la dejan afuera.
+- Borrador `v.3.6.2.4` (validación 0 errores; contra el `v.3.6.2.3`, solo
+  cambia Márcico) y páginas republicadas.
+
 **08/12/2026 (sin versión nueva): sexta lista de retirados (los Golden Boots); Comas y José Luis Rodríguez separados de un homónimo.**
 - El usuario: "Acá trabajé todos los Golden Boots." 32 líneas
   (`retirados/listas-tal-cual/2026-12-08.txt`, tal cual). Se aplicó sin la
