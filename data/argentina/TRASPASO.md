@@ -1218,6 +1218,24 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   `salon-de-la-fama.py`).
 - Sale de la carpeta la v3.6.0 (`versiones.md`). Páginas republicadas en
   los mismos links con la v3.6.3.
+- Segundo chequeo (el usuario: "Tardaste muy poco y ahora sospecho... igual
+  querría hacer un segundo chequeo de que está todo"): otro armado desde
+  cero, misma huella; auditoría con 61 controles (nuevo: las Estrellas, 36
+  por año con los ganadores de los 8 premios y sin Veiga 1948; el de
+  premios no las contaba y daba alerta), las mismas 5 alertas viejas que la
+  v3.6.2; las 116 fichas de `desde-juego.json` (735 datos) iguales en el
+  archivo; contra la v3.6.2: ningún jugador ni pid perdido, 2 nuevos (los
+  homónimos de Comas y José Luis Rodríguez), 16 nombres cambiados (los de
+  las listas), 2 premios quitados (CB 1931 Iribarren y Playmaker 1983
+  Burruchaga, los cambiados por el usuario), 1 foto cambiada (Kempes, de la
+  lista), las filas de 1978/1983 de Comas y Rodríguez en sus homónimos y la
+  de 1996 de Kempes, quitada. OVR distinto en 100 jugadores: 30 de las
+  listas 4 y 5 y Fossa (borrador .2), 24 de la lista 6 y la separación (.3),
+  Hernández, Krausemann y Olaran (.7) y 46 que se movieron 1 o 2 puntos sin
+  línea en las listas: el arrastre del sistema viejo con la lista 4 (antes
+  de la jerarquía exacta; son los OVR de las páginas desde el 07/12, que la
+  referencia dejó fijos). Villazan 1985 57 → 58: su ROY se mide contra los
+  debutantes de 1985, y José Luis Rodríguez pasó a debutar en 1985.
 
 **08/12/2026 (sin versión nueva): Estrellas (All-Star) de 1931-1989 en el archivo.**
 - El usuario: "Vamos a darles All-Star a todos los BDO, FMVP, TOTS-A,

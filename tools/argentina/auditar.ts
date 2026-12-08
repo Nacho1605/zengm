@@ -852,6 +852,10 @@ control(
 				}
 				continue;
 			}
+			// Las Estrellas (desde el 08/12/2026, estrellas.ts) se controlan aparte
+			if (a.type === "All-Star") {
+				continue;
+			}
 			hay.set(a.season, (hay.get(a.season) ?? 0) + 1);
 			total += 1;
 			if (a.type === undefined) {
@@ -883,6 +887,52 @@ control(
 		problemas,
 		`${total} a mano en ${esperado.size} temporadas`,
 	);
+
+	// Estrellas (All-Star) antes de la temporada (desde el 08/12/2026,
+	// estrellas.ts; el usuario: "Vamos a darles All-Star a todos los BDO, FMVP,
+	// TOTS-A, TOTS-M, TOTS-D, Golden Boot, Golden Glove y Playmaker Award.
+	// (Salvo el 1948 FMVP...) Luego, rellenaremos cada año con la fórmula
+	// tradicional hasta llegar al límite"): en cada temporada con premios a
+	// mano, 2 × allStarNum, uno por jugador, con todos los ganadores de esos
+	// premios (menos Veiga 1948) y solo jugadores que jugaron ese año
+	const pe: string[] = [];
+	const LIMITE = 2 * ga.allStarNum;
+	const DAN = new Set(["BDO", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward"]);
+	const porTemp = new Map<number, number>();
+	let estrellas = 0;
+	for (const p of P) {
+		const suyas = (p.awards ?? []).filter((a: any) => a.type === "All-Star" && a.season < SEASON).map((a: any) => a.season);
+		estrellas += suyas.length;
+		if (new Set(suyas).size !== suyas.length) {
+			pe.push(`${nombre(p)}: dos Estrellas en un año`);
+		}
+		for (const s of suyas) {
+			porTemp.set(s, (porTemp.get(s) ?? 0) + 1);
+			if (!(p.stats ?? []).some((r: any) => r.season === s && !r.playoffs && r.gp > 0)) {
+				pe.push(`${nombre(p)}: Estrella ${s} sin partidos ese año`);
+			}
+		}
+		for (const a of p.awards ?? []) {
+			if (a.season < SEASON && DAN.has(a.shortName)) {
+				const veiga = a.season === 1948 && a.shortName === "FMVP";
+				const tiene = suyas.includes(a.season);
+				if (veiga ? tiene : !tiene) {
+					pe.push(`${nombre(p)}: ${a.shortName} ${a.season} ${veiga ? "con" : "sin"} Estrella`);
+				}
+			}
+		}
+	}
+	for (const s of esperado.keys()) {
+		if ((porTemp.get(s) ?? 0) !== LIMITE) {
+			pe.push(`${s}: ${porTemp.get(s) ?? 0} Estrellas (tienen que ser ${LIMITE})`);
+		}
+	}
+	for (const s of porTemp.keys()) {
+		if (!esperado.has(s)) {
+			pe.push(`${s}: Estrellas en una temporada sin premios a mano`);
+		}
+	}
+	control("Estrellas antes de la temporada: 2 × allStarNum por año, con los ganadores de los premios", pe, `${estrellas} en ${porTemp.size} temporadas`);
 }
 
 // College con los nombres de equipos.csv (desde la v3.5.3, colleges.ts):

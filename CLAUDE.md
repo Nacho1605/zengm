@@ -119,7 +119,7 @@ export PATH=/opt/node24/bin:$PATH   # Node 24 (los .ts corren directo)
 node tools/argentina/control-previo.ts             # segundos: lo que frenaría el armado (lo corre armar-v2.sh primero)
 tools/argentina/armar-v2.sh data/argentina/BBGM_Argentina_2026_v.X.Y.Z_futbol.json   # si un paso falla: DESDE=paso (encabezado del script)
 node tools/argentina/validar.ts ARCHIVO.json     # esquema oficial: 0 errores
-node tools/argentina/auditar.ts ARCHIVO.json     # 60 controles
+node tools/argentina/auditar.ts ARCHIVO.json     # 61 controles (desde el 08/12, también las Estrellas)
 node tools/argentina/escalera.ts ARCHIVO.json 52 EQUIPO   # OVR por posición
 node tools/argentina/ver-equipo.ts EQUIPO [...]  # plantel por línea con datos
 node tools/argentina/cruces.ts                   # jugadores con números en dos clubes
