@@ -1195,6 +1195,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (v3.6.3): todo lo conversado desde la v3.6.2.**
+- El usuario: "Es momento de hacer la nueva versión agregando todo lo que
+  conversamos desde la última." Entra todo lo de las entradas de abajo, del
+  07/12 (después de la v3.6.2) y del 08/12: listas 4, 5, 6 y 7 de retirados
+  y la revisión de las fichas de los ganadores (BDO, DPOY, Golden Boot) con
+  todos los campos; jerarquía exacta; Comas y José Luis Rodríguez separados
+  de un homónimo; Kempes retirado en 1981 y Borello en 1949; CB 1931 Fossa
+  y Playmaker 1983 Bochini; fórmula del GOAT nueva; asistencias de Alonso;
+  goles de 1984 de Hernández (VEL); minutos, rebotes, tapones, robos y
+  asistencias de los históricos; Estrellas de 1931-1989.
+- Un armado (43 segundos): huella `9b4628a1…`, la misma que el borrador
+  `v.3.6.2.9` (lo que mostraban las páginas). Validación: 0 errores.
+  Control de las listas de retirados aplicadas desde la v3.6.2
+  (`retirados/aplicado-2026-12-07-4.md`, `-07-5`, `-08`, `-08-2`): 15
+  marcadas, ninguna mal: 9 de la lista 4 son jerarquías que el usuario
+  cambió otra vez en la 5 o en la del 08/12, y 6 de la del 08/12 son de
+  Comas y José Luis Rodríguez (el control los busca por nombre y año, que
+  ahora son del homónimo; mirados a mano en el jugador correcto: foto,
+  dorsal 11, College, club de draft y jerarquía −1 y −3 en
+  `jerarquia.json`). Salón de la Fama en pausa (no se corrió
+  `salon-de-la-fama.py`).
+- Sale de la carpeta la v3.6.0 (`versiones.md`). Páginas republicadas en
+  los mismos links con la v3.6.3.
+
 **08/12/2026 (sin versión nueva): Estrellas (All-Star) de 1931-1989 en el archivo.**
 - El usuario: "Vamos a darles All-Star a todos los BDO, FMVP, TOTS-A,
   TOTS-M, TOTS-D, Golden Boot, Golden Glove y Playmaker Award. (Salvo el
