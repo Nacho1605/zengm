@@ -229,6 +229,26 @@ const idsAntes = new Map<number, string[]>();
 		idsAntes.set(p.pid, [idViejo]);
 	}
 }
+// Ids que pasaron a otro jugador (desde el 08/12/2026: al separar a José Luis
+// Rodríguez, "José Luis Rodríguez (1963)" era el de Deportivo Español y ahora es
+// el de Atlético Santa Rosa): [id, id de hoy del que lo tenía]. La página pasa
+// una sola vez lo anotado con ese id al que lo tenía
+const reasignados: [string, string][] = [];
+{
+	const pidDeIdAntes = new Map<string, number>();
+	for (const [pid, [idViejo]] of idsAntes) {
+		pidDeIdAntes.set(idViejo!, pid);
+	}
+	for (const [pid, id] of idDe) {
+		const antes = pidDeIdAntes.get(id);
+		if (antes !== undefined && antes !== pid && idDe.has(antes)) {
+			reasignados.push([id, idDe.get(antes)!]);
+		}
+	}
+	for (const [id, a] of reasignados) {
+		console.log(`Id que pasó a otro jugador: "${id}" (lo anotado con él va a "${a}")`);
+	}
+}
 const antDe = (p: any, id: string) => {
 	const xs = [...(idsAntes.get(p.pid) ?? []), ...(semillaDe.has(p.pid) ? [semillaDe.get(p.pid)!] : []), ...(antesNombreDe.has(p.pid) ? [antesNombreDe.get(p.pid)!] : [])];
 	// (comparado tal cual: un cambio solo de tilde, Marcico → Márcico, también es
@@ -351,6 +371,7 @@ writeFileSync(
 			})),
 		premios: GALA.map((g) => ({ ...g, n: jugadores.filter((j) => j.prem?.[g.k]).length })).filter((g) => g.n > 0),
 		aplicadas,
+		...(reasignados.length ? { reasignados } : {}),
 		jugadores,
 	}),
 );

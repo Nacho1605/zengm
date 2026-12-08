@@ -453,6 +453,13 @@ for (const linea of lineas) {
 		const no = nombreNuevo ?? e.nombre;
 		const ap = apellidoNuevo ?? e.apellido;
 		claveFin = renombrar(e, clave, nacNuevo, no, ap);
+		// Con el nacimiento cambiado en la misma línea, lo que ya pasó al nombre
+		// nuevo también se busca por él (desde el 08/12/2026: Boyé y Morete
+		// quedaban fuera del Salón de la Fama)
+		const claveNac = `${norm(nombre!)}|${nac}`;
+		if (nacCambiado.has(claveNac)) {
+			nacCambiado.set(`${norm([no, ap].filter(Boolean).join(" "))}|${nac}`, nacCambiado.get(claveNac)!);
+		}
 		hechos.push(`nombre ${nombreDe(e)} → ${[no, ap].filter(Boolean).join(" ")} (historicos/nombres.json, "${e.homonimo ? `${e.anuario}#${e.homonimo}` : e.anuario}")`);
 	}
 	conPersonalidad(e, claveFin, nombre!, nac);

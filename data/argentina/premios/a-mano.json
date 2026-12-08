@@ -700,7 +700,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Evaristo Vicente Barrera",
+						"nombre": "Evaristo Barrera",
 						"club": "RAC"
 					}
 				]
@@ -754,7 +754,7 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Agustín Regino Cosso",
+						"nombre": "Agustín Cosso",
 						"club": "VEL"
 					}
 				]
@@ -763,7 +763,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Evaristo Vicente Barrera",
+						"nombre": "Evaristo Barrera",
 						"club": "RAC"
 					}
 				]
@@ -869,11 +869,11 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Evaristo Vicente Barrera",
+						"nombre": "Evaristo Barrera",
 						"club": "RAC"
 					},
 					{
-						"nombre": "Agustín Regino Cosso",
+						"nombre": "Agustín Cosso",
 						"club": "VEL"
 					},
 					{
@@ -931,7 +931,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Agustín Regino Cosso",
+						"nombre": "Agustín Cosso",
 						"club": "VEL"
 					}
 				]
@@ -994,7 +994,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Agustín Regino Cosso",
+						"nombre": "Agustín Cosso",
 						"club": "VEL"
 					}
 				]
@@ -1100,7 +1100,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Agustín Regino Cosso",
+						"nombre": "Agustín Cosso",
 						"club": "VEL"
 					},
 					{
@@ -1162,7 +1162,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Evaristo Vicente Barrera",
+						"nombre": "Evaristo Barrera",
 						"club": "RAC"
 					}
 				]
@@ -1225,7 +1225,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Evaristo Vicente Barrera",
+						"nombre": "Evaristo Barrera",
 						"club": "RAC"
 					}
 				]
@@ -1330,7 +1330,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Evaristo Vicente Barrera",
+						"nombre": "Evaristo Barrera",
 						"club": "RAC"
 					},
 					{
@@ -2850,7 +2850,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					}
 				]
@@ -2957,7 +2957,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					},
 					{
@@ -3078,7 +3078,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					}
 				]
@@ -3181,7 +3181,7 @@
 						"club": "HUR"
 					},
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					},
 					{
@@ -3409,7 +3409,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					},
 					{
@@ -3462,7 +3462,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					}
 				]
@@ -3516,7 +3516,7 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Benjamín César Santos",
+						"nombre": "Benjamín Santos",
 						"club": "ROS"
 					}
 				]
@@ -3534,7 +3534,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					}
 				]
@@ -3633,7 +3633,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					},
 					{
@@ -3869,7 +3869,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Mario Emilio Heriberto Boyé",
+						"nombre": "Mario Boyé",
 						"club": "BOC"
 					},
 					{
@@ -3918,7 +3918,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Benjamín César Santos",
+						"nombre": "Benjamín Santos",
 						"club": "ROS"
 					}
 				]
@@ -4096,7 +4096,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Benjamín César Santos",
+						"nombre": "Benjamín Santos",
 						"club": "ROS"
 					},
 					{
@@ -4221,7 +4221,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Santiago Julio Vernazza",
+						"nombre": "Santiago Vernazza",
 						"club": "PLA"
 					}
 				]
@@ -4324,7 +4324,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Santiago Julio Vernazza",
+						"nombre": "Santiago Vernazza",
 						"club": "PLA"
 					},
 					{
@@ -4606,7 +4606,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Santiago Julio Vernazza",
+						"nombre": "Santiago Vernazza",
 						"club": "RIV"
 					}
 				]
@@ -4679,7 +4679,7 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Santiago Julio Vernazza",
+						"nombre": "Santiago Vernazza",
 						"club": "RIV"
 					}
 				]
@@ -4783,7 +4783,7 @@
 						"club": "EST"
 					},
 					{
-						"nombre": "Santiago Julio Vernazza",
+						"nombre": "Santiago Vernazza",
 						"club": "RIV"
 					},
 					{
@@ -4837,7 +4837,7 @@
 				"ganadores": [
 					{
 						"nombre": "Eduardo Ricagni",
-						"nac": 1924,
+						"nac": 1926,
 						"club": "HUR"
 					}
 				]
@@ -4919,7 +4919,7 @@
 				"ganadores": [
 					{
 						"nombre": "Eduardo Ricagni",
-						"nac": 1924,
+						"nac": 1926,
 						"club": "HUR"
 					}
 				]
@@ -5006,11 +5006,11 @@
 				"ganadores": [
 					{
 						"nombre": "Eduardo Ricagni",
-						"nac": 1924,
+						"nac": 1926,
 						"club": "HUR"
 					},
 					{
-						"nombre": "Santiago Julio Vernazza",
+						"nombre": "Santiago Vernazza",
 						"club": "RIV"
 					},
 					{
@@ -7597,7 +7597,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Héctor Rodolfo Veira",
+						"nombre": "Héctor Veira",
 						"club": "SLO"
 					}
 				]
@@ -7773,7 +7773,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Héctor Rodolfo Veira",
+						"nombre": "Héctor Veira",
 						"club": "SLO"
 					},
 					{
@@ -8251,7 +8251,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Héctor Rodolfo Veira",
+						"nombre": "Héctor Veira",
 						"club": "SLO"
 					},
 					{
@@ -8545,7 +8545,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Alfredo Domingo Obberti",
+						"nombre": "Alfredo Obberti",
 						"club": "AND"
 					}
 				]
@@ -8737,7 +8737,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Alfredo Domingo Obberti",
+						"nombre": "Alfredo Obberti",
 						"club": "AND"
 					}
 				]
@@ -9430,7 +9430,7 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Alfredo Domingo Obberti",
+						"nombre": "Alfredo Obberti",
 						"club": "NOB"
 					},
 					{
@@ -9487,7 +9487,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Hugo Alberto Curioni",
+						"nombre": "Hugo Curioni",
 						"club": "BOC"
 					}
 				]
@@ -9675,7 +9675,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Hugo Alberto Curioni",
+						"nombre": "Hugo Curioni",
 						"club": "BOC"
 					},
 					{
@@ -9787,7 +9787,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Hugo Alberto Curioni",
+						"nombre": "Hugo Curioni",
 						"club": "BOC"
 					}
 				]
@@ -9908,11 +9908,11 @@
 						"club": "HUR"
 					},
 					{
-						"nombre": "Hugo Alberto Curioni",
+						"nombre": "Hugo Curioni",
 						"club": "BOC"
 					},
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "RIV"
 					},
 					{
@@ -10024,7 +10024,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "RIV"
 					}
 				]
@@ -10261,7 +10261,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "RIV"
 					}
 				]
@@ -10378,7 +10378,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "RIV"
 					},
 					{
@@ -10435,7 +10435,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Victor Rodolfo Marchetti",
+						"nombre": "Víctor Marchetti",
 						"club": "UNI"
 					}
 				]
@@ -10516,7 +10516,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Victor Rodolfo Marchetti",
+						"nombre": "Víctor Marchetti",
 						"club": "UNI"
 					}
 				]
@@ -10586,7 +10586,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Victor Rodolfo Marchetti",
+						"nombre": "Víctor Marchetti",
 						"club": "UNI"
 					},
 					{
@@ -10672,7 +10672,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					}
 				]
@@ -10735,7 +10735,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					}
 				]
@@ -10753,7 +10753,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Victor Rodolfo Marchetti",
+						"nombre": "Víctor Marchetti",
 						"club": "RIV"
 					}
 				]
@@ -10823,7 +10823,7 @@
 				"premio": "TOTS-M",
 				"ganadores": [
 					{
-						"nombre": "Victor Rodolfo Marchetti",
+						"nombre": "Víctor Marchetti",
 						"club": "RIV"
 					},
 					{
@@ -10852,7 +10852,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					},
 					{
@@ -10909,7 +10909,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					}
 				]
@@ -10972,7 +10972,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					}
 				]
@@ -11089,7 +11089,7 @@
 						"club": "QUI"
 					},
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					},
 					{
@@ -11330,7 +11330,7 @@
 						"club": "ROS"
 					},
 					{
-						"nombre": "Norberto Daniel Outes",
+						"nombre": "Norberto Outes",
 						"club": "IND"
 					},
 					{
@@ -11428,7 +11428,7 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Victor Rogelio Ramos",
+						"nombre": "Víctor Ramos",
 						"club": "NOB"
 					}
 				]
@@ -11857,7 +11857,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "IND"
 					}
 				]
@@ -11920,7 +11920,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "IND"
 					}
 				]
@@ -12033,7 +12033,7 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Carlos Manuel Morete",
+						"nombre": "Carlos Morete",
 						"club": "IND"
 					},
 					{
@@ -12094,7 +12094,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Victor Rogelio Ramos",
+						"nombre": "Víctor Ramos",
 						"club": "NOB"
 					}
 				]
@@ -12286,7 +12286,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Victor Rogelio Ramos",
+						"nombre": "Víctor Ramos",
 						"club": "NOB"
 					}
 				]
@@ -12519,7 +12519,7 @@
 						"club": "ARG"
 					},
 					{
-						"nombre": "Oscar Alberto Dertycia",
+						"nombre": "Oscar Dertycia",
 						"club": "INS"
 					},
 					{
@@ -13517,7 +13517,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Oscar Alberto Dertycia",
+						"nombre": "Oscar Dertycia",
 						"club": "ARG"
 					}
 				]
@@ -13580,7 +13580,7 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Oscar Alberto Dertycia",
+						"nombre": "Oscar Dertycia",
 						"club": "ARG"
 					}
 				]
@@ -13701,7 +13701,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Oscar Alberto Dertycia",
+						"nombre": "Oscar Dertycia",
 						"club": "ARG"
 					},
 					{

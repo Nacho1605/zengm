@@ -332,8 +332,8 @@
 			"induccion": 1959
 		},
 		{
-			"nombre": "Mario Emilio Heriberto Boyé",
-			"nacimiento": 1921,
+			"nombre": "Mario Boyé",
+			"nacimiento": 1922,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
@@ -362,7 +362,7 @@
 			"induccion": 1961
 		},
 		{
-			"nombre": "Santiago Julio Vernazza",
+			"nombre": "Santiago Vernazza",
 			"nacimiento": 1927,
 			"puesto": "SF",
 			"linea": "EXT",
@@ -942,8 +942,8 @@
 			"induccion": 1991
 		},
 		{
-			"nombre": "Carlos Manuel Morete",
-			"nacimiento": 1950,
+			"nombre": "Carlos Morete",
+			"nacimiento": 1952,
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "carrera",
@@ -1073,7 +1073,7 @@
 		},
 		{
 			"nombre": "Jorge Alberto Comas",
-			"nacimiento": 1958,
+			"nacimiento": 1960,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
@@ -1143,7 +1143,7 @@
 		},
 		{
 			"nombre": "Mario Alberto Kempes",
-			"nacimiento": 1955,
+			"nacimiento": 1954,
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "jerarquía",

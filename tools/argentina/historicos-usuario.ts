@@ -9,6 +9,7 @@ export type TemporadaUsuario = { temporada: number; club: string; pj: number; ti
 export type Usuario = {
 	nombre: string;
 	retiro?: number;
+	notaRetiro?: string;
 	temporadas?: TemporadaUsuario[];
 	ovr?: Record<string, { ovr?: number; suma?: number; nota?: string }>;
 	asistencias?: { referencia?: number; lider?: boolean; nota?: string };

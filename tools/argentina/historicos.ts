@@ -599,7 +599,14 @@ const creadosPids = new Set<number>();
 let creados = 0;
 let leyendas = 0;
 let anillos = 0;
-for (const { jugadores } of cargadas) {
+// Los que se separaron después de la tanda 5 ("alFinal" en la tanda; desde la
+// lista del usuario del 08/12/2026: Comas y José Luis Rodríguez), después de
+// todas las tandas: así no cambia el pid ni el pick de los de la tanda 5
+const enOrden = [
+	...cargadas.map(({ jugadores }) => ({ jugadores: jugadores.filter((e) => !e.alFinal) })),
+	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinal)) },
+];
+for (const { jugadores } of enOrden) {
 	// Con muchos jugadores (tanda 3), un resumen en lugar de una línea por jugador
 	const detallar = jugadores.length <= 100;
 	for (const e of jugadores) {

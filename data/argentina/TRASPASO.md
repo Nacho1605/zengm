@@ -1195,6 +1195,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): sexta lista de retirados (los Golden Boots); Comas y José Luis Rodríguez separados de un homónimo.**
+- El usuario: "Acá trabajé todos los Golden Boots." 32 líneas
+  (`retirados/listas-tal-cual/2026-12-08.txt`, tal cual). Se aplicó sin la
+  muerte de Boyé ("muerte – → 1922", el mismo año que su nacimiento nuevo):
+  pregunta pendiente (`retirados/listas/2026-12-08.txt`).
+- Notas: Kempes, "Tienes permitido borrar la temporada 1996" → retiro 1981
+  (su última temporada en los anuarios, River; la de 1996 era la fila del
+  retiro de la base, sin partidos), en `temporadas-usuario.json`. El Salón
+  de la Fama (en pausa) lo sigue teniendo con la inducción guardada (2001).
+  Borello, "Jugó un año en EST en 1949 sin partidos" → temporada de 0
+  partidos en `temporadas-usuario.json` (OVR = el de 1951, la de al lado).
+  Comas ("Este Comas solo jugó en COL, VEL y BOC, cualquier otro club, es su
+  homónimo") y José Luis Rodríguez ("un homónimo... que jugó en 1982 para
+  Atlético Santa Rosa como defensor central") → `SEPARAR` en
+  `historicos-tanda.py`: el de GIM 1978 (1 partido) y el de ASR 1983 (6
+  partidos, PF) quedan aparte; los de la lista conservan su pid y pasan a
+  nacer en 1960 (lo anotó el usuario) y 1965 (debut en 1985, a los 20).
+- Para que no se mueva ningún pid: los separados desde la tanda 5 van con
+  "alFinal" y `historicos.ts` los crea después de todas las tandas; su número
+  de homónimo saltea el del de 1931 de la tanda 5 (José Luis Rodríguez de
+  Santa Rosa es el #3). Comprobado contra la v3.6.2: los 2 pids nuevos y 16
+  nombres cambiados (los de las listas), ningún otro pid movido.
+- La página de retirados: "José Luis Rodríguez (1963)" era el de Deportivo
+  Español y ahora es el de Santa Rosa ("reasignados" en `retirados.json`, de
+  `retirados-web.ts`): lo anotado con ese id pasa, una sola vez, al jugador
+  que lo tenía (probado en el navegador: la primera carga lo pasa; lo
+  anotado después con ese id queda).
+- Arreglo de paso: `retirados-lista.ts` no pasaba al Salón de la Fama el
+  nacimiento nuevo de un jugador renombrado en la misma línea (Boyé y
+  Morete quedaban afuera; corregidos a mano en `miembros.json`).
+- Borrador `v.3.6.2.3` (validación 0 errores; control de la lista: 247
+  cambios mirados, 6 "sin aplicar" que son los de Comas y Rodríguez: el
+  control los busca por nombre y año, que ahora es del homónimo; mirados a
+  mano en el jugador correcto) y páginas republicadas.
+
 **07/12/2026 (sin versión nueva): jerarquía exacta; quinta lista de retirados.**
 - El usuario: "bajo o subo la jerarquía y no me devuelve el OVR esperado...
   bajé la jerarquía de Yazalde de 0 a -1 para tener el OVR 73, pero en la

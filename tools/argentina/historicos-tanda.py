@@ -371,7 +371,18 @@ SEPARAR = {
     # Miguel Ángel López deben ser traspasados a otro jugador"): UNI 1970 y SMT
     # 1971, aparte del de 1964-1975 (un grupo puede llevar "clubes" y "anios")
     "LOPEZ, Miguel Angel": [{"clubes": {"EST", "FCO", "RIV", "IND"}, "anios": set(range(1964, 1976))}, {"anios": {1984}}, {"UNI", "SMT"}],
+    # Desde la lista del usuario del 08/12/2026 (sin versión nueva todavía): "Hay
+    # un homónimo de Comas que debutó en Gimnasia en 1978. Este Comas solo jugó
+    # en COL, VEL y BOC, cualquier otro club, es su homónimo" y "Al parecer hay
+    # un homónimo José Luis Rodríguez que jugó en 1982 para Atlético Santa Rosa
+    # como defensor central" (el de Deportivo Español es el de la foto)
+    "COMAS, Jorge Alberto": [{"COL", "VEL", "BOC"}, {"GIM"}],
+    "RODRIGUEZ, José Luis": [{"CDE"}, {"ASR"}],
 }
+# Los que se separan después de la tanda 5 (v3.6.0) van al final de todas las
+# tandas ("alFinal" en la tanda: historicos.ts los crea después de la tanda 5),
+# así tampoco cambia el pid ni el pick de los de la tanda 5
+SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis"}
 
 
 # Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se
@@ -597,7 +608,9 @@ if NUMERO in (3, 5):
         # histórico cambia de pid (las anotaciones del usuario en la página
         # de retirados y desde-juego.ts van por pid); la primera de cada tramo
         # queda en el lugar (y con el pid) del jugador que se separó
-        siguiente = len(segs) + 1
+        # (el de 1931 de la tanda 5, si lo hay, ya es el len(segs) + 1: desde el
+        # 08/12/2026, José Luis Rodríguez)
+        siguiente = len(segs) + 1 + (1 if n in SOLO31 else 0)
         for i, primera, parte in partes:
             if primera:
                 numero = i + 1
@@ -612,7 +625,7 @@ if NUMERO in (3, 5):
             if c:
                 semilla_f = semilla_f or " ".join(x for x in (no_f, ap_f) if x)
                 no_f, ap_f = c["nombre"], c["apellido"]
-            fila = (n, no_f, ap_f, {**extra, "homonimo": numero if len(partes) > 1 else None, **({"semilla": semilla_f} if semilla_f else {})})
+            fila = (n, no_f, ap_f, {**extra, "homonimo": numero if len(partes) > 1 else None, **({"semilla": semilla_f} if semilla_f else {}), **({"alFinal": True} if not primera and n in SEPARAR_DESPUES_DE_1931 else {})})
             (TANDA if primera else AL_FINAL).append(fila)
 # En el orden de SEPARAR (los de cada versión nueva, después de los de antes):
 # así tampoco cambia el pid de los que ya se habían separado
@@ -837,6 +850,8 @@ for item in TANDA:
         entrada["homonimo"] = extra["homonimo"]
     if extra.get("semilla"):
         entrada["semilla"] = extra["semilla"]
+    if extra.get("alFinal"):
+        entrada["alFinal"] = True
     if pos_estimado:
         entrada["puestoEstimado"] = True
     if pos_anuarios != pos:

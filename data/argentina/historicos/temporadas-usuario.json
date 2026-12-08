@@ -13,6 +13,17 @@
 				{ "temporada": 1940, "club": "HUR", "pj": 0, "titular": 0, "goles": 0, "nota": "el usuario: 'Cargar temporada en HUR 1940 con 0 partidos para que no quede un hueco'" }
 			]
 		},
+		"BORELLO, José|1931": {
+			"nombre": "José Borello",
+			"temporadas": [
+				{ "temporada": 1949, "club": "EST", "pj": 0, "titular": 0, "goles": 0, "nota": "el usuario (lista del 08/12): 'Jugó un año en EST en 1949 sin partidos'" }
+			]
+		},
+		"KEMPES, Mario Alberto|1955": {
+			"nombre": "Mario Alberto Kempes",
+			"retiro": 1981,
+			"notaRetiro": "el usuario (lista del 08/12): 'Tienes permitido borrar la temporada 1996: Kempes no regresa a la Argentina luego de 1982'. La de 1996 era la del retiro de la base (sin partidos); queda retirado en 1981, su última temporada en los anuarios (River), sin filas después"
+		},
 		"ALFARO MORENO, Carlos Alejandro|1963": {
 			"nombre": "Carlos Alfaro Moreno",
 			"retiro": 2002,

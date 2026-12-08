@@ -601,6 +601,25 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 	// ("ant": sus nombres de antes); antes se borraba, aunque lo hubieras
 	// escrito después de mandar la lista. Lo que no se encuentra queda y se
 	// avisa al final de la lista
+	// Desde el 08/12/2026: un id que pasó a otro jugador (al separar homónimos:
+	// "José Luis Rodríguez (1963)" era el de Deportivo Español y ahora es el de
+	// Atlético Santa Rosa). Lo anotado con ese id va, una sola vez, al jugador
+	// que lo tenía; lo que anotes después con ese id queda donde está
+	{
+		const CLAVE_R = CLAVE + ":reasignados";
+		let hechos = [];
+		try { hechos = JSON.parse(localStorage.getItem(CLAVE_R) || "[]") || []; } catch { hechos = []; }
+		for (const [viejo, nuevo] of d.reasignados ?? []) {
+			const k = `${viejo} -> ${nuevo}`;
+			if (hechos.includes(k)) continue;
+			hechos.push(k);
+			if (anot[viejo] && porId(nuevo)) {
+				anot[nuevo] = { ...anot[viejo], ...(anot[nuevo] ?? {}) };
+				delete anot[viejo];
+			}
+		}
+		try { localStorage.setItem(CLAVE_R, JSON.stringify(hechos)); } catch {}
+	}
 	for (const [id, a] of Object.entries(anot)) {
 		if (porId(id)) continue;
 		const n1 = sinAcento(id);
