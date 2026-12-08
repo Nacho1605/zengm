@@ -1229,6 +1229,17 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   07/12; las revisiones de premios la dejan afuera.
 - Borrador `v.3.6.2.4` (validación 0 errores; contra el `v.3.6.2.3`, solo
   cambia Márcico) y páginas republicadas.
+- Respuesta del usuario (`retirados/listas-tal-cual/2026-12-08-2.txt`, tal
+  cual; pasada al formato de la página en `retirados/listas/2026-12-08-2.txt`):
+  Santos #10 y muerte 1964, Boyé muerte 1992, Vernazza muerte 2017 y foto; "El
+  resto de los jugadores que les falta la muerte y el draft es porque siguen
+  vivos y/o debutaron en el extranjero" (Mellone y Ricagni incluidos).
+  Arreglo de paso en `retirados-lista.ts`: la personalidad al azar de las
+  listas anteriores ya no pisa la de la base de una leyenda con el nacimiento
+  corregido (Kempes, "F W") ni va a un homónimo separado después ("alFinal").
+  Borrador `v.3.6.2.5` (validación 0 errores; control de la lista: 7 cambios,
+  0 sin aplicar; contra el `v.3.6.2.4` solo cambian los tres) y páginas
+  republicadas.
 
 **08/12/2026 (sin versión nueva): sexta lista de retirados (los Golden Boots); Comas y José Luis Rodríguez separados de un homónimo.**
 - El usuario: "Acá trabajé todos los Golden Boots." 32 líneas

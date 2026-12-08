@@ -981,7 +981,9 @@
 				"$",
 				"F"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/jAA2qa3.jpg",
+			"muerte": 2017
 		},
 		"Eduardo Ricagni (1924)": {
 			"foto": "https://enunabaldosa.com/wp-content/uploads/2009/11/ricagni.jpg?w=520",
@@ -1032,7 +1034,8 @@
 			"personalidad": [
 				"$",
 				"W"
-			]
+			],
+			"muerte": 1992
 		},
 		"Juan José Pizzuti": {
 			"foto": "https://i.imgur.com/4WgQuAN.png",
@@ -1209,7 +1212,9 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"numero": "10",
+			"muerte": 1964
 		},
 		"Héctor Veira": {
 			"foto": "https://i.imgur.com/EF9czbC.png",

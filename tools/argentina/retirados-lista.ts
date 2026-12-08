@@ -119,7 +119,11 @@ const conPersonalidad = (e: any, clave: string, nombre: string, nac: number) => 
 	}
 	if (o.personalidad === undefined) {
 		// Lo que tiene en el archivo (las leyendas de la base, la suya)
-		const j = pagina.jugadores.find((x: any) => [norm(x.nom ?? x.id), norm([x.n, x.a].filter(Boolean).join(" "))].includes(norm(nombre)) && x.nac === nac);
+		// (con el nacimiento de la lista, el de la tanda o el que anotó el
+		// usuario: desde el 08/12/2026, a Kempes, con el nacimiento corregido, se
+		// le ponía una al azar encima de la suya de la base)
+		const nacs = [nac, e.nacimiento, o.nacimiento].filter((x) => x !== undefined);
+		const j = pagina.jugadores.find((x: any) => [norm(x.nom ?? x.id), norm([x.n, x.a].filter(Boolean).join(" "))].includes(norm(nombre)) && nacs.includes(x.nac));
 		if (j?.pers?.length) {
 			return;
 		}
@@ -482,6 +486,12 @@ for (const f of readdirSync(new URL("retirados/listas/", dir)).sort()) {
 			continue;
 		}
 		const e = es[0];
+		// Un homónimo separado después ("alFinal", desde el 08/12/2026) no existía
+		// cuando se escribió la lista: la línea era del otro (Comas, José Luis
+		// Rodríguez)
+		if (e.alFinal) {
+			continue;
+		}
 		// (desde el 07/12: si esta misma lista le cambió el nombre, la clave del
 		// nombre nuevo; antes quedaba con la vieja y el control previo frenaba)
 		const ren = NOMBRES.jugadores[(e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario];
