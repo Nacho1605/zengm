@@ -1195,6 +1195,31 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): asistencias de Alonso; corrección de 1984 (Hernández y Fernández, VEL); Estrellas.**
+- El usuario: "Me gustaría también aumentar las asistencias de Alonso como
+  hicimos con las de Bochini": "lider" en `temporadas-usuario.json` (sin
+  Playmaker: cada temporada, al menos las del primero del año por su OVR
+  contra el mejor de su carrera; 1,6-4,8 → 5,0-8,9 por partido).
+- El usuario: "Es un error de los autores de los anuarios que se trasladó a
+  la planilla... puso a Jorge Luis Fernández (3 partidos, 0 goles) en lugar
+  de a Eduardo Daniel Hernández (24 partidos, 8 goles)". `CORRECCIONES_JA`
+  en `historicos-ovr-temporada.py` (el control de la planilla ya lo
+  marcaba). La vara de cada año se sigue midiendo con la planilla tal cual
+  (`golesPlanilla`, `vPlanilla`; `referencia()` en `historicos-tanda.py`):
+  sin eso, 14 temporadas de otros de 1984 cambiaban un punto por redondeo
+  (Bochini 1982 78 → 77). Tandas rehechas: solo cambian los dos (Hernández
+  1981 60 → 59, 1983 60 → 61, 1984 57 → 60, 1985 53 → 55). Por la regla
+  de los premios, Krausemann y Olaran (All-Rookie 1981) bajan uno en 1981 y
+  1982 (la vara de los debutantes de 1981 la marcaba Hernández). Puntos y
+  asistencias de otros 79 temporadas: ±2 y ±1 como mucho (redondeos).
+- Borrador `v.3.6.2.7` (validación 0 errores; contra `v.3.6.2.6`: OVR
+  distinto en 3 jugadores, los de arriba) y las tres páginas republicadas.
+  GOAT con la fórmula nueva: Alonso 11.º (114,7; era 15.º).
+- Pendiente del usuario: asistencias, robos, tapones y rebotes de los
+  históricos (propuesta en `fase3/ewa-rebotes-2026-12-08.md`). Estrellas:
+  explicado (el juego elige por EWA + WS, sin puestos; se puede cambiar la
+  cantidad o apagarlas).
+
 **08/12/2026 (sin versión nueva): fórmula del GOAT nueva; EWA y rebotes (diagnóstico).**
 - El usuario: "la idea de la representatividad por posición es buena, pero
   se vuelve contraproducente cuando es masiva... algo así como: Labruna,

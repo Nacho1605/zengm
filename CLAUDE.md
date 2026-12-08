@@ -292,6 +292,10 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     el 08/12, los separados después de la tanda 5 (Comas, José Luis
     Rodríguez) llevan "alFinal" y se crean después de todas las tandas; si un
     id de la página de retirados pasa a otro jugador, "reasignados");
+    errores de los anuarios que confirma el usuario, en `CORRECCIONES_JA`
+    (`historicos-ovr-temporada.py`, desde el 08/12: los goles de 1984 de
+    Hernández y Fernández, VEL; la vara del año sigue con la planilla tal
+    cual, así no se mueve nadie más);
     nombres mal escritos en la planilla, en `NOMBRE_CORREGIDO` (desde la
     v3.5.16: Pedro Alexis González, el usuario), con el de antes como
     "semilla" (el azar no cambia); College = la "Procedencia" (club del archivo o el texto); país

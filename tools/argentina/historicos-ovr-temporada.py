@@ -311,6 +311,28 @@ for n in JUGADORES:
 if opcion("--anuarios"):
     wa = openpyxl.load_workbook(opcion("--anuarios"), read_only=True, data_only=True)
     JA = [r for r in list(wa["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+    # Errores de los anuarios que la planilla copió tal cual (desde el
+    # 08/12/2026, los que confirma el usuario): (año, torneo, club, jugador)
+    # → columnas corregidas (9 = Goles). 1984 Vélez, el usuario: "el anuario
+    # se equivocó: puso a Jorge Luis Fernández (3 partidos, 0 goles) en lugar
+    # de a Eduardo Daniel Hernández (24 partidos, 8 goles)" (el control de la
+    # planilla ya lo marcaba: el cuadro de goleadores y la hoja Goles se los
+    # dan a Hernández)
+    CORRECCIONES_JA = {
+        (1984, "Campeonato de Primera División", "Vélez Sarsfield", "FERNANDEZ, Jorge Luis"): {9: 0},
+        (1984, "Campeonato de Primera División", "Vélez Sarsfield", "HERNANDEZ, Eduardo Daniel"): {9: 8},
+    }
+    # (la vara de cada año, con la planilla tal cual: la corrección cambia solo
+    # al corregido, no a los demás de su línea)
+    JA_PLANILLA = list(JA)
+    usadas = set()
+    for k, r in enumerate(JA):
+        c = CORRECCIONES_JA.get((r[0], r[1], r[2], r[3]))
+        if c:
+            JA[k] = tuple(c.get(j, x) for j, x in enumerate(r))
+            usadas.add((r[0], r[1], r[2], r[3]))
+    if usadas != set(CORRECCIONES_JA):
+        sys.exit(f"Correcciones de la planilla sin su fila: {set(CORRECCIONES_JA) - usadas}")
     CAMP = ("Campeonato Metropolitano", "Campeonato Nacional", "Campeonato de Primera División")
     anio = lambda a: int(a) if isinstance(a, int) else int(str(a)[:2] + str(a)[-2:])
     # Los campeonatos, también cuando la planilla los junta con otro torneo en
@@ -438,14 +460,15 @@ if opcion("--anuarios") and opcion("--formaciones"):
         orden_c[r[6]][r[13]] += 1
         if campeonato(r[1]):
             orden_t[(temporada(r[0], campeonato(r[1])), r[6])][r[13]] += 1
-    tf = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter()})
-    for r in JA:
+    tf = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "golesPlanilla": 0, "clubes": Counter()})
+    for r, rp in zip(JA, JA_PLANILLA):
         if campeonato(r[1]) and r[3] not in arqueros:
             t = tf[(temporada(r[0], campeonato(r[1])), r[3])]
             t["pj"] += r[6] or 0
             t["tit"] += r[7] or 0
             t["entro"] += r[8] or 0
             t["goles"] += r[9] or 0
+            t["golesPlanilla"] += rp[9] or 0
             t["clubes"][r[2]] += r[6] or 0
     val67 = defaultdict(list)
     sin_puesto = Counter()
@@ -471,20 +494,21 @@ if opcion("--anuarios") and opcion("--formaciones"):
         copa = 0.8 if c.get("campeon") == CLUBES.get(club) else 0.2 if CLUBES.get(club) in c.get("subcampeon", []) else 0.0
         x = dict(g=g, edad=27, pj=tit + entro, min=tit * 90 + entro * 25, entro=entro, goles=goles, medio=False, ppg=ppg.get((s, club), 1.38), copa=copa)
         v = modelo(x)
+        vPlanilla = v if t["golesPlanilla"] == t["goles"] else modelo(dict(x, goles=t["golesPlanilla"] * factor * gpm26 / gpm.get(s, gpm26)))
         gr = GRUPO67[g]
-        val67[(s, gr)].append((v, nombre, t["pj"]))
+        val67[(s, gr)].append((v, nombre, t["pj"], vPlanilla))
         det67[(s, nombre)] = dict(pos=pos, orden=o, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
     for (s, gr), xs in val67.items():
-        reg = sorted((v for v, _, pj in xs if pj >= REGULAR), reverse=True)
+        reg = sorted((vp for _, _, pj, vp in xs if pj >= REGULAR), reverse=True)
         if len(reg) < 3:
             continue
         mu, sd = np.mean(reg), np.std(reg) or 1
         m26, s26, _, _ = REF67[gr]
-        for v, nombre, pj in xs:
+        for v, nombre, pj, vp in xs:
             d = det67[(s, nombre)]
             d["z"] = (v - mu) / sd
             d["base"] = m26 + d["z"] * s26
-            d["lugar"] = reg.index(v) + 1 if pj >= REGULAR else None
+            d["lugar"] = sum(1 for x in reg if x > v) + 1 if pj >= REGULAR else None
             d["de"] = len(reg)
             d["jer"] = JER.get(nombre, {}).get("jerarquia", 0)
             d["prop"] = d["base"] + d["jer"]

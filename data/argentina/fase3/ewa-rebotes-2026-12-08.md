@@ -55,8 +55,47 @@ también robos, tapones y faltas; el EWA de los defensores quedaría igual o
 más negativo (más minutos con PER bajo) y el GOAT habría que revisarlo.
 Pendiente de la decisión del usuario.
 
-## Aparte
+## Aparte (resuelto el 08/12)
 
-Jorge Luis Fernández (arquero, VEL, 1964): en 1984 la planilla le da 8 goles
-en 3 partidos (41 puntos por partido en el archivo, la única temporada de
-arquero de más de 15). Parecen goles recibidos. Pendiente del usuario.
+Jorge Luis Fernández (arquero, VEL, 1964): en 1984 la planilla le daba 8
+goles en 3 partidos. El usuario: "Es un error de los autores de los
+anuarios que se trasladó a la planilla... puso a Jorge Luis Fernández (3
+partidos, 0 goles) en lugar de a Eduardo Daniel Hernández (24 partidos, 8
+goles)". Corregido en `CORRECCIONES_JA` (`historicos-ovr-temporada.py`).
+
+## Asistencias, robos y tapones (08/12, para la propuesta)
+
+Por partido, titulares (90 % de titularidades, 20+ partidos), motor →
+históricos:
+
+| Puesto | Asistencias | Robos | Tapones | Rebotes | Minutos |
+|---|---|---|---|---|---|
+| C | 0,92 → 0,89 | 0,75 → 0,91 | 2,01 → 1,53 | 7,08 → 5,73 | 56,6 → 50,1 |
+| FC | 0,89 → 0,14 | 0,67 → 0,53 | 1,10 → 0,49 | 4,82 → 3,01 | 56,4 → 43,0 |
+| PF | 0,97 → 0,24 | 0,68 → 0,52 | 0,94 → 0,44 | 4,27 → 2,51 | 56,4 → 40,8 |
+| GF | 1,28 → 0,49 | 0,72 → 0,56 | 0,29 → 0,20 | 2,48 → 1,60 | 57,4 → 43,2 |
+| G | 1,92 → 0,63 | 0,73 → 0,65 | 0,35 → 0,24 | 2,80 → 2,00 | 58,1 → 51,4 |
+| SG | 1,93 → 1,73 | 0,50 → 0,48 | 0,31 → 0,22 | 2,51 → 1,87 | 57,9 → 50,7 |
+| PG | 5,22 → 2,11 | 0,33 → 0,34 | 0,25 → 0,20 | 1,74 → 1,49 | 57,9 → 53,0 |
+| SF | 2,90 → 3,32 | 0,41 → 0,35 | 0,25 → 0,23 | 1,64 → 1,43 | 57,3 → 51,6 |
+| F | 1,21 → 2,30 | 0,28 → 0,30 | 0,50 → 0,19 | 2,42 → 1,59 | 56,6 → 53,0 |
+
+Las asistencias de los históricos siguen los pases de gol reales (más a
+delanteros y extremos; el motor se las da al mediapunta, como a un base de
+básquet): en un equipo de once suman un 27 % menos que en el motor. Los
+robos por minuto son como los del motor; los tapones y rebotes por minuto,
+más bajos (la altura estimada). Propuesta al usuario: minutos de titular
+como en el motor; rebotes y tapones por minuto como en el motor en cada
+puesto, con el rasgo aéreo pesando más; asistencias +15 % y robos +10 %.
+
+## Estrellas (08/12)
+
+El juego (`src/worker/core/allStar/create.ts`, básquet) elige por zona
+(Metropolitano y Federal), 18 por zona (`allStarNum`), al 70 % de la
+temporada, por 2,5 × EWA + WS de la temporada, sin mirar el puesto. No se
+puede cambiar desde el archivo; sí la cantidad, el tipo (por zona, los
+mejores o capitanes que eligen) o apagarlo. Con el EWA de las ligas del
+usuario, el 5 % de arriba (aproximado, solo EWA): mediapuntas 43 %,
+extremos 17 %, arqueros 16 %, delanteros 10 %, pivotes 5 %, mediocentros
+4 %, centrales 3 %, laterales 2 %. Los concursos de volcadas y de triples
+ya están apagados.

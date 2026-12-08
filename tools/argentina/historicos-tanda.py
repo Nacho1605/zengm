@@ -407,7 +407,8 @@ def referencia(s, gr):
         elif gr == "ARQ":
             xs = [(v, n, pj) for v, n, pj, _, _ in por_anio.get(t, [])]
         else:
-            xs = val67.get((t, gr), [])
+            # (con la planilla tal cual: una corrección no mueve la vara)
+            xs = [(vp, n, pj) for _, n, pj, vp in val67.get((t, gr), [])]
         if not xs:
             continue
         umbral = min(REGULAR, 0.5 * max(pj for _, _, pj in xs))
