@@ -1195,6 +1195,35 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**08/12/2026 (sin versión nueva): fórmula del GOAT nueva; EWA y rebotes (diagnóstico).**
+- El usuario: "la idea de la representatividad por posición es buena, pero
+  se vuelve contraproducente cuando es masiva... algo así como: Labruna,
+  Erico, Moreno, Maradona, Pedernera, Bochini, Alonso, Carrizo, Sanfilippo,
+  Fillol para un top 10... (Te doy libertad creativa) Busco que la fórmula
+  sea igual de compleja que la actual, utilizando todas las variables que el
+  juego permite."
+- Fórmula nueva en `cargar-plantel.ts` ("v3.6.3", la que usa el armado
+  desde ahora; `GOAT=v3.5.14` arma con la anterior): diez partes, premios de
+  puesto y equipos ideales con rendimiento decreciente (^0,6), títulos según
+  el protagonismo (VORP), VORP, el nivel de la v3.5.14 con 3/5 del peso,
+  pico, producción, más/menos y temporadas; Estrellas y playoffs para desde
+  2026; sin WS ni EWA. Con el borrador `v.3.6.2.6`: 9 de los 10 del usuario
+  en el top 10 (Alonso 15.º: sin Balón de Oro; Oscar Más 8.º); defensores y
+  volantes en el top 100: 28 (eran 56). Detalle y tabla:
+  `premios/goat-2026-12-08.md`.
+- Herramienta nueva: `tools/argentina/goat-ranking.py` (el ranking GOAT
+  como lo calcula el juego; comprobada contra la captura del usuario y, la
+  fórmula nueva, contra el lector de fórmulas del juego: 33 jugadores,
+  diferencia 0).
+- EWA y rebotes (sin cambios, `fase3/ewa-rebotes-2026-12-08.md`): el EWA
+  negativo de los defensores es la vara del motor (97-99 % de sus
+  temporadas en las ligas simuladas por el usuario). Los rebotes bajos
+  vienen sobre todo de los minutos: `carrera.ts` les da a los defensores
+  titulares históricos 36-45 minutos por partido (un titular del motor juega
+  56-57); y un poco de la altura (−5/−3 cm). Arreglar los minutos queda a
+  decisión del usuario. Aparte: Jorge Luis Fernández (arquero, VEL) 1984,
+  8 goles en 3 partidos (¿recibidos?).
+
 **08/12/2026 (sin versión nueva): Playmaker 1983 a Bochini.**
 - El usuario: "hay que cambiar el 1983 Playmaker Award de Burruchaga y
   dárselo a Bochini" (`premios/listas/2026-12-08-26-playmaker-1983-bochini.txt`).

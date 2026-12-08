@@ -148,6 +148,21 @@ if (process.env.CAMISETAS !== "no") {
 // Sin WS (el motor las infla con 11 en cancha). Detalle y comprobación:
 // premios/goat-2026-12-06.md. GOAT=base arma con la de la base del juego y
 // GOAT=v3.5.13 con la de la v3.5.13.
+// Desde la v3.6.3 (el usuario, 08/12: "la idea de la representatividad por
+// posición es buena, pero se vuelve contraproducente cuando es masiva...
+// algo así como: Labruna, Erico, Moreno, Maradona, Pedernera, Bochini,
+// Alonso, Carrizo, Sanfilippo, Fillol para un top 10... Te doy libertad
+// creativa... igual de compleja que la actual, utilizando todas las variables
+// que el juego permite"), diez partes: los premios grandes (el Balón de Oro
+// arriba, el Guante de Oro como el premio mayor del arquero, finales), los de
+// puesto y los equipos ideales con rendimiento decreciente (^0,6: el primero
+// pesa, juntar muchos no), títulos según el protagonismo (VORP), VORP de la
+// carrera (y de los playoffs), el nivel × titularidades de la v3.5.14 (con
+// menos peso: la representatividad que queda), el pico (PER, OBPM y puntos por
+// partido de la mejor temporada, con tope y solo con 150 titularidades),
+// producción (goles y asistencias), ganador (más/menos) y temporadas; las
+// Estrellas y los playoffs cuentan desde 2026. Sin WS ni EWA. Detalle:
+// premios/goat-2026-12-08.md (GOAT=v3.5.14 arma con la anterior).
 const NIVEL =
 	"56.73 + 0.074*ptsPerGame + 0.48*astPerGame + 1.39*drbPerGame + 0.17*orbPerGame + 6.39*stlPerGame - 2.06*blkPerGame - 4.48*tovPerGame + 0.29*minPerGame - 0.037*drtg - 0.17*ortg + 0.29*pm100 - 0.18*onOff100 + 1.4*per - 2.76*max(drbp - 11, 0)";
 const GOAT = {
@@ -160,9 +175,27 @@ const GOAT = {
 		"3*champ",
 		`0.05*max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100`,
 	].join(" + "),
+	"v3.6.3": [
+		// Premios grandes
+		"12*awards.BDO + 4*awards.ZPOY + 4*awards.GoldenBoot + 5*awards.GoldenGlove + 3*awards.PlaymakerAward + 5*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		// Premios de puesto y equipos ideales, con rendimiento decreciente
+		"7*(awards.DPOY + awards.CB + awards.FB + awards.MID + awards.WNG + awards.N10 + awards.STR)^0.6",
+		"3*(awards.TOTSA + awards.TOTSM + awards.TOTSD + allStar)^0.6 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		// Títulos según el protagonismo
+		"champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Valor de la carrera
+		"0.3*max(vorp, 0) + 0.3*max(vorpPlayoffs, 0)",
+		`0.03*max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100`,
+		// Pico
+		"(0.35*max(min(perPeak, 40) - 15, 0) + 0.35*max(min(obpmPeak, 30) - 10, 0) + 0.15*max(min(ptsPeakPerGame, 65) - 25, 0))*min(gs, 150)/150",
+		// Producción, ganador y temporadas
+		"0.4*pts/1000 + 0.8*ast/1000 + ptsPlayoffs/1000",
+		"pm/500 + pmPlayoffs/250",
+		"0.3*numSeasons",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.5.14") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.6.3") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}

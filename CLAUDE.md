@@ -554,7 +554,14 @@ v2.14.1 → v2.14.2).
   titularidades": el nivel de la carrera estimado con 13 estadísticas, la
   misma cuenta para todos los puestos, freno a los arqueros con
   `max(drbp − 11, 0)`; sin WS) y `max`, `min` y `^`
-  (`premios/goat-2026-12-06.md`; `GOAT=v3.5.13` arma con la anterior). El
+  (`premios/goat-2026-12-06.md`; `GOAT=v3.5.13` arma con la anterior).
+  **Desde la v3.6.3 (08/12; el usuario: "la representatividad por posición
+  es buena, pero se vuelve contraproducente cuando es masiva"), otra:** diez
+  partes, premios de puesto y equipos ideales con rendimiento decreciente,
+  títulos según el VORP, pico, producción, más/menos; sin WS ni EWA; 9 de
+  los 10 del top 10 del usuario (`premios/goat-2026-12-08.md`;
+  `GOAT=v3.5.14` arma con la anterior; ranking como lo calcula el juego:
+  `python3 tools/argentina/goat-ranking.py ARCHIVO.json [FORMULA.txt] [N]`). El
   lector de fórmulas del juego no lee nombres cortos con espacio o guion:
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,
   TOTSM, TOTSA y AllRookie (pedido del usuario; `premios-cortos.ts`, los
