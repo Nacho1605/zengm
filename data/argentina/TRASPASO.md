@@ -1206,8 +1206,15 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   Corregida en `desde-juego.json`. Lo demás "sin aplicar" es lo que una
   lista posterior volvió a cambiar, los drafts antes de 1931 y los dos
   homónimos separados.
-- De los 111 ganadores, 25 tienen la ficha completa; a los demás les falta
-  lo que nunca se anotó (muerte, rasgos, personalidad, altura y peso).
+- Ficha completa (el usuario aclaró: "que el jugador tenga nombre y
+  apellido, foto, puesto, dorsal, jerarquía, país, nacimiento, muerte,
+  altura, peso, college, draft y personalidad... de no haberla, se solicita
+  que la randomices... de no tenerlos [rasgos], también avisa"): de los 111,
+  vacíos solo foto (Vernazza), dorsal (Santos), muerte (43, pueden estar
+  vivos) y draft (9: 7 del exterior; Mellone con año 1939 y sin club,
+  Ricagni argentino desde la lista y sin draft); estimados (no anotados)
+  altura y peso de 28 y nacimiento de 20; sin rasgos 37; personalidad, los
+  111 (37 al azar).
 - Boyé: el usuario contestó "Fue un error: Boyé falleció en 1922", el mismo
   año de su nacimiento nuevo (jugó de 1941 a 1955): no se cargó; se le
   pregunta si es 1992.
