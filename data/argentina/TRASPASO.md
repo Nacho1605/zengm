@@ -1195,6 +1195,40 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**09/12/2026 (sin versión nueva): asistencias de los posibles Playmakers 1967-1989; fotos y dorsales que faltaban.**
+- El usuario: "revisa en el archivo ... propuesta-1967-1989-2026-12-07.md
+  los posibles 'playmakers' y menciones honoríficas de cada año y dale
+  asistencias acordes salvo en los casos en los que difiera con el Playmaker
+  Award asignado a mano, cuyo año tendrá que ser, efectivamente, el del
+  jugador con más asistencias del año". Y, sobre Petti: "los números que
+  figuran son completamente inventados, calculados de forma estimada, sin
+  valor real. No los uses como regla de oro".
+- `playmaker-candidatos.py` → `premios/playmaker-candidatos-1967-1989.json`
+  (23 años, 190 jugadores: 113 candidatos y 77 menciones, cada uno con su
+  anuario). Paso nuevo en `historicos.ts`, después de los grandes pasadores:
+  en cada año, el ganador del Playmaker y después la lista, en su orden, se
+  quedan con los totales más altos del año; no se inventan asistencias, se
+  reparten las del año (los que las tenían bajan a las que quedan libres).
+  Cuentan los de 10 partidos o más; Bochini, Maradona, Alonso y Palma no se
+  tocan. Si alguien queda arriba del ganador, el ganador, 5 % arriba. Con dos
+  clubes en el año, el total va parejo por partido (Petti 1980 pasaba el
+  récord del motor).
+- Resultado (borrador `v.3.6.3.2`): los 23 Playmakers de 1967-1989, primeros
+  de su año; 337 temporadas reordenadas (353 filas); cambian 30 Estrellas de
+  relleno (la cuenta usa el EWA, que mira las asistencias); nada más (contra
+  el `v.3.6.3.1`: mismos jugadores, solo las 4 fotos y 2 dorsales de la
+  lista). Validación 0 errores. Quedan como avisos los Playmakers 1931-1966
+  que no son primeros (pases reales): 1931, 1932, 1954, 1961, 1964 y 1965.
+  Los arqueros tienen las asistencias típicas del motor (Cejas 1968, 198).
+- Lista corta (`retirados/listas/2026-12-09-2.txt`): fotos de Facundo,
+  Muñoz, Lauri y Canseco; dorsal 11 de Pelegrina y Boveda (control: 12 de
+  12). Muertes al azar del usuario (Campilongo, Beristain, Tosoni, Juan
+  Silvano Ferreyra y Belén): se dejan, con "muerteEstimada" en
+  `desde-juego.json`. Las alturas y pesos por defecto: datos que el usuario
+  no conoce. La personalidad ya la tenían los 45 (36 al azar).
+- Los 11 brasileños partidos por la coma: el usuario pidió la lista para
+  corroborar antes de juntarlos.
+
 **09/12/2026 (sin versión nueva): lista de los Playmakers (séptima de retirados); revisión de sus fichas.**
 - El usuario: "Acá tengo los Playmakers: revisar que todos los jugadores estén
   correctamente cargados (edité todos salvo los que me mencionaste al

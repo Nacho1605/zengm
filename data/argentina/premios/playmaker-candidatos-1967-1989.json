@@ -1,0 +1,1571 @@
+{
+	"_nota": "Posibles Playmakers de 1967-1989 (candidatos en orden y menciones) de premios/propuesta-1967-1989-2026-12-07.md; los arma tools/argentina/playmaker-candidatos.py. 'nombre' es el de la propuesta (07/12/2026); 'anuario' y 'nacimiento', los de la tanda. historicos.ts los pone arriba en asistencias, en este orden, con el Playmaker Award a mano primero (el usuario, 09/12/2026).",
+	"temporadas": {
+		"1967": [
+			{
+				"tipo": "candidato",
+				"nombre": "Raúl Emilio Bernao",
+				"club": "IND",
+				"pases": 11.0,
+				"anuario": "BERNAO, Raúl Emilio",
+				"nacimiento": 1941
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Roberto Aníbal Tarabini",
+				"club": "IND",
+				"pases": 9.2,
+				"anuario": "TARABINI, Roberto Aníbal",
+				"nacimiento": 1940
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Luis Medina",
+				"club": "PLA",
+				"pases": 8.8,
+				"anuario": "MEDINA, Luis",
+				"nacimiento": 1942
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Más",
+				"club": "RIV",
+				"pases": 7.5,
+				"anuario": "MAS, Oscar",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Omar Wehbe",
+				"club": "VEL",
+				"pases": 7.5,
+				"anuario": "WEHBE, Omar",
+				"nacimiento": 1945
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge Héctor Miranda",
+				"club": "PLA",
+				"pases": 7.3,
+				"anuario": "MIRANDA, Jorge Héctor",
+				"nacimiento": 1943
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Héctor Salvador Minniti",
+				"club": "LAN",
+				"pases": 7.3,
+				"anuario": "MINNITI, Héctor Salvador",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Juan José de Mario",
+				"club": "LAN",
+				"pases": 7.0,
+				"anuario": "DE MARIO, Juan José",
+				"nacimiento": 1941
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge Osvaldo Pérez",
+				"club": "VEL",
+				"pases": 6.9,
+				"anuario": "PEREZ, Jorge Osvaldo",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Oscar Antonio Pianetti",
+				"club": "BOC",
+				"pases": 6.8,
+				"anuario": "PIANETTI, Oscar Antonio",
+				"nacimiento": 1944
+			}
+		],
+		"1968": [
+			{
+				"tipo": "candidato",
+				"nombre": "José Luis Luna",
+				"club": "VEL",
+				"pases": 11.3,
+				"anuario": "LUNA, José Luis",
+				"nacimiento": 1939
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Mario Lorenzo Nogara",
+				"club": "VEL",
+				"pases": 10.7,
+				"anuario": "NOGARA, Mario Lorenzo",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "SLO",
+				"pases": 8.7,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Más",
+				"club": "RIV",
+				"pases": 8.5,
+				"anuario": "MAS, Oscar",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Roberto Marcelo Salomone",
+				"club": "RAC",
+				"pases": 8.3,
+				"anuario": "SALOMONE, Roberto Marcelo",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Rodolfo José Fischer",
+				"club": "SLO",
+				"pases": 8.2,
+				"anuario": "FISCHER, Rodolfo José",
+				"nacimiento": 1945
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Daniel Germán Onega",
+				"club": "RIV",
+				"pases": 7.5,
+				"anuario": "ONEGA, Daniel Germán",
+				"nacimiento": 1946
+			}
+		],
+		"1969": [
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Más",
+				"club": "RIV",
+				"pases": 8.9,
+				"anuario": "MAS, Oscar",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Roberto Aníbal Tarabini",
+				"club": "IND",
+				"pases": 8.7,
+				"anuario": "TARABINI, Roberto Aníbal",
+				"nacimiento": 1940
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "SLO",
+				"pases": 8.5,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Ángel Alberto Marcos",
+				"club": "CHA",
+				"pases": 8.3,
+				"anuario": "MARCOS, Angel Alberto",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Luis Félix Leeb",
+				"club": "QUI",
+				"pases": 8.3,
+				"anuario": "LEEB, Luis Félix",
+				"nacimiento": 1940
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Luis Alberto Giribet",
+				"club": "HUR",
+				"pases": 7.5,
+				"anuario": "GIRIBET, Luis Alberto",
+				"nacimiento": 1946
+			}
+		],
+		"1970": [
+			{
+				"tipo": "candidato",
+				"nombre": "Raúl Emilio Bernao",
+				"club": "IND",
+				"pases": 9.2,
+				"anuario": "BERNAO, Raúl Emilio",
+				"nacimiento": 1941
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "SLO",
+				"pases": 9.1,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Ramón César Boveda",
+				"club": "ROS",
+				"pases": 8.3,
+				"anuario": "BOVEDA, Ramón César",
+				"nacimiento": 1948
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Roberto Aníbal Tarabini",
+				"club": "IND",
+				"pases": 8.0,
+				"anuario": "TARABINI, Roberto Aníbal",
+				"nacimiento": 1940
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Heraldo Bezerra",
+				"club": "NOB",
+				"pases": 7.8,
+				"anuario": "BEZERRA, Heraldo",
+				"nacimiento": 1948
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge José Castiglia",
+				"club": "GIM",
+				"pases": 7.4,
+				"anuario": "CASTIGLIA, Jorge José",
+				"nacimiento": 1944
+			}
+		],
+		"1971": [
+			{
+				"tipo": "candidato",
+				"nombre": "Enrique Salvador Chazarreta",
+				"club": "SLO",
+				"pases": 11.6,
+				"anuario": "CHAZARRETA, Enrique Salvador",
+				"nacimiento": 1949
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Agustín Alberto Balbuena",
+				"club": "IND",
+				"pases": 10.0,
+				"anuario": "BALBUENA, Agustín Alberto",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Héctor Mario Bentron",
+				"club": "VEL",
+				"pases": 9.5,
+				"anuario": "BENTRON, Héctor Mario",
+				"nacimiento": 1949
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Mario Nicasio Zanabria",
+				"club": "NOB",
+				"pases": 9.4,
+				"anuario": "ZANABRIA, Mario Nicasio",
+				"nacimiento": 1949
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Mario Héctor Lamberti",
+				"club": "VEL",
+				"pases": 9.1,
+				"anuario": "LAMBERTI, Mario Héctor",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Ramón César Boveda",
+				"club": "ROS",
+				"pases": 9.1,
+				"anuario": "BOVEDA, Ramón César",
+				"nacimiento": 1948
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Santiago Santamaría",
+				"club": "NOB",
+				"pases": 8.7,
+				"anuario": "SANTAMARIA, Santiago",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Alfredo Domingo Obberti",
+				"club": "NOB",
+				"pases": 8.5,
+				"anuario": "OBBERTI, Alfredo Domingo",
+				"nacimiento": 1942
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Carlos Luis Zibecchi",
+				"club": "COL",
+				"pases": 8.5,
+				"anuario": "ZIBECCHI, Carlos Luis",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Pereira Martins Marcos",
+				"club": "NOB",
+				"pases": 8.5,
+				"anuario": "MARCOS, Pereira Martins",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Héctor Raúl Pignani",
+				"club": "RIV",
+				"pases": 8.3,
+				"anuario": "PIGNANI, Héctor Raúl",
+				"nacimiento": 1946
+			}
+		],
+		"1972": [
+			{
+				"tipo": "candidato",
+				"nombre": "Omar Rubén Larrosa",
+				"club": "HUR",
+				"pases": 11.4,
+				"anuario": "LARROSA, Omar Rubén",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Enrique Salvador Chazarreta",
+				"club": "SLO",
+				"pases": 11.3,
+				"anuario": "CHAZARRETA, Enrique Salvador",
+				"nacimiento": 1949
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Ramón Héctor Ponce",
+				"club": "BOC",
+				"pases": 10.4,
+				"anuario": "PONCE, Ramón Héctor",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Más",
+				"club": "RIV",
+				"pases": 10.0,
+				"anuario": "MAS, Oscar",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Norberto Alonso",
+				"club": "RIV",
+				"pases": 9.7,
+				"anuario": "ALONSO, Norberto Osvaldo",
+				"nacimiento": 1953
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Ernesto Enrique Mastrangelo",
+				"club": "RIV",
+				"pases": 9.5,
+				"anuario": "MASTRANGELO, Ernesto Enrique",
+				"nacimiento": 1948
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Miguel Ángel Alfredo Benito",
+				"club": "VEL",
+				"pases": 8.9,
+				"anuario": "BENITO, Miguel Angel Alfredo",
+				"nacimiento": 1949
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Pereira Martins Marcos",
+				"club": "HUR",
+				"pases": 8.9,
+				"anuario": "MARCOS, Pereira Martins",
+				"nacimiento": 1950
+			}
+		],
+		"1973": [
+			{
+				"tipo": "candidato",
+				"nombre": "Enzo Ferrero",
+				"club": "BOC",
+				"pases": 11.1,
+				"anuario": "FERRERO, Enzo",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Omar Rubén Larrosa",
+				"club": "HUR",
+				"pases": 11.0,
+				"anuario": "LARROSA, Omar Rubén",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "René Orlando Houseman",
+				"club": "HUR",
+				"pases": 9.3,
+				"anuario": "HOUSEMAN, René Orlando",
+				"nacimiento": 1953
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "José Rubén Palacios",
+				"club": "GIM",
+				"pases": 8.7,
+				"anuario": "PALACIOS, José Rubén",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Rafael Domingo Moreno",
+				"club": "ARG",
+				"pases": 8.6,
+				"anuario": "MORENO, Rafael Domingo",
+				"nacimiento": 1949
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Oscar Alberto Ortiz",
+				"club": "SLO",
+				"pases": 8.5,
+				"anuario": "ORTIZ, Oscar Alberto",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge Luis Ghiso",
+				"club": "RIV",
+				"pases": 8.3,
+				"anuario": "GHISO, Jorge Luis",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Santiago Santamaría",
+				"club": "NOB",
+				"pases": 8.2,
+				"anuario": "SANTAMARIA, Santiago",
+				"nacimiento": 1951
+			}
+		],
+		"1974": [
+			{
+				"tipo": "candidato",
+				"nombre": "Enzo Ferrero",
+				"club": "BOC",
+				"pases": 12.1,
+				"anuario": "FERRERO, Enzo",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Ramón César Boveda",
+				"club": "ROS",
+				"pases": 11.1,
+				"anuario": "BOVEDA, Ramón César",
+				"nacimiento": 1948
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Alberto Ortiz",
+				"club": "SLO",
+				"pases": 10.1,
+				"anuario": "ORTIZ, Oscar Alberto",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Ramón Héctor Ponce",
+				"club": "BOC",
+				"pases": 10.0,
+				"anuario": "PONCE, Ramón Héctor",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Alfredo Raúl Letanu",
+				"club": "BOC",
+				"pases": 9.2,
+				"anuario": "LETANU, Alfredo Raúl",
+				"nacimiento": 1952
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Roberto Cecilio Raúl Cabral",
+				"club": "ROS",
+				"pases": 9.2,
+				"anuario": "CABRAL, Roberto Cecilio Raúl",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Agustín Alberto Balbuena",
+				"club": "IND",
+				"pases": 8.8,
+				"anuario": "BALBUENA, Agustín Alberto",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Hugo José Saggioratto",
+				"club": "IND",
+				"pases": 8.8,
+				"anuario": "SAGGIORATTO, Hugo José",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Carlos María García Cambon",
+				"club": "BOC",
+				"pases": 8.4,
+				"anuario": "GARCIA CAMBON, Carlos María",
+				"nacimiento": 1947
+			}
+		],
+		"1975": [
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "RIV",
+				"pases": 13.9,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Darío Luis Felman",
+				"club": "BOC",
+				"pases": 12.4,
+				"anuario": "FELMAN, Darío Luis",
+				"nacimiento": 1953
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Alberto Ortiz",
+				"club": "SLO",
+				"pases": 11.7,
+				"anuario": "ORTIZ, Oscar Alberto",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Hugo Oscar Coscia",
+				"club": "COL",
+				"pases": 11.0,
+				"anuario": "COSCIA, Hugo Oscar",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Héctor Oscar Milano",
+				"club": "EST",
+				"pases": 10.6,
+				"anuario": "MILANO, Héctor Oscar",
+				"nacimiento": 1952
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "René Orlando Houseman",
+				"club": "HUR",
+				"pases": 10.0,
+				"anuario": "HOUSEMAN, René Orlando",
+				"nacimiento": 1953
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "César José Lorea",
+				"club": "FCO",
+				"pases": 9.9,
+				"anuario": "LOREA, César José",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Oscar Más",
+				"club": "RIV",
+				"pases": 9.9,
+				"anuario": "MAS, Oscar",
+				"nacimiento": 1944
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Rubén Horacio Galletti",
+				"club": "EST",
+				"pases": 9.6,
+				"anuario": "GALLETTI, Rubén Horacio",
+				"nacimiento": 1951
+			}
+		],
+		"1976": [
+			{
+				"tipo": "candidato",
+				"nombre": "Héctor Oscar Milano",
+				"club": "EST",
+				"pases": 10.4,
+				"anuario": "MILANO, Héctor Oscar",
+				"nacimiento": 1952
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Miguel Osvaldo González",
+				"club": "BAN",
+				"pases": 10.2,
+				"anuario": "GONZALEZ, Miguel Osvaldo",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Augusto Ricardo Sánchez",
+				"club": "HUR",
+				"pases": 10.2,
+				"anuario": "SANCHEZ, Augusto Ricardo",
+				"nacimiento": 1952
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Osvaldo César Ardiles",
+				"club": "HUR",
+				"pases": 10.1,
+				"anuario": "ARDILES, Osvaldo César",
+				"nacimiento": 1953
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Omar Rubén Larrosa",
+				"club": "HUR",
+				"pases": 10.0,
+				"anuario": "LARROSA, Omar Rubén",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Carlos Alberto Vidal",
+				"club": "FCO",
+				"pases": 9.8,
+				"anuario": "VIDAL, Carlos Alberto",
+				"nacimiento": 1947
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge Omar Parisi",
+				"club": "FCO",
+				"pases": 9.5,
+				"anuario": "PARISI, Jorge Omar",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Pedro Alexi González",
+				"club": "RIV",
+				"pases": 9.1,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Juan Ramón Rocha",
+				"club": "NOB",
+				"pases": 9.0,
+				"anuario": "ROCHA, Juan Ramón",
+				"nacimiento": 1952
+			}
+		],
+		"1977": [
+			{
+				"tipo": "candidato",
+				"nombre": "Daniel Vicente Arico",
+				"club": "COL",
+				"pases": 12.2,
+				"anuario": "ARICO, Daniel Vicente",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Remigio Magallanes",
+				"club": "IND",
+				"pases": 12.1,
+				"anuario": "MAGALLANES, Pedro Remigio",
+				"nacimiento": 1954
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Juan Ramón Rocha",
+				"club": "NOB",
+				"pases": 12.0,
+				"anuario": "ROCHA, Juan Ramón",
+				"nacimiento": 1952
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Héctor Arrieta",
+				"club": "IND",
+				"pases": 11.9,
+				"anuario": "ARRIETA, Héctor",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Héctor Oscar Milano",
+				"club": "EST",
+				"pases": 11.5,
+				"anuario": "MILANO, Héctor Oscar",
+				"nacimiento": 1952
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Norberto Daniel Outes",
+				"club": "IND",
+				"pases": 10.8,
+				"anuario": "OUTES, Norberto Daniel",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Hugo Ernesto Gottardi",
+				"club": "EST",
+				"pases": 10.8,
+				"anuario": "GOTTARDI, Hugo Ernesto",
+				"nacimiento": 1953
+			}
+		],
+		"1978": [
+			{
+				"tipo": "candidato",
+				"nombre": "Alberto Alejandro Monzon",
+				"club": "COL",
+				"pases": 12.2,
+				"anuario": "MONZON, Alberto Alejandro",
+				"nacimiento": 1954
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Antonio Alzamendi",
+				"club": "IND",
+				"pases": 11.3,
+				"anuario": "ALZAMENDI, Antonio",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Victor Hugo Arroyo",
+				"club": "UNI",
+				"pases": 11.2,
+				"anuario": "ARROYO, Victor Hugo",
+				"nacimiento": 1953
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Fernando Husef Ali",
+				"club": "UNI",
+				"pases": 11.1,
+				"anuario": "ALI, Fernando Husef",
+				"nacimiento": 1954
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "RIV",
+				"pases": 10.6,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Norberto Daniel Outes",
+				"club": "IND",
+				"pases": 10.2,
+				"anuario": "OUTES, Norberto Daniel",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Néstor Aníbal Baru",
+				"club": "RAC",
+				"pases": 10.1,
+				"anuario": "BARU, Néstor Aníbal",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Sergio Elio Ángel Fortunato",
+				"club": "EST",
+				"pases": 9.7,
+				"anuario": "FORTUNATO, Sergio Elio Angel",
+				"nacimiento": 1953
+			}
+		],
+		"1979": [
+			{
+				"tipo": "candidato",
+				"nombre": "Félix Lorenzo Orte",
+				"club": "ROS",
+				"pases": 9.2,
+				"anuario": "ORTE, Félix Lorenzo",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "RIV",
+				"pases": 8.3,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Emilio Nicolás Commisso",
+				"club": "RIV",
+				"pases": 8.2,
+				"anuario": "COMMISSO, Emilio Nicolás",
+				"nacimiento": 1956
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Rubén Alberto Díaz",
+				"club": "ROS",
+				"pases": 7.8,
+				"anuario": "DIAZ, Rubén Alberto",
+				"nacimiento": 1956
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Alejandro Esteban Barberon",
+				"club": "IND",
+				"pases": 7.7,
+				"anuario": "BARBERON, Alejandro Esteban",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "José Antonio Castro",
+				"club": "VEL",
+				"pases": 7.4,
+				"anuario": "CASTRO, José Antonio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Gabriel Humberto Calderón",
+				"club": "RAC",
+				"pases": 7.2,
+				"anuario": "CALDERON, Gabriel Humberto",
+				"nacimiento": 1957
+			}
+		],
+		"1980": [
+			{
+				"tipo": "candidato",
+				"nombre": "Emilio Nicolás Commisso",
+				"club": "RIV",
+				"pases": 13.2,
+				"anuario": "COMMISSO, Emilio Nicolás",
+				"nacimiento": 1956
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "RIV",
+				"pases": 11.5,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Santiago Santamaría",
+				"club": "NOB",
+				"pases": 10.9,
+				"anuario": "SANTAMARIA, Santiago",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Eugenio Félix Morel Bogado",
+				"club": "ARG",
+				"pases": 10.6,
+				"anuario": "MOREL BOGADO, Eugenio Félix",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Claudio Crocco",
+				"club": "FCO",
+				"pases": 10.5,
+				"anuario": "CROCCO, Claudio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "José Luis Petti",
+				"club": "ARG",
+				"pases": 10.5,
+				"anuario": "PETTI, José Luis",
+				"nacimiento": 1956
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Félix Lorenzo Orte",
+				"club": "ROS",
+				"pases": 9.9,
+				"anuario": "ORTE, Félix Lorenzo",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Antonio Alzamendi",
+				"club": "IND",
+				"pases": 9.9,
+				"anuario": "ALZAMENDI, Antonio",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Fernando Husef Ali",
+				"club": "UNI",
+				"pases": 9.7,
+				"anuario": "ALI, Fernando Husef",
+				"nacimiento": 1954
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Victor Hugo Arroyo",
+				"club": "UNI",
+				"pases": 9.5,
+				"anuario": "ARROYO, Victor Hugo",
+				"nacimiento": 1953
+			}
+		],
+		"1981": [
+			{
+				"tipo": "candidato",
+				"nombre": "Emilio Nicolás Commisso",
+				"club": "RIV",
+				"pases": 11.9,
+				"anuario": "COMMISSO, Emilio Nicolás",
+				"nacimiento": 1956
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Hugo Osmar Perotti",
+				"club": "BOC",
+				"pases": 11.7,
+				"anuario": "PEROTTI, Hugo Osmar",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Alberto José Marcico",
+				"club": "FCO",
+				"pases": 11.6,
+				"anuario": "MARCICO, Alberto José",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Claudio Crocco",
+				"club": "FCO",
+				"pases": 11.3,
+				"anuario": "CROCCO, Claudio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Osvaldo Salvador Escudero",
+				"club": "BOC",
+				"pases": 10.8,
+				"anuario": "ESCUDERO, Osvaldo Salvador",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Gabriel Humberto Calderón",
+				"club": "RAC",
+				"pases": 10.7,
+				"anuario": "CALDERON, Gabriel Humberto",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Miguel Ángel Juárez",
+				"club": "FCO",
+				"pases": 10.7,
+				"anuario": "JUAREZ, Miguel Angel",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Juan José Meza",
+				"club": "INS",
+				"pases": 10.5,
+				"anuario": "MEZA, Juan José",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Rolando Ramón Barrera",
+				"club": "NOB",
+				"pases": 9.8,
+				"anuario": "BARRERA, Rolando Ramón",
+				"nacimiento": 1957
+			}
+		],
+		"1982": [
+			{
+				"tipo": "candidato",
+				"nombre": "Pedro Alexi González",
+				"club": "TAL",
+				"pases": 12.5,
+				"anuario": "GONZALEZ, Pedro Alexi",
+				"nacimiento": 1946
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Claudio Crocco",
+				"club": "FCO",
+				"pases": 12.1,
+				"anuario": "CROCCO, Claudio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Juan José Urruti",
+				"club": "CAR",
+				"pases": 12.0,
+				"anuario": "URRUTI, Juan José",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Gerardo Manuel González",
+				"club": "ROS",
+				"pases": 11.8,
+				"anuario": "GONZALEZ, Gerardo Manuel",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Luis Antonio Amuchastegui",
+				"club": "CAR",
+				"pases": 10.3,
+				"anuario": "AMUCHASTEGUI, Luis Antonio",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "José Omar Reinaldi",
+				"club": "TAL",
+				"pases": 10.1,
+				"anuario": "REINALDI, José Omar",
+				"nacimiento": 1948
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Sergio Omar Almiron",
+				"club": "NOB",
+				"pases": 10.0,
+				"anuario": "ALMIRON, Sergio Omar",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Santiago Santamaría",
+				"club": "NOB",
+				"pases": 9.9,
+				"anuario": "SANTAMARIA, Santiago",
+				"nacimiento": 1951
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Alberto José Marcico",
+				"club": "FCO",
+				"pases": 9.6,
+				"anuario": "MARCICO, Alberto José",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Carlos Manuel Morete",
+				"club": "IND",
+				"pases": 9.5,
+				"anuario": "MORETE, Carlos Manuel",
+				"nacimiento": 1950
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Juan José Meza",
+				"club": "INS",
+				"pases": 9.4,
+				"anuario": "MEZA, Juan José",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge Alberto Comas",
+				"club": "VEL",
+				"pases": 9.3,
+				"anuario": "COMAS, Jorge Alberto",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Miguel Ángel Converti",
+				"club": "HUR",
+				"pases": 9.3,
+				"anuario": "CONVERTI, Miguel Angel",
+				"nacimiento": 1948
+			}
+		],
+		"1983": [
+			{
+				"tipo": "candidato",
+				"nombre": "Rubens Enrique Navarro",
+				"club": "SLO",
+				"pases": 12.7,
+				"anuario": "NAVARRO, Rubens Enrique",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "José Raúl Iglesias",
+				"club": "SLO",
+				"pases": 10.8,
+				"anuario": "IGLESIAS, José Raúl",
+				"nacimiento": 1956
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "José Antonio Castro",
+				"club": "ARG",
+				"pases": 10.8,
+				"anuario": "CASTRO, José Antonio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Sergio Omar Almiron",
+				"club": "NOB",
+				"pases": 10.5,
+				"anuario": "ALMIRON, Sergio Omar",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Atilio Eduardo Oyola",
+				"club": "CAR",
+				"pases": 10.1,
+				"anuario": "OYOLA, Atilio Eduardo",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Marcelo Antonio Trobbiani",
+				"club": "EST",
+				"pases": 9.5,
+				"anuario": "TROBBIANI, Marcelo Antonio",
+				"nacimiento": 1953
+			}
+		],
+		"1984": [
+			{
+				"tipo": "candidato",
+				"nombre": "José Antonio Castro",
+				"club": "ARG",
+				"pases": 12.9,
+				"anuario": "CASTRO, José Antonio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Carlos Adolfo Ereros",
+				"club": "ARG",
+				"pases": 12.3,
+				"anuario": "EREROS, Carlos Adolfo",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Rubens Enrique Navarro",
+				"club": "SLO",
+				"pases": 11.4,
+				"anuario": "NAVARRO, Rubens Enrique",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Oscar Roberto Tedini",
+				"club": "TAL",
+				"pases": 11.2,
+				"anuario": "TEDINI, Oscar Roberto",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Daniel Edgardo Omar Teglia",
+				"club": "RIV",
+				"pases": 10.9,
+				"anuario": "TEGLIA, Daniel Edgardo Omar",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Emilio Nicolás Commisso",
+				"club": "ARG",
+				"pases": 10.4,
+				"anuario": "COMMISSO, Emilio Nicolás",
+				"nacimiento": 1956
+			}
+		],
+		"1985": [
+			{
+				"tipo": "candidato",
+				"nombre": "Eduardo Daniel Hernandez",
+				"club": "VEL",
+				"pases": 5.3,
+				"anuario": "HERNANDEZ, Eduardo Daniel",
+				"nacimiento": 1961
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "José Antonio Castro",
+				"club": "ARG",
+				"pases": 4.5,
+				"anuario": "CASTRO, José Antonio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Carlos Adolfo Ereros",
+				"club": "ARG",
+				"pases": 4.4,
+				"anuario": "EREROS, Carlos Adolfo",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Juan José Meza",
+				"club": "VEL",
+				"pases": 4.3,
+				"anuario": "MEZA, Juan José",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Jorge Luis Luján Gabrich",
+				"club": "VEL",
+				"pases": 4.0,
+				"anuario": "GABRICH, Jorge Luis Luján",
+				"nacimiento": 1961
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Emilio Nicolás Commisso",
+				"club": "ARG",
+				"pases": 3.7,
+				"anuario": "COMMISSO, Emilio Nicolás",
+				"nacimiento": 1956
+			}
+		],
+		"1986": [
+			{
+				"tipo": "candidato",
+				"nombre": "Luis Antonio Amuchastegui",
+				"club": "RIV",
+				"pases": 11.2,
+				"anuario": "AMUCHASTEGUI, Luis Antonio",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Raúl Roque Alfaro",
+				"club": "RIV",
+				"pases": 8.0,
+				"anuario": "ALFARO, Raúl Roque",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Roque Erba",
+				"club": "TEM",
+				"pases": 7.6,
+				"anuario": "ERBA, Roque",
+				"nacimiento": 1962
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Enzo Francescoli",
+				"club": "RIV",
+				"pases": 7.4,
+				"anuario": "FRANCESCOLI, Enzo",
+				"nacimiento": 1962
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Christian Santiago María Guaita",
+				"club": "TEM",
+				"pases": 7.0,
+				"anuario": "GUAITA, Christian Santiago María",
+				"nacimiento": 1959
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Gustavo Abel Dezotti",
+				"club": "NOB",
+				"pases": 6.5,
+				"anuario": "DEZOTTI, Gustavo Abel",
+				"nacimiento": 1962
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Alberto Viller Bica",
+				"club": "SLO",
+				"pases": 6.5,
+				"anuario": "BICA, Alberto Viller",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Sergio Omar Almiron",
+				"club": "NOB",
+				"pases": 6.4,
+				"anuario": "ALMIRON, Sergio Omar",
+				"nacimiento": 1957
+			}
+		],
+		"1987": [
+			{
+				"tipo": "candidato",
+				"nombre": "Osvaldo Salvador Escudero",
+				"club": "ROS",
+				"pases": 10.3,
+				"anuario": "ESCUDERO, Osvaldo Salvador",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Alejandro Esteban Barberon",
+				"club": "IND",
+				"pases": 9.9,
+				"anuario": "BARBERON, Alejandro Esteban",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Gerardo Manuel Reinoso",
+				"club": "IND",
+				"pases": 9.4,
+				"anuario": "REINOSO, Gerardo Manuel",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Osvaldo Miguel Márquez",
+				"club": "INS",
+				"pases": 9.2,
+				"anuario": "MARQUEZ, Osvaldo Miguel",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Hugo Aníbal Galloni",
+				"club": "ROS",
+				"pases": 8.4,
+				"anuario": "GALLONI, Hugo Aníbal",
+				"nacimiento": 1964
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Walter René Fernández",
+				"club": "RAC",
+				"pases": 8.2,
+				"anuario": "FERNANDEZ, Walter René",
+				"nacimiento": 1959
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Ricardo Bochini",
+				"club": "IND",
+				"pases": 8.2,
+				"anuario": "BOCHINI, Ricardo Enrique",
+				"nacimiento": 1954
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Jorge Osmar Acuña",
+				"club": "RAC",
+				"pases": 7.9,
+				"anuario": "ACUÑA, Jorge Osmar",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Juan José Urruti",
+				"club": "ROS",
+				"pases": 7.7,
+				"anuario": "URRUTI, Juan José",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Julio Alberto Zamora",
+				"club": "NOB",
+				"pases": 7.7,
+				"anuario": "ZAMORA, Julio Alberto",
+				"nacimiento": 1966
+			}
+		],
+		"1988": [
+			{
+				"tipo": "candidato",
+				"nombre": "Sergio Omar Almiron",
+				"club": "NOB",
+				"pases": 10.2,
+				"anuario": "ALMIRON, Sergio Omar",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Osvaldo Salvador Escudero",
+				"club": "ROS",
+				"pases": 9.5,
+				"anuario": "ESCUDERO, Osvaldo Salvador",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Juan José Rossi",
+				"club": "NOB",
+				"pases": 8.8,
+				"anuario": "ROSSI, Juan José",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "José Antonio Castro",
+				"club": "ARG",
+				"pases": 7.9,
+				"anuario": "CASTRO, José Antonio",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Raúl Roque Alfaro",
+				"club": "NOB",
+				"pases": 7.9,
+				"anuario": "ALFARO, Raúl Roque",
+				"nacimiento": 1955
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Gustavo Abel Dezotti",
+				"club": "NOB",
+				"pases": 7.7,
+				"anuario": "DEZOTTI, Gustavo Abel",
+				"nacimiento": 1962
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Osvaldo Miguel Márquez",
+				"club": "INS",
+				"pases": 7.6,
+				"anuario": "MARQUEZ, Osvaldo Miguel",
+				"nacimiento": 1957
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Walter René Fernández",
+				"club": "RAC",
+				"pases": 7.4,
+				"anuario": "FERNANDEZ, Walter René",
+				"nacimiento": 1959
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Claudio Omar García",
+				"club": "VEL",
+				"pases": 7.3,
+				"anuario": "GARCIA, Claudio Omar",
+				"nacimiento": 1960
+			}
+		],
+		"1989": [
+			{
+				"tipo": "candidato",
+				"nombre": "Carlos Adolfo Ereros",
+				"club": "ARG",
+				"pases": 10.1,
+				"anuario": "EREROS, Carlos Adolfo",
+				"nacimiento": 1960
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Ramiro Castillo",
+				"club": "ARG",
+				"pases": 9.4,
+				"anuario": "CASTILLO, Ramiro",
+				"nacimiento": 1968
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Osvaldo Salvador Escudero",
+				"club": "ROS",
+				"pases": 8.8,
+				"anuario": "ESCUDERO, Osvaldo Salvador",
+				"nacimiento": 1958
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Alejandro Marcelo Russo",
+				"club": "EST",
+				"pases": 8.2,
+				"anuario": "RUSSO, Alejandro Marcelo",
+				"nacimiento": 1966
+			},
+			{
+				"tipo": "candidato",
+				"nombre": "Carlos Alejandro Alfaro Moreno",
+				"club": "IND",
+				"pases": 7.6,
+				"anuario": "ALFARO MORENO, Carlos Alejandro",
+				"nacimiento": 1963
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Julio Alberto Zamora",
+				"club": "RIV",
+				"pases": 7.3,
+				"anuario": "ZAMORA, Julio Alberto",
+				"nacimiento": 1966
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Antonio Apud",
+				"club": "TAL",
+				"pases": 7.3,
+				"anuario": "APUD, Antonio",
+				"nacimiento": 1969
+			},
+			{
+				"tipo": "mencion",
+				"nombre": "Abel Eduardo Balbo",
+				"club": "RIV",
+				"pases": 7.0,
+				"anuario": "BALBO, Abel Eduardo",
+				"nacimiento": 1968
+			}
+		]
+	}
+}

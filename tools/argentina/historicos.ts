@@ -550,6 +550,96 @@ for (const h of historicos) {
 		}
 	}
 }
+// Posibles Playmakers de 1967-1989 (desde el 09/12/2026; el usuario: "revisa
+// en el archivo ... propuesta-1967-1989-2026-12-07.md los posibles
+// 'playmakers' y menciones honoríficas de cada año y dale asistencias acordes
+// salvo en los casos en los que difiera con el Playmaker Award asignado a mano,
+// cuyo año tendrá que ser, efectivamente, el del jugador con más asistencias del
+// año"; premios/playmaker-candidatos-1967-1989.json, de
+// playmaker-candidatos.py). En esos años no hay pases de gol: se estimaron con
+// azar. Ahora, en cada año, el ganador del Playmaker Award y después los
+// candidatos y las menciones de la propuesta, en su orden, se quedan con los
+// totales más altos del año. No se inventan asistencias: se reparten las mismas
+// (los que tenían esos totales pasan a tener los que dejan los de la lista).
+// Cuentan los de 10 partidos o más; los de asistencias pedidas por el usuario
+// (Bochini, Maradona, Alonso, Palma) no se tocan. Si alguien queda arriba del
+// ganador, el ganador, 5 % arriba del primero (como los grandes pasadores)
+{
+	const CANDIDATOS: Record<string, { nombre: string; club: string; anuario: string; tipo: string }[]> = JSON.parse(
+		readFileSync(new URL("premios/playmaker-candidatos-1967-1989.json", dir), "utf8"),
+	).temporadas;
+	const gpDe = (h: Historico, f: any) => temporadaEnMotor(h.e.posTemp[f.temporada] ?? h.e.pos, { pj: f.pj }).gp;
+	type Unidad = { h: Historico; filas: any[]; pj: number; total: number };
+	const totalDe = (u: Unidad) => u.filas.reduce((s, f) => s + Math.round(asistencias.apg.get(f)!.apg * gpDe(u.h, f)), 0);
+	// (con dos clubes en el año, el total se reparte parejo por partido)
+	const ponerTotal = (u: Unidad, total: number) => {
+		const gp = u.filas.reduce((s, f) => s + gpDe(u.h, f), 0);
+		for (const f of u.filas) {
+			asistencias.apg.set(f, { ...asistencias.apg.get(f)!, apg: total / gp });
+		}
+	};
+	let movidos = 0;
+	for (const [anioTxt, lista] of Object.entries(CANDIDATOS)) {
+		const anio = Number(anioTxt);
+		const unidades: Unidad[] = [];
+		for (const h of historicos) {
+			const filas = h.e.carrera.filter((f: any) => f.temporada === anio && f.pj > 0 && asistencias.apg.get(f) !== undefined);
+			if (filas.length) {
+				const u: Unidad = { h, filas, pj: filas.reduce((s: number, f: any) => s + f.pj, 0), total: 0 };
+				u.total = totalDe(u);
+				unidades.push(u);
+			}
+		}
+		const protegido = (u: Unidad) => usuarioDe(u.h.e)?.asistencias !== undefined;
+		const ganadores = porPremios.playmaker.filter((x: any) => x.temporada === anio).map((x: any) => x.h);
+		if (ganadores.length !== 1) {
+			throw new Error(`Posibles Playmakers ${anio}: ${ganadores.length} ganadores del Playmaker Award`);
+		}
+		const W = unidades.find((u) => u.h === ganadores[0]);
+		if (!W) {
+			throw new Error(`Posibles Playmakers ${anio}: el ganador no tiene asistencias ese año`);
+		}
+		const orden: Unidad[] = [W];
+		const saltados: string[] = [];
+		for (const c of lista) {
+			const u = unidades.find((x) => x.h.e.anuario === c.anuario && x.filas.some((f: any) => f.club === c.club));
+			if (!u) {
+				throw new Error(`Posibles Playmakers ${anio}: ${c.nombre} (${c.club}) no está en las tandas`);
+			}
+			if (!orden.includes(u)) {
+				orden.push(u);
+			}
+		}
+		const lista10 = orden.filter((u) => {
+			const ok = !protegido(u) && u.pj >= 10;
+			if (!ok) {
+				saltados.push(`${u.h.nombre}${protegido(u) ? " (pedido del usuario)" : ` (${u.pj} PJ)`}`);
+			}
+			return ok;
+		});
+		const pozo = unidades.filter((u) => !protegido(u) && u.pj >= 10).sort((a, b) => b.total - a.total);
+		const arriba = pozo.slice(0, lista10.length);
+		const valores = arriba.map((u) => u.total);
+		const desplazados = arriba.filter((u) => !lista10.includes(u));
+		const liberados = lista10
+			.filter((u) => !arriba.includes(u))
+			.map((u) => u.total)
+			.sort((a, b) => b - a);
+		const antesDe = new Map(lista10.map((u) => [u, u.total]));
+		lista10.forEach((u, i) => ponerTotal(u, valores[i]!));
+		desplazados.forEach((u, i) => ponerTotal(u, liberados[i]!));
+		movidos += lista10.length + desplazados.length;
+		// El ganador, primero (con los pedidos del usuario y los de menos de 10 PJ)
+		const maxOtros = Math.max(0, ...unidades.filter((u) => u !== W).map(totalDe));
+		if (totalDe(W) <= maxOtros) {
+			ponerTotal(W, 1.05 * maxOtros);
+		}
+		console.log(
+			`Posibles Playmakers ${anio}: ${lista10.map((u) => `${u.h.nombre} ${antesDe.get(u)} → ${totalDe(u)}`).join("; ")}${desplazados.length ? `; bajan a los totales que quedaron libres: ${desplazados.map((u) => u.h.nombre).join(", ")}` : ""}${saltados.length ? `; sin tocar: ${saltados.join(", ")}` : ""}`,
+		);
+	}
+	console.log(`Posibles Playmakers 1967-1989: ${movidos} temporadas con las asistencias reordenadas`);
+}
 
 // Variación de los ratings de una temporada a otra (desde la v3.5.5; el
 // usuario, 06/12: "muchos números quedan estáticos a lo largo de todas sus

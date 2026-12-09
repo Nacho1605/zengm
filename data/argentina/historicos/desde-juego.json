@@ -1396,7 +1396,8 @@
 				"L",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"numero": "11"
 		},
 		"Ramón Boveda": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ram%C3%B3n_B%C3%B3veda.JPG?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -1404,7 +1405,8 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"numero": "11"
 		},
 		"Luis Alberto Cubilla": {
 			"foto": "https://elasticbeanstalk-us-east-1-911267631614.s3.amazonaws.com/imagenes/jugadores/CUBILLA-LUIS-ALBERTO.jpg",
@@ -1499,7 +1501,8 @@
 				"L",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/nCCNfC3.png"
 		},
 		"Enzo Ferrero": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/3/37/Enzo_Ferrero_-_El_Gr%C3%A1fico_2888_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
@@ -1557,7 +1560,8 @@
 				"L",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerteEstimada": "el usuario, 09/12/2026: fecha al azar (\"no están disponibles los datos en ningún lugar\"); se deja, nacidos entre 1910 y 1921"
 		},
 		"Osvaldo Héctor Cruz": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Osvaldo_H%C3%A9ctor_Cruz_%28Independiente%29_-_El_Gr%C3%A1fico_1759.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
@@ -1616,7 +1620,8 @@
 				"L",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/09rfxGe.png"
 		},
 		"Antonio Campilongo": {
 			"foto": "https://i.imgur.com/Xn7qFli.png",
@@ -1628,7 +1633,8 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerteEstimada": "el usuario, 09/12/2026: fecha al azar (\"no están disponibles los datos en ningún lugar\"); se deja, nacidos entre 1910 y 1921"
 		},
 		"Miguel Ángel Lauri": {
 			"numero": "7",
@@ -1640,7 +1646,8 @@
 				"F",
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/s32X8Kl.png"
 		},
 		"Roberto Martino": {
 			"foto": "https://i.imgur.com/tenVwp1.jpeg",
@@ -1663,7 +1670,8 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/HqGnMwm.png"
 		},
 		"Eduardo Hernández": {
 			"foto": "https://www.museodesanlorenzo.com.ar/contenido/jugadores/fotos/1980/hernandez.jpg",
@@ -1683,7 +1691,8 @@
 			"personalidad": [
 				"F"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerteEstimada": "el usuario, 09/12/2026: fecha al azar (\"no están disponibles los datos en ningún lugar\"); se deja, nacidos entre 1910 y 1921"
 		},
 		"Pierino González": {
 			"foto": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/59/2f/592f40be744e2.jpg",
@@ -1716,7 +1725,8 @@
 				"F",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerteEstimada": "el usuario, 09/12/2026: fecha al azar (\"no están disponibles los datos en ningún lugar\"); se deja, nacidos entre 1910 y 1921"
 		},
 		"Eduardo Pascual Federico": {
 			"foto": "https://www.centralcordoba.com.ar/resources/themes/default/images/historia/idolos/federico-eduardo-pascual.jpg",
@@ -1748,7 +1758,8 @@
 			"personalidad": [
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerteEstimada": "el usuario, 09/12/2026: fecha al azar (\"no están disponibles los datos en ningún lugar\"); se deja, nacidos entre 1910 y 1921"
 		},
 		"Juan Portaluppi": {
 			"foto": "https://i.imgur.com/2GdLkh4.png",
