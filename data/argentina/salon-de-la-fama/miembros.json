@@ -32,8 +32,8 @@
 			"induccion": 1944
 		},
 		{
-			"nombre": "Carlos Desiderio Peucelle",
-			"nacimiento": 1912,
+			"nombre": "Carlos Peucelle",
+			"nacimiento": 1908,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
@@ -123,7 +123,7 @@
 		},
 		{
 			"nombre": "Enrique García",
-			"nacimiento": 1916,
+			"nacimiento": 1912,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
@@ -352,8 +352,8 @@
 			"induccion": 1960
 		},
 		{
-			"nombre": "Manuel Gregorio Pelegrina",
-			"nacimiento": 1918,
+			"nombre": "Manuel Pelegrina",
+			"nacimiento": 1919,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
@@ -533,7 +533,7 @@
 		},
 		{
 			"nombre": "Oreste Osmar Corbatta",
-			"nacimiento": 1935,
+			"nacimiento": 1936,
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "carrera",
@@ -792,7 +792,7 @@
 			"induccion": 1985
 		},
 		{
-			"nombre": "Omar Rubén Larrosa",
+			"nombre": "Omar Larrosa",
 			"nacimiento": 1947,
 			"puesto": "PG",
 			"linea": "MED-OF",

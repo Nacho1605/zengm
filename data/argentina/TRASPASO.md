@@ -1195,6 +1195,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**09/12/2026 (sin versión nueva): lista de los Playmakers (séptima de retirados); revisión de sus fichas.**
+- El usuario: "Acá tengo los Playmakers: revisar que todos los jugadores estén
+  correctamente cargados (edité todos salvo los que me mencionaste al
+  principio) y que no haya errores ni omisiones graves". Lista tal cual en
+  `retirados/listas-tal-cual/2026-12-09.txt`; aplicada (`retirados/listas/2026-12-09.txt`)
+  sin la foto de Juan Carlos Muñoz: era un link "blob:", que solo abre en el
+  navegador del usuario (pedirle el de imgur).
+- `retirados-lista.ts`: 38 jugadores, 36 personalidades al azar, 55 premios
+  pasados a los nombres nuevos; tandas rehechas: en la tanda 3 cambian solo
+  los 27 de la lista con nombre o jerarquía nuevos, cada uno lo anotado.
+  Borrador `v.3.6.3.1` (armado 59 s; validación 0 errores); control
+  (`retirados/aplicado-2026-12-09.md`): 300 cambios, todos aplicados; Martino,
+  150 cm: el rating de altura queda en 0, el piso del juego (le tocaría −14).
+  Páginas republicadas en los mismos links ("v3.6.3 + tu lista de los
+  Playmakers del 09/12 (borrador, sin versión nueva)"). Las tres páginas,
+  corridas a la vez, fallaron dos (memoria, con el archivo de 40 MB): correrlas
+  de a una.
+- Revisión: `retirados/revision-fichas-playmaker-2026-12-09.md`. Los 45
+  ganadores = los 7 completos + los 38 de la lista: ninguno afuera.
+  Encontrado, a decidir por el usuario (sin construir nada):
+  1. Delém está partido en dos (su nota): la planilla 1932-1966 lo escribe
+     con coma en 1962-1963 y sin coma en 1961 y 1964-1967, y
+     `historicos-tanda.py` los toma como dos. El mismo error en otros 10
+     brasileños con apodo (Alfeu, Ayres Moraes, Belisario de Oliveira,
+     Claudio, Conceição, Diogo, Machado, Orlando Peçanha, Paulinho, Zezinho).
+     Juntarlos mueve los pid de la tanda 3 que van después (la página de
+     retirados usa nombres, no pid).
+  2. Asistencias de los Playmakers de 1967-1989 (estimadas con azar): 15 de 23
+     no lideran su año; Pedro Alexis González 1969 con 0 en 40 partidos. Ya
+     estaba en la v3.6.3. Propuesta: el año del premio, 5 % arriba del
+     primero, como Bochini y Maradona.
+
 **08/12/2026 (v3.6.3): todo lo conversado desde la v3.6.2.**
 - El usuario: "Es momento de hacer la nueva versión agregando todo lo que
   conversamos desde la última." Entra todo lo de las entradas de abajo, del
