@@ -2123,7 +2123,7 @@
 			"foto": "https://i.imgur.com/OexsKTF.jpg",
 			"numero": "1",
 			"nacimiento": 1917,
-			"muerte": 1946,
+			"muerte": 2011,
 			"altura": 190,
 			"peso": 86,
 			"college": "Club Sport Alfonso Ugarte",
@@ -2159,7 +2159,10 @@
 			"personalidad": [
 				"$"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"draftClub": "ARG",
+			"draftAnioAntes": 1919,
+			"draftNota": "el usuario, 10/12/2026: debutó en Argentinos Juniors en 1920 (inferiores en el club); General San Martín 1924-1926 y River desde 1926; draft ARG 1931 (nada antes de 1931), el real 1919"
 		},
 		"Sebastián Sirni": {
 			"foto": "https://i.imgur.com/Q1n94Qz.png",

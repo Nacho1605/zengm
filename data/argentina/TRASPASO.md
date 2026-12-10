@@ -1195,6 +1195,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.4`): Soriano, Iribarren, fichas y OVR de los Guantes de Oro.**
+- El usuario: "Lo de Soriano fue un error, falleció en 2011. Pasa el draft
+  de a Iribarren a Argentinos Juniors 1931." Lista escrita por Claude
+  (`retirados/listas/2026-12-10-2.txt`) y aplicada; a Iribarren,
+  "draftAnioAntes" 1919 (como los 12 de la v3.6.0). Borrador `v.3.6.5.4`:
+  validación 0 errores; contra el `v.3.6.5.3`, solo cambian esos dos.
+- Fichas de los 35 con Guante de Oro (preguntado por el usuario): todos con
+  personalidad. Faltan: dorsal de Barisio; muerte de Sirni (1912: quedaría
+  vivo a los 114); altura y peso, ninguno de los dos, de Iribarren, Estrada,
+  Blazina, Ogando, Graneros, Grisetti, Rocha, Roganti, Biasutto y Guillén;
+  nacimiento sin tocar (el estimado, debut a los 20) de Sirni, Estrada,
+  Vacca, Musimessi, Diano, Domínguez, Rocha, Santoro, Barisio y Scoponi
+  (puede que ya estuviera bien); 21 sin rasgos de juego (no es obligatorio).
+- Revisión de OVR de los Guantes de Oro (el usuario: "quisiera una segunda
+  opinión"): `arqueros/revision-guante-de-oro-2026-12-10.md`. Propuesta:
+  Carrizo +1, Roma +1, Pumpido +2, Rogelio Domínguez +2, Scoponi −1; Guillén
+  (Guante 1985 con 10 partidos, OVR 53), la duda es el premio. Sin aplicar:
+  decide el usuario.
+- Página de retirados republicada con el borrador.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.3`): lista de los arqueros (décima de retirados).**
 - El usuario: "Carga completa. Revisar que todos los arqueros estén
   correctamente cargados en la lista". Guardada tal cual en
