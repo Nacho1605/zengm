@@ -829,6 +829,14 @@
 			"personalidad": [
 				"$",
 				"L"
+			],
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Omar Guilermo Rossi",
+					"nacimiento": 1928,
+					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				}
 			]
 		},
 		"Sergio Batista": {
@@ -2464,6 +2472,203 @@
 			"peso": 82,
 			"personalidad": [
 				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alfredo Rojas": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/88/Alfredo_rojas_lanus.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"numero": "9",
+			"nacimiento": 1937,
+			"muerte": 2023,
+			"altura": 184,
+			"peso": 82,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gustavo Dezotti": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/106975-1671437997.jpg?lm=4711",
+			"numero": "7",
+			"nacimiento": 1964,
+			"altura": 180,
+			"peso": 77,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rubén Bravo": {
+			"foto": "https://i.imgur.com/3H8dtJc.jpg",
+			"numero": "9",
+			"nacimiento": 1923,
+			"muerte": 1977,
+			"peso": 73,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Wálter Perazzo": {
+			"foto": "https://i.imgur.com/suvsanc.jpeg",
+			"numero": "9",
+			"nacimiento": 1962,
+			"altura": 176,
+			"peso": 66,
+			"personalidad": [
+				"F"
+			],
+			"parientes": [
+				{
+					"tipo": "father",
+					"nombre": "Alberto Orlando Perazzo",
+					"nacimiento": 1935,
+					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				}
+			]
+		},
+		"Ricardo Infante": {
+			"foto": "https://i.imgur.com/pdUPNhc.jpg",
+			"numero": "9",
+			"nacimiento": 1924,
+			"muerte": 2008,
+			"altura": 173,
+			"peso": 70,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Oscar Rossi": {
+			"foto": "https://i.imgur.com/HVX0BCm.jpg",
+			"numero": "8",
+			"muerte": 2012,
+			"altura": 171,
+			"peso": 72,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Guillermo Trama": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/e/e1/G-Trama.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+			"numero": "9",
+			"nacimiento": 1954,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Antonio Angelillo": {
+			"foto": "https://i.imgur.com/k6x4PPS.jpg",
+			"numero": "9",
+			"nacimiento": 1937,
+			"muerte": 2018,
+			"peso": 74,
+			"college": "Club Atlético Arsenal (Llavallol)",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Armando Mario Husillos": {
+			"foto": "https://www.museodesanlorenzo.com.ar/contenido/jugadores/fotos/1980/husillos.jpg",
+			"numero": "9",
+			"nacimiento": 1959,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José Luis Saldaño": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jos%C3%A9_Luis_Salda%C3%B1o_en_Col%C3%B3n.jpg/250px-Jos%C3%A9_Luis_Salda%C3%B1o_en_Col%C3%B3n.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+			"numero": "7",
+			"nacimiento": 1948,
+			"muerte": 2019,
+			"college": "Club Atlético Bella Vista (Córdoba)",
+			"draftAnio": 1967,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ramón Díaz": {
+			"foto": "https://i.imgur.com/U2fiVUK.png",
+			"numero": "9",
+			"nacimiento": 1959,
+			"altura": 172,
+			"peso": 68,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Raúl Francisco Gutiérrez": {
+			"foto": "https://i.imgur.com/8hPE4dS.png",
+			"numero": "9",
+			"muerte": 1999,
+			"muerteSorteo": "el usuario, 10/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1956) y hasta 2025",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Osvaldo Carceo": {
+			"foto": "https://i.imgur.com/RTi0k4k.png",
+			"numero": "9",
+			"nacimiento": 1932,
+			"muerte": 2006,
+			"muerteSorteo": "el usuario, 10/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1962) y hasta 2025",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Norberto Menéndez": {
+			"foto": "https://i.imgur.com/yG9lFfS.jpg",
+			"numero": "10",
+			"nacimiento": 1936,
+			"muerte": 1994,
+			"altura": 170,
+			"peso": 75,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pedro Manfredini": {
+			"foto": "https://i.imgur.com/1c1CnKD.jpeg",
+			"numero": "9",
+			"nacimiento": 1935,
+			"muerte": 2019,
+			"altura": 174,
+			"peso": 72,
+			"draftClub": "MAI",
+			"draftAnio": 1954,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Francisco Loiácono": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Francisco_Loi%C3%A1cono_%28Gimnasia_LP%29_-_El_Gr%C3%A1fico_1898.jpg/250px-Francisco_Loi%C3%A1cono_%28Gimnasia_LP%29_-_El_Gr%C3%A1fico_1898.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+			"numero": "9",
+			"pais": "Italy",
+			"nacimiento": 1935,
+			"muerte": 2002,
+			"altura": 175,
+			"peso": 71,
+			"personalidad": [
+				"F",
 				"L"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"

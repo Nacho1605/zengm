@@ -4,7 +4,8 @@
 		"club: texto que aparece en el archivo → abreviatura del club en equipos.csv; queda el nombre oficial (columna club). Incluye los apodos viejos de los equipos (v1.65-v1.69 y la v2.0: 'Mendoza Winemakers' → GOD), los nombres de los anuarios con abreviaturas ('Gimnasia (LP)' → GIM) y los de la tanda 3 de históricos.",
 		"texto: clubes que no están en equipos.csv (del exterior, del interior, ligas y lugares) → una sola forma. Si el usuario ya había escrito el nombre completo de un club, va ese ('Peñarol (Montevideo)' → 'Club Atlético Peñarol'); si no, la variante con las abreviaturas escritas completas ('Andes Talleres (Mza.)' → 'Andes Talleres (Mendoza)'). Con dos clubes ('Boca / Vélez'), cada uno con su nombre.",
 		"Lo que no está en ninguna de las dos listas queda como está (lugares como 'Córdoba', clubes de afuera con una sola forma). Los nombres de hoy de los equipos del archivo ('Núñez Millionaires') y los College vacíos de los que tienen club de draft (el nombre oficial de ese club, norma de CLAUDE.md) los resuelve colleges.ts solo.",
-		"Desde la v3.5.18 (lista de la página de retirados del usuario, 07/12/2026), los nombres completos que escribió el usuario para tres clubes van para todos: 'Club Atlético Independiente (Junín)' (Artime), 'Club Atlético Oberá' (Fischer) y 'Club Atlético San Lorenzo (Córdoba)' (Simes)."
+		"Desde la v3.5.18 (lista de la página de retirados del usuario, 07/12/2026), los nombres completos que escribió el usuario para tres clubes van para todos: 'Club Atlético Independiente (Junín)' (Artime), 'Club Atlético Oberá' (Fischer) y 'Club Atlético San Lorenzo (Córdoba)' (Simes).",
+		"Desde el 10/12/2026 (lista de los delanteros de la página de retirados), 'Club Atlético Bella Vista (Córdoba)' (Saldaño) para todos los de Bella Vista de Córdoba, y 'Club Atlético Arsenal (Llavallol)' (Angelillo) también para el que estaba escrito 'Lavallol'."
 	],
 	"club": {
 		"9 de Julio (Rafaela)": "NDJ",
@@ -331,7 +332,8 @@
 		"Banfield / Indep'te": "Club Atlético Banfield / Club Atlético Independiente",
 		"Banfield / River Plate": "Club Atlético Banfield / Club Atlético River Plate",
 		"Belgrano (Rosario)": "Club Atlético Belgrano (Rosario)",
-		"Bella Vista (Codoba)": "Bella Vista (Córdoba)",
+		"Bella Vista (Codoba)": "Club Atlético Bella Vista (Córdoba)",
+		"Bella Vista (Córdoba)": "Club Atlético Bella Vista (Córdoba)",
 		"Bella Vista (Montev.)": "Bella Vista (Montevideo)",
 		"Boca (MDP)": "Boca (Mar del Plata)",
 		"Boca / Liga mendocina": "Club Atlético Boca Juniors / Liga Mendocina",
@@ -679,6 +681,7 @@
 		"Vasco Da Gama (Río)": "Vasco da Gama",
 		"Vélez / Boca": "Club Atlético Vélez Sarsfield / Club Atlético Boca Juniors",
 		"Wanderers (Montevideo)": "Montevideo Wanderers Fútbol Club",
-		"Ñapinda (Colón, E.R.)": "Ñapinda (Colón, Entre Ríos)"
+		"Ñapinda (Colón, E.R.)": "Ñapinda (Colón, Entre Ríos)",
+		"Club Atlético Arsenal (Lavallol)": "Club Atlético Arsenal (Llavallol)"
 	}
 }

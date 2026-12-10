@@ -1195,6 +1195,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.8.1 (los 16 STR sin ficha y la lista de premios por puesto).**
+- El usuario pidió la lista de los ganadores de premios por puesto (STR,
+  WNG, N10, MID, FB, CB) sin foto o dorsal: `fichas-premiados.py ... --puesto`
+  (modo nuevo, agrupado por premio) → `premios/fichas-premios-de-puesto-2026-12-10.md`
+  (96 de 211 en la v3.6.8; ninguno de los 196 ya trabajados).
+- Lista de los 16 STR (`retirados/listas/2026-12-10-11.txt`): foto, dorsal,
+  nacimiento, muerte (Gutiérrez y Carceo "?", sorteadas: 1999 y 2006),
+  altura, peso, rasgos, 11 nombres cortos (tandas rehechas: solo cambian
+  nombre y semilla), Loiácono con tilde e Italia, draft de Manfredini (MAI
+  1954) y Saldaño (1967), hermano de Néstor Raúl Rossi (Omar Guilermo) y
+  padre de Perazzo (Alberto Orlando). 15 personalidades al azar.
+- College: 'Club Atlético Bella Vista (Córdoba)' (Saldaño) y 'Club Atlético
+  Arsenal (Llavallol)' (Angelillo; Ángel Clemente Rojas estaba con
+  "Lavallol") para todos, en `colleges.json`.
+- Comparado con la v3.6.8: los 19 de la lista; 5.500 más solo en
+  estadísticas avanzadas de los años de esos 16 (con altura y rasgos
+  nuevos cambian sus números y los del club y la liga; PER ±0,3 como mucho);
+  picks del draft de 1954, 1956, 1967 y 1972 renumerados (Manfredini y
+  Saldaño cambian de draft) y POT de draft por la edad; 25 Estrellas que
+  no salen de un premio cambiaron (las del borde de la cuenta del juego);
+  3 College. Validación 0 errores; auditoría 61, las 5 de siempre; control
+  de la lista: 130 cambios, 0 sin aplicar; fichas: 196 completos, por
+  puesto faltan 80.
+
 **10/12/2026: v3.6.8 (lo de los borradores v.3.6.7.1 y v.3.6.7.2).**
 - El usuario: "Armá la v.3.6.8". Misma huella que el borrador v.3.6.7.2
   (`db3a6265...`; lo anotado después, los 3 vivos, no cambia el archivo).

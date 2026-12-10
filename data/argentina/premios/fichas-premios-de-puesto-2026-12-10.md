@@ -1,25 +1,9 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.1_futbol.json)
 
-211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 96 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
+211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 80 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 
-## STR (mejor delantero centro): 16 de 42
+## STR (mejor delantero centro): 0 de 42
 
-- Ricardo Roberto Infante (1922): 1948 EST. Falta: dorsal y foto.
-- Rubén Norberto Bravo (1921): 1949 RAC. Falta: dorsal y foto.
-- Raúl Francisco Gutiérrez (1928): 1953 GIM. Falta: dorsal y foto.
-- Francisco Ramón Loiacono (1933): 1955 GIM. Falta: dorsal y foto.
-- Antonio Valentín Angelillo (1935): 1956 BOC. Falta: dorsal y foto.
-- Norberto Menéndez (1934): 1957 RIV. Falta: dorsal y foto.
-- Pedro Waldemar Manfredini (1937): 1958 RAC. Falta: dorsal y foto.
-- Oscar Pablo Rossi (1930): 1959 HUR. Falta: dorsal y foto.
-- Osvaldo Carceo (1934): 1960 ARG. Falta: dorsal y foto.
-- Alfredo Hugo Rojas (1936): 1965 BOC. Falta: dorsal y foto.
-- José Luis Saldaño (1953): 1976 COL/HUR. Falta: dorsal y foto.
-- Guillermo José Trama (1951): 1979 ROS. Falta: dorsal y foto.
-- Ramón Ángel Díaz (1958): 1980 RIV. Falta: dorsal y foto.
-- Armando Mario Husillos (1957): 1983 LOM/SLO. Falta: dorsal y foto.
-- Walter Osvaldo Perazzo (1959): 1986 SLO, 1988 SLO. Falta: dorsal y foto.
-- Gustavo Abel Dezotti (1962): 1987 NOB. Falta: dorsal y foto.
 
 ## WNG (mejor extremo): 14 de 39
 
