@@ -1195,6 +1195,31 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.2`): Canseco WNG 1962 y GOAT con las Estrellas.**
+- El usuario: "Devolvele al 1962 WG a Canseco y rearma la fórmula del GOAT
+  para incluir ahora a los All-Star de los jugadores. Si se puede lograr algo
+  para que el top 3 sea: #1 Labruna, #2 Erico/Moreno, sería espectacular."
+- WNG 1962: Martín Canseco (ARG), el que había elegido el usuario, en lugar
+  de Alberto Mario González (BOC), que había puesto la revisión objetiva del
+  06/12 (lista `premios/listas/2026-12-10-27-wng-1962.txt`, escrita por
+  Claude con las palabras del usuario). Con el premio, el OVR de Canseco sube
+  en 1962 de 58 a 62 (1960: 58 → 61; 1961: 57 → 59; 1963: 53 → 55) y el de
+  González baja en 1962 de 66 a 65 (1964: 68 → 67).
+- GOAT v3.6.6 (por defecto; `GOAT=v3.6.3` arma con la anterior): las
+  Estrellas con término propio (ya contaban, sumadas a los equipos ideales),
+  finales (FMVP 14 y títulos × FMVP), premios de puesto defensivos más
+  pesados que los de ataque, Balón de Oro con algo de rendimiento
+  decreciente, pico ×2. Ranking (`goat-ranking.py`, la cuenta del juego):
+  Labruna 357,4, Erico 218,5, Moreno 214,2, Bochini 210,4 (Moreno, 3,8
+  arriba); 9 de los 10 del usuario (Fillol 13.º, entra Bernabé Ferreyra);
+  los defensores no pierden lugares (Passarella 15.º, Perfumo 27.º). Detalle
+  y la fórmula para pegar en el juego: `premios/goat-2026-12-10.md`.
+- Controles: armado sin errores, validación 0 errores; contra el borrador
+  v.3.6.5.1, solo cambian Canseco y González (ratings, estadísticas y
+  premios), los premios de 1962 y la fórmula del GOAT.
+- Páginas de premios y retirados republicadas con el borrador; la escalera
+  y la de escudos no cambian.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.1`): hermanos Comas y estadísticas de playoffs de 1931-1989.**
 - Premios que el usuario revisó por PER/WS bajos (González 1962 WNG, Dezotti
   1987 STR, Guillén 1985 GK, Malazzo 1931 MID, Recupero 1969 N10): explicados

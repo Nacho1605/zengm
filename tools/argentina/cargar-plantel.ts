@@ -193,9 +193,38 @@ const GOAT = {
 		"pm/500 + pmPlayoffs/250",
 		"0.3*numSeasons",
 	].join(" + "),
+	// Desde el 10/12/2026 (el usuario: "rearma la fórmula del GOAT para incluir
+	// ahora a los All-Star de los jugadores. Si se puede lograr algo para que el
+	// top 3 sea: #1 Labruna, #2 Erico/Moreno, sería espectacular"): las
+	// Estrellas con su propio término (antes iban sumadas a los equipos
+	// ideales); ganar finales siendo figura (FMVP, y títulos × FMVP); premios
+	// de puesto defensivos (DPOY, CB, FB, MID) más pesados y de ataque (N10,
+	// STR, WNG) más livianos (a los de ataque ya les suman los goles y el
+	// pico); Balón de Oro con algo de rendimiento decreciente; el pico, el
+	// doble. Detalle: premios/goat-2026-12-10.md (GOAT=v3.6.3 arma con la
+	// anterior)
+	"v3.6.6": [
+		// Premios grandes y finales
+		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 3*awards.PlaymakerAward + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"2.5*champ*(awards.FMVP + awards.LMVP)",
+		// Premios de puesto (defensa y ataque), equipos ideales y Estrellas
+		"10*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + 2*(awards.N10 + awards.STR + awards.WNG)^0.6",
+		"2.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6 + 3*allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		// Títulos según el protagonismo
+		"1.3*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Valor de la carrera
+		"0.2*max(vorp, 0) + 0.2*max(vorpPlayoffs, 0)",
+		`0.03*max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100`,
+		// Pico
+		"2*(0.35*max(min(perPeak, 40) - 15, 0) + 0.35*max(min(obpmPeak, 30) - 10, 0) + 0.15*max(min(ptsPeakPerGame, 65) - 25, 0))*min(gs, 150)/150",
+		// Producción, ganador y temporadas
+		"1.2*pts/1000 + 0.8*ast/1000 + ptsPlayoffs/1000",
+		"pm/500 + pmPlayoffs/250",
+		"0.3*numSeasons",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.6.3") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.6.6") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}

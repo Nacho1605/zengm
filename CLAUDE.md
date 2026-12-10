@@ -582,7 +582,11 @@ v2.14.1 → v2.14.2).
   partes, premios de puesto y equipos ideales con rendimiento decreciente,
   títulos según el VORP, pico, producción, más/menos; sin WS ni EWA; 9 de
   los 10 del top 10 del usuario (`premios/goat-2026-12-08.md`;
-  `GOAT=v3.5.14` arma con la anterior; ranking como lo calcula el juego:
+  `GOAT=v3.5.14` arma con la anterior; **desde el 10/12 (borrador
+v.3.6.5.2), otra:** las Estrellas con término propio, finales (FMVP y
+títulos × FMVP), premios de puesto defensivos más pesados que los de ataque,
+pico ×2; Labruna, Erico, Moreno; 9 de los 10 del usuario (Fillol 13.º),
+`premios/goat-2026-12-10.md`, `GOAT=v3.6.3` arma con la anterior; ranking como lo calcula el juego:
   `python3 tools/argentina/goat-ranking.py ARCHIVO.json [FORMULA.txt] [N]`). El
   lector de fórmulas del juego no lee nombres cortos con espacio o guion:
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,
