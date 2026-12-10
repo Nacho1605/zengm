@@ -3,7 +3,7 @@ import numpy as np
 S='/tmp/claude-0/s/272383259533/scratchpad'
 P=json.load(gzip.open('/home/user/zengm/data/argentina/conversion/motor-temporadas.json.gz'))
 C=P['columnas']; M=[dict(zip(C,f)) for f in P['filas']]
-B=json.load(open(f'{S}/BBGM_Argentina_2026_v.3.6.5.11_futbol.json'))
+B=json.load(open(sys.argv[1] if len(sys.argv)>1 else f'{S}/BBGM_Argentina_2026_v.3.6.5.11_futbol.json'))
 PRL={'PG':11,'G':10.75,'SG':10.5,'GF':10.5,'SF':10.5,'F':11,'PF':11.5,'FC':11.05,'C':10.6}
 BOX=['pts','ast','orb','drb','stl','blk','tov','fga','fta','tpa','fg','ft','tp','pf']
 ADV=['per','ewa_pg','ows_pg','dws_pg','ws_pg','obpm','dbpm','bpm','vorp_pg','ortg','drtg','usgp','astp','trbp','stlp','blkp','pm100','onOff100']

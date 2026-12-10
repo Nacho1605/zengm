@@ -130,3 +130,74 @@ armado, después de los históricos y los playoffs.
 Alternativa más chica, si no se quiere tocar tanto: solo el +/- (de la
 diferencia de gol real) y centrar ORtg y DRtg en el promedio de cada
 temporada. Deja el resto como está.
+
+## Hecho: calculadas como el juego (borrador v.3.6.5.12, 10/12/2026)
+
+El usuario: "Armá la herramienta para calcularlas como el juego."
+Herramienta: `tools/argentina/conversion/avanzadas.ts ENTRADA SALIDA`, paso
+"avanzadas" de `armar-v2.sh` (después de los premios, antes de las
+Estrellas; `puesto-oficial.ts` sigue retocando el EWA después). Rehace las
+avanzadas de las 36.831 filas de 1931-1989 (temporada y playoffs; las de
+después de 1989 quedan como estaban). Los números de caja no se tocan.
+
+Cómo:
+
+- Fórmulas del juego copiadas tal cual (`advStats.basketball.ts` y
+  `processStats.basketball.ts`), con sus rarezas (el 5 del básquet en el
+  ritmo y el PER, el 48 del BPM, los 82 partidos del VORP).
+- Cada temporada como la arma el juego: el club = la suma de sus jugadores;
+  sus partidos = sus minutos / 990 (los históricos suman el 68 % de los
+  minutos de sus partidos: los titulares tienen los minutos del motor, unos
+  57, y no están los suplentes del motor; así el PER, el ritmo y las WS
+  quedan en la escala del motor, PER medio 6,8 por minuto); los rivales =
+  los del cara a cara guardado, con lo que hace cada uno por partido; los
+  puntos en contra = los propios menos la diferencia real del club en el
+  cara a cara, en la escala de los puntos de los jugadores (la liga suma 0).
+- +/-: la diferencia del club repartida por los minutos (el club suma 11
+  veces su diferencia, como en el juego) más lo propio de cada uno, de su
+  BPM contra el de sus compañeros con la relación del motor (1,14 de On/Off
+  por punto de BPM), sin azar. On/Off: la fórmula del juego con los minutos
+  de los partidos del club (90 por partido).
+- Un solo cambio a una fórmula del juego: qAst (la parte de sus goles que
+  fueron asistidos, en el ORtg y las OWS) usa un 5 fijo; con 11 en cancha
+  se dispara en los goleadores que hacen casi 5/11 de los goles de su club
+  (Provvidente 1935: ORtg 211 y 234 WS en 8 partidos). Se la deja entre 0 y
+  1, lo que es por definición: 1.924 filas.
+
+Resultado (mismos scripts del diagnóstico, que ahora reciben el archivo como
+argumento):
+
+| | Antes | Ahora | Motor |
+|---|---|---|---|
+| +/- por partido (promedio) | −9,5 | −0,7 | 0,0 |
+| Suma del +/- de cada temporada | −20.000 a −52.000 | 0 | 0 |
+| PER explicado por los números de caja | 62 % | 91 % | 100 % |
+| BPM | 54 % | 68 % | 96 % |
+| VORP por partido | 36 % | 62 % | 87 % |
+| WS por partido | 6 % | 39 % | 81 % |
+| VORP y BPM de signo contrario | 1.066 | 0 | 0 |
+| EWA y PER − reemplazo de signo contrario | 1.415 | 904 (todos de `puesto-oficial.ts`, a propósito; 0 antes de ese paso) | 0 |
+
+Titulares de 20 partidos o más con OVR 58-60, archivo ahora (antes) contra
+el motor: central FC PER 4,6 (3,9; motor 7,1), WS cada 43 PJ 0,67 (0,46;
+1,52), VORP 0,30 (0,03; 0,87); delantero PER 13,2 (12,7; 8,4), BPM 4,8 (6,0;
+0,7), VORP 2,19 (2,72; 0,90). Lo que queda de diferencia con el motor ya no
+es la cuenta: son los números de caja de cada puesto (los delanteros hacen
+más goles que los del motor con el mismo OVR; los defensores, menos robos,
+rebotes y tapones que pesen).
+
+Líderes de carrera: WS Sanfilippo 78,5, Labruna 72,2, Maradona 65,2; VORP
+Labruna 63,8, Sanfilippo 61,9, Alonso 54,4; +/- Labruna 4.834, Moreno 4.039,
+Erico 3.896 (antes Fillol, Bochini y Carrizo). Perfumo: WS 4,2, VORP 4,8
+(632.º; antes 744.º); Passarella: VORP 28,9 (25.º; antes 183.º).
+
+Efectos:
+
+- **GOAT**: con la fórmula de antes, Labruna, Erico, Sanfilippo, Moreno,
+  Bochini (5.º). Fórmula retocada (`premios/goat-2026-12-10-b.md`): Labruna,
+  Bochini, Moreno, Erico, Sanfilippo, Carrizo, Alonso, Maradona, Ferreyra,
+  Pedernera.
+- **Estrellas**: de las 1.137 que se completan con la cuenta del juego
+  (2,5 × EWA + WS), cambian 227; las 987 de los premios, iguales. Pierden
+  sobre todo arqueros (Carrizo 5, Fillol 3, Roma 3, Pumpido 3) y Bochini 3.
+- **Puesto oficial**: cambia uno (Hugo Luis Álvarez 1951, PG → SF).

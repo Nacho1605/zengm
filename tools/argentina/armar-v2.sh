@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios estrellas puesto salon escudos)
+PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios avanzadas estrellas puesto salon escudos)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -100,7 +100,13 @@ corre premios && node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "
 # BDO, FMVP, equipos ideales, Golden Boot, Golden Glove y Playmaker, y el
 # resto hasta 36 con la cuenta del juego (2,5 × EWA + WS). Antes del puesto
 # oficial, que retoca el EWA
-corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/premios.json" "$tmp/estrellas.json"
+# Estadísticas avanzadas de 1931-1989 calculadas como las calcula el juego
+# (desde el 10/12/2026: PER, EWA, WS, BPM, VORP, ORtg, DRtg, porcentajes,
+# +/- y On/Off, con el club entero y sus rivales del cara a cara); antes de
+# las Estrellas, que usan el EWA y las WS
+corre avanzadas && node "$dir/tools/argentina/conversion/avanzadas.ts" "$tmp/premios.json" "$tmp/avanzadas.json"
+
+corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/avanzadas.json" "$tmp/estrellas.json"
 
 # Puesto oficial de los retirados: el juego muestra el de las temporadas que
 # más EWA suman; acá gana el de su carrera (desde la v3.5.17; después de las

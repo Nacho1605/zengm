@@ -1195,6 +1195,37 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.12`): las avanzadas de 1931-1989 como el juego; GOAT retocado.**
+- El usuario: "Armá la herramienta para calcularlas como el juego."
+  `tools/argentina/conversion/avanzadas.ts`, paso "avanzadas" de
+  `armar-v2.sh` (después de los premios, antes de las Estrellas): rehace
+  PER, EWA, WS, BPM, VORP, ORtg, DRtg, porcentajes, +/- y On/Off de las
+  36.831 filas de 1931-1989 (temporada y playoffs) con las fórmulas del
+  juego, cada temporada con el club entero, sus partidos (minutos / 990),
+  los rivales del cara a cara y la diferencia real del club (el +/- suma 0
+  en cada temporada). Un solo cambio a una fórmula del juego: qAst, entre 0
+  y 1 (con su 5 fijo se disparaba en los goleadores: Provvidente 1935, 234
+  WS en 8 partidos). Detalle y resultados: al final de
+  `fase3/estadisticas-avanzadas-retirados-2026-12-10.md`.
+- Resultado: +/- por partido −0,7 (era −9,5), VORP y BPM del mismo signo
+  siempre (eran 1.066 al revés), el PER sale en un 91 % de los números de
+  caja (62 %). Lo que queda de diferencia con el motor por puesto ya no es
+  la cuenta: son los números de caja (delanteros con más goles que en el
+  motor; defensores con menos robos, rebotes y tapones).
+- GOAT: con la fórmula de antes, Bochini caía al 5.º (su +/- estaba
+  inflado). Como el usuario quiere a Bochini "arriba de Erico siempre",
+  fórmula retocada (`premios/goat-2026-12-10-b.md`; `GOAT=v3.6.5.2` arma
+  con la anterior): Playmaker 6 (era 3), asistencias 4 por mil (0,8), pico
+  ×1 (×2), títulos según el protagonismo ×2,5 (×1,3). Queda Labruna 391,4,
+  Bochini 239,5, Moreno 224,0, Erico 219,3, Sanfilippo 218,6; 9 de los 10
+  del usuario (Fillol 21.º).
+- Estrellas: de las 1.137 de la cuenta del juego cambian 227 (pierden sobre
+  todo arqueros: Carrizo 5, Fillol 3; y Bochini 3); las 987 de los premios,
+  iguales. Puesto oficial: cambia Hugo Luis Álvarez (PG → SF).
+- Borrador `v.3.6.5.12`: validación 0 errores; diagnóstico con los scripts
+  de `conversion/avanzadas-diagnostico/` (ahora reciben el archivo como
+  argumento). Páginas republicadas.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.11`): FMVP 1951 a Boyé; el GOAT queda.**
 - El usuario: "el GOAT con Labruna y luego Bochini me parece espectacular:
   para mí Bochini debería estar arriba de Erico siempre". Queda Labruna,

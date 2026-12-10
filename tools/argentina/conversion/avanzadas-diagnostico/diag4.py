@@ -1,7 +1,7 @@
-import json,gzip,collections
+import json,gzip,collections,sys
 import numpy as np
 S='/tmp/claude-0/s/272383259533/scratchpad'
-B=json.load(open(f'{S}/BBGM_Argentina_2026_v.3.6.5.11_futbol.json'))
+B=json.load(open(sys.argv[1] if len(sys.argv)>1 else f'{S}/BBGM_Argentina_2026_v.3.6.5.11_futbol.json'))
 P=json.load(gzip.open('/home/user/zengm/data/argentina/conversion/motor-temporadas.json.gz'))
 C=P['columnas']; M=[dict(zip(C,f)) for f in P['filas']]
 A=[]

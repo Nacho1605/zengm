@@ -144,6 +144,7 @@ python3 tools/argentina/retirados-lista-control.py LISTA.txt ARCHIVO.json data/a
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
+node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
 node tools/argentina/escudos-web.ts ARCHIVO.json [VERSION]  # (10/12) datos de la página de escudos por época (slug 0407a67e-78c8-466b-84b0-0ff7d53ac83c)
@@ -194,7 +195,10 @@ los nombres de `equipos.csv`; desde la v3.5.3), y al final
 `premios-a-mano.ts` (borra los premios de la base y carga los de
 `premios/a-mano.json`; desde la v3.5.2; al final desde la v3.5.4, porque la
 página de cada temporada guarda el pid de los ganadores y los históricos lo
-reciben en el paso anterior), `estrellas.ts` (desde el 08/12: All-Star de
+reciben en el paso anterior), `avanzadas.ts` (desde el 10/12, borrador v.3.6.5.12: las estadísticas
+avanzadas de 1931-1989 calculadas como el juego, con el club entero, los
+rivales del cara a cara y la diferencia real del club; informe al final de
+`fase3/estadisticas-avanzadas-retirados-2026-12-10.md`), `estrellas.ts` (desde el 08/12: All-Star de
 1931-1989 a los ganadores de BDO, FMVP, TOTS-A, TOTS-M, TOTS-D, Golden Boot,
 Golden Glove y Playmaker (hasta el 10/12, salvo Veiga 1948), y el resto hasta 36 por año con
 la cuenta del juego, 2,5 × EWA + WS), `puesto-oficial.ts` (desde la v3.5.17:
@@ -589,7 +593,12 @@ v2.14.1 → v2.14.2).
 v.3.6.5.2), otra:** las Estrellas con término propio, finales (FMVP y
 títulos × FMVP), premios de puesto defensivos más pesados que los de ataque,
 pico ×2; Labruna, Erico, Moreno; 9 de los 10 del usuario (Fillol 13.º),
-`premios/goat-2026-12-10.md`, `GOAT=v3.6.3` arma con la anterior; ranking como lo calcula el juego:
+`premios/goat-2026-12-10.md`, `GOAT=v3.6.3` arma con la anterior; **desde
+el borrador v.3.6.5.12, retocada** por las avanzadas del juego (Bochini
+caía al 5.º; el usuario: "Bochini debería estar arriba de Erico siempre"):
+Playmaker 6, asistencias 4 por mil, pico ×1, títulos ×2,5; Labruna,
+Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
+`premios/goat-2026-12-10-b.md`, `GOAT=v3.6.5.2` arma con la anterior; ranking como lo calcula el juego:
   `python3 tools/argentina/goat-ranking.py ARCHIVO.json [FORMULA.txt] [N]`). El
   lector de fórmulas del juego no lee nombres cortos con espacio o guion:
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,

@@ -202,8 +202,8 @@ const GOAT = {
 	// STR, WNG) más livianos (a los de ataque ya les suman los goles y el
 	// pico); Balón de Oro con algo de rendimiento decreciente; el pico, el
 	// doble. Detalle: premios/goat-2026-12-10.md (GOAT=v3.6.3 arma con la
-	// anterior)
-	"v3.6.6": [
+	// anterior; en el archivo desde el borrador v.3.6.5.2 hasta el v.3.6.5.11)
+	"v3.6.5.2": [
 		// Premios grandes y finales
 		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 3*awards.PlaymakerAward + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
 		"2.5*champ*(awards.FMVP + awards.LMVP)",
@@ -219,6 +219,33 @@ const GOAT = {
 		"2*(0.35*max(min(perPeak, 40) - 15, 0) + 0.35*max(min(obpmPeak, 30) - 10, 0) + 0.15*max(min(ptsPeakPerGame, 65) - 25, 0))*min(gs, 150)/150",
 		// Producción, ganador y temporadas
 		"1.2*pts/1000 + 0.8*ast/1000 + ptsPlayoffs/1000",
+		"pm/500 + pmPlayoffs/250",
+		"0.3*numSeasons",
+	].join(" + "),
+	// Desde el borrador v.3.6.5.12 (10/12/2026; con las estadísticas avanzadas
+	// calculadas como el juego, conversion/avanzadas.ts, Bochini caía del 2.º
+	// al 5.º: su +/- estaba inflado y el pico premia a los goleadores; el
+	// usuario: "para mí Bochini debería estar arriba de Erico siempre"): la
+	// creación pesa más (Playmaker 6, era 3; asistencias 4 por mil, eran 0,8),
+	// el pico vale la mitad (×1, era ×2) y los títulos según el protagonismo
+	// ×2,5 (era ×1,3). Detalle: premios/goat-2026-12-10-b.md (GOAT=v3.6.5.2
+	// arma con la anterior, la de las Estrellas)
+	"v3.6.6": [
+		// Premios grandes y finales
+		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 6*awards.PlaymakerAward + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"2.5*champ*(awards.FMVP + awards.LMVP)",
+		// Premios de puesto (defensa y ataque), equipos ideales y Estrellas
+		"10*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + 2*(awards.N10 + awards.STR + awards.WNG)^0.6",
+		"2.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6 + 3*allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		// Títulos según el protagonismo
+		"2.5*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Valor de la carrera
+		"0.2*max(vorp, 0) + 0.2*max(vorpPlayoffs, 0)",
+		`0.03*max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100`,
+		// Pico
+		"(0.35*max(min(perPeak, 40) - 15, 0) + 0.35*max(min(obpmPeak, 30) - 10, 0) + 0.15*max(min(ptsPeakPerGame, 65) - 25, 0))*min(gs, 150)/150",
+		// Producción, ganador y temporadas
+		"1.2*pts/1000 + 4*ast/1000 + ptsPlayoffs/1000",
 		"pm/500 + pmPlayoffs/250",
 		"0.3*numSeasons",
 	].join(" + "),
