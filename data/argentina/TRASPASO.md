@@ -1200,6 +1200,48 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.8.5 (los volantes MID; Juan José López separado de su homónimo).**
+- Lista de los MID (`retirados/listas/2026-12-10-15.txt`; el usuario: "Acá
+  terminamos los MID: hacer la revisión"): fichas de 27 volantes (foto,
+  dorsal, datos, rasgos), 12 nombres (Néstor Rossi, Néstor Gorosito,
+  Claudio Morresi, Américo Gallego, Claudio Marangoni, Eliseo Mouriño,
+  Saúl Ongaro, Julio Venini, Ricardo Giusti, Carlos Pachamé con tilde,
+  Gerónimo Saccardi y Guillermo Reynoso, que estaba "Guilermo" en la
+  planilla), hijo de Labruna (Omar Raúl, 1957) y hermano de Varacka
+  (Emilio). Corazzo: uruguayo, sin draft, College Montevideo Wanderers.
+  Reynoso: draft SMT 1954. Zubieta draft 1934; Landucci 1968.
+- Juan José López (el usuario: "Aparentemente tiene un homónimo. Este J.J.
+  López jugó en RIV, TAL, BOC y ARG"): separado como Comas, con `SEPARAR`
+  en `historicos-tanda.py`; el de Banfield 1968-1970 y San Lorenzo (MdP)
+  1973 (3 partidos; duda: no sabemos si es el mismo de Banfield) es otro,
+  lateral (GF), nuevo al final (pid 16819, sin mover ningún otro). Jugaron
+  a la vez en 1970 (BAN y RIV) y 1973 (RIV y SLM): `SEPARAR_CALCULO` ahora
+  también separa las filas de 1967-1989 (hoja Jugadores de la parte 2 y
+  formaciones de la parte 3), así cada uno tiene su temporada.
+  `historicos-tanda.py` lee 1967-1989 con el nombre del cálculo ("calc").
+  El de River conserva el pid, los premios y el Salón; debuta en 1970 (era
+  1968): nacimiento estimado 1950, claves "Juan José López (1950)" en
+  `desde-juego.json` y `rasgos.json` y 1950 en `salon-de-la-fama/miembros.json`.
+  OVR 1970: 66 → 63 (sus 7 partidos de River, no los 35 con Banfield);
+  1968 sale de su carrera. Al pasar a debutante de 1970, sube un punto la
+  vara del All-Rookie de ese año: Frattura y Pereira Martins +1 en 1970.
+- `retirados-lista-control.py`: entre homónimos, el que tiene lo anotado;
+  sin nacimiento anotado, el de la tanda; "–" en el club de draft = sin
+  draft.
+- College (como con Bella Vista): "Athletic Club" (Zubieta) para todos los
+  del Athletic de Bilbao, "Club Atlético Las Palmas (Córdoba)" (Griguol) y
+  "Club Atlético Independiente (Mar del Plata)" (Minella), en
+  `colleges.json`: 27 College cambiados.
+- Comparado con el v.3.6.8.4: 1 jugador nuevo (el de Banfield), 12
+  nombres, OVR solo de J.J. López, Frattura y Pereira Martins; picks
+  renumerados en 15 drafts (643 en 1931 por Corazzo sin draft; 1967-1969
+  por J.J. López y Landucci; 1954-1956 por Reynoso); 11 Estrellas del borde
+  cambian de dueño; estadísticas avanzadas de 8.100. Validación 0 errores;
+  auditoría, 61 controles con las 5 alertas de siempre; control de la
+  lista: 209 cambios, 0 sin aplicar (y las listas 11, 12 y 14 siguen
+  completas); fichas de los 6 premios: completas; por puesto: 30 sin algo
+  (MID 2, Lazzatti y Varacka sin dorsal; FB 21; CB 7).
+
 **10/12/2026: borrador v.3.6.8.4 (Vicente de la Mata II, un solo jugador).**
 - Lista corta (`retirados/listas/2026-12-10-14.txt`): Roberto Gasparini y
   Carlos Babington (sin el segundo nombre), foto de Seoane (su ficha queda

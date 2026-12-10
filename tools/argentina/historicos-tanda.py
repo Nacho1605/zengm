@@ -323,7 +323,9 @@ for r in JUG:
 for r in JA:
     c = CAMPEONATO(r[1])
     if c:
-        FILAS_DE[r[3]].append((temporada(r[0], c), r[2], r))
+        # (también las de 1967-1989 pueden venir con "ANUARIO#N": Juan José
+        # López, 10/12/2026)
+        FILAS_DE[ORIGINAL.get(r[3], r[3])].append((temporada(r[0], c), r[2], r))
 ARQ_JA = {r[3] for r in JA if r[5] == "Arquero"}
 DET67_DE = defaultdict(dict)
 for (s, n), d in det67.items():
@@ -409,11 +411,16 @@ SEPARAR = {
     "GONZALEZ, José María": [{"RAC", "LAN"}, {"PLA"}],
     "OTERO, Héctor Raúl": [{"BOC", "VEL"}, {"CHA", "ARG"}],
     "GARCIA, Enrique": [{"RAC"}, {"TIG"}],
+    # Desde la lista de los MID del 10/12/2026 (el usuario: "Aparentemente
+    # tiene un homónimo. Este J.J. López jugó en RIV, TAL, BOC y ARG"): el de
+    # Banfield 1968-1970 y San Lorenzo (MdP) 1973 es otro. Jugaron a la vez en
+    # 1970 (BAN y RIV) y 1973 (RIV y SLM): cálculo aparte con SEPARAR_CALCULO
+    "LOPEZ, Juan José": [{"RIV", "TAL", "BOC", "ARG"}, {"BAN", "SLM"}],
 }
 # Los que se separan después de la tanda 5 (v3.6.0) van al final de todas las
 # tandas ("alFinal" en la tanda: historicos.ts los crea después de la tanda 5),
 # así tampoco cambia el pid ni el pick de los de la tanda 5
-SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique"}
+SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique", "LOPEZ, Juan José"}
 
 
 # Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se
@@ -734,7 +741,7 @@ for item in TANDA:
             for lugar, k in (LUGARES31 if NUMERO == 5 else lugares).get(calc, {}).items():
                 cuenta[PUESTO[lugar]] += k
         for s in anios_j:
-            d = DET67_DE[anuario].get(s)
+            d = DET67_DE[calc].get(s)
             if d and d.get("pos"):
                 cuenta[d["pos"]] += d["pj"]
         if not cuenta and max(anios_j) >= 1967:
@@ -753,7 +760,7 @@ for item in TANDA:
     else:
         # Solo 1967-1989: el puesto que más ocupó en la parte 3, por partidos
         cuenta = Counter()
-        for s, d in DET67_DE[anuario].items():
+        for s, d in DET67_DE[calc].items():
             if d.get("pos"):
                 cuenta[d["pos"]] += d["pj"]
         if not cuenta:
@@ -786,7 +793,7 @@ for item in TANDA:
         como = "contra los de su línea ese año"
         d32 = detalle.get((s, calc), {})
         da = arq.get((s, calc), {})
-        d67 = det67.get((s, anuario), {})
+        d67 = det67.get((s, calc), {})
         if "base" in d32 and (not tres or (d32["gr"] == "ARQ") == es_arquero):
             base = d32["base"]
         elif es_arquero and "base" in da and math.isfinite(da["base"]):

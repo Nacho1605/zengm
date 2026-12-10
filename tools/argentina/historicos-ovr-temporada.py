@@ -72,6 +72,9 @@ SEPARAR_CALCULO = {
     "GONZALEZ, José María": ({"Platense"}, 2),
     "OTERO, Héctor Raúl": ({"Chacarita Juniors", "Argentinos Juniors"}, 2),
     "GARCIA, Enrique": ({"Tigre"}, 2),
+    # (desde la lista de los MID, 10/12/2026: también en 1967-1989, en la
+    # hoja Jugadores de la parte 2 y en las formaciones de la parte 3)
+    "LOPEZ, Juan José": ({"Banfield", "San Lorenzo (MdP)"}, 2),
 }
 # Homónimos que el hueco de 10 años no separa (desde el 10/12/2026): desde ese
 # año, las filas del nombre son del segundo ("ANUARIO#N"; el corte, en CORTES
@@ -367,7 +370,7 @@ for n in JUGADORES:
 # 1967-1989: sin puestos (parte 3); los goleadores del año, para Maradona
 if opcion("--anuarios"):
     wa = openpyxl.load_workbook(opcion("--anuarios"), read_only=True, data_only=True)
-    JA = [r for r in list(unir_filas(wa["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
+    JA = [separar_calc(r, 2, 3) for r in list(unir_filas(wa["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
     # Errores de los anuarios que la planilla copió tal cual (desde el
     # 08/12/2026, los que confirma el usuario): (año, torneo, club, jugador)
     # → columnas corregidas (9 = Goles). 1984 Vélez, el usuario: "el anuario
@@ -512,6 +515,7 @@ if opcion("--anuarios") and opcion("--formaciones"):
     orden_t = defaultdict(Counter)
     orden_c = defaultdict(Counter)
     for r in unir_filas(wf["Formaciones"].iter_rows(min_row=2, values_only=True)):
+        r = separar_calc(r, 5, 6)
         if not r or r[0] is None or r[7] != "Titular" or r[13] not in ORDEN:
             continue
         orden_c[r[6]][r[13]] += 1

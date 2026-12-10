@@ -7,7 +7,8 @@
 		"Desde la v3.5.18 (lista de la página de retirados del usuario, 07/12/2026), los nombres completos que escribió el usuario para tres clubes van para todos: 'Club Atlético Independiente (Junín)' (Artime), 'Club Atlético Oberá' (Fischer) y 'Club Atlético San Lorenzo (Córdoba)' (Simes).",
 		"Desde el 10/12/2026 (lista de los delanteros de la página de retirados), 'Club Atlético Bella Vista (Córdoba)' (Saldaño) para todos los de Bella Vista de Córdoba, y 'Club Atlético Arsenal (Llavallol)' (Angelillo) también para el que estaba escrito 'Lavallol'.",
 		"Desde el 10/12/2026 (lista de los extremos), 'Club Atlético Independiente (Posadas)' (Cucchiaroni) para todos los de Independiente de Posadas, y 'Club Libertad (9 de Julio)' (Cusatti).",
-		"Desde el 10/12/2026 (lista de los enganches), 'Club Atlético Argentino (Marcos Juárez)' (Menotti) para todos los de Argentino de Marcos Juárez."
+		"Desde el 10/12/2026 (lista de los enganches), 'Club Atlético Argentino (Marcos Juárez)' (Menotti) para todos los de Argentino de Marcos Juárez.",
+		"Desde el 10/12/2026 (lista de los volantes), 'Athletic Club' (Zubieta) para todos los del Athletic de Bilbao, 'Club Atlético Las Palmas (Córdoba)' (Griguol) para todos los de Las Palmas de Córdoba y 'Club Atlético Independiente (Mar del Plata)' (Minella) para todos los de Independiente de Mar del Plata."
 	],
 	"club": {
 		"9 de Julio (Rafaela)": "NDJ",
@@ -301,7 +302,7 @@
 		"Asoc. Rosarina": "Asociación Rosarina",
 		"At. Posadas (Misiones)": "Atlético Posadas (Misiones)",
 		"At. Sastre (Sastre)": "Atlético Sastre (Sastre)",
-		"Ath. Bilbao": "Athletic Bilbao",
+		"Ath. Bilbao": "Athletic Club",
 		"Athetic (Villa Gral. Belgr.)": "Athletic (Villa General Belgrano)",
 		"Atl. Argentino (Mza.)": "Club Atlético Argentino (Mendoza)",
 		"Atl. Campo Largo": "Atlético Campo Largo",
@@ -463,11 +464,11 @@
 		"Huracán / Excurs.": "Club Atlético Huracán / Club Atlético Excursionistas",
 		"Huracán / Mercedes": "Club Atlético Huracán / Mercedes",
 		"Indep'te (Cnel. Dorrego)": "Independiente (Coronel Dorrego)",
-		"Indep'te (Mar del Plata)": "Independiente (Mar del Plata)",
+		"Indep'te (Mar del Plata)": "Club Atlético Independiente (Mar del Plata)",
 		"Indep'te / Almagro": "Club Atlético Independiente / Club Almagro",
 		"Indep. Santa Fe (Col.)": "Club Independiente Santa Fe",
 		"Independiente (Junín)": "Club Atlético Independiente (Junín)",
-		"Independiente (MDP)": "Independiente (Mar del Plata)",
+		"Independiente (MDP)": "Club Atlético Independiente (Mar del Plata)",
 		"Independiente Medellín": "Deportivo Independiente Medellín",
 		"Independiente Santa Fe": "Club Independiente Santa Fe",
 		"Ingenio Aguilares (Tuc.)": "Ingenio Aguilares (Tucumán)",
@@ -480,8 +481,8 @@
 		"Juv. Unida (Santa Isabel)": "Juventud Unida (Santa Isabel)",
 		"Juv. Unida (Tartagal)": "Juventud Unida (Tartagal)",
 		"Lanús / Liga mendocina": "Club Atlético Lanús / Liga Mendocina",
-		"Las Palmas (Cba)": "Las Palmas (Córdoba)",
-		"Las Palmas (Cba.)": "Las Palmas (Córdoba)",
+		"Las Palmas (Cba)": "Club Atlético Las Palmas (Córdoba)",
+		"Las Palmas (Cba.)": "Club Atlético Las Palmas (Córdoba)",
 		"Leonardo Murialdo (Mza)": "Leonardo Murialdo (Mendoza)",
 		"Libertad (Asunción)": "Club Libertad",
 		"Liga 9 de Julio": "Liga de 9 de Julio",
@@ -687,6 +688,9 @@
 		"Club Atlético Arsenal (Lavallol)": "Club Atlético Arsenal (Llavallol)",
 		"Independiente (Posadas)": "Club Atlético Independiente (Posadas)",
 		"Libertad (9 de Julio)": "Club Libertad (9 de Julio)",
-		"Argentino (Marcos Juárez)": "Club Atlético Argentino (Marcos Juárez)"
+		"Argentino (Marcos Juárez)": "Club Atlético Argentino (Marcos Juárez)",
+		"Athletic Bilbao": "Athletic Club",
+		"Las Palmas (Córdoba)": "Club Atlético Las Palmas (Córdoba)",
+		"Independiente (Mar del Plata)": "Club Atlético Independiente (Mar del Plata)"
 	}
 }

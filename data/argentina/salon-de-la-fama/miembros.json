@@ -43,7 +43,7 @@
 		},
 		{
 			"nombre": "José María Minella",
-			"nacimiento": 1912,
+			"nacimiento": 1909,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
@@ -253,7 +253,7 @@
 		},
 		{
 			"nombre": "Ángel Zubieta",
-			"nacimiento": 1919,
+			"nacimiento": 1918,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -453,7 +453,7 @@
 		},
 		{
 			"nombre": "Ernesto Gutiérrez",
-			"nacimiento": 1924,
+			"nacimiento": 1925,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -482,8 +482,8 @@
 			"induccion": 1965
 		},
 		{
-			"nombre": "Eliseo Victor Mouriño",
-			"nacimiento": 1928,
+			"nombre": "Eliseo Mouriño",
+			"nacimiento": 1927,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
@@ -502,7 +502,7 @@
 			"induccion": 1965
 		},
 		{
-			"nombre": "Néstor Raúl Rossi",
+			"nombre": "Néstor Rossi",
 			"nacimiento": 1925,
 			"puesto": "G",
 			"linea": "MED",
@@ -773,7 +773,7 @@
 		},
 		{
 			"nombre": "Roberto Telch",
-			"nacimiento": 1942,
+			"nacimiento": 1943,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
@@ -923,7 +923,7 @@
 		},
 		{
 			"nombre": "Juan José López",
-			"nacimiento": 1948,
+			"nacimiento": 1950,
 			"puesto": "SG",
 			"linea": "MED",
 			"puerta": "carrera",
@@ -982,8 +982,8 @@
 			"induccion": 1993
 		},
 		{
-			"nombre": "Américo Rubén Gallego",
-			"nacimiento": 1954,
+			"nombre": "Américo Gallego",
+			"nacimiento": 1955,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "carrera",
@@ -1062,8 +1062,8 @@
 			"induccion": 1994
 		},
 		{
-			"nombre": "Ricardo Omar Giusti",
-			"nacimiento": 1954,
+			"nombre": "Ricardo Giusti",
+			"nacimiento": 1956,
 			"puesto": "SG",
 			"linea": "MED",
 			"puerta": "carrera",

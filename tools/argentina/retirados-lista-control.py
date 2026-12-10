@@ -81,6 +81,10 @@ for linea in open(LISTA, encoding="utf-8"):
             if norm(v.get("antes", "")) == norm(nombre):
                 an, _, h = k.partition("#")
                 cand += [e for e in tandas if e["anuario"] == an and (e.get("homonimo") or 1) == (int(h) if h else 1)]
+    if len(cand) > 1 and len([e for e in cand if clave(e) in dj]) == 1:
+        # El único de los homónimos con lo anotado (Juan José López, 10/12/2026:
+        # al separarlo del de Banfield, su nacimiento estimado pasó a 1950)
+        cand = [e for e in cand if clave(e) in dj]
     if len(cand) > 1:
         cand = [e for e in cand if dj.get(clave(e), {}).get("nacimiento") == nac or e["nacimiento"] == nac or e.get("pid") is not None]
     if len(cand) != 1:
@@ -90,7 +94,8 @@ for linea in open(LISTA, encoding="utf-8"):
     partes = re.split(r";\s*(?=(?:nombre|apellido|foto|puesto|dorsal|parientes:|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|nota:|[+−] ))", resto)
     # El nacimiento de hoy: el de la lista o, si otra lista lo cambió, el de
     # desde-juego.json
-    nac_nuevo = dj.get(clave(e), {}).get("nacimiento") or nac
+    # (sin nacimiento anotado, el de la tanda: el del archivo)
+    nac_nuevo = dj.get(clave(e), {}).get("nacimiento") or e["nacimiento"]
     for x in partes:
         mm = re.match(r"^nacimiento .*? → (\d{4})$", x.strip())
         if mm:
@@ -183,7 +188,7 @@ for linea in open(LISTA, encoding="utf-8"):
             fila(campo, nuevo, p.get("college", ""), p.get("college", "") == ("" if nuevo == "–" else nuevo))
         elif campo == "draft (club)":
             hay = abrev.get(p["draft"]["tid"], "sin draft")
-            fila(campo, nuevo, hay, hay == nuevo)
+            fila(campo, nuevo, hay, hay == nuevo or (nuevo == "–" and hay == "sin draft"))
         elif campo == "draft (año)":
             fila(campo, nuevo, p["draft"]["year"], p["draft"]["year"] == int(nuevo))
         elif campo == "personalidad":

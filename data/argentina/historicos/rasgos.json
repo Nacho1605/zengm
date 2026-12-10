@@ -172,12 +172,6 @@
 		"Rubén Marino Navarro": [
 			"faltero+"
 		],
-		"Néstor Raúl Rossi": [
-			"potente+",
-			"pase",
-			"lento",
-			"cerebro"
-		],
 		"Juan Carlos Colman (1925)": [
 			"recuperador"
 		],
@@ -485,6 +479,76 @@
 		"Roberto Gasparini": [
 			"lento",
 			"pelota parada"
+		],
+		"Néstor Rossi": [
+			"potente+",
+			"pase",
+			"lento",
+			"cerebro"
+		],
+		"Néstor Gorosito": [
+			"pelota parada",
+			"habilidoso+"
+		],
+		"Ernesto Gutiérrez": [
+			"cerebro",
+			"pulmon",
+			"lento+"
+		],
+		"Ernesto Lazzatti": [
+			"recuperador",
+			"pase+",
+			"aereo",
+			"lento",
+			"cerebro"
+		],
+		"Juan José López (1950)": [
+			"pulmon",
+			"llegada"
+		],
+		"Roberto Telch": [
+			"recuperador",
+			"tactico"
+		],
+		"Américo Gallego": [
+			"recuperador"
+		],
+		"Ángel Antonio Landucci": [
+			"potente",
+			"lento"
+		],
+		"Claudio Marangoni": [
+			"cerebro+",
+			"pulmon",
+			"recuperador",
+			"lento"
+		],
+		"Eliseo Mouriño": [
+			"recuperador+"
+		],
+		"Juan Carlos Rulli": [
+			"recuperador",
+			"pulmon+"
+		],
+		"Ricardo Giusti": [
+			"pulmon",
+			"tactico"
+		],
+		"Carlos Pachamé": [
+			"pulmon"
+		],
+		"Ángel Perucca": [
+			"pulmon",
+			"pase",
+			"cerebro"
+		],
+		"Gerónimo Saccardi": [
+			"potente",
+			"pulmon"
+		],
+		"Juan Héctor Guidi": [
+			"lento+",
+			"cerebro+"
 		]
 	}
 }

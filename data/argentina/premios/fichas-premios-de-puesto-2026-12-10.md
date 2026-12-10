@@ -1,6 +1,6 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.4_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.5_futbol.json)
 
-211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 53 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
+211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 30 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 
 ## STR (mejor delantero centro): 0 de 42
 
@@ -11,33 +11,10 @@
 ## N10 (mejor enganche): 0 de 38
 
 
-## MID (mejor volante): 25 de 39
+## MID (mejor volante): 2 de 39
 
-- Juan Carlos Corazzo (1912): 1932 IND, 1934 IND. Falta: dorsal y foto.
-- José María Minella (1912): 1933 GIM, 1936 RIV. Falta: dorsal y foto.
-- Ángel Perucca (1919): 1941 NOB, 1942 NOB. Falta: dorsal y foto.
-- Ernesto Lazzatti (1914): 1945 BOC. Falta: dorsal y foto.
-- Ángel Zubieta (1919): 1946 SLO. Falta: dorsal y foto.
-- Saúl Fortunato Ongaro (1917): 1948 RAC. Falta: dorsal y foto.
-- Ernesto Gutiérrez (1924): 1950 RAC, 1952 RAC. Falta: dorsal y foto.
-- Eliseo Victor Mouriño (1928): 1951 BAN, 1954 BOC. Falta: dorsal y foto.
-- Julio Luis Venini (1928): 1953 RIV. Falta: dorsal y foto.
-- José Varacka (1932): 1955 IND. Falta: dorsal y foto.
-- Juan Héctor Guidi (1929): 1956 LAN. Falta: dorsal y foto.
-- Carlos Timoteo Griguol (1937): 1958 ATL. Falta: dorsal y foto.
-- Guilermo César Reynoso (1937): 1959 SLO. Falta: dorsal y foto.
-- Roberto Blanco (1940): 1961 RAC. Falta: dorsal y foto.
-- Juan Carlos Rulli (1938): 1966 RAC, 1969 RAC. Falta: dorsal y foto.
-- Carlos Oscar Pachame (1943): 1967 EST. Falta: dorsal y foto.
-- Roberto Telch (1942): 1968 SLO, 1978 UNI. Falta: dorsal y foto.
-- Ángel Antonio Landucci (1950): 1970 ROS. Falta: dorsal y foto.
-- Juan José López (1948): 1975 RIV, 1979 RIV, 1980 RIV. Falta: dorsal y foto.
-- Américo Rubén Gallego (1954): 1976 NOB. Falta: dorsal y foto.
-- Gerónimo Luis Saccardi (1951): 1981 FCO. Falta: dorsal y foto.
-- Ricardo Omar Giusti (1954): 1982 IND. Falta: dorsal y foto.
-- Claudio Oscar Marangoni (1954): 1983 IND. Falta: dorsal y foto.
-- Claudio Alberto Morresi (1960): 1986 HUR/RIV. Falta: dorsal y foto.
-- Néstor Raúl Gorosito (1963): 1989 SLO. Falta: dorsal y foto.
+- Ernesto Lazzatti (1914): 1945 BOC. Falta: dorsal.
+- José Varacka (1932): 1955 IND. Falta: dorsal.
 
 ## FB (mejor lateral): 21 de 22
 

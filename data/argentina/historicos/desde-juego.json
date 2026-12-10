@@ -39,7 +39,15 @@
 			],
 			"altura": 175,
 			"peso": 74,
-			"numero": "10"
+			"numero": "10",
+			"parientes": [
+				{
+					"tipo": "son",
+					"nombre": "Omar Raúl Labruna",
+					"nacimiento": 1957,
+					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				}
+			]
 		},
 		"Adolfo Pedernera": {
 			"nacimiento": 1918,
@@ -818,25 +826,6 @@
 			"draftClub": "NOB",
 			"personalidad": [
 				"L"
-			]
-		},
-		"Néstor Raúl Rossi": {
-			"foto": "https://upload.wikimedia.org/wikipedia/commons/5/53/Argentina%27s_national_team%2C_June_1958_-_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-			"numero": "5",
-			"muerte": 2007,
-			"altura": 185,
-			"peso": 83,
-			"personalidad": [
-				"$",
-				"L"
-			],
-			"parientes": [
-				{
-					"tipo": "brother",
-					"nombre": "Omar Guilermo Rossi",
-					"nacimiento": 1928,
-					"nota": "el usuario, 10/12/2026, en la página de retirados"
-				}
 			]
 		},
 		"Sergio Batista": {
@@ -3008,6 +2997,343 @@
 			"peso": 71,
 			"personalidad": [
 				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Néstor Rossi": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/5/53/Argentina%27s_national_team%2C_June_1958_-_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"numero": "5",
+			"muerte": 2007,
+			"altura": 185,
+			"peso": 83,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Omar Guilermo Rossi",
+					"nacimiento": 1928,
+					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				}
+			]
+		},
+		"Néstor Gorosito": {
+			"foto": "https://i.imgur.com/GJ04TsY.jpg",
+			"numero": "10",
+			"nacimiento": 1964,
+			"altura": 176,
+			"peso": 72,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ernesto Gutiérrez": {
+			"foto": "https://i.imgur.com/EHiZN57.jpg",
+			"numero": "6",
+			"nacimiento": 1925,
+			"muerte": 2006,
+			"altura": 170,
+			"peso": 67,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ernesto Lazzatti": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ernesto_Lazzatti_1945.jpeg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"altura": 175,
+			"peso": 63,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan José López (1950)": {
+			"foto": "https://i.imgur.com/Mfhxhs9.png",
+			"numero": "8",
+			"college": "Club Atlético River Plate",
+			"draftClub": "RIV",
+			"draftAnio": 1969,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ángel Zubieta": {
+			"foto": "https://www.museodesanlorenzo.com.ar/contenido/jugadores/fotos/1930/zubieta.jpg",
+			"numero": "4",
+			"nacimiento": 1918,
+			"muerte": 1985,
+			"altura": 181,
+			"peso": 82,
+			"college": "Athletic Club",
+			"draftAnio": 1934,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Carlos Corazzo": {
+			"foto": "https://i.imgur.com/5smIqtD.jpeg",
+			"numero": "5",
+			"pais": "Uruguay",
+			"nacimiento": 1907,
+			"muerte": 1986,
+			"altura": 169,
+			"peso": 73,
+			"college": "Montevideo Wanderers Fútbol Club",
+			"draftClub": null,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José María Minella": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Jose_Maria_Minella.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"numero": "5",
+			"nacimiento": 1909,
+			"muerte": 1981,
+			"peso": 74,
+			"college": "Club Atlético Independiente (Mar del Plata)",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Claudio Morresi": {
+			"foto": "https://i.imgur.com/Qj6ukft.png",
+			"numero": "10",
+			"nacimiento": 1962,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Telch": {
+			"foto": "https://i.imgur.com/iKFZ8aU.jpg",
+			"numero": "5",
+			"nacimiento": 1943,
+			"muerte": 2014,
+			"altura": 178,
+			"peso": 74,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José Varacka": {
+			"foto": "https://i.imgur.com/sNzPXZq.jpg",
+			"muerte": 2018,
+			"altura": 182,
+			"peso": 78,
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Emilio Varacka",
+					"nacimiento": 1933,
+					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Américo Gallego": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/header/135810-1630508005.jpg?lm=4711",
+			"numero": "5",
+			"nacimiento": 1955,
+			"altura": 170,
+			"peso": 70,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Timoteo Griguol": {
+			"foto": "https://i.imgur.com/hYG84rH.png",
+			"numero": "8",
+			"nacimiento": 1934,
+			"muerte": 2021,
+			"altura": 182,
+			"peso": 76,
+			"college": "Club Atlético Las Palmas (Córdoba)",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ángel Antonio Landucci": {
+			"foto": "https://i.imgur.com/5mzWo7M.jpeg",
+			"numero": "8",
+			"nacimiento": 1948,
+			"altura": 192,
+			"peso": 87,
+			"draftAnio": 1968,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Claudio Marangoni": {
+			"foto": "https://i.imgur.com/GZy0gnS.jpg",
+			"numero": "5",
+			"altura": 186,
+			"peso": 79,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Eliseo Mouriño": {
+			"foto": "https://i.imgur.com/HcPqxME.jpg",
+			"numero": "5",
+			"nacimiento": 1927,
+			"muerte": 1961,
+			"altura": 168,
+			"peso": 66,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Saúl Ongaro": {
+			"foto": "https://i.imgur.com/8jdgEOS.png",
+			"numero": "5",
+			"nacimiento": 1916,
+			"muerte": 2004,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Carlos Rulli": {
+			"foto": "https://i.imgur.com/AAXmsLM.jpg",
+			"numero": "5",
+			"nacimiento": 1937,
+			"altura": 170,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Julio Venini": {
+			"foto": "https://i.imgur.com/Ri3v7SC.png",
+			"numero": "5",
+			"nacimiento": 1929,
+			"muerte": 2005,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ricardo Giusti": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/106976-1630507868.jpg?lm=4711",
+			"numero": "14",
+			"nacimiento": 1956,
+			"altura": 178,
+			"peso": 76,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Pachamé": {
+			"foto": "https://i.imgur.com/0iUJiiL.jpg",
+			"numero": "5",
+			"nacimiento": 1944,
+			"altura": 172,
+			"peso": 73,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ángel Perucca": {
+			"foto": "https://i.imgur.com/UoBBsn5.jpg",
+			"numero": "5",
+			"muerte": 1981,
+			"altura": 177,
+			"peso": 72,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gerónimo Saccardi": {
+			"foto": "https://i.imgur.com/AHHUMZq.jpg",
+			"numero": "5",
+			"nacimiento": 1949,
+			"muerte": 2002,
+			"altura": 185,
+			"peso": 88,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Guillermo Reynoso": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Guillermo_C%C3%A9sar_Reynoso_%28San_Lorenzo%29_-_El_Gr%C3%A1fico_2210.jpg/960px-Guillermo_C%C3%A9sar_Reynoso_%28San_Lorenzo%29_-_El_Gr%C3%A1fico_2210.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20200304205235",
+			"numero": "5",
+			"nacimiento": 1933,
+			"muerte": 2012,
+			"college": "Club Atlético Independiente (Catamarca)",
+			"draftClub": "SMT",
+			"draftAnio": 1954,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Blanco": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Roberto_Blanco_%28Racing%29_-_El_Gr%C3%A1fico_2173.jpg/960px-Roberto_Blanco_%28Racing%29_-_El_Gr%C3%A1fico_2173.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+			"numero": "4",
+			"nacimiento": 1938,
+			"muerte": 2011,
+			"altura": 168,
+			"peso": 66,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Héctor Guidi": {
+			"foto": "https://i.imgur.com/zejkAsc.jpg",
+			"numero": "5",
+			"nacimiento": 1930,
+			"muerte": 1973,
+			"altura": 184,
+			"peso": 79,
+			"college": "Club Unidos (Piñeyro)",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Omar Raúl Labruna": {
+			"foto": "https://i.imgur.com/O5q5s7y.jpeg",
+			"numero": "14",
+			"nacimiento": 1957,
+			"altura": 183,
+			"peso": 79,
+			"personalidad": [
+				"W"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
