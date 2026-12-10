@@ -1066,14 +1066,14 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     (toma las 2 rondas de fábrica aunque haya 1), con jugadores de básquet
     al azar si faltan. El usuario quería 30 (30/11): se mantienen los 70, y
     los juveniles reales que aparezcan reemplazan a los inventados.
+16. Nombres completos de `equipos.csv`: completos (el usuario dio los 23 que
+    faltaban o eran dudosos, 24/11). CES = Centro Social y Recreativo
+    Español (draft de Smarra, RIE).
 17. **Auditoría de fotos** (el usuario, 10/12): al terminar los premios por
     puesto. Por ahora se aceptan las del museo de San Lorenzo (Husillos,
     Magán). El usuario vio dos (o más) tipos de imagen de
     Wikipedia/Wikimedia y "una de ellas puede ser perjudicial". Nicolás
     Moreno tiene una miniatura de Google (encrypted-tbn0.gstatic.com).
-16. Nombres completos de `equipos.csv`: completos (el usuario dio los 23 que
-    faltaban o eran dudosos, 24/11). CES = Centro Social y Recreativo
-    Español (draft de Smarra, RIE).
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
