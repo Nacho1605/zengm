@@ -4,6 +4,9 @@ Pedido del usuario: "Hacer una segunda revisión de OVR de todos los BDO, DPOY, 
 
 Cómo se miró: el OVR de cada ganador en el año del premio y su lugar ese año entre los comparables (BDO: todos los de campo; DPOY: defensores y pivotes; Golden Boot: atacantes y mediapuntas; Playmaker: los de ataque y mediocampo ofensivo; FMVP: su equipo campeón; Guante: los arqueros), solo con 10 partidos o más. Los premios ya empujan el OVR a la mitad de lo que les falta (`premios-valores.ts`): que un premiado quede 4.º o 6.º de su año es normal ("los premios son ayudas, no reglas talladas en cemento", el usuario). Se marcan los que quedan muy lejos.
 
+**Corrección (10/12/2026, después de mandarlo):** en las tablas, 13 filas decían "menos de 10 partidos" y 12 eran un error del informe: era el ganador que no entraba en el grupo con el que se lo comparaba (los arqueros con BDO o DPOY y Palma, SG, en el Golden Boot), no los partidos. Jugaron de 32 a 43 partidos; ahora figura su lugar. La única real es Francescoli, BDO 1985 (6 partidos en una temporada de 19 como mucho: el Nacional 1985).
+
+
 ## Propuesta
 
 ### Sin jerarquía tuya: subir un poco
@@ -71,7 +74,7 @@ Los Guantes de Oro (revisados a la mañana: Carrizo, Roma, Pumpido, Domínguez y
 | 1960 | José Sanfilippo | SLO | 83 | 1.º de 212 | 83 | 84 |  |
 | 1961 | José Sanfilippo | SLO | 79 | 1.º de 212 | 79 | 84 |  |
 | 1962 | Luis Artime | RIV | 77 | 1.º de 200 | 77 | 77 |  |
-| 1963 | Amadeo Carrizo | RIV | 79 | menos de 10 partidos | 77 | 81 | +5 |
+| 1963 | Amadeo Carrizo | RIV | 79 | 1.º de 196 (con los arqueros) | 77 | 81 | +5 |
 | 1964 | Ermindo Onega | RIV | 74 | 1.º de 216 | 74 | 75 |  |
 | 1965 | Oscar Más | RIV | 72 | 6.º de 241 | 74 | 76 | -2 |
 | 1966 | Roberto Perfumo | RAC | 81 | 1.º de 304 | 81 | 81 | +8 |
@@ -85,15 +88,15 @@ Los Guantes de Oro (revisados a la mañana: Carrizo, Roma, Pumpido, Domínguez y
 | 1974 | Miguel Ángel Raimondo | IND | 71 | 14.º de 563 | 80 | 71 | -3 |
 | 1975 | Héctor Scotta | SLO | 76 | 6.º de 560 | 80 | 76 | -2 |
 | 1976 | Daniel Alberto Passarella | RIV | 81 | 1.º de 600 | 81 | 82 | +12 |
-| 1977 | Ubaldo Fillol | RIV | 78 | menos de 10 partidos | 81 | 81 | +8 |
+| 1977 | Ubaldo Fillol | RIV | 78 | 3.º de 650 (con los arqueros) | 81 | 81 | +8 |
 | 1978 | Diego Maradona | ARG | 82 | 1.º de 586 | 82 | 89 | +10 |
 | 1979 | Diego Maradona | ARG | 86 | 1.º de 481 | 86 | 89 | +10 |
 | 1980 | Diego Maradona | ARG | 88 | 1.º de 482 | 88 | 89 | +10 |
 | 1981 | Diego Maradona | BOC | 89 | 1.º de 462 | 89 | 89 | +10 |
-| 1982 | Hugo Orlando Gatti | BOC | 74 | menos de 10 partidos | 78 | 76 | +2 |
+| 1982 | Hugo Orlando Gatti | BOC | 74 | 5.º de 567 (con los arqueros) | 78 | 76 | +2 |
 | 1983 | Ricardo Bochini | IND | 78 | 1.º de 416 | 78 | 83 | +13 |
 | 1984 | Alberto Márcico | FCO | 72 | 5.º de 389 | 77 | 72 | +1 |
-| 1985 | Enzo Francescoli | RIV | – | menos de 10 partidos | – | 80 | 0 |
+| 1985 | Enzo Francescoli | RIV | – | jugó 6 partidos (el máximo del año fue 19) | – | 80 | 0 |
 | 1986 | Enzo Francescoli | RIV | 80 | 2.º de 347 | 81 | 80 | 0 |
 | 1987 | Omar Arnaldo Palma | ROS | 73 | 2.º de 362 | 82 | 73 | +1 |
 | 1988 | Roque Alfaro | NOB | 71 | 7.º de 346 | 80 | 71 | -6 |
@@ -110,7 +113,7 @@ Los Guantes de Oro (revisados a la mañana: Carrizo, Roma, Pumpido, Domínguez y
 | 1935 | Domingos Da Guia | BOC | 73 | 1.º de 121 | 73 | 73 | +9 |
 | 1936 | Luis Vasini | RIV | 67 | 12.º de 126 | 70 | 67 | -6 |
 | 1937 | Esteban Malazzo | RIV | 68 | 3.º de 130 | 69 | 68 | -4 |
-| 1938 | Fernando Bello | IND | 72 | menos de 10 partidos | 73 | 72 | -3 |
+| 1938 | Fernando Bello | IND | 72 | 1.º de 22 arqueros | 73 | 72 | -3 |
 | 1939 | Raúl Leguizamón | IND | 69 | 4.º de 131 | 74 | 69 | -3 |
 | 1940 | Jorge Alberti | HUR | 70 | 2.º de 124 | 76 | 70 | -1 |
 | 1941 | Ricardo Alfredo Vaghi | RIV | 70 | 2.º de 102 | 76 | 72 | -1 |
@@ -125,17 +128,17 @@ Los Guantes de Oro (revisados a la mañana: Carrizo, Roma, Pumpido, Domínguez y
 | 1950 | Higinio Florentino García | RAC | 70 | 5.º de 119 | 72 | 70 | -4 |
 | 1951 | Higinio Florentino García | RAC | 70 | 5.º de 114 | 71 | 70 | -4 |
 | 1952 | Pedro Dellacha | RAC | 72 | 1.º de 105 | 72 | 75 | +8 |
-| 1953 | Amadeo Carrizo | RIV | 78 | menos de 10 partidos | 74 | 81 | +5 |
-| 1954 | Amadeo Carrizo | RIV | 79 | menos de 10 partidos | 73 | 81 | +5 |
+| 1953 | Amadeo Carrizo | RIV | 78 | 1.º de 19 arqueros | 74 | 81 | +5 |
+| 1954 | Amadeo Carrizo | RIV | 79 | 1.º de 18 arqueros | 73 | 81 | +5 |
 | 1955 | Pedro Dellacha | RAC | 74 | 1.º de 108 | 74 | 75 | +8 |
-| 1956 | Amadeo Carrizo | RIV | 79 | menos de 10 partidos | 75 | 81 | +5 |
+| 1956 | Amadeo Carrizo | RIV | 79 | 1.º de 21 arqueros | 75 | 81 | +5 |
 | 1957 | Oscar Mantegari | RIV | 70 | 4.º de 109 | 74 | 70 | -4 |
 | 1958 | Marcelo Echegaray | ATL | 66 | 13.º de 122 | 73 | 67 | -3 |
 | 1959 | Rubén Marino Navarro | IND | 68 | 3.º de 102 | 72 | 69 |  |
-| 1960 | Amadeo Carrizo | RIV | 80 | menos de 10 partidos | 70 | 81 | +5 |
+| 1960 | Amadeo Carrizo | RIV | 80 | 1.º de 18 arqueros | 70 | 81 | +5 |
 | 1961 | José Ramos Delgado | RIV | 69 | 3.º de 102 | 72 | 72 | +1 |
 | 1962 | Orlando Peçanha | BOC | 68 | 5.º de 95 | 73 | 73 | +3 |
-| 1963 | Amadeo Carrizo | RIV | 79 | menos de 10 partidos | 72 | 81 | +5 |
+| 1963 | Amadeo Carrizo | RIV | 79 | 1.º de 19 arqueros | 72 | 81 | +5 |
 | 1964 | Antonio Rattín | BOC | 73 | 1.º de 105 | 73 | 74 | +5 |
 | 1965 | Antonio Rattín | BOC | 74 | 1.º de 117 | 74 | 74 | +5 |
 | 1966 | Roberto Perfumo | RAC | 81 | 1.º de 152 | 81 | 81 | +8 |
@@ -149,12 +152,12 @@ Los Guantes de Oro (revisados a la mañana: Carrizo, Roma, Pumpido, Domínguez y
 | 1974 | Miguel Ángel Raimondo | IND | 71 | 2.º de 269 | 72 | 71 | -3 |
 | 1975 | Roberto Perfumo | RIV | 79 | 1.º de 272 | 79 | 81 | +8 |
 | 1976 | Daniel Alberto Passarella | RIV | 81 | 1.º de 265 | 81 | 82 | +12 |
-| 1977 | Ubaldo Fillol | RIV | 78 | menos de 10 partidos | 81 | 81 | +8 |
+| 1977 | Ubaldo Fillol | RIV | 78 | 1.º de 44 arqueros | 81 | 81 | +8 |
 | 1978 | Carlos Mazzoni | UNI | 67 | 9.º de 274 | 80 | 67 | -2 |
 | 1979 | Daniel Alberto Passarella | RIV | 82 | 1.º de 229 | 82 | 82 | +12 |
 | 1980 | Daniel Alberto Passarella | RIV | 82 | 1.º de 222 | 82 | 82 | +12 |
 | 1981 | Daniel Alberto Passarella | RIV | 81 | 1.º de 214 | 81 | 82 | +12 |
-| 1982 | Hugo Orlando Gatti | BOC | 74 | menos de 10 partidos | 73 | 76 | +2 |
+| 1982 | Hugo Orlando Gatti | BOC | 74 | 2.º de 44 arqueros | 73 | 76 | +2 |
 | 1983 | Héctor Cúper | FCO | 70 | 3.º de 196 | 73 | 70 |  |
 | 1984 | Héctor Cúper | FCO | 70 | 3.º de 181 | 75 | 70 |  |
 | 1985 | Sergio Batista | ARG | 73 | 2.º de 120 | 75 | 75 | +8 |
@@ -287,7 +290,7 @@ Los Guantes de Oro (revisados a la mañana: Carrizo, Roma, Pumpido, Domínguez y
 | 1984 | Pedro Pablo Pasculli | ARG | 72 | 5.º de 168 | 77 | 72 | +1 |
 | 1985 | Jorge Alberto Comas | VEL | 68 | 6.º de 105 | 77 | 73 | -1 |
 | 1986 | Enzo Francescoli | RIV | 80 | 2.º de 151 | 81 | 80 | 0 |
-| 1987 | Omar Arnaldo Palma | ROS | 73 | menos de 10 partidos | 82 | 73 | +1 |
+| 1987 | Omar Arnaldo Palma | ROS | 73 | 2.º de 199 (con los medios ofensivos) | 82 | 73 | +1 |
 | 1988 | José Luis Rodríguez | CDE | 73 | 3.º de 144 | 80 | 73 | -3 |
 | 1989 | Oscar Dertycia | ARG | 71 | 6.º de 154 | 83 | 71 | -1 |
 

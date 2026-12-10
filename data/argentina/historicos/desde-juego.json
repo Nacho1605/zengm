@@ -71,7 +71,7 @@
 			"muerte": 2000,
 			"college": "Club Atlético Belgrano (Rosario)",
 			"draftAnio": 1940,
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0G3UJXij14RzKwow8S-9Plz41OEj_MDz2jbuAGD4bdIEbTjkpBOREYaFx&s=10",
+			"foto": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/53/69/5369427235d48.jpg",
 			"numero": "10",
 			"personalidad": [
 				"L"
@@ -94,7 +94,7 @@
 			"nacimiento": 1935,
 			"muerte": 2026,
 			"draftAnio": 1952,
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Ax17gsLuU3wBaOBso_rDh93Q0sgTQJA93lcwxZ43AptdtI0rPf7JDL_G&s=10",
+			"foto": "https://i.imgur.com/D9fAszO.jpg",
 			"personalidad": [
 				"$",
 				"W"
@@ -119,7 +119,12 @@
 			"nacimiento": 1916,
 			"muerte": 1990,
 			"draftAnio": 1933,
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9k8xb2TGTo8Y5_vbDHEhpf-7ucsgLwyOzr25emH9MPifKdYnClf3iMfA&s=10"
+			"foto": "https://i.imgur.com/ZqEYzVS.png",
+			"numero": "2",
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Carlos Sosa": {
 			"muerte": 2009,
@@ -193,7 +198,7 @@
 			"numero": "10"
 		},
 		"Bernabé Ferreyra (1912)": {
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPyB9-TPy3y_8vUpe2Oc4ZPm9uXNyIG80lv2euKJMZe_n1awAW9rsGaqO96fbAysnBzMZ5-shhz1YRFmaeFAJpNiIs90hcYzqPBF13xaA&s=10",
+			"foto": "https://i.imgur.com/kYAvqRv.jpg",
 			"nacimiento": 1909,
 			"muerte": 1972,
 			"altura": 172,
@@ -298,7 +303,7 @@
 			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los FMVP): el estimado era el real"
 		},
 		"Ermindo Onega": {
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSylV9y4-h3jKABmGhpN7LM8dOeN5g1UvSK6TZX67KSAjLsS-cJ6skEtW9E&s=10",
+			"foto": "https://i.imgur.com/9hyRpye.jpg",
 			"nacimiento": 1940,
 			"muerte": 1979,
 			"altura": 175,
@@ -309,8 +314,8 @@
 			"parientes": [
 				{
 					"tipo": "brother",
-					"nombre": "Daniel Germán Onega",
-					"nacimiento": 1946,
+					"nombre": "Daniel Onega",
+					"nacimiento": 1945,
 					"nota": "el usuario, 07/12/2026: 'Hermano de Daniel Onega'"
 				}
 			],
@@ -929,7 +934,7 @@
 			]
 		},
 		"Roque Alfaro": {
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2zAh9BHhgJr_EIIsLPblDBV-d0VD_VrrZnJ7w-YecB7EnaacEeaahwdQ&s=10",
+			"foto": "https://i.imgur.com/ISU9x6v.png",
 			"numero": "11",
 			"nacimiento": 1956,
 			"altura": 168,
@@ -1189,7 +1194,7 @@
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Evaristo Barrera": {
-			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzVP11SLzIoRCDvh30newwDHc9hpVlnx-QCyefaLGl7x9pohpftmKX5UBZ&s=10",
+			"foto": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/df/3f/df3f2da52086449843647f7888024d0bcd6989c3.jpg",
 			"numero": "9",
 			"nacimiento": 1911,
 			"muerte": 1982,
@@ -2412,6 +2417,29 @@
 			"muerte": 2004,
 			"personalidad": [
 				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Daniel Onega": {
+			"foto": "https://i.imgur.com/BZkZgJu.jpg",
+			"numero": "9",
+			"nacimiento": 1945,
+			"altura": 171,
+			"peso": 70,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gerardo Martino": {
+			"foto": "https://i.imgur.com/eEUXISv.png",
+			"numero": "8",
+			"nacimiento": 1962,
+			"altura": 174,
+			"peso": 74,
+			"personalidad": [
+				"L"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}

@@ -1195,6 +1195,44 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.9`): fotos, 13 jerarquías de los premiados y Guante 1985.**
+- Lista del usuario (10 líneas, tal cual en `retirados/listas/2026-12-10-6.txt`):
+  las 7 fotos de Google reemplazadas (Sanfilippo, Rinaldo Martino, Bernabé
+  Ferreyra, Salomón, Ermindo Onega, Roque Alfaro, Evaristo Barrera; dos de
+  El Gráfico), Daniel Onega (nombre más corto, 1945, dorsal 9, 171 cm, 70 kg)
+  y Gerardo Martino (nombre más corto, 1962, dorsal 8, 174 cm, 74 kg; +
+  habilidoso, pelota parada, lento), dorsal 2 a Salomón y a Borghi + gambeta+,
+  morfon.
+- El usuario aceptó las 13 jerarquías de la propuesta del punto 2 (lista
+  escrita por Claude, `retirados/listas/2026-12-10-7.txt`; en
+  `jerarquia.json`, como propuesta de Claude aceptada en el chat). Tandas
+  rehechas: cambian solo esos 13 y los dos nombres.
+- Guante 1985 (el usuario: "si tenés algún argumento contrario al Golden
+  Glove de 1985, lo acepto"): Vidalle (ARG, campeón: 0,79 goles por partido
+  y 7 vallas invictas en 14, todos los partidos) en lugar de Guillén (SMT,
+  0,82 y 6 en 11). `premios/listas/2026-12-10-29-gg-1985.txt`. Sin el
+  empujón del premio, Guillén 1985 baja de 53 a 34 (lo que dicen sus
+  números); sin el freno que les ponía ese Guante, Pumpido 1985 sube de 67 a
+  73 y Navarro Montoya de 56 a 60; Vidalle, de 70 a 74. Estrellas 1985:
+  entran Vidalle y Pumpido, salen Guillén y Nigretti.
+- El usuario mantiene los FMVP de Sarlanga, Severino Varela, Rojas y
+  Borello; Simes 1951 lo revisa él.
+- "Menos de 10 partidos" en el informe de OVR de los premiados: 12 de las 13
+  marcas eran un error del informe (arqueros con BDO o DPOY y Palma, SG, en
+  el Golden Boot: no entraban en el grupo con el que se los comparaba;
+  jugaron de 32 a 43 partidos). Corregido en el informe. La única real:
+  Francescoli, BDO 1985, 6 partidos (1985 es solo el Nacional: 19 como
+  mucho). Pendientes del usuario: el BDO 1985 y la jerarquía de Borghi (el
+  usuario, sorprendido por su 55: 9 goles en 78 partidos en los anuarios,
+  y el OVR de los delanteros mira sobre todo el gol).
+- Borrador `v.3.6.5.9`: validación 0 errores; control de las listas: 29 y
+  24 cambios, 0 sin aplicar; contra el `v.3.6.5.8`, 210 jugadores
+  distintos: los 13, los dos de nombre, las fotos, los arqueros de 1985,
+  5 Estrellas que pasan de mano (Campilongo, Portaluppi y Gómez Voglino
+  entran en 1934, 1954 y 1974) y 170 con solo números de equipo
+  (rendimiento con compañeros y rivales que cambiaron). Páginas de
+  retirados, premios y escalera republicadas.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.8`): Cerviño 1926 y cuatro revisiones.**
 - El usuario: "Cervino nació en 1926, fue un error." Lista escrita por Claude
   (`retirados/listas/2026-12-10-5.txt`). Borrador `v.3.6.5.8`: validación 0

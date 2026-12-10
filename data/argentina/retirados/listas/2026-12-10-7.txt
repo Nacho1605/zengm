@@ -1,0 +1,14 @@
+(El usuario en el chat, 10/12/2026, escrito por Claude en el formato de la página: "Acepto tus propuestas acerca de Campilongo, Pierino, Portaluppi, Tosoni, Castro, Mellone, Raimondo, Lecea, Vasini, Echegaray, Gómez Voglino, Obberti y Bulla." Propuesta de premios/revision-ovr-ganadores-2026-12-10.md)
+RET Antonio Campilongo (1911): jerarquía 0 → +3
+RET Pierino González (1929): jerarquía 0 → +3
+RET Juan Portaluppi (1930): jerarquía 0 → +3
+RET Mario Manuel Tosoni (1918): jerarquía 0 → +3
+RET Juan Alberto Castro (1934): jerarquía 0 → +2
+RET Atilio Mellone (1914): jerarquía 0 → +2
+RET Miguel Ángel Raimondo (1943): jerarquía −3 → −1
+RET Fermín Díaz de Lecea (1905): jerarquía −6 → −3
+RET Luis Vasini (1910): jerarquía −6 → −3
+RET Marcelo Echegaray (1935): jerarquía −3 → −1
+RET Juan Antonio Gómez Voglino (1947): jerarquía −5 → −2
+RET Alfredo Obberti (1945): jerarquía −3 → −1
+RET Carlos Alberto Bulla (1943): jerarquía −2 → 0
