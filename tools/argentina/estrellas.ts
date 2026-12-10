@@ -13,8 +13,10 @@
 //   todos sus clubes, y desempate por OVR.
 // - El EWA es el de la carrera, sin el retoque de puesto-oficial.ts (solo
 //   sirve para el puesto que muestra la ficha): por eso este paso va antes.
-// - Veiga 1948 (el FMVP de la huelga) no es Estrella: ni por el premio ni por
-//   la cuenta.
+// - Veiga 1948 (el FMVP de la huelga) no era Estrella: ni por el premio ni por
+//   la cuenta. Desde el 10/12/2026 el FMVP de 1948 es Cerviño (el usuario:
+//   "considero necesario realizar un cambio en el FMVP de 1948") y no hay
+//   excepciones: SIN_ESTRELLA queda vacío, por si vuelve a hacer falta.
 //
 // El juego guarda la Estrella como premio del jugador ({season, type:
 // "All-Star"}): sale en la ficha y cuenta en el GOAT (allStar).
@@ -33,7 +35,8 @@ const TEMPORADA: number = ga.startingSeason ?? ga.season;
 const LIMITE = 2 * ga.allStarNum;
 const PREMIOS = ["BDO", "FMVP", "TOTS-A", "TOTS-M", "TOTS-D", "Golden Boot", "Golden Glove", "Playmaker Award"];
 // Premios que no dan la Estrella: temporada y premio
-const SIN_ESTRELLA = [{ temporada: 1948, premio: "FMVP", motivo: "la huelga de 1948: las últimas cinco fechas, con suplentes" }];
+// Hasta el 10/12/2026: [{ temporada: 1948, premio: "FMVP", motivo: "la huelga de 1948: las últimas cinco fechas, con suplentes" }]
+const SIN_ESTRELLA: { temporada: number; premio: string; motivo: string }[] = [];
 
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
 const premioDe = (a: any) => (typeof a.shortName === "string" ? cortoInterno(a.shortName) : undefined);

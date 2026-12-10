@@ -894,7 +894,9 @@ control(
 	// (Salvo el 1948 FMVP...) Luego, rellenaremos cada año con la fórmula
 	// tradicional hasta llegar al límite"): en cada temporada con premios a
 	// mano, 2 × allStarNum, uno por jugador, con todos los ganadores de esos
-	// premios (menos Veiga 1948) y solo jugadores que jugaron ese año
+	// premios (hasta el 10/12/2026, menos Veiga, FMVP 1948; desde entonces el
+	// FMVP de 1948 es Cerviño, sin excepciones) y solo jugadores que jugaron
+	// ese año
 	const pe: string[] = [];
 	const LIMITE = 2 * ga.allStarNum;
 	const DAN = new Set(["BDO", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward"]);
@@ -914,10 +916,8 @@ control(
 		}
 		for (const a of p.awards ?? []) {
 			if (a.season < SEASON && DAN.has(a.shortName)) {
-				const veiga = a.season === 1948 && a.shortName === "FMVP";
-				const tiene = suyas.includes(a.season);
-				if (veiga ? tiene : !tiene) {
-					pe.push(`${nombre(p)}: ${a.shortName} ${a.season} ${veiga ? "con" : "sin"} Estrella`);
+				if (!suyas.includes(a.season)) {
+					pe.push(`${nombre(p)}: ${a.shortName} ${a.season} sin Estrella`);
 				}
 			}
 		}

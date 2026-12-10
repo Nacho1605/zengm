@@ -1195,6 +1195,39 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.6`): FMVP 1948 y restos en la página de retirados.**
+- El usuario: "Confirmo las edades de Sosa, Loustau y Márcico, pero considero
+  necesario realizar un cambio en el FMVP de 1948. Si no es Nito Veiga:
+  ¿quién es?". Nacimientos de Carlos Sosa, Félix Loustau y Alberto Márcico,
+  con "nacimientoConfirmado" en `desde-juego.json` (no cambian nada).
+- FMVP 1948: Camilo Rodolfo Cervino (IND), con la regla de los FMVP (el
+  mejor del campeón; el BDO, Méndez, era de Racing): 25 partidos y 14 goles
+  en el anuario, el mejor puntaje de Independiente ese año (72,8; Mario
+  Fernández 70,7, con 15 goles en 20 partidos), ya WNG y TOTS-A 1948. Veiga
+  jugó 6 partidos en 1948 (la huelga). Lista escrita por Claude:
+  `premios/listas/2026-12-10-28-fmvp-1948.txt`. Sin la excepción de las
+  Estrellas (`SIN_ESTRELLA` vacío en `estrellas.ts`; `auditar.ts` ya no
+  espera a Veiga sin Estrella): Cerviño ya era Estrella de 1948 y Veiga no lo
+  era, así que no se mueve ninguna.
+- Página de retirados: el usuario, copiando "mis cambios", vio restos de la
+  lista de los arqueros (las notas de Agustín Irusta e Iribarren y "muerte
+  2011 → 1946" de Soriano). Causas: las dos notas se escribieron con el
+  nombre de antes ("Agustín Enrique Irusta", "Jorge Iribarren") y la página
+  las buscaba solo con el nombre nuevo; lo de Soriano quedó porque el archivo
+  ya no tenía 1946 (lo corrigió el usuario en el chat). Arreglo:
+  `retirados-web.ts` guarda de cada línea aplicada el año, la lista y los
+  valores nuevos de cada campo; la página busca también por los nombres de
+  antes y borra, una sola vez por lista (la primera vez que la ve; guarda
+  las vistas en el navegador), lo anotado que ya fue en una lista aunque el
+  archivo hoy tenga otro valor. Probada en un navegador con las siete
+  líneas que copió el usuario: se borran las tres viejas y quedan las cuatro
+  suyas (Sarlanga, Diego García, Severino Varela, Veiga), en dos cargas
+  seguidas. Su copia, tal cual y sin aplicar:
+  `retirados/listas-tal-cual/2026-12-10-constancia-fmvp.txt`.
+- Borrador `v.3.6.5.6`: validación 0 errores. Contra el `v.3.6.5.5`: solo
+  cambian los premios de Cerviño y Veiga y la página de premios de 1948.
+  Páginas de retirados y premios republicadas.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.5`): datos de los Guantes de Oro y las cinco jerarquías.**
 - El usuario: "Barisio es #1. Sirni falleció en 1974. Sirni y Estrada
   nacieron en 1912. Vacca nació en 1915. Diano nació en 1919. Rocha nació en

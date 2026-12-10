@@ -196,7 +196,7 @@ los nombres de `equipos.csv`; desde la v3.5.3), y al final
 página de cada temporada guarda el pid de los ganadores y los históricos lo
 reciben en el paso anterior), `estrellas.ts` (desde el 08/12: All-Star de
 1931-1989 a los ganadores de BDO, FMVP, TOTS-A, TOTS-M, TOTS-D, Golden Boot,
-Golden Glove y Playmaker, salvo Veiga 1948, y el resto hasta 36 por año con
+Golden Glove y Playmaker (hasta el 10/12, salvo Veiga 1948), y el resto hasta 36 por año con
 la cuenta del juego, 2,5 × EWA + WS), `puesto-oficial.ts` (desde la v3.5.17:
 el puesto que el juego muestra a un retirado es el de las temporadas que más
 EWA suman, y en fútbol el EWA es casi siempre negativo; sube lo justo el EWA
@@ -569,7 +569,8 @@ v2.14.1 → v2.14.2).
   `premios-a-mano.ts` frena el armado si un arquero queda en un equipo
   ideal); el FMVP es el mejor del equipo campeón, y si el BDO es
   del campeón, el FMVP es el BDO (aparte: 1936 Bernabé Ferreyra, pedido del
-  usuario, y 1948 Veiga). **GOAT** (desde la v3.5.13; el usuario: "paritaria
+  usuario; hasta el 10/12 también 1948 Veiga: desde entonces Cerviño, el
+  usuario: "considero necesario realizar un cambio en el FMVP de 1948"). **GOAT** (desde la v3.5.13; el usuario: "paritaria
   entre posiciones"; desde la v3.5.14, "más avanzada y compleja. Mientras
   más variables y funciones utilices, mejor"): fórmula propia en
   `cargar-plantel.ts`, con 38 variables (21 premios, títulos y "nivel ×
@@ -596,7 +597,8 @@ pico ×2; Labruna, Erico, Moreno; 9 de los 10 del usuario (Fillol 13.º),
   `historicos-tanda.py` sale de la v3.3.4: con el de una versión nueva los
   puntajes se mueven ±0,1 (TRASPASO, bitácora de la v3.5.12). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
-  1948 (las últimas cinco fechas, con suplentes).
+  1948 (las últimas cinco fechas, con suplentes), hasta el 10/12: desde
+  entonces, Cerviño (el mejor del campeón).
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
   escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug

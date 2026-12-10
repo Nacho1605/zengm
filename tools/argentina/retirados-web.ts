@@ -363,13 +363,32 @@ const equipos = L.teams
 // [nombre, nota]. La página borra de lo anotado las notas que ya están acá y
 // las anotaciones de un nombre que ya no existe (el que se corrigió: "Norberto
 // Doroteo Méndez" → "Norberto Méndez"), así la lista del usuario queda limpia
-const aplicadas: [string, string][] = [];
+// Desde el 10/12/2026 cada línea es [nombre, nota, año, lista, cambios]: el
+// año que tenía en la lista, el archivo de la lista y los valores nuevos de
+// cada campo ({"muerte": "1946", "foto": "https://..."}, con las etiquetas de
+// la página). La página busca al jugador también por sus nombres de antes (la
+// nota de "Agustín Enrique Irusta" quedaba porque ahora es "Agustín Irusta") y
+// borra, una sola vez por lista, lo anotado que ya fue en una lista aunque el
+// archivo tenga hoy otro valor porque después se corrigió (Soriano: muerte
+// 1946 en la lista de los arqueros y 2011 en la del chat)
+const ETIQUETAS = ["nombre", "apellido", "puesto", "dorsal", "jerarquía", "país", "nacimiento", "muerte", "altura", "peso", "college", "draft (club)", "draft (año)", "personalidad"];
+const aplicadas: [string, string, number, string, Record<string, string>][] = [];
 for (const f of readdirSync(new URL("retirados/listas/", dir)).filter((x) => x.endsWith(".txt")).sort()) {
 	for (const linea of readFileSync(new URL(`retirados/listas/${f}`, dir), "utf8").split("\n")) {
-		const m = linea.trim().match(/^RET (.+?) \(\d{4}\): (.*)$/);
+		const m = linea.trim().match(/^RET (.+?) \((\d{4})\): (.*)$/);
 		if (m) {
-			const nota = m[2]!.match(/(?:^|; )nota: (.*)$/);
-			aplicadas.push([m[1]!, nota ? nota[1]!.trim() : ""]);
+			const resto = m[3]!;
+			const nota = resto.match(/(?:^|; )nota: (.*)$/);
+			const cambios: Record<string, string> = {};
+			const sinNota = nota ? resto.slice(0, nota.index) : resto;
+			for (const parte of sinNota.split("; ").map((x) => x.trim())) {
+				const flecha = parte.lastIndexOf(" → ");
+				if (flecha < 0) continue;
+				if (parte.startsWith("foto → ")) cambios.foto = parte.slice(7).trim();
+				const etq = ETIQUETAS.find((e) => parte.startsWith(e + " "));
+				if (etq) cambios[etq] = parte.slice(flecha + 3).trim();
+			}
+			aplicadas.push([m[1]!, nota ? nota[1]!.trim() : "", Number(m[2]), f.replace(/\.txt$/, ""), cambios]);
 		}
 	}
 }

@@ -131,7 +131,8 @@
 			],
 			"numero": "4",
 			"altura": 174,
-			"peso": 70
+			"peso": 70,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los FMVP): el estimado era el real"
 		},
 		"Natalio Pescia": {
 			"muerte": 1989,
@@ -293,7 +294,8 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los FMVP): el estimado era el real"
 		},
 		"Ermindo Onega": {
 			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSylV9y4-h3jKABmGhpN7LM8dOeN5g1UvSK6TZX67KSAjLsS-cJ6skEtW9E&s=10",
@@ -981,7 +983,8 @@
 				"F",
 				"L"
 			],
-			"numero": "9"
+			"numero": "9",
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los FMVP): el estimado era el real"
 		},
 		"Santiago Vernazza": {
 			"numero": "7",

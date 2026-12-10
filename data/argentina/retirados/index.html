@@ -648,13 +648,51 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 			delete anot[id];
 		}
 	}
+	// Desde el 10/12/2026: cada línea de "aplicadas" se busca también por los
+	// nombres de antes del jugador ("ant"): la nota de "Agustín Enrique Irusta"
+	// quedaba porque ahora es "Agustín Irusta". Y lo anotado que ya fue en una
+	// lista se borra, una sola vez por lista (la primera vez que la página la
+	// ve), aunque el archivo tenga hoy otro valor porque después se corrigió
+	// (Soriano: muerte 1946 en tu lista y 2011 después, en el chat)
+	const notasAplicadas = new Map();
+	{
+		const CLAVE_L = CLAVE + ":listas";
+		let vistas = [];
+		try { vistas = JSON.parse(localStorage.getItem(CLAVE_L) || "[]") || []; } catch { vistas = []; }
+		const idx = new Map();
+		for (const j of D.jugadores) {
+			for (const n of new Set([j.nom ?? j.id, ...(j.ant ?? [])].map(sinAcento))) {
+				if (!idx.has(n)) idx.set(n, []);
+				idx.get(n).push(j);
+			}
+		}
+		const deLinea = (n, anio) => {
+			const xs = idx.get(sinAcento(n)) ?? [];
+			return xs.length <= 1 ? xs : xs.filter((j) => String(j.nac) === String(anio) || j.id.endsWith(`(${anio})`));
+		};
+		const txtDe = (v, tipo) => String(v === "" || v == null ? "–" : tipo === "equipo" ? v || "sin draft" : tipo === "jer" ? conSigno(v) : v);
+		const nuevas = new Set();
+		for (const [n, t, anio, lista, cambios] of aplicadas) {
+			for (const j of deLinea(n, anio)) {
+				if (t) {
+					if (!notasAplicadas.has(j.id)) notasAplicadas.set(j.id, new Set());
+					notasAplicadas.get(j.id).add(t);
+				}
+				const a = anot[j.id];
+				if (!a || !lista || !cambios || vistas.includes(lista)) continue;
+				for (const [k, etq, , tipo] of CAMPOS) if (k in a && etq in cambios && txtDe(a[k], tipo) === cambios[etq]) delete a[k];
+			}
+			if (lista) nuevas.add(lista);
+		}
+		try { localStorage.setItem(CLAVE_L, JSON.stringify([...new Set([...vistas, ...nuevas])])); } catch {}
+	}
 	for (const [id, a] of Object.entries(anot)) {
 		const j = porId(id);
 		if (!j) continue;
 		// La liga empieza en 1931: un draft anotado antes no va (desde la v3.6.0
 		// el archivo los pasa a 1931)
 		if ("draftAnio" in a && a.draftAnio !== "" && a.draftAnio != null && Number(a.draftAnio) < 1931) delete a.draftAnio;
-		if (a.nota && aplicadas.some(([n, t]) => sinAcento(n) === sinAcento(j.nom ?? j.id) && t && t === notaTxt(a.nota))) delete a.nota;
+		if (a.nota && notasAplicadas.get(j.id)?.has(notaTxt(a.nota))) delete a.nota;
 		for (const [k, , actual] of CAMPOS) if (k in a && k !== "nota" && igual(a[k], actual(j))) delete a[k];
 		// Una muerte "?" ya sorteada (muerteSorteo en retirados.json) no queda pendiente
 		if (a.muerte === "?" && j.muerteSorteo) delete a.muerte;
