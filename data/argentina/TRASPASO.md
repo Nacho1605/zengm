@@ -1195,6 +1195,37 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.3`): lista de los arqueros (décima de retirados).**
+- El usuario: "Carga completa. Revisar que todos los arqueros estén
+  correctamente cargados en la lista". Guardada tal cual en
+  `retirados/listas/2026-12-10.txt` (32 líneas) y aplicada con
+  `retirados-lista.ts`: ningún valor viejo distinto de la página; 19 nombres
+  más cortos y Guillén con tilde (26 premios pasan al nombre nuevo), fotos,
+  dorsal 1, nacimientos, muertes, alturas, pesos, College, drafts (ATU, QUI,
+  SAC, PVN: todos en equipos.csv), rasgos y personalidad al azar a 31.
+- Muerte "?" (primera vez): el sorteo ya está en `retirados-lista.ts`
+  (cuenta de muertes del juego, del año después del retiro hasta 2025;
+  semilla fija): Barrios 1986 (76 años), Grisetti 2012 (89), Iribarren 1981
+  (83), Tarnawsky sigue vivo (91). `retirados-lista-control.py` lo controla
+  contra "muerteSorteo".
+- Notas, a mano: Gustavo Rolando Irusta y Rolando Hugo Irusta pasan a
+  Gustavo y Rolando (`historicos/nombres.json`; el All-Rookie 1965 de
+  Rolando, en `premios/a-mano.json`), Gustavo arquero (`historicos/puestos.json`,
+  "Gustavo Irusta (1968)": C; en el anuario, SF) y parientes en
+  `desde-juego.json`: Gustavo hijo de Rolando (explícito) y Rolando hermano
+  de Agustín (Gustavo es "sobrino" de Agustín). Iribarren, "pateador de
+  pelota parada (ej. Diego Rodríguez, José Luis Félix Chilavert)": rasgo
+  "pelota parada", como el Ruso Rodríguez (BAN); su penal (ft) sube de 55 a
+  67, el OVR queda en 66.
+- Tandas rehechas: cambian solo los nombres de esos 21 (ningún OVR).
+- Borrador `v.3.6.5.3`: armado sin errores, validación 0 errores; control de
+  la lista (`retirados/aplicado-2026-12-10.md`): 245 cambios, 0 sin aplicar.
+  Para el usuario: Soriano muere en 1946 según la lista, pero jugó 10
+  partidos en Atlanta en 1947 (el anuario); Iribarren sigue con draft de
+  River 1931 (la respuesta del 10/12 era Argentinos Juniors 1931; la lista no
+  lo cambió).
+- Páginas de retirados y premios republicadas con el borrador.
+
 **10/12/2026 (sin versión nueva): Enter = "Listo" en la ficha de la página de retirados.**
 - El usuario: "me gustaría que apretar Enter dentro de una de las variables
   sea el equivalente a apretar Listo – es decir, guardar los cambios y cerrar

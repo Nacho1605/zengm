@@ -36,6 +36,12 @@
 // Cada valor viejo se controla contra la página (retirados/retirados.json, la
 // versión que vio el usuario): si no coincide, avisa.
 // Los retirados de la planilla de libres (libres-2026.json) todavía no: frena.
+// Muerte "?" (desde el 10/12/2026; el usuario: "van a seguir habiendo
+// jugadores con fechas de fallecimiento inventadas"): no se sabe; se sortea el
+// año con la cuenta de muertes del juego (newPhaseDraft.ts: 0,0001165 ×
+// e^(0,0762 × edad) por año), desde el año después del retiro hasta 2025 (de
+// 2026 en adelante lo sortea el juego), con semilla fija por jugador; si
+// "sobrevive", sigue vivo. Queda "muerteSorteo" en desde-juego.json.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
 
@@ -261,6 +267,7 @@ for (const linea of lineas) {
 		}
 	};
 	let nacNuevo = nac;
+	let muerteSorteo: string | undefined;
 	let nombreNuevo: string | undefined;
 	let apellidoNuevo: string | undefined;
 	for (const parte of resto!.split(/;\s*(?=(?:nombre|apellido|foto|puesto|dorsal|jerarquía|país|nacimiento|muerte|altura|peso|college|draft \(club\)|draft \(año\)|personalidad|parientes:|nota:|[+−] ))/)) {
@@ -413,7 +420,12 @@ for (const linea of lineas) {
 				break;
 			case "muerte":
 				controlar(campo, viejo, j.muerte);
+				if (/^[?¿]+$/.test(nuevo.trim())) {
+					muerteSorteo = viejo;
+					break;
+				}
 				o.muerte = numero(nuevo);
+				delete o.muerteSorteo;
 				hechos.push(`muerte ${viejo} → ${nuevo}`);
 				break;
 			case "altura":
@@ -448,6 +460,20 @@ for (const linea of lineas) {
 				hechos.push(`personalidad ${viejo} → ${nuevo}`);
 				break;
 		}
+	}
+	if (muerteSorteo !== undefined) {
+		// (con el nacimiento de la lista, si lo cambia)
+		const r = azar(`${e.semilla ?? nombreDe(e)}|${e.nacimiento}|muerte`);
+		let anio: number | null = null;
+		for (let y = (j.retiro ?? nacNuevo + 30) + 1; y <= 2025; y++) {
+			if (r() < 0.0001165111 * Math.exp(0.0761889274 * (y - nacNuevo))) {
+				anio = y;
+				break;
+			}
+		}
+		o.muerte = anio;
+		o.muerteSorteo = `el usuario, ${fechaTexto}: "?" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (${j.retiro}) y hasta 2025${anio === null ? ": sigue vivo" : ""}`;
+		hechos.push(`muerte ${muerteSorteo} → ? (sorteada: ${anio ?? "sigue vivo"}, a los ${anio === null ? 2025 - nacNuevo + "+" : anio - nacNuevo} años)`);
 	}
 	if (Object.keys(o).length === 0) {
 		delete DJ.jugadores[clave];

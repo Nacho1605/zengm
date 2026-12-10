@@ -96,6 +96,7 @@ for (const h of leer(new URL("unir.json", dirHist)).huecos ?? []) {
 	}
 }
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
+const muerteSorteoDe = new Set<number>();
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
 		// Con las temporadas que agregó el usuario (desde la v3.5.18)
@@ -106,6 +107,11 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: o.altura ?? e.altura ?? null });
 		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
 		claveDe.set(p.pid, claveHistorico(e));
+		// Muerte sorteada por un "?" del usuario (desde el 10/12/2026): la página
+		// deja de mostrar el "?" pendiente
+		if (o.muerteSorteo) {
+			muerteSorteoDe.add(p.pid);
+		}
 		if (e.semilla) {
 			semillaDe.set(p.pid, e.semilla);
 		}
@@ -314,6 +320,7 @@ for (const p of retirados) {
 		temporadas,
 		nac: p.born.year,
 		muerte: p.diedYear ?? null,
+		...(muerteSorteoDe.has(p.pid) ? { muerteSorteo: true } : {}),
 		pais: p.born.loc ?? "",
 		cm: o.cm ?? Math.round(p.hgt * 2.54),
 		kg: p.weight ? Math.round(p.weight * 0.45359237) : null,

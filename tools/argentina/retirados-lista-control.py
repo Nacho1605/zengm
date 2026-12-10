@@ -151,7 +151,13 @@ for linea in open(LISTA, encoding="utf-8"):
         elif campo == "nacimiento":
             fila(campo, nuevo, p["born"]["year"], p["born"]["year"] == int(nuevo))
         elif campo == "muerte":
-            fila(campo, nuevo, p.get("diedYear", "–"), str(p.get("diedYear", "–")) == nuevo)
+            if nuevo.strip() in ("?", "¿?"):
+                # "?" = no se sabe (desde el 10/12/2026): el año sorteado de
+                # desde-juego.json ("muerteSorteo"; null = sigue vivo)
+                sorteo = o.get("muerte") if o.get("muerteSorteo") else "sin sortear"
+                fila(campo, f"? (sorteo: {sorteo if sorteo is not None else 'sigue vivo'})", p.get("diedYear", "–"), o.get("muerteSorteo") is not None and p.get("diedYear") == sorteo)
+            else:
+                fila(campo, nuevo, p.get("diedYear", "–"), str(p.get("diedYear", "–")) == nuevo)
         elif campo == "altura":
             cm = int(nuevo)
             # el rating no baja de 0 (Martino, 150 cm: "con un valor de Hgt igual a 0

@@ -644,7 +644,8 @@ pico ×2; Labruna, Erico, Moreno; 9 de los 10 del usuario (Fillol 13.º),
   el año con la cuenta de muertes del juego (por edad, después del retiro y
   hasta 2026; si "sobrevive", vivo), semilla fija por jugador, y la marca
   ("muerteSorteo") hace que la página deje de mostrarlo pendiente. El sorteo
-  en `retirados-lista.ts` se arma con la primera lista que traiga un "?". LMVP: desde la
+  lo hace `retirados-lista.ts` (desde la lista de arqueros del 10/12; hasta
+  2025: de 2026 en adelante lo sortea el juego). LMVP: desde la
   v3.5.19 no hay (el juego no lo muestra): los de 1967-1985 son FMVP.
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
