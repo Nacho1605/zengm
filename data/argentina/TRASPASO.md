@@ -1195,6 +1195,16 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva): Enter = "Listo" en la ficha de la página de retirados.**
+- El usuario: "me gustaría que apretar Enter dentro de una de las variables
+  sea el equivalente a apretar Listo – es decir, guardar los cambios y cerrar
+  la pestaña". Enter en cualquier campo de la ficha guarda y cierra; en la
+  nota, Shift+Enter hace otra línea; en el nombre de un pariente, Enter lo
+  agrega (con el campo vacío, cierra); en los botones, lo de siempre.
+  Probado en un navegador sin pantalla con Jorge Iribarren (nacimiento,
+  muerte "?", nota con Shift+Enter y Enter, puesto, pariente vacío): se
+  guarda y cierra en todos; sin errores.
+
 **10/12/2026 (sin versión nueva): muerte "?" en la página de retirados.**
 - El usuario: "van a seguir habiendo jugadores con fechas de fallecimiento
   inventadas. ¿Deseas que las deje en blanco y las rellenes aleatoriamente

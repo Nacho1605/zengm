@@ -364,7 +364,7 @@ function ficha(j) {
 		: `<div class="barras">${j.temporadas.map(([s, o, c]) => `<div class="barra" title="${s}${c ? " · " + esc(c) : ""}: ${o + dj}"><b>${o + dj}</b><i style="height:${Math.round(((o + dj) / max) * 80)}px"></i><small>${String(s).slice(2)}</small></div>`).join("")}</div>`;
 	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(j.id)} <span class="label">${j.ovr + dj}${dj ? ` (antes ${j.ovr})` : ""} · ${esc(PUESTOS[valorDe(j, "pos")] ?? "")}</span></h2>
 		<div class="botones"><button class="btn sec chico" type="button" data-deshacer="${id}">Deshacer sus cambios</button><button class="btn chico" type="button" data-cerrar="1">Listo</button></div></div>
-		<p class="nota">${j.an ? `En el anuario: <b>${esc(j.an)}</b>. ` : ""}Lo que cambies queda marcado en verde y pasa a la lista de abajo.</p>
+		<p class="nota">${j.an ? `En el anuario: <b>${esc(j.an)}</b>. ` : ""}Lo que cambies queda marcado en verde y pasa a la lista de abajo. Enter guarda y cierra, como Listo (en la nota, Shift+Enter hace otra línea).</p>
 		<div class="fotos"><span class="label">Fotos</span><span class="fotos" id="fotos-hoja">${fotosHtml(j, anot[j.id]?.foto)}</span></div>
 		${Object.keys(j.prem).length || j.hof ? `<p class="nota"><b>Premios:</b> ${esc(premiosTxt(j) || "ninguno")}${j.hof ? ` · Salón de la Fama${j.hofAnio ? " (" + j.hofAnio + ")" : ""}` : ""}</p>` : ""}
 		<div class="ficha-grid">${CAMPOS.map(campo).join("")}${parientesHtml(j)}</div>
@@ -522,6 +522,20 @@ document.addEventListener("click", (ev) => {
 const cerrar = () => { confirmarActivo(); const id = estado.abierto; estado.abierto = ""; render(); document.querySelector(`[data-editar="${CSS.escape(id)}"]`)?.focus(); };
 document.getElementById("fondo").addEventListener("click", (ev) => { if (ev.target.id === "fondo") cerrar(); });
 document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && estado.abierto) cerrar(); });
+// Enter dentro de la ficha = "Listo" (el usuario, 10/12/2026: "apretar Enter
+// dentro de una de las variables sea el equivalente a apretar Listo"): guarda y
+// cierra. En la nota, Shift+Enter hace otra línea; en el nombre de un
+// pariente, Enter lo agrega (con el campo vacío, cierra); en los botones, lo
+// de siempre
+document.getElementById("hoja").addEventListener("keydown", (ev) => {
+	if (ev.key !== "Enter" || ev.isComposing || !estado.abierto) return;
+	const t = ev.target;
+	if (t.closest("button, a")) return;
+	if (t.tagName === "TEXTAREA" && ev.shiftKey) return;
+	ev.preventDefault();
+	if (t.id === "par-nombre" && t.value.trim()) { document.querySelector("#hoja [data-par-agregar]")?.click(); return; }
+	cerrar();
+});
 const alCambiar = (ev) => {
 	const t = ev.target;
 	const ag = t.closest("select[data-agregar]");
