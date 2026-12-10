@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 10/12/2026. Última versión: **v3.6.7**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.7_futbol.json`, sha256
-`229a7d341b7e76a4b1ec971d5b3e22b2d693c30bcbf75d4864571286c1ed9ec3`; las anteriores, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 10/12/2026. Última versión: **v3.6.8**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.8_futbol.json`, sha256
+`db3a62651bfc86a6c32f5effd43dbab9a3beb7a44ea8f7f7098c1fe036a69a14`; las anteriores, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,14 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026: v3.6.8 (lo de los borradores v.3.6.7.1 y v.3.6.7.2).**
+- El usuario: "Armá la v.3.6.8". Misma huella que el borrador v.3.6.7.2
+  (`db3a6265...`; lo anotado después, los 3 vivos, no cambia el archivo).
+  Armado 54 s; validación 0 errores; auditoría 61 controles con las 5
+  alertas de siempre; control de la lista de fotos (0 sin aplicar);
+  `fichas-premiados.py`: los 196 ganadores de los premios trabajados con
+  foto y dorsal (también en cada temporada). Las 4 páginas con la v3.6.8.
 
 **10/12/2026: borrador v.3.6.7.2 (orden de los clubes en el año, playoffs del club del cierre, #7 de Larrosa).**
 - El usuario (captura de la ficha de Omar Larrosa): "Confirmo que los 3
