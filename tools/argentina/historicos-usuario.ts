@@ -13,6 +13,11 @@ export type Usuario = {
 	temporadas?: TemporadaUsuario[];
 	ovr?: Record<string, { ovr?: number; suma?: number; nota?: string }>;
 	asistencias?: { referencia?: number; lider?: boolean; nota?: string };
+	// El OVR más alto que puede tener en cualquier temporada, después de los
+	// premios y la jerarquía (desde el 10/12/2026; Vidallé 71, el usuario:
+	// "me gustaría mantener a Vidallé en 71 OVR", con el Guante 1985 que lo
+	// empujaba a 74)
+	tope?: { ovr: number; nota?: string };
 };
 
 export const USUARIO: Record<string, Usuario> = JSON.parse(

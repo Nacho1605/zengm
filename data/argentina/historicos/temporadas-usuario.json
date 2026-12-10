@@ -1,5 +1,5 @@
 {
-	"_nota": "Temporadas y ajustes de los históricos que pidió el usuario (desde la v3.5.18, su lista de la página de retirados del 07/12/2026, guardada tal cual en retirados/listas/2026-12-07.txt). Por el nombre del anuario y el nacimiento de la tanda (como puestos-por-temporada.json). Lo aplica tools/argentina/historicos.ts (con tools/argentina/historicos-usuario.ts). 'temporadas': filas de carrera que no están en los anuarios (la temporada es el año en que termina: 1989/90 → 1990), con su OVR estimado por Claude ('ovr'; las de 0 partidos, el promedio de las temporadas de al lado, para que no quede un hueco). Solo la liga (las copas no cuentan). No entran en lo normal de cada puesto y época de los demás (goles efectivos y asistencias): sus asistencias son las de su carrera en los anuarios. 'retiro': el año del retiro. 'ovr': el OVR de una temporada de los anuarios, puesto a mano (manda sobre la tanda; después los premios todavía pueden empujarlo). 'asistencias': piso para sus asistencias estimadas de 1967-1989: en cada temporada, al menos las de su temporada de referencia por partido, en proporción a su OVR de ese año.",
+	"_nota": "Temporadas y ajustes de los históricos que pidió el usuario (desde la v3.5.18, su lista de la página de retirados del 07/12/2026, guardada tal cual en retirados/listas/2026-12-07.txt). Por el nombre del anuario y el nacimiento de la tanda (como puestos-por-temporada.json). Lo aplica tools/argentina/historicos.ts (con tools/argentina/historicos-usuario.ts). 'temporadas': filas de carrera que no están en los anuarios (la temporada es el año en que termina: 1989/90 → 1990), con su OVR estimado por Claude ('ovr'; las de 0 partidos, el promedio de las temporadas de al lado, para que no quede un hueco). Solo la liga (las copas no cuentan). No entran en lo normal de cada puesto y época de los demás (goles efectivos y asistencias): sus asistencias son las de su carrera en los anuarios. 'retiro': el año del retiro. 'ovr': el OVR de una temporada de los anuarios, puesto a mano (manda sobre la tanda; después los premios todavía pueden empujarlo). 'asistencias': piso para sus asistencias estimadas de 1967-1989: en cada temporada, al menos las de su temporada de referencia por partido, en proporción a su OVR de ese año. 'tope' (desde el 10/12/2026): el OVR más alto de cualquier temporada, después de los premios y la jerarquía.",
 	"jugadores": {
 		"CARRIZO, Amadeo Raúl|1925": {
 			"nombre": "Amadeo Carrizo",
@@ -88,6 +88,10 @@
 		"MARADONA, Diego Armando|1960": {
 			"nombre": "Diego Maradona",
 			"asistencias": { "lider": true, "nota": "el usuario, 07/12/2026: 'se deberán aumentar sus estadísticas de asistencias a lo largo de toda su carrera. Las de Maradona también'. En cada temporada, al menos las por partido del que más dio ese año, en proporción a su OVR contra el mejor de su carrera; los años de su Playmaker Award, primero" }
+		},
+		"VIDALLE, Enrique Bernardo|1952": {
+			"nombre": "Enrique Vidallé",
+			"tope": { "ovr": 71, "nota": "el usuario en el chat (10/12/2026): 'me gustaría mantener a Vidallé en 71 OVR'. Con el Guante 1985 (de Guillén a Vidallé, el mismo día) los premios lo empujaban de 70 a 74 en 1985" }
 		}
 	}
 }

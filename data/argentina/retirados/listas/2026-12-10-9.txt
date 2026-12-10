@@ -1,0 +1,2 @@
+(El usuario en el chat, 10/12/2026, escrito por Claude en el formato de la página: "Acepto un +15 de jerarquía a Borghi". Claude había propuesto +10: en los anuarios, 10 goles en 78 partidos; el usuario: "uno de los jugadores más talentosos de la historia del fútbol argentino. El año siguiente al FMVP disputó la Copa Mundial de la FIFA de 1986 para el equipo campeón".)
+RET Claudio Borghi (1964): jerarquía 0 → +15

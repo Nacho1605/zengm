@@ -400,6 +400,21 @@ for (const h of conDeltaJer) {
 	}
 	console.log(`Jerarquía exacta: ${h.nombre} (${h.nac}) ${d > 0 ? "+" : ""}${d} en todas sus temporadas (jerarquía ${JER_REFERENCIA[claveJer(h.e)] ?? 0} → ${JER_ACTUAL[claveJer(h.e)]?.jerarquia ?? 0})`);
 }
+// Tope del usuario (desde el 10/12/2026, historicos/temporadas-usuario.json,
+// "tope"): el OVR más alto de cualquier temporada, después de los premios y
+// la jerarquía (Vidallé 71: el Guante 1985 lo empujaba a 74)
+for (const h of historicos) {
+	const tope = usuarioDe(h.e)?.tope;
+	if (!tope) {
+		continue;
+	}
+	for (const t of h.e.temporadas) {
+		if (t.ovr > tope.ovr) {
+			console.log(`Tope del usuario: ${h.nombre} (${h.nac}) ${t.temporada} ${t.ovr} → ${tope.ovr}`);
+			t.ovr = tope.ovr;
+		}
+	}
+}
 
 // Asistencias (desde la v3.5.6, conversion/asistencias-historicas.ts): los
 // pases de gol reales en 1932-1966, estimadas por puesto y goles en 1967-1989

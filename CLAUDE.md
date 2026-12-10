@@ -359,7 +359,9 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     desde la v3.5.19 también el apellido, y las claves de `desde-juego.json`,
     `rasgos.json` y `puestos.json` pasan al nombre nuevo). En
     `temporadas-usuario.json`, "suma" en lugar de "ovr" suma a la tanda (Da
-    Guia +3).
+    Guia +3); "tope" (desde el 10/12) es el OVR más alto de cualquier
+    temporada, después de los premios y la jerarquía (Vidallé 71, el
+    usuario: "mantener a Vidallé en 71 OVR").
     Hermanos entre históricos: "parientes" en `desde-juego.json`.
   - El usuario usa la jerarquía como corrector de OVR, no como jerarquía real
     (08/12). Fuera del OVR solo pesa en el Salón de la Fama (jerarquía

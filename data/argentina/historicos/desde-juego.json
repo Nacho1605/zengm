@@ -2442,6 +2442,17 @@
 				"L"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Enrique Vidallé": {
+			"foto": "https://i.imgur.com/J63Dti6.png",
+			"numero": "1",
+			"altura": 187,
+			"peso": 82,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

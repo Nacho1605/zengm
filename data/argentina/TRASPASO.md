@@ -1195,6 +1195,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.10`): Borghi +15, BDO 1985 a Bochini y Vidallé.**
+- El usuario: "Acepto un +15 de jerarquía a Borghi, el BDO 1985 a Bochini y
+  el Guante de 1985 a Vidallé... me gustaría mantener a Vidallé en 71 OVR."
+  Listas: `retirados/listas/2026-12-10-8.txt` (la del usuario, tal cual:
+  Enrique Vidallé, foto, dorsal 1, 187 cm, 82 kg), `2026-12-10-9.txt` (Borghi
+  +15, escrita por Claude) y `premios/listas/2026-12-10-30-bdo-1985.txt`.
+- Vidallé en 71: "tope" nuevo en `historicos/temporadas-usuario.json` (el
+  OVR más alto de cualquier temporada, después de los premios y la
+  jerarquía; `historicos.ts`). Su 1985 queda en 71 (el Guante lo empujaba a
+  74); 1986, 69 (la mitad del empujón, debajo del tope). Con la altura nueva
+  entra en las Estrellas de 1983 (sale Biasutto).
+- Borghi: 1985 69, 1986 70 (pico). Francescoli, sin el BDO 1985: 1985 74 →
+  73 y 1986 80 → 79 (la mitad del empujón que ya no está).
+- Borrador `v.3.6.5.10`: validación 0 errores; contra el `v.3.6.5.9` solo
+  cambian Borghi, Vidallé, Bochini, Francescoli y Biasutto. Control de
+  todas las listas del 10/12: 0 sin aplicar (salvo lo que una lista
+  posterior cambió: Soriano 1946 → 2011 y Cerviño 1928 → 1926). Auditoría:
+  61 controles, 5 con alertas, las mismas que la v3.6.5 (que tenía 6: la
+  Estrella de Veiga ya no está). Las tres personalidades sin revisar de los
+  avisos (Pedernera, Delém, Cerviño) ya tienen personalidad: el aviso es
+  porque después cambió su nacimiento o su nombre.
+- Lo que encontró el control antes de la carga: con el BDO 1985, el GOAT
+  queda Labruna 357,4, **Bochini 223,5**, Erico 218,5, Moreno 214,2 (el
+  pedido del usuario era Labruna y después Erico o Moreno). Pendiente del
+  usuario, y Simes 1951 (FMVP).
+- Páginas de retirados, premios y escalera republicadas.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.9`): fotos, 13 jerarquías de los premiados y Guante 1985.**
 - Lista del usuario (10 líneas, tal cual en `retirados/listas/2026-12-10-6.txt`):
   las 7 fotos de Google reemplazadas (Sanfilippo, Rinaldo Martino, Bernabé
