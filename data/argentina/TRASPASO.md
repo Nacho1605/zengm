@@ -1209,7 +1209,21 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   cambian Boyé, Simes y Musimessi. GOAT igual (Labruna 357,4, Bochini
   223,5). Páginas republicadas.
 - Pedido nuevo del usuario: "una revisión de las estadísticas avanzadas de
-  la totalidad de los retirados" (ver la entrada siguiente, cuando esté).
+  la totalidad de los retirados". Informe, sin cambiar nada:
+  `fase3/estadisticas-avanzadas-retirados-2026-12-10.md`. Las avanzadas de
+  los retirados no las calcula el juego: salen de `carrera.ts`, cada una por
+  su lado (regresión del motor más el gemelo), y los números de caja se
+  retocaron después. Hallazgos: el +/- está roto (−9,5 por partido de
+  promedio, sumas de temporada de −20.000 a −52.000; tendría que ser 0);
+  PER, BPM, WS y VORP casi no salen de los números de caja (62 %, 54 %, 6 %
+  y 36 %; en el motor, 100 %, 96 %, 81 % y 87 %); 1.066 temporadas con VORP
+  y BPM de signo contrario; delanteros inflados y defensores hundidos más
+  que en el juego con el mismo OVR (Perfumo, VORP 744.º); ORtg 90 y DRtg 108
+  de promedio (motor 103 y 104). Propuesta: calcularlas con las fórmulas del
+  juego desde los números de caja, cada temporada con su club y los goles
+  en contra reales (el +/- con la diferencia de gol del club); después,
+  revisar el GOAT, las Estrellas que completan las 36 y el puesto oficial.
+  Alternativa chica: solo el +/- y centrar ORtg y DRtg. Decide el usuario.
 
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.10`): Borghi +15, BDO 1985 a Bochini y Vidallé.**
 - El usuario: "Acepto un +15 de jerarquía a Borghi, el BDO 1985 a Bochini y
