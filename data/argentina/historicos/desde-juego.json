@@ -2672,6 +2672,165 @@
 				"L"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"René Houseman": {
+			"foto": "https://i.imgur.com/wQVlDJY.jpg",
+			"numero": "7",
+			"muerte": 2018,
+			"altura": 165,
+			"peso": 63,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Miguel Ángel Juárez": {
+			"foto": "https://i.imgur.com/lqZJfYu.png",
+			"numero": "11",
+			"muerte": 2019,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Félix Orte": {
+			"foto": "https://i.imgur.com/lugJsJX.png",
+			"numero": "7",
+			"nacimiento": 1956,
+			"muerte": 1988,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gabriel Magán": {
+			"foto": "https://museodesanlorenzo.com.ar/contenido/jugadores/fotos/1930/Magan.jpg",
+			"numero": "7",
+			"nacimiento": 1911,
+			"muerte": 1991,
+			"muerteSorteo": "el usuario, 10/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1941) y hasta 2025",
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Santiago Santamaría": {
+			"foto": "https://i.imgur.com/EfkOoQ3.png",
+			"numero": "11",
+			"nacimiento": 1952,
+			"muerte": 2013,
+			"altura": 168,
+			"peso": 69,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Dante Sanabria": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Dante_Sanabria_in_V%C3%A9lez.png?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"numero": "10",
+			"nacimiento": 1959,
+			"altura": 168,
+			"peso": 65,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Aníbal Tarabini": {
+			"foto": "https://i.imgur.com/MKkzw1b.jpg",
+			"numero": "11",
+			"nacimiento": 1941,
+			"muerte": 1997,
+			"altura": 170,
+			"peso": 66,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Enrique Guaita": {
+			"foto": "https://i.imgur.com/MnmvWdt.jpg",
+			"numero": "11",
+			"pais": "Italy",
+			"nacimiento": 1910,
+			"muerte": 1959,
+			"peso": 73,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Osvaldo Nardiello": {
+			"foto": "https://i.imgur.com/p2D2i0d.png",
+			"numero": "7",
+			"nacimiento": 1936,
+			"muerte": 2020,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ezra Sued": {
+			"foto": "https://i.imgur.com/IGY5YHQ.jpeg",
+			"numero": "11",
+			"muerte": 2011,
+			"altura": 178,
+			"peso": 82,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Luis Andreuchi": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/3/31/L-Andreuchi.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20150315020222",
+			"numero": "9",
+			"nacimiento": 1955,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rubén Cavadini": {
+			"foto": "https://i.imgur.com/gLbViwk.png",
+			"numero": "7",
+			"nacimiento": 1916,
+			"muerte": 1991,
+			"muerteSorteo": "el usuario, 10/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1940) y hasta 2025",
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ernesto Cucchiaroni": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ernesto_Cucchiaroni_Milan.jpg/960px-Ernesto_Cucchiaroni_Milan.jpg?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+			"numero": "11",
+			"nacimiento": 1927,
+			"muerte": 1971,
+			"altura": 169,
+			"peso": 72,
+			"college": "Club Atlético Independiente (Posadas)",
+			"personalidad": [
+				"F"
+			]
+		},
+		"Vicente Cusatti": {
+			"foto": "https://i.imgur.com/b6e3h0g.png",
+			"numero": "11",
+			"muerte": 1973,
+			"college": "Club Libertad (9 de Julio)",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

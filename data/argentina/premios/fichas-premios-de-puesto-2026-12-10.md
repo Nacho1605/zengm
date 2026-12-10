@@ -1,26 +1,12 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.1_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.2_futbol.json)
 
-211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 80 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
+211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 66 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 
 ## STR (mejor delantero centro): 0 de 42
 
 
-## WNG (mejor extremo): 14 de 39
+## WNG (mejor extremo): 0 de 39
 
-- Enrique Guaita (1912): 1931 EST. Falta: dorsal y foto.
-- Gabriel Francisco Magan (1912): 1933 SLO. Falta: dorsal y foto.
-- Vicente Carlos Cusatti (1914): 1934 BOC. Falta: dorsal y foto.
-- Rubén Obdulio Cavadini (1914): 1935 SLO. Falta: dorsal y foto.
-- Ezra Sued (1923): 1950 RAC. Falta: dorsal y foto.
-- Ernesto Bernardo Cucchiaroni (1929): 1955 BOC. Falta: dorsal y foto.
-- Ángel Osvaldo Nardiello (1935): 1958 BOC. Falta: dorsal y foto.
-- Roberto Aníbal Tarabini (1940): 1967 IND, 1970 IND. Falta: dorsal y foto.
-- René Orlando Houseman (1953): 1973 HUR, 1976 HUR. Falta: dorsal y foto.
-- Luis Antonio Andreuchi (1954): 1978 QUI. Falta: dorsal y foto.
-- Félix Lorenzo Orte (1955): 1979 ROS. Falta: dorsal y foto.
-- Dante Adrián Sanabria (1957): 1980 HUR. Falta: dorsal y foto.
-- Miguel Ángel Juárez (1955): 1981 FCO. Falta: dorsal y foto.
-- Santiago Santamaría (1951): 1982 NOB. Falta: dorsal y foto.
 
 ## N10 (mejor enganche): 13 de 38
 

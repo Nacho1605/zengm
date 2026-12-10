@@ -5,7 +5,8 @@
 		"texto: clubes que no están en equipos.csv (del exterior, del interior, ligas y lugares) → una sola forma. Si el usuario ya había escrito el nombre completo de un club, va ese ('Peñarol (Montevideo)' → 'Club Atlético Peñarol'); si no, la variante con las abreviaturas escritas completas ('Andes Talleres (Mza.)' → 'Andes Talleres (Mendoza)'). Con dos clubes ('Boca / Vélez'), cada uno con su nombre.",
 		"Lo que no está en ninguna de las dos listas queda como está (lugares como 'Córdoba', clubes de afuera con una sola forma). Los nombres de hoy de los equipos del archivo ('Núñez Millionaires') y los College vacíos de los que tienen club de draft (el nombre oficial de ese club, norma de CLAUDE.md) los resuelve colleges.ts solo.",
 		"Desde la v3.5.18 (lista de la página de retirados del usuario, 07/12/2026), los nombres completos que escribió el usuario para tres clubes van para todos: 'Club Atlético Independiente (Junín)' (Artime), 'Club Atlético Oberá' (Fischer) y 'Club Atlético San Lorenzo (Córdoba)' (Simes).",
-		"Desde el 10/12/2026 (lista de los delanteros de la página de retirados), 'Club Atlético Bella Vista (Córdoba)' (Saldaño) para todos los de Bella Vista de Córdoba, y 'Club Atlético Arsenal (Llavallol)' (Angelillo) también para el que estaba escrito 'Lavallol'."
+		"Desde el 10/12/2026 (lista de los delanteros de la página de retirados), 'Club Atlético Bella Vista (Córdoba)' (Saldaño) para todos los de Bella Vista de Córdoba, y 'Club Atlético Arsenal (Llavallol)' (Angelillo) también para el que estaba escrito 'Lavallol'.",
+		"Desde el 10/12/2026 (lista de los extremos), 'Club Atlético Independiente (Posadas)' (Cucchiaroni) para todos los de Independiente de Posadas, y 'Club Libertad (9 de Julio)' (Cusatti)."
 	],
 	"club": {
 		"9 de Julio (Rafaela)": "NDJ",
@@ -682,6 +683,8 @@
 		"Vélez / Boca": "Club Atlético Vélez Sarsfield / Club Atlético Boca Juniors",
 		"Wanderers (Montevideo)": "Montevideo Wanderers Fútbol Club",
 		"Ñapinda (Colón, E.R.)": "Ñapinda (Colón, Entre Ríos)",
-		"Club Atlético Arsenal (Lavallol)": "Club Atlético Arsenal (Llavallol)"
+		"Club Atlético Arsenal (Lavallol)": "Club Atlético Arsenal (Llavallol)",
+		"Independiente (Posadas)": "Club Atlético Independiente (Posadas)",
+		"Libertad (9 de Julio)": "Club Libertad (9 de Julio)"
 	}
 }

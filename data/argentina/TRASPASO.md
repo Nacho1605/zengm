@@ -1195,6 +1195,28 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.8.2 (los 14 WNG sin ficha).**
+- Antes, a pedido del usuario (Oscar "Coco" Rossi, STR 1959, "histórico
+  mediocampista"): los 382 premios por puesto de 1931-1989 contra el puesto
+  del anuario de esa temporada (`premios/premios-de-puesto-vs-anuario-2026-12-10.md`,
+  hecho con un script del scratchpad): solo 8 distintos, 7 de ellos
+  corregidos por el usuario (Seoane, Sastre, Di Stéfano, Malbernat) y Ángel
+  Clemente Rojas N10 1965 (lugar dudoso de la 4-2-4, que admite PG); 12
+  coinciden con el año pero no con el puesto de carrera (Rossi jugó de 9 en
+  1958, 1959 y 1961; carrera PG). Sin cambios en el archivo.
+- Lista de los 14 WNG (`retirados/listas/2026-12-10-12.txt`): foto, dorsal,
+  datos, rasgos, 10 nombres cortos (Magán con tilde; tandas rehechas: solo
+  nombre y semilla), Guaita con Italia; muerte "?" de Magán y Cavadini
+  (sorteadas: 1991 las dos). Orte murió en 1988, el año de su última
+  temporada. 13 personalidades al azar.
+- College: 'Club Atlético Independiente (Posadas)' (Cucchiaroni; también
+  Juan Carlos Salinas) y 'Club Libertad (9 de Julio)' (Cusatti).
+- Comparado con el v.3.6.8.1: los 14; otros 5.866 solo en estadísticas
+  avanzadas de sus años; 13 Estrellas del borde cambiaron; 1 College.
+  Validación 0 errores; auditoría 61, las 5 de siempre; control de la
+  lista: 108 cambios, 0 sin aplicar; fichas: 196 completos, por puesto
+  faltan 66.
+
 **10/12/2026: borrador v.3.6.8.1 (los 16 STR sin ficha y la lista de premios por puesto).**
 - El usuario pidió la lista de los ganadores de premios por puesto (STR,
   WNG, N10, MID, FB, CB) sin foto o dorsal: `fichas-premiados.py ... --puesto`
