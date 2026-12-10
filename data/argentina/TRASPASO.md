@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 10/12/2026. Última versión: **v3.6.4**
+Estado al 10/12/2026. Última versión: **v3.6.4** (más el borrador del 10/12: tope de 43 por año, 5 homónimos separados y sin ascenso; ver la bitácora)
 (`data/argentina/BBGM_Argentina_2026_v.3.6.4_futbol.json`, sha256
 `7cc529ef5aa24d250e6114c2d1f554150c6221ec589f63095a4d0ec60ce7669d`; las anteriores, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1194,6 +1194,66 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026 (sin versión nueva, borrador `v.3.6.4.1`): tope de 43 por año, 5 homónimos separados, sin partidos de ascenso y página de escudos.**
+- El usuario: "1. Aplica el tope de 43 para el año entero. 2. Separa a los
+  12 casos entre 1933 y 1956. 3. Quisiera que eliminaras todos los partidos
+  de los jugadores retirados modernos que fueron disputados en segunda
+  división o menores (p. ej., Guillermo Brown para Lema, o el último año de
+  Colón para José Luis Rodríguez). Sobre los escudos: arma un artefacto
+  express para cargar los escudos de cada club por períodos temporales.
+  (Ej. Boca 1931-1939, River Plate 1981-1985, etc.)"
+- Tope del año (`conversion/escala.ts`, `repartoTopeAnual`; lo usa
+  `historicos.ts`): si un histórico jugó en dos clubes en un año y la suma
+  en la escala del motor (partidos ×43/34) pasa de 43, los 43 se reparten
+  entre sus clubes en proporción a los partidos reales (al menos 1 cada
+  uno); los goles bajan en la misma proporción, como con el tope de un
+  club. 148 temporadas, 302 filas. Quedan dos con más de 43 en el año, de
+  las carreras que copió el usuario (números reales, sin multiplicar):
+  el Pulga Rodríguez 2021 (COL 18 + GIM 28) y Boselli 2008 (EST 13 + BOC 32).
+- Separados (`SEPARAR` en `historicos-tanda.py`, "alFinal": pid 16814 a
+  16818, nadie corre su pid ni su pick; el corte, por el puesto en las
+  formaciones): José Pérez (PLA, SLO, FCO, enganche; el arquero de LAN y TRE
+  1933-1939 es otro), José García (lateral de RAC; el enganche de LAN
+  1939-1941 y TIG 1946 es otro), José María González (central de RAC y LAN;
+  el arquero de PLA 1934-1935 es otro), Héctor Raúl Otero (central de BOC y
+  VEL; el puntero de CHA y ARG 1951-1959 es otro) y Enrique García (puntero
+  de RAC; el arquero de TIG 1941 es otro). El primero de cada uno conserva
+  el pid y lo anotado. Para que el OVR, el puesto y los pases de cada uno
+  salgan solo de sus partidos, `historicos-ovr-temporada.py` los lee con un
+  nombre interno por club (`SEPARAR_CALCULO`, "NOMBRE#2"); la vara de cada
+  año no cambia (se calcula con la planilla tal cual). Enrique García ahora
+  tiene homónimo: su clave en `desde-juego.json` y `rasgos.json` pasa a
+  "Enrique García (1916)".
+- Ascenso fuera (`libres.ts`, `esAscenso`): de las carreras de los retirados
+  modernos no se cargan las filas de segunda división o menos (Primera B
+  Nacional, B Metropolitana, Torneo Argentino, Federal A, Tercera...);
+  quedan guardadas en `carreras/*.json`. Salen: Andujar HUR 2005, Lema GBR
+  2009, Bou RIV 2012 y OLI 2013, el Pulga Rodríguez ATU 2008-2015, GJU 2024
+  y COL 2025, Bianchi ATU 2014-2015 y DOU 2025.
+- De rebote (por pid, contra la v3.6.4): con los partidos y goles de los
+  separados y los del tope, cambian los OVR de los premiados de algunas
+  líneas y, con ellos, los frenos de `premios-valores.ts` (Varallo 1934
+  70 → 68, Venini 1952 66 → 63 y otros 14 de a 1 o 2 puntos); unas 45
+  Estrellas de relleno cambian (casi todas en el borde, 1967-1989); los
+  ajustes de asistencias y goles efectivos se mueven un poco. 14.843 pid con
+  el mismo nombre y nacimiento, ninguno borrado, 5 nuevos.
+- Controles: control previo bien (9.921 históricos); armado en 38 segundos;
+  validación del esquema, 0 errores; `asistencias-verificar.py`, 0
+  problemas (pases iguales); `puestos-temporada.py`: solo cambian los
+  separados; tandas 1, 2, 4 y 5 iguales.
+- Página nueva: escudos por época,
+  https://claude.ai/artifact/1Vs24CswijwvTtWUZaZBeb (slug
+  `0407a67e-78c8-466b-84b0-0ff7d53ac83c`; copia en `data/argentina/escudos/`;
+  datos con `escudos-web.ts ARCHIVO.json`). El usuario anota por club
+  desde, hasta (vacío = hasta hoy) y el link (y uno chico si es otro); copia
+  la lista ("ESCUDOS / BOC 1931-1939: link | chico: link"). El juego guarda
+  el escudo en cada temporada del club (`imgURL` e `imgURLSmall` de
+  `teams[].seasons`) y lo usa en las tablas, el historial, el cara a cara
+  y el draft de ese año. El aplicador (lista → `escudos/escudos.json` → un
+  paso de `armar-v2.sh`) se escribe con la primera lista; "aplicados" en
+  `clubes.json` borra de la página lo ya aplicado. Duda para entonces: un
+  período sin "hasta", ¿cambia también el escudo de hoy (`equipos.csv`)?
 
 **10/12/2026: v3.6.4 (los 11 brasileños juntos, Playmakers 1931-1966 primeros, premios de 1962 y Delém sin draft).**
 - El usuario: "Si debuta en 1961, no podemos darle el ROY/All-Rookie en

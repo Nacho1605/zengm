@@ -36,7 +36,9 @@ oficial.
   mismo nivel" que las otras dos). Desde la v3.5.2 (04/12), mientras carga
   los premios, también la de premios por temporada
   (https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g; propuesta de Claude,
-  el usuario no lo pidió: si no la quiere ahí, sacarla).
+  el usuario no lo pidió: si no la quiere ahí, sacarla). Desde el 10/12,
+  mientras carga los escudos, también la de escudos por época
+  (https://claude.ai/artifact/1Vs24CswijwvTtWUZaZBeb; la pidió el usuario).
 - **Nunca borrar información de jugadores** (el usuario, 03/12: "en el
   traspaso se borró información valiosa de jugadores ya cargados"; no dijo
   cuál, y la planilla coincidía con las copias de las tandas). Al rehacer
@@ -144,6 +146,7 @@ node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt 
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
+node tools/argentina/escudos-web.ts ARCHIVO.json [VERSION]  # (10/12) datos de la página de escudos por época (slug 0407a67e-78c8-466b-84b0-0ff7d53ac83c; el aplicador, con la primera lista)
 node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nombres de equipos.csv (lo corre armar-v2.sh; equivalencias en colleges.json)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
@@ -840,7 +843,10 @@ v2.14.1 → v2.14.2).
     - partidos ×43/34 (hasta 43; el usuario lo confirmó el 03/12: "mantenemos
       los partidos y titulares multiplicados por 1,26"); desde la v3.4, si
       llegan al tope, los goles bajan en la misma proporción (el promedio
-      por partido queda real; Héctor Scotta 1975 daba 77,6);
+      por partido queda real; Héctor Scotta 1975 daba 77,6); desde el 10/12
+      (el usuario: "Aplica el tope de 43 para el año entero"), el tope es
+      del año: con dos clubes, los 43 se reparten en proporción a sus
+      partidos reales (`repartoTopeAnual` en `escala.ts`);
     - cada gol vale 53,96 desde la v3.5.5 (un 3 % menos, pedido del usuario
       del 06/12; `REBAJA_GOLES` = 0,93 × 0,97);
     - cada gol vale 55,63 desde la v3.3.3: un 7 % menos que los 59,82 de la
@@ -971,6 +977,8 @@ v2.14.1 → v2.14.2).
   - Goles como puntos del motor, con una escala a armar en la fase 3.
   - Partidos y titularidades, tal cual; minutos en la escala del motor.
   - Clubes que no están en el archivo: hiato (esos años no se cargan).
+  - Partidos de segunda división o menos: no se cargan (el usuario, 10/12;
+    `esAscenso` en `libres.ts`; quedan en `carreras/*.json`).
   - Temporadas partidas: el año en que terminan (09/10 → 2010).
   - Por ahora, carrera solo para los retirados (cargar los años reales de
     un activo le cierra el Salón de la Fama). Una fila puede ir solo con

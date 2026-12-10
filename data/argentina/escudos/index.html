@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escudos por época</title>
+<meta name="claude:search" content="Planilla para anotar el escudo de cada club de fútbol por períodos de años, con el link de la imagen. Cada club tiene una tira de tiempo de 1931 a 2026 que muestra sus temporadas y los períodos ya anotados. Al final se copia una lista de texto con todos los períodos. Hermana de las páginas de escalera, retirados y premios.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE: hermana de la escalera, retirados y premios; planilla de trabajo, tranquila.
+   IDEA: el libro de escudos de la liga: una línea por club con su regla de años.
+   PICTURE: la tira de 1931 a 2026 de cada club: abajo sus temporadas en el archivo, arriba los períodos anotados.
+   COLOUR and TYPE: los de la escalera (verde de cancha, Barlow Condensed y Barlow).
+   LAYOUT: cabecera con cifras, buscador fijo, regla de años, clubes desplegables, barra de la lista abajo. */
+:root {
+	--bg: #f4f6f3; --surface: #ffffff; --fg: #18211c; --muted: #5b6960; --line: #dde3dd; --rung: #e9efe9;
+	--accent: #1d6b47; --accent-soft: #dcefe4; --down: #b4442f; --warn: #9a6a00;
+	--p1: #1d6b47; --p2: #c07d12; --p3: #3a67b0;
+	--display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+	--body: "Barlow", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #0f1411; --surface: #161d19; --fg: #e4ebe6; --muted: #95a39a; --line: #27322b; --rung: #1b241f;
+		--accent: #63c28f; --accent-soft: #1d3327; --down: #ec8a74; --warn: #e0b54a; --p1: #63c28f; --p2: #e0a948; --p3: #7fa6e6; color-scheme: dark;
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #0f1411; --surface: #161d19; --fg: #e4ebe6; --muted: #95a39a; --line: #27322b; --rung: #1b241f;
+	--accent: #63c28f; --accent-soft: #1d3327; --down: #ec8a74; --warn: #e0b54a; --p1: #63c28f; --p2: #e0a948; --p3: #7fa6e6; color-scheme: dark;
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.4; padding: 20px max(16px, 3vw) 96px; overflow-x: clip; }
+.wrap { max-width: 1240px; margin: 0 auto; display: grid; gap: 14px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 2.2rem; margin: 0; line-height: 1.05; }
+.sub { color: var(--muted); margin: 4px 0 0; max-width: 80ch; }
+.cab { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: end; justify-content: space-between; }
+.cifras { display: flex; gap: 22px; flex-wrap: wrap; }
+.cifra b { display: block; font-family: var(--display); font-weight: 700; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.cifra span { color: var(--muted); font-size: 0.85rem; }
+input, select, textarea { font: inherit; font-size: 16px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); }
+input:focus-visible, button:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn { font: inherit; font-weight: 600; padding: 6px 12px; min-height: 40px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: var(--surface); cursor: pointer; }
+.btn.sec { background: transparent; color: var(--accent); }
+.btn.chico { padding: 2px 10px; min-height: 34px; font-size: 0.9rem; }
+.btn[hidden] { display: none; }
+.barra { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; position: sticky; top: 0; z-index: 3; }
+.barra input { flex: 1 1 220px; }
+.aviso-ap { color: var(--accent); font-size: 0.9rem; }
+.lista { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.fila, .regla { display: grid; grid-template-columns: 5.2em minmax(0, 1fr) minmax(0, 1.5fr) 3.4em; grid-template-areas: "abr nom tira n"; gap: 4px 14px; align-items: center; padding: 8px 14px; }
+.regla { border-bottom: 1px solid var(--line); background: var(--rung); padding-block: 6px; }
+.ejes { grid-area: tira; position: relative; height: 1.2em; font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ejes span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.ejes span:first-child { transform: none; }
+.ejes span:last-child { transform: translateX(-100%); }
+.club { border-bottom: 1px solid var(--line); }
+.club:last-child { border-bottom: 0; }
+.club > summary { list-style: none; cursor: pointer; }
+.club > summary::-webkit-details-marker { display: none; }
+.club > summary:hover { background: var(--rung); }
+.club[open] > summary { background: var(--accent-soft); }
+.abr { grid-area: abr; display: flex; gap: 7px; align-items: center; font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
+.color { width: 14px; height: 14px; border-radius: 3px; border: 2px solid; flex: none; }
+.nom { grid-area: nom; line-height: 1.25; }
+.nom small { display: block; color: var(--muted); font-size: 0.82rem; }
+.tira { grid-area: tira; display: block; width: 100%; height: 18px; }
+.n { grid-area: n; text-align: right; font-family: var(--display); font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.n.si { color: var(--accent); }
+.editor { padding: 6px 14px 14px; display: grid; gap: 8px; background: var(--accent-soft); }
+.hoy { font-size: 0.9rem; color: var(--muted); }
+.hoy a, .per a { color: var(--accent); font-weight: 600; }
+.per { display: grid; grid-template-columns: 6.2em 6.2em minmax(0, 2fr) minmax(0, 1.2fr) auto auto; gap: 6px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 8px; padding: 8px; }
+.per input { width: 100%; }
+.per .msg { grid-column: 1 / -1; font-size: 0.85rem; }
+.per .msg:empty { display: none; }
+.mal { color: var(--down); }
+.av { color: var(--warn); }
+.per input.malo { border-color: var(--down); }
+.etq { font-size: 0.78rem; color: var(--muted); display: block; }
+.vacio { color: var(--muted); padding: 24px 14px; }
+.pie { position: fixed; left: 0; right: 0; bottom: 0; z-index: 4; background: var(--surface); border-top: 1px solid var(--line); padding: 10px max(16px, 3vw); display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
+.pie .estado { font-size: 0.95rem; }
+.pie .estado b { font-family: var(--display); font-size: 1.15rem; }
+.pie .botones { display: flex; gap: 8px; flex-wrap: wrap; }
+details.caja { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+details.caja > summary { cursor: pointer; font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
+pre { overflow-x: auto; white-space: pre; background: var(--rung); border-radius: 8px; padding: 10px; font-size: 0.85rem; margin: 8px 0 0; }
+textarea { width: 100%; min-height: 8em; margin: 8px 0; }
+@media (max-width: 700px) {
+	.fila, .regla { grid-template-columns: 5.2em minmax(0, 1fr) 3.4em; grid-template-areas: "abr nom n" "tira tira tira"; }
+	.regla { grid-template-areas: "tira tira tira"; }
+	.ejes .menor { display: none; }
+	.per { grid-template-columns: 1fr 1fr auto; }
+	.per .link, .per .chico { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: no-preference) { .tira rect.p { transition: opacity 0.2s; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+	<div class="cab">
+		<div>
+			<h1>Escudos por época</h1>
+			<p class="sub">Anotá el escudo de cada club por períodos de años, con el link de la imagen. "Hasta" vacío = hasta hoy (también cambia el escudo actual). Las temporadas sin período quedan con el escudo de hoy. La página no puede mostrar las imágenes: con "abrir" se ven en otra pestaña. Copiá la lista y pegala en el chat. <span id="version"></span></p>
+		</div>
+		<div class="cifras">
+			<div class="cifra"><b id="cCub">0</b><span id="cCubT">temporadas con escudo anotado</span></div>
+			<div class="cifra"><b id="cPer">0</b><span>períodos anotados</span></div>
+			<div class="cifra"><b id="cClu">0</b><span>clubes</span></div>
+		</div>
+	</div>
+	<div class="barra">
+		<input id="buscar" type="search" placeholder="Buscar club, abreviatura o ciudad" aria-label="Buscar club">
+		<select id="filtro" aria-label="Qué clubes mostrar">
+			<option value="con">Con temporadas en el archivo</option>
+			<option value="todos">Todos los clubes</option>
+			<option value="anotados">Con períodos anotados</option>
+			<option value="activos">Los 30 de 2026</option>
+		</select>
+		<span class="aviso-ap" id="avisoAp"></span>
+	</div>
+	<div class="lista">
+		<div class="regla" aria-hidden="true"><div class="ejes" id="ejes"></div></div>
+		<div id="clubes"><p class="vacio">Cargando los clubes…</p></div>
+	</div>
+	<details class="caja" id="cajaLista">
+		<summary>La lista para el chat</summary>
+		<pre id="texto"></pre>
+	</details>
+	<details class="caja">
+		<summary>Cargar una lista</summary>
+		<p class="sub">Para pasar lo anotado a otro navegador: pegá una lista copiada de esta página. Se suman los períodos que no estén.</p>
+		<textarea id="pegar" aria-label="Lista para cargar" placeholder="ESCUDOS&#10;BOC 1931-1939: https://..."></textarea>
+		<button class="btn sec chico" id="cargar" type="button">Cargar</button> <span id="cargado" class="hoy"></span>
+	</details>
+</div>
+<div class="pie">
+	<div class="estado" id="estado"></div>
+	<div class="botones">
+		<button class="btn sec chico" id="deshacer" type="button" hidden>Deshacer</button>
+		<button class="btn sec chico" id="ver" type="button">Ver lista</button>
+		<button class="btn" id="copiar" type="button">Copiar lista</button>
+	</div>
+</div>
+<script>
+{
+const CLAVE = "escudos-por-epoca";
+const DESDE = 1931, HASTA = 2026, ANIOS = HASTA - DESDE + 1;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+let datos = null, anot = {}, ultimoQuitado = null;
+try { anot = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anot = {}; }
+const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(anot)); } catch {} };
+const periodos = (tid) => anot[tid] || [];
+const anio = (s) => (/^\d{4}$/.test(String(s).trim()) ? Number(s) : NaN);
+const esLink = (s) => /^https?:\/\/\S+$/i.test(String(s).trim());
+const tramos = (lista) => {
+	const r = [];
+	for (const a of lista) { const u = r[r.length - 1]; if (u && a === u[1] + 1) u[1] = a; else r.push([a, a]); }
+	return r;
+};
+const textoTramos = (lista) => tramos(lista).map(([a, b]) => (a === b ? a : `${a}-${b}`)).join(", ");
+
+// Cada período: completo, errores, avisos y años que cubre
+function revisar(c) {
+	const lista = periodos(c.tid);
+	const res = lista.map((p) => {
+		const d = anio(p.desde), hTxt = String(p.hasta ?? "").trim(), h = hTxt ? anio(hTxt) : HASTA;
+		const mal = [], av = [];
+		let incompleto = false;
+		if (!String(p.desde ?? "").trim()) { incompleto = true; mal.push("falta el año desde"); }
+		else if (Number.isNaN(d)) mal.push("el año desde no es un año");
+		else if (d < DESDE) mal.push("antes de 1931 no hay liga");
+		else if (d > HASTA) mal.push("después de 2026 no hay temporadas");
+		if (hTxt && Number.isNaN(h)) mal.push("el año hasta no es un año");
+		else if (hTxt && h > HASTA) mal.push("hasta 2026 como mucho (vacío = hasta hoy)");
+		else if (!Number.isNaN(d) && h < d) mal.push("hasta es antes que desde");
+		if (!String(p.link ?? "").trim()) { incompleto = true; mal.push("falta el link"); }
+		else if (!esLink(p.link)) mal.push("el link tiene que empezar con http");
+		if (String(p.chico ?? "").trim() && !esLink(p.chico)) mal.push("el link chico tiene que empezar con http");
+		return { p, d, h, abierto: !hTxt, mal, av, incompleto };
+	});
+	// Los que se pisan quedan los dos con error (ninguno va a la lista hasta arreglarlo)
+	const sanos = res.filter((r) => !r.mal.length);
+	for (const a of sanos) {
+		for (const b of sanos) if (a !== b && a.d <= b.h && b.d <= a.h) a.mal.push(`se pisa con ${b.d}-${b.abierto ? "hoy" : b.h}`);
+	}
+	for (const a of sanos) if (!a.mal.length && !a.abierto && !c.temporadas.some((t) => t >= a.d && t <= a.h)) a.av.push("ninguna temporada de este período está en el archivo");
+	return res;
+}
+const color = (i) => `var(--p${(i % 3) + 1})`;
+
+function tira(c, res) {
+	const x = (a) => a - DESDE;
+	let s = `<rect x="0" y="12.6" width="${ANIOS}" height="0.8" fill="var(--line)"/>`;
+	for (const [a, b] of tramos(c.temporadas)) s += `<rect x="${x(a)}" y="10" width="${b - a + 1}" height="6" fill="var(--muted)" opacity="0.6"/>`;
+	res.forEach((r, i) => { if (!r.mal.length) s += `<rect class="p" x="${x(r.d)}" y="1" width="${r.h - r.d + 1}" height="7" rx="0.6" fill="${color(i)}"/>`; });
+	return `<svg class="tira" viewBox="0 0 ${ANIOS} 17" preserveAspectRatio="none" role="img" aria-label="Temporadas y períodos de ${esc(c.abr)}">${s}</svg>`;
+}
+const cubiertas = (c, res) => c.temporadas.filter((t) => res.some((r) => !r.mal.length && t >= r.d && t <= r.h)).length;
+
+function filaHtml(c) {
+	const res = revisar(c), n = res.filter((r) => !r.mal.length).length;
+	const temps = c.temporadas.length ? `${textoTramos(c.temporadas)} (${c.temporadas.length})` : "sin temporadas en el archivo";
+	return `<details class="club" data-tid="${c.tid}"><summary class="fila">
+		<span class="abr"><span class="color" style="background:${esc(c.colores[0])};border-color:${esc(c.colores[1] || c.colores[0])}"></span>${esc(c.abr)}</span>
+		<span class="nom">${esc(c.club)}<small>${esc(c.ciudad)} · ${esc(temps)}</small></span>
+		${tira(c, res)}
+		<span class="n${n ? " si" : ""}">${n ? `${n} per.` : "–"}</span></summary></details>`;
+}
+function perHtml(p, i) {
+	return `<div class="per" data-i="${i}" style="--c:${color(i)}">
+		<label><span class="etq">Desde</span><input class="desde" inputmode="numeric" maxlength="4" value="${esc(p.desde)}" placeholder="1931"></label>
+		<label><span class="etq">Hasta</span><input class="hasta" inputmode="numeric" maxlength="4" value="${esc(p.hasta)}" placeholder="hoy"></label>
+		<label class="link"><span class="etq">Link del escudo</span><input class="link" type="url" value="${esc(p.link)}" placeholder="https://..."></label>
+		<label class="chico"><span class="etq">Chico (si es otro)</span><input class="chico" type="url" value="${esc(p.chico)}" placeholder="el mismo"></label>
+		<a class="abrir" href="#" target="_blank" rel="noopener">abrir</a>
+		<button class="btn sec chico quitar" type="button">Quitar</button>
+		<div class="msg"></div></div>`;
+}
+function abrirEditor(det) {
+	const c = datos.porTid.get(Number(det.dataset.tid));
+	let ed = det.querySelector(".editor");
+	if (!ed) { ed = document.createElement("div"); ed.className = "editor"; det.append(ed); }
+	const hoy = c.logo ? `<a href="${esc(c.logo)}" target="_blank" rel="noopener">abrir</a>` : "sin escudo";
+	const chico = c.logoChico ? ` · chico: <a href="${esc(c.logoChico)}" target="_blank" rel="noopener">abrir</a>` : "";
+	ed.innerHTML = `<div class="hoy">Escudo de hoy: ${hoy}${chico}</div>${periodos(c.tid).map(perHtml).join("")}
+		<div><button class="btn sec chico agregar" type="button">Agregar período</button></div>`;
+	refrescar(c);
+}
+// Sin redibujar los campos (así no se pierde el foco al escribir)
+function refrescar(c) {
+	const det = document.querySelector(`.club[data-tid="${c.tid}"]`);
+	const res = revisar(c);
+	if (det) {
+		det.querySelector(".tira").outerHTML = tira(c, res);
+		const n = res.filter((r) => !r.mal.length).length, el = det.querySelector(".n");
+		el.textContent = n ? `${n} per.` : "–";
+		el.classList.toggle("si", n > 0);
+		det.querySelectorAll(".per").forEach((row, i) => {
+			const r = res[i];
+			if (!r) return;
+			row.querySelector(".msg").innerHTML = [...r.mal.map((m) => `<span class="mal">${esc(m)}</span>`), ...r.av.map((m) => `<span class="av">${esc(m)}</span>`)].join(" · ");
+			row.querySelector("input.desde").classList.toggle("malo", r.mal.some((m) => /^(falta el año desde|el año desde|antes de 1931|después de 2026|hasta es antes)/.test(m)));
+			row.querySelector("input.link").classList.toggle("malo", r.mal.some((m) => /^(el link|falta el link)/.test(m)));
+			row.querySelector("input.hasta").classList.toggle("malo", r.mal.some((m) => /^(el año hasta|hasta)/.test(m)));
+			const a = row.querySelector(".abrir"), l = String(r.p.link || "").trim();
+			a.href = esLink(l) ? l : "#";
+			a.style.visibility = esLink(l) ? "visible" : "hidden";
+		});
+	}
+	totales();
+}
+function lineas() {
+	const out = [];
+	let incompletos = 0;
+	for (const c of datos.clubes) {
+		const res = revisar(c);
+		res.filter((r) => !r.mal.length).sort((a, b) => a.d - b.d).forEach((r) => {
+			const chico = String(r.p.chico || "").trim();
+			out.push(`${c.abr} ${r.d}-${r.abierto ? "" : r.h}: ${String(r.p.link).trim()}${chico ? ` | chico: ${chico}` : ""}`);
+		});
+		incompletos += res.filter((r) => r.mal.length).length;
+	}
+	return { out, incompletos };
+}
+function totales() {
+	let cub = 0, per = 0, clu = 0;
+	for (const c of datos.clubes) {
+		const res = revisar(c), ok = res.filter((r) => !r.mal.length).length;
+		cub += cubiertas(c, res); per += ok; if (ok) clu++;
+	}
+	$("cCub").textContent = cub.toLocaleString("es-AR");
+	$("cCubT").textContent = `de ${datos.totalTemporadas.toLocaleString("es-AR")} temporadas con escudo anotado`;
+	$("cPer").textContent = per; $("cClu").textContent = clu;
+	const { out, incompletos } = lineas();
+	$("estado").innerHTML = `<b>${out.length}</b> períodos en la lista${incompletos ? ` · <span class="mal">${incompletos} con errores o incompletos (no van)</span>` : ""}`;
+	$("texto").textContent = out.length ? ["ESCUDOS", ...out].join("\n") : "Todavía no hay períodos completos.";
+}
+function pintar() {
+	const q = $("buscar").value.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+	const f = $("filtro").value;
+	const lista = datos.clubes.filter((c) => {
+		if (f === "con" && !c.temporadas.length && !periodos(c.tid).length) return false;
+		if (f === "anotados" && !periodos(c.tid).length) return false;
+		if (f === "activos" && !c.activo) return false;
+		return !q || c.busca.includes(q);
+	});
+	$("clubes").innerHTML = lista.length ? lista.map(filaHtml).join("") : `<p class="vacio">Ningún club con ese filtro.</p>`;
+}
+function ejes() {
+	const marcas = [1931, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2026];
+	const grandes = new Set([1931, 1960, 1990, 2026]);
+	$("ejes").innerHTML = marcas.map((a) => `<span class="${grandes.has(a) ? "" : "menor"}" style="left:${(((a === HASTA ? a + 1 : a) - DESDE) / ANIOS) * 100}%">${a}</span>`).join("");
+}
+const clubDe = (el) => datos.porTid.get(Number(el.closest(".club").dataset.tid));
+$("clubes").addEventListener("toggle", (e) => { if (e.target.open) abrirEditor(e.target); }, true);
+$("clubes").addEventListener("input", (e) => {
+	const row = e.target.closest(".per");
+	if (!row) return;
+	const c = clubDe(row), p = periodos(c.tid)[Number(row.dataset.i)];
+	for (const k of ["desde", "hasta", "link", "chico"]) if (e.target.classList.contains(k)) p[k] = e.target.value;
+	guardar(); refrescar(c);
+});
+$("clubes").addEventListener("click", (e) => {
+	const c = e.target.closest(".editor") && clubDe(e.target);
+	if (!c) return;
+	if (e.target.classList.contains("abrir") && e.target.getAttribute("href") === "#") { e.preventDefault(); return; }
+	if (e.target.classList.contains("agregar")) {
+		const lista = (anot[c.tid] ||= []), res = revisar(c);
+		const libre = c.temporadas.find((t) => !res.some((r) => !r.mal.length && t >= r.d && t <= r.h));
+		lista.push({ desde: libre ? String(libre) : "", hasta: "", link: "", chico: "" });
+		guardar(); abrirEditor(e.target.closest(".club"));
+		[...(e.target.closest(".club")?.querySelectorAll(".per input.link") || [])].pop()?.focus();
+	}
+	if (e.target.classList.contains("quitar")) {
+		const i = Number(e.target.closest(".per").dataset.i), lista = periodos(c.tid);
+		ultimoQuitado = { tid: c.tid, i, p: lista.splice(i, 1)[0] };
+		if (!lista.length) delete anot[c.tid];
+		guardar(); abrirEditor(e.target.closest(".club"));
+		$("deshacer").hidden = false;
+	}
+});
+$("deshacer").addEventListener("click", () => {
+	if (!ultimoQuitado) return;
+	const { tid, i, p } = ultimoQuitado, lista = (anot[tid] ||= []);
+	lista.splice(Math.min(i, lista.length), 0, p);
+	ultimoQuitado = null; $("deshacer").hidden = true; guardar();
+	const det = document.querySelector(`.club[data-tid="${tid}"]`);
+	if (det?.open) abrirEditor(det); else { pintar(); totales(); }
+});
+$("buscar").addEventListener("input", pintar);
+$("filtro").addEventListener("change", pintar);
+$("ver").addEventListener("click", () => { $("cajaLista").open = true; $("cajaLista").scrollIntoView({ behavior: "smooth" }); });
+$("copiar").addEventListener("click", async () => {
+	const b = $("copiar");
+	try { await navigator.clipboard.writeText($("texto").textContent); b.textContent = "Copiada"; }
+	catch { $("cajaLista").open = true; b.textContent = "Copiala de abajo"; }
+	setTimeout(() => { b.textContent = "Copiar lista"; }, 2000);
+});
+$("cargar").addEventListener("click", () => {
+	let nuevos = 0, ya = 0, sin = 0;
+	for (const l of $("pegar").value.split("\n")) {
+		const m = l.trim().match(/^([A-Z0-9]{2,5})\s+(\d{4})\s*-\s*(\d{4})?\s*:\s*(\S+)(?:\s*\|\s*chico:\s*(\S+))?/);
+		if (!m) continue;
+		const c = datos.porAbr.get(m[1]);
+		if (!c) { sin++; continue; }
+		const p = { desde: m[2], hasta: m[3] || "", link: m[4], chico: m[5] || "" }, lista = (anot[c.tid] ||= []);
+		if (lista.some((q) => q.desde === p.desde && (q.hasta || "") === p.hasta && q.link === p.link)) { ya++; continue; }
+		lista.push(p); nuevos++;
+	}
+	guardar(); pintar(); totales();
+	$("cargado").textContent = `${nuevos} cargados, ${ya} ya estaban${sin ? `, ${sin} sin club` : ""}.`;
+});
+ejes();
+fetch("clubes.json").then((r) => r.json()).then((d) => {
+	datos = d;
+	datos.porTid = new Map(d.clubes.map((c) => [c.tid, c]));
+	datos.porAbr = new Map(d.clubes.map((c) => [c.abr, c]));
+	datos.totalTemporadas = d.clubes.reduce((s, c) => s + c.temporadas.length, 0);
+	for (const c of d.clubes) c.busca = `${c.abr} ${c.club} ${c.ciudad}`.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+	$("version").textContent = d.version ? `Clubes y temporadas de la ${d.version}.` : "";
+	// Lo ya aplicado se borra solo de lo anotado
+	let borrados = 0;
+	for (const a of d.aplicados || []) {
+		const c = datos.porAbr.get(a.abr), lista = c && anot[c.tid];
+		if (!lista) continue;
+		const i = lista.findIndex((p) => String(p.desde) === String(a.desde) && String(p.hasta || "") === String(a.hasta ?? "") && String(p.link).trim() === a.link);
+		if (i >= 0) { lista.splice(i, 1); borrados++; if (!lista.length) delete anot[c.tid]; }
+	}
+	if (borrados) { guardar(); $("avisoAp").textContent = `${borrados} períodos ya aplicados se borraron de tu lista.`; }
+	pintar(); totales();
+}).catch(() => { $("clubes").innerHTML = `<p class="vacio">No se pudieron cargar los clubes.</p>`; });
+}
+</script>
+</body>
+</html>

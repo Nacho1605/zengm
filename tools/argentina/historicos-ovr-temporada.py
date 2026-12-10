@@ -59,6 +59,31 @@ else:
     _sin_unir = runpy.run_path(__file__, init_globals={"_SIN_UNIR": True})
     VARA = {k: _sin_unir.get(k) for k in ("valores", "por_anio", "val67")}
 
+# Homónimos que jugaron a la vez en dos clubes (desde el 10/12/2026; el usuario:
+# "Separa a los 12 casos entre 1933 y 1956"; el corte, en SEPARAR de
+# historicos-tanda.py): las filas de los clubes del segundo se leen con otro
+# nombre ("ANUARIO#N", N = su número de homónimo en la tanda), así cada uno
+# tiene su temporada (partidos, goles y lugar en las formaciones) y no la suma
+# de los dos. Como con unir.json, la vara de cada año sale de la planilla tal
+# cual (la pasada _SIN_UNIR no separa): no se mueve nadie más
+SEPARAR_CALCULO = {
+    "PEREZ, José": ({"Lanús", "Talleres (R.E.)-Lanús"}, 3),
+    "GARCIA, José": ({"Lanús", "Tigre"}, 2),
+    "GONZALEZ, José María": ({"Platense"}, 2),
+    "OTERO, Héctor Raúl": ({"Chacarita Juniors", "Argentinos Juniors"}, 2),
+    "GARCIA, Enrique": ({"Tigre"}, 2),
+}
+ORIGINAL = {f"{n}#{k}": n for n, (_, k) in SEPARAR_CALCULO.items()}
+
+
+def separar_calc(r, i_club, i_nombre):
+    if globals().get("_SIN_UNIR") or not r or r[i_nombre] not in SEPARAR_CALCULO:
+        return r
+    clubes, k = SEPARAR_CALCULO[r[i_nombre]]
+    if r[i_club] not in clubes:
+        return r
+    return tuple(f"{x}#{k}" if i == i_nombre else x for i, x in enumerate(r))
+
 RAIZ = Path(__file__).resolve().parents[2]
 DATOS = RAIZ / "data/argentina"
 D = json.load(open(sys.argv[1]))
@@ -136,11 +161,12 @@ leyendas = {e["nombreAnuario"]: e for e in json.load(open(DATOS / "leyendas.json
 JER = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
 
 wb = openpyxl.load_workbook(sys.argv[2], read_only=True, data_only=True)
-JUG = [r for r in list(unir_filas(wb["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
+JUG = [separar_calc(r, 2, 3) for r in list(unir_filas(wb["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
 lugares = defaultdict(Counter)
 lugares31 = {}  # --1931: el lugar en las formaciones de 1931
 orden = defaultdict(list)
 for r in list(unir_filas(wb["Formaciones"].iter_rows(values_only=True)))[1:]:
+    r = separar_calc(r, 5, 6)
     if r and r[0] is not None and r[7] == "Titular":
         orden[(r[0], r[1], r[2], r[3], r[4], r[5])].append(r[6])
 for v in orden.values():
@@ -159,12 +185,13 @@ for r in JUG:
 # jugaron en 1931 toman los de 1931.
 if opcion("--1931"):
     w31 = openpyxl.load_workbook(opcion("--1931"), read_only=True, data_only=True)
-    J31 = [r for r in list(unir_filas(w31["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
+    J31 = [separar_calc(r, 2, 3) for r in list(unir_filas(w31["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
     if {r[0] for r in J31} != {1931}:
         raise SystemExit("--1931: la hoja Jugadores trae otros años")
     JUG += J31
     orden31 = defaultdict(list)
     for r in list(unir_filas(w31["Formaciones"].iter_rows(values_only=True)))[1:]:
+        r = separar_calc(r, 5, 6)
         if r and r[0] is not None and r[7] == "Titular":
             orden31[(r[0], r[1], r[2], r[3], r[4], r[5])].append((r[13], r[6]))
     for v in orden31.values():

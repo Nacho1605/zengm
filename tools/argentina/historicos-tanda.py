@@ -314,8 +314,12 @@ def diferencia(nombre):
 # todos los torneos; 1967-1989 solo los campeonatos
 CAMPEONATO = g["campeonato"]
 FILAS_DE = defaultdict(list)  # nombre del anuario -> [(temporada, club, fila)]
+# (los homónimos separados que jugaron a la vez, desde el 10/12/2026: sus filas
+# vienen con "ANUARIO#N" de historicos-ovr-temporada.py; acá vuelven al nombre
+# del anuario y SEPARAR las reparte por club)
+ORIGINAL, SEPARAR_CALCULO = g["ORIGINAL"], g["SEPARAR_CALCULO"]  # (más abajo, el bucle de SEPARAR usa "g" para otra cosa)
 for r in JUG:
-    FILAS_DE[r[3]].append((r[0], r[2], r))
+    FILAS_DE[ORIGINAL.get(r[3], r[3])].append((r[0], r[2], r))
 for r in JA:
     c = CAMPEONATO(r[1])
     if c:
@@ -384,11 +388,26 @@ SEPARAR = {
     # como defensor central" (el de Deportivo Español es el de la foto)
     "COMAS, Jorge Alberto": [{"COL", "VEL", "BOC"}, {"GIM"}],
     "RODRIGUEZ, José Luis": [{"CDE"}, {"ASR"}],
+    # Desde el 10/12/2026 (el usuario: "Separa a los 12 casos entre 1933 y
+    # 1956"): el mismo nombre en dos clubes a la vez, más partidos en el año
+    # que los del torneo. El corte, por el puesto en las formaciones de la
+    # planilla de puestos: José Pérez, el enganche de PLA, SLO y FCO y el
+    # arquero de LAN y TRE ("el arquero Pérez", anuario de 1934); José García,
+    # el lateral de RAC y el enganche de LAN (TIG 1946, 1 partido de enganche,
+    # con él); José María González, el central de RAC y LAN y el arquero de
+    # PLA; Héctor Raúl Otero, el central de BOC y VEL y el puntero de CHA y
+    # ARG; Enrique García, el puntero de RAC y el arquero de TIG (1941, 7
+    # partidos). El primero de cada uno conserva el pid y lo anotado
+    "PEREZ, José": [{"PLA", "SLO", "FCO"}, {"LAN", "TRE"}],
+    "GARCIA, José": [{"RAC"}, {"LAN", "TIG"}],
+    "GONZALEZ, José María": [{"RAC", "LAN"}, {"PLA"}],
+    "OTERO, Héctor Raúl": [{"BOC", "VEL"}, {"CHA", "ARG"}],
+    "GARCIA, Enrique": [{"RAC"}, {"TIG"}],
 }
 # Los que se separan después de la tanda 5 (v3.6.0) van al final de todas las
 # tandas ("alFinal" en la tanda: historicos.ts los crea después de la tanda 5),
 # así tampoco cambia el pid ni el pick de los de la tanda 5
-SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis"}
+SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique"}
 
 
 # Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se
@@ -660,6 +679,12 @@ for item in TANDA:
         for x in FILAS_DE[anuario]
         if (anios is None or x[0] in anios) and ("clubes" not in extra or CLUBES[x[1]] in extra["clubes"]) and not (x[0] == PRIMERA and anuario in SOLO31 and NUMERO != 5)
     ]
+    # El nombre con que el cálculo lee sus temporadas: el del anuario o, si es
+    # el segundo de un homónimo que jugó a la vez que el otro, "ANUARIO#N"
+    calc = f"{anuario}#{extra.get('homonimo')}"
+    calc = calc if calc in ORIGINAL else anuario
+    if anuario in SEPARAR_CALCULO and {r[3] for _, _, r in filas_j} != {calc}:
+        raise SystemExit(f"{anuario} ({extra.get('homonimo')}): SEPARAR y SEPARAR_CALCULO no cortan igual: {sorted({r[3] for _, _, r in filas_j})}")
     if tres:
         pj_arq = sum(r[6] or 0 for _, _, r in filas_j if r[5] == "Arquero")
         es_arquero = pj_arq * 2 >= sum(r[6] or 0 for _, _, r in filas_j) and pj_arq > 0
@@ -698,7 +723,7 @@ for item in TANDA:
         # titular que salió cuando entró él
         cuenta = Counter()
         if min(anios_j) <= 1966:
-            for lugar, k in (LUGARES31 if NUMERO == 5 else lugares).get(anuario, {}).items():
+            for lugar, k in (LUGARES31 if NUMERO == 5 else lugares).get(calc, {}).items():
                 cuenta[PUESTO[lugar]] += k
         for s in anios_j:
             d = DET67_DE[anuario].get(s)
@@ -715,8 +740,8 @@ for item in TANDA:
             sin_puesto.append(anuario)
     elif es_arquero:
         pos = "C"
-    elif anuario in lugares:
-        pos = PUESTO[lugares[anuario].most_common(1)[0][0]]
+    elif calc in lugares:
+        pos = PUESTO[lugares[calc].most_common(1)[0][0]]
     else:
         # Solo 1967-1989: el puesto que más ocupó en la parte 3, por partidos
         cuenta = Counter()
@@ -751,8 +776,8 @@ for item in TANDA:
         hom = extra.get("homonimo")
         jer = JER.get(f"{anuario}#{hom}", {}).get("jerarquia", 0) if hom and hom > 1 else JER.get(anuario, {}).get("jerarquia", 0)
         como = "contra los de su línea ese año"
-        d32 = detalle.get((s, anuario), {})
-        da = arq.get((s, anuario), {})
+        d32 = detalle.get((s, calc), {})
+        da = arq.get((s, calc), {})
         d67 = det67.get((s, anuario), {})
         if "base" in d32 and (not tres or (d32["gr"] == "ARQ") == es_arquero):
             base = d32["base"]

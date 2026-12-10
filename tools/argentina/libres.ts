@@ -89,6 +89,18 @@ const anioTemporada = (t: string) => {
 	return fin < inicio ? fin + 100 : fin;
 };
 
+// Partidos de segunda división o menos (desde el 10/12/2026; el usuario:
+// "Quisiera que eliminaras todos los partidos de los jugadores retirados
+// modernos que fueron disputados en segunda división o menores (p. ej.,
+// Guillermo Brown para Lema, o el último año de Colón...)"): no se cargan,
+// como los de un club que no está en el archivo (las filas quedan en
+// carreras/*.json). La división, por la columna "division" (2.ª, 3.ª...) o,
+// si no la hay, por la competición (Lema en Guillermo Brown, Torneo Argentino
+// A; Andujar en Huracán 2004/05, Promoción con Huracán en el Nacional B)
+const esAscenso = (f: any) =>
+	(typeof f.division === "string" && f.division !== "1.ª") ||
+	/tercera división|torneo argentino|federal a|prim\. (b )?nacional|transición primera nacional|promoción primera división/i.test(f.competicion ?? "");
+
 // Carrera de un retirado: una fila por temporada y club del archivo
 const carrera = (archivo: string) => {
 	const { filas, titularidadesTotal } = JSON.parse(readFileSync(new URL(`carreras/${archivo}.json`, dir), "utf8"));
@@ -120,6 +132,7 @@ const carrera = (archivo: string) => {
 		{ season: number; club: string; gp: number; gs: number; min: number; sinGs: boolean; sinMin: boolean; goles: number; asist: number | null }
 	>();
 	const conAsist = filas.some((f: any) => "asistencias" in f);
+	const ascenso: string[] = [];
 	let ultimoMin = 0;
 	let ultimaTemporada = -Infinity;
 	for (const f of filas) {
@@ -136,6 +149,10 @@ const carrera = (archivo: string) => {
 		}
 		if (!abbrevs.has(f.club)) {
 			continue; // hiato: club que no está en el archivo
+		}
+		if (esAscenso(f)) {
+			ascenso.push(`${s} ${f.club} ${f.pj}`);
+			continue;
 		}
 		const k = `${s}|${f.club}`;
 		const fila = porClave.get(k) ?? {
@@ -156,6 +173,9 @@ const carrera = (archivo: string) => {
 		porClave.set(k, fila);
 	}
 	const filasJuego = [...porClave.values()].sort((a, b) => a.season - b.season);
+	if (ascenso.length) {
+		console.log(`  ${archivo}: sin los partidos de segunda división o menos (${ascenso.join(", ")})`);
+	}
 	return { filas: filasJuego, ultimoMin };
 };
 

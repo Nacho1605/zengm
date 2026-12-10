@@ -104,18 +104,21 @@ export const golesPorDivision = (division?: string) => {
 // el OVR, la titularidad y azar); sin "base", la de siempre (fija por puesto)
 export const temporadaEnMotor = (
 	pos: string,
-	x: { pj: number; gs?: number; min?: number; goles?: number | null; asist?: number | null; base?: number },
+	x: { pj: number; gs?: number; min?: number; goles?: number | null; asist?: number | null; base?: number; tope?: number },
 ) => {
 	const g = pos;
 	if (!(g in J.basePorPartido)) {
 		throw new Error(`Puesto sin escala: ${pos}`);
 	}
 	const sinTope = x.pj * J.factorPartidos;
-	const gp = Math.min(Math.round(sinTope), J.maxPartidosTemporada);
+	// "tope": los partidos que le tocan a esta fila del tope del año, si jugó
+	// en dos o más clubes (repartoTopeAnual, abajo)
+	const tope = x.tope ?? J.maxPartidosTemporada;
+	const gp = Math.min(Math.round(sinTope), tope);
 	// Desde la v3.5.14, los goles se reparten en los partidos del motor que
 	// quedan (gp / sinTope, también sin llegar al tope): con 1 partido real
 	// (1,26 → 1) el gol valía un 26 % más por partido, y con 2 (2,53 → 3), menos
-	const proporcion = x.base === undefined ? (Math.round(sinTope) > J.maxPartidosTemporada ? gp / sinTope : 1) : sinTope > 0 ? gp / sinTope : 1;
+	const proporcion = x.base === undefined ? (Math.round(sinTope) > tope ? gp / sinTope : 1) : sinTope > 0 ? gp / sinTope : 1;
 	const minPorPJ = x.min !== undefined && x.pj > 0 ? x.min / x.pj : J.minutosPorPJFutbol[g];
 	const fila: Record<string, number> = {
 		gp,
@@ -130,4 +133,30 @@ export const temporadaEnMotor = (
 		fila.ast = Math.round(Math.max(a.pisoPorPartido * gp, a.porAsistencia * x.asist + a.base * gp));
 	}
 	return fila;
+};
+
+// Tope de partidos del año entero (desde el 10/12/2026; el usuario: "Aplica el
+// tope de 43 para el año entero"): el que jugó en dos o más clubes el mismo año
+// (1967-1985: el Metropolitano en uno y el Nacional en otro; Luque 1975, Unión
+// 34 partidos y River 20, daba 43 + 25 = 68) no pasa de 43 sumando sus clubes.
+// Si la suma pasa, los 43 se reparten según los partidos reales de cada club
+// (al mayor resto, al menos 1 a cada uno) y cada fila los usa como su tope:
+// los goles bajan en la misma proporción, como en el que jugó todo el año en un
+// club. Devuelve el tope de cada fila (undefined: sin cambios)
+export const repartoTopeAnual = (pjs: number[]): (number | undefined)[] => {
+	const max = J.maxPartidosTemporada;
+	const con = pjs.map((pj) => Math.min(Math.round(pj * J.factorPartidos), max));
+	if (pjs.filter((pj) => pj > 0).length < 2 || con.reduce((a, b) => a + b, 0) <= max) {
+		return pjs.map(() => undefined);
+	}
+	const total = pjs.reduce((a, b) => a + b, 0);
+	const partes = pjs.map((pj) => (pj * max) / total);
+	const tope = partes.map((x, i) => (pjs[i]! > 0 ? Math.max(1, Math.floor(x)) : 0));
+	let resto = max - tope.reduce((a, b) => a + b, 0);
+	const orden = partes.map((x, i) => i).filter((i) => pjs[i]! > 0).sort((a, b) => partes[b]! - Math.floor(partes[b]!) - (partes[a]! - Math.floor(partes[a]!)) || a - b);
+	for (let k = 0; resto > 0; k = (k + 1) % orden.length) {
+		tope[orden[k]!]! += 1;
+		resto -= 1;
+	}
+	return tope;
 };

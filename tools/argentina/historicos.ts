@@ -25,7 +25,30 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
 import { nombresCompletos } from "./equipos-csv.ts";
-import { temporadaEnMotor } from "./conversion/escala.ts";
+import { repartoTopeAnual, temporadaEnMotor } from "./conversion/escala.ts";
+// Tope de 43 partidos para el año entero (desde el 10/12/2026): el tope de cada
+// fila de carrera si el jugador jugó en dos o más clubes ese año
+// (conversion/escala.ts, repartoTopeAnual); se calcula una vez por jugador, con
+// la carrera ya completa
+const TOPES = new WeakMap<any, Map<any, number | undefined>>();
+let filasConTope = 0;
+const topeDe = (e: any, f: any): number | undefined => {
+	let m = TOPES.get(e);
+	if (!m) {
+		m = new Map();
+		const porAnio = new Map<number, any[]>();
+		for (const x of e.carrera) {
+			porAnio.set(x.temporada, [...(porAnio.get(x.temporada) ?? []), x]);
+		}
+		for (const filas of porAnio.values()) {
+			const topes = repartoTopeAnual(filas.map((x) => x.pj));
+			filas.forEach((x, i) => m!.set(x, topes[i]));
+			filasConTope += topes.filter((x) => x !== undefined).length;
+		}
+		TOPES.set(e, m);
+	}
+	return m.get(f);
+};
 import { completarTemporada } from "./conversion/carrera.ts";
 import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
@@ -568,7 +591,7 @@ for (const h of historicos) {
 	const CANDIDATOS: Record<string, { nombre: string; club: string; anuario: string; tipo: string }[]> = JSON.parse(
 		readFileSync(new URL("premios/playmaker-candidatos-1967-1989.json", dir), "utf8"),
 	).temporadas;
-	const gpDe = (h: Historico, f: any) => temporadaEnMotor(h.e.posTemp[f.temporada] ?? h.e.pos, { pj: f.pj }).gp;
+	const gpDe = (h: Historico, f: any) => temporadaEnMotor(h.e.posTemp[f.temporada] ?? h.e.pos, { pj: f.pj, tope: topeDe(h.e, f) }).gp;
 	type Unidad = { h: Historico; filas: any[]; pj: number; total: number };
 	const totalDe = (u: Unidad) => u.filas.reduce((s, f) => s + Math.round(asistencias.apg.get(f)!.apg * gpDe(u.h, f)), 0);
 	// (con dos clubes en el año, el total se reparte parejo por partido)
@@ -925,7 +948,7 @@ for (const { jugadores } of enOrden) {
 			// Puntos: los de los goles efectivos más los de base (desde la
 			// v3.5.14, conversion/puntos-base.ts: con el OVR, la titularidad y
 			// azar de semilla fija)
-			const deGoles = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: golesEf.get(f)!, base: 0 });
+			const deGoles = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: golesEf.get(f)!, base: 0, tope: topeDe(e, f) });
 			const semilla = `${semillaNombre}|${f.temporada}|${f.club}`;
 			const base = {
 				...deGoles,
@@ -994,7 +1017,7 @@ for (const { jugadores } of enOrden) {
 	}
 }
 console.log(
-	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian)`,
+	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian); ${filasConTope} filas con el tope de 43 del año repartido entre sus clubes`,
 );
 
 // Parientes (desde la v3.5.18, "parientes" en historicos/desde-juego.json; el
