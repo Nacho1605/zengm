@@ -1,0 +1,2 @@
+(El usuario en el chat, 10/12/2026, escrito por Claude en el formato de la página: "Cervino nació en 1926, fue un error.")
+RET Camilo Cervino (1928): nacimiento 1928 → 1926

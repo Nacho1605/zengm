@@ -1195,6 +1195,39 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.8`): Cerviño 1926 y cuatro revisiones.**
+- El usuario: "Cervino nació en 1926, fue un error." Lista escrita por Claude
+  (`retirados/listas/2026-12-10-5.txt`). Borrador `v.3.6.5.8`: validación 0
+  errores; control de la lista: 2 cambios, 0 sin aplicar; contra el
+  `v.3.6.5.7` solo cambia Cerviño (nacimiento, draft, ratings por la edad
+  y sus números).
+- Pedido del usuario: "1. Revisar que los datos de los jugadores estén
+  completos... 2. Hacer una segunda revisión de OVR de todos los BDO, DPOY,
+  FMVP, Golden Boot, Playmakers y Golden Gloves. 3. Revisar cuáles son los
+  jugadores que 'ya estaban armados' desde la versión vieja de 2023... 4.
+  Revisar el origen de las imágenes" (porque Claude había dado por completo
+  a Norberto Alonso, con la foto de 2023 borrada de Wikimedia).
+  - Puntos 1, 3 y 4: `retirados/revision-fichas-2026-12-10.md`. Los 196
+    ganadores de los seis premios tienen foto y dorsal; muerte vacía en 3
+    nacidos antes de 1940 (Portaluppi, Massei, Artime: figuran vivos), 25
+    nacimientos estimados sin confirmar, 59 sin altura ni peso anotados.
+    De 2023 vienen las 64 leyendas de la base: 45 nunca se tocaron en este
+    proyecto; de las 17 premiadas, lo que sigue de 2023. Fotos: Imgur y
+    Transfermarkt, las más firmes; 7 miniaturas de Google (temporales) y 25
+    retirados con foto de 2023 en Wikimedia, Pinterest, Twitter, blogs o
+    diarios. Néstor Scotta tiene la imagen pegada dentro del archivo. La
+    red de la sesión no llega a esos sitios: no se comprobó si cada link
+    funciona.
+  - Punto 2: `premios/revision-ovr-ganadores-2026-12-10.md` (el OVR de cada
+    premiado ese año y su lugar entre los comparables). Propuesta, sin
+    aplicar: +3 a cuatro Playmaker (Campilongo, Pierino González,
+    Portaluppi, Tosoni), +2 a Juan Alberto Castro y Mellone; bajar menos
+    a siete que bajó el usuario (Raimondo −3 → −1, Díaz de Lecea y Vasini
+    −6 → −3, Echegaray −3 → −1, Gómez Voglino −5 → −2, Obberti −3 → −1,
+    Bulla −2 → 0). Dudas de premio: Borghi FMVP 1985 (8 partidos, OVR 54;
+    por la regla sería Batista o Pasculli) y Guillén (Guante 1985).
+- Páginas de retirados y premios republicadas.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.7`): lista de los FMVP.**
 - Lista del usuario (19 líneas, tal cual en `retirados/listas/2026-12-10-4.txt`;
   trae también las cuatro que había copiado como constancia): fotos,
