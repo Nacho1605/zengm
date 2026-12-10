@@ -1854,7 +1854,9 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1942,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Norberto Scoponi": {
 			"foto": "https://i.imgur.com/4wWBS0R.jpeg",
@@ -1864,7 +1866,9 @@
 			"personalidad": [
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1961,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Carlos Barisio": {
 			"foto": "https://i.imgur.com/wcwxyBa.jpeg",
@@ -1874,7 +1878,10 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"numero": "1",
+			"nacimiento": 1951,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Agustín Irusta": {
 			"foto": "https://i.imgur.com/fqKXiEJ.jpeg",
@@ -1909,7 +1916,8 @@
 				"$",
 				"F"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1912
 		},
 		"Manuel Graneros": {
 			"foto": "https://i.imgur.com/SVqrYDu.jpeg",
@@ -1961,7 +1969,9 @@
 				"F",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1931,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Julio Elías Musimessi": {
 			"foto": "https://i.imgur.com/IZeCDD6.png",
@@ -1973,7 +1983,9 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1924,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Gabriel Mario Ogando": {
 			"foto": "https://i.imgur.com/NWg2dQ7.png",
@@ -2019,7 +2031,9 @@
 			"personalidad": [
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1915,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Juan Yustrich": {
 			"foto": "https://i.imgur.com/zq58B9a.jpeg",
@@ -2068,7 +2082,8 @@
 				"L",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1923
 		},
 		"Héctor Roganti": {
 			"foto": "https://i.imgur.com/9wx68jN.png",
@@ -2105,7 +2120,9 @@
 			"personalidad": [
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1919,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Héctor Grisetti": {
 			"foto": "https://i.imgur.com/QB6HN5B.png",
@@ -2172,7 +2189,10 @@
 			"personalidad": [
 				"$"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerte": 1974,
+			"nacimiento": 1912,
+			"nacimientoConfirmado": "el usuario, 10/12/2026 (revisión de los Guantes de Oro): el estimado era el real"
 		},
 		"Francisco Guillén": {
 			"foto": "https://i.imgur.com/s8vW0ZQ.png",

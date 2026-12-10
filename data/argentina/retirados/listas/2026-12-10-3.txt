@@ -1,0 +1,10 @@
+(El usuario en el chat, 10/12/2026, escrito por Claude en el formato de la página: "Barisio es #1. Sirni falleció en 1974. Sirni y Estrada nacieron en 1912. Vacca nació en 1915. Diano nació en 1919. Rocha nació en 1923. Musimessi nació en 1924. Domínguez nació en 1931. Santoro nació en 1942. Barisio nació en 1951. Scoponi nació en 1961. Acepto las cinco jerarquías." Los nacimientos que ya coincidían quedan como confirmados en desde-juego.json, aparte; las jerarquías, las de arqueros/revision-guante-de-oro-2026-12-10.md.)
+RET Carlos Barisio (1951): dorsal – → 1
+RET Sebastián Sirni (1912): muerte – → 1974
+RET Juan Estrada (1913): nacimiento 1913 → 1912
+RET Ángel Rocha (1930): nacimiento 1930 → 1923
+RET Amadeo Carrizo (1926): jerarquía +4 → +5
+RET Antonio Roma (1932): jerarquía 0 → +1
+RET Nery Pumpido (1957): jerarquía 0 → +2
+RET Rogelio Domínguez (1931): jerarquía 0 → +2
+RET Norberto Scoponi (1961): jerarquía 0 → −1

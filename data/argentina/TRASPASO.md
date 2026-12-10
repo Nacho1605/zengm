@@ -1195,6 +1195,29 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.5`): datos de los Guantes de Oro y las cinco jerarquías.**
+- El usuario: "Barisio es #1. Sirni falleció en 1974. Sirni y Estrada
+  nacieron en 1912. Vacca nació en 1915. Diano nació en 1919. Rocha nació en
+  1923. Musimessi nació en 1924. Domínguez nació en 1931. Santoro nació en
+  1942. Barisio nació en 1951. Scoponi nació en 1961. Acepto las cinco
+  jerarquías." Lista escrita por Claude (`retirados/listas/2026-12-10-3.txt`):
+  dorsal 1 de Barisio, muerte 1974 de Sirni, Estrada 1913 → 1912, Rocha
+  1930 → 1923; jerarquías Carrizo +4 → +5, Roma +1, Pumpido +2, Rogelio
+  Domínguez +2, Scoponi −1. Los nacimientos que ya coincidían (Sirni,
+  Vacca, Diano, Musimessi, Domínguez, Santoro, Barisio, Scoponi), en
+  `desde-juego.json` con "nacimientoConfirmado" (no cambian nada).
+- Tandas rehechas: solo cambia el OVR de esos cinco (pico: Carrizo 80 → 81,
+  Roma 74 → 75, Pumpido 71 → 73, Domínguez 71 → 73, Scoponi 74 → 73).
+- Borrador `v.3.6.5.5`: validación 0 errores; controles de las listas
+  2026-12-10-2 y -3: 4 y 17 cambios, todos aplicados. Contra el
+  `v.3.6.5.4`: 117 jugadores distintos; además de los nueve de la lista, los
+  números de compañeros y rivales de esos años se mueven un poco (los puntos
+  de cada año se reparten mirando a todos) y 23 Estrellas cambian de dueño
+  (Roma gana 1960 y 1966; Pumpido, 1979 y 1984; Carrizo gana 1950 y pierde
+  1958...). GOAT: el podio sigue (Labruna, Erico, Moreno); Carrizo pasa del
+  5.º al 4.º (211,8, a 2,4 de Moreno).
+- Páginas de retirados y premios republicadas con el borrador.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.4`): Soriano, Iribarren, fichas y OVR de los Guantes de Oro.**
 - El usuario: "Lo de Soriano fue un error, falleció en 2011. Pasa el draft
   de a Iribarren a Argentinos Juniors 1931." Lista escrita por Claude

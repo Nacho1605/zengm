@@ -52,8 +52,11 @@
       "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban"
     },
     "CARRIZO, Amadeo Raúl": {
-      "jerarquia": 4,
-      "por": "arquero de River por 18 años; los números de los arqueros solo ven partidos y el equipo"
+      "jerarquia": 5,
+      "por": "arquero de River por 18 años; los números de los arqueros solo ven partidos y el equipo",
+      "cambios": [
+        "10/12/2026: +4 → +5 (el usuario, en la página de retirados)"
+      ]
     },
     "ZARATE, Roberto Héctor": {
       "jerarquia": -6,
@@ -782,6 +785,34 @@
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
         "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+      ]
+    },
+    "ROMA, Antonio": {
+      "jerarquia": 1,
+      "por": "el usuario, en la página de retirados (10/12/2026)",
+      "cambios": [
+        "10/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+      ]
+    },
+    "PUMPIDO, Nery Alberto": {
+      "jerarquia": 2,
+      "por": "el usuario, en la página de retirados (10/12/2026)",
+      "cambios": [
+        "10/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+      ]
+    },
+    "DOMINGUEZ, Rogelio Antonio": {
+      "jerarquia": 2,
+      "por": "el usuario, en la página de retirados (10/12/2026)",
+      "cambios": [
+        "10/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+      ]
+    },
+    "SCOPONI, Norberto Hugo": {
+      "jerarquia": -1,
+      "por": "el usuario, en la página de retirados (10/12/2026)",
+      "cambios": [
+        "10/12/2026: 0 → −1 (el usuario, en la página de retirados)"
       ]
     }
   }
