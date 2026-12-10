@@ -62,6 +62,14 @@ oficial.
   retoques chicos de forma ("a veces no sé bien lo que hago"). Si una forma
   que dejó parece querer decir algo, proponerle un rasgo.
   `RATINGS_A_MANO=si` guarda ratings exactos solo si él lo pide.
+- **Avisarle siempre los datos que faltan en las fichas** (el usuario,
+  10/12: "Te pedí que me avises siempre si falta cargarles datos a los
+  jugadores"): con cada lista y cada versión, `python3
+  tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md` (dorsal, foto,
+  personalidad, nacimiento, altura y peso, muerte y rasgos de los premiados
+  de 1931-1989) y decírselo en el mensaje. El dorsal tiene que estar también
+  en las temporadas (el juego lo toma de ahí; `historicos.ts` lo copia de la
+  ficha desde el 10/12).
 - Decide él. Quiere que Claude analice por su cuenta (no por reglas escritas
   ni fórmulas) y le devuelva sus dudas; él corrige.
 - Usa esfuerzo alto (xHigh) mientras se afinan los procedimientos.

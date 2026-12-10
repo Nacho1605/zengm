@@ -1185,6 +1185,30 @@ for (const [p, n] of dorsales) {
 if (dorsales.length) {
 	console.log(`Dorsales: ${dorsales.length} (historicos/desde-juego.json)`);
 }
+// Dorsal de la ficha en las temporadas que no lo tienen (10/12/2026; el
+// usuario: "Sigue habiendo jugadores sin dorsal en los premios... (Ej.
+// Bochini, Alonso, Fillol, Gatti, etc.)"): las leyendas de la base y los
+// retirados de la planilla tenían el dorsal solo en la ficha, y el juego, en
+// la página del jugador y en la historia, lo toma de las temporadas
+{
+	let n = 0;
+	for (const p of league.players) {
+		if (p.tid !== -3 || p.jerseyNumber == null || p.jerseyNumber === "") {
+			continue;
+		}
+		let puso = false;
+		for (const s of p.stats ?? []) {
+			if (s.jerseyNumber == null || s.jerseyNumber === "") {
+				s.jerseyNumber = p.jerseyNumber;
+				puso = true;
+			}
+		}
+		if (puso) n += 1;
+	}
+	if (n) {
+		console.log(`Dorsal de la ficha en sus temporadas: ${n} retirados`);
+	}
+}
 
 // Playmaker Award: desde la v3.5.6 no se acomoda (las asistencias son los
 // pases de gol reales); se controla que el ganador sea el que más asistencias

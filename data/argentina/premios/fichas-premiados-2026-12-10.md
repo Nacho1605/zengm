@@ -1,0 +1,722 @@
+# Datos que faltan en las fichas de los premiados de 1931-1989 (BBGM_Argentina_2026_v.3.6.7.1_futbol.json)
+
+795 retirados con algún premio de 1931-1989 (sin contar Estrellas, títulos ni Salón de la Fama). Falta = el juego no tiene el dato, o queda el que estimó Claude sin que lo anotes. Las leyendas de la base cuentan con sus datos de 2023.
+
+| Dato | Premiados sin él |
+|---|---|
+| dorsal | 589 |
+| foto | 588 |
+| personalidad | 588 |
+| nacimiento (estimado) | 615 |
+| altura y peso (estimados) | 648 |
+| muerte (vacía, nacido antes de 1940) | 296 |
+| rasgos | 679 |
+
+## Jugador por jugador (por el año de su primer premio)
+
+- Alberto Fassora (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1931
+- Alejandro Scopelli (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: N10 1931; TOTSA 1931
+- Antonio Campilongo (1911): rasgos. Premios: Playmaker 1931
+- Armando Nery (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1931
+- Enrique Guaita (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: WNG 1931; TOTSA 1931
+- Ernesto Closas (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1931
+- Esteban Malazzo (1909): altura y peso (estimados), rasgos. Premios: MID 1931; TOTSM 1931, 1937, 1938; DPOY 1937
+- Francisco Corsetti (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1931
+- Félix Venancio Pacheco (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1931; TOTSD 1933
+- Herminio Masantonio (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1931; TOTSA 1931, 1939, 1940; AllRookie 1931
+- Jorge Félix Iribarren (1898): altura y peso (estimados). Premios: Guante 1931
+- Juan Carlos Iribarren (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1931
+- Ludovico Bidoglio (1911): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1931
+- Manuel Dañil (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1931, 1932
+- Máximo Federici (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1931
+- Oscar José Sciarra (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1931
+- Ramón Alfredo Mutis (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1931
+- Alberto Cuello (1908): rasgos. Premios: TOTSD 1932, 1933, 1937, 1938; DPOY 1933; CB 1933
+- Andrés Stagnaro (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1932; AllRookie 1932
+- Arturo Naón (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1932; TOTSA 1933
+- Carlos Miguel Santamaría (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1932
+- Fermín Díaz de Lecea (1905): altura y peso (estimados), rasgos. Premios: TOTSD 1932, 1933, 1934, 1935, 1937, 1938, 1939; AllRookie 1932; DPOY 1934; CB 1934
+- Gabriel Francisco Magan (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1932; TOTSA 1932, 1933; AllRookie 1932; WNG 1933
+- Genaro Canteli (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1932; SUB 1936
+- Ismael Morgada (1903): altura y peso (estimados), rasgos. Premios: Playmaker 1932
+- José Della Torre (1906): rasgos. Premios: DPOY 1932; CB 1932; TOTSD 1932
+- José María Minella (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1932, 1933, 1935, 1936, 1940; MID 1933, 1936
+- Juan Carlos Corazzo (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MID 1932, 1934; TOTSM 1932, 1933, 1934, 1935
+- Juan Raúl Echevarrieta (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1932
+- Luis Manuel Fazio (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1932, 1933, 1935
+- Manuel Seoane (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: N10 1932; TOTSA 1932
+- Alberto Chividini (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1933; AllRookie 1933
+- Arturo Scarcella (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1933
+- Carlos Alberto Querzoli (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1933
+- Federico Tello (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1933
+- Luis Vicente Rojas (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1933
+- Martim (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1933; TOTSM 1933; AllRookie 1933
+- Pedro Pablo Pompey (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1933
+- Petronilho Brito (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1933
+- Aaron Wergifker (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1934, 1936, 1938
+- Adolfo Martínez (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1934
+- Agustín Cosso (1909): altura y peso (estimados). Premios: MIP 1934; TOTSA 1934, 1935; Golden Boot 1935; STR 1935
+- Alves Do Río Moisés (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1934; AllRookie 1934
+- Armando Federico Renganeschi (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1934
+- Ernesto Lazzatti (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1934, 1935, 1940, 1942, 1943, 1945; AllRookie 1934; MID 1945
+- José Lamas (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1934
+- Ramón Lorenzo Rodríguez (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1934
+- Roberto Bugueyro (1911): altura y peso (estimados), rasgos. Premios: Playmaker 1934
+- Roberto Eugenio Cherro (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1934
+- Roberto Jorge Sbarra (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1934
+- Rubén Obdulio Cavadini (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1934; WNG 1935
+- Teófilo Juárez (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1934
+- Vicente Carlos Cusatti (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1934; WNG 1934; AllRookie 1934
+- Bernardo José Gandulla (1915): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1935
+- Francisco Eugenio Provvidente (1915): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1935, 1937
+- Genaro Mastrangelo (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1935, 1936
+- José Zorrilla (1915): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1935
+- Luis Alberto Mata (1915): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1935; AllRookie 1935
+- Oscar Tarrio (1915): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1935; TOTSD 1936
+- Victor Miguel Valussi (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1935, 1936, 1938, 1939, 1940, 1942, 1943, 1944
+- Victorio Luis Spinetto (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1935, 1937
+- Ángel Eduardo Alfonso (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1935
+- Antonio Morales (1916): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1936
+- Ismael Salvador Arrese (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1936
+- José García (1916): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1936
+- Lorenzo Alberto Tornaroli (1916): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1936; AllRookie 1936
+- Lorenzo Gilli (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1936
+- Luis Vasini (1910): altura y peso (estimados), rasgos. Premios: DPOY 1936; CB 1936, 1937; TOTSD 1936, 1937
+- Mario Rosario Scavone (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1936, 1938
+- Roberto Neira (1916): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1936
+- Alfredo Borgnia (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1937
+- Alfredo Díaz (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1937
+- Benito Matas (1916): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1937
+- Carlos Armando Wilson (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1937
+- Celestino Martínez (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1937, 1938, 1939, 1940
+- Dante Jorge Bianchi (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1937
+- Pedro Bonifacio "arico" Suárez (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1937, 1940
+- Ramón Bresoli (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1937
+- Sabino Coletta (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1937, 1938, 1939, 1940; CB 1938, 1939
+- Vicente de la Mata (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1937; AllRookie 1937; N10 1938; TOTSA 1938, 1939
+- Alberto Lorenzo (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1938
+- Dalmiro Farías (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1938
+- Florencio Caffaratti (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1938
+- Gabino Ballesteros (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1938
+- José Guillermo Fernández (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1938
+- José Vilariño (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1938
+- Roberto Rodríguez (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1938
+- Emilio Baldonedo (1916): rasgos. Premios: N10 1939, 1940; TOTSA 1939, 1940; BDO 1940
+- Enrique Ricardo "harry" Hayes (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1939
+- Fabio Juan Cassan (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1939
+- Isidro Lángara (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1939; TOTSA 1939, 1940, 1941; AllRookie 1939
+- Jorge Antonio Titonell (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1939
+- José Salomón (1916): altura y peso (estimados). Premios: TOTSD 1939, 1940, 1941, 1942, 1945
+- Luis Eduardo Arrieta (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1939
+- Manuel José Giudice (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1939; AllRookie 1939
+- Néstor Gilli (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1939
+- Raúl Leguizamón (1916): nacimiento (estimado), altura y peso (estimados). Premios: DPOY 1939; TOTSM 1939
+- Rogelio Barros (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1939
+- Ángel Perucca (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1939; MID 1941, 1942; TOTSM 1941, 1942, 1944
+- Carmelo Sangenito (1920): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1940
+- Correa Dos Santos Jurandyr (1920): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1940
+- Jorge Alberti (1912): nacimiento (estimado), rasgos. Premios: DPOY 1940; CB 1940; TOTSD 1940, 1941, 1943
+- José Pedro Battagliero (1920): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1940; AllRookie 1940
+- Juan Carlos Heredia (1920): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1940
+- Juan Estrada (1912): altura y peso (estimados), rasgos. Premios: Guante 1940
+- Luis Antonio Carniglia (1916): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1940
+- Marino Valentín López (1920): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1940
+- Mario Manuel Tosoni (1918): altura y peso (estimados), rasgos. Premios: Playmaker 1940
+- Segundo Gregorio Ibáñez (1913): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1940
+- Ignacio Díaz (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1941
+- Jorge Félix Alcalde (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1941
+- José Belermino Canteli (1917): rasgos. Premios: Golden Boot 1941; ROY 1941; TOTSA 1941; AllRookie 1941
+- José Ramos (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1941, 1944, 1945, 1947
+- José Valle (1921): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1941
+- Juan Carlos Muñoz (1919): nacimiento (estimado). Premios: SUB 1941; Playmaker 1944
+- Juan Carlos Sobrero (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1941, 1942, 1948
+- Juan Silvano Ferreyra (1921): altura y peso (estimados), rasgos. Premios: Playmaker 1941
+- Julio Barrios (1910): rasgos. Premios: Guante 1941, 1942
+- Norberto Yácono (1919): nacimiento (estimado). Premios: TOTSM 1941, 1942, 1943, 1945, 1946, 1947, 1949; DPOY 1949; MID 1949
+- Rinaldo Martino (1921): nacimiento (estimado), altura y peso (estimados). Premios: AllRookie 1941; Golden Boot 1942; MIP 1942; N10 1942, 1946; TOTSA 1942, 1945, 1946
+- Waldino Aguirre (1921): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1941; MIP 1945
+- Ángel Zubieta (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1941, 1942, 1943, 1946, 1950; TOTSD 1944; MID 1946
+- Alberto Edmundo Belén (1917): altura y peso (estimados), rasgos. Premios: Playmaker 1942, 1945
+- Bruno Victorio Rodolfi (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1942, 1943
+- Daniel Domingo Lazarte (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1942
+- Fortunato Ramón de Sagastizabal (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1942
+- Francisco de la Mata (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1942; AllRookie 1942
+- José Eusebio Soriano (1917): rasgos. Premios: AllRookie 1942; Guante 1944, 1945
+- Juan Pedro Riephoff (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1942
+- Luis Antonio Ferreyra (1920): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1942, 1943
+- Roberto D'Alessandro (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1942
+- Ezra Sued (1923): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1943; WNG 1950
+- José Manuel Marante (1914): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: CB 1943, 1944; TOTSD 1943, 1944, 1945, 1946, 1947
+- Mario Fernández (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1943
+- Miguel Turello (1923): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1943
+- Raúl Frutos (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1943
+- Roberto Martino (1913): nacimiento (estimado). Premios: Playmaker 1943
+- Sergio Roberto Livingstone (1923): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1943
+- Severino Varela (1913): rasgos. Premios: ROY 1943; FMVP 1943; TOTSA 1943, 1944; AllRookie 1943
+- Tomás Porfirio Etchepare (1923): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1943
+- Armando Mauricio Ovide (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1944
+- Atilio Mellone (1914): altura y peso (estimados), rasgos. Premios: Golden Boot 1944; ROY 1944; STR 1944; TOTSA 1944; AllRookie 1944
+- Eduardo Enrique Rodríguez (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1944, 1946
+- José María Fracuelli (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1944
+- Juan José Ferraro (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1944
+- Luis Villa (1912): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1944, 1947, 1948, 1949
+- Natalio Pescia (1922): dorsal, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1944, 1946, 1948, 1954
+- Osvaldo Luis Bottini (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1944
+- Ricardo Roberto Infante (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1944; STR 1948; TOTSA 1948
+- Victor Daniel Curutchet (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1944
+- Andrés Maximiliano Peñalva (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1945
+- Casimiro Ávalos (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1945
+- Eduardo Folgado (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1945
+- Eusebio Videla (1915): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1945
+- Federico Geronis (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1945
+- José Alberto Vanzini (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1945
+- Juan Silverio Oroz (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1945; AllRookie 1945; MIP 1950
+- Oscar Carlos Sastre (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1945, 1947
+- Oscar Chiarini (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1945
+- Rodolfo Justo Dezorzi (1921): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1945, 1946
+- Alfredo Runzer (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1946
+- Benjamín Santos (1924): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1946; Golden Boot 1948; TOTSA 1948
+- César Héctor Castagno (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1946
+- Gregorio Pin (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1946; AllRookie 1946
+- León Strembel (1919): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1946, 1951
+- Lidoro Soria (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1946
+- Mierko Blazina (1925): altura y peso (estimados), rasgos. Premios: Guante 1946
+- Oscar Basso (1922): rasgos. Premios: DPOY 1946; CB 1946; TOTSD 1946, 1952, 1953
+- Pedro Rubén Villafañe (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1946
+- Vicente Mario Mauriño (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1946
+- Edgardo Napoleón Botto (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1947
+- Eduardo "lolín" Fernández (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1947
+- Gabriel Mario Ogando (1921): altura y peso (estimados), rasgos. Premios: Guante 1947
+- Humberto Antonio de Luca (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1947; AllRookie 1947
+- Héctor José Rial (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1947
+- Juan Carlos Violini (1923): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1947, 1954
+- Juan Pío Barraza (1923): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1947, 1954, 1955
+- Néstor Raúl Rossi (1925): nacimiento (estimado). Premios: DPOY 1947; MID 1947; TOTSM 1947, 1955, 1956, 1957
+- Roberto Eugenio Dutruel (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1947
+- Washington Santiago Gómez (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1947
+- Ángel Natalio Allegri (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1947, 1948, 1949, 1953
+- Alberto Bouche (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1948
+- Alejandro Mur (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1948
+- Carlos Gómez Sánchez (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1948
+- Eduardo Ignacio Reggi (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1948
+- Ernesto Gutiérrez (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1948, 1949, 1950, 1951, 1952; MID 1950, 1952
+- Fernando Walter (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1948
+- Higinio Florentino García (1923): altura y peso (estimados). Premios: TOTSD 1948, 1949, 1950, 1951; DPOY 1950, 1951; CB 1950, 1951
+- Juan Carlos Carrera (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1948
+- Llamil Simes (1923): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1948, 1949, 1950; BDO 1949; N10 1949; FMVP 1949
+- Miguel Donato Jaime (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1948
+- Omar Alberto Crucci (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1948
+- Saúl Fortunato Ongaro (1917): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MID 1948; TOTSM 1948
+- Vicente Eduardo Sayago (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1948; AllRookie 1948
+- Adolfo Pascual Trejo (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1949
+- Elio Rubén Montaño (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1949
+- Enrique Pesarini (1922): altura y peso (estimados), rasgos. Premios: Playmaker 1949
+- Joel Carmen Gauna (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1949
+- José Domingo Martorelli (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1949
+- Juan Carlos Fonda (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1949
+- Juan Carlos Menéndez (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1949
+- Juan José Pizzuti (1927): nacimiento (estimado). Premios: Golden Boot 1949, 1953; MIP 1949; TOTSA 1953, 1959
+- Manuel Rodríguez (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1949
+- Mario Raúl Papa (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1949; TOTSA 1950
+- Oscar Antonio Huss (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1949, 1953
+- Roque Saverio Marapodi (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1949; AllRookie 1949
+- Rubén Norberto Bravo (1921): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1949; TOTSA 1949
+- Santiago Vernazza (1927): nacimiento (estimado), altura y peso (estimados). Premios: WNG 1949, 1951; TOTSA 1949, 1951, 1952; Golden Boot 1951
+- Alberto Inocencio Rastelli (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1950
+- Antonio Amaya (1930): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1950
+- Carlos Lacasia (1926): altura y peso (estimados), rasgos. Premios: Golden Boot 1950; STR 1950, 1952; TOTSA 1950
+- Eliseo Victor Mouriño (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1950, 1951, 1952, 1954, 1958; MID 1951, 1954
+- Enrique Esquide (1930): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1950
+- Héctor Raúl Otero (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1950, 1954
+- José Manuel García Pérez (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1950, 1951, 1952
+- Luis Ángel Bagnato (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1950, 1951, 1952
+- Manuel Blanco (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1950
+- Néstor Enrique Santos (1930): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1950
+- Obdulio Diano (1919): rasgos. Premios: Guante 1950
+- Pedro Dellacha (1926): altura y peso (estimados). Premios: AllRookie 1950; DPOY 1952, 1955; CB 1952, 1955, 1957; TOTSD 1952, 1953, 1955, 1956, 1958
+- Pierino González (1929): nacimiento (estimado), altura y peso (estimados). Premios: Playmaker 1950
+- Alfredo Baltazar Mercado (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1951
+- Gustavo Albella (1925): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1951
+- Héctor Alfredo D'Angelo (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1951
+- José Barreiro (1922): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1951
+- Juan Carlos Huarte (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1951; AllRookie 1951
+- Juan Manuel Romay (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1951
+- Julio Luis Venini (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1951, 1953, 1954; MID 1953
+- Manuel Graneros (1925): altura y peso (estimados), rasgos. Premios: Guante 1951
+- Nicolás Alfredo Vivas (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1951
+- Nicolás Moreno (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: N10 1951; TOTSA 1951
+- Osvaldo Héctor Cruz (1931): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1951; Playmaker 1953, 1955
+- Osvaldo Pablo Ferretti (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1951
+- René Enrique Seghini (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1951
+- Adalberto Omar Rodríguez (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1952; AllRookie 1952
+- Antonio Osvaldo Barta (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1952
+- Eduardo Ricagni (1926): rasgos. Premios: Golden Boot 1952; N10 1952; TOTSA 1952
+- Enrique Constantino Cerioni (1918): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1952
+- Ernesto Bernardo Álvarez (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1952
+- Ernesto Grillo (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1952
+- Héctor Grisetti (1923): altura y peso (estimados), rasgos. Premios: Guante 1952
+- Héctor Juan Ferrari (1924): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1952
+- Héctor Mario Catoira (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1952
+- Luis Oscar Gaggino (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1952
+- Manuel Alberto Murúa (1931): altura y peso (estimados), rasgos. Premios: Playmaker 1952; SUB 1959
+- Norberto Conde (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1952; MIP 1953; TOTSA 1953, 1954; N10 1954
+- Pascasio Gilberto Sola (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1952, 1953
+- Rodolfo Micheli (1930): altura y peso (estimados), rasgos. Premios: ROY 1952; AllRookie 1952; WNG 1953, 1954; BDO 1954; TOTSA 1954
+- Alfredo Ricardo Pérez (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: CB 1953; TOTSD 1953, 1954, 1956, 1957
+- Arnaldo Balay (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1953
+- Eliseo Prado (1929): altura y peso (estimados), rasgos. Premios: TOTSA 1953; Playmaker 1954
+- Ernesto Sansone (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1953; AllRookie 1953
+- Héctor Andrés Barci (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1953
+- Jorge Ismael Ruiz (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1953, 1957
+- Oscar Alberto Massei (1934): muerte (vacía, nacido antes de 1940). Premios: AllRookie 1953; Golden Boot 1955; TOTSA 1955
+- Perfecto Rodríguez (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1953
+- Rafael José García Fierro (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1953, 1957
+- Raúl Francisco Gutiérrez (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1953; TOTSA 1953
+- Raúl Justo Gómez (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1953
+- Urbano Agustín Reynoso (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1953; MIP 1960
+- Francisco Juan Lombardo (1927): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1954, 1955
+- Gregorio Beraza (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1954
+- Héctor Adolfo de Bourgoing (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1954; AllRookie 1954
+- Iseo Fausto Rosello (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1954
+- Jorge Alfredo Boveri (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1954
+- José Varacka (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1954, 1955, 1960; MID 1955; TOTSD 1963
+- José Yudica (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1954; SUB 1960
+- Ricardo Segundo Bonelli (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1954
+- Ángel Antonio Berni (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1954; TOTSA 1954
+- Antonio Roma (1932): rasgos. Premios: AllRookie 1955; Guante 1962, 1964, 1969; FMVP 1964
+- Benito Cejas (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1955
+- Enrique Horacio Brunetti (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1955
+- Ernesto Bernardo Cucchiaroni (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: WNG 1955
+- Eugenio Aguilar (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1955
+- Federico Roberto Edwards (1931): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1955, 1956, 1957
+- Federico Vairo (1930): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1955, 1956, 1957; CB 1956
+- Francisco Ramón Loiacono (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1955; STR 1955; TOTSA 1955
+- Humberto Maschio (1934): nacimiento (estimado). Premios: BDO 1955; N10 1955; TOTSA 1955, 1956
+- Héctor Abraham Molina (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1955
+- Jorge Carlos Mousegne (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1955, 1956
+- Julio Héctor Ravelli (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1955; AllRookie 1955
+- Mario Alfredo Pavez (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1955
+- Néstor Lucas Cardoso (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1955; TOTSD 1958
+- Oscar Mantegari (1928): altura y peso (estimados), rasgos. Premios: TOTSM 1955, 1956, 1957; DPOY 1957; MID 1957
+- Rogelio Domínguez (1931): rasgos. Premios: Guante 1955
+- Alfredo Hugo Rojas (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1956; AllRookie 1956; MIP 1962; TOTSA 1962, 1965; STR 1965
+- Antonio Valentín Angelillo (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1956; TOTSA 1956
+- Dante Homérico Lugo (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1956
+- Juan Alberto Castro (1934): altura y peso (estimados), rasgos. Premios: Golden Boot 1956; ROY 1956; AllRookie 1956
+- Juan Héctor Guidi (1929): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MID 1956; TOTSM 1956
+- Juan Portaluppi (1930): altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: Playmaker 1956
+- Miguel Antonio Juárez (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1956
+- Nicolás Daponte (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1956
+- Ricardo Fortunato Giménez (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1956
+- Rodolfo Antonio Mascarello (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1956
+- Vladislao Cap (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1956, 1958, 1962, 1963, 1965
+- Eugenio Calla (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1957; TOTSA 1960; SUB 1964
+- Guilermo César Reynoso (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1957; MID 1959; TOTSM 1959, 1961
+- Juan Alberto Bendazzi (1926): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1957
+- Julio Cozzi (1922): rasgos. Premios: Guante 1957
+- Miguel Ángel Ruiz (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1957
+- Norberto Menéndez (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1957; TOTSA 1957; SUB 1965
+- Orlando José Peloso (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1957
+- Osvaldo Lorenzo Biaggio (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1957
+- Roberto Francisco Bellomo (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1957
+- Roberto Zárate (1932): rasgos. Premios: BDO 1957; Golden Boot 1957; MIP 1957; WNG 1957, 1960; FMVP 1957; TOTSA 1957, 1960
+- Rubén Carlos Koroch (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1957; AllRookie 1957
+- Carlos Timoteo Griguol (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MID 1958; TOTSM 1958, 1959, 1961, 1964
+- Eduardo Pascual Federico (1937): altura y peso (estimados), rasgos. Premios: Playmaker 1958; ROY 1958; AllRookie 1958
+- Fernando Alberto Bertral (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1958
+- Héctor Edelmiro Antonio (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1958
+- Indalecio Antonio López (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1958
+- Javier Ambrois (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1958
+- José Miguel Minni (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1958
+- Juan Carlos Murua (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1958
+- Juan Eulogio Urriolabeitia (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1958
+- Marcelo Echegaray (1935): altura y peso (estimados), rasgos. Premios: DPOY 1958; CB 1958; TOTSD 1958, 1960, 1961
+- Oscar Alejo Claria (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1958, 1959, 1961
+- Pedro Enrique Mansilla (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: SUB 1958
+- Pedro Waldemar Manfredini (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1958; TOTSA 1958
+- Rubén Héctor Sosa (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1958; TOTSA 1959, 1960, 1961
+- Ángel Osvaldo Nardiello (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MIP 1958; WNG 1958; TOTSA 1958
+- Ángel Rocha (1923): altura y peso (estimados), rasgos. Premios: Guante 1958
+- Agustín Pedro Ambrosich (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1959; AllRookie 1959
+- Alberto Arcangel Britos (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1959
+- Anacleto Peano (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1959; TOTSM 1961
+- David Carmelo Iñigo (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1959
+- Héctor Osvaldo Facundo (1937): altura y peso (estimados). Premios: Playmaker 1959; MIP 1959; WNG 1959; TOTSA 1959
+- José Rosendo Toledo (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1959
+- Julio César Gianella (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1959
+- Miguel Ángel Sánchez (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: AllRookie 1959
+- Oscar Pablo Rossi (1930): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1959; TOTSA 1959
+- Raúl Martina (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1959
+- Victor Hugo Alarcón (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: ROY 1959; AllRookie 1959
+- Victor Rodolfo Rodríguez (1930): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1959
+- Vladimiro Tarnawsky (1934): rasgos. Premios: Guante 1959
+- Edgardo Jorge D'Ascenzo (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1960; TOTSM 1962
+- Eduardo Restivo (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1960
+- Francisco Rodrigues (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1960
+- Hugo Osvaldo González (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1960; AllRookie 1960
+- Jorge Alberto Maldonado (1928): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1960; TOTSD 1962
+- Martín Canseco (1935): altura y peso (estimados), rasgos. Premios: Playmaker 1960; AllRookie 1960; WNG 1962
+- Osvaldo Carceo (1934): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: STR 1960; TOTSA 1960
+- Ricardo José María Ramacciotti (1933): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1960
+- Silvio Marzolini (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1960, 1961, 1962, 1964, 1965, 1966, 1969; FB 1962, 1964, 1965, 1969
+- Tomás Rolan (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1960, 1962; TOTSM 1963
+- Victor Benítez (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1960
+- Airton Diogo (1941): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1961
+- Carlos Luis Borges (1941): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1961
+- Federico Sacchi (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1961
+- Humberto Indalecio Cancino (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1961
+- Juan Carlos Mesias (1941): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1961
+- Luis Artime (1938): muerte (vacía, nacido antes de 1940). Premios: STR 1961, 1962, 1963, 1964, 1966, 1967; TOTSA 1961, 1962, 1963, 1964, 1966, 1967; BDO 1962, 1967; Golden Boot 1962, 1963, 1966
+- Moacir (1941): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1961; AllRookie 1961
+- Roberto (1941): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1961
+- Roberto Blanco (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1961; TOTSM 1961
+- Adalberto Horacio Marchesi (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1962; AllRookie 1962
+- César Luis Menotti (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: N10 1962; TOTSM 1962, 1963
+- Enrique Santiago Fernández (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1962; AllRookie 1962
+- Jorge Hugo Fernández (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1962
+- Juan Carlos Guzmán (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1962
+- Martín Esteban Pando (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1962
+- Pedro Ladislao Galeano (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1962
+- Roberto Rodolfo Aguirre (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1962
+- Adolfo Vázquez (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1963
+- Horacio Florencio Troche (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1963
+- Juan José Rodríguez (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1963, 1966; N10 1966
+- Julio Héctor San Lorenzo (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1963; AllRookie 1963
+- Mario Rodríguez Varela (1937): altura y peso (estimados), rasgos. Premios: N10 1963; FMVP 1963; TOTSA 1963
+- Néstor Gilberto Subiat (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1963
+- Oscar Raimundo Martín (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1963, 1966
+- Pedro Prospitti (1941): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1963; TOTSM 1963
+- Raúl Armando Savoy (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1963; TOTSM 1967
+- Roberto Fernando Frojuelo Roberto (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1963
+- Roberto Oscar Ferreiro (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: FB 1963; TOTSD 1963, 1964, 1969
+- Carmelo Simeone (1935): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1964
+- Fernando José Arean (1944): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1964
+- José Eduardo Curia (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1964
+- Juan Carlos Carone (1942): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: WNG 1964; TOTSA 1964, 1965, 1967; Golden Boot 1965
+- Néstor José Borgogno (1944): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1964
+- Osvaldo Luis Mura (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1964
+- Roberto Matosas (1944): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1964; TOTSM 1964; AllRookie 1964; TOTSD 1965, 1966
+- Roberto Telch (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1964, 1966, 1968, 1978; MID 1968, 1978
+- Alberto Poletti (1946): rasgos. Premios: AllRookie 1965; Guante 1967
+- Bernardo Acosta (1945): nacimiento (estimado). Premios: AllRookie 1965; Golden Boot 1967; TOTSM 1967
+- Eduardo Raúl Flores (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1965
+- Enrique José Topini (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1965
+- José María Silvero (1932): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1965
+- Juan Carlos Lallana (1937): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1965; SUB 1966
+- Juan Carlos Sarnari (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1965, 1966
+- Olindo Baudilio Guzmán (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1965; AllRookie 1965
+- Rolando Irusta (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1965
+- Alberto Ríos (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1966, 1968; AllRookie 1966
+- Héctor Enrique Notaris (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1966
+- Idalino Monges (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1966
+- Jaime Martinoli (1940): altura y peso (estimados), rasgos. Premios: Playmaker 1966; TOTSA 1966
+- Juan Carlos Rulli (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: MID 1966, 1969; TOTSM 1966, 1969
+- Juan Miguel Echecopar (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1966
+- Osvaldo Alberto Sosa (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1966; AllRookie 1966
+- Roberto Marcelo Salomone (1944): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1966
+- Rubén Osvaldo Díaz (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1966; TOTSD 1966
+- Carlos Oscar Pachame (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1967; TOTSM 1967
+- Carlos Salvador Bilardo (1938): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSM 1967
+- Daniel Alberto Willington (1942): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: N10 1967; TOTSM 1967
+- David Acevedo (1936): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSD 1967
+- Eduardo Luján Manera (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1967
+- Héctor Salvador Minniti (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1967
+- Héctor Yazalde (1946): rasgos. Premios: SUB 1967; AllRookie 1967; TOTSA 1969, 1970; BDO 1970; STR 1970
+- Jorge Osvaldo Pérez (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1967
+- Jorge Recio (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1967; AllRookie 1967
+- Juan Ramón Verón (1945): rasgos. Premios: FMVP 1967; TOTSA 1967
+- Mario Rodolfo Carnevale (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1967
+- Oscar Malbernat (1944): nacimiento (estimado). Premios: DPOY 1967; FB 1967; TOTSD 1967
+- Ramón Alberto Aguirre Suárez (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: CB 1967; TOTSD 1967
+- Raúl Bernao (1941): nacimiento (estimado), altura y peso (estimados). Premios: Playmaker 1967, 1970
+- Ricardo Elbio Pavoni (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1967, 1971; FB 1971
+- Ricardo Ramón Palma (1944): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1967
+- Roberto Aníbal Tarabini (1940): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: WNG 1967, 1970; TOTSA 1967, 1969, 1970
+- Alberto Gómez (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1968
+- Alfredo Obberti (1945): altura y peso (estimados), rasgos. Premios: Golden Boot 1968; TOTSA 1968, 1971
+- Antonio Rosl (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1968; TOTSD 1968
+- Aurelio José Pascuttini (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1968, 1974; CB 1974
+- Daniel Onega (1945): rasgos. Premios: TOTSA 1968, 1969; STR 1969; N10 1970; TOTSM 1970
+- Edemir Araquem de Melo (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1968
+- Jorge Héctor Olmedo (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1968
+- José Demetrio Solorzano (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1968; TOTSD 1971
+- José Luis Luna (1939): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), muerte (vacía, nacido antes de 1940), rasgos. Premios: TOTSA 1968
+- Juan Vicente Lezcano (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1968
+- Pedro Alexis González (1946): nacimiento (estimado), altura y peso (estimados). Premios: Playmaker 1968, 1969, 1975
+- Rodolfo Fischer (1944): rasgos. Premios: BDO 1968; STR 1968; FMVP 1968; TOTSA 1968, 1969, 1971
+- Sergio Bismark Villar (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1968; TOTSD 1968, 1973; AllRookie 1968
+- Carlos Alberto Bulla (1943): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: Golden Boot 1969; SUB 1971
+- Carlos Manuel Rodríguez (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1969
+- Juan Pablo Garzon (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1969
+- Luis Garisto (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1969
+- Luis Leonardo Recupero (1945): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: N10 1969; TOTSM 1969
+- Miguel Ángel Adorno (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1969
+- Miguel Ángel Alfredo Benito (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1969; N10 1971; TOTSM 1971
+- Orlando José Medina (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1969
+- Osvaldo José Lamelza (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1969
+- Walter Machado Da Silva (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1969; AllRookie 1969
+- Antonio Roberto Cabrera (1944): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1970
+- Carlos Alberto Fenoy (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1970
+- César Augusto Laraignee (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1970
+- Daniel José Tagliani (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1970
+- Franco Frassoldatti (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1970; TOTSD 1970, 1975
+- Luciano Frattura (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1970
+- Pereira Martins Marcos (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1970
+- Roberto Artemio Gramajo (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1970; TOTSA 1970
+- Roberto Domingo Rogel (1943): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1970
+- Victorio Nicolás Cocco (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1970
+- Ángel Antonio Landucci (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1970; MID 1970; TOTSM 1970; AllRookie 1970
+- Ángel Hugo Bargas (1946): rasgos. Premios: CB 1970, 1972; TOTSD 1970, 1972; BDO 1972; DPOY 1972
+- Antonio García Ameijenda (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1971
+- Carlos Alberto Vidal (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1971; TOTSM 1980
+- Francisco Pedro Manuel Sa (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1971, 1976
+- Gustavo Jorge Ripke (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1971
+- Héctor Hugo Eugui (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1971
+- Marcelo Jorge Moreno (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1971
+- Mario Zanabria (1948): rasgos. Premios: TOTSM 1971; FMVP 1974
+- Miguel Ángel López (1942): rasgos. Premios: DPOY 1971; CB 1971; TOTSD 1971
+- Miguel Ángel Mico (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1971
+- Miguel Ángel Santoro (1942): rasgos. Premios: Guante 1971
+- Ricardo José de Rienzo (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1971
+- Santiago Santamaría (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1971; AllRookie 1971; TOTSA 1980, 1982; WNG 1982
+- Carlos Alberto Babington (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1972, 1973, 1974; N10 1973
+- Carlos Ángel López (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1972
+- Edgar Oscar Fernández (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1972; AllRookie 1972
+- Enrique Ernesto Wolff (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1972
+- Enzo Héctor Trossero (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1972; TOTSD 1977, 1978, 1982, 1983
+- Ernesto Enrique Mastrangelo (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1972
+- Horacio Raúl Cordero (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1972
+- Hugo Curioni (1946): altura y peso (estimados), rasgos. Premios: Golden Boot 1972; TOTSA 1972, 1973; STR 1973
+- Humberto Zuccarelli (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1972
+- Héctor Roganti (1948): altura y peso (estimados), rasgos. Premios: AllRookie 1972; Guante 1973
+- Omar Larrosa (1947): nacimiento (estimado), altura y peso (estimados). Premios: Playmaker 1972; TOTSA 1973; TOTSM 1976, 1977; MID 1977
+- Osvaldo Rubén Potente (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1972, 1973, 1974, 1975
+- Ramón Armando Heredia (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1972
+- Ricardo Néstor Rezza (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1972
+- Roberto Mario Esposito (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1972
+- Rubén Oscar Glaria (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1972
+- Zezinho (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1972
+- Baudilio Jauregui (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1973
+- Carlos Alberto Pinasco (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1973
+- Daniel Bertoni (1955): rasgos. Premios: AllRookie 1973; TOTSA 1974, 1976, 1977; WNG 1977; FMVP 1977
+- Daniel Buglione (1947): rasgos. Premios: DPOY 1973; CB 1973; TOTSD 1973
+- Daniel Pedro Killer (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1973
+- Enzo Ferrero (1953): rasgos. Premios: Playmaker 1973
+- Francisco Faustino Russo (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1973
+- Jorge Carrascosa (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1973, 1976; TOTSD 1973, 1976
+- Juan Antonio Gómez Voglino (1947): altura y peso (estimados), rasgos. Premios: Golden Boot 1973; TOTSM 1973
+- Juan Antonio Ramón Burgos (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1973
+- René Orlando Houseman (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1973; WNG 1973, 1976; TOTSA 1973, 1975, 1976, 1977; AllRookie 1973
+- Roberto Mouzo (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1973, 1975, 1976, 1981
+- Rodolfo Domínguez (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1973
+- Rubén Horacio Galletti (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1973
+- Rubén Oscar Peracca (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1973
+- Alfredo Raúl Letanu (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1974
+- Carlos Biasutto (1946): altura y peso (estimados), rasgos. Premios: Guante 1974, 1978, 1980
+- Carlos María García Cambon (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1974
+- Domingo Iellamo (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1974
+- Eduardo Miguel Solari (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1974
+- Jorge Mario Olguin (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1974, 1984, 1985
+- José Jorge González (1946): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1974; TOTSD 1974
+- Juan Miguel Tutino (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1974
+- Miguel Alberto Nicolau (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1974
+- Miguel Ángel Puppo (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1974; AllRookie 1974
+- Oscar Fachetti (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1974
+- Oscar Ramón Fornari (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1974
+- Ramón Boveda (1949): altura y peso (estimados), rasgos. Premios: Playmaker 1974
+- Roberto Cecilio Raúl Cabral (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1974
+- Vicente Alberto Pernia (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1974
+- Walter Mario Trueba (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1974
+- Alejandro Sabella (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1975
+- Carlos Alberto Trullet (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1975
+- Hugo Luis Cabezas (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1975
+- Jorge Armando Sanabria (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1975; AllRookie 1975
+- José Luis Saldaño (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1975; STR 1976
+- Juan José López (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1975, 1979, 1980; TOTSM 1975, 1977, 1979, 1980; SUB 1984
+- Mariano Biondi (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1975
+- Pablo Agustín Comelles (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1975; TOTSD 1975
+- Pedro Alcides Bareiro (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1975
+- Percy Rojas (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1975
+- Abelardo Ramón Cheves (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1976; AllRookie 1976
+- Américo Rubén Gallego (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1976; TOTSM 1976, 1986
+- Augusto Ricardo Sánchez (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1976
+- Carlos Alberto Leone (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1976
+- Daniel Ricardo Astegiano (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1976
+- Darío Felman (1951): rasgos. Premios: FMVP 1976; TOTSA 1976
+- Horacio Antonio Milozzi (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1976
+- Jorge Nelson Forgues (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1976
+- Julio César Falcioni (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1976
+- Luis Mario Cabrera (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1976
+- Miguel Oswaldo González (1952): altura y peso (estimados), rasgos. Premios: Playmaker 1976
+- Rubén José Suñe (1947): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1976
+- Sergio Elio Ángel Fortunato (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1976; TOTSA 1978
+- Víctor Marchetti (1949): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: Golden Boot 1976; N10 1976, 1977; TOTSM 1976, 1977
+- Walter José Mainonis (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1976
+- Alberto Oscar Curini (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1977
+- Antonio Horacio Lobos (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1977
+- Enrique Mario Belloni (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1977
+- Hugo Eduardo Villaverde (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1977, 1982, 1983
+- Héctor Arrieta (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1977; AllRookie 1977
+- Jorge Carlos Pellegrini (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1977
+- Jorge Oscar Santecchia (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1977
+- José Antonio Lencina (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1977; TOTSD 1977
+- José Daniel Van Tuyne (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1977
+- Leopoldo Jacinto Luque (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1977, 1979
+- Norberto Outes (1953): rasgos. Premios: Golden Boot 1977, 1978; STR 1977, 1978; TOTSA 1977, 1978, 1979
+- Roberto Rigante (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1977
+- Roque Alfaro (1956): rasgos. Premios: TOTSM 1977, 1984, 1988; BDO 1988; N10 1988; FMVP 1988
+- Sergio Apolo Robles (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1977
+- Antonio Alzamendi (1957): rasgos. Premios: ROY 1978; AllRookie 1978; TOTSA 1979, 1980, 1981
+- Armando Mario Husillos (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1978; STR 1983; TOTSA 1983
+- Carlos Mazzoni (1951): altura y peso (estimados), rasgos. Premios: DPOY 1978; CB 1978; TOTSD 1978
+- Daniel José Valencia (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1978
+- Edgardo Roberto Di Meola (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1978
+- Fernando Husef Ali (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1978
+- José Hugo Medina (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1978
+- José Luis Pavoni (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1978, 1979, 1980, 1984
+- José Luis Petti (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1978
+- José Omar Reinaldi (1948): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1978
+- Luis Antonio Andreuchi (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: WNG 1978; TOTSA 1978
+- Mario Jesús Marinich (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1978
+- Omar Orlando Atondo (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1978
+- Raúl Modesto Bianchi (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1978
+- Victor Alfredo Bottaniz (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1978; TOTSD 1978
+- Carlos Luis Ischia (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1979
+- Eduardo Omar Saporiti (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1979; TOTSD 1979
+- Félix Lorenzo Orte (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: WNG 1979; TOTSA 1979
+- Guillermo José Trama (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: STR 1979; TOTSA 1979
+- Héctor Alberto Chazarreta (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1979; TOTSD 1979
+- José Rodrigues Neto (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1979; AllRookie 1979
+- Juan Ramón Carrasco (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1979; TOTSM 1981
+- Luis Ramón Pérez Medone (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1979
+- Oscar Feliciano Craiyacich (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1979
+- Osvaldo Héctor Damiano (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1979
+- Pedro Larraquy (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1979
+- Ramón Antonio Ibarra (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1979
+- Ramón Ángel Díaz (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1979; STR 1980; TOTSA 1980
+- Alberto César Tarantini (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1980; TOTSD 1980
+- Alberto Pierino Lattuada (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1980; AllRookie 1980
+- Daniel Edgardo Omar Teglia (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1980
+- Dante Adrián Sanabria (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: WNG 1980; TOTSA 1980
+- Edgardo Bauza (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1980, 1987
+- Edgardo Luis Paruzzo (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1980
+- Heriberto Luis Correa (1949): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1980
+- Hugo Ernesto Gottardi (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1980, 1982
+- Jorge Julio Gutiérrez (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1980
+- Juan Alberto Acosta Silva (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1980
+- Mario Gualberto Alles (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1980
+- Patricio José Hernandez (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1980
+- Víctor Ramos (1958): nacimiento (estimado). Premios: SUB 1980; Golden Boot 1983; TOTSA 1983
+- Adelqui Mario Cornaglia (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1981
+- Adolfino Cañete (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1981
+- Ariel José Krasouski (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1981; AllRookie 1981
+- Carlos Barisio (1951): rasgos. Premios: Guante 1981
+- Carlos Isidro Olaran (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1981
+- Carlos Mario Goyen (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1981
+- Claudio Crocco (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1981
+- Gerónimo Luis Saccardi (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1981; TOTSM 1981
+- Hugo Osmar Perotti (1957): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1981
+- José Luis Cuciuffo (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1981
+- Juan Domingo Antonio Rocchia (1950): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1981, 1982
+- Mario Estanislao Killer (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1981
+- Miguel Ángel Juárez (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: WNG 1981; TOTSA 1981, 1982
+- Oscar Alfredo Garré (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1981, 1984; TOTSD 1984
+- Raúl de la Cruz Chaparro (1951): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1981
+- Roberto Krausemann (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1981
+- Abel Ernesto Herrera (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1982; TOTSD 1982, 1984
+- Carlos Alberto Acuña (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1982
+- Gustavo Adolfo Costas (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1982; TOTSD 1987
+- José Daniel Ponce (1962): rasgos. Premios: FMVP 1982; TOTSM 1982, 1984
+- José Luis Brown (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: CB 1982; TOTSD 1982
+- Marcos Alberto Capocetti (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1982
+- Miguel Ángel Russo (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1982
+- Néstor Rubén Di Luca (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1982
+- Ricardo Omar Giusti (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1982; TOTSM 1982, 1987
+- Roberto Daniel Gasparini (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1982, 1984; N10 1984
+- Roque Erba (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1982
+- Rubén Alcides Molina (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1982
+- Carlos Alberto Arregui (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1983
+- Claudio Oscar Marangoni (1954): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1983; TOTSM 1983
+- Darío José Campagna (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1983
+- Hugo Mario Noremberg (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1983
+- José Raúl Iglesias (1956): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1983, 1985
+- Marcelo Alberto Aldape (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1983
+- Néstor Rolando Clausen (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1983; TOTSD 1983
+- Oscar Américo Agonil (1955): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1983; TOTSD 1983, 1987; FB 1987
+- Osvaldo René Biain (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1983; AllRookie 1983
+- Rubens Enrique Navarro (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1983
+- Rubén Darío Insúa (1958): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1983, 1989
+- Carlos Fernando Navarro Montoya (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1984
+- Eduardo Basigalup (1956): rasgos. Premios: Guante 1984
+- Enrique Ezequiel Borrelli (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1984; AllRookie 1984
+- Gustavo Adrián Yalve (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1984
+- José Antonio Castro (1955): nacimiento (estimado), altura y peso (estimados). Premios: Playmaker 1984; WNG 1984; TOTSA 1984
+- Luis Darío Erramuspe (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1984
+- Manuel Esteban Serrano (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1984
+- Omar Alberto Alegre (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1984
+- Pedro Pablo Pasculli (1960): rasgos. Premios: Golden Boot 1984; TOTSA 1984, 1985; STR 1985
+- Alejandro Alfredo Montenegro (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1985, 1986; TOTSD 1985, 1986
+- Alfredo Santiago Juárez (1965): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1985
+- Claudio Javier Nigretti (1965): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1985
+- Eduardo Hernández (1962): altura y peso (estimados), rasgos. Premios: Playmaker 1985
+- Enrique Vidallé (1952): nacimiento (estimado), rasgos. Premios: Guante 1985
+- Humberto Daniel Gutiérrez (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1985
+- Jorge Villazan (1965): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1985; AllRookie 1985
+- Mario Hernán Videla (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1985
+- Mario Rubén Moyano (1965): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1985
+- Osvaldo Renato Mattei (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1985
+- Victor Hugo Crema (1965): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1985
+- Carlos Daniel Tapia (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1986, 1989
+- Claudio Alberto Morresi (1960): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MID 1986; TOTSM 1986
+- Daniel Fabio Andrada (1966): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1986
+- Héctor Enrique (1963): rasgos. Premios: TOTSM 1986
+- Jorge Manuel Gordillo (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1986
+- José Luis Rodríguez (1965): nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1986, 1988; Golden Boot 1988
+- Juan José Sánchez (1966): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1986
+- Nery Pumpido (1957): rasgos. Premios: Guante 1986
+- Norberto Horacio D'Angelo (1952): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1986
+- Norberto Ortega Sánchez (1966): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1986; AllRookie 1986
+- Néstor Raúl Gorosito (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1986; MID 1989; TOTSM 1989
+- Omar Alberto Bastia (1965): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1986
+- Pedro Catalano (1966): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1986
+- Richard Edunio Tavares (1966): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1986
+- Walter Osvaldo Perazzo (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: STR 1986, 1988; TOTSA 1986, 1988
+- Alfredo Oscar Graciani (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1987, 1989
+- Franco Enrique Navarro (1967): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1987; AllRookie 1987
+- Gustavo Abel Dezotti (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: STR 1987; TOTSA 1987, 1988
+- Hernán Edgardo Díaz (1967): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1987
+- Jorge Alberto Ortega (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1987
+- José Alberto Percudani (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1987
+- Miguel Ángel Colombatti (1967): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1987; N10 1987; TOTSM 1987; AllRookie 1987
+- Norberto Scoponi (1961): rasgos. Premios: Guante 1987, 1988
+- Néstor Fabbri (1969): rasgos. Premios: AllRookie 1987
+- Rafael Alberto Luongo (1967): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1987
+- Walter René Fernández (1959): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSA 1987
+- Abel Eduardo Balbo (1968): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1988
+- Blas Armando Giunta (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1988
+- Carlos Alberto García (1953): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1988
+- Claudio Hugo Zacarías (1966): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1988
+- Jorge Da Silva (1962): rasgos. Premios: ROY 1988; AllRookie 1988
+- Jorge Manuel Díaz (1968): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1988
+- Jorge Pautasso (1962): altura y peso (estimados), rasgos. Premios: DPOY 1988; CB 1988; TOTSD 1988
+- José Luis Villarreal (1968): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1988
+- Juan José Rossi (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1988
+- Luis Enrique Malvarez (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1988
+- Miguel Ángel Ludueña (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1988
+- Roberto Néstor Sensini (1967): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1988; TOTSD 1988
+- Toribio Daniel Aquino (1968): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1988
+- Alberto Acosta (1968): rasgos. Premios: TOTSA 1989
+- Antonio Humberto Vattimos (1969): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1989
+- Carlos Alfaro Moreno (1964): rasgos. Premios: BDO 1989; WNG 1989; FMVP 1989; TOTSA 1989
+- Carlos Patricio Mac Allister (1969): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: SUB 1989
+- Claudio Ariel Sponton (1969): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1989
+- Guillermo Daniel Ríos (1964): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1989
+- Juan Carlos Ramírez (1969): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: AllRookie 1989
+- Juan Ramón Comas (1962): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: MIP 1989; TOTSA 1989
+- Mariano David Dalla Libera (1963): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSM 1989
+- Mario Alfonso Ballarino (1968): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1989
+- Pedro Damián Monzon (1961): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: TOTSD 1989
+- Sergio Ariel Zanetti (1969): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: FB 1989; TOTSD 1989; AllRookie 1989
+- Wilmar Rubens Cabrera (1969): dorsal, foto, personalidad, nacimiento (estimado), altura y peso (estimados), rasgos. Premios: ROY 1989; AllRookie 1989
+
+Con la ficha completa: 91.

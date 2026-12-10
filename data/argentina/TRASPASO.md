@@ -1195,6 +1195,24 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.7.1 (dorsal en las temporadas) y fichas de los premiados.**
+- El usuario: "Sigue habiendo jugadores sin dorsal en los premios que ya
+  armamos. Te pedí que me avises siempre si falta cargarles datos a los
+  jugadores. (Ej. Bochini, Alonso, Fillol, Gatti, etc.)".
+- Causa: las leyendas de la base y los retirados de la planilla tenían el
+  dorsal solo en la ficha (`p.jerseyNumber`), y el juego, en la página del
+  jugador, lo toma de las temporadas. `historicos.ts` lo copia a las
+  temporadas que no lo tienen: 42 retirados. Comprobado contra la v3.6.7:
+  42 jugadores cambian y solo en el dorsal de sus temporadas; validación 0
+  errores. La revisión del 10/12 (`retirados/revision-fichas-2026-12-10.md`)
+  daba "foto y dorsal" completos mirando la ficha y solo los 196 ganadores
+  de los seis premios grandes.
+- `tools/argentina/fichas-premiados.py` (nuevo): lo que falta en las fichas
+  de los 795 premiados de 1931-1989 (`premios/fichas-premiados-2026-12-10.md`):
+  dorsal 589, foto 588, personalidad 588, nacimiento estimado 615, altura y
+  peso estimados 648, muerte vacía de nacidos antes de 1940 296, rasgos 679;
+  completos 91. Pendiente: qué hacer con los dorsales (¿el de su puesto?).
+
 **10/12/2026: v3.6.7 (escudos en imgur, fotos de El Gráfico, SUB 1969).**
 - El usuario mandó los 87 períodos de footballkitarchive pasados a imgur
   (grandes y chicos aparte, con notas): "Con estos escudos, quiero que
