@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 10/12/2026. Última versión: **v3.6.5**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.5_futbol.json`, sha256
-`f04e1f27acbf0f3c3d9febc9f3a786d89f7cfa88d804797676e7993c4435e2d0`; las anteriores, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 10/12/2026. Última versión: **v3.6.6**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.6_futbol.json`, sha256
+`d635318672e02aaf51823640bb90a489fe6974d842c1ab9d64a8f41192cc2cea`; las anteriores, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,27 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026: v3.6.6 (todo lo de los borradores v.3.6.5.1 a v.3.6.5.12).**
+- El usuario: "Con todo esto, creo que podemos comenzar la carga de la
+  v.3.6.6.0" (se llama v3.6.6, como las demás). Lo que trae, en los
+  borradores de abajo: hermanos Comas, estadísticas de playoffs de
+  1931-1989, WNG 1962 Canseco, las listas de retirados del 10/12 (arqueros
+  y Guantes de Oro, FMVP, fotos, Cerviño 1926...), las jerarquías (las
+  cinco, las 13 de los premiados, Borghi +15), FMVP 1948 Cerviño y 1951
+  Boyé, Guante 1985 Vidallé con tope 71, BDO 1985 Bochini, las avanzadas de
+  1931-1989 como el juego y el GOAT (Labruna, Bochini, Moreno, Erico).
+- Control previo bien; armado en 51 segundos; misma huella que el borrador
+  `v.3.6.5.12`. Validación del esquema, 0 errores. Auditoría: 61 controles,
+  5 con alertas, las mismas de siempre (draft, arqueros sin tiro, altura,
+  edades, mismo nombre).
+- Control de las 9 listas de retirados del 10/12: 461 cambios mirados, 460
+  en el archivo; el que falta, a propósito: la muerte de Soriano en 1946
+  (lista 2026-12-10), que el usuario cambió después a 2011. La lista
+  2026-12-10-4 nombra a Cerviño nacido en 1928 (después, 1926): controlada
+  con una copia con 1926, 130 de 130.
+- Páginas (retirados, escalera, premios y escudos) con la v3.6.6, en los
+  mismos links. Sale de la carpeta la v3.6.3.
 
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.12`): las avanzadas de 1931-1989 como el juego; GOAT retocado.**
 - El usuario: "Armá la herramienta para calcularlas como el juego."
