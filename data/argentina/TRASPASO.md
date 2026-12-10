@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 10/12/2026. Última versión: **v3.6.4** (más el borrador del 10/12: tope de 43 por año, 5 homónimos separados y sin ascenso; ver la bitácora)
-(`data/argentina/BBGM_Argentina_2026_v.3.6.4_futbol.json`, sha256
-`7cc529ef5aa24d250e6114c2d1f554150c6221ec589f63095a4d0ec60ce7669d`; las anteriores, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 10/12/2026. Última versión: **v3.6.5**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.5_futbol.json`, sha256
+`f04e1f27acbf0f3c3d9febc9f3a786d89f7cfa88d804797676e7993c4435e2d0`; las anteriores, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026: v3.6.5 (escudos por época; con el borrador del 10/12: tope de 43 por año, 5 homónimos separados y sin ascenso).**
+- El usuario, con la primera lista de la página de escudos: "Con esto,
+  quiero que cargues una nueva versión/parche. (El resto de los períodos no
+  modificados quedan exactamente igual que ahora)". Guardada tal cual en
+  `escudos/listas/2026-12-10.txt`; `escudos-lista.ts` la pasa a
+  `escudos/escudos.json` (95 períodos de 29 clubes; el link de BAN
+  1931-2008, sin los parámetros de rastreo utm, con el escrito en
+  "original"). Un período nuevo manda sobre los años que pisa de uno ya
+  cargado; lo que no está en la lista queda como estaba.
+- `escudos.ts`, último paso de `armar-v2.sh` (después de `salon`; el
+  Salón de la Fama escribe ahora `salon.json`): a cada temporada guardada
+  del club dentro del período le pone ese escudo (`imgURL`; `imgURLSmall` =
+  el chico o el mismo). 925 temporadas de 29 clubes. Sin "hasta" (EST
+  2026-, GIM 1956-) cambia también el escudo de hoy del club en el archivo;
+  `equipos.csv` no se tocó (sigue con el de antes, que el paso `base` pone y
+  `escudos.ts` reemplaza). 20 períodos sin temporadas en el archivo (los
+  años 1990-2025 que no tienen fila: HUR 1988-2011, RIV 1993-2006, EST
+  1990-2025...) quedan guardados para cuando las haya.
+- El Pulga Rodríguez (el usuario, 10/12: "la temporada 2009-10 con
+  Atlético Tucumán fue en Primera División (29 partidos, 8 goles, 2
+  asistencias). El resto (2008-09, 2010-11/2015) fue en Segunda. A partir
+  de 2016... Primera otra vez"): ya estaba así en `carreras/rodriguez.json`
+  y en el archivo (2010 ATU, 37 partidos en la escala del motor); mi
+  resumen anterior decía "Atlético Tucumán 2008-2015" y confundía.
+- Página de escudos (mismo link): muestra lo ya cargado (claro en la tira y
+  la lista de cada club) y lo nuevo encima; avisa qué años reemplaza; borra
+  sola de lo anotado lo que ya está en el archivo (también con el link
+  original de BAN).
+- Versión v3.6.5: control previo bien; armado en 38 segundos; validación
+  del esquema, 0 errores. Contra el borrador `v.3.6.4.1`: sin los escudos,
+  el archivo es idéntico; con ellos, 925 temporadas con otro escudo y 2
+  escudos de hoy (EST y GIM). Control de las listas de retirados:
+  2026-12-09, 300 de 300; 2026-12-09-2, 12 de 12. Sale de la carpeta la
+  v3.6.2.
 
 **10/12/2026 (sin versión nueva, borrador `v.3.6.4.1`): tope de 43 por año, 5 homónimos separados, sin partidos de ascenso y página de escudos.**
 - El usuario: "1. Aplica el tope de 43 para el año entero. 2. Separa a los

@@ -1,0 +1,100 @@
+Con esto, quiero que cargues una nueva versión/parche.
+
+(El resto de los períodos no modificados quedan exactamente igual que ahora)
+
+ESCUDOS
+ARG 1931-1954: https://www.footballkitarchive.com/static/logos/cXHfu1UWiL11Qmn/argentinos-juniors-1940-1954-logo.png
+ARG 1955-1976: https://www.footballkitarchive.com/static/logos/yVVzOudjsFqQztw/argentinos-juniors-1954-1960-logo.png
+ARG 1977-2011: https://www.footballkitarchive.com/static/logos/c1WAZnwMtuY2oAo/argentinos-juniors-1976-1985-logo.png
+BOC 1931-1932: https://www.footballkitarchive.com/static/logos/Vma8XYhBQeOSPGe/boca-juniors-1922-1932-logo.png
+BOC 1933-1955: https://www.footballkitarchive.com/static/logos/Ls4B3YsFBJNepsw/boca-juniors-1932-1955-logo.png
+BOC 1956-1969: https://www.footballkitarchive.com/static/logos/X6DA91vkQsuTR01/boca-juniors-1960-1970-logo.png
+BOC 1970-1996: https://www.footballkitarchive.com/static/logos/thumb/XUctZsoSLKJjaBw/boca-juniors-1970-1996-logo.png
+HUR 1931-1956: https://www.footballkitarchive.com/static/logos/wWN2a1LHe6ZFRjc/ca-huracan-1933-1957-logo.png
+HUR 1957-1972: https://www.footballkitarchive.com/static/logos/E5CiCKkU46XwNyU/ca-huracan-1957-1973-logo.png
+HUR 1973-1987: https://www.footballkitarchive.com/static/logos/MUUKMZ6771eNPyj/ca-huracan-1973-1988-logo.png
+HUR 1988-2011: https://www.footballkitarchive.com/static/logos/uIeeD1VMy17QjOd/ca-huracan-1988-2011-logo.png
+RIV 1931-1940: https://www.footballkitarchive.com/static/logos/CHQyzO771W9uKke/river-plate-1932-1933-logo.png | chico: https://www.footballkitarchive.com/static/logos/huRQluhGCpvJEss/river-plate-1936-1938-logo.png
+RIV 1941-1949: https://www.footballkitarchive.com/static/logos/pl1mT8uUhfKPxWL/river-plate-1941-1949-logo.png
+RIV 1950-1969: https://www.footballkitarchive.com/static/logos/ktWTQiw8nszrRSs/river-plate-1950-1970-logo.png
+RIV 1970-1984: https://www.footballkitarchive.com/static/logos/Pj2GCz4sJ0voeUA/river-plate-1970-1985-logo.png
+RIV 1985-1992: https://www.footballkitarchive.com/static/logos/OfzgDEKYDO9Wjcc/river-plate-1986-1993-logo.png | chico: https://www.footballkitarchive.com/static/logos/5I3vwz2xEFOvevx/river-plate-1985-1986-logo.png
+RIV 1993-1998: https://www.footballkitarchive.com/static/logos/JnQ0jDhhDPpFm9H/river-plate-1993-1998-logo.png
+RIV 1999-2006: https://www.footballkitarchive.com/static/logos/s2b4cJz4LFUqKmE/river-plate-1998-2006-logo.png
+RIV 2007-2022: https://www.footballkitarchive.com/static/logos/TeCAlNJ0D3D13Kt/river-plate-2014-2022-logo.png
+SLO 1931-1940: https://www.footballkitarchive.com/static/logos/24OKpKoIRSepycl/ca-san-lorenzo-1921-1941-logo.png
+SLO 1941-1953: https://www.footballkitarchive.com/static/logos/Q2Uje8t0xB2KC4C/ca-san-lorenzo-1941-1954-logo.png
+SLO 1954-1960: https://www.footballkitarchive.com/static/logos/ryTsf3RwuiHQ8Km/ca-san-lorenzo-1954-1960-logo.png
+SLO 1961-1994: https://www.footballkitarchive.com/static/logos/bOw7uoQK2g61CSl/ca-san-lorenzo-1960-1994-logo.png
+SLO 1995-2007: https://www.footballkitarchive.com/static/logos/BU17qu7IfsZ7YvV/ca-san-lorenzo-2002-2007-logo.png
+VEL 1931-1934: https://www.footballkitarchive.com/static/logos/5Ky7xTcNe4YCDW0/velez-sarsfield-1930-1933-logo.png
+VEL 1935-1942: https://www.footballkitarchive.com/static/logos/UH4J78wqfituVit/velez-sarsfield-1934-1941-logo.png
+VEL 1943-1961: https://www.footballkitarchive.com/static/logos/gTvGJBptyZaGvax/velez-sarsfield-1943-1954-logo.png
+VEL 1962-1984: https://www.footballkitarchive.com/static/logos/wH2KvEKVrFZQysp/velez-sarsfield-1962-1984-logo.png
+VEL 1985-1991: https://www.footballkitarchive.com/static/logos/TpiJjQseHM72vDQ/velez-sarsfield-1989-1991-logo.png
+VEL 1992-1994: https://www.footballkitarchive.com/static/logos/mFl2TJm7mMDUgNk/velez-sarsfield-1992-1994-logo.png | chico: https://www.footballkitarchive.com/static/logos/TpiJjQseHM72vDQ/velez-sarsfield-1989-1991-logo.png
+VEL 1995-2000: https://www.footballkitarchive.com/static/logos/u0wMDaC4Wx38suZ/velez-sarsfield-1994-1997-logo.png | chico: https://www.footballkitarchive.com/static/logos/TpiJjQseHM72vDQ/velez-sarsfield-1989-1991-logo.png
+VEL 2001-2004: https://www.footballkitarchive.com/static/logos/ew9uHFBpVSP6mUv/velez-sarsfield-2001-2004-logo.png | chico: https://www.footballkitarchive.com/static/logos/TpiJjQseHM72vDQ/velez-sarsfield-1989-1991-logo.png
+IND 1931-1949: https://www.footballkitarchive.com/static/logos/GxMNbktziWmF2e1/ca-independiente-1930-1940-logo.png
+IND 1950-1982: https://www.footballkitarchive.com/static/logos/EKAKvguQd1qFq9V/ca-independiente-1950-1977-logo.png
+IND 1983-1987: https://www.footballkitarchive.com/static/logos/vAMSJtITl66KQ6I/ca-independiente-1983-1987-logo.png
+RAC 1931-1933: https://www.footballkitarchive.com/static/logos/Ws7q8BiYfQqgbz5/racing-club-de-avellaneda-1929-1934-logo.png | chico: https://www.footballkitarchive.com/static/logos/yX4UVSN1oRyj4zy/racing-club-de-avellaneda-1918-1920-logo.png
+RAC 1934-1936: https://www.footballkitarchive.com/static/logos/m4ktuEnm5QVh5lF/racing-club-de-avellaneda-1934-1936-logo.png | chico: https://www.footballkitarchive.com/static/logos/yX4UVSN1oRyj4zy/racing-club-de-avellaneda-1918-1920-logo.png
+RAC 1937-1941: https://www.footballkitarchive.com/static/logos/0JRkWUCBrgy7uln/racing-club-de-avellaneda-1936-1941-logo.png
+RAC 1942-1966: https://www.footballkitarchive.com/static/logos/5gMJYYrIfZW93Uh/racing-club-de-avellaneda-1941-1950-logo.png
+RAC 1967-1974: https://www.footballkitarchive.com/static/logos/rOr0JuPP6GVwWim/racing-club-de-avellaneda-1967-1974-logo.png
+RAC 1975-1990: https://www.footballkitarchive.com/static/logos/E2KwLdgxFZdC4vD/racing-club-de-avellaneda-1974-1990-logo.png
+RAC 1991-2013: https://www.footballkitarchive.com/static/logos/JGVhDE6a5n0RTAj/racing-club-de-avellaneda-2001-2006-logo.png
+BAN 1931-2008: https://upload.wikimedia.org/wikipedia/commons/8/88/Escudo_Banfield_final.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original
+BAN 2009-2014: https://www.footballkitarchive.com/static/logos/7Dg6vTylA7XlPy3/ca-banfield-2009-2014-logo.png
+PLA 1931-2025: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Escudo_del_Club_Alt%C3%A9tico_Platense._%281970s_created_logo%29.svg/500px-Escudo_del_Club_Alt%C3%A9tico_Platense._%281970s_created_logo%29.svg.png
+LAN 1931-1935: https://www.footballkitarchive.com/static/logos/h37QbKtV4MJXEwS/ca-lanus-1931-1932-logo.png
+LAN 1936-1949: https://www.footballkitarchive.com/static/logos/vqM0vO4NxwwKn5f/ca-lanus-1935-1937-logo.png
+LAN 1950-1960: https://www.footballkitarchive.com/static/logos/8mleh1tZvGb8qT5/ca-lanus-1950-1955-logo.png
+LAN 1961-1974: https://www.footballkitarchive.com/static/logos/qOxsO4tzPK28knX/ca-lanus-1960-1974-logo.png
+LAN 1975-2003: https://www.footballkitarchive.com/static/logos/WFRRapYoSz5U8Sb/ca-lanus-1977-1980-logo.png
+LAN 2004-2016: https://www.footballkitarchive.com/static/logos/DDB7lieYKoktzTE/ca-lanus-2004-2007-logo.png
+TIG 1931-1970: https://www.footballkitarchive.com/static/logos/ladJUH3icF1TEl8/ca-tigre-1970-logo.png
+TIG 1971-2019: https://www.footballkitarchive.com/static/logos/3bAYyqZy7Jmw5IF/ca-tigre-2003-2020-logo.png
+EST 1931-1950: https://www.footballkitarchive.com/static/logos/055OSL7V4LeOmv1/estudiantes-1934-1950-logo.png
+EST 1951-1989: https://www.footballkitarchive.com/static/logos/60rOeRCVLbu3oij/estudiantes-1968-1982-logo.png
+EST 1990-1998: https://www.footballkitarchive.com/static/logos/RVDvKPVum7xtkB9/estudiantes-1996-1998-logo.png | chico: https://www.footballkitarchive.com/static/logos/2B7wg8SAYo9elYq/estudiantes-1994-1996-logo.png
+EST 1999-2004: https://www.footballkitarchive.com/static/logos/f7FcrzajufFRUXN/estudiantes-2000-2004-logo.png | chico: https://www.footballkitarchive.com/static/logos/2B7wg8SAYo9elYq/estudiantes-1994-1996-logo.png
+EST 2005-2010: https://www.footballkitarchive.com/static/logos/UiabLONN7S29DCb/estudiantes-2007-2009-logo.png | chico: https://www.footballkitarchive.com/static/logos/2B7wg8SAYo9elYq/estudiantes-1994-1996-logo.png
+EST 2011-2018: https://www.footballkitarchive.com/static/logos/hBvtGzEJ938uJDj/estudiantes-2010-2012-logo.png | chico: https://www.footballkitarchive.com/static/logos/2B7wg8SAYo9elYq/estudiantes-1994-1996-logo.png
+EST 2019-2025: https://www.footballkitarchive.com/static/logos/y1jBg2LeUEriUm7/estudiantes-2019-2025-logo.png | chico: https://www.footballkitarchive.com/static/logos/wtunKebaPWT8Jub/estudiantes-2020-2025-logo.png
+EST 2026-: https://www.footballkitarchive.com/static/logos/vVU0mZAMh2NOR6l/estudiantes-2026-logo.png | chico: https://www.footballkitarchive.com/static/logos/uMO0ghJP389iwAq/estudiantes-2026-logo.png
+GIM 1931-1955: https://www.footballkitarchive.com/static/logos/NZfRZ0oqFwtTfVQ/gimnasia-y-esgrima-la-plata-1929-1941-logo.png
+GIM 1956-: https://www.footballkitarchive.com/static/logos/Zx09aAamzY7hrdF/gimnasia-y-esgrima-la-plata-1971-1992-logo.png | chico: https://www.footballkitarchive.com/static/logos/Zx09aAamzY7hrdF/gimnasia-y-esgrima-la-plata-1971-1992-logo.png
+BEL 1931-2025: https://www.footballkitarchive.com/static/logos/yOrHCuL8evw0SC7/ca-belgrano-2012-logo.png
+TAL 1931-2005: https://www.footballkitarchive.com/static/logos/rRMUTiuAmdjta2l/talleres-de-cordoba-1977-2005-logo.png
+COL 1931-1966: https://www.footballkitarchive.com/static/logos/xMzTY6sItkbR3ff/colon-de-santa-fe-1934-1960-logo.png
+COL 1967-1994: https://www.footballkitarchive.com/static/logos/EnW1unYZRmqL3qX/colon-de-santa-fe-2008-2021-logo.png
+COL 1995-1998: https://www.footballkitarchive.com/static/logos/ecRfgPiWzTcObDK/colon-de-santa-fe-1995-1998-logo.png
+COL 1999-2007: https://www.footballkitarchive.com/static/logos/XexLsQXasOsQ0de/colon-de-santa-fe-1998-2008-logo.png
+COL 2008-2020: https://www.footballkitarchive.com/static/logos/EnW1unYZRmqL3qX/colon-de-santa-fe-2008-2021-logo.png
+UNI 1931-1994: https://www.footballkitarchive.com/static/logos/opIdRf2DtUurcn4/union-de-santa-fe-1995-2005-logo.png
+ROS 1931-1975: https://www.footballkitarchive.com/static/logos/eXwPP8Ph32oDULU/rosario-central-1903-1964-logo.png
+ROS 1976-1983: https://www.footballkitarchive.com/static/logos/QoETVeMEhnVvIkf/rosario-central-1976-1983-logo.png
+ROS 1984-1989: https://www.footballkitarchive.com/static/logos/fnmo8nx2tgtct50/rosario-central-1987-1989-logo.png
+ROS 1990-1995: https://www.footballkitarchive.com/static/logos/zws5dRkcPugIE8S/rosario-central-1989-1992-logo.png
+ROS 1996-2019: https://www.footballkitarchive.com/static/logos/pMJ2IzXzHECb6rz/rosario-central-2000-2004-logo.png | chico: https://www.footballkitarchive.com/static/logos/REpDS5UC06nkfpd/rosario-central-2004-2007-logo.png
+NOB 1931-1944: https://www.footballkitarchive.com/static/logos/gndwBLoK6dIBEp5/newell-s-old-boys-1934-1942-logo.png
+NOB 1945-1952: https://www.footballkitarchive.com/static/logos/aSh3xZ6jNLPQHf9/newell-s-old-boys-1945-1950-logo.png
+NOB 1953-1987: https://www.footballkitarchive.com/static/logos/nNHr4LV7DCB7zOV/newell-s-old-boys-1955-1959-logo.png
+NOB 1988-1990: https://www.footballkitarchive.com/static/logos/y4yl8qKbyvT2tVj/newell-s-old-boys-1989-1990-logo.png
+NOB 1991-1997: https://www.footballkitarchive.com/static/logos/Mq47B1vbC6K92Ao/newell-s-old-boys-1990-1997-logo.png
+NOB 1998-2013: https://www.footballkitarchive.com/static/logos/9AWFvAl257jQ541/newell-s-old-boys-2011-2013-logo.png
+GOD 1974-1974: https://i.imgur.com/x7jy2eb.png
+ATU 1973-2003: https://www.footballkitarchive.com/static/logos/l78VttrsaurCw3Y/atletico-tucuman-1980-2003-logo.png
+CCO 1967-2024: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Escudo_del_Club_Central_C%C3%B3rdoba_de_Santiago_del_Estero._%281970s_created_logo%29.svg/3840px-Escudo_del_Club_Central_C%C3%B3rdoba_de_Santiago_del_Estero._%281970s_created_logo%29.svg.png
+FCO 1931-1942: https://www.footballkitarchive.com/static/logos/Bg8H46LcXa0dmZZ/ferro-carril-oeste-1932-1943-logo.png
+CHA 1931-1956: https://www.footballkitarchive.com/static/logos/airglk3XLl6Iq0X/chacarita-juniors-1940-1956-logo.png
+CHA 1957-1966: https://www.footballkitarchive.com/static/logos/w1PL68NG0RMfi5w/chacarita-juniors-1960-1967-logo.png
+CHA 1967-1971: https://www.footballkitarchive.com/static/logos/5volbTTjtuBoYC0/chacarita-juniors-1967-1971-logo.png
+OLI 1984-1985: https://i.imgur.com/yRtshwN.png
+GJU 1931-1979: https://www.footballkitarchive.com/static/logos/XdXIuyhqv7MfzWR/gimnasia-y-esgrima-de-jujuy-1931-1980-logo.png
+GJU 1980-2007: https://www.footballkitarchive.com/static/logos/zsYjeSfrOwMJX5j/gimnasia-y-esgrima-de-jujuy-1980-2007-logo.png
+GJU 2008-2013: https://www.footballkitarchive.com/static/logos/rMOWaXxsh8DZBz0/gimnasia-y-esgrima-de-jujuy-2010-2013-logo.png
+PAT 1978-2021: https://i.imgur.com/1I5snKI.png
+ARM 1988-1989: https://i.imgur.com/bxDyyI8.png

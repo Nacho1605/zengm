@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Escudos por época</title>
-<meta name="claude:search" content="Planilla para anotar el escudo de cada club de fútbol por períodos de años, con el link de la imagen. Cada club tiene una tira de tiempo de 1931 a 2026 que muestra sus temporadas y los períodos ya anotados. Al final se copia una lista de texto con todos los períodos. Hermana de las páginas de escalera, retirados y premios.">
+<meta name="claude:search" content="Planilla para anotar el escudo de cada club de fútbol por períodos de años, con el link de la imagen. Cada club tiene una tira de tiempo de 1931 a 2026 que muestra sus temporadas, los escudos ya cargados y los períodos nuevos. Al final se copia una lista de texto con todos los períodos. Hermana de las páginas de escalera, retirados y premios.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
 /* VOICE: hermana de la escalera, retirados y premios; planilla de trabajo, tranquila.
@@ -70,7 +70,8 @@ input:focus-visible, button:focus-visible, select:focus-visible, a:focus-visible
 .n.si { color: var(--accent); }
 .editor { padding: 6px 14px 14px; display: grid; gap: 8px; background: var(--accent-soft); }
 .hoy { font-size: 0.9rem; color: var(--muted); }
-.hoy a, .per a { color: var(--accent); font-weight: 600; }
+.hoy a, .per a, .cargados a { color: var(--accent); font-weight: 600; }
+.cargados { margin: 0; padding-left: 1.2em; font-size: 0.9rem; color: var(--muted); columns: 2 18em; }
 .per { display: grid; grid-template-columns: 6.2em 6.2em minmax(0, 2fr) minmax(0, 1.2fr) auto auto; gap: 6px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 8px; padding: 8px; }
 .per input { width: 100%; }
 .per .msg { grid-column: 1 / -1; font-size: 0.85rem; }
@@ -103,12 +104,12 @@ textarea { width: 100%; min-height: 8em; margin: 8px 0; }
 	<div class="cab">
 		<div>
 			<h1>Escudos por época</h1>
-			<p class="sub">Anotá el escudo de cada club por períodos de años, con el link de la imagen. "Hasta" vacío = hasta hoy (también cambia el escudo actual). Las temporadas sin período quedan con el escudo de hoy. La página no puede mostrar las imágenes: con "abrir" se ven en otra pestaña. Copiá la lista y pegala en el chat. <span id="version"></span></p>
+			<p class="sub">Anotá el escudo de cada club por períodos de años, con el link de la imagen. En la tira, lo ya cargado en el archivo va claro y lo que anotás, fuerte: lo nuevo manda sobre esos años y el resto queda como está. "Hasta" vacío = hasta hoy (también cambia el escudo de hoy). Las temporadas sin período quedan con el escudo de hoy. La página no puede mostrar las imágenes: con "abrir" se ven en otra pestaña. Copiá la lista y pegala en el chat. <span id="version"></span></p>
 		</div>
 		<div class="cifras">
-			<div class="cifra"><b id="cCub">0</b><span id="cCubT">temporadas con escudo anotado</span></div>
-			<div class="cifra"><b id="cPer">0</b><span>períodos anotados</span></div>
-			<div class="cifra"><b id="cClu">0</b><span>clubes</span></div>
+			<div class="cifra"><b id="cCub">0</b><span id="cCubT">temporadas con el escudo de su época</span></div>
+			<div class="cifra"><b id="cPer">0</b><span>períodos nuevos en tu lista</span></div>
+			<div class="cifra"><b id="cClu">0</b><span>clubes con escudos por época</span></div>
 		</div>
 	</div>
 	<div class="barra">
@@ -116,7 +117,7 @@ textarea { width: 100%; min-height: 8em; margin: 8px 0; }
 		<select id="filtro" aria-label="Qué clubes mostrar">
 			<option value="con">Con temporadas en el archivo</option>
 			<option value="todos">Todos los clubes</option>
-			<option value="anotados">Con períodos anotados</option>
+			<option value="anotados">Con escudos cargados o anotados</option>
 			<option value="activos">Los 30 de 2026</option>
 		</select>
 		<span class="aviso-ap" id="avisoAp"></span>
@@ -188,6 +189,10 @@ function revisar(c) {
 		for (const b of sanos) if (a !== b && a.d <= b.h && b.d <= a.h) a.mal.push(`se pisa con ${b.d}-${b.abierto ? "hoy" : b.h}`);
 	}
 	for (const a of sanos) if (!a.mal.length && !a.abierto && !c.temporadas.some((t) => t >= a.d && t <= a.h)) a.av.push("ninguna temporada de este período está en el archivo");
+	for (const a of sanos) {
+		const pisa = c.ap.filter((b) => !a.mal.length && a.d <= b.h && b.d <= a.h);
+		if (pisa.length) a.av.push(`reemplaza lo cargado en ${pisa.map((b) => `${b.d}-${b.abierto ? "hoy" : b.h}`).join(", ")} (en esos años)`);
+	}
 	return res;
 }
 const color = (i) => `var(--p${(i % 3) + 1})`;
@@ -196,10 +201,13 @@ function tira(c, res) {
 	const x = (a) => a - DESDE;
 	let s = `<rect x="0" y="12.6" width="${ANIOS}" height="0.8" fill="var(--line)"/>`;
 	for (const [a, b] of tramos(c.temporadas)) s += `<rect x="${x(a)}" y="10" width="${b - a + 1}" height="6" fill="var(--muted)" opacity="0.6"/>`;
+	c.ap.forEach((a, i) => { s += `<rect x="${x(a.d)}" y="1" width="${a.h - a.d + 1}" height="7" fill="${color(i)}" opacity="0.4"/>`; });
 	res.forEach((r, i) => { if (!r.mal.length) s += `<rect class="p" x="${x(r.d)}" y="1" width="${r.h - r.d + 1}" height="7" rx="0.6" fill="${color(i)}"/>`; });
 	return `<svg class="tira" viewBox="0 0 ${ANIOS} 17" preserveAspectRatio="none" role="img" aria-label="Temporadas y períodos de ${esc(c.abr)}">${s}</svg>`;
 }
-const cubiertas = (c, res) => c.temporadas.filter((t) => res.some((r) => !r.mal.length && t >= r.d && t <= r.h)).length;
+const cubre = (c, res, t) => res.some((r) => !r.mal.length && t >= r.d && t <= r.h) || c.ap.some((a) => t >= a.d && t <= a.h);
+const cubiertas = (c, res) => c.temporadas.filter((t) => cubre(c, res, t)).length;
+const etiqueta = (c, n) => (n ? `${n} nuevo${n > 1 ? "s" : ""}` : c.ap.length ? `${c.ap.length} carg.` : "–");
 
 function filaHtml(c) {
 	const res = revisar(c), n = res.filter((r) => !r.mal.length).length;
@@ -208,7 +216,7 @@ function filaHtml(c) {
 		<span class="abr"><span class="color" style="background:${esc(c.colores[0])};border-color:${esc(c.colores[1] || c.colores[0])}"></span>${esc(c.abr)}</span>
 		<span class="nom">${esc(c.club)}<small>${esc(c.ciudad)} · ${esc(temps)}</small></span>
 		${tira(c, res)}
-		<span class="n${n ? " si" : ""}">${n ? `${n} per.` : "–"}</span></summary></details>`;
+		<span class="n${n ? " si" : ""}">${etiqueta(c, n)}</span></summary></details>`;
 }
 function perHtml(p, i) {
 	return `<div class="per" data-i="${i}" style="--c:${color(i)}">
@@ -226,7 +234,9 @@ function abrirEditor(det) {
 	if (!ed) { ed = document.createElement("div"); ed.className = "editor"; det.append(ed); }
 	const hoy = c.logo ? `<a href="${esc(c.logo)}" target="_blank" rel="noopener">abrir</a>` : "sin escudo";
 	const chico = c.logoChico ? ` · chico: <a href="${esc(c.logoChico)}" target="_blank" rel="noopener">abrir</a>` : "";
-	ed.innerHTML = `<div class="hoy">Escudo de hoy: ${hoy}${chico}</div>${periodos(c.tid).map(perHtml).join("")}
+	const abrir = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">abrir</a>`;
+	const cargados = c.ap.length ? `<div class="hoy">Ya cargados en el archivo:</div><ul class="cargados">${c.ap.map((a) => `<li>${a.d}-${a.abierto ? "hoy" : a.h}: ${abrir(a.link)}${a.chico ? ` · chico: ${abrir(a.chico)}` : ""}</li>`).join("")}</ul>` : "";
+	ed.innerHTML = `<div class="hoy">Escudo de hoy: ${hoy}${chico}</div>${cargados}${periodos(c.tid).map(perHtml).join("")}
 		<div><button class="btn sec chico agregar" type="button">Agregar período</button></div>`;
 	refrescar(c);
 }
@@ -237,7 +247,7 @@ function refrescar(c) {
 	if (det) {
 		det.querySelector(".tira").outerHTML = tira(c, res);
 		const n = res.filter((r) => !r.mal.length).length, el = det.querySelector(".n");
-		el.textContent = n ? `${n} per.` : "–";
+		el.textContent = etiqueta(c, n);
 		el.classList.toggle("si", n > 0);
 		det.querySelectorAll(".per").forEach((row, i) => {
 			const r = res[i];
@@ -270,10 +280,10 @@ function totales() {
 	let cub = 0, per = 0, clu = 0;
 	for (const c of datos.clubes) {
 		const res = revisar(c), ok = res.filter((r) => !r.mal.length).length;
-		cub += cubiertas(c, res); per += ok; if (ok) clu++;
+		cub += cubiertas(c, res); per += ok; if (ok || c.ap.length) clu++;
 	}
 	$("cCub").textContent = cub.toLocaleString("es-AR");
-	$("cCubT").textContent = `de ${datos.totalTemporadas.toLocaleString("es-AR")} temporadas con escudo anotado`;
+	$("cCubT").textContent = `de ${datos.totalTemporadas.toLocaleString("es-AR")} temporadas con el escudo de su época`;
 	$("cPer").textContent = per; $("cClu").textContent = clu;
 	const { out, incompletos } = lineas();
 	$("estado").innerHTML = `<b>${out.length}</b> períodos en la lista${incompletos ? ` · <span class="mal">${incompletos} con errores o incompletos (no van)</span>` : ""}`;
@@ -284,7 +294,7 @@ function pintar() {
 	const f = $("filtro").value;
 	const lista = datos.clubes.filter((c) => {
 		if (f === "con" && !c.temporadas.length && !periodos(c.tid).length) return false;
-		if (f === "anotados" && !periodos(c.tid).length) return false;
+		if (f === "anotados" && !periodos(c.tid).length && !c.ap.length) return false;
 		if (f === "activos" && !c.activo) return false;
 		return !q || c.busca.includes(q);
 	});
@@ -310,7 +320,7 @@ $("clubes").addEventListener("click", (e) => {
 	if (e.target.classList.contains("abrir") && e.target.getAttribute("href") === "#") { e.preventDefault(); return; }
 	if (e.target.classList.contains("agregar")) {
 		const lista = (anot[c.tid] ||= []), res = revisar(c);
-		const libre = c.temporadas.find((t) => !res.some((r) => !r.mal.length && t >= r.d && t <= r.h));
+		const libre = c.temporadas.find((t) => !cubre(c, res, t));
 		lista.push({ desde: libre ? String(libre) : "", hasta: "", link: "", chico: "" });
 		guardar(); abrirEditor(e.target.closest(".club"));
 		[...(e.target.closest(".club")?.querySelectorAll(".per input.link") || [])].pop()?.focus();
@@ -360,6 +370,7 @@ fetch("clubes.json").then((r) => r.json()).then((d) => {
 	datos.porTid = new Map(d.clubes.map((c) => [c.tid, c]));
 	datos.porAbr = new Map(d.clubes.map((c) => [c.abr, c]));
 	datos.totalTemporadas = d.clubes.reduce((s, c) => s + c.temporadas.length, 0);
+	for (const c of d.clubes) c.ap = (d.aplicados || []).filter((a) => a.abr === c.abr).sort((a, b) => a.desde - b.desde).map((a) => ({ d: a.desde, h: a.hasta ?? HASTA, abierto: a.hasta == null, link: a.link, chico: a.chico, original: a.original }));
 	for (const c of d.clubes) c.busca = `${c.abr} ${c.club} ${c.ciudad}`.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 	$("version").textContent = d.version ? `Clubes y temporadas de la ${d.version}.` : "";
 	// Lo ya aplicado se borra solo de lo anotado
@@ -367,10 +378,10 @@ fetch("clubes.json").then((r) => r.json()).then((d) => {
 	for (const a of d.aplicados || []) {
 		const c = datos.porAbr.get(a.abr), lista = c && anot[c.tid];
 		if (!lista) continue;
-		const i = lista.findIndex((p) => String(p.desde) === String(a.desde) && String(p.hasta || "") === String(a.hasta ?? "") && String(p.link).trim() === a.link);
+		const i = lista.findIndex((p) => String(p.desde) === String(a.desde) && String(p.hasta || "") === String(a.hasta ?? "") && [a.link, a.original].includes(String(p.link).trim()));
 		if (i >= 0) { lista.splice(i, 1); borrados++; if (!lista.length) delete anot[c.tid]; }
 	}
-	if (borrados) { guardar(); $("avisoAp").textContent = `${borrados} períodos ya aplicados se borraron de tu lista.`; }
+	if (borrados) { guardar(); $("avisoAp").textContent = borrados === 1 ? "1 período ya cargado se borró de tu lista." : `${borrados} períodos ya cargados se borraron de tu lista.`; }
 	pintar(); totales();
 }).catch(() => { $("clubes").innerHTML = `<p class="vacio">No se pudieron cargar los clubes.</p>`; });
 }

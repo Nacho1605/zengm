@@ -146,7 +146,8 @@ node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt 
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
-node tools/argentina/escudos-web.ts ARCHIVO.json [VERSION]  # (10/12) datos de la página de escudos por época (slug 0407a67e-78c8-466b-84b0-0ff7d53ac83c; el aplicador, con la primera lista)
+node tools/argentina/escudos-web.ts ARCHIVO.json [VERSION]  # (10/12) datos de la página de escudos por época (slug 0407a67e-78c8-466b-84b0-0ff7d53ac83c)
+node tools/argentina/escudos-lista.ts data/argentina/escudos/listas/FECHA.txt  # (v3.6.5) pasa la lista de escudos a escudos/escudos.json (lo nuevo manda sobre los años que pisa; lo demás queda); escudos.ts la aplica al armar
 node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nombres de equipos.csv (lo corre armar-v2.sh; equivalencias en colleges.json)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
@@ -201,7 +202,9 @@ iba después de `colleges.ts` y desde el 08/12 va después de las Estrellas,
 que usan el EWA sin ese retoque; el archivo, sin las Estrellas, dio igual) y
 `salon-de-la-fama.ts` (desde la v3.5.17:
 borra el Salón de la Fama de la base y pone el propio,
-`salon-de-la-fama/miembros.json`). Al cargar un equipo nuevo:
+`salon-de-la-fama/miembros.json`) y `escudos.ts` (desde la v3.6.5: el
+escudo de cada temporada guardada de los clubes, de `escudos/escudos.json`;
+un período sin "hasta" cambia también el escudo de hoy). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
