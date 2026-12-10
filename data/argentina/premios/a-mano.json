@@ -8824,6 +8824,15 @@
 				]
 			},
 			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Carlos Bianchi",
+						"club": "VEL"
+					}
+				]
+			},
+			{
 				"premio": "MIP",
 				"ganadores": [
 					{

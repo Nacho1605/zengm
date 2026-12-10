@@ -1195,6 +1195,24 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.6.1 (SUB 1969) y escudos que no se ven.**
+- El usuario (captura de League History 1964-1991): "Hay un grave problema
+  con los escudos. Además, falta el premio SUB 1969 (asignar)".
+- SUB 1969: Carlos Bianchi (VEL), elegido por Claude: el que más veces
+  entró desde el banco ese año (7 de 27 partidos, 17 goles); nadie entró en
+  la mitad de sus partidos (casi no había cambios), por eso la propuesta no
+  tenía candidato. Lista `premios/listas/2026-12-10-32-sub-1969.txt`.
+- Escudos: en la captura faltan justo todos los de footballkitarchive.com
+  (87 de los 95 períodos de `escudos/escudos.json`, 71 imágenes, 821
+  temporadas, y el escudo de hoy de EST y GIM); los de Wikimedia y wikia se
+  ven. El sitio no entrega sus imágenes a otras páginas (el juego las pide
+  como play.basketball-gm.com). No se pudo comprobar directo (la sesión no
+  llega al sitio) y no se las bajó: el sitio las protege. "Núñez 1990 con el
+  escudo de Independiente": es el del subcampeón (IND), que sí carga, pegado
+  al nombre del campeón, cuyo escudo no carga. Hasta la v3.6.4 esas
+  temporadas mostraban el escudo de hoy. Pendiente: decisión del usuario
+  (links de otro sitio; mientras tanto, ¿el escudo de hoy?).
+
 **10/12/2026: v3.6.6 (todo lo de los borradores v.3.6.5.1 a v.3.6.5.12).**
 - El usuario: "Con todo esto, creo que podemos comenzar la carga de la
   v.3.6.6.0" (se llama v3.6.6, como las demás). Lo que trae, en los
