@@ -1195,6 +1195,27 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.7`): lista de los FMVP.**
+- Lista del usuario (19 líneas, tal cual en `retirados/listas/2026-12-10-4.txt`;
+  trae también las cuatro que había copiado como constancia): fotos,
+  dorsales, nacimientos, muertes, altura, peso, College, draft, rasgos y
+  nombres más cortos (Daniel Bertoni, Darío Felman, Camilo Cervino, Paulo
+  Valentim, Mario Zanabria, Claudio Borghi, Nito Veiga; Mario Rodríguez →
+  Rodríguez Varela, el único "RODRIGUEZ, Mario" de los anuarios).
+  `retirados-lista.ts`: 19 aplicadas, personalidad al azar a 14, 22 premios
+  pasados al nombre nuevo.
+- Tandas rehechas: solo cambian esos 8 nombres (con el de antes como
+  semilla); ningún OVR ni orden.
+- Borrador `v.3.6.5.7`: validación 0 errores; control de la lista: 130
+  cambios mirados, 0 sin aplicar. Contra el `v.3.6.5.6`: 734 jugadores
+  distintos; 709 solo en el número de pick (las camadas a las que se
+  movieron Bertoni, Felman, Rodríguez Varela, Zanabria...); 6 Estrellas
+  cambian de dueño por los números nuevos del año (Sarlanga gana 1937 y
+  1945, Diego García 1936, Rodríguez Varela 1960, Valentim 1963; Ponce
+  pierde 1989). Aviso al usuario: Cerviño, con 1928, debuta a los 16 (1944).
+- Páginas de retirados, premios y escalera (los rasgos de Alonso y de otros
+  retirados) republicadas.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.6`): FMVP 1948 y restos en la página de retirados.**
 - El usuario: "Confirmo las edades de Sosa, Loustau y Márcico, pero considero
   necesario realizar un cambio en el FMVP de 1948. Si no es Nito Veiga:

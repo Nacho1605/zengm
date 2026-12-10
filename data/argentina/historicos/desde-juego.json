@@ -800,7 +800,8 @@
 			"muerte": 2003,
 			"personalidad": [
 				"F"
-			]
+			],
+			"altura": 178
 		},
 		"Jorge Pautasso": {
 			"foto": "https://i.imgur.com/e7xqZNz.png",
@@ -1278,7 +1279,9 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 171,
+			"peso": 67
 		},
 		"Atilio Mellone": {
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/archive/f/fc/20261019184836%21Atilio_Mellone_%28Hurac%C3%A1n%29._-_El_Gr%C3%A1fico_1317_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
@@ -2223,6 +2226,194 @@
 					"nota": "el usuario, 10/12/2026: Gustavo es \"sobrino\" de Agustín e \"hijo\" de Rolando (los tres Irusta): Rolando y Agustín, hermanos"
 				}
 			]
+		},
+		"Norberto Alonso": {
+			"foto": "https://i.imgur.com/sdTsNBG.jpeg"
+		},
+		"Daniel Bertoni": {
+			"foto": "https://i.imgur.com/ma3MbBC.png",
+			"numero": "7",
+			"nacimiento": 1955,
+			"altura": 179,
+			"peso": 73,
+			"draftClub": "QUI",
+			"draftAnio": 1971,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Darío Felman": {
+			"foto": "https://i.imgur.com/kUNPoEm.jpg",
+			"numero": "11",
+			"nacimiento": 1951,
+			"altura": 178,
+			"peso": 73,
+			"draftClub": "GEM",
+			"draftAnio": 1970,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Jaime Sarlanga": {
+			"foto": "https://i.imgur.com/XlHBSuX.png",
+			"numero": "9",
+			"nacimiento": 1916,
+			"muerte": 1966,
+			"altura": 174,
+			"peso": 57,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Camilo Cervino": {
+			"foto": "https://i.imgur.com/OTZautA.jpg",
+			"numero": "7",
+			"nacimiento": 1928,
+			"muerte": 2017,
+			"altura": 175,
+			"peso": 72,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Diego García": {
+			"foto": "https://i.imgur.com/SmGA34M.jpeg",
+			"numero": "10",
+			"nacimiento": 1907,
+			"muerte": 1992,
+			"altura": 171,
+			"peso": 69,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José Daniel Ponce": {
+			"foto": "https://i.imgur.com/koV1ys5.png",
+			"numero": "7",
+			"nacimiento": 1962,
+			"altura": 175,
+			"peso": 72,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mario Rodríguez Varela": {
+			"foto": "https://i.imgur.com/iorM9Pe.png",
+			"numero": "10",
+			"nacimiento": 1937,
+			"muerte": 2015,
+			"draftAnio": 1957,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Paulo Valentim": {
+			"foto": "https://i.imgur.com/AG6hIsf.png",
+			"numero": "9",
+			"nacimiento": 1933,
+			"muerte": 1984,
+			"altura": 177,
+			"peso": 75,
+			"college": "Guarani Futebol Clube",
+			"draftAnio": 1952,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ángel Clemente Rojas": {
+			"foto": "https://i.imgur.com/6liLdBL.jpg",
+			"numero": "10",
+			"nacimiento": 1944,
+			"altura": 179,
+			"peso": 72,
+			"college": "Club Atlético Arsenal (Lavallol)",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Severino Varela": {
+			"foto": "https://i.imgur.com/4TcnJ1o.jpg",
+			"numero": "10",
+			"nacimiento": 1913,
+			"muerte": 1995,
+			"altura": 172,
+			"peso": 71,
+			"college": "Olimpia Football Club (Montevideo)",
+			"draftAnio": 1931,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Ramón Verón": {
+			"numero": "11",
+			"muerte": 2025
+		},
+		"Mario Zanabria": {
+			"foto": "https://i.imgur.com/yuTfq01.png",
+			"numero": "10",
+			"nacimiento": 1948,
+			"altura": 178,
+			"draftAnio": 1967,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rubén Hugo Ayala": {
+			"foto": "https://i.imgur.com/zXbgbo7.jpg",
+			"numero": "9",
+			"nacimiento": 1950,
+			"altura": 175,
+			"peso": 71,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José Pastoriza": {
+			"foto": "https://i.imgur.com/Kwa0hVh.png",
+			"numero": "8",
+			"college": "Club Atlético Rosario Central",
+			"personalidad": [
+				"$",
+				"F"
+			]
+		},
+		"Claudio Borghi": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/116685-1630589201.jpg?lm=4711",
+			"numero": "9",
+			"nacimiento": 1964,
+			"altura": 181,
+			"peso": 74,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Nito Veiga": {
+			"numero": "2",
+			"muerte": 2004,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

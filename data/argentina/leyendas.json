@@ -1,7 +1,7 @@
 {
 	"_nota": "Leyendas retiradas que vienen de la base (la liga del usuario de 2023, v2.0): sin filas de estadísticas. Fase 3 (desde el 02/12/2026): acá van sus datos a medida que se cargan. Por ahora, los rasgos (arquetipos y defectos) que el usuario anota en la escalera (equipo RET; los aplica aplicar-listas.ts). pid, nombre, nacimiento, puesto, OVR y retiro: como están en la v2.35. Desde el 02/12: 'nombreAnuario', cómo figura en la hoja Jugadores de la planilla de los anuarios 1967-1989 (único por apellido, nombre y edad; Acosta y Mac Allister, confirmados por el usuario).",
 	"jugadores": [
-		{"pid": 2071, "nombre": "José", "apellido": "Pastoriza", "nacimiento": 1942, "pos": "G", "ovr": 63, "retiro": 1976, "rasgos": [], "nombreAnuario": "PASTORIZA, José Omar"},
+		{"pid": 2071, "nombre": "José", "apellido": "Pastoriza", "nacimiento": 1942, "pos": "G", "ovr": 63, "retiro": 1976, "rasgos": ["pase", "lento", "cerebro"], "nombreAnuario": "PASTORIZA, José Omar"},
 		{"pid": 2068, "nombre": "Roberto", "apellido": "Perfumo", "nacimiento": 1942, "pos": "FC", "ovr": 69, "retiro": 1978, "rasgos": ["recuperador+", "tactico"], "nombreAnuario": "PERFUMO, Roberto Alfredo"},
 		{"pid": 2065, "nombre": "Hugo Orlando", "apellido": "Gatti", "nacimiento": 1945, "pos": "C", "ovr": 66, "retiro": 1988, "rasgos": ["pies+", "reflejos", "inseguro"], "nombreAnuario": "GATTI, Hugo Orlando"},
 		{"pid": 828, "nombre": "Juan Ramón", "apellido": "Verón", "nacimiento": 1945, "pos": "SF", "ovr": 67, "retiro": 1981, "rasgos": [], "nombreAnuario": "VERON, Juan Ramón"},
@@ -10,7 +10,7 @@
 		{"pid": 2073, "nombre": "Miguel Ángel", "apellido": "Brindisi", "nacimiento": 1950, "pos": "G", "ovr": 68, "retiro": 1984, "rasgos": ["llegada", "pase", "pelota parada", "flojo de arriba"], "nombreAnuario": "BRINDISI, Miguel Angel"},
 		{"pid": 2063, "nombre": "Ubaldo", "apellido": "Fillol", "nacimiento": 1951, "pos": "C", "ovr": 69, "retiro": 1990, "rasgos": ["reflejos+"], "nombreAnuario": "FILLOL, Ubaldo Matildo"},
 		{"pid": 2075, "nombre": "Héctor", "apellido": "Scotta", "nacimiento": 1951, "pos": "F", "ovr": 62, "retiro": 1988, "rasgos": ["larga distancia"], "nombreAnuario": "SCOTTA, Héctor Horacio"},
-		{"pid": 2072, "nombre": "Norberto", "apellido": "Alonso", "nacimiento": 1953, "pos": "PG", "ovr": 71, "retiro": 1987, "rasgos": [], "nombreAnuario": "ALONSO, Norberto Osvaldo"},
+		{"pid": 2072, "nombre": "Norberto", "apellido": "Alonso", "nacimiento": 1953, "pos": "PG", "ovr": 71, "retiro": 1987, "rasgos": ["habilidoso+", "pelota parada", "pase"], "nombreAnuario": "ALONSO, Norberto Osvaldo"},
 		{"pid": 2076, "nombre": "Ricardo", "apellido": "Bochini", "nacimiento": 1954, "pos": "PG", "ovr": 73, "retiro": 1991, "rasgos": ["pase+", "gambeta", "cerebro", "habilidoso"], "nombreAnuario": "BOCHINI, Ricardo Enrique"},
 		{"pid": 2069, "nombre": "Daniel Alberto", "apellido": "Passarella", "nacimiento": 1954, "pos": "PF", "ovr": 74, "retiro": 1989, "rasgos": ["larga distancia", "pelota parada", "aereo+", "llegada", "faltero"], "nombreAnuario": "PASSARELLA, Daniel Alberto"},
 		{"pid": 2074, "nombre": "Mario Alberto", "apellido": "Kempes", "nacimiento": 1955, "pos": "F", "ovr": 70, "retiro": 1996, "rasgos": ["habilidoso"], "nombreAnuario": "KEMPES, Mario Alberto"},
