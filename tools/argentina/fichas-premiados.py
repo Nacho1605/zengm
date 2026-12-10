@@ -4,12 +4,11 @@
 #
 #   python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md
 #
-# Falta = el juego no tiene el dato (dorsal en ningún lado, foto,
-# personalidad) o queda el que estimó Claude sin anotar (nacimiento; altura y
-# peso, solo si no anotó ninguno de los dos, como pidió el usuario; muerte
-# vacía de un nacido antes de 1940). Los rasgos no son obligatorios pero se
-# avisan (el usuario: "de no tenerlos, también avisa"). Las leyendas de la
-# base cuentan con sus datos de 2023.
+# Obligatorios, solo foto y dorsal (el usuario, 10/12: "Sobre la altura,
+# nacimiento, peso, etcétera: vamos a dejar de contarlo como algo
+# 'obligatorio' para remarcar... Los que a partir de ahora son obligatorios
+# al 100% son foto y dorsal"). El dorsal, también en cada temporada (el juego
+# lo toma de ahí).
 import collections
 import glob
 import json
@@ -75,17 +74,6 @@ for p in B["players"]:
         falta.append("dorsal en alguna temporada")
     if not p.get("imgURL"):
         falta.append("foto")
-    if not p.get("moodTraits"):
-        falta.append("personalidad")
-    if not esLey and not ("nacimiento" in o or "nacimientoConfirmado" in o):
-        falta.append("nacimiento (estimado)")
-    if not esLey and "altura" not in o and "peso" not in o:
-        falta.append("altura y peso (estimados)")
-    if p.get("diedYear") is None and p["born"]["year"] < 1940 and "muerte" not in o and not o.get("muerteSorteo"):
-        falta.append("muerte (vacía, nacido antes de 1940)")
-    tiene_rasgos = bool((ley[p["pid"]].get("rasgos") if esLey else None) or ras.get(n) or (e and ras.get(f"{n} ({e['nacimiento']})")))
-    if not tiene_rasgos:
-        falta.append("rasgos")
     premios = collections.defaultdict(list)
     for a in sorted(aw, key=lambda a: a["season"]):
         tipo = a.get("type") or a.get("name")
@@ -96,9 +84,9 @@ for p in B["players"]:
 cuenta = collections.Counter(f for x in filas for f in x["falta"])
 L = [f"# Datos que faltan en las fichas de los premiados de 1931-1989 ({ARCHIVO.split('/')[-1]})", ""]
 L.append(f"{len(filas)} retirados con algún premio de 1931-1989 " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
-         "Falta = el juego no tiene el dato, o queda el que estimó Claude sin que lo anotes. Las leyendas de la base cuentan con sus datos de 2023.")
+         "Obligatorios: foto y dorsal (también en cada temporada).")
 L += ["", "| Dato | Premiados sin él |", "|---|---|"]
-for k in ["dorsal", "dorsal en alguna temporada", "foto", "personalidad", "nacimiento (estimado)", "altura y peso (estimados)", "muerte (vacía, nacido antes de 1940)", "rasgos"]:
+for k in ["dorsal", "dorsal en alguna temporada", "foto"]:
     L.append(f"| {k} | {cuenta.get(k, 0)} |")
 L += ["", "## Jugador por jugador (por el año de su primer premio)", ""]
 completos = 0

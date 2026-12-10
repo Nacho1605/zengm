@@ -1195,6 +1195,37 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.7.2 (orden de los clubes en el año, playoffs del club del cierre, #7 de Larrosa).**
+- El usuario (captura de la ficha de Omar Larrosa): "Confirmo que los 3
+  nacidos antes de 1940 siguen vivos" (Portaluppi, Massei, Artime: "muerte":
+  null con nota en `desde-juego.json`); "Los que a partir de ahora son
+  obligatorios al 100% son foto y dorsal" (`fichas-premiados.py` solo mira
+  eso: 196 de 196 completos); "Omar Larrosa usa la 12 en todas sus
+  temporadas. Quiero que entre 1972 y 1979 le des la #7" ("numeroTemporadas"
+  en `desde-juego.json`, nuevo en `historicos.ts`: manda sobre "numero" en
+  esos años, temporada regular y playoffs; la ficha sigue #12, su última
+  temporada); "revises en Larrosa (como paciente cero...) por qué aparece dos
+  veces el #12 en IND 1980. Aparece: #12 IND 1977-1980, #12 VEL 1980, #12 IND
+  1980".
+- Causas (el juego arma la lista de camisetas siguiendo las filas de
+  temporadas): (1) las filas de un año con dos clubes venían en orden
+  alfabético del club (`historicos-tanda.py` las ordena así), y (2) los
+  playoffs de fin de año se daban también con el club que el jugador había
+  dejado (Larrosa: IND en el Metropolitano 1980, VEL en el Nacional; la fila
+  de playoffs de IND quedaba después de la de VEL). En la v3.6.7, 286
+  jugadores con el mismo club dos veces en un año.
+- Arreglo en `historicos.ts`: dentro de cada año, primero el club del año
+  anterior y al final el del siguiente (si no alcanza, al final el que tuvo
+  playoffs; 351 retirados reordenados); los playoffs, solo con el club en el
+  que terminó el año (137 jugadores sin los del club que dejaron). Controles
+  del borrador: 0 repetidos; validación 0 errores; auditoría 61 controles con
+  las 5 alertas de siempre; contra la v3.6.7: 1.097 jugadores cambian, solo
+  en el orden de sus filas (351), sus playoffs (842: en 48 clubes y
+  temporadas cambian los jugadores y se sortean de nuevo; en otros 56 cambian
+  las avanzadas, que miran a toda la liga en los playoffs de ese año) y el
+  EWA de 3 temporadas (el retoque del puesto oficial); premios iguales.
+  Páginas de retirados y premios republicadas (la escalera no cambia).
+
 **10/12/2026: borrador v.3.6.7.1 (dorsal en las temporadas) y fichas de los premiados.**
 - El usuario: "Sigue habiendo jugadores sin dorsal en los premios que ya
   armamos. Te pedí que me avises siempre si falta cargarles datos a los

@@ -89,10 +89,18 @@ const DESDE_JUEGO: Record<string, any> = JSON.parse(readFileSync(new URL("histor
 // final (cuando ya tiene sus temporadas)
 const pDeClave = new Map<string, any>();
 const dorsales: [any, string | null][] = [];
+// Dorsal de algunas temporadas (10/12/2026; el usuario: "Omar Larrosa usa la
+// 12 en todas sus temporadas. Quiero que entre 1972 y 1979 le des la #7"):
+// "numeroTemporadas": [{"desde": 1972, "hasta": 1979, "numero": "7"}] manda
+// sobre "numero" en esos años (temporada regular y playoffs)
+const dorsalesTemporadas: [any, { desde: number; hasta: number; numero: string }[]][] = [];
 const aplicarDesdeJuego = (p: any, o: any, clave: string) => {
 	pDeClave.set(clave, p);
 	if (o.numero !== undefined) {
 		dorsales.push([p, o.numero]);
+	}
+	if (o.numeroTemporadas !== undefined) {
+		dorsalesTemporadas.push([p, o.numeroTemporadas]);
 	}
 	if (o.nacimiento !== undefined) {
 		p.born.year = o.nacimiento;
@@ -1040,6 +1048,63 @@ console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian); ${filasConTope} filas con el tope de 43 del año repartido entre sus clubes`,
 );
 
+// Orden de los clubes dentro de un mismo año (10/12/2026; el usuario, con
+// Omar Larrosa "como paciente cero": "por qué aparece dos veces el #12 en IND
+// 1980"): las filas de un año con dos clubes venían en orden alfabético del
+// club (las tandas las ordenan así), y el juego arma la lista de camisetas
+// (club y años) siguiendo las filas: "RIV 1977-1982, ARG 1983, RIV 1983". Sin
+// fechas por jugador, el orden sale de la continuidad: primero el club del año
+// anterior, al final el del año siguiente; si no alcanza, al final el que tuvo
+// playoffs ese año (así no los pierde); los demás, como estaban
+const conPlayoffs = new Set([...partidosDePlayoffs().keys()].map((k) => `${k.split("|")[0]}|${tidDe(k.split("|")[1]!)}`));
+const ordenarClubesDelAnio = (p: any) => {
+	const st: any[] = p.stats ?? [];
+	const anios = [...new Set(st.map((r) => r.season))].sort((a, b) => a - b);
+	const filasDe = new Map<number, any[]>();
+	for (const r of st) {
+		filasDe.set(r.season, [...(filasDe.get(r.season) ?? []), r]);
+	}
+	const salida: any[] = [];
+	let previo: number | undefined;
+	let cambio = false;
+	for (const [i, s] of anios.entries()) {
+		const filas = filasDe.get(s)!;
+		let rs = filas.filter((r) => !r.playoffs);
+		const po = filas.filter((r) => r.playoffs);
+		if (rs.length > 1) {
+			const sig = new Set(
+				(filasDe.get(anios[i + 1]!) ?? []).filter((r) => !r.playoffs).map((r) => r.tid),
+			);
+			const rango = (r: any) =>
+				r.tid === previo ? 0 : sig.has(r.tid) ? 2 : conPlayoffs.has(`${s}|${r.tid}`) ? 1.5 : 1;
+			const orden = [...rs].sort((a, b) => rango(a) - rango(b));
+			if (orden.some((r, j) => r !== rs[j])) {
+				cambio = true;
+			}
+			rs = orden;
+		}
+		salida.push(...rs, ...po);
+		const ultima = rs.filter((r) => r.gp > 0).at(-1) ?? rs.at(-1);
+		if (ultima) {
+			previo = ultima.tid;
+		}
+	}
+	if (cambio || salida.some((r, j) => r !== st[j])) {
+		st.splice(0, st.length, ...salida);
+		return true;
+	}
+	return false;
+};
+{
+	let n = 0;
+	for (const p of league.players) {
+		if (p.tid === -3 && ordenarClubesDelAnio(p)) {
+			n += 1;
+		}
+	}
+	console.log(`Orden de los clubes dentro del año (el del año anterior primero, el del siguiente al final): ${n} retirados`);
+}
+
 // Playoffs de 1931 a 1989 (desde el 10/12/2026; el usuario: "¿Podrías
 // agregarles estadísticas a todos los jugadores que participaron de los
 // Playoffs entre 1931 y 1989?... no pueden ser idénticas a las de la temporada
@@ -1049,6 +1114,7 @@ console.log(
 {
 	const partidos = partidosDePlayoffs();
 	const porClub = new Map<string, { p: any; j: JugadorPlayoff }[]>();
+	let sinPlayoffsPorCambio = 0;
 	for (const [e, x] of paraPlayoffs) {
 		const p = jugadorDe.get(e);
 		for (const f of e.carrera) {
@@ -1060,6 +1126,14 @@ console.log(
 			const fila = p.stats.find((r: any) => r.season === f.temporada && r.tid === tid && !r.playoffs);
 			if (!fila) {
 				throw new Error(`Playoffs: ${p.firstName} ${p.lastName} ${f.temporada} ${f.club}: sin fila de temporada regular`);
+			}
+			// Solo con el club en el que terminó el año (10/12/2026, Larrosa:
+			// Independiente en el Metropolitano 1980 y Vélez en el Nacional; los
+			// playoffs, a fin de año, no los jugó con Independiente)
+			const delAnio = p.stats.filter((r: any) => r.season === f.temporada && !r.playoffs && r.gp > 0);
+			if (delAnio.length > 1 && delAnio.at(-1).tid !== tid) {
+				sinPlayoffsPorCambio += 1;
+				continue;
 			}
 			const j: JugadorPlayoff = {
 				semilla: x.semilla,
@@ -1104,6 +1178,7 @@ console.log(
 	if (golesPO !== golesPartidos) {
 		throw new Error(`Playoffs: ${golesPO} goles repartidos de ${golesPartidos}`);
 	}
+	console.log(`Playoffs: ${sinPlayoffsPorCambio} jugadores sin los playoffs del club que dejaron ese año (terminaron el año en otro)`);
 	console.log(
 		`Playoffs 1931-${ULTIMA_PLAYOFFS}: ${filasPO} filas de ${jugadoresPO.size} jugadores, en ${porClub.size} clubes y temporadas (${[...partidos.keys()].filter((k) => Number(k.split("|")[0]) <= ULTIMA_PLAYOFFS).length} con partidos); ${golesPO} goles repartidos (los de los partidos)`,
 	);
@@ -1208,6 +1283,22 @@ if (dorsales.length) {
 	if (n) {
 		console.log(`Dorsal de la ficha en sus temporadas: ${n} retirados`);
 	}
+}
+for (const [p, tramos] of dorsalesTemporadas) {
+	for (const { desde, hasta, numero } of tramos) {
+		const filas = (p.stats ?? []).filter((s: any) => s.season >= desde && s.season <= hasta);
+		if (!filas.length) {
+			throw new Error(`Dorsal por temporadas: ${p.firstName} ${p.lastName} no jugó entre ${desde} y ${hasta}`);
+		}
+		for (const s of filas) {
+			s.jerseyNumber = String(numero);
+		}
+		const ultima = p.stats.at(-1);
+		if (ultima.season >= desde && ultima.season <= hasta) {
+			p.jerseyNumber = String(numero);
+		}
+	}
+	console.log(`Dorsal por temporadas: ${p.firstName} ${p.lastName} ${tramos.map((x) => `#${x.numero} ${x.desde}-${x.hasta}`).join(", ")}`);
 }
 
 // Playmaker Award: desde la v3.5.6 no se acomoda (las asistencias son los

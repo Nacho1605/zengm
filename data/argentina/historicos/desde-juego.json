@@ -232,6 +232,8 @@
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Luis Artime": {
+			"muerte": null,
+			"muerteNota": "vivo, confirmado por el usuario (10/12/2026: \"Confirmo que los 3 nacidos antes de 1940 siguen vivos\")",
 			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Artime_palmeiras.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
 			"nacimiento": 1938,
 			"altura": 181,
@@ -1340,6 +1342,8 @@
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Oscar Alberto Massei": {
+			"muerte": null,
+			"muerteNota": "vivo, confirmado por el usuario (10/12/2026: \"Confirmo que los 3 nacidos antes de 1940 siguen vivos\")",
 			"foto": "https://i.imgur.com/SsrIJoh.jpg",
 			"numero": "10",
 			"nacimiento": 1934,
@@ -1355,6 +1359,14 @@
 		"Omar Larrosa": {
 			"foto": "https://i.ibb.co/TMcM2954/images.jpg",
 			"numero": "12",
+			"numeroTemporadas": [
+				{
+					"desde": 1972,
+					"hasta": 1979,
+					"numero": "7",
+					"nota": "el usuario, 10/12/2026: \"Omar Larrosa usa la 12 en todas sus temporadas. Quiero que entre 1972 y 1979 le des la #7.\""
+				}
+			],
 			"personalidad": [
 				"F"
 			],
@@ -1791,6 +1803,8 @@
 			"muerteEstimada": "el usuario, 09/12/2026: fecha al azar (\"no están disponibles los datos en ningún lugar\"); se deja, nacidos entre 1910 y 1921"
 		},
 		"Juan Portaluppi": {
+			"muerte": null,
+			"muerteNota": "vivo, confirmado por el usuario (10/12/2026: \"Confirmo que los 3 nacidos antes de 1940 siguen vivos\")",
 			"foto": "https://i.imgur.com/2GdLkh4.png",
 			"numero": "11",
 			"nacimiento": 1930,
