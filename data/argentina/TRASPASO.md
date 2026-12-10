@@ -1195,6 +1195,29 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva): muerte "?" en la página de retirados.**
+- El usuario: "van a seguir habiendo jugadores con fechas de fallecimiento
+  inventadas. ¿Deseas que las deje en blanco y las rellenes aleatoriamente
+  como haces con los rasgos de personalidad?". Propuesta de Claude: en
+  blanco no (desde el 08/12 el blanco quiere decir "sigue vivo"; y a un
+  retirado muy viejo sin muerte el juego lo mata en la primera temporada
+  simulada), sino "?" = no se sabe, con un año sorteado con la cuenta de
+  muertes del juego (`newPhaseDraft.ts`: 0,0001165 × e^(0,0762 × edad) por
+  año), después del retiro y hasta 2026, semilla fija por jugador. El
+  usuario: "tendrías que permitir que se utilizaran caracteres especiales en
+  el artefacto: actualmente solo puedo escribir números". La página acepta
+  ahora en Muerte un año de 4 cifras, vacío o "?" (lo demás no se anota) y
+  deja de mostrar el "?" pendiente cuando el jugador trae "muerteSorteo".
+  Probado en un navegador sin pantalla con Jorge Iribarren: "?", "abc"
+  (rechazado), "1972" y vacío; sin errores. El sorteo en
+  `retirados-lista.ts` (y "muerteSorteo" en `retirados-web.ts`), con la
+  primera lista que traiga un "?".
+- Pregunta del usuario sobre el draft de Jorge Félix Iribarren (debut 1920
+  en Argentinos Juniors, después General San Martín y River desde 1926; se
+  retira en 1931): draft ARG 1931 (el real, 1919, como "draftAnioAntes"),
+  College Argentinos Juniors, nacimiento 1898; lo de antes de 1931, sin
+  nota (el usuario).
+
 **10/12/2026 (sin versión nueva): escudo viejo de Tigre.**
 - El usuario: "Ahora solo cambia el escudo viejo de Tigre a
   [https://i.imgur.com/X6jbfmj.png] porque el anterior me quedó con fondo

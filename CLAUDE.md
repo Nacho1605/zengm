@@ -639,7 +639,12 @@ pico ×2; Labruna, Erico, Moreno; 9 de los 10 del usuario (Fillol 13.º),
   anuarios; `historicos/nombres.json`, rehacer las tandas) y personalidad al
   azar para todo jugador de las listas que no tenga (el usuario: "si no le
   fue asignada una manualmente, se hará lo propio de manera aleatoria").
-  Altura y peso: avisarle solo si no anotó ninguno de los dos. LMVP: desde la
+  Altura y peso: avisarle solo si no anotó ninguno de los dos. Muerte (desde
+  el 10/12, el usuario): vacío = sigue vivo; "?" = no se sabe: Claude sortea
+  el año con la cuenta de muertes del juego (por edad, después del retiro y
+  hasta 2026; si "sobrevive", vivo), semilla fija por jugador, y la marca
+  ("muerteSorteo") hace que la página deje de mostrarlo pendiente. El sorteo
+  en `retirados-lista.ts` se arma con la primera lista que traiga un "?". LMVP: desde la
   v3.5.19 no hay (el juego no lo muestra): los de 1967-1985 son FMVP.
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
