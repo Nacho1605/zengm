@@ -1195,6 +1195,13 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva): escudo viejo de Tigre.**
+- El usuario: "Ahora solo cambia el escudo viejo de Tigre a
+  [https://i.imgur.com/X6jbfmj.png] porque el anterior me quedó con fondo
+  blanco." Lista `escudos/listas/2026-12-10-2.txt` (escrita por Claude): TIG
+  1931-1970 con el link nuevo (el de antes queda en la lista del 10/12). Se
+  aplica al armar la próxima versión; página de escudos republicada.
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.2`): Canseco WNG 1962 y GOAT con las Estrellas.**
 - El usuario: "Devolvele al 1962 WG a Canseco y rearma la fórmula del GOAT
   para incluir ahora a los All-Star de los jugadores. Si se puede lograr algo
