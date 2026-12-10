@@ -181,6 +181,16 @@
 			},
 			"idPagina": "José Carlos Andrade Zezinho",
 			"unidoCon": "ZEZINHO José Carlos Andrade"
+		},
+		{
+			"anuario": "DELEM, Vladem Lázaro Ruiz Quevedo",
+			"antesDe": "DELEM, Vladem Lázaro Ruiz Quevedo",
+			"pid": false,
+			"draft": {
+				"club": "RIV",
+				"anio": 1952
+			},
+			"nota": "el pick que tenía (River 1952); desde el 10/12/2026, sin draft (el usuario)"
 		}
 	]
 }

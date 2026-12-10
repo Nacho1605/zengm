@@ -735,6 +735,10 @@ v2.14.1 → v2.14.2).
   Independiente Rivadavia). Debut fuera de la base o en el exterior: sin draft
   y ese club como College, con el nombre que da el usuario. Ante la duda con
   un nombre, buscar si otro jugador ya tiene ese College y usar el mismo.
+  Históricos extranjeros que debutaron afuera (el usuario, 10/12, Delém:
+  "como Pablo Prigioni... Undrafted en 1999, College en Obras Sanitarias"):
+  sin draft en su año de elegible (el anterior a su debut real) y College =
+  su club de debut real, aunque debuten en la liga años después.
   **Desde la v3.5.3** (el usuario, 05/12: "que los nombres de los equipos
   sean iguales para todos, retirados y no retirados, siguiendo las normas de
   equipos.csv"), `colleges.ts` lo hace al armar, para todos: club del

@@ -9,7 +9,8 @@ jugador en el archivo (por su pid si es una leyenda de la base; si no, por su
 nombre de hoy, el de la tanda, que puede ser el corregido, y su nacimiento
 nuevo) y mira cada campo donde lo guarda el juego:
 - foto: imgURL; nacimiento: born.year; muerte: diedYear;
-- altura: el rating de altura de todas sus temporadas (sale de los cm exactos)
+- altura: el rating de altura de todas sus temporadas (sale de los cm exactos;
+  nunca menos de 0)
   y la altura del juego (pulgadas enteras: la más cercana);
 - peso: weight (libras); College: college; draft: draft.tid y draft.year;
 - personalidad: moodTraits; jerarquía: historicos/jerarquia.json;
@@ -153,7 +154,9 @@ for linea in open(LISTA, encoding="utf-8"):
             fila(campo, nuevo, p.get("diedYear", "–"), str(p.get("diedYear", "–")) == nuevo)
         elif campo == "altura":
             cm = int(nuevo)
-            hgt = round((cm - 156) * 100 / 44)
+            # el rating no baja de 0 (Martino, 150 cm: "con un valor de Hgt igual a 0
+            # alcanza", el usuario, 10/12)
+            hgt = max(0, round((cm - 156) * 100 / 44))
             rat = {r["hgt"] for r in p["ratings"]}
             pulg = round(cm / 2.54)
             ok = rat == {hgt} and p["hgt"] == pulg and j.get("cm") == cm

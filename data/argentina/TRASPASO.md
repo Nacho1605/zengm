@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 07/12/2026. Última versión: **v3.6.2**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.2_futbol.json`, sha256
-`5de1566da31bf02ce90b491a781ed702ba1a6ab45c46a4a05afd579803b5a813`; las anteriores, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 10/12/2026. Última versión: **v3.6.4**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.4_futbol.json`, sha256
+`7cc529ef5aa24d250e6114c2d1f554150c6221ec589f63095a4d0ec60ce7669d`; las anteriores, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,52 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026: v3.6.4 (los 11 brasileños juntos, Playmakers 1931-1966 primeros, premios de 1962 y Delém sin draft).**
+- El usuario: "Si debuta en 1961, no podemos darle el ROY/All-Rookie en
+  1962. Revisa si Delém es merecedor de algún premio ROY/All-Rookie en 1961,
+  dale el ROY de 1962 a otro jugador y revisa la inclusión del quinto
+  jugador del All-Rookie de 1962. Por último... Delém tiene que quedar
+  undrafted en 1952 con College en Grêmio Foot-Ball Porto Alegrense. ¿Por
+  qué? A pesar de debutar oficialmente en Argentina para River en 1961, con
+  procedencia de Vasco da Gama, su debut profesional real fue en Brasil en
+  1952; por ende, no fue drafteado por ninguno de los equipos argentinos del
+  archivo y, como todos los extranjeros que debutaron en el exterior, su
+  College representa su verdadero equipo de debut. Un ejemplo NBA sería
+  Pablo Prigioni, que fue elegible en el Draft de 1999, no fue drafteado, y
+  recién debutó en 2012... Con esta información, ya puedes proceder a
+  realizar la carga del archivo y publicar la nueva versión."
+- Delém 1961: sin premio. Entre los debutantes de 1961 queda 16.º por el
+  puntaje de la temporada (16 partidos, 6 goles); el All-Rookie 1961 sigue
+  igual (Moacir, Roberto, Orlando Peçanha, Mesías y Borges).
+- 1962 (`premios/a-mano.json`): ROY Enrique Santiago Fernández (ROS, PG, 28
+  partidos, 5 goles; el mejor debutante de 1962 por el puntaje, apenas
+  delante de Guzmán, CHA). El All-Rookie: Fernández, Marchesi, Guzmán,
+  Jorge Hugo Fernández y, en el lugar de Delém, Roberto Rodolfo Aguirre
+  (QUI, pivote, 28 partidos: el mejor de los que quedaban afuera sin contar
+  al arquero Beltrán; así no hay dos de la misma línea de más). Por la regla
+  de siempre de los premios (`premios-valores.ts`: el ROY entre los mejores
+  debutantes del año), Fernández sube en 1962 de 57 a 64 (54 en la v3.6.3)
+  y en 1963 de 54 a 57: tiene que pasar a Eduardo Raúl Flores, debutante de
+  un partido con OVR 72. Aguirre 1962, 53 → 57. Duda para el usuario: la
+  suba de Fernández es grande.
+- Delém: sin draft en 1952 (`draftClub` null en `historicos/desde-juego.json`;
+  hasta el borrador `v.3.6.3.3`, River 1952), College Grêmio Foot-Ball Porto
+  Alegrense (ya lo tenía). Regla del usuario (Prigioni): el extranjero que
+  debutó afuera queda sin draft en su año de elegible y con College = su
+  club de debut real. El pick de River 1952 que tenía queda como hueco en
+  `historicos/unir.json` (nadie corre su pick).
+- Martino (1913), 150 cm: el usuario, "Efectivamente, medía 150 cm, es de
+  los jugadores más pequeños de la historia del fútbol argentino. Con un
+  valor de Hgt igual a 0 alcanza". Ya estaba así (rating 0, 59 pulgadas en
+  el juego); `retirados-lista-control.py` ahora toma el 0 como piso y lo da
+  por aplicado.
+- Versión v3.6.4: control previo bien; armado en 37 segundos; validación
+  del esquema, 0 errores; 59 Playmakers de 1931-1989 primeros de su año.
+  Contra el borrador `v.3.6.3.3`, por pid: solo cambian Delém, Fernández y
+  Aguirre (premios, draft y OVR de arriba) y la página de premios de 1962.
+  Control de las listas de retirados: 2026-12-09, 300 de 300; 2026-12-09-2,
+  12 de 12. Sale de la carpeta la v3.6.1.
 
 **10/12/2026 (sin versión nueva): los 11 brasileños juntos; los Playmakers 1931-1966, primeros.**
 - El usuario: "Te doy permiso de juntar a los brasileños, con los siguientes

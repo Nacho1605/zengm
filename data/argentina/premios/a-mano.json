@@ -7159,8 +7159,8 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Delém",
-						"club": "RIV"
+						"nombre": "Enrique Santiago Fernández",
+						"club": "ROS"
 					}
 				]
 			},
@@ -7324,24 +7324,24 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Adalberto Horacio Marchesi",
-						"club": "HUR"
-					},
-					{
 						"nombre": "Enrique Santiago Fernández",
 						"club": "ROS"
+					},
+					{
+						"nombre": "Adalberto Horacio Marchesi",
+						"club": "HUR"
 					},
 					{
 						"nombre": "Juan Carlos Guzmán",
 						"club": "CHA"
 					},
 					{
-						"nombre": "Delém",
-						"club": "RIV"
-					},
-					{
 						"nombre": "Jorge Hugo Fernández",
 						"club": "ATL"
+					},
+					{
+						"nombre": "Roberto Rodolfo Aguirre",
+						"club": "QUI"
 					}
 				]
 			}
