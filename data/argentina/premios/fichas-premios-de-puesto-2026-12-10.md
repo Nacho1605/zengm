@@ -1,6 +1,6 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.5_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.6_futbol.json)
 
-211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 30 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
+211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 28 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 
 ## STR (mejor delantero centro): 0 de 42
 
@@ -11,10 +11,8 @@
 ## N10 (mejor enganche): 0 de 38
 
 
-## MID (mejor volante): 2 de 39
+## MID (mejor volante): 0 de 39
 
-- Ernesto Lazzatti (1914): 1945 BOC. Falta: dorsal.
-- José Varacka (1932): 1955 IND. Falta: dorsal.
 
 ## FB (mejor lateral): 21 de 22
 

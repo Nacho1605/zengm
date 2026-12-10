@@ -672,8 +672,11 @@ fetch("retirados.json").then((r) => r.json()).then((d) => {
 		};
 		const txtDe = (v, tipo) => String(v === "" || v == null ? "–" : tipo === "equipo" ? v || "sin draft" : tipo === "jer" ? conSigno(v) : v);
 		const nuevas = new Set();
-		for (const [n, t, anio, lista, cambios] of aplicadas) {
-			for (const j of deLinea(n, anio)) {
+		// Desde el 10/12/2026 cada línea trae el id del jugador al que se aplicó
+		// (la de Juan José López, de 1948 en la lista, iba al de Banfield)
+		for (const [n, t, anio, lista, cambios, idAplicado] of aplicadas) {
+			const jA = idAplicado ? porId(idAplicado) : null;
+			for (const j of jA ? [jA] : deLinea(n, anio)) {
 				if (t) {
 					if (!notasAplicadas.has(j.id)) notasAplicadas.set(j.id, new Set());
 					notasAplicadas.get(j.id).add(t);

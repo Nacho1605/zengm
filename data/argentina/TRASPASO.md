@@ -1200,6 +1200,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.8.6 (las notas se borran por el jugador al que se aplicaron; #5 de Varacka y Lazzatti).**
+El usuario: "sigue funcionando mal lo de las notas que no se borran. (Sigue
+apareciendo la nota de Juan José López). Varacka y Lazzatti son #5."
+- Causa: la página buscaba el jugador de cada línea de las listas por nombre
+  y año. La línea "Juan José López (1948)" de la lista 15 caía en el de
+  Banfield (nacido en 1948), y el de River, que pasó a "Juan José López
+  (1950)" al separarlos, quedaba con la nota.
+- Arreglo: `retirados/resueltas.json` guarda a qué histórico ("ANUARIO#N")
+  se aplicó cada línea; lo escribe `retirados-lista.ts` con cada lista (las
+  406 líneas de antes, con la búsqueda de `retirados-lista-control.py`, sin
+  fallas). `retirados-web.ts` le pasa a la página el id de hoy de ese jugador
+  (sexto elemento de "aplicadas"; si se juntó con otro, el de `unir.json`) y
+  la página lo usa en lugar de adivinar. 408 líneas, todas con id existente;
+  10 cambian de jugador respecto de antes (las de homónimos: J.J. López, el
+  "Puma" Rodríguez, Comas, Ricagni, Enrique García, Colman, M. Á. López,
+  Bernabé Ferreyra, Sastre y De la Mata), todas al que recibió los cambios.
+  Simulación de la nota de J.J. López: pasa al de River y se borra.
+- Lista `2026-12-10-16.txt` (del chat): dorsal 5 a Varacka y Lazzatti.
+- Controles: control previo sin problemas; validación 0 errores; auditoría,
+  61 controles, las 5 alertas de siempre; control de la lista 16: 4 cambios,
+  0 sin aplicar; lista 15: 209, 0 sin aplicar. Contra v.3.6.8.5: solo cambian
+  Lazzatti y Varacka (dorsal en la ficha y en todas sus temporadas); el resto
+  del archivo, igual. Fichas: los 6 premios trabajados, completos; por puesto,
+  faltan 28 (FB 21, CB 7; los MID, completos). Escalera: solo la versión, no
+  se republica.
+
 **10/12/2026: borrador v.3.6.8.5 (los volantes MID; Juan José López separado de su homónimo).**
 - Lista de los MID (`retirados/listas/2026-12-10-15.txt`; el usuario: "Acá
   terminamos los MID: hacer la revisión"): fichas de 27 volantes (foto,

@@ -3051,7 +3051,8 @@
 				"$",
 				"F"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"numero": "5"
 		},
 		"Juan José López (1950)": {
 			"foto": "https://i.imgur.com/Mfhxhs9.png",
@@ -3145,7 +3146,8 @@
 			"personalidad": [
 				"$"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"numero": "5"
 		},
 		"Américo Gallego": {
 			"foto": "https://img.a.transfermarkt.technology/portrait/header/135810-1630508005.jpg?lm=4711",

@@ -63,6 +63,13 @@ const norm = (s: string) =>
 const pagina = leer(new URL("retirados/retirados.json", dir));
 const RASGOS_VALIDOS = new Set<string>(pagina.rasgos.map((r: any) => r.k));
 const rutaDJ = new URL("desde-juego.json", dirHist);
+// A qué histórico se aplicó cada línea (desde el 10/12/2026): la página de
+// retirados borra la nota de ese jugador, aunque después cambie su nombre o su
+// año (Juan José López, al separarlo del de Banfield, quedaba con la nota)
+const rutaResueltas = new URL("retirados/resueltas.json", dir);
+const RESUELTAS = leer(rutaResueltas);
+const nombreLista = archivoLista.split("/").pop()!.replace(/\.txt$/, "");
+const resueltasLista: Record<string, string> = {};
 const DJ = leer(rutaDJ);
 const rutaJer = new URL("jerarquia.json", dirHist);
 const JER = leer(rutaJer);
@@ -250,6 +257,7 @@ for (const linea of lineas) {
 		throw new Error(`${nombre} (${nac}): ${es.length} en las tandas de históricos`);
 	}
 	const e = es[0];
+	resueltasLista[`${nombre} (${nac})`] = `${e.anuario}#${e.homonimo ?? 1}`;
 	// Con homónimos en las tandas, el nombre y el nacimiento de la tanda
 	const clave = claveHistorico(e);
 	const ley = e.pid !== undefined ? LEYENDAS.jugadores.find((x: any) => x.pid === e.pid) : null;
@@ -569,6 +577,8 @@ for (const xs of Object.values(AMANO.temporadas) as any[][]) {
 }
 escribir(rutaDJ, DJ);
 escribir(rutaJer, JER);
+RESUELTAS.listas[nombreLista] = resueltasLista;
+escribir(rutaResueltas, RESUELTAS);
 if (nombresCambiados) {
 	escribir(rutaNombres, NOMBRES);
 }

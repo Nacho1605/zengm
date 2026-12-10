@@ -96,6 +96,8 @@ for (const h of leer(new URL("unir.json", dirHist)).huecos ?? []) {
 	}
 }
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
+// "ANUARIO#N" → pid (para retirados/resueltas.json: a quién se aplicó cada línea de las listas)
+const pidDeAnuario = new Map<string, number>();
 const muerteSorteoDe = new Set<number>();
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
@@ -106,6 +108,7 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		const antes = origen.get(p.pid);
 		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: o.altura ?? e.altura ?? null });
 		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
+		pidDeAnuario.set(`${e.anuario}#${e.homonimo ?? 1}`, p.pid);
 		claveDe.set(p.pid, claveHistorico(e));
 		// Muerte sorteada por un "?" del usuario (desde el 10/12/2026): la página
 		// deja de mostrar el "?" pendiente
@@ -374,7 +377,24 @@ const equipos = L.teams
 // archivo tenga hoy otro valor porque después se corrigió (Soriano: muerte
 // 1946 en la lista de los arqueros y 2011 en la del chat)
 const ETIQUETAS = ["nombre", "apellido", "puesto", "dorsal", "jerarquía", "país", "nacimiento", "muerte", "altura", "peso", "college", "draft (club)", "draft (año)", "personalidad"];
-const aplicadas: [string, string, number, string, Record<string, string>][] = [];
+// Desde el 10/12/2026, cada línea lleva al final el id de hoy del jugador al
+// que se aplicó (retirados/resueltas.json, que escribe retirados-lista.ts): la
+// página ya no lo adivina por nombre y año (la nota de Juan José López iba al
+// de Banfield, que nació en 1948 como decía la lista). Si el jugador se juntó
+// con otro (historicos/unir.json), el del jugador junto
+const RESUELTAS = leer(new URL("retirados/resueltas.json", dir)).listas as Record<string, Record<string, string>>;
+const UNIDO = new Map<string, string>();
+for (const h of leer(new URL("unir.json", dirHist)).huecos ?? []) {
+	if (h.unidoCon) {
+		UNIDO.set(`${h.anuario}#${h.homonimo ?? 1}`, h.unidoCon.includes("#") ? h.unidoCon : `${h.unidoCon}#1`);
+	}
+}
+const idResuelto = (lista: string, nombre: string, anio: string) => {
+	const k = RESUELTAS[lista]?.[`${nombre} (${anio})`];
+	const pid = k === undefined ? undefined : (pidDeAnuario.get(k) ?? pidDeAnuario.get(UNIDO.get(k) ?? ""));
+	return pid === undefined ? null : (idDe.get(pid) ?? null);
+};
+const aplicadas: [string, string, number, string, Record<string, string>, string | null][] = [];
 for (const f of readdirSync(new URL("retirados/listas/", dir)).filter((x) => x.endsWith(".txt")).sort()) {
 	for (const linea of readFileSync(new URL(`retirados/listas/${f}`, dir), "utf8").split("\n")) {
 		const m = linea.trim().match(/^RET (.+?) \((\d{4})\): (.*)$/);
@@ -390,7 +410,7 @@ for (const f of readdirSync(new URL("retirados/listas/", dir)).filter((x) => x.e
 				const etq = ETIQUETAS.find((e) => parte.startsWith(e + " "));
 				if (etq) cambios[etq] = parte.slice(flecha + 3).trim();
 			}
-			aplicadas.push([m[1]!, nota ? nota[1]!.trim() : "", Number(m[2]), f.replace(/\.txt$/, ""), cambios]);
+			aplicadas.push([m[1]!, nota ? nota[1]!.trim() : "", Number(m[2]), f.replace(/\.txt$/, ""), cambios, idResuelto(f.replace(/\.txt$/, ""), m[1]!, m[2]!)]);
 		}
 	}
 }

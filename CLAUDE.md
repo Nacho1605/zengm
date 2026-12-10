@@ -645,7 +645,10 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   mira cada cambio en el archivo (`retirados/aplicado-FECHA.md`). La página
   borra sola lo ya aplicado: los valores que ya coinciden y, desde la
   v3.5.18, las notas de las listas guardadas y lo anotado con un nombre que
-  se corrigió ("aplicadas" en `retirados.json`, de `retirados/listas/`). Antes
+  se corrigió ("aplicadas" en `retirados.json`, de `retirados/listas/`). Desde
+  el 10/12, cada línea va al jugador al que se aplicó
+  (`retirados/resueltas.json`, que escribe `retirados-lista.ts`), no al
+  que coincide por nombre y año (la nota de J.J. López iba al de Banfield). Antes
   decía: "el aplicador se escribe con la primera lista (libres retirados →
   `libres-2026.json`...; lo que hoy no se aplique —altura, peso, puesto o
   club de draft de las leyendas— hay que sumarlo a `aplicarDesdeJuego`)". Con cada versión: `retirados-web.ts` y
