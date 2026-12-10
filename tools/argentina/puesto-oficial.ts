@@ -60,7 +60,9 @@ const cuenta = (p: any) => {
 	const ewa = new Map<string, number>();
 	const pj = new Map<string, number>();
 	for (const s of p.stats) {
-		if (s.tid < 0) {
+		// (desde el 10/12/2026 hay filas de playoffs en 1931-1989: el juego no
+		// las mira para el puesto, solo la temporada regular)
+		if (s.tid < 0 || s.playoffs) {
 			continue;
 		}
 		const pos = posTemp[s.season];
@@ -117,7 +119,7 @@ for (const p of L.players) {
 	}
 	// Lo que le falta al puesto de carrera para ganar, repartido en sus filas
 	// según los partidos
-	const filas = p.stats.filter((s: any) => s.tid >= 0 && posTemp[s.season] === p.pos);
+	const filas = p.stats.filter((s: any) => s.tid >= 0 && !s.playoffs && posTemp[s.season] === p.pos);
 	const pjPos = filas.reduce((a: number, s: any) => a + s.gp, 0);
 	const otro = Math.max(...[...ewa].filter(([k]) => k !== p.pos).map(([, v]) => v));
 	let falta = otro - ewa.get(p.pos)! + MARGEN;

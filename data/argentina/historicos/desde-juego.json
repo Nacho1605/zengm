@@ -1078,7 +1078,15 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Juan Ramón Comas",
+					"nacimiento": 1962,
+					"nota": "el usuario, 10/12/2026: 'Juan Ramón Comas y Jorge Alberto Comas (1960) son hermanos'"
+				}
+			]
 		},
 		"Alfredo Obberti": {
 			"foto": "https://i.imgur.com/zHyaGGT.png",

@@ -182,7 +182,10 @@ el orden de carga (de ese orden dependen los picks), `libres.ts` (los libres
 de `libres-2026.json`: OVR, puesto y forma; los "fuera" salen del archivo),
 `historicos.ts` (los jugadores históricos de `historicos/tanda-*.json`, como
 retirados con su carrera; desde la v3.3; desde la v3.5.5, con los OVR
-acomodados a los premios a mano por `premios-valores.ts`),
+acomodados a los premios a mano por `premios-valores.ts`; desde el 10/12,
+también las filas de playoffs de 1931-1989, `conversion/playoffs.ts`: cada
+partido de las finales y llaves con los jugadores del club ese año; el
+puesto oficial no las cuenta),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `colleges.ts` (College con
 los nombres de `equipos.csv`; desde la v3.5.3), y al final

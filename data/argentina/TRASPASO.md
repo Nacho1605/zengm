@@ -1195,6 +1195,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.1`): hermanos Comas y estadísticas de playoffs de 1931-1989.**
+- Premios que el usuario revisó por PER/WS bajos (González 1962 WNG, Dezotti
+  1987 STR, Guillén 1985 GK, Malazzo 1931 MID, Recupero 1969 N10): explicados
+  sin cambiar nada (el PER y las WS del archivo miden casi solo los goles; los
+  premios salieron del puntaje de la temporada: titularidades, club, campeón).
+  González 1962 lo puso la revisión objetiva del 06/12 en lugar de Canseco
+  (ARG, 12 goles y 7 pases de gol, el que había elegido el usuario); el
+  usuario decide si vuelve.
+- Juan Ramón Comas y Jorge Alberto Comas (1960), hermanos ("parientes" en
+  `historicos/desde-juego.json`).
+- Playoffs de 1931-1989 (el usuario: "agregarles estadísticas a todos los
+  jugadores que participaron de los Playoffs entre 1931 y 1989... no pueden
+  ser idénticas a las de la temporada regular"): `conversion/playoffs.ts`,
+  que corre dentro de `historicos.ts`. Cada partido de cada final y cruce
+  (reales o inventados, con sus goles; un cruce de ida y vuelta, dos
+  partidos): los once según las titularidades del año en el club (al
+  cuadrado), los cambios según el promedio de suplentes del año (antes de
+  1967, casi ninguno), los goles del partido repartidos según los goles del
+  año, puntos = lo suyo por minuto ±15 % más los goles de más o de menos
+  achicados (K = 4: con un partido, el 20 %), asistencias por minuto con azar
+  y techo (1,5 × lo suyo + 1,5 por partido), el resto con
+  `completarTemporada` (otra semilla) y el más/menos con el resultado en
+  puntos. 3.170 filas de 1.403 jugadores en 232 clubes y temporadas; 556
+  goles repartidos (los de los partidos). `puesto-oficial.ts` ya no cuenta
+  las filas de playoffs (el juego tampoco, para el puesto). Controles:
+  validación 0 errores; contra la v3.6.5, solo las filas nuevas y los
+  parientes de los Comas (la temporada regular, idéntica); auditoría igual
+  (las mismas 5 alertas); ninguna fila igual por partido a su temporada;
+  puntos por partido de playoffs / temporada: mediana 0,87 (en las finales
+  se hacían 1,38 goles por equipo y partido). GOAT (usa ptsPlayoffs,
+  pmPlayoffs y vorpPlayoffs): Fillol entra al top 10 y Pedernera queda 11.º
+  (a 0,6); siguen 9 de los 10 del usuario.
+- Página de retirados republicada con el borrador (parientes); las otras no
+  cambian.
+
 **10/12/2026: v3.6.5 (escudos por época; con el borrador del 10/12: tope de 43 por año, 5 homónimos separados y sin ascenso).**
 - El usuario, con la primera lista de la página de escudos: "Con esto,
   quiero que cargues una nueva versión/parche. (El resto de los períodos no

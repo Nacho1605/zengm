@@ -29,7 +29,7 @@ const pool = JSON.parse(gunzipSync(readFileSync(new URL("motor-temporadas.json.g
 const datos = JSON.parse(readFileSync(new URL("carrera.json", dir), "utf8"));
 // Minutos de un titular de 90' en la escala del motor (escala.json, v2.35): el
 // techo de los minutos que se estiman, como el de los que se saben
-const MIN_TITULAR: Record<string, number> = JSON.parse(readFileSync(new URL("escala.json", dir), "utf8")).jugadores.minutosTitular;
+export const MIN_TITULAR: Record<string, number> = JSON.parse(readFileSync(new URL("escala.json", dir), "utf8")).jugadores.minutosTitular;
 const RAT = ["hgt", "stre", "spd", "jmp", "endu", "ins", "dnk", "ft", "fg", "tp", "oiq", "diq", "drb", "pss", "reb"];
 
 type Fila = Record<string, number>;

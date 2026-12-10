@@ -50,6 +50,7 @@ const topeDe = (e: any, f: any): number | undefined => {
 	return m.get(f);
 };
 import { completarTemporada } from "./conversion/carrera.ts";
+import { golesNormales, partidosDePlayoffs, playoffsDeClub, ULTIMA_TEMPORADA as ULTIMA_PLAYOFFS, type Jugador as JugadorPlayoff } from "./conversion/playoffs.ts";
 import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
 import { ajustarPorPremios, puestosPorPremios, type Historico } from "./premios-valores.ts";
@@ -745,6 +746,9 @@ const variacionPorTemporada = (semilla: string, n: number) => {
 
 let repetidos = 0;
 const jugadorDe = new Map<any, any>();
+// Lo que necesitan los playoffs de 1931-1989 (abajo): puesto, ratings, rasgo
+// aéreo y semilla de cada jugador
+const paraPlayoffs = new Map<any, { posEn: (s: number) => string; ratingsDe: (s: number) => any; aereo: number; semilla: string }>();
 const creadosPids = new Set<number>();
 let creados = 0;
 let leyendas = 0;
@@ -941,6 +945,7 @@ for (const { jugadores } of enOrden) {
 		// Carrera en la escala del motor, con los ratings de cada temporada
 		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
 		jugadorDe.set(e, p);
+		paraPlayoffs.set(e, { posEn, ratingsDe, aereo: rasgos.includes("aereo+") ? 1.3 : rasgos.includes("aereo") ? 1.2 : 1, semilla: `${semillaNombre} ${e.nacimiento}` });
 		p.stats = e.carrera.map((f: any) => {
 			if (f.pj === 0) {
 				return null; // se completa abajo, todo en cero
@@ -1019,6 +1024,80 @@ for (const { jugadores } of enOrden) {
 console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian); ${filasConTope} filas con el tope de 43 del año repartido entre sus clubes`,
 );
+
+// Playoffs de 1931 a 1989 (desde el 10/12/2026; el usuario: "¿Podrías
+// agregarles estadísticas a todos los jugadores que participaron de los
+// Playoffs entre 1931 y 1989?... no pueden ser idénticas a las de la temporada
+// regular"): cada final y cada cruce de las llaves, partido por partido, con
+// los jugadores del club ese año (conversion/playoffs.ts). Una fila de
+// playoffs por temporada y club, después de las de temporada regular de ese año
+{
+	const partidos = partidosDePlayoffs();
+	const porClub = new Map<string, { p: any; j: JugadorPlayoff }[]>();
+	for (const [e, x] of paraPlayoffs) {
+		const p = jugadorDe.get(e);
+		for (const f of e.carrera) {
+			const k = `${f.temporada}|${f.club}`;
+			if (f.temporada > ULTIMA_PLAYOFFS || !(f.pj > 0) || !partidos.has(k)) {
+				continue;
+			}
+			const tid = tidDe(f.club);
+			const fila = p.stats.find((r: any) => r.season === f.temporada && r.tid === tid && !r.playoffs);
+			if (!fila) {
+				throw new Error(`Playoffs: ${p.firstName} ${p.lastName} ${f.temporada} ${f.club}: sin fila de temporada regular`);
+			}
+			const j: JugadorPlayoff = {
+				semilla: x.semilla,
+				pos: x.posEn(f.temporada),
+				ratings: x.ratingsDe(f.temporada),
+				aereo: x.aereo,
+				pj: f.pj,
+				titular: f.titular ?? f.pj,
+				entro: f.entro ?? 0,
+				goles: f.goles ?? 0,
+				fila,
+			};
+			porClub.set(k, [...(porClub.get(k) ?? []), { p, j }]);
+		}
+	}
+	const normales = golesNormales([...porClub.values()].flat().map((x) => x.j));
+	let filasPO = 0;
+	const jugadoresPO = new Set<any>();
+	let golesPO = 0;
+	let golesPartidos = 0;
+	for (const [k, ps] of [...porClub].sort((a, b) => (a[0] < b[0] ? -1 : 1))) {
+		const [s, club] = k.split("|");
+		const temporada = Number(s);
+		const filas = playoffsDeClub(temporada, club!, partidos.get(k)!, ps.map((x) => x.j), normales);
+		golesPartidos += partidos.get(k)!.reduce((a, x) => a + x.gf, 0);
+		for (const { p, j } of ps) {
+			const hecho = filas.get(j);
+			if (!hecho) {
+				continue;
+			}
+			// Después de la última fila de temporada regular de ese año
+			let i = p.stats.length;
+			while (i > 0 && p.stats[i - 1].season > temporada) {
+				i -= 1;
+			}
+			p.stats.splice(i, 0, hecho.fila);
+			filasPO += 1;
+			jugadoresPO.add(p);
+			golesPO += hecho.goles;
+		}
+	}
+	if (golesPO !== golesPartidos) {
+		throw new Error(`Playoffs: ${golesPO} goles repartidos de ${golesPartidos}`);
+	}
+	console.log(
+		`Playoffs 1931-${ULTIMA_PLAYOFFS}: ${filasPO} filas de ${jugadoresPO.size} jugadores, en ${porClub.size} clubes y temporadas (${[...partidos.keys()].filter((k) => Number(k.split("|")[0]) <= ULTIMA_PLAYOFFS).length} con partidos); ${golesPO} goles repartidos (los de los partidos)`,
+	);
+	for (const k of partidos.keys()) {
+		if (!porClub.has(k)) {
+			throw new Error(`Playoffs: ${k} sin jugadores`);
+		}
+	}
+}
 
 // Parientes (desde la v3.5.18, "parientes" en historicos/desde-juego.json; el
 // usuario: Ermindo Onega, "Hermano de Daniel Onega"): el juego solo vincula
