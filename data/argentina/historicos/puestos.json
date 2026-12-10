@@ -1,19 +1,19 @@
 {
-	"_nota": "Puestos que corrigió el usuario (06/12/2026, en el chat, sobre la revisión de premios: 'Hay jugadores a los que el sistema les otorgó posiciones diferentes a las propias: entre ellos, Manuel Seoane (PG), Antonio Sastre (SG), Alfredo Di Stéfano (PG) y Luis Villa (G). Antonio Sastre como SG es un caso particular y único'). Por nombre y año de nacimiento (el que se ve en el juego). Mandan sobre el de la tanda (que salía del número de la formación); los aplican historicos.ts y escalera-web.ts. El OVR de cada temporada no cambia (se calculó con el lugar que ocupaba en la formación); cambian la forma de los ratings, las estadísticas que dependen del puesto y el grupo con que se miden sus premios. El de la tanda queda en 'posAnuarios'. Desde la v3.5.8 hay puesto por temporada (historicos/puestos-por-temporada.json, del archivo del proyecto 'Anuarios'): el de 'jugadores' manda en su carrera y en todas sus temporadas, salvo las que diga 'temporadas'. Malbernat (v3.5.17; el usuario, 07/12, sobre su FB de 1967: 'No acepto el pase de Malbernat a central (FC), aparentemente hubo un error en el anuario'): lateral (GF) en todas sus temporadas (el archivo de puestos lo ponía de central en 1965 y 1967).",
+	"_nota": "Puestos que corrigió el usuario (06/12/2026, en el chat, sobre la revisión de premios: 'Hay jugadores a los que el sistema les otorgó posiciones diferentes a las propias: entre ellos, Manuel Seoane (PG), Antonio Sastre (SG), Alfredo Di Stéfano (PG) y Luis Villa (G). Antonio Sastre como SG es un caso particular y único'). Por nombre y año de nacimiento (el que se ve en el juego). Mandan sobre el de la tanda (que salía del número de la formación); los aplican historicos.ts y escalera-web.ts. El OVR de cada temporada no cambia (se calculó con el lugar que ocupaba en la formación); cambian la forma de los ratings, las estadísticas que dependen del puesto y el grupo con que se miden sus premios. El de la tanda queda en 'posAnuarios'. Desde la v3.5.8 hay puesto por temporada (historicos/puestos-por-temporada.json, del archivo del proyecto 'Anuarios'): el de 'jugadores' manda en su carrera y en todas sus temporadas, salvo las que diga 'temporadas'. Malbernat (v3.5.17; el usuario, 07/12, sobre su FB de 1967: 'No acepto el pase de Malbernat a central (FC), aparentemente hubo un error en el anuario'): lateral (GF) en todas sus temporadas (el archivo de puestos lo ponía de central en 1965 y 1967). Desde el 10/12/2026 (lista de los enganches, después del cruce de los premios por puesto con el anuario, premios/premios-de-puesto-vs-anuario-2026-12-10.md), Seoane y Di Stéfano vuelven a F (delantero centro), como en el anuario; sus N10 de 1932 y 1947 siguen (el premio manda sobre el puesto de ese año). Seoane, con el nacimiento corregido: 'Manuel Seoane (1902)'.",
 	"jugadores": {
-		"Manuel Seoane (1912)": "PG",
 		"Antonio Sastre (1911)": "SG",
-		"Alfredo Di Stéfano (1926)": "PG",
+		"Alfredo Di Stéfano (1926)": "F",
 		"Luis Villa (1912)": "G",
 		"Oscar Malbernat (1944)": "GF",
-		"Gustavo Irusta (1968)": "C"
+		"Gustavo Irusta (1968)": "C",
+		"Manuel Seoane (1902)": "F"
 	},
 	"temporadas": {
 		"_nota": "Puesto de algunas temporadas que dio el usuario (v3.5.8; mandan sobre el archivo de puestos y sobre 'jugadores'). Pedernera: el usuario, 06/12: 'comenzó su carrera en River Plate como puntero izquierdo clásico, pero a principios de la década de 1940 el técnico Renato Cesarini lo movió al centro del ataque. Allí inventó el rol de \"falso nueve\" (centrodelantero retrasado que asistía y organizaba el juego)': las temporadas en que el anuario lo pone de 9 (1942-1946 y 1948) van de centrodelantero con el enganche como segundo puesto ('F/PG': puesto y segundo puesto; así lo dicen también los premios del usuario, STR en 1942 y 1943); de puntero hasta 1941 y de enganche en 1947, como dice el anuario; su puesto de carrera sigue F ('carrera'; por partidos sería puntero, pero es el falso nueve de La Máquina). Di Stéfano: 'surgió como centrodelantero neto en River Plate y Huracán, pero durante su etapa en Millonarios de Bogotá y en el Real Madrid mutó hacia un \"todocampista\"': sus temporadas acá (1945-1949), centrodelantero; su puesto de carrera sigue PG (jugadores).",
 		"Adolfo Pedernera (1918)": {
+			"1948": "F/PG",
 			"carrera": "F",
-			"1942-1946": "F/PG",
-			"1948": "F/PG"
+			"1942-1946": "F/PG"
 		},
 		"Alfredo Di Stéfano (1926)": {
 			"1945-1949": "F"

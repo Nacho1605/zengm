@@ -1429,7 +1429,7 @@
 				"ganadores": [
 					{
 						"nombre": "Vicente de la Mata",
-						"nac": 1917,
+						"nac": 1918,
 						"club": "IND"
 					}
 				]
@@ -1588,7 +1588,7 @@
 				"ganadores": [
 					{
 						"nombre": "Vicente de la Mata",
-						"nac": 1917,
+						"nac": 1918,
 						"club": "IND"
 					},
 					{
@@ -1706,7 +1706,7 @@
 				"ganadores": [
 					{
 						"nombre": "Vicente de la Mata",
-						"nac": 1917,
+						"nac": 1918,
 						"club": "IND"
 					}
 				]
@@ -1803,7 +1803,7 @@
 					},
 					{
 						"nombre": "Vicente de la Mata",
-						"nac": 1917,
+						"nac": 1918,
 						"club": "IND"
 					},
 					{
@@ -2043,7 +2043,7 @@
 					},
 					{
 						"nombre": "Vicente de la Mata",
-						"nac": 1917,
+						"nac": 1918,
 						"club": "IND"
 					}
 				]
@@ -7548,7 +7548,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Juan José Rodríguez",
+						"nombre": "\"Yaya\" Rodríguez",
 						"club": "HUR"
 					},
 					{
@@ -8152,7 +8152,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Juan José Rodríguez",
+						"nombre": "\"Yaya\" Rodríguez",
 						"club": "RAC"
 					}
 				]
@@ -8263,7 +8263,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Juan José Rodríguez",
+						"nombre": "\"Yaya\" Rodríguez",
 						"club": "RAC"
 					}
 				]
@@ -8389,7 +8389,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Daniel Alberto Willington",
+						"nombre": "Daniel Willington",
 						"club": "VEL"
 					}
 				]
@@ -8471,7 +8471,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Daniel Alberto Willington",
+						"nombre": "Daniel Willington",
 						"club": "VEL"
 					},
 					{
@@ -8863,7 +8863,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Luis Leonardo Recupero",
+						"nombre": "Leonardo Recúpero",
 						"club": "CHA"
 					}
 				]
@@ -8937,7 +8937,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Luis Leonardo Recupero",
+						"nombre": "Leonardo Recúpero",
 						"club": "CHA"
 					},
 					{
@@ -8999,7 +8999,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Miguel Ángel Alfredo Benito",
+						"nombre": "Miguel Ángel Benito",
 						"club": "QUI"
 					}
 				]
@@ -9338,7 +9338,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Miguel Ángel Alfredo Benito",
+						"nombre": "Miguel Ángel Benito",
 						"club": "VEL"
 					}
 				]
@@ -9418,7 +9418,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Miguel Ángel Alfredo Benito",
+						"nombre": "Miguel Ángel Benito",
 						"club": "VEL"
 					},
 					{

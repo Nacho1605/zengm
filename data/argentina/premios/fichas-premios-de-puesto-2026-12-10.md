@@ -1,6 +1,6 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.2_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.3_futbol.json)
 
-211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 66 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
+211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 54 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 
 ## STR (mejor delantero centro): 0 de 42
 
@@ -8,21 +8,9 @@
 ## WNG (mejor extremo): 0 de 39
 
 
-## N10 (mejor enganche): 13 de 38
+## N10 (mejor enganche): 1 de 38
 
-- Alejandro Scopelli (1912): 1931 EST. Falta: dorsal y foto.
-- Manuel Seoane (1912): 1932 IND. Falta: dorsal y foto.
-- Vicente de la Mata (1917): 1938 IND. Falta: dorsal y foto.
-- Nicolás Moreno (1928): 1951 BAN. Falta: dorsal y foto.
-- Norberto Conde (1932): 1954 VEL. Falta: dorsal y foto.
-- César Luis Menotti (1940): 1962 ROS. Falta: dorsal y foto.
-- Juan José Rodríguez (1936): 1966 RAC. Falta: dorsal y foto.
-- Daniel Alberto Willington (1942): 1967 VEL. Falta: dorsal y foto.
-- Luis Leonardo Recupero (1945): 1969 CHA. Falta: dorsal y foto.
-- Miguel Ángel Alfredo Benito (1949): 1971 VEL. Falta: dorsal y foto.
-- Carlos Alberto Babington (1949): 1973 HUR. Falta: dorsal y foto.
-- Roberto Daniel Gasparini (1958): 1984 CAR. Falta: dorsal y foto.
-- Miguel Ángel Colombatti (1967): 1987 RAC. Falta: dorsal y foto.
+- Manuel Seoane (1902): 1932 IND. Falta: foto.
 
 ## MID (mejor volante): 25 de 39
 

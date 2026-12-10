@@ -168,7 +168,7 @@
 			"peso": 80
 		},
 		"Diego Maradona": {
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/8024-1763715267.jpg?lm=4711",
+			"foto": "https://i.imgur.com/PaFrxUo.png",
 			"altura": 165,
 			"peso": 67,
 			"personalidad": [
@@ -2829,6 +2829,173 @@
 			"personalidad": [
 				"$",
 				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alejandro Scopelli": {
+			"foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Alejandro_scopelli_retrato_1931.jpg/960px-Alejandro_scopelli_retrato_1931.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+			"numero": "8",
+			"nacimiento": 1908,
+			"muerte": 1987,
+			"peso": 74,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Vicente de la Mata (1917)": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Vicente_de_la_Mata_on_El_Grafico_1085.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"numero": "8",
+			"nacimiento": 1918,
+			"muerte": 1980,
+			"altura": 172,
+			"peso": 66,
+			"draftClub": "CCR",
+			"draftAnio": 1934,
+			"parientes": [
+				{
+					"tipo": "son",
+					"nombre": "Vicente (h) de la Mata",
+					"nacimiento": 1941,
+					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Daniel Gasparini": {
+			"foto": "https://i.imgur.com/olm50IB.png",
+			"numero": "10",
+			"altura": 175,
+			"peso": 73,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Alberto Babington": {
+			"foto": "https://i.imgur.com/YYqeHru.jpg",
+			"numero": "10",
+			"muerte": 2026,
+			"altura": 175,
+			"peso": 73,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Norberto Conde": {
+			"foto": "https://i.imgur.com/CmOjdiG.png",
+			"numero": "8",
+			"nacimiento": 1931,
+			"muerte": 2014,
+			"altura": 172,
+			"peso": 70,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"\"Yaya\" Rodríguez": {
+			"foto": "https://i.imgur.com/aAlshoR.jpeg",
+			"numero": "10",
+			"nacimiento": 1937,
+			"muerte": 1993,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Miguel Ángel Benito": {
+			"foto": "https://i.imgur.com/Evia5VV.png",
+			"numero": "9",
+			"nacimiento": 1948,
+			"muerte": 2008,
+			"altura": 170,
+			"peso": 64,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Miguel Ángel Colombatti": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Miguel_colombatti_racing.jpg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+			"numero": "10",
+			"nacimiento": 1956,
+			"college": "Club Deportivo Morón",
+			"draftClub": "MOR",
+			"draftAnio": 1975,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Manuel Seoane": {
+			"numero": "9",
+			"nacimiento": 1902,
+			"muerte": 1975,
+			"altura": 170,
+			"peso": 82,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Nicolás Moreno": {
+			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQloWUKmazDtS5DtSbbnAxssyUqJEoLfnY98VItxtZfhQ&s=10",
+			"numero": "8",
+			"college": "Club San Martín (Rosario)",
+			"muerte": 2008,
+			"muerteSorteo": "el usuario, 10/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1951) y hasta 2025",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"César Luis Menotti": {
+			"foto": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Menotti.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+			"numero": "8",
+			"nacimiento": 1939,
+			"muerte": 2024,
+			"altura": 193,
+			"peso": 83,
+			"college": "Club Atlético Argentino (Marcos Juárez)",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Daniel Willington": {
+			"foto": "https://i.imgur.com/pPWCF8P.png",
+			"numero": "10",
+			"muerte": 2025,
+			"altura": 185,
+			"peso": 80,
+			"draftClub": "TAL",
+			"draftAnio": 1957,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Leonardo Recúpero": {
+			"foto": "https://i.imgur.com/jPSl1l9.png",
+			"numero": "8",
+			"nacimiento": 1944,
+			"draftClub": "DES",
+			"draftAnio": 1961,
+			"personalidad": [
+				"F"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}

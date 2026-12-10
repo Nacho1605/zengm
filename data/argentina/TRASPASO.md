@@ -1066,6 +1066,11 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     (toma las 2 rondas de fábrica aunque haya 1), con jugadores de básquet
     al azar si faltan. El usuario quería 30 (30/11): se mantienen los 70, y
     los juveniles reales que aparezcan reemplazan a los inventados.
+17. **Auditoría de fotos** (el usuario, 10/12): al terminar los premios por
+    puesto. Por ahora se aceptan las del museo de San Lorenzo (Husillos,
+    Magán). El usuario vio dos (o más) tipos de imagen de
+    Wikipedia/Wikimedia y "una de ellas puede ser perjudicial". Nicolás
+    Moreno tiene una miniatura de Google (encrypted-tbn0.gstatic.com).
 16. Nombres completos de `equipos.csv`: completos (el usuario dio los 23 que
     faltaban o eran dudosos, 24/11). CES = Centro Social y Recreativo
     Español (draft de Smarra, RIE).
@@ -1194,6 +1199,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026: borrador v.3.6.8.3 (los 13 N10 sin ficha; Seoane y Di Stéfano a F).**
+- Lista de los N10 (`retirados/listas/2026-12-10-13.txt`): foto, dorsal y
+  datos de 13 (Seoane sin foto: falta), foto de Maradona, Seoane y Di
+  Stéfano de vuelta a F (delantero centro) en `historicos/puestos.json`
+  (el usuario, después del cruce con el anuario; sus N10 de 1932 y 1947
+  siguen y esa temporada queda PG; los OVR no cambian). 4 nombres (Benito,
+  Willington, Recúpero con tilde, y Juan José Rodríguez → '"Yaya"
+  Rodríguez', con las comillas tal cual las escribió el usuario). Drafts:
+  De la Mata CCR 1934 (a los 16), Willington TAL 1957 (a los 15), Recúpero
+  DES 1961, Colombatti MOR 1975 (nacimiento 1967 → 1956). Babington murió
+  en 2026. Muerte "?" de Nicolás Moreno, sorteada: 2008. Hijo de Vicente
+  de la Mata: "Vicente (h) de la Mata (1941)" (IND 1961-1966). Duda para el
+  usuario: ese y "Vicente de la Mata (1947)" (IND 1967-1970) parecen la
+  misma persona escrita de dos formas en las dos planillas (se juntarían
+  con `historicos/unir.json`, como los 11 brasileños).
+- College: 'Club Atlético Argentino (Marcos Juárez)' (Menotti; también
+  Francisco Arballos).
+- Orte (WNG): asesinado en 1988 siendo futbolista (el usuario); su muerte
+  en el año de su última temporada está bien.
+- Comparado con el v.3.6.8.2: los 15; 7.776 más, en estadísticas avanzadas,
+  picks renumerados en los drafts de 1934, 1936, 1957, 1961, 1964, 1975 y
+  1986 (y POT de draft por la edad), 22 Estrellas del borde, 1 College y el
+  padre de Vicente (h) de la Mata; ningún OVR. Validación 0 errores;
+  auditoría 61, las 5 de siempre; control de la lista: 103 cambios, 0 sin
+  aplicar; fichas: 196 completos, por puesto faltan 54 fotos y 53 dorsales.
 
 **10/12/2026: borrador v.3.6.8.2 (los 14 WNG sin ficha).**
 - Antes, a pedido del usuario (Oscar "Coco" Rossi, STR 1959, "histórico

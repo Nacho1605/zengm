@@ -459,6 +459,32 @@
 			"gambeta",
 			"larga distancia",
 			"flojo de arriba"
+		],
+		"Vicente de la Mata (1917)": [
+			"gambeta+",
+			"lento",
+			"liviano",
+			"flojo de arriba"
+		],
+		"Roberto Daniel Gasparini": [
+			"lento",
+			"pelota parada"
+		],
+		"Norberto Conde": [
+			"cerebro"
+		],
+		"Manuel Seoane": [
+			"lento+",
+			"aereo",
+			"potente",
+			"gambeta+"
+		],
+		"Daniel Willington": [
+			"lento+",
+			"sin aire+",
+			"habilidoso+",
+			"pase",
+			"gambeta"
 		]
 	}
 }
