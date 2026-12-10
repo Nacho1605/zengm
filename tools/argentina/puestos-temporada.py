@@ -41,6 +41,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import openpyxl
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anuario_unir import filas as unir_filas  # noqa: E402 (los 11 brasileños, 10/12/2026)
 
 *planillas, salida = sys.argv[1:]
 D = Path(__file__).resolve().parents[2] / "data" / "argentina"
@@ -91,7 +93,7 @@ filas = defaultdict(list)
 n_filas = 0
 for xlsx in planillas:
     wb = openpyxl.load_workbook(xlsx, read_only=True)
-    for r in list(wb["Puestos"].iter_rows(values_only=True))[1:]:
+    for r in list(unir_filas(wb["Puestos"].iter_rows(values_only=True)))[1:]:
         if r[0] is None:
             continue
         n_filas += 1

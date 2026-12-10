@@ -960,9 +960,17 @@
 				"W"
 			]
 		},
-		"Almir Moraes": {
+		"Almir Moraes Albuquerque": {
 			"personalidad": [
 				"F"
+			],
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Ayres Moraes Albuquerque",
+					"nacimiento": 1943,
+					"nota": "el usuario, 10/12/2026: 'Ayres Moraes Albuquerque es hermano de Almir Moraes Albuquerque (BOC 1961-1962), también brasileño'"
+				}
 			]
 		},
 		"Alberto Márcico": {
@@ -1472,7 +1480,9 @@
 			"draftAnio": 1952,
 			"personalidad": [
 				"F"
-			]
+			],
+			"draftClub": "RIV",
+			"draftClubNota": "el que tenía antes de juntarlo (10/12/2026): con la otra mitad, la procedencia de la planilla (Vasco da Gama) lo dejaba sin draft"
 		},
 		"Pedro Alexis González": {
 			"foto": "https://i.imgur.com/66tyQsM.png",
@@ -1770,6 +1780,30 @@
 				"F"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ayres Moraes Albuquerque": {
+			"pais": "Brazil",
+			"paisNota": "el usuario, 10/12/2026: 'Te doy permiso de juntar a los brasileños' (la procedencia de la planilla no lo decía)",
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Almir Moraes Albuquerque",
+					"nacimiento": 1941,
+					"nota": "el usuario, 10/12/2026: 'Ayres Moraes Albuquerque es hermano de Almir Moraes Albuquerque (BOC 1961-1962), también brasileño'"
+				}
+			]
+		},
+		"Zezinho": {
+			"pais": "Brazil",
+			"paisNota": "el usuario, 10/12/2026: 'Te doy permiso de juntar a los brasileños' (la procedencia de la planilla no lo decía)"
+		},
+		"Ivo Diogo": {
+			"pais": "Brazil",
+			"paisNota": "el usuario, 10/12/2026: 'Te doy permiso de juntar a los brasileños' (la procedencia de la planilla no lo decía)"
+		},
+		"Deraldo Conceição": {
+			"pais": "Brazil",
+			"paisNota": "el usuario, 10/12/2026: 'Te doy permiso de juntar a los brasileños' (la procedencia de la planilla no lo decía)"
 		}
 	}
 }

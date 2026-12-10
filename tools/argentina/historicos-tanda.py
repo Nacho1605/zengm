@@ -82,6 +82,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anuario_unir import filas as unir_filas  # noqa: E402 (los 11 brasileños, 10/12/2026)
 
 RAIZ = Path(__file__).resolve().parents[2]
 DATOS = RAIZ / "data/argentina"
@@ -323,6 +325,10 @@ DET67_DE = defaultdict(dict)
 for (s, n), d in det67.items():
     DET67_DE[n][s] = d
 val67, por_anio, REF67, GRUPO67 = g.get("val67", {}), g.get("por_anio", {}), g.get("REF67", {}), g.get("GRUPO67", {})
+# La vara de cada año, con la planilla sin juntar a nadie (historicos/unir.json,
+# desde el 10/12/2026: juntar a dos no mueve a nadie más)
+if g.get("VARA"):
+    valores, por_anio, val67 = g["VARA"]["valores"], g["VARA"]["por_anio"] or {}, g["VARA"]["val67"] or {}
 # 1966 por línea: sin --formaciones (--metodo-02-12), los de campo en
 # 1967-1989 se comparan con los de 1966 (no había puestos)
 ref1966 = {}
@@ -515,7 +521,7 @@ if NUMERO in (3, 5):
     ORDEN = g["ORDEN"]
     sale = defaultdict(list)
     entra = []
-    for r in wf["Formaciones"].iter_rows(min_row=2, values_only=True):
+    for r in unir_filas(wf["Formaciones"].iter_rows(min_row=2, values_only=True)):
         if not r or r[0] is None:
             continue
         clave = (r[0], r[1], r[2], r[3], r[4], r[5])

@@ -1,0 +1,186 @@
+{
+	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json.",
+	"unir": {
+		"DELEM Vladem Lázaro Ruiz Quevedo": "DELEM, Vladem Lázaro Ruiz Quevedo",
+		"ORLANDO, Pecanha de Carvalho": "ORLANDO Pecanha de Carvalho",
+		"ZEZINHO, José Carlos Andrade": "ZEZINHO José Carlos Andrade",
+		"MACHADO, Rudymar Gómes": "MACHADO Rudymar Gómes",
+		"PAULINHO, Paulo de Almeida": "PAULINHO Paulo de Almeida",
+		"AYRES MORAES, Albuquerque": "AYRES MORAES Albuquerque",
+		"ALFEU, Martha de Freita": "ALFEU Martha de Freita",
+		"DIOGO, Ivo Llul": "DIOGO Ivo Llul",
+		"BELISARIO DE OLIVEIRA, Edgard": "BELISARIO DE OLIVEIRA Edgard",
+		"CLAUDIO, Luiz": "CLAUDIO Luiz",
+		"CONCEICAO, Deraldo Dos Santos": "CONCEICAO Deraldo Dos Santos"
+	},
+	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo).",
+	"huecos": [
+		{
+			"anuario": "ALFEU Martha de Freita",
+			"antesDe": "ALFEU Martha de Freita",
+			"pid": false,
+			"draft": {
+				"club": "SLO",
+				"anio": 1963
+			}
+		},
+		{
+			"anuario": "ALFEU, Martha de Freita",
+			"antesDe": "ALFONSIN, Cecilio Luis",
+			"pid": true,
+			"draft": {
+				"club": null,
+				"anio": 1962
+			},
+			"idPagina": "Martha de Freita Alfeu",
+			"unidoCon": "ALFEU Martha de Freita"
+		},
+		{
+			"anuario": "AYRES MORAES, Albuquerque",
+			"antesDe": "AYUE, Délfor Augusto",
+			"pid": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1964
+			},
+			"idPagina": "Albuquerque Ayres Moraes",
+			"unidoCon": "AYRES MORAES Albuquerque"
+		},
+		{
+			"anuario": "BELISARIO DE OLIVEIRA, Edgard",
+			"antesDe": "BELLATTI, Luis Roberto",
+			"pid": true,
+			"draft": {
+				"club": "SLO",
+				"anio": 1961
+			},
+			"idPagina": "Edgard Belisario de Oliveira",
+			"unidoCon": "BELISARIO DE OLIVEIRA Edgard"
+		},
+		{
+			"anuario": "CLAUDIO, Luiz",
+			"antesDe": "CLAUSEN, Néstor Rolando",
+			"pid": true,
+			"draft": {
+				"club": "RAC",
+				"anio": 1966
+			},
+			"idPagina": "Luiz Claudio",
+			"unidoCon": "CLAUDIO Luiz"
+		},
+		{
+			"anuario": "CONCEICAO Deraldo Dos Santos",
+			"antesDe": "CONCEICAO Deraldo Dos Santos",
+			"pid": false,
+			"draft": {
+				"club": "ARG",
+				"anio": 1963
+			}
+		},
+		{
+			"anuario": "CONCEICAO, Deraldo Dos Santos",
+			"antesDe": "CONCI, Raúl Orlando",
+			"pid": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1962
+			},
+			"sinPick": "su pick (RIV 1962) es ahora el del jugador junto, que está justo antes en la tanda",
+			"idPagina": "Deraldo Dos Santos Conceicao",
+			"unidoCon": "CONCEICAO Deraldo Dos Santos"
+		},
+		{
+			"anuario": "DELEM Vladem Lázaro Ruiz Quevedo",
+			"antesDe": "DELEM, Vladem Lázaro Ruiz Quevedo",
+			"pid": true,
+			"draft": {
+				"club": null,
+				"anio": 1960
+			},
+			"idPagina": "Delem (1941)",
+			"unidoCon": "DELEM, Vladem Lázaro Ruiz Quevedo"
+		},
+		{
+			"anuario": "DIOGO, Ivo Llul",
+			"antesDe": "DIOMEDI, Eduardo Oscar",
+			"pid": true,
+			"draft": {
+				"club": "SLO",
+				"anio": 1964
+			},
+			"idPagina": "Ivo Llul Diogo",
+			"unidoCon": "DIOGO Ivo Llul"
+		},
+		{
+			"anuario": "MACHADO Rudymar Gómes",
+			"antesDe": "MACHADO Rudymar Gómes",
+			"pid": false,
+			"draft": {
+				"club": "FCO",
+				"anio": 1960
+			}
+		},
+		{
+			"anuario": "MACHADO, Rudymar Gómes",
+			"antesDe": "MACHAO, Carlos Alberto",
+			"pid": true,
+			"draft": {
+				"club": null,
+				"anio": 1959
+			},
+			"idPagina": "Rudymar Gomes Machado",
+			"unidoCon": "MACHADO Rudymar Gómes"
+		},
+		{
+			"anuario": "ORLANDO, Pecanha de Carvalho",
+			"antesDe": "ORLANDO, Roberto Nicolás",
+			"pid": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1964
+			},
+			"idPagina": "Pecanha de Carvalho Orlando",
+			"unidoCon": "ORLANDO Pecanha de Carvalho"
+		},
+		{
+			"anuario": "PAULINHO Paulo de Almeida",
+			"antesDe": "PAULINHO Paulo de Almeida",
+			"pid": false,
+			"draft": {
+				"club": "EST",
+				"anio": 1960
+			}
+		},
+		{
+			"anuario": "PAULINHO, Paulo de Almeida",
+			"antesDe": "PAUTASSO, Aníbal Daniel",
+			"pid": true,
+			"draft": {
+				"club": null,
+				"anio": 1959
+			},
+			"idPagina": "Paulo de Almeida Paulinho",
+			"unidoCon": "PAULINHO Paulo de Almeida"
+		},
+		{
+			"anuario": "ZEZINHO José Carlos Andrade",
+			"antesDe": "ZEZINHO José Carlos Andrade",
+			"pid": false,
+			"draft": {
+				"club": "ALL",
+				"anio": 1972
+			}
+		},
+		{
+			"anuario": "ZEZINHO, José Carlos Andrade",
+			"antesDe": "ZIBECCHI, Carlos Luis",
+			"pid": true,
+			"draft": {
+				"club": null,
+				"anio": 1971
+			},
+			"idPagina": "José Carlos Andrade Zezinho",
+			"unidoCon": "ZEZINHO José Carlos Andrade"
+		}
+	]
+}

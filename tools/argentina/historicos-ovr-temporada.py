@@ -44,6 +44,20 @@ from pathlib import Path
 
 import numpy as np
 import openpyxl
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from anuario_unir import filas as unir_filas  # noqa: E402 (los 11 brasileños, 10/12/2026)
+
+# Los que se juntan (historicos/unir.json, desde el 10/12/2026): la vara de
+# cada año sale de la planilla tal cual, como con CORRECCIONES_JA: juntar a dos
+# no mueve a nadie más. Una pasada sin juntar da las listas de cada año (VARA)
+if globals().get("_SIN_UNIR"):
+    unir_filas = lambda it: it  # noqa: E731
+    VARA = None
+else:
+    import runpy
+
+    _sin_unir = runpy.run_path(__file__, init_globals={"_SIN_UNIR": True})
+    VARA = {k: _sin_unir.get(k) for k in ("valores", "por_anio", "val67")}
 
 RAIZ = Path(__file__).resolve().parents[2]
 DATOS = RAIZ / "data/argentina"
@@ -122,11 +136,11 @@ leyendas = {e["nombreAnuario"]: e for e in json.load(open(DATOS / "leyendas.json
 JER = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
 
 wb = openpyxl.load_workbook(sys.argv[2], read_only=True, data_only=True)
-JUG = [r for r in list(wb["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+JUG = [r for r in list(unir_filas(wb["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
 lugares = defaultdict(Counter)
 lugares31 = {}  # --1931: el lugar en las formaciones de 1931
 orden = defaultdict(list)
-for r in list(wb["Formaciones"].iter_rows(values_only=True))[1:]:
+for r in list(unir_filas(wb["Formaciones"].iter_rows(values_only=True)))[1:]:
     if r and r[0] is not None and r[7] == "Titular":
         orden[(r[0], r[1], r[2], r[3], r[4], r[5])].append(r[6])
 for v in orden.values():
@@ -145,12 +159,12 @@ for r in JUG:
 # jugaron en 1931 toman los de 1931.
 if opcion("--1931"):
     w31 = openpyxl.load_workbook(opcion("--1931"), read_only=True, data_only=True)
-    J31 = [r for r in list(w31["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+    J31 = [r for r in list(unir_filas(w31["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
     if {r[0] for r in J31} != {1931}:
         raise SystemExit("--1931: la hoja Jugadores trae otros años")
     JUG += J31
     orden31 = defaultdict(list)
-    for r in list(w31["Formaciones"].iter_rows(values_only=True))[1:]:
+    for r in list(unir_filas(w31["Formaciones"].iter_rows(values_only=True)))[1:]:
         if r and r[0] is not None and r[7] == "Titular":
             orden31[(r[0], r[1], r[2], r[3], r[4], r[5])].append((r[13], r[6]))
     for v in orden31.values():
@@ -199,7 +213,7 @@ for (s, nombre), t in tem.items():
     detalle[(s, nombre)] = dict(pos=pos, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
 
 for (s, gr), xs in valores.items():
-    reg = sorted((v for v, _, pj in xs if pj >= REGULAR), reverse=True)
+    reg = sorted((v for v, _, pj in (VARA["valores"].get((s, gr), xs) if VARA else xs) if pj >= REGULAR), reverse=True)
     if len(reg) < 3:
         continue
     mu, sd = np.mean(reg), np.std(reg) or 1
@@ -208,7 +222,7 @@ for (s, gr), xs in valores.items():
         d = detalle[(s, nombre)]
         d["z"] = (v - mu) / sd
         d["base"] = m26 + d["z"] * s26
-        d["lugar"] = reg.index(v) + 1 if pj >= REGULAR else None
+        d["lugar"] = sum(1 for x in reg if x > v) + 1 if pj >= REGULAR else None
         d["de"] = len(reg)
         d["jer"] = JER.get(nombre, {}).get("jerarquia", 0)
         d["prop"] = d["base"] + d["jer"]
@@ -310,7 +324,7 @@ for n in JUGADORES:
 # 1967-1989: sin puestos (parte 3); los goleadores del año, para Maradona
 if opcion("--anuarios"):
     wa = openpyxl.load_workbook(opcion("--anuarios"), read_only=True, data_only=True)
-    JA = [r for r in list(wa["Jugadores"].iter_rows(values_only=True))[1:] if r and r[0] is not None]
+    JA = [r for r in list(unir_filas(wa["Jugadores"].iter_rows(values_only=True)))[1:] if r and r[0] is not None]
     # Errores de los anuarios que la planilla copió tal cual (desde el
     # 08/12/2026, los que confirma el usuario): (año, torneo, club, jugador)
     # → columnas corregidas (9 = Goles). 1984 Vélez, el usuario: "el anuario
@@ -364,7 +378,7 @@ if opcion("--anuarios"):
     # cada torneo, como en anuarios-cargar.py: las partidas, al año en que
     # terminan, salvo el Nacional (el año de sus partidos)
     anios_p = defaultdict(Counter)
-    for p in list(wa["Partidos"].iter_rows(values_only=True))[1:]:
+    for p in list(unir_filas(wa["Partidos"].iter_rows(values_only=True)))[1:]:
         m = re.fullmatch(r"\d{2}/\d{2}/(\d{4})", str(p[3] or "")) if p and p[0] else None
         if m:
             anios_p[(p[0], p[1])][int(m.group(1))] += 1
@@ -402,12 +416,12 @@ if opcion("--anuarios"):
     m26, s26, _, _ = REF["ARQ"]
     arq = {}
     for s, xs in por_anio.items():
-        reg = sorted((v for v, _, pj, _, _ in xs if pj >= REGULAR), reverse=True)
+        reg = sorted((v for v, _, pj, _, _ in (VARA["por_anio"].get(s, xs) if VARA else xs) if pj >= REGULAR), reverse=True)
         mu, sd = np.mean(reg), np.std(reg) or 1
         for v, nombre, pj, club, cam in xs:
             base = m26 + (v - mu) / sd * s26
             jer = JER.get(nombre, {}).get("jerarquia", 0)
-            arq[(s, nombre)] = dict(pj=pj, club=club, campeon=cam, lugar=reg.index(v) + 1 if pj >= REGULAR else None, de=len(reg), base=base, jer=jer, prop=base + jer)
+            arq[(s, nombre)] = dict(pj=pj, club=club, campeon=cam, lugar=sum(1 for x in reg if x > v) + 1 if pj >= REGULAR else None, de=len(reg), base=base, jer=jer, prop=base + jer)
     L.append("## Arqueros 1967-1989 (la planilla los marca)")
     L.append("")
     L.append("Las 20 mejores temporadas (15 partidos o más), sin jerarquía:")
@@ -454,7 +468,7 @@ if opcion("--anuarios") and opcion("--formaciones"):
     wf = openpyxl.load_workbook(opcion("--formaciones"), read_only=True, data_only=True)
     orden_t = defaultdict(Counter)
     orden_c = defaultdict(Counter)
-    for r in wf["Formaciones"].iter_rows(min_row=2, values_only=True):
+    for r in unir_filas(wf["Formaciones"].iter_rows(min_row=2, values_only=True)):
         if not r or r[0] is None or r[7] != "Titular" or r[13] not in ORDEN:
             continue
         orden_c[r[6]][r[13]] += 1
@@ -499,7 +513,7 @@ if opcion("--anuarios") and opcion("--formaciones"):
         val67[(s, gr)].append((v, nombre, t["pj"], vPlanilla))
         det67[(s, nombre)] = dict(pos=pos, orden=o, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
     for (s, gr), xs in val67.items():
-        reg = sorted((vp for _, _, pj, vp in xs if pj >= REGULAR), reverse=True)
+        reg = sorted((vp for _, _, pj, vp in (VARA["val67"].get((s, gr), xs) if VARA else xs) if pj >= REGULAR), reverse=True)
         if len(reg) < 3:
             continue
         mu, sd = np.mean(reg), np.std(reg) or 1

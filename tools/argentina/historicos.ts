@@ -639,6 +639,43 @@ for (const h of historicos) {
 		);
 	}
 	console.log(`Posibles Playmakers 1967-1989: ${movidos} temporadas con las asistencias reordenadas`);
+
+	// Playmakers de 1931-1966 (desde el 10/12/2026; el usuario: "En 1931-1966
+	// los pases son reales y definimos el Playmaker por la cantidad de partidos
+	// en caso de empate. Podrías, si querés, aumentar sus pases de forma mínima
+	// para que queden primeros en ese sentido"): con los pases llevados a la
+	// escala del motor, seis quedaban segundos o terceros. El ganador pasa a
+	// tener una asistencia más que el primero de los demás; nadie más cambia
+	for (const { h, temporada } of porPremios.playmaker) {
+		if (temporada > ULTIMO_REAL) {
+			continue;
+		}
+		const unidades: Unidad[] = [];
+		for (const x of historicos) {
+			const filas = x.e.carrera.filter((f: any) => f.temporada === temporada && f.pj > 0 && asistencias.apg.get(f) !== undefined);
+			if (filas.length) {
+				unidades.push({ h: x, filas, pj: filas.reduce((s: number, f: any) => s + f.pj, 0), total: 0 });
+			}
+		}
+		const W = unidades.find((u) => u.h === h);
+		if (!W) {
+			throw new Error(`Playmaker ${temporada}: ${h.nombre} no tiene asistencias ese año`);
+		}
+		const otros = unidades.filter((u) => u !== W);
+		const maxOtros = Math.max(0, ...otros.map(totalDe));
+		const antes = totalDe(W);
+		if (antes > maxOtros) {
+			continue;
+		}
+		const primero = otros.find((u) => totalDe(u) === maxOtros)!;
+		let objetivo = maxOtros + 1;
+		ponerTotal(W, objetivo);
+		// (con el redondeo por fila, si hiciera falta, una más)
+		while (totalDe(W) <= maxOtros) {
+			ponerTotal(W, ++objetivo);
+		}
+		console.log(`Playmaker ${temporada}: ${h.nombre} ${antes} → ${totalDe(W)} asistencias (el primero de los demás: ${primero.h.nombre}, ${maxOtros})`);
+	}
 }
 
 // Variación de los ratings de una temporada a otra (desde la v3.5.5; el
@@ -696,10 +733,33 @@ const enOrden = [
 	...cargadas.map(({ jugadores }) => ({ jugadores: jugadores.filter((e) => !e.alFinal) })),
 	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinal)) },
 ];
+// Los que se juntan (historicos/unir.json, desde el 10/12/2026: los 11
+// brasileños): la forma que se va deja un hueco en su lugar de la tanda 3 (su
+// pid y su pick del draft), y la que queda, si su draft cambió, el pick que
+// tenía. Así no cambia el pid ni el pick de nadie más (la página de retirados
+// sigue a cada jugador por su pid de una versión a otra). El pid lo pone
+// camadas-futuras.ts pid al final, en orden: el siguiente creado lleva
+// "_saltarPid" (cuántos pid saltea; ese paso lo borra)
+const HUECOS = new Map<string, { anuario: string; pid: boolean; draft: { club: string | null; anio: number }; sinPick?: string }[]>();
+for (const h of JSON.parse(readFileSync(new URL("historicos/unir.json", dir), "utf8")).huecos ?? []) {
+	const k = `${h.antesDe}#${h.homonimo ?? ""}`;
+	HUECOS.set(k, [...(HUECOS.get(k) ?? []), h]);
+}
+let huecosUsados = 0;
+let saltarPid = 0;
 for (const { jugadores } of enOrden) {
 	// Con muchos jugadores (tanda 3), un resumen en lugar de una línea por jugador
 	const detallar = jugadores.length <= 100;
 	for (const e of jugadores) {
+		for (const h of e.alFinal ? [] : (HUECOS.get(`${e.anuario}#${e.homonimo ?? ""}`) ?? [])) {
+			if (h.pid) {
+				saltarPid += 1;
+			}
+			if (h.draft.club !== null && !h.sinPick) {
+				ultimoPick.set(h.draft.anio, (ultimoPick.get(h.draft.anio) ?? 0) + 1);
+			}
+			huecosUsados += 1;
+		}
 		// Un solo nombre (apodos de brasileños, como Rick): sin apellido
 		const nombre = [e.nombre, e.apellido].filter(Boolean).join(" ");
 		const o = DESDE_JUEGO[claveHistorico(e)] ?? {};
@@ -760,7 +820,9 @@ for (const { jugadores } of enOrden) {
 				awards: [],
 				contracts: [],
 				pos: e.pos,
+				...(saltarPid ? { _saltarPid: saltarPid } : {}),
 			};
+			saltarPid = 0;
 			if (clubDraft !== null) {
 				const tid = tidDe(clubDraft);
 				const n = (ultimoPick.get(anioDraft) ?? 0) + 1;
@@ -925,8 +987,14 @@ for (const { jugadores } of enOrden) {
 		);
 	}
 }
+{
+	const total = [...HUECOS.values()].reduce((s, xs) => s + xs.length, 0);
+	if (huecosUsados !== total) {
+		throw new Error(`Huecos de los que se juntan (unir.json): ${huecosUsados} usados de ${total} (¿cambió el jugador de "antesDe"?)`);
+	}
+}
 console.log(
-	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos`,
+	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian)`,
 );
 
 // Parientes (desde la v3.5.18, "parientes" en historicos/desde-juego.json; el

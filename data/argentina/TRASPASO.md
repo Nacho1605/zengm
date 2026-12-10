@@ -1195,6 +1195,65 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva): los 11 brasileños juntos; los Playmakers 1931-1966, primeros.**
+- El usuario: "Te doy permiso de juntar a los brasileños, con los siguientes
+  nombres oficiales: 1. DELÉM 2. PEÇANHA, Orlando 3. ZEZINHO 4. GOMES
+  MACHADO, Rudymar 5. PAULINHO 6. MORAES ALBUQUERQUE, Ayres 7. DE FREITAS,
+  Alféu 8. DIOGO, Ivo 9. BELISÁRIO, Edgard 10. LUIZ, Cláudio 11. CONCEIÇÃO,
+  Deraldo. Ayres Moraes Albuquerque es hermano de Almir Moraes Albuquerque
+  (BOC 1961-1962), también brasileño. (Cambiar nombre para que coincidan los
+  apellidos)". Y: "En 1931-1966 los pases son reales y definimos el
+  Playmaker por la cantidad de partidos en caso de empate. Podrías, si
+  querés, aumentar sus pases de forma mínima para que queden primeros".
+- La planilla escribía a cada uno de dos formas (con y sin coma): dos
+  jugadores con temporadas que se completan. `historicos/unir.json` (forma
+  que se va → forma que queda: la que tenía datos anotados, Delém y Orlando
+  Peçanha, o la del apodo) y `tools/argentina/anuario_unir.py`, que lo
+  aplica a cada fila que leen `historicos-ovr-temporada.py`,
+  `historicos-tanda.py`, `puestos-temporada.py` y `asistencias-verificar.py`
+  (este controla la planilla contra sí misma sin juntar: la hoja Máximos
+  trae una fila por forma). La vara de cada año sale de la planilla sin
+  juntar (como `CORRECCIONES_JA`): con la vara nueva se movían ±1 54
+  temporadas de otros. Por eso `historicos-ovr-temporada.py` corre dos
+  veces y las tandas tardan 2 minutos (antes 1).
+- Huecos (`"huecos"` en `unir.json`): la forma que se va deja su pid y su
+  pick del draft en su lugar de la tanda 3 (`historicos.ts` marca al
+  siguiente con `_saltarPid`; `camadas-futuras.ts pid` saltea y la borra).
+  Sin esto se corrían los pid de 9.619 jugadores y la página de retirados,
+  que sigue a cada uno por su pid, iba a pasar lo anotado al vecino (9.580
+  "reasignados"). Ahora los otros 14.833 conservan su pid y su pick; el id
+  que tenía en la página la forma que se fue ("idPagina") es un nombre de
+  antes del jugador junto (`retirados-web.ts`).
+- Nombres oficiales en `historicos/nombres.json` (Orlando Peçanha ya estaba
+  en `NOMBRE_CORREGIDO`); Almir Moraes → Almir Moraes Albuquerque (también
+  su clave en `desde-juego.json`); hermanos con "parientes". País Brasil
+  (`desde-juego.json`, "paisNota") a Ayres, Zezinho, Ivo Diogo y Deraldo
+  Conceição: la procedencia de la planilla daba Argentina o Uruguay
+  (Zezinho llegó de Huracán Buceo); el usuario los llama "los brasileños".
+  Delém conserva su draft de River 1952 ("draftClub", el que el usuario veía
+  en la página al anotar 1952; con la otra mitad la procedencia era Vasco
+  da Gama y quedaba sin draft). El All-Rookie 1972 de "José Carlos Andrade
+  Zezinho" pasa a "Zezinho" en `premios/a-mano.json`.
+- Playmakers 1931-1966 (`historicos.ts`, al final del paso de los posibles
+  Playmakers): el ganador, una asistencia más que el primero de los demás
+  (con el redondeo por fila, una más si hiciera falta). Seis estaban atrás
+  (Campilongo 1931 329 → 337, Morgada 1932 274 → 278, Prado 1954 212 → 218,
+  Sanfilippo 1961 277 → 284, Cubilla 1964 289 → 296, Cárdenas 1965 240 →
+  246) y tres empatados (Beristain 1933, Portaluppi 1956 y Martinoli 1966,
+  +1). Los 59 Playmakers de 1931-1989, primeros de su año.
+- Borrador `v.3.6.3.3`: validación 0 errores; contra el `v.3.6.3.2`, por
+  pid: 14.843 jugadores (11 menos), los otros 14.833 en su pid; tandas: solo
+  cambian los 11 y Almir (12 de 9.670); puestos por temporada y pases de gol,
+  solo los de ellos (mismos pases y goles, sumados). Efectos en otros, por
+  las reglas de siempre: Moacir 1961 OVR 58 → 59 (ROY 1961: Delém ahora
+  debuta ese año); Ramos Delgado 1964-1966 +1, +2, +1 (CB 1965: Orlando
+  Peçanha suma su partido de 1965, con OVR 73); Estrellas de relleno en el
+  borde (1936 Young → Zito, 1951 Ameal → Infante, 1961 salen Andrada y
+  Restivo, entran Delém y Moacir); ±1-2 puntos en 237 temporadas y ±1
+  asistencia en 43 (los promedios de todos se recalculan). Aviso nuevo,
+  para el usuario: el ROY y el All-Rookie 1962 de Delém (ahora debuta en
+  1961, con 16 partidos de la otra mitad).
+
 **09/12/2026 (sin versión nueva): asistencias de los posibles Playmakers 1967-1989; fotos y dorsales que faltaban.**
 - El usuario: "revisa en el archivo ... propuesta-1967-1989-2026-12-07.md
   los posibles 'playmakers' y menciones honoríficas de cada año y dale

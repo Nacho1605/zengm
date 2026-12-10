@@ -85,6 +85,16 @@ const semillaDe = new Map<number, string>();
 const antesNombreDe = new Map<number, string>();
 const NOMBRES_HIST = leer(new URL("nombres.json", dirHist)).jugadores as Record<string, { antes?: string }>;
 const homonimoSinJer = new Map<number, string>();
+// Los que se juntaron (historicos/unir.json, desde el 10/12/2026): el id que
+// tenía en la página la forma que se fue pasa a ser un nombre de antes del
+// jugador junto (lo anotado con él va al nuevo)
+const juntadosDe = new Map<number, string[]>();
+const ID_JUNTADO = new Map<string, string[]>();
+for (const h of leer(new URL("unir.json", dirHist)).huecos ?? []) {
+	if (h.idPagina) {
+		ID_JUNTADO.set(h.unidoCon, [...(ID_JUNTADO.get(h.unidoCon) ?? []), h.idPagina]);
+	}
+}
 const desdeJuegoHist = leer(new URL("desde-juego.json", dirHist)).jugadores;
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
@@ -107,6 +117,9 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		}
 		if ((e.homonimo ?? 1) > 1) {
 			homonimoSinJer.set(p.pid, `${e.anuario}#${e.homonimo}`);
+		}
+		if (ID_JUNTADO.has(e.anuario) && (e.homonimo ?? 1) === 1) {
+			juntadosDe.set(p.pid, ID_JUNTADO.get(e.anuario)!);
 		}
 	}
 }
@@ -250,7 +263,7 @@ const reasignados: [string, string][] = [];
 	}
 }
 const antDe = (p: any, id: string) => {
-	const xs = [...(idsAntes.get(p.pid) ?? []), ...(semillaDe.has(p.pid) ? [semillaDe.get(p.pid)!] : []), ...(antesNombreDe.has(p.pid) ? [antesNombreDe.get(p.pid)!] : [])];
+	const xs = [...(idsAntes.get(p.pid) ?? []), ...(semillaDe.has(p.pid) ? [semillaDe.get(p.pid)!] : []), ...(antesNombreDe.has(p.pid) ? [antesNombreDe.get(p.pid)!] : []), ...(juntadosDe.get(p.pid) ?? [])];
 	// (comparado tal cual: un cambio solo de tilde, Marcico → Márcico, también es
 	// otro id para la página)
 	return [...new Set(xs)].filter((x) => x !== id);

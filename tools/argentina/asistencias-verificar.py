@@ -20,6 +20,8 @@ import pathlib
 import sys
 
 import openpyxl
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from anuario_unir import filas as unir_filas  # noqa: E402 (los 11 brasileños, 10/12/2026)
 
 raiz = pathlib.Path(__file__).resolve().parents[2]
 ARGS = sys.argv[1:]
@@ -32,17 +34,21 @@ sys.argv = [sys.argv[0]] + ARGS
 wb = openpyxl.load_workbook(sys.argv[1], data_only=True, read_only=True)
 
 
-def filas(hoja, libro=None):
+def filas(hoja, libro=None, unir=True):
+    # (unir=False: la planilla tal cual, para controlarla contra sí misma: la
+    # hoja Máximos trae una fila por cada forma del nombre)
     it = (libro or wb)[hoja].iter_rows(values_only=True)
+    if unir:
+        it = unir_filas(it)
     cab = next(it)
     return [dict(zip(cab, f)) for f in it if any(v is not None for v in f)]
 
 
 detalle = filas("Detalle")
 porTemp = filas("Por temporada")
-maximos = filas(wb.sheetnames[0])
+maximos = filas(wb.sheetnames[0], unir=False)
 cobertura = filas("Cobertura")
-porTempPlanilla = list(porTemp)
+porTempPlanilla = filas("Por temporada", unir=False)
 if A1931:
     w31 = openpyxl.load_workbook(A1931, data_only=True, read_only=True)
     det31, pt31 = filas("Asistencias detalle", w31), filas("Asistencias", w31)

@@ -52,14 +52,22 @@ if (modo === "agregar") {
 			...league.players.map((p: any) => p.pid).filter((x: unknown) => typeof x === "number"),
 		) + 1;
 	let n = 0;
+	let saltados = 0;
 	for (const p of league.players) {
+		// Huecos de los históricos que se juntaron (historicos.ts, desde el
+		// 10/12/2026): así el pid de los demás no cambia
+		if (p._saltarPid) {
+			pid += p._saltarPid;
+			saltados += p._saltarPid;
+			delete p._saltarPid;
+		}
 		if (typeof p.pid !== "number") {
 			p.pid = pid;
 			pid += 1;
 			n += 1;
 		}
 	}
-	console.log(`pid asignado a ${n} prospectos de las camadas futuras`);
+	console.log(`pid asignado a ${n} prospectos de las camadas futuras (y a los históricos); ${saltados} pid salteados (huecos de los que se juntaron)`);
 	// Parientes entre históricos (desde la v3.5.18): historicos.ts los vincula
 	// antes de que tengan pid; acá se completa, por el nombre y el nacimiento
 	// ("_nac", que se borra)
