@@ -16,6 +16,12 @@ import json
 import sys
 
 ARCHIVO, SALIDA = sys.argv[1:3]
+# Los premios ya trabajados con el usuario (10/12: "Estoy hablando de los
+# premios que ya trabajamos en la sesión: BDO, FMVP, DPOY, etcétera"; los
+# ROY, SUB, MIP, equipos ideales... "no tienen nada cargado. Es lógico").
+# Con --todos, todos los premios.
+TODOS = "--todos" in sys.argv
+TRABAJADOS = {"Ballon d'Or", "Finals MVP", "Defender of the Year", "Golden Boot", "Playmaker of the Year", "Golden Glove"}
 B = json.load(open(ARCHIVO))
 dj = json.load(open("data/argentina/historicos/desde-juego.json"))["jugadores"]
 ras = json.load(open("data/argentina/historicos/rasgos.json"))["jugadores"]
@@ -54,7 +60,8 @@ def ficha(p, e):
 
 filas = []
 for p in B["players"]:
-    aw = [a for a in p.get("awards", []) if a["season"] <= 1989 and (a.get("type") or a.get("name")) not in NO]
+    aw = [a for a in p.get("awards", []) if a["season"] <= 1989 and (a.get("type") or a.get("name")) not in NO
+          and (TODOS or (a.get("type") or a.get("name")) in TRABAJADOS)]
     if p["tid"] != -3 or not aw:
         continue
     e = tanda_de(p)
@@ -64,6 +71,8 @@ for p in B["players"]:
     falta = []
     if not p.get("jerseyNumber") and not any(s.get("jerseyNumber") for s in p.get("stats", [])):
         falta.append("dorsal")
+    elif any(not s.get("jerseyNumber") for s in p.get("stats", [])):
+        falta.append("dorsal en alguna temporada")
     if not p.get("imgURL"):
         falta.append("foto")
     if not p.get("moodTraits"):
@@ -86,10 +95,10 @@ for p in B["players"]:
 
 cuenta = collections.Counter(f for x in filas for f in x["falta"])
 L = [f"# Datos que faltan en las fichas de los premiados de 1931-1989 ({ARCHIVO.split('/')[-1]})", ""]
-L.append(f"{len(filas)} retirados con algún premio de 1931-1989 (sin contar Estrellas, títulos ni Salón de la Fama). "
+L.append(f"{len(filas)} retirados con algún premio de 1931-1989 " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
          "Falta = el juego no tiene el dato, o queda el que estimó Claude sin que lo anotes. Las leyendas de la base cuentan con sus datos de 2023.")
 L += ["", "| Dato | Premiados sin él |", "|---|---|"]
-for k in ["dorsal", "foto", "personalidad", "nacimiento (estimado)", "altura y peso (estimados)", "muerte (vacía, nacido antes de 1940)", "rasgos"]:
+for k in ["dorsal", "dorsal en alguna temporada", "foto", "personalidad", "nacimiento (estimado)", "altura y peso (estimados)", "muerte (vacía, nacido antes de 1940)", "rasgos"]:
     L.append(f"| {k} | {cuenta.get(k, 0)} |")
 L += ["", "## Jugador por jugador (por el año de su primer premio)", ""]
 completos = 0

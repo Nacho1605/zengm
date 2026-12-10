@@ -1208,10 +1208,18 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   daba "foto y dorsal" completos mirando la ficha y solo los 196 ganadores
   de los seis premios grandes.
 - `tools/argentina/fichas-premiados.py` (nuevo): lo que falta en las fichas
-  de los 795 premiados de 1931-1989 (`premios/fichas-premiados-2026-12-10.md`):
-  dorsal 589, foto 588, personalidad 588, nacimiento estimado 615, altura y
-  peso estimados 648, muerte vacía de nacidos antes de 1940 296, rasgos 679;
-  completos 91. Pendiente: qué hacer con los dorsales (¿el de su puesto?).
+  de los ganadores de los premios ya trabajados (el usuario: "Estoy hablando
+  de los premios que ya trabajamos en la sesión: BDO, FMVP, DPOY, etcétera";
+  los ROY, SUB, MIP... de los 589 sin revisar "no tienen nada cargado. Es
+  lógico"). Los 196 ganadores de BDO, FMVP, DPOY, Golden Boot, Playmaker y
+  Guante (`premios/fichas-premiados-2026-12-10.md`): en la v3.6.7, 14 con el
+  dorsal solo en la ficha (Perfumo, Yazalde, Brindisi, Kempes, Alonso,
+  Fillol, Passarella, Gatti, Bochini, Maradona, Batista, Francescoli,
+  Ruggeri, Simón); en el borrador v.3.6.7.1, 0 sin dorsal, foto ni
+  personalidad; quedan nacimiento estimado 26, ni altura ni peso anotados
+  58, muerte vacía de nacidos antes de 1940 3 (Portaluppi, Massei, Artime),
+  sin rasgos 84. Con `--todos` (los 795 premiados):
+  `premios/fichas-premiados-todos-2026-12-10.md`.
 
 **10/12/2026: v3.6.7 (escudos en imgur, fotos de El Gráfico, SUB 1969).**
 - El usuario mandó los 87 períodos de footballkitarchive pasados a imgur
