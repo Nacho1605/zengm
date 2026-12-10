@@ -1223,7 +1223,7 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   jugaron de 32 a 43 partidos). Corregido en el informe. La única real:
   Francescoli, BDO 1985, 6 partidos (1985 es solo el Nacional: 19 como
   mucho). Pendientes del usuario: el BDO 1985 y la jerarquía de Borghi (el
-  usuario, sorprendido por su 55: 9 goles en 78 partidos en los anuarios,
+  usuario, sorprendido por su 55: 10 goles en 78 partidos en los anuarios,
   y el OVR de los delanteros mira sobre todo el gol).
 - Borrador `v.3.6.5.9`: validación 0 errores; control de las listas: 29 y
   24 cambios, 0 sin aplicar; contra el `v.3.6.5.8`, 210 jugadores
