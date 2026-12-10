@@ -1212,6 +1212,12 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   al nombre del campeón, cuyo escudo no carga. Hasta la v3.6.4 esas
   temporadas mostraban el escudo de hoy. Pendiente: decisión del usuario
   (links de otro sitio; mientras tanto, ¿el escudo de hoy?).
+- Lista de los links de los dos sitios:
+  `escudos/links-footballkitarchive-elgrafico-2026-12-10.md`. El usuario
+  pasó las 5 fotos de El Gráfico (tampoco se veían) a imgur (lista
+  `retirados/listas/2026-12-10-10.txt`, borrador v.3.6.6.2) y los 87
+  períodos los va a mandar desde la página de escudos, en imgur ("Las
+  hostearé en imgur").
 
 **10/12/2026: v3.6.6 (todo lo de los borradores v.3.6.5.1 a v.3.6.5.12).**
 - El usuario: "Con todo esto, creo que podemos comenzar la carga de la

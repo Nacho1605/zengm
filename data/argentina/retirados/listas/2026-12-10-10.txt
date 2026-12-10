@@ -1,0 +1,6 @@
+(El usuario en el chat, 10/12/2026, tal cual: "Actualiza los cinco jugadores: Martino: https://i.imgur.com/0qtjFl5.png / Barrera: https://i.imgur.com/BOJBmdM.png / Ramos: https://i.imgur.com/3fTPlEB.png / Pierino: https://i.imgur.com/IsA2NHl.jpeg / Beristain: https://i.imgur.com/CAOdJto.png". Son los 5 con foto de El Gráfico, que no se ve en el juego. Escrito por Claude en el formato de la lista.)
+RET Rinaldo Martino (1921): foto → https://i.imgur.com/0qtjFl5.png
+RET Evaristo Barrera (1911): foto → https://i.imgur.com/BOJBmdM.png
+RET José Ramos Delgado (1935): foto → https://i.imgur.com/3fTPlEB.png
+RET Pierino González (1929): foto → https://i.imgur.com/IsA2NHl.jpeg
+RET Tomás Beristain (1910): foto → https://i.imgur.com/CAOdJto.png
