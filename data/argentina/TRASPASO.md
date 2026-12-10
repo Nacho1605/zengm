@@ -1195,6 +1195,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026 (sin versión nueva, borrador `v.3.6.5.11`): FMVP 1951 a Boyé; el GOAT queda.**
+- El usuario: "el GOAT con Labruna y luego Bochini me parece espectacular:
+  para mí Bochini debería estar arriba de Erico siempre". Queda Labruna,
+  Bochini, Erico, Moreno (sin cambiar la fórmula).
+- "el FMVP de 1951 se lo daremos a Mario Boyé por anotar el gol que le dio
+  la victoria a Racing en el desempate por el primer puesto ante Banfield"
+  (`premios/listas/2026-12-10-31-fmvp-1951.txt`; antes, Simes). Boyé suma
+  la Estrella de 1951 (sale Musimessi). Simes 1951, 69 → 68: sin premio ese
+  año y por encima de los premiados de su línea, le toca el freno de siempre
+  (−1 en el log del armado, antes de la jerarquía).
+- Borrador `v.3.6.5.11`: validación 0 errores; contra el `v.3.6.5.10` solo
+  cambian Boyé, Simes y Musimessi. GOAT igual (Labruna 357,4, Bochini
+  223,5). Páginas republicadas.
+- Pedido nuevo del usuario: "una revisión de las estadísticas avanzadas de
+  la totalidad de los retirados" (ver la entrada siguiente, cuando esté).
+
 **10/12/2026 (sin versión nueva, borrador `v.3.6.5.10`): Borghi +15, BDO 1985 a Bochini y Vidallé.**
 - El usuario: "Acepto un +15 de jerarquía a Borghi, el BDO 1985 a Bochini y
   el Guante de 1985 a Vidallé... me gustaría mantener a Vidallé en 71 OVR."
