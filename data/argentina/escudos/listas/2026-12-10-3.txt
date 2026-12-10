@@ -1,0 +1,81 @@
+(La lista del usuario del 10/12/2026, guardada tal cual en escudos/listas-tal-cual/2026-12-10-3.txt, pasada por Claude al formato de la herramienta: cada chico va con los grandes de sus años; RIV 1931-1940 se parte en 1931-1938, con chico, y 1939-1940, sin chico; COL 1967-1994/2008-2020 son dos períodos con el mismo escudo. Las fusiones las hace la herramienta (un período nuevo manda sobre los años que pisa). "LAN ... borramos los otros": los períodos de LAN después de 1961 se sacaron a mano de escudos.json.)
+ARG 1931-1954: https://i.imgur.com/oq8JAug.png
+ARG 1955-1976: https://i.imgur.com/CaDHCcC.png
+ARG 1977-2011: https://i.imgur.com/KYPfcJe.png
+BAN 2009-2014: https://i.imgur.com/fuPQWnz.png
+BEL 1931-2025: https://i.imgur.com/DKAfftn.png
+BOC 1931-1932: https://i.imgur.com/SYtiTsQ.png
+BOC 1933-1955: https://i.imgur.com/JGiVIXy.png
+BOC 1956-1969: https://i.imgur.com/FxR1XKD.png
+BOC 1970-1996: https://i.imgur.com/gm1yS3f.png
+CHA 1931-1956: https://i.imgur.com/kAu8bqv.png
+CHA 1957-1966: https://i.imgur.com/WUjuKA1.png
+CHA 1967-1971: https://i.imgur.com/TEBUKMe.png
+COL 1931-1966: https://i.imgur.com/8xvYYbJ.png
+COL 1967-1994: https://i.imgur.com/dVOgSNf.png
+COL 2008-2020: https://i.imgur.com/dVOgSNf.png
+COL 1995-1998: https://i.imgur.com/I4SjSJq.png
+COL 1999-2007: https://i.imgur.com/nmF9pHm.png
+GJU 1931-1979: https://i.imgur.com/u3xnHTy.png
+GJU 1980-2007: https://i.imgur.com/Ra5e4YX.png
+GJU 2008-2013: https://i.imgur.com/APio6LV.png
+HUR 1931-1956: https://i.imgur.com/zRIhgPl.png
+HUR 1957-1972: https://i.imgur.com/ASLh2OG.png
+HUR 1973-1987: https://i.imgur.com/BwX5tzp.png
+HUR 1988-2011: https://i.imgur.com/LR1C77Z.png
+IND 1931-1982: https://i.imgur.com/AhU9BVu.png
+IND 1983-1987: https://i.imgur.com/wKn5MOP.png
+LAN 1931-1961: https://i.imgur.com/foWnfoW.png
+NOB 1931-1944: https://i.imgur.com/mumuFY5.png
+NOB 1945-1952: https://i.imgur.com/2OT23qJ.png
+NOB 1953-1987: https://i.imgur.com/PH0UWTq.png
+NOB 1988-1990: https://i.imgur.com/aAlwWE6.png
+NOB 1991-1997: https://i.imgur.com/pjOOBl4.png
+NOB 1998-2013: https://i.imgur.com/b9bQB4n.png
+RIV 1931-1938: https://i.imgur.com/2HhzDUd.png | chico: https://i.imgur.com/pbndHj5.png
+RIV 1939-1940: https://i.imgur.com/2HhzDUd.png
+RIV 1941-1949: https://i.imgur.com/5UAWn2y.png
+RIV 1950-1969: https://i.imgur.com/6ZrgDZc.png
+RIV 1970-1984: https://i.imgur.com/ndxGdAp.png
+RIV 1985-1992: https://i.imgur.com/Y2nfzvj.png
+RIV 1993-1998: https://i.imgur.com/KqkAscg.png
+RIV 1999-2006: https://i.imgur.com/wVETixE.png
+RIV 2007-2022: https://i.imgur.com/f0EDygv.png
+ROS 1931-1975: https://i.imgur.com/1Ca1s4y.png | chico: https://i.imgur.com/1Ca1s4y.png
+ROS 1976-1989: https://i.imgur.com/jpDVPYm.png | chico: https://i.imgur.com/1Ca1s4y.png
+ROS 1990-1995: https://i.imgur.com/acwBiM2.png | chico: https://i.imgur.com/1Ca1s4y.png
+ROS 1996-2019: https://i.imgur.com/EdN1YnT.png | chico: https://i.imgur.com/xqELYXe.png
+SLO 1931-1940: https://i.imgur.com/FPfh7EU.png
+SLO 1941-1953: https://i.imgur.com/6wsO94r.png
+SLO 1954-1994: https://i.imgur.com/mp5cPru.png
+SLO 1995-2007: https://i.imgur.com/N1tBtMo.png
+TAL 1931-2005: https://i.imgur.com/5XfbJns.png
+TIG 1971-2019: https://i.imgur.com/PqmZ1qa.png
+ATU 1973-2003: https://i.imgur.com/J7h7jCp.png
+UNI 1931-1994: https://i.imgur.com/nzfPIOV.png
+VEL 1931-1934: https://i.imgur.com/KhZSInx.png
+VEL 1935-1942: https://i.imgur.com/qTBaB4U.png
+VEL 1943-1961: https://i.imgur.com/I1hHorZ.png
+VEL 1962-1984: https://i.imgur.com/daobXQ9.png
+VEL 1985-1991: https://i.imgur.com/ks87k67.png
+VEL 1992-1994: https://i.imgur.com/BYo3pJJ.png | chico: https://i.imgur.com/UxWDfce.png
+VEL 1995-2000: https://i.imgur.com/uhF5xfv.png | chico: https://i.imgur.com/UxWDfce.png
+VEL 2001-2004: https://i.imgur.com/hWhWlKc.png | chico: https://i.imgur.com/UxWDfce.png
+EST 1931-1950: https://i.imgur.com/C24HGzP.png
+EST 1951-1989: https://i.imgur.com/icXgnLc.png
+EST 1990-1998: https://i.imgur.com/yi0QYcc.png | chico: https://i.imgur.com/VG0xXxj.png
+EST 1999-2004: https://i.imgur.com/phBrV4y.png | chico: https://i.imgur.com/VG0xXxj.png
+EST 2005-2010: https://i.imgur.com/7kiWDxZ.png | chico: https://i.imgur.com/VG0xXxj.png
+EST 2011-2018: https://i.imgur.com/JDX5lFe.png | chico: https://i.imgur.com/lVrNr9f.png
+EST 2019-2025: https://i.imgur.com/vP89El7.png | chico: https://i.imgur.com/lVrNr9f.png
+EST 2026-: https://i.imgur.com/Wylc7uu.png | chico: https://i.imgur.com/WBPvjRk.png
+FCO 1931-1942: https://i.imgur.com/kvESZOS.png
+GIM 1931-1955: https://i.imgur.com/rHoIXiH.png
+GIM 1956-: https://i.imgur.com/Vvequgz.png
+RAC 1931-1933: https://i.imgur.com/dFvP9nI.png | chico: https://i.imgur.com/j0YlGP1.png
+RAC 1934-1936: https://i.imgur.com/9pxG1o8.png | chico: https://i.imgur.com/j0YlGP1.png
+RAC 1937-1941: https://i.imgur.com/Upd6OBO.png
+RAC 1942-1966: https://i.imgur.com/Z0R3joL.png
+RAC 1967-1974: https://i.imgur.com/bHfULpm.png
+RAC 1975-1990: https://i.imgur.com/VCXGmbx.png
+RAC 1991-2013: https://i.imgur.com/8x4bz2C.png

@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 10/12/2026. Última versión: **v3.6.6**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.6_futbol.json`, sha256
-`d635318672e02aaf51823640bb90a489fe6974d842c1ab9d64a8f41192cc2cea`; las anteriores, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 10/12/2026. Última versión: **v3.6.7**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.7_futbol.json`, sha256
+`229a7d341b7e76a4b1ec971d5b3e22b2d693c30bcbf75d4864571286c1ed9ec3`; las anteriores, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1194,6 +1194,28 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**10/12/2026: v3.6.7 (escudos en imgur, fotos de El Gráfico, SUB 1969).**
+- El usuario mandó los 87 períodos de footballkitarchive pasados a imgur
+  (grandes y chicos aparte, con notas): "Con estos escudos, quiero que
+  cargues y armes una nueva versión (v.3.6.1)". Se llamó v3.6.7 (la v3.6.1
+  ya existía; es el parche siguiente a la v3.6.6).
+- Tal cual en `escudos/listas-tal-cual/2026-12-10-3.txt`; pasada al formato
+  de `escudos-lista.ts` en `escudos/listas/2026-12-10-3.txt` (80 líneas):
+  cada chico va con los grandes de sus años; RIV 1931-1940 partido en
+  1931-1938 (con chico) y 1939-1940 (sin chico); COL 1967-1994/2008-2020, dos
+  períodos con el mismo escudo; las fusiones (IND 1931-1982, LAN 1931-1961,
+  ROS 1976-1989, SLO 1954-1994) las hace la herramienta. "LAN ... borramos
+  los otros": LAN 1962-1974, 1975-2003 y 2004-2016 sacados a mano de
+  `escudos.json` (esas temporadas, con el escudo de hoy, como hasta la
+  v3.6.4). Quedan 88 períodos, ninguno de footballkitarchive.
+- Controles: armado (48 s), validación 0 errores, auditoría 61 controles con
+  las 5 alertas de siempre, control de la lista de fotos (0 sin aplicar).
+  Contra la v3.6.6: 0 links de footballkitarchive y de El Gráfico; cambian
+  solo los escudos (1.642 escudos grandes o chicos de temporada y el de hoy
+  de EST y GIM), las 5 fotos y el SUB 1969 (los premios de Bianchi y la
+  página de 1969).
+- Las 4 páginas con la v3.6.7 en los mismos links.
 
 **10/12/2026: borrador v.3.6.6.1 (SUB 1969) y escudos que no se ven.**
 - El usuario (captura de League History 1964-1991): "Hay un grave problema
