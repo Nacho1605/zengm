@@ -73,11 +73,27 @@ SEPARAR_CALCULO = {
     "OTERO, Héctor Raúl": ({"Chacarita Juniors", "Argentinos Juniors"}, 2),
     "GARCIA, Enrique": ({"Tigre"}, 2),
 }
-ORIGINAL = {f"{n}#{k}": n for n, (_, k) in SEPARAR_CALCULO.items()}
+# Homónimos que el hueco de 10 años no separa (desde el 10/12/2026): desde ese
+# año, las filas del nombre son del segundo ("ANUARIO#N"; el corte, en CORTES
+# de historicos-tanda.py). Vicente de la Mata II: la planilla de 1932-1966 lo
+# escribe "DE LA MATA, Vicente (h)" (unir.json lo junta con el de 1967-1970) y
+# el padre jugó hasta 1952; así su debut (la edad) y su lugar en las
+# formaciones son los suyos, no los del padre
+SEPARAR_CALCULO_DESDE = {
+    "DE LA MATA, Vicente": (1961, 2),
+}
+ORIGINAL = {f"{n}#{k}": n for n, (_, k) in {**SEPARAR_CALCULO, **SEPARAR_CALCULO_DESDE}.items()}
 
 
 def separar_calc(r, i_club, i_nombre):
-    if globals().get("_SIN_UNIR") or not r or r[i_nombre] not in SEPARAR_CALCULO:
+    if globals().get("_SIN_UNIR") or not r:
+        return r
+    if r[i_nombre] in SEPARAR_CALCULO_DESDE:
+        desde, k = SEPARAR_CALCULO_DESDE[r[i_nombre]]
+        if isinstance(r[0], int) and r[0] >= desde:
+            return tuple(f"{x}#{k}" if i == i_nombre else x for i, x in enumerate(r))
+        return r
+    if r[i_nombre] not in SEPARAR_CALCULO:
         return r
     clubes, k = SEPARAR_CALCULO[r[i_nombre]]
     if r[i_club] not in clubes:

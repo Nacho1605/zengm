@@ -1,0 +1,5 @@
+RET Roberto Daniel Gasparini (1958): nombre Roberto Daniel → Roberto
+RET Carlos Alberto Babington (1949): nombre Carlos Alberto → Carlos
+RET Manuel Seoane (1902): foto → https://i.imgur.com/NHD2fDl.jpeg
+RET Daniel Willington (1942): draft (año) 1957 → 1958
+RET Vicente (h) de la Mata (1941): nombre Vicente (h) → Vicente; apellido de la Mata → de la Mata II; foto → https://i.imgur.com/4pxPWqN.jpg; dorsal – → 8; nacimiento 1941 → 1944; altura 175 → 180; peso 70 → 71

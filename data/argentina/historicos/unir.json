@@ -1,5 +1,5 @@
 {
-	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json.",
+	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json. Desde el 10/12/2026 también Vicente de la Mata II (el usuario: \"es la misma persona que Vicente de la Mata (1947)\"): la planilla de 1932-1966 lo escribe \"DE LA MATA, Vicente (h)\" y la de 1967-1989 como al padre; el corte entre los dos, en CORTES (historicos-tanda.py) y SEPARAR_CALCULO_DESDE (historicos-ovr-temporada.py).",
 	"unir": {
 		"DELEM Vladem Lázaro Ruiz Quevedo": "DELEM, Vladem Lázaro Ruiz Quevedo",
 		"ORLANDO, Pecanha de Carvalho": "ORLANDO Pecanha de Carvalho",
@@ -11,7 +11,8 @@
 		"DIOGO, Ivo Llul": "DIOGO Ivo Llul",
 		"BELISARIO DE OLIVEIRA, Edgard": "BELISARIO DE OLIVEIRA Edgard",
 		"CLAUDIO, Luiz": "CLAUDIO Luiz",
-		"CONCEICAO, Deraldo Dos Santos": "CONCEICAO Deraldo Dos Santos"
+		"CONCEICAO, Deraldo Dos Santos": "CONCEICAO Deraldo Dos Santos",
+		"DE LA MATA, Vicente (h)": "DE LA MATA, Vicente"
 	},
 	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo).",
 	"huecos": [
@@ -191,6 +192,29 @@
 				"anio": 1952
 			},
 			"nota": "el pick que tenía (River 1952); desde el 10/12/2026, sin draft (el usuario)"
+		},
+		{
+			"anuario": "DE LA MATA, Vicente",
+			"homonimo": 2,
+			"antesDe": "DE LA MATA, Vicente",
+			"pid": false,
+			"draft": {
+				"club": "IND",
+				"anio": 1966
+			},
+			"nota": "Vicente de la Mata II (el usuario, 10/12/2026: \"es la misma persona que Vicente de la Mata (1947)\"): queda en el lugar (y con el pid) del de 1967-1970; su draft pasa a IND 1960 (el del \"(h)\"), así el pick IND 1966 que tenía queda vacío"
+		},
+		{
+			"anuario": "DE LA MATA, Vicente (h)",
+			"antesDe": "DE LA PEÑA, Eduardo María",
+			"pid": true,
+			"draft": {
+				"club": "IND",
+				"anio": 1960
+			},
+			"sinPick": "su pick (IND 1960) es ahora el de Vicente de la Mata II, que está justo antes en la tanda",
+			"idPagina": "Vicente (h) de la Mata",
+			"unidoCon": "DE LA MATA, Vicente#2"
 		}
 	]
 }

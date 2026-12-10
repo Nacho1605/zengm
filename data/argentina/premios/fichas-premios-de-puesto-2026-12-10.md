@@ -1,6 +1,6 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.3_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.4_futbol.json)
 
-211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 54 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
+211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 53 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 
 ## STR (mejor delantero centro): 0 de 42
 
@@ -8,9 +8,8 @@
 ## WNG (mejor extremo): 0 de 39
 
 
-## N10 (mejor enganche): 1 de 38
+## N10 (mejor enganche): 0 de 38
 
-- Manuel Seoane (1902): 1932 IND. Falta: foto.
 
 ## MID (mejor volante): 25 de 39
 

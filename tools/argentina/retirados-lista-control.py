@@ -45,6 +45,7 @@ tandas = []
 for f in sorted((DATOS / "historicos").glob("tanda-*.json")):
     tandas += json.load(open(f))["jugadores"]
 dj = json.load(open(DATOS / "historicos/desde-juego.json"))["jugadores"]
+NOMBRES = json.load(open(DATOS / "historicos/nombres.json"))["jugadores"]
 
 
 def nombre_tanda(e):
@@ -72,6 +73,14 @@ for linea in open(LISTA, encoding="utf-8"):
     nombre, nac, resto = m.group(1), int(m.group(2)), m.group(3)
     # En las tandas: por el nombre de la lista (el de antes o el de hoy)
     cand = [e for e in tandas if norm(nombre) in (norm(nombre_tanda(e)), norm(e.get("semilla", "")))]
+    if not cand:
+        # El nombre de antes de historicos/nombres.json ("antes"; desde el
+        # 10/12/2026, Vicente (h) de la Mata: ahora Vicente de la Mata II,
+        # junto con el de 1967-1970)
+        for k, v in NOMBRES.items():
+            if norm(v.get("antes", "")) == norm(nombre):
+                an, _, h = k.partition("#")
+                cand += [e for e in tandas if e["anuario"] == an and (e.get("homonimo") or 1) == (int(h) if h else 1)]
     if len(cand) > 1:
         cand = [e for e in cand if dj.get(clave(e), {}).get("nacimiento") == nac or e["nacimiento"] == nac or e.get("pid") is not None]
     if len(cand) != 1:

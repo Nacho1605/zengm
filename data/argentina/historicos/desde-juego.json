@@ -2856,35 +2856,13 @@
 			"parientes": [
 				{
 					"tipo": "son",
-					"nombre": "Vicente (h) de la Mata",
-					"nacimiento": 1941,
+					"nombre": "Vicente de la Mata II",
+					"nacimiento": 1944,
 					"nota": "el usuario, 10/12/2026, en la página de retirados"
 				}
 			],
 			"personalidad": [
 				"L"
-			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
-		},
-		"Roberto Daniel Gasparini": {
-			"foto": "https://i.imgur.com/olm50IB.png",
-			"numero": "10",
-			"altura": 175,
-			"peso": 73,
-			"personalidad": [
-				"F"
-			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
-		},
-		"Carlos Alberto Babington": {
-			"foto": "https://i.imgur.com/YYqeHru.jpg",
-			"numero": "10",
-			"muerte": 2026,
-			"altura": 175,
-			"peso": 73,
-			"personalidad": [
-				"$",
-				"F"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
@@ -2948,7 +2926,8 @@
 				"F",
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/NHD2fDl.jpeg"
 		},
 		"Nicolás Moreno": {
 			"foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQloWUKmazDtS5DtSbbnAxssyUqJEoLfnY98VItxtZfhQ&s=10",
@@ -2982,7 +2961,7 @@
 			"altura": 185,
 			"peso": 80,
 			"draftClub": "TAL",
-			"draftAnio": 1957,
+			"draftAnio": 1958,
 			"personalidad": [
 				"$"
 			],
@@ -2996,6 +2975,39 @@
 			"draftAnio": 1961,
 			"personalidad": [
 				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Gasparini": {
+			"foto": "https://i.imgur.com/olm50IB.png",
+			"numero": "10",
+			"altura": 175,
+			"peso": 73,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Babington": {
+			"foto": "https://i.imgur.com/YYqeHru.jpg",
+			"numero": "10",
+			"muerte": 2026,
+			"altura": 175,
+			"peso": 73,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Vicente de la Mata II (1941)": {
+			"foto": "https://i.imgur.com/4pxPWqN.jpg",
+			"numero": "8",
+			"nacimiento": 1944,
+			"altura": 180,
+			"peso": 71,
+			"personalidad": [
+				"L"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}

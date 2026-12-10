@@ -317,7 +317,7 @@ FILAS_DE = defaultdict(list)  # nombre del anuario -> [(temporada, club, fila)]
 # (los homónimos separados que jugaron a la vez, desde el 10/12/2026: sus filas
 # vienen con "ANUARIO#N" de historicos-ovr-temporada.py; acá vuelven al nombre
 # del anuario y SEPARAR las reparte por club)
-ORIGINAL, SEPARAR_CALCULO = g["ORIGINAL"], g["SEPARAR_CALCULO"]  # (más abajo, el bucle de SEPARAR usa "g" para otra cosa)
+ORIGINAL, SEPARAR_CALCULO, SEPARAR_CALCULO_DESDE = g["ORIGINAL"], g["SEPARAR_CALCULO"], g["SEPARAR_CALCULO_DESDE"]  # (más abajo, el bucle de SEPARAR usa "g" para otra cosa)
 for r in JUG:
     FILAS_DE[ORIGINAL.get(r[3], r[3])].append((r[0], r[2], r))
 for r in JA:
@@ -341,6 +341,12 @@ for (s, gr), xs in valores.items():
         reg = [v for v, _, pj in xs if pj >= REGULAR]
         ref1966[gr] = (float(np.mean(reg)), float(np.std(reg)))
 HUECO = 10  # años sin jugar a partir de los cuales es otro jugador (homónimo)
+# Homónimos con un hueco más corto (desde el 10/12/2026): el año en que empieza
+# el segundo. Vicente de la Mata (padre, hasta 1952) y Vicente de la Mata II
+# (1961-1970; el usuario: "es la misma persona que Vicente de la Mata (1947)";
+# la planilla de 1932-1966 lo escribe "(h)", unir.json lo junta). Su cálculo,
+# aparte: SEPARAR_CALCULO_DESDE en historicos-ovr-temporada.py
+CORTES = {"DE LA MATA, Vicente": 1961}
 
 
 def anios_con_pj(n):
@@ -583,7 +589,7 @@ if NUMERO in (3, 5):
             continue
         segs = [[anios[0]]]
         for a, b in zip(anios, anios[1:]):
-            if b - a >= HUECO:
+            if b - a >= HUECO or CORTES.get(n) == b:
                 segs.append([])
             segs[-1].append(b)
         if n in ya or n in pendientes:
@@ -685,6 +691,8 @@ for item in TANDA:
     calc = calc if calc in ORIGINAL else anuario
     if anuario in SEPARAR_CALCULO and {r[3] for _, _, r in filas_j} != {calc}:
         raise SystemExit(f"{anuario} ({extra.get('homonimo')}): SEPARAR y SEPARAR_CALCULO no cortan igual: {sorted({r[3] for _, _, r in filas_j})}")
+    if anuario in SEPARAR_CALCULO_DESDE and {r[3] for s_, _, r in filas_j if s_ <= 1966} - {calc}:
+        raise SystemExit(f"{anuario} ({extra.get('homonimo')}): CORTES y SEPARAR_CALCULO_DESDE no cortan igual")
     if tres:
         pj_arq = sum(r[6] or 0 for _, _, r in filas_j if r[5] == "Arquero")
         es_arquero = pj_arq * 2 >= sum(r[6] or 0 for _, _, r in filas_j) and pj_arq > 0

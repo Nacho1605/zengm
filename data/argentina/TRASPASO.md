@@ -1200,6 +1200,48 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**10/12/2026: borrador v.3.6.8.4 (Vicente de la Mata II, un solo jugador).**
+- Lista corta (`retirados/listas/2026-12-10-14.txt`): Roberto Gasparini y
+  Carlos Babington (sin el segundo nombre), foto de Seoane (su ficha queda
+  completa), Willington draft 1958 (era 1957), y "Vicente (h) de la Mata" →
+  Vicente de la Mata II (foto, dorsal 8, nacimiento 1944, 180 cm, 71 kg).
+- El usuario: "Vicente de la Mata II es la misma persona que Vicente de la
+  Mata (1947) que jugó en Independiente. El hijo jugó de mediocentro
+  ofensivo o pivote en una época en la que todavía no existía plenamente el
+  volante central. Disputó seis partidos para la Selección nacional de
+  Argentina." Juntados: la planilla de 1932-1966 lo escribe "DE LA MATA,
+  Vicente (h)" y la de 1967-1989 igual que al padre ("DE LA MATA,
+  Vicente"), y el hueco entre los dos (1952 → 1961) es de 9 años, menos que
+  los 10 que separan homónimos. Cómo: `unir.json` lee "(h)" como "DE LA
+  MATA, Vicente"; `CORTES` en `historicos-tanda.py` corta en 1961 (padre
+  homónimo 1, hijo homónimo 2: las claves del padre no cambian) y
+  `SEPARAR_CALCULO_DESDE` en `historicos-ovr-temporada.py` calcula las
+  filas desde 1961 como "DE LA MATA, Vicente#2" (su debut, su edad y su
+  lugar en las formaciones, no los del padre). Claves nuevas:
+  `nombres.json` "DE LA MATA, Vicente#2" y `desde-juego.json` "Vicente de
+  la Mata II (1941)" (el nacimiento de la tanda). Huecos en `unir.json`: el
+  pid del "(h)" (antes de "DE LA PEÑA, Eduardo María"; su pick IND 1960
+  pasa al junto, que está justo antes) y el pick IND 1966 del de 1967-1970.
+  `retirados-web.ts` pasa lo anotado con "Vicente (h) de la Mata" al junto
+  ("unidoCon" con "#N") y `retirados-lista-control.py` lo busca por el
+  "antes" de `nombres.json`. Los seis partidos en la Selección quedan
+  anotados acá (el juego no tiene dónde).
+- Resultado: uno solo, pid 9530 (el del de 1967-1970; el 9531 del "(h)" no
+  se usa), IND 1961-1970, 97 partidos y 8 goles, draft IND 1960 (pick 26,
+  el del "(h)"), puesto de carrera SG (mediocentro; por temporada PG en
+  1961, 1965 y 1966, G en 1968), anillo de 1963, padre e hijo vinculados.
+  Los valores de cada temporada son los de antes; el OVR, suavizado con
+  toda la carrera: 31, 34, 37, 41, 46 (1961-1966; eran 28-31) y 53, 57,
+  56, 52 (1967-1970; eran 57, 57, 54, 51). El padre, igual.
+- Comparado con el v.3.6.8.3: ningún otro pid ni OVR; las 5 tandas, solo
+  el hijo, Gasparini y Babington (nombre); puestos por temporada y pases de
+  gol, solo el hijo. Picks de 1957 y 1958 corridos por Willington;
+  Estrellas de 1968: Verón entra y Bianchi sale (del borde); estadísticas
+  avanzadas de 2.569 por los años del hijo. Validación 0 errores;
+  auditoría, 61 controles con las 5 alertas de siempre; control de la
+  lista: 19 cambios, 0 sin aplicar; fichas de los 6 premios: completas;
+  por puesto: 53 sin foto ni dorsal (MID 25, FB 21, CB 7).
+
 **10/12/2026: borrador v.3.6.8.3 (los 13 N10 sin ficha; Seoane y Di Stéfano a F).**
 - Lista de los N10 (`retirados/listas/2026-12-10-13.txt`): foto, dorsal y
   datos de 13 (Seoane sin foto: falta), foto de Maradona, Seoane y Di

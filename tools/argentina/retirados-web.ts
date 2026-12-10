@@ -124,8 +124,10 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		if ((e.homonimo ?? 1) > 1) {
 			homonimoSinJer.set(p.pid, `${e.anuario}#${e.homonimo}`);
 		}
-		if (ID_JUNTADO.has(e.anuario) && (e.homonimo ?? 1) === 1) {
-			juntadosDe.set(p.pid, ID_JUNTADO.get(e.anuario)!);
+		// ("ANUARIO#N" si se juntó con el segundo de un homónimo: Vicente de la Mata II)
+		const claveJunta = (e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario;
+		if (ID_JUNTADO.has(claveJunta)) {
+			juntadosDe.set(p.pid, ID_JUNTADO.get(claveJunta)!);
 		}
 	}
 }

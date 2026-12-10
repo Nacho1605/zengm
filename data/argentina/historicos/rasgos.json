@@ -466,10 +466,6 @@
 			"liviano",
 			"flojo de arriba"
 		],
-		"Roberto Daniel Gasparini": [
-			"lento",
-			"pelota parada"
-		],
 		"Norberto Conde": [
 			"cerebro"
 		],
@@ -485,6 +481,10 @@
 			"habilidoso+",
 			"pase",
 			"gambeta"
+		],
+		"Roberto Gasparini": [
+			"lento",
+			"pelota parada"
 		]
 	}
 }
