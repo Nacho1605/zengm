@@ -2134,8 +2134,8 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Luis Antonio Carniglia",
-						"club": "BOC"
+						"nombre": "Rodolfo Danza",
+						"club": "FCO"
 					}
 				]
 			},
@@ -4140,7 +4140,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Llamil Simes",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -4230,7 +4230,7 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Llamil Simes",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -4257,7 +4257,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Llamil Simes",
+						"nombre": "Norberto Méndez",
 						"club": "RAC"
 					}
 				]
@@ -7642,8 +7642,8 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Pedro Eugenio Callá",
-						"club": "BOC"
+						"nombre": "César Luis Menotti",
+						"club": "RAC"
 					}
 				]
 			},
@@ -8554,8 +8554,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Pedro Alexis González",
-						"club": "SLO"
+						"nombre": "José Luis Luna",
+						"club": "VEL"
 					}
 				]
 			},
@@ -9979,8 +9979,8 @@
 				"premio": "Playmaker Award",
 				"ganadores": [
 					{
-						"nombre": "Ramón Boveda",
-						"club": "ROS"
+						"nombre": "Enzo Ferrero",
+						"club": "BOC"
 					}
 				]
 			},
@@ -13070,8 +13070,8 @@
 				"premio": "Golden Glove",
 				"ganadores": [
 					{
-						"nombre": "Norberto Scoponi",
-						"club": "NOB"
+						"nombre": "Pedro Catalano",
+						"club": "CDE"
 					}
 				]
 			},

@@ -1,0 +1,23 @@
+(El usuario en el chat, 11/12/2026: "Le damos el Playmaker a: 1968 José Luis Luna, 1974 Enzo Ferrero. A eso le sumamos los cinco premios ya modificados, y agrego: 1949 BDO Norberto Méndez, 1937 GK Sebastián Sirni, 1940 SUB Rodolfo Danza [Solo Rodolfo, sin Horacio], 1964 SUB César Luis Menotti, 1987 GK Pedro Catalano. Armar el nuevo archivo". Claude: el Guante 1937 ya era de Sirni (sin cambio); con el BDO 1949, Méndez se lleva también el N10 (su puesto, mediapunta) y el FMVP (Racing fue el campeón: si el BDO es del campeón, el FMVP es el BDO), que eran de Simes; ya estaba en el TOTS-A. Danza pasa a llamarse "Rodolfo Danza" (historicos/nombres.json).)
+PREMIOS 1937
+Golden Glove: Sebastián Sirni (RIV)
+
+PREMIOS 1940
+SUB: Rodolfo Danza (FCO)
+
+PREMIOS 1949
+BDO: Norberto Méndez (RAC)
+N10: Norberto Méndez (RAC)
+FMVP: Norberto Méndez (RAC)
+
+PREMIOS 1964
+SUB: César Luis Menotti (RAC)
+
+PREMIOS 1968
+Playmaker Award: José Luis Luna (VEL)
+
+PREMIOS 1974
+Playmaker Award: Enzo Ferrero (BOC)
+
+PREMIOS 1987
+Golden Glove: Pedro Catalano (CDE)

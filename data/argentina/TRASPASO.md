@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 11/12/2026. Última versión: **v3.6.10**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.10_futbol.json`, sha256
-`67fe78506a120795b52331b856356af4ca1beb56d770b02da7d3425b811a8c80`; las anteriores, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 11/12/2026. Última versión: **v3.6.11**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.11_futbol.json`, sha256
+`0fafd7faf78526528f5e4a731f2d3d4ec70258d525312724580bb4065d8580c1`; las anteriores, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -10,7 +10,9 @@ de los retirados), los 42 retirados fuera del análisis fuera del archivo (en
 pausa), las Estrellas por el OVR del año y el Salón de la Fama nuevo
 (bitácora del 11/12).
 Después: el borrador v.3.6.10.1, con cinco cambios de premios de la revisión
-de los trofeos (bitácora del 11/12).
+de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
+(Playmaker 1968 y 1974, BDO 1949, SUB 1940 y 1964, Guante 1987; bitácora del
+11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1244,6 +1246,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: v3.6.11 (el borrador v.3.6.10.1 y otra lista de premios).**
+
+- El usuario: "Le damos el Playmaker a: 1968 José Luis Luna, 1974 Enzo
+  Ferrero. A eso le sumamos los cinco premios ya modificados, y agrego: 1949
+  BDO Norberto Méndez, 1937 GK Sebastián Sirni, 1940 SUB Rodolfo Danza [Solo
+  Rodolfo, sin Horacio], 1964 SUB César Luis Menotti, 1987 GK Pedro
+  Catalano. Armar el nuevo archivo y para el próximo parche agrego más
+  imágenes y jugadores."
+- Lista guardada tal cual (con la nota de Claude) en
+  `premios/listas/2026-12-11-34-premios-y-playmaker.txt` y aplicada con
+  `premios-lista.ts`:
+  - Playmaker 1968: José Luis Luna (VEL), antes Pedro Alexis González.
+  - Playmaker 1974: Enzo Ferrero (BOC), antes Ramón Boveda.
+  - BDO 1949: Norberto Méndez (RAC), antes Simes. Con él, el N10 (es
+    mediapunta: el BDO lleva el premio de su puesto) y el FMVP (Racing fue
+    campeón: si el BDO es del campeón, el FMVP es el BDO). Ya estaba en el
+    TOTS-A.
+  - SUB 1940: Rodolfo Danza (FCO), antes Carniglia.
+  - SUB 1964: César Luis Menotti (RAC), antes Callá.
+  - Guante 1987: Pedro Catalano (CDE), antes Scoponi. El DPOY 1987 sigue
+    siendo Theiler (central).
+  - Guante 1937: ya era de Sirni, sin cambio.
+- Danza: "Rodolfo Danza" en `historicos/nombres.json` (el de antes queda de
+  semilla). Las cinco tandas se rehicieron (2 min 30 s): solo cambió ese
+  nombre en la tanda 3. El control previo no encontró problemas.
+- Armado de la v3.6.11 (51 s); huella `0fafd7fa...`. Controles:
+  - validación del esquema: 0 errores;
+  - auditoría: 61 controles, las mismas 5 alertas que la v3.6.10, con los
+    mismos números;
+  - contra la v3.6.10, jugador por jugador: 53 cambian (premios, Estrellas,
+    asistencias o algún OVR), ninguno se agrega ni se va;
+  - Luna (261) y Ferrero (358) tienen las asistencias más altas de su año.
+- OVR que se movieron (`premios-valores.ts`):
+  - Catalano: 1986 de 68 a 71, 1987 de 68 a 74 y 1988 de 67 a 70.
+  - Scoponi: 1986 de 71 a 69 y 1987 de 75 a 73.
+  - Pedro Alexis González 1968 y Simes 1950: −1.
+  - Méndez, Luna, Ferrero, Danza y Menotti: sin cambio.
+- Fichas de los premiados (`fichas-premiados.py`): 194 de 196 completas.
+  Faltan foto y dorsal de José Luis Luna (Playmaker 1968) y Pedro Catalano
+  (Guante 1987).
+- Páginas republicadas en los mismos links con el rótulo "v3.6.11":
+  retirados, premios, escalera y escudos. En la escalera y los escudos solo
+  cambió el rótulo. La v3.6.8 salió de la carpeta (`versiones.md`).
+- El usuario preguntó cómo cargar 1990-2026 sin anuarios. Claude propuso:
+  - Torneos (tablas, resultados y goleadores) del proyecto "Anuarios", con el
+    mismo formato.
+  - Jugadores: solo los que importan, con club, partidos, titularidades y
+    goles por temporada.
+  - El resto, estimado como en 1931-1989.
+
+  Pendiente: la decisión del usuario.
 
 **11/12/2026: borrador v.3.6.10.1 (revisión de los trofeos de BDO a MIP, con cinco cambios aceptados) y revisión rápida de los Playmaker 1967-1988.**
 
