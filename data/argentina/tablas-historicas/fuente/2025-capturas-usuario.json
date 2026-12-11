@@ -1,0 +1,1415 @@
+{
+	"_nota": "Temporada 2025 (Apertura y Clausura), transcripta de las cinco capturas que mandó el usuario el 11/12/2026 (tablas de Wikipedia): fase de zonas de los dos torneos, sus playoffs y la tabla general de la temporada. El usuario: 'Apertura: Platense / Clausura: Estudiantes'. En la tabla general, notas de la captura: Rosario Central, 1.º, 'Campeón de Liga' (título que se le otorgó después y retroactivamente por la tabla anual; clasificó a la Libertadores 2026 y a la Supercopa Internacional 2025); Lanús, campeón de la Copa Sudamericana 2025; Independiente Rivadavia, de la Copa Argentina 2025; Estudiantes, del Clausura; Platense, del Apertura; descendieron Godoy Cruz (29.º) y San Martín (SJ) (por la tabla de promedios). Penales entre corchetes: [local, visitante].",
+	"apertura": {
+		"campeon": "Platense",
+		"zonaA": [
+			{
+				"pos": 1,
+				"club": "Argentinos Juniors",
+				"pts": 33,
+				"pj": 16,
+				"pg": 9,
+				"pe": 6,
+				"pp": 1,
+				"gf": 24,
+				"gc": 9,
+				"dif": 15
+			},
+			{
+				"pos": 2,
+				"club": "Boca Juniors",
+				"pts": 33,
+				"pj": 16,
+				"pg": 10,
+				"pe": 3,
+				"pp": 3,
+				"gf": 24,
+				"gc": 11,
+				"dif": 13
+			},
+			{
+				"pos": 3,
+				"club": "Racing Club",
+				"pts": 28,
+				"pj": 16,
+				"pg": 9,
+				"pe": 1,
+				"pp": 6,
+				"gf": 26,
+				"gc": 16,
+				"dif": 10
+			},
+			{
+				"pos": 4,
+				"club": "Huracán",
+				"pts": 27,
+				"pj": 16,
+				"pg": 7,
+				"pe": 6,
+				"pp": 3,
+				"gf": 19,
+				"gc": 12,
+				"dif": 7
+			},
+			{
+				"pos": 5,
+				"club": "Tigre",
+				"pts": 27,
+				"pj": 16,
+				"pg": 8,
+				"pe": 3,
+				"pp": 5,
+				"gf": 18,
+				"gc": 12,
+				"dif": 6
+			},
+			{
+				"pos": 6,
+				"club": "Independiente Rivadavia",
+				"pts": 27,
+				"pj": 16,
+				"pg": 7,
+				"pe": 6,
+				"pp": 3,
+				"gf": 20,
+				"gc": 17,
+				"dif": 3
+			},
+			{
+				"pos": 7,
+				"club": "Barracas Central",
+				"pts": 26,
+				"pj": 16,
+				"pg": 7,
+				"pe": 5,
+				"pp": 4,
+				"gf": 20,
+				"gc": 18,
+				"dif": 2
+			},
+			{
+				"pos": 8,
+				"club": "Estudiantes (LP)",
+				"pts": 21,
+				"pj": 16,
+				"pg": 5,
+				"pe": 6,
+				"pp": 5,
+				"gf": 18,
+				"gc": 19,
+				"dif": -1
+			},
+			{
+				"pos": 9,
+				"club": "Newell's Old Boys",
+				"pts": 19,
+				"pj": 16,
+				"pg": 5,
+				"pe": 4,
+				"pp": 7,
+				"gf": 12,
+				"gc": 15,
+				"dif": -3
+			},
+			{
+				"pos": 10,
+				"club": "Defensa y Justicia",
+				"pts": 19,
+				"pj": 16,
+				"pg": 5,
+				"pe": 4,
+				"pp": 7,
+				"gf": 18,
+				"gc": 22,
+				"dif": -4
+			},
+			{
+				"pos": 11,
+				"club": "Central Córdoba (SdE)",
+				"pts": 18,
+				"pj": 16,
+				"pg": 5,
+				"pe": 3,
+				"pp": 8,
+				"gf": 21,
+				"gc": 22,
+				"dif": -1
+			},
+			{
+				"pos": 12,
+				"club": "Belgrano",
+				"pts": 17,
+				"pj": 16,
+				"pg": 3,
+				"pe": 8,
+				"pp": 5,
+				"gf": 13,
+				"gc": 23,
+				"dif": -10
+			},
+			{
+				"pos": 13,
+				"club": "Aldosivi",
+				"pts": 15,
+				"pj": 16,
+				"pg": 4,
+				"pe": 3,
+				"pp": 9,
+				"gf": 18,
+				"gc": 28,
+				"dif": -10
+			},
+			{
+				"pos": 14,
+				"club": "Banfield",
+				"pts": 14,
+				"pj": 16,
+				"pg": 3,
+				"pe": 5,
+				"pp": 8,
+				"gf": 14,
+				"gc": 19,
+				"dif": -5
+			},
+			{
+				"pos": 15,
+				"club": "Unión",
+				"pts": 14,
+				"pj": 16,
+				"pg": 3,
+				"pe": 5,
+				"pp": 8,
+				"gf": 11,
+				"gc": 17,
+				"dif": -6
+			}
+		],
+		"zonaB": [
+			{
+				"pos": 1,
+				"club": "Rosario Central",
+				"pts": 35,
+				"pj": 16,
+				"pg": 10,
+				"pe": 5,
+				"pp": 1,
+				"gf": 22,
+				"gc": 8,
+				"dif": 14
+			},
+			{
+				"pos": 2,
+				"club": "River Plate",
+				"pts": 31,
+				"pj": 16,
+				"pg": 8,
+				"pe": 7,
+				"pp": 1,
+				"gf": 21,
+				"gc": 9,
+				"dif": 12
+			},
+			{
+				"pos": 3,
+				"club": "Independiente",
+				"pts": 29,
+				"pj": 16,
+				"pg": 8,
+				"pe": 5,
+				"pp": 3,
+				"gf": 23,
+				"gc": 12,
+				"dif": 11
+			},
+			{
+				"pos": 4,
+				"club": "San Lorenzo",
+				"pts": 27,
+				"pj": 16,
+				"pg": 7,
+				"pe": 6,
+				"pp": 3,
+				"gf": 14,
+				"gc": 10,
+				"dif": 4
+			},
+			{
+				"pos": 5,
+				"club": "Deportivo Riestra",
+				"pts": 24,
+				"pj": 16,
+				"pg": 5,
+				"pe": 9,
+				"pp": 2,
+				"gf": 13,
+				"gc": 7,
+				"dif": 6
+			},
+			{
+				"pos": 6,
+				"club": "Platense",
+				"pts": 23,
+				"pj": 16,
+				"pg": 6,
+				"pe": 5,
+				"pp": 5,
+				"gf": 13,
+				"gc": 11,
+				"dif": 2
+			},
+			{
+				"pos": 7,
+				"club": "Lanús",
+				"pts": 20,
+				"pj": 16,
+				"pg": 4,
+				"pe": 8,
+				"pp": 4,
+				"gf": 13,
+				"gc": 11,
+				"dif": 2
+			},
+			{
+				"pos": 8,
+				"club": "Instituto",
+				"pts": 18,
+				"pj": 16,
+				"pg": 5,
+				"pe": 3,
+				"pp": 8,
+				"gf": 16,
+				"gc": 20,
+				"dif": -4
+			},
+			{
+				"pos": 9,
+				"club": "Godoy Cruz",
+				"pts": 17,
+				"pj": 16,
+				"pg": 3,
+				"pe": 8,
+				"pp": 5,
+				"gf": 8,
+				"gc": 18,
+				"dif": -10
+			},
+			{
+				"pos": 10,
+				"club": "Atlético Tucumán",
+				"pts": 16,
+				"pj": 16,
+				"pg": 5,
+				"pe": 1,
+				"pp": 10,
+				"gf": 17,
+				"gc": 21,
+				"dif": -4
+			},
+			{
+				"pos": 11,
+				"club": "Gimnasia y Esgrima (LP)",
+				"pts": 16,
+				"pj": 16,
+				"pg": 4,
+				"pe": 4,
+				"pp": 8,
+				"gf": 9,
+				"gc": 18,
+				"dif": -9
+			},
+			{
+				"pos": 12,
+				"club": "Sarmiento (J)",
+				"pts": 15,
+				"pj": 16,
+				"pg": 2,
+				"pe": 9,
+				"pp": 5,
+				"gf": 11,
+				"gc": 19,
+				"dif": -8
+			},
+			{
+				"pos": 13,
+				"club": "Vélez Sarsfield",
+				"pts": 14,
+				"pj": 16,
+				"pg": 4,
+				"pe": 2,
+				"pp": 10,
+				"gf": 7,
+				"gc": 22,
+				"dif": -15
+			},
+			{
+				"pos": 14,
+				"club": "Talleres (C)",
+				"pts": 13,
+				"pj": 16,
+				"pg": 2,
+				"pe": 7,
+				"pp": 7,
+				"gf": 11,
+				"gc": 15,
+				"dif": -4
+			},
+			{
+				"pos": 15,
+				"club": "San Martín (SJ)",
+				"pts": 9,
+				"pj": 16,
+				"pg": 2,
+				"pe": 3,
+				"pp": 11,
+				"gf": 5,
+				"gc": 18,
+				"dif": -13
+			}
+		],
+		"playoffs": {
+			"octavos (10 al 12 de mayo)": [
+				{
+					"local": "Boca Juniors",
+					"visitante": "Lanús",
+					"goles": [
+						0,
+						0
+					],
+					"penales": [
+						4,
+						2
+					],
+					"ganador": "Boca Juniors"
+				},
+				{
+					"local": "Independiente",
+					"visitante": "Independiente Rivadavia",
+					"goles": [
+						1,
+						0
+					],
+					"ganador": "Independiente"
+				},
+				{
+					"local": "Rosario Central",
+					"visitante": "Estudiantes (LP)",
+					"goles": [
+						2,
+						0
+					],
+					"ganador": "Rosario Central"
+				},
+				{
+					"local": "Huracán",
+					"visitante": "Deportivo Riestra",
+					"goles": [
+						3,
+						2
+					],
+					"ganador": "Huracán"
+				},
+				{
+					"local": "Argentinos Juniors",
+					"visitante": "Instituto",
+					"goles": [
+						3,
+						1
+					],
+					"ganador": "Argentinos Juniors"
+				},
+				{
+					"local": "San Lorenzo",
+					"visitante": "Tigre",
+					"goles": [
+						2,
+						1
+					],
+					"ganador": "San Lorenzo"
+				},
+				{
+					"local": "River Plate",
+					"visitante": "Barracas Central",
+					"goles": [
+						3,
+						0
+					],
+					"ganador": "River Plate"
+				},
+				{
+					"local": "Racing Club",
+					"visitante": "Platense",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Platense"
+				}
+			],
+			"cuartos (18 al 20 de mayo)": [
+				{
+					"local": "Boca Juniors",
+					"visitante": "Independiente",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Independiente"
+				},
+				{
+					"local": "Rosario Central",
+					"visitante": "Huracán",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Huracán"
+				},
+				{
+					"local": "Argentinos Juniors",
+					"visitante": "San Lorenzo",
+					"goles": [
+						1,
+						1
+					],
+					"penales": [
+						7,
+						8
+					],
+					"ganador": "San Lorenzo"
+				},
+				{
+					"local": "River Plate",
+					"visitante": "Platense",
+					"goles": [
+						1,
+						1
+					],
+					"penales": [
+						2,
+						4
+					],
+					"ganador": "Platense"
+				}
+			],
+			"semifinales (24 y 25 de mayo)": [
+				{
+					"local": "Independiente",
+					"visitante": "Huracán",
+					"goles": [
+						0,
+						0
+					],
+					"penales": [
+						5,
+						6
+					],
+					"ganador": "Huracán"
+				},
+				{
+					"local": "San Lorenzo",
+					"visitante": "Platense",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Platense"
+				}
+			],
+			"final (1 de junio, cancha neutral)": [
+				{
+					"local": "Huracán",
+					"visitante": "Platense",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Platense"
+				}
+			]
+		}
+	},
+	"clausura": {
+		"campeon": "Estudiantes (LP)",
+		"zonaA": [
+			{
+				"pos": 1,
+				"club": "Boca Juniors",
+				"pts": 29,
+				"pj": 16,
+				"pg": 8,
+				"pe": 5,
+				"pp": 3,
+				"gf": 28,
+				"gc": 12,
+				"dif": 16
+			},
+			{
+				"pos": 2,
+				"club": "Unión",
+				"pts": 25,
+				"pj": 16,
+				"pg": 6,
+				"pe": 7,
+				"pp": 3,
+				"gf": 20,
+				"gc": 13,
+				"dif": 7
+			},
+			{
+				"pos": 3,
+				"club": "Racing Club",
+				"pts": 25,
+				"pj": 16,
+				"pg": 7,
+				"pe": 4,
+				"pp": 5,
+				"gf": 16,
+				"gc": 13,
+				"dif": 3
+			},
+			{
+				"pos": 4,
+				"club": "Central Córdoba (SdE)",
+				"pts": 24,
+				"pj": 16,
+				"pg": 5,
+				"pe": 9,
+				"pp": 2,
+				"gf": 17,
+				"gc": 11,
+				"dif": 6
+			},
+			{
+				"pos": 5,
+				"club": "Argentinos Juniors",
+				"pts": 24,
+				"pj": 16,
+				"pg": 7,
+				"pe": 3,
+				"pp": 6,
+				"gf": 18,
+				"gc": 13,
+				"dif": 5
+			},
+			{
+				"pos": 6,
+				"club": "Barracas Central",
+				"pts": 23,
+				"pj": 16,
+				"pg": 5,
+				"pe": 8,
+				"pp": 3,
+				"gf": 19,
+				"gc": 17,
+				"dif": 2
+			},
+			{
+				"pos": 7,
+				"club": "Tigre",
+				"pts": 22,
+				"pj": 16,
+				"pg": 5,
+				"pe": 7,
+				"pp": 4,
+				"gf": 14,
+				"gc": 13,
+				"dif": 1
+			},
+			{
+				"pos": 8,
+				"club": "Estudiantes (LP)",
+				"pts": 21,
+				"pj": 16,
+				"pg": 6,
+				"pe": 3,
+				"pp": 7,
+				"gf": 17,
+				"gc": 18,
+				"dif": -1
+			},
+			{
+				"pos": 9,
+				"club": "Banfield",
+				"pts": 21,
+				"pj": 16,
+				"pg": 6,
+				"pe": 3,
+				"pp": 7,
+				"gf": 15,
+				"gc": 21,
+				"dif": -6
+			},
+			{
+				"pos": 10,
+				"club": "Belgrano",
+				"pts": 20,
+				"pj": 16,
+				"pg": 4,
+				"pe": 8,
+				"pp": 4,
+				"gf": 13,
+				"gc": 11,
+				"dif": 2
+			},
+			{
+				"pos": 11,
+				"club": "Huracán",
+				"pts": 20,
+				"pj": 16,
+				"pg": 5,
+				"pe": 5,
+				"pp": 6,
+				"gf": 10,
+				"gc": 15,
+				"dif": -5
+			},
+			{
+				"pos": 12,
+				"club": "Defensa y Justicia",
+				"pts": 19,
+				"pj": 16,
+				"pg": 5,
+				"pe": 4,
+				"pp": 7,
+				"gf": 14,
+				"gc": 19,
+				"dif": -5
+			},
+			{
+				"pos": 13,
+				"club": "Aldosivi",
+				"pts": 18,
+				"pj": 16,
+				"pg": 5,
+				"pe": 3,
+				"pp": 8,
+				"gf": 13,
+				"gc": 18,
+				"dif": -5
+			},
+			{
+				"pos": 14,
+				"club": "Independiente Rivadavia",
+				"pts": 16,
+				"pj": 16,
+				"pg": 3,
+				"pe": 7,
+				"pp": 6,
+				"gf": 14,
+				"gc": 17,
+				"dif": -3
+			},
+			{
+				"pos": 15,
+				"club": "Newell's Old Boys",
+				"pts": 14,
+				"pj": 16,
+				"pg": 3,
+				"pe": 5,
+				"pp": 8,
+				"gf": 13,
+				"gc": 23,
+				"dif": -10
+			}
+		],
+		"zonaB": [
+			{
+				"pos": 1,
+				"club": "Rosario Central",
+				"pts": 31,
+				"pj": 16,
+				"pg": 8,
+				"pe": 7,
+				"pp": 1,
+				"gf": 18,
+				"gc": 8,
+				"dif": 10
+			},
+			{
+				"pos": 2,
+				"club": "Lanús",
+				"pts": 30,
+				"pj": 16,
+				"pg": 9,
+				"pe": 3,
+				"pp": 4,
+				"gf": 20,
+				"gc": 13,
+				"dif": 7
+			},
+			{
+				"pos": 3,
+				"club": "Deportivo Riestra",
+				"pts": 28,
+				"pj": 16,
+				"pg": 8,
+				"pe": 4,
+				"pp": 4,
+				"gf": 19,
+				"gc": 12,
+				"dif": 7
+			},
+			{
+				"pos": 4,
+				"club": "Vélez Sarsfield",
+				"pts": 26,
+				"pj": 16,
+				"pg": 7,
+				"pe": 5,
+				"pp": 4,
+				"gf": 19,
+				"gc": 12,
+				"dif": 7
+			},
+			{
+				"pos": 5,
+				"club": "San Lorenzo",
+				"pts": 24,
+				"pj": 16,
+				"pg": 6,
+				"pe": 6,
+				"pp": 4,
+				"gf": 13,
+				"gc": 11,
+				"dif": 2
+			},
+			{
+				"pos": 6,
+				"club": "River Plate",
+				"pts": 22,
+				"pj": 16,
+				"pg": 6,
+				"pe": 4,
+				"pp": 6,
+				"gf": 20,
+				"gc": 15,
+				"dif": 5
+			},
+			{
+				"pos": 7,
+				"club": "Gimnasia y Esgrima (LP)",
+				"pts": 22,
+				"pj": 16,
+				"pg": 7,
+				"pe": 1,
+				"pp": 8,
+				"gf": 14,
+				"gc": 16,
+				"dif": -2
+			},
+			{
+				"pos": 8,
+				"club": "Talleres (C)",
+				"pts": 21,
+				"pj": 16,
+				"pg": 5,
+				"pe": 6,
+				"pp": 5,
+				"gf": 9,
+				"gc": 12,
+				"dif": -3
+			},
+			{
+				"pos": 9,
+				"club": "Sarmiento (J)",
+				"pts": 20,
+				"pj": 16,
+				"pg": 5,
+				"pe": 5,
+				"pp": 6,
+				"gf": 13,
+				"gc": 17,
+				"dif": -4
+			},
+			{
+				"pos": 10,
+				"club": "San Martín (SJ)",
+				"pts": 19,
+				"pj": 16,
+				"pg": 4,
+				"pe": 7,
+				"pp": 5,
+				"gf": 13,
+				"gc": 16,
+				"dif": -3
+			},
+			{
+				"pos": 11,
+				"club": "Independiente",
+				"pts": 18,
+				"pj": 16,
+				"pg": 4,
+				"pe": 6,
+				"pp": 6,
+				"gf": 14,
+				"gc": 13,
+				"dif": 1
+			},
+			{
+				"pos": 12,
+				"club": "Atlético Tucumán",
+				"pts": 18,
+				"pj": 16,
+				"pg": 5,
+				"pe": 3,
+				"pp": 8,
+				"gf": 17,
+				"gc": 22,
+				"dif": -5
+			},
+			{
+				"pos": 13,
+				"club": "Instituto",
+				"pts": 16,
+				"pj": 16,
+				"pg": 3,
+				"pe": 7,
+				"pp": 6,
+				"gf": 9,
+				"gc": 17,
+				"dif": -8
+			},
+			{
+				"pos": 14,
+				"club": "Godoy Cruz",
+				"pts": 12,
+				"pj": 16,
+				"pg": 1,
+				"pe": 9,
+				"pp": 6,
+				"gf": 11,
+				"gc": 19,
+				"dif": -8
+			},
+			{
+				"pos": 15,
+				"club": "Platense",
+				"pts": 12,
+				"pj": 16,
+				"pg": 2,
+				"pe": 6,
+				"pp": 8,
+				"gf": 12,
+				"gc": 25,
+				"dif": -13
+			}
+		],
+		"playoffs": {
+			"octavos (22 al 26 de noviembre)": [
+				{
+					"local": "Boca Juniors",
+					"visitante": "Talleres (C)",
+					"goles": [
+						2,
+						0
+					],
+					"ganador": "Boca Juniors"
+				},
+				{
+					"local": "Vélez Sarsfield",
+					"visitante": "Argentinos Juniors",
+					"goles": [
+						0,
+						2
+					],
+					"ganador": "Argentinos Juniors"
+				},
+				{
+					"local": "Racing Club",
+					"visitante": "River Plate",
+					"goles": [
+						3,
+						2
+					],
+					"ganador": "Racing Club"
+				},
+				{
+					"local": "Lanús",
+					"visitante": "Tigre",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Tigre"
+				},
+				{
+					"local": "Deportivo Riestra",
+					"visitante": "Barracas Central",
+					"goles": [
+						0,
+						1
+					],
+					"nota": "t. s. (tiempo suplementario)",
+					"ganador": "Barracas Central"
+				},
+				{
+					"local": "Unión",
+					"visitante": "Gimnasia y Esgrima (LP)",
+					"goles": [
+						1,
+						2
+					],
+					"ganador": "Gimnasia y Esgrima (LP)"
+				},
+				{
+					"local": "Central Córdoba (SdE)",
+					"visitante": "San Lorenzo",
+					"goles": [
+						2,
+						1
+					],
+					"ganador": "Central Córdoba (SdE)"
+				},
+				{
+					"local": "Rosario Central",
+					"visitante": "Estudiantes (LP)",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Estudiantes (LP)"
+				}
+			],
+			"cuartos (29 de noviembre al 1 de diciembre)": [
+				{
+					"local": "Boca Juniors",
+					"visitante": "Argentinos Juniors",
+					"goles": [
+						1,
+						0
+					],
+					"ganador": "Boca Juniors"
+				},
+				{
+					"local": "Racing Club",
+					"visitante": "Tigre",
+					"goles": [
+						0,
+						0
+					],
+					"penales": [
+						4,
+						2
+					],
+					"ganador": "Racing Club"
+				},
+				{
+					"local": "Barracas Central",
+					"visitante": "Gimnasia y Esgrima (LP)",
+					"goles": [
+						0,
+						2
+					],
+					"ganador": "Gimnasia y Esgrima (LP)"
+				},
+				{
+					"local": "Central Córdoba (SdE)",
+					"visitante": "Estudiantes (LP)",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Estudiantes (LP)"
+				}
+			],
+			"semifinales (7 y 8 de diciembre)": [
+				{
+					"local": "Boca Juniors",
+					"visitante": "Racing Club",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Racing Club"
+				},
+				{
+					"local": "Gimnasia y Esgrima (LP)",
+					"visitante": "Estudiantes (LP)",
+					"goles": [
+						0,
+						1
+					],
+					"ganador": "Estudiantes (LP)"
+				}
+			],
+			"final (13 de diciembre, cancha neutral)": [
+				{
+					"local": "Racing Club",
+					"visitante": "Estudiantes (LP)",
+					"goles": [
+						1,
+						1
+					],
+					"penales": [
+						4,
+						5
+					],
+					"ganador": "Estudiantes (LP)"
+				}
+			]
+		}
+	},
+	"general": [
+		{
+			"pos": 1,
+			"club": "Rosario Central",
+			"pts": 66,
+			"pj": 32,
+			"pg": 18,
+			"pe": 12,
+			"pp": 2,
+			"gf": 40,
+			"gc": 16,
+			"dif": 24
+		},
+		{
+			"pos": 2,
+			"club": "Boca Juniors",
+			"pts": 62,
+			"pj": 32,
+			"pg": 18,
+			"pe": 8,
+			"pp": 6,
+			"gf": 52,
+			"gc": 23,
+			"dif": 29
+		},
+		{
+			"pos": 3,
+			"club": "Argentinos Juniors",
+			"pts": 57,
+			"pj": 32,
+			"pg": 16,
+			"pe": 9,
+			"pp": 7,
+			"gf": 42,
+			"gc": 22,
+			"dif": 20
+		},
+		{
+			"pos": 4,
+			"club": "River Plate",
+			"pts": 53,
+			"pj": 32,
+			"pg": 14,
+			"pe": 11,
+			"pp": 7,
+			"gf": 41,
+			"gc": 24,
+			"dif": 17
+		},
+		{
+			"pos": 5,
+			"club": "Racing Club",
+			"pts": 53,
+			"pj": 32,
+			"pg": 16,
+			"pe": 5,
+			"pp": 11,
+			"gf": 42,
+			"gc": 29,
+			"dif": 13
+		},
+		{
+			"pos": 6,
+			"club": "Deportivo Riestra",
+			"pts": 52,
+			"pj": 32,
+			"pg": 13,
+			"pe": 13,
+			"pp": 6,
+			"gf": 32,
+			"gc": 19,
+			"dif": 13
+		},
+		{
+			"pos": 7,
+			"club": "San Lorenzo",
+			"pts": 51,
+			"pj": 32,
+			"pg": 13,
+			"pe": 12,
+			"pp": 7,
+			"gf": 27,
+			"gc": 21,
+			"dif": 6
+		},
+		{
+			"pos": 8,
+			"club": "Lanús",
+			"pts": 50,
+			"pj": 32,
+			"pg": 13,
+			"pe": 11,
+			"pp": 8,
+			"gf": 33,
+			"gc": 24,
+			"dif": 9
+		},
+		{
+			"pos": 9,
+			"club": "Tigre",
+			"pts": 49,
+			"pj": 32,
+			"pg": 13,
+			"pe": 10,
+			"pp": 9,
+			"gf": 32,
+			"gc": 25,
+			"dif": 7
+		},
+		{
+			"pos": 10,
+			"club": "Barracas Central",
+			"pts": 49,
+			"pj": 32,
+			"pg": 12,
+			"pe": 13,
+			"pp": 7,
+			"gf": 39,
+			"gc": 35,
+			"dif": 4
+		},
+		{
+			"pos": 11,
+			"club": "Independiente",
+			"pts": 47,
+			"pj": 32,
+			"pg": 12,
+			"pe": 11,
+			"pp": 9,
+			"gf": 37,
+			"gc": 25,
+			"dif": 12
+		},
+		{
+			"pos": 12,
+			"club": "Huracán",
+			"pts": 47,
+			"pj": 32,
+			"pg": 12,
+			"pe": 11,
+			"pp": 9,
+			"gf": 29,
+			"gc": 27,
+			"dif": 2
+		},
+		{
+			"pos": 13,
+			"club": "Independiente Rivadavia",
+			"pts": 43,
+			"pj": 32,
+			"pg": 10,
+			"pe": 13,
+			"pp": 9,
+			"gf": 34,
+			"gc": 34,
+			"dif": 0
+		},
+		{
+			"pos": 14,
+			"club": "Central Córdoba (SdE)",
+			"pts": 42,
+			"pj": 32,
+			"pg": 10,
+			"pe": 12,
+			"pp": 10,
+			"gf": 38,
+			"gc": 33,
+			"dif": 5
+		},
+		{
+			"pos": 15,
+			"club": "Estudiantes (LP)",
+			"pts": 42,
+			"pj": 32,
+			"pg": 11,
+			"pe": 9,
+			"pp": 12,
+			"gf": 35,
+			"gc": 37,
+			"dif": -2
+		},
+		{
+			"pos": 16,
+			"club": "Vélez Sarsfield",
+			"pts": 40,
+			"pj": 32,
+			"pg": 11,
+			"pe": 7,
+			"pp": 14,
+			"gf": 26,
+			"gc": 34,
+			"dif": -8
+		},
+		{
+			"pos": 17,
+			"club": "Unión",
+			"pts": 39,
+			"pj": 32,
+			"pg": 9,
+			"pe": 12,
+			"pp": 11,
+			"gf": 31,
+			"gc": 30,
+			"dif": 1
+		},
+		{
+			"pos": 18,
+			"club": "Defensa y Justicia",
+			"pts": 38,
+			"pj": 32,
+			"pg": 10,
+			"pe": 8,
+			"pp": 14,
+			"gf": 32,
+			"gc": 41,
+			"dif": -9
+		},
+		{
+			"pos": 19,
+			"club": "Gimnasia y Esgrima (LP)",
+			"pts": 38,
+			"pj": 32,
+			"pg": 11,
+			"pe": 5,
+			"pp": 16,
+			"gf": 23,
+			"gc": 34,
+			"dif": -11
+		},
+		{
+			"pos": 20,
+			"club": "Belgrano",
+			"pts": 37,
+			"pj": 32,
+			"pg": 7,
+			"pe": 16,
+			"pp": 9,
+			"gf": 26,
+			"gc": 34,
+			"dif": -8
+		},
+		{
+			"pos": 21,
+			"club": "Banfield",
+			"pts": 35,
+			"pj": 32,
+			"pg": 9,
+			"pe": 8,
+			"pp": 15,
+			"gf": 29,
+			"gc": 40,
+			"dif": -11
+		},
+		{
+			"pos": 22,
+			"club": "Platense",
+			"pts": 35,
+			"pj": 32,
+			"pg": 8,
+			"pe": 11,
+			"pp": 13,
+			"gf": 25,
+			"gc": 36,
+			"dif": -11
+		},
+		{
+			"pos": 23,
+			"club": "Sarmiento (J)",
+			"pts": 35,
+			"pj": 32,
+			"pg": 7,
+			"pe": 14,
+			"pp": 11,
+			"gf": 24,
+			"gc": 36,
+			"dif": -12
+		},
+		{
+			"pos": 24,
+			"club": "Talleres (C)",
+			"pts": 34,
+			"pj": 32,
+			"pg": 7,
+			"pe": 13,
+			"pp": 12,
+			"gf": 20,
+			"gc": 27,
+			"dif": -7
+		},
+		{
+			"pos": 25,
+			"club": "Atlético Tucumán",
+			"pts": 34,
+			"pj": 32,
+			"pg": 10,
+			"pe": 4,
+			"pp": 18,
+			"gf": 34,
+			"gc": 43,
+			"dif": -9
+		},
+		{
+			"pos": 26,
+			"club": "Instituto",
+			"pts": 34,
+			"pj": 32,
+			"pg": 8,
+			"pe": 10,
+			"pp": 14,
+			"gf": 25,
+			"gc": 37,
+			"dif": -12
+		},
+		{
+			"pos": 27,
+			"club": "Newell's Old Boys",
+			"pts": 33,
+			"pj": 32,
+			"pg": 8,
+			"pe": 9,
+			"pp": 15,
+			"gf": 25,
+			"gc": 38,
+			"dif": -13
+		},
+		{
+			"pos": 28,
+			"club": "Aldosivi",
+			"pts": 33,
+			"pj": 32,
+			"pg": 9,
+			"pe": 6,
+			"pp": 17,
+			"gf": 31,
+			"gc": 46,
+			"dif": -15
+		},
+		{
+			"pos": 29,
+			"club": "Godoy Cruz",
+			"pts": 29,
+			"pj": 32,
+			"pg": 4,
+			"pe": 17,
+			"pp": 11,
+			"gf": 19,
+			"gc": 37,
+			"dif": -18
+		},
+		{
+			"pos": 30,
+			"club": "San Martín (SJ)",
+			"pts": 28,
+			"pj": 32,
+			"pg": 6,
+			"pe": 10,
+			"pp": 16,
+			"gf": 18,
+			"gc": 34,
+			"dif": -16
+		}
+	],
+	"campeonDeLiga": "Rosario Central"
+}

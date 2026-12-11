@@ -315,7 +315,7 @@ de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
    `1796462083-6b4d` (v3.5.3; antes `1796407044-0ce7`, v3.5.2; antes `1796405466-6e84`, v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
-7. Siguen de antes: campeón de 2025 (1992-2012, cargados el 11/12);
+7. Siguen de antes (los campeones de 1992-2012 y 2025, cargados el 11/12):
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
 
@@ -1246,6 +1246,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: campeón de 2025 (borrador v.3.6.11.2).**
+
+- El usuario mandó cinco capturas (Wikipedia) con las zonas del Apertura y
+  del Clausura 2025, sus playoffs y la tabla general de la temporada:
+  "Apertura: Platense / Clausura: Estudiantes".
+- Transcripción: `tablas-historicas/fuente/2025-capturas-usuario.json`.
+  Controles:
+  - en las 90 filas de las cuatro zonas y la general, PG + PE + PP = PJ,
+    3 × PG + PE = Pts y GF − GC = Dif.
+  - la general es la suma de las cuatro zonas, en los 30 clubes y las 7
+    columnas.
+- Con la regla de 1967-1985: Estudiantes (42 puntos en el año) campeón y
+  Platense (35) subcampeón. `campeones.json` ya no tiene pendientes. Final
+  inventada EST 2-0 PLA (semilla "final-2025").
+- Duda para el usuario: Rosario Central, 1.º de la tabla anual (66), fue
+  nombrado "Campeón de Liga" después y retroactivamente. La regla no lo
+  cuenta.
+- Borrador v.3.6.11.2 (48 s): sin errores.
+  - Títulos históricos: 95 temporadas.
+  - Finales: 76.
+  - Estudiantes: 4 títulos en el archivo.
+- Página de premios republicada con el rótulo "v3.6.11 + campeones
+  1992-2012 y 2025 (borrador, sin versión nueva)".
 
 **11/12/2026: campeones de 1992-2012 cargados (borrador v.3.6.11.1).**
 

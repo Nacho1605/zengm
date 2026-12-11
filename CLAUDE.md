@@ -884,8 +884,10 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   1992 a 2012"), con la regla de 1967-1985 (de los dos campeones del año, el
   de más puntos en la temporada; empate, diferencia de gol) y las tablas de
   RSSSF (`tablas-historicas/fuente/rsssf/`,
-  `rsssf-campeones-y-goleadores-2026-12-11.md`); 2025 sigue pendiente
-  (2013/14: Racing, con 2014). La
+  `rsssf-campeones-y-goleadores-2026-12-11.md`) y 2025 con las tablas del
+  usuario (`tablas-historicas/fuente/2025-capturas-usuario.json`:
+  Estudiantes, con Platense subcampeón; Rosario Central fue "Campeón de
+  Liga" por la tabla anual) (2013/14: Racing, con 2014). La
   auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en

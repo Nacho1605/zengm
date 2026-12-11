@@ -1,5 +1,5 @@
 {
-	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'. 1936 (01/12, prueba para las temporadas con varios torneos): campeón River, ganador del partido entre los campeones de la Copa de Honor (San Lorenzo) y la Copa Campeonato (River); subcampeón San Lorenzo. Tablas en tablas-historicas/1936.json. Desde el 11/12/2026, 1992-2012 (Apertura y Clausura) por el recuento de puntos con las tablas de RSSSF (tablas-historicas/fuente/rsssf/ y rsssf-campeones-y-goleadores-2026-12-11.md), con la regla que el usuario eligió para 1967-1985: de los dos campeones del año gana el de más puntos en la temporada (empate: diferencia de gol, 1993 y 2010) y el otro es el subcampeón; si un club ganó los dos, el subcampeón es el que más puntos sumó después de él ('origen': 'recuento RSSSF'). El usuario: 'Cargá los campeones de 1992 a 2012.'",
+	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'. 1936 (01/12, prueba para las temporadas con varios torneos): campeón River, ganador del partido entre los campeones de la Copa de Honor (San Lorenzo) y la Copa Campeonato (River); subcampeón San Lorenzo. Tablas en tablas-historicas/1936.json. Desde el 11/12/2026, 1992-2012 (Apertura y Clausura) por el recuento de puntos con las tablas de RSSSF (tablas-historicas/fuente/rsssf/ y rsssf-campeones-y-goleadores-2026-12-11.md), con la regla que el usuario eligió para 1967-1985: de los dos campeones del año gana el de más puntos en la temporada (empate: diferencia de gol, 1993 y 2010) y el otro es el subcampeón; si un club ganó los dos, el subcampeón es el que más puntos sumó después de él ('origen': 'recuento RSSSF'). El usuario: 'Cargá los campeones de 1992 a 2012.' 2025 (11/12/2026), con la misma regla y las tablas que mandó el usuario (tablas-historicas/fuente/2025-capturas-usuario.json): Estudiantes, campeón del Clausura, 42 puntos en el año; Platense, campeón del Apertura, 35, subcampeón. Rosario Central, 'Campeón de Liga' por la tabla anual (66), no entra en la regla.",
 	"temporadas": [
 		{
 			"temporada": 1931,
@@ -752,9 +752,16 @@
 			"subcampeon": [
 				"TAL"
 			]
+		},
+		{
+			"temporada": 2025,
+			"campeon": "EST",
+			"subcampeon": [
+				"PLA"
+			],
+			"torneo": "Apertura 2025 y Clausura 2025",
+			"origen": "recuento con las tablas del usuario"
 		}
 	],
-	"pendientes": [
-		"2025: Apertura y Clausura"
-	]
+	"pendientes": []
 }
