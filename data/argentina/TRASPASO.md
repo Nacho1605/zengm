@@ -1286,7 +1286,7 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   Con la regla de 1967-1985 y 1992-2012 (de los campeones del año, el de
   más puntos en la temporada) también quedan los mismos: 2021 River 75 y
   Colón 64; 2023 River 85 y Rosario Central 65; 2024 Vélez 76 y Estudiantes
-  59. Lo que cambiaría con esa regla son los subcampeones (Colón, Rosario
+  63. Lo que cambiaría con esa regla son los subcampeones (Colón, Rosario
   Central y Estudiantes en lugar de Defensa, Talleres y Talleres): pregunta
   al usuario, sin aplicar.
 - Borrador v.3.7.1.2 (sha256 `9cf076a2…`): validación, 0 errores;
