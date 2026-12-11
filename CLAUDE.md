@@ -1077,7 +1077,9 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
     archivo); el usuario, 11/12: "creo que sigue contando cosas como
     partidos de copas nacionales e internacionales" (Andujar: 478 en el
     archivo, 394 solo con la liga). Arreglarlo al volver los 12 de la pausa
-    (TRASPASO §7, 18; pregunta: ¿la Copa de la Liga cuenta como liga?).
+    (TRASPASO §7, 18). La Copa de la Liga cuenta como liga (el usuario,
+    11/12: "hubo un momento en que era el único torneo que se podía jugar
+    en Argentina"): quedan liga y Copa de la Liga (Andujar, 446).
   - Temporadas partidas: el año en que terminan (09/10 → 2010).
   - Por ahora, carrera solo para los retirados (cargar los años reales de
     un activo le cierra el Salón de la Fama). Una fila puede ir solo con

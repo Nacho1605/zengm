@@ -1109,9 +1109,12 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     12, archivo → solo liga: Acosta 549 → 393, Andujar 478 → 394, Lema 405
     → 306, Luis Miguel Rodríguez 400 → 279, Bianchi 324 → 241, Aued 321 →
     265, Boselli 301 → 220, Bou 192 → 155, Pérez 158 → 91, Romero 96 → 57,
-    Sánchez 65 → 44, Godín 28 → 28. Pregunta para el usuario cuando
-    vuelvan: ¿la Copa de la Liga (2020-2024) cuenta como liga? (la AFA
-    cuenta sus títulos como de Primera.) También: el ×43/34 de los
+    Sánchez 65 → 44, Godín 28 → 28. **La Copa de la Liga (2020-2024)
+    cuenta como liga** (el usuario, 11/12: "Copa de la Liga cuenta como
+    liga porque hubo un momento en que era el único torneo que se podía
+    jugar en Argentina"; la pregunta era si contaba): al volver, liga y
+    Copa de la Liga, sin Copa Argentina ni copas internacionales (Andujar,
+    446). También: el ×43/34 de los
     partidos está pensado para temporadas de 34; las de dos torneos
     (19 + 19) llegan al tope de 43.
 
