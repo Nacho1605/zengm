@@ -16,6 +16,9 @@ de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
 1990-2025 (borradores v.3.6.11.1 a v.3.6.11.3; bitácora del 11/12). La
 v3.7.1, los tres clubes que faltaban en esas tablas (Huracán de Tres Arroyos,
 Tiro Federal y Crucero del Norte), creados por el usuario en el juego.
+Después: el borrador v.3.7.1.1, con sus nombres oficiales (los dio el
+usuario) y los drafts de Ávila (TIR 2011) y Portillo (CDN 2020) (bitácora
+del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1251,6 +1254,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: borrador v.3.7.1.1 (nombres oficiales de HTA, TIR y CDN; College y draft de los homónimos).**
+
+- El usuario: "1. Club Atlético Huracán (Tres Arroyos) 2. Club Atlético Tiro
+  Federal Argentino 3. Club Mutual Crucero del Norte — Corregir los College
+  y los DRAFT que son homónimos."
+- `equipos.csv`: TIR pasa de "Club Atlético Tiro Federal Argentino
+  (Rosario)" a "Club Atlético Tiro Federal Argentino" y CDN de "Club Mutual
+  Crucero del Norte (Garupá, Misiones)" a "Club Mutual Crucero del Norte";
+  HTA ya era el del usuario. Los tres sin la marca de "revisar".
+- `colleges.json`: las formas de los dos clubes pasan de "texto" a "club"
+  (HTA: "Huracán (Tres Arroyo)", "Huracán (Tres Arroyos)", "Tres Arroyos
+  Globes"; TIR: "Ludueña Tyroleans", "Tiro Federal (Ros.)", "Tiro Federal
+  (Rosario)"). Daban el mismo texto: ningún College cambia en el archivo (42
+  de Tiro Federal y 29 de Huracán de Tres Arroyos, entre prospectos
+  generados, históricos y Marchesín, y 1 de Crucero del Norte).
+- Homónimos que son otros clubes y quedan como están: Tiro Federal de
+  Morteros (Benavídez, Hesar, Orsini), de Campana, de Charata y de
+  Chascomús; "Tres Arroyos" solo (Ottonello y Sequeira: la planilla no dice
+  qué club), "Liga de Tres Arroyos" y Boca de Tres Arroyos; Huracán de
+  Trelew; "Tiro Federal / R. Central" (dos clubes, cada uno con su nombre).
+- Drafts: los dos activos con College de estos clubes y sin draft (el club
+  no existía en el archivo) pasan a tenerlo, por la norma "Draft = club y
+  año en que fue promovido al primer equipo": Ezequiel Ávila (IND), TIR
+  2011 (`planteles/IND.json`, "debut"); Juan Carlos Portillo (RIV), CDN
+  2020 (`planteles/RIV.json`). Marchesín (College HTA) debutó en Lanús:
+  sigue LAN 2008. Los históricos con procedencia de estos clubes siguen con
+  el draft de su club de Primera (la norma de las tandas): no se tocan.
+- Borrador v.3.7.1.1 (44 s; sha256 `62c382da…`): validación, 0 errores;
+  auditoría, los mismos 5 avisos. Contra la v3.7.1: 14.806 jugadores,
+  cambian solo los drafts de Ávila (TIR 2011, R1 P3) y Portillo (CDN 2020,
+  R1 P7) y el número de pick de otros 48 de 2011 y 2020 (mismo club y año;
+  los picks salen del orden de carga); ningún College; nada fuera de los
+  jugadores. Páginas: solo cambia la de escudos (los dos nombres), que se
+  republicó con el rótulo del borrador; escalera, retirados y premios,
+  iguales (no se republicaron).
 
 **11/12/2026: v3.7.1 (los tres clubes que faltaban en las tablas de 1990-2025).**
 
