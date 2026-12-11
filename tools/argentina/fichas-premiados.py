@@ -4,11 +4,14 @@
 #
 #   python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md
 #   python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md --puesto
+#   python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md --equipos
 #
 # Con --puesto, los premios por puesto (STR, WNG, N10, MID, FB, CB), con los
 # que les falta foto o dorsal agrupados por premio (el usuario, 10/12: "Dame
 # la lista de los jugadores ganadores de todos los premios de posición que
-# faltan cargar").
+# faltan cargar"). Con --equipos, lo mismo con los equipos ideales (TOTS-A,
+# TOTS-M y TOTS-D; el usuario, 11/12: "Dame la lista de los ... faltantes de
+# TOTS-A y los 88 faltantes de TOTS-M y TOTS-D").
 #
 # Obligatorios, solo foto y dorsal (el usuario, 10/12: "Sobre la altura,
 # nacimiento, peso, etcétera: vamos a dejar de contarlo como algo
@@ -31,8 +34,13 @@ PUESTO = "--puesto" in sys.argv
 DE_PUESTO = [("STR", "Striker of the Year", "mejor delantero centro"), ("WNG", "Winger of the Year", "mejor extremo"),
              ("N10", "Number 10 of the Year", "mejor enganche"), ("MID", "Midfielder of the Year", "mejor volante"),
              ("FB", "Full-Back of the Year", "mejor lateral"), ("CB", "Center-Back of the Year", "mejor central")]
+EQUIPOS = "--equipos" in sys.argv
+DE_EQUIPO = [("TOTS-A", "All-Attack", "equipo ideal, ataque"), ("TOTS-M", "All-Midfield", "equipo ideal, mediocampo"),
+             ("TOTS-D", "All-Defense", "equipo ideal, defensa")]
 if PUESTO:
     TRABAJADOS = {t for _, t, _ in DE_PUESTO}
+if EQUIPOS:
+    TRABAJADOS = {t for _, t, _ in DE_EQUIPO}
 B = json.load(open(ARCHIVO))
 dj = json.load(open("data/argentina/historicos/desde-juego.json"))["jugadores"]
 ras = json.load(open("data/argentina/historicos/rasgos.json"))["jugadores"]
@@ -100,23 +108,30 @@ for p in B["players"]:
                       clubes=clubes))
 
 cuenta = collections.Counter(f for x in filas for f in x["falta"])
-if PUESTO:
+if PUESTO or EQUIPOS:
+    GRUPO = DE_PUESTO if PUESTO else DE_EQUIPO
     faltan = [x for x in filas if x["falta"]]
-    L = [f"# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
-         f"{len(filas)} retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a {len(faltan)} les falta algo. "
-         "Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "
-         "\"también\" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.", ""]
-    for corto, tipo, que in DE_PUESTO:
+    if PUESTO:
+        L = [f"# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
+             f"{len(filas)} retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a {len(faltan)} les falta algo. "
+             "Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "
+             "\"también\" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.", ""]
+    else:
+        L = [f"# Equipos ideales de 1931-1989: jugadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
+             f"{len(filas)} retirados estuvieron en algún equipo ideal (TOTS-A, TOTS-M o TOTS-D); a {len(faltan)} les falta algo. "
+             "Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada equipo ideal en el que estuvo; "
+             "\"también\" dice los otros.", ""]
+    for corto, tipo, que in GRUPO:
         xs = sorted((x for x in faltan if tipo in x["porTipo"]), key=lambda x: (x["porTipo"][tipo][0], x["n"]))
         tot = sum(1 for x in filas if tipo in x["porTipo"])
         L += [f"## {corto} ({que}): {len(xs)} de {tot}", ""]
         for x in xs:
             anios = ", ".join(f"{a} {x['clubes'][a]}" for a in x["porTipo"][tipo])
-            otros = [f"{c} {', '.join(map(str, x['porTipo'][t]))}" for c, t, _ in DE_PUESTO if t != tipo and t in x["porTipo"]]
+            otros = [f"{c} {', '.join(map(str, x['porTipo'][t]))}" for c, t, _ in GRUPO if t != tipo and t in x["porTipo"]]
             L.append(f"- {x['n']} ({x['nac']}): {anios}. Falta: {' y '.join(x['falta'])}." + (f" También: {'; '.join(otros)}." if otros else ""))
         L.append("")
     open(SALIDA, "w").write("\n".join(L))
-    print(f"{len(filas)} premiados por puesto; les falta algo a {len(faltan)}: " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
+    print(f"{len(filas)} premiados ({'por puesto' if PUESTO else 'en equipos ideales'}); les falta algo a {len(faltan)}: " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
     sys.exit()
 L = [f"# Datos que faltan en las fichas de los premiados de 1931-1989 ({ARCHIVO.split('/')[-1]})", ""]
 L.append(f"{len(filas)} retirados con algún premio de 1931-1989 " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +

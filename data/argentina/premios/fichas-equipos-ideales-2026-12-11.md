@@ -1,0 +1,218 @@
+# Equipos ideales de 1931-1989: jugadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.9_futbol.json)
+
+446 retirados estuvieron en algún equipo ideal (TOTS-A, TOTS-M o TOTS-D); a 201 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada equipo ideal en el que estuvo; "también" dice los otros.
+
+## TOTS-A (equipo ideal, ataque): 30 de 158
+
+- Luis Alberto Mata (1915): 1935 IND. Falta: dorsal y foto.
+- José Vilariño (1912): 1938 IND. Falta: dorsal y foto.
+- Mario Raúl Papa (1928): 1950 SLO. Falta: dorsal y foto.
+- Gustavo Albella (1925): 1951 BAN. Falta: dorsal y foto.
+- Ricardo Segundo Bonelli (1932): 1954 IND. Falta: dorsal y foto.
+- Ángel Antonio Berni (1933): 1954 SLO. Falta: dorsal y foto.
+- Benito Cejas (1932): 1955 LAN. Falta: dorsal y foto.
+- Dante Homérico Lugo (1935): 1956 LAN. Falta: dorsal y foto.
+- Héctor Edelmiro Antonio (1928): 1958 EST. Falta: dorsal y foto.
+- Rubén Héctor Sosa (1938): 1959 RAC, 1960 RAC, 1961 RAC. Falta: dorsal y foto.
+- Raúl Armando Savoy (1940): 1963 IND. Falta: dorsal y foto. También: TOTS-M 1967.
+- José Eduardo Curia (1938): 1964 VEL. Falta: dorsal y foto.
+- Juan Carlos Lallana (1937): 1965 RIV. Falta: dorsal y foto.
+- José Luis Luna (1939): 1968 VEL. Falta: dorsal y foto.
+- Roberto Artemio Gramajo (1947): 1970 ROS. Falta: dorsal y foto.
+- Carlos María García Cambon (1947): 1974 BOC. Falta: dorsal y foto.
+- Roberto Cecilio Raúl Cabral (1950): 1974 ROS. Falta: dorsal y foto.
+- Augusto Ricardo Sánchez (1952): 1976 COL/HUR. Falta: dorsal y foto.
+- Daniel Ricardo Astegiano (1951): 1976 IND. Falta: dorsal y foto.
+- Leopoldo Jacinto Luque (1952): 1977 RIV, 1979 RIV. Falta: dorsal y foto.
+- Sergio Apolo Robles (1953): 1977 NOB. Falta: dorsal y foto.
+- Fernando Husef Ali (1954): 1978 UNI. Falta: dorsal y foto.
+- Claudio Crocco (1955): 1981 FCO. Falta: dorsal y foto.
+- Hugo Osmar Perotti (1957): 1981 BOC. Falta: dorsal y foto.
+- Raúl de la Cruz Chaparro (1951): 1981 INS. Falta: dorsal y foto.
+- José Raúl Iglesias (1956): 1983 ROS/SLO, 1985 EST. Falta: dorsal y foto.
+- Alfredo Oscar Graciani (1964): 1987 BOC, 1989 BOC. Falta: dorsal y foto.
+- Franco Enrique Navarro (1967): 1987 IND. Falta: dorsal y foto.
+- Walter René Fernández (1959): 1987 RAC. Falta: dorsal y foto.
+- Juan Ramón Comas (1962): 1989 CAR. Falta: dorsal y foto.
+
+## TOTS-M (equipo ideal, mediocampo): 88 de 152
+
+- Ernesto Closas (1912): 1931 SLO. Falta: dorsal y foto.
+- Francisco Corsetti (1912): 1931 SLO. Falta: dorsal y foto.
+- Manuel Dañil (1912): 1931 RIV, 1932 RIV. Falta: dorsal y foto.
+- Máximo Federici (1912): 1931 HUR. Falta: dorsal y foto.
+- Andrés Stagnaro (1912): 1932 RAC. Falta: dorsal y foto.
+- Carlos Miguel Santamaría (1912): 1932 RIV. Falta: dorsal y foto.
+- Alberto Chividini (1913): 1933 SLO. Falta: dorsal y foto.
+- Martim (1913): 1933 BOC. Falta: dorsal y foto.
+- Pedro Pablo Pompey (1912): 1933 RAC. Falta: dorsal y foto.
+- Aaron Wergifker (1912): 1934 RIV, 1936 RIV, 1938 RIV. Falta: dorsal y foto.
+- Roberto Jorge Sbarra (1912): 1934 EST. Falta: dorsal y foto.
+- Victorio Luis Spinetto (1912): 1935 VEL, 1937 VEL. Falta: dorsal y foto.
+- Ismael Salvador Arrese (1912): 1936 SLO. Falta: dorsal y foto.
+- Mario Rosario Scavone (1912): 1936 SLO, 1938 SLO. Falta: dorsal y foto.
+- Celestino Martínez (1914): 1937 IND, 1938 IND, 1939 IND, 1940 IND. Falta: dorsal y foto.
+- Pedro Arico Suárez (1912): 1937 BOC, 1940 BOC. Falta: dorsal y foto.
+- Jorge Antonio Titonell (1912): 1939 HUR. Falta: dorsal y foto.
+- Manuel José Giudice (1919): 1939 HUR. Falta: dorsal y foto.
+- José Ramos (1919): 1941 RIV, 1944 RIV, 1945 RIV, 1947 RIV. Falta: dorsal y foto.
+- Bruno Victorio Rodolfi (1914): 1942 RIV, 1943 RIV. Falta: dorsal y foto.
+- Luis Villa (1912): 1944 EST, 1947 EST, 1948 EST, 1949 EST. Falta: dorsal y foto.
+- Natalio Pescia (1922): 1944 BOC, 1946 BOC, 1948 BOC, 1954 BOC. Falta: dorsal.
+- Eusebio Videla (1915): 1945 HUR. Falta: dorsal y foto.
+- Oscar Carlos Sastre (1922): 1945 IND, 1947 IND. Falta: dorsal y foto.
+- León Strembel (1919): 1946 RAC, 1951 LAN. Falta: dorsal y foto.
+- Alberto Bouche (1926): 1948 EST. Falta: dorsal y foto.
+- Juan Carlos Fonda (1922): 1949 RAC. Falta: dorsal y foto.
+- Manuel Rodríguez (1922): 1949 LAN/PLA. Falta: dorsal y foto.
+- Alberto Inocencio Rastelli (1925): 1950 RAC. Falta: dorsal y foto.
+- Héctor Alfredo D'Angelo (1928): 1951 BAN. Falta: dorsal y foto.
+- Enrique Constantino Cerioni (1918): 1952 HUR. Falta: dorsal y foto.
+- Héctor Juan Ferrari (1924): 1952 RIV. Falta: dorsal y foto.
+- Pascasio Gilberto Sola (1931): 1952 HUR, 1953 RIV. Falta: dorsal y foto.
+- Arnaldo Balay (1932): 1953 RAC. Falta: dorsal y foto.
+- Jorge Ismael Ruiz (1928): 1953 VEL, 1957 HUR. Falta: dorsal y foto.
+- Rafael José García Fierro (1928): 1953 VEL, 1957 VEL. Falta: dorsal y foto.
+- Francisco Juan Lombardo (1927): 1954 BOC, 1955 BOC. Falta: dorsal y foto.
+- Enrique Horacio Brunetti (1928): 1955 TIG. Falta: dorsal y foto.
+- Nicolás Daponte (1928): 1956 LAN. Falta: dorsal y foto.
+- Vladislao Cap (1934): 1956 RAC, 1958 RAC, 1962 RIV, 1963 RIV, 1965 RIV. Falta: dorsal y foto.
+- José Miguel Minni (1932): 1958 ROS. Falta: dorsal y foto.
+- Juan Eulogio Urriolabeitia (1932): 1958 RIV. Falta: dorsal y foto.
+- Julio César Gianella (1937): 1959 RAC. Falta: dorsal y foto.
+- Raúl Martina (1928): 1959 SLO. Falta: dorsal y foto.
+- Victor Rodolfo Rodríguez (1930): 1959 IND. Falta: dorsal y foto.
+- Jorge Alberto Maldonado (1928): 1960 IND. Falta: dorsal y foto. También: TOTS-D 1962.
+- Ricardo José María Ramacciotti (1933): 1960 ARG. Falta: dorsal y foto.
+- Victor Benítez (1940): 1960 BOC. Falta: dorsal y foto.
+- Anacleto Peano (1939): 1961 RAC. Falta: dorsal y foto.
+- Federico Sacchi (1938): 1961 RAC. Falta: dorsal y foto.
+- Edgardo Jorge D'Ascenzo (1940): 1962 IND. Falta: dorsal y foto.
+- Martín Esteban Pando (1935): 1962 RIV. Falta: dorsal y foto.
+- Pedro Prospitti (1941): 1963 EST. Falta: dorsal y foto.
+- Tomás Rolan (1940): 1963 IND. Falta: dorsal y foto. También: TOTS-D 1960, 1962.
+- Osvaldo Luis Mura (1942): 1964 IND. Falta: dorsal y foto.
+- Roberto Matosas (1944): 1964 RIV. Falta: dorsal y foto. También: TOTS-D 1965, 1966.
+- Eduardo Raúl Flores (1942): 1965 EST. Falta: dorsal y foto.
+- Juan Carlos Sarnari (1939): 1965 RIV, 1966 RIV. Falta: dorsal y foto.
+- Alberto Ríos (1946): 1966 VEL, 1968 VEL. Falta: dorsal y foto.
+- Carlos Salvador Bilardo (1938): 1967 EST. Falta: dorsal y foto.
+- Raúl Armando Savoy (1940): 1967 IND. Falta: dorsal y foto. También: TOTS-A 1963.
+- José Demetrio Solorzano (1946): 1968 VEL. Falta: dorsal y foto. También: TOTS-D 1971.
+- Carlos Manuel Rodríguez (1945): 1969 RIV. Falta: dorsal y foto.
+- Orlando José Medina (1946): 1969 BOC. Falta: dorsal y foto.
+- Victorio Nicolás Cocco (1947): 1970 SLO. Falta: dorsal y foto.
+- Antonio García Ameijenda (1947): 1971 SLO. Falta: dorsal y foto.
+- Osvaldo Rubén Potente (1951): 1972 BOC, 1973 BOC, 1974 BOC, 1975 BOC. Falta: dorsal y foto.
+- Roberto Mario Esposito (1950): 1972 SLO. Falta: dorsal y foto.
+- Francisco Faustino Russo (1948): 1973 HUR. Falta: dorsal y foto.
+- Eduardo Miguel Solari (1950): 1974 ROS. Falta: dorsal y foto.
+- Carlos Alberto Leone (1950): 1976 HUR. Falta: dorsal y foto.
+- Rubén José Suñe (1947): 1976 BOC. Falta: dorsal y foto.
+- Edgardo Roberto Di Meola (1950): 1978 COL. Falta: dorsal y foto.
+- Carlos Luis Ischia (1955): 1979 VEL. Falta: dorsal y foto.
+- Pedro Larraquy (1955): 1979 VEL. Falta: dorsal y foto.
+- Carlos Alberto Vidal (1947): 1980 ARG. Falta: dorsal y foto.
+- Patricio José Hernandez (1954): 1980 EST. Falta: dorsal y foto.
+- Adolfino Cañete (1960): 1981 FCO. Falta: dorsal y foto.
+- Juan Ramón Carrasco (1959): 1981 RAC. Falta: dorsal y foto.
+- Miguel Ángel Russo (1955): 1982 EST. Falta: dorsal y foto.
+- Carlos Alberto Arregui (1953): 1983 FCO. Falta: dorsal y foto.
+- Rubén Darío Insúa (1958): 1983 SLO, 1989 IND. Falta: dorsal y foto.
+- Mario Hernán Videla (1961): 1985 ARG. Falta: dorsal y foto.
+- Carlos Daniel Tapia (1960): 1986 BOC, 1989 BOC. Falta: dorsal y foto.
+- Blas Armando Giunta (1963): 1988 SLO. Falta: dorsal y foto.
+- Juan José Rossi (1963): 1988 NOB. Falta: dorsal y foto.
+- Miguel Ángel Ludueña (1961): 1988 RAC. Falta: dorsal y foto.
+- Mariano David Dalla Libera (1963): 1989 EST. Falta: dorsal y foto.
+
+## TOTS-D (equipo ideal, defensa): 88 de 150
+
+- Armando Nery (1912): 1931 EST. Falta: dorsal y foto.
+- Juan Carlos Iribarren (1912): 1931 RIV. Falta: dorsal y foto.
+- Ludovico Bidoglio (1911): 1931 BOC. Falta: dorsal y foto.
+- Ramón Alfredo Mutis (1912): 1931 BOC. Falta: dorsal y foto.
+- Luis Manuel Fazio (1912): 1932 IND, 1933 IND, 1935 IND. Falta: dorsal y foto.
+- Arturo Scarcella (1912): 1933 RAC. Falta: dorsal y foto.
+- Félix Venancio Pacheco (1912): 1933 SLO. Falta: dorsal y foto.
+- Alves Do Río Moisés (1914): 1934 BOC. Falta: dorsal y foto.
+- Armando Federico Renganeschi (1913): 1934 IND. Falta: dorsal y foto.
+- Ramón Lorenzo Rodríguez (1912): 1934 EST. Falta: dorsal y foto.
+- Teófilo Juárez (1912): 1934 RIV. Falta: dorsal y foto.
+- Genaro Mastrangelo (1914): 1935 HUR, 1936 HUR. Falta: dorsal y foto.
+- Victor Miguel Valussi (1913): 1935 BOC, 1936 BOC, 1938 BOC, 1939 BOC, 1940 BOC, 1942 BOC, 1943 BOC, 1944 BOC. Falta: dorsal y foto.
+- Lorenzo Gilli (1912): 1936 SLO. Falta: dorsal y foto.
+- Oscar Tarrio (1915): 1936 SLO. Falta: dorsal y foto.
+- Carlos Armando Wilson (1912): 1937 BOC. Falta: dorsal y foto.
+- Néstor Gilli (1919): 1939 NOB. Falta: dorsal y foto.
+- Segundo Gregorio Ibáñez (1913): 1940 BOC. Falta: dorsal y foto.
+- Ignacio Díaz (1919): 1941 SLO. Falta: dorsal y foto.
+- Juan Carlos Sobrero (1919): 1941 NOB, 1942 NOB, 1948 NOB. Falta: dorsal y foto.
+- Luis Antonio Ferreyra (1920): 1942 RIV, 1943 RIV. Falta: dorsal y foto.
+- Eduardo Enrique Rodríguez (1919): 1944 EST, 1946 RIV. Falta: dorsal y foto.
+- José Alberto Vanzini (1918): 1945 SLO. Falta: dorsal y foto.
+- Rodolfo Justo Dezorzi (1921): 1945 BOC, 1946 BOC. Falta: dorsal y foto.
+- Juan Carlos Violini (1923): 1947 EST, 1954 IND. Falta: dorsal y foto.
+- Juan Pío Barraza (1923): 1947 IND, 1954 IND, 1955 IND. Falta: dorsal y foto.
+- Ángel Natalio Allegri (1926): 1947 VEL, 1948 VEL, 1949 VEL, 1953 VEL. Falta: dorsal y foto.
+- Omar Alberto Crucci (1922): 1948 IND. Falta: dorsal y foto.
+- Juan Carlos Menéndez (1927): 1949 PLA. Falta: dorsal y foto.
+- Oscar Antonio Huss (1925): 1949 VEL, 1953 VEL. Falta: dorsal y foto.
+- Héctor Raúl Otero (1928): 1950 BOC, 1954 BOC. Falta: dorsal y foto.
+- José Manuel García Pérez (1922): 1950 RAC, 1951 RAC, 1952 RAC. Falta: dorsal y foto.
+- Luis Ángel Bagnato (1924): 1950 BAN, 1951 BAN, 1952 BAN. Falta: dorsal y foto.
+- Osvaldo Pablo Ferretti (1928): 1951 BAN. Falta: dorsal y foto.
+- Luis Oscar Gaggino (1931): 1952 HUR. Falta: dorsal y foto.
+- Federico Roberto Edwards (1931): 1955 BOC, 1956 BOC, 1957 BOC. Falta: dorsal y foto.
+- Jorge Carlos Mousegne (1932): 1955 IND, 1956 IND. Falta: dorsal y foto.
+- Juan Alberto Bendazzi (1926): 1957 IND. Falta: dorsal y foto.
+- Orlando José Peloso (1928): 1957 HUR. Falta: dorsal y foto.
+- Juan Carlos Murua (1936): 1958 RAC. Falta: dorsal y foto.
+- Néstor Lucas Cardoso (1935): 1958 ROS. Falta: dorsal y foto.
+- Oscar Alejo Claria (1935): 1958 ATL, 1959 ATL, 1961 ATL. Falta: dorsal y foto.
+- Agustín Pedro Ambrosich (1939): 1959 NOB. Falta: dorsal y foto.
+- Alberto Arcangel Britos (1932): 1959 IND. Falta: dorsal y foto.
+- David Carmelo Iñigo (1936): 1959 SLO. Falta: dorsal y foto.
+- Tomás Rolan (1940): 1960 IND, 1962 IND. Falta: dorsal y foto. También: TOTS-M 1963.
+- Humberto Indalecio Cancino (1939): 1961 SLO. Falta: dorsal y foto.
+- Jorge Alberto Maldonado (1928): 1962 IND. Falta: dorsal y foto. También: TOTS-M 1960.
+- Pedro Ladislao Galeano (1936): 1962 GIM. Falta: dorsal y foto.
+- Oscar Raimundo Martín (1936): 1963 RAC, 1966 RAC. Falta: dorsal y foto.
+- Carmelo Simeone (1935): 1964 BOC. Falta: dorsal y foto.
+- José María Silvero (1932): 1965 BOC. Falta: dorsal y foto.
+- Roberto Matosas (1944): 1965 RIV, 1966 RIV. Falta: dorsal y foto. También: TOTS-M 1964.
+- David Acevedo (1936): 1967 IND. Falta: dorsal y foto.
+- Eduardo Luján Manera (1946): 1967 EST. Falta: dorsal y foto.
+- Sergio Bismark Villar (1948): 1968 SLO, 1973 SLO. Falta: dorsal y foto.
+- César Augusto Laraignee (1948): 1970 RIV. Falta: dorsal y foto.
+- Roberto Domingo Rogel (1943): 1970 BOC. Falta: dorsal y foto.
+- Francisco Pedro Manuel Sa (1949): 1971 IND, 1976 BOC. Falta: dorsal y foto.
+- José Demetrio Solorzano (1946): 1971 NOB. Falta: dorsal y foto. También: TOTS-M 1968.
+- Ricardo José de Rienzo (1948): 1971 NOB. Falta: dorsal y foto.
+- Enrique Ernesto Wolff (1947): 1972 RAC. Falta: dorsal y foto.
+- Humberto Zuccarelli (1948): 1972 COL. Falta: dorsal y foto.
+- Ramón Armando Heredia (1950): 1972 SLO. Falta: dorsal y foto.
+- Ricardo Néstor Rezza (1948): 1972 SLO. Falta: dorsal y foto.
+- Daniel Pedro Killer (1950): 1973 ROS. Falta: dorsal y foto.
+- Roberto Mouzo (1951): 1973 BOC, 1975 BOC, 1976 BOC, 1981 BOC. Falta: dorsal y foto.
+- Jorge Mario Olguin (1951): 1974 SLO, 1984 ARG, 1985 ARG. Falta: dorsal y foto.
+- Miguel Alberto Nicolau (1947): 1974 BOC. Falta: dorsal y foto.
+- Vicente Alberto Pernia (1949): 1974 BOC. Falta: dorsal y foto.
+- Carlos Alberto Trullet (1949): 1975 UNI. Falta: dorsal y foto.
+- Hugo Eduardo Villaverde (1953): 1977 IND, 1982 IND, 1983 IND. Falta: dorsal y foto.
+- José Daniel Van Tuyne (1954): 1977 ROS. Falta: dorsal y foto.
+- José Hugo Medina (1948): 1978 QUI. Falta: dorsal y foto.
+- José Luis Pavoni (1953): 1978 RIV, 1979 RIV, 1980 RIV, 1984 ARG. Falta: dorsal y foto.
+- Héctor Alberto Chazarreta (1956): 1979 ROS. Falta: dorsal y foto.
+- Oscar Feliciano Craiyacich (1955): 1979 ROS. Falta: dorsal y foto.
+- Heriberto Luis Correa (1949): 1980 PLA. Falta: dorsal y foto.
+- Juan Domingo Antonio Rocchia (1950): 1981 FCO, 1982 FCO. Falta: dorsal y foto.
+- Mario Estanislao Killer (1951): 1981 IND. Falta: dorsal y foto.
+- Jorge Manuel Gordillo (1961): 1986 RIV. Falta: dorsal y foto.
+- Norberto Horacio D'Angelo (1952): 1986 CDE. Falta: dorsal y foto.
+- Gustavo Adolfo Costas (1962): 1987 RAC. Falta: dorsal y foto.
+- Claudio Hugo Zacarías (1966): 1988 SLO. Falta: dorsal y foto.
+- Luis Enrique Malvarez (1962): 1988 SLO. Falta: dorsal y foto.
+- Guillermo Daniel Ríos (1964): 1989 IND. Falta: dorsal y foto.
+- Mario Alfonso Ballarino (1968): 1989 TAL. Falta: dorsal y foto.
+- Pedro Damián Monzon (1961): 1989 IND. Falta: dorsal y foto.
