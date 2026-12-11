@@ -5313,8 +5313,8 @@
 				"premio": "Golden Glove",
 				"ganadores": [
 					{
-						"nombre": "Amadeo Carrizo",
-						"club": "RIV"
+						"nombre": "Julio Elías Musimessi",
+						"club": "BOC"
 					}
 				]
 			},
@@ -5322,8 +5322,8 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Amadeo Carrizo",
-						"club": "RIV"
+						"nombre": "Julio Elías Musimessi",
+						"club": "BOC"
 					}
 				]
 			},
@@ -5753,8 +5753,8 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Juan Alberto Castro",
-						"club": "ROS"
+						"nombre": "Ernesto Grillo",
+						"club": "IND"
 					}
 				]
 			},
@@ -10006,8 +10006,8 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Miguel Ángel Puppo",
-						"club": "VEL"
+						"nombre": "Daniel Alberto Passarella",
+						"club": "RIV"
 					}
 				]
 			},
@@ -10171,6 +10171,10 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
+						"nombre": "Daniel Alberto Passarella",
+						"club": "RIV"
+					},
+					{
 						"nombre": "Miguel Ángel Puppo",
 						"club": "VEL"
 					},
@@ -10181,10 +10185,6 @@
 					{
 						"nombre": "Domingo Iellamo",
 						"club": "FCO"
-					},
-					{
-						"nombre": "Juan Miguel Tutino",
-						"club": "GIM"
 					},
 					{
 						"nombre": "Oscar Fachetti",
@@ -12139,8 +12139,8 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Osvaldo René Biain",
-						"club": "SLO"
+						"nombre": "Enzo Francescoli",
+						"club": "RIV"
 					}
 				]
 			},
@@ -12658,8 +12658,8 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Enzo Francescoli",
-						"club": "RIV"
+						"nombre": "Ricardo Bochini",
+						"club": "IND"
 					}
 				]
 			},

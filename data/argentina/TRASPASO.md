@@ -9,6 +9,8 @@ La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
 de los retirados), los 42 retirados fuera del análisis fuera del archivo (en
 pausa), las Estrellas por el OVR del año y el Salón de la Fama nuevo
 (bitácora del 11/12).
+Después: el borrador v.3.6.10.1, con cinco cambios de premios de la revisión
+de los trofeos (bitácora del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1242,6 +1244,50 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: borrador v.3.6.10.1 (revisión de los trofeos de BDO a MIP, con cinco cambios aceptados) y revisión rápida de los Playmaker 1967-1988.**
+
+- El usuario: "Ahora quiero que hagas una revisión de los trofeos asignados:
+  desde BDO hasta MIP, temporada por temporada." Informe:
+  `premios/revision-trofeos-2026-12-11.md`. Resultado de los 471 premios: 410
+  bien, 44 ya decididos por él, 11 dudas chicas y 5 cambios propuestos
+  (`premios/listas/propuesta-2026-12-11-revision-trofeos.txt`). Con qué se
+  miró:
+  - las tandas y las hojas de goleadores;
+  - los goles que recibió cada arquero, partido por partido (las formaciones
+    de los anuarios cruzadas con los resultados);
+  - los pases de gol reales de 1931-1966;
+  - los premios de `a-mano.json`.
+
+  Los scripts quedaron en el scratchpad, no en el repositorio.
+- El usuario: "Por el momento, acepto tus cinco cambios, mientras reviso tus
+  otras dudas y cargo los jugadores de premios menores (ROY, MIP, SUB)."
+  Lista: `premios/listas/2026-12-11-33-revision-trofeos.txt`.
+  - Guante y DPOY 1954: Musimessi (antes Carrizo).
+  - Golden Boot 1956: Grillo (antes Castro).
+  - ROY 1974: Passarella (antes Puppo); entra al All-Rookie y sale Tutino.
+  - ROY 1983: Francescoli (antes Biain).
+  - N10 1985: Bochini (antes Francescoli), porque el BDO lleva el premio de
+    su puesto.
+- Borrador v.3.6.10.1 (57 s). El control previo no encontró problemas, y los
+  siete premios cambiados están en el archivo.
+  - OVR que se movieron (`premios-valores.ts`):
+    - Musimessi 1953 y 1954: de 71 a 72.
+    - Puppo 1974: de 68 a 63, sin el empujón del ROY; 1975, de 60 a 58.
+    - Tutino 1974: de 62 a 59.
+    - Biain, Iellamo y Trueba: −1.
+  - Fichas de los premiados: las 196 completas.
+  - Páginas de retirados y de premios republicadas en los mismos links, con
+    el rótulo "v3.6.10 + tu lista de premios del 11/12 (borrador, sin versión
+    nueva)". La escalera no cambió.
+- Revisión rápida de los Playmaker 1967-1988 (pedido del usuario): sin
+  cambios. Informe: `premios/revision-playmaker-1967-1988-2026-12-11.md`.
+  - 14 son el primero de la estimación de pases de la propuesta del 07/12, o
+    están a un pase o menos de él.
+  - 6 son elecciones del usuario: Maradona 1978-1981 y Bochini 1983 y 1987.
+  - Dudas chicas: 1968 (Pedro Alexis González, 3.º) y 1982 (Amuchástegui, 5.º).
+- Pendiente del usuario: las 11 dudas chicas del informe y la carga de los
+  jugadores de ROY, MIP y SUB.
 
 **11/12/2026: v3.6.10 (el borrador v.3.6.9.1, los 42 en pausa, Estrellas por el OVR del año y Salón de la Fama nuevo).**
 

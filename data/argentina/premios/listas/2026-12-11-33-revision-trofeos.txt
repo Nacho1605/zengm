@@ -1,0 +1,17 @@
+(El usuario en el chat, 11/12/2026: "Por el momento, acepto tus cinco cambios, mientras reviso tus otras dudas y cargo los jugadores de premios menores (ROY, MIP, SUB)." Son los cinco de la propuesta de Claude de la revisión de los trofeos (listas/propuesta-2026-12-11-revision-trofeos.txt y revision-trofeos-2026-12-11.md), tal cual: Guante y DPOY 1954 Musimessi, Golden Boot 1956 Grillo, ROY 1974 Passarella (entra al All-Rookie, sale Tutino), ROY 1983 Francescoli y N10 1985 Bochini.)
+PREMIOS 1954
+Golden Glove: Julio Elías Musimessi (BOC)
+DPOY: Julio Elías Musimessi (BOC)
+
+PREMIOS 1956
+Golden Boot: Ernesto Grillo (IND)
+
+PREMIOS 1974
+ROY: Daniel Alberto Passarella (RIV)
+All-Rookie: Daniel Alberto Passarella (RIV); Miguel Ángel Puppo (VEL); Walter Mario Trueba (RAC); Domingo Iellamo (FCO); Oscar Fachetti (TAL)
+
+PREMIOS 1983
+ROY: Enzo Francescoli (RIV)
+
+PREMIOS 1985
+N10: Ricardo Bochini (IND)
