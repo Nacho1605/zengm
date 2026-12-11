@@ -1247,6 +1247,37 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**11/12/2026: páginas de RSSSF para campeones y goleadores de 1990-2024 (propuesta, sin aplicar).**
+
+- El usuario mandó los links de RSSSF "Final Tables Argentina" (1991-2000,
+  2001-2010, 2011-2020 y 2021-2030): "Acá tengo una suerte de anuarios
+  ultra-lite que, aunque sea, pueden ayudarnos a definir campeones y Golden
+  Boots."
+- Para bajarlas, el usuario aprobó sumar www.rsssf.org a la red del entorno.
+  Copia tal cual en `tablas-historicas/fuente/rsssf/`.
+- Propuesta: `tablas-historicas/rsssf-campeones-y-goleadores-2026-12-11.md`.
+  Los scripts quedaron en el scratchpad.
+- Controles de las 46 tablas de Apertura y Clausura (1990/91-2011/12):
+  - partidos y puntos bien en todas, salvo los descuentos que la misma página
+    anota;
+  - en 4 tablas, los goles a favor y en contra difieren en 1 a 3, como vienen
+    en la fuente;
+  - los campeones ya cargados de 2013-2024 coinciden.
+- Campeones 1992-2012 (pendientes) con la regla de 1967-1985: de los dos
+  campeones del año, gana el que sumó más puntos en la temporada.
+  - Resultado: RIV 6, VEL 6, BOC 4, SLO 2, IND, EST y BAN 1.
+  - Empates en puntos, definidos por diferencia de gol: 1993 VEL sobre BOC
+    y 2010 BAN sobre ARG.
+  - 2025 sigue pendiente.
+  - Esperando la decisión del usuario.
+- Goleadores: solo en la página de los 90, por torneo y con los primeros.
+  - Seguros por temporada: 1994 Sergio Martínez, 1998 Roberto Sosa y 1999
+    Palermo.
+  - 1991: Esteban González, de la lista de la temporada entera.
+  - En duda: 1992, 1993, 1995, 1996, 1997 y 2000.
+  - Ninguno de los seguros está hoy en el archivo (Palermo está en pausa).
+    Los Botines de 1990 en adelante esperan a que se carguen esos jugadores.
+
 **11/12/2026: v3.6.11 (el borrador v.3.6.10.1 y otra lista de premios).**
 
 - El usuario: "Le damos el Playmaker a: 1968 José Luis Luna, 1974 Enzo
