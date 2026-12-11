@@ -58,6 +58,38 @@ playoffs. Top 100: 34 defensores.
 Pedernera no entra en el top 10 con ninguna combinación probada (1 Balón de
 Oro y pocos premios de puesto en el archivo).
 
+## Opción C: el top 4 del usuario (11/12, segundo pedido)
+
+El usuario: "¿Se puede armar alguna opción que mantenga el Top 4 Labruna,
+Bochini/Moreno, Erico?". De las combinaciones en múltiplos de 5 con a lo sumo
+6 sliders propios, 192 lo cumplen; esta es la de más margen entre el 3.º, el
+4.º y el 5.º, y con 9 de los 10 del usuario.
+
+**C**: Longevity 10, Championships 30, Balón de Oro 10, Premios de puesto 10,
+Titularidades 5 (`gs`), Goles y pases 15, Pico 5, Títulos como protagonista
+15 (`champ * (2 + min(max(vorp, 0), 40) / 20)`: cada título pesa más si ese
+año fue figura).
+https://icamcmusic-ship-it.github.io/bbgm-league-explorer/#/goat?p=0.0.10.0.0.0.0.30.0.0.10.10.5.15.5.15&c=awards.BDO%3B%28awards.GoldenGlove+%2B+awards.CB+%2B+awards.FB+%2B+awards.MID+%2B+awards.DPOY%29%5E0.6%7C%28awards.STR+%2B+awards.WNG+%2B+awards.N10+%2B+awards.PlaymakerAward+%2B+awards.GoldenBoot%29%5E0.6%3Bgs%3Bpts%7Cast%3BperPeak%7CvorpPeak%3Bchamp+*+%282+%2B+min%28max%28vorp%2C+0%29%2C+40%29+%2F+20%29
+
+Top 12 (borrador v.3.6.8.8; la v3.6.8 da lo mismo, Moreno 0,513): Labruna
+0,834, Bochini 0,567, Moreno 0,512, Erico 0,501, Sanfilippo 0,484, Alonso
+0,476, Loustau 0,461, Carrizo 0,455, Maradona 0,411, Pedernera 0,405,
+Bernabé Ferreyra 0,396, Norberto Méndez 0,391. 9 de los 10 (Fillol 25.º).
+Top 100: 26 defensores.
+
+Márgenes chicos: Moreno le saca 0,011 a Erico y Erico 0,017 a Sanfilippo
+(1 a 2 % de la escala). Con otro archivo (más premios o títulos cargados) el
+4.º y el 5.º se pueden dar vuelta. Se apoya en los títulos (Championships y
+Títulos como protagonista, 45 % entre los dos).
+
+Alternativa con más defensores (36 en el top 100), no recomendada: Longevity
+20, Championships 30, Balón de Oro 10, Premios de puesto 10, Equipos ideales
+5, Goles y pases 10, Pico 5, Títulos como protagonista 10; mismo top 10, pero
+Erico le saca solo 0,005 a Sanfilippo.
+
+Comprobado con `links-top4.js`: abre el link en el visualizador con cada
+archivo y lee los sliders y la lista.
+
 ## Cómo se buscó y se comprobó
 
 - `tools/argentina/goat-visualizador/`: `abrir.js` carga el archivo en el
