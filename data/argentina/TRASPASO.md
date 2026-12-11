@@ -5,6 +5,8 @@ Estado al 11/12/2026. Última versión: **v3.6.9**
 `27dc0214379daeb5f1a21b1b79f5b40025a39528056a4e958a63402198e08d59`; las anteriores, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
+Borrador sin versión nueva: **v.3.6.9.1** (11/12, jerarquías en cero y
+análisis del OVR de los retirados; bitácora del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1199,6 +1201,72 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: borrador v.3.6.9.1 (sin jerarquías y con un análisis del OVR de los retirados).**
+
+El pedido del usuario: "Antes que nada, me gustaría que les quitaras las
+jerarquías a todos los jugadores retirados y volvieras a hacer un análisis
+extensivo en profundidad de los OVR que merece cada uno de ellos". El informe
+completo está en `fase3/analisis-ovr-2026-12-11.md`.
+
+- **Jerarquías.**
+  - Las 120 que no eran cero quedaron en 0 en `historicos/jerarquia.json`,
+    con su línea en "cambios". La referencia quedó vacía.
+  - Copias exactas de antes: `historicos/jerarquia-hasta-2026-12-11.json` y
+    `jerarquia-referencia-hasta-2026-12-11.json`.
+  - Sin jerarquías, los 120 se movieron exactamente lo que valía la suya, y
+    nadie más.
+  - Sin jerarquías, los números ven bien a los goleadores pero no a los
+    defensores, volantes centrales y arqueros. Mejor OVR de carrera, con 150
+    partidos o más:
+    - defensores 73 (Passarella 70);
+    - medios 73;
+    - arqueros 76 (Fillol 73).
+- **Análisis nuevo.**
+  - `tools/argentina/analisis-ovr.py` escribe `historicos/analisis-ovr.json`.
+  - `historicos-tanda.py` lo suma a cada temporada antes del suavizado, en el
+    lugar de la jerarquía; cada temporada de la tanda guarda "analisis".
+  - Tres partes, medidas en los OVR de 2026 (la valla del club casi no los
+    mueve, así que no se suma):
+    1. **Pases de gol de 1931-1966:** 9,08 por asistencia cada 90' en los
+       atacantes, 4,91 en los medios y laterales.
+    2. **Lista mundial:** 83 jugadores y 175 listas. Pide 77 + 5 × E, solo
+       sube, y los de la lista no tienen frenos de los premios
+       ("sinFreno", sumado a `CON_JERARQUIA` en `historicos.ts`).
+    3. **Revisión de Claude:** `historicos/analisis-ovr-revision.json`, con el
+       porqué de cada uno: Maradona +3, Labruna +3, Moreno, Pedernera, Sastre,
+       Carrizo, Passarella y Sosa +2, Bochini +1, Simes y Peucelle −2.
+  - Lo que el usuario anote como jerarquía se suma encima: un punto es un
+    punto.
+- **`control-previo.ts`** frena si una clave del análisis no está en las
+  tandas, o si las tandas no tienen el análisis de hoy (hay que rehacerlas).
+- **Resultado, mejor OVR del borrador.**
+  - Maradona 88; Moreno 86; Erico y Sanfilippo 85.
+  - Labruna, Francescoli y Méndez 84.
+  - Bochini, Pedernera y Sastre 83.
+  - Arqueros: Carrizo y Fillol 81. Defensores: Passarella 82, Perfumo 81.
+  - 8.804 de los 9.963 retirados quedan igual.
+  - GOAT: los 13 primeros, en el mismo orden.
+- **Controles.**
+
+  | Control | Resultado |
+  |---|---|
+  | Control previo | Sin problemas |
+  | Validación | 0 errores |
+  | Auditoría | 61 controles, las 5 alertas de siempre |
+  | Fichas | 196 de 196 |
+
+  Contra la v3.6.9:
+  - los mismos 14.848 jugadores y los mismos premios;
+  - cambian los OVR de 1.802 jugadores, las Estrellas de 180 y las
+    estadísticas de los retirados.
+- **Páginas.** Retirados, escalera y premios, con el borrador. Escudos, sin
+  cambios.
+- **Pendiente.**
+  - Las dudas del informe (§6).
+  - Sin analizar: las 30 leyendas de la base de después de 1989 (Riquelme
+    72, Juan Sebastián Verón 69...) y los 12 retirados de la planilla de
+    libres.
 
 **11/12/2026: v3.6.9 (lo de los borradores v.3.6.8.1 a v.3.6.8.8).**
 - El usuario: "Creo que ya podemos comenzar con la carga de la última

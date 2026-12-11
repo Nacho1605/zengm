@@ -235,6 +235,21 @@ detalle, arq, JUG, JA, CAMP = g["detalle"], g["arq"], g["JUG"], g["JA"], g["CAMP
 temporada, valores, REF, GRUPO, G, PUESTO = g["temporada"], g["valores"], g["REF"], g["GRUPO"], g["G"], g["PUESTO"]
 modelo, gpm, gpm26, ppg, camp, CLUBES = g["modelo"], g["gpm"], g["gpm26"], g["ppg"], g["camp"], g["CLUBES"]
 lugares, leyendas, debut, JER, REGULAR = g["lugares"], g["leyendas"], g["debut"], g["JER"], g["REGULAR"]
+# Análisis del OVR (desde el 11/12/2026, en lugar de las jerarquías; el usuario:
+# "me gustaría que les quitaras las jerarquías a todos los jugadores retirados y
+# volvieras a hacer un análisis extensivo en profundidad de los OVR que merece
+# cada uno de ellos"): historicos/analisis-ovr.json, que escribe
+# tools/argentina/analisis-ovr.py (pases de gol, lista mundial y la revisión
+# de Claude). Se suma a cada temporada como la jerarquía, antes del suavizado
+_ANALISIS_JSON = RAIZ / "data/argentina/historicos/analisis-ovr.json"
+ANALISIS = json.load(open(_ANALISIS_JSON))["jugadores"] if _ANALISIS_JSON.exists() else {}
+
+
+def analisis_de(clave, s):
+    a = ANALISIS.get(clave)
+    if not a:
+        return 0.0
+    return a.get("constante", 0) + a.get("revision", 0) + a.get("pases", {}).get(str(s), 0) + a.get("temporadas", {}).get(str(s), 0)
 det67 = g.get("det67", {})
 LUGARES31 = g.get("lugares31", {})
 
@@ -790,6 +805,7 @@ for item in TANDA:
         # la v3.5.19: la +3 de Miguel Ángel López de 1944 había ido al de 1919)
         hom = extra.get("homonimo")
         jer = JER.get(f"{anuario}#{hom}", {}).get("jerarquia", 0) if hom and hom > 1 else JER.get(anuario, {}).get("jerarquia", 0)
+        ana = round(analisis_de(f"{anuario}#{hom}" if hom and hom > 1 else anuario, s), 1)
         como = "contra los de su línea ese año"
         d32 = detalle.get((s, calc), {})
         da = arq.get((s, calc), {})
@@ -829,8 +845,9 @@ for item in TANDA:
             "temporada": s,
             "pj": pj,
             "base": round(base, 1),
+            "analisis": ana,
             "jerarquia": jer,
-            "calculado": round(base + jer, 1),
+            "calculado": round(base + ana + jer, 1),
             "como": como,
             # Para la forma de los ratings: minutos y goles en la escala de 2026
             "min": t34 * 90 + e34 * 25,

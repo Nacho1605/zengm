@@ -124,6 +124,29 @@ for (const k of Object.keys(JER)) {
 	}
 }
 
+// Análisis del OVR (desde el 11/12/2026): cada clave, un histórico de las
+// tandas, y las tandas rehechas con lo último (si no, el armado usaría el
+// análisis viejo)
+const ANALISIS: Record<string, any> = leer("historicos/analisis-ovr.json").jugadores;
+for (const k of Object.keys(ANALISIS)) {
+	if (!clavesJer.has(k)) {
+		errores.push(`analisis-ovr.json: "${k}" no es ningún histórico de las tandas (¿cambió el nombre del anuario o el homónimo?)`);
+	}
+}
+let analisisViejo = 0;
+for (const e of tandas) {
+	const a = ANALISIS[(e.homonimo ?? 1) > 1 ? `${e.anuario}#${e.homonimo}` : e.anuario];
+	for (const t of e.temporadas) {
+		const esperado = a ? Math.round(((a.constante ?? 0) + (a.revision ?? 0) + (a.pases?.[t.temporada] ?? 0) + (a.temporadas?.[t.temporada] ?? 0)) * 10) / 10 : 0;
+		if (Math.abs((t.analisis ?? 0) - esperado) > 0.051) {
+			analisisViejo += 1;
+		}
+	}
+}
+if (analisisViejo > 0) {
+	errores.push(`analisis-ovr.json cambió y las tandas no: ${analisisViejo} temporadas con otro análisis (rehacer las tandas)`);
+}
+
 // Parientes: cada uno, un solo histórico por nombre y nacimiento
 for (const [k, o] of Object.entries(DJ)) {
 	for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {

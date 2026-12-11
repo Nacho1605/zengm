@@ -172,11 +172,17 @@ const cargadas = tandas.map((archivo) => ({
 // (desde el 07/12/2026, con la jerarquía de referencia: ver más abajo)
 const JER_ACTUAL = JSON.parse(readFileSync(new URL("historicos/jerarquia.json", dir), "utf8")).jugadores as Record<string, { jerarquia: number }>;
 const JER_REFERENCIA = JSON.parse(readFileSync(new URL("historicos/jerarquia-referencia.json", dir), "utf8")).jugadores as Record<string, number>;
-const CON_JERARQUIA = new Set(
-	Object.entries(JER_REFERENCIA)
+// Desde el 11/12/2026 (sin jerarquías): los de la lista mundial del análisis
+// (historicos/analisis-ovr.json, "sinFreno")
+const ANALISIS = JSON.parse(readFileSync(new URL("historicos/analisis-ovr.json", dir), "utf8")).jugadores as Record<string, { sinFreno?: boolean }>;
+const CON_JERARQUIA = new Set([
+	...Object.entries(JER_REFERENCIA)
 		.filter(([, v]) => v > 0)
 		.map(([k]) => k),
-);
+	...Object.entries(ANALISIS)
+		.filter(([, v]) => v.sinFreno)
+		.map(([k]) => k),
+]);
 // Jerarquía exacta (desde el 07/12/2026; el usuario: "bajo o subo la jerarquía
 // y no me devuelve el OVR esperado... No podemos estar subiendo o bajando la
 // jerarquía de los jugadores ad infinitum para modificarle tan solo uno o dos

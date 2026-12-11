@@ -178,6 +178,7 @@ node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficia
 python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md [--todos|--puesto|--equipos]  # (10/12) foto y dorsal (también en cada temporada) de los ganadores de BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante: avisarle al usuario lo que falte; con --puesto, los de los premios por puesto (STR, WNG, N10, MID, FB, CB), agrupados por premio; con --equipos (11/12), los de los equipos ideales (TOTS-A, TOTS-M, TOTS-D)
 python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4|5] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); --tanda 5, los que solo jugaron en 1931 (v3.6.0); todas con --formaciones y, desde la v3.6.0, con --1931; tarda 1 minuto; las cinco a la vez, en paralelo)
+python3 tools/argentina/analisis-ovr.py [INFORME.md]  # (11/12) análisis del OVR de los históricos, en lugar de la jerarquía: pases de gol 1931-1966, lista mundial y la revisión de Claude (historicos/analisis-ovr-revision.json, con el porqué) → historicos/analisis-ovr.json, que historicos-tanda.py suma a cada temporada antes del suavizado; después, rehacer las tandas (control-previo.ts frena si no); informe: fase3/analisis-ovr-2026-12-11.md
 ```
 
 En una máquina nueva, `validar.ts` necesita la librería `ajv` (no instalar
@@ -395,6 +396,26 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     referencia (movería los OVR de muchos). Antes, el empujón de un premio
     devolvía la mitad de lo que se le bajaba y cambiar a uno movía a otros
     (Colman).
+  - **Sin jerarquías desde el 11/12** (borrador v.3.6.9.1; el usuario: "me
+    gustaría que les quitaras las jerarquías a todos los jugadores retirados
+    y volvieras a hacer un análisis extensivo en profundidad de los OVR que
+    merece cada uno de ellos"): las 120 jerarquías, en 0, y la referencia,
+    vacía (copias exactas: `historicos/jerarquia-hasta-2026-12-11.json` y
+    `jerarquia-referencia-hasta-2026-12-11.json`). Lo que hacía la
+    jerarquía lo hace el análisis (`analisis-ovr.py`), sumado en la tanda
+    antes del suavizado:
+    - pases de gol de 1931-1966, con la medida de 2026: 9,08 por asistencia
+      cada 90' en los atacantes y 4,91 en los medios y laterales;
+    - lista mundial: solo sube; 83 jugadores, sin frenos de los premios
+      ("sinFreno");
+    - revisión de Claude jugador por jugador: 11 jugadores.
+
+    La jerarquía que anote el usuario se suma encima: un punto = un punto,
+    sin mover a nadie, porque la referencia está vacía. Sin freno: las
+    tandas 1 y 2, las leyendas de la base y los de la lista mundial
+    (`CON_JERARQUIA` en `historicos.ts`). Si cambian la revisión, la lista
+    mundial o los pases: `analisis-ovr.py` y rehacer las tandas. Lo de
+    arriba ("No tocar la referencia") valía hasta el 11/12.
   - En la escalera, en RET; sus rasgos van a `historicos/rasgos.json`.
   - Puestos que corrige el usuario (desde la v3.5.6): `historicos/puestos.json`,
     por nombre y año de nacimiento (Seoane PG, Sastre SG "caso particular y

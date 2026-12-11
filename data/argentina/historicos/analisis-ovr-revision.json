@@ -1,0 +1,71 @@
+{
+ "_nota": "Revisión de Claude jugador por jugador (11/12/2026): puntos en todas sus temporadas, encima de lo que da tools/argentina/analisis-ovr.py (pases de gol y lista mundial), con el porqué. Clave: el nombre del anuario (o 'ANUARIO#N' para un homónimo que no es el primero). Lo que el usuario anote como jerarquía se suma encima.",
+ "jugadores": {
+  "MARADONA, Diego Armando": {
+   "nombre": "Diego Maradona",
+   "nacimiento": 1960,
+   "ajuste": 3,
+   "por": "La lista mundial lo pone como el mejor del mundo en 1979 y 1980 (en las dos listas de cada temporada) y 2.º en 1981: lo más alto que tuvo un jugador de la liga. Sus números de Argentinos Juniors cargan los puntos de un equipo chico. Tiene que quedar arriba de todos."
+  },
+  "MORENO, José Manuel": {
+   "nombre": "José Manuel Moreno",
+   "nacimiento": 1915,
+   "ajuste": 2,
+   "por": "Ocho listas mundiales (más que nadie en la liga) y mejor del mundo en 1941, 1942 y 1947; dos Balones de Oro. La lista empuja más a los de números bajos: con buenos números, quedaba debajo de Erico."
+  },
+  "LABRUNA, Angel Amadeo": {
+   "nombre": "Ángel Labruna",
+   "nacimiento": 1919,
+   "ajuste": 3,
+   "por": "Cuatro Balones de Oro (1943, 1944, 1945 y 1953), seis listas mundiales en trece años y 652 partidos. La lista empuja más a los de números bajos: a él, con los mejores números de su época, casi no le sumaba y quedaba debajo de Pontoni y Martino."
+  },
+  "PEDERNERA, Adolfo Alfredo": {
+   "nombre": "Adolfo Pedernera",
+   "nacimiento": 1915,
+   "ajuste": 2,
+   "por": "Seis listas mundiales, 2.º del mundo en 1942 y Balón de Oro 1942; el que más pases de gol dio en su época (los pases suman, pero no todo lo creativo)."
+  },
+  "SASTRE, Antonio": {
+   "nombre": "Antonio Sastre",
+   "nacimiento": 1912,
+   "ajuste": 2,
+   "por": "Siete listas mundiales seguidas (1933-1941) y Balón de Oro 1934; jugó en todos los puestos, y los números de uno solo no lo miden."
+  },
+  "BOCHINI, Ricardo Enrique": {
+   "nombre": "Ricardo Bochini",
+   "nacimiento": 1954,
+   "ajuste": 1,
+   "por": "Cuatro listas mundiales en diez años y dos Balones de Oro: enganche puro, los goles no lo miden."
+  },
+  "CARRIZO, Amadeo Raúl": {
+   "nombre": "Amadeo Carrizo",
+   "nacimiento": 1925,
+   "ajuste": 2,
+   "por": "Nueve Guantes de Oro (el que más tiene) y siete títulos; la lista casi no miró la liga en los años 50, su mejor época. Con Fillol, los dos mejores arqueros."
+  },
+  "PASSARELLA, Daniel Alberto": {
+   "nombre": "Daniel Alberto Passarella",
+   "nacimiento": 1954,
+   "ajuste": 2,
+   "por": "Seis listas mundiales seguidas (1976-1982): el defensor de la liga más reconocido afuera; Balón de Oro 1976."
+  },
+  "SOSA, Carlos Adolfo": {
+   "nombre": "Carlos Sosa",
+   "nacimiento": 1919,
+   "ajuste": 2,
+   "por": "2.º del mundo en la lista de 1944: el único defensor de la liga en un podio. Quedaba debajo de defensores con menos lista."
+  },
+  "SIMES, Llamil": {
+   "nombre": "Llamil Simes",
+   "nacimiento": 1923,
+   "ajuste": -2,
+   "por": "Una sola lista mundial (1949) y un solo año de primer nivel: con 81 quedaba encima de Boyé y Loustau, que tienen cuatro listas cada uno."
+  },
+  "PEUCELLE, Carlos Desiderio": {
+   "nombre": "Carlos Peucelle",
+   "nacimiento": 1912,
+   "ajuste": -2,
+   "por": "Tres listas mundiales, sin podio ni Balón de Oro: con 82 quedaba encima de Pedernera y de Labruna."
+  }
+ }
+}

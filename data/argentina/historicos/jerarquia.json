@@ -1,141 +1,190 @@
 {
-  "_nota": "Jerarquía de los históricos: lo que los números de la planilla no ven (juego, Selección, ídolo, el lugar que le da la historia), en puntos de OVR que se suman a cada temporada. Es lo mismo que pasa en 2026: Paredes y Montiel tienen unos 10 puntos más de lo que dicen sus números, Almada y Retegui unos 6, Di María y Correa casi nada. PROPUESTA de Claude del 02/12/2026; el usuario la aceptó sin correcciones por ahora (02/12), salvo Zárate ('Sanfilippo es justo, Zárate no tanto') (fase3/historicos-ovr-propuesta-2026-12-02.md). Los que no figuran, 0. Lo usa tools/argentina/historicos-ovr-temporada.py. Desde el 04/12/2026, también los grandes de 1967-1989 (propuesta de Claude, fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md), aceptados por el usuario ese día ('Acepto todo', con el método sin montaña rusa). Los que tienen \"estado\" con \"propuesta\" esperan respuesta; el usuario los corrige desde la página de retirados e históricos (campo de jerarquía).",
-  "estado": "aceptada por el usuario (02/12 los de 1932-1966 y Fillol; 04/12 los de 1967-1989)",
+  "_nota": "Jerarquía de los históricos: lo que los números de la planilla no ven (juego, Selección, ídolo, el lugar que le da la historia), en puntos de OVR que se suman a cada temporada. Es lo mismo que pasa en 2026: Paredes y Montiel tienen unos 10 puntos más de lo que dicen sus números, Almada y Retegui unos 6, Di María y Correa casi nada. PROPUESTA de Claude del 02/12/2026; el usuario la aceptó sin correcciones por ahora (02/12), salvo Zárate ('Sanfilippo es justo, Zárate no tanto') (fase3/historicos-ovr-propuesta-2026-12-02.md). Los que no figuran, 0. Lo usa tools/argentina/historicos-ovr-temporada.py. Desde el 04/12/2026, también los grandes de 1967-1989 (propuesta de Claude, fase3/historicos-ovr-1967-1989-propuesta-2026-12-04.md), aceptados por el usuario ese día ('Acepto todo', con el método sin montaña rusa). Los que tienen \"estado\" con \"propuesta\" esperan respuesta; el usuario los corrige desde la página de retirados e históricos (campo de jerarquía). DESDE EL 11/12/2026: todas en 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'); copia de las de antes en historicos/jerarquia-hasta-2026-12-11.json. Las entradas quedan, con su historia en 'cambios'.",
+  "estado": "sin jerarquías desde el 11/12/2026 (el usuario las quitó a todos los retirados; las de antes, en jerarquia-hasta-2026-12-11.json). Lo que el usuario anote desde ahora en la página de retirados se suma al OVR del análisis de Claude (historicos/analisis-ovr.json), un punto = un punto en todas las temporadas",
   "jugadores": {
     "MORENO, José Manuel": {
-      "jerarquia": 7,
-      "por": "entre los 3 mejores atacantes de cada año de 1936 a 1942, 5 títulos; su juego no era solo el gol"
+      "jerarquia": 0,
+      "por": "entre los 3 mejores atacantes de cada año de 1936 a 1942, 5 títulos; su juego no era solo el gol",
+      "cambios": [
+        "11/12/2026: +7 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "PEDERNERA, Adolfo Alfredo": {
-      "jerarquia": 10,
+      "jerarquia": 0,
       "por": "el usuario lo pone entre los que descollaban; sus goles (nunca más de 23) no muestran su juego",
       "cambios": [
-        "07/12/2026: +7 → +10 (el usuario, en la página de retirados)"
+        "07/12/2026: +7 → +10 (el usuario, en la página de retirados)",
+        "11/12/2026: +10 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ERICO, Arsenio Pastor": {
-      "jerarquia": 6,
-      "por": "47, 43 y 40 goles en 1937-1939, segundo goleador de la historia (293 en la tabla del usuario)"
+      "jerarquia": 0,
+      "por": "47, 43 y 40 goles en 1937-1939, segundo goleador de la historia (293 en la tabla del usuario)",
+      "cambios": [
+        "11/12/2026: +6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "LABRUNA, Angel Amadeo": {
-      "jerarquia": 6,
-      "por": "el goleador de la historia (295), 20 años en River y ocho temporadas entre los mejores del año"
+      "jerarquia": 0,
+      "por": "el goleador de la historia (295), 20 años en River y ocho temporadas entre los mejores del año",
+      "cambios": [
+        "11/12/2026: +6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "DI STEFANO, Alfredo Stéfano": {
-      "jerarquia": 7,
+      "jerarquia": 0,
       "por": "una sola temporada grande en la planilla (1947, 28 goles, campeón); lo demás de su carrera fue afuera",
       "cambios": [
-        "07/12/2026: +6 → +7 (el usuario, en la página de retirados)"
+        "07/12/2026: +6 → +7 (el usuario, en la página de retirados)",
+        "11/12/2026: +7 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PONTONI, René Alejandro": {
-      "jerarquia": 7,
+      "jerarquia": 0,
       "por": "el usuario lo pone entre los que descollaban; sus años grandes, 1946 y 1947 con San Lorenzo",
       "cambios": [
-        "07/12/2026: +5 → +7 (el usuario, en la página de retirados)"
+        "07/12/2026: +5 → +7 (el usuario, en la página de retirados)",
+        "11/12/2026: +7 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MARTINO, Fioramonte Rinaldo": {
-      "jerarquia": 5,
-      "por": "el usuario lo pone entre los que descollaban; entre los mejores atacantes de 1942 a 1946"
+      "jerarquia": 0,
+      "por": "el usuario lo pone entre los que descollaban; entre los mejores atacantes de 1942 a 1946",
+      "cambios": [
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "SALOMON, José": {
-      "jerarquia": 8,
-      "por": "defensor: los números solo dicen que era titular fijo; el usuario lo pone entre los que descollaban"
+      "jerarquia": 0,
+      "por": "defensor: los números solo dicen que era titular fijo; el usuario lo pone entre los que descollaban",
+      "cambios": [
+        "11/12/2026: +8 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "SOSA, Carlos Adolfo": {
-      "jerarquia": 6,
-      "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban"
+      "jerarquia": 0,
+      "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban",
+      "cambios": [
+        "11/12/2026: +6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "PESCIA, Natalio Agustín": {
-      "jerarquia": 6,
-      "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban"
+      "jerarquia": 0,
+      "por": "medio: los números solo dicen que era titular fijo de Boca; el usuario lo pone entre los que descollaban",
+      "cambios": [
+        "11/12/2026: +6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "CARRIZO, Amadeo Raúl": {
-      "jerarquia": 5,
+      "jerarquia": 0,
       "por": "arquero de River por 18 años; los números de los arqueros solo ven partidos y el equipo",
       "cambios": [
-        "10/12/2026: +4 → +5 (el usuario, en la página de retirados)"
+        "10/12/2026: +4 → +5 (el usuario, en la página de retirados)",
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ZARATE, Roberto Héctor": {
-      "jerarquia": -6,
+      "jerarquia": 0,
       "por": "el usuario: 'Sanfilippo es justo, Zárate no tanto'; su 1957 (22 goles en 28 con River campeón) baja de 83 a 79",
       "cambios": [
-        "07/12/2026: −4 → −6 (el usuario, en la página de retirados)"
+        "07/12/2026: −4 → −6 (el usuario, en la página de retirados)",
+        "11/12/2026: -6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "FILLOL, Ubaldo Matildo": {
-      "jerarquia": 8,
-      "por": "el usuario: 'Carrizo y Fillol son los dos mejores arqueros de la historia de la liga'; sus números lo dejan en 73 (1979 y 1988), a la par de Gatti, Roma, Andrada o Biasutto (75); con +8 llega a 81, como Carrizo"
+      "jerarquia": 0,
+      "por": "el usuario: 'Carrizo y Fillol son los dos mejores arqueros de la historia de la liga'; sus números lo dejan en 73 (1979 y 1988), a la par de Gatti, Roma, Andrada o Biasutto (75); con +8 llega a 81, como Carrizo",
+      "cambios": [
+        "11/12/2026: +8 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "MARADONA, Diego Armando": {
-      "jerarquia": 10,
+      "jerarquia": 0,
       "por": "el más grande de la liga; con +10 su 1980 (43 goles en 45 partidos, con 19 años y un Argentinos de mitad de tabla) queda en 88, el techo de la historia que te propuse el 02/12 (lo mismo que Paredes y Montiel tienen hoy)",
-      "aceptada": "04/12/2026 ('Acepto todo')"
+      "aceptada": "04/12/2026 ('Acepto todo')",
+      "cambios": [
+        "11/12/2026: +10 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "BOCHINI, Ricardo Enrique": {
-      "jerarquia": 13,
+      "jerarquia": 0,
       "por": "el enganche del que salían los goles de Independiente: sus números solo ven sus goles (nunca más de 15 en un año) y en su mejor año queda 10.º de su línea; es el caso más claro de juego que no se ve (Moreno y Pedernera tienen +7)",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
-        "07/12/2026: +9 → +13 (el usuario, en la página de retirados)"
+        "07/12/2026: +9 → +13 (el usuario, en la página de retirados)",
+        "11/12/2026: +13 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PASSARELLA, Daniel Alberto": {
-      "jerarquia": 12,
+      "jerarquia": 0,
       "por": "defensor, como Salomón (+8): los números ya lo ponen primero de su línea en 1979, pero no ven al capitán de River y de la Selección campeona de 1978",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
         "07/12/2026: +8 → +11 (el usuario, en la página de retirados)",
-        "07/12/2026: +11 → +12 (el usuario, en la página de retirados)"
+        "07/12/2026: +11 → +12 (el usuario, en la página de retirados)",
+        "11/12/2026: +12 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PERFUMO, Roberto Alfredo": {
-      "jerarquia": 8,
+      "jerarquia": 0,
       "por": "defensor, el Mariscal: los números solo dicen titular fijo de Racing y River",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
         "07/12/2026: +6 → +10 (el usuario, en la página de retirados)",
         "07/12/2026: +10 → +9 (el usuario, en la página de retirados)",
-        "07/12/2026: +9 → +8 (el usuario, en la página de retirados)"
+        "07/12/2026: +9 → +8 (el usuario, en la página de retirados)",
+        "11/12/2026: +8 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "RUGGERI, Oscar Alfredo": {
-      "jerarquia": 8,
+      "jerarquia": 0,
       "por": "defensor; los números lo ponen primero en 1986, con River campeón, y nada más",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
-        "07/12/2026: +4 → +8 (el usuario, en la página de retirados)"
+        "07/12/2026: +4 → +8 (el usuario, en la página de retirados)",
+        "11/12/2026: +8 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ALONSO, Norberto Osvaldo": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "ídolo de River; sus números ya lo ponen arriba (1975, primero de su línea con 28 goles)",
-      "aceptada": "04/12/2026 ('Acepto todo')"
+      "aceptada": "04/12/2026 ('Acepto todo')",
+      "cambios": [
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "BRINDISI, Miguel Angel": {
-      "jerarquia": 6,
+      "jerarquia": 0,
       "por": "el conductor del Huracán de 1973 y del Boca campeón de 1981; sus goles ya cuentan",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
-        "07/12/2026: +3 → +6 (el usuario, en la página de retirados)"
+        "07/12/2026: +3 → +6 (el usuario, en la página de retirados)",
+        "11/12/2026: +6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "VERON, Juan Ramón": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "la Bruja, figura del Estudiantes campeón de 1967 y de América y del mundo después",
-      "aceptada": "04/12/2026 ('Acepto todo')"
+      "aceptada": "04/12/2026 ('Acepto todo')",
+      "cambios": [
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "REDONDO, Fernando Carlos": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "una sola temporada completa acá (1989) con 20 años; lo grande de su carrera fue afuera",
-      "aceptada": "04/12/2026 ('Acepto todo')"
+      "aceptada": "04/12/2026 ('Acepto todo')",
+      "cambios": [
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "KEMPES, Mario Alberto": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "su 1974 (29 goles en 34) ya es de los mejores años del período; lo grande de su carrera (Valencia, el Mundial 78) fue afuera, como Di Stéfano (+6), pero acá sus números ya hablan",
-      "aceptada": "04/12/2026 ('Acepto todo')"
+      "aceptada": "04/12/2026 ('Acepto todo')",
+      "cambios": [
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
     },
     "FRANCESCOLI, Enzo": {
       "jerarquia": 0,
@@ -146,504 +195,570 @@
       ]
     },
     "BURRUCHAGA, Jorge Luis": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "figura del Independiente campeón de 1983; lo grande de su carrera fue afuera (y el gol del Mundial 86)",
       "aceptada": "04/12/2026 ('Acepto todo')",
       "cambios": [
         "07/12/2026: +2 → +4 (el usuario, en la página de retirados)",
-        "07/12/2026: +4 → +2 (el usuario, en la página de retirados)"
+        "07/12/2026: +4 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "SIMES, Llamil": {
-      "jerarquia": -5,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
         "07/12/2026: −2 → −3 (el usuario, en la página de retirados)",
         "07/12/2026: −3 → −4 (el usuario, en la página de retirados)",
-        "07/12/2026: −4 → −5 (el usuario, en la página de retirados)"
+        "07/12/2026: −4 → −5 (el usuario, en la página de retirados)",
+        "11/12/2026: -5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "FERREYRA, Bernabé": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ALFARO MORENO, Carlos Alejandro": {
-      "jerarquia": -7,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
         "07/12/2026: −1 → −3 (el usuario, en la página de retirados)",
         "07/12/2026: −3 → −5 (el usuario, en la página de retirados)",
-        "07/12/2026: −5 → −7 (el usuario, en la página de retirados)"
+        "07/12/2026: −5 → −7 (el usuario, en la página de retirados)",
+        "11/12/2026: -7 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BIANCHI, Carlos": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LOUSTAU, Félix": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "GATTI, Hugo Orlando": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MICHELI, Rodolfo Joaquín": {
-      "jerarquia": -6,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −3 (el usuario, en la página de retirados)",
         "07/12/2026: −3 → −4 (el usuario, en la página de retirados)",
         "07/12/2026: −4 → −5 (el usuario, en la página de retirados)",
-        "07/12/2026: −5 → −6 (el usuario, en la página de retirados)"
+        "07/12/2026: −5 → −6 (el usuario, en la página de retirados)",
+        "11/12/2026: -6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "SASTRE, Antonio": {
-      "jerarquia": 7,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +6 (el usuario, en la página de retirados)",
-        "07/12/2026: +6 → +7 (el usuario, en la página de retirados)"
+        "07/12/2026: +6 → +7 (el usuario, en la página de retirados)",
+        "11/12/2026: +7 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PALMA, Omar Arnaldo": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "RAIMONDO, Miguel Angel": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
         "07/12/2026: −2 → −3 (el usuario, en la página de retirados)",
-        "10/12/2026: −3 → −1 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: −3 → −1 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "GOMEZ, Walter": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "SIVORI, Enrique Omar": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MARCICO, Alberto José": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PAZ, Rubén Walter": {
-      "jerarquia": 5,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +5 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +5 (el usuario, en la página de retirados)",
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "VAGHI, Ricardo Alfredo": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (07/12/2026)",
-      "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "BELLO, Blas Fernando": {
-      "jerarquia": -3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
-        "07/12/2026: −1 → −3 (el usuario, en la página de retirados)"
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "BELLO, Blas Fernando": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "07/12/2026: −1 → −3 (el usuario, en la página de retirados)",
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "GARCIA, Higinio Florentino": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
-        "07/12/2026: −2 → −4 (el usuario, en la página de retirados)"
+        "07/12/2026: −2 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MANTEGARI, Oscar Hernán": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −3 (el usuario, en la página de retirados)",
-        "07/12/2026: −3 → −4 (el usuario, en la página de retirados)"
+        "07/12/2026: −3 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ALBERTI, Jorge Héctor": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LECEA, Fermín Díaz de": {
-      "jerarquia": -3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −4 (el usuario, en la página de retirados)",
         "07/12/2026: −4 → −5 (el usuario, en la página de retirados)",
         "07/12/2026: −5 → −6 (el usuario, en la página de retirados)",
-        "10/12/2026: −6 → −3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: −6 → −3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LEGUIZAMON, Raúl Osvaldo": {
-      "jerarquia": -3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −3 (el usuario, en la página de retirados)",
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MALAZZO, Esteban": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "RATTIN, Antonio Ubaldo": {
-      "jerarquia": 5,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
-        "07/12/2026: +4 → +5 (el usuario, en la página de retirados)"
+        "07/12/2026: +4 → +5 (el usuario, en la página de retirados)",
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "VASINI, Luis": {
-      "jerarquia": -3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −5 (el usuario, en la página de retirados)",
         "07/12/2026: −5 → −6 (el usuario, en la página de retirados)",
-        "10/12/2026: −6 → −3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: −6 → −3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "YACONO, Norberto Antonio": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ALBRECHT, José Rafael": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "DELLACHA, Pedro Rodolfo": {
-      "jerarquia": 8,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
         "07/12/2026: +4 → +6 (el usuario, en la página de retirados)",
-        "07/12/2026: +6 → +8 (el usuario, en la página de retirados)"
+        "07/12/2026: +6 → +8 (el usuario, en la página de retirados)",
+        "11/12/2026: +8 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "RAMOS DELGADO, José Manuel": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "THEILER, Jorge Walter": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ORLANDO Pecanha de Carvalho": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ETCHEGARAY, Marcelo Edmundo Oscar": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
         "07/12/2026: −1 → −2 (el usuario, en la página de retirados)",
         "07/12/2026: −2 → −3 (el usuario, en la página de retirados)",
-        "10/12/2026: −3 → −1 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: −3 → −1 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MELENDEZ, Julio Guillermo": {
-      "jerarquia": 5,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +4 (el usuario, en la página de retirados)",
-        "07/12/2026: +4 → +5 (el usuario, en la página de retirados)"
+        "07/12/2026: +4 → +5 (el usuario, en la página de retirados)",
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PAUTASSO, Jorge Remigio": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ROSSI, Néstor Raúl": {
-      "jerarquia": 9,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +6 (el usuario, en la página de retirados)",
-        "07/12/2026: +6 → +9 (el usuario, en la página de retirados)"
+        "07/12/2026: +6 → +9 (el usuario, en la página de retirados)",
+        "11/12/2026: +9 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BATISTA, Sergio Daniel": {
-      "jerarquia": 8,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +8 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +8 (el usuario, en la página de retirados)",
+        "11/12/2026: +8 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "DA GUIA, Domingos Antonio": {
-      "jerarquia": 9,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +6 (el usuario, en la página de retirados)",
-        "07/12/2026: +6 → +9 (el usuario, en la página de retirados)"
+        "07/12/2026: +6 → +9 (el usuario, en la página de retirados)",
+        "11/12/2026: +9 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MADURGA, Norberto Rubén": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MAZZONI, Carlos Alberto Santos": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "DELLA TORRE, José": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +2 (el usuario, en la página de retirados)",
-        "07/12/2026: +2 → +3 (el usuario, en la página de retirados)"
+        "07/12/2026: +2 → +3 (el usuario, en la página de retirados)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LOPEZ, Miguel Angel#2": {
-      "jerarquia": 5,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
         "07/12/2026: era del López de 1944 (homónimo 2), no del arquero de 1919: pasa a \"LOPEZ, Miguel Angel#2\" (v3.5.19)",
-        "07/12/2026: +3 → +5 (el usuario, en la página de retirados)"
+        "07/12/2026: +3 → +5 (el usuario, en la página de retirados)",
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MAS, Oscar": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
-        "08/12/2026: −1 → −2 (el usuario, en la página de retirados)"
+        "08/12/2026: −1 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "SCOTTA, Héctor Horacio": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ALFARO, Raúl Roque": {
-      "jerarquia": -6,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −3 (el usuario, en la página de retirados)",
-        "07/12/2026: −3 → −6 (el usuario, en la página de retirados)"
+        "07/12/2026: −3 → −6 (el usuario, en la página de retirados)",
+        "11/12/2026: -6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "FISCHER, Rodolfo José": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (07/12/2026)",
-      "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "YAZALDE, Héctor Casimiro": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
         "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
-        "07/12/2026: −1 → −2 (el usuario, en la página de retirados)"
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "YAZALDE, Héctor Casimiro": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (07/12/2026)",
+      "cambios": [
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "07/12/2026: −1 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "FOSSA, José Hipólito": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MALBERNAT, Oscar Miguel": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → +3 (el usuario, en la página de retirados)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "COLMAN, Juan Carlos": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (07/12/2026)",
       "cambios": [
-        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+        "07/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "VERNAZZA, Santiago Julio": {
-      "jerarquia": -3,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −3 (el usuario, en la página de retirados)"
-      ]
-    },
-    "RICAGNI, Eduardo": {
-      "jerarquia": -5,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −5 (el usuario, en la página de retirados)"
-      ]
-    },
-    "MARCHETTI, Victor Rodolfo": {
-      "jerarquia": -3,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −3 (el usuario, en la página de retirados)"
-      ]
-    },
-    "RODRIGUEZ, José Luis": {
-      "jerarquia": -3,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −3 (el usuario, en la página de retirados)"
-      ]
-    },
-    "CARONE, Juan Carlos": {
-      "jerarquia": -2,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −2 (el usuario, en la página de retirados)"
-      ]
-    },
-    "COMAS, Jorge Alberto": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "OBBERTI, Alfredo Domingo": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
         "08/12/2026: 0 → −3 (el usuario, en la página de retirados)",
-        "10/12/2026: −3 → −1 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
-    "DERTYCIA, Oscar Alberto": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "CANTELI, José Belermino": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "COSSO, Agustín Regino": {
-      "jerarquia": -1,
-      "por": "el usuario, en la página de retirados (08/12/2026)",
-      "cambios": [
-        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)"
-      ]
-    },
-    "GOMEZ VOGLINO, Juan Antonio": {
-      "jerarquia": -2,
+    "RICAGNI, Eduardo": {
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
         "08/12/2026: 0 → −5 (el usuario, en la página de retirados)",
-        "10/12/2026: −5 → −2 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "11/12/2026: -5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "MARCHETTI, Victor Rodolfo": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −3 (el usuario, en la página de retirados)",
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "RODRIGUEZ, José Luis": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −3 (el usuario, en la página de retirados)",
+        "11/12/2026: -3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "CARONE, Juan Carlos": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "COMAS, Jorge Alberto": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "OBBERTI, Alfredo Domingo": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −3 (el usuario, en la página de retirados)",
+        "10/12/2026: −3 → −1 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "DERTYCIA, Oscar Alberto": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "CANTELI, José Belermino": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "COSSO, Agustín Regino": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
+      ]
+    },
+    "GOMEZ VOGLINO, Juan Antonio": {
+      "jerarquia": 0,
+      "por": "el usuario, en la página de retirados (08/12/2026)",
+      "cambios": [
+        "08/12/2026: 0 → −5 (el usuario, en la página de retirados)",
+        "10/12/2026: −5 → −2 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "OUTES, Norberto Daniel": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PASCULLI, Pedro Pablo": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BARRERA, Evaristo Vicente": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "SANTOS, Benjamín César": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "VEIRA, Héctor Rodolfo": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ACOSTA, Bernardo": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BULLA, Carlos Alberto": {
@@ -655,220 +770,251 @@
       ]
     },
     "BORELLO, José": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ONNIS, Delio": {
-      "jerarquia": 5,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +5 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +5 (el usuario, en la página de retirados)",
+        "11/12/2026: +5 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LACASIA, Carlos": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MASSEI, Oscar Alberto": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (08/12/2026)",
       "cambios": [
-        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "08/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LARROSA, Omar Rubén": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ALMIRON, Sergio Omar": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PRADO, Eliseo": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "AMUCHASTEGUI, Luis Antonio": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "CASTRO, José Antonio": {
-      "jerarquia": -2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −2 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −2 (el usuario, en la página de retirados)",
+        "11/12/2026: -2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PELEGRINA, Manuel Gregorio": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BOVEDA, Ramón César": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "GARCIA, Enrique": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MARTINOLI, Jaime Donald": {
-      "jerarquia": -4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → −4 (el usuario, en la página de retirados)",
+        "11/12/2026: -4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "CORBATTA, Oreste Osmar": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BERNAO, Raúl Emilio": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "CARDENAS, Juan Carlos": {
-      "jerarquia": 6,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +6 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +6 (el usuario, en la página de retirados)",
+        "11/12/2026: +6 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MUÑOZ, Juan Carlos": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "LAURI, Miguel Angel": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BELEN, Alberto Edmundo": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MURUA, Manuel Alberto": {
-      "jerarquia": 4,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (09/12/2026)",
       "cambios": [
-        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)"
+        "09/12/2026: 0 → +4 (el usuario, en la página de retirados)",
+        "11/12/2026: +4 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "ROMA, Antonio": {
-      "jerarquia": 1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (10/12/2026)",
       "cambios": [
-        "10/12/2026: 0 → +1 (el usuario, en la página de retirados)"
+        "10/12/2026: 0 → +1 (el usuario, en la página de retirados)",
+        "11/12/2026: +1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PUMPIDO, Nery Alberto": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (10/12/2026)",
       "cambios": [
-        "10/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "10/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "DOMINGUEZ, Rogelio Antonio": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (10/12/2026)",
       "cambios": [
-        "10/12/2026: 0 → +2 (el usuario, en la página de retirados)"
+        "10/12/2026: 0 → +2 (el usuario, en la página de retirados)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "SCOPONI, Norberto Hugo": {
-      "jerarquia": -1,
+      "jerarquia": 0,
       "por": "el usuario, en la página de retirados (10/12/2026)",
       "cambios": [
-        "10/12/2026: 0 → −1 (el usuario, en la página de retirados)"
+        "10/12/2026: 0 → −1 (el usuario, en la página de retirados)",
+        "11/12/2026: -1 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "CAMPILONGO, Antonio": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "propuesta de Claude, aceptada por el usuario en el chat (10/12/2026): Playmaker o Golden Boot en la mediana de su año",
       "cambios": [
-        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "GONZALEZ, Herminio Antonio": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "propuesta de Claude, aceptada por el usuario en el chat (10/12/2026): Playmaker o Golden Boot en la mediana de su año",
       "cambios": [
-        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "PORTALUPPI, Juan Antonio": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "propuesta de Claude, aceptada por el usuario en el chat (10/12/2026): Playmaker o Golden Boot en la mediana de su año",
       "cambios": [
-        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "TOSONI, Mario Manuel": {
-      "jerarquia": 3,
+      "jerarquia": 0,
       "por": "propuesta de Claude, aceptada por el usuario en el chat (10/12/2026): Playmaker o Golden Boot en la mediana de su año",
       "cambios": [
-        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: 0 → +3 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: +3 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "CASTRO, Juan Alberto": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "propuesta de Claude, aceptada por el usuario en el chat (10/12/2026): Playmaker o Golden Boot en la mediana de su año",
       "cambios": [
-        "10/12/2026: 0 → +2 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: 0 → +2 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "MELLONE, Atilio": {
-      "jerarquia": 2,
+      "jerarquia": 0,
       "por": "propuesta de Claude, aceptada por el usuario en el chat (10/12/2026): Playmaker o Golden Boot en la mediana de su año",
       "cambios": [
-        "10/12/2026: 0 → +2 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)"
+        "10/12/2026: 0 → +2 (propuesta de Claude en premios/revision-ovr-ganadores-2026-12-10.md, aceptada por el usuario en el chat)",
+        "11/12/2026: +2 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     },
     "BORGHI, Claudio Daniel": {
-      "jerarquia": 15,
+      "jerarquia": 0,
       "por": "el usuario en el chat (10/12/2026): \"uno de los jugadores más talentosos de la historia del fútbol argentino\"; en los anuarios, 10 goles en 78 partidos",
       "cambios": [
-        "10/12/2026: 0 → +15 (el usuario en el chat; Claude había propuesto +10)"
+        "10/12/2026: 0 → +15 (el usuario en el chat; Claude había propuesto +10)",
+        "11/12/2026: +15 → 0 (el usuario: 'me gustaría que les quitaras las jerarquías a todos los jugadores retirados y volvieras a hacer un análisis extensivo en profundidad de los OVR que merece cada uno de ellos'; copia de todas en jerarquia-hasta-2026-12-11.json)"
       ]
     }
   }
