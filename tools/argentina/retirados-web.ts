@@ -34,6 +34,15 @@ const norm = (s: string) =>
 const GRUPO: Record<string, string> = { C: "ARQ", FC: "CEN", PF: "CEN", GF: "LAT", G: "MED", SG: "MED", PG: "OFE", SF: "OFE", F: "DEL" };
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 const nombre = (p: any) => (p.firstName ? `${p.firstName} ${p.lastName}`.trim() : p.lastName);
+// En pausa desde la v3.6.10 (retirados/en-pausa.json; el usuario, 11/12/2026:
+// "borralos (Guardándolos en alguna parte del repositorio para luego volver
+// sobre ellos)"): las 30 leyendas de la base sin anuario y los 12 retirados de
+// la planilla, fuera del archivo y de la página
+const PAUSA = leer(new URL("retirados/en-pausa.json", dir)).jugadores;
+const pidsPausa = new Set<number>(PAUSA.map((j: any) => j.pid));
+const clavesPausa = new Set<string>(PAUSA.map((j: any) => `${norm(j.nombre)}|${j.nacimiento}`));
+const enPausa = (e: any) => clavesPausa.has(`${norm(`${e.nombre} ${e.apellido}`)}|${e.nuevoNacimiento ?? e.nacimiento}`);
+const leyendasVigentes = () => leer(new URL("leyendas.json", dir)).jugadores.filter((e: any) => !pidsPausa.has(e.pid));
 
 // Origen de cada retirado y sus números reales
 const origen = new Map<number, { o: string; pj: number | null; gol: number | null; cm: number | null }>();
@@ -54,7 +63,7 @@ const buscar = (n: string, a: string, nac: number) => {
 	return ps[0];
 };
 const libres = leer(new URL("libres-2026.json", dir));
-for (const e of (libres.jugadores ?? libres).filter((e: any) => e.retirado)) {
+for (const e of (libres.jugadores ?? libres).filter((e: any) => e.retirado && !enPausa(e))) {
 	const p = buscar(e.nombre, e.apellido, e.nuevoNacimiento ?? e.nacimiento);
 	let pj: number | null = null;
 	let gol: number | null = null;
@@ -65,7 +74,7 @@ for (const e of (libres.jugadores ?? libres).filter((e: any) => e.retirado)) {
 	}
 	origen.set(p.pid, { o: "planilla", pj, gol, cm: e.altura ?? null });
 }
-for (const e of leer(new URL("leyendas.json", dir)).jugadores) {
+for (const e of leyendasVigentes()) {
 	const p = L.players.find((x: any) => x.pid === e.pid);
 	if (!p || p.tid !== -3 || p.firstName !== e.nombre || p.lastName !== e.apellido) {
 		throw new Error(`Leyenda ${e.nombre} ${e.apellido} (pid ${e.pid}): no coincide con el archivo`);
@@ -141,7 +150,7 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 // agregar jerarquía a los jugadores").
 const JER = leer(new URL("jerarquia.json", dirHist)).jugadores;
 const anuarioDe = new Map<number, string>();
-for (const e of leer(new URL("leyendas.json", dir)).jugadores) {
+for (const e of leyendasVigentes()) {
 	if (e.nombreAnuario) {
 		anuarioDe.set(e.pid, e.nombreAnuario);
 	}
@@ -155,8 +164,8 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 
 // Rasgos de cada uno, de donde los toma el armado
 const rasgosHist = leer(new URL("rasgos.json", dirHist)).jugadores;
-const LEYENDAS = leer(new URL("leyendas.json", dir)).jugadores;
-const LIBRES_RET = (libres.jugadores ?? libres).filter((e: any) => e.retirado);
+const LEYENDAS = leyendasVigentes();
+const LIBRES_RET = (libres.jugadores ?? libres).filter((e: any) => e.retirado && !enPausa(e));
 const rasgosDe = (p: any) => {
 	const ley = LEYENDAS.find((x: any) => x.pid === p.pid);
 	if (ley) {

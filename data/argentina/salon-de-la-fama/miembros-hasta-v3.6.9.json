@@ -1,0 +1,1395 @@
+{
+	"_nota": "Salón de la Fama propio (desde la v3.5.17; el usuario, 07/12/2026: 'armar tu propio Hall of Fame con los jugadores que tenemos cargados en el archivo hasta el momento. Te doy libertad creativa'). Lo arma tools/argentina/salon-de-la-fama.py y lo aplica tools/argentina/salon-de-la-fama.ts al armar (borra el que había y pone hof y el premio 'Inducted into the Hall of Fame' con la temporada de 'induccion'). Reglas en salon-de-la-fama/LEEME.md. Se busca por nombre y año de nacimiento; para sumar a alguien a mano, una entrada con nombre, nacimiento, induccion y puerta 'usuario'.",
+	"miembros": [
+		{
+			"nombre": "Domingos Da Guia",
+			"nacimiento": 1912,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +6",
+			"puntaje": 24.9,
+			"induccion": 1942
+		},
+		{
+			"nombre": "José Della Torre",
+			"nacimiento": 1906,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +2",
+			"puntaje": 19.6,
+			"induccion": 1942
+		},
+		{
+			"nombre": "Bernabé Ferreyra",
+			"nacimiento": 1909,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 55.7,
+			"induccion": 1944
+		},
+		{
+			"nombre": "Carlos Peucelle",
+			"nacimiento": 1908,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 73.1,
+			"induccion": 1946
+		},
+		{
+			"nombre": "José María Minella",
+			"nacimiento": 1909,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 56.4,
+			"induccion": 1946
+		},
+		{
+			"nombre": "Fermín Díaz de Lecea",
+			"nacimiento": 1905,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "11.º de su línea",
+			"puntaje": 52.6,
+			"induccion": 1946
+		},
+		{
+			"nombre": "Alberto Cuello",
+			"nacimiento": 1908,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "17.º de su línea",
+			"puntaje": 47.7,
+			"induccion": 1946
+		},
+		{
+			"nombre": "Juan Yustrich",
+			"nacimiento": 1909,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 35.9,
+			"induccion": 1946
+		},
+		{
+			"nombre": "Antonio Sastre",
+			"nacimiento": 1911,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 117.2,
+			"induccion": 1947
+		},
+		{
+			"nombre": "Sabino Coletta",
+			"nacimiento": 1914,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "18.º de su línea",
+			"puntaje": 47.3,
+			"induccion": 1948
+		},
+		{
+			"nombre": "Delfín Benítez Cáceres",
+			"nacimiento": 1910,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 61.9,
+			"induccion": 1949
+		},
+		{
+			"nombre": "Fernando Bello",
+			"nacimiento": 1910,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 50.9,
+			"induccion": 1949
+		},
+		{
+			"nombre": "Enrique García",
+			"nacimiento": 1912,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "18.º de su línea",
+			"puntaje": 35.5,
+			"induccion": 1949
+		},
+		{
+			"nombre": "Victor Miguel Valussi",
+			"nacimiento": 1913,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 55.2,
+			"induccion": 1950
+		},
+		{
+			"nombre": "José Salomón",
+			"nacimiento": 1916,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +8",
+			"puntaje": 42.2,
+			"induccion": 1950
+		},
+		{
+			"nombre": "Aaron Wergifker",
+			"nacimiento": 1912,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "11.º de su línea",
+			"puntaje": 42.7,
+			"induccion": 1951
+		},
+		{
+			"nombre": "Arsenio Erico",
+			"nacimiento": 1915,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 114.3,
+			"induccion": 1952
+		},
+		{
+			"nombre": "Ernesto Lazzatti",
+			"nacimiento": 1914,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 68.7,
+			"induccion": 1952
+		},
+		{
+			"nombre": "Jorge Alberti",
+			"nacimiento": 1912,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "14.º de su línea",
+			"puntaje": 48.4,
+			"induccion": 1952
+		},
+		{
+			"nombre": "Ricardo Alfredo Vaghi",
+			"nacimiento": 1916,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 123.4,
+			"induccion": 1954
+		},
+		{
+			"nombre": "Alfredo Di Stéfano",
+			"nacimiento": 1926,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "jerarquía",
+			"por": "jerarquía +7",
+			"puntaje": 32.3,
+			"induccion": 1954
+		},
+		{
+			"nombre": "José Marante",
+			"nacimiento": 1915,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 57.8,
+			"induccion": 1955
+		},
+		{
+			"nombre": "Carlos Sosa",
+			"nacimiento": 1919,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 78.7,
+			"induccion": 1956
+		},
+		{
+			"nombre": "Rinaldo Martino",
+			"nacimiento": 1921,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "13.º de su línea",
+			"puntaje": 47.1,
+			"induccion": 1956
+		},
+		{
+			"nombre": "Higinio Florentino García",
+			"nacimiento": 1923,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 61.2,
+			"induccion": 1957
+		},
+		{
+			"nombre": "Ángel Zubieta",
+			"nacimiento": 1918,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 52.6,
+			"induccion": 1957
+		},
+		{
+			"nombre": "José Ramos",
+			"nacimiento": 1919,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 51.4,
+			"induccion": 1957
+		},
+		{
+			"nombre": "Vicente de la Mata",
+			"nacimiento": 1918,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "11.º de su línea",
+			"puntaje": 48.6,
+			"induccion": 1957
+		},
+		{
+			"nombre": "José Manuel Moreno",
+			"nacimiento": 1916,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 113.9,
+			"induccion": 1958
+		},
+		{
+			"nombre": "Norberto Yácono",
+			"nacimiento": 1919,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 90.6,
+			"induccion": 1958
+		},
+		{
+			"nombre": "Adolfo Pedernera",
+			"nacimiento": 1918,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 85,
+			"induccion": 1959
+		},
+		{
+			"nombre": "René Pontoni",
+			"nacimiento": 1920,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 57,
+			"induccion": 1959
+		},
+		{
+			"nombre": "Ezra Sued",
+			"nacimiento": 1923,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "14.º de su línea",
+			"puntaje": 37.6,
+			"induccion": 1959
+		},
+		{
+			"nombre": "Mario Boyé",
+			"nacimiento": 1922,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 73.6,
+			"induccion": 1960
+		},
+		{
+			"nombre": "Walter Gómez",
+			"nacimiento": 1927,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "jerarquía",
+			"por": "jerarquía +3",
+			"puntaje": 40.3,
+			"induccion": 1960
+		},
+		{
+			"nombre": "Manuel Pelegrina",
+			"nacimiento": 1919,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 61,
+			"induccion": 1961
+		},
+		{
+			"nombre": "Santiago Vernazza",
+			"nacimiento": 1927,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 60.2,
+			"induccion": 1961
+		},
+		{
+			"nombre": "Llamil Simes",
+			"nacimiento": 1923,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 59.2,
+			"induccion": 1961
+		},
+		{
+			"nombre": "Natalio Pescia",
+			"nacimiento": 1922,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 51,
+			"induccion": 1961
+		},
+		{
+			"nombre": "Enrique Omar Sivori",
+			"nacimiento": 1935,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "jerarquía",
+			"por": "jerarquía +4",
+			"puntaje": 31.9,
+			"induccion": 1962
+		},
+		{
+			"nombre": "Félix Loustau",
+			"nacimiento": 1922,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 102.3,
+			"induccion": 1963
+		},
+		{
+			"nombre": "Norberto Méndez",
+			"nacimiento": 1923,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 83.4,
+			"induccion": 1963
+		},
+		{
+			"nombre": "Juan Carlos Colman",
+			"nacimiento": 1922,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "10.º de su línea",
+			"puntaje": 53.6,
+			"induccion": 1963
+		},
+		{
+			"nombre": "Ángel Labruna",
+			"nacimiento": 1918,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 182.8,
+			"induccion": 1964
+		},
+		{
+			"nombre": "Pedro Dellacha",
+			"nacimiento": 1926,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 71.1,
+			"induccion": 1964
+		},
+		{
+			"nombre": "Ernesto Gutiérrez",
+			"nacimiento": 1925,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 59.2,
+			"induccion": 1964
+		},
+		{
+			"nombre": "Rodolfo Micheli",
+			"nacimiento": 1930,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "17.º de su línea",
+			"puntaje": 35.9,
+			"induccion": 1964
+		},
+		{
+			"nombre": "Oscar Mantegari",
+			"nacimiento": 1928,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 52.7,
+			"induccion": 1965
+		},
+		{
+			"nombre": "Eliseo Mouriño",
+			"nacimiento": 1927,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "11.º de su línea",
+			"puntaje": 50.3,
+			"induccion": 1965
+		},
+		{
+			"nombre": "Alfredo Pérez",
+			"nacimiento": 1929,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "16.º de su línea",
+			"puntaje": 48.4,
+			"induccion": 1965
+		},
+		{
+			"nombre": "Néstor Rossi",
+			"nacimiento": 1925,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 58.3,
+			"induccion": 1966
+		},
+		{
+			"nombre": "Juan José Pizzuti",
+			"nacimiento": 1927,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "12.º de su línea",
+			"puntaje": 47.3,
+			"induccion": 1968
+		},
+		{
+			"nombre": "Orlando Peçanha",
+			"nacimiento": 1935,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +3",
+			"puntaje": 39.4,
+			"induccion": 1969
+		},
+		{
+			"nombre": "Oreste Osmar Corbatta",
+			"nacimiento": 1936,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 54.8,
+			"induccion": 1970
+		},
+		{
+			"nombre": "José Varacka",
+			"nacimiento": 1932,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "12.º de su línea",
+			"puntaje": 47.4,
+			"induccion": 1971
+		},
+		{
+			"nombre": "José Ramos Delgado",
+			"nacimiento": 1935,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 66.1,
+			"induccion": 1972
+		},
+		{
+			"nombre": "Roberto Zárate",
+			"nacimiento": 1932,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 62.8,
+			"induccion": 1972
+		},
+		{
+			"nombre": "Amadeo Carrizo",
+			"nacimiento": 1926,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 173.1,
+			"induccion": 1973
+		},
+		{
+			"nombre": "Luis Artime",
+			"nacimiento": 1938,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 81.3,
+			"induccion": 1973
+		},
+		{
+			"nombre": "Antonio Rattín",
+			"nacimiento": 1937,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 119.6,
+			"induccion": 1975
+		},
+		{
+			"nombre": "José Rafael Albrecht",
+			"nacimiento": 1941,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "12.º de su línea",
+			"puntaje": 50.1,
+			"induccion": 1975
+		},
+		{
+			"nombre": "Roberto Ferreiro",
+			"nacimiento": 1935,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "17.º de su línea",
+			"puntaje": 37.3,
+			"induccion": 1975
+		},
+		{
+			"nombre": "José Sanfilippo",
+			"nacimiento": 1935,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 127.3,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Silvio Marzolini",
+			"nacimiento": 1940,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 85.7,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Antonio Roma",
+			"nacimiento": 1932,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 65.3,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Ermindo Onega",
+			"nacimiento": 1940,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "10.º de su línea",
+			"puntaje": 56.2,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Ángel Hugo Bargas",
+			"nacimiento": 1946,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "15.º de su línea",
+			"puntaje": 48.4,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Julio Meléndez",
+			"nacimiento": 1942,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +4",
+			"puntaje": 34.7,
+			"induccion": 1977
+		},
+		{
+			"nombre": "Miguel Ángel Santoro",
+			"nacimiento": 1942,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 39.5,
+			"induccion": 1979
+		},
+		{
+			"nombre": "Norberto Madurga",
+			"nacimiento": 1944,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +1",
+			"puntaje": 24.4,
+			"induccion": 1980
+		},
+		{
+			"nombre": "Miguel Ángel Raimondo",
+			"nacimiento": 1943,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 69.1,
+			"induccion": 1981
+		},
+		{
+			"nombre": "Ricardo Pavoni",
+			"nacimiento": 1943,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "14.º de su línea",
+			"puntaje": 40.4,
+			"induccion": 1981
+		},
+		{
+			"nombre": "Antonio Rosl",
+			"nacimiento": 1944,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "15.º de su línea",
+			"puntaje": 39.6,
+			"induccion": 1981
+		},
+		{
+			"nombre": "José Pastoriza",
+			"nacimiento": 1942,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 63",
+			"puntaje": 30,
+			"induccion": 1981
+		},
+		{
+			"nombre": "Roberto Perfumo",
+			"nacimiento": 1942,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 94.1,
+			"induccion": 1983
+		},
+		{
+			"nombre": "Rodolfo Fischer",
+			"nacimiento": 1944,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 48.8,
+			"induccion": 1983
+		},
+		{
+			"nombre": "Jorge Carrascosa",
+			"nacimiento": 1948,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "10.º de su línea",
+			"puntaje": 43.3,
+			"induccion": 1984
+		},
+		{
+			"nombre": "Roberto Telch",
+			"nacimiento": 1943,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 71.1,
+			"induccion": 1985
+		},
+		{
+			"nombre": "José Jorge González",
+			"nacimiento": 1944,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "12.º de su línea",
+			"puntaje": 40.7,
+			"induccion": 1985
+		},
+		{
+			"nombre": "Omar Larrosa",
+			"nacimiento": 1947,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 61.9,
+			"induccion": 1986
+		},
+		{
+			"nombre": "Rubén José Suñe",
+			"nacimiento": 1947,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "13.º de su línea",
+			"puntaje": 40.5,
+			"induccion": 1986
+		},
+		{
+			"nombre": "Sergio Bismark Villar",
+			"nacimiento": 1948,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "19.º de su línea",
+			"puntaje": 36.9,
+			"induccion": 1986
+		},
+		{
+			"nombre": "Juan Ramón Verón",
+			"nacimiento": 1945,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "jerarquía",
+			"por": "jerarquía +3",
+			"puntaje": 25.5,
+			"induccion": 1986
+		},
+		{
+			"nombre": "Edgardo Andrada",
+			"nacimiento": 1939,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 40.7,
+			"induccion": 1987
+		},
+		{
+			"nombre": "Héctor Yazalde",
+			"nacimiento": 1946,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 62",
+			"puntaje": 35.5,
+			"induccion": 1987
+		},
+		{
+			"nombre": "Pedro Alexis González",
+			"nacimiento": 1946,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "10.º de su línea",
+			"puntaje": 44.9,
+			"induccion": 1988
+		},
+		{
+			"nombre": "Miguel Ángel Brindisi",
+			"nacimiento": 1950,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 77.2,
+			"induccion": 1989
+		},
+		{
+			"nombre": "René Houseman",
+			"nacimiento": 1953,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 50.2,
+			"induccion": 1989
+		},
+		{
+			"nombre": "Carlos Bianchi",
+			"nacimiento": 1949,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "8.º de su línea",
+			"puntaje": 50.1,
+			"induccion": 1989
+		},
+		{
+			"nombre": "Santiago Santamaría",
+			"nacimiento": 1952,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "16.º de su línea",
+			"puntaje": 36.5,
+			"induccion": 1989
+		},
+		{
+			"nombre": "Oscar Más",
+			"nacimiento": 1946,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 118.1,
+			"induccion": 1990
+		},
+		{
+			"nombre": "Alberto Márcico",
+			"nacimiento": 1960,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "jerarquía",
+			"por": "jerarquía +1",
+			"puntaje": 28.6,
+			"induccion": 1990
+		},
+		{
+			"nombre": "Juan José López",
+			"nacimiento": 1950,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 81.8,
+			"induccion": 1991
+		},
+		{
+			"nombre": "Carlos Biasutto",
+			"nacimiento": 1946,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 63.7,
+			"induccion": 1991
+		},
+		{
+			"nombre": "Carlos Morete",
+			"nacimiento": 1952,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "carrera",
+			"por": "7.º de su línea",
+			"puntaje": 53.2,
+			"induccion": 1991
+		},
+		{
+			"nombre": "Norberto Alonso",
+			"nacimiento": 1953,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "6.º de su línea",
+			"puntaje": 92.6,
+			"induccion": 1992
+		},
+		{
+			"nombre": "José Luis Pavoni",
+			"nacimiento": 1953,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "13.º de su línea",
+			"puntaje": 49.6,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Héctor Scotta",
+			"nacimiento": 1950,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 62",
+			"puntaje": 46.2,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Américo Gallego",
+			"nacimiento": 1955,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "13.º de su línea",
+			"puntaje": 44.4,
+			"induccion": 1993
+		},
+		{
+			"nombre": "José Antonio Castro",
+			"nacimiento": 1955,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "13.º de su línea",
+			"puntaje": 39.3,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Abel Herrera",
+			"nacimiento": 1955,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "16.º de su línea",
+			"puntaje": 39,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Hugo Gottardi",
+			"nacimiento": 1953,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "15.º de su línea",
+			"puntaje": 37.2,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Eduardo Saporiti",
+			"nacimiento": 1954,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "18.º de su línea",
+			"puntaje": 37.1,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Daniel Alberto Passarella",
+			"nacimiento": 1953,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "1.º de su línea",
+			"puntaje": 131.3,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Hugo Orlando Gatti",
+			"nacimiento": 1944,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "3.º de su línea",
+			"puntaje": 88.9,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Héctor Cúper",
+			"nacimiento": 1955,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "carrera",
+			"por": "4.º de su línea",
+			"puntaje": 75,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Ricardo Giusti",
+			"nacimiento": 1956,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "14.º de su línea",
+			"puntaje": 44,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Jorge Alberto Comas",
+			"nacimiento": 1960,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "11.º de su línea",
+			"puntaje": 43.9,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Oscar Garré",
+			"nacimiento": 1956,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "carrera",
+			"por": "9.º de su línea",
+			"puntaje": 43.9,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Omar Arnaldo Palma",
+			"nacimiento": 1958,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +1",
+			"puntaje": 35.1,
+			"induccion": 1994
+		},
+		{
+			"nombre": "Ubaldo Fillol",
+			"nacimiento": 1950,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 104.2,
+			"induccion": 1995
+		},
+		{
+			"nombre": "Ricardo Bochini",
+			"nacimiento": 1954,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "2.º de su línea",
+			"puntaje": 136.5,
+			"induccion": 1996
+		},
+		{
+			"nombre": "Antonio Alzamendi",
+			"nacimiento": 1957,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 63",
+			"puntaje": 30.6,
+			"induccion": 1998
+		},
+		{
+			"nombre": "Juan Simón",
+			"nacimiento": 1960,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 62",
+			"puntaje": 29,
+			"induccion": 1999
+		},
+		{
+			"nombre": "Mario Alberto Kempes",
+			"nacimiento": 1954,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "jerarquía",
+			"por": "jerarquía +2",
+			"puntaje": 27.9,
+			"induccion": 2001
+		},
+		{
+			"nombre": "Diego Maradona",
+			"nacimiento": 1960,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "carrera",
+			"por": "5.º de su línea",
+			"puntaje": 108.8,
+			"induccion": 2002
+		},
+		{
+			"nombre": "Oscar Ruggeri",
+			"nacimiento": 1962,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "jerarquía",
+			"por": "jerarquía +8",
+			"puntaje": 46.8,
+			"induccion": 2002
+		},
+		{
+			"nombre": "Héctor Enrique",
+			"nacimiento": 1963,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 63",
+			"puntaje": 9.8,
+			"induccion": 2002
+		},
+		{
+			"nombre": "Enzo Francescoli",
+			"nacimiento": 1961,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "jerarquía",
+			"por": "jerarquía +2",
+			"puntaje": 48.1,
+			"induccion": 2003
+		},
+		{
+			"nombre": "Jorge Burruchaga",
+			"nacimiento": 1962,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +2",
+			"puntaje": 35.8,
+			"induccion": 2003
+		},
+		{
+			"nombre": "Sergio Batista",
+			"nacimiento": 1962,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "carrera",
+			"por": "10.º de su línea",
+			"puntaje": 53,
+			"induccion": 2004
+		},
+		{
+			"nombre": "Sergio Goycochea",
+			"nacimiento": 1963,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 63",
+			"puntaje": 3.1,
+			"induccion": 2004
+		},
+		{
+			"nombre": "Rubén Paz",
+			"nacimiento": 1959,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +5",
+			"puntaje": 20.4,
+			"induccion": 2005
+		},
+		{
+			"nombre": "Carlos Alfaro Moreno",
+			"nacimiento": 1964,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "carrera",
+			"por": "12.º de su línea",
+			"puntaje": 42.3,
+			"induccion": 2007
+		},
+		{
+			"nombre": "Alberto Acosta",
+			"nacimiento": 1968,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 62",
+			"puntaje": 7.3,
+			"induccion": 2009
+		},
+		{
+			"nombre": "José Luis Félix Chilavert",
+			"nacimiento": 1966,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 67",
+			"puntaje": 5.1,
+			"induccion": 2009
+		},
+		{
+			"nombre": "Fernando Redondo",
+			"nacimiento": 1970,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "jerarquía",
+			"por": "jerarquía +3",
+			"puntaje": 1.5,
+			"induccion": 2009
+		},
+		{
+			"nombre": "Jorge Bermúdez",
+			"nacimiento": 1972,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 64",
+			"puntaje": 0,
+			"induccion": 2012
+		},
+		{
+			"nombre": "Marcelo Salas",
+			"nacimiento": 1975,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 64",
+			"puntaje": 0,
+			"induccion": 2013
+		},
+		{
+			"nombre": "Óscar Córdoba",
+			"nacimiento": 1970,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 64",
+			"puntaje": 0,
+			"induccion": 2014
+		},
+		{
+			"nombre": "Roberto Abbondanzieri",
+			"nacimiento": 1973,
+			"puesto": "C",
+			"linea": "ARQ",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 64",
+			"puntaje": 0,
+			"induccion": 2015
+		},
+		{
+			"nombre": "Martín Palermo",
+			"nacimiento": 1974,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 66",
+			"puntaje": 0,
+			"induccion": 2016
+		},
+		{
+			"nombre": "Gabriel Milito",
+			"nacimiento": 1981,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 62",
+			"puntaje": 0,
+			"induccion": 2017
+		},
+		{
+			"nombre": "Juan Román Riquelme",
+			"nacimiento": 1982,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 72",
+			"puntaje": 0,
+			"induccion": 2019
+		},
+		{
+			"nombre": "Walter Samuel",
+			"nacimiento": 1978,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 62",
+			"puntaje": 0,
+			"induccion": 2021
+		},
+		{
+			"nombre": "Juan Sebastián Verón",
+			"nacimiento": 1975,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 69",
+			"puntaje": 0,
+			"induccion": 2022
+		},
+		{
+			"nombre": "Carlos Tévez",
+			"nacimiento": 1984,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 66",
+			"puntaje": 0,
+			"induccion": 2025
+		},
+		{
+			"nombre": "Maxi Rodríguez",
+			"nacimiento": 1982,
+			"puesto": "SG",
+			"linea": "MED",
+			"puerta": "leyenda",
+			"por": "leyenda de la base, 63",
+			"puntaje": 0,
+			"induccion": 2025
+		},
+		{
+			"nombre": "Luis Miguel Rodríguez",
+			"nacimiento": 1985,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "después de 1989",
+			"por": "29.º de la historia en nivel por titularidades",
+			"puntaje": 31.6,
+			"induccion": 2026
+		}
+	]
+}

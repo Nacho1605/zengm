@@ -1,12 +1,14 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 11/12/2026. Última versión: **v3.6.9**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.9_futbol.json`, sha256
-`27dc0214379daeb5f1a21b1b79f5b40025a39528056a4e958a63402198e08d59`; las anteriores, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 11/12/2026. Última versión: **v3.6.10**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.10_futbol.json`, sha256
+`67fe78506a120795b52331b856356af4ca1beb56d770b02da7d3425b811a8c80`; las anteriores, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
-Borrador sin versión nueva: **v.3.6.9.1** (11/12, jerarquías en cero y
-análisis del OVR de los retirados; bitácora del 11/12).
+La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
+de los retirados), los 42 retirados fuera del análisis fuera del archivo (en
+pausa), las Estrellas por el OVR del año y el Salón de la Fama nuevo
+(bitácora del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -17,7 +19,12 @@ análisis del OVR de los retirados; bitácora del 11/12).
   carrera).
 - **Historia en el archivo:** tablas, partidos (cara a cara), campeones y
   llaves de 1932-1989; 29 clubes históricos (tid 169-197); 12 retirados de la
-  planilla con carrera completa (Godín, solo sus dos años en Vélez); 64 leyendas de la base; desde la v3.3, la
+  planilla con carrera completa (Godín, solo sus dos años en Vélez); 64 leyendas de la base (desde la
+  v3.6.10, las 30 leyendas sin anuario y los 12 retirados de la planilla,
+  fuera del archivo y en pausa: `retirados/en-pausa.json`, con la copia
+  exacta en `retirados/en-pausa-2026-12-11.json`; el usuario: "borralos
+  (Guardándolos en alguna parte del repositorio para luego volver sobre
+  ellos)"); desde la v3.3, la
   primera tanda de históricos de los anuarios (13 nuevos y Fillol) con
   carrera y OVR por temporada; desde la v3.4, la tanda 2 (las 10 leyendas de
   la base retiradas hasta 1990: Passarella, Perfumo, Alonso, Gatti...);
@@ -65,7 +72,14 @@ análisis del OVR de los retirados; bitácora del 11/12).
   propio Hall of Fame... Te doy libertad creativa"): 130 miembros por cuatro
   puertas, inducidos cinco años después del retiro
   (`salon-de-la-fama/LEEME.md`); los 32 de la base, en
-  `salon-de-la-fama/salon-de-la-base-2023.md`.
+  `salon-de-la-fama/salon-de-la-base-2023.md`. **Desde la v3.6.10** (el
+  usuario, 11/12: "descongeles el Salón de la Fama solo por este mensaje...
+  te doy total libertad creativa"), reglas nuevas: 117 miembros por puntaje
+  de carrera (Estrellas, premios, títulos, listas mundiales y nivel), con el
+  75 % de los 115 lugares repartido por línea, el resto a los mejores de
+  cualquier línea, y los de dos listas mundiales o un podio. El de la
+  v3.6.9 (139), en `salon-de-la-fama/miembros-hasta-v3.6.9.json`. Después
+  de la v3.6.10, otra vez en pausa.
 - **Puesto oficial de los retirados** (desde la v3.5.17): el que muestra el
   juego es el de su carrera (`puesto-oficial.ts`; Juan José López, SG). Las
   9 leyendas de la base cuyo puesto no aparece en ninguna de sus temporadas
@@ -1019,7 +1033,8 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
    draft 2003 de Estudiantes de Buenos Aires (EBA), College Boca; Italia,
    Francia, China y SLO).
 7. Personalidad de los ídolos de cada club (cuando estén todos los planteles).
-8. All-Star: trabajarlo más (el usuario quiere).
+8. All-Star: trabajarlo más (el usuario quiere). Desde la v3.6.10, las de
+   1931-1989 van por el OVR del año (`estrellas.ts`; bitácora del 11/12).
 9. Posible paso a 2027 (descensos Aldosivi y Estudiantes RC, ascenso Godoy
    Cruz y uno más en diciembre): el usuario decidió esperar. Plan propuesto:
    pretemporada 2027, contratos de fin de 2026 renovados un año, lesiones
@@ -1076,6 +1091,29 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     Magán). El usuario vio dos (o más) tipos de imagen de
     Wikipedia/Wikimedia y "una de ellas puede ser perjudicial". Nicolás
     Moreno tiene una miniatura de Google (encrypted-tbn0.gstatic.com).
+18. **Los 42 en pausa** (desde la v3.6.10, `retirados/en-pausa.json`): las
+    30 leyendas de la base sin anuario (Riquelme, Juan Sebastián Verón,
+    Tévez...) y los 12 retirados de la planilla de libres. Para volver a
+    cargarlos: sacarlos de la lista de `en-pausa.json` (el armado los deja
+    como estaban en la v3.6.9, con su número retirado: el #11 de EST
+    volvería a Juan Sebastián Verón, hoy de Juan Ramón; mirar el Salón de la
+    Fama) y pasarlos por el análisis del OVR. Antes,
+    **los partidos de los 12** (el usuario, 11/12: "creo que sigue contando
+    cosas como partidos de copas nacionales e internacionales... Mariano
+    Andujar... en el archivo nuestro está en el Top 51 de más partidos
+    disputados en Liga"). Es así: `libres.ts` suma todas las competiciones
+    de un club del archivo (liga, Copa de la Liga, Copa Argentina,
+    Libertadores, Sudamericana...); solo saca el ascenso y los clubes de
+    afuera. Andujar: 478 partidos en el archivo (53.º); solo la liga, 394
+    (135.º); con la Copa de la Liga, 446 (76.º); reales en la liga, 314. Los
+    12, archivo → solo liga: Acosta 549 → 393, Andujar 478 → 394, Lema 405
+    → 306, Luis Miguel Rodríguez 400 → 279, Bianchi 324 → 241, Aued 321 →
+    265, Boselli 301 → 220, Bou 192 → 155, Pérez 158 → 91, Romero 96 → 57,
+    Sánchez 65 → 44, Godín 28 → 28. Pregunta para el usuario cuando
+    vuelvan: ¿la Copa de la Liga (2020-2024) cuenta como liga? (la AFA
+    cuenta sus títulos como de Primera.) También: el ×43/34 de los
+    partidos está pensado para temporadas de 34; las de dos torneos
+    (19 + 19) llegan al tope de 43.
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1201,6 +1239,83 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: v3.6.10 (el borrador v.3.6.9.1, los 42 en pausa, Estrellas por el OVR del año y Salón de la Fama nuevo).**
+
+El usuario: "No los pases a la misma escala; es más, borralos. (Guardándolos
+en alguna parte del repositorio para luego volver sobre ellos). Ahora es
+momento de que revises la asignación de All-Stars y descongeles el Salón de
+la Fama solo por este mensaje. No hay reglas estrictas para el HOF – te doy
+total libertad creativa. PD: Es importante que en EST mantengas retirado el
+#11 de J.R. Verón... Hacé la carga y publicación de la nueva versión."
+
+- **Lo del borrador v.3.6.9.1:** jerarquías en cero y análisis del OVR de los
+  retirados (entrada de abajo), sin cambios.
+- **Los 42 fuera del archivo, en pausa** (`tools/argentina/en-pausa.ts`,
+  paso `pausa` de `armar-v2.sh`, después de los premios):
+  - las 30 leyendas de la base sin anuario (Riquelme, Juan Sebastián Verón,
+    Tévez, Palermo...) y los 12 retirados de la planilla de libres (Andujar,
+    el Pulga, Lema, Acosta...);
+  - la lista, en `retirados/en-pausa.json`; la copia exacta de cada uno como
+    estaba en la v3.6.9, con sus parientes y sus números retirados, en
+    `retirados/en-pausa-2026-12-11.json`;
+  - los demás conservan su pid; salen 7 parientes que los nombraban (Walter
+    Bou, Galdames, Juan Manuel Cruz, Deian Verón, Guillermo Burdisso, Juan
+    Ramón Verón y Jorge Da Silva);
+  - números retirados: **EST #11, de Juan Ramón Verón** (retirado desde
+    2012, con el escudo de 1975, su mejor año); GOD #18 (Santiago García) y
+    QUI #18 (Rodrigo Braña) siguen retirados con el nombre y sin el link al
+    jugador (decisión de Claude: el número sigue siendo de ellos).
+- **Estrellas (All-Star) de 1931-1989** (`estrellas.ts`): los de los premios
+  siguen; el relleno ya no usa la cuenta del juego (2,5 × EWA + WS), que en
+  fútbol premiaba a cualquiera:
+  - antes, de los 1.137 de relleno, 445 estaban fuera de los 100 mejores OVR
+    de su año (mediana: el 75.º), y por línea quedaban 1.395 atacantes, 397
+    defensores, 208 medios y 124 arqueros;
+  - ahora, con un tercio de los partidos del año, los 12 mejores OVR entran
+    siempre; el resto se reparte por línea, según cuántos titulares tiene
+    cada una en los 11 de cada club (4 arqueros), por el OVR del año;
+  - resultado: ninguno de relleno fuera de los 100 mejores (mediana: el
+    24.º); por línea, 827 atacantes, 766 defensores, 292 medios y 239
+    arqueros; de los 20 mejores OVR de cada año sin Estrella, 410 → 122,
+    casi todos con pocos partidos (Sivori y Maschio en 1957, que se fueron
+    a Italia);
+  - `ESTRELLAS=cuenta` arma con la cuenta de antes.
+- **Salón de la Fama nuevo** (`salon-de-la-fama.py`, reglas en
+  `salon-de-la-fama/LEEME.md`):
+  - puntaje de carrera: 3 por Estrella, los premios (BDO 10, DPOY 6, los de
+    puesto 5...), 1 por título, 4 por lista mundial y 2 por podio, y 1,5 por
+    punto de nivel arriba de 60;
+  - 115 lugares: 86 por línea (el 75 %, según las titularidades) y 29
+    generales; más Angelillo y Borghi por la lista mundial (podio). Total:
+    117 (eran 139);
+  - entran 22 (Varallo, Masantonio, Lángara, Sarlanga, Severino Varela,
+    Maschio...); salen 44, 12 de ellos porque salieron del archivo;
+  - cada miembro lleva su pid: el armado lo busca primero por pid (si el
+    nombre o el nacimiento coinciden) y después por nombre y nacimiento;
+  - la lista de antes, copia exacta: `salon-de-la-fama/miembros-hasta-v3.6.9.json`
+    y `.md`;
+  - después de esta versión, otra vez en pausa.
+- **Andujar y los partidos de los 12** (el usuario: "creo que sigue contando
+  cosas como partidos de copas nacionales e internacionales"): es así, y
+  queda anotado en los pendientes (§7, 18) para cuando vuelvan. Andujar: 478
+  en el archivo (53.º), 394 solo con la liga (135.º).
+- **Controles.**
+
+  | Control | Resultado |
+  |---|---|
+  | Control previo | Sin problemas |
+  | Validación | 0 errores |
+  | Auditoría | 61 controles, las 5 alertas de siempre (iguales a la v3.6.9) |
+  | Fichas | 196 de 196 |
+  | Salón de la Fama | 117 de 117 encontrados; `salon-de-la-fama.py`, 0 cambios |
+  | GOAT | Labruna, Bochini, Moreno, Erico |
+
+  Contra el borrador v.3.6.9.1: salen los 42 y nadie más; en los demás solo
+  cambian los 7 parientes, las Estrellas (las mismas 36 por año) y el Salón;
+  en los equipos, los 3 números retirados. Huella
+  `67fe78506a120795b52331b856356af4ca1beb56d770b02da7d3425b811a8c80`. Sale
+  de la carpeta la v3.6.7.
 
 **11/12/2026: borrador v.3.6.9.1 (sin jerarquías y con un análisis del OVR de los retirados).**
 

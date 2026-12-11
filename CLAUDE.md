@@ -112,6 +112,9 @@ oficial.
      rearmar solo si hace falta)". El usuario, 08/12: "lo rearmaremos en
      otro momento, no hay problema si desaparecen jugadores de él. No
      gastemos tokens en eso todavía a no ser que sean errores muy graves".
+     Se descongeló solo para la v3.6.10 (el usuario, 11/12: "descongeles el
+     Salón de la Fama solo por este mensaje"): reglas nuevas y otra vez en
+     pausa.
   5. Nada de controles, informes ni herramientas extra sin pedido; el armado
      se espera en un solo paso. Esfuerzo medio para las listas de rutina.
   6. **Un error no rehace la carga** (desde la v3.5.19; la v3.5.19 tardó más
@@ -171,12 +174,13 @@ python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-histor
 python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
 # (10/12) jugadores que la planilla escribe de dos formas (los 11 brasileños; Vicente de la Mata II, con CORTES en historicos-tanda.py y SEPARAR_CALCULO_DESDE en historicos-ovr-temporada.py porque el padre tiene el mismo nombre): data/argentina/historicos/unir.json + tools/argentina/anuario_unir.py (lo usan las 4 herramientas que leen las planillas); la vara de cada año, sin juntar; "huecos": el pid y el pick que dejan (así no se corre el pid de nadie: la página de retirados sigue a cada uno por su pid). Después de juntar: rehacer las tandas (ahora 2 minutos), puestos-temporada.py y asistencias-verificar.py, y comparar por pid
 python3 tools/argentina/playmaker-candidatos.py  # (09/12) candidatos y menciones del Playmaker 1967-1989 de la propuesta → premios/playmaker-candidatos-1967-1989.json; historicos.ts les da los totales de asistencias más altos de su año, en orden, con el Playmaker a mano primero (asistencias estimadas: "no los uses como regla de oro", el usuario)
-node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json  # (08/12) All-Star de 1931-1989: los de los premios y el resto hasta 36 con la cuenta del juego (lo corre armar-v2.sh, antes de puesto-oficial.ts)
+node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json  # (08/12) All-Star de 1931-1989: los de los premios y el resto hasta 36 (desde la v3.6.10, por el OVR del año: los 12 mejores siempre y el resto por línea, 4 arqueros; ESTRELLAS=cuenta, con la cuenta del juego como antes) (lo corre armar-v2.sh, antes de puesto-oficial.ts)
 python3 tools/argentina/estrellas-historicas.py PRE.json ARCHIVO.json SALIDA.json [INFORME.md]  # (08/12) Estrellas que el juego elegiría en 1931-1989 (2,5 × EWA + WS, los 36 mejores); PRE = colleges.json del armado (antes de puesto-oficial.ts)
 python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
 node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
 python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md [--todos|--puesto|--equipos]  # (10/12) foto y dorsal (también en cada temporada) de los ganadores de BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante: avisarle al usuario lo que falte; con --puesto, los de los premios por puesto (STR, WNG, N10, MID, FB, CB), agrupados por premio; con --equipos (11/12), los de los equipos ideales (TOTS-A, TOTS-M, TOTS-D)
-python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17)
+python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17; reglas nuevas desde la v3.6.10; en pausa: no correrlo sin pedido)
+node tools/argentina/en-pausa.ts ENTRADA.json SALIDA.json  # (11/12, v3.6.10) saca del archivo a los retirados en pausa (retirados/en-pausa.json: las 30 leyendas sin anuario y los 12 de la planilla; copia exacta en en-pausa-2026-12-11.json), los parientes que los nombraban, y pasa sus números retirados (EST #11 a Juan Ramón Verón) (lo corre armar-v2.sh después de premios-a-mano.ts)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4|5] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); --tanda 5, los que solo jugaron en 1931 (v3.6.0); todas con --formaciones y, desde la v3.6.0, con --1931; tarda 1 minuto; las cinco a la vez, en paralelo)
 python3 tools/argentina/analisis-ovr.py [INFORME.md]  # (11/12) análisis del OVR de los históricos, en lugar de la jerarquía: pases de gol 1931-1966, lista mundial y la revisión de Claude (historicos/analisis-ovr-revision.json, con el porqué) → historicos/analisis-ovr.json, que historicos-tanda.py suma a cada temporada antes del suavizado; después, rehacer las tandas (control-previo.ts frena si no); informe: fase3/analisis-ovr-2026-12-11.md
 ```
@@ -209,13 +213,17 @@ los nombres de `equipos.csv`; desde la v3.5.3), y al final
 `premios-a-mano.ts` (borra los premios de la base y carga los de
 `premios/a-mano.json`; desde la v3.5.2; al final desde la v3.5.4, porque la
 página de cada temporada guarda el pid de los ganadores y los históricos lo
-reciben en el paso anterior), `avanzadas.ts` (desde el 10/12, borrador v.3.6.5.12: las estadísticas
+reciben en el paso anterior), `en-pausa.ts` (desde la v3.6.10: saca a los
+42 retirados en pausa; antes de las avanzadas y las Estrellas, que así no los
+cuentan), `avanzadas.ts` (desde el 10/12, borrador v.3.6.5.12: las estadísticas
 avanzadas de 1931-1989 calculadas como el juego, con el club entero, los
 rivales del cara a cara y la diferencia real del club; informe al final de
 `fase3/estadisticas-avanzadas-retirados-2026-12-10.md`), `estrellas.ts` (desde el 08/12: All-Star de
 1931-1989 a los ganadores de BDO, FMVP, TOTS-A, TOTS-M, TOTS-D, Golden Boot,
 Golden Glove y Playmaker (hasta el 10/12, salvo Veiga 1948), y el resto hasta 36 por año con
-la cuenta del juego, 2,5 × EWA + WS), `puesto-oficial.ts` (desde la v3.5.17:
+la cuenta del juego, 2,5 × EWA + WS; desde la v3.6.10, por el OVR del año: los
+12 mejores con un tercio de los partidos entran siempre y el resto se reparte
+por línea, con 4 arqueros; `ESTRELLAS=cuenta` arma como antes), `puesto-oficial.ts` (desde la v3.5.17:
 el puesto que el juego muestra a un retirado es el de las temporadas que más
 EWA suman, y en fútbol el EWA es casi siempre negativo; sube lo justo el EWA
 de las temporadas de su puesto de carrera, que el EWA no se usa en nada más;
@@ -262,7 +270,14 @@ completa de retirados y leyendas (todas las columnas del juego, inventadas
 pero coherentes, con "gemelos" de las ligas simuladas):
 `fase3/modelo-carrera-2026-12-02.md` (propuesta; `fase3/columnas-motor.py` y
 `columnas-analisis.py`). Las 64 leyendas de la base, en
-`data/argentina/leyendas.json` (por ahora, sus rasgos). Planilla de los
+`data/argentina/leyendas.json` (por ahora, sus rasgos). **Desde la v3.6.10,
+42 retirados fuera del archivo, en pausa** (el usuario, 11/12: "No los pases
+a la misma escala; es más, borralos. (Guardándolos en alguna parte del
+repositorio para luego volver sobre ellos)"): las 30 leyendas de la base sin
+anuario (Riquelme, Juan Sebastián Verón, Tévez...) y los 12 retirados de la
+planilla de libres; lista en `retirados/en-pausa.json` (la aplica
+`en-pausa.ts`), copia exacta en `retirados/en-pausa-2026-12-11.json`; para
+volver a cargarlos, TRASPASO §7, 18. Planilla de los
 anuarios 1967-1989 (parte 2, sin goles por partido ni formaciones, que vienen
 en la parte 3): `tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx`;
 control propio con `tools/argentina/anuarios-verificar.py`, recuento de
@@ -964,6 +979,18 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   o más, y después de 1989 por nivel por titularidades), inducidos cinco
   años después del retiro; reglas y dudas en `salon-de-la-fama/LEEME.md`.
   Con cada versión: `salon-de-la-fama.py ARCHIVO` tiene que dar 0 cambios.
+  **Desde la v3.6.10** (el usuario, 11/12: "No hay reglas estrictas para el
+  HOF – te doy total libertad creativa"), reglas nuevas: puntaje de carrera
+  = 3 por Estrella + premios (BDO 10, DPOY 6, los de puesto y el Guante 5,
+  FMVP, Golden Boot y Playmaker 3, equipos ideales 2...) + 1 por título + 4
+  por lista mundial y 2 por podio + 1,5 por punto de nivel (sus 5 mejores
+  OVR) arriba de 60; 115 lugares, el 75 % por línea según las titularidades
+  y el resto a los mejores de cualquier línea, más los de dos listas
+  mundiales o un podio: 117 miembros (el de la v3.6.9, 139, en
+  `salon-de-la-fama/miembros-hasta-v3.6.9.json`). Cada miembro lleva su pid
+  (el armado lo busca por pid si el nombre o el nacimiento coinciden; si no,
+  por nombre y nacimiento). Sin puertas de jerarquía ni de leyendas. Después
+  de la v3.6.10, otra vez en pausa (modo lote, punto 4).
 - Configuración de la liga que el usuario cambia en el juego (Salón de la
   Fama, traspasos de la IA, expansión, etc.): `desde-juego.ts` la muestra al
   final ("configuración") y NO la escribe: pasarla a mano a
@@ -1045,6 +1072,12 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   - Clubes que no están en el archivo: hiato (esos años no se cargan).
   - Partidos de segunda división o menos: no se cargan (el usuario, 10/12;
     `esAscenso` en `libres.ts`; quedan en `carreras/*.json`).
+  - Las copas (Copa Argentina, Libertadores, Sudamericana...) todavía se
+    suman (`libres.ts` toma todas las competiciones de un club del
+    archivo); el usuario, 11/12: "creo que sigue contando cosas como
+    partidos de copas nacionales e internacionales" (Andujar: 478 en el
+    archivo, 394 solo con la liga). Arreglarlo al volver los 12 de la pausa
+    (TRASPASO §7, 18; pregunta: ¿la Copa de la Liga cuenta como liga?).
   - Temporadas partidas: el año en que terminan (09/10 → 2010).
   - Por ahora, carrera solo para los retirados (cargar los años reales de
     un activo le cierra el Salón de la Fama). Una fila puede ir solo con

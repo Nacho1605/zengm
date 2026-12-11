@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios avanzadas estrellas puesto salon escudos)
+PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios pausa avanzadas estrellas puesto salon escudos)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -96,6 +96,13 @@ corre pid && node "$dir/tools/argentina/camadas-futuras.ts" pid "$tmp/eventos.js
 # paso anterior
 corre premios && node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "$tmp/premios.json"
 
+# Jugadores en pausa (desde el 11/12/2026, retirados/en-pausa.json): salen del
+# archivo las 30 leyendas de la base que jugaron después de los anuarios y los
+# 12 retirados de la planilla de libres (el usuario: "borralos (guardándolos en
+# alguna parte del repositorio...)"; copia en retirados/en-pausa-2026-12-11.json).
+# Después de los pid y de los premios: los demás conservan su pid
+corre pausa && node "$dir/tools/argentina/en-pausa.ts" "$tmp/premios.json" "$tmp/pausa.json"
+
 # Estrellas (All-Star) de 1931-1989 (desde el 08/12/2026): los ganadores de
 # BDO, FMVP, equipos ideales, Golden Boot, Golden Glove y Playmaker, y el
 # resto hasta 36 con la cuenta del juego (2,5 × EWA + WS). Antes del puesto
@@ -104,7 +111,7 @@ corre premios && node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "
 # (desde el 10/12/2026: PER, EWA, WS, BPM, VORP, ORtg, DRtg, porcentajes,
 # +/- y On/Off, con el club entero y sus rivales del cara a cara); antes de
 # las Estrellas, que usan el EWA y las WS
-corre avanzadas && node "$dir/tools/argentina/conversion/avanzadas.ts" "$tmp/premios.json" "$tmp/avanzadas.json"
+corre avanzadas && node "$dir/tools/argentina/conversion/avanzadas.ts" "$tmp/pausa.json" "$tmp/avanzadas.json"
 
 corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/avanzadas.json" "$tmp/estrellas.json"
 

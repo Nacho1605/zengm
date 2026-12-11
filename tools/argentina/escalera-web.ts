@@ -232,7 +232,13 @@ equipos.push({
 // la liga del usuario de 2023); edad: al retirarse; PJ, G y A: los de su
 // carrera cargada (todas las competiciones), si la hay. Solo rasgos: el OVR
 // de un retirado se ve con su carrera, no en la escalera.
-const leyendas = leer(new URL("leyendas.json", dir)).jugadores;
+// En pausa desde la v3.6.10 (retirados/en-pausa.json): las 30 leyendas de la
+// base sin anuario y los 12 retirados de la planilla, fuera del archivo y de
+// la escalera
+const PAUSA = leer(new URL("retirados/en-pausa.json", dir)).jugadores;
+const pidsPausa = new Set<number>(PAUSA.map((j: any) => j.pid));
+const clavesPausa = new Set<string>(PAUSA.map((j: any) => `${norm(j.nombre)}|${j.nacimiento}`));
+const leyendas = leer(new URL("leyendas.json", dir)).jugadores.filter((e: any) => !pidsPausa.has(e.pid));
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 const ret: any[] = [];
 const agregarRetirado = (p: any, n: string, a: string, pos: string, rasgos: string[], carrera: string | null, totales?: { pj: number; gol: number }) => {
@@ -289,6 +295,9 @@ const agregarRetirado = (p: any, n: string, a: string, pos: string, rasgos: stri
 };
 for (const e of libres.filter((e: any) => e.retirado)) {
 	const nac = e.nuevoNacimiento ?? e.nacimiento;
+	if (clavesPausa.has(`${norm(`${e.nombre} ${e.apellido}`)}|${nac}`)) {
+		continue;
+	}
 	const ps = L.players.filter(
 		(p: any) => norm(`${p.firstName} ${p.lastName}`) === norm(`${e.nombre} ${e.apellido}`) && p.born.year === nac && p.tid === -3,
 	);

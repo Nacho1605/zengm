@@ -1,9 +1,11 @@
-# Salón de la Fama propio (desde la v3.5.17). El usuario, 07/12/2026: "Borrar
-# el Hall of Fame de todos los jugadores que lo tienen en el archivo en este
-# momento (armar una lista en el repositorio con sus nombres para no
-# olvidarlos). Acto seguido, armar tu propio Hall of Fame con los jugadores
-# que tenemos cargados en el archivo hasta el momento. Te doy libertad
-# creativa."
+# Salón de la Fama propio (desde la v3.5.17; reglas nuevas desde la v3.6.10).
+# El usuario, 07/12/2026: "Borrar el Hall of Fame de todos los jugadores que
+# lo tienen en el archivo en este momento (armar una lista en el repositorio
+# con sus nombres para no olvidarlos). Acto seguido, armar tu propio Hall of
+# Fame con los jugadores que tenemos cargados en el archivo hasta el momento.
+# Te doy libertad creativa." El 11/12 (v3.6.10): "descongeles el Salón de la
+# Fama solo por este mensaje. No hay reglas estrictas para el HOF – te doy
+# total libertad creativa."
 #
 #   python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]
 #
@@ -14,27 +16,28 @@
 # compara con la lista guardada (control de cada versión: tiene que salir
 # igual).
 #
-# Las cuatro puertas (detalle en salon-de-la-fama/LEEME.md):
-# 1. Carrera (100 lugares): puntaje = premios + títulos + nivel por
-#    titularidades, con los pesos de la fórmula del GOAT (v3.5.14), pero el
-#    nivel es el OVR real (promedio de sus 5 mejores temporadas) y no el
-#    estimado con estadísticas. Los 100 lugares se reparten entre las 7
-#    líneas según las titularidades de toda la historia de cada una (lo
-#    parejo, la misma vara del GOAT): cada línea entra en el Salón con el peso
-#    que tuvo en la cancha.
-# 2. Jerarquía: los que tienen jerarquía positiva (historicos/jerarquia.json:
-#    lo que los números no ven; los que el usuario puso "entre los que
-#    descollaban").
-# 3. Leyendas de la base con 62 o más (leyendas.json): muchas brillaron
-#    después de 1989, años que el archivo no tiene (sin carrera ni premios).
-# 4. Carrera después de 1989 (sin premios cargados todavía): nivel por
-#    titularidades entre los 30 mejores de la historia.
-# Inducción: cinco años después del retiro (como los salones de verdad), a
-# lo sumo la última temporada jugada (2025), o la del retiro si es después.
+# Reglas desde la v3.6.10 (detalle en salon-de-la-fama/LEEME.md, con las de
+# antes en la historia):
+# - Puntaje de carrera = 3 por cada Estrella (All-Star: los 36 mejores de cada
+#   año, por línea) + los premios (BDO 10; DPOY 6; los de puesto y el Golden
+#   Glove 5; FMVP, Golden Boot y Playmaker 3; equipos ideales 2; ROY 1; MIP,
+#   SUB y All-Rookie 0,5) + 1 por título + 4 por cada lista mundial (los 23
+#   mejores del mundo de ese año) y 2 más por cada podio + 1,5 por cada punto
+#   de nivel (promedio de sus 5 mejores OVR) por encima de 60.
+# - 115 lugares: el 75 % se reparte entre las 7 líneas según lo que jugó cada
+#   una en toda la historia (titularidades), así ninguna queda afuera; el
+#   resto, a los mejores puntajes de cualquier línea.
+# - Además, los que estuvieron en dos listas mundiales o en un podio: lo que
+#   el mundo vio de ellos alcanza.
+# - Inducción: cinco años después del retiro (como en los salones de verdad),
+#   a lo sumo la última temporada jugada (2025), o la del retiro si es
+#   después.
+# Hasta la v3.6.9, las cuatro puertas (carrera con los pesos del GOAT de la
+# v3.5.14, jerarquía positiva, leyendas de la base con 62 o más y después de
+# 1989); la herramienta de entonces: git show ed6636e3:tools/argentina/salon-de-la-fama.py
 import json
 import sys
-import unicodedata
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ARCHIVO = sys.argv[1]
@@ -44,94 +47,48 @@ DATOS = RAIZ / "data/argentina"
 SALIDA = DATOS / "salon-de-la-fama/miembros.json"
 CUADRO = DATOS / "salon-de-la-fama/miembros.md"
 
-LUGARES = 100
-LEYENDA_MIN = 62
-TOP_DESPUES = 30
+LUGARES = 115
+PISO = 0.75
 ESPERA = 5
+ESTRELLA = 3
+TITULO = 1
+LISTA = 4
+PODIO = 2
+NIVEL = 1.5
+NIVEL_DESDE = 60
 
-# Pesos de los premios: los de la fórmula del GOAT (v3.5.14)
+# Pesos de los premios (por el nombre corto del archivo)
 PESOS = {
-    "Ballon d'Or": 10,
-    "Defender of the Year": 8,
-    "Center-Back of the Year": 7,
-    "Full-Back of the Year": 7,
-    "Midfielder of the Year": 7,
-    "Winger of the Year": 7,
-    "Golden Glove": 4,
-    "Number 10 of the Year": 4,
-    "Striker of the Year": 4,
-    "All-Midfield": 3,
-    "All-Defense": 2,
-    "All-Attack": 2,
-    "Finals MVP": 2,
-    "Liguilla MVP": 2,
-    "Golden Boot": 1,
-    "Playmaker of the Year": 1,
-    "Breakthrough of the Year": 1,
-    "Super Sub of the Year": 1,
-    "Most Improved Player": 1,
-    "All-Rookie": 0.5,
+    "BDO": 10,
+    "DPOY": 6,
+    "CB": 5,
+    "FB": 5,
+    "MID": 5,
+    "WNG": 5,
+    "N10": 5,
+    "STR": 5,
+    "GoldenGlove": 5,
+    "FMVP": 3,
+    "GoldenBoot": 3,
+    "PlaymakerAward": 3,
+    "TOTSA": 2,
+    "TOTSM": 2,
+    "TOTSD": 2,
+    "ROY": 1,
+    "MIP": 0.5,
+    "SUB": 0.5,
+    "AllRookie": 0.5,
 }
-CORTO = {
-    "Ballon d'Or": "BDO",
-    "Defender of the Year": "DPOY",
-    "Center-Back of the Year": "CB",
-    "Full-Back of the Year": "FB",
-    "Midfielder of the Year": "MID",
-    "Winger of the Year": "WNG",
-    "Golden Glove": "Golden Glove",
-    "Number 10 of the Year": "N10",
-    "Striker of the Year": "STR",
-    "All-Midfield": "TOTS-M",
-    "All-Defense": "TOTS-D",
-    "All-Attack": "TOTS-A",
-    "Finals MVP": "FMVP",
-    "Liguilla MVP": "LMVP",
-    "Golden Boot": "Golden Boot",
-    "Playmaker of the Year": "Playmaker",
-    "Breakthrough of the Year": "ROY",
-    "Super Sub of the Year": "SUB",
-    "Most Improved Player": "MIP",
-    "All-Rookie": "All-Rookie",
-}
-TITULO = 3
+# Como se escriben en las listas del usuario
+VISTA = {"GoldenGlove": "Golden Glove", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "TOTSA": "TOTS-A", "TOTSM": "TOTS-M", "TOTSD": "TOTS-D", "AllRookie": "All-Rookie"}
 LINEA = {"C": "ARQ", "FC": "CEN", "PF": "CEN", "GF": "LAT", "G": "MED", "SG": "MED", "PG": "MED-OF", "SF": "EXT", "F": "DEL"}
 LINEAS = ["ARQ", "CEN", "LAT", "MED", "MED-OF", "EXT", "DEL"]
-
-
-def sin_tildes(s):
-    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
-
 
 d = json.load(open(ARCHIVO))
 temporada = d["gameAttributes"]["season"]
 if isinstance(temporada, list):
     temporada = temporada[-1]["value"]
 ULTIMA = temporada - 1
-
-leyendas = {e["pid"]: e for e in json.load(open(DATOS / "leyendas.json"))["jugadores"]}
-
-# Jerarquía: por el nombre del anuario; las leyendas, por su pid, y los
-# demás, por el nombre y el apellido de su tanda y su nacimiento (desde la
-# v3.5.18: el de historicos/desde-juego.json, si el usuario lo cambió; el
-# homónimo que no es el primero no lleva la jerarquía, como en
-# historicos-tanda.py)
-jer = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
-desde_juego = json.load(open(DATOS / "historicos/desde-juego.json"))["jugadores"]
-jer_pid = {}
-jer_nombre = {}
-for e in leyendas.values():
-    if e.get("nombreAnuario") in jer:
-        jer_pid[e["pid"]] = jer[e["nombreAnuario"]]["jerarquia"]
-for f in sorted((DATOS / "historicos").glob("tanda-*.json")):
-    t = json.load(open(f))
-    for e in t if isinstance(t, list) else t["jugadores"]:
-        k_jer = f"{e.get('anuario')}#{e['homonimo']}" if (e.get("homonimo") or 1) > 1 else e.get("anuario")
-        if k_jer in jer and "pid" not in e:
-            n = " ".join(x for x in (e["nombre"], e["apellido"]) if x)
-            clave = f"{n} ({e['nacimiento']})" if e.get("homonimo") else n
-            nac = desde_juego.get(clave, {}).get("nacimiento", e["nacimiento"])
-            jer_nombre[(sin_tildes(n), nac)] = jer[k_jer]["jerarquia"]
 
 ret = []
 for p in d["players"]:
@@ -141,69 +98,90 @@ for p in d["players"]:
     ovrs = sorted((r["ovr"] for r in p["ratings"] if r.get("season") is not None), reverse=True)
     filas = [s for s in p["stats"] if s["tid"] >= 0 and not s.get("playoffs")]
     temporadas = sorted({s["season"] for s in filas})
-    premios = Counter(a.get("name") or a.get("type") for a in p.get("awards", []))
-    nivel = sum(ovrs[:5]) / len(ovrs[:5]) if ovrs else 0
-    gs = sum(s.get("gs", 0) for s in filas)
-    o = {
-        "pid": p["pid"],
-        "nombre": nombre,
-        "nacimiento": p["born"]["year"],
-        "pos": p["pos"],
-        "linea": LINEA[p["pos"]],
-        "nivel": nivel,
-        "gs": gs,
-        "desde": temporadas[0] if temporadas else None,
-        "hasta": temporadas[-1] if temporadas else None,
-        "retiro": p.get("retiredYear"),
-        "titulos": premios.get("Won Championship", 0),
-        "premios": {CORTO[k]: v for k, v in premios.items() if k in PESOS},
-        "leyenda": leyendas.get(p["pid"]),
-    }
-    o["p_premios"] = sum(PESOS[k] * v for k, v in premios.items() if k in PESOS)
+    premios = Counter(a["shortName"] for a in p.get("awards", []) if a.get("shortName") in PESOS)
+    tipos = Counter(a.get("type") for a in p.get("awards", []) if a.get("type"))
+    ret.append(
+        {
+            "pid": p["pid"],
+            "nombre": nombre,
+            "nacimiento": p["born"]["year"],
+            "pos": p["pos"],
+            "linea": LINEA[p["pos"]],
+            "nivel": sum(ovrs[:5]) / len(ovrs[:5]) if ovrs else 0,
+            "gs": sum(s.get("gs", 0) for s in filas),
+            "desde": temporadas[0] if temporadas else None,
+            "hasta": temporadas[-1] if temporadas else None,
+            "retiro": p.get("retiredYear"),
+            "estrellas": tipos.get("All-Star", 0),
+            "titulos": tipos.get("Won Championship", 0),
+            "premios": dict(premios),
+            "listas": [],
+        }
+    )
+
+# Listas mundiales: las del análisis del OVR (historicos/analisis-ovr.json,
+# por la clave del anuario), llevadas a cada retirado por su nombre y sus
+# temporadas (no por el nacimiento: el usuario corrigió el de varios en el
+# juego); el que no se puede ubicar sin dudas frena
+analisis = json.load(open(DATOS / "historicos/analisis-ovr.json"))["jugadores"]
+por_nombre = defaultdict(list)
+for o in ret:
+    por_nombre[o["nombre"]].append(o)
+ubicadas = 0
+for f in sorted((DATOS / "historicos").glob("tanda-*.json")):
+    for e in json.load(open(f))["jugadores"]:
+        hom = e.get("homonimo") or 1
+        clave = f"{e['anuario']}#{hom}" if hom > 1 else e["anuario"]
+        listas = analisis.get(clave, {}).get("listas")
+        if not listas:
+            continue
+        n = " ".join(x for x in (e["nombre"], e["apellido"]) if x)
+        ss = [t["temporada"] for t in e["temporadas"]]
+        c = por_nombre.get(n, [])
+        if len(c) > 1:
+            c = [o for o in c if o["desde"] is not None and o["desde"] <= max(ss) and o["hasta"] >= min(ss)] or c
+        if len(c) > 1:
+            c = [o for o in c if abs(o["desde"] - min(ss)) <= 1] or c
+        if len(c) != 1:
+            raise SystemExit(f"{n} ({clave}): {len(c)} retirados posibles para sus listas mundiales")
+        c[0]["listas"] = listas
+        ubicadas += 1
+
+for o in ret:
+    o["podios"] = sum(1 for x in o["listas"] if "º" in x)
+    o["p_estrellas"] = ESTRELLA * o["estrellas"]
+    o["p_premios"] = sum(PESOS[k] * v for k, v in o["premios"].items())
     o["p_titulos"] = TITULO * o["titulos"]
-    o["p_nivel"] = 0.05 * max(nivel - 45, 0) ** 1.5 * min(gs, 700) / 100
-    o["puntaje"] = o["p_premios"] + o["p_titulos"] + o["p_nivel"]
-    if p["pid"] in jer_pid:
-        o["jerarquia"] = jer_pid[p["pid"]]
-    elif o["leyenda"] is None and (sin_tildes(nombre), p["born"]["year"]) in jer_nombre:
-        o["jerarquia"] = jer_nombre[(sin_tildes(nombre), p["born"]["year"])]
-    ret.append(o)
+    o["p_listas"] = LISTA * len(o["listas"]) + PODIO * o["podios"]
+    o["p_nivel"] = NIVEL * max(0, o["nivel"] - NIVEL_DESDE)
+    o["puntaje"] = o["p_estrellas"] + o["p_premios"] + o["p_titulos"] + o["p_listas"] + o["p_nivel"]
 
 claves = Counter((o["nombre"], o["nacimiento"]) for o in ret)
-ret.sort(key=lambda o: (-o["puntaje"], -o["p_nivel"], o["pid"]))
+ret.sort(key=lambda o: (-o["puntaje"], -o["nivel"], o["pid"]))
 
-# 1. Carrera: lugares por línea según las titularidades de cada una
+# Pisos por línea: el 75 % de los lugares, según las titularidades de cada
+# línea en toda la historia
 gs_linea = Counter()
 for o in ret:
     gs_linea[o["linea"]] += o["gs"]
 total = sum(gs_linea.values())
-cuota = {L: LUGARES * gs_linea[L] / total for L in LINEAS}
-cupos = {L: int(cuota[L]) for L in LINEAS}
-for L in sorted(LINEAS, key=lambda L: -(cuota[L] - cupos[L]))[: LUGARES - sum(cupos.values())]:
-    cupos[L] += 1
+pisos = {L: round(PISO * LUGARES * gs_linea[L] / total) for L in LINEAS}
 
 miembros = {}
 for L in LINEAS:
-    for i, o in enumerate([o for o in ret if o["linea"] == L][: cupos[L]]):
-        miembros[o["pid"]] = (o, "carrera", f"{i + 1}.º de su línea")
-
-# 2. Jerarquía positiva
+    for i, o in enumerate([o for o in ret if o["linea"] == L][: pisos[L]]):
+        miembros[o["pid"]] = (o, "línea", f"{i + 1}.º de su línea")
+# El resto de los lugares, a los mejores puntajes de cualquier línea
+for i, o in enumerate(ret):
+    if len(miembros) >= LUGARES:
+        break
+    if o["pid"] not in miembros:
+        miembros[o["pid"]] = (o, "general", f"{i + 1}.º de la historia")
+corte = min(o["puntaje"] for o, _, _ in miembros.values())
+# Dos listas mundiales o un podio
 for o in ret:
-    if o.get("jerarquia", 0) > 0 and o["pid"] not in miembros:
-        miembros[o["pid"]] = (o, "jerarquía", f"jerarquía +{o['jerarquia']}")
-
-# 3. Leyendas de la base con 62 o más
-for o in ret:
-    if o["leyenda"] is not None and o["leyenda"]["ovr"] >= LEYENDA_MIN and o["pid"] not in miembros:
-        miembros[o["pid"]] = (o, "leyenda", f"leyenda de la base, {o['leyenda']['ovr']}")
-
-# 4. Después de 1989, sin premios cargados: nivel por titularidades entre los
-# 30 mejores de la historia
-por_nivel = sorted(ret, key=lambda o: -o["p_nivel"])
-corte_nivel = por_nivel[TOP_DESPUES - 1]["p_nivel"]
-for i, o in enumerate(por_nivel[:TOP_DESPUES]):
-    if o["leyenda"] is None and (o["hasta"] or 0) > 1989 and o["pid"] not in miembros:
-        miembros[o["pid"]] = (o, "después de 1989", f"{i + 1}.º de la historia en nivel por titularidades")
+    if o["pid"] not in miembros and (len(o["listas"]) >= 2 or o["podios"] >= 1):
+        miembros[o["pid"]] = (o, "lista mundial", (f"{len(o['listas'])} listas mundiales" if len(o["listas"]) > 1 else "1 lista mundial") + (f", {o['podios']} en el podio" if o["podios"] else ""))
 
 lista = []
 for o, via, por in miembros.values():
@@ -213,6 +191,7 @@ for o, via, por in miembros.values():
         {
             "nombre": o["nombre"],
             "nacimiento": o["nacimiento"],
+            "pid": o["pid"],
             "puesto": o["pos"],
             "linea": o["linea"],
             "puerta": via,
@@ -223,11 +202,11 @@ for o, via, por in miembros.values():
     )
 lista.sort(key=lambda m: (m["induccion"], -m["puntaje"], m["nombre"]))
 
-datos = {o["pid"]: o for o in ret}
-por_clave = {(o["nombre"], o["nacimiento"]): o for o in ret}
+por_pid = {o["pid"]: o for o in ret}
+lugar = {o["pid"]: i + 1 for i, o in enumerate(ret)}
 
-print(f"{len(ret)} retirados; {len(lista)} miembros")
-print("Lugares por línea (carrera):", ", ".join(f"{L} {cupos[L]}" for L in LINEAS))
+print(f"{len(ret)} retirados ({ubicadas} con listas mundiales); {len(lista)} miembros")
+print("Pisos por línea:", ", ".join(f"{L} {pisos[L]}" for L in LINEAS), f"(corte de los lugares generales: {corte:.1f})")
 print("Por puerta:", dict(Counter(m["puerta"] for m in lista)))
 print("Por línea:", dict(Counter(m["linea"] for m in lista)))
 print("Por década de inducción:", sorted(Counter(m["induccion"] // 10 * 10 for m in lista).items()))
@@ -235,15 +214,31 @@ for L in LINEAS:
     fuera = [o for o in ret if o["linea"] == L and o["pid"] not in miembros][:3]
     print(f"  {L}: primeros afuera: " + "; ".join(f"{o['nombre']} {o['puntaje']:.1f}" for o in fuera))
 
+
+def lo_que_peso(o):
+    partes = []
+    if o["estrellas"]:
+        partes.append(f"{o['estrellas']} Estrella{'s' if o['estrellas'] > 1 else ''}")
+    prem = sorted(o["premios"].items(), key=lambda kv: (-PESOS[kv[0]] * kv[1], kv[0]))
+    if prem:
+        partes.append(", ".join(f"{VISTA.get(k, k)} {v}" if v > 1 else VISTA.get(k, k) for k, v in prem))
+    if o["titulos"]:
+        partes.append(f"{o['titulos']} título{'s' if o['titulos'] > 1 else ''}")
+    if o["listas"]:
+        partes.append(f"lista mundial {', '.join(o['listas'])}")
+    partes.append(f"nivel {o['nivel']:.1f}")
+    return "; ".join(partes)
+
+
 if ESCRIBIR:
     SALIDA.parent.mkdir(exist_ok=True)
     nota = (
-        "Salón de la Fama propio (desde la v3.5.17; el usuario, 07/12/2026: 'armar tu propio Hall of Fame con "
-        "los jugadores que tenemos cargados en el archivo hasta el momento. Te doy libertad creativa'). Lo arma "
-        "tools/argentina/salon-de-la-fama.py y lo aplica tools/argentina/salon-de-la-fama.ts al armar (borra el "
-        "que había y pone hof y el premio 'Inducted into the Hall of Fame' con la temporada de 'induccion'). "
-        "Reglas en salon-de-la-fama/LEEME.md. Se busca por nombre y año de nacimiento; para sumar a alguien a "
-        "mano, una entrada con nombre, nacimiento, induccion y puerta 'usuario'."
+        "Salón de la Fama propio (desde la v3.5.17; reglas nuevas desde la v3.6.10: el usuario, 11/12/2026, 'No hay "
+        "reglas estrictas para el HOF – te doy total libertad creativa'). Lo arma tools/argentina/salon-de-la-fama.py "
+        "y lo aplica tools/argentina/salon-de-la-fama.ts al armar (borra el que había y pone hof y el premio "
+        "'Inducted into the Hall of Fame' con la temporada de 'induccion'). Reglas en salon-de-la-fama/LEEME.md. Se "
+        "busca por pid (si el nombre o el nacimiento coinciden) o, si no, por nombre y año de nacimiento; para sumar "
+        "a alguien a mano, una entrada con nombre, nacimiento, induccion y puerta 'usuario'."
     )
     json.dump({"_nota": nota, "miembros": lista}, open(SALIDA, "w"), ensure_ascii=False, indent="\t")
     SALIDA.open("a").write("\n")
@@ -254,19 +249,15 @@ if ESCRIBIR:
         filas.append("| Jugador | Años | Puerta | Puntaje | Inducción | Lo que pesó |")
         filas.append("|---|---|---|---|---|---|")
         for m in ms:
-            o = por_clave[(m["nombre"], m["nacimiento"])]
-            prem = ", ".join(f"{k} {v}" if v > 1 else k for k, v in sorted(o["premios"].items(), key=lambda kv: -PESOS[next(a for a, c in CORTO.items() if c == kv[0])] * kv[1]))
+            o = por_pid[m["pid"]]
             anios = f"{o['desde']}-{o['hasta']}" if o["desde"] else "sin carrera en el archivo"
-            pesa = []
-            if prem:
-                pesa.append(prem)
-            if o["titulos"]:
-                pesa.append(f"{o['titulos']} título{'s' if o['titulos'] > 1 else ''}")
-            if o["gs"]:
-                pesa.append(f"{o['gs']} titularidades, nivel {o['nivel']:.1f}")
-            if m["puerta"] != "carrera":
-                pesa.append(m["por"])
-            filas.append(f"| {m['nombre']} ({m['nacimiento']}) | {anios} | {m['puerta']} | {m['puntaje']} | {m['induccion']} | {'; '.join(pesa)} |")
+            filas.append(
+                f"| {m['nombre']} ({m['nacimiento']}) | {anios} | {m['puerta']} ({m['por']}) | {m['puntaje']} | {m['induccion']} | {lo_que_peso(o)} |"
+            )
+    filas.append("\n## Los primeros afuera de cada línea\n")
+    for L in LINEAS:
+        fuera = [o for o in ret if o["linea"] == L and o["pid"] not in miembros][:5]
+        filas.append(f"- **{L}:** " + "; ".join(f"{o['nombre']} ({o['nacimiento']}) {o['puntaje']:.1f}, {lugar[o['pid']]}.º" for o in fuera))
     CUADRO.write_text(
         "# Salón de la Fama: los miembros\n\n"
         "Lo escribe `tools/argentina/salon-de-la-fama.py --escribir` (reglas en `LEEME.md`). Por línea, de mayor "

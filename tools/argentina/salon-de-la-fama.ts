@@ -5,9 +5,10 @@
 // Hall of Fame"; la lista de los 32 quedó en
 // data/argentina/salon-de-la-fama/salon-de-la-base-2023.md) y pone a los de
 // data/argentina/salon-de-la-fama/miembros.json (los elige
-// salon-de-la-fama.py), con la temporada de su inducción. Busca por nombre y
-// año de nacimiento entre los retirados; frena si no encuentra a alguno o si
-// hay dos.
+// salon-de-la-fama.py), con la temporada de su inducción. Busca entre los
+// retirados por el pid (desde la v3.6.10, si el nombre o el nacimiento
+// coinciden: así no se pierde al que el usuario le corrige uno de los dos en
+// el juego) o, si no, por nombre y año de nacimiento.
 //
 // Uso: node tools/argentina/salon-de-la-fama.ts ENTRADA.json SALIDA.json
 // SALON=base arma con el de la base (como la v3.5.16)
@@ -32,6 +33,7 @@ const { miembros } = JSON.parse(
 
 let borrados = 0;
 const porClave = new Map<string, any[]>();
+const porPid = new Map<number, any>();
 for (const p of L.players) {
 	if (p.hof || (p.awards ?? []).some((a: any) => a.type === TIPO)) {
 		borrados += 1;
@@ -43,6 +45,7 @@ for (const p of L.players) {
 	if (p.tid === -3) {
 		const clave = `${`${p.firstName} ${p.lastName}`.trim()} (${p.born.year})`;
 		porClave.set(clave, [...(porClave.get(clave) ?? []), p]);
+		porPid.set(p.pid, p);
 	}
 }
 
@@ -50,7 +53,12 @@ const errores: string[] = [];
 const porPuerta = new Map<string, number>();
 for (const m of miembros) {
 	const clave = `${m.nombre} (${m.nacimiento})`;
-	const ps = porClave.get(clave) ?? [];
+	const porSuPid = m.pid === undefined ? undefined : porPid.get(m.pid);
+	const ps =
+		porSuPid &&
+		(`${porSuPid.firstName} ${porSuPid.lastName}`.trim() === m.nombre || porSuPid.born.year === m.nacimiento)
+			? [porSuPid]
+			: (porClave.get(clave) ?? []);
 	if (ps.length !== 1) {
 		errores.push(`${clave}: ${ps.length === 0 ? "no está entre los retirados" : `hay ${ps.length}`}`);
 		continue;

@@ -1,0 +1,284 @@
+{
+	"_nota": "Jugadores que salen del archivo por pedido del usuario (11/12/2026: 'No los pases a la misma escala; es más, borralos. (Guardándolos en alguna parte del repositorio para luego volver sobre ellos)'): las 30 leyendas de la base que no están en los anuarios (jugaron después de 1989) y los 12 retirados de la planilla de libres. Los saca tools/argentina/en-pausa.ts al armar, después de los premios: el pid de los demás no cambia. Copia completa de cada uno, tal como estaba en la v3.6.9 (con sus parientes y sus números retirados): retirados/en-pausa-2026-12-11.json. Sus datos de siempre siguen donde estaban (leyendas.json, libres-2026.json, carreras/). Para que vuelva uno: sacarlo de esta lista.",
+	"desde": "2026-12-11",
+	"jugadores": [
+		{
+			"pid": 2146,
+			"nombre": "Agustín Orión",
+			"nacimiento": 1982,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2132,
+			"nombre": "Carlos Tévez",
+			"nacimiento": 1984,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2141,
+			"nombre": "Claudio Morel Rodríguez",
+			"nacimiento": 1979,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2134,
+			"nombre": "Diego Milito",
+			"nacimiento": 1980,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2138,
+			"nombre": "Fernando Gago",
+			"nacimiento": 1987,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2133,
+			"nombre": "Gabriel Milito",
+			"nacimiento": 1981,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2139,
+			"nombre": "Hugo Ibarra",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2144,
+			"nombre": "Ignacio Scocco",
+			"nacimiento": 1986,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2130,
+			"nombre": "Javier Saviola",
+			"nacimiento": 1982,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2126,
+			"nombre": "Jorge Bermúdez",
+			"nacimiento": 1972,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2143,
+			"nombre": "Juan Manuel Martínez",
+			"nacimiento": 1986,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2131,
+			"nombre": "Juan Román Riquelme",
+			"nacimiento": 1982,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2088,
+			"nombre": "Juan Sebastián Verón",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 811,
+			"nombre": "Julio Cruz",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2140,
+			"nombre": "Leandro Desábato",
+			"nacimiento": 1979,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2125,
+			"nombre": "Marcelo Salas",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2127,
+			"nombre": "Martín Palermo",
+			"nacimiento": 1974,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2145,
+			"nombre": "Maxi Rodríguez",
+			"nacimiento": 1982,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 841,
+			"nombre": "Nicolás Burdisso",
+			"nacimiento": 1982,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 826,
+			"nombre": "Pablo Galdames",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2062,
+			"nombre": "Roberto Abbondanzieri",
+			"nacimiento": 1973,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 1674,
+			"nombre": "Rodrigo Braña",
+			"nacimiento": 1979,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2136,
+			"nombre": "Rodrigo Palacio",
+			"nacimiento": 1983,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2135,
+			"nombre": "Rolando Schiavi",
+			"nacimiento": 1973,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2086,
+			"nombre": "Rubén Da Silva",
+			"nacimiento": 1969,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 1673,
+			"nombre": "Santiago García",
+			"nacimiento": 1990,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2142,
+			"nombre": "Santiago Silva",
+			"nacimiento": 1981,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2147,
+			"nombre": "Sebastián Torrico",
+			"nacimiento": 1980,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2128,
+			"nombre": "Walter Samuel",
+			"nacimiento": 1978,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 2129,
+			"nombre": "Óscar Córdoba",
+			"nacimiento": 1970,
+			"grupo": "leyenda de la base"
+		},
+		{
+			"pid": 281,
+			"nombre": "Bruno Bianchi",
+			"nacimiento": 1989,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 312,
+			"nombre": "Carlos Sánchez",
+			"nacimiento": 1986,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 176,
+			"nombre": "Cristian Lema",
+			"nacimiento": 1990,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 128,
+			"nombre": "Diego Godín",
+			"nacimiento": 1986,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 525,
+			"nombre": "Gustavo Bou",
+			"nacimiento": 1990,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 94,
+			"nombre": "Lautaro Acosta",
+			"nacimiento": 1988,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 90,
+			"nombre": "Luciano Aued",
+			"nacimiento": 1987,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 148,
+			"nombre": "Luis Miguel Rodríguez",
+			"nacimiento": 1985,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 14,
+			"nombre": "Mariano Andujar",
+			"nacimiento": 1983,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 397,
+			"nombre": "Mauro Boselli",
+			"nacimiento": 1985,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 20,
+			"nombre": "Rafael Pérez",
+			"nacimiento": 1990,
+			"grupo": "retirado de la planilla de libres"
+		},
+		{
+			"pid": 165,
+			"nombre": "Sergio Romero",
+			"nacimiento": 1987,
+			"grupo": "retirado de la planilla de libres"
+		}
+	],
+	"numerosRetirados": [
+		{
+			"equipo": "EST",
+			"numero": "11",
+			"antes": 2088,
+			"ahora": 828,
+			"seasonTeamInfo": 1975,
+			"por": "El usuario, 11/12/2026: 'Es importante que en EST mantengas retirado el #11 de J.R. Verón – Estudiantes retiró el #11 tradicional de la familia Verón, Juan Ramón y Juan Sebastián, pero sin J.S., queda solo Juan Ramón, que también tiene su número en los rafters de EST.' Sigue retirado desde 2012 (como en la base); el escudo, el de 1975, su mejor temporada (OVR 78)."
+		},
+		{
+			"equipo": "GOD",
+			"numero": "18",
+			"antes": 1673,
+			"ahora": null,
+			"texto": "Santiago García",
+			"por": "Santiago García está en pausa: el número sigue retirado, con su nombre y sin el link al jugador (decisión de Claude, para no perder el homenaje del club)."
+		},
+		{
+			"equipo": "QUI",
+			"numero": "18",
+			"antes": 1674,
+			"ahora": null,
+			"texto": "Rodrigo Braña",
+			"por": "Rodrigo Braña está en pausa: el número sigue retirado, con su nombre y sin el link al jugador (decisión de Claude, para no perder el homenaje del club)."
+		}
+	]
+}
