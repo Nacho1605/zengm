@@ -353,11 +353,20 @@ const leerTabla = (f: string) => {
 		throw new Error(`${f}: ${tabla.puntosPorVictoria} puntos por victoria, la regla dice ${pv}`);
 	}
 	const torneos: any[] = tabla.torneos ?? [tabla];
+	// "sinLocalVisitante" (desde el 11/12/2026, tablas de 1990-2025 de RSSSF y
+	// de las capturas del usuario): la fuente no trae local y visitante; las
+	// filas de temporada quedan con local y visitante en cero
+	const sinLV = tabla.sinLocalVisitante === true;
+	const cero = () => ({ pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0, pts: 0 });
 	const sumaClub = new Map<string, any>();
 	for (const tor of torneos) {
 		const nombre = tor.nombre ? `${f} (${tor.nombre})` : f;
 		const suma = { general: [0, 0, 0, 0, 0, 0, 0], local: [0, 0, 0, 0, 0, 0, 0], visitante: [0, 0, 0, 0, 0, 0, 0] };
-		for (const r of tor.filas) {
+		for (const r0 of tor.filas) {
+			const r = sinLV ? { ...r0, local: cero(), visitante: cero() } : r0;
+			if (sinLV && (r0.local || r0.visitante)) {
+				throw new Error(`${nombre} ${r0.club}: "sinLocalVisitante" y la fila trae local o visitante`);
+			}
 			// "descuento": puntos descontados por el torneo (1941, 1948, 1958);
 			// el juego no los puede mostrar (calcula los puntos con ganados y
 			// empatados)
@@ -369,7 +378,7 @@ const leerTabla = (f: string) => {
 				}
 				claves.forEach((k, i) => (suma[parte][i] += x[k]));
 			}
-			for (const k of claves) {
+			for (const k of sinLV ? [] : claves) {
 				if (r.local[k] + r.visitante[k] !== r.general[k] + (k === "pts" ? desc : 0)) {
 					throw new Error(`${nombre} ${r.club}: local + visitante no da el total (${k})`);
 				}
@@ -396,13 +405,22 @@ const leerTabla = (f: string) => {
 		// partido que el tribunal dio por perdido a los dos, 0-1: una derrota y
 		// un gol en contra de más para cada uno
 		const n: number = tor.perdidoPorAmbos ?? 0;
-		if (suma.general[1] + 2 * n !== suma.general[3] || suma.general[4] + 2 * n !== suma.general[5]) {
+		// "desbalance" (desde el 11/12/2026, tablas de RSSSF): lo que la
+		// fuente explica en una nota (un partido dado por perdido a uno solo,
+		// goles de un fallo) o un error de la página; siempre con "nota"
+		const db = tor.desbalance ?? {};
+		if (tor.desbalance && !tor.nota) {
+			throw new Error(`${nombre}: "desbalance" sin "nota"`);
+		}
+		const dG = db.ganadosMenosPerdidos ?? 0;
+		const dGF = db.golesMenosRecibidos ?? 0;
+		if (suma.general[1] - suma.general[3] !== -2 * n + dG || suma.general[4] - suma.general[5] !== -2 * n + dGF) {
 			throw new Error(`${nombre}: ganados y perdidos, o goles a favor y en contra, no son iguales`);
 		}
 		// Lo de local de unos es lo de visitante de otros
 		const [, lg, le, lp, lgf, lgc] = suma.local;
 		const [, vg, ve, vp, vgf, vgc] = suma.visitante;
-		if (lg + n !== vp || lp !== vg + n || le !== ve || lgf + n !== vgc || lgc !== vgf + n) {
+		if (!sinLV && (lg + n !== vp || lp !== vg + n || le !== ve || lgf + n !== vgc || lgc !== vgf + n)) {
 			throw new Error(`${nombre}: local y visitante no se corresponden`);
 		}
 		if (tor.campeon) {
@@ -465,6 +483,13 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 	} else if (campeon && tabla.final) {
 		if (tabla.final.ganador !== campeon) {
 			throw new Error(`${f}: el campeón de la lista (${campeon}) no ganó la final`);
+		}
+	} else if (campeon && tabla.campeonesDeTorneo) {
+		// Varios torneos en el año (desde el 11/12/2026, 1990-2025): el campeón
+		// de la temporada es uno de los campeones de sus torneos (el de más
+		// puntos en el año, regla de 1967-1985, o el que decidió el usuario)
+		if (!tabla.campeonesDeTorneo.includes(campeon)) {
+			throw new Error(`${f}: el campeón de la lista (${campeon}) no ganó ninguno de los torneos del año`);
 		}
 	} else if (campeon && filas.find((r: any) => r.abbrev === campeon)?.general.pts !== max) {
 		throw new Error(`${f}: el campeón de la lista (${campeon}) no es el de más puntos`);

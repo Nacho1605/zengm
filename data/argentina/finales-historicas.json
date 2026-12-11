@@ -1,5 +1,5 @@
 {
-	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951). Las de 1992-2012 y 2025 (11/12/2026), inventadas igual: local el campeón (el de más puntos en el año), marcador sorteado con semilla 'final-AÑO'.",
+	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951). Las de 1992-2012 y 2025 (11/12/2026), inventadas igual: local el campeón (el de más puntos en el año), marcador sorteado con semilla 'final-AÑO'. Desde el 11/12/2026, reales también las de 2013 (Vélez 1-0 Newell's) y 2016 (Lanús 4-0 San Lorenzo), de RSSSF; la de 1991 sigue inventada (la real se definió por penales).",
 	"finales": [
 		{
 			"temporada": 1931,
@@ -517,7 +517,8 @@
 				"NOB": 2,
 				"BOC": 1
 			},
-			"inventado": true
+			"inventado": true,
+			"nota": "Inventado: la final real (Newell's 1-0 Boca y Boca 1-0 Newell's, penales 3-1 para Newell's; RSSSF, tablas-historicas/1991.json) terminó empatada en goles y la llave del juego no puede mostrar penales."
 		},
 		{
 			"temporada": 1992,
@@ -778,10 +779,11 @@
 			"campeon": "VEL",
 			"subcampeon": "NOB",
 			"goles": {
-				"VEL": 2,
+				"VEL": 1,
 				"NOB": 0
 			},
-			"inventado": true
+			"inventado": false,
+			"nota": "Superfinal 2012/13 entre los campeones del Inicial (Vélez) y del Final (Newell's): Vélez 1-0 Newell's, en cancha neutral; el partido real (RSSSF, tablas-historicas/2013.json). Hasta el 11/12/2026, inventado (2-0)."
 		},
 		{
 			"temporada": 2014,
@@ -814,10 +816,11 @@
 			"campeon": "LAN",
 			"subcampeon": "SLO",
 			"goles": {
-				"LAN": 3,
-				"SLO": 1
+				"LAN": 4,
+				"SLO": 0
 			},
-			"inventado": true
+			"inventado": false,
+			"nota": "Final del Campeonato 2016 entre los primeros de cada zona: Lanús 4-0 San Lorenzo; el partido real (RSSSF, tablas-historicas/2016.json). Hasta el 11/12/2026, inventado (3-1)."
 		},
 		{
 			"temporada": 2017,

@@ -1,0 +1,586 @@
+{
+ "temporada": 1998,
+ "puntosPorVictoria": 3,
+ "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
+ "sinLocalVisitante": true,
+ "campeonesDeTorneo": [
+  "RIV",
+  "VEL"
+ ],
+ "torneos": [
+  {
+   "nombre": "Apertura 1997",
+   "campeon": "RIV",
+   "perdidoPorAmbos": 1,
+   "nota": "RSSSF: 'San Lorenzo de Almagro 0-0 Huracán (BA): suspended at 22'. Later, both teams lost the points (0-1)'.",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "RIVER PLATE",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 19,
+      "g": 14,
+      "e": 3,
+      "p": 2,
+      "gf": 43,
+      "gc": 17,
+      "pts": 45
+     }
+    },
+    {
+     "pos": 2,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 19,
+      "g": 13,
+      "e": 5,
+      "p": 1,
+      "gf": 35,
+      "gc": 12,
+      "pts": 44
+     }
+    },
+    {
+     "pos": 3,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 19,
+      "g": 10,
+      "e": 5,
+      "p": 4,
+      "gf": 35,
+      "gc": 20,
+      "pts": 35
+     }
+    },
+    {
+     "pos": 4,
+     "club": "Vélez Sarsfield",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 8,
+      "p": 3,
+      "gf": 42,
+      "gc": 23,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 4,
+     "club": "San Lorenzo de Almagro",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 5,
+      "p": 5,
+      "gf": 42,
+      "gc": 33,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 4,
+     "club": "Gimnasia y Esgrima LP",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 5,
+      "p": 5,
+      "gf": 33,
+      "gc": 27,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 7,
+     "club": "Independiente (A)",
+     "abbrev": "IND",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 3,
+      "p": 7,
+      "gf": 29,
+      "gc": 31,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 8,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 2,
+      "p": 8,
+      "gf": 24,
+      "gc": 25,
+      "pts": 29
+     }
+    },
+    {
+     "pos": 9,
+     "club": "Platense (VL)",
+     "abbrev": "PLA",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 7,
+      "p": 5,
+      "gf": 25,
+      "gc": 26,
+      "pts": 28
+     }
+    },
+    {
+     "pos": 10,
+     "club": "Estudiantes LP",
+     "abbrev": "EST",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 5,
+      "p": 7,
+      "gf": 25,
+      "gc": 24,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 11,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 4,
+      "p": 8,
+      "gf": 29,
+      "gc": 30,
+      "pts": 25
+     }
+    },
+    {
+     "pos": 12,
+     "club": "Ferro Carril Oeste (BA)",
+     "abbrev": "FCO",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 6,
+      "p": 7,
+      "gf": 33,
+      "gc": 32,
+      "pts": 24
+     }
+    },
+    {
+     "pos": 13,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 6,
+      "p": 8,
+      "gf": 24,
+      "gc": 28,
+      "pts": 21
+     }
+    },
+    {
+     "pos": 14,
+     "club": "Gimnasia y Esgrima J",
+     "abbrev": "GJU",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 5,
+      "p": 9,
+      "gf": 25,
+      "gc": 28,
+      "pts": 20
+     }
+    },
+    {
+     "pos": 14,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 5,
+      "p": 9,
+      "gf": 23,
+      "gc": 33,
+      "pts": 20
+     }
+    },
+    {
+     "pos": 14,
+     "club": "Unión (SF)",
+     "abbrev": "UNI",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 5,
+      "p": 9,
+      "gf": 25,
+      "gc": 43,
+      "pts": 20
+     }
+    },
+    {
+     "pos": 17,
+     "club": "Deportivo Español",
+     "abbrev": "CDE",
+     "general": {
+      "pj": 19,
+      "g": 4,
+      "e": 5,
+      "p": 10,
+      "gf": 26,
+      "gc": 43,
+      "pts": 17
+     }
+    },
+    {
+     "pos": 18,
+     "club": "Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 19,
+      "g": 3,
+      "e": 5,
+      "p": 11,
+      "gf": 22,
+      "gc": 38,
+      "pts": 14
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Huracán (BA)",
+     "abbrev": "HUR",
+     "general": {
+      "pj": 19,
+      "g": 3,
+      "e": 3,
+      "p": 13,
+      "gf": 20,
+      "gc": 33,
+      "pts": 12
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Gimnasia y Tiro",
+     "abbrev": "GYT",
+     "general": {
+      "pj": 19,
+      "g": 2,
+      "e": 6,
+      "p": 11,
+      "gf": 14,
+      "gc": 30,
+      "pts": 12
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Clausura 1998",
+   "campeon": "VEL",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "VÉLEZ SARSFIELD",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 19,
+      "g": 14,
+      "e": 4,
+      "p": 1,
+      "gf": 39,
+      "gc": 14,
+      "pts": 46
+     }
+    },
+    {
+     "pos": 2,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 19,
+      "g": 11,
+      "e": 7,
+      "p": 1,
+      "gf": 43,
+      "gc": 22,
+      "pts": 40
+     }
+    },
+    {
+     "pos": 3,
+     "club": "Gimnasia y Esgrima LP",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 19,
+      "g": 11,
+      "e": 4,
+      "p": 4,
+      "gf": 42,
+      "gc": 24,
+      "pts": 37
+     }
+    },
+    {
+     "pos": 4,
+     "club": "Gimnasia y Esgrima J",
+     "abbrev": "GJU",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 5,
+      "p": 5,
+      "gf": 23,
+      "gc": 20,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 5,
+     "club": "San Lorenzo de Almagro",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 3,
+      "p": 7,
+      "gf": 36,
+      "gc": 27,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 6,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 5,
+      "p": 6,
+      "gf": 38,
+      "gc": 30,
+      "pts": 29
+     }
+    },
+    {
+     "pos": 6,
+     "club": "River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 8,
+      "p": 4,
+      "gf": 32,
+      "gc": 24,
+      "pts": 29
+     }
+    },
+    {
+     "pos": 8,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 7,
+      "p": 5,
+      "gf": 26,
+      "gc": 17,
+      "pts": 28
+     }
+    },
+    {
+     "pos": 8,
+     "club": "Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 7,
+      "p": 5,
+      "gf": 26,
+      "gc": 22,
+      "pts": 28
+     }
+    },
+    {
+     "pos": 10,
+     "club": "Independiente (A)",
+     "abbrev": "IND",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 5,
+      "p": 7,
+      "gf": 26,
+      "gc": 28,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 11,
+     "club": "Ferro Carril Oeste (BA)",
+     "abbrev": "FCO",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 7,
+      "p": 6,
+      "gf": 32,
+      "gc": 34,
+      "pts": 25
+     }
+    },
+    {
+     "pos": 11,
+     "club": "Estudiantes LP",
+     "abbrev": "EST",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 5,
+      "p": 8,
+      "gf": 16,
+      "gc": 24,
+      "pts": 23
+     }
+    },
+    {
+     "pos": 13,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 7,
+      "p": 7,
+      "gf": 23,
+      "gc": 28,
+      "pts": 22
+     }
+    },
+    {
+     "pos": 14,
+     "club": "Platense (VL)",
+     "abbrev": "PLA",
+     "general": {
+      "pj": 19,
+      "g": 4,
+      "e": 9,
+      "p": 6,
+      "gf": 26,
+      "gc": 27,
+      "pts": 21
+     }
+    },
+    {
+     "pos": 15,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 5,
+      "p": 9,
+      "gf": 15,
+      "gc": 19,
+      "pts": 20
+     }
+    },
+    {
+     "pos": 16,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 19,
+      "g": 4,
+      "e": 6,
+      "p": 9,
+      "gf": 23,
+      "gc": 36,
+      "pts": 18
+     }
+    },
+    {
+     "pos": 17,
+     "club": "Gimnasia y Tiro",
+     "abbrev": "GYT",
+     "general": {
+      "pj": 19,
+      "g": 4,
+      "e": 4,
+      "p": 11,
+      "gf": 17,
+      "gc": 34,
+      "pts": 16
+     }
+    },
+    {
+     "pos": 18,
+     "club": "Huracán (BA)",
+     "abbrev": "HUR",
+     "general": {
+      "pj": 19,
+      "g": 3,
+      "e": 6,
+      "p": 10,
+      "gf": 18,
+      "gc": 34,
+      "pts": 15
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Unión (SF)",
+     "abbrev": "UNI",
+     "general": {
+      "pj": 19,
+      "g": 2,
+      "e": 7,
+      "p": 10,
+      "gf": 19,
+      "gc": 33,
+      "pts": 13
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Deportivo Español",
+     "abbrev": "CDE",
+     "general": {
+      "pj": 19,
+      "g": 2,
+      "e": 7,
+      "p": 10,
+      "gf": 21,
+      "gc": 44,
+      "pts": 13
+     }
+    }
+   ]
+  }
+ ]
+}

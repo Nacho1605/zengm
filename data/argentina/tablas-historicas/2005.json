@@ -1,0 +1,589 @@
+{
+ "temporada": 2005,
+ "puntosPorVictoria": 3,
+ "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
+ "sinLocalVisitante": true,
+ "campeonesDeTorneo": [
+  "NOB",
+  "VEL"
+ ],
+ "torneos": [
+  {
+   "nombre": "Apertura 2004",
+   "campeon": "NOB",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "NEWELL'S OLD BOYS",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 19,
+      "g": 10,
+      "e": 6,
+      "p": 3,
+      "gf": 22,
+      "gc": 11,
+      "pts": 36
+     }
+    },
+    {
+     "pos": 2,
+     "club": "Vélez Sarsfield",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 19,
+      "g": 10,
+      "e": 4,
+      "p": 5,
+      "gf": 21,
+      "gc": 16,
+      "pts": 34
+     }
+    },
+    {
+     "pos": 3,
+     "club": "River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 6,
+      "p": 4,
+      "gf": 28,
+      "gc": 19,
+      "pts": 33
+     }
+    },
+    {
+     "pos": 4,
+     "club": "Estudiantes de La Plata",
+     "abbrev": "EST",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 9,
+      "p": 3,
+      "gf": 22,
+      "gc": 14,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 5,
+     "club": "San Lorenzo de Almagro",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 6,
+      "p": 5,
+      "gf": 29,
+      "gc": 22,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 6,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 6,
+      "p": 5,
+      "gf": 19,
+      "gc": 15,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 7,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 6,
+      "p": 6,
+      "gf": 24,
+      "gc": 22,
+      "pts": 27
+     }
+    },
+    {
+     "pos": 8,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 5,
+      "p": 7,
+      "gf": 22,
+      "gc": 16,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 9,
+     "club": "Banfield",
+     "abbrev": "BAN",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 8,
+      "p": 5,
+      "gf": 24,
+      "gc": 22,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 10,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 2,
+      "p": 9,
+      "gf": 23,
+      "gc": 22,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 11,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 8,
+      "p": 5,
+      "gf": 25,
+      "gc": 26,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 12,
+     "club": "Gimnasia y Esgrima La Plata",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 7,
+      "p": 6,
+      "gf": 16,
+      "gc": 23,
+      "pts": 25
+     }
+    },
+    {
+     "pos": 13,
+     "club": "Arsenal",
+     "abbrev": "ARS",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 9,
+      "p": 5,
+      "gf": 17,
+      "gc": 16,
+      "pts": 24
+     }
+    },
+    {
+     "pos": 14,
+     "club": "Quilmes",
+     "abbrev": "QUI",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 6,
+      "p": 7,
+      "gf": 14,
+      "gc": 18,
+      "pts": 24
+     }
+    },
+    {
+     "pos": 15,
+     "club": "Independiente (Avellaneda)",
+     "abbrev": "IND",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 5,
+      "p": 8,
+      "gf": 23,
+      "gc": 26,
+      "pts": 23
+     }
+    },
+    {
+     "pos": 16,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 4,
+      "p": 9,
+      "gf": 17,
+      "gc": 18,
+      "pts": 22
+     }
+    },
+    {
+     "pos": 17,
+     "club": "Almagro",
+     "abbrev": "ALM",
+     "general": {
+      "pj": 19,
+      "g": 4,
+      "e": 10,
+      "p": 5,
+      "gf": 15,
+      "gc": 18,
+      "pts": 22
+     }
+    },
+    {
+     "pos": 18,
+     "club": "Olimpo",
+     "abbrev": "OLI",
+     "general": {
+      "pj": 19,
+      "g": 4,
+      "e": 5,
+      "p": 10,
+      "gf": 21,
+      "gc": 29,
+      "pts": 17
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Instituto",
+     "abbrev": "INS",
+     "general": {
+      "pj": 19,
+      "g": 2,
+      "e": 8,
+      "p": 9,
+      "gf": 16,
+      "gc": 30,
+      "pts": 14
+     }
+    },
+    {
+     "pos": 20,
+     "club": "Huracán (Tres Arroyos)",
+     "abbrev": null,
+     "general": {
+      "pj": 19,
+      "g": 2,
+      "e": 6,
+      "p": 11,
+      "gf": 19,
+      "gc": 34,
+      "pts": 12
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Clausura 2005",
+   "campeon": "VEL",
+   "perdidoPorAmbos": 1,
+   "desbalance": {
+    "golesMenosRecibidos": -1
+   },
+   "nota": "RSSSF: 'Almagro awd Boca Juniors [abandoned at 3-2; both teams lost points, awarded 2-3 Boca Juniors and Almagro 0-2]' (los dos perdieron, con un gol en contra de más que lo normal).",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "VÉLEZ SARSFIELD",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 19,
+      "g": 11,
+      "e": 6,
+      "p": 2,
+      "gf": 32,
+      "gc": 14,
+      "pts": 39
+     }
+    },
+    {
+     "pos": 2,
+     "club": "Banfield",
+     "abbrev": "BAN",
+     "general": {
+      "pj": 19,
+      "g": 10,
+      "e": 3,
+      "p": 6,
+      "gf": 25,
+      "gc": 16,
+      "pts": 33
+     }
+    },
+    {
+     "pos": 3,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 5,
+      "p": 5,
+      "gf": 25,
+      "gc": 17,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 4,
+     "club": "Estudiantes de La Plata",
+     "abbrev": "EST",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 7,
+      "p": 4,
+      "gf": 28,
+      "gc": 23,
+      "pts": 31
+     }
+    },
+    {
+     "pos": 5,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 7,
+      "p": 4,
+      "gf": 27,
+      "gc": 24,
+      "pts": 31
+     }
+    },
+    {
+     "pos": 6,
+     "club": "Arsenal",
+     "abbrev": "ARS",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 6,
+      "p": 5,
+      "gf": 27,
+      "gc": 22,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 7,
+     "club": "Gimnasia y Esgrima La Plata",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 19,
+      "g": 9,
+      "e": 2,
+      "p": 8,
+      "gf": 25,
+      "gc": 25,
+      "pts": 29
+     }
+    },
+    {
+     "pos": 8,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 7,
+      "p": 5,
+      "gf": 36,
+      "gc": 27,
+      "pts": 28
+     }
+    },
+    {
+     "pos": 9,
+     "club": "Instituto",
+     "abbrev": "INS",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 4,
+      "p": 7,
+      "gf": 32,
+      "gc": 30,
+      "pts": 28
+     }
+    },
+    {
+     "pos": 10,
+     "club": "River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 19,
+      "g": 8,
+      "e": 3,
+      "p": 8,
+      "gf": 31,
+      "gc": 29,
+      "pts": 27
+     }
+    },
+    {
+     "pos": 11,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 8,
+      "p": 5,
+      "gf": 30,
+      "gc": 23,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 12,
+     "club": "Independiente (Avellaneda)",
+     "abbrev": "IND",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 8,
+      "p": 5,
+      "gf": 29,
+      "gc": 26,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 13,
+     "club": "Olimpo",
+     "abbrev": "OLI",
+     "general": {
+      "pj": 19,
+      "g": 7,
+      "e": 5,
+      "p": 7,
+      "gf": 18,
+      "gc": 22,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 14,
+     "club": "Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 9,
+      "p": 5,
+      "gf": 22,
+      "gc": 21,
+      "pts": 24
+     }
+    },
+    {
+     "pos": 15,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 4,
+      "p": 9,
+      "gf": 26,
+      "gc": 30,
+      "pts": 22
+     }
+    },
+    {
+     "pos": 16,
+     "club": "San Lorenzo de Almagro",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 19,
+      "g": 6,
+      "e": 4,
+      "p": 9,
+      "gf": 23,
+      "gc": 29,
+      "pts": 22
+     }
+    },
+    {
+     "pos": 17,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 6,
+      "p": 8,
+      "gf": 28,
+      "gc": 30,
+      "pts": 21
+     }
+    },
+    {
+     "pos": 18,
+     "club": "Quilmes",
+     "abbrev": "QUI",
+     "general": {
+      "pj": 19,
+      "g": 5,
+      "e": 5,
+      "p": 9,
+      "gf": 16,
+      "gc": 23,
+      "pts": 20
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Almagro",
+     "abbrev": "ALM",
+     "general": {
+      "pj": 19,
+      "g": 3,
+      "e": 4,
+      "p": 12,
+      "gf": 22,
+      "gc": 44,
+      "pts": 13
+     }
+    },
+    {
+     "pos": 20,
+     "club": "Huracán (Tres Arroyos)",
+     "abbrev": null,
+     "general": {
+      "pj": 19,
+      "g": 0,
+      "e": 5,
+      "p": 14,
+      "gf": 12,
+      "gc": 42,
+      "pts": 5
+     }
+    }
+   ]
+  }
+ ]
+}

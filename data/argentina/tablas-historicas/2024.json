@@ -1,0 +1,409 @@
+{
+ "temporada": 2024,
+ "puntosPorVictoria": 3,
+ "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
+ "sinLocalVisitante": true,
+ "campeonesDeTorneo": [
+  "VEL"
+ ],
+ "torneos": [
+  {
+   "nombre": "Liga Profesional 2024",
+   "campeon": "VEL",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "CA Vélez Sarsfield",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 27,
+      "g": 14,
+      "e": 9,
+      "p": 4,
+      "gf": 38,
+      "gc": 16,
+      "pts": 51
+     }
+    },
+    {
+     "pos": 2,
+     "club": "CA Talleres",
+     "abbrev": "TAL",
+     "general": {
+      "pj": 27,
+      "g": 13,
+      "e": 9,
+      "p": 5,
+      "gf": 34,
+      "gc": 27,
+      "pts": 48
+     }
+    },
+    {
+     "pos": 3,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 27,
+      "g": 14,
+      "e": 4,
+      "p": 9,
+      "gf": 42,
+      "gc": 30,
+      "pts": 46
+     }
+    },
+    {
+     "pos": 4,
+     "club": "CA Huracán",
+     "abbrev": "HUR",
+     "general": {
+      "pj": 27,
+      "g": 12,
+      "e": 10,
+      "p": 5,
+      "gf": 28,
+      "gc": 18,
+      "pts": 46
+     }
+    },
+    {
+     "pos": 5,
+     "club": "CA River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 27,
+      "g": 11,
+      "e": 10,
+      "p": 6,
+      "gf": 38,
+      "gc": 21,
+      "pts": 43
+     }
+    },
+    {
+     "pos": 6,
+     "club": "CA Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 27,
+      "g": 11,
+      "e": 9,
+      "p": 7,
+      "gf": 30,
+      "gc": 23,
+      "pts": 42
+     }
+    },
+    {
+     "pos": 7,
+     "club": "CA Independiente",
+     "abbrev": "IND",
+     "general": {
+      "pj": 27,
+      "g": 9,
+      "e": 13,
+      "p": 5,
+      "gf": 25,
+      "gc": 17,
+      "pts": 40
+     }
+    },
+    {
+     "pos": 8,
+     "club": "Club Atlético Tucumán",
+     "abbrev": "ATU",
+     "general": {
+      "pj": 27,
+      "g": 11,
+      "e": 7,
+      "p": 9,
+      "gf": 28,
+      "gc": 27,
+      "pts": 40
+     }
+    },
+    {
+     "pos": 9,
+     "club": "CA Unión",
+     "abbrev": "UNI",
+     "general": {
+      "pj": 27,
+      "g": 11,
+      "e": 7,
+      "p": 9,
+      "gf": 27,
+      "gc": 26,
+      "pts": 40
+     }
+    },
+    {
+     "pos": 10,
+     "club": "CA Platense",
+     "abbrev": "PLA",
+     "general": {
+      "pj": 27,
+      "g": 10,
+      "e": 9,
+      "p": 8,
+      "gf": 20,
+      "gc": 18,
+      "pts": 39
+     }
+    },
+    {
+     "pos": 11,
+     "club": "CS Independiente Rivadavia",
+     "abbrev": "INR",
+     "general": {
+      "pj": 27,
+      "g": 10,
+      "e": 8,
+      "p": 9,
+      "gf": 23,
+      "gc": 25,
+      "pts": 38
+     }
+    },
+    {
+     "pos": 12,
+     "club": "Club Estudiantes de La Plata",
+     "abbrev": "EST",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 12,
+      "p": 7,
+      "gf": 36,
+      "gc": 34,
+      "pts": 36
+     }
+    },
+    {
+     "pos": 13,
+     "club": "Instituto ACC",
+     "abbrev": "INS",
+     "general": {
+      "pj": 27,
+      "g": 10,
+      "e": 6,
+      "p": 11,
+      "gf": 32,
+      "gc": 31,
+      "pts": 36
+     }
+    },
+    {
+     "pos": 14,
+     "club": "CA Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 12,
+      "p": 7,
+      "gf": 28,
+      "gc": 31,
+      "pts": 36
+     }
+    },
+    {
+     "pos": 15,
+     "club": "CD Godoy Cruz Antonio Tomba",
+     "abbrev": "GOD",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 11,
+      "p": 8,
+      "gf": 31,
+      "gc": 28,
+      "pts": 35
+     }
+    },
+    {
+     "pos": 16,
+     "club": "CA Belgrano",
+     "abbrev": "BEL",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 11,
+      "p": 8,
+      "gf": 33,
+      "gc": 32,
+      "pts": 35
+     }
+    },
+    {
+     "pos": 17,
+     "club": "Deportivo Riestra AFBC",
+     "abbrev": "RIE",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 11,
+      "p": 8,
+      "gf": 26,
+      "gc": 27,
+      "pts": 35
+     }
+    },
+    {
+     "pos": 18,
+     "club": "CA Tigre",
+     "abbrev": "TIG",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 10,
+      "p": 9,
+      "gf": 27,
+      "gc": 30,
+      "pts": 34
+     }
+    },
+    {
+     "pos": 19,
+     "club": "Cd Gimnasia y Esgrima La Plata",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 8,
+      "p": 11,
+      "gf": 21,
+      "gc": 23,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 20,
+     "club": "CA Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 8,
+      "p": 11,
+      "gf": 27,
+      "gc": 30,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 21,
+     "club": "CSyD Defensa y Justicia",
+     "abbrev": "DYJ",
+     "general": {
+      "pj": 27,
+      "g": 7,
+      "e": 11,
+      "p": 9,
+      "gf": 27,
+      "gc": 33,
+      "pts": 32
+     }
+    },
+    {
+     "pos": 22,
+     "club": "CA Central Córdoba (SDE)",
+     "abbrev": "CCO",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 7,
+      "p": 12,
+      "gf": 29,
+      "gc": 36,
+      "pts": 31
+     }
+    },
+    {
+     "pos": 23,
+     "club": "AA Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 27,
+      "g": 8,
+      "e": 6,
+      "p": 13,
+      "gf": 22,
+      "gc": 28,
+      "pts": 30
+     }
+    },
+    {
+     "pos": 24,
+     "club": "CA San Lorenzo de Almagro",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 27,
+      "g": 7,
+      "e": 8,
+      "p": 12,
+      "gf": 20,
+      "gc": 26,
+      "pts": 29
+     }
+    },
+    {
+     "pos": 25,
+     "club": "CA Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 27,
+      "g": 7,
+      "e": 7,
+      "p": 13,
+      "gf": 22,
+      "gc": 35,
+      "pts": 28
+     }
+    },
+    {
+     "pos": 26,
+     "club": "CA Sarmiento",
+     "abbrev": "SAR",
+     "general": {
+      "pj": 27,
+      "g": 5,
+      "e": 11,
+      "p": 11,
+      "gf": 18,
+      "gc": 28,
+      "pts": 26
+     }
+    },
+    {
+     "pos": 27,
+     "club": "CA Banfield",
+     "abbrev": "BAN",
+     "general": {
+      "pj": 27,
+      "g": 5,
+      "e": 9,
+      "p": 13,
+      "gf": 22,
+      "gc": 36,
+      "pts": 24
+     }
+    },
+    {
+     "pos": 28,
+     "club": "CA Barracas Central",
+     "abbrev": "BAR",
+     "general": {
+      "pj": 27,
+      "g": 4,
+      "e": 11,
+      "p": 12,
+      "gf": 15,
+      "gc": 33,
+      "pts": 23
+     }
+    }
+   ]
+  }
+ ]
+}

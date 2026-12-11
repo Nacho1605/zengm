@@ -291,7 +291,8 @@ control(
 );
 // Títulos históricos (desde la v2.34.3, titulos.ts): antes de 2026, un solo
 // campeón por temporada, partidos que cierran (ganados + empatados +
-// perdidos, local + visitante; las tablas desde la v2.34.4), sin temporadas
+// perdidos, local + visitante; las tablas desde la v2.34.4; las de
+// 1990-2025, sin local y visitante, desde el 11/12/2026), sin temporadas
 // repetidas, y los anillos solo en temporadas con campeón
 {
 	const historicas = T.flatMap((t) => (t.seasons ?? []).filter((s: any) => s.season < SEASON).map((s: any) => ({ t, s })));
@@ -312,15 +313,26 @@ control(
 	};
 	const campeones = new Map<number, string[]>();
 	const problemas: string[] = [];
+	// Tablas sin local y visitante (desde el 11/12/2026, 1990-2025: la fuente
+	// no los trae): esas filas tienen local y visitante en cero
+	const dirTablas = new URL("../../data/argentina/tablas-historicas/", import.meta.url);
+	const sinLV = new Set(
+		readdirSync(dirTablas)
+			.filter((f) => /^\d+\.json$/.test(f))
+			.map((f) => JSON.parse(readFileSync(new URL(f, dirTablas), "utf8")))
+			.filter((x) => x.sinLocalVisitante === true)
+			.map((x) => x.temporada as number),
+	);
 	for (const { t, s } of historicas) {
 		if (s.playoffRoundsWon === rondasDe(s.season)) {
 			campeones.set(s.season, [...(campeones.get(s.season) ?? []), t.abbrev]);
 		}
+		const lv = s.gpHome + s.wonHome + s.lostHome + s.tiedHome + s.wonAway + s.lostAway + s.tiedAway;
 		if (
 			s.won + s.lost + s.tied !== s.gp ||
-			s.wonHome + s.wonAway !== s.won ||
-			s.lostHome + s.lostAway !== s.lost ||
-			s.tiedHome + s.tiedAway !== s.tied
+			(sinLV.has(s.season)
+				? lv !== 0
+				: s.wonHome + s.wonAway !== s.won || s.lostHome + s.lostAway !== s.lost || s.tiedHome + s.tiedAway !== s.tied)
 		) {
 			problemas.push(`${t.abbrev} ${s.season}: los partidos no cierran`);
 		}

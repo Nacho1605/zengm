@@ -12,7 +12,8 @@ pausa), las Estrellas por el OVR del año y el Salón de la Fama nuevo
 Después: el borrador v.3.6.10.1, con cinco cambios de premios de la revisión
 de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
 (Playmaker 1968 y 1974, BDO 1949, SUB 1940 y 1964, Guante 1987; bitácora del
-11/12).
+11/12). Después, sin versión nueva: los campeones de 1992-2012 y 2025 y las
+tablas de 1990-2025 (borradores v.3.6.11.1 a v.3.6.11.3; bitácora del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -315,7 +316,9 @@ de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
    `1796462083-6b4d` (v3.5.3; antes `1796407044-0ce7`, v3.5.2; antes `1796405466-6e84`, v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
-7. Siguen de antes (los campeones de 1992-2012 y 2025, cargados el 11/12):
+7. Siguen de antes (los campeones de 1992-2012 y 2025 y las tablas de
+   1990-2025, cargados el 11/12; Golden Boot de 1990 en adelante: esperan a
+   los jugadores de esos años):
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
 
@@ -1246,6 +1249,52 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: tablas de 1990-2025 (borrador v.3.6.11.3).**
+
+- El usuario: "Hacé la carga con todos los campeones y las tablas desde 1988
+  hasta 2025". 1988 y 1989 ya estaban (anuarios): no se tocan. Los
+  campeones ya estaban todos (Estudiantes en 2025, sin respuesta sobre
+  Rosario Central).
+- Herramienta nueva: `tools/argentina/tablas-rsssf.py` (sin `--escribir`,
+  controla y muestra). Lee las páginas de RSSSF guardadas (más
+  `arghist-pro1980s.html`, para 1989/90) y las capturas de 2025, y escribe
+  `tablas-historicas/1990.json` a `2025.json`.
+  - Qué tabla va en cada año: número de línea de cada página, a mano
+    (`ESPEC`); 1990-2012, Apertura y Clausura; 2013, Inicial y Final; 2014,
+    los tres torneos (como decidió el usuario el 01/12); 2015-2024, el
+    torneo largo; 2016, las dos zonas como un torneo; 2025, Apertura y
+    Clausura de las capturas (las dos zonas juntas; sin los playoffs).
+  - Nombres de RSSSF → abreviaturas de `equipos.csv`. Fuera del archivo
+    (abbrev null; cuentan en los controles, sin fila de temporada): Huracán
+    de Tres Arroyos, Tiro Federal y Crucero del Norte.
+  - Puntos descontados: los 20 que calcula la herramienta coinciden con las
+    notas de la página (`NOTAS`). Partidos perdidos por ambos: 1989/90
+    (Central-Newell's), Apertura 1990 (Boca-San Lorenzo), Apertura 1997
+    (San Lorenzo-Huracán) y Clausura 2005 (Almagro-Boca, con un gol de
+    más en contra). Clausura 1999: Colón-Unión, 0-1 para Colón y 0-0 para
+    Unión. Transición 2014: un gol a favor de más, sin nota (error de la
+    página; se deja tal cual).
+- `titulos.ts`: "sinLocalVisitante" (la fuente no trae local y visitante;
+  las filas los dejan en cero), "desbalance" (con "nota", obligatoria) y
+  "campeonesDeTorneo" (el campeón del año es uno de ellos). `auditar.ts`
+  acepta las filas de esos años con local y visitante en cero.
+- `finales-historicas.json`: reales las de 2013 (Vélez 1-0 Newell's) y 2016
+  (Lanús 4-0 San Lorenzo). La de 1991 sigue inventada: se definió por
+  penales y la llave del juego no los puede mostrar.
+- Borrador v.3.6.11.3 (52 s), comparado con el v.3.6.11.2:
+  - validación, 0 errores; auditoría, los mismos 5 avisos de la v3.6.11;
+  - los 14.806 jugadores, iguales;
+  - filas de temporada de los clubes, de 1.363 a 2.099; de las que ya
+    estaban, solo cambiaron las 72 de 1990-2025 (los campeones y
+    subcampeones, que ahora tienen partidos);
+  - mejor récord de cada año de 1990-2025: el de más puntos (2025, Rosario
+    Central);
+  - cara a cara: solo las finales de 2013 y 2016.
+- Página de escudos republicada (los clubes tienen ahora las temporadas de
+  1990-2025 para anotarles escudo), con el rótulo "v3.6.11 + tablas
+  1990-2025 (borrador, sin versión nueva)". Las otras tres páginas no
+  cambian.
 
 **11/12/2026: campeón de 2025 (borrador v.3.6.11.2).**
 

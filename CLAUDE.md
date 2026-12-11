@@ -887,8 +887,18 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   `rsssf-campeones-y-goleadores-2026-12-11.md`) y 2025 con las tablas del
   usuario (`tablas-historicas/fuente/2025-capturas-usuario.json`:
   Estudiantes, con Platense subcampeón; Rosario Central fue "Campeón de
-  Liga" por la tabla anual) (2013/14: Racing, con 2014). La
-  auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
+  Liga" por la tabla anual) (2013/14: Racing, con 2014). **Tablas de
+  1990-2025 desde el 11/12** (el usuario: "Hacé la carga con todos los
+  campeones y las tablas desde 1988 hasta 2025"; 1988 y 1989 ya estaban):
+  `python3 -I tools/argentina/tablas-rsssf.py [--escribir]` las escribe de
+  las páginas de RSSSF y de las capturas de 2025; sin local y visitante
+  ("sinLocalVisitante": la fuente no los trae; quedan en cero), con los
+  puntos descontados, los partidos perdidos por ambos y los "desbalance"
+  que explica cada nota de la página; "campeonesDeTorneo" (el campeón del
+  año tiene que ser uno de ellos) y las finales reales de 1991, 2013 y 2016
+  (en `finales-historicas.json`, reales 2013 y 2016; 1991 inventada: se
+  definió por penales). Sin las Copas de la Liga 2020-2024 (las páginas no
+  las traen). La auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en
   `data/argentina/tablas-historicas/AÑO.json` (general, local y visitante,
