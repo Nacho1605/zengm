@@ -1,5 +1,5 @@
 {
-	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951).",
+	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951). Las de 1992-2012 (11/12/2026), inventadas igual: local el campeón (el de más puntos en el año), marcador sorteado con semilla 'final-AÑO'.",
 	"finales": [
 		{
 			"temporada": 1931,
@@ -516,6 +516,258 @@
 			"goles": {
 				"NOB": 2,
 				"BOC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1992,
+			"local": "RIV",
+			"visitante": "NOB",
+			"campeon": "RIV",
+			"subcampeon": "NOB",
+			"goles": {
+				"RIV": 2,
+				"NOB": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1993,
+			"local": "VEL",
+			"visitante": "BOC",
+			"campeon": "VEL",
+			"subcampeon": "BOC",
+			"goles": {
+				"VEL": 3,
+				"BOC": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1994,
+			"local": "IND",
+			"visitante": "RIV",
+			"campeon": "IND",
+			"subcampeon": "RIV",
+			"goles": {
+				"IND": 3,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1995,
+			"local": "SLO",
+			"visitante": "RIV",
+			"campeon": "SLO",
+			"subcampeon": "RIV",
+			"goles": {
+				"SLO": 3,
+				"RIV": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1996,
+			"local": "VEL",
+			"visitante": "LAN",
+			"campeon": "VEL",
+			"subcampeon": "LAN",
+			"goles": {
+				"VEL": 3,
+				"LAN": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1997,
+			"local": "RIV",
+			"visitante": "IND",
+			"campeon": "RIV",
+			"subcampeon": "IND",
+			"goles": {
+				"RIV": 1,
+				"IND": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1998,
+			"local": "VEL",
+			"visitante": "RIV",
+			"campeon": "VEL",
+			"subcampeon": "RIV",
+			"goles": {
+				"VEL": 3,
+				"RIV": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 1999,
+			"local": "BOC",
+			"visitante": "GIM",
+			"campeon": "BOC",
+			"subcampeon": "GIM",
+			"goles": {
+				"BOC": 1,
+				"GIM": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2000,
+			"local": "RIV",
+			"visitante": "BOC",
+			"campeon": "RIV",
+			"subcampeon": "BOC",
+			"goles": {
+				"RIV": 2,
+				"BOC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2001,
+			"local": "SLO",
+			"visitante": "BOC",
+			"campeon": "SLO",
+			"subcampeon": "BOC",
+			"goles": {
+				"SLO": 3,
+				"BOC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2002,
+			"local": "RIV",
+			"visitante": "RAC",
+			"campeon": "RIV",
+			"subcampeon": "RAC",
+			"goles": {
+				"RIV": 2,
+				"RAC": 1
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2003,
+			"local": "RIV",
+			"visitante": "IND",
+			"campeon": "RIV",
+			"subcampeon": "IND",
+			"goles": {
+				"RIV": 2,
+				"IND": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2004,
+			"local": "BOC",
+			"visitante": "RIV",
+			"campeon": "BOC",
+			"subcampeon": "RIV",
+			"goles": {
+				"BOC": 3,
+				"RIV": 2
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2005,
+			"local": "VEL",
+			"visitante": "NOB",
+			"campeon": "VEL",
+			"subcampeon": "NOB",
+			"goles": {
+				"VEL": 1,
+				"NOB": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2006,
+			"local": "BOC",
+			"visitante": "GIM",
+			"campeon": "BOC",
+			"subcampeon": "GIM",
+			"goles": {
+				"BOC": 3,
+				"GIM": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2007,
+			"local": "EST",
+			"visitante": "SLO",
+			"campeon": "EST",
+			"subcampeon": "SLO",
+			"goles": {
+				"EST": 2,
+				"SLO": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2008,
+			"local": "RIV",
+			"visitante": "LAN",
+			"campeon": "RIV",
+			"subcampeon": "LAN",
+			"goles": {
+				"RIV": 3,
+				"LAN": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2009,
+			"local": "VEL",
+			"visitante": "BOC",
+			"campeon": "VEL",
+			"subcampeon": "BOC",
+			"goles": {
+				"VEL": 1,
+				"BOC": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2010,
+			"local": "BAN",
+			"visitante": "ARG",
+			"campeon": "BAN",
+			"subcampeon": "ARG",
+			"goles": {
+				"BAN": 2,
+				"ARG": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2011,
+			"local": "VEL",
+			"visitante": "EST",
+			"campeon": "VEL",
+			"subcampeon": "EST",
+			"goles": {
+				"VEL": 2,
+				"EST": 0
+			},
+			"inventado": true
+		},
+		{
+			"temporada": 2012,
+			"local": "BOC",
+			"visitante": "ARS",
+			"campeon": "BOC",
+			"subcampeon": "ARS",
+			"goles": {
+				"BOC": 1,
+				"ARS": 0
 			},
 			"inventado": true
 		},

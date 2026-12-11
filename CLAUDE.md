@@ -880,8 +880,12 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   a los que jugaron el torneo de liga con el campeón según su carrera
   cargada (las copas no cuentan). Un campeón por temporada (el juego no
   admite dos): 1967-1985, con la llave de `playoffs-historicos.json` desde
-  la v3.1; 1992-2012 y 2025 quedan pendientes del recuento de puntos del
-  usuario (2013/14: Racing, con 2014). La
+  la v3.1; 1992-2012 desde el 11/12 (el usuario: "Cargá los campeones de
+  1992 a 2012"), con la regla de 1967-1985 (de los dos campeones del año, el
+  de más puntos en la temporada; empate, diferencia de gol) y las tablas de
+  RSSSF (`tablas-historicas/fuente/rsssf/`,
+  `rsssf-campeones-y-goleadores-2026-12-11.md`); 2025 sigue pendiente
+  (2013/14: Racing, con 2014). La
   auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en

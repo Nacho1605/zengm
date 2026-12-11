@@ -1,5 +1,5 @@
 {
-	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'. 1936 (01/12, prueba para las temporadas con varios torneos): campeón River, ganador del partido entre los campeones de la Copa de Honor (San Lorenzo) y la Copa Campeonato (River); subcampeón San Lorenzo. Tablas en tablas-historicas/1936.json.",
+	"_nota": "Campeones y subcampeones de la Primera División, lista del usuario (01/12/2026): 'Por el momento tenemos esto asegurado al 100%'. Los aplica tools/argentina/titulos.ts (desde la v2.34.3). 'temporada': el año en que termina (como en las carreras: 1985/86 → 1986); 'torneo': cómo lo nombró el usuario, si no es el año calendario. En 1939 hubo dos subcampeones (River y Huracán). Pendientes (el usuario hará el recuento de puntos, porque el juego tiene un campeón por temporada): ver 'pendientes'. 2013/14: con la regla del año en que termina cae en 2014, como el Torneo de Transición; el usuario (01/12): 'En 2014 damos como campeón a Racing'. 1936 (01/12, prueba para las temporadas con varios torneos): campeón River, ganador del partido entre los campeones de la Copa de Honor (San Lorenzo) y la Copa Campeonato (River); subcampeón San Lorenzo. Tablas en tablas-historicas/1936.json. Desde el 11/12/2026, 1992-2012 (Apertura y Clausura) por el recuento de puntos con las tablas de RSSSF (tablas-historicas/fuente/rsssf/ y rsssf-campeones-y-goleadores-2026-12-11.md), con la regla que el usuario eligió para 1967-1985: de los dos campeones del año gana el de más puntos en la temporada (empate: diferencia de gol, 1993 y 2010) y el otro es el subcampeón; si un club ganó los dos, el subcampeón es el que más puntos sumó después de él ('origen': 'recuento RSSSF'). El usuario: 'Cargá los campeones de 1992 a 2012.'",
 	"temporadas": [
 		{
 			"temporada": 1931,
@@ -475,6 +475,195 @@
 			"torneo": "1990/91"
 		},
 		{
+			"temporada": 1992,
+			"campeon": "RIV",
+			"subcampeon": [
+				"NOB"
+			],
+			"torneo": "Apertura 1991 y Clausura 1992",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1993,
+			"campeon": "VEL",
+			"subcampeon": [
+				"BOC"
+			],
+			"torneo": "Apertura 1992 y Clausura 1993",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1994,
+			"campeon": "IND",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Apertura 1993 y Clausura 1994",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1995,
+			"campeon": "SLO",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Apertura 1994 y Clausura 1995",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1996,
+			"campeon": "VEL",
+			"subcampeon": [
+				"LAN"
+			],
+			"torneo": "Apertura 1995 y Clausura 1996",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1997,
+			"campeon": "RIV",
+			"subcampeon": [
+				"IND"
+			],
+			"torneo": "Apertura 1996 y Clausura 1997",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1998,
+			"campeon": "VEL",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Apertura 1997 y Clausura 1998",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 1999,
+			"campeon": "BOC",
+			"subcampeon": [
+				"GIM"
+			],
+			"torneo": "Apertura 1998 y Clausura 1999",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2000,
+			"campeon": "RIV",
+			"subcampeon": [
+				"BOC"
+			],
+			"torneo": "Apertura 1999 y Clausura 2000",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2001,
+			"campeon": "SLO",
+			"subcampeon": [
+				"BOC"
+			],
+			"torneo": "Apertura 2000 y Clausura 2001",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2002,
+			"campeon": "RIV",
+			"subcampeon": [
+				"RAC"
+			],
+			"torneo": "Apertura 2001 y Clausura 2002",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2003,
+			"campeon": "RIV",
+			"subcampeon": [
+				"IND"
+			],
+			"torneo": "Apertura 2002 y Clausura 2003",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2004,
+			"campeon": "BOC",
+			"subcampeon": [
+				"RIV"
+			],
+			"torneo": "Apertura 2003 y Clausura 2004",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2005,
+			"campeon": "VEL",
+			"subcampeon": [
+				"NOB"
+			],
+			"torneo": "Apertura 2004 y Clausura 2005",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2006,
+			"campeon": "BOC",
+			"subcampeon": [
+				"GIM"
+			],
+			"torneo": "Apertura 2005 y Clausura 2006",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2007,
+			"campeon": "EST",
+			"subcampeon": [
+				"SLO"
+			],
+			"torneo": "Apertura 2006 y Clausura 2007",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2008,
+			"campeon": "RIV",
+			"subcampeon": [
+				"LAN"
+			],
+			"torneo": "Apertura 2007 y Clausura 2008",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2009,
+			"campeon": "VEL",
+			"subcampeon": [
+				"BOC"
+			],
+			"torneo": "Apertura 2008 y Clausura 2009",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2010,
+			"campeon": "BAN",
+			"subcampeon": [
+				"ARG"
+			],
+			"torneo": "Apertura 2009 y Clausura 2010",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2011,
+			"campeon": "VEL",
+			"subcampeon": [
+				"EST"
+			],
+			"torneo": "Apertura 2010 y Clausura 2011",
+			"origen": "recuento RSSSF"
+		},
+		{
+			"temporada": 2012,
+			"campeon": "BOC",
+			"subcampeon": [
+				"ARS"
+			],
+			"torneo": "Apertura 2011 y Clausura 2012",
+			"origen": "recuento RSSSF"
+		},
+		{
 			"temporada": 2013,
 			"campeon": "VEL",
 			"subcampeon": [
@@ -566,7 +755,6 @@
 		}
 	],
 	"pendientes": [
-		"1991/92 a 2011/12 (temporadas 1992 a 2012): Apertura y Clausura",
 		"2025: Apertura y Clausura"
 	]
 }

@@ -315,7 +315,7 @@ de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
    `1796462083-6b4d` (v3.5.3; antes `1796407044-0ce7`, v3.5.2; antes `1796405466-6e84`, v3.5.1; antes `1796383167-30dc`, v3.5.0). Esperar su primera lista: el aplicador se escribe con ella
    (CLAUDE.md, "Página de retirados e históricos"). Con cada versión,
    `retirados-web.ts` y republicar en el mismo link.
-7. Siguen de antes: campeones de 1992-2012 y 2025 (recuento del usuario);
+7. Siguen de antes: campeón de 2025 (1992-2012, cargados el 11/12);
    segundo ascenso (COL provisorio); foto de Moyano (ALD); fotos de los 41
    juveniles; libres de las cinco grandes ligas (afuera por ahora).
 
@@ -1246,6 +1246,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: campeones de 1992-2012 cargados (borrador v.3.6.11.1).**
+
+- El usuario: "Cargá los campeones de 1992 a 2012. ¿Cómo quedan los de
+  2013-2025?"
+- `campeones.json`: los 21 de la propuesta de RSSSF (bitácora de abajo), con
+  "origen": "recuento RSSSF". Sale de "pendientes" el renglón de 1992-2012 y
+  queda el de 2025.
+- `finales-historicas.json`: 21 finales inventadas, como las demás. Local:
+  el campeón. Marcador sorteado con la semilla "final-AÑO" entre los
+  resultados comunes de una final. El juego pide una final por cada
+  temporada con campeón.
+- Borrador v.3.6.11.1 (50 s): sin errores. `titulos.ts` controla que cada
+  final sea entre el campeón y el subcampeón.
+  - Títulos históricos: de 73 a 94 temporadas.
+  - Finales: de 54 a 75.
+  - Totales del archivo: RIV 25, BOC 23, IND 11, RAC y VEL 8, SLO 7.
+- Página de premios republicada con el rótulo "v3.6.11 + campeones
+  1992-2012 (borrador, sin versión nueva)": cambian las 21 temporadas. Las
+  páginas de retirados y de la escalera no cambian.
+- 2013-2024 quedan como los dio el usuario el 01/12 y coinciden con RSSSF.
+  En 2021-2024 su lista puso al campeón del torneo largo; las páginas no
+  traen las Copas de la Liga.
+- Pendiente: 2025. Las páginas no lo traen; hace falta el dato del usuario.
 
 **11/12/2026: páginas de RSSSF para campeones y goleadores de 1990-2024 (propuesta, sin aplicar).**
 
