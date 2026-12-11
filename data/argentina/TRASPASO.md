@@ -1257,6 +1257,28 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**11/12/2026: planilla de RSSSF 1989/90-2025 (guardada, sin cargar).**
+
+- El usuario mandó `tablas-historicas/fuente/rsssf_1989_2025.xlsx` (sha256
+  `4509352c…`): "Acá tenés anuarios un poco más completos de las temporadas
+  1989-2025. (RSSSF)". Sale de las páginas de cada temporada de RSSSF (arg90
+  a arg2025), no de las "Final Tables" que se usaron para las tablas.
+- Hojas: Resumen, Torneos (99: fase regular, Copas de la Superliga 2019 y
+  2020 y de la Liga 2020-2024, finales, desempates, liguillas y
+  promociones), Partidos (14.928, con local y visitante, estado y resultado
+  oficial), Tablas (1.905 filas, con ganados, empatados y perdidos de local
+  y de visitante), Goleadores (216 filas, 1989/90 a 2011/12), Goles (11.311
+  con autor, en las temporadas que RSSSF los da), Clubes (56) y Controles
+  (105 de 113 tablas cierran con los partidos; las 8 que no, explicadas).
+- Control de Claude (sin pedido, para proponer): la fase de zonas de las
+  Copas de la Liga 2021-2024 sale de sus partidos igual, club por club, que
+  lo cargado de Wikipedia (Racing 2023 con 22 goles a favor, como se
+  corrigió).
+- Lo que suma y no hay en el archivo: local y visitante de 1990-2025 (hoy en
+  cero), los partidos para el cara a cara (hoy llega a 1989), las Copas de
+  la Superliga 2019 (Tigre) y 2020 (suspendida en la primera fecha) y los
+  goleadores 1990-2012. Propuesta al usuario: cargarla; sin aplicar.
+
 **11/12/2026: borrador v.3.7.1.2 (Copas de la Liga 2020-2024 en las tablas).**
 
 - El usuario: "¿Podés entrar a Wikipedia?", con los links de las cinco
