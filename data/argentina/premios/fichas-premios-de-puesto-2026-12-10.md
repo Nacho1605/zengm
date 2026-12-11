@@ -1,4 +1,4 @@
-# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.8.8_futbol.json)
+# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal (BBGM_Argentina_2026_v.3.6.9_futbol.json)
 
 211 retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a 0 les falta algo. Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "también" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.
 

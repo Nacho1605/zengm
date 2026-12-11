@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 10/12/2026. Última versión: **v3.6.8**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.8_futbol.json`, sha256
-`db3a62651bfc86a6c32f5effd43dbab9a3beb7a44ea8f7f7098c1fe036a69a14`; las anteriores, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 11/12/2026. Última versión: **v3.6.9**
+(`data/argentina/BBGM_Argentina_2026_v.3.6.9_futbol.json`, sha256
+`27dc0214379daeb5f1a21b1b79f5b40025a39528056a4e958a63402198e08d59`; las anteriores, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 
@@ -1199,6 +1199,20 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: v3.6.9 (lo de los borradores v.3.6.8.1 a v.3.6.8.8).**
+- El usuario: "Creo que ya podemos comenzar con la carga de la última
+  versión". Misma huella que el borrador v.3.6.8.8 (`27dc0214...`; lo hecho
+  después, la opción C de los sliders del GOAT del visualizador, no cambia el
+  archivo). Armado 58 s; control previo sin problemas; validación 0 errores;
+  auditoría 61 controles con las 5 alertas de siempre; control de las 8
+  listas de retirados desde la v3.6.8 (`2026-12-10-11` a `2026-12-11`): 0
+  sin aplicar, salvo 3 de la lista 13 que cambiaron después a pedido del
+  usuario (Willington draft 1958, lista 14; Vicente de la Mata II un solo
+  jugador; "Yaya" sin comillas, lista 17). `fichas-premiados.py`: los 196
+  ganadores de los premios trabajados y los 211 de los premios por puesto,
+  completos (foto y dorsal, también en cada temporada). Las 4 páginas con la
+  v3.6.9 (solo cambia el rótulo). Sale de la carpeta la v3.6.6.
 
 **11/12/2026: borrador v.3.6.8.8 (jugadores del top 100 del GOAT y la foto de Sergio Zanetti).**
 Lista `2026-12-11.txt` (del chat, 24 líneas, con el comentario del usuario
