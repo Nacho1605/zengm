@@ -1,0 +1,17 @@
+(Propuesta de Claude, 11/12/2026, de la revisión de los trofeos de BDO a MIP de 1931 a 1989 (premios/revision-trofeos-2026-12-11.md). NO aplicada: se aplica con premios-lista.ts solo si el usuario dice que sí. 1954: Guante y DPOY para Musimessi (17 goles recibidos en 25 partidos, contra 36 en 29 de Carrizo). 1956: Golden Boot para Grillo (empate a 17; Grillo en 28 partidos, Castro en 30). 1974: ROY para Passarella, que entra al All-Rookie en lugar de Tutino (GIM). 1983: ROY para Francescoli. 1985: N10 para Bochini, que tiene el BDO.)
+PREMIOS 1954
+Golden Glove: Julio Elías Musimessi (BOC)
+DPOY: Julio Elías Musimessi (BOC)
+
+PREMIOS 1956
+Golden Boot: Ernesto Grillo (IND)
+
+PREMIOS 1974
+ROY: Daniel Alberto Passarella (RIV)
+All-Rookie: Daniel Alberto Passarella (RIV); Miguel Ángel Puppo (VEL); Walter Mario Trueba (RAC); Domingo Iellamo (FCO); Oscar Fachetti (TAL)
+
+PREMIOS 1983
+ROY: Enzo Francescoli (RIV)
+
+PREMIOS 1985
+N10: Ricardo Bochini (IND)
