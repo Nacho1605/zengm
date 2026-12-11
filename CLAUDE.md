@@ -919,7 +919,9 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   titulos.ts lee todo .json de esa carpeta); informe
   `tablas-historicas/rsssf-planilla-2026-12-11.md`. Subcampeones de 2021,
   2023 y 2024 = campeones de la Copa de la Liga (el usuario, v3.7.2: "los
-  subcampeones de 2021, 2023 y 2024 pasan a ser los campeones de la Copa").
+  subcampeones de 2021, 2023 y 2024 pasan a ser los campeones de la Copa");
+  2019 = Tigre, campeón de la Copa de la Superliga (el usuario, después de
+  la v3.7.2: "Sí, en 2019 el subcampeón sería Tigre").
   Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en

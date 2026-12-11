@@ -1261,6 +1261,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**11/12/2026: después de la v3.7.2 (subcampeón 2019, sin versión nueva).**
+
+- El usuario: "Sí, en 2019 el subcampeón sería Tigre".
+- `campeones.json`: 2019 subcampeón TIG (era DYJ); `finales-historicas.json`:
+  la final inventada de 2019 pasa a Racing 2-1 Tigre (mismo marcador). Tigre
+  ya estaba en "campeonesDeTorneo" de 2019 (`CAMPEONES_EXTRA` en
+  `rsssf-planilla.py`).
+- Comprobado con un borrador en el scratchpad (v.3.7.2.1, sin archivo en la
+  carpeta): control previo sin problemas, validación 0 errores, auditoría con
+  las 5 alertas de siempre; contra la v3.7.2, los jugadores iguales y solo
+  cambian las dos filas de 2019 (las rondas de playoff de DYJ y TIG), la
+  llave de 2019 y su cara a cara. Las páginas no cambian (no se
+  republicaron). Entra en la próxima versión.
+- El usuario preguntó qué datos de jugadores hay para crear nuevos (1990 en
+  adelante): respuesta en el chat.
+
 **11/12/2026: v3.7.2 (planilla de RSSSF cargada; subcampeones de la Copa).**
 
 - El usuario: "Sí, los subcampeones de 2021, 2023 y 2024 pasan a ser los
@@ -1270,7 +1286,8 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   TAL y TAL, de la lista del usuario); las finales inventadas
   (`finales-historicas.json`) cambian de rival con el mismo marcador. **2019
   queda como estaba (DYJ):** con la misma regla sería Tigre, campeón de la
-  Copa de la Superliga 2019; se le pregunta al usuario.
+  Copa de la Superliga 2019; se le pregunta al usuario (después de la
+  v3.7.2 dijo que sí: entrada de arriba).
 - Herramienta nueva `tools/argentina/rsssf-planilla.py PLANILLA [--escribir]`
   (con `python3 -I`):
   - `partidos-historicos/1990.json` a `2025.json`: los 14.928 partidos, con el
