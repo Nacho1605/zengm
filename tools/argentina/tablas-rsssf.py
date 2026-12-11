@@ -7,6 +7,13 @@
 #   Tables Argentina" de RSSSF que mandó el usuario (la de 1981-1990, para
 #   1989/90, es la que enlazan las otras);
 # - 2025-capturas-usuario.json: 2025, de las capturas del usuario.
+# - wikipedia/copa-de-la-liga-AÑO.wikitext (desde el 11/12/2026; el usuario mandó
+#   los links de las cinco ediciones: "Acá están todas las ediciones de la Copa
+#   de la Liga"): la fase de zonas de las Copas de la Liga 2020-2024 (RSSSF no
+#   las trae), un torneo más de su temporada; la de 2020 (Copa Diego Armando
+#   Maradona, octubre de 2020 a enero de 2021), en 2020, con sus dos fases
+#   sumadas. Como en 2025, sin la fase final (cuartos, semis y final): el
+#   campeón de la Copa entra en "campeonesDeTorneo".
 #
 # Una tabla por temporada, con el año en que termina (como las carreras):
 # 1990/91 → 1991. La temporada suma sus torneos (Apertura y Clausura;
@@ -166,6 +173,81 @@ FINALES = {
 }
 CAMPEONES_DE_TORNEO_2025 = ["PLA", "EST"]
 
+# Copas de la Liga (Wikipedia): línea de cada "Tabla de posiciones inicio" de
+# la fase de zonas, con el nombre de la zona; en 2020, primero la fase
+# clasificatoria (6 grupos) y después la fase Campeonato y la Complementación
+# (se suman: una fila por club, con la zona de la segunda fase)
+WIKI = FU / "wikipedia"
+COPAS = {
+    2020: {
+        "nombre": "Copa Diego Armando Maradona 2020",
+        "campeon": "BOC",
+        "fases": [
+            [(346, "Grupo A"), (537, "Grupo B"), (732, "Grupo C"), (929, "Grupo D"), (1122, "Grupo E"), (1317, "Grupo F")],
+            [(1515, "Campeonato A"), (1724, "Campeonato B"), (2194, "Complementación A"), (2405, "Complementación B")],
+        ],
+        "final": "Final: Boca 1-1 Banfield (5-3 por penales), el 17/01/2021. La fase final no se cuenta en la tabla.",
+    },
+    2021: {"nombre": "Copa de la Liga Profesional 2021", "campeon": "COL", "fases": [[(294, "A"), (375, "B")]], "final": "Final: Colón 3-0 Racing, el 04/06/2021. La fase final (cuartos, semis y final) no se cuenta en la tabla."},
+    2022: {"nombre": "Copa de la Liga Profesional 2022", "campeon": "BOC", "fases": [[(324, "A"), (406, "B")]], "final": "Final: Boca 3-0 Tigre, el 22/05/2022. La fase final (cuartos, semis y final) no se cuenta en la tabla."},
+    2023: {"nombre": "Copa de la Liga Profesional 2023", "campeon": "ROS", "fases": [[(316, "A"), (398, "B")]], "final": "Final: Platense 0-1 Rosario Central, el 16/12/2023. La fase final (cuartos, semis y final) y el desempate por el descenso no se cuentan en la tabla."},
+    2024: {"nombre": "Copa de la Liga Profesional 2024", "campeon": "EST", "fases": [[(313, "A"), (395, "B")]], "final": "Final: Estudiantes 1-1 Vélez (4-3 por penales), el 05/05/2024. La fase final (cuartos, semis y final) no se cuenta en la tabla."},
+}
+# Errores de la página que se corrigen con otra tabla de la misma página
+CORRECCIONES_COPA = {
+    (2023, "RAC"): {
+        "gf": 22,
+        "nota": "La tabla de la zona B le da a Racing 21 goles a favor; la 'Tabla general de la temporada 2023' de la misma página, menos la Liga Profesional 2023 (RSSSF), da 22, y con 22 las dos zonas cierran (goles a favor = goles en contra). Va 22.",
+    },
+}
+EQ_WIKI = re.compile(r"eq=(?:''')?\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
+
+
+def filas_copa(s):
+    """Filas de la fase de zonas de la Copa de la Liga de la temporada s."""
+    cfg = COPAS[s]
+    t = (WIKI / f"copa-de-la-liga-{s}.wikitext").read_text(encoding="utf8").split("\n")
+    fases = []
+    for fase in cfg["fases"]:
+        filas = {}
+        for li, zona in fase:
+            if "Tabla de posiciones inicio" not in t[li - 1]:
+                raise SystemExit(f"Copa {s}: no hay tabla en la línea {li}")
+            k = li
+            while not t[k].startswith("{{Tabla de posiciones fin"):
+                l = t[k]
+                k += 1
+                if not l.startswith("{{Tabla de posiciones equipo"):
+                    continue
+                d = {c: int(re.search(r"\|" + c + r"=(-?\d+)", l).group(1)) for c in ("pos", "g", "e", "p", "gf", "gc")}
+                if re.search(r"\|(ajuste|pts|dp)=", l):
+                    raise SystemExit(f"Copa {s}: ajuste de puntos sin leer: {l}")
+                m = EQ_WIKI.search(l)
+                club = (m.group(2) or m.group(1)).strip()
+                a = abrev(club)
+                if a in filas:
+                    raise SystemExit(f"Copa {s}: {a} dos veces en la misma fase")
+                corr = CORRECCIONES_COPA.get((s, a), {})
+                for c in ("g", "e", "p", "gf", "gc"):
+                    if c in corr:
+                        d[c] = corr[c]
+                filas[a] = {"club": club, "zona": zona, "posPagina": d["pos"], **{c: d[c] for c in ("g", "e", "p", "gf", "gc")}}
+        fases.append(filas)
+    if len(fases) > 1 and set(fases[0]) != set(fases[1]):
+        raise SystemExit(f"Copa {s}: las dos fases no tienen los mismos clubes")
+    out = []
+    for a, r in fases[-1].items():
+        x = dict(r)
+        if len(fases) > 1:
+            x["zona"] = f"{fases[0][a]['zona']} y {r['zona']}"
+            for c in ("g", "e", "p", "gf", "gc"):
+                x[c] += fases[0][a][c]
+        x["pj"] = x["g"] + x["e"] + x["p"]
+        x["pts"] = 3 * x["g"] + x["e"]
+        x["ciudad"] = ""
+        out.append(x)
+    return out
+
 # Lo que las páginas anotan debajo de cada tabla y explica por qué no cierra
 # (partidos dados por perdidos, puntos descontados) o un error de la fuente.
 # "perdidoPorAmbos": partidos que se dieron por perdidos a los dos; "desbalance":
@@ -249,6 +331,8 @@ def armar():
                             r["zona"] = str(k + 1)
                     filas += fs
                 torneos.append((nombre, campeon, filas, "rsssf"))
+            if s in COPAS:
+                torneos.append((COPAS[s]["nombre"], None, filas_copa(s), "wikipedia"))
         tors = []
         for nombre, campeon, filas, origen in torneos:
             pj = {r["pj"] for r in filas}
@@ -269,6 +353,8 @@ def armar():
                     fila["zona"] = r["zona"]
                     if origen == "capturas":
                         fila["pos"] = r["posZona"]
+                    if origen == "wikipedia":
+                        fila["pos"] = r["posPagina"]
                 d = pv * g["g"] + g["e"] - g["pts"]
                 if d:
                     fila["descuento"] = d
@@ -289,7 +375,10 @@ def armar():
                     tor["campeon"] = campeon
                 else:
                     avisos.append(f"{s} {nombre}: el campeón {campeon} no es el de más puntos ({pc} y {mx})")
-            nota = NOTAS.get((s, nombre), {})
+            nota = dict(NOTAS.get((s, nombre), {}))
+            if origen == "wikipedia":
+                corr = [c["nota"] for (cs, _), c in CORRECCIONES_COPA.items() if cs == s]
+                nota["nota"] = " ".join([f"Wikipedia, '{nombre}' (página que mandó el usuario el 11/12/2026; copia en tablas-historicas/fuente/wikipedia/): fase de zonas.", COPAS[s]["final"], *corr])
             for k in ("perdidoPorAmbos", "desbalance", "nota"):
                 if k in nota:
                     tor[k] = nota[k]
@@ -305,10 +394,12 @@ def armar():
         tabla = {
             "temporada": s,
             "puntosPorVictoria": pv,
-            "fuente": "Capturas del usuario (11/12/2026), tablas de la fase regular del Apertura y el Clausura 2025: tablas-historicas/fuente/2025-capturas-usuario.json" if s == 2025 else "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
+            "fuente": "Capturas del usuario (11/12/2026), tablas de la fase regular del Apertura y el Clausura 2025: tablas-historicas/fuente/2025-capturas-usuario.json" if s == 2025 else "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py" + ("; la Copa de la Liga, de Wikipedia (página que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/wikipedia/)" if s in COPAS else ""),
             "sinLocalVisitante": True,
         }
         cdt = CAMPEONES_DE_TORNEO_2025 if s == 2025 else [c for _, _, c in ESPEC[s] if c]
+        if s in COPAS:
+            cdt = cdt + [COPAS[s]["campeon"]]
         if s in FINALES:
             tabla["final"] = FINALES[s]
         else:

@@ -1,9 +1,10 @@
 {
  "temporada": 2020,
  "puntosPorVictoria": 3,
- "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
+ "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py; la Copa de la Liga, de Wikipedia (página que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/wikipedia/)",
  "sinLocalVisitante": true,
  "campeonesDeTorneo": [
+  "BOC",
   "BOC"
  ],
  "torneos": [
@@ -346,6 +347,372 @@
       "gc": 46,
       "pts": 18
      }
+    }
+   ]
+  },
+  {
+   "nombre": "Copa Diego Armando Maradona 2020",
+   "nota": "Wikipedia, 'Copa Diego Armando Maradona 2020' (página que mandó el usuario el 11/12/2026; copia en tablas-historicas/fuente/wikipedia/): fase de zonas. Final: Boca 1-1 Banfield (5-3 por penales), el 17/01/2021. La fase final no se cuenta en la tabla.",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 4,
+      "p": 2,
+      "gf": 17,
+      "gc": 10,
+      "pts": 19
+     },
+     "zona": "Grupo D y Campeonato A"
+    },
+    {
+     "pos": 2,
+     "club": "River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 11,
+      "g": 7,
+      "e": 2,
+      "p": 2,
+      "gf": 19,
+      "gc": 12,
+      "pts": 23
+     },
+     "zona": "Grupo C y Campeonato A"
+    },
+    {
+     "pos": 3,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 3,
+      "p": 3,
+      "gf": 11,
+      "gc": 9,
+      "pts": 18
+     },
+     "zona": "Grupo E y Campeonato A"
+    },
+    {
+     "pos": 4,
+     "club": "Arsenal",
+     "abbrev": "ARS",
+     "general": {
+      "pj": 11,
+      "g": 4,
+      "e": 2,
+      "p": 5,
+      "gf": 15,
+      "gc": 15,
+      "pts": 14
+     },
+     "zona": "Grupo A y Campeonato A"
+    },
+    {
+     "pos": 5,
+     "club": "Independiente",
+     "abbrev": "IND",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 3,
+      "p": 3,
+      "gf": 15,
+      "gc": 11,
+      "pts": 18
+     },
+     "zona": "Grupo B y Campeonato A"
+    },
+    {
+     "pos": 6,
+     "club": "Huracán",
+     "abbrev": "HUR",
+     "general": {
+      "pj": 11,
+      "g": 4,
+      "e": 2,
+      "p": 5,
+      "gf": 12,
+      "gc": 16,
+      "pts": 14
+     },
+     "zona": "Grupo F y Campeonato A"
+    },
+    {
+     "pos": 1,
+     "club": "Banfield",
+     "abbrev": "BAN",
+     "general": {
+      "pj": 11,
+      "g": 7,
+      "e": 2,
+      "p": 2,
+      "gf": 21,
+      "gc": 12,
+      "pts": 23
+     },
+     "zona": "Grupo C y Campeonato B"
+    },
+    {
+     "pos": 2,
+     "club": "Talleres (C)",
+     "abbrev": "TAL",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 5,
+      "p": 1,
+      "gf": 16,
+      "gc": 10,
+      "pts": 20
+     },
+     "zona": "Grupo D y Campeonato B"
+    },
+    {
+     "pos": 3,
+     "club": "Gimnasia y Esgrima (LP)",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 11,
+      "g": 4,
+      "e": 4,
+      "p": 3,
+      "gf": 15,
+      "gc": 11,
+      "pts": 16
+     },
+     "zona": "Grupo F y Campeonato B"
+    },
+    {
+     "pos": 4,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 2,
+      "p": 4,
+      "gf": 17,
+      "gc": 11,
+      "pts": 17
+     },
+     "zona": "Grupo B y Campeonato B"
+    },
+    {
+     "pos": 5,
+     "club": "San Lorenzo",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 11,
+      "g": 4,
+      "e": 4,
+      "p": 3,
+      "gf": 15,
+      "gc": 12,
+      "pts": 16
+     },
+     "zona": "Grupo E y Campeonato B"
+    },
+    {
+     "pos": 6,
+     "club": "Atlético Tucumán",
+     "abbrev": "ATU",
+     "general": {
+      "pj": 11,
+      "g": 7,
+      "e": 1,
+      "p": 3,
+      "gf": 22,
+      "gc": 16,
+      "pts": 22
+     },
+     "zona": "Grupo A y Campeonato B"
+    },
+    {
+     "pos": 1,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 2,
+      "p": 4,
+      "gf": 17,
+      "gc": 14,
+      "pts": 17
+     },
+     "zona": "Grupo C y Complementación A"
+    },
+    {
+     "pos": 2,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 11,
+      "g": 4,
+      "e": 3,
+      "p": 4,
+      "gf": 14,
+      "gc": 16,
+      "pts": 15
+     },
+     "zona": "Grupo D y Complementación A"
+    },
+    {
+     "pos": 3,
+     "club": "Defensa y Justicia",
+     "abbrev": "DYJ",
+     "general": {
+      "pj": 11,
+      "g": 2,
+      "e": 4,
+      "p": 5,
+      "gf": 14,
+      "gc": 21,
+      "pts": 10
+     },
+     "zona": "Grupo B y Complementación A"
+    },
+    {
+     "pos": 4,
+     "club": "Unión",
+     "abbrev": "UNI",
+     "general": {
+      "pj": 11,
+      "g": 4,
+      "e": 2,
+      "p": 5,
+      "gf": 18,
+      "gc": 19,
+      "pts": 14
+     },
+     "zona": "Grupo A y Complementación A"
+    },
+    {
+     "pos": 5,
+     "club": "Aldosivi",
+     "abbrev": "ALD",
+     "general": {
+      "pj": 11,
+      "g": 3,
+      "e": 3,
+      "p": 5,
+      "gf": 11,
+      "gc": 18,
+      "pts": 12
+     },
+     "zona": "Grupo E y Complementación A"
+    },
+    {
+     "pos": 6,
+     "club": "Patronato",
+     "abbrev": "PAT",
+     "general": {
+      "pj": 11,
+      "g": 1,
+      "e": 3,
+      "p": 7,
+      "gf": 5,
+      "gc": 16,
+      "pts": 6
+     },
+     "zona": "Grupo F y Complementación A"
+    },
+    {
+     "pos": 1,
+     "club": "Vélez Sarsfield",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 11,
+      "g": 6,
+      "e": 3,
+      "p": 2,
+      "gf": 16,
+      "gc": 11,
+      "pts": 21
+     },
+     "zona": "Grupo F y Complementación B"
+    },
+    {
+     "pos": 2,
+     "club": "Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 11,
+      "g": 5,
+      "e": 1,
+      "p": 5,
+      "gf": 17,
+      "gc": 16,
+      "pts": 16
+     },
+     "zona": "Grupo D y Complementación B"
+    },
+    {
+     "pos": 3,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 11,
+      "g": 3,
+      "e": 2,
+      "p": 6,
+      "gf": 15,
+      "gc": 18,
+      "pts": 11
+     },
+     "zona": "Grupo A y Complementación B"
+    },
+    {
+     "pos": 4,
+     "club": "Central Córdoba (SdE)",
+     "abbrev": "CCO",
+     "general": {
+      "pj": 11,
+      "g": 2,
+      "e": 4,
+      "p": 5,
+      "gf": 11,
+      "gc": 18,
+      "pts": 10
+     },
+     "zona": "Grupo B y Complementación B"
+    },
+    {
+     "pos": 5,
+     "club": "Estudiantes (LP)",
+     "abbrev": "EST",
+     "general": {
+      "pj": 11,
+      "g": 1,
+      "e": 3,
+      "p": 7,
+      "gf": 5,
+      "gc": 12,
+      "pts": 6
+     },
+     "zona": "Grupo E y Complementación B"
+    },
+    {
+     "pos": 6,
+     "club": "Godoy Cruz",
+     "abbrev": "GOD",
+     "general": {
+      "pj": 11,
+      "g": 1,
+      "e": 2,
+      "p": 8,
+      "gf": 7,
+      "gc": 21,
+      "pts": 5
+     },
+     "zona": "Grupo C y Complementación B"
     }
    ]
   }

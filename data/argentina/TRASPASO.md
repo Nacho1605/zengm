@@ -19,6 +19,8 @@ Tiro Federal y Crucero del Norte), creados por el usuario en el juego.
 Después: el borrador v.3.7.1.1, con sus nombres oficiales (los dio el
 usuario) y los drafts de Ávila (TIR 2011) y Portillo (CDN 2020) (bitácora
 del 11/12).
+Y el borrador v.3.7.1.2, con las Copas de la Liga 2020-2024 en las tablas
+(de Wikipedia; bitácora del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1254,6 +1256,46 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: borrador v.3.7.1.2 (Copas de la Liga 2020-2024 en las tablas).**
+
+- El usuario: "¿Podés entrar a Wikipedia?", con los links de las cinco
+  ediciones ("Acá están todas las ediciones de la Copa de la Liga"). La red
+  de la sesión no llegaba: el usuario aprobó sumar es.wikipedia.org al
+  entorno. Copia del texto de cada página (wikitexto) en
+  `tablas-historicas/fuente/wikipedia/copa-de-la-liga-AÑO.wikitext`.
+- `tablas-rsssf.py` las lee ("COPAS", línea de cada tabla) y las suma como
+  un torneo más de su temporada, con su fase de zonas:
+  - 2020, Copa Diego Armando Maradona (octubre de 2020 a enero de 2021), en
+    2020 (es la edición 2020; la Superliga 2019/20 terminó en marzo): fase
+    clasificatoria (6 grupos de 4) y fase Campeonato o Complementación (4
+    zonas de 6), sumadas, 11 partidos por club;
+  - 2021, 26 clubes, 13 partidos (12 de la zona y el interzonal); 2022-2024,
+    28 clubes, 14.
+  - Sin la fase final (cuartos, semis y final; en 2023 también el desempate
+    por el descenso), como en 2025: el campeón de la Copa entra en
+    "campeonesDeTorneo" (2020 BOC, 2021 COL, 2022 BOC, 2023 ROS, 2024 EST) y
+    la final va en la nota del torneo.
+  - Sin puntos descontados (ninguna tabla los trae). Cada zona sola no
+    cierra (el interzonal), las dos juntas sí; 2023 no cerraba por un gol:
+    Racing, 21 goles a favor en la zona B, y la "Tabla general de la
+    temporada 2023" de la misma página, menos la Liga 2023 de RSSSF, da 22;
+    va 22 (`CORRECCIONES_COPA`, con la nota). Las demás filas de 2023
+    coinciden con esa tabla general.
+- Campeones: no cambia ninguno (los de la lista del usuario de 2020-2024).
+  Con la regla de 1967-1985 y 1992-2012 (de los campeones del año, el de
+  más puntos en la temporada) también quedan los mismos: 2021 River 75 y
+  Colón 64; 2023 River 85 y Rosario Central 65; 2024 Vélez 76 y Estudiantes
+  59. Lo que cambiaría con esa regla son los subcampeones (Colón, Rosario
+  Central y Estudiantes en lugar de Defensa, Talleres y Talleres): pregunta
+  al usuario, sin aplicar.
+- Borrador v.3.7.1.2 (sha256 `9cf076a2…`): validación, 0 errores;
+  auditoría, los mismos 5 avisos. Contra el v.3.7.1.1: jugadores, iguales;
+  cambian las temporadas de 2020-2024 de los clubes que jugaron (24, 26, 28,
+  28 y 28), con la Copa sumada (Boca 2023, 18-8-15, y Huracán, 14-9-18,
+  como la tabla general de Wikipedia), y el mejor récord del año en 2020
+  (River, 70 puntos; Boca 67) y 2022 (Racing, 80; Boca 79). Las páginas no
+  cambian (solo el rótulo): no se republicaron.
 
 **11/12/2026: borrador v.3.7.1.1 (nombres oficiales de HTA, TIR y CDN; College y draft de los homónimos).**
 

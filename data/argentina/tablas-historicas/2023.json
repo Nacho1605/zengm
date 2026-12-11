@@ -1,10 +1,11 @@
 {
  "temporada": 2023,
  "puntosPorVictoria": 3,
- "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
+ "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py; la Copa de la Liga, de Wikipedia (página que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/wikipedia/)",
  "sinLocalVisitante": true,
  "campeonesDeTorneo": [
-  "RIV"
+  "RIV",
+  "ROS"
  ],
  "torneos": [
   {
@@ -402,6 +403,432 @@
       "gc": 34,
       "pts": 22
      }
+    }
+   ]
+  },
+  {
+   "nombre": "Copa de la Liga Profesional 2023",
+   "nota": "Wikipedia, 'Copa de la Liga Profesional 2023' (página que mandó el usuario el 11/12/2026; copia en tablas-historicas/fuente/wikipedia/): fase de zonas. Final: Platense 0-1 Rosario Central, el 16/12/2023. La fase final (cuartos, semis y final) y el desempate por el descenso no se cuentan en la tabla. La tabla de la zona B le da a Racing 21 goles a favor; la 'Tabla general de la temporada 2023' de la misma página, menos la Liga Profesional 2023 (RSSSF), da 22, y con 22 las dos zonas cierran (goles a favor = goles en contra). Va 22.",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "Huracán",
+     "abbrev": "HUR",
+     "general": {
+      "pj": 14,
+      "g": 8,
+      "e": 2,
+      "p": 4,
+      "gf": 19,
+      "gc": 11,
+      "pts": 26
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 2,
+     "club": "River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 14,
+      "g": 7,
+      "e": 3,
+      "p": 4,
+      "gf": 24,
+      "gc": 16,
+      "pts": 24
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 3,
+     "club": "Banfield",
+     "abbrev": "BAN",
+     "general": {
+      "pj": 14,
+      "g": 6,
+      "e": 5,
+      "p": 3,
+      "gf": 11,
+      "gc": 6,
+      "pts": 23
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 4,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 14,
+      "g": 6,
+      "e": 5,
+      "p": 3,
+      "gf": 17,
+      "gc": 13,
+      "pts": 23
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 5,
+     "club": "Independiente",
+     "abbrev": "IND",
+     "general": {
+      "pj": 14,
+      "g": 6,
+      "e": 5,
+      "p": 3,
+      "gf": 15,
+      "gc": 11,
+      "pts": 23
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 6,
+     "club": "Vélez Sarsfield",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 14,
+      "g": 6,
+      "e": 4,
+      "p": 4,
+      "gf": 17,
+      "gc": 14,
+      "pts": 22
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 7,
+     "club": "Instituto",
+     "abbrev": "INS",
+     "general": {
+      "pj": 14,
+      "g": 4,
+      "e": 8,
+      "p": 2,
+      "gf": 11,
+      "gc": 7,
+      "pts": 20
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 8,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 14,
+      "g": 6,
+      "e": 2,
+      "p": 6,
+      "gf": 19,
+      "gc": 17,
+      "pts": 20
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 9,
+     "club": "Talleres (C)",
+     "abbrev": "TAL",
+     "general": {
+      "pj": 14,
+      "g": 4,
+      "e": 5,
+      "p": 5,
+      "gf": 15,
+      "gc": 15,
+      "pts": 17
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 10,
+     "club": "Atlético Tucumán",
+     "abbrev": "ATU",
+     "general": {
+      "pj": 14,
+      "g": 4,
+      "e": 5,
+      "p": 5,
+      "gf": 9,
+      "gc": 12,
+      "pts": 17
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 11,
+     "club": "Gimnasia y Esgrima (LP)",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 14,
+      "g": 4,
+      "e": 3,
+      "p": 7,
+      "gf": 13,
+      "gc": 21,
+      "pts": 15
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 12,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 5,
+      "p": 6,
+      "gf": 19,
+      "gc": 23,
+      "pts": 14
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 13,
+     "club": "Barracas Central",
+     "abbrev": "BAR",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 5,
+      "p": 6,
+      "gf": 10,
+      "gc": 21,
+      "pts": 14
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 14,
+     "club": "Arsenal",
+     "abbrev": "ARS",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 4,
+      "p": 7,
+      "gf": 10,
+      "gc": 15,
+      "pts": 13
+     },
+     "zona": "A"
+    },
+    {
+     "pos": 1,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 14,
+      "g": 6,
+      "e": 6,
+      "p": 2,
+      "gf": 22,
+      "gc": 16,
+      "pts": 24
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 2,
+     "club": "Godoy Cruz",
+     "abbrev": "GOD",
+     "general": {
+      "pj": 14,
+      "g": 5,
+      "e": 7,
+      "p": 2,
+      "gf": 14,
+      "gc": 9,
+      "pts": 22
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 3,
+     "club": "Belgrano",
+     "abbrev": "BEL",
+     "general": {
+      "pj": 14,
+      "g": 5,
+      "e": 6,
+      "p": 3,
+      "gf": 20,
+      "gc": 18,
+      "pts": 21
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 4,
+     "club": "Platense",
+     "abbrev": "PLA",
+     "general": {
+      "pj": 14,
+      "g": 5,
+      "e": 5,
+      "p": 4,
+      "gf": 13,
+      "gc": 16,
+      "pts": 20
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 5,
+     "club": "Central Córdoba (SdE)",
+     "abbrev": "CCO",
+     "general": {
+      "pj": 14,
+      "g": 5,
+      "e": 4,
+      "p": 5,
+      "gf": 11,
+      "gc": 14,
+      "pts": 19
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 6,
+     "club": "Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 14,
+      "g": 5,
+      "e": 3,
+      "p": 6,
+      "gf": 14,
+      "gc": 10,
+      "pts": 18
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 7,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 14,
+      "g": 5,
+      "e": 3,
+      "p": 6,
+      "gf": 17,
+      "gc": 16,
+      "pts": 18
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 8,
+     "club": "San Lorenzo",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 9,
+      "p": 2,
+      "gf": 11,
+      "gc": 11,
+      "pts": 18
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 9,
+     "club": "Estudiantes (LP)",
+     "abbrev": "EST",
+     "general": {
+      "pj": 14,
+      "g": 4,
+      "e": 5,
+      "p": 5,
+      "gf": 11,
+      "gc": 13,
+      "pts": 17
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 10,
+     "club": "Sarmiento (J)",
+     "abbrev": "SAR",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 7,
+      "p": 4,
+      "gf": 8,
+      "gc": 8,
+      "pts": 16
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 11,
+     "club": "Unión",
+     "abbrev": "UNI",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 7,
+      "p": 4,
+      "gf": 10,
+      "gc": 13,
+      "pts": 16
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 12,
+     "club": "Defensa y Justicia",
+     "abbrev": "DYJ",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 5,
+      "p": 6,
+      "gf": 12,
+      "gc": 16,
+      "pts": 14
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 13,
+     "club": "Tigre",
+     "abbrev": "TIG",
+     "general": {
+      "pj": 14,
+      "g": 3,
+      "e": 4,
+      "p": 7,
+      "gf": 8,
+      "gc": 13,
+      "pts": 13
+     },
+     "zona": "B"
+    },
+    {
+     "pos": 14,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 14,
+      "g": 2,
+      "e": 6,
+      "p": 6,
+      "gf": 9,
+      "gc": 14,
+      "pts": 12
+     },
+     "zona": "B"
     }
    ]
   }

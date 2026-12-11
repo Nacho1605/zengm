@@ -899,8 +899,12 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   que explica cada nota de la página; "campeonesDeTorneo" (el campeón del
   año tiene que ser uno de ellos) y las finales reales de 1991, 2013 y 2016
   (en `finales-historicas.json`, reales 2013 y 2016; 1991 inventada: se
-  definió por penales). Sin las Copas de la Liga 2020-2024 (las páginas no
-  las traen). La auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
+  definió por penales). Las Copas de la Liga 2020-2024, desde el 11/12
+  (borrador v.3.7.1.2), de Wikipedia (páginas que mandó el usuario; copia
+  del texto en `tablas-historicas/fuente/wikipedia/`, red: es.wikipedia.org
+  permitido por el usuario): la fase de zonas, como un torneo más del año
+  (la Copa Maradona, en 2020, con sus dos fases sumadas), sin la fase
+  final; su campeón entra en "campeonesDeTorneo". La auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en
   `data/argentina/tablas-historicas/AÑO.json` (general, local y visitante,
