@@ -1200,6 +1200,25 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**11/12/2026: borrador v.3.6.8.8 (jugadores del top 100 del GOAT y la foto de Sergio Zanetti).**
+Lista `2026-12-11.txt` (del chat, 24 líneas, con el comentario del usuario
+como encabezado), aplicada con `retirados-lista.ts`: fotos, dorsales, datos,
+College, drafts (Cherro SBA, Calla 1952, Lángara 1931, D'Alessandro ROS
+1935), rasgos, 12 nombres (Pedro Eugenio Callá, Marrapodi, Mastrángelo,
+Ricardo Alarcón...), hermanos Killer (Daniel con Mario Estanislao y Alfredo
+Pablo) y Grillo (Juan Marcelo con Ernesto), Walter "?" (sorteada: 2023) y 23
+personalidades al azar; 19 premios pasados a los nombres nuevos.
+- Tandas rehechas: 12 cambiados en la tanda 3 (nombre y semilla), mismo
+  orden.
+- Controles: control previo sin problemas; validación 0 errores; auditoría,
+  61 controles, las 5 alertas de siempre; control de la lista: 176 cambios,
+  0 sin aplicar. Contra v.3.6.8.7: mismos pid, OVR sin cambios, 12 nombres,
+  picks renumerados en los drafts de 1935 y 1938; avanzadas movidas por las
+  alturas y rasgos nuevos y, por eso, 27 cambios de All-Star en el límite
+  (36 por año con la cuenta del juego; Labruna pierde el de 1954). Fichas:
+  completas (los 6 premios trabajados y los de puesto). Escalera: solo la
+  versión y la fecha, no se republica.
+
 **11/12/2026: borrador v.3.6.8.7 (los defensores: laterales y centrales).**
 Lista `2026-12-10-17.txt` (del chat, 35 líneas, sin encabezado), aplicada con
 `retirados-lista.ts`: fotos, dorsales, nacimientos, muertes (Coletta "?":
