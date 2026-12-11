@@ -1,8 +1,7 @@
 {
  "temporada": 2020,
  "puntosPorVictoria": 3,
- "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py; la Copa de la Liga, de Wikipedia (página que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/wikipedia/)",
- "sinLocalVisitante": true,
+ "fuente": "Planilla de RSSSF del usuario (11/12/2026, tablas-historicas/fuente/rsssf_1989_2025.xlsx): la tabla sale de los partidos (partidos-historicos/), con tools/argentina/rsssf-planilla.py. Los torneos, sus campeones y los puntos descontados, de las páginas 'Argentina - Final Tables' de RSSSF (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py; la Copa de la Liga, de Wikipedia (página que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/wikipedia/)",
  "campeonesDeTorneo": [
   "BOC",
   "BOC"
@@ -24,6 +23,24 @@
       "gf": 35,
       "gc": 8,
       "pts": 48
+     },
+     "local": {
+      "pj": 12,
+      "g": 7,
+      "e": 4,
+      "p": 1,
+      "gf": 18,
+      "gc": 4,
+      "pts": 25
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 7,
+      "e": 2,
+      "p": 2,
+      "gf": 17,
+      "gc": 4,
+      "pts": 23
      }
     },
     {
@@ -38,6 +55,24 @@
       "gf": 41,
       "gc": 18,
       "pts": 47
+     },
+     "local": {
+      "pj": 11,
+      "g": 5,
+      "e": 2,
+      "p": 4,
+      "gf": 12,
+      "gc": 7,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 9,
+      "e": 3,
+      "p": 0,
+      "gf": 29,
+      "gc": 11,
+      "pts": 30
      }
     },
     {
@@ -52,6 +87,24 @@
       "gf": 27,
       "gc": 14,
       "pts": 39
+     },
+     "local": {
+      "pj": 11,
+      "g": 5,
+      "e": 4,
+      "p": 2,
+      "gf": 14,
+      "gc": 7,
+      "pts": 19
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 6,
+      "e": 2,
+      "p": 4,
+      "gf": 13,
+      "gc": 7,
+      "pts": 20
      }
     },
     {
@@ -66,6 +119,24 @@
       "gf": 28,
       "gc": 23,
       "pts": 39
+     },
+     "local": {
+      "pj": 11,
+      "g": 5,
+      "e": 5,
+      "p": 1,
+      "gf": 13,
+      "gc": 11,
+      "pts": 20
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 4,
+      "e": 7,
+      "p": 1,
+      "gf": 15,
+      "gc": 12,
+      "pts": 19
      }
     },
     {
@@ -80,6 +151,24 @@
       "gf": 22,
       "gc": 17,
       "pts": 39
+     },
+     "local": {
+      "pj": 12,
+      "g": 7,
+      "e": 5,
+      "p": 0,
+      "gf": 17,
+      "gc": 9,
+      "pts": 26
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 3,
+      "e": 4,
+      "p": 4,
+      "gf": 5,
+      "gc": 8,
+      "pts": 13
      }
     },
     {
@@ -94,6 +183,24 @@
       "gf": 26,
       "gc": 18,
       "pts": 36
+     },
+     "local": {
+      "pj": 12,
+      "g": 5,
+      "e": 3,
+      "p": 4,
+      "gf": 13,
+      "gc": 7,
+      "pts": 18
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 5,
+      "e": 3,
+      "p": 3,
+      "gf": 13,
+      "gc": 11,
+      "pts": 18
      }
     },
     {
@@ -108,6 +215,24 @@
       "gf": 32,
       "gc": 29,
       "pts": 36
+     },
+     "local": {
+      "pj": 11,
+      "g": 6,
+      "e": 4,
+      "p": 1,
+      "gf": 16,
+      "gc": 9,
+      "pts": 22
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 3,
+      "e": 5,
+      "p": 4,
+      "gf": 16,
+      "gc": 20,
+      "pts": 14
      }
     },
     {
@@ -122,6 +247,24 @@
       "gf": 32,
       "gc": 30,
       "pts": 36
+     },
+     "local": {
+      "pj": 12,
+      "g": 6,
+      "e": 2,
+      "p": 4,
+      "gf": 20,
+      "gc": 19,
+      "pts": 20
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 5,
+      "e": 1,
+      "p": 5,
+      "gf": 12,
+      "gc": 11,
+      "pts": 16
      }
     },
     {
@@ -136,6 +279,24 @@
       "gf": 31,
       "gc": 29,
       "pts": 36
+     },
+     "local": {
+      "pj": 11,
+      "g": 7,
+      "e": 3,
+      "p": 1,
+      "gf": 21,
+      "gc": 9,
+      "pts": 24
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 2,
+      "e": 6,
+      "p": 4,
+      "gf": 10,
+      "gc": 20,
+      "pts": 12
      }
     },
     {
@@ -150,6 +311,24 @@
       "gf": 33,
       "gc": 25,
       "pts": 35
+     },
+     "local": {
+      "pj": 12,
+      "g": 7,
+      "e": 2,
+      "p": 3,
+      "gf": 19,
+      "gc": 10,
+      "pts": 23
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 2,
+      "e": 6,
+      "p": 3,
+      "gf": 14,
+      "gc": 15,
+      "pts": 12
      }
     },
     {
@@ -164,6 +343,24 @@
       "gf": 37,
       "gc": 32,
       "pts": 34
+     },
+     "local": {
+      "pj": 12,
+      "g": 5,
+      "e": 5,
+      "p": 2,
+      "gf": 22,
+      "gc": 16,
+      "pts": 20
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 4,
+      "e": 2,
+      "p": 5,
+      "gf": 15,
+      "gc": 16,
+      "pts": 14
      }
     },
     {
@@ -178,6 +375,24 @@
       "gf": 34,
       "gc": 30,
       "pts": 34
+     },
+     "local": {
+      "pj": 12,
+      "g": 7,
+      "e": 3,
+      "p": 2,
+      "gf": 20,
+      "gc": 14,
+      "pts": 24
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 3,
+      "e": 1,
+      "p": 7,
+      "gf": 14,
+      "gc": 16,
+      "pts": 10
      }
     },
     {
@@ -192,6 +407,24 @@
       "gf": 23,
       "gc": 22,
       "pts": 30
+     },
+     "local": {
+      "pj": 12,
+      "g": 6,
+      "e": 2,
+      "p": 4,
+      "gf": 15,
+      "gc": 9,
+      "pts": 20
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 2,
+      "e": 4,
+      "p": 5,
+      "gf": 8,
+      "gc": 13,
+      "pts": 10
      }
     },
     {
@@ -206,6 +439,24 @@
       "gf": 27,
       "gc": 25,
       "pts": 29
+     },
+     "local": {
+      "pj": 12,
+      "g": 5,
+      "e": 2,
+      "p": 5,
+      "gf": 21,
+      "gc": 14,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 3,
+      "e": 3,
+      "p": 5,
+      "gf": 6,
+      "gc": 11,
+      "pts": 12
      }
     },
     {
@@ -220,6 +471,24 @@
       "gf": 22,
       "gc": 25,
       "pts": 29
+     },
+     "local": {
+      "pj": 12,
+      "g": 4,
+      "e": 5,
+      "p": 3,
+      "gf": 15,
+      "gc": 14,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 3,
+      "e": 3,
+      "p": 5,
+      "gf": 7,
+      "gc": 11,
+      "pts": 12
      }
     },
     {
@@ -234,6 +503,24 @@
       "gf": 21,
       "gc": 30,
       "pts": 27
+     },
+     "local": {
+      "pj": 11,
+      "g": 4,
+      "e": 3,
+      "p": 4,
+      "gf": 9,
+      "gc": 11,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 3,
+      "e": 3,
+      "p": 6,
+      "gf": 12,
+      "gc": 19,
+      "pts": 12
      }
     },
     {
@@ -248,6 +535,24 @@
       "gf": 19,
       "gc": 23,
       "pts": 26
+     },
+     "local": {
+      "pj": 12,
+      "g": 2,
+      "e": 4,
+      "p": 6,
+      "gf": 11,
+      "gc": 17,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 4,
+      "e": 4,
+      "p": 3,
+      "gf": 8,
+      "gc": 6,
+      "pts": 16
      }
     },
     {
@@ -262,6 +567,24 @@
       "gf": 21,
       "gc": 29,
       "pts": 26
+     },
+     "local": {
+      "pj": 11,
+      "g": 4,
+      "e": 4,
+      "p": 3,
+      "gf": 9,
+      "gc": 11,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 2,
+      "e": 4,
+      "p": 6,
+      "gf": 12,
+      "gc": 18,
+      "pts": 10
      }
     },
     {
@@ -276,6 +599,24 @@
       "gf": 22,
       "gc": 23,
       "pts": 23
+     },
+     "local": {
+      "pj": 11,
+      "g": 2,
+      "e": 2,
+      "p": 7,
+      "gf": 5,
+      "gc": 11,
+      "pts": 8
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 4,
+      "e": 3,
+      "p": 5,
+      "gf": 17,
+      "gc": 12,
+      "pts": 15
      }
     },
     {
@@ -290,6 +631,24 @@
       "gf": 22,
       "gc": 34,
       "pts": 23
+     },
+     "local": {
+      "pj": 11,
+      "g": 4,
+      "e": 3,
+      "p": 4,
+      "gf": 12,
+      "gc": 15,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 1,
+      "e": 5,
+      "p": 6,
+      "gf": 10,
+      "gc": 19,
+      "pts": 8
      }
     },
     {
@@ -304,6 +663,24 @@
       "gf": 17,
       "gc": 27,
       "pts": 22
+     },
+     "local": {
+      "pj": 11,
+      "g": 3,
+      "e": 4,
+      "p": 4,
+      "gf": 7,
+      "gc": 11,
+      "pts": 13
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 2,
+      "e": 3,
+      "p": 7,
+      "gf": 10,
+      "gc": 16,
+      "pts": 9
      }
     },
     {
@@ -318,6 +695,24 @@
       "gf": 20,
       "gc": 35,
       "pts": 22
+     },
+     "local": {
+      "pj": 11,
+      "g": 3,
+      "e": 3,
+      "p": 5,
+      "gf": 10,
+      "gc": 13,
+      "pts": 12
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 3,
+      "e": 1,
+      "p": 8,
+      "gf": 10,
+      "gc": 22,
+      "pts": 10
      }
     },
     {
@@ -332,6 +727,24 @@
       "gf": 17,
       "gc": 39,
       "pts": 18
+     },
+     "local": {
+      "pj": 12,
+      "g": 5,
+      "e": 2,
+      "p": 5,
+      "gf": 12,
+      "gc": 17,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 11,
+      "g": 0,
+      "e": 1,
+      "p": 10,
+      "gf": 5,
+      "gc": 22,
+      "pts": 1
      }
     },
     {
@@ -346,6 +759,24 @@
       "gf": 22,
       "gc": 46,
       "pts": 18
+     },
+     "local": {
+      "pj": 11,
+      "g": 3,
+      "e": 0,
+      "p": 8,
+      "gf": 11,
+      "gc": 24,
+      "pts": 9
+     },
+     "visitante": {
+      "pj": 12,
+      "g": 3,
+      "e": 0,
+      "p": 9,
+      "gf": 11,
+      "gc": 22,
+      "pts": 9
      }
     }
    ]
@@ -358,6 +789,7 @@
      "pos": 1,
      "club": "Boca Juniors",
      "abbrev": "BOC",
+     "zona": "Grupo D y Campeonato A",
      "general": {
       "pj": 11,
       "g": 5,
@@ -367,12 +799,30 @@
       "gc": 10,
       "pts": 19
      },
-     "zona": "Grupo D y Campeonato A"
+     "local": {
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 9,
+      "gc": 6,
+      "pts": 8
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 3,
+      "e": 2,
+      "p": 0,
+      "gf": 8,
+      "gc": 4,
+      "pts": 11
+     }
     },
     {
      "pos": 2,
      "club": "River Plate",
      "abbrev": "RIV",
+     "zona": "Grupo C y Campeonato A",
      "general": {
       "pj": 11,
       "g": 7,
@@ -382,12 +832,30 @@
       "gc": 12,
       "pts": 23
      },
-     "zona": "Grupo C y Campeonato A"
+     "local": {
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 9,
+      "gc": 9,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 4,
+      "e": 1,
+      "p": 0,
+      "gf": 10,
+      "gc": 3,
+      "pts": 13
+     }
     },
     {
      "pos": 3,
      "club": "Argentinos Juniors",
      "abbrev": "ARG",
+     "zona": "Grupo E y Campeonato A",
      "general": {
       "pj": 11,
       "g": 5,
@@ -397,12 +865,30 @@
       "gc": 9,
       "pts": 18
      },
-     "zona": "Grupo E y Campeonato A"
+     "local": {
+      "pj": 5,
+      "g": 1,
+      "e": 2,
+      "p": 2,
+      "gf": 3,
+      "gc": 5,
+      "pts": 5
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 4,
+      "e": 1,
+      "p": 1,
+      "gf": 8,
+      "gc": 4,
+      "pts": 13
+     }
     },
     {
      "pos": 4,
      "club": "Arsenal",
      "abbrev": "ARS",
+     "zona": "Grupo A y Campeonato A",
      "general": {
       "pj": 11,
       "g": 4,
@@ -412,12 +898,30 @@
       "gc": 15,
       "pts": 14
      },
-     "zona": "Grupo A y Campeonato A"
+     "local": {
+      "pj": 5,
+      "g": 2,
+      "e": 0,
+      "p": 3,
+      "gf": 5,
+      "gc": 6,
+      "pts": 6
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 10,
+      "gc": 9,
+      "pts": 8
+     }
     },
     {
      "pos": 5,
      "club": "Independiente",
      "abbrev": "IND",
+     "zona": "Grupo B y Campeonato A",
      "general": {
       "pj": 11,
       "g": 5,
@@ -427,12 +931,30 @@
       "gc": 11,
       "pts": 18
      },
-     "zona": "Grupo B y Campeonato A"
+     "local": {
+      "pj": 5,
+      "g": 1,
+      "e": 2,
+      "p": 2,
+      "gf": 6,
+      "gc": 7,
+      "pts": 5
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 4,
+      "e": 1,
+      "p": 1,
+      "gf": 9,
+      "gc": 4,
+      "pts": 13
+     }
     },
     {
      "pos": 6,
      "club": "Huracán",
      "abbrev": "HUR",
+     "zona": "Grupo F y Campeonato A",
      "general": {
       "pj": 11,
       "g": 4,
@@ -442,12 +964,30 @@
       "gc": 16,
       "pts": 14
      },
-     "zona": "Grupo F y Campeonato A"
+     "local": {
+      "pj": 6,
+      "g": 3,
+      "e": 0,
+      "p": 3,
+      "gf": 9,
+      "gc": 10,
+      "pts": 9
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 1,
+      "e": 2,
+      "p": 2,
+      "gf": 3,
+      "gc": 6,
+      "pts": 5
+     }
     },
     {
      "pos": 1,
      "club": "Banfield",
      "abbrev": "BAN",
+     "zona": "Grupo C y Campeonato B",
      "general": {
       "pj": 11,
       "g": 7,
@@ -457,12 +997,30 @@
       "gc": 12,
       "pts": 23
      },
-     "zona": "Grupo C y Campeonato B"
+     "local": {
+      "pj": 5,
+      "g": 3,
+      "e": 1,
+      "p": 1,
+      "gf": 8,
+      "gc": 5,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 4,
+      "e": 1,
+      "p": 1,
+      "gf": 13,
+      "gc": 7,
+      "pts": 13
+     }
     },
     {
      "pos": 2,
      "club": "Talleres (C)",
      "abbrev": "TAL",
+     "zona": "Grupo D y Campeonato B",
      "general": {
       "pj": 11,
       "g": 5,
@@ -472,12 +1030,30 @@
       "gc": 10,
       "pts": 20
      },
-     "zona": "Grupo D y Campeonato B"
+     "local": {
+      "pj": 5,
+      "g": 2,
+      "e": 3,
+      "p": 0,
+      "gf": 8,
+      "gc": 5,
+      "pts": 9
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 3,
+      "e": 2,
+      "p": 1,
+      "gf": 8,
+      "gc": 5,
+      "pts": 11
+     }
     },
     {
      "pos": 3,
      "club": "Gimnasia y Esgrima (LP)",
      "abbrev": "GIM",
+     "zona": "Grupo F y Campeonato B",
      "general": {
       "pj": 11,
       "g": 4,
@@ -487,12 +1063,30 @@
       "gc": 11,
       "pts": 16
      },
-     "zona": "Grupo F y Campeonato B"
+     "local": {
+      "pj": 5,
+      "g": 1,
+      "e": 3,
+      "p": 1,
+      "gf": 7,
+      "gc": 5,
+      "pts": 6
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 8,
+      "gc": 6,
+      "pts": 10
+     }
     },
     {
      "pos": 4,
      "club": "Colón",
      "abbrev": "COL",
+     "zona": "Grupo B y Campeonato B",
      "general": {
       "pj": 11,
       "g": 5,
@@ -502,12 +1096,30 @@
       "gc": 11,
       "pts": 17
      },
-     "zona": "Grupo B y Campeonato B"
+     "local": {
+      "pj": 6,
+      "g": 2,
+      "e": 0,
+      "p": 4,
+      "gf": 7,
+      "gc": 8,
+      "pts": 6
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 3,
+      "e": 2,
+      "p": 0,
+      "gf": 10,
+      "gc": 3,
+      "pts": 11
+     }
     },
     {
      "pos": 5,
      "club": "San Lorenzo",
      "abbrev": "SLO",
+     "zona": "Grupo E y Campeonato B",
      "general": {
       "pj": 11,
       "g": 4,
@@ -517,12 +1129,30 @@
       "gc": 12,
       "pts": 16
      },
-     "zona": "Grupo E y Campeonato B"
+     "local": {
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 7,
+      "gc": 6,
+      "pts": 8
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 2,
+      "e": 2,
+      "p": 1,
+      "gf": 8,
+      "gc": 6,
+      "pts": 8
+     }
     },
     {
      "pos": 6,
      "club": "Atlético Tucumán",
      "abbrev": "ATU",
+     "zona": "Grupo A y Campeonato B",
      "general": {
       "pj": 11,
       "g": 7,
@@ -532,12 +1162,30 @@
       "gc": 16,
       "pts": 22
      },
-     "zona": "Grupo A y Campeonato B"
+     "local": {
+      "pj": 6,
+      "g": 3,
+      "e": 0,
+      "p": 3,
+      "gf": 9,
+      "gc": 10,
+      "pts": 9
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 4,
+      "e": 1,
+      "p": 0,
+      "gf": 13,
+      "gc": 6,
+      "pts": 13
+     }
     },
     {
      "pos": 1,
      "club": "Rosario Central",
      "abbrev": "ROS",
+     "zona": "Grupo C y Complementación A",
      "general": {
       "pj": 11,
       "g": 5,
@@ -547,12 +1195,30 @@
       "gc": 14,
       "pts": 17
      },
-     "zona": "Grupo C y Complementación A"
+     "local": {
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 13,
+      "gc": 9,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 2,
+      "e": 1,
+      "p": 2,
+      "gf": 4,
+      "gc": 5,
+      "pts": 7
+     }
     },
     {
      "pos": 2,
      "club": "Lanús",
      "abbrev": "LAN",
+     "zona": "Grupo D y Complementación A",
      "general": {
       "pj": 11,
       "g": 4,
@@ -562,12 +1228,30 @@
       "gc": 16,
       "pts": 15
      },
-     "zona": "Grupo D y Complementación A"
+     "local": {
+      "pj": 5,
+      "g": 2,
+      "e": 1,
+      "p": 2,
+      "gf": 7,
+      "gc": 7,
+      "pts": 7
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 2,
+      "e": 2,
+      "p": 2,
+      "gf": 7,
+      "gc": 9,
+      "pts": 8
+     }
     },
     {
      "pos": 3,
      "club": "Defensa y Justicia",
      "abbrev": "DYJ",
+     "zona": "Grupo B y Complementación A",
      "general": {
       "pj": 11,
       "g": 2,
@@ -577,12 +1261,30 @@
       "gc": 21,
       "pts": 10
      },
-     "zona": "Grupo B y Complementación A"
+     "local": {
+      "pj": 5,
+      "g": 1,
+      "e": 2,
+      "p": 2,
+      "gf": 8,
+      "gc": 11,
+      "pts": 5
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 1,
+      "e": 2,
+      "p": 3,
+      "gf": 6,
+      "gc": 10,
+      "pts": 5
+     }
     },
     {
      "pos": 4,
      "club": "Unión",
      "abbrev": "UNI",
+     "zona": "Grupo A y Complementación A",
      "general": {
       "pj": 11,
       "g": 4,
@@ -592,12 +1294,30 @@
       "gc": 19,
       "pts": 14
      },
-     "zona": "Grupo A y Complementación A"
+     "local": {
+      "pj": 6,
+      "g": 2,
+      "e": 1,
+      "p": 3,
+      "gf": 9,
+      "gc": 10,
+      "pts": 7
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 2,
+      "e": 1,
+      "p": 2,
+      "gf": 9,
+      "gc": 9,
+      "pts": 7
+     }
     },
     {
      "pos": 5,
      "club": "Aldosivi",
      "abbrev": "ALD",
+     "zona": "Grupo E y Complementación A",
      "general": {
       "pj": 11,
       "g": 3,
@@ -607,12 +1327,30 @@
       "gc": 18,
       "pts": 12
      },
-     "zona": "Grupo E y Complementación A"
+     "local": {
+      "pj": 6,
+      "g": 0,
+      "e": 1,
+      "p": 5,
+      "gf": 4,
+      "gc": 14,
+      "pts": 1
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 3,
+      "e": 2,
+      "p": 0,
+      "gf": 7,
+      "gc": 4,
+      "pts": 11
+     }
     },
     {
      "pos": 6,
      "club": "Patronato",
      "abbrev": "PAT",
+     "zona": "Grupo F y Complementación A",
      "general": {
       "pj": 11,
       "g": 1,
@@ -622,12 +1360,30 @@
       "gc": 16,
       "pts": 6
      },
-     "zona": "Grupo F y Complementación A"
+     "local": {
+      "pj": 5,
+      "g": 0,
+      "e": 3,
+      "p": 2,
+      "gf": 2,
+      "gc": 4,
+      "pts": 3
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 1,
+      "e": 0,
+      "p": 5,
+      "gf": 3,
+      "gc": 12,
+      "pts": 3
+     }
     },
     {
      "pos": 1,
      "club": "Vélez Sarsfield",
      "abbrev": "VEL",
+     "zona": "Grupo F y Complementación B",
      "general": {
       "pj": 11,
       "g": 6,
@@ -637,12 +1393,30 @@
       "gc": 11,
       "pts": 21
      },
-     "zona": "Grupo F y Complementación B"
+     "local": {
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 9,
+      "gc": 8,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 3,
+      "e": 2,
+      "p": 0,
+      "gf": 7,
+      "gc": 3,
+      "pts": 11
+     }
     },
     {
      "pos": 2,
      "club": "Newell's Old Boys",
      "abbrev": "NOB",
+     "zona": "Grupo D y Complementación B",
      "general": {
       "pj": 11,
       "g": 5,
@@ -652,12 +1426,30 @@
       "gc": 16,
       "pts": 16
      },
-     "zona": "Grupo D y Complementación B"
+     "local": {
+      "pj": 6,
+      "g": 3,
+      "e": 1,
+      "p": 2,
+      "gf": 8,
+      "gc": 6,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 2,
+      "e": 0,
+      "p": 3,
+      "gf": 9,
+      "gc": 10,
+      "pts": 6
+     }
     },
     {
      "pos": 3,
      "club": "Racing Club",
      "abbrev": "RAC",
+     "zona": "Grupo A y Complementación B",
      "general": {
       "pj": 11,
       "g": 3,
@@ -667,12 +1459,30 @@
       "gc": 18,
       "pts": 11
      },
-     "zona": "Grupo A y Complementación B"
+     "local": {
+      "pj": 5,
+      "g": 3,
+      "e": 0,
+      "p": 2,
+      "gf": 11,
+      "gc": 8,
+      "pts": 9
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 0,
+      "e": 2,
+      "p": 4,
+      "gf": 4,
+      "gc": 10,
+      "pts": 2
+     }
     },
     {
      "pos": 4,
      "club": "Central Córdoba (SdE)",
      "abbrev": "CCO",
+     "zona": "Grupo B y Complementación B",
      "general": {
       "pj": 11,
       "g": 2,
@@ -682,12 +1492,30 @@
       "gc": 18,
       "pts": 10
      },
-     "zona": "Grupo B y Complementación B"
+     "local": {
+      "pj": 6,
+      "g": 0,
+      "e": 3,
+      "p": 3,
+      "gf": 5,
+      "gc": 10,
+      "pts": 3
+     },
+     "visitante": {
+      "pj": 5,
+      "g": 2,
+      "e": 1,
+      "p": 2,
+      "gf": 6,
+      "gc": 8,
+      "pts": 7
+     }
     },
     {
      "pos": 5,
      "club": "Estudiantes (LP)",
      "abbrev": "EST",
+     "zona": "Grupo E y Complementación B",
      "general": {
       "pj": 11,
       "g": 1,
@@ -697,12 +1525,30 @@
       "gc": 12,
       "pts": 6
      },
-     "zona": "Grupo E y Complementación B"
+     "local": {
+      "pj": 5,
+      "g": 0,
+      "e": 2,
+      "p": 3,
+      "gf": 2,
+      "gc": 5,
+      "pts": 2
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 1,
+      "e": 1,
+      "p": 4,
+      "gf": 3,
+      "gc": 7,
+      "pts": 4
+     }
     },
     {
      "pos": 6,
      "club": "Godoy Cruz",
      "abbrev": "GOD",
+     "zona": "Grupo C y Complementación B",
      "general": {
       "pj": 11,
       "g": 1,
@@ -712,7 +1558,822 @@
       "gc": 21,
       "pts": 5
      },
-     "zona": "Grupo C y Complementación B"
+     "local": {
+      "pj": 5,
+      "g": 1,
+      "e": 1,
+      "p": 3,
+      "gf": 1,
+      "gc": 5,
+      "pts": 4
+     },
+     "visitante": {
+      "pj": 6,
+      "g": 0,
+      "e": 1,
+      "p": 5,
+      "gf": 6,
+      "gc": 16,
+      "pts": 1
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Copa de la Superliga 2020",
+   "nota": "Planilla de RSSSF: se jugó solo la primera fecha (dos grupos de 12) y el torneo no siguió; sin campeón. Las posiciones, por puntos, diferencia de gol y goles a favor.",
+   "filas": [
+    {
+     "pos": 1,
+     "club": "Boca Juniors",
+     "abbrev": "BOC",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 4,
+      "gc": 1,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 4,
+      "gc": 1,
+      "pts": 3
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 1,
+     "club": "Talleres (Córdoba)",
+     "abbrev": "TAL",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 3,
+      "gc": 0,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 3,
+      "gc": 0,
+      "pts": 3
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 2,
+     "club": "Colón",
+     "abbrev": "COL",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 3,
+      "gc": 1,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 3,
+      "gc": 1,
+      "pts": 3
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 2,
+     "club": "San Lorenzo",
+     "abbrev": "SLO",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 3,
+      "gc": 1,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 3,
+      "gc": 1,
+      "pts": 3
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 3,
+     "club": "Racing Club",
+     "abbrev": "RAC",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 4,
+      "gc": 3,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 4,
+      "gc": 3,
+      "pts": 3
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 4,
+     "club": "Defensa y Justicia",
+     "abbrev": "DYJ",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 2,
+      "gc": 1,
+      "pts": 3
+     },
+     "local": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 2,
+      "gc": 1,
+      "pts": 3
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 3,
+     "club": "Newell's Old Boys",
+     "abbrev": "NOB",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 2,
+      "gc": 1,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 2,
+      "gc": 1,
+      "pts": 3
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 5,
+     "club": "Argentinos Juniors",
+     "abbrev": "ARG",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 1,
+      "gc": 0,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 1,
+      "gc": 0,
+      "pts": 3
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 6,
+     "club": "Atlético Tucumán",
+     "abbrev": "ATU",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 1,
+      "gc": 0,
+      "pts": 3
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 1,
+      "gc": 0,
+      "pts": 3
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 4,
+     "club": "Independiente",
+     "abbrev": "IND",
+     "general": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 1,
+      "gc": 0,
+      "pts": 3
+     },
+     "local": {
+      "pj": 1,
+      "g": 1,
+      "e": 0,
+      "p": 0,
+      "gf": 1,
+      "gc": 0,
+      "pts": 3
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 5,
+     "club": "Arsenal",
+     "abbrev": "ARS",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 1,
+      "gc": 1,
+      "pts": 1
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 1,
+      "gc": 1,
+      "pts": 1
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 6,
+     "club": "Unión",
+     "abbrev": "UNI",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 1,
+      "gc": 1,
+      "pts": 1
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 1,
+      "gc": 1,
+      "pts": 1
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 7,
+     "club": "Banfield",
+     "abbrev": "BAN",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 1
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 1
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 8,
+     "club": "Gimnasia y Esg. (LP)",
+     "abbrev": "GIM",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 1
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 1,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 1
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 7,
+     "club": "Aldosivi",
+     "abbrev": "ALD",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 3,
+      "gc": 4,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 3,
+      "gc": 4,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 9,
+     "club": "Central Córdoba (SdE)",
+     "abbrev": "CCO",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 2,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 2,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 8,
+     "club": "Estudiantes (LP)",
+     "abbrev": "EST",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 2,
+      "pts": 0
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 2,
+      "pts": 0
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 9,
+     "club": "Lanús",
+     "abbrev": "LAN",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 1,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 1,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 10,
+     "club": "River Plate",
+     "abbrev": "RIV",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 1,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 1,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 10,
+     "club": "Vélez Sarsfield",
+     "abbrev": "VEL",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 1,
+      "pts": 0
+     },
+     "local": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 1,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 11,
+     "club": "Patronato",
+     "abbrev": "PAT",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 3,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 3,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 11,
+     "club": "Rosario Central",
+     "abbrev": "ROS",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 3,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 3,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo B"
+    },
+    {
+     "pos": 12,
+     "club": "Godoy Cruz",
+     "abbrev": "GOD",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 4,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 1,
+      "gc": 4,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo A"
+    },
+    {
+     "pos": 12,
+     "club": "Huracán",
+     "abbrev": "HUR",
+     "general": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 3,
+      "pts": 0
+     },
+     "local": {
+      "pj": 1,
+      "g": 0,
+      "e": 0,
+      "p": 1,
+      "gf": 0,
+      "gc": 3,
+      "pts": 0
+     },
+     "visitante": {
+      "pj": 0,
+      "g": 0,
+      "e": 0,
+      "p": 0,
+      "gf": 0,
+      "gc": 0,
+      "pts": 0
+     },
+     "zona": "Grupo B"
     }
    ]
   }

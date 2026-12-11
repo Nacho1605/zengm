@@ -25,8 +25,14 @@
 # (regla de 1967-1985: el de más puntos en el año). "final": las reales que
 # traen las páginas (1991, 2013 y 2016).
 #
-# Uso: python3 -I tools/argentina/tablas-rsssf.py [--escribir]
-# Sin --escribir, solo controla y muestra.
+# Desde la v3.7.2 las tablas 1990-2025 las escribe rsssf-planilla.py, con los
+# partidos de la planilla de RSSSF del usuario (y local y visitante); esta
+# herramienta sigue leyendo las páginas: rsssf-planilla.py toma de acá los
+# torneos, sus campeones, las finales y los puntos descontados, y controla
+# cada tabla nueva contra estas.
+#
+# Uso: python3 -I tools/argentina/tablas-rsssf.py (solo controla y muestra;
+# --escribir escribía las tablas hasta la v3.7.1 y ya no se usa)
 import csv, html, json, re, sys, unicodedata
 from pathlib import Path
 
@@ -425,6 +431,7 @@ if __name__ == "__main__":
     for a in avisos:
         print(" -", a)
     if "--escribir" in sys.argv:
+        raise SystemExit("Desde la v3.7.2 las tablas las escribe rsssf-planilla.py (con local y visitante): no escribo nada")
         if avisos:
             raise SystemExit("Hay avisos: no escribo nada")
         for s, t in salida.items():

@@ -417,10 +417,19 @@ const leerTabla = (f: string) => {
 		if (suma.general[1] - suma.general[3] !== -2 * n + dG || suma.general[4] - suma.general[5] !== -2 * n + dGF) {
 			throw new Error(`${nombre}: ganados y perdidos, o goles a favor y en contra, no son iguales`);
 		}
-		// Lo de local de unos es lo de visitante de otros
+		// Lo de local de unos es lo de visitante de otros. "desbalanceLocalVisitante"
+		// (desde la v3.7.2, tablas de la planilla de RSSSF): lo que no se
+		// corresponde por un partido con un resultado distinto para cada club
+		// (Colón-Unión 1999, Almagro-Boca 2005, San Lorenzo-Huracán 1997: 0-0
+		// para los dos), en el orden de la cuenta de abajo; siempre con "nota"
 		const [, lg, le, lp, lgf, lgc] = suma.local;
 		const [, vg, ve, vp, vgf, vgc] = suma.visitante;
-		if (!sinLV && (lg + n !== vp || lp !== vg + n || le !== ve || lgf + n !== vgc || lgc !== vgf + n)) {
+		const dlv: number[] = tor.desbalanceLocalVisitante ?? [0, 0, 0, 0, 0];
+		if (tor.desbalanceLocalVisitante && !tor.nota) {
+			throw new Error(`${nombre}: "desbalanceLocalVisitante" sin "nota"`);
+		}
+		const lv = [lg + n - vp, lp - (vg + n), le - ve, lgf + n - vgc, lgc - (vgf + n)];
+		if (!sinLV && lv.some((x, i) => x !== dlv[i])) {
 			throw new Error(`${nombre}: local y visitante no se corresponden`);
 		}
 		if (tor.campeon) {

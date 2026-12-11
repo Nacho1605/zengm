@@ -1,5 +1,5 @@
 {
-	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951). Las de 1992-2012 y 2025 (11/12/2026), inventadas igual: local el campeón (el de más puntos en el año), marcador sorteado con semilla 'final-AÑO'. Desde el 11/12/2026, reales también las de 2013 (Vélez 1-0 Newell's) y 2016 (Lanús 4-0 San Lorenzo), de RSSSF; la de 1991 sigue inventada (la real se definió por penales).",
+	"_nota": "Finales de las temporadas históricas (pedido del usuario, 01/12/2026: 'me gustaría simular unos playoffs, aunque sea con resultados inventados'). Una final a un partido entre el campeón y el subcampeón de campeones.json, que gana el campeón: así el juego y el analizador del usuario (bbgm-league-explorer, que toma el campeón de la llave de playoffs) ven la final. 'inventado': true = resultado inventado (azar con semilla por temporada; marcadores comunes de una final); se reemplaza cuando el usuario mande el real. Local: el de más puntos en la tabla (sin tabla, el campeón). La de 1936 es la real (la Copa de Oro). Desde la v2.34.12, también reales los desempates por el título de 1932 y 1951 (partidos del proyecto 'Anuarios' del usuario). Desde la v2.35, la llave guarda puntos del motor: cada partido de la final pasa por conversion/escala.ts ('partidos', [local, visitante] de cada partido, cuando fue más de uno: 1951). Las de 1992-2012 y 2025 (11/12/2026), inventadas igual: local el campeón (el de más puntos en el año), marcador sorteado con semilla 'final-AÑO'. Desde el 11/12/2026, reales también las de 2013 (Vélez 1-0 Newell's) y 2016 (Lanús 4-0 San Lorenzo), de RSSSF; la de 1991 sigue inventada (la real se definió por penales). Desde la v3.7.2 (el usuario, 11/12/2026: 'los subcampeones de 2021, 2023 y 2024 pasan a ser los campeones de la Copa'): en 2021, 2023 y 2024 el rival es el campeón de la Copa de la Liga (Colón, Rosario Central y Estudiantes; antes Defensa y Justicia, Talleres y Talleres), con el mismo marcador inventado.",
 	"finales": [
 		{
 			"temporada": 1931,
@@ -873,12 +873,12 @@
 		{
 			"temporada": 2021,
 			"local": "RIV",
-			"visitante": "DYJ",
+			"visitante": "COL",
 			"campeon": "RIV",
-			"subcampeon": "DYJ",
+			"subcampeon": "COL",
 			"goles": {
 				"RIV": 2,
-				"DYJ": 1
+				"COL": 1
 			},
 			"inventado": true
 		},
@@ -897,24 +897,24 @@
 		{
 			"temporada": 2023,
 			"local": "RIV",
-			"visitante": "TAL",
+			"visitante": "ROS",
 			"campeon": "RIV",
-			"subcampeon": "TAL",
+			"subcampeon": "ROS",
 			"goles": {
 				"RIV": 1,
-				"TAL": 0
+				"ROS": 0
 			},
 			"inventado": true
 		},
 		{
 			"temporada": 2024,
 			"local": "VEL",
-			"visitante": "TAL",
+			"visitante": "EST",
 			"campeon": "VEL",
-			"subcampeon": "TAL",
+			"subcampeon": "EST",
 			"goles": {
 				"VEL": 1,
-				"TAL": 0
+				"EST": 0
 			},
 			"inventado": true
 		},

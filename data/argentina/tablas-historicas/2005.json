@@ -1,8 +1,7 @@
 {
  "temporada": 2005,
  "puntosPorVictoria": 3,
- "fuente": "RSSSF, 'Argentina - Final Tables' (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
- "sinLocalVisitante": true,
+ "fuente": "Planilla de RSSSF del usuario (11/12/2026, tablas-historicas/fuente/rsssf_1989_2025.xlsx): la tabla sale de los partidos (partidos-historicos/), con tools/argentina/rsssf-planilla.py. Los torneos, sus campeones y los puntos descontados, de las páginas 'Argentina - Final Tables' de RSSSF (páginas que mandó el usuario el 11/12/2026, copia en tablas-historicas/fuente/rsssf/), con tools/argentina/tablas-rsssf.py",
  "campeonesDeTorneo": [
   "NOB",
   "VEL"
@@ -24,6 +23,24 @@
       "gf": 22,
       "gc": 11,
       "pts": 36
+     },
+     "local": {
+      "pj": 10,
+      "g": 6,
+      "e": 3,
+      "p": 1,
+      "gf": 12,
+      "gc": 3,
+      "pts": 21
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 4,
+      "e": 3,
+      "p": 2,
+      "gf": 10,
+      "gc": 8,
+      "pts": 15
      }
     },
     {
@@ -38,6 +55,24 @@
       "gf": 21,
       "gc": 16,
       "pts": 34
+     },
+     "local": {
+      "pj": 9,
+      "g": 5,
+      "e": 2,
+      "p": 2,
+      "gf": 13,
+      "gc": 7,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 5,
+      "e": 2,
+      "p": 3,
+      "gf": 8,
+      "gc": 9,
+      "pts": 17
      }
     },
     {
@@ -52,6 +87,24 @@
       "gf": 28,
       "gc": 19,
       "pts": 33
+     },
+     "local": {
+      "pj": 9,
+      "g": 5,
+      "e": 2,
+      "p": 2,
+      "gf": 15,
+      "gc": 9,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 4,
+      "e": 4,
+      "p": 2,
+      "gf": 13,
+      "gc": 10,
+      "pts": 16
      }
     },
     {
@@ -66,6 +119,24 @@
       "gf": 22,
       "gc": 14,
       "pts": 30
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 4,
+      "p": 1,
+      "gf": 14,
+      "gc": 7,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 3,
+      "e": 5,
+      "p": 2,
+      "gf": 8,
+      "gc": 7,
+      "pts": 14
      }
     },
     {
@@ -80,6 +151,24 @@
       "gf": 29,
       "gc": 22,
       "pts": 30
+     },
+     "local": {
+      "pj": 10,
+      "g": 6,
+      "e": 3,
+      "p": 1,
+      "gf": 20,
+      "gc": 7,
+      "pts": 21
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 3,
+      "p": 4,
+      "gf": 9,
+      "gc": 15,
+      "pts": 9
      }
     },
     {
@@ -94,6 +183,24 @@
       "gf": 19,
       "gc": 15,
       "pts": 30
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 3,
+      "p": 2,
+      "gf": 9,
+      "gc": 6,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 4,
+      "e": 3,
+      "p": 3,
+      "gf": 10,
+      "gc": 9,
+      "pts": 15
      }
     },
     {
@@ -108,6 +215,24 @@
       "gf": 24,
       "gc": 22,
       "pts": 27
+     },
+     "local": {
+      "pj": 9,
+      "g": 3,
+      "e": 5,
+      "p": 1,
+      "gf": 9,
+      "gc": 5,
+      "pts": 14
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 4,
+      "e": 1,
+      "p": 5,
+      "gf": 15,
+      "gc": 17,
+      "pts": 13
      }
     },
     {
@@ -122,6 +247,24 @@
       "gf": 22,
       "gc": 16,
       "pts": 26
+     },
+     "local": {
+      "pj": 10,
+      "g": 5,
+      "e": 4,
+      "p": 1,
+      "gf": 18,
+      "gc": 8,
+      "pts": 19
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 1,
+      "p": 6,
+      "gf": 4,
+      "gc": 8,
+      "pts": 7
      }
     },
     {
@@ -136,6 +279,24 @@
       "gf": 24,
       "gc": 22,
       "pts": 26
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 4,
+      "p": 1,
+      "gf": 13,
+      "gc": 6,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 4,
+      "p": 4,
+      "gf": 11,
+      "gc": 16,
+      "pts": 10
      }
     },
     {
@@ -150,6 +311,24 @@
       "gf": 23,
       "gc": 22,
       "pts": 26
+     },
+     "local": {
+      "pj": 9,
+      "g": 5,
+      "e": 0,
+      "p": 4,
+      "gf": 12,
+      "gc": 9,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 3,
+      "e": 2,
+      "p": 5,
+      "gf": 11,
+      "gc": 13,
+      "pts": 11
      }
     },
     {
@@ -164,6 +343,24 @@
       "gf": 25,
       "gc": 26,
       "pts": 26
+     },
+     "local": {
+      "pj": 10,
+      "g": 5,
+      "e": 3,
+      "p": 2,
+      "gf": 15,
+      "gc": 10,
+      "pts": 18
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 1,
+      "e": 5,
+      "p": 3,
+      "gf": 10,
+      "gc": 16,
+      "pts": 8
      }
     },
     {
@@ -178,6 +375,24 @@
       "gf": 16,
       "gc": 23,
       "pts": 25
+     },
+     "local": {
+      "pj": 10,
+      "g": 5,
+      "e": 4,
+      "p": 1,
+      "gf": 11,
+      "gc": 8,
+      "pts": 19
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 1,
+      "e": 3,
+      "p": 5,
+      "gf": 5,
+      "gc": 15,
+      "pts": 6
      }
     },
     {
@@ -192,6 +407,24 @@
       "gf": 17,
       "gc": 16,
       "pts": 24
+     },
+     "local": {
+      "pj": 10,
+      "g": 3,
+      "e": 5,
+      "p": 2,
+      "gf": 10,
+      "gc": 8,
+      "pts": 14
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 4,
+      "p": 3,
+      "gf": 7,
+      "gc": 8,
+      "pts": 10
      }
     },
     {
@@ -206,6 +439,24 @@
       "gf": 14,
       "gc": 18,
       "pts": 24
+     },
+     "local": {
+      "pj": 10,
+      "g": 4,
+      "e": 4,
+      "p": 2,
+      "gf": 8,
+      "gc": 5,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 2,
+      "p": 5,
+      "gf": 6,
+      "gc": 13,
+      "pts": 8
      }
     },
     {
@@ -220,6 +471,24 @@
       "gf": 23,
       "gc": 26,
       "pts": 23
+     },
+     "local": {
+      "pj": 10,
+      "g": 5,
+      "e": 3,
+      "p": 2,
+      "gf": 18,
+      "gc": 11,
+      "pts": 18
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 1,
+      "e": 2,
+      "p": 6,
+      "gf": 5,
+      "gc": 15,
+      "pts": 5
      }
     },
     {
@@ -234,6 +503,24 @@
       "gf": 17,
       "gc": 18,
       "pts": 22
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 1,
+      "p": 4,
+      "gf": 10,
+      "gc": 8,
+      "pts": 13
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 3,
+      "p": 5,
+      "gf": 7,
+      "gc": 10,
+      "pts": 9
      }
     },
     {
@@ -248,6 +535,24 @@
       "gf": 15,
       "gc": 18,
       "pts": 22
+     },
+     "local": {
+      "pj": 10,
+      "g": 2,
+      "e": 5,
+      "p": 3,
+      "gf": 8,
+      "gc": 10,
+      "pts": 11
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 5,
+      "p": 2,
+      "gf": 7,
+      "gc": 8,
+      "pts": 11
      }
     },
     {
@@ -262,6 +567,24 @@
       "gf": 21,
       "gc": 29,
       "pts": 17
+     },
+     "local": {
+      "pj": 10,
+      "g": 4,
+      "e": 1,
+      "p": 5,
+      "gf": 14,
+      "gc": 16,
+      "pts": 13
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 0,
+      "e": 4,
+      "p": 5,
+      "gf": 7,
+      "gc": 13,
+      "pts": 4
      }
     },
     {
@@ -276,6 +599,24 @@
       "gf": 16,
       "gc": 30,
       "pts": 14
+     },
+     "local": {
+      "pj": 9,
+      "g": 1,
+      "e": 5,
+      "p": 3,
+      "gf": 9,
+      "gc": 13,
+      "pts": 8
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 1,
+      "e": 3,
+      "p": 6,
+      "gf": 7,
+      "gc": 17,
+      "pts": 6
      }
     },
     {
@@ -290,6 +631,24 @@
       "gf": 19,
       "gc": 34,
       "pts": 12
+     },
+     "local": {
+      "pj": 9,
+      "g": 2,
+      "e": 2,
+      "p": 5,
+      "gf": 10,
+      "gc": 13,
+      "pts": 8
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 0,
+      "e": 4,
+      "p": 6,
+      "gf": 9,
+      "gc": 21,
+      "pts": 4
      }
     }
    ]
@@ -301,7 +660,14 @@
    "desbalance": {
     "golesMenosRecibidos": -1
    },
-   "nota": "RSSSF: 'Almagro awd Boca Juniors [abandoned at 3-2; both teams lost points, awarded 2-3 Boca Juniors and Almagro 0-2]' (los dos perdieron, con un gol en contra de más que lo normal).",
+   "desbalanceLocalVisitante": [
+    0,
+    0,
+    0,
+    -2,
+    -1
+   ],
+   "nota": "Almagro-Boca Juniors (03/07/2005): a Almagro se le dio perdido 0-2 y a Boca perdido 2-3 (planilla de RSSSF; RSSSF: [abandoned at 3-2 due to pitch).",
    "filas": [
     {
      "pos": 1,
@@ -315,6 +681,24 @@
       "gf": 32,
       "gc": 14,
       "pts": 39
+     },
+     "local": {
+      "pj": 10,
+      "g": 7,
+      "e": 2,
+      "p": 1,
+      "gf": 18,
+      "gc": 5,
+      "pts": 23
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 4,
+      "e": 4,
+      "p": 1,
+      "gf": 14,
+      "gc": 9,
+      "pts": 16
      }
     },
     {
@@ -329,6 +713,24 @@
       "gf": 25,
       "gc": 16,
       "pts": 33
+     },
+     "local": {
+      "pj": 10,
+      "g": 6,
+      "e": 3,
+      "p": 1,
+      "gf": 14,
+      "gc": 5,
+      "pts": 21
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 4,
+      "e": 0,
+      "p": 5,
+      "gf": 11,
+      "gc": 11,
+      "pts": 12
      }
     },
     {
@@ -343,6 +745,24 @@
       "gf": 25,
       "gc": 17,
       "pts": 32
+     },
+     "local": {
+      "pj": 10,
+      "g": 7,
+      "e": 2,
+      "p": 1,
+      "gf": 17,
+      "gc": 8,
+      "pts": 23
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 3,
+      "p": 4,
+      "gf": 8,
+      "gc": 9,
+      "pts": 9
      }
     },
     {
@@ -357,6 +777,24 @@
       "gf": 28,
       "gc": 23,
       "pts": 31
+     },
+     "local": {
+      "pj": 10,
+      "g": 4,
+      "e": 4,
+      "p": 2,
+      "gf": 17,
+      "gc": 15,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 4,
+      "e": 3,
+      "p": 2,
+      "gf": 11,
+      "gc": 8,
+      "pts": 15
      }
     },
     {
@@ -371,6 +809,24 @@
       "gf": 27,
       "gc": 24,
       "pts": 31
+     },
+     "local": {
+      "pj": 10,
+      "g": 5,
+      "e": 4,
+      "p": 1,
+      "gf": 14,
+      "gc": 9,
+      "pts": 19
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 3,
+      "e": 3,
+      "p": 3,
+      "gf": 13,
+      "gc": 15,
+      "pts": 12
      }
     },
     {
@@ -385,6 +841,24 @@
       "gf": 27,
       "gc": 22,
       "pts": 30
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 4,
+      "p": 1,
+      "gf": 14,
+      "gc": 9,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 4,
+      "e": 2,
+      "p": 4,
+      "gf": 13,
+      "gc": 13,
+      "pts": 14
      }
     },
     {
@@ -399,6 +873,24 @@
       "gf": 25,
       "gc": 25,
       "pts": 29
+     },
+     "local": {
+      "pj": 9,
+      "g": 5,
+      "e": 1,
+      "p": 3,
+      "gf": 14,
+      "gc": 10,
+      "pts": 16
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 4,
+      "e": 1,
+      "p": 5,
+      "gf": 11,
+      "gc": 15,
+      "pts": 13
      }
     },
     {
@@ -413,6 +905,24 @@
       "gf": 36,
       "gc": 27,
       "pts": 28
+     },
+     "local": {
+      "pj": 9,
+      "g": 5,
+      "e": 2,
+      "p": 2,
+      "gf": 24,
+      "gc": 10,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 5,
+      "p": 3,
+      "gf": 12,
+      "gc": 17,
+      "pts": 11
      }
     },
     {
@@ -427,6 +937,24 @@
       "gf": 32,
       "gc": 30,
       "pts": 28
+     },
+     "local": {
+      "pj": 10,
+      "g": 5,
+      "e": 2,
+      "p": 3,
+      "gf": 17,
+      "gc": 15,
+      "pts": 17
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 3,
+      "e": 2,
+      "p": 4,
+      "gf": 15,
+      "gc": 15,
+      "pts": 11
      }
     },
     {
@@ -441,6 +969,24 @@
       "gf": 31,
       "gc": 29,
       "pts": 27
+     },
+     "local": {
+      "pj": 10,
+      "g": 6,
+      "e": 1,
+      "p": 3,
+      "gf": 14,
+      "gc": 7,
+      "pts": 19
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 2,
+      "p": 5,
+      "gf": 17,
+      "gc": 22,
+      "pts": 8
      }
     },
     {
@@ -455,6 +1001,24 @@
       "gf": 30,
       "gc": 23,
       "pts": 26
+     },
+     "local": {
+      "pj": 10,
+      "g": 4,
+      "e": 3,
+      "p": 3,
+      "gf": 19,
+      "gc": 14,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 2,
+      "e": 5,
+      "p": 2,
+      "gf": 11,
+      "gc": 9,
+      "pts": 11
      }
     },
     {
@@ -469,6 +1033,24 @@
       "gf": 29,
       "gc": 26,
       "pts": 26
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 3,
+      "p": 2,
+      "gf": 15,
+      "gc": 10,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 5,
+      "p": 3,
+      "gf": 14,
+      "gc": 16,
+      "pts": 11
      }
     },
     {
@@ -483,6 +1065,24 @@
       "gf": 18,
       "gc": 22,
       "pts": 26
+     },
+     "local": {
+      "pj": 9,
+      "g": 6,
+      "e": 2,
+      "p": 1,
+      "gf": 13,
+      "gc": 5,
+      "pts": 20
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 1,
+      "e": 3,
+      "p": 6,
+      "gf": 5,
+      "gc": 17,
+      "pts": 6
      }
     },
     {
@@ -497,6 +1097,24 @@
       "gf": 22,
       "gc": 21,
       "pts": 24
+     },
+     "local": {
+      "pj": 9,
+      "g": 3,
+      "e": 6,
+      "p": 0,
+      "gf": 11,
+      "gc": 7,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 3,
+      "p": 5,
+      "gf": 11,
+      "gc": 14,
+      "pts": 9
      }
     },
     {
@@ -511,6 +1129,24 @@
       "gf": 26,
       "gc": 30,
       "pts": 22
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 3,
+      "p": 2,
+      "gf": 16,
+      "gc": 12,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 1,
+      "p": 7,
+      "gf": 10,
+      "gc": 18,
+      "pts": 7
      }
     },
     {
@@ -525,6 +1161,24 @@
       "gf": 23,
       "gc": 29,
       "pts": 22
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 1,
+      "p": 4,
+      "gf": 15,
+      "gc": 13,
+      "pts": 13
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 2,
+      "e": 3,
+      "p": 5,
+      "gf": 8,
+      "gc": 16,
+      "pts": 9
      }
     },
     {
@@ -539,6 +1193,24 @@
       "gf": 28,
       "gc": 30,
       "pts": 21
+     },
+     "local": {
+      "pj": 10,
+      "g": 2,
+      "e": 3,
+      "p": 5,
+      "gf": 12,
+      "gc": 15,
+      "pts": 9
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 3,
+      "e": 3,
+      "p": 3,
+      "gf": 16,
+      "gc": 15,
+      "pts": 12
      }
     },
     {
@@ -553,6 +1225,24 @@
       "gf": 16,
       "gc": 23,
       "pts": 20
+     },
+     "local": {
+      "pj": 9,
+      "g": 4,
+      "e": 3,
+      "p": 2,
+      "gf": 12,
+      "gc": 8,
+      "pts": 15
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 1,
+      "e": 2,
+      "p": 7,
+      "gf": 4,
+      "gc": 15,
+      "pts": 5
      }
     },
     {
@@ -567,6 +1257,24 @@
       "gf": 22,
       "gc": 44,
       "pts": 13
+     },
+     "local": {
+      "pj": 9,
+      "g": 3,
+      "e": 1,
+      "p": 5,
+      "gf": 13,
+      "gc": 21,
+      "pts": 10
+     },
+     "visitante": {
+      "pj": 10,
+      "g": 0,
+      "e": 3,
+      "p": 7,
+      "gf": 9,
+      "gc": 23,
+      "pts": 3
      }
     },
     {
@@ -581,6 +1289,24 @@
       "gf": 12,
       "gc": 42,
       "pts": 5
+     },
+     "local": {
+      "pj": 10,
+      "g": 0,
+      "e": 4,
+      "p": 6,
+      "gf": 8,
+      "gc": 19,
+      "pts": 4
+     },
+     "visitante": {
+      "pj": 9,
+      "g": 0,
+      "e": 1,
+      "p": 8,
+      "gf": 4,
+      "gc": 23,
+      "pts": 1
      }
     }
    ]

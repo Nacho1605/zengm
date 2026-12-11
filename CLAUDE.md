@@ -182,6 +182,7 @@ python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md [--todos|--pu
 python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón de la Fama propio: elige los miembros (salon-de-la-fama/miembros.json); sin --escribir, compara con la lista guardada (v3.5.17; reglas nuevas desde la v3.6.10; en pausa: no correrlo sin pedido)
 node tools/argentina/en-pausa.ts ENTRADA.json SALIDA.json  # (11/12, v3.6.10) saca del archivo a los retirados en pausa (retirados/en-pausa.json: las 30 leyendas sin anuario y los 12 de la planilla; copia exacta en en-pausa-2026-12-11.json), los parientes que los nombraban, y pasa sus números retirados (EST #11 a Juan Ramón Verón) (lo corre armar-v2.sh después de premios-a-mano.ts)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4|5] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); --tanda 5, los que solo jugaron en 1931 (v3.6.0); todas con --formaciones y, desde la v3.6.0, con --1931; tarda 1 minuto; las cinco a la vez, en paralelo)
+python3 -I tools/argentina/rsssf-planilla.py data/argentina/tablas-historicas/fuente/rsssf_1989_2025.xlsx [--escribir]  # (v3.7.2) partidos 1989/90-2025 y tablas de 1990-2025 con local y visitante, controladas contra tablas-rsssf.py (páginas de RSSSF, Wikipedia y las capturas de 2025)
 python3 tools/argentina/analisis-ovr.py [INFORME.md]  # (11/12) análisis del OVR de los históricos, en lugar de la jerarquía: pases de gol 1931-1966, lista mundial y la revisión de Claude (historicos/analisis-ovr-revision.json, con el porqué) → historicos/analisis-ovr.json, que historicos-tanda.py suma a cada temporada antes del suavizado; después, rehacer las tandas (control-previo.ts frena si no); informe: fase3/analisis-ovr-2026-12-11.md
 ```
 
@@ -892,9 +893,9 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   Liga" por la tabla anual) (2013/14: Racing, con 2014). **Tablas de
   1990-2025 desde el 11/12** (el usuario: "Hacé la carga con todos los
   campeones y las tablas desde 1988 hasta 2025"; 1988 y 1989 ya estaban):
-  `python3 -I tools/argentina/tablas-rsssf.py [--escribir]` las escribe de
-  las páginas de RSSSF y de las capturas de 2025; sin local y visitante
-  ("sinLocalVisitante": la fuente no los trae; quedan en cero), con los
+  `python3 -I tools/argentina/tablas-rsssf.py` las escribía (hasta la
+  v3.7.1) de las páginas de RSSSF y de las capturas de 2025; sin local y
+  visitante ("sinLocalVisitante", hasta la v3.7.1), con los
   puntos descontados, los partidos perdidos por ambos y los "desbalance"
   que explica cada nota de la página; "campeonesDeTorneo" (el campeón del
   año tiene que ser uno de ellos) y las finales reales de 1991, 2013 y 2016
@@ -904,7 +905,22 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   del texto en `tablas-historicas/fuente/wikipedia/`, red: es.wikipedia.org
   permitido por el usuario): la fase de zonas, como un torneo más del año
   (la Copa Maradona, en 2020, con sus dos fases sumadas), sin la fase
-  final; su campeón entra en "campeonesDeTorneo". La auditoría lo controla. Ver `titulos-historicos-2026-12-01.md`. Desde la
+  final; su campeón entra en "campeonesDeTorneo". La auditoría lo controla.
+  **Desde la v3.7.2, partidos de 1989/90-2025** (planilla de RSSSF del
+  usuario, `tablas-historicas/fuente/rsssf_1989_2025.xlsx`; el usuario:
+  "Quiero que cargues toda la información"): `python3 -I
+  tools/argentina/rsssf-planilla.py PLANILLA [--escribir]` escribe
+  `partidos-historicos/1990.json` a `2025.json` (14.928; el cara a cara llega
+  a 2025) y rehace con ellos las tablas de 1990-2025, con local y visitante
+  (`tablas-rsssf.py` ya no escribe: le da los torneos, campeones, finales y
+  descuentos, y es el control; cada diferencia con sus tablas va explicada
+  en "DIFERENCIAS"); goleadores y goles con autor en
+  `premios/fuente/rsssf-goles-1990-2025.json` (no en tablas-historicas/:
+  titulos.ts lee todo .json de esa carpeta); informe
+  `tablas-historicas/rsssf-planilla-2026-12-11.md`. Subcampeones de 2021,
+  2023 y 2024 = campeones de la Copa de la Liga (el usuario, v3.7.2: "los
+  subcampeones de 2021, 2023 y 2024 pasan a ser los campeones de la Copa").
+  Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en
   `data/argentina/tablas-historicas/AÑO.json` (general, local y visitante,

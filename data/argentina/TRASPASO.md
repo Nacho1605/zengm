@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 11/12/2026. Última versión: **v3.7.1**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.1_futbol.json`, sha256
-`e7fef02ffe146dab071dae249affe301cff3dd430cefd3e245d4919541961c62`; las anteriores, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 11/12/2026. Última versión: **v3.7.2**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.2_futbol.json`, sha256
+`3029a5fd46fb5b514e09140e4c00ec3e97b9e5ac6311e39f811ea14639dd4bcc`; las anteriores, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -21,6 +21,10 @@ usuario) y los drafts de Ávila (TIR 2011) y Portillo (CDN 2020) (bitácora
 del 11/12).
 Y el borrador v.3.7.1.2, con las Copas de la Liga 2020-2024 en las tablas
 (de Wikipedia; bitácora del 11/12).
+La v3.7.2 trae los dos borradores, la planilla de RSSSF del usuario (los
+partidos de 1989/90-2025 y las tablas de 1990-2025 rehechas con ellos, con
+local y visitante; cara a cara hasta 2025) y los subcampeones de 2021, 2023
+y 2024 = campeones de la Copa de la Liga (bitácora del 11/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1256,6 +1260,67 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: v3.7.2 (planilla de RSSSF cargada; subcampeones de la Copa).**
+
+- El usuario: "Sí, los subcampeones de 2021, 2023 y 2024 pasan a ser los
+  campeones de la Copa. Quiero que cargues toda la información y armes el
+  v.3.7.2".
+- Subcampeones (`campeones.json`): 2021 COL, 2023 ROS, 2024 EST (eran DYJ,
+  TAL y TAL, de la lista del usuario); las finales inventadas
+  (`finales-historicas.json`) cambian de rival con el mismo marcador. **2019
+  queda como estaba (DYJ):** con la misma regla sería Tigre, campeón de la
+  Copa de la Superliga 2019; se le pregunta al usuario.
+- Herramienta nueva `tools/argentina/rsssf-planilla.py PLANILLA [--escribir]`
+  (con `python3 -I`):
+  - `partidos-historicos/1990.json` a `2025.json`: los 14.928 partidos, con el
+    formato de 1967-1989 ("idPlanilla", "rsssf" con página y línea,
+    "notasRsssf", "penales", "alargue"). Tipo "Liga" los de la tabla (14.700);
+    "Eliminatoria", "Final", "Desempate" y "Promoción" los demás. Las 51
+    filas de partidos suspendidos que se terminaron otro día (o postergados),
+    "Anulado" (cada una con su continuación: control). Dados por ganados y
+    puntos del tribunal: "goles" = el resultado oficial, "ganador",
+    "resultadoOficial" y lo de la cancha en "observaciones". Perdidos por
+    ambos (4) y Colón-Unión 1999 ("Resultado distinto para cada club"):
+    "resultadoPorClub", cada club desde su lado.
+  - Las tablas de 1990-2025, rehechas con esos partidos y con local y
+    visitante (sin "sinLocalVisitante"). Torneos, campeones de torneo,
+    finales y descuentos, de `tablas-rsssf.py` (que ya no escribe: es el
+    lector de las páginas y el control). 64 de 67 torneos dan igual club por
+    club; 3 con goles distintos, anotados en la nota del torneo
+    ("DIFERENCIAS"): San Lorenzo-Huracán del Apertura 1997, 0-0 para los dos
+    (la página de la temporada; la de "Final Tables" decía 0-1), Boca 2-0
+    Newell's del Apertura 1998 (las tablas daban un gol más a Newell's) y
+    Quilmes 31 goles en contra en la Transición 2014 (cierra el error de la
+    página).
+  - Decisiones de Claude: Lanús 0-0 Platense del Clausura 1991 (suspendido y
+    no completado) va 0-1, como las dos tablas de RSSSF; Rosario Central −2
+    en el Clausura 1993 (la página de la temporada lo anota; "Final Tables",
+    no); Copa de la Superliga 2020 (una sola fecha, sin campeón) como torneo
+    de 2020; Tigre (Copa de la Superliga 2019, solo llaves) en
+    "campeonesDeTorneo" de 2019. El Newell's 1-2 Boca de 1989/90 (suspendido
+    a los 89') queda 1-2, como "Final Tables".
+  - Goleadores (216) y goles con autor (11.311, con el "idPlanilla" del
+    partido): `premios/fuente/rsssf-goles-1990-2025.json` (no en
+    tablas-historicas/: titulos.ts lee todo .json de esa carpeta). Los
+    autores no se pueden enganchar a jugadores: los de esos años no están en
+    el archivo.
+  - Informe: `tablas-historicas/rsssf-planilla-2026-12-11.md`.
+- `titulos.ts`: "desbalanceLocalVisitante" (lo que no se corresponde entre
+  local y visitante por los partidos especiales; con nota). `cara-a-cara.ts`
+  y `auditar.ts`: el partido "Resultado distinto para cada club" fuera del
+  cara a cara, con el resultado de cada club.
+- Armado: un paso falló (titulos.ts leyó el archivo de goles en la carpeta de
+  tablas); se movió y se siguió con `DESDE=titulos`. Validación 0 errores;
+  auditoría con los 5 avisos de siempre; cara a cara: 34.959 partidos de
+  liga en 95 temporadas (1931-2025), controlados contra cada temporada.
+  Contra la v3.7.1: jugadores iguales salvo los drafts de Ávila y Portillo
+  (y 48 números de pick, del borrador v.3.7.1.1); local y visitante en las
+  811 campañas de 1990-2025 (134 con más partidos: las Copas de la Liga y la
+  Copa de la Superliga 2020); mejor récord 2022 Racing (80 contra 79 de
+  Boca); 2020 sigue Boca (empata con River en 70; gana el campeón); las
+  llaves de 2021, 2023 y 2024 con su nuevo subcampeón. Fichas: faltan la foto
+  y el dorsal de José Luis Luna y Pedro Catalano.
 
 **11/12/2026: planilla de RSSSF 1989/90-2025 (guardada, sin cargar).**
 

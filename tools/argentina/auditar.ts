@@ -396,7 +396,7 @@ control(
 			if (p.tipo !== "Liga" || p.estado === "Anulado" || p.campeonato === false) {
 				continue;
 			}
-			if (p.estado !== "Perdido por ambos" && p.local !== null && p.visitante !== null) {
+			if (p.estado !== "Perdido por ambos" && p.estado !== "Resultado distinto para cada club" && p.local !== null && p.visitante !== null) {
 				continue;
 			}
 			const [gl, gv] = p.goles;
@@ -407,8 +407,13 @@ control(
 				if (club === null) {
 					continue;
 				}
+				const pc = p.resultadoPorClub?.[club];
 				const r =
-					p.estado === "Perdido por ambos" ? 2 : p.ganador ? (p.ganador === club ? 0 : 2) : gl === gv ? 1 : (gl > gv) === local ? 0 : 2;
+					p.estado === "Perdido por ambos"
+						? 2
+						: p.estado === "Resultado distinto para cada club"
+							? pc[0] > pc[1] ? 0 : pc[0] === pc[1] ? 1 : 2
+							: p.ganador ? (p.ganador === club ? 0 : 2) : gl === gv ? 1 : (gl > gv) === local ? 0 : 2;
 				const k = `${s}|${tidDe.get(club)}`;
 				const x = fuera.get(k) ?? [0, 0, 0];
 				x[r] += 1;

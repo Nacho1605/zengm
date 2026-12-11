@@ -24,6 +24,8 @@
 // el archivo (local o visitante null) y el que el tribunal dio por perdido a
 // los dos (1988/89) cuentan en la fila de temporada pero no en el cara a cara
 // (el control los suma aparte); "playoffs": todas las rondas de la llave.
+// Desde la v3.7.2, 1990-2025 de la planilla de RSSSF del usuario
+// (rsssf-planilla.py): igual que 1967-1989.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { partidoEnPuntos } from "./conversion/escala.ts";
 
@@ -73,7 +75,10 @@ for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort
 			continue;
 		}
 		// Fuera del cara a cara, pero en la fila de temporada
-		if (p.estado === "Perdido por ambos" || p.local === null || p.visitante === null) {
+		// Desde la v3.7.2 (planilla de RSSSF), también el partido con un
+		// resultado distinto para cada club ("resultadoPorClub": Colón-Unión
+		// 1999, a Colón perdido 0-1 y a Unión empatado 0-0)
+		if (p.estado === "Perdido por ambos" || p.estado === "Resultado distinto para cada club" || p.local === null || p.visitante === null) {
 			const [gl, gv] = p.goles;
 			for (const [club, yo] of [
 				[p.local, "L"],
@@ -85,6 +90,9 @@ for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort
 				let r: number;
 				if (p.estado === "Perdido por ambos") {
 					r = 2;
+				} else if (p.estado === "Resultado distinto para cada club") {
+					const [gf, gc] = p.resultadoPorClub[club];
+					r = gf > gc ? 0 : gf === gc ? 1 : 2;
 				} else if (p.ganador) {
 					r = p.ganador === club ? 0 : 2;
 				} else {
