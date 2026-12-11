@@ -1,0 +1,8 @@
+[
+ {"nombre": "Balón de Oro", "terms": ["awards.BDO"]},
+ {"nombre": "Premios de puesto", "terms": ["(awards.GoldenGlove + awards.CB + awards.FB + awards.MID + awards.DPOY)^0.6", "(awards.STR + awards.WNG + awards.N10 + awards.PlaymakerAward + awards.GoldenBoot)^0.6"]},
+ {"nombre": "Equipos ideales", "terms": ["(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6"]},
+ {"nombre": "Titularidades", "terms": ["gs"]},
+ {"nombre": "Goles y pases", "terms": ["pts", "ast"]},
+ {"nombre": "Pico", "terms": ["perPeak", "vorpPeak"]}
+]
