@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 11/12/2026. Última versión: **v3.6.11**
-(`data/argentina/BBGM_Argentina_2026_v.3.6.11_futbol.json`, sha256
-`0fafd7faf78526528f5e4a731f2d3d4ec70258d525312724580bb4065d8580c1`; las anteriores, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 11/12/2026. Última versión: **v3.7.0**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.0_futbol.json`, sha256
+`420cebd8121795e990a841505dddd200128601a1eaa12ea9378769aee6c8d94c`; las anteriores, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -12,8 +12,10 @@ pausa), las Estrellas por el OVR del año y el Salón de la Fama nuevo
 Después: el borrador v.3.6.10.1, con cinco cambios de premios de la revisión
 de los trofeos, y la v3.6.11, con eso y otra lista de premios del usuario
 (Playmaker 1968 y 1974, BDO 1949, SUB 1940 y 1964, Guante 1987; bitácora del
-11/12). Después, sin versión nueva: los campeones de 1992-2012 y 2025 y las
-tablas de 1990-2025 (borradores v.3.6.11.1 a v.3.6.11.3; bitácora del 11/12).
+11/12). La v3.7.0 trae los campeones de 1992-2012 y 2025 y las tablas de
+1990-2025 (borradores v.3.6.11.1 a v.3.6.11.3; bitácora del 11/12). Espera:
+la liga exportada del usuario con Huracán de Tres Arroyos, Tiro Federal y
+Crucero del Norte creados en el juego (bitácora de la v3.7.0).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1249,6 +1251,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**11/12/2026: v3.7.0 (campeones y tablas de 1990-2025).**
+
+- El usuario: "Hacé el armado y yo te devuelvo la liga exportada. Ya sería
+  versión 3.7, si no me equivoco". Antes, Claude le había propuesto tres
+  formas de cargar los tres clubes que faltan en el archivo (Huracán de Tres
+  Arroyos, 2005; Tiro Federal, 2006; Crucero del Norte, 2015): ficha completa
+  por chat, ficha corta o crearlos en el juego. Eligió crearlos en el juego,
+  como los 29 de 1967-1989, sobre la v3.7.0.
+- Al llegar su liga: `desde-juego.ts` con base v3.7.0 (los pasa a
+  `equipos.csv`), sumarlos a `equipos-interior.ts` con el tid que tengan en
+  su liga (198 en adelante, como los 29 de `HISTORICOS`), su abreviatura en
+  `abrev()` de `tablas-rsssf.py` (hoy devuelve None para los tres) y
+  `tablas-rsssf.py --escribir`. Abreviaturas libres sugeridas: HTA, TIR y
+  CDN.
+- v3.7.0: el armado (43 s) da la misma huella que el borrador v.3.6.11.3.
+  Validación, 0 errores. Auditoría, los mismos 5 avisos de la v3.6.11.
+  - Contra la v3.6.11: los 14.806 jugadores, iguales;
+  - filas de temporada de los clubes, de 1.319 a 2.099;
+  - finales y temporadas con página, de 73 a 95.
+- Fichas de los premiados: 194 de 196 completas. Faltan foto y dorsal de
+  José Luis Luna y Pedro Catalano.
+- Sin listas de retirados nuevas desde la v3.6.11: no hubo control de
+  listas.
+- Las cuatro páginas, republicadas en los mismos links con el rótulo
+  "v3.7.0".
+- La v3.6.9 sale de la carpeta (`versiones.md`).
 
 **11/12/2026: tablas de 1990-2025 (borrador v.3.6.11.3).**
 
