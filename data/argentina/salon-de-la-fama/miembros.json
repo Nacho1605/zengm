@@ -93,7 +93,7 @@
 		},
 		{
 			"nombre": "Sabino Coletta",
-			"nacimiento": 1913,
+			"nacimiento": 1914,
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "carrera",
@@ -212,8 +212,8 @@
 			"induccion": 1954
 		},
 		{
-			"nombre": "José Manuel Marante",
-			"nacimiento": 1914,
+			"nombre": "José Marante",
+			"nacimiento": 1915,
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "carrera",
@@ -492,7 +492,7 @@
 			"induccion": 1965
 		},
 		{
-			"nombre": "Alfredo Ricardo Pérez",
+			"nombre": "Alfredo Pérez",
 			"nacimiento": 1929,
 			"puesto": "FC",
 			"linea": "CEN",
@@ -612,8 +612,8 @@
 			"induccion": 1975
 		},
 		{
-			"nombre": "Roberto Oscar Ferreiro",
-			"nacimiento": 1938,
+			"nombre": "Roberto Ferreiro",
+			"nacimiento": 1935,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -633,7 +633,7 @@
 		},
 		{
 			"nombre": "Silvio Marzolini",
-			"nacimiento": 1939,
+			"nacimiento": 1940,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -712,8 +712,8 @@
 			"induccion": 1981
 		},
 		{
-			"nombre": "Ricardo Elbio Pavoni",
-			"nacimiento": 1945,
+			"nombre": "Ricardo Pavoni",
+			"nacimiento": 1943,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -723,7 +723,7 @@
 		},
 		{
 			"nombre": "Antonio Rosl",
-			"nacimiento": 1943,
+			"nacimiento": 1944,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -763,7 +763,7 @@
 		},
 		{
 			"nombre": "Jorge Carrascosa",
-			"nacimiento": 1949,
+			"nacimiento": 1948,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -783,7 +783,7 @@
 		},
 		{
 			"nombre": "José Jorge González",
-			"nacimiento": 1946,
+			"nacimiento": 1944,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -1002,8 +1002,8 @@
 			"induccion": 1993
 		},
 		{
-			"nombre": "Abel Ernesto Herrera",
-			"nacimiento": 1954,
+			"nombre": "Abel Herrera",
+			"nacimiento": 1955,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -1022,8 +1022,8 @@
 			"induccion": 1993
 		},
 		{
-			"nombre": "Eduardo Omar Saporiti",
-			"nacimiento": 1956,
+			"nombre": "Eduardo Saporiti",
+			"nacimiento": 1954,
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "carrera",
@@ -1082,7 +1082,7 @@
 			"induccion": 1994
 		},
 		{
-			"nombre": "Oscar Alfredo Garré",
+			"nombre": "Oscar Garré",
 			"nacimiento": 1956,
 			"puesto": "GF",
 			"linea": "LAT",

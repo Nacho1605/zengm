@@ -602,9 +602,9 @@
 			"por": "el usuario, 10/12/2026, en la página de retirados"
 		},
 		"RODRIGUEZ, Juan José": {
-			"nombre": "\"Yaya\"",
+			"nombre": "Yaya",
 			"apellido": "Rodríguez",
-			"antes": "Juan José Rodríguez",
+			"antes": "\"Yaya\" Rodríguez",
 			"por": "el usuario, 10/12/2026, en la página de retirados"
 		},
 		"BENITO, Miguel Angel Alfredo": {
@@ -713,6 +713,138 @@
 			"nombre": "Guillermo",
 			"apellido": "Reynoso",
 			"antes": "Guilermo César Reynoso",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"MARANTE, José Manuel": {
+			"nombre": "José",
+			"apellido": "Marante",
+			"antes": "José Manuel Marante",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"PEREZ, Alfredo Ricardo": {
+			"nombre": "Alfredo",
+			"apellido": "Pérez",
+			"antes": "Alfredo Ricardo Pérez",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"AGONIL, Oscar Américo": {
+			"nombre": "Oscar",
+			"apellido": "Agonil",
+			"antes": "Oscar Américo Agonil",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"DIAZ, Rubén Osvaldo": {
+			"nombre": "Rubén",
+			"apellido": "Díaz",
+			"antes": "Rubén Osvaldo Díaz",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"FERREIRO, Roberto Oscar": {
+			"nombre": "Roberto",
+			"apellido": "Ferreiro",
+			"antes": "Roberto Oscar Ferreiro",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"GARRE, Oscar Alfredo": {
+			"nombre": "Oscar",
+			"apellido": "Garré",
+			"antes": "Oscar Alfredo Garré",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"HERRERA, Abel Ernesto": {
+			"nombre": "Abel",
+			"apellido": "Herrera",
+			"antes": "Abel Ernesto Herrera",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"PAVONI, Ricardo Elbio": {
+			"nombre": "Ricardo",
+			"apellido": "Pavoni",
+			"antes": "Ricardo Elbio Pavoni",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"SAPORITI, Eduardo Omar": {
+			"nombre": "Eduardo",
+			"apellido": "Saporiti",
+			"antes": "Eduardo Omar Saporiti",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"BOTTANIZ, Victor Alfredo": {
+			"nombre": "Víctor",
+			"apellido": "Bottaniz",
+			"antes": "Victor Alfredo Bottaniz",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"CLAUSEN, Néstor Rolando": {
+			"nombre": "Néstor",
+			"apellido": "Clausen",
+			"antes": "Néstor Rolando Clausen",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"MONTENEGRO, Alejandro Alfredo": {
+			"nombre": "Alejandro",
+			"apellido": "Montenegro",
+			"antes": "Alejandro Alfredo Montenegro",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"TARANTINI, Alberto César": {
+			"nombre": "Alberto",
+			"apellido": "Tarantini",
+			"antes": "Alberto César Tarantini",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"ZANETTI, Sergio Ariel": {
+			"nombre": "Sergio",
+			"apellido": "Zanetti",
+			"antes": "Sergio Ariel Zanetti",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"AGUIRRE SUAREZ, Ramón Alberto": {
+			"nombre": "Ramón",
+			"apellido": "Aguirre Suárez",
+			"antes": "Ramón Alberto Aguirre Suárez",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"GLARIA, Rubén Oscar": {
+			"nombre": "Rubén",
+			"apellido": "Glaría",
+			"antes": "Rubén Oscar Glaria",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"SUAREZ, Pedro Bonifacio \"Arico\"": {
+			"nombre": "Pedro Arico",
+			"apellido": "Suárez",
+			"antes": "Pedro Bonifacio \"arico\" Suárez",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"SENSINI, Roberto Néstor": {
+			"nombre": "Roberto",
+			"apellido": "Sensini",
+			"antes": "Roberto Néstor Sensini",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"VIDAL, Carlos Alberto \"Pinza\"": {
+			"nombre": "Carlos Alberto",
+			"apellido": "Vidal",
+			"antes": "Carlos Alberto \"pinza\" Vidal",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"FERNANDEZ, Eduardo \"Lolín\"": {
+			"nombre": "Eduardo",
+			"apellido": "Fernández Meyzán",
+			"antes": "Eduardo \"lolín\" Fernández",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"HAYES, Enrique Ricardo \"Harry\"": {
+			"nombre": "Harry",
+			"apellido": "Hayes",
+			"antes": "Enrique Ricardo \"harry\" Hayes",
+			"por": "el usuario, 10/12/2026, en la página de retirados"
+		},
+		"DRAGO, Roberto \"Tito\"": {
+			"nombre": "Tito",
+			"apellido": "Drago",
+			"antes": "Roberto \"tito\" Drago",
 			"por": "el usuario, 10/12/2026, en la página de retirados"
 		}
 	}

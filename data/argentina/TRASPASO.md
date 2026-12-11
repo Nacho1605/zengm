@@ -1200,6 +1200,31 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**11/12/2026: borrador v.3.6.8.7 (los defensores: laterales y centrales).**
+Lista `2026-12-10-17.txt` (del chat, 35 líneas, sin encabezado), aplicada con
+`retirados-lista.ts`: fotos, dorsales, nacimientos, muertes (Coletta "?":
+sorteada, 2003), alturas, pesos, College, drafts (González 1963, Herrera
+1971, Pavoni 1960, Saporiti CAR 1971, Sergio Zanetti TRE 1984), rasgos, 23
+nombres (sin segundo nombre ni apodos entre comillas: Yaya, Pedro Arico,
+Harry, Tito; Glaría y Fernández Meyzán), pariente Juan Apolonio → Federico
+Vairo y 34 personalidades al azar; 58 premios pasados a los nombres nuevos.
+Notas sin nada que aplicar: Garré (hijos Emiliano y Ezequiel y nieto
+Benjamín: los hijos no están en el archivo y el juego no tiene abuelos;
+Benjamín Garré es un libre, 2001) y Sergio Zanetti (Javier Zanetti no está
+en el archivo).
+- Tandas rehechas (cambiaron nombres): 23 cambiados en la tanda 3, solo
+  nombre y semilla; mismo orden, nadie entra ni sale.
+- Controles: control previo sin problemas; validación 0 errores; auditoría,
+  61 controles, las 5 alertas de siempre; control de la lista 17: 248
+  cambios, 0 sin aplicar. Contra v.3.6.8.6: mismos pid, OVR sin cambios, 23
+  nombres; picks renumerados en los drafts de 1971, 1973, 1975 y 1984;
+  estadísticas avanzadas (DRtg, ORtg, WS, rebote %, +/-...) movidas en 7.261
+  jugadores por las alturas y rasgos nuevos (van con los totales del club y
+  de la liga); 3 cambios de All-Star en el límite (1961 Antonio por Brookes,
+  1964 San Lorenzo por Sacchi, 1971 Madurga por Lamberti). Fichas: los 6
+  premios trabajados, completos; por puesto, falta solo la foto de Sergio
+  Zanetti (FB 1989). Escalera: solo la versión, no se republica.
+
 **10/12/2026: borrador v.3.6.8.6 (las notas se borran por el jugador al que se aplicaron; #5 de Varacka y Lazzatti).**
 El usuario: "sigue funcionando mal lo de las notas que no se borran. (Sigue
 apareciendo la nota de Juan José López). Varacka y Lazzatti son #5."
