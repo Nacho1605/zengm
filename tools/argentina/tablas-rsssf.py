@@ -96,7 +96,7 @@ def abrev(nombre, ciudad=""):
         return "GJU"
     if n.startswith("huracan"):
         if "tres arroyos" in n:
-            return None  # Huracán de Tres Arroyos: no está en el archivo
+            return "HTA"  # desde la v3.7.1 (antes, None: no estaba en el archivo)
         if n == "huracan c":
             return "HCO"
         return "HUR"
@@ -106,8 +106,12 @@ def abrev(nombre, ciudad=""):
         if "san juan" in n or "(sj)" in n or "san juan" in c or "concepcion" in c:
             return "SMJ"
         raise ValueError(f"San Martín sin ciudad: {nombre} {ciudad}")
-    if "tiro federal" in n or "crucero del norte" in n:
-        return None  # no están en el archivo
+    # Desde la v3.7.1 están en el archivo (los creó el usuario en el juego;
+    # antes, None)
+    if "tiro federal" in n:
+        return "TIR"
+    if "crucero del norte" in n:
+        return "CDN"
     for clave, a in reglas:
         if clave in n:
             assert a in ABREV, a

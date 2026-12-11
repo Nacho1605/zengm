@@ -292,7 +292,9 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
 - 1989 con 3 puntos;
 - los 29 clubes del interior que faltaban los creó el usuario en el juego
   (02/12; desde la v3.2: tid 169-197, en `equipos-interior.ts` y
-  `equipos.csv`, con sus abreviaturas en `clubes-anuarios.json`);
+  `equipos.csv`, con sus abreviaturas en `clubes-anuarios.json`); desde la
+  v3.7.1, también los tres de las tablas de 1990-2025 (HTA, TIR y CDN,
+  tid 198-200, `HISTORICOS_1990`; los creó el usuario en el juego);
 - cruces de varios partidos (ida y vuelta): muestran el promedio de sus
   partidos, en la escala de un partido (desde la v3.2; sumados quedaban
   inflados, el usuario). Planilla de jugadores 1932-1966:

@@ -169,6 +169,43 @@ for (const [abbrev, did] of HISTORICOS) {
 }
 console.log(`Clubes históricos 1967-1989: ${HISTORICOS.length} (tid 169 a ${tid - 1})`);
 
+// Clubes de 1990-2025 que no estaban en el archivo (desde la v3.7.1): los
+// tres de las tablas de RSSSF (Huracán de Tres Arroyos, 2004/05; Tiro
+// Federal, 2005/06; Crucero del Norte, 2015), creados por el usuario en el
+// juego sobre la v3.7.0 (11/12/2026). Mismo tid que en su liga (198 a 200),
+// la división que les dio y el resto de sus datos en equipos.csv. Inactivos,
+// sin temporadas: las agrega titulos.ts con las tablas de 1990-2025
+const HISTORICOS_1990: [string, number][] = [
+	["HTA", 2],
+	["TIR", 4],
+	["CDN", 6],
+];
+if (tid !== 198) {
+	throw new Error(`Clubes de 1990-2025: el primero tendría tid ${tid}, no 198 (el de la liga del usuario)`);
+}
+for (const [abbrev, did] of HISTORICOS_1990) {
+	if (league.teams.some((t: any) => t.abbrev === abbrev)) {
+		throw new Error(`${abbrev} ya existe`);
+	}
+	league.teams.push({
+		...structuredClone(plantilla),
+		tid,
+		cid: 1,
+		did,
+		abbrev,
+		imgURL: "",
+		imgURLSmall: "",
+		pop: 0.1,
+		stadiumCapacity: 5000,
+		retiredJerseyNumbers: [],
+		disabled: true,
+		seasons: [],
+		stats: [],
+	});
+	tid += 1;
+}
+console.log(`Clubes de 1990-2025: ${HISTORICOS_1990.length} (tid 198 a ${tid - 1})`);
+
 // Datos de los equipos (data/argentina/equipos.csv, por tid): abreviatura,
 // ciudad, apodo, logos, colores, camiseta, población y estadio. Es la fuente
 // única desde la v2.23.3 (antes, equipos-usuario.json con solo lo que el
