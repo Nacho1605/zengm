@@ -1118,46 +1118,42 @@
 			"puntosEnElAnio": {
 				"VEL": 66,
 				"BOC": 61,
-				"LAN": 75,
-				"SLO": 63
+				"SLO": 63,
+				"LAN": 75
 			},
 			"mejorFueraDeLaFinal": "LAN",
 			"cruces": [
 				{
 					"local": "LAN",
-					"visitante": "VEL",
-					"ganador": "VEL",
+					"visitante": "BOC",
+					"ganador": "BOC",
 					"partidos": [
 						{
 							"local": "LAN",
-							"visitante": "VEL",
+							"visitante": "BOC",
 							"goles": [
-								1,
-								2
+								0,
+								3
 							]
 						}
 					],
 					"inventado": true
 				},
 				{
-					"local": "SLO",
-					"visitante": "BOC",
-					"ganador": "BOC",
+					"local": "VEL",
+					"visitante": "SLO",
+					"ganador": "VEL",
 					"partidos": [
 						{
-							"local": "SLO",
-							"visitante": "BOC",
+							"local": "VEL",
+							"visitante": "SLO",
 							"goles": [
-								1,
-								3
-							],
-							"torneo": "Final Apertura 2008",
-							"fase": "Partidos entre campeones",
-							"dia": "20/12/2008"
+								2,
+								1
+							]
 						}
 					],
-					"inventado": false,
-					"nota": "Cruce real: Final Apertura 2008, Partidos entre campeones"
+					"inventado": true
 				}
 			]
 		},
@@ -1764,19 +1760,19 @@
 			"puntosEnElAnio": {
 				"BOC": 79,
 				"RAC": 80,
-				"DYJ": 65,
-				"RIV": 76
+				"RIV": 76,
+				"DYJ": 65
 			},
 			"mejorFueraDeLaFinal": "RIV",
 			"cruces": [
 				{
 					"local": "RAC",
-					"visitante": "RIV",
+					"visitante": "DYJ",
 					"ganador": "RAC",
 					"partidos": [
 						{
 							"local": "RAC",
-							"visitante": "RIV",
+							"visitante": "DYJ",
 							"goles": [
 								3,
 								0
@@ -1787,23 +1783,19 @@
 				},
 				{
 					"local": "BOC",
-					"visitante": "DYJ",
+					"visitante": "RIV",
 					"ganador": "BOC",
 					"partidos": [
 						{
 							"local": "BOC",
-							"visitante": "DYJ",
+							"visitante": "RIV",
 							"goles": [
-								2,
+								1,
 								0
-							],
-							"torneo": "Copa de la Liga Profesional 2022",
-							"fase": "Cuartos de final",
-							"dia": "10/05/2022"
+							]
 						}
 					],
-					"inventado": false,
-					"nota": "Cruce real: Copa de la Liga Profesional 2022, Cuartos de final"
+					"inventado": true
 				}
 			]
 		},
@@ -1816,19 +1808,19 @@
 			"puntosEnElAnio": {
 				"RIV": 85,
 				"ROS": 65,
-				"TAL": 67,
-				"RAC": 60
+				"RAC": 60,
+				"TAL": 67
 			},
 			"mejorFueraDeLaFinal": "TAL",
 			"cruces": [
 				{
 					"local": "RIV",
-					"visitante": "TAL",
+					"visitante": "RAC",
 					"ganador": "RIV",
 					"partidos": [
 						{
 							"local": "RIV",
-							"visitante": "TAL",
+							"visitante": "RAC",
 							"goles": [
 								2,
 								0
@@ -1838,25 +1830,20 @@
 					"inventado": true
 				},
 				{
-					"local": "RAC",
+					"local": "TAL",
 					"visitante": "ROS",
 					"ganador": "ROS",
 					"partidos": [
 						{
-							"local": "RAC",
+							"local": "TAL",
 							"visitante": "ROS",
 							"goles": [
-								2,
+								0,
 								2
-							],
-							"penales": "6-7",
-							"torneo": "Copa de la Liga Profesional 2023",
-							"fase": "Cuartos",
-							"dia": "03/12/2023"
+							]
 						}
 					],
-					"inventado": false,
-					"nota": "Cruce real: Copa de la Liga Profesional 2023, Cuartos"
+					"inventado": true
 				}
 			]
 		},

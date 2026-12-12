@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 12/12/2026. Última versión: **v3.7.3.0**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.0_futbol.json`, sha256
-`97db4ebcccafdd4478acaaf0a1dee4667cff9f0407c8ab83546f4f645723eefb`; las anteriores, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 12/12/2026. Última versión: **v3.7.3.1**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.1_futbol.json`, sha256
+`10aee40096a8da25f0df2bbf6987ad29464b138c340ee8dc1b44edd314ffe966`; las anteriores, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -29,6 +29,9 @@ La v3.7.3.0 (12/12; el nombre con cuatro números lo dio el usuario: "haz el
 armado de la v.3.7.3.0") trae el subcampeón 2019 Tigre, las semillas de las
 llaves por la tabla del año, la final real de 1991 y semifinales de 1986 a
 2025 (bitácora del 12/12).
+La v3.7.3.1 (12/12): llave natural en las semifinales (#1-#4 y #2-#3 cuando
+se puede): cambian 2009, 2022 y 2023; 2025 sigue con sus cruces reales
+(bitácora del 12/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1264,6 +1267,43 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**12/12/2026: v3.7.3.1 (llave natural en las semifinales).**
+
+- El usuario, con capturas de 2009 y 1992: "Hay años en los cuales los
+  emparejamientos dan para que sean anotados de manera natural (#1 vs. #4;
+  #2 vs. #3) pero no logran hacerlo (p. ej: 2009). En casos como 1992
+  entiendo que esto sea así porque NOB y RIV debían ser los dos finalistas
+  (creo) y si no sería imposible, pero en 2009 está mal armado. Revisar
+  todos los años y corregir en los casos necesarios."
+- Revisión de las 40 llaves de 1986-2025 en la v3.7.3.0 (las semillas que
+  muestra el juego): 25 naturales; 11 imposibles (la final es #1-#4 o #2-#3:
+  1992, 1995, 2003, 2005, 2007, 2012, 2013, 2014, 2019, 2021 y 2024; en
+  2007, 2019, 2021 y 2024 quedan #1-#2 y #3-#4 por un cruce real); 4 que se
+  podían y no eran naturales, todas por un cruce real que `semifinales.py`
+  priorizaba: 2009 (Boca 3-1 San Lorenzo, triangular del Apertura 2008),
+  2022 (Boca 2-0 Defensa, cuartos de la Copa de la Liga), 2023 (Racing 2-2
+  Rosario Central, penales 6-7, cuartos de la Copa de la Liga) y 2025 (los
+  dos cruces de los playoffs). Ninguna con las dos semifinales inventadas.
+- Claude propuso pasar 2009, 2022 y 2023 a #1-#4 y #2-#3 con las dos
+  semifinales inventadas y dejar 2025 con sus cruces reales. El usuario:
+  "Acepto, armá".
+- `semifinales.py`, regla 5: con los mismos cuatro clubes, si los cruces no
+  quedan #1-#4 y #2-#3 pero se podría, se arman así con resultado inventado
+  (semilla "semi-AÑO-CLUB", como los demás); manda sobre un cruce real, salvo
+  que los dos sean reales. Los cuatro clubes no cambian (así las rondas
+  ganadas y las semillas quedan iguales). 2009: Lanús 103-121 Boca, Vélez
+  114-108 San Lorenzo; 2022: Racing 122-101 Defensa, Boca 100-98 River;
+  2023: River 116-99 Racing, Talleres 99-110 Rosario Central. Reales: 8 de
+  80 (eran 11).
+- Armado (45 s): control previo sin problemas; validación 0 errores;
+  auditoría con las 5 alertas de siempre; control de la lista de retirados
+  del 11/12: 176 cambios, 0 sin aplicar; fichas: faltan foto y dorsal de
+  José Luis Luna (Playmaker 1968) y Pedro Catalano (Guante 1987). Contra la
+  v3.7.3.0: solo cambian las llaves y el cara a cara de 2009, 2022 y 2023
+  (jugadores y filas de temporada, iguales). Las 40 llaves otra vez: 28
+  naturales, 11 imposibles y 2025. Sale de la carpeta la v3.7.1. Páginas
+  republicadas en los mismos links (solo cambia la versión).
 
 **12/12/2026: v3.7.3.0 (semifinales desde 1986; 2025 con sus cruces reales).**
 

@@ -41,6 +41,14 @@ semifinalistas, que pierden. Reglas (de Claude):
    "semi-AÑO-CLUB") entre los partidos de eliminación reales de 1986-2025
    que se definieron en los 90 minutos (hasta 4 goles del ganador y 3 de
    diferencia), ganado por el finalista.
+5. Llave natural (desde el 12/12/2026, después de la v3.7.3.0; el usuario:
+   "Hay años en los cuales los emparejamientos dan para que sean anotados de
+   manera natural (#1 vs. #4; #2 vs. #3) pero no logran hacerlo (p. ej:
+   2009)... Revisar todos los años y corregir"): con los mismos cuatro
+   clubes, si se puede armar #1-#4 y #2-#3 (los de la final no son #1 y #4
+   ni #2 y #3), se arma así con resultados inventados, aunque se pierda un
+   cruce real; salvo que los dos cruces sean reales (2025, los playoffs del
+   año: decisión del usuario). Cambian 2009, 2022 y 2023.
 Las semillas que se ven en el juego las pone titulos.ts por la tabla del año.
 """
 
@@ -145,6 +153,7 @@ def main():
     pool = pool_marcadores()
     salida = []
     informe = []
+    natural = []
     for s in range(DESDE, HASTA + 1):
         c, fi = campeones[s], finales[s]
         fin = [fi["campeon"], fi["subcampeon"]]
@@ -187,6 +196,19 @@ def main():
                 f2 = next(f for f in fin if f not in rival)
                 rival[f2] = next(a for a in cuatro if a not in fin and a not in rival.values())
         assert len(set(rival.values())) == 2 and not set(rival.values()) & set(fin)
+        # Regla 5 (desde el 12/12/2026, después de la v3.7.3.0): llave natural.
+        # Con los mismos cuatro clubes, si los cruces no quedan #1-#4 y #2-#3
+        # pero se podría (los de la final no son #1 y #4 ni #2 y #3), se arman
+        # así, con resultado inventado; manda sobre un cruce real, salvo que
+        # los dos sean reales (2025: los playoffs del año)
+        cuatro = sorted(fin + list(rival.values()), key=orden.index)
+        semilla = {a: i + 1 for i, a in enumerate(cuatro)}
+        pares = sorted(tuple(sorted((semilla[f], semilla[p]))) for f, p in rival.items())
+        posible = sorted(semilla[f] for f in fin) not in ([1, 4], [2, 3])
+        todos_reales = all((f, p) in reales for f, p in rival.items())
+        if pares != [(1, 4), (2, 3)] and posible and not todos_reales:
+            rival = {f: cuatro[4 - semilla[f]] for f in fin}
+            natural.append(s)
         cruces = []
         for f in fin:
             p = rival[f]
@@ -248,6 +270,7 @@ def main():
     print("\n".join(informe))
     reales = sum(1 for x in salida for cr in x["cruces"] if not cr["inventado"])
     print(f"Semifinales: {len(salida)} temporadas, {2 * len(salida)} cruces ({reales} reales)")
+    print(f"Llave natural en lugar del cruce real (regla 5): {', '.join(map(str, natural)) or 'ninguna'}")
     if escribir:
         nota = __doc__.strip().split("\n\n")[0] + " Las reglas, en tools/argentina/semifinales.py."
         out = {"_nota": nota, "semifinales": salida}

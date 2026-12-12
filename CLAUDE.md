@@ -183,7 +183,7 @@ python3 tools/argentina/salon-de-la-fama.py ARCHIVO.json [--escribir]  # Salón 
 node tools/argentina/en-pausa.ts ENTRADA.json SALIDA.json  # (11/12, v3.6.10) saca del archivo a los retirados en pausa (retirados/en-pausa.json: las 30 leyendas sin anuario y los 12 de la planilla; copia exacta en en-pausa-2026-12-11.json), los parientes que los nombraban, y pasa sus números retirados (EST #11 a Juan Ramón Verón) (lo corre armar-v2.sh después de premios-a-mano.ts)
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4|5] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); --tanda 5, los que solo jugaron en 1931 (v3.6.0); todas con --formaciones y, desde la v3.6.0, con --1931; tarda 1 minuto; las cinco a la vez, en paralelo)
 python3 -I tools/argentina/rsssf-planilla.py data/argentina/tablas-historicas/fuente/rsssf_1989_2025.xlsx [--escribir]  # (v3.7.2) partidos 1989/90-2025 y tablas de 1990-2025 con local y visitante, controladas contra tablas-rsssf.py (páginas de RSSSF, Wikipedia y las capturas de 2025)
-python3 tools/argentina/semifinales.py [--escribir]  # (v3.7.3.0) semifinales de 1986-2025 → semifinales-historicas.json (reglas en su encabezado); volver a correrlo si cambia un campeón, una final o una tabla de esos años
+python3 tools/argentina/semifinales.py [--escribir]  # (v3.7.3.0) semifinales de 1986-2025 → semifinales-historicas.json (reglas en su encabezado; desde la v3.7.3.1, llave natural #1-#4 y #2-#3 cuando se puede, aunque se pierda un cruce real, salvo 2025); volver a correrlo si cambia un campeón, una final o una tabla de esos años
 python3 tools/argentina/analisis-ovr.py [INFORME.md]  # (11/12) análisis del OVR de los históricos, en lugar de la jerarquía: pases de gol 1931-1966, lista mundial y la revisión de Claude (historicos/analisis-ovr-revision.json, con el porqué) → historicos/analisis-ovr.json, que historicos-tanda.py suma a cada temporada antes del suavizado; después, rehacer las tandas (control-previo.ts frena si no); informe: fase3/analisis-ovr-2026-12-11.md
 ```
 
@@ -937,7 +937,12 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   entra siempre; cruces reales donde un finalista eliminó de verdad a
   alguien: 2025, Copas de la Liga, Copa de la Superliga 2019...; los demás,
   inventados); `titulos.ts` las pone como primera ronda y `playoffs.ts` les
-  da estadísticas a los jugadores de 1986-1989. Si cambia un campeón, una
+  da estadísticas a los jugadores de 1986-1989. Desde la v3.7.3.1 (el
+  usuario: "Hay años en los cuales los emparejamientos dan para que sean
+  anotados de manera natural (#1 vs. #4; #2 vs. #3) pero no logran
+  hacerlo"), con los mismos cuatro clubes, la llave queda #1-#4 y #2-#3
+  siempre que se pueda (la final no es #1-#4 ni #2-#3), aunque se pierda un
+  cruce real (2009, 2022 y 2023); 2025 conserva sus dos cruces reales. Si cambia un campeón, una
   final o una tabla de 1986-2025: volver a correrlo.
   Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
