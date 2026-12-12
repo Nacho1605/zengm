@@ -1261,6 +1261,51 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**12/12/2026: semillas de las llaves por la tabla del año y final real de 1991 (sin versión nueva).**
+
+- El usuario: "en el juego: 1) No hay nunca un upset 2) Las semillas no
+  coinciden con las tablas anuales. Por ejemplo, en 1979, la Seed #2 (UNI)
+  sacó 36 puntos en el torneo, mientras que la Seed #5 (ROS) sacó 44... El
+  mejor récord casi nunca es Seed #1 y eso es incorrecto". Antes había
+  pedido revisar que "a las finales lleguen siempre la Seed #1 con la Seed
+  #2" (salvo 1936) y, "para las finales reales (como la de 1991), anotarlos
+  tal cual". Claude entendió primero que quería semifinales en todos los
+  años y empezó a mirarlo; el usuario aclaró que no ("No me refería a eso
+  específicamente"): no se agregó ninguna ronda.
+- Causa: la semilla era el lugar en la llave (campeón 1, subcampeón 2, los
+  de semifinales 3 y 4, los de cuartos 5 a 8), así que la mejor semilla
+  ganaba siempre (la única sorpresa era 1936).
+- `titulos.ts`, al final (después de las tablas y del mejor récord): las
+  semillas de cada llave anterior a 2026 = los clubes de la llave ordenados
+  por los puntos del año que muestra el juego (ganados y empatados de su
+  fila, con los puntos de su época); con los mismos puntos, primero el mejor
+  récord del juego (con empate, el campeón), después diferencia de gol y
+  goles a favor del año (tablas) y, si no, como estaban. En cada cruce,
+  local la mejor semilla. Los cruces y los resultados no cambian
+  (`playoffs-historicos.json` guarda el lugar en la llave en "semilla").
+  Resultado: 23 llaves cambian; 33 cruces los gana la peor semilla (antes,
+  1); el mejor récord es la semilla 1 en todas las llaves donde está.
+  1979: Rosario Central #1 (44), River #2 (42), Vélez #3, Independiente #4,
+  Unión #5 (36); River campeón como #2, Unión finalista como #5. Como los
+  cruces salen de los torneos reales, hay primeras rondas como #1 contra #3.
+- Fuera de la llave queda el mejor récord del año en 2007 y 2008 (Boca),
+  2009 (Lanús) y 2025 (Rosario Central): la final es entre los campeones de
+  los torneos. Se le avisa al usuario.
+- Final de 1991, la real (`finales-historicas.json`): Newell's 1-0 Boca y
+  Boca 1-0 Newell's, penales 3-1 ("penales"; antes, 2-1 inventado).
+  `titulos.ts` acepta el global empatado con "penales": cada partido queda
+  con su ganador real y, si en puntos el global no le da al campeón, prueba
+  otra semilla del azar (como mucho 100). En el juego: Boca #1 (51 puntos en
+  el año) 100-103 Newell's #2.
+- Comprobado con un borrador en el scratchpad (v.3.7.2.2, con lo de Tigre
+  2019): control previo sin problemas, validación 0 errores, auditoría con
+  las 5 alertas de siempre; contra la v3.7.2, los jugadores iguales, solo
+  cambian las llaves, las dos filas de 2019 y el cara a cara de 1991 y 2019.
+  Las páginas no cambian. Entra en la próxima versión.
+- El proyecto "Anuarios" del usuario terminó (el usuario: "solo funcionaba
+  porque tenía, literalmente, anuarios enteros descargados... La vida útil
+  de ese proyecto ha acabado"): no pedirle más datos.
+
 **11/12/2026: después de la v3.7.2 (subcampeón 2019, sin versión nueva).**
 
 - El usuario: "Sí, en 2019 el subcampeón sería Tigre".

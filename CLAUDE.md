@@ -922,6 +922,13 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   subcampeones de 2021, 2023 y 2024 pasan a ser los campeones de la Copa");
   2019 = Tigre, campeón de la Copa de la Superliga (el usuario, después de
   la v3.7.2: "Sí, en 2019 el subcampeón sería Tigre").
+  **Semillas de las llaves por la tabla del año (desde el 12/12/2026**; el
+  usuario: "No hay nunca un upset... Las semillas no coinciden con las
+  tablas anuales"): `titulos.ts` las ordena por los puntos del año que
+  muestra el juego (empate: el mejor récord, después diferencia de gol); los
+  cruces no cambian. Final de 1991, la real con penales ("penales" en
+  `finales-historicas.json`). El proyecto "Anuarios" del usuario terminó: no
+  pedirle más datos.
   Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en

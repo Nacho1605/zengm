@@ -33,6 +33,10 @@
 //   partidos, ganados, empatados y perdidos de cada club, en total, de local
 //   y de visitante. Se controlan contra los totales de la captura y los
 //   puntos (2 por victoria hasta 1995, 3 desde 1995/96).
+// - Desde el 12/12/2026, las semillas de cada llave histórica salen de la
+//   tabla del año (puntos que muestra el juego), no del lugar en la llave: hay
+//   sorpresas, y el mejor récord de la llave es la semilla 1. La final de 1991,
+//   la real (ida y vuelta, penales: "penales" en finales-historicas.json).
 // - Las temporadas anteriores al archivo van en una sola zona, "Primera
 //   División" (conferencias y divisiones con historia en la configuración;
 //   desde 2026, las de siempre), y con los puntos de su época.
@@ -204,7 +208,11 @@ for (const fi of finales) {
 		throw new Error(`Final de ${s}: repetida o con más de una ronda`);
 	}
 	const equipos = [fi.local, fi.visitante].sort();
-	if (equipos.join() !== [fi.campeon, fi.subcampeon].sort().join() || !(fi.goles[fi.campeon] > fi.goles[fi.subcampeon])) {
+	// "penales" (desde el 12/12/2026, la final real de 1991; el usuario: "para
+	// las finales reales (como la de 1991) anotarlos tal cual"): el global
+	// empatado en goles, lo define la tanda
+	const porPenales = fi.goles[fi.campeon] === fi.goles[fi.subcampeon] && fi.penales?.[fi.campeon] > fi.penales?.[fi.subcampeon];
+	if (equipos.join() !== [fi.campeon, fi.subcampeon].sort().join() || !(fi.goles[fi.campeon] > fi.goles[fi.subcampeon] || porPenales)) {
 		throw new Error(`Final de ${s}: los equipos o el resultado no cierran (gana el campeón)`);
 	}
 	// Desde la v2.35, en puntos del motor (conversion/escala.ts), con semilla
@@ -213,17 +221,26 @@ for (const fi of finales) {
 	// el marcador (el usuario, 02/12: "224 a 217, un partido que hubiera
 	// terminado 4 a 2 en el global")
 	const juegos: [number, number][] = fi.partidos ?? [[fi.goles[fi.local], fi.goles[fi.visitante]]];
-	let sumaLocal = 0;
-	let sumaVisitante = 0;
-	juegos.forEach(([a, b], i) => {
-		const [x, y] = partidoEnPuntos(a, b, `final|${s}|${i}`);
-		sumaLocal += x;
-		sumaVisitante += y;
-	});
 	const ganaLocal = fi.campeon === fi.local;
 	const promedio = (v: number, gana: boolean) => (gana ? Math.ceil : Math.floor)(v / juegos.length);
-	const ptsLocal = promedio(sumaLocal, ganaLocal);
-	const ptsVisitante = promedio(sumaVisitante, !ganaLocal);
+	let ptsLocal = 0;
+	let ptsVisitante = 0;
+	// Definida por penales (1991): cada partido con su ganador real; si en
+	// puntos el global no le da al campeón, otra semilla (como mucho 100)
+	for (let k = 0; k < (porPenales ? 100 : 1); k++) {
+		let sumaLocal = 0;
+		let sumaVisitante = 0;
+		juegos.forEach(([a, b], i) => {
+			const [x, y] = partidoEnPuntos(a, b, `final|${s}|${i}${k ? `|${k}` : ""}`);
+			sumaLocal += x;
+			sumaVisitante += y;
+		});
+		ptsLocal = promedio(sumaLocal, ganaLocal);
+		ptsVisitante = promedio(sumaVisitante, !ganaLocal);
+		if (ganaLocal === ptsLocal > ptsVisitante) {
+			break;
+		}
+	}
 	if ((fi.campeon === fi.local) !== ptsLocal > ptsVisitante) {
 		throw new Error(`Final de ${s}: en puntos no gana el campeón`);
 	}
@@ -442,10 +459,14 @@ const leerTabla = (f: string) => {
 	return { tabla, s, torneos, filas: [...sumaClub.values()] };
 };
 const tablas: string[] = [];
+// Diferencia de gol y goles a favor de cada club en el año (desempate de las
+// semillas, abajo)
+const golesDelAnio = new Map<string, [number, number]>(); // "TEMPORADA|CLUB"
 for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()) {
 	const { tabla, s, torneos, filas } = leerTabla(f);
 	const n = rondas(s);
 	for (const r of filas) {
+		golesDelAnio.set(`${s}|${r.abbrev}`, [r.general.gf - r.general.gc, r.general.gf]);
 		const t = equipo(r.abbrev);
 		t.seasons ??= [];
 		let row = t.seasons.find((x: any) => x.season === s);
@@ -540,6 +561,72 @@ for (const s of conPagina) {
 }
 league.awards.sort((a: any, b: any) => a.season - b.season);
 
+// Semillas de las llaves históricas por la tabla del año (desde el 12/12/2026;
+// el usuario: "No hay nunca un upset... Las semillas no coinciden con las
+// tablas anuales... El mejor récord casi nunca es Seed #1 y eso es
+// incorrecto"). Hasta entonces la semilla era el lugar en la llave (el
+// campeón 1, el subcampeón 2, los de semifinales 3 y 4...): el mejor siempre
+// ganaba. Ahora: los clubes de la llave, ordenados por los puntos del año que
+// muestra el juego (ganados y empatados de su fila de temporada, con los
+// puntos de su época), después el mejor récord de la temporada (con empate,
+// el campeón, como el juego), la diferencia de gol y los goles a favor del año
+// (las tablas) y, si siguen iguales, como estaban. Los cruces y los
+// resultados no cambian; en cada cruce, local el de mejor semilla (como en el
+// juego). playoffs-historicos.json guarda el lugar en la llave ("semilla"),
+// que ya no es la semilla que se ve
+let resembradas = 0;
+let sorpresas = 0;
+for (const ps of league.playoffSeries) {
+	const s: number = ps.season;
+	if (s >= season) {
+		continue;
+	}
+	const antes = new Map<number, number>();
+	for (const ronda of ps.series) {
+		for (const c of ronda) {
+			antes.set(c.home.tid, c.home.seed);
+			antes.set(c.away.tid, c.away.seed);
+		}
+	}
+	const clave = (tid: number) => {
+		const t = league.teams.find((x: any) => x.tid === tid);
+		const row = t.seasons?.find((x: any) => x.season === s);
+		if (!row?.gp) {
+			throw new Error(`Llave de ${s}: ${t.abbrev} sin partidos en la tabla del año`);
+		}
+		const [dif, gf] = golesDelAnio.get(`${s}|${t.abbrev}`) ?? [0, 0];
+		// Con los mismos puntos, primero el mejor récord de la temporada (el que
+		// muestra el juego: con empate, el campeón)
+		return [PUNTOS_VICTORIA(s) * row.won + row.tied, mejorDe.get(s) === tid ? 1 : 0, dif, gf, -antes.get(tid)!];
+	};
+	const claves = new Map([...antes.keys()].map((tid) => [tid, clave(tid)]));
+	const orden = [...antes.keys()].sort((a, b) => {
+		const [x, y] = [claves.get(a)!, claves.get(b)!];
+		for (let i = 0; i < x.length; i++) {
+			if (x[i] !== y[i]) {
+				return y[i]! - x[i]!;
+			}
+		}
+		return 0;
+	});
+	const nueva = new Map(orden.map((tid, i) => [tid, i + 1]));
+	if (orden.some((tid) => nueva.get(tid) !== antes.get(tid))) {
+		resembradas += 1;
+	}
+	for (const ronda of ps.series) {
+		ronda.forEach((c: any, i: number) => {
+			c.home.seed = nueva.get(c.home.tid);
+			c.away.seed = nueva.get(c.away.tid);
+			if (c.away.seed < c.home.seed) {
+				ronda[i] = { ...c, home: c.away, away: c.home };
+			}
+			if (ronda[i].away.won > ronda[i].home.won) {
+				sorpresas += 1;
+			}
+		});
+	}
+}
+
 conHistoria("confs", [{ start: null, value: [{ cid: 0, name: "Primera División", abbrev: "Primera" }] }]);
 conHistoria("divs", [{ start: null, value: [{ did: 0, cid: 0, name: "Primera División" }] }]);
 conHistoria("pointsFormula", [
@@ -608,4 +695,5 @@ console.log(
 );
 console.log(`Anillos: ${anillos.length ? anillos.join(", ") : "ninguno (nadie con carrera cargada jugó con un campeón)"}`);
 console.log(`Tablas históricas: ${tablas.length ? tablas.join(", ") : "ninguna"}; páginas de temporada: ${conPagina.length}; zona única y puntos de época antes de ${season}`);
+console.log(`Semillas por la tabla del año: ${resembradas} llaves cambian; ${sorpresas} cruces los gana la peor semilla`);
 writeFileSync(salida, JSON.stringify(league));
