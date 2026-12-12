@@ -22,7 +22,23 @@
 import { readFileSync } from "node:fs";
 
 const dir = new URL("../../../data/argentina/", import.meta.url);
-const BASE: Record<string, number> = JSON.parse(readFileSync(new URL("conversion/escala.json", dir), "utf8")).jugadores.basePorPartido;
+const BASE_ESCALA: Record<string, number> = JSON.parse(readFileSync(new URL("conversion/escala.json", dir), "utf8")).jugadores.basePorPartido;
+// Defensores y volantes de marca (desde el 12/12/2026, después de la
+// v3.7.3.1; el usuario: "Los defensores centrales quedan con menos PPG que los
+// arqueros a pesar de que los arqueros tienen 0 goles por partido... hay algo
+// errado en la lógica comparativa"). La base de cada puesto es lo que el motor
+// le da de puntos por partido menos lo que valen sus goles típicos de 2026
+// (calibrar.py); con 54 puntos por gol, a los centrales (1,29) y a los
+// laterales (1,50) les quedaba menos que al arquero (2,70), que no hace goles.
+// Ahora la base de un central, un lateral o un pivote es la del arquero (o la
+// suya, si es más) y un 10 % más (el usuario: "aumentá levemente los minutos,
+// goles y asistencias"): sin goles, suma un poco más que el arquero, y los
+// goles van encima. Los demás puestos, como antes.
+export const DEFENSIVOS = new Set(["FC", "PF", "GF", "G"]);
+export const SUBA_BASE_DEFENSIVOS = 1.1;
+const BASE: Record<string, number> = Object.fromEntries(
+	Object.entries(BASE_ESCALA).map(([pos, b]) => [pos, DEFENSIVOS.has(pos) ? Math.max(b, BASE_ESCALA.C!) * SUBA_BASE_DEFENSIVOS : b]),
+);
 
 const BETA_OVR = 0.199;
 const BETA_TITULAR = 0.445;

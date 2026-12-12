@@ -30,7 +30,9 @@
 // Todo el azar es con semilla fija: armar dos veces da lo mismo.
 
 import { readFileSync } from "node:fs";
-import { completarTemporada, MIN_TITULAR, SUPLENTE } from "./carrera.ts";
+// (desde el 12/12/2026, los minutos de un titular de los históricos: los
+// defensores y volantes de marca, un 5 % más; carrera.ts)
+import { completarTemporada, MIN_TITULAR_HISTORICO as MIN_TITULAR, SUPLENTE } from "./carrera.ts";
 import { partidoEnPuntos } from "./escala.ts";
 
 const dir = new URL("../../../data/argentina/", import.meta.url);

@@ -277,6 +277,34 @@ for (const [pos, fs] of porPuesto) {
 export const REB_HISTORICO: Record<string, number> = { C: 1.082, FC: 1.16, PF: 1.127, GF: 1.112, G: 1.183, SG: 1.14, PG: 1.076, SF: 1.039, F: 1.402 };
 export const TAP_HISTORICO: Record<string, number> = { C: 1.197, FC: 1.68, PF: 1.293, GF: 1.089, G: 1.256, SG: 1.22, PG: 1.116, SF: 1, F: 2.266 };
 export const ROBOS_HISTORICO = 1.1;
+// Defensores y volantes de marca de los históricos (desde el 12/12/2026,
+// después de la v3.7.3.1; el usuario: "¿qué estrategia presentamos para
+// mejorar las estadísticas de los defensores, laterales y mediocentros
+// defensivos? Los peores jugadores de la historia de la liga son todos GF";
+// aceptó la propuesta: "activá el primer nivel y aumentá levemente los
+// minutos, goles y asistencias"). Las avanzadas del juego (PER, BPM, VORP,
+// EWA) son de básquet y premian goles, pases, rebotes y tapones; el lateral y
+// el pivote quedaban últimos también en el motor (titulares de las ligas
+// simuladas: VORP por temporada 0,23 el lateral, 0,64 el pivote, 0,85 el
+// central). Lo que el juego cuenta como defensa:
+// - quites (robos) y despejes (rebotes defensivos): más por minuto, en cada
+//   puesto (DEFENSA_HISTORICA), con el mismo freno al récord del motor;
+// - minutos: el titular juega un 5 % más (en el fútbol a los defensores los
+//   cambian menos que a los atacantes; queda debajo del cuarto de arriba de
+//   los titulares del motor de su puesto);
+// - los puntos de base (puntos-base.ts) y las asistencias
+//   (asistencias-historicas.ts), un poco más.
+// Las del motor (los activos y lo que se juegue) no cambian.
+export const DEFENSA_HISTORICA: Record<string, { stl: number; drb: number }> = {
+	FC: { stl: 1.2, drb: 1.1 },
+	PF: { stl: 1.2, drb: 1.1 },
+	GF: { stl: 2.2, drb: 1.4 },
+	G: { stl: 1.8, drb: 1.25 },
+};
+export const SUBA_MINUTOS_DEFENSIVOS = 1.05;
+export const MIN_TITULAR_HISTORICO: Record<string, number> = Object.fromEntries(
+	Object.entries(MIN_TITULAR).map(([pos, m]) => [pos, DEFENSA_HISTORICA[pos] ? m * SUBA_MINUTOS_DEFENSIVOS : m]),
+);
 // Freno: rebotes, robos, tapones y pérdidas por partido no pasan el récord del
 // motor de su puesto (el de control-carrera.ts); arriba del 75 % se le acercan
 // de a poco, como las asistencias (asistencias-historicas.ts). Con los minutos
@@ -416,7 +444,7 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 	if (yo.mpg === undefined && hist && yo.gsr !== undefined) {
 		// Históricos (desde el 08/12/2026): titular y suplente como en el motor,
 		// ±3,5 % por temporada (partidos que no terminó, o que jugó de más)
-		yo.mpg = (yo.gsr * MIN_TITULAR[pos]! + (1 - yo.gsr) * SUPLENTE[pos]!) * (0.965 + 0.07 * variar());
+		yo.mpg = (yo.gsr * MIN_TITULAR_HISTORICO[pos]! + (1 - yo.gsr) * SUPLENTE[pos]!) * (0.965 + 0.07 * variar());
 	} else if (yo.mpg === undefined) {
 		// Los minutos estimados llegaban casi siempre al techo de un titular de
 		// 90' (57,9 por partido todos los años): ahora el techo de cada temporada
@@ -454,6 +482,17 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 		x.blkp! *= tap;
 		x.stl! *= ROBOS_HISTORICO;
 		x.stlp! *= ROBOS_HISTORICO;
+		const def = DEFENSA_HISTORICA[pos];
+		if (def) {
+			const reb = x.orb! + x.drb!;
+			x.stl! *= def.stl;
+			x.stlp! *= def.stl;
+			x.drb! *= def.drb;
+			x.drbp! *= def.drb;
+			if (reb > 0) {
+				x.trbp! *= (x.orb! + x.drb!) / reb;
+			}
+		}
 		// Freno al récord (por partido); los porcentajes, en la misma proporción
 		const rec = RECORD_PUESTO.get(pos)!;
 		const frenar = (ks: string[], record: number, pcts: string[]) => {

@@ -1011,6 +1011,14 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
       `libres.ts`. Temporadas de 1 partido: máximo 162 → 42 puntos
       (`fase3/puntos-por-partido-2026-12-06.md`);
     - el ascenso vale menos;
+    - **defensores y volantes de marca (FC, PF, GF y G) desde el 12/12/2026**
+      (el usuario: "Los defensores centrales quedan con menos PPG que los
+      arqueros... hay algo errado en la lógica comparativa"; "aumentá
+      levemente los minutos, goles y asistencias"): base de puntos = la del
+      arquero (o la suya, si es más) +10 % (`puntos-base.ts`), titular con 5 %
+      más de minutos y más quites y despejes (`DEFENSA_HISTORICA` y
+      `MIN_TITULAR_HISTORICO` en `carrera.ts`), asistencias +20 % con el piso
+      del motor (`asistencias-historicas.ts`); solo los retirados;
     - minutos como en el motor; asistencias por ranking desde la v3.0;
     - desde la v3.0, carrera completa de los retirados
       (`conversion/carrera.ts`; desde el 08/12, en los históricos: minutos por titularidades como en el motor, rebotes y tapones al nivel del motor de cada puesto con el aéreo ×1,2, robos +10 %, asistencias +15 % y freno al récord del puesto): todas las columnas del juego menos los

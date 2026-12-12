@@ -24,7 +24,21 @@
 //   desvío al azar (semilla fija) del tamaño del que tienen los datos reales,
 //   y la misma escala.
 // - Los arqueros no pasan por acá (quedan con las de carrera.ts).
+import { readFileSync } from "node:fs";
 import { motorCampo } from "./carrera.ts";
+import { DEFENSIVOS } from "./puntos-base.ts";
+// Defensores y volantes de marca (desde el 12/12/2026, después de la
+// v3.7.3.1; el usuario: "aumentá levemente los minutos, goles y
+// asistencias"): un 20 % más y, como mínimo, lo que da el 10 % de abajo de su
+// puesto en el motor (escala.json, pisoPorPartido: de 0,14 a 0,19 por
+// partido): en los anuarios casi ningún defensor tiene pases de gol, y en el
+// motor casi todos dan alguna asistencia
+export const SUBA_ASISTENCIAS_DEFENSIVOS = 1.2;
+const PISO_MOTOR: Record<string, number> = Object.fromEntries(
+	Object.entries(JSON.parse(readFileSync(new URL("../../../data/argentina/conversion/escala.json", import.meta.url), "utf8")).jugadores.asistencias).map(
+		([pos, a]: [string, any]) => [pos, a.pisoPorPartido],
+	),
+);
 
 export const K_PARTIDOS = 5;
 export const SIN_ACERCAR = 15;
@@ -143,7 +157,12 @@ export const asistenciasHistoricas = (filas: FilaAst[]) => {
 	for (const [s, fs] of porTemporada) {
 		for (const f of fs) {
 			const v = puntaje.get(f)!;
-			apg.set(f.clave, { apg: frenar(v * media), relativo: v, real: s <= ULTIMO_REAL });
+			const x = frenar(v * media);
+			apg.set(f.clave, {
+				apg: DEFENSIVOS.has(f.pos) ? Math.max(x * SUBA_ASISTENCIAS_DEFENSIVOS, PISO_MOTOR[f.pos]!) : x,
+				relativo: v,
+				real: s <= ULTIMO_REAL,
+			});
 		}
 	}
 	return { apg, ajustes, media, record };

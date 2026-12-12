@@ -32,6 +32,9 @@ llaves por la tabla del año, la final real de 1991 y semifinales de 1986 a
 La v3.7.3.1 (12/12): llave natural en las semifinales (#1-#4 y #2-#3 cuando
 se puede): cambian 2009, 2022 y 2023; 2025 sigue con sus cruces reales
 (bitácora del 12/12).
+Después: estadísticas de los defensores y volantes de marca históricos
+(puntos de base, minutos, asistencias, quites y despejes), comprobadas con
+el borrador v.3.7.3.1.1 (bitácora del 12/12; sin versión nueva).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1267,6 +1270,63 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**12/12/2026: defensores y volantes de marca históricos (borrador v.3.7.3.1.1, sin versión nueva).**
+
+- El usuario: "¿qué estrategia presentamos para mejorar las estadísticas de
+  los defensores, laterales y mediocentros defensivos? Los peores jugadores
+  de la historia de la liga son todos GF (laterales)". Claude midió: de los
+  1.324 retirados con 150 partidos o más, entre los 30 peores había 27
+  laterales en VORP y en BPM, 24 en PER y 21 en EWA (Carrascosa, 1322.º en
+  VORP); y en las ligas simuladas del motor, el lateral titular también es
+  el último (VORP por temporada 0,23; pivote 0,64; central 0,85; mediapunta
+  2,14): las avanzadas son de básquet. Propuesta: más quites y despejes a
+  los históricos (primer nivel); los activos, más adelante. El usuario:
+  "activá el primer nivel y aumentá levemente los minutos, goles y
+  asistencias. Los defensores centrales quedan con menos PPG que los
+  arqueros a pesar de que los arqueros tienen 0 goles por partido. Esto fue
+  una decisión de diseño, pero igualmente hay algo errado en la lógica
+  comparativa".
+- La falla: la base de puntos de cada puesto es lo que el motor le da menos
+  lo que valen sus goles típicos de 2026 (`calibrar.py`); con 54 puntos por
+  gol, al central (1,29) y al lateral (1,50) les quedaba menos que al
+  arquero (2,70). Arreglo, solo para centrales (FC, PF), laterales (GF) y
+  pivotes (G), los "defensivos":
+  - `puntos-base.ts`: la base es la del arquero (o la suya, si es más) y un
+    10 % más (FC, PF y GF 2,97; G 3,27): sin goles, un poco más que el
+    arquero; los goles, encima;
+  - `carrera.ts`: el titular juega un 5 % más de minutos
+    (`MIN_TITULAR_HISTORICO`, también en los playoffs) y más quites y
+    despejes por minuto (`DEFENSA_HISTORICA`: FC y PF ×1,2 y ×1,1; GF ×2,2 y
+    ×1,4; G ×1,8 y ×1,25), con el freno al récord del motor de siempre;
+  - `asistencias-historicas.ts`: un 20 % más y, como mínimo, el 10 % de abajo
+    de su puesto en el motor (0,14 a 0,19 por partido).
+  Los activos no cambian (el motor es el que juega).
+- Titulares de 1931-1989 (10 partidos o más), antes → después: puntos por
+  partido FC 2,4 → 4,2, PF 2,7 → 4,6, GF 2,4 → 3,8, G 5,3 → 5,6 (arquero
+  2,6); minutos FC 55,9 → 58,7, GF 56,8 → 59,6, G 57,0 → 59,8; asistencias GF
+  0,55 → 0,71, FC 0,14 → 0,30, G 0,71 → 0,91; quites GF 0,85 → 1,84, G 0,79 →
+  1,46, FC 0,76 → 0,99; BPM GF −3,0 → −1,4, G −1,7 → −0,9, FC −1,1 → −0,9,
+  PF −0,9 → −0,6. El BPM se reparte dentro del club (la suma la fija la
+  diferencia de gol real), así que los demás bajan: F 4,4 → 3,5, PG 2,9 →
+  2,1, SF 1,5 → 0,9, arquero 2,2 → 1,6, SG −1,0 → −1,6.
+- Los 30 peores (150 partidos o más): laterales en VORP 27 → 8, BPM 27 → 8,
+  PER 24 → 13, EWA 21 → 17 (el EWA se acumula: con PER bajo, la carrera larga
+  suma más negativo); los mediocentros (SG) pasan a 11 de los 30 peores en
+  VORP (antes ninguno). Carrascosa 1322.º → 1229.º en VORP, Marzolini 660.º →
+  202.º, Perfumo 528.º → 280.º; Yácono sigue último. GOAT: el mismo top 10
+  (Labruna, Bochini, Moreno...); Passarella 12.º → 11.º, Rattín entra 14.º.
+- Borrador en el scratchpad: armado sin problemas, validación 0 errores,
+  auditoría con las 5 alertas de siempre; contra la v3.7.3.1 solo cambian
+  las estadísticas de los 9.921 retirados (ningún activo, ni premios,
+  Estrellas o llaves). Las páginas no cambian (no se republicaron). Entra en
+  la próxima versión. Dudas para el usuario: los SG (empujón leve como los
+  volantes de marca) y el lateral, todavía medio punto de BPM debajo del
+  central (igualarlo pediría quites por encima del récord del motor).
+- Zonas desde 1967: Claude dijo que 73 clubes de 1967-2025 no tenían zona; el
+  usuario lo corrigió ("Están todas las zonas de todos los equipos en el
+  archivo"): los 201 clubes tienen zona; lo que no la tiene son sus filas de
+  temporada de 1967-2025 (todas en "Primera División"). Sin decisión.
 
 **12/12/2026: v3.7.3.1 (llave natural en las semifinales).**
 
