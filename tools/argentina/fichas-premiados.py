@@ -79,7 +79,9 @@ def ficha(p, e):
 
 filas = []
 for p in B["players"]:
+    # (desde el 12/12/2026, sin los lugares 2 a 5 de las votaciones: premios-lugares.ts)
     aw = [a for a in p.get("awards", []) if a["season"] <= 1989 and (a.get("type") or a.get("name")) not in NO
+          and (a.get("numTeams") is not None or (a.get("rank") or 1) == 1)
           and (TODOS or (a.get("type") or a.get("name")) in TRABAJADOS)]
     if p["tid"] != -3 or not aw:
         continue

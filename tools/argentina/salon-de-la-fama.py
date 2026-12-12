@@ -98,7 +98,9 @@ for p in d["players"]:
     ovrs = sorted((r["ovr"] for r in p["ratings"] if r.get("season") is not None), reverse=True)
     filas = [s for s in p["stats"] if s["tid"] >= 0 and not s.get("playoffs")]
     temporadas = sorted({s["season"] for s in filas})
-    premios = Counter(a["shortName"] for a in p.get("awards", []) if a.get("shortName") in PESOS)
+    # (sin los lugares 2 a 5 de las votaciones, desde el 12/12/2026: premios-lugares.ts)
+    premios = Counter(a["shortName"] for a in p.get("awards", []) if a.get("shortName") in PESOS
+                      and (a.get("numTeams") is not None or (a.get("rank") or 1) == 1))
     tipos = Counter(a.get("type") for a in p.get("awards", []) if a.get("type"))
     ret.append(
         {

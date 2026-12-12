@@ -159,6 +159,8 @@ python3 tools/argentina/retirados-lista-control.py LISTA.txt ARCHIVO.json data/a
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
+node tools/argentina/lideres.ts ENTRADA.json SALIDA.json  # (12/12) títulos de líder de rebotes, quites y tapones 1931-1989 con la regla del juego (la negrita) y nadie con dos el mismo año (lo corre armar-v2.sh, entre en-pausa.ts y avanzadas.ts)
+node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1) (lo corre armar-v2.sh, después de estrellas.ts)
 node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
@@ -217,7 +219,8 @@ los nombres de `equipos.csv`; desde la v3.5.3), y al final
 página de cada temporada guarda el pid de los ganadores y los históricos lo
 reciben en el paso anterior), `en-pausa.ts` (desde la v3.6.10: saca a los
 42 retirados en pausa; antes de las avanzadas y las Estrellas, que así no los
-cuentan), `avanzadas.ts` (desde el 10/12, borrador v.3.6.5.12: las estadísticas
+cuentan), `lideres.ts` (desde el 12/12/2026: títulos de líder de rebotes,
+quites y tapones de 1931-1989; antes de las avanzadas), `avanzadas.ts` (desde el 10/12, borrador v.3.6.5.12: las estadísticas
 avanzadas de 1931-1989 calculadas como el juego, con el club entero, los
 rivales del cara a cara y la diferencia real del club; informe al final de
 `fase3/estadisticas-avanzadas-retirados-2026-12-10.md`), `estrellas.ts` (desde el 08/12: All-Star de
@@ -230,7 +233,9 @@ el puesto que el juego muestra a un retirado es el de las temporadas que más
 EWA suman, y en fútbol el EWA es casi siempre negativo; sube lo justo el EWA
 de las temporadas de su puesto de carrera, que el EWA no se usa en nada más;
 iba después de `colleges.ts` y desde el 08/12 va después de las Estrellas,
-que usan el EWA sin ese retoque; el archivo, sin las Estrellas, dio igual) y
+que usan el EWA sin ese retoque; el archivo, sin las Estrellas, dio igual;
+desde el 12/12/2026, antes va `premios-lugares.ts`: lugares 2 a 5 de cada
+premio individual de 1931-1989) y
 `salon-de-la-fama.ts` (desde la v3.5.17:
 borra el Salón de la Fama de la base y pone el propio,
 `salon-de-la-fama/miembros.json`) y `escudos.ts` (desde la v3.6.5: el

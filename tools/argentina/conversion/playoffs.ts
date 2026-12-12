@@ -28,6 +28,19 @@
 // - todo lo demás, con completarTemporada (como la temporada regular, con otra
 //   semilla); el más/menos, con el resultado de cada partido en puntos.
 // Todo el azar es con semilla fija: armar dos veces da lo mismo.
+//
+// El FMVP de cada año (desde el 12/12/2026; el usuario aceptó la propuesta
+// "que el FMVP juegue siempre las finales y quede entre los mejores de su club
+// en ellas"; Boyé 1951 y Sívori 1956 no tenían ningún partido) es la figura de
+// los playoffs de su club:
+// - juega todos los partidos de titular y no sale (si el sorteo de los once
+//   no lo elige, entra en lugar del de menos titularidades de su puesto: los
+//   demás sorteos no cambian);
+// - sus goles pesan el triple en el sorteo de los goles del partido, y sus
+//   puntos y asistencias por minuto, un 20 % más;
+// - si así y todo no queda entre los 3 de más puntos por partido de su club
+//   (los defensores y volantes de marca: el primero de los de su línea), sube
+//   lo justo para quedar ahí. El arquero juega todos los partidos.
 
 import { readFileSync } from "node:fs";
 // (desde el 12/12/2026, los minutos de un titular de los históricos: los
@@ -45,6 +58,12 @@ const K = 4;
 const PARTE_SUPLENTE = 0.12;
 // Minutos de un partido en el motor (2 × 45)
 const MINUTOS_PARTIDO = 90;
+// La figura (el FMVP): peso de sus goles en el sorteo, y sus puntos y
+// asistencias por minuto
+const FIGURA_GOLES = 3;
+const FIGURA_RITMO = 1.2;
+// Los defensores y volantes de marca: la figura, el primero de ellos
+const DEFENSA = new Set(["FC", "PF", "GF", "G"]);
 export const ULTIMA_TEMPORADA = 1989;
 
 // Azar con semilla: FNV-1a del texto y mulberry32 (como carrera.ts)
@@ -183,6 +202,8 @@ export type Jugador = {
 	entro: number;
 	goles: number;
 	fila: any;
+	// El FMVP de ese año (la figura de los playoffs de su club)
+	figura?: boolean;
 };
 const participacion = (j: Jugador) => j.titular + PARTE_SUPLENTE * j.entro;
 
@@ -212,6 +233,17 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 		const deCampo = js.filter((j) => j.pos !== "C");
 		const arquero = arqueros.length ? [sortear(r, arqueros, (j) => j.titular ** 2 + 0.01)] : [];
 		const campo = sortearVarios(r, deCampo, 11 - arquero.length, (j) => j.titular ** 2 + 0.01);
+		// La figura, siempre: si no salió en el sorteo, entra en lugar del de
+		// menos titularidades de su puesto (o, si no hay, de los de campo). Así
+		// los demás sorteos no cambian
+		const figura = js.find((j) => j.figura);
+		if (figura?.pos === "C" && arquero[0] !== figura) {
+			arquero[0] = figura;
+		} else if (figura && figura.pos !== "C" && !campo.includes(figura)) {
+			const mismo = campo.filter((j) => j.pos === figura.pos);
+			const deja = (mismo.length ? mismo : campo).reduce((a, j) => (j.titular < a.titular ? j : a));
+			campo[campo.indexOf(deja)] = figura;
+		}
 		const once = [...arquero, ...campo];
 		const minutos = new Map<Jugador, number>(once.map((j) => [j, MIN_TITULAR[j.pos]! * (0.965 + 0.07 * r())]));
 		// Los cambios
@@ -219,7 +251,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 		const n = Math.min(Math.floor(cambios) + (r() < cambios - Math.floor(cambios) ? 1 : 0), 3, banco.length);
 		for (const j of sortearVarios(r, banco, n, (j) => j.entro + 0.1 * j.pj + 0.01)) {
 			const m = SUPLENTE[j.pos]! * (0.75 + 0.5 * r());
-			const sale = sortear(r, campo, (x) => 1 / (x.titular + 1));
+			const sale = sortear(r, campo.filter((x) => !x.figura), (x) => 1 / (x.titular + 1));
 			minutos.set(sale, Math.max(minutos.get(sale)! - m, MIN_TITULAR[sale.pos]! * 0.4));
 			minutos.set(j, m);
 		}
@@ -227,7 +259,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 		const goles = new Map<Jugador, number>();
 		const enCancha = [...minutos.keys()];
 		for (let g = 0; g < partido.gf; g++) {
-			const autor = sortear(r, enCancha, (j) => tasa(j) * (minutos.get(j)! / MIN_TITULAR[j.pos]!));
+			const autor = sortear(r, enCancha, (j) => tasa(j) * (minutos.get(j)! / MIN_TITULAR[j.pos]!) * (j.figura ? FIGURA_GOLES : 1));
 			goles.set(autor, (goles.get(autor) ?? 0) + 1);
 		}
 		for (const [j, m] of minutos) {
@@ -236,10 +268,11 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 			s.gp += 1;
 			s.gs += once.includes(j) ? 1 : 0;
 			s.min += m;
-			s.pts += (j.fila.pts / j.fila.min) * m * Math.exp(0.15 * normal(r));
+			const ritmo = j.figura ? FIGURA_RITMO : 1;
+			s.pts += (j.fila.pts / j.fila.min) * m * Math.exp(0.15 * normal(r)) * ritmo;
 			// (con un techo por partido: con más azar salían 19 en un partido, más
 			// del doble de lo suyo)
-			const media = (j.fila.ast / j.fila.min) * m;
+			const media = (j.fila.ast / j.fila.min) * m * ritmo;
 			s.ast += Math.min(poisson(r, media * Math.exp(0.15 * normal(r))), Math.floor(1.5 * media + 1.5));
 			s.goles += goles.get(j) ?? 0;
 			s.esperados += (participacion(j) > 0 ? j.goles / participacion(j) : 0) * parte;
@@ -248,10 +281,30 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 			suma.set(j, s);
 		}
 	}
-	const filas = new Map<Jugador, any>();
+	const puntos = new Map<Jugador, number>();
 	for (const [j, s] of suma) {
 		const lambda = s.partes / (s.partes + K);
-		const pts = Math.max(0, Math.round(s.pts + PUNTOS_POR_GOL * lambda * (s.goles - s.esperados)));
+		puntos.set(j, Math.max(0, Math.round(s.pts + PUNTOS_POR_GOL * lambda * (s.goles - s.esperados))));
+	}
+	// La figura, entre los 3 de más puntos por partido del club (los de la
+	// defensa: el primero de su línea); si no llega, sube lo justo
+	let subeFigura = 0;
+	const figura = [...suma.keys()].find((j) => j.figura);
+	if (figura && figura.pos !== "C") {
+		const ppg = (j: Jugador) => puntos.get(j)! / suma.get(j)!.gp;
+		const otros = [...suma.keys()].filter((j) => j !== figura && (!DEFENSA.has(figura.pos) || DEFENSA.has(j.pos))).map(ppg).sort((a, b) => b - a);
+		const lugar = DEFENSA.has(figura.pos) ? 1 : 3;
+		const tope = otros[lugar - 1];
+		const gp = suma.get(figura)!.gp;
+		if (tope !== undefined && ppg(figura) <= tope) {
+			const nuevo = Math.floor(tope * gp) + 1;
+			subeFigura = nuevo - puntos.get(figura)!;
+			puntos.set(figura, nuevo);
+		}
+	}
+	const filas = new Map<Jugador, any>();
+	for (const [j, s] of suma) {
+		const pts = puntos.get(j)!;
 		const min = Math.max(1, Math.round(s.min));
 		const fila: any = {
 			playoffs: true,
@@ -263,7 +316,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 		if (j.fila.jerseyNumber !== undefined) {
 			fila.jerseyNumber = j.fila.jerseyNumber;
 		}
-		filas.set(j, { fila, goles: s.goles });
+		filas.set(j, { fila, goles: s.goles, subeFigura: j.figura ? subeFigura : 0 });
 	}
 	return filas;
 };

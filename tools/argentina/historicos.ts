@@ -53,7 +53,7 @@ import { completarTemporada } from "./conversion/carrera.ts";
 import { golesNormales, partidosDePlayoffs, playoffsDeClub, ULTIMA_TEMPORADA as ULTIMA_PLAYOFFS, type Jugador as JugadorPlayoff } from "./conversion/playoffs.ts";
 import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
-import { ajustarPorPremios, puestosPorPremios, type Historico } from "./premios-valores.ts";
+import { ajustarPorPremios, ganadoresDelPremio, puestosPorPremios, type Historico } from "./premios-valores.ts";
 import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 import { claveHistorico, claveUsuario, filasUsuario, USUARIO, usuarioDe } from "./historicos-usuario.ts";
 
@@ -1121,6 +1121,11 @@ const ordenarClubesDelAnio = (p: any) => {
 	const partidos = partidosDePlayoffs();
 	const porClub = new Map<string, { p: any; j: JugadorPlayoff }[]>();
 	let sinPlayoffsPorCambio = 0;
+	// El FMVP de cada año (desde el 12/12/2026, propuesta #3 aceptada por el
+	// usuario: "que el FMVP juegue siempre las finales y quede entre los
+	// mejores de su club en ellas"): la figura de los playoffs de su club
+	const fmvp = ganadoresDelPremio(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), GA.awards, "FMVP");
+	const figuras = new Set<string>();
 	for (const [e, x] of paraPlayoffs) {
 		const p = jugadorDe.get(e);
 		for (const f of e.carrera) {
@@ -1151,12 +1156,17 @@ const ordenarClubesDelAnio = (p: any) => {
 				entro: f.entro ?? 0,
 				goles: f.goles ?? 0,
 				fila,
+				figura: (fmvp.get(f.temporada) ?? []).some((h) => h.e === e),
 			};
+			if (j.figura) {
+				figuras.add(`${f.temporada}|${p.pid}`);
+			}
 			porClub.set(k, [...(porClub.get(k) ?? []), { p, j }]);
 		}
 	}
 	const normales = golesNormales([...porClub.values()].flat().map((x) => x.j));
 	let filasPO = 0;
+	const subidasFigura: string[] = [];
 	const jugadoresPO = new Set<any>();
 	let golesPO = 0;
 	let golesPartidos = 0;
@@ -1176,6 +1186,9 @@ const ordenarClubesDelAnio = (p: any) => {
 				i -= 1;
 			}
 			p.stats.splice(i, 0, hecho.fila);
+			if (hecho.subeFigura > 0) {
+				subidasFigura.push(`${temporada} ${p.firstName} ${p.lastName} +${hecho.subeFigura}`);
+			}
 			filasPO += 1;
 			jugadoresPO.add(p);
 			golesPO += hecho.goles;
@@ -1184,6 +1197,16 @@ const ordenarClubesDelAnio = (p: any) => {
 	if (golesPO !== golesPartidos) {
 		throw new Error(`Playoffs: ${golesPO} goles repartidos de ${golesPartidos}`);
 	}
+	// Cada FMVP de 1931-1989, con su fila de playoffs en el club campeón
+	for (const [s, hs] of fmvp) {
+		for (const h of s <= ULTIMA_PLAYOFFS ? hs : []) {
+			const p = jugadorDe.get(h.e);
+			if (!p || !figuras.has(`${s}|${p.pid}`) || !p.stats.some((r: any) => r.season === s && r.playoffs)) {
+				throw new Error(`Playoffs: el FMVP de ${s} (${h.nombre}) no jugó los playoffs`);
+			}
+		}
+	}
+	console.log(`Playoffs: ${figuras.size} FMVP como figura de los playoffs de su club (siempre titulares, sin cambio, con más goles y puntos); ${subidasFigura.length} subieron lo justo para quedar entre los mejores (puntos en sus playoffs): ${subidasFigura.join("; ")}`);
 	console.log(`Playoffs: ${sinPlayoffsPorCambio} jugadores sin los playoffs del club que dejaron ese año (terminaron el año en otro)`);
 	console.log(
 		`Playoffs 1931-${ULTIMA_PLAYOFFS}: ${filasPO} filas de ${jugadoresPO.size} jugadores, en ${porClub.size} clubes y temporadas (${[...partidos.keys()].filter((k) => Number(k.split("|")[0]) <= ULTIMA_PLAYOFFS).length} con partidos); ${golesPO} goles repartidos (los de los partidos)`,

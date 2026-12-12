@@ -848,7 +848,11 @@ control(
 
 // Premios a mano (desde la v3.5.2, premios-a-mano.ts): antes de la temporada,
 // solo anillos, Salón de la Fama (con hof) y los de premios/a-mano.json; cada
-// premio de la gala en la página de la temporada, con el mismo ganador
+// premio de la gala en la página de la temporada, con el mismo ganador. Desde
+// el 12/12/2026, también los lugares 2 a 5 de las votaciones (premios-lugares.ts:
+// en la página de la temporada, en ese lugar) y los títulos de líder de
+// rebotes, quites y tapones de 1931-1989 (lideres.ts: uno por año, al que el
+// juego pone en negrita, y nadie con dos el mismo año)
 {
 	const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
 	const aMano = JSON.parse(
@@ -861,8 +865,25 @@ control(
 	const problemas: string[] = [];
 	const hay = new Map<number, number>();
 	let total = 0;
+	let lugares = 0;
+	const LIDER: Record<string, string> = { "League Rebounding Leader": "trb", "League Steals Leader": "stl", "League Blocks Leader": "blk" };
+	const titulos = new Map<string, any[]>();
 	for (const p of P) {
 		for (const a of p.awards ?? []) {
+			if (a.season < SEASON && LIDER[a.type]) {
+				const k = `${a.season}|${a.type}`;
+				titulos.set(k, [...(titulos.get(k) ?? []), p]);
+				continue;
+			}
+			if (a.season < SEASON && a.type === undefined && a.numTeams === undefined && (a.rank ?? 1) > 1) {
+				const e = (L.awards ?? []).find((x: any) => x.season === a.season);
+				const premio = e?.awards.find((x: any) => x.shortName === a.shortName);
+				if (premio?.winner?.[a.rank - 1]?.pid !== p.pid) {
+					problemas.push(`${nombre(p)}: ${a.name} ${a.season}, lugar ${a.rank}: no está en ese lugar en la página de la temporada`);
+				}
+				lugares += 1;
+				continue;
+			}
 			if (a.season >= SEASON || QUEDAN.has(a.type)) {
 				if (a.type === "Inducted into the Hall of Fame" && !p.hof) {
 					problemas.push(`${nombre(p)}: Salón de la Fama sin hof`);
@@ -899,10 +920,68 @@ control(
 			}
 		}
 	}
+	// Títulos de líder: uno por estadística y año (1931-1989), al líder del
+	// juego (por partido, con 58/82 de los partidos de su club; con dos clubes,
+	// de los de la temporada) y nadie con dos el mismo año
+	{
+		const gpClub = new Map<string, number>();
+		for (const t of L.teams) {
+			for (const r of t.seasons ?? []) {
+				gpClub.set(`${t.tid}|${r.season}`, r.gp ?? 0);
+			}
+		}
+		const filas = new Map<number, Map<any, any[]>>();
+		for (const p of P) {
+			for (const r of p.stats ?? []) {
+				if (!r.playoffs && r.gp > 0 && r.season >= 1931 && r.season <= 1989) {
+					const m = filas.get(r.season) ?? new Map<any, any[]>();
+					m.set(p, [...(m.get(p) ?? []), r]);
+					filas.set(r.season, m);
+				}
+			}
+		}
+		const numGames = Array.isArray(ga.numGames) ? ga.numGames.at(-1).value : ga.numGames;
+		for (const [s, m] of filas) {
+			const dueños = new Set<any>();
+			for (const [tipo, stat] of Object.entries(LIDER)) {
+				let max = -Infinity;
+				let lideres: any[] = [];
+				for (const [p, rs] of m) {
+					const gp = rs.reduce((a: number, r: any) => a + r.gp, 0);
+					const gpEquipo = rs.length > 1 ? numGames : (gpClub.get(`${rs[0].tid}|${s}`) ?? numGames);
+					const v = rs.reduce((a: number, r: any) => a + (stat === "trb" ? (r.orb ?? 0) + (r.drb ?? 0) : (r[stat] ?? 0)), 0) / gp;
+					if (gp / gpEquipo < 58 / 82 || !(v > 0)) {
+						continue;
+					}
+					if (v > max) {
+						max = v;
+						lideres = [p];
+					} else if (v === max) {
+						lideres.push(p);
+					}
+				}
+				const tienen = titulos.get(`${s}|${tipo}`) ?? [];
+				if (tienen.length !== 1 || lideres.length !== 1 || tienen[0] !== lideres[0]) {
+					problemas.push(`${s} ${tipo}: el título lo tiene ${tienen.map(nombre).join(" y ") || "nadie"}; el líder del juego es ${lideres.map(nombre).join(" y ") || "nadie"}`);
+				}
+				for (const p of tienen) {
+					if (dueños.has(p)) {
+						problemas.push(`${s}: ${nombre(p)} con dos títulos de líder`);
+					}
+					dueños.add(p);
+				}
+			}
+		}
+		for (const k of titulos.keys()) {
+			if (!filas.has(Number(k.split("|")[0]))) {
+				problemas.push(`${k}: título de líder fuera de 1931-1989`);
+			}
+		}
+	}
 	control(
 		"Premios: antes de la temporada, solo anillos, Salón de la Fama y los de a mano",
 		problemas,
-		`${total} a mano en ${esperado.size} temporadas`,
+		`${total} a mano en ${esperado.size} temporadas; ${lugares} lugares 2 a 5 de las votaciones; ${[...titulos.values()].flat().length} títulos de líder (rebotes, quites y tapones)`,
 	);
 
 	// Estrellas (All-Star) antes de la temporada (desde el 08/12/2026,
@@ -932,7 +1011,7 @@ control(
 			}
 		}
 		for (const a of p.awards ?? []) {
-			if (a.season < SEASON && DAN.has(a.shortName)) {
+			if (a.season < SEASON && DAN.has(a.shortName) && (a.numTeams !== undefined || (a.rank ?? 1) === 1)) {
 				if (!suyas.includes(a.season)) {
 					pe.push(`${nombre(p)}: ${a.shortName} ${a.season} sin Estrella`);
 				}

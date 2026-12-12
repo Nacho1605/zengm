@@ -1273,6 +1273,60 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**12/12/2026: después de la v3.7.3.2, borrador v.3.7.3.2.1 (propuestas de las capturas; sin versión nueva, falta el "armá").**
+El usuario mandó cuatro capturas (Duncan y Shaq en una liga real, Jordan y
+Passarella en el visualizador) y aceptó: "Acepto en su totalidad las
+propuestas #1, #3 y #4. La propuesta #2, a medias... No tenemos nada para el
+Rebounding title, Steals title y Blocks title... me aseguraría... de que no
+queden siempre para el mismo arquero por temporada. Busco variedad".
+- #4, drafts: las 14 leyendas de la base con el draft el año del debut o
+  después pasan al año anterior al debut (`historicos/desde-juego.json`,
+  "draftAnio" y "draftAnioAntes"; mismo club y pick): Maradona 1977 → 1975,
+  Redondo 1987 → 1985, Bochini, Alonso, Gatti, Verón, Ruggeri, Mac Allister,
+  Enrique, Scotta, Yazalde, Simón, Islas y Trotta. Passarella (1972, del
+  usuario) no cambia. En los drafts viejos ya había 195 picks repetidos
+  (mismo año, ronda y pick): estos 14 conservan el suyo.
+- #3, FMVP (`conversion/playoffs.ts`, `historicos.ts`,
+  `premios-valores.ts` `ganadoresDelPremio`): el FMVP es la figura de los
+  playoffs de su club: siempre titular y sin cambio (si el sorteo no lo
+  elige, entra por el de menos titularidades de su puesto: los demás
+  sorteos no cambian), goles ×3 en el sorteo, puntos y asistencias +20 %, y
+  si no queda entre los 3 de más puntos por partido del club (defensores y
+  volantes de marca: el primero de su línea) sube lo justo (4 casos: Sosa
+  1944, Navarro 1960, Corbatta 1961, Bochini 1983). Boyé 1951 y Sívori 1956
+  ya tienen playoffs. Resultado: 38 primeros, 11 segundos, 7 terceros; los
+  otros 3 son Sosa (lateral) y Navarro (central), primeros de su línea, y
+  Roma (arquero). 24 jugadores ganan una fila de playoffs y 26 la pierden
+  (el que le deja el lugar a la figura).
+- #2, títulos de líder (`tools/argentina/lideres.ts`, paso "lideres" entre
+  "pausa" y "avanzadas"): rebotes, quites y tapones de 1931-1989 con la
+  regla del juego (por partido, 58/82 de los partidos del club; con dos
+  clubes, de los de la temporada), así coinciden con la negrita. Nadie con
+  dos el mismo año: se queda con el de más ventaja y en el otro baja lo
+  justo (13 casos, casi todos arqueros con rebotes y tapones); empates en el
+  primer lugar, el de más minutos (4, quites). 177 títulos a 130 jugadores;
+  rebotes C 56, FC 3; quites GF 57, G 2; tapones C 50, FC 7, PF 2. Carrizo 7.
+  La auditoría lo controla dentro del control de premios.
+- #1, lugares 2 a 5 (`tools/argentina/premios-lugares.ts`, paso "lugares"
+  después de las Estrellas): 3.412 en 59 temporadas; medidas en el
+  encabezado (OVR del año por puesto, goles reales de las tandas para el
+  Golden Boot, asistencias para el Playmaker, suba de OVR para el MIP, la
+  cuenta del FMVP de la gala con los dos finalistas). El juego y el GOAT
+  cuentan solo el lugar 1; `fichas-premiados.py`, `retirados-web.ts`,
+  `salon-de-la-fama.py` y la auditoría (Estrellas y premios) no cuentan los
+  lugares (`goat-ranking.py` ya no los contaba).
+- Color del BDO en el visualizador (rojo como el ROY): el visualizador solo
+  traduce a "MVP" un premio con actAs "mvp" que no trae nombre corto; el
+  nuestro trae "BDO". Se le preguntó al usuario: arreglarlo en el
+  visualizador (recomendado) o cambiar el nombre corto a "MVP" en el
+  archivo (en el juego diría MVP en lugar de BDO; habría que cambiar la
+  fórmula del GOAT y las herramientas).
+- Borrador: validación 0 errores, auditoría 61 controles con las 5 alertas
+  de siempre, control de la lista 176/0, fichas: faltan Luna y Catalano. Contra
+  la v3.7.3.2: 14 drafts; temporada regular, solo 19 filas con números
+  básicos (las bajadas) y las avanzadas recalculadas; GOAT, mismo orden.
+  Página de retirados republicada con los drafts ("borrador").
+
 **12/12/2026: v3.7.3.2 (mediocentros y conferencias desde 1967).**
 
 - El usuario: "Dales el mismo empujón a los mediocentros (SG) y divide los

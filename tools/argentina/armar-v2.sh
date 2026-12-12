@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios pausa avanzadas estrellas puesto salon escudos)
+PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -103,6 +103,13 @@ corre premios && node "$dir/tools/argentina/premios-a-mano.ts" "$tmp/pid.json" "
 # Después de los pid y de los premios: los demás conservan su pid
 corre pausa && node "$dir/tools/argentina/en-pausa.ts" "$tmp/premios.json" "$tmp/pausa.json"
 
+# Títulos de líder de rebotes, quites y tapones de 1931-1989 (desde el
+# 12/12/2026; el usuario: "No tenemos nada para el Rebounding title, Steals
+# title y Blocks title... Busco variedad"): con la regla del juego (el que
+# pone en negrita) y nadie con dos el mismo año. Antes de las avanzadas, que
+# se calculan con los rebotes y tapones que quedan
+corre lideres && node "$dir/tools/argentina/lideres.ts" "$tmp/pausa.json" "$tmp/lideres.json"
+
 # Estrellas (All-Star) de 1931-1989 (desde el 08/12/2026): los ganadores de
 # BDO, FMVP, equipos ideales, Golden Boot, Golden Glove y Playmaker, y el
 # resto hasta 36 con la cuenta del juego (2,5 × EWA + WS). Antes del puesto
@@ -111,15 +118,20 @@ corre pausa && node "$dir/tools/argentina/en-pausa.ts" "$tmp/premios.json" "$tmp
 # (desde el 10/12/2026: PER, EWA, WS, BPM, VORP, ORtg, DRtg, porcentajes,
 # +/- y On/Off, con el club entero y sus rivales del cara a cara); antes de
 # las Estrellas, que usan el EWA y las WS
-corre avanzadas && node "$dir/tools/argentina/conversion/avanzadas.ts" "$tmp/pausa.json" "$tmp/avanzadas.json"
+corre avanzadas && node "$dir/tools/argentina/conversion/avanzadas.ts" "$tmp/lideres.json" "$tmp/avanzadas.json"
 
 corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/avanzadas.json" "$tmp/estrellas.json"
+
+# Lugares 2 a 5 de cada premio individual de 1931-1989 (desde el 12/12/2026,
+# propuesta #1 aceptada por el usuario: "MVP-3", "DPOY-2"...). Después de las
+# Estrellas, que cuentan los premios ganados
+corre lugares && node "$dir/tools/argentina/premios-lugares.ts" "$tmp/estrellas.json" "$tmp/lugares.json"
 
 # Puesto oficial de los retirados: el juego muestra el de las temporadas que
 # más EWA suman; acá gana el de su carrera (desde la v3.5.17; después de las
 # Estrellas desde el 08/12/2026: antes iba después de colleges, y ningún paso
 # del medio usa el EWA ni el puesto de la carrera)
-corre puesto && node "$dir/tools/argentina/puesto-oficial.ts" "$tmp/estrellas.json" "$tmp/puesto.json"
+corre puesto && node "$dir/tools/argentina/puesto-oficial.ts" "$tmp/lugares.json" "$tmp/puesto.json"
 
 # Salón de la Fama propio (salon-de-la-fama/miembros.json): borra el de la
 # base y pone el nuevo (desde la v3.5.17)

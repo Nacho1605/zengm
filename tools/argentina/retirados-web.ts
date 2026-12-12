@@ -211,6 +211,10 @@ const cortoDe = new Map(GALA.map((g) => [g.nombre, g.k]));
 const premiosDe = (p: any) => {
 	const o: Record<string, number[]> = {};
 	for (const a of p.awards ?? []) {
+		// (sin los lugares 2 a 5 de las votaciones, desde el 12/12/2026: premios-lugares.ts)
+		if (a.numTeams === undefined && (a.rank ?? 1) > 1) {
+			continue;
+		}
 		const k = a.name && cortoDe.get(a.name);
 		if (k) {
 			o[k] = [...(o[k] ?? []), a.season];

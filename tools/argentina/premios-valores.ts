@@ -120,6 +120,29 @@ const ganadorDe = (porNombre: Map<string, Historico[]>, g: { nombre: string; clu
 	return cands.length === 1 ? cands[0] : undefined;
 };
 
+// Los ganadores de un premio (por su nombre corto de la gala), temporada por
+// temporada (desde el 12/12/2026: el FMVP, para los playoffs de 1931-1989)
+export const ganadoresDelPremio = (hs: Historico[], aMano: any, gala: { name: string; shortName: string }[], sn: string) => {
+	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
+	const porNombre = indice(hs);
+	const res = new Map<number, Historico[]>();
+	for (const s of Object.keys(aMano.temporadas ?? {}).map(Number)) {
+		for (const { premio, ganadores } of aMano.temporadas[s]) {
+			if (corto(premio) !== sn) {
+				continue;
+			}
+			for (const g of ganadores) {
+				const h = ganadorDe(porNombre, g, s);
+				if (!h) {
+					throw new Error(`${s} ${sn}: no encuentro a ${g.nombre} en las tandas`);
+				}
+				res.set(s, [...(res.get(s) ?? []), h]);
+			}
+		}
+	}
+	return res;
+};
+
 // Un premio de un puesto dice dónde jugó el ganador ese año (desde la v3.5.8):
 // si el archivo de puestos lo pone en otro, la temporada pasa al puesto del
 // premio (el segundo puesto de ese año, si es uno del premio; si no, el
