@@ -37,6 +37,11 @@ Después: estadísticas de los defensores y volantes de marca históricos
 el borrador v.3.7.3.1.1 (bitácora del 12/12; sin versión nueva).
 La v3.7.3.2 (12/12) trae eso, el mismo empujón a los mediocentros (SG) y las
 conferencias Metropolitano y Federal de 1967 a 2025 (bitácora del 12/12).
+Después: el borrador v.3.7.3.2.1 (lugares 2 a 5 de los premios, títulos de
+líder de rebotes, quites y tapones, FMVP que se destaca en sus playoffs y el
+draft de 14 leyendas) y el v.3.7.3.2.2 (BDO como MVP, títulos de líder con
+dos por año permitidos y variedad de clubes en las menciones); sin versión
+nueva, falta el "armá" (bitácora del 12/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1272,6 +1277,47 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**12/12/2026: borrador v.3.7.3.2.2 (BDO como MVP, segunda revisión de los títulos de líder y variedad de clubes; sin versión nueva, falta el "armá").**
+El usuario: "Cambiale el nombre corto "BDO" por "MVP", corregí los premios, las
+herramientas y la fórmula del GOAT. Sobre los títulos de líder: dos títulos en
+un año no hay problema; el problema es que sean tres. Haz una segunda
+revisión. Sobre los premios individuales: también busco un poco de variedad
+ahí – en este caso, de equipos/clubes de los jugadores premiados. Devolveme un
+MD con tus premiaciones y menciones honoríficas."
+- MVP: `premios-cortos.ts` (BDO → "MVP" en el archivo: la gala, los 295
+  premios de los jugadores y las 59 páginas de temporada; 0 "BDO" en el
+  archivo), `cargar-plantel.ts` (`awards.BDO` → `awards.MVP` en la fórmula
+  del GOAT; el ranking da igual: el mismo orden, Carrizo 207,7 → 207,3 por
+  sus rebotes), `auditar.ts`, `estrellas-historicas.py`,
+  `salon-de-la-fama.py`, `fichas-premiados.py`, `premios-web.ts` y
+  `retirados-web.ts` (las dos páginas: MVP; en la de retirados, el resto de
+  los nombres como antes). Adentro del proyecto (a-mano.json, listas) sigue
+  BDO; las listas aceptan los dos.
+- Títulos de líder (`lideres.ts`, MAXIMO = 2): dos el mismo año, sí (13
+  veces: arqueros con rebotes y tapones, Theiler); nadie tenía los tres, así
+  que vuelven a su valor las 13 filas que el borrador anterior había bajado.
+  Quedan 6 bajadas, todas por empates en quites (el juego daría el título a
+  todos los empatados; se lo queda el de más minutos): 1967 Maryllack, 1975
+  Suárez, 1976 Frassoldatti, Carrascosa y Bottaniz, 1978 Bujedo, 1 quite
+  menos cada uno. 177 títulos a 122 jugadores (Carrizo 10, Soriano 7, Estrada
+  6, Theiler 5, Grisetti 4). La auditoría avisa si alguien tiene los tres.
+- Variedad de clubes (`premios-lugares.ts`): entre los cinco de cada premio,
+  como mucho 2 del mismo club, el ganador incluido (FMVP: 3, porque sale de
+  los dos finalistas); Golden Boot y Playmaker, sin tope (van por goles y
+  asistencias). 237 quedaron afuera por club en 113 premios (FMVP 47, MVP
+  24, DPOY 18, ROY 10, SUB 6, MIP 4, MID 3, N10 1); el club más afectado,
+  River (95). Informe con los ganadores (los del usuario) y las menciones:
+  `premios/lugares-1931-1989-2026-12-12.md` (con `LUGARES_INFORME` en
+  `armar-v2.sh`).
+- Controles del borrador: validación 0 errores; auditoría 61 controles con
+  las 5 alertas de siempre (2033 premios a mano, 3412 lugares, 177 títulos);
+  control de la lista del 11/12, 176/0; fichas: faltan foto y dorsal de Luna
+  (Playmaker 1968) y Catalano (Guante 1987). Contra la v3.7.3.2, en las
+  estadísticas básicas de la temporada regular solo cambian esas 6 filas de
+  quites (más las avanzadas que dependen de ellas y los playoffs del
+  borrador anterior). Páginas de retirados y premios republicadas con el
+  rótulo del borrador.
 
 **12/12/2026: después de la v3.7.3.2, borrador v.3.7.3.2.1 (propuestas de las capturas; sin versión nueva, falta el "armá").**
 El usuario mandó cuatro capturas (Duncan y Shaq en una liga real, Jordan y

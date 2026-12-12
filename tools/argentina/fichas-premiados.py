@@ -47,7 +47,7 @@ ras = json.load(open("data/argentina/historicos/rasgos.json"))["jugadores"]
 ley = {x["pid"]: x for x in json.load(open("data/argentina/leyendas.json"))["jugadores"]}
 abbr = {t["tid"]: t["abbrev"] for t in B["teams"]}
 NO = {"All-Star", "Won Championship", "Inducted into the Hall of Fame"}
-CORTO = {"Ballon d'Or": "BDO", "Defender of the Year": "DPOY", "Finals MVP": "FMVP", "Golden Boot": "Golden Boot",
+CORTO = {"Ballon d'Or": "MVP", "Defender of the Year": "DPOY", "Finals MVP": "FMVP", "Golden Boot": "Golden Boot",
          "Playmaker of the Year": "Playmaker", "Golden Glove": "Guante", "Breakthrough of the Year": "ROY",
          "Super Sub of the Year": "SUB", "Most Improved Player": "MIP"}
 

@@ -125,7 +125,9 @@ corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/avanzadas.json
 # Lugares 2 a 5 de cada premio individual de 1931-1989 (desde el 12/12/2026,
 # propuesta #1 aceptada por el usuario: "MVP-3", "DPOY-2"...). Después de las
 # Estrellas, que cuentan los premios ganados
-corre lugares && node "$dir/tools/argentina/premios-lugares.ts" "$tmp/estrellas.json" "$tmp/lugares.json"
+# (LUGARES_INFORME=ARCHIVO.md escribe además el informe de los premios con
+# sus menciones; desde el 12/12/2026 también como mucho 2 del mismo club)
+corre lugares && node "$dir/tools/argentina/premios-lugares.ts" "$tmp/estrellas.json" "$tmp/lugares.json" ${LUGARES_INFORME:+"$LUGARES_INFORME"}
 
 # Puesto oficial de los retirados: el juego muestra el de las temporadas que
 # más EWA suman; acá gana el de su carrera (desde la v3.5.17; después de las

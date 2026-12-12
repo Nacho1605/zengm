@@ -9,7 +9,15 @@
 // final del armado (premios-a-mano.ts), en la página (premios-web.ts) y en
 // premios-para-importar.json. Las listas del usuario valen con cualquiera de
 // los dos.
+//
+// El Balón de Oro (BDO) va como "MVP" desde el 12/12/2026 (el usuario:
+// "Cambiale el nombre corto 'BDO' por 'MVP', corregí los premios, las
+// herramientas y la fórmula del GOAT"; en el visualizador, un premio con un
+// nombre corto propio salía como premio inventado, en rojo, y no dorado como
+// el MVP). El nombre largo sigue siendo "Ballon d'Or"; en las listas valen
+// "BDO" y "MVP".
 export const CORTO_JUEGO: Record<string, string> = {
+	BDO: "MVP",
 	"Golden Boot": "GoldenBoot",
 	"Playmaker Award": "PlaymakerAward",
 	"Golden Glove": "GoldenGlove",

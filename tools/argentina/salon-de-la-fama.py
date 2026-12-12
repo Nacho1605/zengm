@@ -60,6 +60,7 @@ NIVEL_DESDE = 60
 # Pesos de los premios (por el nombre corto del archivo)
 PESOS = {
     "BDO": 10,
+    "MVP": 10,  # el BDO, con su nombre corto del juego desde el 12/12/2026
     "DPOY": 6,
     "CB": 5,
     "FB": 5,

@@ -13,9 +13,12 @@
 // temporada del juego), sin contar los ceros. Así el título coincide con el
 // que el juego pone en negrita.
 //
-// Variedad: un jugador no se lleva dos de estos títulos en el mismo año (en
-// 13 años, el mismo arquero ganaba los rebotes y los tapones). Se queda con
-// el que gana con más ventaja; en el otro baja lo justo para quedar debajo
+// Variedad: un jugador no se lleva los tres títulos el mismo año (desde el
+// 12/12/2026, segunda revisión; el usuario: "dos títulos en un año no hay
+// problema; el problema es que sean tres". En la primera, nadie podía tener
+// dos: en 13 años el mismo arquero ganaba los rebotes y los tapones, y se le
+// bajaba uno). Con tres, se queda con los dos que gana con más ventaja; en el
+// otro baja lo justo para quedar debajo
 // del segundo (como mucho medio rebote o tapón por partido de diferencia,
 // con un piso de 0,05: así tampoco empata al redondear). Sus estadísticas
 // avanzadas se calculan después (avanzadas.ts). Si dos empatan en el primer
@@ -60,6 +63,8 @@ type Stat = (typeof TITULOS)[number]["stat"];
 const NOMBRES = new Set<string>(TITULOS.map((t) => t.nombre));
 // Diferencia con el segundo, por partido, del que baja
 const DEBAJO = 0.05;
+// Títulos de un mismo jugador en un año, como mucho
+const MAXIMO = 2;
 
 // Partidos de cada club en cada temporada (seasonAttrs.gp, como el juego)
 const gpClub = new Map<string, number>();
@@ -114,6 +119,7 @@ const bajar = (rs: any[], stat: Stat, cuanto: number) => {
 const bajadas: string[] = [];
 const porPuesto: Record<string, Record<string, number>> = {};
 const titulosDe = new Map<any, number>();
+const titulosPorAnio = new Map<string, number>();
 let empates = 0;
 let entregados = 0;
 // Sin títulos de líder viejos en esos años (así se puede volver a correr)
@@ -164,7 +170,7 @@ for (let s = DESDE; s <= HASTA; s++) {
 				cuenta.set(p, [...(cuenta.get(p) ?? []), t.stat]);
 			}
 		}
-		const doble = [...cuenta].find(([, ks]) => ks.length > 1);
+		const doble = [...cuenta].find(([, ks]) => ks.length > MAXIMO);
 		// Empate en el primer lugar (el juego se lo daría a todos): se queda el
 		// de más minutos; los demás, uno menos
 		const empate = TITULOS.find((t) => L[t.stat].ps.length > 1);
@@ -188,6 +194,7 @@ for (let s = DESDE; s <= HASTA; s++) {
 					p.awards.push({ season: s, type: t.nombre });
 					entregados += 1;
 					titulosDe.set(p, (titulosDe.get(p) ?? 0) + 1);
+					titulosPorAnio.set(`${s}|${p.pid}`, (titulosPorAnio.get(`${s}|${p.pid}`) ?? 0) + 1);
 					const pos = puestoDe(p, s);
 					porPuesto[t.texto] ??= {};
 					porPuesto[t.texto]![pos] = (porPuesto[t.texto]![pos] ?? 0) + 1;
@@ -197,17 +204,17 @@ for (let s = DESDE; s <= HASTA; s++) {
 		}
 		const [p, ks] = doble;
 		const rs = deAnio.get(p)!;
-		// Se queda con el que gana con más ventaja
+		// Se queda con los que gana con más ventaja
 		const ventaja = (k: Stat) => (pg(rs, k) - segundo(k, p)) / segundo(k, p);
-		const queda = [...ks].sort((a, b) => ventaja(b) - ventaja(a))[0]!;
-		for (const k of ks.filter((x) => x !== queda)) {
+		const quedan = [...ks].sort((a, b) => ventaja(b) - ventaja(a)).slice(0, MAXIMO);
+		for (const k of ks.filter((x) => !quedan.includes(x))) {
 			const gp = rs.reduce((a, r) => a + r.gp, 0);
 			const antes = valor(rs, k);
 			const otro = segundo(k, p);
 			const total = Math.max(0, Math.floor((otro - DEBAJO) * gp));
 			bajar(rs, k, antes - total);
 			const t = TITULOS.find((x) => x.stat === k)!;
-			bajadas.push(`${s} ${nombreDe(p)} (${puestoDe(p, s)}): se queda con los ${TITULOS.find((x) => x.stat === queda)!.texto}; ${t.texto} ${(antes / gp).toFixed(2)} → ${(total / gp).toFixed(2)} por partido (${antes} → ${total}; el segundo, ${otro.toFixed(2)})`);
+			bajadas.push(`${s} ${nombreDe(p)} (${puestoDe(p, s)}): se queda con ${quedan.map((q) => TITULOS.find((x) => x.stat === q)!.texto).join(" y ")}; ${t.texto} ${(antes / gp).toFixed(2)} → ${(total / gp).toFixed(2)} por partido (${antes} → ${total}; el segundo, ${otro.toFixed(2)})`);
 		}
 	}
 }
@@ -224,7 +231,9 @@ for (const t of TITULOS) {
 }
 const mas = [...titulosDe].sort((a, b) => b[1] - a[1]).slice(0, 5);
 console.log(`  más títulos: ${mas.map(([p, n]) => `${nombreDe(p)} ${n}`).join(", ")}`);
-console.log(`  ${bajadas.length} bajadas para que nadie se lleve dos títulos el mismo año ni haya dos con el mismo título:`);
+const dobles = [...titulosPorAnio.values()].filter((n) => n === 2).length;
+console.log(`  ${dobles} veces un jugador con dos títulos el mismo año (como mucho ${MAXIMO})`);
+console.log(`  ${bajadas.length} bajadas para que nadie se lleve los tres títulos el mismo año ni haya dos con el mismo título:`);
 for (const b of bajadas) {
 	console.log(`    ${b}`);
 }

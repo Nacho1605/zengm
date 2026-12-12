@@ -36,7 +36,7 @@ const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbre
 // Los premios de la gala que se pueden dar antes de 2026 (sin el de cada zona:
 // hasta 2025 hubo una sola)
 const ES: Record<string, [string, string?]> = {
-	BDO: ["El mejor jugador del año (para el juego, el MVP)"],
+	BDO: ["El mejor jugador del año: el Balón de Oro (en el juego, MVP)"],
 	"Golden Boot": ["El goleador"],
 	"Playmaker Award": ["El mejor asistidor, el que más hizo jugar"],
 	"Golden Glove": ["El mejor arquero"],

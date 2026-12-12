@@ -29,7 +29,8 @@ for pa, pb in zip(A["players"], B["players"]):
     rs = {r["season"]: r for r in pb.get("ratings", [])}
     aw = collections.defaultdict(list)
     for a in pb.get("awards", []):
-        aw[a["season"]].append(a.get("shortName") or a.get("type"))
+        # (el BDO se llama MVP en el juego desde el 12/12/2026)
+        aw[a["season"]].append({"MVP": "BDO"}.get(a.get("shortName"), a.get("shortName")) or a.get("type"))
     temp = collections.defaultdict(lambda: {"ewa": 0, "ws": 0, "gp": 0, "gs": 0, "tids": []})
     for s in pa.get("stats", []):
         if s.get("playoffs") or s["season"] > 1989 or not s.get("gp"):

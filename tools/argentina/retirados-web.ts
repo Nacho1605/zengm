@@ -15,7 +15,7 @@
 // los reales (planillas de los anuarios o capturas de la carrera), si se
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { cortoInterno } from "./premios-cortos.ts";
+import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
 import { carreraConUsuario, claveHistorico, usuarioDe } from "./historicos-usuario.ts";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
 
@@ -206,7 +206,13 @@ const antesDe = (p: any) =>
 // filtro por premio; el usuario, 07/12: "un filtro por award, para que pueda
 // editar en conjunto todos los MVP, todos los DPOY, etcétera"), con los
 // nombres cortos de siempre (BDO, DPOY, TOTS-D...)
-const GALA: { k: string; nombre: string }[] = (L.gameAttributes.awards ?? []).map((a: any) => ({ k: cortoInterno(a.shortName), nombre: a.name }));
+// (desde el 12/12/2026, con el nombre corto del juego: el BDO es "MVP")
+// Los nombres de siempre (Golden Boot, TOTS-D...), salvo el Balón de Oro, que
+// desde el 12/12/2026 se llama MVP también acá (como en el juego)
+const GALA: { k: string; nombre: string }[] = (L.gameAttributes.awards ?? []).map((a: any) => {
+	const k = cortoInterno(a.shortName);
+	return { k: k === "BDO" ? cortoJuego(k) : k, nombre: a.name };
+});
 const cortoDe = new Map(GALA.map((g) => [g.nombre, g.k]));
 const premiosDe = (p: any) => {
 	const o: Record<string, number[]> = {};

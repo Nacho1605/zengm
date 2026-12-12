@@ -159,8 +159,8 @@ python3 tools/argentina/retirados-lista-control.py LISTA.txt ARCHIVO.json data/a
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
-node tools/argentina/lideres.ts ENTRADA.json SALIDA.json  # (12/12) títulos de líder de rebotes, quites y tapones 1931-1989 con la regla del juego (la negrita) y nadie con dos el mismo año (lo corre armar-v2.sh, entre en-pausa.ts y avanzadas.ts)
-node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1) (lo corre armar-v2.sh, después de estrellas.ts)
+node tools/argentina/lideres.ts ENTRADA.json SALIDA.json  # (12/12) títulos de líder de rebotes, quites y tapones 1931-1989 con la regla del juego (la negrita); dos el mismo año sí, los tres no (el usuario, 12/12) (lo corre armar-v2.sh, entre en-pausa.ts y avanzadas.ts)
+node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1), como mucho 2 del mismo club entre los cinco (FMVP 3; Golden Boot y Playmaker sin tope); con un tercer argumento, el informe (en armar-v2.sh: LUGARES_INFORME=ARCHIVO.md; el del 12/12: premios/lugares-1931-1989-2026-12-12.md) (lo corre armar-v2.sh, después de estrellas.ts)
 node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
@@ -662,7 +662,12 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,
   TOTSM, TOTSA y AllRookie (pedido del usuario; `premios-cortos.ts`, los
   cambia `premios-a-mano.ts` al armar; en las listas y en `a-mano.json`
-  siguen los de antes). El D.json de estas revisiones y de
+  siguen los de antes). **El BDO va como "MVP" desde el 12/12/2026** (el
+  usuario: "Cambiale el nombre corto 'BDO' por 'MVP', corregí los premios,
+  las herramientas y la fórmula del GOAT"; en el visualizador salía en rojo,
+  como premio inventado): el nombre largo sigue "Ballon d'Or", en las listas
+  valen BDO y MVP, `cargar-plantel.ts` cambia `awards.BDO` por `awards.MVP`
+  en la fórmula del GOAT y las dos páginas muestran MVP. El D.json de estas revisiones y de
   `historicos-tanda.py` sale de la v3.3.4: con el de una versión nueva los
   puntajes se mueven ±0,1 (TRASPASO, bitácora de la v3.5.12). SUB antes de 1950 = "mejor
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de

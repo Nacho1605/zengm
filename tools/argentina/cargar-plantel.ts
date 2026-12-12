@@ -255,6 +255,9 @@ if (process.env.GOAT !== "base") {
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}
+	// El Balón de Oro se llama "MVP" en el juego desde el 12/12/2026
+	// (premios-cortos.ts): en todas las fórmulas, awards.MVP
+	ga.goatFormula = ga.goatFormula.replaceAll("awards.BDO", "awards.MVP");
 }
 // Traspasos de la IA ×1,15 (el usuario en el juego, liga del 30/11; lo dejó
 // a análisis de Claude y se mantiene: con 43 partidos y el cierre de pases a

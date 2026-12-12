@@ -852,7 +852,7 @@ control(
 // el 12/12/2026, también los lugares 2 a 5 de las votaciones (premios-lugares.ts:
 // en la página de la temporada, en ese lugar) y los títulos de líder de
 // rebotes, quites y tapones de 1931-1989 (lideres.ts: uno por año, al que el
-// juego pone en negrita, y nadie con dos el mismo año)
+// juego pone en negrita, y nadie con los tres el mismo año)
 {
 	const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
 	const aMano = JSON.parse(
@@ -922,7 +922,7 @@ control(
 	}
 	// Títulos de líder: uno por estadística y año (1931-1989), al líder del
 	// juego (por partido, con 58/82 de los partidos de su club; con dos clubes,
-	// de los de la temporada) y nadie con dos el mismo año
+	// de los de la temporada) y nadie con los tres el mismo año
 	{
 		const gpClub = new Map<string, number>();
 		for (const t of L.teams) {
@@ -942,7 +942,7 @@ control(
 		}
 		const numGames = Array.isArray(ga.numGames) ? ga.numGames.at(-1).value : ga.numGames;
 		for (const [s, m] of filas) {
-			const dueños = new Set<any>();
+			const dueños = new Map<any, number>();
 			for (const [tipo, stat] of Object.entries(LIDER)) {
 				let max = -Infinity;
 				let lideres: any[] = [];
@@ -965,10 +965,10 @@ control(
 					problemas.push(`${s} ${tipo}: el título lo tiene ${tienen.map(nombre).join(" y ") || "nadie"}; el líder del juego es ${lideres.map(nombre).join(" y ") || "nadie"}`);
 				}
 				for (const p of tienen) {
-					if (dueños.has(p)) {
-						problemas.push(`${s}: ${nombre(p)} con dos títulos de líder`);
+					dueños.set(p, (dueños.get(p) ?? 0) + 1);
+					if (dueños.get(p) === 3) {
+						problemas.push(`${s}: ${nombre(p)} con los tres títulos de líder`);
 					}
-					dueños.add(p);
 				}
 			}
 		}
@@ -995,7 +995,7 @@ control(
 	// ese año
 	const pe: string[] = [];
 	const LIMITE = 2 * ga.allStarNum;
-	const DAN = new Set(["BDO", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward"]);
+	const DAN = new Set(["MVP", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward"]);
 	const porTemp = new Map<number, number>();
 	let estrellas = 0;
 	for (const p of P) {

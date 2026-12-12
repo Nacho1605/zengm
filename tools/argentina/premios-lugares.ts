@@ -21,21 +21,26 @@
 //   del FMVP de la gala (game score, quites, tapones y asistencias, por el peso
 //   de su puesto; el campeón, ×1,75).
 //
+// Variedad de clubes (desde el 12/12/2026, el usuario): como mucho 2 del mismo
+// club entre los cinco de cada premio (FMVP: 3); Golden Boot y Playmaker, sin
+// tope. Con un tercer argumento escribe el informe (cada premio, el ganador y
+// sus cuatro menciones).
+//
 // Cada lugar va como en el juego: en la página de la temporada, en "winner"
 // (los cinco, en orden), y en la ficha del jugador, con "rank" (2 a 5). El juego
 // (y el GOAT) cuenta como ganado solo el lugar 1; el visualizador los muestra
 // como votos. Va después de las Estrellas, que cuentan los premios ganados.
 //
-// Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json
+// Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno } from "./premios-cortos.ts";
 import { PUESTOS } from "./premios-valores.ts";
 import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
 
-const [entrada, salida] = process.argv.slice(2);
+const [entrada, salida, informeArchivo] = process.argv.slice(2);
 if (!entrada || !salida) {
-	throw new Error("Uso: node premios-lugares.ts ENTRADA.json SALIDA.json");
+	throw new Error("Uso: node premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]");
 }
 const dir = new URL("../../data/argentina/", import.meta.url);
 const L = JSON.parse(readFileSync(entrada, "utf8"));
@@ -123,10 +128,37 @@ const cuentaFmvp = (r: any, pos: string, gano: boolean) => {
 };
 
 const porOvr = (a: Anio, b: Anio) => b.ovr - a.ovr || b.gs - a.gs || b.gp - a.gp || a.p.pid - b.p.pid;
+// Variedad de clubes (desde el 12/12/2026; el usuario: "también busco un poco
+// de variedad ahí – en este caso, de equipos/clubes de los jugadores
+// premiados"): entre los cinco de cada premio (el ganador y los lugares 2 a 5)
+// hay como mucho 2 del mismo club; en el FMVP, que sale de los dos finalistas,
+// 3. El Golden Boot y el Playmaker van por los números (goles y asistencias),
+// sin tope
+const TOPE_CLUB = (sn: string) => (sn === "FMVP" ? 3 : 2);
+const SIN_TOPE = new Set(["Golden Boot", "Playmaker Award"]);
+const abbrev = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
+// Para el informe: cómo se mide cada premio
+const MEDIDA: Record<string, string> = {
+	BDO: "OVR del año, todos los puestos",
+	"Golden Boot": "goles reales del año (anuarios)",
+	"Playmaker Award": "asistencias del año",
+	"Golden Glove": "OVR del año, arqueros",
+	DPOY: "OVR del año, centrales, laterales y volantes centrales",
+	ROY: "OVR del año, debutantes",
+	SUB: "OVR del año, jugadores de rotación",
+	MIP: "suba de OVR contra su temporada anterior",
+	FMVP: "la cuenta del FMVP de la gala en esos playoffs, los dos finalistas",
+};
+type Lugar = Anio & { dato?: string };
+// El nombre del premio en el informe (el BDO, con el del juego)
+const etiqueta = (sn: string) => (sn === "BDO" ? "MVP (Balón de Oro)" : sn);
 let agregados = 0;
 let temporadasConLugares = 0;
+let afueraPorClub = 0;
+let premiosConCambio = 0;
 const cortos: string[] = [];
 const faltan: string[] = [];
+const informe: string[] = [];
 for (const e of L.awards ?? []) {
 	const s: number = e.season;
 	if (s > HASTA) {
@@ -140,14 +172,16 @@ for (const e of L.awards ?? []) {
 	const maxGp = Math.max(...todos.map((a) => a.gp));
 	const con = (fraccion: number) => (a: Anio) => a.gp >= Math.ceil(maxGp * fraccion);
 	let alguno = false;
+	const lineas: string[] = [];
 	for (const x of e.awards ?? []) {
 		if (x.numTeams !== undefined || !Array.isArray(x.winner) || x.winner.length !== 1) {
 			continue;
 		}
 		const sn = cortoInterno(x.shortName);
 		const ganador = L.players.find((p: any) => p.pid === x.winner[0].pid);
-		let orden: Anio[] = [];
+		let orden: Lugar[] = [];
 		let candidatos: Anio[];
+		let datoDe: (a: Anio) => string | undefined = () => undefined;
 		const ordenar = (cs: Anio[], minimo: (a: Anio) => boolean, cmp = porOvr) => [...cs.filter(minimo).sort(cmp), ...cs.filter((a) => !minimo(a)).sort(cmp)];
 		switch (sn) {
 			case "BDO":
@@ -156,10 +190,12 @@ for (const e of L.awards ?? []) {
 			case "Golden Boot": {
 				const gs = goles.get(s) ?? new Map();
 				orden = todos.filter((a) => (gs.get(a.p) ?? 0) > 0).sort((a, b) => gs.get(b.p)! - gs.get(a.p)! || a.gp - b.gp || porOvr(a, b));
+				datoDe = (a) => `${gs.get(a.p) ?? 0} goles`;
 				break;
 			}
 			case "Playmaker Award":
 				orden = todos.filter((a) => a.ast > 0).sort((a, b) => b.ast - a.ast || porOvr(a, b));
+				datoDe = (a) => `${a.ast} asist.`;
 				break;
 			case "ROY":
 				candidatos = todos.filter((a) => primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21));
@@ -168,6 +204,7 @@ for (const e of L.awards ?? []) {
 			case "SUB":
 				candidatos = todos.filter((a) => a.gs < 0.6 * maxGp);
 				orden = ordenar(candidatos, con(1 / 6));
+				datoDe = (a) => `${a.gs} de titular en ${a.gp} PJ`;
 				break;
 			case "MIP": {
 				const antes = (a: Anio) => {
@@ -176,6 +213,7 @@ for (const e of L.awards ?? []) {
 				};
 				candidatos = todos.filter((a) => con(1 / 3)(a) && (antes(a) ?? 0) > 0);
 				orden = candidatos.sort((a, b) => antes(b)! - antes(a)! || porOvr(a, b));
+				datoDe = (a) => (antes(a) !== undefined ? `${antes(a)! > 0 ? "+" : ""}${antes(a)}` : undefined);
 				break;
 			}
 			case "FMVP": {
@@ -192,7 +230,9 @@ for (const e of L.awards ?? []) {
 						.map((r: any) => ({ p, r, v: cuentaFmvp(r, (p.ratings ?? []).find((q: any) => q.season === s)?.pos ?? p.pos, r.tid === campeon) })),
 				);
 				filas.sort((a: any, b: any) => b.v - a.v || a.p.pid - b.p.pid);
-				orden = filas.map((f: any) => ({ p: f.p, tid: f.r.tid }) as any);
+				const ppg = new Map<any, string>(filas.map((f: any) => [f.p, `${(f.r.pts / f.r.gp).toFixed(1)} pts/p en ${f.r.gp} PJ`]));
+				orden = filas.map((f: any) => ({ ...(deAnio.get(f.p) ?? { p: f.p, ovr: (f.p.ratings ?? []).find((q: any) => q.season === s)?.ovr ?? 0 }), tid: f.r.tid }) as any);
+				datoDe = (a) => ppg.get(a.p);
 				break;
 			}
 			default: {
@@ -207,7 +247,28 @@ for (const e of L.awards ?? []) {
 				);
 			}
 		}
-		const lugares = orden.filter((a) => a.p !== ganador).slice(0, LUGARES - 1);
+		// Los cuatro que siguen, con la variedad de clubes
+		const tope = SIN_TOPE.has(sn) ? Infinity : TOPE_CLUB(sn);
+		const porClub = new Map<number, number>([[x.winner[0].tid, 1]]);
+		const lugares: Lugar[] = [];
+		const afuera: Lugar[] = [];
+		for (const a of orden) {
+			if (lugares.length >= LUGARES - 1) {
+				break;
+			}
+			if (a.p === ganador) {
+				continue;
+			}
+			const n = porClub.get(a.tid) ?? 0;
+			if (n >= tope) {
+				afuera.push(a);
+				continue;
+			}
+			porClub.set(a.tid, n + 1);
+			lugares.push(a);
+		}
+		afueraPorClub += afuera.length;
+		premiosConCambio += afuera.length > 0 ? 1 : 0;
 		if (lugares.length < LUGARES - 1) {
 			cortos.push(`${s} ${sn}: ${lugares.length + 1} lugares`);
 		}
@@ -219,8 +280,22 @@ for (const e of L.awards ?? []) {
 			agregados += 1;
 		});
 		alguno ||= lugares.length > 0;
+		// El renglón del informe
+		const ovrDe = (p: any) => (p.ratings ?? []).find((r: any) => r.season === s)?.ovr;
+		const quien = (a: { p: any; tid: number }) => {
+			const anio = deAnio.get(a.p);
+			const dato = anio ? datoDe(anio) : undefined;
+			return `${nombreDe(a.p)} (${abbrev.get(a.tid)}, ${ovrDe(a.p) ?? "?"}${dato ? `; ${dato}` : ""})`;
+		};
+		lineas.push(
+			`- **${etiqueta(sn)}**: ${quien({ p: ganador, tid: x.winner[0].tid })} · ${lugares.map((a, i) => `${i + 2}. ${quien(a)}`).join(" · ")}` +
+				(afuera.length ? ` — *afuera por club: ${afuera.map(quien).join(", ")}*` : ""),
+		);
 	}
 	temporadasConLugares += alguno ? 1 : 0;
+	if (lineas.length) {
+		informe.push(`## ${s}`, "", ...lineas, "");
+	}
 }
 for (const p of L.players) {
 	// (por temporada, sin mover los de antes: los lugares quedan al final de su año)
@@ -230,6 +305,26 @@ if (faltan.length > 0) {
 	throw new Error(`Lugares de los premios:\n${faltan.join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));
-console.log(
-	`Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`,
-);
+const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
+console.log(resumen);
+// El informe (con un tercer argumento): cada premio, el ganador (el de la
+// lista del usuario) y los cuatro que le siguen
+if (informeArchivo) {
+	const md = [
+		`# Premios individuales 1931-${HASTA}: ganadores y menciones (lugares 2 a 5)`,
+		"",
+		`Archivo: ${entrada.split("/").at(-1)}. El primero de cada renglón es el ganador, el de tu lista (premios/a-mano.json); después, del 2.º al 5.º, las menciones que puse yo (premios-lugares.ts). Entre paréntesis: club, OVR del año y, en algunos premios, el dato con el que se ordena.`,
+		"",
+		"Cómo se ordenan las menciones:",
+		"",
+		...Object.entries(MEDIDA).map(([k, v]) => `- ${etiqueta(k)}: ${v}.`),
+		"- STR, WNG, N10, MID, FB y CB: OVR del año, los de ese puesto.",
+		"- Con un tercio de los partidos del año como mínimo (ROY, un cuarto; SUB, un sexto); si no alcanzan, siguen los demás.",
+		"",
+		`Variedad de clubes: entre los cinco de cada premio, como mucho 2 del mismo club (FMVP: 3, porque salen de los dos finalistas). Golden Boot y Playmaker, sin tope: van por goles y asistencias. "Afuera por club": los que entraban por la medida y dejaron el lugar al siguiente de otro club. En total, ${afueraPorClub} afuera en ${premiosConCambio} premios.`,
+		"",
+		...informe,
+	];
+	writeFileSync(informeArchivo, md.join("\n"));
+	console.log(`Informe: ${informeArchivo}`);
+}
