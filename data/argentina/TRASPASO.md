@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 11/12/2026. Última versión: **v3.7.2**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.2_futbol.json`, sha256
-`3029a5fd46fb5b514e09140e4c00ec3e97b9e5ac6311e39f811ea14639dd4bcc`; las anteriores, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 12/12/2026. Última versión: **v3.7.3.0**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.0_futbol.json`, sha256
+`97db4ebcccafdd4478acaaf0a1dee4667cff9f0407c8ab83546f4f645723eefb`; las anteriores, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -25,6 +25,10 @@ La v3.7.2 trae los dos borradores, la planilla de RSSSF del usuario (los
 partidos de 1989/90-2025 y las tablas de 1990-2025 rehechas con ellos, con
 local y visitante; cara a cara hasta 2025) y los subcampeones de 2021, 2023
 y 2024 = campeones de la Copa de la Liga (bitácora del 11/12).
+La v3.7.3.0 (12/12; el nombre con cuatro números lo dio el usuario: "haz el
+armado de la v.3.7.3.0") trae el subcampeón 2019 Tigre, las semillas de las
+llaves por la tabla del año, la final real de 1991 y semifinales de 1986 a
+2025 (bitácora del 12/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1260,6 +1264,54 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**12/12/2026: v3.7.3.0 (semifinales desde 1986; 2025 con sus cruces reales).**
+
+- El usuario: "A partir de 1986 hagamos semifinales, para evitar los casos
+  como Boca, Lanús y Rosario" (el mejor récord fuera de la llave en 2007,
+  2008, 2009 y 2025). Y: "bien se dijo que en 2025 hay play-offs, hasta te
+  mandé capturas de pantalla con los cruces. ¿Por qué decidiste ignorar
+  eso?". Respuesta de Claude: no fue una decisión, se le pasó; al cargar las
+  finales de 1992-2025 (11/12) la de 2025 quedó inventada como las demás y
+  no se usaron los cruces de los playoffs (que estaban en
+  `partidos-historicos/2025.json`, de la planilla de RSSSF, y en las
+  capturas). Después: "haz el armado de la v.3.7.3.0 y redacta el mensaje de
+  traspaso de sesión porque esta ya está contaminada".
+- Herramienta nueva `tools/argentina/semifinales.py [--escribir]` →
+  `data/argentina/semifinales-historicas.json` (reglas en su encabezado):
+  cada año de 1986 a 2025, los dos de la final y dos semifinalistas que
+  pierden. El mejor de la tabla del año fuera de la final entra siempre.
+  Contra cada finalista, si eliminó de verdad a alguien ese año en un torneo
+  por el título (playoffs de 2025, Copas de la Liga, Copa de la Superliga
+  2019, Copa Maradona 2020, finales del Apertura 2006 y 2008, Copa
+  Campeonato 2013/14), ese cruce con el resultado real (el mejor de la
+  tabla entre sus eliminados); si no, el siguiente de la tabla con un
+  resultado inventado (sorteado entre los partidos de eliminación reales de
+  1986-2025 definidos en 90', hasta 4 goles del ganador y 3 de diferencia;
+  semilla "semi-AÑO-CLUB"). 11 de los 80 cruces son reales. 2025: Estudiantes
+  1-0 Rosario Central (octavos del Clausura) y River 1-1 Platense, penales
+  2-4 (cuartos del Apertura); la final Estudiantes-Platense sigue inventada.
+- `titulos.ts`: dos rondas de 1986 a 2025 (numGamesPlayoffSeries con
+  historia: 1 ronda hasta 1966, 3 en 1967-1985, 2 en 1986-2025); los que
+  pierden una semifinal, con 0 rondas ganadas; la cuenta de los puntos de un
+  cruce, en una función (`puntosDeCruce`, mismas semillas que antes para
+  1967-1985). Las semillas de todas las llaves, por la tabla del año (entrada
+  de abajo): 59 llaves cambian, 52 cruces los gana la peor semilla, el mejor
+  récord es la #1 en todos los años.
+- `conversion/playoffs.ts`: las semifinales de 1986-1989 suman partidos de
+  playoffs a los jugadores de esos clubes (246 jugadores cambian, 303 filas
+  de playoffs: 1986-1989 y, en 1973, un gol de playoffs que pasó de
+  Pecoraro a Héctor Osvaldo López, de Atlanta, con las avanzadas de los
+  dos equipos de ese cruce: los goles normales por puesto se calculan con
+  todos los años juntos).
+- Armado (45 s): validación 0 errores; auditoría con las 5 alertas de
+  siempre; control de la lista de retirados del 11/12: 176 cambios, 0 sin
+  aplicar; fichas: faltan foto y dorsal de José Luis Luna (Playmaker 1968)
+  y Pedro Catalano (Guante 1987). Contra la v3.7.2: 159 filas de temporada
+  cambian sus rondas ganadas (16 de 1986-1989 y 143 de 1990-2025), las
+  llaves, el cara a cara de 1986-2025 (las semifinales) y los jugadores de
+  arriba. Sale de la carpeta la v3.7.0. Páginas republicadas en los mismos
+  links (premios cambia sus temporadas; las otras, la versión).
 
 **12/12/2026: semillas de las llaves por la tabla del año y final real de 1991 (sin versión nueva).**
 
@@ -7583,7 +7635,11 @@ ningún OVR.
 
 ## 10. Cómo empezar la próxima sesión
 
-Mensaje sugerido del usuario (03/12):
+Mensaje de traspaso del 12/12 (lo pidió el usuario: "redacta el mensaje de
+traspaso de sesión porque esta ya está contaminada"): en
+`data/argentina/traspaso-sesion-2026-12-12.md`, para pegar en la sesión nueva.
+
+Mensaje sugerido del usuario (03/12; la versión que nombra es vieja):
 
 > Seguimos con el proyecto de la Liga Profesional Argentina 2026 en BBGM.
 > Primero traé la rama de GitHub (liga-profesional-ar-2026-json), que tu

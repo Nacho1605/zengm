@@ -1,0 +1,1974 @@
+{
+	"_nota": "Semifinales de las temporadas 1986-2025 (desde el 12/12/2026). Las reglas, en tools/argentina/semifinales.py.",
+	"semifinales": [
+		{
+			"temporada": 1986,
+			"final": [
+				"RIV",
+				"NOB"
+			],
+			"puntosEnElAnio": {
+				"RIV": 56,
+				"NOB": 46,
+				"ARG": 44,
+				"CDE": 46
+			},
+			"mejorFueraDeLaFinal": "CDE",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "ARG",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "ARG",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "NOB",
+					"visitante": "CDE",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "NOB",
+							"visitante": "CDE",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1987,
+			"final": [
+				"ROS",
+				"NOB"
+			],
+			"puntosEnElAnio": {
+				"ROS": 49,
+				"NOB": 48,
+				"BOC": 46,
+				"IND": 47
+			},
+			"mejorFueraDeLaFinal": "IND",
+			"cruces": [
+				{
+					"local": "ROS",
+					"visitante": "BOC",
+					"ganador": "ROS",
+					"partidos": [
+						{
+							"local": "ROS",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "NOB",
+					"visitante": "IND",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "NOB",
+							"visitante": "IND",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1988,
+			"final": [
+				"NOB",
+				"SLO"
+			],
+			"puntosEnElAnio": {
+				"NOB": 55,
+				"SLO": 49,
+				"RIV": 46,
+				"RAC": 48
+			},
+			"mejorFueraDeLaFinal": "RAC",
+			"cruces": [
+				{
+					"local": "NOB",
+					"visitante": "RIV",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "NOB",
+							"visitante": "RIV",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "SLO",
+					"visitante": "RAC",
+					"ganador": "SLO",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "RAC",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1989,
+			"final": [
+				"IND",
+				"BOC"
+			],
+			"puntosEnElAnio": {
+				"IND": 77,
+				"BOC": 69,
+				"RIV": 61,
+				"CDE": 62
+			},
+			"mejorFueraDeLaFinal": "CDE",
+			"cruces": [
+				{
+					"local": "IND",
+					"visitante": "RIV",
+					"ganador": "IND",
+					"partidos": [
+						{
+							"local": "IND",
+							"visitante": "RIV",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "BOC",
+					"visitante": "CDE",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "CDE",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1990,
+			"final": [
+				"RIV",
+				"IND"
+			],
+			"puntosEnElAnio": {
+				"RIV": 53,
+				"IND": 46,
+				"BOC": 43,
+				"ROS": 45
+			},
+			"mejorFueraDeLaFinal": "ROS",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "BOC",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "IND",
+					"visitante": "ROS",
+					"ganador": "IND",
+					"partidos": [
+						{
+							"local": "IND",
+							"visitante": "ROS",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1991,
+			"final": [
+				"NOB",
+				"BOC"
+			],
+			"puntosEnElAnio": {
+				"NOB": 48,
+				"BOC": 51,
+				"RIV": 45,
+				"VEL": 45
+			},
+			"mejorFueraDeLaFinal": "RIV",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "VEL",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "VEL",
+							"goles": [
+								2,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "NOB",
+					"visitante": "RIV",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "NOB",
+							"visitante": "RIV",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1992,
+			"final": [
+				"RIV",
+				"NOB"
+			],
+			"puntosEnElAnio": {
+				"RIV": 55,
+				"NOB": 44,
+				"VEL": 48,
+				"BOC": 50
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "VEL",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "VEL",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "BOC",
+					"visitante": "NOB",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "NOB",
+							"goles": [
+								0,
+								3
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1993,
+			"final": [
+				"VEL",
+				"BOC"
+			],
+			"puntosEnElAnio": {
+				"VEL": 48,
+				"BOC": 48,
+				"SLO": 45,
+				"RIV": 48
+			},
+			"mejorFueraDeLaFinal": "RIV",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "BOC",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								3
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "VEL",
+					"visitante": "SLO",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "SLO",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1994,
+			"final": [
+				"IND",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"IND": 48,
+				"RIV": 45,
+				"HUR": 43,
+				"SLO": 44
+			},
+			"mejorFueraDeLaFinal": "SLO",
+			"cruces": [
+				{
+					"local": "IND",
+					"visitante": "HUR",
+					"ganador": "IND",
+					"partidos": [
+						{
+							"local": "IND",
+							"visitante": "HUR",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RIV",
+					"visitante": "SLO",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "SLO",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1995,
+			"final": [
+				"SLO",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"SLO": 56,
+				"RIV": 49,
+				"GIM": 49,
+				"VEL": 52
+			},
+			"mejorFueraDeLaFinal": "VEL",
+			"cruces": [
+				{
+					"local": "SLO",
+					"visitante": "GIM",
+					"ganador": "SLO",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "GIM",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "VEL",
+					"visitante": "RIV",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "RIV",
+							"goles": [
+								1,
+								4
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1996,
+			"final": [
+				"VEL",
+				"LAN"
+			],
+			"puntosEnElAnio": {
+				"VEL": 81,
+				"LAN": 69,
+				"RAC": 64,
+				"BOC": 68
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "VEL",
+					"visitante": "RAC",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "RAC",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "LAN",
+					"visitante": "BOC",
+					"ganador": "LAN",
+					"partidos": [
+						{
+							"local": "LAN",
+							"visitante": "BOC",
+							"goles": [
+								2,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1997,
+			"final": [
+				"RIV",
+				"IND"
+			],
+			"puntosEnElAnio": {
+				"RIV": 87,
+				"IND": 71,
+				"COL": 61,
+				"LAN": 61
+			},
+			"mejorFueraDeLaFinal": "LAN",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "COL",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "COL",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "IND",
+					"visitante": "LAN",
+					"ganador": "IND",
+					"partidos": [
+						{
+							"local": "IND",
+							"visitante": "LAN",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1998,
+			"final": [
+				"VEL",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"VEL": 78,
+				"RIV": 74,
+				"GIM": 69,
+				"BOC": 73
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "VEL",
+					"visitante": "GIM",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "GIM",
+							"goles": [
+								2,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RIV",
+					"visitante": "BOC",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "BOC",
+							"goles": [
+								3,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 1999,
+			"final": [
+				"BOC",
+				"GIM"
+			],
+			"puntosEnElAnio": {
+				"BOC": 89,
+				"GIM": 62,
+				"RIV": 59,
+				"SLO": 61
+			},
+			"mejorFueraDeLaFinal": "SLO",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "RIV",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "RIV",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "GIM",
+					"visitante": "SLO",
+					"ganador": "GIM",
+					"partidos": [
+						{
+							"local": "GIM",
+							"visitante": "SLO",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2000,
+			"final": [
+				"RIV",
+				"BOC"
+			],
+			"puntosEnElAnio": {
+				"RIV": 86,
+				"BOC": 77,
+				"ROS": 66,
+				"SLO": 72
+			},
+			"mejorFueraDeLaFinal": "SLO",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "ROS",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "ROS",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "BOC",
+					"visitante": "SLO",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "SLO",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2001,
+			"final": [
+				"SLO",
+				"BOC"
+			],
+			"puntosEnElAnio": {
+				"SLO": 81,
+				"BOC": 71,
+				"TAL": 61,
+				"RIV": 78
+			},
+			"mejorFueraDeLaFinal": "RIV",
+			"cruces": [
+				{
+					"local": "SLO",
+					"visitante": "TAL",
+					"ganador": "SLO",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "TAL",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RIV",
+					"visitante": "BOC",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								4
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2002,
+			"final": [
+				"RIV",
+				"RAC"
+			],
+			"puntosEnElAnio": {
+				"RIV": 84,
+				"RAC": 71,
+				"GIM": 64,
+				"BOC": 68
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "GIM",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "GIM",
+							"goles": [
+								4,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RAC",
+					"visitante": "BOC",
+					"ganador": "RAC",
+					"partidos": [
+						{
+							"local": "RAC",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2003,
+			"final": [
+				"RIV",
+				"IND"
+			],
+			"puntosEnElAnio": {
+				"RIV": 79,
+				"IND": 61,
+				"VEL": 66,
+				"BOC": 79
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "VEL",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "VEL",
+							"goles": [
+								3,
+								2
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "BOC",
+					"visitante": "IND",
+					"ganador": "IND",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "IND",
+							"goles": [
+								0,
+								2
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2004,
+			"final": [
+				"BOC",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"BOC": 75,
+				"RIV": 66,
+				"SLO": 62,
+				"BAN": 64
+			},
+			"mejorFueraDeLaFinal": "BAN",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "SLO",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "SLO",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RIV",
+					"visitante": "BAN",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "BAN",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2005,
+			"final": [
+				"VEL",
+				"NOB"
+			],
+			"puntosEnElAnio": {
+				"VEL": 73,
+				"NOB": 60,
+				"ROS": 61,
+				"EST": 61
+			},
+			"mejorFueraDeLaFinal": "EST",
+			"cruces": [
+				{
+					"local": "VEL",
+					"visitante": "ROS",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "ROS",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "EST",
+					"visitante": "NOB",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "EST",
+							"visitante": "NOB",
+							"goles": [
+								0,
+								2
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2006,
+			"final": [
+				"BOC",
+				"GIM"
+			],
+			"puntosEnElAnio": {
+				"BOC": 83,
+				"GIM": 69,
+				"BAN": 59,
+				"RIV": 62
+			},
+			"mejorFueraDeLaFinal": "RIV",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "BAN",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "BAN",
+							"goles": [
+								4,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "GIM",
+					"visitante": "RIV",
+					"ganador": "GIM",
+					"partidos": [
+						{
+							"local": "GIM",
+							"visitante": "RIV",
+							"goles": [
+								3,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2007,
+			"final": [
+				"EST",
+				"SLO"
+			],
+			"puntosEnElAnio": {
+				"EST": 81,
+				"SLO": 73,
+				"BOC": 83,
+				"RIV": 71
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "EST",
+					"ganador": "EST",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "EST",
+							"goles": [
+								1,
+								2
+							],
+							"torneo": "Final Apertura 2006",
+							"fase": "Partidos entre campeones",
+							"dia": "13/12/2006"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Final Apertura 2006, Partidos entre campeones"
+				},
+				{
+					"local": "SLO",
+					"visitante": "RIV",
+					"ganador": "SLO",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "RIV",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2008,
+			"final": [
+				"RIV",
+				"LAN"
+			],
+			"puntosEnElAnio": {
+				"RIV": 66,
+				"LAN": 56,
+				"EST": 69,
+				"BOC": 70
+			},
+			"mejorFueraDeLaFinal": "BOC",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "LAN",
+					"ganador": "LAN",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "LAN",
+							"goles": [
+								1,
+								3
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "EST",
+					"visitante": "RIV",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "EST",
+							"visitante": "RIV",
+							"goles": [
+								0,
+								2
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2009,
+			"final": [
+				"VEL",
+				"BOC"
+			],
+			"puntosEnElAnio": {
+				"VEL": 66,
+				"BOC": 61,
+				"LAN": 75,
+				"SLO": 63
+			},
+			"mejorFueraDeLaFinal": "LAN",
+			"cruces": [
+				{
+					"local": "LAN",
+					"visitante": "VEL",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "LAN",
+							"visitante": "VEL",
+							"goles": [
+								1,
+								2
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "SLO",
+					"visitante": "BOC",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								3
+							],
+							"torneo": "Final Apertura 2008",
+							"fase": "Partidos entre campeones",
+							"dia": "20/12/2008"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Final Apertura 2008, Partidos entre campeones"
+				}
+			]
+		},
+		{
+			"temporada": 2010,
+			"final": [
+				"BAN",
+				"ARG"
+			],
+			"puntosEnElAnio": {
+				"BAN": 73,
+				"ARG": 73,
+				"NOB": 69,
+				"EST": 71
+			},
+			"mejorFueraDeLaFinal": "EST",
+			"cruces": [
+				{
+					"local": "BAN",
+					"visitante": "NOB",
+					"ganador": "BAN",
+					"partidos": [
+						{
+							"local": "BAN",
+							"visitante": "NOB",
+							"goles": [
+								2,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "ARG",
+					"visitante": "EST",
+					"ganador": "ARG",
+					"partidos": [
+						{
+							"local": "ARG",
+							"visitante": "EST",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2011,
+			"final": [
+				"VEL",
+				"EST"
+			],
+			"puntosEnElAnio": {
+				"VEL": 82,
+				"EST": 69,
+				"LAN": 63,
+				"GOD": 63
+			},
+			"mejorFueraDeLaFinal": "GOD",
+			"cruces": [
+				{
+					"local": "VEL",
+					"visitante": "LAN",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "LAN",
+							"goles": [
+								3,
+								2
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "EST",
+					"visitante": "GOD",
+					"ganador": "EST",
+					"partidos": [
+						{
+							"local": "EST",
+							"visitante": "GOD",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2012,
+			"final": [
+				"BOC",
+				"ARS"
+			],
+			"puntosEnElAnio": {
+				"BOC": 76,
+				"ARS": 62,
+				"TIG": 63,
+				"VEL": 64
+			},
+			"mejorFueraDeLaFinal": "VEL",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "TIG",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "TIG",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "VEL",
+					"visitante": "ARS",
+					"ganador": "ARS",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "ARS",
+							"goles": [
+								0,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2013,
+			"final": [
+				"VEL",
+				"NOB"
+			],
+			"puntosEnElAnio": {
+				"VEL": 61,
+				"NOB": 74,
+				"LAN": 67,
+				"RIV": 64
+			},
+			"mejorFueraDeLaFinal": "LAN",
+			"cruces": [
+				{
+					"local": "NOB",
+					"visitante": "RIV",
+					"ganador": "NOB",
+					"partidos": [
+						{
+							"local": "NOB",
+							"visitante": "RIV",
+							"goles": [
+								3,
+								2
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "LAN",
+					"visitante": "VEL",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "LAN",
+							"visitante": "VEL",
+							"goles": [
+								0,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2014,
+			"final": [
+				"RAC",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"RAC": 74,
+				"RIV": 97,
+				"LAN": 94,
+				"SLO": 86
+			},
+			"mejorFueraDeLaFinal": "LAN",
+			"cruces": [
+				{
+					"local": "SLO",
+					"visitante": "RIV",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "RIV",
+							"goles": [
+								0,
+								1
+							],
+							"torneo": "Copa Campeonato 2013/14",
+							"fase": "Única",
+							"dia": "24/05/2014"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa Campeonato 2013/14, Única"
+				},
+				{
+					"local": "LAN",
+					"visitante": "RAC",
+					"ganador": "RAC",
+					"partidos": [
+						{
+							"local": "LAN",
+							"visitante": "RAC",
+							"goles": [
+								0,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2015,
+			"final": [
+				"BOC",
+				"SLO"
+			],
+			"puntosEnElAnio": {
+				"BOC": 64,
+				"SLO": 61,
+				"RAC": 57,
+				"ROS": 59
+			},
+			"mejorFueraDeLaFinal": "ROS",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "RAC",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "RAC",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "SLO",
+					"visitante": "ROS",
+					"ganador": "SLO",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "ROS",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2016,
+			"final": [
+				"LAN",
+				"SLO"
+			],
+			"puntosEnElAnio": {
+				"LAN": 38,
+				"SLO": 34,
+				"EST": 32,
+				"GOD": 33
+			},
+			"mejorFueraDeLaFinal": "GOD",
+			"cruces": [
+				{
+					"local": "LAN",
+					"visitante": "EST",
+					"ganador": "LAN",
+					"partidos": [
+						{
+							"local": "LAN",
+							"visitante": "EST",
+							"goles": [
+								3,
+								2
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "SLO",
+					"visitante": "GOD",
+					"ganador": "SLO",
+					"partidos": [
+						{
+							"local": "SLO",
+							"visitante": "GOD",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2017,
+			"final": [
+				"BOC",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"BOC": 63,
+				"RIV": 56,
+				"RAC": 55,
+				"EST": 56
+			},
+			"mejorFueraDeLaFinal": "EST",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "RAC",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "RAC",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RIV",
+					"visitante": "EST",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "EST",
+							"goles": [
+								2,
+								1
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2018,
+			"final": [
+				"BOC",
+				"GOD"
+			],
+			"puntosEnElAnio": {
+				"BOC": 58,
+				"GOD": 56,
+				"HUR": 48,
+				"SLO": 50
+			},
+			"mejorFueraDeLaFinal": "SLO",
+			"cruces": [
+				{
+					"local": "BOC",
+					"visitante": "HUR",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "HUR",
+							"goles": [
+								2,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "GOD",
+					"visitante": "SLO",
+					"ganador": "GOD",
+					"partidos": [
+						{
+							"local": "GOD",
+							"visitante": "SLO",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2019,
+			"final": [
+				"RAC",
+				"TIG"
+			],
+			"puntosEnElAnio": {
+				"RAC": 57,
+				"TIG": 36,
+				"DYJ": 53,
+				"BOC": 51
+			},
+			"mejorFueraDeLaFinal": "DYJ",
+			"cruces": [
+				{
+					"local": "RAC",
+					"visitante": "DYJ",
+					"ganador": "RAC",
+					"partidos": [
+						{
+							"local": "RAC",
+							"visitante": "DYJ",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "TIG",
+					"visitante": "BOC",
+					"ganador": "TIG",
+					"partidos": [
+						{
+							"local": "TIG",
+							"visitante": "BOC",
+							"goles": [
+								2,
+								0
+							],
+							"torneo": "Copa de la Superliga 2019",
+							"fase": "Final",
+							"dia": "02/06/2019"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa de la Superliga 2019, Final"
+				}
+			]
+		},
+		{
+			"temporada": 2020,
+			"final": [
+				"BOC",
+				"RIV"
+			],
+			"puntosEnElAnio": {
+				"BOC": 70,
+				"RIV": 70,
+				"BAN": 50,
+				"VEL": 60
+			},
+			"mejorFueraDeLaFinal": "VEL",
+			"cruces": [
+				{
+					"local": "BAN",
+					"visitante": "BOC",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BAN",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								1
+							],
+							"penales": "3-5",
+							"torneo": "Copa de la Liga Profesional 2020",
+							"fase": "Final",
+							"dia": "17/01/2021"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa de la Liga Profesional 2020, Final"
+				},
+				{
+					"local": "RIV",
+					"visitante": "VEL",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "VEL",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				}
+			]
+		},
+		{
+			"temporada": 2021,
+			"final": [
+				"RIV",
+				"COL"
+			],
+			"puntosEnElAnio": {
+				"RIV": 75,
+				"COL": 64,
+				"VEL": 70,
+				"TAL": 66
+			},
+			"mejorFueraDeLaFinal": "VEL",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "VEL",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "VEL",
+							"goles": [
+								4,
+								1
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "COL",
+					"visitante": "TAL",
+					"ganador": "COL",
+					"partidos": [
+						{
+							"local": "COL",
+							"visitante": "TAL",
+							"goles": [
+								1,
+								1
+							],
+							"penales": "5-3",
+							"torneo": "Copa de la Liga Profesional 2021",
+							"fase": "Cuartos de final",
+							"dia": "15/05/2021"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa de la Liga Profesional 2021, Cuartos de final"
+				}
+			]
+		},
+		{
+			"temporada": 2022,
+			"final": [
+				"BOC",
+				"RAC"
+			],
+			"puntosEnElAnio": {
+				"BOC": 79,
+				"RAC": 80,
+				"DYJ": 65,
+				"RIV": 76
+			},
+			"mejorFueraDeLaFinal": "RIV",
+			"cruces": [
+				{
+					"local": "RAC",
+					"visitante": "RIV",
+					"ganador": "RAC",
+					"partidos": [
+						{
+							"local": "RAC",
+							"visitante": "RIV",
+							"goles": [
+								3,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "BOC",
+					"visitante": "DYJ",
+					"ganador": "BOC",
+					"partidos": [
+						{
+							"local": "BOC",
+							"visitante": "DYJ",
+							"goles": [
+								2,
+								0
+							],
+							"torneo": "Copa de la Liga Profesional 2022",
+							"fase": "Cuartos de final",
+							"dia": "10/05/2022"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa de la Liga Profesional 2022, Cuartos de final"
+				}
+			]
+		},
+		{
+			"temporada": 2023,
+			"final": [
+				"RIV",
+				"ROS"
+			],
+			"puntosEnElAnio": {
+				"RIV": 85,
+				"ROS": 65,
+				"TAL": 67,
+				"RAC": 60
+			},
+			"mejorFueraDeLaFinal": "TAL",
+			"cruces": [
+				{
+					"local": "RIV",
+					"visitante": "TAL",
+					"ganador": "RIV",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "TAL",
+							"goles": [
+								2,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "RAC",
+					"visitante": "ROS",
+					"ganador": "ROS",
+					"partidos": [
+						{
+							"local": "RAC",
+							"visitante": "ROS",
+							"goles": [
+								2,
+								2
+							],
+							"penales": "6-7",
+							"torneo": "Copa de la Liga Profesional 2023",
+							"fase": "Cuartos",
+							"dia": "03/12/2023"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa de la Liga Profesional 2023, Cuartos"
+				}
+			]
+		},
+		{
+			"temporada": 2024,
+			"final": [
+				"VEL",
+				"EST"
+			],
+			"puntosEnElAnio": {
+				"VEL": 76,
+				"EST": 63,
+				"TAL": 72,
+				"BOC": 67
+			},
+			"mejorFueraDeLaFinal": "TAL",
+			"cruces": [
+				{
+					"local": "VEL",
+					"visitante": "TAL",
+					"ganador": "VEL",
+					"partidos": [
+						{
+							"local": "VEL",
+							"visitante": "TAL",
+							"goles": [
+								1,
+								0
+							]
+						}
+					],
+					"inventado": true
+				},
+				{
+					"local": "EST",
+					"visitante": "BOC",
+					"ganador": "EST",
+					"partidos": [
+						{
+							"local": "EST",
+							"visitante": "BOC",
+							"goles": [
+								1,
+								1
+							],
+							"penales": "3-1",
+							"torneo": "Copa de la Liga Profesional 2024",
+							"fase": "Semifinal",
+							"dia": "30/04/2024"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Copa de la Liga Profesional 2024, Semifinal"
+				}
+			]
+		},
+		{
+			"temporada": 2025,
+			"final": [
+				"EST",
+				"PLA"
+			],
+			"puntosEnElAnio": {
+				"EST": 42,
+				"PLA": 35,
+				"ROS": 66,
+				"RIV": 53
+			},
+			"mejorFueraDeLaFinal": "ROS",
+			"cruces": [
+				{
+					"local": "ROS",
+					"visitante": "EST",
+					"ganador": "EST",
+					"partidos": [
+						{
+							"local": "ROS",
+							"visitante": "EST",
+							"goles": [
+								0,
+								1
+							],
+							"torneo": "Clausura 2025",
+							"fase": "Octavos de final",
+							"dia": "23/11/2025"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Clausura 2025, Octavos de final"
+				},
+				{
+					"local": "RIV",
+					"visitante": "PLA",
+					"ganador": "PLA",
+					"partidos": [
+						{
+							"local": "RIV",
+							"visitante": "PLA",
+							"goles": [
+								1,
+								1
+							],
+							"penales": "2-4",
+							"torneo": "Apertura 2025",
+							"fase": "Cuartos de final",
+							"dia": "20/05/2025"
+						}
+					],
+					"inventado": false,
+					"nota": "Cruce real: Apertura 2025, Cuartos de final"
+				}
+			]
+		}
+	]
+}
