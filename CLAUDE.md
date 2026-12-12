@@ -944,6 +944,13 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   siempre que se pueda (la final no es #1-#4 ni #2-#3), aunque se pierda un
   cruce real (2009, 2022 y 2023); 2025 conserva sus dos cruces reales. Si cambia un campeón, una
   final o una tabla de 1986-2025: volver a correrlo.
+  **Conferencias Metropolitano y Federal de 1967 a 2025 (desde la v3.7.3.2**;
+  el usuario: "divide los equipos en dos conferencias (Metropolitano/Federal)
+  para las temporadas 1967–2025"): `titulos.ts` les da a las filas de
+  temporada de esos años la conferencia de hoy de cada club (una división
+  por conferencia; las regiones, solo en 2026), "confs" y "divs" con
+  historia (zona única hasta 1966), la conferencia en los cruces de las
+  llaves y el mejor récord de cada conferencia en los premios del año.
   Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en
@@ -1011,7 +1018,9 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
       `libres.ts`. Temporadas de 1 partido: máximo 162 → 42 puntos
       (`fase3/puntos-por-partido-2026-12-06.md`);
     - el ascenso vale menos;
-    - **defensores y volantes de marca (FC, PF, GF y G) desde el 12/12/2026**
+    - **defensores y volantes de marca (FC, PF, GF y G) desde el 12/12/2026,
+      y mediocentros (SG) desde la v3.7.3.2** (el usuario: "Dales el mismo
+      empujón a los mediocentros")
       (el usuario: "Los defensores centrales quedan con menos PPG que los
       arqueros... hay algo errado en la lógica comparativa"; "aumentá
       levemente los minutos, goles y asistencias"): base de puntos = la del

@@ -33,8 +33,11 @@ const BASE_ESCALA: Record<string, number> = JSON.parse(readFileSync(new URL("con
 // Ahora la base de un central, un lateral o un pivote es la del arquero (o la
 // suya, si es más) y un 10 % más (el usuario: "aumentá levemente los minutos,
 // goles y asistencias"): sin goles, suma un poco más que el arquero, y los
-// goles van encima. Los demás puestos, como antes.
-export const DEFENSIVOS = new Set(["FC", "PF", "GF", "G"]);
+// goles van encima. Desde el mismo día, también los mediocentros (SG; el
+// usuario: "Dales el mismo empujón a los mediocentros"): con los demás
+// arriba, quedaban últimos (11 de los 30 peores en VORP). Los demás puestos,
+// como antes.
+export const DEFENSIVOS = new Set(["FC", "PF", "GF", "G", "SG"]);
 export const SUBA_BASE_DEFENSIVOS = 1.1;
 const BASE: Record<string, number> = Object.fromEntries(
 	Object.entries(BASE_ESCALA).map(([pos, b]) => [pos, DEFENSIVOS.has(pos) ? Math.max(b, BASE_ESCALA.C!) * SUBA_BASE_DEFENSIVOS : b]),

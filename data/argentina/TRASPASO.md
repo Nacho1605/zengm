@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 12/12/2026. Última versión: **v3.7.3.1**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.1_futbol.json`, sha256
-`10aee40096a8da25f0df2bbf6987ad29464b138c340ee8dc1b44edd314ffe966`; las anteriores, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 12/12/2026. Última versión: **v3.7.3.2**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.2_futbol.json`, sha256
+`69da87a36a640cfbcbab88f05e5887f2b53b5192804cec4623e1ecdddf8a4e02`; las anteriores, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -35,6 +35,8 @@ se puede): cambian 2009, 2022 y 2023; 2025 sigue con sus cruces reales
 Después: estadísticas de los defensores y volantes de marca históricos
 (puntos de base, minutos, asistencias, quites y despejes), comprobadas con
 el borrador v.3.7.3.1.1 (bitácora del 12/12; sin versión nueva).
+La v3.7.3.2 (12/12) trae eso, el mismo empujón a los mediocentros (SG) y las
+conferencias Metropolitano y Federal de 1967 a 2025 (bitácora del 12/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1270,6 +1272,47 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**12/12/2026: v3.7.3.2 (mediocentros y conferencias desde 1967).**
+
+- El usuario: "Dales el mismo empujón a los mediocentros (SG) y divide los
+  equipos en dos conferencias (Metropolitano/Federal) para las temporadas
+  1967–2025. Hecho esto, armá el archivo".
+- Mediocentros: SG entra en los "defensivos" (`DEFENSIVOS` en
+  `puntos-base.ts`, que también usa `asistencias-historicas.ts`) y en
+  `DEFENSA_HISTORICA` de `carrera.ts`, igual que el pivote (quites ×1,8,
+  despejes ×1,25); su base de puntos ya era más alta que la del arquero
+  (2,63 contra 2,70): queda en 2,97. Titulares de 1931-1989, v3.7.3.1 →
+  v3.7.3.2: puntos por partido 7,2 → 7,6, minutos 55,6 → 58,3, asistencias
+  1,79 → 2,10, quites 0,54 → 1,02, despejes 1,81 → 2,39, BPM −1,0 → −0,7 (en
+  el borrador v.3.7.3.1.1, sin el empujón, −1,6), VORP por temporada 0,21 →
+  0,30. Los demás, como en el borrador, un poco más abajo (F BPM 3,4, PG 2,1,
+  SF 0,8, arquero 1,5). Los 30 peores (150 partidos o más): SG en VORP 5 (11
+  en el borrador), en BPM 6; laterales en VORP 11, BPM 9, PER 13, EWA 17.
+  GOAT: el mismo top 10 (Méndez 9.º y Bernabé Ferreyra 10.º se cambian de
+  lugar).
+- Conferencias (`titulos.ts`): de 1967 a 2025, cada fila de temporada de los
+  clubes lleva la conferencia de hoy del club (los 201 tienen una: 0
+  Metropolitano, 1 Federal), con una sola división por conferencia (en el
+  juego, una tabla por zona; las regiones de 2026 siguen solo en 2026); en
+  los ajustes de la liga, "confs" y "divs" con historia: zona única "Primera
+  División" hasta 1966, Metropolitano y Federal desde 1967, las de 2026 desde
+  2026. Los cruces de las llaves de esos años llevan la conferencia de cada
+  club (las llaves no cambian: no son por conferencia), y la entrada de
+  premios de cada año, el mejor récord de cada conferencia (el de más
+  puntos; con empate, el campeón, la diferencia de gol y los goles a favor;
+  el mejor del año queda siempre en la suya): 1.472 filas de temporada, 702
+  de ellas en Federal, y 59 años con mejor récord por conferencia. Ejemplos:
+  1967 Independiente y Estudiantes, 1990 River y Rosario Central, 2025 Boca y
+  Rosario Central.
+- Armado sin problemas; validación 0 errores; auditoría, las 5 alertas de
+  siempre; control de la lista de retirados del 11/12, 176 cambios y 0 sin
+  aplicar; fichas: faltan foto y dorsal de José Luis Luna (Playmaker 1968) y
+  Pedro Catalano (Guante 1987). Contra la v3.7.3.1 cambian solo las filas de
+  temporada de 1967-2025 de 72 clubes (zona; ningún otro dato), "confs" y
+  "divs", el mejor récord por conferencia de 59 años, la conferencia de los
+  cruces de 47 llaves y las estadísticas de los 9.921 retirados (ningún
+  activo).
 
 **12/12/2026: defensores y volantes de marca históricos (borrador v.3.7.3.1.1, sin versión nueva).**
 

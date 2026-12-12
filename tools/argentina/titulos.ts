@@ -681,8 +681,99 @@ for (const ps of league.playoffSeries) {
 	}
 }
 
-conHistoria("confs", [{ start: null, value: [{ cid: 0, name: "Primera División", abbrev: "Primera" }] }]);
-conHistoria("divs", [{ start: null, value: [{ did: 0, cid: 0, name: "Primera División" }] }]);
+// Conferencias Metropolitano y Federal de 1967 a 2025 (desde el 12/12/2026,
+// después de la v3.7.3.1; el usuario: "divide los equipos en dos
+// conferencias (Metropolitano/Federal) para las temporadas 1967–2025"): cada
+// fila de temporada de esos años lleva la conferencia del club (la de hoy,
+// que tienen los 201 clubes del archivo: 0 Metropolitano, Capital y
+// Conurbano; 1 Federal, el resto), con una sola división por conferencia (una
+// tabla por zona; las regiones de 2026 quedan para 2026). Antes de 1967, la
+// zona única "Primera División". Los cruces de las llaves llevan la
+// conferencia de cada club (la llave no es por conferencia: byConf, false), y
+// la entrada de premios de cada año, el mejor récord de cada conferencia (el
+// de más puntos; con empate, el campeón, la diferencia de gol y los goles a
+// favor; el mejor del año, siempre el de su conferencia)
+const CONFERENCIAS_DESDE = 1967;
+const confDe = new Map<number, number>(league.teams.map((t: any) => [t.tid, t.cid]));
+if ([...confDe.values()].some((c) => c !== 0 && c !== 1)) {
+	throw new Error("Conferencias: hay un club sin conferencia 0 o 1");
+}
+const conConferencia = (s: number) => s >= CONFERENCIAS_DESDE && s < season;
+let filasConConferencia = 0;
+for (const t of league.teams) {
+	for (const row of t.seasons ?? []) {
+		if (conConferencia(row.season)) {
+			row.cid = t.cid;
+			row.did = t.cid;
+			filasConConferencia += 1;
+		}
+	}
+}
+for (const ps of league.playoffSeries) {
+	if (conConferencia(ps.season)) {
+		for (const ronda of ps.series) {
+			for (const c of ronda) {
+				c.home.cid = confDe.get(c.home.tid);
+				c.away.cid = confDe.get(c.away.tid);
+			}
+		}
+	}
+}
+let premiosConConferencia = 0;
+for (const a of league.awards) {
+	if (!conConferencia(a.season) || a.bestRecord === -7) {
+		continue;
+	}
+	const s: number = a.season;
+	const mejores: Record<string, number> = {};
+	for (const cid of [0, 1]) {
+		const filas = league.teams
+			.filter((t: any) => t.cid === cid)
+			.map((t: any) => ({ t, row: t.seasons?.find((x: any) => x.season === s) }))
+			.filter((x: any) => x.row?.gp > 0);
+		if (filas.length === 0) {
+			throw new Error(`Conferencias: ${s} sin clubes en la conferencia ${cid}`);
+		}
+		const clave = ({ t, row }: any) => {
+			const [dif, gf] = golesDelAnio.get(`${s}|${t.abbrev}`) ?? [0, 0];
+			return [PUNTOS_VICTORIA(s) * row.won + row.tied, campeones.get(s)?.campeon === t.abbrev ? 1 : 0, dif, gf];
+		};
+		filas.sort((x: any, y: any) => {
+			const [p, q] = [clave(x), clave(y)];
+			for (let i = 0; i < p.length; i++) {
+				if (p[i] !== q[i]) {
+					return q[i]! - p[i]!;
+				}
+			}
+			return 0;
+		});
+		mejores[String(cid)] = confDe.get(a.bestRecord) === cid ? a.bestRecord : filas[0].t.tid;
+	}
+	a.bestRecordConfs = mejores;
+	a.bestRecordDivs = { ...mejores };
+	premiosConConferencia += 1;
+}
+console.log(
+	`Conferencias Metropolitano y Federal desde ${CONFERENCIAS_DESDE}: ${filasConConferencia} filas de temporada de clubes; mejor récord por conferencia en ${premiosConConferencia} temporadas`,
+);
+const CONFERENCIAS = [
+	{ cid: 0, name: "Metropolitano", abbrev: "Metropolitano" },
+	{ cid: 1, name: "Federal", abbrev: "Federal" },
+];
+conHistoria("confs", [
+	{ start: null, value: [{ cid: 0, name: "Primera División", abbrev: "Primera" }] },
+	{ start: CONFERENCIAS_DESDE, value: CONFERENCIAS },
+]);
+conHistoria("divs", [
+	{ start: null, value: [{ did: 0, cid: 0, name: "Primera División" }] },
+	{
+		start: CONFERENCIAS_DESDE,
+		value: [
+			{ did: 0, cid: 0, name: "Metropolitano" },
+			{ did: 1, cid: 1, name: "Federal" },
+		],
+	},
+]);
 conHistoria("pointsFormula", [
 	{ start: null, value: "2*W+T" },
 	{ start: 1989, value: "3*W+T" },

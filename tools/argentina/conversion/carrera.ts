@@ -300,6 +300,9 @@ export const DEFENSA_HISTORICA: Record<string, { stl: number; drb: number }> = {
 	PF: { stl: 1.2, drb: 1.1 },
 	GF: { stl: 2.2, drb: 1.4 },
 	G: { stl: 1.8, drb: 1.25 },
+	// (los mediocentros, desde el mismo día, con lo mismo que los pivotes; el
+	// usuario: "Dales el mismo empujón a los mediocentros (SG)")
+	SG: { stl: 1.8, drb: 1.25 },
 };
 export const SUBA_MINUTOS_DEFENSIVOS = 1.05;
 export const MIN_TITULAR_HISTORICO: Record<string, number> = Object.fromEntries(
