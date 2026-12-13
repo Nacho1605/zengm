@@ -1329,6 +1329,49 @@ goles. El usuario: "Probá dos versiones... 'gol como hoy y techo suave desde
   del Nacional, que las tablas no tienen (1985: la tabla del club, 6
   partidos; los jugadores, hasta 14). Antes no se veía por el ×1,26.
 
+**13/12/2026 (sigue): llegadas "empatadas" en el visualizador (borrador v.3.7.3.2.7, huella 68ebd271d7774481...; sin versión nueva, falta el "armá").**
+El usuario mandó tres tarjetas de su visualizador (bbgm-league-explorer):
+"Photo finish" del MID 1987 (Palma por 0,0 % sobre Martino) y del WNG 1989
+(Alfaro Moreno por 0,0 % sobre Rubén Paz), y "Robbed" del DPOY 1968
+(Perfumo, "lost by <0.1%"): "No estoy hablando de estos jugadores en
+particular – revisa sus tarjetas del visualizador y busca una solución a
+este problema". La causa:
+- los premios por puesto (Guante, DPOY, SUB, STR, WNG, N10, MID, FB, CB y
+  los tres equipos ideales) tenían como fórmula "por defecto" (`formula`)
+  `-1000 + 0*gp` y la de verdad en `formulaByPos`, con los 9 puestos;
+- el juego usa `formulaByPos[pos] ?? formula`
+  (`src/worker/core/awards/processAwards.ts`), así que nunca leía la de
+  defecto;
+- el visualizador (código en `js/awardscore.js`, `race()`, y
+  `js/views/cardgame-programs.js`) lee solo `formula`: todos sacaban −1000,
+  margen 0 y tarjeta de llegada ajustada (o de "robado" al segundo).
+
+Arreglo (`premios.ts`, `conPrincipal`): la fórmula de defecto de cada uno es
+la de su puesto principal (Guante C, DPOY FC, SUB F, STR F, WNG SF, N10 PG,
+MID SG, FB GF, CB FC, TOTS-D FC, TOTS-M G, TOTS-A SF). El juego no cambia
+(formulaByPos igual). Comprobado:
+- contra el borrador v.3.7.3.2.6, solo cambian esos textos: 677 de las
+  temporadas guardadas (`premios-a-mano.ts` copia la definición) y 12 de la
+  configuración; validación 0 errores, auditoría igual (61 controles, las
+  mismas 5 alertas);
+- emulación de `race()` del visualizador en Python (scratchpad,
+  `viz-sim/sim2.py`; aproximada: líneas de temporada regular, PER y BPM
+  por minutos), 676 carreras hasta 2025 sin Golden Boot, Playmaker ni
+  equipos ideales: llegadas de 0 a 3 %, de 501 a 15; ganador por más de 3 %,
+  de 126 a 427; el segundo con más puntaje que el ganador, de 49 a 234 (en
+  las temporadas a mano el ganador no sale de la fórmula: el visualizador
+  ya no lo muestra como empate sino con margen negativo, sin tarjeta);
+- los tres casos: MID 1987 Palma +57 %, WNG 1989 Alfaro Moreno +46 %, DPOY
+  1968 Albrecht −26 % (Perfumo saca más con la fórmula).
+
+Elegí el puesto principal con la misma emulación, contra la cuenta exacta
+por puesto: MID con SG (50 de 59 carreras con el mismo resultado; G 48),
+DPOY con FC (FC, GF y G empatan, 46 de 59), SUB con F. La exacta por puesto
+daría −1000 a los ganadores a mano de otro puesto (MID laterales antes de
+1962, DPOY arqueros), por eso una sola. Además
+`premios-para-importar.json` (Award Settings → Import settings) se rehízo
+con el armado: tenía todavía "BDO" (no se había cambiado a "MVP" el 12/12).
+
 **13/12/2026 (sigue): segunda revisión de los premiados de 1931-1989 (sin aplicar; sin versión nueva).**
 El usuario: "Seguí con la revisión de 1931-1989" (antes: "Yo me refería a
 los premiados de 1931-1989, no solo de 1985"; y sus notas sobre las

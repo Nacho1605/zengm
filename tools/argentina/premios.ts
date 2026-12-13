@@ -78,6 +78,17 @@ const porPuesto = (
 	f: (pos: string, factor: number) => string,
 ) => Object.fromEntries(PUESTOS.map((p) => [p, p in factores ? f(p, factores[p]!) : FUERA]));
 const solo = (pos: string[], factor = 1) => Object.fromEntries(pos.map((p) => [p, factor]));
+// La fórmula "por defecto" (formula) de un premio con fórmula por puesto: la
+// de su puesto principal. El juego no la usa (formulaByPos trae los 9 puestos
+// y processAwards toma formulaByPos[pos] ?? formula), pero el visualizador del
+// usuario (bbgm-league-explorer) lee solo "formula": con -1000 para todos veía
+// cada carrera como un empate ("Photo finish" por 0,0 %, "lost by <0.1%"; el
+// usuario, 13/12/2026). Con la del puesto principal, sus márgenes son los del
+// juego en los premios de un puesto y se acercan en los de varios.
+const conPrincipal = (principal: string, formulaByPos: Record<string, string>) => ({
+	formula: formulaByPos[principal]!,
+	formulaByPos,
+});
 
 // Partido de playoffs: puntaje del partido, con lo que no entra en él
 // (robos, tapones, asistencias), casi el doble si ganó y 45' para sumar
@@ -115,18 +126,22 @@ export const PREMIOS = [
 		formula: "ast*gp*(1 + astp/100) - 0.25*tov*gp",
 	}),
 	premio("Golden Glove", "Golden Glove", "defense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(solo(["C"]), () =>
-			`${participacion(2700, 1.2)} * ((dbpm + 3) + 0.3*blk + 0.08*drb + 0.1*stl) * (0.7 + 0.6*winp)`,
+		...conPrincipal(
+			"C",
+			porPuesto(solo(["C"]), () =>
+				`${participacion(2700, 1.2)} * ((dbpm + 3) + 0.3*blk + 0.08*drb + 0.1*stl) * (0.7 + 0.6*winp)`,
+			),
 		),
 	}),
 	premio("DPOY", "Defender of the Year", "defense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(
-			// Pivote 0,75: con 0,85 Paredes igual ganó en 2026
-			{ FC: 1, PF: 1, GF: 1.12, G: 0.75 },
-			(_pos, factor) =>
-				`${factor} * ${participacion(2700, 1.5)} * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp`,
+		...conPrincipal(
+			"FC",
+			porPuesto(
+				// Pivote 0,75: con 0,85 Paredes igual ganó en 2026
+				{ FC: 1, PF: 1, GF: 1.12, G: 0.75 },
+				(_pos, factor) =>
+					`${factor} * ${participacion(2700, 1.5)} * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp`,
+			),
 		),
 	}),
 	premio("ROY", "Breakthrough of the Year", "offense", {
@@ -137,13 +152,15 @@ export const PREMIOS = [
 	}),
 	premio("SUB", "Super Sub of the Year", "offense", {
 		bench: true,
-		formula: FUERA,
 		// El revulsivo es casi siempre de mitad de cancha para adelante; el
 		// arquero suplente, afuera
-		formulaByPos: porPuesto(
-			{ F: 1, SF: 1, PG: 1, SG: 0.95, G: 0.95, GF: 0.9, FC: 0.85, PF: 0.85 },
-			(_pos, f) =>
-				`${f} * min(1, gp/20) * ${participacion(900, 1.2)} * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)`,
+		...conPrincipal(
+			"F",
+			porPuesto(
+				{ F: 1, SF: 1, PG: 1, SG: 0.95, G: 0.95, GF: 0.9, FC: 0.85, PF: 0.85 },
+				(_pos, f) =>
+					`${f} * min(1, gp/20) * ${participacion(900, 1.2)} * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)`,
+			),
 		),
 	}),
 	premio("MIP", "Most Improved Player", "offense", {
@@ -155,28 +172,22 @@ export const PREMIOS = [
 	}),
 	// --- Los mejores de cada puesto
 	premio("STR", "Striker of the Year", "offense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(solo(["F"]), temporada),
+		...conPrincipal("F", porPuesto(solo(["F"]), temporada)),
 	}),
 	premio("WNG", "Winger of the Year", "offense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(solo(["SF"]), temporada),
+		...conPrincipal("SF", porPuesto(solo(["SF"]), temporada)),
 	}),
 	premio("N10", "Number 10 of the Year", "offense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(solo(["PG"]), temporada),
+		...conPrincipal("PG", porPuesto(solo(["PG"]), temporada)),
 	}),
 	premio("MID", "Midfielder of the Year", "offense", {
-		formula: FUERA,
-		formulaByPos: porPuesto({ G: 1.05, SG: 1 }, temporada),
+		...conPrincipal("SG", porPuesto({ G: 1.05, SG: 1 }, temporada)),
 	}),
 	premio("FB", "Full-Back of the Year", "defense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(solo(["GF"]), temporada),
+		...conPrincipal("GF", porPuesto(solo(["GF"]), temporada)),
 	}),
 	premio("CB", "Center-Back of the Year", "defense", {
-		formula: FUERA,
-		formulaByPos: porPuesto(solo(["FC", "PF"]), temporada),
+		...conPrincipal("FC", porPuesto(solo(["FC", "PF"]), temporada)),
 	}),
 	// --- Liguilla (playoffs)
 	premio("LMVP", "Liguilla MVP", "offense", {
@@ -196,25 +207,22 @@ export const PREMIOS = [
 	// Glove forman 16: arquero, defensa, medio y ataque
 	premio("TOTS-D", "All-Defense", "defense", {
 		numTeams: 1,
-		formula: FUERA,
 		// Los laterales sacan entre 60% y 66% de lo que sacan los centrales
 		// (dos temporadas simuladas): con 1,5 salen en promedio dos o tres de
 		// cada uno (en un equipo de 5 no se pueden fijar puestos)
-		formulaByPos: porPuesto({ FC: 1, PF: 1, GF: 1.5 }, temporada),
+		...conPrincipal("FC", porPuesto({ FC: 1, PF: 1, GF: 1.5 }, temporada)),
 	}),
 	premio("TOTS-M", "All-Midfield", "offense", {
 		numTeams: 1,
-		formula: FUERA,
 		// Los mediapuntas sacan ~1,75 veces lo de pivotes y volantes: con 0,55
 		// queda un medio mezclado (en promedio, dos enganches)
-		formulaByPos: porPuesto({ G: 1, SG: 1.05, PG: 0.55 }, temporada),
+		...conPrincipal("G", porPuesto({ G: 1, SG: 1.05, PG: 0.55 }, temporada)),
 	}),
 	premio("TOTS-A", "All-Attack", "offense", {
 		numTeams: 1,
-		formula: FUERA,
 		// Con +20%, dos nueves y tres extremos en las dos temporadas de la liga
 		// del usuario (con +10%, uno solo en 2026)
-		formulaByPos: porPuesto({ SF: 1, F: 1.2 }, temporada),
+		...conPrincipal("SF", porPuesto({ SF: 1, F: 1.2 }, temporada)),
 	}),
 	premio("All-Rookie", "All-Rookie", "offense", {
 		numTeams: 1,

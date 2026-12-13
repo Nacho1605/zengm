@@ -1077,7 +1077,12 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   calibrar.ts). Una liga simulada NO se importa con desde-juego.ts (sus
   ratings cambiaron por la simulación): solo se miran fotos o cambios del
   usuario. Para una liga ya empezada: `premios-para-importar.json` (Award
-  Settings → Import settings). Salón de la Fama: `hofFactor` 0,46 desde la
+  Settings → Import settings; rehacerlo con la configuración del armado si
+  cambia un premio). La fórmula "por defecto" (`formula`) de los premios por
+  puesto es la de su puesto principal (`conPrincipal` en `premios.ts`, desde
+  el 13/12/2026): el juego usa `formulaByPos`, pero el visualizador del
+  usuario lee solo `formula` (con `-1000` veía todas las carreras empatadas,
+  "Photo finish 0.0%"). Salón de la Fama: `hofFactor` 0,46 desde la
   v2.30.8 (umbral 39,6; lo puso el usuario en el juego). Antes 0,5 desde la
   v2.27.10 (con el 1,2 de la base no entraba nadie en 20 temporadas
   simuladas); `HOF_FACTOR=N` arma con otro. **Salón de la Fama propio
