@@ -1,0 +1,16 @@
+(El usuario en el chat, 13/12/2026, después de la segunda revisión de los premiados de 1931-1989 (premios/revision2-1931-1989-2026-12-13.md) y del arreglo del visualizador: "Acepto TODOS tus cambios y armá la nueva versión." Escrito por Claude en el formato de la lista, con lo que proponía la revisión: 1985 MVP y FMVP Sergio Batista (si el MVP es del campeón, el FMVP es el MVP) y el N10 a Mario Hernán Videla; Golden Boot 1977 Roque Avallay (34 goles contra 33 de Outes); DPOY 1947 Ricardo Vaghi y 1970 Rubén Suñe, en lugar de volantes que atacaban. Para cumplir la regla del DPOY (el mejor de su puesto ese año y en el TOTS-D; v3.5.12), Suñe, lateral, se lleva también el FB 1970 (era de Frassoldatti, que sigue en el TOTS-D) y entra al TOTS-D 1970 en lugar de César Laraignee (4.º de los centrales en la lectura del CB). Vaghi ya era el CB 1947 y estaba en el TOTS-D.)
+PREMIOS 1947
+DPOY: Ricardo Alfredo Vaghi (RIV)
+
+PREMIOS 1970
+DPOY: Rubén José Suñe (BOC)
+FB: Rubén José Suñe (BOC)
+TOTS-D: Ángel Hugo Bargas (CHA); Roberto Domingo Rogel (BOC); Franco Frassoldatti (CHA); José Rafael Albrecht (SLO); Rubén José Suñe (BOC)
+
+PREMIOS 1977
+Golden Boot: Roque Avallay (CHA)
+
+PREMIOS 1985
+BDO: Sergio Batista (ARG)
+FMVP: Sergio Batista (ARG)
+N10: Mario Hernán Videla (ARG)

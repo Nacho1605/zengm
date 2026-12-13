@@ -3717,7 +3717,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Néstor Rossi",
+						"nombre": "Ricardo Alfredo Vaghi",
 						"club": "RIV"
 					}
 				]
@@ -9046,7 +9046,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Norberto Madurga",
+						"nombre": "Rubén José Suñe",
 						"club": "BOC"
 					}
 				]
@@ -9118,8 +9118,8 @@
 				"premio": "FB",
 				"ganadores": [
 					{
-						"nombre": "Franco Frassoldatti",
-						"club": "CHA"
+						"nombre": "Rubén José Suñe",
+						"club": "BOC"
 					}
 				]
 			},
@@ -9161,8 +9161,8 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "César Augusto Laraignee",
-						"club": "RIV"
+						"nombre": "Rubén José Suñe",
+						"club": "BOC"
 					}
 				]
 			},
@@ -10681,8 +10681,8 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Norberto Outes",
-						"club": "IND"
+						"nombre": "Roque Avallay",
+						"club": "CHA"
 					}
 				]
 			},
@@ -12568,8 +12568,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Ricardo Bochini",
-						"club": "IND"
+						"nombre": "Sergio Batista",
+						"club": "ARG"
 					}
 				]
 			},
@@ -12658,8 +12658,8 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Ricardo Bochini",
-						"club": "IND"
+						"nombre": "Mario Hernán Videla",
+						"club": "ARG"
 					}
 				]
 			},
@@ -12694,7 +12694,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Claudio Borghi",
+						"nombre": "Sergio Batista",
 						"club": "ARG"
 					}
 				]

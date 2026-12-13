@@ -31,6 +31,15 @@
 // (y el GOAT) cuenta como ganado solo el lugar 1; el visualizador los muestra
 // como votos. Va después de las Estrellas, que cuentan los premios ganados.
 //
+// Menciones de la segunda revisión (desde el 13/12/2026; el usuario: "Acepto
+// TODOS tus cambios"): premios/lugares-revision2.json, que escribe
+// premios-revision2.py (los números de los partidos, la lista mundial y mis
+// listas anteriores, no solo el OVR), manda sobre la medida de abajo: sus
+// lugares van primero, en su orden (sin el ganador, con el tope por club); si
+// trae menos de cuatro (el FMVP trae los del campeón) o un premio no está (MIP
+// 1931, FB antes de 1962), se completa con la medida de siempre. Si cambia un
+// ganador, volver a correr premios-revision2.py con el archivo armado.
+//
 // Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -53,6 +62,20 @@ const norm = (s: string) =>
 	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
 const tidDe = new Map<string, number>(L.teams.map((t: any) => [t.abbrev, t.tid]));
+// Las menciones aceptadas (premios-revision2.py), por temporada y premio, con
+// el nombre interno del premio
+const NOMBRE_REVISION2: Record<string, string> = { MVP: "BDO", Playmaker: "Playmaker Award" };
+const ACEPTADAS = new Map<string, { pid: number; nombre: string; club: string }[]>();
+for (const [anio, premios] of Object.entries<any>(
+	JSON.parse(readFileSync(new URL("premios/lugares-revision2.json", dir), "utf8")).temporadas,
+)) {
+	for (const [premio, lista] of Object.entries<any>(premios)) {
+		ACEPTADAS.set(`${anio}|${NOMBRE_REVISION2[premio] ?? premio}`, lista);
+	}
+}
+const porPid = new Map<number, any>(L.players.map((p: any) => [p.pid, p]));
+let deRevision2 = 0;
+const revision2Problemas: string[] = [];
 
 // Lo de cada jugador en cada temporada (temporada regular)
 type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number> };
@@ -247,6 +270,18 @@ for (const e of L.awards ?? []) {
 				);
 			}
 		}
+		// Primero, las menciones aceptadas de la segunda revisión (en su orden);
+		// después, la medida de siempre
+		const aceptadas = (ACEPTADAS.get(`${s}|${sn}`) ?? []).flatMap((m) => {
+			const p = porPid.get(m.pid);
+			const tid = tidDe.get(m.club);
+			if (!p || tid === undefined || norm(nombreDe(p)) !== norm(m.nombre)) {
+				revision2Problemas.push(`${s} ${sn}: ${m.nombre} (${m.club}, pid ${m.pid}) no está así en el archivo`);
+				return [];
+			}
+			return [{ ...(deAnio.get(p) ?? { p, ovr: (p.ratings ?? []).find((q: any) => q.season === s)?.ovr ?? 0 }), tid, revision2: true } as any];
+		});
+		orden = [...aceptadas, ...orden.filter((a) => !aceptadas.some((b: any) => b.p === a.p))];
 		// Los cuatro que siguen, con la variedad de clubes
 		const tope = SIN_TOPE.has(sn) ? Infinity : TOPE_CLUB(sn);
 		const porClub = new Map<number, number>([[x.winner[0].tid, 1]]);
@@ -266,6 +301,7 @@ for (const e of L.awards ?? []) {
 			}
 			porClub.set(a.tid, n + 1);
 			lugares.push(a);
+			deRevision2 += (a as any).revision2 ? 1 : 0;
 		}
 		afueraPorClub += afuera.length;
 		premiosConCambio += afuera.length > 0 ? 1 : 0;
@@ -301,11 +337,11 @@ for (const p of L.players) {
 	// (por temporada, sin mover los de antes: los lugares quedan al final de su año)
 	p.awards?.sort((a: any, b: any) => a.season - b.season);
 }
-if (faltan.length > 0) {
-	throw new Error(`Lugares de los premios:\n${faltan.join("\n")}`);
+if (faltan.length > 0 || revision2Problemas.length > 0) {
+	throw new Error(`Lugares de los premios:\n${[...faltan, ...revision2Problemas].join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));
-const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
+const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (${deRevision2} de la segunda revisión, premios/lugares-revision2.json; el resto, con la medida de siempre)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
 console.log(resumen);
 // El informe (con un tercer argumento): cada premio, el ganador (el de la
 // lista del usuario) y los cuatro que le siguen
@@ -313,7 +349,7 @@ if (informeArchivo) {
 	const md = [
 		`# Premios individuales 1931-${HASTA}: ganadores y menciones (lugares 2 a 5)`,
 		"",
-		`Archivo: ${entrada.split("/").at(-1)}. El primero de cada renglón es el ganador, el de tu lista (premios/a-mano.json); después, del 2.º al 5.º, las menciones que puse yo (premios-lugares.ts). Entre paréntesis: club, OVR del año y, en algunos premios, el dato con el que se ordena.`,
+		`Archivo: ${entrada.split("/").at(-1)}. El primero de cada renglón es el ganador, el de tu lista (premios/a-mano.json); después, del 2.º al 5.º, las menciones que puse yo: desde el 13/12/2026, las de la segunda revisión (premios/lugares-revision2.json: los números de los partidos, la lista mundial y mis listas anteriores; ${deRevision2} de ${agregados}) y, donde no alcanzan, la medida de abajo. Entre paréntesis: club, OVR del año y, en algunos premios, el dato con el que se ordena.`,
 		"",
 		"Cómo se ordenan las menciones:",
 		"",

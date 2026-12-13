@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 12/12/2026. Última versión: **v3.7.3.2**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.2_futbol.json`, sha256
-`69da87a36a640cfbcbab88f05e5887f2b53b5192804cec4623e1ecdddf8a4e02`; las anteriores, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 13/12/2026. Última versión: **v3.7.3.3**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.3_futbol.json`, sha256
+`5251b4b71ba87f0291ec81b014444fc48964477811f2eb3a1bc50e05f393c71e`; las anteriores, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -54,6 +54,15 @@ guiándose únicamente por el OVR": hecha el 13/12, sin aplicar
 (`premios/revision2-1931-1989-2026-12-13.md` y la propuesta de menciones
 `premios/lugares-propuesta-2026-12-13.json`); falta que el usuario decida
 (primero 1985: MVP y FMVP a Batista, el 10 a Videla).
+Después, la fórmula por defecto de los premios por puesto = la de su puesto
+principal (el visualizador del usuario mostraba todas las carreras empatadas;
+borrador v.3.7.3.2.7).
+La v3.7.3.3 (13/12; el usuario: "Acepto TODOS tus cambios y armá la nueva
+versión") trae todo eso (borradores v.3.7.3.2.1 a v.3.7.3.2.8) y lo que
+proponía la segunda revisión: 1985 MVP y FMVP Batista y N10 Videla, Golden
+Boot 1977 Avallay, DPOY 1947 Vaghi y 1970 Suñe (con el FB y el TOTS-D) y las
+menciones de los premios de 1931-1989 (`premios/lugares-revision2.json`)
+(bitácora del 13/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1289,6 +1298,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**13/12/2026: v3.7.3.3 (todo lo de los borradores v.3.7.3.2.1 a v.3.7.3.2.8 y la segunda revisión de los premios, aceptada).**
+El usuario, después del arreglo del visualizador: "Acepto TODOS tus cambios
+y armá la nueva versión". Lo que proponía la segunda revisión
+(`premios/revision2-1931-1989-2026-12-13.md`, "Lo más fuerte, con mi
+opinión"), escrito por Claude como lista 35
+(`premios/listas/2026-12-13-35-revision2.txt`, aplicada con
+`premios-lista.ts`):
+- 1985: MVP y FMVP Sergio Batista (si el MVP es del campeón, el FMVP es el
+  MVP) y N10 Mario Hernán Videla (antes Bochini, Borghi y Bochini; el
+  usuario los había elegido el 10/12: este "acepto todos" lo cambia).
+- Golden Boot 1977: Roque Avallay (34 goles; Outes, 33, queda 2.º).
+- DPOY 1947: Ricardo Vaghi (era Néstor Rossi, que sigue con el MID); ya
+  era el CB y estaba en el TOTS-D.
+- DPOY 1970: Rubén Suñe (era Madurga, que sigue con el FMVP). Para cumplir
+  la regla del DPOY (v3.5.12: el mejor de su puesto ese año y en el
+  TOTS-D), Suñe, lateral en 1970, se lleva también el FB (era de
+  Frassoldatti, que sigue en el TOTS-D) y entra al TOTS-D por César
+  Laraignee (4.º de los centrales en la lectura del CB). Madurga era el
+  único DPOY de campo de 1931-1989 que no cumplía la regla; ahora, ninguno.
+- No se cambiaron (la revisión no los proponía): los DPOY del Olimpia
+  (Gatti 1982, Bargas 1972, Raimondo 1974), el MID 1969, los SUB y los MIP.
+  Estrellas de 1985: como hoy (opción a del informe de 1985).
+Menciones (lugares 2 a 5): `premios-lugares.ts` pone primero las de
+`premios/lugares-revision2.json` y completa con su medida. Ese archivo lo
+escribió `premios-revision2.py` con el borrador v.3.7.3.2.8 (ya con la
+lista 35; contra la propuesta del 13/12 cambian 9 premios, los de los
+ganadores nuevos); la propuesta original queda en
+`lugares-propuesta-2026-12-13.json`. En la v3.7.3.3, 3.291 de las 3.412
+menciones salen de ahí (el FMVP trae solo los del campeón: el resto, del
+otro finalista; MIP 1931 y FB antes de 1962, con la medida). Informe:
+`premios/lugares-1931-1989-2026-12-13.md`. La revisión rehecha con los
+ganadores nuevos: ✔ 727, · 103, ⚠ 23 (MIP 12, ROY 4, DPOY 3, SUB 3, MID 1).
+Si cambia un ganador de 1931-1989, rehacer `lugares-revision2.json` con
+`premios-revision2.py` sobre el archivo armado.
+Comprobado (huella 5251b4b71ba87f02...):
+- control previo sin problemas; validación 0 errores; auditoría, 61
+  controles con las 5 alertas de siempre; lista de retirados del 11/12,
+  176 cambios mirados, 0 sin aplicar;
+- contra el borrador v.3.7.3.2.7: los mismos 14.806 jugadores; OVR distinto
+  en 10 (los de los premios cambiados: Videla 1985 68 → 72, Suñe 1970 68 →
+  71, Vaghi 1947 72 → 74, Batista 1985 74 → 75; Madurga, Laraignee,
+  Frassoldatti, Medina, Ríos y Telch, −1 o −2 en 1969-1971); estadísticas
+  distintas en filas de 1947, 1969-1971 y 1984-1986 (las de esos jugadores y
+  las avanzadas de esas temporadas); premios distintos en 1.269 jugadores
+  (las menciones);
+- GOAT: Labruna 368,1, Bochini 207,9 (era 220,8, sin el MVP y el N10 de
+  1985), Moreno 206,1, Sanfilippo, Carrizo, Erico...: el mismo orden;
+  Bochini sigue arriba de Erico;
+- fichas: faltan foto y dorsal de Luna (Playmaker 1968), Suñe (DPOY 1970,
+  nuevo) y Catalano (Guante 1987).
+Salón de la Fama en pausa (no se corrió `salon-de-la-fama.py`).
 
 **13/12/2026: partidos reales, a prueba (borradores v.3.7.3.2.3a y v.3.7.3.2.3b; sin versión nueva, falta que el usuario elija).**
 El usuario: "¿Es posible hacer que cada temporada tenga los resultados y
