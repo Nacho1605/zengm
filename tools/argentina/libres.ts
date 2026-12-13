@@ -51,7 +51,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
 import { nombresCompletos } from "./equipos-csv.ts";
-import { golesPorDivision, temporadaEnMotor } from "./conversion/escala.ts";
+import { golesPorDivision, techoPPG, temporadaEnMotor } from "./conversion/escala.ts";
 import { asistenciasEnMotor, completarTemporada } from "./conversion/carrera.ts";
 import { golesEfectivos, previasDeTandas } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
@@ -408,16 +408,19 @@ for (const e of jugadores) {
 				goles: efectivos[i]!,
 				base: 0,
 			});
+			// (TECHO_PPG, a prueba desde el 13/12/2026; conversion/escala.ts)
 			const base = {
 				...deGoles,
-				pts:
+				pts: techoPPG(
 					deGoles.pts +
-					puntosBase(
-						e.pos,
-						{ gp: deGoles.gp, titularidad: f.sinGs || !(f.gp > 0) ? 1 : f.gs / f.gp, ovr: ratingsDe(f.season).ovr },
-						`${e.nombre} ${e.apellido}`,
-						`${e.nombre} ${e.apellido}|${f.season}|${f.club}`,
-					),
+						puntosBase(
+							e.pos,
+							{ gp: deGoles.gp, titularidad: f.sinGs || !(f.gp > 0) ? 1 : f.gs / f.gp, ovr: ratingsDe(f.season).ovr },
+							`${e.nombre} ${e.apellido}`,
+							`${e.nombre} ${e.apellido}|${f.season}|${f.club}`,
+						),
+					deGoles.gp,
+				),
 			};
 			const ast = f.asist === null ? undefined : Math.round(asistenciasEnMotor(e.pos, f.asist / f.gp) * base.gp);
 			return {

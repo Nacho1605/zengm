@@ -42,6 +42,10 @@ líder de rebotes, quites y tapones, FMVP que se destaca en sus playoffs y el
 draft de 14 leyendas) y el v.3.7.3.2.2 (BDO como MVP, títulos de líder con
 dos por año permitidos y variedad de clubes en las menciones); sin versión
 nueva, falta el "armá" (bitácora del 12/12).
+A prueba (13/12): partidos reales de los jugadores (sin ×43/34 ni tope de
+43), en dos borradores, v.3.7.3.2.3a (gol como hoy, techo suave desde 50) y
+v.3.7.3.2.3b (gol −10 %, techo suave desde 55); falta que el usuario elija
+(bitácora del 13/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1277,6 +1281,45 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**13/12/2026: partidos reales, a prueba (borradores v.3.7.3.2.3a y v.3.7.3.2.3b; sin versión nueva, falta que el usuario elija).**
+El usuario: "¿Es posible hacer que cada temporada tenga los resultados y
+partidos exactos y que no estén ajustados a 43 partidos por año? ¿Podríamos
+hacer esto sin modificar sustantivamente la lista de goleadores y tratando de
+mantener un techo razonable de PPG tanto en temporada regular como en
+playoffs?". Los clubes ya tenían sus partidos reales (River 1937, 34); los
+jugadores, ×43/34 con tope de 43 (03/12 y 10/12). Cuenta aproximada sobre la
+v3.7.3.2: con el gol como hoy, la lista casi igual y el techo de 61 a 77
+(Erico 1938; Rongo 1938, 89); el gol más bajo baja a todos los que hacen
+goles. El usuario: "Probá dos versiones... 'gol como hoy y techo suave desde
+50' y... 'gol -10% y techo suave desde 55'".
+- `conversion/escala.ts`: PARTIDOS=reales (partidos de los anuarios, sin
+  tope; los goles ya no bajan), GOL=0.9 (valor del gol, también en los
+  playoffs) y TECHO_PPG=50 (lo que pasa de 50 puntos por partido cuenta la
+  mitad; temporada, `historicos.ts` y `libres.ts`, y cada fila de playoffs,
+  `playoffs.ts`). Sin las variables, como antes: armado de control con la
+  misma huella que el borrador v.3.7.3.2.2.
+- A = `PARTIDOS=reales TECHO_PPG=50`; B = `PARTIDOS=reales GOL=0.9
+  TECHO_PPG=55`. Los dos: validación 0 errores; auditoría, 61 controles con
+  las 5 alertas de siempre; control de la lista del 11/12, 176/0; fichas,
+  faltan Luna y Catalano.
+- Comparados con el v.3.7.3.2.2 (las temporadas de 15 partidos o más):
+  PPG más alto 68,6 (Rongo 1938) → A 68,4, B 66,5; Erico 1938 60,8 → A
+  63,5, B 62,1; más de 50 PPG: 13 → A 66, B 34; más de 40: 72 → A 207, B
+  114. Playoffs (2 partidos o más): 69,0 (Brindisi 1973) → A 60,3, B 60,0;
+  de un partido, 85 (Ferreyra 1932) → A 70, B 71. Goleadores (puntos
+  1931-1989): A, Labruna −3 %, Erico −8 %, Brindisi 12.º → 7.º, Ferreyra
+  10.º → 14.º; B, todos −10 a −13 %, los cinco primeros en su lugar.
+  Partidos: Scotta 1975, 57 (A, 54,2 PPG); el máximo, Larrosa 1977, 61.
+- Cambian también: títulos de líder 138 de 177 (con partidos distintos,
+  otros promedios y otro mínimo de partidos; Carrizo de 10 a 5, Theiler o
+  Yácono 7; nadie con los tres), menciones 486 (A) y 483 (B) de 3412,
+  Estrellas 31 de 2124, GOAT (Labruna, Bochini y Moreno igual; Sanfilippo
+  pasa a Erico).
+- 648 filas con más partidos que la tabla de su club (1 a 9 de más), casi
+  todas de 1985 (339) y 1984 (73): los anuarios cuentan las rondas finales
+  del Nacional, que las tablas no tienen (1985: la tabla del club, 6
+  partidos; los jugadores, hasta 14). Antes no se veía por el ×1,26.
 
 **12/12/2026: borrador v.3.7.3.2.2 (BDO como MVP, segunda revisión de los títulos de líder y variedad de clubes; sin versión nueva, falta el "armá").**
 El usuario: "Cambiale el nombre corto "BDO" por "MVP", corregí los premios, las

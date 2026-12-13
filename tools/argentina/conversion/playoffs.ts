@@ -46,11 +46,11 @@ import { readFileSync } from "node:fs";
 // (desde el 12/12/2026, los minutos de un titular de los históricos: los
 // defensores y volantes de marca, un 5 % más; carrera.ts)
 import { completarTemporada, MIN_TITULAR_HISTORICO as MIN_TITULAR, SUPLENTE } from "./carrera.ts";
-import { partidoEnPuntos } from "./escala.ts";
+// (PUNTOS_POR_GOL y techoPPG: con GOL y TECHO_PPG, a prueba desde el 13/12/2026)
+import { partidoEnPuntos, PUNTOS_POR_GOL, techoPPG } from "./escala.ts";
 
 const dir = new URL("../../../data/argentina/", import.meta.url);
 const leer = (archivo: string) => JSON.parse(readFileSync(new URL(archivo, dir), "utf8"));
-const PUNTOS_POR_GOL: number = leer("conversion/escala.json").jugadores.puntosPorGol;
 // Achique de los goles de más o de menos (partidos de titular / (partidos + K))
 const K = 4;
 // Por partido que entró desde el banco, la proporción de un titular
@@ -284,7 +284,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 	const puntos = new Map<Jugador, number>();
 	for (const [j, s] of suma) {
 		const lambda = s.partes / (s.partes + K);
-		puntos.set(j, Math.max(0, Math.round(s.pts + PUNTOS_POR_GOL * lambda * (s.goles - s.esperados))));
+		puntos.set(j, techoPPG(Math.max(0, Math.round(s.pts + PUNTOS_POR_GOL * lambda * (s.goles - s.esperados))), s.gp));
 	}
 	// La figura, entre los 3 de más puntos por partido del club (los de la
 	// defensa: el primero de su línea); si no llega, sube lo justo

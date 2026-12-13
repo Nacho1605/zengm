@@ -25,7 +25,7 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { FORMA_VIGENTE, generarRatings, hgtRating, KEYS, ovrOficial } from "./ratings-futbol.ts";
 import { nombresCompletos } from "./equipos-csv.ts";
-import { repartoTopeAnual, temporadaEnMotor } from "./conversion/escala.ts";
+import { CONFIG_PARTIDOS, repartoTopeAnual, techoPPG, temporadaEnMotor } from "./conversion/escala.ts";
 // Tope de 43 partidos para el año entero (desde el 10/12/2026): el tope de cada
 // fila de carrera si el jugador jugó en dos o más clubes ese año
 // (conversion/escala.ts, repartoTopeAnual); se calcula una vez por jugador, con
@@ -984,11 +984,15 @@ for (const { jugadores } of enOrden) {
 			// azar de semilla fija)
 			const deGoles = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: golesEf.get(f)!, base: 0, tope: topeDe(e, f) });
 			const semilla = `${semillaNombre}|${f.temporada}|${f.club}`;
+			// (TECHO_PPG, a prueba desde el 13/12/2026: techo suave de los puntos
+			// por partido; conversion/escala.ts)
 			const base = {
 				...deGoles,
-				pts:
+				pts: techoPPG(
 					deGoles.pts +
-					puntosBase(posEn(f.temporada), { gp: deGoles.gp, titularidad: f.pj > 0 ? f.titular / f.pj : 1, ovr: ratingsDe(f.temporada).ovr }, `${semillaNombre} ${e.nacimiento}`, semilla),
+						puntosBase(posEn(f.temporada), { gp: deGoles.gp, titularidad: f.pj > 0 ? f.titular / f.pj : 1, ovr: ratingsDe(f.temporada).ovr }, `${semillaNombre} ${e.nacimiento}`, semilla),
+					deGoles.gp,
+				),
 			};
 			const armado = { pos: posEn(f.temporada), gp: base.gp, pts: base.pts, ...(base.gs === undefined ? {} : { gs: base.gs }), ratings: ratingsDe(f.temporada), semilla };
 			const a = asistencias.apg.get(f);
@@ -1053,6 +1057,11 @@ for (const { jugadores } of enOrden) {
 console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian); ${filasConTope} filas con el tope de 43 del año repartido entre sus clubes`,
 );
+if (CONFIG_PARTIDOS.reales || CONFIG_PARTIDOS.gol !== 1 || CONFIG_PARTIDOS.techo !== undefined) {
+	console.log(
+		`Partidos y puntos (a prueba): ${CONFIG_PARTIDOS.reales ? "partidos reales de los anuarios, sin tope" : "partidos ×43/34, tope de 43"}; gol ×${CONFIG_PARTIDOS.gol}; ${CONFIG_PARTIDOS.techo === undefined ? "sin techo" : `techo suave desde ${CONFIG_PARTIDOS.techo} puntos por partido`}`,
+	);
+}
 
 // Orden de los clubes dentro de un mismo año (10/12/2026; el usuario, con
 // Omar Larrosa "como paciente cero": "por qué aparece dos veces el #12 en IND

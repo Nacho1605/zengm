@@ -1000,6 +1000,13 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   - **Partidos:** franjas de total y diferencia, con azar de semilla fija; el
     empate queda empate y la época se ve.
   - **Jugadores:**
+    - **a prueba desde el 13/12/2026** (el usuario: "Probá dos versiones"):
+      partidos reales (`PARTIDOS=reales`, sin ×43/34 ni tope), valor del gol
+      (`GOL=0.9`) y techo suave de los puntos por partido (`TECHO_PPG=50`:
+      lo que pasa cuenta la mitad, también en playoffs), en
+      `conversion/escala.ts`; sin las variables, como antes; borradores A
+      (reales, techo 50) y B (reales, gol −10 %, techo 55) en la bitácora
+      del 13/12;
     - partidos ×43/34 (hasta 43; el usuario lo confirmó el 03/12: "mantenemos
       los partidos y titulares multiplicados por 1,26"); desde la v3.4, si
       llegan al tope, los goles bajan en la misma proporción (el promedio

@@ -10,6 +10,39 @@ const escala = JSON.parse(readFileSync(new URL("../../../data/argentina/conversi
 const P = escala.partidos;
 const J = escala.jugadores;
 
+// Partidos reales (13/12/2026, a prueba; el usuario: "¿Es posible hacer que
+// cada temporada tenga los resultados y partidos exactos y que no estén
+// ajustados a 43 partidos por año? ¿Podríamos hacer esto sin modificar
+// sustantivamente la lista de goleadores y tratando de mantener un techo
+// razonable de PPG tanto en temporada regular como en playoffs?"; "Probá dos
+// versiones... 'gol como hoy y techo suave desde 50' y... 'gol -10% y techo
+// suave desde 55'"). Sin estas variables, como hasta ahora:
+// - PARTIDOS=reales: los partidos de los anuarios, sin ×43/34 ni el tope de 43
+//   del año (los goles ya no bajan: el tope era lo que los recortaba);
+// - GOL=0.9: el valor del gol, multiplicado (también en los playoffs);
+// - TECHO_PPG=50: techo suave de los puntos por partido de una temporada (y de
+//   una fila de playoffs): lo que pasa de 50 cuenta la mitad.
+const REALES = process.env.PARTIDOS === "reales";
+if (process.env.PARTIDOS !== undefined && !REALES) {
+	throw new Error(`PARTIDOS=${process.env.PARTIDOS}: solo vale "reales"`);
+}
+const FACTOR_PARTIDOS: number = REALES ? 1 : J.factorPartidos;
+const MAX_PARTIDOS: number = REALES ? Infinity : J.maxPartidosTemporada;
+const GOL = process.env.GOL === undefined ? 1 : Number(process.env.GOL);
+const TECHO = process.env.TECHO_PPG === undefined ? undefined : Number(process.env.TECHO_PPG);
+if (!(GOL > 0) || (TECHO !== undefined && !(TECHO > 0))) {
+	throw new Error(`GOL=${process.env.GOL} o TECHO_PPG=${process.env.TECHO_PPG}: tienen que ser números positivos`);
+}
+export const PUNTOS_POR_GOL: number = J.puntosPorGol * GOL;
+export const CONFIG_PARTIDOS = { reales: REALES, gol: GOL, techo: TECHO };
+// Los puntos de una temporada (o de una fila de playoffs) con el techo suave
+export const techoPPG = (pts: number, gp: number) => {
+	if (TECHO === undefined || !(gp > 0) || pts / gp <= TECHO) {
+		return pts;
+	}
+	return Math.round(gp * (TECHO + (pts / gp - TECHO) / 2));
+};
+
 // Azar con semilla: FNV-1a del texto y mulberry32
 const azar = (texto: string) => {
 	let h = 0x811c9dc5;
@@ -110,10 +143,10 @@ export const temporadaEnMotor = (
 	if (!(g in J.basePorPartido)) {
 		throw new Error(`Puesto sin escala: ${pos}`);
 	}
-	const sinTope = x.pj * J.factorPartidos;
+	const sinTope = x.pj * FACTOR_PARTIDOS;
 	// "tope": los partidos que le tocan a esta fila del tope del año, si jugó
 	// en dos o más clubes (repartoTopeAnual, abajo)
-	const tope = x.tope ?? J.maxPartidosTemporada;
+	const tope = x.tope ?? MAX_PARTIDOS;
 	const gp = Math.min(Math.round(sinTope), tope);
 	// Desde la v3.5.14, los goles se reparten en los partidos del motor que
 	// quedan (gp / sinTope, también sin llegar al tope): con 1 partido real
@@ -123,7 +156,7 @@ export const temporadaEnMotor = (
 	const fila: Record<string, number> = {
 		gp,
 		min: Math.round(gp * J.minutosTitular[g] * Math.min(minPorPJ, 90) / 90),
-		pts: Math.round(J.puntosPorGol * (x.goles ?? 0) * proporcion + (x.base ?? J.basePorPartido[g] * gp)),
+		pts: Math.round(PUNTOS_POR_GOL * (x.goles ?? 0) * proporcion + (x.base ?? J.basePorPartido[g] * gp)),
 	};
 	if (x.gs !== undefined) {
 		fila.gs = Math.min(Math.round((x.gs * gp) / Math.max(x.pj, 1)), gp);
@@ -144,8 +177,8 @@ export const temporadaEnMotor = (
 // los goles bajan en la misma proporción, como en el que jugó todo el año en un
 // club. Devuelve el tope de cada fila (undefined: sin cambios)
 export const repartoTopeAnual = (pjs: number[]): (number | undefined)[] => {
-	const max = J.maxPartidosTemporada;
-	const con = pjs.map((pj) => Math.min(Math.round(pj * J.factorPartidos), max));
+	const max = MAX_PARTIDOS;
+	const con = pjs.map((pj) => Math.min(Math.round(pj * FACTOR_PARTIDOS), max));
 	if (pjs.filter((pj) => pj > 0).length < 2 || con.reduce((a, b) => a + b, 0) <= max) {
 		return pjs.map(() => undefined);
 	}
