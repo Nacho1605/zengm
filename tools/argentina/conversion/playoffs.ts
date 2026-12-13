@@ -46,7 +46,7 @@ import { readFileSync } from "node:fs";
 // (desde el 12/12/2026, los minutos de un titular de los históricos: los
 // defensores y volantes de marca, un 5 % más; carrera.ts)
 import { completarTemporada, MIN_TITULAR_HISTORICO as MIN_TITULAR, SUPLENTE } from "./carrera.ts";
-// (PUNTOS_POR_GOL y techoPPG: con GOL y TECHO_PPG, a prueba desde el 13/12/2026)
+// (PUNTOS_POR_GOL y techoPPG: gol ×0,85 y techo desde 45 desde el 13/12/2026; GOL y TECHO_PPG)
 import { partidoEnPuntos, PUNTOS_POR_GOL, techoPPG } from "./escala.ts";
 
 const dir = new URL("../../../data/argentina/", import.meta.url);

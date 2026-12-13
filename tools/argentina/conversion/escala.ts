@@ -10,28 +10,34 @@ const escala = JSON.parse(readFileSync(new URL("../../../data/argentina/conversi
 const P = escala.partidos;
 const J = escala.jugadores;
 
-// Partidos reales (13/12/2026, a prueba; el usuario: "¿Es posible hacer que
-// cada temporada tenga los resultados y partidos exactos y que no estén
-// ajustados a 43 partidos por año? ¿Podríamos hacer esto sin modificar
-// sustantivamente la lista de goleadores y tratando de mantener un techo
-// razonable de PPG tanto en temporada regular como en playoffs?"; "Probá dos
-// versiones... 'gol como hoy y techo suave desde 50' y... 'gol -10% y techo
-// suave desde 55'"). Sin estas variables, como hasta ahora:
-// - PARTIDOS=reales: los partidos de los anuarios, sin ×43/34 ni el tope de 43
-//   del año (los goles ya no bajan: el tope era lo que los recortaba);
-// - GOL=0.9: el valor del gol, multiplicado (también en los playoffs);
-// - TECHO_PPG=50: techo suave de los puntos por partido de una temporada (y de
-//   una fila de playoffs): lo que pasa de 50 cuenta la mitad.
-const REALES = process.env.PARTIDOS === "reales";
-if (process.env.PARTIDOS !== undefined && !REALES) {
-	throw new Error(`PARTIDOS=${process.env.PARTIDOS}: solo vale "reales"`);
+// Partidos reales (13/12/2026; el usuario: "¿Es posible hacer que cada
+// temporada tenga los resultados y partidos exactos y que no estén ajustados a
+// 43 partidos por año? ¿Podríamos hacer esto sin modificar sustantivamente la
+// lista de goleadores y tratando de mantener un techo razonable de PPG tanto
+// en temporada regular como en playoffs?"; a prueba con cuatro borradores, y
+// después: "Sigamos con gol -15% y techo 45"). Desde entonces, por defecto:
+// - partidos reales: los de los anuarios, sin ×43/34 ni el tope de 43 del año
+//   (los goles ya no bajan: el tope era lo que los recortaba); historicos.ts
+//   saca de la temporada regular las eliminatorias, finales y desempates
+//   (historicos/fuera-de-tabla.json);
+// - el gol, un 15 % menos (×0,85; también en los playoffs);
+// - techo suave de los puntos por partido de una temporada (y de una fila de
+//   playoffs): lo que pasa de 45 cuenta la mitad.
+// Con variables, otra cosa: PARTIDOS=43 (×43/34 con tope de 43, como hasta el
+// borrador v.3.7.3.2.2), GOL=N (el gol ×N; 1 = sin rebaja), TECHO_PPG=N (el
+// techo desde N; "no" = sin techo). PARTIDOS=43 GOL=1 TECHO_PPG=no arma como
+// el borrador v.3.7.3.2.2.
+const PARTIDOS = process.env.PARTIDOS ?? "reales";
+if (PARTIDOS !== "reales" && PARTIDOS !== "43") {
+	throw new Error(`PARTIDOS=${PARTIDOS}: vale "reales" o "43"`);
 }
+const REALES = PARTIDOS === "reales";
 const FACTOR_PARTIDOS: number = REALES ? 1 : J.factorPartidos;
 const MAX_PARTIDOS: number = REALES ? Infinity : J.maxPartidosTemporada;
-const GOL = process.env.GOL === undefined ? 1 : Number(process.env.GOL);
-const TECHO = process.env.TECHO_PPG === undefined ? undefined : Number(process.env.TECHO_PPG);
+const GOL = process.env.GOL === undefined ? 0.85 : Number(process.env.GOL);
+const TECHO = process.env.TECHO_PPG === "no" ? undefined : process.env.TECHO_PPG === undefined ? 45 : Number(process.env.TECHO_PPG);
 if (!(GOL > 0) || (TECHO !== undefined && !(TECHO > 0))) {
-	throw new Error(`GOL=${process.env.GOL} o TECHO_PPG=${process.env.TECHO_PPG}: tienen que ser números positivos`);
+	throw new Error(`GOL=${process.env.GOL} o TECHO_PPG=${process.env.TECHO_PPG}: tienen que ser números positivos (TECHO_PPG=no, sin techo)`);
 }
 export const PUNTOS_POR_GOL: number = J.puntosPorGol * GOL;
 export const CONFIG_PARTIDOS = { reales: REALES, gol: GOL, techo: TECHO };

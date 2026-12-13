@@ -430,7 +430,8 @@ for (const h of historicos) {
 	}
 }
 
-// Partidos de la tabla (13/12/2026, con PARTIDOS=reales; el usuario: "en 648
+// Partidos de la tabla (13/12/2026, con los partidos reales, que son los de
+// siempre desde ese día; PARTIDOS=43 no lo hace; el usuario: "en 648
 // temporadas un jugador figura con más partidos que la tabla de su club: eso
 // sí es un error"). La temporada regular de cada jugador, con los partidos que
 // cuenta la tabla de su club:
@@ -1062,7 +1063,7 @@ for (const { jugadores } of enOrden) {
 			// azar de semilla fija)
 			const deGoles = temporadaEnMotor(posEn(f.temporada), { pj: f.pj, gs: f.titular, goles: golesEf.get(f)!, base: 0, tope: topeDe(e, f) });
 			const semilla = `${semillaNombre}|${f.temporada}|${f.club}`;
-			// (TECHO_PPG, a prueba desde el 13/12/2026: techo suave de los puntos
+			// (TECHO_PPG, desde el 13/12/2026: techo suave de los puntos
 			// por partido; conversion/escala.ts)
 			const base = {
 				...deGoles,
@@ -1143,9 +1144,9 @@ for (const { jugadores } of enOrden) {
 console.log(
 	`Históricos: ${creados} creados (${repetidos} con el nombre de otro de las planillas, separados por un hueco de 10 años) y ${leyendas} leyendas con su carrera (${tandas.join(", ")}); ${anillos} anillos; ${huecosUsados} huecos de los que se juntaron (unir.json: el pid y el pick de los demás no cambian); ${filasConTope} filas con el tope de 43 del año repartido entre sus clubes`,
 );
-if (CONFIG_PARTIDOS.reales || CONFIG_PARTIDOS.gol !== 1 || CONFIG_PARTIDOS.techo !== undefined) {
+{
 	console.log(
-		`Partidos y puntos (a prueba): ${CONFIG_PARTIDOS.reales ? "partidos reales de los anuarios, sin tope" : "partidos ×43/34, tope de 43"}; gol ×${CONFIG_PARTIDOS.gol}; ${CONFIG_PARTIDOS.techo === undefined ? "sin techo" : `techo suave desde ${CONFIG_PARTIDOS.techo} puntos por partido`}`,
+		`Partidos y puntos (conversion/escala.ts): ${CONFIG_PARTIDOS.reales ? "partidos reales de los anuarios, sin tope" : "partidos ×43/34, tope de 43"}; gol ×${CONFIG_PARTIDOS.gol}; ${CONFIG_PARTIDOS.techo === undefined ? "sin techo" : `techo suave desde ${CONFIG_PARTIDOS.techo} puntos por partido`}`,
 	);
 }
 

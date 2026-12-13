@@ -1000,19 +1000,24 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   - **Partidos:** franjas de total y diferencia, con azar de semilla fija; el
     empate queda empate y la época se ve.
   - **Jugadores:**
-    - **a prueba desde el 13/12/2026** (el usuario: "Probá dos versiones"):
-      partidos reales (`PARTIDOS=reales`, sin ×43/34 ni tope), valor del gol
-      (`GOL=0.9`) y techo suave de los puntos por partido (`TECHO_PPG=50`:
-      lo que pasa cuenta la mitad, también en playoffs), en
-      `conversion/escala.ts`; sin las variables, como antes; borradores A
-      (reales, techo 50) y B (reales, gol −10 %, techo 55) en la bitácora
-      del 13/12; con `PARTIDOS=reales`, las eliminatorias, finales y
-      desempates de 1967-1989 salen de la temporada regular
-      (`python3 -I tools/argentina/fuera-de-tabla.py PARTE2.xlsx PARTE3.xlsx
-      data/argentina/historicos/fuera-de-tabla.json`, con las formaciones; los
-      playoffs los juegan los mismos) y ningún jugador pasa los partidos de
-      la tabla de su club; C (gol −15 %, techo 45) y D (gol −20 %, techo 50),
-      también en la bitácora del 13/12;
+    - **desde el 13/12/2026, partidos reales, gol −15 % y techo suave
+      desde 45** (el usuario, después de probar cuatro borradores: "Sigamos
+      con gol -15% y techo 45"), por defecto en `conversion/escala.ts`:
+      - partidos de los anuarios, sin ×43/34 ni tope;
+      - las eliminatorias, finales y desempates de 1967-1989 salen de la
+        temporada regular (`python3 -I tools/argentina/fuera-de-tabla.py
+        PARTE2.xlsx PARTE3.xlsx data/argentina/historicos/fuera-de-tabla.json`,
+        con las formaciones; los playoffs los juegan los mismos), así ningún
+        jugador pasa los partidos de la tabla de su club;
+      - cada gol vale un 15 % menos (×0,85, también en playoffs);
+      - de 45 puntos por partido para arriba cuenta la mitad (temporada y
+        cada fila de playoffs).
+
+      Con variables, otra cosa: `PARTIDOS=43`, `GOL=N`, `TECHO_PPG=N` o
+      `no`; `PARTIDOS=43 GOL=1 TECHO_PPG=no` arma como el borrador
+      v.3.7.3.2.2. Lo que sigue (×43/34 y el tope de 43) valía hasta
+      entonces. Los cuatro borradores y sus números, en la bitácora del
+      13/12;
     - partidos ×43/34 (hasta 43; el usuario lo confirmó el 03/12: "mantenemos
       los partidos y titulares multiplicados por 1,26"); desde la v3.4, si
       llegan al tope, los goles bajan en la misma proporción (el promedio

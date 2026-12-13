@@ -42,10 +42,11 @@ líder de rebotes, quites y tapones, FMVP que se destaca en sus playoffs y el
 draft de 14 leyendas) y el v.3.7.3.2.2 (BDO como MVP, títulos de líder con
 dos por año permitidos y variedad de clubes en las menciones); sin versión
 nueva, falta el "armá" (bitácora del 12/12).
-A prueba (13/12): partidos reales de los jugadores (sin ×43/34 ni tope de
-43), en dos borradores, v.3.7.3.2.3a (gol como hoy, techo suave desde 50) y
-v.3.7.3.2.3b (gol −10 %, techo suave desde 55); falta que el usuario elija
-(bitácora del 13/12).
+Desde el 13/12: partidos reales de los jugadores (sin ×43/34 ni tope de 43,
+y sin las eliminatorias, finales y desempates de 1967-1989 en la temporada
+regular), gol −15 % y techo suave desde 45 (el usuario eligió la opción C de
+cuatro borradores); el armado normal da el borrador v.3.7.3.2.4c (=
+v.3.7.3.2.5); falta el "armá" (bitácora del 13/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1320,6 +1321,20 @@ goles. El usuario: "Probá dos versiones... 'gol como hoy y techo suave desde
   todas de 1985 (339) y 1984 (73): los anuarios cuentan las rondas finales
   del Nacional, que las tablas no tienen (1985: la tabla del club, 6
   partidos; los jugadores, hasta 14). Antes no se veía por el ×1,26.
+
+**13/12/2026 (sigue): opción C, por defecto (borrador v.3.7.3.2.5 = v.3.7.3.2.4c; sin versión nueva, falta el "armá").**
+El usuario: "Sigamos con gol -15% y techo 45". `conversion/escala.ts` lo
+toma por defecto: partidos reales, gol ×0,85, techo suave desde 45. Con
+variables, otra cosa: `PARTIDOS=43` (×43/34 con tope de 43), `GOL=N`,
+`TECHO_PPG=N` o `TECHO_PPG=no`. Comprobado:
+- el armado normal da la misma huella que el borrador C (a974497c...);
+- con `PARTIDOS=43 GOL=1 TECHO_PPG=no`, la misma que el v.3.7.3.2.2
+  (a5e60f0d...);
+- validación 0 errores; auditoría, 61 controles con las 5 alertas de siempre
+  y la de Francescoli 1985 (Estrella sin partidos de liga ese año; para
+  decidir con el usuario); lista del 11/12, 176/0; fichas, faltan Luna y
+  Catalano.
+Las páginas no muestran partidos ni puntos: se republican con el "armá".
 
 **13/12/2026 (sigue): partidos de la tabla y dos opciones más (borradores v.3.7.3.2.4a a v.3.7.3.2.4d; sin versión nueva, falta que el usuario elija).**
 El usuario: "¿Por qué si bajamos el valor de los goles, de repente hay más
