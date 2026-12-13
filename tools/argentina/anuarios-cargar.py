@@ -83,6 +83,20 @@ def temporada(anio, torneo):
     return fin
 
 
+# El Nacional 1985 (13/12/2026; el usuario eligió la opción 1 de
+# fase3/temporada-1985-2026-12-13.md: "Vamos con la opción 1"): en el juego,
+# la temporada regular son las zonas y la ronda de perdedores (38 partidos,
+# que entran en la tabla de 1985) y los playoffs, la ronda de ganadores y las
+# finales (una llave real de 16, llave_1985 abajo)
+def perdedores_1985(p):
+    return p[1] == "Campeonato Nacional" and temporada(p[0], p[1]) == 1985 and str(p[14]).startswith("Ronda de perdedores")
+
+
+def regular(p):
+    """De la temporada regular del juego: los de liga y, en 1985, la ronda de perdedores"""
+    return p[8] == "Liga" or perdedores_1985(p)
+
+
 # Resultado de un partido como lo cuenta la tabla
 def resultado(p):
     """[(club, lado, gf, gc, 'g'|'e'|'p')], ganador oficial (club) o None, perdido por ambos"""
@@ -114,7 +128,7 @@ K = ["pj", "g", "e", "p", "gf", "gc"]
 tablas = defaultdict(lambda: defaultdict(lambda: defaultdict(lambda: {lado: dict.fromkeys(K, 0) for lado in ("general", "local", "visitante")})))
 perdido_ambos = Counter()
 for p in PARTIDOS:
-    if p[1] not in CAMPEONATOS or p[8] != "Liga":
+    if p[1] not in CAMPEONATOS or not regular(p):
         continue
     s = temporada(p[0], p[1])
     filas, _, ambos = resultado(p)
@@ -158,7 +172,7 @@ sin_tabla = defaultdict(lambda: {lado: dict.fromkeys(K, 0) for lado in ("general
 fases_con_tabla = {(temporada(r[0], r[1]), r[1], r[27]) for r in TODAS}
 fases_sin_tabla = set()
 for p in PARTIDOS:
-    if p[1] in CAMPEONATOS and p[8] == "Liga" and p[14] not in ("Interzonal",) and not str(p[14]).endswith("Interzonal"):
+    if p[1] in CAMPEONATOS and regular(p) and p[14] not in ("Interzonal",) and not str(p[14]).endswith("Interzonal"):
         s = temporada(p[0], p[1])
         if (s, p[1], p[14]) not in fases_con_tabla:
             fases_sin_tabla.add((s, p[1], p[14]))
@@ -212,6 +226,8 @@ for s in range(1967, 1990):
     if not torneos:
         raise SystemExit(f"{s}: sin campeonatos")
     out = {"temporada": s, "fuente": fuentes, "puntosPorVictoria": pv, "torneos": torneos}
+    if s == 1985:
+        out["nota"] = "Nacional 1985 (desde el 13/12/2026, opción 1 de fase3/temporada-1985-2026-12-13.md, elegida por el usuario): la tabla suma las zonas y la ronda de perdedores (la temporada regular del juego); la ronda de ganadores y las finales son los playoffs (playoffs-historicos.json, una llave real de 16)."
     if s == 1989:
         out["nota"] = "1988/89: 3 puntos por victoria y los empates se definían por penales (un punto más al que ganaba); el juego no puede mostrar ese punto, así que va sin él."
     json.dump(out, open(DATOS / f"tablas-historicas/{s}.json", "w"), ensure_ascii=False, indent="\t")
@@ -239,6 +255,8 @@ for p in PARTIDOS:
     }
     if p[1] not in CAMPEONATOS:
         x["campeonato"] = False
+    if perdedores_1985(p):
+        x["temporadaRegular"] = True  # la ronda de perdedores de 1985: en la tabla (cara-a-cara.ts)
     if gana:
         x["ganador"] = abbrev(gana) if abbrev(gana) else gana
         if not abbrev(gana):
@@ -351,11 +369,95 @@ def orden_torneo(s, torneo):
     return sorted(clubes, key=clave), campeon, sub
 
 
+def llave_1985(s, torneo):
+    """1985 (desde el 13/12/2026): la ronda de ganadores del Nacional, que es un
+    cuadro de 16 (1.ª fase de ida y vuelta, 2.ª y 3.ª a un partido) y la final
+    entre los dos que la ganaron, con sus cuatro partidos (ida, vuelta, la final
+    ganadores-perdedores y la decisiva). Todo real. En la llave, cada cruce va
+    con sus dos de la ronda anterior (primero el lado del campeón); semilla =
+    hasta dónde llegó (después, los puntos del año; titulos.ts las vuelve a
+    ordenar por la tabla)"""
+    ps = [p for p in PARTIDOS if p[1] == torneo and temporada(p[0], p[1]) == s and p[8] != "Liga" and not perdedores_1985(p)]
+    fases = [("Ronda de ganadores – 1ª fase",), ("Ronda de ganadores – 2ª fase",), ("Ronda de ganadores – 3ª fase",), ("Final", "Final ganadores-perdedores")]
+    rondas_pares = []
+    for fs in fases:
+        xs = defaultdict(list)
+        for p in ps:
+            if str(p[14]) in fs:
+                xs[tuple(sorted((p[4], p[5])))].append(p)
+        for v in xs.values():
+            v.sort(key=lambda p: fecha(p[3]) or (0, 0, 0))
+        rondas_pares.append(xs)
+    if [len(x) for x in rondas_pares] != [8, 4, 2, 1] or sum(len(v) for x in rondas_pares for v in x.values()) != len(ps):
+        raise SystemExit(f"{s}: la ronda de ganadores no es un cuadro de 16 ({[len(x) for x in rondas_pares]})")
+    gana = [{par: ganador_cruce(v) for par, v in x.items()} for x in rondas_pares]
+    t = TORNEOS[next(k for k in TORNEOS if k[1] == torneo and temporada(k[0], k[1]) == s)]
+    (final,) = rondas_pares[3]
+    if gana[3][final] != t[5] or set(final) != {t[5], t[6]}:
+        raise SystemExit(f"{s}: la final de la llave no da el campeón y el subcampeón del anuario")
+    # Orden del cuadro, desde la final: cada cruce, con los dos que lo jugaron
+    # (primero el que lo ganó)
+    orden = [[final]]
+    for r in (2, 1, 0):
+        sig = []
+        for par in orden[0]:
+            g = gana[r + 1][par]
+            for c in (g, par[0] if par[1] == g else par[1]):
+                antes = [x for x in rondas_pares[r] if c in x]
+                if len(antes) != 1 or gana[r][antes[0]] != c:
+                    raise SystemExit(f"{s}: {c} no llegó a la ronda {r + 2} ganando la {r + 1}")
+                sig.append(antes[0])
+        orden.insert(0, sig)
+    # Semillas: hasta dónde llegó (campeón, subcampeón, semifinales, cuartos,
+    # octavos) y, dentro de cada grupo, los puntos del año
+    llego = {}
+    for r, cruces_r in enumerate(orden):
+        for par in cruces_r:
+            for c in par:
+                llego[c] = r + (1 if c == gana[r][par] else 0)
+    clubes = sorted(llego, key=lambda c: (-llego[c], c != t[5], -puntos_anio[s][c], c))
+    semillas = {c: i + 1 for i, c in enumerate(clubes)}
+    rondas = []
+    for r, cruces_r in enumerate(orden):
+        rondas.append([])
+        for par in cruces_r:
+            a, b = par
+            local, visita = (a, b) if semillas[a] < semillas[b] else (b, a)
+            reales = rondas_pares[r][par]
+            serie = {"local": abbrev(local), "visitante": abbrev(visita), "ganador": abbrev(gana[r][par]), "partidos": []}
+            for p in reales:
+                filas, g_of, _ = resultado(p)
+                j = {"local": abbrev(p[4]), "visitante": abbrev(p[5]), "goles": [filas[0][2], filas[0][3]]}
+                if g_of:
+                    j["ganador"] = abbrev(g_of)
+                if p[16]:
+                    j["penales"] = p[16]
+                if p[15]:
+                    j["idaVuelta"] = p[15]
+                j["fase"] = p[14]
+                j["dia"] = p[3]
+                serie["partidos"].append(j)
+            serie["inventado"] = False
+            serie["nota"] = f"Cruce real: {torneo} {reales[0][0]}, " + " y ".join(dict.fromkeys(str(p[14]) for p in reales))
+            rondas[-1].append(serie)
+    return {
+        "temporada": s,
+        "torneo": torneo,
+        "equipos": [{"abbrev": abbrev(c), "club": c, "semilla": semillas[c], "torneo": torneo, "puntosEnElAnio": puntos_anio[s][c]} for c in clubes],
+        "rondas": rondas,
+        "campeon": abbrev(t[5]),
+        "subcampeon": abbrev(t[6]),
+    }
+
+
 def playoffs():
     llaves = []
     rng_global = random.Random("playoffs-historicos")
     for s in range(1967, 1986):
         tors = [t for t in CAMPEONATOS if t in tablas[s]]
+        if s == 1985:
+            llaves.append(llave_1985(s, tors[0]))
+            continue
         usados = set()
         def tomar(orden, excluir=()):
             for c in orden:
@@ -364,7 +466,8 @@ def playoffs():
                     return c
             raise SystemExit(f"{s}: no alcanzan los clubes")
         if len(tors) == 1:
-            # 1985: una llave con los 8 que más lejos llegaron
+            # 1985: una llave con los 8 que más lejos llegaron (hasta el
+            # 13/12/2026; desde entonces, llave_1985: no pasa por acá)
             orden, campeon, sub = orden_torneo(s, tors[0])
             ocho = [c for c in orden if abbrev(c)][:8]
             semillas = {c: i + 1 for i, c in enumerate(ocho)}
@@ -502,7 +605,7 @@ def playoffs():
 
 llaves = playoffs()
 salida = {
-    "_nota": "Llaves de playoffs de 1967 a 1985 (desde la v3.1; pedido del usuario del 02/12/2026: la final entre los campeones del Metropolitano y del Nacional, que gana el que sacó más puntos en el año, y 'playoffs un poco más elaborados basados en los datos reales'). La escribe tools/argentina/anuarios-cargar.py con la planilla de los anuarios; la lee titulos.ts. Tres rondas a un cruce: las semifinales de cada campeonato, la final de cada uno y la final de los campeones. 'inventado': false = cruce real (todas sus vueltas); true = un partido inventado con un marcador sorteado entre los reales de eliminación de 1967-1985. Si el mismo club ganó los dos campeonatos (1972, 1975, 1976, 1979), la final es contra el subcampeón del otro. 1985: solo el Nacional, los 8 que más lejos llegaron.",
+    "_nota": "Llaves de playoffs de 1967 a 1985 (desde la v3.1; pedido del usuario del 02/12/2026: la final entre los campeones del Metropolitano y del Nacional, que gana el que sacó más puntos en el año, y 'playoffs un poco más elaborados basados en los datos reales'). La escribe tools/argentina/anuarios-cargar.py con la planilla de los anuarios; la lee titulos.ts. Tres rondas a un cruce: las semifinales de cada campeonato, la final de cada uno y la final de los campeones. 'inventado': false = cruce real (todas sus vueltas); true = un partido inventado con un marcador sorteado entre los reales de eliminación de 1967-1985. Si el mismo club ganó los dos campeonatos (1972, 1975, 1976, 1979), la final es contra el subcampeón del otro. 1985: solo el Nacional; hasta el 13/12/2026, los 8 que más lejos llegaron; desde entonces (opción 1 de fase3/temporada-1985-2026-12-13.md), la ronda de ganadores, un cuadro real de 16 en cuatro rondas, con la final Argentinos-Vélez y sus cuatro partidos (la ronda de perdedores es temporada regular: está en la tabla).",
     "llaves": llaves,
 }
 with open(DATOS / "playoffs-historicos.json", "w") as f:
@@ -555,7 +658,9 @@ md = [
     "    año.",
     "- Si el mismo club ganó los dos, la final es contra el subcampeón del otro, y",
     "  ese lado arranca en sus cuartos de final.",
-    "- 1985: solo el Nacional.",
+    "- 1985: solo el Nacional. Desde el 13/12/2026, la ronda de ganadores: 16",
+    "  clubes en cuatro rondas, todo real (la ronda de perdedores es temporada",
+    "  regular).",
     "- **Real** = el cruce que se jugó, con todos sus partidos.",
     "- *Inventado* = un partido con un marcador sorteado entre los reales de",
     "  eliminación de esos años.",
@@ -571,7 +676,7 @@ for ll in llaves:
         md.append(f"Lado 1: {ll['lados']['A'].replace('Campeonato ', '')}; lado 2: {ll['lados']['B'].replace('Campeonato ', '')}. Puntos en el año: {nombre[ll['campeon']]} {pts[ll['campeon']]}, {nombre[ll['subcampeon']]} {pts[ll['subcampeon']]}.")
         md.append("")
     for i, r in enumerate(ll["rondas"] if "lados" in ll else ll["rondas"]):
-        titulo = RONDAS[i] if "lados" in ll else ["Cuartos de final", "Semifinales", "Final"][i]
+        titulo = RONDAS[i] if "lados" in ll else ["Octavos de final", "Cuartos de final", "Semifinales", "Final"][-len(ll["rondas"]):][i]
         partes = []
         for x in r:
             res = "; ".join(f"{nombre[p['local']]} {p['goles'][0]}-{p['goles'][1]} {nombre[p['visitante']]}" + (f" (pen. {p['penales']})" if p.get("penales") else "") for p in x["partidos"])

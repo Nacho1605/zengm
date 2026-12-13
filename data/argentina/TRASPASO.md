@@ -46,7 +46,11 @@ Desde el 13/12: partidos reales de los jugadores (sin ×43/34 ni tope de 43,
 y sin las eliminatorias, finales y desempates de 1967-1989 en la temporada
 regular), gol −15 % y techo suave desde 45 (el usuario eligió la opción C de
 cuatro borradores); el armado normal da el borrador v.3.7.3.2.4c (=
-v.3.7.3.2.5); falta el "armá" (bitácora del 13/12).
+v.3.7.3.2.5). Después, 1985 con la opción 1 (ronda de perdedores en la
+temporada regular, llave real de 16 de la ronda de ganadores): borrador
+v.3.7.3.2.6; falta el "armá" (bitácora del 13/12). Pendiente (el usuario
+hizo una pausa): segunda revisión extensiva de los premiados de 1931-1989
+(todos, no solo 1985), "no guiándose únicamente por el OVR".
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1321,6 +1325,36 @@ goles. El usuario: "Probá dos versiones... 'gol como hoy y techo suave desde
   todas de 1985 (339) y 1984 (73): los anuarios cuentan las rondas finales
   del Nacional, que las tablas no tienen (1985: la tabla del club, 6
   partidos; los jugadores, hasta 14). Antes no se veía por el ×1,26.
+
+**13/12/2026 (sigue): 1985, opción 1 (borrador v.3.7.3.2.6, huella b28e0cf759adb68f...; sin versión nueva, falta el "armá").**
+El usuario, después del informe `fase3/temporada-1985-2026-12-13.md`: "Vamos
+con la opción 1 y hacemos una segunda revisión extensiva de los premiados no
+guiándose únicamente por el OVR". Lo hecho:
+- `anuarios-cargar.py`: la ronda de perdedores del Nacional 1985 (38
+  partidos) va a la tabla de 1985 (un torneo: zonas + perdedores, de 6 a 10
+  partidos por club) y a sus partidos con "temporadaRegular" (el tipo sigue
+  "Eliminatoria"); la llave de 1985 es la real de la ronda de ganadores, 16
+  clubes y 4 rondas (`llave_1985`; antes, una de 8 inventada: queda el
+  código viejo, comentado con la fecha). Solo cambió 1985; las 10
+  diferencias contra el anuario, las de antes.
+- `fuera-de-tabla.py`: la ronda de perdedores de 1985 cuenta como liga (202
+  partidos fuera de la tabla, 26 de 1985).
+- `titulos.ts`: 1985 con series de un partido en las 4 rondas;
+  `cara-a-cara.ts` y `auditar.ts`: "temporadaRegular" cuenta como liga.
+- Comprobado con el borrador: control previo sin problemas; validación 0
+  errores; auditoría, 61 controles con las 5 alertas de siempre (la de
+  Francescoli 1985 ya no está: tiene 4 partidos de liga); lista del 11/12,
+  176/0; fichas, 196 premiados, faltan Luna y Catalano. Fuera de 1985 no
+  cambian partidos ni minutos (puntos, ±1,2 de promedio en 675 filas, por
+  las normas que se calculan con todo el período) y solo 8 menciones de
+  1986.
+La revisión de los premiados: el usuario aclaró que es de 1931-1989, no solo
+de 1985 ("Yo me refería a los premiados de 1931-1989, no solo de 1985"), e
+hizo una pausa. Para 1985 quedó armado (en el scratchpad, sin guardar) el
+cruce por fase de cada jugador: partidos y titularidades en zonas,
+perdedores y ganadores, goles, y goles a favor y en contra con él en cancha
+(con el minuto de cada gol de la parte 3); sirve de molde para los demás
+años de 1967-1989.
 
 **13/12/2026 (sigue): opción C, por defecto (borrador v.3.7.3.2.5 = v.3.7.3.2.4c; sin versión nueva, falta el "armá").**
 El usuario: "Sigamos con gol -15% y techo 45". `conversion/escala.ts` lo

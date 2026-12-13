@@ -77,6 +77,10 @@ const conHistoria = (clave: string, historico: { start: number | null; value: an
 conHistoria("numGamesPlayoffSeries", [
 	{ start: null, value: [1] },
 	{ start: 1967, value: [1, 1, 1] },
+	// Desde el 13/12/2026, 1985 con cuatro rondas: la ronda de ganadores del
+	// Nacional, un cuadro real de 16 (opción 1 de
+	// fase3/temporada-1985-2026-12-13.md, elegida por el usuario)
+	{ start: 1985, value: [1, 1, 1, 1] },
 	// Desde el 12/12/2026, semifinales y final de 1986 a 2025
 	// (semifinales-historicas.json; el usuario: "A partir de 1986 hagamos
 	// semifinales, para evitar los casos como Boca, Lanús y Rosario")

@@ -1008,7 +1008,10 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
         temporada regular (`python3 -I tools/argentina/fuera-de-tabla.py
         PARTE2.xlsx PARTE3.xlsx data/argentina/historicos/fuera-de-tabla.json`,
         con las formaciones; los playoffs los juegan los mismos), así ningún
-        jugador pasa los partidos de la tabla de su club;
+        jugador pasa los partidos de la tabla de su club; 1985 (opción 1, el
+        usuario): la ronda de perdedores del Nacional es temporada regular
+        (tabla y partidos con "temporadaRegular") y la llave es la real de
+        la ronda de ganadores, de 16 (`anuarios-cargar.py`);
       - cada gol vale un 15 % menos (×0,85, también en playoffs);
       - de 45 puntos por partido para arriba cuenta la mitad (temporada y
         cada fila de playoffs).

@@ -71,7 +71,9 @@ for (const f of readdirSync(dirPartidos).filter((f) => f.endsWith(".json")).sort
 	temporadasConPartidos.push(s);
 	const h = entradaDe(s);
 	for (const [i, p] of ps.entries()) {
-		if (p.tipo !== "Liga" || p.estado === "Anulado" || p.campeonato === false) {
+		// (desde el 13/12/2026, también la ronda de perdedores del Nacional 1985,
+		// "temporadaRegular": está en la tabla de 1985; anuarios-cargar.py)
+		if ((p.tipo !== "Liga" && !p.temporadaRegular) || p.estado === "Anulado" || p.campeonato === false) {
 			continue;
 		}
 		// Fuera del cara a cara, pero en la fila de temporada

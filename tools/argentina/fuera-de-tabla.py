@@ -18,7 +18,11 @@ Uso:
 
 Temporadas como anuarios-cargar.py: el año de los partidos; las partidas, el
 año en que terminan (1985/86 → 1986), salvo el Nacional del anuario 1985/86,
-que se jugó en 1985. Los nombres pasan por anuario_unir (unir.json), como en
+que se jugó en 1985. Desde el 13/12/2026 (opción 1 de
+fase3/temporada-1985-2026-12-13.md, elegida por el usuario), la ronda de
+perdedores del Nacional 1985 es temporada regular en el juego (está en la
+tabla de 1985): no sale de acá; la ronda de ganadores y las finales sí (son
+los playoffs de 1985). Los nombres pasan por anuario_unir (unir.json), como en
 las otras herramientas que leen las planillas.
 """
 
@@ -69,7 +73,11 @@ for r in it:
     if torneo not in CAMPEONATOS:
         continue
     clave = (anio, torneo, str(r[I["Fecha"]]), r[I["Local"]], r[I["Visitante"]])
-    partidos[clave].append((r[I["Tipo"]], r[I["Página del anuario"]], (r[I["Goles local"]] or 0) + (r[I["Goles visitante"]] or 0)))
+    # (la ronda de perdedores del Nacional 1985, como los de liga: está en la tabla)
+    tipo = r[I["Tipo"]]
+    if anio == "1985/86" and torneo == "Campeonato Nacional" and str(r[I["Zona o fase"]]).startswith("Ronda de perdedores"):
+        tipo = "Liga"
+    partidos[clave].append((tipo, r[I["Página del anuario"]], (r[I["Goles local"]] or 0) + (r[I["Goles visitante"]] or 0)))
 
 fuera = {k: v for k, v in partidos.items() if any(t != "Liga" for t, _, _ in v)}
 por_orden = Counter()  # claves en que decidió el orden

@@ -393,7 +393,7 @@ control(
 	for (const f of readdirSync(dirP).filter((f) => f.endsWith(".json"))) {
 		const { temporada: s, partidos: ps } = JSON.parse(readFileSync(new URL(f, dirP), "utf8"));
 		for (const p of ps) {
-			if (p.tipo !== "Liga" || p.estado === "Anulado" || p.campeonato === false) {
+			if ((p.tipo !== "Liga" && !p.temporadaRegular) || p.estado === "Anulado" || p.campeonato === false) {
 				continue;
 			}
 			if (p.estado !== "Perdido por ambos" && p.estado !== "Resultado distinto para cada club" && p.local !== null && p.visitante !== null) {

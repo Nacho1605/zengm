@@ -17,7 +17,7 @@
 		"1982": 15,
 		"1983": 30,
 		"1984": 30,
-		"1985": 64,
+		"1985": 26,
 		"1987": 1,
 		"1988": 1
 	},
@@ -10157,180 +10157,6 @@
 			"entro": 1,
 			"goles": 0
 		},
-		"AGUIRRE, Carlos Francisco|1985|Altos Hornos Zapla": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"ANACHURI, Moisés Antonio|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BACAS, Jorge Hugo|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"BARRIOS, Alfredo Antonio|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BORNEMAN, Enrique Victor|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 3
-		},
-		"DI GREGORIO, Jorge Sergio|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"LAMPARELLI, Eduardo Pablo|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"MARINICH, Mario Jesús|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"TENAGLIA, Juan José|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"TOSSI, Mario Cándido|1985|Altos Hornos Zapla": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"TRADITO, Juan|1985|Altos Hornos Zapla": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"VACAFLOR, Miguel Angel|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"VILLAGRA, Daniel Jorge|1985|Altos Hornos Zapla": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"ZINGARIELLO, Horacio Alfredo|1985|Altos Hornos Zapla": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"ZITTA, Hugo Alberto|1985|Altos Hornos Zapla": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ZORICICH, Ricardo Nicolás|1985|Altos Hornos Zapla": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"ARGÜELLO, Juan Carlos|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"BOTTANIZ, Victor Alfredo|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"CARDOZO, Juan Antonio|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"HERRERA, Manuel Oscar|1985|Argentino (Firmat)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"INFANTINO, Julián Esteban|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"LANDUCCI, Angel Antonio|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MERLO, Alcides|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MEUBRY, Edgardo José|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"MIRENDA, Horacio Adrián|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"PALLUD, Raúl Eduardo|1985|Argentino (Firmat)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"PEREYRA, José Antonio|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"ROLA, Eugenio Enrique|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"TOPLIKAR, Eduardo Anton|1985|Argentino (Firmat)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
 		"BATISTA, Sergio Daniel|1985|Argentinos Juniors": {
 			"pj": 6,
 			"titular": 6,
@@ -10439,315 +10265,111 @@
 			"entro": 0,
 			"goles": 0
 		},
-		"BERNIO, Mario Alberto|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"BLASON, Abel Darío|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"CANTARINI, Fernando Gabriel Jesús|1985|Belgrano (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"COMELLES, Pablo Agustín|1985|Belgrano (Córdoba)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"CORTEZ, Osvaldo Roberto del Valle|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"GASPARI, Jorge Osvaldo|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"KRATINA, Pablo Enrique|1985|Belgrano (Córdoba)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"LEYVA, José Luis|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"LUDUEÑA, Miguel Angel|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MORENO, Raúl Gregorio|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"RAMOS, Juan Manuel|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"SQUEO, Carlos Vicente|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"VEGA, Rolando Alberto|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"VILLAGRA, Julio César|1985|Belgrano (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
 		"ALBERTO, Mario Eduardo|1985|Boca Juniors": {
 			"pj": 1,
 			"titular": 0,
 			"entro": 1,
 			"goles": 0
 		},
-		"ALDAPE, Marcelo Alberto|1985|Boca Juniors": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
 		"BALERIO, Julio César|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"BORDET, Omar Abel|1985|Boca Juniors": {
-			"pj": 1,
-			"titular": 1,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"BROWN, José Luis|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 0
-		},
-		"CUADRA, Walter Fabián|1985|Boca Juniors": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
 			"goles": 0
 		},
 		"DYKSTRA, Claudio Daniel|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 2
+			"goles": 1
 		},
 		"GIACHELLO, Sergio Omar|1985|Boca Juniors": {
-			"pj": 3,
+			"pj": 2,
 			"titular": 2,
-			"entro": 1,
+			"entro": 0,
 			"goles": 0
 		},
 		"GOMEZ, Rubén Darío|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"GRACIANI, Alfredo Oscar|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 2
+			"goles": 1
 		},
 		"HRABINA, Enrique Oscar|1985|Boca Juniors": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"KRASOUSKI, Ariel José|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"OLARTICOECHEA, Julio Jorge|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 1
-		},
-		"PASSUCCI, Roberto Aníbal|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
-		"RAMIREZ, Denny Ernesto|1985|Boca Juniors": {
-			"pj": 1,
-			"titular": 1,
+		"PASSUCCI, Roberto Aníbal|1985|Boca Juniors": {
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"STAFUZA, Ivar Gerardo|1985|Boca Juniors": {
-			"pj": 4,
-			"titular": 1,
-			"entro": 3,
-			"goles": 0
-		},
-		"TAPIA, Carlos Daniel|1985|Boca Juniors": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"BARRIOS, Ramón Osvaldo|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 3,
-			"entro": 1,
-			"goles": 0
-		},
-		"CARRAZANA, Orlando Antonio|1985|Central Norte (Salta)": {
 			"pj": 2,
 			"titular": 0,
 			"entro": 2,
 			"goles": 0
 		},
-		"FAVRET, Rubén Omar|1985|Central Norte (Salta)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"FONTANA, Octavio Rolando|1985|Central Norte (Salta)": {
+		"TAPIA, Carlos Daniel|1985|Boca Juniors": {
 			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"GALVAN, Luis Adolfo|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"GODOY, Roberto Raúl|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"HAIRALA, Jorge Martín|1985|Central Norte (Salta)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"LUÑIZ, José Artemio|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 1,
-			"entro": 3,
-			"goles": 0
-		},
-		"MACAIONE, Octavio Farid|1985|Central Norte (Salta)": {
-			"pj": 3,
-			"titular": 3,
+			"titular": 2,
 			"entro": 0,
 			"goles": 1
-		},
-		"MALADOT, Walter Alfredo|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 2
-		},
-		"MARCHESE, Omar Angel|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"MOMPO, Gustavo Eugenio|1985|Central Norte (Salta)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"OCAÑO, Victorio Orlando|1985|Central Norte (Salta)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"Sergio Gustavo ARMENGOT DELLA GIUSTA|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"VIERA, Ramón|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 1
-		},
-		"ZURITA, Raúl Antonio|1985|Central Norte (Salta)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
 		},
 		"ABRAMOVICH, Luis Ernesto|1985|Chacarita Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"BENITEZ, Juan Carlos|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"BORRELLI, Enrique Ezequiel|1985|Chacarita Juniors": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"BOUZA, Rubén Alejandro|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"CANOVA, Alejandro Osvaldo|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -10757,12 +10379,6 @@
 			"entro": 1,
 			"goles": 0
 		},
-		"ESCUDERO, Sergio Ariel|1985|Chacarita Juniors": {
-			"pj": 3,
-			"titular": 1,
-			"entro": 2,
-			"goles": 0
-		},
 		"FILARDI, Sergio Héctor|1985|Chacarita Juniors": {
 			"pj": 1,
 			"titular": 0,
@@ -10770,39 +10386,33 @@
 			"goles": 0
 		},
 		"FONSECA GOMEZ, Oscar Alberto|1985|Chacarita Juniors": {
-			"pj": 2,
+			"pj": 1,
 			"titular": 1,
-			"entro": 1,
+			"entro": 0,
 			"goles": 0
 		},
 		"GASPARINI, Amadeo|1985|Chacarita Juniors": {
-			"pj": 4,
-			"titular": 3,
-			"entro": 1,
-			"goles": 1
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 0
 		},
 		"ITABEL, Leonardo Fabián|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"MARIONI, Roberto Gustavo|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"OLARAN, Carlos Isidro|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 1
-		},
-		"PEREYRA, Osvaldo Jorge|1985|Chacarita Juniors": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
 			"goles": 0
 		},
 		"PRONO, Carlos Enrique|1985|Chacarita Juniors": {
@@ -10811,261 +10421,87 @@
 			"entro": 1,
 			"goles": 0
 		},
-		"REVELEZ, Daniel Felipe|1985|Chacarita Juniors": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
 		"RODRIGUEZ, Guillermo|1985|Chacarita Juniors": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"YALVE, Gustavo Adrián|1985|Chacarita Juniors": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"ZIELINSKI, Ricardo Alberto|1985|Chacarita Juniors": {
-			"pj": 4,
-			"titular": 3,
-			"entro": 1,
-			"goles": 0
-		},
-		"CIFUENTES, Edgar Alberto|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"CORTES, Osvaldo|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"DAMIANO, Osvaldo Héctor|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"FERNANDEZ, Jorge Horacio|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"GINER, Jorge Luis|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 1
-		},
-		"ORTEGA, Héctor Alberto|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"PALERMO, Cayetano Néstor|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"PIZURICA, Horacio Gregorio|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"ROTA, Rubén Horacio|1985|Cipolletti": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"RUSSO, Carlos Gerardo|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"SOLARI GIL, Jorge Daniel|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"TORRES, Miguel Angel|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"YORNO, Arturo Marcelo|1985|Cipolletti": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"BEGUIRISTAIN, José Alberto|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"BIANCHI, Claudio José Marcelo|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"COSTANTINO, Daniel Alberto|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"DE PEDRO, José Federico|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"DELLARROCA, Oscar Alfredo|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"GASPANI, Marcelo Eder|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"KOHLI, Eduardo Nicolás|1985|Círculo Deportivo (N. Otamendi)": {
 			"pj": 1,
 			"titular": 0,
 			"entro": 1,
-			"goles": 0
-		},
-		"PALACIO CORRALES, José Ramón|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"PERISSE, Ernesto José María|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"RODRIGUEZ, Alberto Daniel|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"SURACE, Juan Carlos|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"TANUCCI, Rubén Alejandro|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"VERA, Mario Luis|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 1
-		},
-		"VIDELA, Edgar Alberto|1985|Círculo Deportivo (N. Otamendi)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
 			"goles": 0
 		},
 		"ACUÑA, Carlos Alberto|1985|Deportivo Español": {
-			"pj": 3,
+			"pj": 2,
 			"titular": 1,
-			"entro": 2,
+			"entro": 1,
 			"goles": 0
 		},
 		"CORREA, Luis Alberto|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"D'ANGELO, Norberto Horacio|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 1
 		},
 		"DIAZ, Clide Héctor|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"DONAIRES, Fernando Carlos|1985|Deportivo Español": {
-			"pj": 3,
-			"titular": 2,
-			"entro": 1,
-			"goles": 0
-		},
-		"IBARRA, Luis Orlando|1985|Deportivo Español": {
 			"pj": 2,
 			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
-		"MORENO, Luis Rodolfo|1985|Deportivo Español": {
-			"pj": 3,
-			"titular": 2,
+		"DONAIRES, Fernando Carlos|1985|Deportivo Español": {
+			"pj": 1,
+			"titular": 0,
 			"entro": 1,
-			"goles": 1
+			"goles": 0
+		},
+		"MORENO, Luis Rodolfo|1985|Deportivo Español": {
+			"pj": 1,
+			"titular": 0,
+			"entro": 1,
+			"goles": 0
 		},
 		"NIGRETTI, Claudio Javier|1985|Deportivo Español": {
-			"pj": 3,
+			"pj": 2,
 			"titular": 1,
-			"entro": 2,
-			"goles": 1
+			"entro": 1,
+			"goles": 0
 		},
 		"OJEDA, Lorenzo Ovidio|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"POGANY, Esteban Ernesto|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"RODRIGUEZ, José Luis|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 1
+			"goles": 0
 		},
 		"SASSONE, Néstor Aníbal|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11082,14 +10518,14 @@
 			"goles": 1
 		},
 		"ZARATE, Guillermo|1985|Deportivo Español": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"AGÜERO, Rubén José|1985|Estudiantes (LP)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11100,56 +10536,44 @@
 			"goles": 0
 		},
 		"CAMINO, Julián|1985|Estudiantes (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"CRAVIOTTO, Néstor Oscar|1985|Estudiantes (LP)": {
 			"pj": 2,
 			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"GUGNALI, Claudio Oscar|1985|Estudiantes (LP)": {
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 1
+		},
+		"HERRERA, Abel Ernesto|1985|Estudiantes (LP)": {
 			"pj": 3,
 			"titular": 3,
 			"entro": 0,
 			"goles": 1
 		},
-		"GURRIERI, Sergio Esteban|1985|Estudiantes (LP)": {
+		"HUSILLOS, Armando Mario|1985|Estudiantes (LP)": {
+			"pj": 3,
+			"titular": 3,
+			"entro": 0,
+			"goles": 0
+		},
+		"IGLESIAS, José Raúl|1985|Estudiantes (LP)": {
+			"pj": 3,
+			"titular": 3,
+			"entro": 0,
+			"goles": 1
+		},
+		"ISLAS, Luis Alberto|1985|Estudiantes (LP)": {
 			"pj": 1,
 			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
-		"HERRERA, Abel Ernesto|1985|Estudiantes (LP)": {
-			"pj": 6,
-			"titular": 6,
-			"entro": 0,
-			"goles": 1
-		},
-		"HUSILLOS, Armando Mario|1985|Estudiantes (LP)": {
-			"pj": 6,
-			"titular": 6,
-			"entro": 0,
-			"goles": 0
-		},
-		"IGLESIAS, José Raúl|1985|Estudiantes (LP)": {
-			"pj": 6,
-			"titular": 6,
-			"entro": 0,
-			"goles": 1
-		},
-		"ISLAS, Luis Alberto|1985|Estudiantes (LP)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
 		"ISSA, Hugo Omar|1985|Estudiantes (LP)": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11166,21 +10590,15 @@
 			"goles": 0
 		},
 		"LLANE, Alfredo Jorge|1985|Estudiantes (LP)": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
-		"PONCE, José Daniel|1985|Estudiantes (LP)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
 		"REZZA, Gustavo Alberto|1985|Estudiantes (LP)": {
-			"pj": 2,
+			"pj": 1,
 			"titular": 0,
-			"entro": 2,
+			"entro": 1,
 			"goles": 0
 		},
 		"RODRIGUEZ, Daniel Alfredo|1985|Estudiantes (LP)": {
@@ -11190,34 +10608,28 @@
 			"goles": 0
 		},
 		"RONCI, Angel|1985|Estudiantes (LP)": {
-			"pj": 4,
-			"titular": 0,
-			"entro": 4,
-			"goles": 0
-		},
-		"RUSSO, Miguel Angel|1985|Estudiantes (LP)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"TRAMA, Guillermo José|1985|Estudiantes (LP)": {
-			"pj": 6,
-			"titular": 5,
-			"entro": 1,
-			"goles": 2
-		},
-		"TROBBIANI, Marcelo Antonio|1985|Estudiantes (LP)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 1
-		},
-		"ARIAS, Daniel Ricardo|1985|Estudiantes (Río Cuarto)": {
 			"pj": 1,
 			"titular": 0,
 			"entro": 1,
 			"goles": 0
+		},
+		"RUSSO, Miguel Angel|1985|Estudiantes (LP)": {
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 0
+		},
+		"TRAMA, Guillermo José|1985|Estudiantes (LP)": {
+			"pj": 3,
+			"titular": 3,
+			"entro": 0,
+			"goles": 0
+		},
+		"TROBBIANI, Marcelo Antonio|1985|Estudiantes (LP)": {
+			"pj": 3,
+			"titular": 3,
+			"entro": 0,
+			"goles": 1
 		},
 		"BARTOLUCCI, Gustavo Pablo|1985|Estudiantes (Río Cuarto)": {
 			"pj": 2,
@@ -11238,56 +10650,56 @@
 			"goles": 0
 		},
 		"CARIAGA, Mario Enrique|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"CARRANZA, Luis Antonio|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"COLEONI, Sergio Daniel|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 2
 		},
 		"CORRO, Roberto Jaime|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"CREMA, Victor Hugo|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"FELIZZIA, Diego Raúl|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"MAGALLANES, Edgardo Gilberto|1985|Estudiantes (Río Cuarto)": {
-			"pj": 2,
-			"titular": 2,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"MENTIL, Mario Graciano|1985|Estudiantes (Río Cuarto)": {
-			"pj": 2,
-			"titular": 2,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"MOUZO, Roberto|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11297,51 +10709,45 @@
 			"entro": 0,
 			"goles": 0
 		},
-		"RODRIGUEZ, Jorge Adrián|1985|Estudiantes (Río Cuarto)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
 		"ROSANE, Carlos Alberto|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"TRUCCO, Carlos Leonel|1985|Estudiantes (Río Cuarto)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ACOSTA, Oscar Román|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
-			"entro": 0,
-			"goles": 0
-		},
-		"AGONIL, Oscar Américo|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 2,
-			"entro": 3,
-			"goles": 0
-		},
-		"ARREGUI, Carlos Alberto|1985|Ferro Carril Oeste": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BASIGALUP, Eduardo Esteban|1985|Ferro Carril Oeste": {
 			"pj": 2,
 			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
+		"TRUCCO, Carlos Leonel|1985|Estudiantes (Río Cuarto)": {
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 0
+		},
+		"ACOSTA, Oscar Román|1985|Ferro Carril Oeste": {
+			"pj": 4,
+			"titular": 4,
+			"entro": 0,
+			"goles": 0
+		},
+		"AGONIL, Oscar Américo|1985|Ferro Carril Oeste": {
+			"pj": 4,
+			"titular": 1,
+			"entro": 3,
+			"goles": 0
+		},
+		"ARREGUI, Carlos Alberto|1985|Ferro Carril Oeste": {
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 0
+		},
+		"BASIGALUP, Eduardo Esteban|1985|Ferro Carril Oeste": {
+			"pj": 1,
+			"titular": 1,
+			"entro": 0,
+			"goles": 0
+		},
 		"BRANDONI, Jorge Alberto|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11352,20 +10758,20 @@
 			"goles": 0
 		},
 		"CROCCO, Claudio|1985|Ferro Carril Oeste": {
-			"pj": 2,
+			"pj": 1,
 			"titular": 0,
-			"entro": 2,
+			"entro": 1,
 			"goles": 0
 		},
 		"CUPER, Héctor Raúl|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
 		"FANTAGUZZI, José Carlos|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 2
 		},
@@ -11375,15 +10781,9 @@
 			"entro": 3,
 			"goles": 0
 		},
-		"GARGINI, Roberto Walter|1985|Ferro Carril Oeste": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
 		"GARRE, Oscar Alfredo|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11394,14 +10794,14 @@
 			"goles": 0
 		},
 		"GONZALEZ, Esteban Fernando|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 1
 		},
 		"MARCHESINI, Victor Hugo|1985|Ferro Carril Oeste": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11417,411 +10817,39 @@
 			"entro": 0,
 			"goles": 0
 		},
-		"NOREMBERG, Hugo Mario|1985|Ferro Carril Oeste": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
 		"TURSI, José Alfredo|1985|Ferro Carril Oeste": {
 			"pj": 3,
 			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
-		"ANDRADA, Victor Hugo|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ARGÜESO, Claudio Ezequiel|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BASTIA, Omar Alberto|1985|Gimnasia y Esg. (LP)": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"CARRIO, Carlos Alberto|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"FLORES, Angel Ismael|1985|Gimnasia y Esg. (LP)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"INGRAO, Osvaldo Rubén|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"KUZEMKA, Ricardo Daniel|1985|Gimnasia y Esg. (LP)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"LUQUEZ, Luis Rogelio|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"OTERMIN, Claudio Fabián|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 2,
-			"entro": 1,
-			"goles": 0
-		},
-		"PEDRAZZI, Gabriel Pierino|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"PIGHIN, Daniel Guadalupe|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"TEMPESTA, Osvaldo Darío|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"TOLEDO, Norberto Hugo|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 1,
-			"entro": 2,
-			"goles": 1
-		},
-		"VARGAS, Osvaldo Daniel|1985|Gimnasia y Esg. (LP)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"ALDERETE, Pablo Marcelo|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"ALFONSO, José Osvaldo|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"ARCE, Julio Luis|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"BRIÑOCOLI, Roque Victor|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"DIAZ CESPEDES, Adolfo Miguel Angel|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"DOMINGUEZ, Andrés|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"FERREYRA, Juan Carlos|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"GONZALEZ, Antonio Vidal|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"LABARONI, Darío Alberto|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"MEAURIO, Eulalio|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MOULIA, Eduardo Héctor|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"NOGUERA, Rubén César|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"ORTIZ, Pablo Rubén Enrique|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"VILLALBA, Daniel Rogelio|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"VILLARREAL, José Edmundo|1985|Guaraní Antonio Franco": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"YEGROS, Rubén Darío|1985|Guaraní Antonio Franco": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"ANGELETTI, Christian Juan|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ARBELO, Jorge Omar|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BAGLIONI, Raúl Oscar|1985|Huracán": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"BELTRAN, Angel Roberto|1985|Huracán": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"BOTTARI, Marcelo Jorge|1985|Huracán": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"CANDEDO, Néstor Jorge|1985|Huracán": {
-			"pj": 3,
-			"titular": 1,
-			"entro": 2,
-			"goles": 1
-		},
-		"DI LUCA, Néstor Rubén|1985|Huracán": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"GARCIA, Claudio Omar|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"GAY, Carlos Alfredo|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"JANIN, Adrián Eduardo|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"JANIN, Marcelo Daniel|1985|Huracán": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MORRESI, Claudio Alberto|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"RAFFAELLI, Rodolfo Luis|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"RAMIREZ, Hugo Isaac|1985|Huracán": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"SANCHEZ, Juan Amador|1985|Huracán": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"TORINO, Carlos Osvaldo|1985|Huracán": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"BACHINO, Marcelo Fabián|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 2
-		},
-		"BERTA, José Orlando|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BLANCO, Marcelino|1985|Huracán Las Heras": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"BORDON, Miguel Angel|1985|Huracán Las Heras": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"BRAVO, José Alberto|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"CHAVERO, Roberto Pascual|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ESPINOZA, Aldo Roque|1985|Huracán Las Heras": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"GALAN, Luis Humberto|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"GOMEZ, Rubén Ariel|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"GUIRADO, Guillermo Antonio|1985|Huracán Las Heras": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 1
-		},
-		"LUCERO, Ricardo Raúl|1985|Huracán Las Heras": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"MAS, Oscar|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"MOYANO, Mario Rubén|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 2
-		},
-		"PROSTAMO, Ricardo Domingo|1985|Huracán Las Heras": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"BARBERON, Alejandro Esteban|1985|Independiente": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
 		"BOCHINI, Ricardo Enrique|1985|Independiente": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 1
 		},
 		"BURRUCHAGA, Jorge Luis|1985|Independiente": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"CLARA, Jorge Luis|1985|Independiente": {
-			"pj": 3,
+			"pj": 2,
 			"titular": 2,
-			"entro": 1,
+			"entro": 0,
 			"goles": 1
 		},
 		"CLAUSEN, Néstor Rolando|1985|Independiente": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"ENRIQUE, Carlos Alberto|1985|Independiente": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
@@ -11832,428 +10860,134 @@
 			"goles": 0
 		},
 		"GIUSTI, Ricardo Omar|1985|Independiente": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"GOYEN, Carlos Mario|1985|Independiente": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"MARANGONI, Claudio Oscar|1985|Independiente": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"MERLINI, Sergio César|1985|Independiente": {
-			"pj": 6,
-			"titular": 3,
+			"pj": 3,
+			"titular": 0,
 			"entro": 3,
 			"goles": 0
 		},
-		"MONZON, Pedro Damián|1985|Independiente": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
 		"PERCUDANI, José Alberto|1985|Independiente": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 3
 		},
 		"REINOSO, Gerardo Manuel|1985|Independiente": {
-			"pj": 6,
-			"titular": 3,
-			"entro": 3,
+			"pj": 3,
+			"titular": 2,
+			"entro": 1,
 			"goles": 1
 		},
-		"RIOS, Guillermo Daniel|1985|Independiente": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
 		"TROSSERO, Enzo Héctor|1985|Independiente": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"VILLAVERDE, Hugo Eduardo|1985|Independiente": {
-			"pj": 6,
-			"titular": 6,
-			"entro": 0,
-			"goles": 0
-		},
-		"WIKTOR, Ariel Adalberto|1985|Independiente": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"ALBARRACIN, Raúl Celso|1985|Instituto (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"BELTRAN, Alberto|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 3,
-			"entro": 1,
-			"goles": 1
-		},
-		"BENITEZ, Arsenio Ramón|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"CORTEZ, Mario Alberto|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"DERTYCIA, Oscar Alberto|1985|Instituto (Córdoba)": {
 			"pj": 3,
 			"titular": 3,
-			"entro": 0,
-			"goles": 2
-		},
-		"FERRERO, Ricardo José|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"GONZALEZ, Sergio Nelson|1985|Instituto (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"GUTIERREZ, Dionisio Néstor|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"MATTEI, Osvaldo Renato|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 1,
-			"entro": 3,
-			"goles": 1
-		},
-		"MORALEJO, Abel Rolando|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"NIETO, Enrique Roberto|1985|Instituto (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"RENTERA, Ricardo Nicolás|1985|Instituto (Córdoba)": {
-			"pj": 3,
-			"titular": 0,
-			"entro": 3,
-			"goles": 0
-		},
-		"RODRIGUEZ, Miguel Angel|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 1
-		},
-		"RODRIGUEZ, Rodolfo César|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 1
-		},
-		"ROSAS, Carlos Ramón|1985|Instituto (Córdoba)": {
-			"pj": 4,
-			"titular": 3,
-			"entro": 1,
-			"goles": 1
-		},
-		"SANCHEZ, Pedro|1985|Instituto (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"BON, Julio César|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"CEBALLOS, Rubén Salvador|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"GIULIANI, Darío Alfredo|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"MALLEA, Roberto Narciso|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MANZANARES, Jorge Carlos|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MUÑOZ, Jorge Antonio|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"PELLETANT, David Nolberto|1985|Juventud Alianza (San Juan)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"PEREYRA, Jorge Raimundo|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"PIOZZI, Hubert Armando|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"RAPETTI, Henry Adrián|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"RIVEROS, Héctor Eduardo|1985|Juventud Alianza (San Juan)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"RODRIGUEZ, Aldo Guillermo|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 2
-		},
-		"TORLETTI, Juan Andrés|1985|Juventud Alianza (San Juan)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"AVALOS, Hugo César|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"AYBAR, Victor Armando|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"BALMACEDA, Sergio Humberto|1985|Juventud Antoniana": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"FLORES, Luis Victor|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"FUILLERAT, Edgardo José|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"GARCIA, José Omar|1985|Juventud Antoniana": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"GARNICA, Rodolfo|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"GONZALEZ, Miguel Ernesto|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"LASSARO, Walter Ariel|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"LEZCANO, Juan Ernesto|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"LOPEZ, Héctor Francisco|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"MAGGIO, Osvaldo Pedro|1985|Juventud Antoniana": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"QUINTEROS, Omar Roberto|1985|Juventud Antoniana": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"RIGGIO, Alfredo Victor|1985|Juventud Antoniana": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"RIVERO, Luis Alberto|1985|Juventud Antoniana": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"TELONI, Sergio Rubén|1985|Juventud Antoniana": {
-			"pj": 1,
-			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"ALMIRON, Sergio Omar|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
-			"goles": 4
+			"goles": 2
 		},
 		"BASUALDO, Fabián Armando|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"BIANCO, José María|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 6,
-			"entro": 1,
+			"pj": 3,
+			"titular": 3,
+			"entro": 0,
 			"goles": 0
 		},
 		"CIRAOLO, Rubén Darío|1985|Newell's Old Boys": {
-			"pj": 6,
+			"pj": 3,
 			"titular": 2,
-			"entro": 4,
+			"entro": 1,
 			"goles": 0
 		},
 		"COZZONI, Ariel Osvaldo|1985|Newell's Old Boys": {
-			"pj": 4,
-			"titular": 2,
-			"entro": 2,
-			"goles": 1
+			"pj": 1,
+			"titular": 0,
+			"entro": 1,
+			"goles": 0
 		},
 		"DEZOTTI, Gustavo Abel|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 7,
-			"entro": 0,
-			"goles": 2
-		},
-		"GIOVAGNOLI, Dalcio Victor|1985|Newell's Old Boys": {
 			"pj": 3,
 			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"GIOVAGNOLI, Sergio Adolfo|1985|Newell's Old Boys": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"LLOP, Juan Manuel|1985|Newell's Old Boys": {
-			"pj": 6,
-			"titular": 4,
+			"pj": 2,
+			"titular": 0,
 			"entro": 2,
 			"goles": 0
 		},
 		"MACAT, Carlos Alberto|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"MARTINO, Gerardo Daniel|1985|Newell's Old Boys": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"PAOLOROSSI, Ariel Alberto|1985|Newell's Old Boys": {
-			"pj": 5,
-			"titular": 1,
-			"entro": 4,
+			"pj": 2,
+			"titular": 0,
+			"entro": 2,
 			"goles": 1
 		},
 		"ROSSI, Juan José|1985|Newell's Old Boys": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"SCOPONI, Norberto Hugo|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"THEILER, Jorge Walter|1985|Newell's Old Boys": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12263,245 +10997,65 @@
 			"entro": 0,
 			"goles": 0
 		},
-		"VIGLIONE, Roberto Cristóbal|1985|Newell's Old Boys": {
-			"pj": 3,
-			"titular": 2,
-			"entro": 1,
-			"goles": 0
-		},
-		"ALFARO MORENO, Carlos Alejandro|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"AVALOS, Jorge Luis|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BELLINI, Felipe Adrián|1985|Platense": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
-		"BIASUTTO, Carlos Angel|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BUFARINI, Sergio Antonio|1985|Platense": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"DE SANTO, Germán Fernando|1985|Platense": {
-			"pj": 3,
-			"titular": 0,
-			"entro": 3,
-			"goles": 0
-		},
-		"GIUNTA, Blas Armando|1985|Platense": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"JUAREZ, Miguel Angel|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"NANNINI, Alejandro Gabriel|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"OVANDO, Mario Héctor|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ROLDAN, Ricardo Aniceto|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"ROMERO, César Aníbal|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"SCIGLIANO, Osvaldo Rubén|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"VISCOVICH, Claudio Juan|1985|Platense": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BRAVO, Humberto Rafael|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"DEL MUL, Lucio Román|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"FERREYRA, Victor Hugo|1985|Racing (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 1
-		},
-		"HERRERA, Héctor Florencio|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"MALDONADO, Héctor Eduardo|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MALDONADO, Jorge Eduardo|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"MONDADORI, Carlos Antonio|1985|Racing (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"NORIEGA, Pascual Alfredo|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 1
-		},
-		"OZAN, Américo Siviardo|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"QUIÑONES, Marcelo Daniel|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"RAMIREZ, Rubén Eduardo|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"RUTAR, Miguel Angel|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
-			"goles": 0
-		},
-		"SALOMON, Ricardo Ernesto|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"VIVANCO, Enrique Rodolfo|1985|Racing (Córdoba)": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
 		"ARMENDARIZ, Marcelo|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"ARMENDARIZ, Néstor José|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
-		"CASADO, Ricardo Javier|1985|Ramón Santamarina": {
+		"CHEILES, Manuel Alberto|1985|Ramón Santamarina": {
 			"pj": 1,
 			"titular": 0,
 			"entro": 1,
 			"goles": 0
 		},
-		"CHEILES, Manuel Alberto|1985|Ramón Santamarina": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
 		"CONTI, Rubén Alberto|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"CORIA, Abel Aníbal|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"DUCCA, José Luis|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"ERVITI, Rodolfo Javier|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 2,
+			"pj": 2,
+			"titular": 1,
 			"entro": 1,
 			"goles": 0
 		},
 		"GAUNA, Juan Pedro|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 1
 		},
 		"LACAVA SCHELL, Hugo Nelson|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"PORTUGAL, Atilio Gustavo|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 2
+			"goles": 1
 		},
 		"PUGGIONI, Fernando José|1985|Ramón Santamarina": {
 			"pj": 1,
@@ -12510,14 +11064,14 @@
 			"goles": 1
 		},
 		"SOLIMANTO, José Alberto|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"SOMMI, Raúl Ricardo|1985|Ramón Santamarina": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12528,22 +11082,22 @@
 			"goles": 0
 		},
 		"ALFARO, Raúl Roque|1985|River Plate": {
-			"pj": 8,
-			"titular": 6,
+			"pj": 4,
+			"titular": 2,
 			"entro": 2,
-			"goles": 1
+			"goles": 0
 		},
 		"ALONSO, Norberto Osvaldo|1985|River Plate": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 1
 		},
 		"AMUCHASTEGUI, Luis Antonio|1985|River Plate": {
-			"pj": 8,
-			"titular": 8,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
-			"goles": 7
+			"goles": 3
 		},
 		"BERRUETA, Carlos Ernesto|1985|River Plate": {
 			"pj": 1,
@@ -12552,62 +11106,50 @@
 			"goles": 0
 		},
 		"BORELLI, Jorge Horacio|1985|River Plate": {
-			"pj": 8,
-			"titular": 8,
-			"entro": 0,
-			"goles": 0
-		},
-		"ENRIQUE, Héctor Adolfo|1985|River Plate": {
-			"pj": 8,
-			"titular": 8,
-			"entro": 0,
-			"goles": 0
-		},
-		"FRANCESCOLI, Enzo|1985|River Plate": {
-			"pj": 5,
-			"titular": 5,
-			"entro": 0,
-			"goles": 3
-		},
-		"GALLEGO, Américo Rubén|1985|River Plate": {
-			"pj": 7,
-			"titular": 7,
-			"entro": 0,
-			"goles": 0
-		},
-		"GARECA, Ricardo Alberto|1985|River Plate": {
-			"pj": 5,
-			"titular": 5,
-			"entro": 0,
-			"goles": 3
-		},
-		"GORDILLO, Jorge Manuel|1985|River Plate": {
 			"pj": 4,
 			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
-		"GOROSITO, Néstor Raúl|1985|River Plate": {
-			"pj": 6,
-			"titular": 0,
-			"entro": 6,
-			"goles": 0
-		},
-		"MONTENEGRO, Alejandro Alfredo|1985|River Plate": {
-			"pj": 8,
-			"titular": 8,
+		"ENRIQUE, Héctor Adolfo|1985|River Plate": {
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
-		"PICCOLI, Néstor Omar|1985|River Plate": {
+		"FRANCESCOLI, Enzo|1985|River Plate": {
+			"pj": 1,
+			"titular": 1,
+			"entro": 0,
+			"goles": 0
+		},
+		"GALLEGO, Américo Rubén|1985|River Plate": {
+			"pj": 3,
+			"titular": 3,
+			"entro": 0,
+			"goles": 0
+		},
+		"GARECA, Ricardo Alberto|1985|River Plate": {
+			"pj": 4,
+			"titular": 4,
+			"entro": 0,
+			"goles": 3
+		},
+		"GOROSITO, Néstor Raúl|1985|River Plate": {
 			"pj": 3,
 			"titular": 0,
 			"entro": 3,
 			"goles": 0
 		},
+		"MONTENEGRO, Alejandro Alfredo|1985|River Plate": {
+			"pj": 4,
+			"titular": 4,
+			"entro": 0,
+			"goles": 0
+		},
 		"PUMPIDO, Nery Alberto|1985|River Plate": {
-			"pj": 8,
-			"titular": 8,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12618,62 +11160,50 @@
 			"goles": 0
 		},
 		"RUGGERI, Oscar Alfredo|1985|River Plate": {
-			"pj": 8,
-			"titular": 8,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
 		"SAPORITI, Eduardo Omar|1985|River Plate": {
-			"pj": 5,
+			"pj": 4,
 			"titular": 4,
-			"entro": 1,
+			"entro": 0,
 			"goles": 0
 		},
 		"VILLAZAN, Jorge|1985|River Plate": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 1
 		},
 		"ALUL, José Eduardo|1985|San Lorenzo": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"BIAIN, Osvaldo René|1985|San Lorenzo": {
 			"pj": 2,
 			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"CHILAVERT, José Luis Félix|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
-		"COUDANNES, Jorge Pedro|1985|San Lorenzo": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
 		"CRESPIN, Juan Antonio|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"ESPINDOLA, Silvano Francisco|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 2
+			"goles": 1
 		},
 		"GARCIA, Jorge Alberto|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12684,50 +11214,44 @@
 			"goles": 0
 		},
 		"HIGUAIN, Jorge Nicolás|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"INSUA, Rubén Darío|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 1
 		},
 		"MADELON, Leonardo Carol|1985|San Lorenzo": {
-			"pj": 3,
+			"pj": 1,
 			"titular": 1,
-			"entro": 2,
-			"goles": 0
-		},
-		"MALVAREZ, Luis Enrique|1985|San Lorenzo": {
-			"pj": 2,
-			"titular": 1,
-			"entro": 1,
+			"entro": 0,
 			"goles": 0
 		},
 		"NAVARRO, Rubens Enrique|1985|San Lorenzo": {
-			"pj": 3,
-			"titular": 2,
+			"pj": 2,
+			"titular": 1,
 			"entro": 1,
 			"goles": 0
 		},
 		"PERAZZO, Walter Osvaldo|1985|San Lorenzo": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
-			"goles": 2
+			"goles": 0
 		},
 		"QUINTEROS, Armando Ignacio|1985|San Lorenzo": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
 		"RINALDI, Jorge Roberto|1985|San Lorenzo": {
-			"pj": 2,
-			"titular": 2,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12738,57 +11262,51 @@
 			"goles": 0
 		},
 		"BARTOLOMEI, César León|1985|San Martín (Tucumán)": {
-			"pj": 2,
-			"titular": 1,
+			"pj": 1,
+			"titular": 0,
 			"entro": 1,
 			"goles": 0
 		},
 		"CEJAS, Héctor Guillermo|1985|San Martín (Tucumán)": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"DIAZ, Carlos Guillermo|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
-		"ESCOTORIN, René Octavio|1985|San Martín (Tucumán)": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
 		"GUILLEN, Francisco Eduardo|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"GUTIERREZ, Humberto Daniel|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 2
 		},
 		"JUAREZ, Alfredo Santiago|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"MARTINEZ, Roque Ricardo|1985|San Martín (Tucumán)": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"MONTEROS, Pedro Arturo|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 3,
-			"entro": 2,
+			"pj": 3,
+			"titular": 2,
+			"entro": 1,
 			"goles": 0
 		},
 		"MURILLO, José Raúl|1985|San Martín (Tucumán)": {
@@ -12798,14 +11316,14 @@
 			"goles": 0
 		},
 		"NORIEGA, José Humberto|1985|San Martín (Tucumán)": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"ROBLES, Pedro Pablo|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 1
 		},
@@ -12816,56 +11334,44 @@
 			"goles": 0
 		},
 		"ROMAN, José Luis|1985|San Martín (Tucumán)": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 1
 		},
 		"TORALES, Juan Carlos|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"TROITIÑO, Ricardo Luis|1985|San Martín (Tucumán)": {
-			"pj": 5,
-			"titular": 5,
-			"entro": 0,
-			"goles": 0
-		},
-		"ARZUBIALDE, Héctor Carlos|1985|Talleres (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
+			"pj": 3,
+			"titular": 3,
 			"entro": 0,
 			"goles": 0
 		},
 		"BALEY, Héctor Rodolfo|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"BECCERICA, Omar José|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"BEVILACQUA, Mario Eduardo|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
-		"BOGADO, Juan José|1985|Talleres (Córdoba)": {
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0
-		},
 		"BUSTOS, Daniel Enrique|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12876,14 +11382,14 @@
 			"goles": 0
 		},
 		"CHAZARRETA, Héctor Alberto|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"MAGALLANES, Pedro Remigio|1985|Talleres (Córdoba)": {
-			"pj": 2,
-			"titular": 2,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12900,8 +11406,8 @@
 			"goles": 1
 		},
 		"OVIEDO, Miguel Angel|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12912,8 +11418,8 @@
 			"goles": 1
 		},
 		"RIQUELME, Daniel Osvaldo|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -12923,147 +11429,33 @@
 			"entro": 1,
 			"goles": 0
 		},
-		"TEDINI, Oscar Roberto|1985|Talleres (Córdoba)": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
 		"VALENCIA, Daniel José|1985|Talleres (Córdoba)": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"AGUILAR, Oscar Alberto|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"BALLEJO, Miguel|1985|Temperley": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 2
-		},
-		"BARRELLA, José Antonio|1985|Temperley": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"COMMIDARI, Hugo Alberto|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"CRAGNO, Jorge Raúl|1985|Temperley": {
-			"pj": 3,
-			"titular": 2,
-			"entro": 1,
-			"goles": 0
-		},
-		"CUSTODIO MENDES, Adriano Tomás|1985|Temperley": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 1
-		},
-		"ERBA, Roque|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"ERBIN, Pablo Carlos|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 1
-		},
-		"FINAROLLI, Mario|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 2
-		},
-		"GUAITA, Christian Santiago María|1985|Temperley": {
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0
-		},
-		"MASOTTO, Eduardo Andrés|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 0
-		},
-		"MORIS, Oscar Alfredo|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
-			"entro": 0,
-			"goles": 2
-		},
-		"OUDOUKIAN, Walter Javier|1985|Temperley": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"RENDON, José Claudio|1985|Temperley": {
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"VALENTE, Saverio|1985|Temperley": {
-			"pj": 3,
-			"titular": 0,
-			"entro": 3,
-			"goles": 1
-		},
-		"VARGAS, Héctor|1985|Temperley": {
 			"pj": 2,
 			"titular": 2,
-			"entro": 0,
-			"goles": 0
-		},
-		"VILLALBA, Bernardo Ramón|1985|Temperley": {
-			"pj": 4,
-			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
 		"ABDENEVE, Luis Ramón|1985|Unión": {
-			"pj": 3,
-			"titular": 2,
-			"entro": 1,
-			"goles": 0
-		},
-		"ALI, Fernando Husef|1985|Unión": {
-			"pj": 5,
-			"titular": 4,
-			"entro": 1,
-			"goles": 2
-		},
-		"CAPOCETTI, Marcos Alberto|1985|Unión": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
-		"CARABELLI, Abelardo Osmar|1985|Unión": {
+		"ALI, Fernando Husef|1985|Unión": {
+			"pj": 2,
+			"titular": 1,
+			"entro": 1,
+			"goles": 1
+		},
+		"CAPOCETTI, Marcos Alberto|1985|Unión": {
 			"pj": 2,
 			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"CARDENAS, Pablo de las Mercedes|1985|Unión": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -13074,38 +11466,32 @@
 			"goles": 0
 		},
 		"COMAS, Juan Ramón|1985|Unión": {
-			"pj": 4,
-			"titular": 2,
-			"entro": 2,
-			"goles": 2
-		},
-		"ESCUDERO, Osvaldo Salvador|1985|Unión": {
-			"pj": 5,
-			"titular": 5,
-			"entro": 0,
-			"goles": 0
-		},
-		"FRANCO, Roberto Ramón|1985|Unión": {
-			"pj": 2,
+			"pj": 1,
 			"titular": 0,
-			"entro": 2,
-			"goles": 0
-		},
-		"FREYRE, Celso Antonio|1985|Unión": {
-			"pj": 2,
-			"titular": 1,
 			"entro": 1,
 			"goles": 0
 		},
+		"ESCUDERO, Osvaldo Salvador|1985|Unión": {
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 0
+		},
+		"FREYRE, Celso Antonio|1985|Unión": {
+			"pj": 1,
+			"titular": 1,
+			"entro": 0,
+			"goles": 0
+		},
 		"GUTIERREZ, Jorge Julio|1985|Unión": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"JIMENEZ, Julio César|1985|Unión": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 1,
+			"titular": 1,
 			"entro": 0,
 			"goles": 0
 		},
@@ -13116,26 +11502,14 @@
 			"goles": 0
 		},
 		"LOPEZ, Carlos Zacarías|1985|Unión": {
-			"pj": 4,
-			"titular": 4,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
 		"LOPEZ, Hugo Ismael|1985|Unión": {
-			"pj": 5,
-			"titular": 4,
-			"entro": 1,
-			"goles": 0
-		},
-		"MORON, José Daniel|1985|Unión": {
-			"pj": 3,
-			"titular": 3,
-			"entro": 0,
-			"goles": 0
-		},
-		"OTAOLA, Raúl Orlando|1985|Unión": {
-			"pj": 3,
-			"titular": 3,
+			"pj": 2,
+			"titular": 2,
 			"entro": 0,
 			"goles": 0
 		},
@@ -13158,32 +11532,32 @@
 			"goles": 0
 		},
 		"BUJEDO, Juan Carlos|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
 			"goles": 0
 		},
 		"COLOCCINI, Osvaldo Inre|1985|Vélez Sarsfield": {
-			"pj": 5,
-			"titular": 5,
+			"pj": 4,
+			"titular": 4,
 			"entro": 0,
 			"goles": 0
 		},
 		"COMAS, Jorge Alberto|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
-			"goles": 9
+			"goles": 8
 		},
 		"CUCIUFFO, José Luis|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
 			"goles": 1
 		},
 		"FREN, Carlos Guillermo|1985|Vélez Sarsfield": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 6,
+			"titular": 6,
 			"entro": 0,
 			"goles": 0
 		},
@@ -13194,22 +11568,22 @@
 			"goles": 2
 		},
 		"GISSI, Oscar Antonio|1985|Vélez Sarsfield": {
-			"pj": 6,
+			"pj": 5,
 			"titular": 4,
-			"entro": 2,
+			"entro": 1,
 			"goles": 0
 		},
 		"HERNANDEZ, Eduardo Daniel|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
 			"goles": 0
 		},
 		"LARRAQUY, Pedro|1985|Vélez Sarsfield": {
-			"pj": 6,
-			"titular": 6,
+			"pj": 5,
+			"titular": 5,
 			"entro": 0,
-			"goles": 2
+			"goles": 1
 		},
 		"LOPEZ, Héctor Walter Juan|1985|Vélez Sarsfield": {
 			"pj": 1,
@@ -13218,8 +11592,8 @@
 			"goles": 0
 		},
 		"LUCCA, Mario Bruno|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
 			"goles": 0
 		},
@@ -13230,27 +11604,27 @@
 			"goles": 0
 		},
 		"MEZA, Juan José|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
 			"goles": 1
 		},
 		"NAVARRO MONTOYA, Carlos Fernando|1985|Vélez Sarsfield": {
-			"pj": 9,
-			"titular": 9,
+			"pj": 8,
+			"titular": 8,
 			"entro": 0,
 			"goles": 0
 		},
 		"VANEMERAK, Mario Alberto|1985|Vélez Sarsfield": {
-			"pj": 7,
-			"titular": 7,
+			"pj": 6,
+			"titular": 6,
 			"entro": 0,
 			"goles": 0
 		},
 		"VAZQUEZ, Fabián Alberto|1985|Vélez Sarsfield": {
-			"pj": 7,
+			"pj": 6,
 			"titular": 0,
-			"entro": 7,
+			"entro": 6,
 			"goles": 0
 		},
 		"ALFARO MORENO, Carlos Alejandro|1987|Platense": {
