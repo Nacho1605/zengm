@@ -1006,7 +1006,13 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
       lo que pasa cuenta la mitad, también en playoffs), en
       `conversion/escala.ts`; sin las variables, como antes; borradores A
       (reales, techo 50) y B (reales, gol −10 %, techo 55) en la bitácora
-      del 13/12;
+      del 13/12; con `PARTIDOS=reales`, las eliminatorias, finales y
+      desempates de 1967-1989 salen de la temporada regular
+      (`python3 -I tools/argentina/fuera-de-tabla.py PARTE2.xlsx PARTE3.xlsx
+      data/argentina/historicos/fuera-de-tabla.json`, con las formaciones; los
+      playoffs los juegan los mismos) y ningún jugador pasa los partidos de
+      la tabla de su club; C (gol −15 %, techo 45) y D (gol −20 %, techo 50),
+      también en la bitácora del 13/12;
     - partidos ×43/34 (hasta 43; el usuario lo confirmó el 03/12: "mantenemos
       los partidos y titulares multiplicados por 1,26"); desde la v3.4, si
       llegan al tope, los goles bajan en la misma proporción (el promedio

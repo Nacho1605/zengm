@@ -430,6 +430,82 @@ for (const h of historicos) {
 	}
 }
 
+// Partidos de la tabla (13/12/2026, con PARTIDOS=reales; el usuario: "en 648
+// temporadas un jugador figura con más partidos que la tabla de su club: eso
+// sí es un error"). La temporada regular de cada jugador, con los partidos que
+// cuenta la tabla de su club:
+// - 1967-1989: se restan las eliminatorias, finales y desempates de los
+//   campeonatos, con quién los jugó y quién hizo los goles
+//   (historicos/fuera-de-tabla.json, de tools/argentina/fuera-de-tabla.py con
+//   las formaciones de la parte 3);
+// - todos los años: si todavía pasa los partidos de la tabla de su club (los
+//   desempates de 1931-1966, de los que no hay formaciones), los de la tabla;
+//   los goles, los mismos.
+// Después de los premios y del OVR (que no cambian) y antes de las
+// asistencias y los goles efectivos.
+if (CONFIG_PARTIDOS.reales) {
+	const FUERA: Record<string, { pj: number; titular: number; entro: number; goles: number }> = JSON.parse(
+		readFileSync(new URL("historicos/fuera-de-tabla.json", dir), "utf8"),
+	).filas;
+	const gpTabla = new Map<string, number>();
+	for (const archivo of readdirSync(new URL("tablas-historicas/", dir)).filter((x) => /^\d{4}\.json$/.test(x))) {
+		const t = JSON.parse(readFileSync(new URL(`tablas-historicas/${archivo}`, dir), "utf8"));
+		if (t.temporada > 1989) {
+			continue;
+		}
+		for (const torneo of t.torneos ?? [{ filas: t.filas }]) {
+			for (const fila of torneo.filas) {
+				const k = `${fila.abbrev}|${t.temporada}`;
+				gpTabla.set(k, (gpTabla.get(k) ?? 0) + fila.general.pj);
+			}
+		}
+	}
+	const usadas = new Set<string>();
+	let restadas = 0;
+	let partidosRestados = 0;
+	let golesRestados = 0;
+	let negativas = 0;
+	let aCero = 0;
+	const topadas: string[] = [];
+	for (const h of historicos) {
+		for (const f of h.e.carrera) {
+			// Lo del anuario, con esos partidos: lo usan los playoffs (abajo)
+			f.anuarioTotal = { pj: f.pj, titular: f.titular, entro: f.entro, goles: f.goles };
+			const k = `${h.e.anuario}|${f.temporada}|${f.clubAnuario}`;
+			const x = FUERA[k];
+			if (x) {
+				usadas.add(k);
+				restadas += 1;
+				const pj = f.pj - x.pj;
+				if (pj < 0 || f.titular - x.titular < 0) {
+					negativas += 1;
+				}
+				partidosRestados += Math.min(x.pj, f.pj);
+				golesRestados += Math.min(x.goles, f.goles);
+				if (f.pj > 0 && pj <= 0) {
+					aCero += 1;
+				}
+				f.pj = Math.max(pj, 0);
+				f.titular = Math.min(Math.max(f.titular - x.titular, 0), f.pj);
+				f.entro = f.pj - f.titular;
+				f.goles = Math.max(f.goles - x.goles, 0);
+			}
+			const tabla = gpTabla.get(`${f.club}|${f.temporada}`);
+			if (tabla !== undefined && f.pj > tabla) {
+				topadas.push(`${h.nombre} ${f.temporada} ${f.club} ${f.pj} → ${tabla}`);
+				f.pj = tabla;
+				f.titular = Math.min(f.titular, tabla);
+				f.entro = f.pj - f.titular;
+			}
+		}
+	}
+	const sinUsar = Object.keys(FUERA).filter((k) => !usadas.has(k));
+	const todoCero = historicos.filter((h) => h.e.carrera.length > 0 && h.e.carrera.every((f: any) => f.pj === 0)).map((h) => `${h.nombre} (${h.nac})`);
+	console.log(
+		`Partidos de la tabla: ${restadas} temporadas con eliminatorias, finales o desempates de 1967-1989 restados (${partidosRestados} partidos y ${golesRestados} goles; ${negativas} con menos partidos en el anuario que en las formaciones, en 0; ${aCero} temporadas que quedan en 0 partidos, de ${todoCero.length} jugadores que solo jugaron esos partidos: ${todoCero.slice(0, 12).join(", ")}${todoCero.length > 12 ? "..." : ""}); ${sinUsar.length} filas de fuera-de-tabla.json sin jugador en las tandas (${sinUsar.slice(0, 8).join("; ")}${sinUsar.length > 8 ? "..." : ""}); ${topadas.length} con más partidos que la tabla de su club, llevadas a los de la tabla: ${topadas.join("; ")}`,
+	);
+}
+
 // Asistencias (desde la v3.5.6, conversion/asistencias-historicas.ts): los
 // pases de gol reales en 1932-1966, estimadas por puesto y goles en 1967-1989
 const PASES: Record<string, number> = JSON.parse(readFileSync(new URL("historicos/pases-de-gol-1932-1966.json", dir), "utf8")).pases;
@@ -777,6 +853,8 @@ let repetidos = 0;
 const jugadorDe = new Map<any, any>();
 // Lo que necesitan los playoffs de 1931-1989 (abajo): puesto, ratings, rasgo
 // aéreo y semilla de cada jugador
+// La fila de carrera de cada fila de temporada regular (13/12/2026)
+const carreraDeFila = new WeakMap<any, any>();
 const paraPlayoffs = new Map<any, { posEn: (s: number) => string; ratingsDe: (s: number) => any; aereo: number; semilla: string }>();
 const creadosPids = new Set<number>();
 let creados = 0;
@@ -1020,13 +1098,21 @@ for (const { jugadores } of enOrden) {
 		// estadísticas, pero sí el club en la de ratings)
 		e.carrera.forEach((f: any, i: number) => {
 			if (f.pj === 0) {
-				const otra = p.stats.find((x: any) => x !== null);
+				// (13/12/2026, con PARTIDOS=reales: el que solo jugó eliminatorias,
+				// finales o desempates queda con todas sus temporadas en 0; la
+				// forma de la fila, de una temporada armada con un partido)
+				const otra =
+					p.stats.find((x: any) => x !== null) ??
+					completarTemporada(posEn(f.temporada), { gp: 1, pts: 0 }, ratingsDe(f.temporada), `${semillaNombre}|${f.temporada}|${f.club}`, {
+						historico: { aereo: 1 },
+					});
 				const cero: any = {};
 				for (const k of Object.keys(otra)) {
 					cero[k] = typeof otra[k] === "number" ? 0 : otra[k];
 				}
 				Object.assign(cero, { playoffs: false, season: f.temporada, tid: tidDe(f.club) });
 				p.stats[i] = cero;
+				carreraDeFila.set(cero, f);
 			}
 		});
 		p.statsTids = [...new Set(p.stats.map((f: any) => f.tid))];
@@ -1130,6 +1216,7 @@ const ordenarClubesDelAnio = (p: any) => {
 	const partidos = partidosDePlayoffs();
 	const porClub = new Map<string, { p: any; j: JugadorPlayoff }[]>();
 	let sinPlayoffsPorCambio = 0;
+	const soloEliminacion: string[] = [];
 	// El FMVP de cada año (desde el 12/12/2026, propuesta #3 aceptada por el
 	// usuario: "que el FMVP juegue siempre las finales y quede entre los
 	// mejores de su club en ellas"): la figura de los playoffs de su club
@@ -1139,18 +1226,39 @@ const ordenarClubesDelAnio = (p: any) => {
 		const p = jugadorDe.get(e);
 		for (const f of e.carrera) {
 			const k = `${f.temporada}|${f.club}`;
-			if (f.temporada > ULTIMA_PLAYOFFS || !(f.pj > 0) || !partidos.has(k)) {
+			// (13/12/2026, con PARTIDOS=reales: los partidos del anuario, con las
+			// eliminatorias, finales y desempates que salieron de la temporada
+			// regular; así juegan los playoffs los mismos que antes)
+			const a = f.anuarioTotal ?? f;
+			if (f.temporada > ULTIMA_PLAYOFFS || !(a.pj > 0) || !partidos.has(k)) {
 				continue;
 			}
 			const tid = tidDe(f.club);
-			const fila = p.stats.find((r: any) => r.season === f.temporada && r.tid === tid && !r.playoffs);
-			if (!fila) {
+			const regular = p.stats.find((r: any) => r.season === f.temporada && r.tid === tid && !r.playoffs);
+			if (!regular) {
 				throw new Error(`Playoffs: ${p.firstName} ${p.lastName} ${f.temporada} ${f.club}: sin fila de temporada regular`);
+			}
+			// El que ese año solo jugó esos partidos (fila regular en 0): lo que
+			// hacía por minuto, de su temporada con partidos más cercana
+			let fila = regular;
+			if (!(regular.gp > 0)) {
+				const cerca = p.stats
+					.filter((r: any) => !r.playoffs && r.gp > 0 && r.min > 0)
+					.sort((x: any, y: any) => Math.abs(x.season - f.temporada) - Math.abs(y.season - f.temporada) || x.season - y.season)[0];
+				if (!cerca) {
+					continue;
+				}
+				fila = { ...cerca, tid: regular.tid, season: regular.season, jerseyNumber: regular.jerseyNumber };
+				soloEliminacion.push(`${p.firstName} ${p.lastName} ${f.temporada} ${f.club}`);
 			}
 			// Solo con el club en el que terminó el año (10/12/2026, Larrosa:
 			// Independiente en el Metropolitano 1980 y Vélez en el Nacional; los
 			// playoffs, a fin de año, no los jugó con Independiente)
-			const delAnio = p.stats.filter((r: any) => r.season === f.temporada && !r.playoffs && r.gp > 0);
+			// (13/12/2026: también las filas en 0 de los que ese año solo jugaron
+			// eliminatorias, finales o desempates, con PARTIDOS=reales)
+			const delAnio = p.stats.filter(
+				(r: any) => r.season === f.temporada && !r.playoffs && (r.gp > 0 || (carreraDeFila.get(r)?.anuarioTotal?.pj ?? 0) > 0),
+			);
 			if (delAnio.length > 1 && delAnio.at(-1).tid !== tid) {
 				sinPlayoffsPorCambio += 1;
 				continue;
@@ -1160,10 +1268,10 @@ const ordenarClubesDelAnio = (p: any) => {
 				pos: x.posEn(f.temporada),
 				ratings: x.ratingsDe(f.temporada),
 				aereo: x.aereo,
-				pj: f.pj,
-				titular: f.titular ?? f.pj,
-				entro: f.entro ?? 0,
-				goles: f.goles ?? 0,
+				pj: a.pj,
+				titular: a.titular ?? a.pj,
+				entro: a.entro ?? 0,
+				goles: a.goles ?? 0,
 				fila,
 				figura: (fmvp.get(f.temporada) ?? []).some((h) => h.e === e),
 			};
@@ -1217,6 +1325,9 @@ const ordenarClubesDelAnio = (p: any) => {
 	}
 	console.log(`Playoffs: ${figuras.size} FMVP como figura de los playoffs de su club (siempre titulares, sin cambio, con más goles y puntos); ${subidasFigura.length} subieron lo justo para quedar entre los mejores (puntos en sus playoffs): ${subidasFigura.join("; ")}`);
 	console.log(`Playoffs: ${sinPlayoffsPorCambio} jugadores sin los playoffs del club que dejaron ese año (terminaron el año en otro)`);
+	if (soloEliminacion.length) {
+		console.log(`Playoffs: ${soloEliminacion.length} que ese año solo jugaron eliminatorias, finales o desempates (temporada regular en 0), con lo de su temporada más cercana: ${soloEliminacion.join("; ")}`);
+	}
 	console.log(
 		`Playoffs 1931-${ULTIMA_PLAYOFFS}: ${filasPO} filas de ${jugadoresPO.size} jugadores, en ${porClub.size} clubes y temporadas (${[...partidos.keys()].filter((k) => Number(k.split("|")[0]) <= ULTIMA_PLAYOFFS).length} con partidos); ${golesPO} goles repartidos (los de los partidos)`,
 	);

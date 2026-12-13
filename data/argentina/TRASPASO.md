@@ -1321,6 +1321,56 @@ goles. El usuario: "Probá dos versiones... 'gol como hoy y techo suave desde
   del Nacional, que las tablas no tienen (1985: la tabla del club, 6
   partidos; los jugadores, hasta 14). Antes no se veía por el ×1,26.
 
+**13/12/2026 (sigue): partidos de la tabla y dos opciones más (borradores v.3.7.3.2.4a a v.3.7.3.2.4d; sin versión nueva, falta que el usuario elija).**
+El usuario: "¿Por qué si bajamos el valor de los goles, de repente hay más
+temporadas de 40/50+ PPG? ¿Se puede corregir? Mencionas que en 648
+temporadas un jugador figura con más partidos que la tabla de su club: eso sí
+es un error". Respuesta: lo que sube el PPG son los partidos reales (los
+mismos goles en un 21 % menos de partidos), no el gol más bajo (B tiene la
+mitad de temporadas de más de 50 que A). Con los partidos reales, el total es
+PPG × partidos: para volver al PPG de hoy, los totales tienen que bajar casi
+lo mismo que los partidos.
+- Las 648 filas (solo con `PARTIDOS=reales`): `tools/argentina/fuera-de-tabla.py`
+  (`python3 -I tools/argentina/fuera-de-tabla.py
+  tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx
+  tablas-historicas/fuente/goles_formaciones_1967_1989.xlsx
+  data/argentina/historicos/fuera-de-tabla.json`) cuenta, con las
+  formaciones y los goles de la parte 3, quién jugó y quién hizo los goles de
+  los 240 partidos de eliminatorias, finales y desempates de 1967-1989 (los
+  que las tablas no cuentan; 64 del Nacional 1985): 2257 filas, 6018
+  partidos, 586 goles (sin los en contra); 1987/88 Unión–Racing (Córdoba),
+  liga y desempate en la misma fecha y página, por el orden. `historicos.ts`
+  los resta de la temporada regular (2256 filas, 6014 partidos, 585 goles;
+  la que falta, Armengot 1985, no está en las tandas) y lleva a los partidos
+  de la tabla las 43 filas que todavía pasaban (desempates de 1931-1966, sin
+  formaciones; los goles, los mismos). Los playoffs del juego los siguen
+  jugando los mismos de antes (los partidos del anuario, con esos); 29 que
+  ese año solo jugaron esos partidos (temporada regular en 0, 67 filas de
+  15 jugadores sin ningún partido de liga en su carrera) juegan con lo de su
+  temporada más cercana. Resultado: 0 filas con más partidos que su club.
+- 1985: la tabla del Nacional tiene 6 partidos por club; las temporadas de
+  1985 quedan cortas. Francescoli 1985 jugó solo los 5 de eliminación: sin
+  temporada regular ese año, con su TOTS-M y su Estrella (la auditoría lo
+  avisa: "Estrella 1985 sin partidos ese año"); juega los playoffs de 1985.
+  Para decidir con el usuario.
+- Los que más goles pierden de la temporada regular: Alzamendi 12, Alonso 11,
+  Amuchástegui y Comas 10; partidos: Saporiti 42, Alonso y Bochini 37.
+- Borradores (todos con los partidos de la tabla; validación 0 errores,
+  auditoría con las 5 alertas de siempre más la de Francescoli, lista del
+  11/12 176/0, fichas: faltan Luna y Catalano): A = `PARTIDOS=reales
+  TECHO_PPG=50`; B = `GOL=0.9 TECHO_PPG=55`; C = `GOL=0.85 TECHO_PPG=45`;
+  D = `GOL=0.8 TECHO_PPG=50` (todos con `PARTIDOS=reales`). Temporadas de
+  15 partidos o más, más de 50 / más de 40 / máximo; Labruna y Erico:
+  - hoy (v.3.7.3.2.2): 13 / 72 / 68,6; 18.336 y 16.067;
+  - A: 65 / 206 / 68,4; 17.725 y 14.758;
+  - B: 33 / 115 / 66,5; 16.215 y 13.902;
+  - C: 8 / 91 / 59,4; 15.380 y 12.732;
+  - D: 11 / 67 / 59,8; 14.624 y 12.421 (Labruna por debajo del récord de
+    carrera del motor, 15.727).
+  Playoffs (2 partidos o más), máximo: hoy 69,0; A 60,3; B 60,0; C 53,3; D
+  54,3. Los tres primeros de la lista de carrera, iguales en todos.
+- Sin las variables, la misma huella que el v.3.7.3.2.2 (a5e60f0d...).
+
 **12/12/2026: borrador v.3.7.3.2.2 (BDO como MVP, segunda revisión de los títulos de líder y variedad de clubes; sin versión nueva, falta el "armá").**
 El usuario: "Cambiale el nombre corto "BDO" por "MVP", corregí los premios, las
 herramientas y la fórmula del GOAT. Sobre los títulos de líder: dos títulos en
