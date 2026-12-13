@@ -48,9 +48,12 @@ regular), gol −15 % y techo suave desde 45 (el usuario eligió la opción C de
 cuatro borradores); el armado normal da el borrador v.3.7.3.2.4c (=
 v.3.7.3.2.5). Después, 1985 con la opción 1 (ronda de perdedores en la
 temporada regular, llave real de 16 de la ronda de ganadores): borrador
-v.3.7.3.2.6; falta el "armá" (bitácora del 13/12). Pendiente (el usuario
-hizo una pausa): segunda revisión extensiva de los premiados de 1931-1989
-(todos, no solo 1985), "no guiándose únicamente por el OVR".
+v.3.7.3.2.6; falta el "armá" (bitácora del 13/12). Segunda revisión
+extensiva de los premiados de 1931-1989 (todos, no solo 1985), "no
+guiándose únicamente por el OVR": hecha el 13/12, sin aplicar
+(`premios/revision2-1931-1989-2026-12-13.md` y la propuesta de menciones
+`premios/lugares-propuesta-2026-12-13.json`); falta que el usuario decida
+(primero 1985: MVP y FMVP a Batista, el 10 a Videla).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1325,6 +1328,41 @@ goles. El usuario: "Probá dos versiones... 'gol como hoy y techo suave desde
   todas de 1985 (339) y 1984 (73): los anuarios cuentan las rondas finales
   del Nacional, que las tablas no tienen (1985: la tabla del club, 6
   partidos; los jugadores, hasta 14). Antes no se veía por el ×1,26.
+
+**13/12/2026 (sigue): segunda revisión de los premiados de 1931-1989 (sin aplicar; sin versión nueva).**
+El usuario: "Seguí con la revisión de 1931-1989" (antes: "Yo me refería a
+los premiados de 1931-1989, no solo de 1985"; y sus notas sobre las
+menciones del 12/12: usar la lista mundial, mis listas anteriores, no solo
+el OVR, y no poner mediocampistas ofensivos como Minella en el DPOY). Lo
+hecho, sin tocar el archivo ni `premios/a-mano.json`:
+- `tools/argentina/premios-revision2-datos.py SALIDA.json` (1 minuto): de
+  las planillas, partido por partido (1931, 1932-1966 y los campeonatos de
+  1967-1989), cada jugador por temporada: partidos, titularidades,
+  entradas, minutos, goles (penales y en contra aparte), pases de gol
+  (hasta 1966), resultados, goles a favor y en contra con él en cancha (por
+  el minuto de cada gol), partidos al arco, vallas invictas y los partidos
+  de eliminación, finales y desempates; por club: partidos, puntos, lugar,
+  campeón y subcampeón. 59 temporadas, 32.837 filas.
+- `tools/argentina/premios-revision2.py ARCHIVO DATOS.json SALIDA.md
+  PROPUESTA.json`: cada premio con una lectura de esos números, el OVR del
+  año, la lista mundial y mis listas anteriores (propuesta del 07/12 y
+  candidatos al Playmaker del 09/12); el ganador contra esa lectura (✔, ·,
+  ⚠) y las menciones 2 a 5 con el tope por club. Reglas en su encabezado y
+  en el informe. DPOY: arquero solo el del Guante, volantes centrales salvo
+  los que más atacaban (el cuarto de arriba de su año, 0,15 cada 90' o más,
+  15 partidos completos). Los MVP de 1967-1989 del Olimpia de Plata (PD4 del
+  07/12) no se marcan como duda.
+- Informe: `premios/revision2-1931-1989-2026-12-13.md` (sobre el borrador
+  v.3.7.3.2.6): 853 premios, ✔ 723, · 103, ⚠ 27 (MIP 12, ROY 4, DPOY 3, SUB
+  3, MID, Golden Boot, MVP, FMVP y N10 1); 47 equipos ideales para mirar.
+  Lo más fuerte, con mi opinión: 1985 (Bochini MVP 74.º y 7.º de los
+  enganches; Borghi FMVP 11.º de 12: propongo MVP y FMVP Batista y el 10 a
+  Videla), Golden Boot 1977 (Avallay 34, Outes 33), DPOY 1947 Rossi y 1970
+  Madurga (volantes que atacaban), DPOY del Olimpia (Gatti 1982, Bargas
+  1972, Raimondo 1974) y MID 1969 (Rulli 9.º).
+- Propuesta de menciones: `premios/lugares-propuesta-2026-12-13.json` (por
+  temporada y premio, pid, nombre y club). Para usarla hay que hacer que
+  `premios-lugares.ts` la lea; no se hizo.
 
 **13/12/2026 (sigue): 1985, opción 1 (borrador v.3.7.3.2.6, huella b28e0cf759adb68f...; sin versión nueva, falta el "armá").**
 El usuario, después del informe `fase3/temporada-1985-2026-12-13.md`: "Vamos
