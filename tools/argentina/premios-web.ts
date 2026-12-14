@@ -71,7 +71,12 @@ const premios = (ga.awards as any[])
 
 // Temporadas
 const campeones = leer(new URL("campeones.json", dir)).temporadas;
-const llaves = new Set(leer(new URL("playoffs-historicos.json", dir)).llaves.map((x: any) => x.temporada));
+// Clubes de la llave de cada año (1967-1985, playoffs-historicos.json; desde
+// el 14/12/2026 también 1931-1966 y 1986-2025, llaves-de-8-historicas.json)
+const llaves = new Map<number, number>([
+	...leer(new URL("playoffs-historicos.json", dir)).llaves.map((x: any) => [x.temporada, x.equipos.length]),
+	...leer(new URL("llaves-de-8-historicas.json", dir)).llaves.map((x: any) => [x.temporada, x.equipos.length]),
+]);
 const finales = new Set(leer(new URL("finales-historicas.json", dir)).finales.map((x: any) => x.temporada));
 const conPagina = new Set((L.awards ?? []).map((e: any) => e.season));
 
@@ -170,8 +175,10 @@ for (let s = primera; s < TEMPORADA; s += 1) {
 		s,
 		camp: c?.campeon ?? "",
 		sub: c?.subcampeon ?? [],
-		llave: llaves.has(s),
-		final: finales.has(s),
+		// Desde el 14/12/2026, el número de clubes de la llave (0: sin llave);
+		// toda llave termina en una final
+		llave: llaves.get(s) ?? 0,
+		final: finales.has(s) || llaves.has(s),
 		pagina: conPagina.has(s),
 	});
 }

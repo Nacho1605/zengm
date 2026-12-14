@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 13/12/2026. Última versión: **v3.7.3.3**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.3_futbol.json`, sha256
-`5251b4b71ba87f0291ec81b014444fc48964477811f2eb3a1bc50e05f393c71e`; las anteriores, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 14/12/2026. Última versión: **v3.7.3.4**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.4_futbol.json`, sha256
+`2b5e243d4c2ea22d8d4e9ad4b3a3985d51c1fd7169dcee9faab797dbd84ddc76`; las anteriores, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -63,6 +63,12 @@ proponía la segunda revisión: 1985 MVP y FMVP Batista y N10 Videla, Golden
 Boot 1977 Avallay, DPOY 1947 Vaghi y 1970 Suñe (con el FB y el TOTS-D) y las
 menciones de los premios de 1931-1989 (`premios/lugares-revision2.json`)
 (bitácora del 13/12).
+La v3.7.3.4 (14/12; el usuario: "Total libertad creativa y armado de nueva
+versión") trae los borradores v.3.7.3.3.1 a v.3.7.3.3.3 (DPOY 1947 Rossi,
+los homónimos Alfredo Pérez y Carlos Alberto Vidal, el OVR de 1985 en las
+tandas) y llaves de 8 en todas las temporadas de 1931 a 2025 (salvo 1985,
+la llave real de 16, y 1967-1984, que ya eran de 8; `llaves-de-8.py`)
+(bitácora del 14/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1298,6 +1304,56 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**14/12/2026 (sigue): v3.7.3.4 (llaves de 8 en 1931-2025 y lo de los borradores v.3.7.3.3.1 a v.3.7.3.3.3).**
+El usuario, después del análisis de los playoffs de 8: "Total libertad
+creativa y armado de nueva versión". Decisiones de Claude:
+- Llave fija, como la arma el juego (cuartos 1-8, 4-5, 3-6 y 2-7), no
+  re-seeding: el usuario ya había pedido cruces "naturales" (#1-#4 y #2-#3).
+  Si los dos de la final caen del mismo lado, el peor ubicado de los dos
+  cambia de lugar con su espejo (1 y 2, 8 y 7, 4 y 3, 5 y 6): 10 años (1992,
+  1995, 2003, 2005, 2007, 2012, 2013, 2014, 2019 y 2021; con el orden exacto
+  de las semillas del juego, que desempata por el mejor récord, la
+  diferencia y los goles, sale 1995 y 2003 en lugar de 1993, que en el
+  análisis desempataba por ganados).
+- Los 8: los de la final y los campeones de cada torneo del año siempre
+  (2014 Racing, 13.º de la tabla; 2019 Tigre, 9.º; 2025 Estudiantes, 15.º, y
+  Platense, 22.º); el resto, los mejores de la tabla del año. Semillas por la
+  tabla (las mismas del juego: comprobado en los 76 años).
+- 1967-1984 (ya eran de 8) y 1985 (la llave real de 16 de la ronda de
+  ganadores, opción 1 del usuario del 13/12), como estaban.
+- Las finales, las de `finales-historicas.json` (iguales en los 95 años:
+  clubes, puntos y ganador). Los de la final ganan sus cuartos y su
+  semifinal; los otros cuartos, un cruce real si lo hubo, o sorteados con
+  ventaja para el mejor ubicado (50 % + 3,5 % por lugar): 37 sorpresas de
+  152. Las semifinales que ya estaban y se repiten conservan su resultado
+  (63). 2025, los playoffs reales del año, con la llave que más cruces
+  reales junta (como en las semifinales: el usuario había pedido sus cruces
+  reales): Rosario-Estudiantes, Boca-Racing, Racing-Estudiantes (la final
+  del Clausura) y River-Platense, reales; 7 cruces reales en total (2019,
+  2022 y 2025). Se pierden cinco semifinales reales que no caben en la
+  llave fija (2007, 2014, 2020, 2021 y 2024).
+- Herramienta nueva `tools/argentina/llaves-de-8.py [--escribir]` →
+  `data/argentina/llaves-de-8-historicas.json` (reglas en su encabezado);
+  `titulos.ts` (tres rondas en 1931-2025 salvo 1985; rondas ganadas: el
+  campeón 3, el subcampeón 2, los de semifinales 1 y los de cuartos 0),
+  `conversion/playoffs.ts` (estadísticas de playoffs de los jugadores de los
+  8 clubes en 1931-1966 y 1986-1989) y `premios-web.ts` ("llave de 8" o
+  "de 16" en la página). `semifinales.py` y `semifinales-historicas.json`
+  quedan como historia: el armado ya no las lee (`llaves-de-8.py` toma de
+  ahí las semifinales que se repiten).
+- v3.7.3.4, huella `2b5e243d4c2ea22d...`. Comprobado: validación 0 errores;
+  auditoría con las 5 alertas de siempre; lista del 11/12, 176 de 176
+  aplicados; fichas: 197 premiados, faltan foto y dorsal de Luna, Suñé y
+  Catalano. Contra el borrador v.3.7.3.3.3: los mismos jugadores; la
+  temporada regular igual (8 jugadores con dos clubes en un año cambian el
+  orden de sus dos filas: terminan el año en el club que jugó los playoffs);
+  filas de playoffs de jugadores de 3.405 a 6.414 (de 1.517 jugadores a
+  2.459); 597 filas de club cambian solo las rondas ganadas; las menciones 4
+  y 5 del FMVP cambian en 69 jugadores (se calculan con los playoffs); 5
+  FMVP suben lo justo para quedar entre los mejores de sus playoffs (Sosa
+  1944, Loustau 1952, Navarro 1960, Corbatta 1961 y Perfumo 1966).
+- Sale de la carpeta la v3.7.3.1 (`versiones.md`).
 
 **14/12/2026 (sigue): ¿playoffs de 8 en 1931-2025? (pregunta del usuario, sin construir).**
 El usuario mandó el análisis de Gemini (finales posibles en una llave de 8,

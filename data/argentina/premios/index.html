@@ -261,7 +261,7 @@ function render() {
 	const info = [];
 	if (s.camp) info.push(`<span>Campeón <b>${esc(nombreEq(s.camp))}</b> (${esc(s.camp)})</span>`);
 	if (s.sub.length) info.push(`<span>Subcampeón <b>${s.sub.map((x) => `${esc(nombreEq(x))}</b> (${esc(x)})<b>`).join(" y ")}</b></span>`);
-	if (s.llave) info.push(`<span class="marca si">llave de 8</span>`);
+	if (s.llave) info.push(`<span class="marca si">llave de ${s.llave === true ? 8 : s.llave}</span>`);
 	else if (s.final) info.push(`<span class="marca si">final</span>`);
 	if (!s.pagina) info.push(`<span class="marca aviso">sin página de temporada en el juego todavía: el premio se ve solo en la ficha</span>`);
 	const n = CAND.get(s.s)?.size ?? 0;

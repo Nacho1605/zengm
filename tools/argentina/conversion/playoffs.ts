@@ -5,8 +5,10 @@
 // las de la temporada regular – en playoffs los números siempre cambian)").
 // La usa historicos.ts, después de armar las carreras.
 //
-// Partidos: los de cada final (finales-historicas.json), cada semifinal de
-// 1986-1989 (semifinales-historicas.json, desde el 12/12/2026) y cada cruce de las
+// Partidos: los de cada final (finales-historicas.json), cada cruce de
+// cuartos y semifinales de 1931-1966 y 1986-1989 (llaves-de-8-historicas.json,
+// desde el 14/12/2026; del 12/12 al 14/12, las semifinales de 1986-1989 de
+// semifinales-historicas.json) y cada cruce de las
 // llaves de 1967-1985 (playoffs-historicos.json), reales o inventados, con sus
 // goles; cada partido cuenta como uno (un cruce de ida y vuelta, dos). En cada
 // partido, para cada club:
@@ -141,30 +143,14 @@ export const partidosDePlayoffs = () => {
 		const juegos: [number, number][] = fi.partidos ?? [[fi.goles[fi.local], fi.goles[fi.visitante]]];
 		juegos.forEach(([a, b], i) => anotar(s, fi.local, fi.visitante, a, b, `final|${s}|${i}`));
 	}
-	// Semifinales de 1986-1989 (desde el 12/12/2026, semifinales-historicas.json;
-	// las mismas semillas que titulos.ts)
-	for (const x of leer("semifinales-historicas.json").semifinales) {
-		const s: number = x.temporada;
-		if (s > ULTIMA_TEMPORADA) {
-			continue;
-		}
-		x.cruces.forEach((c: any, i: number) => {
-			const perdedor = c.ganador === c.local ? c.visitante : c.local;
-			const golesCruce: Record<string, number> = { [c.local]: 0, [c.visitante]: 0 };
-			for (const p of c.partidos) {
-				golesCruce[p.local] += p.goles[0];
-				golesCruce[p.visitante] += p.goles[1];
-			}
-			c.partidos.forEach((p: any, j: number) => {
-				let gana: "L" | "V" | undefined;
-				if (j === c.partidos.length - 1 && golesCruce[c.ganador]! <= golesCruce[perdedor]!) {
-					gana = c.ganador === p.local ? "L" : "V";
-				}
-				anotar(s, p.local, p.visitante, p.goles[0], p.goles[1], `semi|${s}|${i}|${j}`, gana);
-			});
-		});
-	}
-	for (const ll of leer("playoffs-historicos.json").llaves) {
+	// Cuartos y semifinales de 1931-1966 y 1986-1989 (desde el 14/12/2026,
+	// llaves-de-8-historicas.json; "llave8": las mismas semillas que
+	// titulos.ts) y las llaves de 1967-1985 ("playoff")
+	const llaves = [
+		...leer("llaves-de-8-historicas.json").llaves.map((ll: any) => ({ ll, prefijo: "llave8" })),
+		...leer("playoffs-historicos.json").llaves.map((ll: any) => ({ ll, prefijo: "playoff" })),
+	];
+	for (const { ll, prefijo } of llaves) {
 		const s: number = ll.temporada;
 		if (s > ULTIMA_TEMPORADA) {
 			continue;
@@ -182,7 +168,7 @@ export const partidosDePlayoffs = () => {
 					if (j === c.partidos.length - 1 && !gana && golesCruce[c.ganador]! <= golesCruce[perdedor]!) {
 						gana = c.ganador === p.local ? "L" : "V";
 					}
-					anotar(s, p.local, p.visitante, p.goles[0], p.goles[1], `playoff|${s}|${r}|${i}|${j}`, gana);
+					anotar(s, p.local, p.visitante, p.goles[0], p.goles[1], `${prefijo}|${s}|${r}|${i}|${j}`, gana);
 				});
 			}),
 		);

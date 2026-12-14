@@ -112,3 +112,10 @@ No todos se destraban igual; algunos quedan garantizados en lados opuestos y otr
 *(Como detalle simétrico extra: en re-seeding, las finales de zona media `#3-#4`, `#3-#5`, `#4-#6` y `#5-#6` solo se habilitan si en las dos llaves de arriba ocurre lo mismo —o pasan ambos favoritos `#1` y `#2`, o dan el golpe `#7` y `#8`—; si pasa un favorito y un batacazo, esos dos equipos de la zona media chocan en la semifinal `s2 vs. s3`.)*
 
 ------------------------
+
+## Hecho (v3.7.3.4, 14/12/2026)
+
+Con la libertad creativa del usuario: llave fija con el cambio de lado (10 años
+con el orden exacto de las semillas del juego), 8 en 1931-1966 y 1986-2025,
+1967-1985 como estaban. Herramienta: `tools/argentina/llaves-de-8.py`;
+detalle en la bitácora de TRASPASO (14/12).
