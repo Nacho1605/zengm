@@ -1299,6 +1299,17 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**14/12/2026 (sigue): ¿playoffs de 8 en 1931-2025? (pregunta del usuario, sin construir).**
+El usuario mandó el análisis de Gemini (finales posibles en una llave de 8,
+fija y con re-seeding) y preguntó si se pueden ampliar todos los playoffs de
+1931-2025 a 8. Análisis y la respuesta de Gemini tal cual:
+`fase3/playoffs-8-equipos-2026-12-14.md` (la matriz de Gemini, comprobada;
+con los finalistas y los campeones de torneo siempre adentro y semillas por la
+tabla, 1931-1966 entran todas; 1986-2025, 7 solo con re-seeding, 2024 solo
+fija, 2014 y 2019 en ninguna). Primera decisión pedida: llave fija (con el
+finalista peor ubicado al otro lado en 9 años) o re-seeding. Después: 1985
+(hoy 16 reales) y los cruces reales de 1986-2025.
+
 **14/12/2026 (sigue): OVR de 1985 en las tandas (borrador v.3.7.3.3.3, huella d83d258b6e9bfd9a...; sin versión nueva, falta el "armá") e imágenes válidas.**
 El usuario: "Acepto el arreglo de OVR de 1985 y aviso que Wikimedia y
 Transfermarkt son aceptadas como válidas para las imágenes junto a Imgur".
