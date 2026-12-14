@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 14/12/2026. Última versión: **v3.7.3.6**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.6_futbol.json`, sha256
-`457634b2e289de97d75f11615babc2908c316633628efd01654ec88ce429f9f8`; las anteriores, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 14/12/2026. Última versión: **v3.7.3.7**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.7_futbol.json`, sha256
+`3d326db0952e4e802feb5e3de8fc0896729de59f2b50b11dc7de2a8a59c1ba94`; las anteriores, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -82,6 +82,8 @@ La v3.7.3.6 (14/12) trae los dos borradores (cero montañas rusas y la
 lista "Novatos del año") y la trayectoria real de los retirados
 (`trayectoria.ts`: draft, pases como "firmó como libre", retiro y Salón de
 la Fama, como eventos del juego y transacciones; bitácora del 14/12).
+La v3.7.3.7 (14/12) trae una lista de escudos (Huracán Las Heras desde
+1931) y otra de retirados (39 jugadores; bitácora del 14/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1317,6 +1319,36 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**14/12/2026 (sigue): v3.7.3.7, escudo de Huracán Las Heras y lista de 39 retirados.**
+El usuario mandó una lista de escudos ("HLH 1931-: https://i.imgur.com/A6kcwCj.png"),
+una de retirados (39 líneas: fotos, dorsales, nacimientos, muertes, alturas,
+pesos, College, draft, país, rasgos, 18 nombres de pila más cortos o con
+tilde y 3 apellidos: Letanú, Hayes Jr. y Aírton Diogo, que pasa a nombre y
+apellido; un padre: Néstor Gilberto Subiat hijo de Gilberto Alejo Subiat) y
+"Armá.". Guardadas tal cual en `escudos/listas/2026-12-14.txt` y
+`retirados/listas/2026-12-14-4.txt`, aplicadas con `escudos-lista.ts` (un
+período sin "hasta": cambia también el escudo de hoy de HLH) y
+`retirados-lista.ts` (sin avisos nuevos: los 5 de siempre, de listas
+viejas; 15 lugares 2 a 5 y 24 premios pasados al nombre nuevo; muerte "?"
+sorteada: Canteli 1990, Mario Fernández 2010, Runzer 1983, Alberto Lorenzo
+1999, Biaggio 2011, Marchesi 2022, Querzoli 1999, Bottini 1983, Provvidente
+1996; Beraza sigue vivo). Antes de aplicarla: José Lamas, draft LAN en 1931
+(su año de draft ya era 1931, no hay draft antes de 1931); Aírton Diogo (ARG
+1960) y Rubén Alcides Molina (CAR 1979) quedan sin draft, como pidió el
+usuario. Tandas rehechas (las cinco, en paralelo): solo cambia la 3, con
+los nombres nuevos. Armado completo (1 minuto). Comprobado: validación 0
+errores; auditoría 61 controles con los 5 avisos de siempre; control de la
+lista 276 cambios, 0 sin aplicar (`retirados/aplicado-2026-12-14-4.md`; el
+control lee alturas y rasgos de la página: correrlo después de
+`retirados-web.ts`, con la página ya rehecha, o marca 23 sin aplicar);
+fichas de los premiados 197 de 197 completas. Contra la v3.7.3.6: los
+mismos pid; números básicos distintos solo en los 39 de la lista (dorsal y
+los que dependen de la altura y la edad: rebotes, tiros, quites, tapones;
+partidos, minutos y puntos iguales); las avanzadas de sus compañeros de
+club se recalculan; picks de draft corridos en 1931 (Lamas entra) y 1960
+(sale Diogo); eid de los eventos corridos por eso. Páginas republicadas en
+los mismos links; v3.7.3.4 fuera de la carpeta.
 
 **14/12/2026 (sigue): v3.7.3.6, trayectoria real de los retirados.**
 El usuario: "Cargá la trayectoria real de los históricos (draft, pases como

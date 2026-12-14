@@ -837,9 +837,9 @@
 		},
 		"HAYES, Enrique Ricardo \"Harry\"": {
 			"nombre": "Harry",
-			"apellido": "Hayes",
-			"antes": "Enrique Ricardo \"harry\" Hayes",
-			"por": "el usuario, 10/12/2026, en la página de retirados"
+			"apellido": "Hayes Jr.",
+			"antes": "Harry Hayes",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
 		},
 		"DRAGO, Roberto \"Tito\"": {
 			"nombre": "Tito",
@@ -1079,6 +1079,114 @@
 			"nombre": "Jorge",
 			"apellido": "Villazán",
 			"antes": "Jorge Villazan",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"PERCUDANI, José Alberto": {
+			"nombre": "José",
+			"apellido": "Percudani",
+			"antes": "José Alberto Percudani",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"PAPA, Mario Raúl": {
+			"nombre": "Mario",
+			"apellido": "Papa",
+			"antes": "Mario Raúl Papa",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"LETANU, Alfredo Raúl": {
+			"nombre": "Alfredo",
+			"apellido": "Letanú",
+			"antes": "Alfredo Raúl Letanu",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"PERACCA, Rubén Oscar": {
+			"nombre": "Rubén",
+			"apellido": "Peracca",
+			"antes": "Rubén Oscar Peracca",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"REYNOSO, Urbano Agustín": {
+			"nombre": "Urbano",
+			"apellido": "Reynoso",
+			"antes": "Urbano Agustín Reynoso",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"RODRIGUEZ, Adalberto Omar": {
+			"nombre": "Adalberto",
+			"apellido": "Rodríguez",
+			"antes": "Adalberto Omar Rodríguez",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"MANSILLA, Pedro Enrique": {
+			"nombre": "Pedro",
+			"apellido": "Mansilla",
+			"antes": "Pedro Enrique Mansilla",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"CABRERA, Luis Mario": {
+			"nombre": "Mario",
+			"apellido": "Cabrera",
+			"antes": "Luis Mario Cabrera",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"CABRERA, Antonio Roberto": {
+			"nombre": "Antonio",
+			"apellido": "Cabrera",
+			"antes": "Antonio Roberto Cabrera",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"BIAGGIO, Osvaldo Lorenzo": {
+			"nombre": "Osvaldo",
+			"apellido": "Biaggio",
+			"antes": "Osvaldo Lorenzo Biaggio",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"MARCHESI, Adalberto Horacio": {
+			"nombre": "Adalberto",
+			"apellido": "Marchesi",
+			"antes": "Adalberto Horacio Marchesi",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"CAMPAGNA, Darío José": {
+			"nombre": "Darío",
+			"apellido": "Campagna",
+			"antes": "Darío José Campagna",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"RIAL, Héctor José": {
+			"nombre": "Héctor",
+			"apellido": "Rial",
+			"antes": "Héctor José Rial",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"LAMAS, José": {
+			"nombre": "José Antonio",
+			"apellido": "Lamas",
+			"antes": "José Lamas",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"BOTTINI, Osvaldo Luis": {
+			"nombre": "Osvaldo",
+			"apellido": "Bottini",
+			"antes": "Osvaldo Luis Bottini",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"PROVVIDENTE, Francisco Eugenio": {
+			"nombre": "Francisco",
+			"apellido": "Provvidente",
+			"antes": "Francisco Eugenio Provvidente",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"MATTEI, Osvaldo Renato": {
+			"nombre": "Osvaldo",
+			"apellido": "Mattei",
+			"antes": "Osvaldo Renato Mattei",
+			"por": "el usuario, 14/12/2026, en la página de retirados"
+		},
+		"AIRTON DIOGO": {
+			"nombre": "Aírton",
+			"apellido": "Diogo",
+			"antes": "Airton Diogo",
 			"por": "el usuario, 14/12/2026, en la página de retirados"
 		}
 	}

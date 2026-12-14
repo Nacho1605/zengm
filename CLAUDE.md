@@ -155,7 +155,7 @@ node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
 node tools/argentina/retirados-web.ts ARCHIVO.json ANTERIOR.json  # datos de la página de retirados e históricos
 node tools/argentina/retirados-lista.ts data/argentina/retirados/listas/FECHA.txt  # aplica la lista de la página de retirados (v3.5.18): datos, jerarquía, puesto y rasgos; las notas, a mano; después rehacer las tandas
-python3 tools/argentina/retirados-lista-control.py LISTA.txt ARCHIVO.json data/argentina/retirados/retirados.json SALIDA.md  # control: cada cambio de la lista contra el archivo armado
+python3 tools/argentina/retirados-lista-control.py LISTA.txt ARCHIVO.json data/argentina/retirados/retirados.json SALIDA.md  # control: cada cambio de la lista contra el archivo armado (correrlo después de retirados-web.ts: lee alturas y rasgos de la página rehecha)
 node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posiciones secundarias: controla la fila "Total" y las pasa a los planteles
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
