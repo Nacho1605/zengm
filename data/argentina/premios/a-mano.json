@@ -1053,7 +1053,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -1198,7 +1198,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Lorenzo Alberto Tornaroli",
+						"nombre": "Lorenzo Tornaroli",
 						"club": "ATL"
 					}
 				]
@@ -1283,7 +1283,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -1356,7 +1356,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Lorenzo Alberto Tornaroli",
+						"nombre": "Lorenzo Tornaroli",
 						"club": "ATL"
 					},
 					{
@@ -1759,7 +1759,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					}
 				]
@@ -1983,7 +1983,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -2125,7 +2125,7 @@
 				"ganadores": [
 					{
 						"nombre": "José Pedro Battagliero",
-						"nac": 1920,
+						"nac": 1916,
 						"club": "ATL"
 					}
 				]
@@ -2211,7 +2211,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -2301,7 +2301,7 @@
 					},
 					{
 						"nombre": "José Pedro Battagliero",
-						"nac": 1920,
+						"nac": 1916,
 						"club": "ATL"
 					}
 				]
@@ -2679,7 +2679,7 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -2907,7 +2907,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -3127,7 +3127,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Victor Miguel Valussi",
+						"nombre": "Víctor Valussi",
 						"club": "BOC"
 					},
 					{
@@ -3726,7 +3726,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Humberto Antonio de Luca",
+						"nombre": "Humberto De Luca",
 						"club": "CHA"
 					}
 				]
@@ -3815,7 +3815,7 @@
 						"club": "EST"
 					},
 					{
-						"nombre": "Ángel Natalio Allegri",
+						"nombre": "Ángel Allegri",
 						"club": "VEL"
 					},
 					{
@@ -3882,7 +3882,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Humberto Antonio de Luca",
+						"nombre": "Humberto De Luca",
 						"club": "CHA"
 					},
 					{
@@ -3955,7 +3955,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Vicente Eduardo Sayago",
+						"nombre": "Vicente Sayago",
 						"club": "PLA"
 					}
 				]
@@ -4046,7 +4046,7 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Ángel Natalio Allegri",
+						"nombre": "Ángel Allegri",
 						"club": "VEL"
 					},
 					{
@@ -4113,7 +4113,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Vicente Eduardo Sayago",
+						"nombre": "Vicente Sayago",
 						"club": "PLA"
 					},
 					{
@@ -4274,7 +4274,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Ángel Natalio Allegri",
+						"nombre": "Ángel Allegri",
 						"club": "VEL"
 					},
 					{
@@ -5196,7 +5196,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Ángel Natalio Allegri",
+						"nombre": "Ángel Allegri",
 						"club": "VEL"
 					},
 					{
@@ -5331,7 +5331,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Héctor Adolfo de Bourgoing",
+						"nombre": "Héctor de Bourgoing",
 						"club": "TIG"
 					}
 				]
@@ -5489,7 +5489,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Héctor Adolfo de Bourgoing",
+						"nombre": "Héctor de Bourgoing",
 						"club": "TIG"
 					},
 					{
@@ -6017,7 +6017,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Rubén Carlos Koroch",
+						"nombre": "Rubén Koroch",
 						"club": "EST"
 					}
 				]
@@ -6173,7 +6173,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Rubén Carlos Koroch",
+						"nombre": "Rubén Koroch",
 						"club": "EST"
 					},
 					{
@@ -6473,7 +6473,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Victor Hugo Alarcón",
+						"nombre": "Víctor Hugo Alarcón",
 						"nac": 1939,
 						"club": "EST"
 					}
@@ -6634,7 +6634,7 @@
 						"club": "EST"
 					},
 					{
-						"nombre": "Victor Hugo Alarcón",
+						"nombre": "Víctor Hugo Alarcón",
 						"nac": 1939,
 						"club": "EST"
 					},
@@ -7159,7 +7159,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Enrique Santiago Fernández",
+						"nombre": "Enrique Fernández",
 						"club": "ROS"
 					}
 				]
@@ -7324,7 +7324,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Enrique Santiago Fernández",
+						"nombre": "Enrique Fernández",
 						"club": "ROS"
 					},
 					{
@@ -7396,7 +7396,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Julio Héctor San Lorenzo",
+						"nombre": "Julio San Lorenzo",
 						"club": "RAC"
 					}
 				]
@@ -7561,7 +7561,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Julio Héctor San Lorenzo",
+						"nombre": "Julio San Lorenzo",
 						"club": "RAC"
 					},
 					{
@@ -7870,7 +7870,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Olindo Baudilio Guzmán",
+						"nombre": "Olindo Guzmán",
 						"club": "PLA"
 					}
 				]
@@ -8047,7 +8047,7 @@
 						"club": "LAN"
 					},
 					{
-						"nombre": "Olindo Baudilio Guzmán",
+						"nombre": "Olindo Guzmán",
 						"club": "PLA"
 					},
 					{
@@ -8107,7 +8107,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Osvaldo Alberto Sosa",
+						"nombre": "Osvaldo Sosa",
 						"club": "ARG"
 					}
 				]
@@ -8272,7 +8272,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Osvaldo Alberto Sosa",
+						"nombre": "Osvaldo Sosa",
 						"club": "ARG"
 					},
 					{
@@ -8581,7 +8581,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Sergio Bismark Villar",
+						"nombre": "Sergio Villar",
 						"club": "SLO"
 					}
 				]
@@ -8683,7 +8683,7 @@
 						"club": "SLO"
 					},
 					{
-						"nombre": "Sergio Bismark Villar",
+						"nombre": "Sergio Villar",
 						"club": "SLO"
 					},
 					{
@@ -8746,7 +8746,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Sergio Bismark Villar",
+						"nombre": "Sergio Villar",
 						"club": "SLO"
 					},
 					{
@@ -8818,7 +8818,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Walter Machado Da Silva",
+						"nombre": "Wálter Machado da Silva",
 						"club": "RAC"
 					}
 				]
@@ -8983,7 +8983,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Walter Machado Da Silva",
+						"nombre": "Wálter Machado da Silva",
 						"club": "RAC"
 					},
 					{
@@ -9055,7 +9055,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Ángel Antonio Landucci",
+						"nombre": "Ángel Landucci",
 						"club": "ROS"
 					}
 				]
@@ -9109,7 +9109,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Ángel Antonio Landucci",
+						"nombre": "Ángel Landucci",
 						"club": "ROS"
 					}
 				]
@@ -9182,7 +9182,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Ángel Antonio Landucci",
+						"nombre": "Ángel Landucci",
 						"club": "ROS"
 					},
 					{
@@ -9220,7 +9220,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Ángel Antonio Landucci",
+						"nombre": "Ángel Landucci",
 						"club": "ROS"
 					},
 					{
@@ -9532,7 +9532,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Edgar Oscar Fernández",
+						"nombre": "Edgar Fernández",
 						"club": "COL"
 					}
 				]
@@ -9701,7 +9701,7 @@
 						"club": "CHA"
 					},
 					{
-						"nombre": "Edgar Oscar Fernández",
+						"nombre": "Edgar Fernández",
 						"club": "COL"
 					},
 					{
@@ -9871,7 +9871,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Sergio Bismark Villar",
+						"nombre": "Sergio Villar",
 						"club": "SLO"
 					},
 					{
@@ -10243,7 +10243,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Jorge Armando Sanabria",
+						"nombre": "Jorge Sanabria",
 						"club": "HUR"
 					}
 				]
@@ -10408,7 +10408,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Jorge Armando Sanabria",
+						"nombre": "Jorge Sanabria",
 						"club": "HUR"
 					},
 					{
@@ -10480,7 +10480,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Abelardo Ramón Cheves",
+						"nombre": "Abelardo Cheves",
 						"club": "HUR"
 					}
 				]
@@ -10645,7 +10645,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Abelardo Ramón Cheves",
+						"nombre": "Abelardo Cheves",
 						"club": "HUR"
 					},
 					{
@@ -11428,7 +11428,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Alberto Pierino Lattuada",
+						"nombre": "Pierino Lattuada",
 						"club": "UNI"
 					}
 				]
@@ -11593,7 +11593,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Alberto Pierino Lattuada",
+						"nombre": "Pierino Lattuada",
 						"club": "UNI"
 					},
 					{
@@ -11665,7 +11665,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Ariel José Krasouski",
+						"nombre": "Ariel Krasouski",
 						"club": "BOC"
 					}
 				]
@@ -11830,7 +11830,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Ariel José Krasouski",
+						"nombre": "Ariel Krasouski",
 						"club": "BOC"
 					},
 					{
@@ -12376,7 +12376,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Enrique Ezequiel Borrelli",
+						"nombre": "Enrique Borrelli",
 						"club": "CHA"
 					}
 				]
@@ -12541,7 +12541,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Enrique Ezequiel Borrelli",
+						"nombre": "Enrique Borrelli",
 						"club": "CHA"
 					},
 					{
@@ -12613,7 +12613,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Jorge Villazan",
+						"nombre": "Jorge Villazán",
 						"club": "RIV"
 					}
 				]
@@ -12778,7 +12778,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Jorge Villazan",
+						"nombre": "Jorge Villazán",
 						"club": "RIV"
 					},
 					{
@@ -13562,7 +13562,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Wilmar Rubens Cabrera",
+						"nombre": "Wilmar Cabrera",
 						"club": "MAN"
 					}
 				]
@@ -13727,7 +13727,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Wilmar Rubens Cabrera",
+						"nombre": "Wilmar Cabrera",
 						"club": "MAN"
 					},
 					{

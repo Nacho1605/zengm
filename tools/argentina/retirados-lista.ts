@@ -22,7 +22,8 @@
 // - nombre y apellido (desde la v3.5.19, solo los de los anuarios) →
 //   historicos/nombres.json (lo usa historicos-tanda.py: hay que rehacer las
 //   tandas); lo anotado con el nombre de antes (desde-juego.json, rasgos.json,
-//   puestos.json, los parientes y premios/a-mano.json) pasa al nuevo;
+//   puestos.json, los parientes, premios/a-mano.json y, desde el 14/12/2026,
+//   premios/lugares-revision2.json) pasa al nuevo;
 // - rasgos → historicos/rasgos.json (históricos) o leyendas.json (leyendas de
 //   la base);
 // - nota → se muestra al final: se resuelve a mano (temporadas que faltan,
@@ -86,6 +87,11 @@ const rutaAMano = new URL("premios/a-mano.json", dir);
 const AMANO = leer(rutaAMano);
 const rutaSalon = new URL("salon-de-la-fama/miembros.json", dir);
 const SALON = leer(rutaSalon);
+// Lugares 2 a 5 de los premios (premios-lugares.ts los busca por pid y nombre:
+// desde el 14/12/2026, con la lista de los novatos del año, frenaban el armado)
+const rutaLugares = new URL("premios/lugares-revision2.json", dir);
+const LUGARES = leer(rutaLugares);
+let lugaresRenombrados = 0;
 let nombresCambiados = false;
 let salonCambiado = false;
 let premiosRenombrados = 0;
@@ -211,6 +217,16 @@ const renombrar = (e: any, claveVieja: string, nac: number, no: string, ap: stri
 				if (norm(g.nombre) === norm(viejo) && (!g.club || suyas.has(`${s}|${g.club}`))) {
 					g.nombre = nuevo;
 					premiosRenombrados += 1;
+				}
+			}
+		}
+	}
+	for (const [s, porPremio] of Object.entries(LUGARES.temporadas) as [string, any][]) {
+		for (const xs of Object.values(porPremio) as any[][]) {
+			for (const g of xs) {
+				if (norm(g.nombre) === norm(viejo) && (!g.club || suyas.has(`${s}|${g.club}`))) {
+					g.nombre = nuevo;
+					lugaresRenombrados += 1;
 				}
 			}
 		}
@@ -602,6 +618,11 @@ if (salonCambiado) {
 }
 if (premiosRenombrados) {
 	writeFileSync(rutaAMano, `${JSON.stringify(AMANO, null, "\t")}\n`);
+}
+if (lugaresRenombrados) {
+	// con la sangría de un espacio y sin salto final, como lo escribe premios-revision2.py
+	writeFileSync(rutaLugares, JSON.stringify(LUGARES, null, 1));
+	console.log(`Lugares 2 a 5 de los premios pasados al nombre nuevo: ${lugaresRenombrados}`);
 }
 escribir(rutaRasgos, RASGOS);
 // puestos.json, solo si cambió (con claves como "1948", JavaScript cambia el

@@ -76,6 +76,8 @@ con su nombre nuevo), todas las llaves de 1931 a 2025 naturales (cuartos
 61 puntos por partido de playoffs (bitácora del 14/12).
 Después: el borrador v.3.7.3.5.1, sin montañas rusas con la regla del
 visualizador del usuario (`montana-rusa.ts`; bitácora del 14/12).
+Después: el borrador v.3.7.3.5.2, con la lista de retirados "Novatos del
+año" (14/12, 44 jugadores; bitácora del 14/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1311,6 +1313,29 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**14/12/2026 (sigue): borrador v.3.7.3.5.2, lista de retirados "Novatos del año".**
+El usuario mandó la lista (44 líneas: fotos, dorsales, nacimientos, muertes,
+alturas, pesos, College, draft, país, rasgos, 23 nombres más cortos o con
+tilde, un hermano: Francisco de la Mata de Vicente de la Mata (1918), y una
+nota de Hugo Osvaldo González que explica su College vacío: no hizo
+inferiores; no pide nada más). Guardada tal cual en
+`retirados/listas/2026-12-14-3.txt` (con su título "Novatos del año:") y
+aplicada con `retirados-lista.ts`: sin avisos nuevos (los 5 de siempre, de
+listas viejas); muerte "?" sorteada en Tornaroli, Alarcón, Ravelli y Oroz;
+personalidad al azar a 38. Ningún draft antes de 1931 (Martim 1931).
+Tandas rehechas por los nombres (las cinco, en paralelo, D.json de siempre):
+contra las de antes cambian solo nombre, apellido y semilla de 23 jugadores
+de la tanda 3. El armado frenó en `premios-lugares.ts`: los lugares 2 a 5 de
+`premios/lugares-revision2.json` seguían con los nombres de antes (29
+lugares). Arreglo: `retirados-lista.ts` ahora también pasa al nombre nuevo
+los de ese archivo (con la sangría de un espacio de `premios-revision2.py`);
+los de esta lista, a mano con la misma regla (31 lugares). Se siguió con
+`DESDE=lugares`. Fichas de los premiados (foto y dorsal): 197 de 197
+completas. Páginas de retirados, premios y escalera republicadas en los
+mismos links con "v3.7.3.5 + sin montañas rusas + tu lista de los novatos
+del año (borrador, sin versión nueva)"; en la escalera solo cambian Jorge Da
+Silva (nacimiento) y Natalio Pescia (+ llegada).
 
 **14/12/2026 (sigue): borrador v.3.7.3.5.1 (cero montañas rusas) y pregunta sobre la trayectoria, los movimientos, las lesiones y los sueldos de los históricos.**
 El usuario, con capturas de su visualizador: "Habíamos quedado en que no

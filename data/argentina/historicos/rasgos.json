@@ -513,10 +513,6 @@
 		"Américo Gallego": [
 			"recuperador"
 		],
-		"Ángel Antonio Landucci": [
-			"potente",
-			"lento"
-		],
 		"Claudio Marangoni": [
 			"cerebro+",
 			"pulmon",
@@ -646,6 +642,61 @@
 		"Aarón Wergifker": [
 			"patadura",
 			"recuperador"
+		],
+		"Roberto Matosas": [
+			"recuperador"
+		],
+		"Natalio Pescia": [
+			"llegada"
+		],
+		"Pedro Arico Suárez": [
+			"recuperador"
+		],
+		"José Ramos": [
+			"pulmon"
+		],
+		"Sergio Villar": [
+			"llegada",
+			"pulmon",
+			"liviano",
+			"tactico"
+		],
+		"Edgar Fernández": [
+			"faltero",
+			"recuperador"
+		],
+		"Ángel Landucci": [
+			"potente",
+			"lento"
+		],
+		"Ángel Allegri": [
+			"llegada"
+		],
+		"Ariel Krasouski": [
+			"pulmon"
+		],
+		"Wálter Machado da Silva": [
+			"goleador",
+			"aereo",
+			"habilidoso"
+		],
+		"Héctor de Bourgoing": [
+			"aereo"
+		],
+		"José Rodrigues Neto": [
+			"llegada",
+			"pulmon",
+			"habilidoso"
+		],
+		"Héctor Arrieta": [
+			"veloz+"
+		],
+		"Osvaldo Sosa": [
+			"habilidoso"
+		],
+		"Moacir": [
+			"habilidoso",
+			"liviano"
 		]
 	}
 }

@@ -91,7 +91,7 @@
 		},
 		{
 			"nombre": "Pedro Arico Suárez",
-			"nacimiento": 1912,
+			"nacimiento": 1908,
 			"pid": 15672,
 			"puesto": "GF",
 			"linea": "LAT",
@@ -167,8 +167,8 @@
 			"induccion": 1950
 		},
 		{
-			"nombre": "Victor Miguel Valussi",
-			"nacimiento": 1913,
+			"nombre": "Víctor Valussi",
+			"nacimiento": 1912,
 			"pid": 16081,
 			"puesto": "PF",
 			"linea": "CEN",
@@ -355,7 +355,7 @@
 		},
 		{
 			"nombre": "José Ramos",
-			"nacimiento": 1919,
+			"nacimiento": 1918,
 			"pid": 14352,
 			"puesto": "GF",
 			"linea": "LAT",
@@ -596,7 +596,7 @@
 			"induccion": 1964
 		},
 		{
-			"nombre": "Ángel Natalio Allegri",
+			"nombre": "Ángel Allegri",
 			"nacimiento": 1926,
 			"pid": 7189,
 			"puesto": "PF",
