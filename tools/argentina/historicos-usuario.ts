@@ -47,4 +47,8 @@ export const carreraConUsuario = (e: any) => [...e.carrera, ...filasUsuario(e)].
 // otro con el mismo nombre ("homonimo": Bernabé Ferreyra de 1912 y de 1958,
 // Antonio Sastre de 1912 y de 1945), el nombre y el nacimiento de la tanda
 export const nombreTanda = (e: any) => [e.nombre, e.apellido].filter(Boolean).join(" ");
-export const claveHistorico = (e: any) => (e.homonimo ? `${nombreTanda(e)} (${e.nacimiento})` : nombreTanda(e));
+// Desde el 14/12/2026, también "mismoNombre" (historicos-tanda.py): dos sin
+// "homonimo" que quedaron con el mismo nombre después de que el usuario
+// corrigió uno (Alfredo Pérez de 1929 y de 1951; Carlos Alberto Vidal de 1947
+// y de 1963): lo anotado para uno se les aplicaba a los dos
+export const claveHistorico = (e: any) => (e.homonimo || e.mismoNombre ? `${nombreTanda(e)} (${e.nacimiento})` : nombreTanda(e));

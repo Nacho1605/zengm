@@ -89,6 +89,20 @@ for (const e of tandas) {
 
 // Lo anotado tiene que llegar a un jugador
 const claves = new Set(tandas.map(claveHistorico));
+// ...y a uno solo (14/12/2026: Alfredo Pérez de 1929 y de 1951 tenían la misma
+// clave y la foto de uno le llegaba al otro; historicos-tanda.py los marca con
+// "mismoNombre": si esto frena, rehacer las tandas)
+{
+	const vistas = new Map<string, any>();
+	for (const e of tandas) {
+		const k = claveHistorico(e);
+		const otro = vistas.get(k);
+		if (otro) {
+			errores.push(`Dos históricos con la misma clave "${k}" (${otro.anuario} ${otro.nacimiento} y ${e.anuario} ${e.nacimiento}): lo anotado se les aplicaría a los dos; rehacer las tandas`);
+		}
+		vistas.set(k, e);
+	}
+}
 for (const k of Object.keys(DJ)) {
 	if (!claves.has(k)) {
 		errores.push(`desde-juego.json: "${k}" no es ningún histórico de las tandas (¿cambió el nombre?)`);

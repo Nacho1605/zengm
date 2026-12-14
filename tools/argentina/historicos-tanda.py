@@ -973,6 +973,26 @@ NOTA_TANDA = {
     4: " Cuarta tanda (07/12/2026, el usuario, con su lista de premios 1967-1989: 'hay jugadores que no están cargados en el archivo (cárgalos)'): las leyendas de la base que siguieron jugando después de 1990, con su carrera de las planillas (hasta 1989), su puesto del archivo ('posAnuarios': el de las planillas, si es otro) y el retiro de la base.",
     2: " Segunda tanda (04/12/2026, el usuario: 'Sí, carga solo a los que se retiraron hasta 1990'): las leyendas de la base retiradas hasta 1990, con su puesto del archivo ('posAnuarios': el de las planillas, si es otro).",
 }
+# El mismo nombre en dos históricos sin "homonimo" (14/12/2026): pasa cuando el
+# usuario le cambia el nombre a uno y queda igual que otro (Alfredo Ricardo
+# Pérez, 1929, → "Alfredo Pérez", como el de 1951; Carlos Alberto "Pinza"
+# Vidal, 1963, → "Carlos Alberto Vidal", como el de 1947). Lo que anota el
+# usuario (historicos/desde-juego.json y rasgos.json) va por nombre: con la
+# misma clave, se les aplicaba a los dos. "mismoNombre" hace que la clave lleve
+# el nacimiento de la tanda, como los homónimos ("Alfredo Pérez (1929)"); mira
+# también las otras tandas guardadas en la misma carpeta.
+def _nombre_clave(e):
+    return " ".join(x for x in (e["nombre"], e["apellido"]) if x)
+
+
+_cuenta_nombres = Counter(_nombre_clave(e) for e in tanda if not e.get("homonimo"))
+for _f in sorted(Path(SALIDA).parent.glob("tanda-*.json")):
+    if _f.resolve() != Path(SALIDA).resolve():
+        _cuenta_nombres.update(_nombre_clave(e) for e in json.load(open(_f))["jugadores"] if not e.get("homonimo"))
+for e in tanda:
+    if not e.get("homonimo") and _cuenta_nombres[_nombre_clave(e)] > 1:
+        e["mismoNombre"] = True
+        print(f"mismo nombre que otro histórico: {_nombre_clave(e)} ({e['nacimiento']}): la clave lleva el nacimiento")
 json.dump(
     {
         "_nota": "Tanda de jugadores históricos (fase 3), la arma tools/argentina/historicos-tanda.py con las planillas de los anuarios del usuario y la carga tools/argentina/historicos.ts. Primera tanda (02/12/2026): los 14 grandes de la propuesta de OVR por temporada (fase3/historicos-ovr-propuesta-2026-12-02.md). 'ovr' de cada temporada: base contra los de su línea ese año + jerarquía; '*suavizada': menos de 15 partidos. Altura y nacimiento estimados donde dice (aceptado por el usuario: las alturas no se consiguen)."
@@ -981,8 +1001,11 @@ json.dump(
         + NOTA_TANDA.get(NUMERO, ""),
         "jugadores": tanda,
     },
-    open(SALIDA, "w"),
+    open(SALIDA + ".tmp", "w"),
     ensure_ascii=False,
     **({"separators": (",", ":")} if NUMERO in (3, 5) else {"indent": "\t"}),
 )
+# De una vez (14/12/2026): las cinco tandas se rehacen en paralelo y cada una
+# lee las otras ("mismoNombre"); así nunca leen una a medio escribir
+os.replace(SALIDA + ".tmp", SALIDA)
 print(f"{len(tanda)} jugadores en {SALIDA}")

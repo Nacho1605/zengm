@@ -1299,6 +1299,48 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**14/12/2026 (sigue): homónimos Alfredo Pérez y Carlos Alberto Vidal arreglados (borrador v.3.7.3.3.2, huella 8ca4a06347a40abe...; sin versión nueva, falta el "armá") y fotos de los clásicos por origen.**
+El usuario: "Arreglá los errores que aparecieron al contar en un borrador y
+haceme la devolución nuevamente, pero solo las imágenes de los jugadores
+clásicos".
+- Arreglo: "mismoNombre" en la tanda (lo pone `historicos-tanda.py` a los
+  históricos sin "homonimo" que quedan con el mismo nombre que otro, en su
+  tanda o en las otras de la carpeta; escribe la tanda de una vez, con
+  `.tmp`, porque las cinco se rehacen en paralelo y se leen entre sí) y
+  `claveHistorico` (`historicos-usuario.ts`) y `clave` de
+  `retirados-lista-control.py` usan el nacimiento con "mismoNombre" como con
+  "homonimo". Claves movidas: `desde-juego.json` "Alfredo Pérez (1929)" y
+  "Carlos Alberto Vidal (1963)", `rasgos.json` "Alfredo Pérez (1929)".
+  `control-previo.ts` frena si dos históricos tienen la misma clave (probado
+  con la tanda de antes: frena en los dos casos). `retirados-lista.ts`: si
+  un nombre nuevo queda igual al de otro histórico, escribe con la clave con
+  nacimiento, pasa lo anotado del otro a la suya y avisa que hay que rehacer
+  las tandas.
+- **Las tandas NO se rehicieron enteras:** con las planillas de hoy (y el
+  D.json de la v3.3.4 del scratchpad), rehacerlas mueve el OVR de 529
+  temporadas de 326 jugadores (de −6 a +2, casi todas de 1985 y sus vecinas:
+  el cambio de 1985 del 13/12, opción 1, no había pasado a las tandas, que
+  son del 11/12). Para no mezclarlo con el arreglo, se volvió a las tandas
+  de antes y se les puso "mismoNombre" a los cuatro (comprobado: lo único
+  distinto en las cinco tandas). Pendiente: preguntarle al usuario si las
+  rehace con el 1985 nuevo (la próxima vez que se rehagan, entra solo).
+- Borrador contra el v.3.7.3.3.1: los mismos 14.806 jugadores; Alfredo
+  Pérez (1951, HCR) sin la foto, el dorsal, la muerte, el peso, la
+  personalidad ni los rasgos del de 1929 (sus ratings cambian por los rasgos;
+  la altura estimada da la misma pulgada); Carlos Alberto Vidal (1947) sin
+  la personalidad del de 1963; el de 1929 y el de 1963 sin cambios. Por la
+  temporada 1971 de HCR, 68 filas de 1971 con estadísticas avanzadas
+  distintas (y el EWA de una de 1973, Jara, por el puesto oficial).
+  Validación 0 errores; auditoría, 61 controles con las 5 alertas de
+  siempre; listas 2026-12-11 (176/0) y 2026-12-10-17 (248/0, con las líneas
+  de los dos aplicadas al jugador correcto); fichas, 197 premiados, faltan
+  Luna, Suñe y Catalano. Páginas de retirados (los dos cambios), escalera y
+  premios (solo el rótulo) republicadas.
+- `imagenes-por-origen.py --retirados` → `fotos/imagenes-clasicos-por-origen-2026-12-14.xlsx`
+  (borrador v.3.7.3.3.2): 338 fotos de retirados, 338 links en 28 orígenes
+  (Wikimedia 82, Transfermarkt 29, Museo de San Lorenzo 6...; 185 ya en
+  Imgur; 153 para subir, con la de Néstor Scotta, que va aparte).
+
 **14/12/2026: fotos que no se ven en el visualizador y recuento de las imágenes por origen (sin versión nueva).**
 El usuario: "¿Se perdieron imágenes en esta nueva versión? El visualizador ya
 no me muestra la foto de Adolfo Pedernera ni la de Omar Larrosa, entre

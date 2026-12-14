@@ -165,7 +165,7 @@ python3 -I tools/argentina/premios-revision2-datos.py DATOS.json && python3 -I t
 node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/visualizador-tarjetas.cjs ARCHIVO.json.gz SALIDA.json  # (14/12) abre el visualizador del usuario (bbgm-league-explorer) en un navegador sin pantalla y lista con sus funciones las tarjetas de premios ("Photo finish", "Robbed"), las carreras y la lista "Most robbed"; informe del 14/12: premios/visualizador-tarjetas-2026-12-14.md
-python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA]  # (14/12) todas las imágenes del archivo (fotos, escudos de hoy y de cada temporada, banderas), una fila por link, ordenadas por origen, con una columna para el link nuevo de Imgur; la foto metida en el archivo (data:image) va a CARPETA; la del 14/12: data/argentina/fotos/imagenes-por-origen-2026-12-14.xlsx
+python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA] [--retirados]  # (14/12; con --retirados, solo las fotos de los jugadores clásicos: fotos/imagenes-clasicos-por-origen-2026-12-14.xlsx) todas las imágenes del archivo (fotos, escudos de hoy y de cada temporada, banderas), una fila por link, ordenadas por origen, con una columna para el link nuevo de Imgur; la foto metida en el archivo (data:image) va a CARPETA; la del 14/12: data/argentina/fotos/imagenes-por-origen-2026-12-14.xlsx
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
 node tools/argentina/escudos-web.ts ARCHIVO.json [VERSION]  # (10/12) datos de la página de escudos por época (slug 0407a67e-78c8-466b-84b0-0ff7d53ac83c)
 node tools/argentina/escudos-lista.ts data/argentina/escudos/listas/FECHA.txt  # (v3.6.5) pasa la lista de escudos a escudos/escudos.json (lo nuevo manda sobre los años que pisa; lo demás queda); escudos.ts la aplica al armar
@@ -394,7 +394,12 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     nombre se repite en las tandas ("homonimo": Bernabé Ferreyra y Antonio
     Sastre), la clave lleva el nacimiento de la tanda: "Bernabé Ferreyra
     (1912)" (`claveHistorico` en `historicos-usuario.ts`; lo mismo en
-    `rasgos.json`). Temporadas que faltan en los anuarios, retiro, OVR de una
+    `rasgos.json`). Desde el 14/12, también "mismoNombre": dos que quedan
+    con el mismo nombre después de corregir uno ("Alfredo Pérez (1929)",
+    "Carlos Alberto Vidal (1963)"; `historicos-tanda.py` lo marca y
+    `control-previo.ts` frena si dos tienen la misma clave). Ojo: las tandas
+    son del 11/12; rehacerlas mete el 1985 del 13/12 (529 temporadas de OVR;
+    TRASPASO, bitácora del 14/12). Temporadas que faltan en los anuarios, retiro, OVR de una
     temporada y piso de asistencias que pide el usuario:
     `historicos/temporadas-usuario.json` (por anuario y nacimiento de la
     tanda; OVR de las temporadas nuevas estimado por Claude; las de 0

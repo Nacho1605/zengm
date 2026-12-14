@@ -53,7 +53,8 @@ def nombre_tanda(e):
 
 
 def clave(e):
-    return f"{nombre_tanda(e)} ({e['nacimiento']})" if e.get("homonimo") else nombre_tanda(e)
+    # "mismoNombre" desde el 14/12/2026 (como claveHistorico en historicos-usuario.ts)
+    return f"{nombre_tanda(e)} ({e['nacimiento']})" if e.get("homonimo") or e.get("mismoNombre") else nombre_tanda(e)
 
 
 por_pid = {p["pid"]: p for p in L["players"]}

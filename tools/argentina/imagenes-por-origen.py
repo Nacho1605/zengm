@@ -4,7 +4,11 @@
 # de todas las imágenes que hay en el archivo y organizamelas según origen para
 # que pueda subirlas todas a IMGUR").
 #
-#   python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA]
+#   python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA] [--retirados]
+#
+# --retirados (14/12/2026; el usuario: "haceme la devolución nuevamente, pero
+# solo las imágenes de los jugadores clásicos"): solo las fotos de los
+# jugadores retirados (históricos y leyendas), sin escudos ni banderas.
 #
 # Mira las fotos de los jugadores, los escudos de hoy y de cada temporada, los
 # de los eventos programados (ascensos) y las banderas propias. Una fila por
@@ -21,8 +25,10 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
-archivo, salida = sys.argv[1], sys.argv[2]
-carpeta = sys.argv[3] if len(sys.argv) > 3 else None
+RETIRADOS = "--retirados" in sys.argv
+args = [a for a in sys.argv[1:] if a != "--retirados"]
+archivo, salida = args[0], args[1]
+carpeta = args[2] if len(args) > 2 else None
 d = json.load(open(archivo))
 
 ORIGEN = {
@@ -95,9 +101,9 @@ tamanio = defaultdict(set)  # link de escudo → grande (imgURL) / chico (imgURL
 TAM = {"imgURL": "grande", "imgURLSmall": "chico"}
 banderas = defaultdict(list)
 for p in d["players"]:
-    if p.get("imgURL"):
+    if p.get("imgURL") and (not RETIRADOS or p["tid"] == -3):
         fotos[p["imgURL"]].append(p)
-for t in d["teams"]:
+for t in [] if RETIRADOS else d["teams"]:
     for k in ("imgURL", "imgURLSmall"):
         if t.get(k):
             escudos[t[k]][t["abbrev"]]["hoy"] = True
@@ -107,13 +113,13 @@ for t in d["teams"]:
             if s.get(k):
                 escudos[s[k]][t["abbrev"]]["temporadas"].append(s["season"])
                 tamanio[s[k]].add(TAM[k])
-for e in d.get("scheduledEvents", []):
+for e in [] if RETIRADOS else d.get("scheduledEvents", []):
     for t in (e.get("info") or {}).get("teams", []) or []:
         for k in ("imgURL", "imgURLSmall"):
             if t.get(k):
                 escudos[t[k]][t.get("abbrev", "?")]["evento"] = True
                 tamanio[t[k]].add(TAM[k])
-for pais, v in d["gameAttributes"].get("playerBioInfo", {}).get("countries", {}).items():
+for pais, v in ({} if RETIRADOS else d["gameAttributes"].get("playerBioInfo", {}).get("countries", {})).items():
     if v.get("flag"):
         banderas[v["flag"]].append(pais)
 
@@ -240,9 +246,10 @@ lst.freeze_panes = "A2"
 lst.auto_filter.ref = f"A1:H{ultima}"
 
 # Resumen
-res["A1"] = "Imágenes del archivo, por origen"
+res["A1"] = "Fotos de los jugadores clásicos (retirados), por origen" if RETIRADOS else "Imágenes del archivo, por origen"
 res["A1"].font = f_titulo
-res["A2"] = f"Archivo: {archivo.split('/')[-1]}. Una fila por link distinto (un mismo escudo sirve para muchas temporadas)."
+res["A2"] = (f"Archivo: {archivo.split('/')[-1]}. Solo las fotos de los jugadores retirados (históricos y leyendas); sin los jugadores de hoy, los escudos ni las banderas. Una fila por link."
+             if RETIRADOS else f"Archivo: {archivo.split('/')[-1]}. Una fila por link distinto (un mismo escudo sirve para muchas temporadas).")
 res["A2"].font = f_normal
 res["A4"] = "Cómo usarla"
 res["A4"].font = f_negrita
@@ -257,7 +264,8 @@ for i, t in enumerate(ayuda):
 res["A10"] = "Ejemplo de una fila completada (inventado; no está en la lista)"
 res["A10"].font = f_negrita
 ej = [("Origen", "Tipo", "Jugador o club", "Link actual", "Link de Imgur (completar)"),
-      ("Transfermarkt", "Foto de jugador", "Nombre Apellido (1990)", "https://img.a.transfermarkt.technology/portrait/big/123456.jpg", "https://i.imgur.com/AbC1234.jpg")]
+      (("Wikimedia (Wikipedia)", "Foto de jugador", "Nombre Apellido (1930)", "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jugador_1950.jpg", "https://i.imgur.com/AbC1234.jpg") if RETIRADOS
+       else ("Transfermarkt", "Foto de jugador", "Nombre Apellido (1990)", "https://img.a.transfermarkt.technology/portrait/big/123456.jpg", "https://i.imgur.com/AbC1234.jpg"))]
 for r, filae in enumerate(ej):
     for c, v in enumerate(filae, 1):
         x = res.cell(row=11 + r, column=c, value=v)
@@ -266,55 +274,66 @@ for r, filae in enumerate(ej):
         res.cell(row=12, column=5).fill = amarillo
 
 t0 = 14
-cabr = ["Origen", "Fotos de jugadores", "Escudos", "Banderas", "Total", "¿Hay que subirlas?", "Lista"]
+TIPOS_R = [("Fotos", "Foto de jugador")] if RETIRADOS else [("Fotos de jugadores", "Foto de jugador"), ("Escudos", "Escudo"), ("Banderas", "Bandera")]
+nt = len(TIPOS_R)
+c_tot = nt + 2 if nt > 1 else 2  # columna del total (con un solo tipo, el mismo)
+c_sub, c_ver = c_tot + 1, c_tot + 2
+cabr = ["Origen"] + [t for t, _ in TIPOS_R] + (["Total"] if nt > 1 else []) + ["¿Hay que subirlas?", "Lista"]
 for c, v in enumerate(cabr, 1):
     x = res.cell(row=t0, column=c, value=v)
     x.font, x.fill, x.border = f_blanca, relleno_cab, borde
     x.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+L_tot = get_column_letter(c_tot)
 r = t0 + 1
 for o in orden:
     res.cell(row=r, column=1, value=o)
-    for c, tipo in ((2, "Foto de jugador"), (3, "Escudo"), (4, "Bandera")):
+    for c, (_, tipo) in enumerate(TIPOS_R, 2):
         res.cell(row=r, column=c, value=f'=COUNTIFS({HOJA}!$B$2:$B${ultima},$A{r},{HOJA}!$C$2:$C${ultima},"{tipo}")')
-    res.cell(row=r, column=5, value=f"=SUM(B{r}:D{r})")
-    res.cell(row=r, column=6, value="No (ya están)" if o == IMGUR else ("Sí (va aparte como archivo)" if o == DENTRO else "Sí"))
-    res.cell(row=r, column=7, value=f'=HYPERLINK("#{HOJA}!A{inicio[o]}","Ver")')
-    for c in range(1, 8):
+    if nt > 1:
+        res.cell(row=r, column=c_tot, value=f"=SUM(B{r}:{get_column_letter(nt + 1)}{r})")
+    res.cell(row=r, column=c_sub, value="No (ya están)" if o == IMGUR else ("Sí (va aparte como archivo)" if o == DENTRO else "Sí"))
+    res.cell(row=r, column=c_ver, value=f'=HYPERLINK("#{HOJA}!A{inicio[o]}","Ver")')
+    for c in range(1, c_ver + 1):
         x = res.cell(row=r, column=c)
         x.border = borde
-        x.font = f_link if c == 7 else f_normal
-        if c in (2, 3, 4, 5):
+        x.font = f_link if c == c_ver else f_normal
+        if 2 <= c <= c_tot:
             x.number_format = "#,##0;-#,##0;-"
     r += 1
 tot = r
 res.cell(row=tot, column=1, value="Total")
-for c in (2, 3, 4, 5):
+for c in range(2, c_tot + 1):
     L = get_column_letter(c)
     res.cell(row=tot, column=c, value=f"=SUM({L}{t0 + 1}:{L}{tot - 1})").number_format = "#,##0"
-for c in range(1, 8):
+for c in range(1, c_ver + 1):
     res.cell(row=tot, column=c).font = f_negrita
     res.cell(row=tot, column=c).border = borde
-fi = orden.index(IMGUR) + t0 + 1
 res.cell(row=tot + 1, column=1, value="Para subir a Imgur").font = f_negrita
-x = res.cell(row=tot + 1, column=5, value=f"=E{tot}-E{fi}")
+if IMGUR in orden:
+    fi = orden.index(IMGUR) + t0 + 1
+    x = res.cell(row=tot + 1, column=c_tot, value=f"={L_tot}{tot}-{L_tot}{fi}")
+else:
+    x = res.cell(row=tot + 1, column=c_tot, value=f"={L_tot}{tot}")
 x.font, x.number_format = f_negrita, "#,##0"
 
 # notas al pie (de dónde salen los números)
-usos_escudo = sum(sum(len(x["temporadas"]) + x["hoy"] + x["evento"] for x in us.values()) for us in escudos.values())
+quienes = "jugadores retirados" if RETIRADOS else "jugadores"
 notas = [
-    f"Fotos de jugadores: {sum(len(v) for v in fotos.values()):,} jugadores con foto en el archivo y {len(fotos):,} links distintos"
+    f"Fotos: {sum(len(v) for v in fotos.values()):,} {quienes} con foto en el archivo y {len(fotos):,} links distintos"
     + (" (una foto la comparten dos jugadores: está marcada en su fila)." if any(len(v) > 1 for v in fotos.values()) else "."),
-    f"Escudos: {len(escudos):,} links distintos, que el archivo usa en el escudo de hoy de cada club, en cada temporada guardada y en los ascensos programados.",
-    "Banderas: las dos banderas propias del archivo (países que el juego no trae con bandera).",
 ]
+if not RETIRADOS:
+    notas += [
+        f"Escudos: {len(escudos):,} links distintos, que el archivo usa en el escudo de hoy de cada club, en cada temporada guardada y en los ascensos programados.",
+        "Banderas: las dos banderas propias del archivo (países que el juego no trae con bandera).",
+    ]
 if interna:
     notas.append(f"La foto que está dentro del archivo no tiene link: se manda aparte como {interna}.")
 for i, t in enumerate(notas):
     res.cell(row=tot + 3 + i, column=1, value=t).font = f_gris
-for c, w in enumerate([34, 18, 12, 12, 12, 26, 8], 1):
+anchos = [34] + [18] * nt + ([16] if nt > 1 else []) + [26, 8]
+for c, w in enumerate(anchos, 1):
     res.column_dimensions[get_column_letter(c)].width = w
-res.column_dimensions["D"].width = 18
-res.column_dimensions["E"].width = 16
 
 wb.save(salida)
 print(f"{len(filas)} links distintos en {len(orden)} orígenes; hoja Imágenes hasta la fila {ultima}")

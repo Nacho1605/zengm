@@ -160,7 +160,22 @@ const renombrar = (e: any, claveVieja: string, nac: number, no: string, ap: stri
 	const k = e.homonimo ? `${e.anuario}#${e.homonimo}` : e.anuario;
 	NOMBRES.jugadores[k] = { nombre: no, apellido: ap, antes: viejo, por: `el usuario, ${fechaTexto}, en la página de retirados` };
 	nombresCambiados = true;
-	const claveNueva = claveHistorico({ ...e, nombre: no, apellido: ap });
+	// Si queda con el nombre de otro histórico (14/12/2026: Alfredo Ricardo
+	// Pérez → "Alfredo Pérez", como el de 1951), la clave de los dos lleva el
+	// nacimiento ("mismoNombre", que historicos-tanda.py pone al rehacer las
+	// tandas); lo anotado para el otro con el nombre solo pasa a su clave nueva
+	const otros = tandas.filter((x) => x !== e && !x.homonimo && nombreDe(x) === nuevo);
+	const claveNueva = claveHistorico({ ...e, nombre: no, apellido: ap, ...(otros.length && !e.homonimo ? { mismoNombre: true } : {}) });
+	for (const x of e.homonimo ? [] : otros) {
+		const kx = claveHistorico({ ...x, mismoNombre: true });
+		for (const obj of [DJ.jugadores, RASGOS.jugadores]) {
+			if (obj[nuevo] !== undefined && obj[kx] === undefined && !x.mismoNombre) {
+				obj[kx] = obj[nuevo];
+				delete obj[nuevo];
+			}
+		}
+		console.log(`Aviso: ${nuevo} (${e.nacimiento}) queda con el nombre de otro histórico (${nuevo}, ${x.nacimiento}): claves con el nacimiento; rehacer las tandas`);
+	}
 	for (const obj of [DJ.jugadores, RASGOS.jugadores]) {
 		if (obj[claveVieja] !== undefined && claveVieja !== claveNueva) {
 			obj[claveNueva] = obj[claveVieja];
