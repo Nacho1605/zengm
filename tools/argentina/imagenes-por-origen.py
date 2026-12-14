@@ -6,6 +6,10 @@
 #
 #   python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA] [--retirados]
 #
+# Orígenes válidos, que no hace falta subir (el usuario, 14/12/2026: "Wikimedia
+# y Transfermarkt son aceptadas como válidas para las imágenes junto a Imgur"):
+# VALIDOS; van al final, en gris.
+#
 # --retirados (14/12/2026; el usuario: "haceme la devolución nuevamente, pero
 # solo las imágenes de los jugadores clásicos"): solo las fotos de los
 # jugadores retirados (históricos y leyendas), sin escudos ni banderas.
@@ -33,7 +37,7 @@ d = json.load(open(archivo))
 
 ORIGEN = {
     "img.a.transfermarkt.technology": "Transfermarkt",
-    "i.imgur.com": "Imgur (ya están)",
+    "i.imgur.com": "Imgur",
     "thumb.wikimedia.org": "Wikimedia (Wikipedia)",
     "upload.wikimedia.org": "Wikimedia (Wikipedia)",
     "imagecache.365scores.com": "365Scores",
@@ -65,7 +69,8 @@ ORIGEN = {
     "terceirotempo.uol.com.br": "Terceiro Tempo (UOL)",
 }
 DENTRO = "Dentro del archivo"
-IMGUR = "Imgur (ya están)"
+IMGUR = "Imgur"
+VALIDOS = {IMGUR, "Wikimedia (Wikipedia)", "Transfermarkt"}
 
 
 def origen(u):
@@ -180,7 +185,7 @@ for u, paises in banderas.items():
     filas.append((origen(u), "Bandera", "Bandera: " + ", ".join(paises), "bandera propia del archivo", "", u))
 
 cuenta = Counter(f[0] for f in filas)
-orden = sorted(cuenta, key=lambda o: (o == IMGUR, -cuenta[o], o.lower()))
+orden = sorted(cuenta, key=lambda o: (o in VALIDOS, -cuenta[o], o.lower()))
 TIPOS = ["Foto de jugador", "Escudo", "Bandera"]
 filas.sort(key=lambda f: (orden.index(f[0]), TIPOS.index(f[1]), f[2].lower()))
 
@@ -234,8 +239,8 @@ for o, tipo, quien, detalle, ident, link in filas:
         x.hyperlink, x.font = link, f_link
     h = lst.cell(row=fila, column=8)
     h.border = borde
-    if o == IMGUR:
-        h.value, h.font, h.fill = "(ya está en Imgur)", f_gris, gris
+    if o in VALIDOS:
+        h.value, h.font, h.fill = "(válida: no hace falta)", f_gris, gris
     else:
         h.font, h.fill = f_normal, amarillo
     fila += 1
@@ -256,7 +261,7 @@ res["A4"].font = f_negrita
 ayuda = [
     "1. En la hoja «Imágenes», cada origen empieza con una fila celeste; «Ver» (abajo) lleva a esa fila.",
     "2. Subí cada imagen a Imgur y pegá su link nuevo en la columna H (amarilla) de su fila. Solo se completa esa columna.",
-    "3. Las que ya están en Imgur (al final) no hace falta subirlas.",
+    "3. Las de Imgur, Wikimedia y Transfermarkt (al final, en gris) son válidas: no hace falta subirlas.",
     "4. Mandame la planilla (completa o de a partes) y cambio los links en el archivo.",
 ]
 for i, t in enumerate(ayuda):
@@ -291,7 +296,7 @@ for o in orden:
         res.cell(row=r, column=c, value=f'=COUNTIFS({HOJA}!$B$2:$B${ultima},$A{r},{HOJA}!$C$2:$C${ultima},"{tipo}")')
     if nt > 1:
         res.cell(row=r, column=c_tot, value=f"=SUM(B{r}:{get_column_letter(nt + 1)}{r})")
-    res.cell(row=r, column=c_sub, value="No (ya están)" if o == IMGUR else ("Sí (va aparte como archivo)" if o == DENTRO else "Sí"))
+    res.cell(row=r, column=c_sub, value="No (válida)" if o in VALIDOS else ("Sí (va aparte como archivo)" if o == DENTRO else "Sí"))
     res.cell(row=r, column=c_ver, value=f'=HYPERLINK("#{HOJA}!A{inicio[o]}","Ver")')
     for c in range(1, c_ver + 1):
         x = res.cell(row=r, column=c)
@@ -309,11 +314,9 @@ for c in range(1, c_ver + 1):
     res.cell(row=tot, column=c).font = f_negrita
     res.cell(row=tot, column=c).border = borde
 res.cell(row=tot + 1, column=1, value="Para subir a Imgur").font = f_negrita
-if IMGUR in orden:
-    fi = orden.index(IMGUR) + t0 + 1
-    x = res.cell(row=tot + 1, column=c_tot, value=f"={L_tot}{tot}-{L_tot}{fi}")
-else:
-    x = res.cell(row=tot + 1, column=c_tot, value=f"={L_tot}{tot}")
+# el total menos las de los orígenes válidos
+filas_val = [orden.index(o) + t0 + 1 for o in orden if o in VALIDOS]
+x = res.cell(row=tot + 1, column=c_tot, value=f"={L_tot}{tot}" + "".join(f"-{L_tot}{fv}" for fv in filas_val))
 x.font, x.number_format = f_negrita, "#,##0"
 
 # notas al pie (de dónde salen los números)

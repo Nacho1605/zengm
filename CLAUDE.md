@@ -397,9 +397,10 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     `rasgos.json`). Desde el 14/12, también "mismoNombre": dos que quedan
     con el mismo nombre después de corregir uno ("Alfredo Pérez (1929)",
     "Carlos Alberto Vidal (1963)"; `historicos-tanda.py` lo marca y
-    `control-previo.ts` frena si dos tienen la misma clave). Ojo: las tandas
-    son del 11/12; rehacerlas mete el 1985 del 13/12 (529 temporadas de OVR;
-    TRASPASO, bitácora del 14/12). Temporadas que faltan en los anuarios, retiro, OVR de una
+    `control-previo.ts` frena si dos tienen la misma clave). Desde el borrador
+    v.3.7.3.3.3 (14/12) las tandas llevan también el 1985 del 13/12 (527
+    temporadas de OVR de 326 jugadores; el usuario: "Acepto el arreglo de OVR
+    de 1985"; hasta entonces eran del 11/12). Temporadas que faltan en los anuarios, retiro, OVR de una
     temporada y piso de asistencias que pide el usuario:
     `historicos/temporadas-usuario.json` (por anuario y nacimiento de la
     tanda; OVR de las temporadas nuevas estimado por Claude; las de 0
@@ -1140,6 +1141,9 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   juego, con God Mode, Tools > Scheduled Events deja agregar descensos
   ("Contraction") y ascensos ("Expansion draft") de la temporada en curso
   mirando la tabla, antes del sorteo del draft (respuesta del 30/11).
+- Imágenes válidas (el usuario, 14/12): Imgur, Wikimedia y Transfermarkt; las
+  de otros sitios se pasan a Imgur (planillas de `data/argentina/fotos/`,
+  `imagenes-por-origen.py`; el usuario completa la columna del link nuevo).
 - Fotos: el usuario las pone en el juego cuando le conviene (a veces de
   varios equipos juntos) y manda la liga exportada; recién ahí se importan.
   En los planteles, completas desde la v2.32.11 (870 de 870). Faltan los 41

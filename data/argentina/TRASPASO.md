@@ -1299,6 +1299,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**14/12/2026 (sigue): OVR de 1985 en las tandas (borrador v.3.7.3.3.3, huella d83d258b6e9bfd9a...; sin versión nueva, falta el "armá") e imágenes válidas.**
+El usuario: "Acepto el arreglo de OVR de 1985 y aviso que Wikimedia y
+Transfermarkt son aceptadas como válidas para las imágenes junto a Imgur".
+- Las cinco tandas rehechas (en paralelo, D.json de la v3.3.4): iguales,
+  byte a byte, a las de la prueba de antes. Cambian las tandas 2, 3 y 4.
+- Borrador contra el v.3.7.3.3.2: OVR distinto en 527 temporadas de 326
+  jugadores (257 de 1985, 79 de 1984, 76 de 1986, el resto de 1975-1989;
+  de −6 a +2, casi todos −1 o +1; los de 4 o más: Alfonso, Arce, Arias,
+  Bartolucci, Campagna, Escotorín, J. C. Ferreyra, Guillén, Torales y Trucco
+  en 1985, Husillos en 1986). Sus números y las avanzadas (que se calculan
+  con el club y el período) se mueven: 8.346 filas de estadísticas, casi
+  todas de 1980-1989 (antes de 1980, décimas en las avanzadas y la carrera
+  de los que siguieron hasta los 80). Premios: Estrellas 1985 (entra Clide
+  Díaz, sale Abel Herrera) y 1986 (entran Borghi, Gay y Larraquy; salen
+  Cárdenas, Garré e Iglesias); líder de tapones 1985 Chilavert (antes
+  Ducca) y de quites 1985 Marchese (antes Hrabina). Validación 0 errores;
+  auditoría, 61 controles con las 5 alertas de siempre; lista 2026-12-11,
+  176/0; fichas, faltan Luna, Suñe y Catalano. Páginas de retirados (326
+  jugadores), escalera y premios (el rótulo) republicadas.
+- Imágenes: `imagenes-por-origen.py` toma Imgur, Wikimedia y Transfermarkt
+  como válidas (`VALIDOS`: al final, en gris, sin columna para completar).
+  Clásicos (borrador v.3.7.3.3.3, las mismas 338 fotos): 42 para subir, en
+  25 orígenes (con la de Néstor Scotta, aparte). Todas (v3.7.3.3): 124.
+
 **14/12/2026 (sigue): homónimos Alfredo Pérez y Carlos Alberto Vidal arreglados (borrador v.3.7.3.3.2, huella 8ca4a06347a40abe...; sin versión nueva, falta el "armá") y fotos de los clásicos por origen.**
 El usuario: "Arreglá los errores que aparecieron al contar en un borrador y
 haceme la devolución nuevamente, pero solo las imágenes de los jugadores
