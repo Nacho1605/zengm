@@ -18,6 +18,9 @@
 // 3. si no tiene College y tiene club de draft, el nombre oficial de ese club
 //    (norma de CLAUDE.md: "si el usuario no lo indica, el mismo club del
 //    draft"). Sin club de draft (del exterior o sin draft), queda vacío.
+//    Desde la v3.7.3.6, tampoco si el usuario lo dejó vacío a propósito en la
+//    página de retirados ("college" vacío en historicos/desde-juego.json;
+//    Hugo Osvaldo González, lista del 14/12/2026: "No hizo inferiores").
 // Lo demás queda como está. No se tocan los planteles ni las tandas: se
 // corrige al armar.
 import { readFileSync, writeFileSync } from "node:fs";
@@ -58,13 +61,33 @@ for (const [texto, forma] of Object.entries(mapa.texto)) {
 	}
 }
 
+// Retirados con el College vacío a propósito (por nombre; las claves con el
+// año de nacimiento, "Nombre (1912)", por nombre y ese año)
+const vaciosAProposito = new Set<string>();
+for (const [clave, x] of Object.entries(
+	JSON.parse(readFileSync(new URL("historicos/desde-juego.json", dir), "utf8")).jugadores,
+) as [string, any][]) {
+	if (x.college === "") {
+		vaciosAProposito.add(clave);
+	}
+}
+const vacioAProposito = (p: any) => {
+	if (p.tid !== -3) {
+		return false;
+	}
+	const nombre = [p.firstName, p.lastName].filter(Boolean).join(" ");
+	return vaciosAProposito.has(nombre) || vaciosAProposito.has(`${nombre} (${p.born?.year})`);
+};
 let alClub = 0;
 let aForma = 0;
 let llenados = 0;
+let vacios = 0;
 const usados = new Set<string>();
 for (const p of L.players) {
 	const c: string = p.college ?? "";
-	if (c === "") {
+	if (c === "" && vacioAProposito(p)) {
+		vacios += 1;
+	} else if (c === "") {
 		const abrev = p.draft?.tid >= 0 ? abrevDe.get(p.draft.tid) : undefined;
 		if (abrev) {
 			const club = oficial.get(abrev);
@@ -87,5 +110,5 @@ for (const p of L.players) {
 const sinUso = [...Object.keys(mapa.club), ...Object.keys(mapa.texto)].filter((t) => !usados.has(t));
 writeFileSync(salida, JSON.stringify(L));
 console.log(
-	`College: ${alClub} con el nombre oficial de su club (equipos.csv), ${aForma} de clubes de afuera con una sola forma, ${llenados} vacíos con el club de su draft${sinUso.length ? `; sin uso en colleges.json: ${sinUso.length} (${sinUso.slice(0, 5).join("; ")}${sinUso.length > 5 ? "…" : ""})` : ""}`,
+	`College: ${alClub} con el nombre oficial de su club (equipos.csv), ${aForma} de clubes de afuera con una sola forma, ${llenados} vacíos con el club de su draft, ${vacios} vacíos a propósito${sinUso.length ? `; sin uso en colleges.json: ${sinUso.length} (${sinUso.slice(0, 5).join("; ")}${sinUso.length > 5 ? "…" : ""})` : ""}`,
 );

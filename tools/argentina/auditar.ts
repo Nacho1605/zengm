@@ -1034,7 +1034,23 @@ control(
 // College con los nombres de equipos.csv (desde la v3.5.3, colleges.ts):
 // ninguno en una de las formas que se cambian (colleges.json) ni con el nombre
 // de hoy de un equipo ("Núñez Millionaires"); con club de draft, nunca vacío
+// (salvo los retirados que el usuario dejó vacíos a propósito, desde la
+// v3.7.3.6: "college" vacío en historicos/desde-juego.json)
 {
+	const vaciosAProposito = new Set(
+		(
+			Object.entries(
+				JSON.parse(
+					readFileSync(
+						new URL("../../data/argentina/historicos/desde-juego.json", import.meta.url),
+						"utf8",
+					),
+				).jugadores,
+			) as [string, any][]
+		)
+			.filter(([, x]) => x.college === "")
+			.map(([k]) => k),
+	);
 	const mapa = JSON.parse(
 		readFileSync(new URL("../../data/argentina/colleges.json", import.meta.url), "utf8"),
 	);
@@ -1052,7 +1068,17 @@ control(
 			deClub += 1;
 		} else if (viejos.has(c)) {
 			problemas.push(`${nombre(p)}: "${c}"`);
-		} else if (c === "" && p.draft?.tid >= 0) {
+		} else if (
+			c === "" &&
+			p.draft?.tid >= 0 &&
+			!(
+				p.tid === -3 &&
+				(vaciosAProposito.has([p.firstName, p.lastName].filter(Boolean).join(" ")) ||
+					vaciosAProposito.has(
+						`${[p.firstName, p.lastName].filter(Boolean).join(" ")} (${p.born?.year})`,
+					))
+			)
+		) {
 			problemas.push(`${nombre(p)}: sin College, con club de draft`);
 		}
 	}

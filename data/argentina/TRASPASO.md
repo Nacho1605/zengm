@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 14/12/2026. Última versión: **v3.7.3.5**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.5_futbol.json`, sha256
-`c0be4d50c298cdc7c2603fc403b120809f25421bbb8ce1631ce46143de967d37`; las anteriores, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 14/12/2026. Última versión: **v3.7.3.6**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.6_futbol.json`, sha256
+`457634b2e289de97d75f11615babc2908c316633628efd01654ec88ce429f9f8`; las anteriores, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -78,6 +78,10 @@ Después: el borrador v.3.7.3.5.1, sin montañas rusas con la regla del
 visualizador del usuario (`montana-rusa.ts`; bitácora del 14/12).
 Después: el borrador v.3.7.3.5.2, con la lista de retirados "Novatos del
 año" (14/12, 44 jugadores; bitácora del 14/12).
+La v3.7.3.6 (14/12) trae los dos borradores (cero montañas rusas y la
+lista "Novatos del año") y la trayectoria real de los retirados
+(`trayectoria.ts`: draft, pases como "firmó como libre", retiro y Salón de
+la Fama, como eventos del juego y transacciones; bitácora del 14/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1313,6 +1317,52 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**14/12/2026 (sigue): v3.7.3.6, trayectoria real de los retirados.**
+El usuario: "Cargá la trayectoria real de los históricos (draft, pases como
+'firmó como libre', retiro y Salón de la Fama). Armá." Herramienta nueva
+`tools/argentina/trayectoria.ts`, último paso de `armar-v2.sh` (después de
+`escudos.ts`, que ahora escribe un intermedio). Lee solo lo que ya está en
+el archivo (nada inventado) y a cada retirado (9.921) le pone eventos del
+juego (`events`, que el archivo no tenía) y sus transacciones
+(`p.transactions`, con el eid del evento):
+- draft (9.335): "The X selected Y with the Nth pick in the AAAA draft",
+  como lo escribe el juego al elegir (N = pick + (ronda − 1) × 30), y la
+  transacción con su pickNum. Los 15 con draft del mismo año que su debut
+  con otro club (drafts de antes de 1931 que pasaron a 1931) llevan el
+  draft en la pretemporada, antes de la firma;
+- firmó como libre (7.139): cada cambio de club entre filas de temporada
+  regular (las de playoffs no cuentan), "The X signed Y." Entre temporadas,
+  en la pretemporada de la nueva (fase 0: así ninguno queda en 1930); en la
+  misma temporada (820), en la temporada regular (fase 1). También el primer
+  club si no es el del draft o si no tuvo draft (los del exterior). Volver
+  al mismo club después de años sin filas no cuenta (puede ser una temporada
+  sin partidos). Sin contrato (no hay sueldos): el juego lo acepta, como en
+  las ligas viejas (`formatEventText.ts` usa el texto; `freeAgents.ts` y
+  `convertLegacyContracts.ts` no necesitan el contrato);
+- retiro (9.921): "Y retired.", su último club; puntaje 10 si se retira
+  desde el club (como el juego), 0 si fue años después;
+- Salón de la Fama (117): "Y was inducted into the Hall of Fame.", en el año
+  de su inducción, con todos sus clubes.
+Los eventos van en orden (eid 18 a 26.529: los 30 activos con transacciones
+del juego nombran eventos hasta el 17, que el archivo no tiene). Links con
+/l/1/ (el juego los corrige con `correctLinkLid`). Los activos no se tocan.
+Con el visualizador del usuario (navegador sin pantalla, ficha de Emilio
+Baldonedo): "Career path" muestra 1934 drafted 20th by HUR, 1945 signed with
+NOB (en la temporada) y el retiro con el Salón; "Transactions and events",
+los cuatro eventos. El archivo pasa de 46,1 a 53,0 MB (8,4 MB comprimido;
+antes 6,8).
+El primer armado dio 1 cambio sin aplicar en `retirados-lista-control.py`:
+el College de Hugo Osvaldo González, que el usuario dejó vacío ("No hizo
+inferiores") y `colleges.ts` llenaba con el club de su draft (regla del
+05/12). Arreglo: `colleges.ts` deja vacío el College de los retirados con
+"college" vacío en `historicos/desde-juego.json` y la auditoría ya no lo
+marca; rearmado (1 minuto). Comprobado: validación 0 errores; auditoría 61
+controles con los 5 avisos de siempre; control de la lista 333 cambios, 0
+sin aplicar; fichas de los premiados 197 de 197 completas. Contra el
+borrador v.3.7.3.5.2: los mismos pid, todo igual salvo `events` (nuevo), las
+transacciones (los 30 activos conservan las suyas) y ese College. Páginas
+republicadas en los mismos links; v3.7.3.3 fuera de la carpeta.
 
 **14/12/2026 (sigue): borrador v.3.7.3.5.2, lista de retirados "Novatos del año".**
 El usuario mandó la lista (44 líneas: fotos, dorsales, nacimientos, muertes,

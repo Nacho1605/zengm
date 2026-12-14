@@ -170,6 +170,7 @@ node tools/argentina/visualizador-montana-rusa.cjs ARCHIVO.json.gz  # (14/12) cu
 node tools/argentina/premios-web.ts ARCHIVO.json  # datos de la página de premios por temporada
 node tools/argentina/escudos-web.ts ARCHIVO.json [VERSION]  # (10/12) datos de la página de escudos por época (slug 0407a67e-78c8-466b-84b0-0ff7d53ac83c)
 node tools/argentina/escudos-lista.ts data/argentina/escudos/listas/FECHA.txt  # (v3.6.5) pasa la lista de escudos a escudos/escudos.json (lo nuevo manda sobre los años que pisa; lo demás queda); escudos.ts la aplica al armar
+node tools/argentina/trayectoria.ts ENTRADA.json SALIDA.json  # (v3.7.3.6; el usuario, 14/12: "Cargá la trayectoria real de los históricos (draft, pases como 'firmó como libre', retiro y Salón de la Fama)") a cada retirado: evento y transacción "draft", "freeAgent" por cada cambio de club (entre temporadas, en la pretemporada de la nueva; en la misma temporada, en la temporada regular; sin contrato), "retired" y "hallOfFame"; eid desde el más alto que ya hubiera; los links con /l/1/ (el juego los corrige); llena "Career path" y "Transactions and events" del visualizador y las transacciones del juego (lo corre armar-v2.sh al final)
 node tools/argentina/colleges.ts ENTRADA.json SALIDA.json  # College con los nombres de equipos.csv (lo corre armar-v2.sh; equivalencias en colleges.json)
 node tools/argentina/conversion/control-carrera.ts ARCHIVO.json ANTERIOR.json  # carrera completa de los retirados: cuadra todo y contra los récords del motor
 python3 tools/argentina/historicos-ovr-temporada.py D.json PLANILLA_1932_1966.xlsx CUADROS.md --anuarios PLANILLA_1967_1989.xlsx [--formaciones PARTE3.xlsx]  # OVR por temporada de los históricos (cuadros; con la parte 3, también los de campo de 1967-1989)
@@ -243,9 +244,11 @@ desde el 12/12/2026, antes va `premios-lugares.ts`: lugares 2 a 5 de cada
 premio individual de 1931-1989) y
 `salon-de-la-fama.ts` (desde la v3.5.17:
 borra el Salón de la Fama de la base y pone el propio,
-`salon-de-la-fama/miembros.json`) y `escudos.ts` (desde la v3.6.5: el
+`salon-de-la-fama/miembros.json`), `escudos.ts` (desde la v3.6.5: el
 escudo de cada temporada guardada de los clubes, de `escudos/escudos.json`;
-un período sin "hasta" cambia también el escudo de hoy). Al cargar un equipo nuevo:
+un período sin "hasta" cambia también el escudo de hoy) y `trayectoria.ts`
+(desde la v3.7.3.6, último paso: la trayectoria real de los retirados como
+eventos del juego y transacciones). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
@@ -855,7 +858,9 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   lugares con varias formas → una sola (la que ya había escrito el usuario
   completa, o con las abreviaturas escritas: "Andes Talleres (Mendoza)"); con
   dos clubes ("Boca / Vélez"), cada uno con el suyo; College vacío con club
-  de draft → el de ese club. Las equivalencias, en
+  de draft → el de ese club (desde la v3.7.3.6, salvo el retirado que el
+  usuario deja vacío a propósito en la página de retirados, "college → –":
+  Hugo Osvaldo González, "No hizo inferiores"). Las equivalencias, en
   `data/argentina/colleges.json` (sumar ahí cada forma nueva; la auditoría
   avisa si queda una vieja). Los planteles y las tandas no se tocan. El
   draft ya iba por club (el juego muestra la abreviatura): no cambia.

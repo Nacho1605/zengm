@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos)
+PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -142,4 +142,10 @@ corre salon && node "$dir/tools/argentina/salon-de-la-fama.ts" "$tmp/puesto.json
 # Escudos por época (escudos/escudos.json, desde la v3.6.5): el escudo de cada
 # temporada guardada del club; al final, después de todos los pasos que crean
 # temporadas de los equipos
-corre escudos && node "$dir/tools/argentina/escudos.ts" "$tmp/salon.json" "$salida"
+corre escudos && node "$dir/tools/argentina/escudos.ts" "$tmp/salon.json" "$tmp/escudos.json"
+
+# Trayectoria real de los retirados (desde la v3.7.3.6; el usuario, 14/12/2026):
+# draft, pases como "firmó como libre", retiro y Salón de la Fama, como
+# eventos del juego y transacciones de cada jugador. Al final: lee el Salón
+# de la Fama y los pid definitivos
+corre trayectoria && node "$dir/tools/argentina/trayectoria.ts" "$tmp/escudos.json" "$salida"

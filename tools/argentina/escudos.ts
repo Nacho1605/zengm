@@ -1,6 +1,6 @@
 // Escudos por época (desde la v3.6.5; el usuario, 10/12/2026: "arma un
 // artefacto express para cargar los escudos de cada club por períodos
-// temporales"). Último paso de armar-v2.sh. Uso:
+// temporales"). Paso de armar-v2.sh, antes de trayectoria.ts. Uso:
 //
 //   node tools/argentina/escudos.ts ENTRADA.json SALIDA.json
 //
