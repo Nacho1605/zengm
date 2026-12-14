@@ -1299,6 +1299,36 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**14/12/2026: tarjetas del visualizador y DPOY 1947 otra vez Rossi (borrador v.3.7.3.3.1, huella 97a02bf745c54bfe...; sin versión nueva, falta el "armá").**
+El usuario: "Revisá las tarjetas del visualizador con la nueva versión y
+devolvele el DPOY 1947 a Rossi".
+- Lista 36 (`premios/listas/2026-12-14-36-dpoy-1947.txt`): DPOY 1947 Néstor
+  Rossi (sigue con el MID y en el TOTS-M; Vaghi conserva el CB y el TOTS-D).
+  Las menciones del DPOY 1947 en `premios/lugares-revision2.json` vuelven a
+  las de la propuesta del 13/12 (Vaghi, Pescia, Marante, Villa; hechas con
+  Rossi ganador). Comprobado: `premios-revision2.py` sobre el borrador da
+  las mismas menciones que el archivo guardado (0 diferencias en 853).
+- Borrador contra la v3.7.3.3: los mismos 14.806 jugadores; OVR distinto
+  solo Vaghi 1947 (74 → 72); premios distintos en Rossi, Vaghi y José Ramos;
+  estadísticas distintas solo en 254 filas de 1947 (las avanzadas del año).
+  Validación 0 errores; auditoría con las 5 alertas de siempre; fichas,
+  faltan Luna, Suñe y Catalano. Páginas de retirados, premios y escalera
+  republicadas con el borrador ("v3.7.3.3 + tu lista del 14/12").
+- Tarjetas: `tools/argentina/visualizador-tarjetas.cjs` abre el
+  visualizador real en un navegador sin pantalla, carga el archivo y usa sus
+  funciones (`AwardScore.race` y `robbed`, como `cardgame-programs.js`).
+  Informe: `premios/visualizador-tarjetas-2026-12-14.md`. 566 carreras de
+  1931-1989 (MVP, DPOY y los premios propios menos el Playmaker, cuya
+  fórmula usa `astp`): 22 tarjetas, 13 "Photo finish" reales (0,1 % a
+  2,9 %) y 9 "Robbed"; dos dicen "lost by" negativo (Poncio, DPOY 1970,
+  −77 %; Zanetti, DPOY 1989, −29 %): el visualizador supone que el ganador
+  encabeza la fórmula y, con la historia elegida a mano, una mención puede
+  sacar más. En la lista "Most robbed" de su página de premios, 498 de 549
+  casos fuertes son así. Probado sin la fórmula en las temporadas de
+  1931-1989 (no aplicado): el MVP y el DPOY pasan a las fórmulas de básquet
+  del juego y siguen los casos (169, 156 negativos). Se deja como está.
+- Las mismas 22 tarjetas con la v3.7.3.3 y con el borrador.
+
 **13/12/2026: v3.7.3.3 (todo lo de los borradores v.3.7.3.2.1 a v.3.7.3.2.8 y la segunda revisión de los premios, aceptada).**
 El usuario, después del arreglo del visualizador: "Acepto TODOS tus cambios
 y armá la nueva versión". Lo que proponía la segunda revisión

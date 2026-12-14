@@ -1,5 +1,5 @@
 {
- "_nota": "Segunda revisión de los premios 1931-1989 (13/12/2026): lugares 2 a 5 de cada premio individual (en orden), con la lectura de premios-revision2.py (los números de los partidos, la lista mundial y mis listas anteriores, no solo el OVR). Aceptados por el usuario el 13/12/2026 (\"Acepto TODOS tus cambios\"); premios-lugares.ts los pone primero y completa con su medida. Hecho con el borrador v.3.7.3.2.8 (ya con la lista 35: 1985 Batista y Videla, Golden Boot 1977 Avallay, DPOY 1947 Vaghi y 1970 Suñe). Si cambia un ganador: python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json INFORME.md data/argentina/premios/lugares-revision2.json (y cambiar esta nota). La propuesta original, con los ganadores de antes: lugares-propuesta-2026-12-13.json.",
+ "_nota": "Segunda revisión de los premios 1931-1989 (13/12/2026): lugares 2 a 5 de cada premio individual (en orden), con la lectura de premios-revision2.py (los números de los partidos, la lista mundial y mis listas anteriores, no solo el OVR). Aceptados por el usuario el 13/12/2026 (\"Acepto TODOS tus cambios\"); premios-lugares.ts los pone primero y completa con su medida. Hecho con el borrador v.3.7.3.2.8 (ya con la lista 35: 1985 Batista y Videla, Golden Boot 1977 Avallay, DPOY 1947 Vaghi y 1970 Suñe). Si cambia un ganador: python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json INFORME.md data/argentina/premios/lugares-revision2.json (y cambiar esta nota). La propuesta original, con los ganadores de antes: lugares-propuesta-2026-12-13.json. El 14/12/2026 (lista 36, DPOY 1947 otra vez Rossi), las menciones del DPOY 1947 volvieron a las de la propuesta del 13/12 (hechas con Rossi ganador).",
  "temporadas": {
   "1931": {
    "MVP": [
@@ -4870,8 +4870,8 @@
    ],
    "DPOY": [
     {
-     "pid": 14352,
-     "nombre": "José Ramos",
+     "pid": 16029,
+     "nombre": "Ricardo Alfredo Vaghi",
      "club": "RIV"
     },
     {
