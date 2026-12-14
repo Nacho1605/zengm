@@ -40,6 +40,11 @@
 // 1931, FB antes de 1962), se completa con la medida de siempre. Si cambia un
 // ganador, volver a correr premios-revision2.py con el archivo armado.
 //
+// Sin lugares en el FMVP desde la v3.7.3.5 (14/12/2026; el usuario: "eliminar
+// por completo las votaciones del FMVP, tiene que haber uno solo"): queda solo
+// el ganador. Lo de abajo sobre el FMVP (y sus menciones en
+// premios/lugares-revision2.json, que quedan guardadas) vale hasta la v3.7.3.4.
+//
 // Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -201,6 +206,10 @@ for (const e of L.awards ?? []) {
 			continue;
 		}
 		const sn = cortoInterno(x.shortName);
+		// El FMVP, sin votación (desde la v3.7.3.5)
+		if (sn === "FMVP") {
+			continue;
+		}
 		const ganador = L.players.find((p: any) => p.pid === x.winner[0].pid);
 		let orden: Lugar[] = [];
 		let candidatos: Anio[];

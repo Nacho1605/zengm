@@ -160,7 +160,7 @@ node tools/argentina/secundarias.ts data/argentina/secundarias/TANDA.txt  # posi
 node tools/argentina/aplicar-listas.ts data/argentina/escalera/listas/FECHA.txt  # aplica las listas de OVR y rasgos que el usuario copia de la escalera
 node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos y descensos programados (lo corre armar-v2.sh al final)
 node tools/argentina/lideres.ts ENTRADA.json SALIDA.json  # (12/12) títulos de líder de rebotes, quites y tapones 1931-1989 con la regla del juego (la negrita); dos el mismo año sí, los tres no (el usuario, 12/12) (lo corre armar-v2.sh, entre en-pausa.ts y avanzadas.ts)
-node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1), como mucho 2 del mismo club entre los cinco (FMVP 3; Golden Boot y Playmaker sin tope); desde la v3.7.3.3, primero los de premios/lugares-revision2.json (la segunda revisión, aceptada; si cambia un ganador, rehacerlo con premios-revision2.py sobre el archivo armado); con un tercer argumento, el informe (en armar-v2.sh: LUGARES_INFORME=ARCHIVO.md; el del 12/12: premios/lugares-1931-1989-2026-12-12.md) (lo corre armar-v2.sh, después de estrellas.ts)
+node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1; desde la v3.7.3.5, el FMVP sin lugares: uno solo), como mucho 2 del mismo club entre los cinco (FMVP 3; Golden Boot y Playmaker sin tope); desde la v3.7.3.3, primero los de premios/lugares-revision2.json (la segunda revisión, aceptada; si cambia un ganador, rehacerlo con premios-revision2.py sobre el archivo armado); con un tercer argumento, el informe (en armar-v2.sh: LUGARES_INFORME=ARCHIVO.md; el del 12/12: premios/lugares-1931-1989-2026-12-12.md) (lo corre armar-v2.sh, después de estrellas.ts)
 python3 -I tools/argentina/premios-revision2-datos.py DATOS.json && python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json INFORME.md PROPUESTA.json  # (13/12) segunda revisión de los premiados 1931-1989 con los números de los partidos (no solo el OVR), la lista mundial y mis listas anteriores; no toca el archivo (premios/revision2-1931-1989-2026-12-13.md y lugares-propuesta-2026-12-13.json; aceptada en la v3.7.3.3: lista 35 y premios/lugares-revision2.json, que lee premios-lugares.ts)
 node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
@@ -189,7 +189,7 @@ node tools/argentina/en-pausa.ts ENTRADA.json SALIDA.json  # (11/12, v3.6.10) sa
 python3 tools/argentina/historicos-tanda.py D.json PLANILLA_1932_1966.xlsx PLANILLA_1967_1989.xlsx data/argentina/historicos/tanda-N.json [--formaciones PARTE3.xlsx] [--metodo-02-12] [--tanda 2|3|4|5] --1931 tablas-historicas/fuente/anuario_1931.xlsx  # una tanda de históricos para cargar (método del 04/12: sin montaña rusa y con el peso de la carrera; --metodo-02-12, como la tanda 1 del 02/12; --tanda 2, las leyendas retiradas hasta 1990; --tanda 3, todos los demás de las planillas; --tanda 4, las leyendas que siguieron después de 1990 (v3.5.16); --tanda 5, los que solo jugaron en 1931 (v3.6.0); todas con --formaciones y, desde la v3.6.0, con --1931; tarda 1 minuto; las cinco a la vez, en paralelo)
 python3 -I tools/argentina/rsssf-planilla.py data/argentina/tablas-historicas/fuente/rsssf_1989_2025.xlsx [--escribir]  # (v3.7.2) partidos 1989/90-2025 y tablas de 1990-2025 con local y visitante, controladas contra tablas-rsssf.py (páginas de RSSSF, Wikipedia y las capturas de 2025)
 python3 tools/argentina/semifinales.py [--escribir]  # (v3.7.3.0) semifinales de 1986-2025 → semifinales-historicas.json (reglas en su encabezado; desde la v3.7.3.1, llave natural #1-#4 y #2-#3 cuando se puede, aunque se pierda un cruce real, salvo 2025); desde la v3.7.3.4 el armado ya no la lee (la reemplaza llaves-de-8.py, que toma de ahí las semifinales que se repiten)
-python3 -I tools/argentina/llaves-de-8.py [--escribir]  # (v3.7.3.4) llaves de 8 de 1931-1966 y 1986-2025 → llaves-de-8-historicas.json (cuartos y semifinales; la final, la de finales-historicas.json; reglas en su encabezado); volver a correrlo si cambia un campeón, una final o una tabla de esos años
+python3 -I tools/argentina/llaves-de-8.py [--escribir]  # (v3.7.3.4; desde la v3.7.3.5, 1931-2025 al mejor de 3) llaves de 8 de 1931-2025 → llaves-de-8-historicas.json (cuartos, semifinales y final, cada cruce con sus partidos; reglas en su encabezado; la de la v3.7.3.4, tal cual, en llaves-de-8-historicas-v3.7.3.4.json); la leen titulos.ts, cara-a-cara.ts y conversion/playoffs.ts (con conversion/series.ts); volver a correrlo si cambia un campeón, una final o una tabla
 python3 tools/argentina/analisis-ovr.py [INFORME.md]  # (11/12) análisis del OVR de los históricos, en lugar de la jerarquía: pases de gol 1931-1966, lista mundial y la revisión de Claude (historicos/analisis-ovr-revision.json, con el porqué) → historicos/analisis-ovr.json, que historicos-tanda.py suma a cada temporada antes del suavizado; después, rehacer las tandas (control-previo.ts frena si no); informe: fase3/analisis-ovr-2026-12-11.md
 ```
 
@@ -977,6 +977,28 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   8) y 1985 (la llave real de 16) quedan como estaban. Rondas ganadas:
   campeón 3, subcampeón 2, semifinales 1, cuartos 0. Las estadísticas de
   playoffs de los jugadores cubren a los 8 clubes (1931-1989).
+  **Desde la v3.7.3.5, todas las llaves de 1931 a 2025 naturales y al mejor
+  de 3** (el usuario: "siguen habiendo cosas raras (como #3 vs. #7 en
+  octavos de final en vez de #2 vs. #7 o #3 vs. #6)" y "cambiar todos los
+  playoffs a 'mejor de 3' en vez de a un solo partido"): también 1967-1984
+  (antes, los lados Metropolitano y Nacional) y 1985 (antes, la llave real de
+  16); cuartos siempre 1-8, 4-5, 3-6 y 2-7; los campeones de un torneo del
+  año van entre los 4 primeros (como los campeones de división de la NBA);
+  si los dos de la final caen del mismo lado, se cruzan las semifinales
+  (1-8 contra 3-6 y 4-5 contra 2-7: 20 años); series al mejor de 3 con los
+  partidos reales primero (un empate real sin penales conocidos se lo
+  lleva el que pasó: "penalesInventados"), después el partido de antes y el
+  resto inventado; `numGamesPlayoffSeries` 3 en todas las rondas, también
+  desde 2026 (`titulos.ts`, `conHistoria`; antes 1). Cara a cara de
+  playoffs con los partidos de cada serie. **Tope de 61 puntos por partido
+  de playoffs** (el usuario: "asegurarse que ningún jugador pase los 61
+  puntos en un solo partido de play-offs"): `conversion/playoffs.ts` reparte
+  los puntos por partido y corta en 61 (`TOPE_PARTIDO`); `historicos.ts`
+  frena el armado si una fila pasa 61 × partidos. **El FMVP, uno solo** (el
+  usuario: "eliminar por completo las votaciones del FMVP, tiene que haber
+  uno solo"): `premios-lugares.ts` no le da lugares 2 a 5 (los de
+  `lugares-revision2.json` quedan sin usar); en las temporadas que juegue
+  el juego (2026 en adelante) él guarda los suyos.
   **Conferencias Metropolitano y Federal de 1967 a 2025 (desde la v3.7.3.2**;
   el usuario: "divide los equipos en dos conferencias (Metropolitano/Federal)
   para las temporadas 1967–2025"): `titulos.ts` les da a las filas de

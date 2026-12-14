@@ -141,7 +141,7 @@
 			"linea": "ARQ",
 			"puerta": "línea",
 			"por": "6.º de su línea",
-			"puntaje": 61.0,
+			"puntaje": 61,
 			"induccion": 1949
 		},
 		{
@@ -174,7 +174,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "14.º de su línea",
-			"puntaje": 65.0,
+			"puntaje": 65,
 			"induccion": 1950
 		},
 		{
@@ -196,12 +196,12 @@
 			"linea": "MED-OF",
 			"puerta": "general",
 			"por": "96.º de la historia",
-			"puntaje": 52.0,
+			"puntaje": 52,
 			"induccion": 1950
 		},
 		{
-			"nombre": "Aaron Wergifker",
-			"nacimiento": 1912,
+			"nombre": "Aarón Wergifker",
+			"nacimiento": 1914,
 			"pid": 16412,
 			"puesto": "GF",
 			"linea": "LAT",
@@ -229,7 +229,7 @@
 			"linea": "MED",
 			"puerta": "línea",
 			"por": "4.º de su línea",
-			"puntaje": 80.0,
+			"puntaje": 80,
 			"induccion": 1952
 		},
 		{
@@ -284,7 +284,7 @@
 			"linea": "DEL",
 			"puerta": "general",
 			"por": "53.º de la historia",
-			"puntaje": 71.0,
+			"puntaje": 71,
 			"induccion": 1955
 		},
 		{
@@ -537,7 +537,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "16.º de su línea",
-			"puntaje": 58.0,
+			"puntaje": 58,
 			"induccion": 1963
 		},
 		{
@@ -614,7 +614,7 @@
 			"linea": "MED",
 			"puerta": "general",
 			"por": "91.º de la historia",
-			"puntaje": 54.0,
+			"puntaje": 54,
 			"induccion": 1965
 		},
 		{
@@ -867,7 +867,7 @@
 			"linea": "MED",
 			"puerta": "línea",
 			"por": "12.º de su línea",
-			"puntaje": 66.0,
+			"puntaje": 66,
 			"induccion": 1981
 		},
 		{
@@ -911,7 +911,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "3.º de su línea",
-			"puntaje": 112.0,
+			"puntaje": 112,
 			"induccion": 1983
 		},
 		{
@@ -955,7 +955,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "10.º de su línea",
-			"puntaje": 67.0,
+			"puntaje": 67,
 			"induccion": 1986
 		},
 		{
@@ -1175,7 +1175,7 @@
 			"linea": "MED-OF",
 			"puerta": "general",
 			"por": "76.º de la historia",
-			"puntaje": 62.0,
+			"puntaje": 62,
 			"induccion": 1994
 		},
 		{
@@ -1230,7 +1230,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "3.º de su línea",
-			"puntaje": 173.0,
+			"puntaje": 173,
 			"induccion": 1996
 		},
 		{
@@ -1252,7 +1252,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "10.º de su línea",
-			"puntaje": 69.0,
+			"puntaje": 69,
 			"induccion": 2002
 		},
 		{

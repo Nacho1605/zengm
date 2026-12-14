@@ -72,7 +72,8 @@ const premios = (ga.awards as any[])
 // Temporadas
 const campeones = leer(new URL("campeones.json", dir)).temporadas;
 // Clubes de la llave de cada año (1967-1985, playoffs-historicos.json; desde
-// el 14/12/2026 también 1931-1966 y 1986-2025, llaves-de-8-historicas.json)
+// el 14/12/2026 también 1931-1966 y 1986-2025, llaves-de-8-historicas.json;
+// desde la v3.7.3.5, todas de 8: llaves-de-8-historicas.json manda)
 const llaves = new Map<number, number>([
 	...leer(new URL("playoffs-historicos.json", dir)).llaves.map((x: any) => [x.temporada, x.equipos.length]),
 	...leer(new URL("llaves-de-8-historicas.json", dir)).llaves.map((x: any) => [x.temporada, x.equipos.length]),

@@ -45,6 +45,13 @@
 //   por postemporada?"): cuartos, semifinales y la final de
 //   finales-historicas.json; tres rondas esos años, como 1967-1984 (1985, la
 //   llave real de 16, cuatro). semifinales-historicas.json ya no se lee aquí.
+// - Desde la v3.7.3.5 (14/12/2026; el usuario: "Volver a revisar los cruces
+//   en playoffs porque siguen habiendo cosas raras (como #3 vs. #7...)" y
+//   "cambiar todos los playoffs a 'mejor de 3'"), todas las temporadas de 1931
+//   a 2025 salen de llaves-de-8-historicas.json: 8 clubes, cuartos naturales
+//   (1-8, 4-5, 3-6 y 2-7), series al mejor de 3 (también desde 2026). La final
+//   y la llave de 1967-1985 quedan en finales-historicas.json y
+//   playoffs-historicos.json, que lee llaves-de-8.py.
 // - Las temporadas anteriores al archivo van en una sola zona, "Primera
 //   División" (conferencias y divisiones con historia en la configuración;
 //   desde 2026, las de siempre), y con los puntos de su época.
@@ -65,14 +72,14 @@ const season: number = Array.isArray(ga) ? ga.find((x: any) => x.key === "season
 // Zona única y puntos de cada época antes de 2026 (configuración con
 // historia: el valor "start: null" vale para los años anteriores)
 // historico: lista de { start, value } para los años anteriores al archivo
-const conHistoria = (clave: string, historico: { start: number | null; value: any }[]) => {
+const conHistoria = (clave: string, historico: { start: number | null; value: any }[], valor2026?: any) => {
 	if (Array.isArray(ga)) {
 		throw new Error("gameAttributes en formato de lista: no previsto");
 	}
 	const actual = ga[clave];
 	const lista = Array.isArray(actual) && actual[0] && "start" in actual[0] ? actual : [{ start: null, value: actual }];
 	const desde2026 = lista.find((x: any) => x.start === season) ?? { start: season, value: lista.at(-1).value };
-	ga[clave] = [...historico, desde2026];
+	ga[clave] = [...historico, valor2026 === undefined ? desde2026 : { start: season, value: valor2026 }];
 };
 // Desde la v2.34.11: antes de 2026 los playoffs son una final a un partido,
 // campeón contra subcampeón (finales-historicas.json; pedido del usuario: su
@@ -83,18 +90,20 @@ const conHistoria = (clave: string, historico: { start: number | null; value: an
 // Desde el 14/12/2026, llaves de 8 (tres rondas) en todas las temporadas de
 // 1931 a 2025, salvo 1985 (llaves-de-8-historicas.json; hasta entonces, una
 // ronda hasta 1966 y dos desde 1986)
-conHistoria("numGamesPlayoffSeries", [
-	{ start: null, value: [1, 1, 1] },
-	// Desde el 13/12/2026, 1985 con cuatro rondas: la ronda de ganadores del
-	// Nacional, un cuadro real de 16 (opción 1 de
-	// fase3/temporada-1985-2026-12-13.md, elegida por el usuario)
-	{ start: 1985, value: [1, 1, 1, 1] },
-	// Desde el 12/12/2026 hasta el 14/12/2026, semifinales y final de 1986 a
-	// 2025 ([1, 1]; el usuario: "A partir de 1986 hagamos semifinales, para
-	// evitar los casos como Boca, Lanús y Rosario"); desde el 14/12/2026,
-	// llaves de 8
-	{ start: 1986, value: [1, 1, 1] },
-]);
+conHistoria(
+	"numGamesPlayoffSeries",
+	[
+		// Desde la v3.7.3.5 (14/12/2026; el usuario: "cambiar todos los playoffs
+		// a 'mejor de 3' en vez de a un solo partido"), de 1931 a 2025 llaves de
+		// 8 en tres rondas al mejor de 3 (llaves-de-8-historicas.json). Hasta la
+		// v3.7.3.4: [1, 1, 1], 1985 [1, 1, 1, 1] (la llave real de 16 de la
+		// ronda de ganadores del Nacional, del 13/12) y 1986 [1, 1, 1]
+		{ start: null, value: [3, 3, 3] },
+	],
+	// Y desde 2026 (los que juega el juego): cuatro rondas al mejor de 3 (hasta
+	// la v3.7.3.4, a un partido: [1, 1, 1, 1])
+	[3, 3, 3, 3],
+);
 
 // Rondas de playoff de una temporada (el valor vigente ese año; para los años
 // anteriores al archivo, el primero de la historia)
@@ -244,178 +253,86 @@ const puntosDeCruce = (c: any, prefijo: string, s: number) => {
 	return { pts, perdedor };
 };
 
-// Finales de las temporadas históricas (desde la v2.34.11): una llave de
-// playoffs de una ronda por temporada con campeón; gana el campeón. "pts" =
-// goles del partido (inventados salvo los reales, "inventado": false)
+// Llaves de playoffs de 1931 a 2025 (desde el 14/12/2026, después de la
+// v3.7.3.4; el usuario: "Volver a revisar los cruces en playoffs porque siguen
+// habiendo cosas raras... También, cambiar todos los playoffs a 'mejor de 3'
+// en vez de a un solo partido"): todas de 8 clubes, con cuartos naturales
+// (1-8, 4-5, 3-6 y 2-7), semifinales y final, cada cruce una serie al mejor
+// de 3 (llaves-de-8-historicas.json, que arma llaves-de-8.py con
+// finales-historicas.json, playoffs-historicos.json y los partidos reales).
+// Cada serie: "won" = partidos ganados (el que pasa, 2); sin "pts" (con
+// series de más de un partido el juego no los muestra). Antes: una final a un
+// partido (v2.34.11), llaves de 1967-1985 (v3.1, playoffs-historicos.json),
+// semifinales de 1986-2025 (v3.7.3.0) y llaves de 8 a un partido en
+// 1931-1966 y 1986-2025 (v3.7.3.4)
 const { finales } = JSON.parse(readFileSync(new URL("finales-historicas.json", dir), "utf8"));
 const { llaves } = JSON.parse(readFileSync(new URL("playoffs-historicos.json", dir), "utf8"));
 const conLlave = new Map<number, any>(llaves.map((ll: any) => [ll.temporada, ll]));
 league.playoffSeries ??= [];
 const conFinal = new Set<number>();
-// Cuartos y semifinales de 1931-1966 y 1986-2025 (desde el 14/12/2026,
-// llaves-de-8.py; antes, semifinales de 1986-2025 de semifinales.py): los de
-// la final ganan sus dos cruces; los demás, con las rondas que ganaron (0 o 1)
 const { llaves: llaves8 } = JSON.parse(readFileSync(new URL("llaves-de-8-historicas.json", dir), "utf8"));
-const conLlave8 = new Map<number, any>(llaves8.map((x: any) => [x.temporada, x]));
+// Rondas ganadas de los 8 de cada llave (cuartos 0, semifinal 1, subcampeón
+// 2, campeón 3)
 const ganadasEnLlave8 = new Map<number, Map<string, number>>();
-for (const fi of finales) {
-	const s: number = fi.temporada;
-	if (conLlave.has(s)) {
-		throw new Error(`Final de ${s}: la temporada tiene llave en playoffs-historicos.json`);
-	}
+let seriesN = 0;
+let juegosN = 0;
+let juegosReales = 0;
+for (const ll8 of llaves8) {
+	const s: number = ll8.temporada;
 	const x = campeones.get(s);
-	if (!x || fi.campeon !== x.campeon || !(x.subcampeon ?? []).includes(fi.subcampeon)) {
-		throw new Error(`Final de ${s}: no es entre el campeón y un subcampeón de campeones.json`);
+	const fin = ll8.rondas.at(-1)?.[0];
+	if (!x || !fin || fin.ganador !== x.campeon || !(x.subcampeon ?? []).includes(fin.ganador === fin.local ? fin.visitante : fin.local)) {
+		throw new Error(`Llave de ${s}: la final no es entre el campeón y un subcampeón de campeones.json`);
 	}
-	const ll8 = conLlave8.get(s);
-	if (rondas(s) !== (ll8 ? ll8.rondas.length + 1 : 1) || conFinal.has(s) || league.playoffSeries.some((p: any) => p.season === s)) {
-		throw new Error(`Final de ${s}: repetida o con otras rondas (${rondas(s)}${ll8 ? ", con llave de 8" : ""})`);
+	if (rondas(s) !== ll8.rondas.length || conFinal.has(s) || league.playoffSeries.some((p: any) => p.season === s)) {
+		throw new Error(`Llave de ${s}: repetida o con otras rondas (${rondas(s)})`);
 	}
 	// Semilla provisoria (la pone abajo la tabla del año; llaves-de-8.py ya
-	// las calcula igual)
-	const semillaDe = new Map<string, number>(ll8 ? ll8.equipos.map((e: any) => [e.abbrev, e.semilla]) : [[fi.local, 1], [fi.visitante, 2]]);
-	const equipos = [fi.local, fi.visitante].sort();
-	// "penales" (desde el 12/12/2026, la final real de 1991; el usuario: "para
-	// las finales reales (como la de 1991) anotarlos tal cual"): el global
-	// empatado en goles, lo define la tanda
-	const porPenales = fi.goles[fi.campeon] === fi.goles[fi.subcampeon] && fi.penales?.[fi.campeon] > fi.penales?.[fi.subcampeon];
-	if (equipos.join() !== [fi.campeon, fi.subcampeon].sort().join() || !(fi.goles[fi.campeon] > fi.goles[fi.subcampeon] || porPenales)) {
-		throw new Error(`Final de ${s}: los equipos o el resultado no cierran (gana el campeón)`);
-	}
-	// Desde la v2.35, en puntos del motor (conversion/escala.ts), con semilla
-	// fija. Desde la v3.2, una final de varios partidos (1951) muestra el
-	// promedio de sus partidos, en la escala de un partido: sumarlos inflaba
-	// el marcador (el usuario, 02/12: "224 a 217, un partido que hubiera
-	// terminado 4 a 2 en el global")
-	const juegos: [number, number][] = fi.partidos ?? [[fi.goles[fi.local], fi.goles[fi.visitante]]];
-	const ganaLocal = fi.campeon === fi.local;
-	const promedio = (v: number, gana: boolean) => (gana ? Math.ceil : Math.floor)(v / juegos.length);
-	let ptsLocal = 0;
-	let ptsVisitante = 0;
-	// Definida por penales (1991): cada partido con su ganador real; si en
-	// puntos el global no le da al campeón, otra semilla (como mucho 100)
-	for (let k = 0; k < (porPenales ? 100 : 1); k++) {
-		let sumaLocal = 0;
-		let sumaVisitante = 0;
-		juegos.forEach(([a, b], i) => {
-			const [x, y] = partidoEnPuntos(a, b, `final|${s}|${i}${k ? `|${k}` : ""}`);
-			sumaLocal += x;
-			sumaVisitante += y;
-		});
-		ptsLocal = promedio(sumaLocal, ganaLocal);
-		ptsVisitante = promedio(sumaVisitante, !ganaLocal);
-		if (ganaLocal === ptsLocal > ptsVisitante) {
-			break;
-		}
-	}
-	if ((fi.campeon === fi.local) !== ptsLocal > ptsVisitante) {
-		throw new Error(`Final de ${s}: en puntos no gana el campeón`);
-	}
-	const lado = (abbrev: string, seed: number) => ({
-		tid: equipo(abbrev).tid,
-		cid: 0,
-		seed,
-		won: abbrev === fi.campeon ? 1 : 0,
-		pts: abbrev === fi.local ? ptsLocal : ptsVisitante,
-	});
-	const final = { home: lado(fi.local, semillaDe.get(fi.local)!), away: lado(fi.visitante, semillaDe.get(fi.visitante)!), gids: [] };
-	if (!ll8) {
-		league.playoffSeries.push({ season: s, currentRound: 0, byConf: false, series: [[final]] });
-		conFinal.add(s);
-		continue;
-	}
-	// Llave de 8 (desde el 14/12/2026): cuartos y semifinales; en cada ronda,
-	// los que ganaron los dos cruces de al lado en la anterior; la final, entre
-	// los ganadores de las semifinales
+	// las calcula igual, con los campeones de torneo entre los 4 primeros)
+	const semillaDe = new Map<string, number>(ll8.equipos.map((e: any) => [e.abbrev, e.semilla]));
 	const ocho: string[] = ll8.equipos.map((e: any) => e.abbrev);
 	const enCuartos = ll8.rondas[0].flatMap((c: any) => [c.local, c.visitante]);
-	if (new Set(ocho).size !== 8 || ll8.rondas.length !== 2 || ll8.rondas[0].length !== 4 || ll8.rondas[1].length !== 2 || enCuartos.slice().sort().join() !== ocho.slice().sort().join()) {
-		throw new Error(`Llave de 8 de ${s}: mal armada`);
+	if (new Set(ocho).size !== 8 || ll8.rondas.length !== 3 || ll8.rondas.some((r: any[], i: number) => r.length !== 2 ** (2 - i)) || enCuartos.slice().sort().join() !== ocho.slice().sort().join()) {
+		throw new Error(`Llave de ${s}: mal armada`);
+	}
+	// Cuartos naturales: 1-8, 4-5, 3-6 y 2-7 (en ese orden, o 1-8, 3-6, 4-5 y
+	// 2-7 si los de la final caían del mismo lado)
+	const pares = ll8.rondas[0].map((c: any) => [semillaDe.get(c.local), semillaDe.get(c.visitante)].sort((a: any, b: any) => a - b).join("-")).join(",");
+	if (pares !== "1-8,4-5,3-6,2-7" && pares !== "1-8,3-6,4-5,2-7") {
+		throw new Error(`Llave de ${s}: cuartos que no son 1-8, 4-5, 3-6 y 2-7 (${pares})`);
 	}
 	const ganadas = new Map<string, number>(ocho.map((a) => [a, 0]));
-	const previas = ll8.rondas.map((ronda: any[], r: number) =>
+	const series = ll8.rondas.map((ronda: any[], r: number) =>
 		ronda.map((c: any, i: number) => {
 			if (r > 0) {
 				const antes = [ll8.rondas[r - 1][2 * i].ganador, ll8.rondas[r - 1][2 * i + 1].ganador].sort().join();
 				if ([c.local, c.visitante].sort().join() !== antes) {
-					throw new Error(`Llave de 8 de ${s}, ronda ${r + 1}: no juegan los que ganaron la anterior`);
-				}
-			}
-			if (![c.local, c.visitante].includes(c.ganador)) {
-				throw new Error(`Llave de 8 de ${s}: ${c.ganador} no juega su cruce`);
-			}
-			const { pts } = puntosDeCruce(c, `llave8|${s}|${r}|${i}`, s);
-			ganadas.set(c.ganador, ganadas.get(c.ganador)! + 1);
-			const ladoCruce = (abbrev: string) => ({
-				tid: equipo(abbrev).tid,
-				cid: 0,
-				seed: semillaDe.get(abbrev),
-				won: abbrev === c.ganador ? 1 : 0,
-				pts: pts[abbrev],
-			});
-			// Local: el de mejor semilla (como en el juego)
-			const [h, a] = semillaDe.get(c.local)! < semillaDe.get(c.visitante)! ? [c.local, c.visitante] : [c.visitante, c.local];
-			return { home: ladoCruce(h), away: ladoCruce(a), gids: [] };
-		}),
-	);
-	if (ll8.rondas[1].map((c: any) => c.ganador).sort().join() !== equipos.join()) {
-		throw new Error(`Llave de 8 de ${s}: las semifinales no las ganan los de la final`);
-	}
-	ganadas.set(fi.campeon, ganadas.get(fi.campeon)! + 1);
-	ganadasEnLlave8.set(s, ganadas);
-	league.playoffSeries.push({ season: s, currentRound: previas.length, byConf: false, series: [...previas, [final]] });
-	conFinal.add(s);
-}
-// Llaves de 1967 a 1985 (desde la v3.1, playoffs-historicos.json, que arma
-// anuarios-cargar.py): tres rondas a un cruce; cada cruce, real (todas sus
-// vueltas) o inventado. Puntos: cada partido por la escala, con semilla fija;
-// si los goles empatan el cruce (definido por goles de visitante o penales),
-// el último partido lo gana en puntos el que pasó, y si aun así no le da,
-// otra semilla. El campeón y el subcampeón tienen que ser los de
-// campeones.json
-const ganadasEnLlave = new Map<number, Map<string, number>>();
-for (const ll of llaves) {
-	const s: number = ll.temporada;
-	const x = campeones.get(s);
-	if (!x || x.campeon !== ll.campeon || (x.subcampeon ?? []).join() !== ll.subcampeon) {
-		throw new Error(`Llave de ${s}: no da el campeón y el subcampeón de campeones.json`);
-	}
-	if (rondas(s) !== ll.rondas.length || ll.rondas.some((r: any[], i: number) => r.length !== 2 ** (ll.rondas.length - 1 - i))) {
-		throw new Error(`Llave de ${s}: rondas mal armadas`);
-	}
-	const semilla = new Map<string, number>(ll.equipos.map((e: any) => [e.abbrev, e.semilla]));
-	const ganadas = new Map<string, number>(ll.equipos.map((e: any) => [e.abbrev, 0]));
-	const series = ll.rondas.map((ronda: any[], r: number) =>
-		ronda.map((c: any, i: number) => {
-			if (r > 0) {
-				// Juegan los ganadores de los dos cruces anteriores
-				const antes = [ll.rondas[r - 1][2 * i].ganador, ll.rondas[r - 1][2 * i + 1].ganador].sort().join();
-				if ([c.local, c.visitante].sort().join() !== antes) {
 					throw new Error(`Llave de ${s}, ronda ${r + 1}: no juegan los que ganaron la anterior`);
 				}
 			}
-			if (![c.local, c.visitante].includes(c.ganador)) {
-				throw new Error(`Llave de ${s}: ${c.ganador} no juega su cruce`);
+			const perdedor = c.ganador === c.local ? c.visitante : c.local;
+			// Al mejor de 3: el que pasa gana 2 partidos; el otro, 0 o 1
+			const ganados = (a: string) => c.juegos.filter((j: any) => j.ganador === a).length;
+			if (![c.local, c.visitante].includes(c.ganador) || ganados(c.ganador) !== 2 || ganados(perdedor) > 1 || c.juegos.length !== 2 + ganados(perdedor) || c.juegos.some((j: any) => [j.local, j.visitante].sort().join() !== [c.local, c.visitante].sort().join() || ![j.local, j.visitante].includes(j.ganador))) {
+				throw new Error(`Llave de ${s}: la serie ${c.local}-${c.visitante} no es al mejor de 3`);
 			}
-			const { pts } = puntosDeCruce(c, `playoff|${s}|${r}|${i}`, s);
 			ganadas.set(c.ganador, ganadas.get(c.ganador)! + 1);
+			seriesN += 1;
+			juegosN += c.juegos.length;
+			juegosReales += c.juegos.filter((j: any) => j.real).length;
 			const lado = (abbrev: string) => ({
 				tid: equipo(abbrev).tid,
 				cid: 0,
-				seed: semilla.get(abbrev),
-				won: abbrev === c.ganador ? 1 : 0,
-				pts: pts[abbrev],
+				seed: semillaDe.get(abbrev),
+				won: ganados(abbrev),
 			});
 			// Local: el de mejor semilla (como en el juego)
-			const [h, a] = semilla.get(c.local)! < semilla.get(c.visitante)! ? [c.local, c.visitante] : [c.visitante, c.local];
+			const [h, a] = semillaDe.get(c.local)! < semillaDe.get(c.visitante)! ? [c.local, c.visitante] : [c.visitante, c.local];
 			return { home: lado(h), away: lado(a), gids: [] };
 		}),
 	);
-	if (league.playoffSeries.some((p: any) => p.season === s)) {
-		throw new Error(`Llave de ${s}: repetida`);
-	}
+	ganadasEnLlave8.set(s, ganadas);
 	league.playoffSeries.push({ season: s, currentRound: series.length - 1, byConf: false, series });
-	ganadasEnLlave.set(s, ganadas);
 	conFinal.add(s);
 }
 for (const s of campeones.keys()) {
@@ -568,20 +485,10 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 	const max = Math.max(...filas.map((r: any) => r.general.pts));
 	const campeon = campeones.get(s)?.campeon;
 	if (campeon && conLlave.has(s)) {
-		// Con llave (1967-1985): el campeón es el que la ganó; las rondas
-		// ganadas de los otros 6 de la llave
-		for (const [abbrev, n] of ganadasEnLlave.get(s)!) {
-			const row = equipo(abbrev).seasons?.find((x: any) => x.season === s);
-			if (!row) {
-				throw new Error(`${f}: ${abbrev} está en la llave y no jugó la temporada`);
-			}
-			if (abbrev === campeon || (campeones.get(s).subcampeon ?? []).includes(abbrev)) {
-				if (row.playoffRoundsWon !== n) {
-					throw new Error(`${f}: ${abbrev} ganó ${n} rondas de la llave y su fila dice ${row.playoffRoundsWon}`);
-				}
-			} else {
-				row.playoffRoundsWon = n;
-			}
+		// 1967-1985: el campeón es el que ganó la llave de playoffs-historicos.json
+		// (las rondas ganadas de cada club de la llave, abajo, con las llaves de 8)
+		if (conLlave.get(s).campeon !== campeon) {
+			throw new Error(`${f}: el campeón de la lista (${campeon}) no ganó la llave de playoffs-historicos.json`);
 		}
 	} else if (campeon && tabla.final) {
 		if (tabla.final.ganador !== campeon) {
@@ -602,12 +509,14 @@ for (const f of readdirSync(dirTablas).filter((f) => f.endsWith(".json")).sort()
 	}
 	tablas.push(`${s} (${filas.length} clubes${torneos.length > 1 ? `, ${torneos.length} torneos` : ""}${tabla.final ? " y final" : ""})`);
 }
-// Las rondas ganadas de los 8 de cada llave de 8 (desde el 14/12/2026): el
+// Las rondas ganadas de los 8 de cada llave de 8 (desde el 14/12/2026; desde
+// la v3.7.3.5, todas las temporadas de 1931 a 2025): el
 // campeón y el subcampeón de la final ya las tienen (3 y 2: se controla); los
 // demás, 0 (cuartos) o 1 (semifinal). Un segundo subcampeón de la lista que no
 // jugó la final (1939) queda con lo que ganó en la llave
 for (const [s, ganadas] of ganadasEnLlave8) {
-	const fi = finales.find((x: any) => x.temporada === s);
+	const cf = llaves8.find((x: any) => x.temporada === s).rondas.at(-1)[0];
+	const fi = { campeon: cf.ganador, subcampeon: cf.ganador === cf.local ? cf.visitante : cf.local };
 	for (const [abbrev, n] of ganadas) {
 		const row = equipo(abbrev).seasons?.find((x: any) => x.season === s);
 		if (!row?.gp) {
@@ -708,9 +617,19 @@ for (const ps of league.playoffSeries) {
 		}
 		return 0;
 	});
-	const nueva = new Map(orden.map((tid, i) => [tid, i + 1]));
-	if (orden.some((tid) => nueva.get(tid) !== antes.get(tid))) {
+	// Desde la v3.7.3.5: los campeones de un torneo del año, entre los cuatro
+	// primeros (llaves-de-8.py, regla 2); llaves-de-8.py ya las da así: acá se
+	// controla
+	const campeonesTorneo = new Set<number>(
+		(llaves8.find((x: any) => x.temporada === s)?.equipos ?? []).filter((e: any) => e.campeonDeTorneo).map((e: any) => equipo(e.abbrev).tid),
+	);
+	const sinTitulo = orden.filter((tid) => !campeonesTorneo.has(tid));
+	const arriba = new Set([...campeonesTorneo, ...sinTitulo.slice(0, Math.max(0, 4 - campeonesTorneo.size))]);
+	const ordenFinal = [...orden.filter((tid) => arriba.has(tid)), ...orden.filter((tid) => !arriba.has(tid))];
+	const nueva = new Map(ordenFinal.map((tid, i) => [tid, i + 1]));
+	if (ordenFinal.some((tid) => nueva.get(tid) !== antes.get(tid))) {
 		resembradas += 1;
+		throw new Error(`Llave de ${s}: las semillas de llaves-de-8-historicas.json no son las de la tabla del año (con los campeones de torneo entre los 4 primeros)`);
 	}
 	for (const ronda of ps.series) {
 		ronda.forEach((c: any, i: number) => {
@@ -878,10 +797,7 @@ console.log(
 		[...titulos].sort((a, b) => b[1] - a[1]).map(([e, n]) => `${e} ${n}`).join(", "),
 );
 console.log(
-	`Finales: ${finales.length} (${finales.filter((f: any) => !f.inventado).length} reales, ${finales.filter((f: any) => f.inventado).length} con resultado inventado); llaves de 8 (cuartos y semifinales) en ${llaves8.length} años, ${llaves8.reduce((a: number, x: any) => a + x.rondas.flat().filter((c: any) => !c.inventado).length, 0)} de ${llaves8.reduce((a: number, x: any) => a + x.rondas.flat().length, 0)} cruces reales; 1967-1985, las de playoffs-historicos.json`,
-);
-console.log(
-	`Llaves 1967-1985: ${llaves.length}, ${llaves.reduce((a: number, ll: any) => a + ll.rondas.flat().filter((c: any) => !c.inventado).length, 0)} cruces reales de ${llaves.reduce((a: number, ll: any) => a + ll.rondas.flat().length, 0)}`,
+	`Llaves de 8 al mejor de 3: ${llaves8.length} temporadas, ${seriesN} series, ${juegosN} partidos (${juegosReales} reales); finales: ${llaves8.filter((x: any) => !x.rondas.at(-1)[0].inventado).length} con partidos reales`,
 );
 console.log(`Anillos: ${anillos.length ? anillos.join(", ") : "ninguno (nadie con carrera cargada jugó con un campeón)"}`);
 console.log(`Tablas históricas: ${tablas.length ? tablas.join(", ") : "ninguna"}; páginas de temporada: ${conPagina.length}; zona única y puntos de época antes de ${season}`);

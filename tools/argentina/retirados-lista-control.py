@@ -109,6 +109,10 @@ for linea in open(LISTA, encoding="utf-8"):
         p = ps[0]
     nombre_hoy = f"{p['firstName']} {p['lastName']}".strip()
     j = [x for x in pag["jugadores"] if norm(x.get("nom", x["id"])) == norm(nombre_hoy) and x["nac"] == p["born"]["year"]]
+    if len(j) != 1:
+        # La página que vio el usuario, con el nombre y el nacimiento de antes
+        # (la misma lista los cambia: Catalano 1966 → 1951, 14/12/2026)
+        j = [x for x in pag["jugadores"] if norm(x.get("nom", x["id"])) in (norm(nombre_hoy), norm(nombre)) and x["nac"] == nac]
     assert len(j) == 1, (nombre_hoy, len(j))
     j = j[0]
 
@@ -143,6 +147,9 @@ for linea in open(LISTA, encoding="utf-8"):
         if x.startswith("parientes:"):
             tipos = {"hermano": "brother", "padre": "father", "hijo": "son"}
             for signo, tipo, nom_par, nac_par in re.findall(r"([+−]) (hermano|padre|hijo) (.+?) \((\d{4})\)(?=,\s*[+−] |\s*$)", x[len("parientes:"):]):
+                # Un pariente al que la misma lista le cambia el nombre (Carlos
+                # Patricio → Patricio Mac Allister, 14/12/2026): el de hoy
+                nom_par = next((f"{v['nombre']} {v['apellido']}".strip() for v in NOMBRES.values() if norm(v.get("antes", "")) == norm(nom_par)), nom_par)
                 b = [q for q in L["players"] if q["tid"] == -3 and norm(f"{q['firstName']} {q['lastName']}") == norm(nom_par) and q["born"]["year"] == int(nac_par)]
                 if len(b) != 1:
                     b = [q for q in L["players"] if q["tid"] == -3 and norm(f"{q['firstName']} {q['lastName']}") == norm(nom_par)]

@@ -1288,6 +1288,9 @@ const ordenarClubesDelAnio = (p: any) => {
 	const jugadoresPO = new Set<any>();
 	let golesPO = 0;
 	let golesPartidos = 0;
+	// El que más puntos hizo en un partido de playoffs (desde la v3.7.3.5: tope
+	// de 61, conversion/playoffs.ts)
+	let maxPartidoPO = { pts: 0, quien: "" };
 	for (const [k, ps] of [...porClub].sort((a, b) => (a[0] < b[0] ? -1 : 1))) {
 		const [s, club] = k.split("|");
 		const temporada = Number(s);
@@ -1310,6 +1313,12 @@ const ordenarClubesDelAnio = (p: any) => {
 			filasPO += 1;
 			jugadoresPO.add(p);
 			golesPO += hecho.goles;
+			if (hecho.maxPartido > maxPartidoPO.pts) {
+				maxPartidoPO = { pts: hecho.maxPartido, quien: `${p.firstName} ${p.lastName} (${temporada})` };
+			}
+			if (hecho.fila.pts > 61 * hecho.fila.gp) {
+				throw new Error(`Playoffs: ${p.firstName} ${p.lastName} (${temporada}) con más de 61 puntos por partido`);
+			}
 		}
 	}
 	if (golesPO !== golesPartidos) {
@@ -1325,6 +1334,7 @@ const ordenarClubesDelAnio = (p: any) => {
 		}
 	}
 	console.log(`Playoffs: ${figuras.size} FMVP como figura de los playoffs de su club (siempre titulares, sin cambio, con más goles y puntos); ${subidasFigura.length} subieron lo justo para quedar entre los mejores (puntos en sus playoffs): ${subidasFigura.join("; ")}`);
+	console.log(`Playoffs: lo más alto en un partido, ${maxPartidoPO.pts.toFixed(1)} puntos (${maxPartidoPO.quien}; tope 61 por partido)`);
 	console.log(`Playoffs: ${sinPlayoffsPorCambio} jugadores sin los playoffs del club que dejaron ese año (terminaron el año en otro)`);
 	if (soloEliminacion.length) {
 		console.log(`Playoffs: ${soloEliminacion.length} que ese año solo jugaron eliminatorias, finales o desempates (temporada regular en 0), con lo de su temporada más cercana: ${soloEliminacion.join("; ")}`);

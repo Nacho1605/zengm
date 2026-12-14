@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 14/12/2026. Última versión: **v3.7.3.4**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.4_futbol.json`, sha256
-`2b5e243d4c2ea22d8d4e9ad4b3a3985d51c1fd7169dcee9faab797dbd84ddc76`; las anteriores, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 14/12/2026. Última versión: **v3.7.3.5**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.5_futbol.json`, sha256
+`c0be4d50c298cdc7c2603fc403b120809f25421bbb8ce1631ce46143de967d37`; las anteriores, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -69,6 +69,11 @@ los homónimos Alfredo Pérez y Carlos Alberto Vidal, el OVR de 1985 en las
 tandas) y llaves de 8 en todas las temporadas de 1931 a 2025 (salvo 1985,
 la llave real de 16, y 1967-1984, que ya eran de 8; `llaves-de-8.py`)
 (bitácora del 14/12).
+La v3.7.3.5 (14/12) trae la lista de retirados del 14/12 (fotos, dorsales,
+nombres y nacimientos; Rubén Suñé, Aarón Wergifker y Patricio Mac Allister
+con su nombre nuevo), todas las llaves de 1931 a 2025 naturales (cuartos
+1-8, 4-5, 3-6 y 2-7) y al mejor de 3, el FMVP sin lugares 2 a 5 y un tope de
+61 puntos por partido de playoffs (bitácora del 14/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1304,6 +1309,78 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**14/12/2026 (sigue): v3.7.3.5 (lista de retirados, llaves naturales al mejor de 3, un solo FMVP y tope de 61 por partido de playoffs).**
+El usuario mandó una lista de retirados (47 líneas) y pidió: "eliminar por
+completos las votaciones del FMVP, tiene que haber uno solo. Volver a
+revisar los cruces en playoffs porque siguen habiendo cosas raras (como #3
+vs. #7 en octavos de final en vez de #2 vs. #7 o #3 vs. #6). También,
+cambiar todos los playoffs a "mejor de 3" en vez de a un solo partido.
+Asimismo, asegurarse que ningún jugador pase los 61 puntos en un solo
+partido de play-offs. Con esto, hacer el nuevo armado."
+- Lista: tal cual en `retirados/listas-tal-cual/2026-12-14.txt`; aplicada
+  `retirados/listas/2026-12-14.txt` (46 líneas, sin Delém: su foto era un
+  link "blob" del navegador, que no sirve) y `2026-12-14-2.txt` (Delém, con
+  el link de Imgur que mandó el usuario después). Nombres nuevos (de
+  `nombres.json`): Rubén Suñé, Aarón Wergifker y Patricio Mac Allister;
+  tandas rehechas (solo cambia la 3, esos tres) y
+  `premios/lugares-revision2.json` con los nombres nuevos (16 líneas;
+  `premios-lugares.ts` controla los nombres). 6 personalidades al azar.
+  `retirados-lista-control.py` busca ahora en la página también por el
+  nombre viejo o con el nacimiento de la lista (Catalano, 1966 → 1951), y
+  los parientes por el nombre viejo. Control: 110 de 110 y 1 de 1. La foto
+  de Sergio Fortunato de la lista del 11/12 quedó reemplazada por la de
+  esta (el control de la del 11/12 la marca: es lo esperado).
+- Llaves (`llaves-de-8.py`, reescrito; la de la v3.7.3.4, tal cual, en
+  `llaves-de-8-historicas-v3.7.3.4.json`): las 95 temporadas de 1931 a 2025
+  con la misma llave, también 1967-1984 (antes, lados Metropolitano y
+  Nacional: de ahí salían los #3-#7) y 1985 (antes, la llave real de 16;
+  ahora 8). Cuartos siempre 1-8, 4-5, 3-6 y 2-7. Los campeones de un torneo
+  del año van entre los 4 primeros (22 casos: 1971 Rosario Central 8.º → 4.º,
+  1985 Argentinos, 2014 Racing, 2019 Tigre, 2025 Estudiantes y Platense...):
+  así la final real nunca cae en cuartos. Si los dos de la final caen del
+  mismo lado, se cruzan las semifinales (1-8 con 3-6 y 4-5 con 2-7; los
+  cuartos no cambian): 20 años (1969, 1970, 1971, 1973, 1976, 1980, 1982,
+  1983, 1985, 1992, 1995, 2003, 2005, 2007, 2012, 2013, 2014, 2019, 2021 y
+  2024). Series al mejor de 3: 665 (448 2-0 y 217 2-1), 1.547 partidos (42
+  reales, 376 de antes y 1.129 inventados); local el mejor ubicado en el 1.º
+  y el 3.º. Empates reales sin penales conocidos, para el que pasó
+  ("penalesInventados"): 1951 Racing-Banfield 0-0, 1979 Unión-River 1-1 y
+  River-Unión 0-0, 1981 River-Rosario Central 0-0, 1983 Ferro-Estudiantes
+  2-2 y 1985 Newell's-Chacarita 0-0. Dos partidos reales sin lugar en la
+  serie: 1979 River 5-1 Vélez (el segundo de la final del Metropolitano) y
+  el 3.º de la final de 1985 (Argentinos 1-1 Vélez, penales 3-4). Las
+  finales, iguales en los 95 años (clubes y campeón). 1967-1985 pierde la
+  mayoría de sus cruces reales de antes (no caben en la llave natural).
+  `numGamesPlayoffSeries` 3 en todas las rondas, también desde 2026 (antes 1;
+  se puede volver). Herramientas: `titulos.ts` (una sola vuelta para todos los
+  años, controla la llave natural, el mejor de 3 y la regla de los
+  campeones), `cara-a-cara.ts` (cada serie con sus partidos),
+  `conversion/series.ts` (nuevo: los partidos en puntos) y
+  `conversion/playoffs.ts`.
+- Tope de 61 por partido de playoffs (`TOPE_PARTIDO` en
+  `conversion/playoffs.ts`: los puntos se reparten partido por partido y se
+  cortan en 61; el empujón del FMVP, sin pasarlo); `historicos.ts` frena si
+  una fila pasa 61 × partidos. Lo más alto: 61,0 en un partido (Varallo
+  1931); por fila, 55,7 de promedio (Erico 1938, 6 partidos). En la v3.7.3.4
+  había dos filas de más de 61 de promedio (Erico 1939, 68,7; Sanfilippo
+  1959, 65,0).
+- FMVP: uno solo por año (`premios-lugares.ts` no le da lugares 2 a 5; las
+  202 menciones de la v3.7.3.4, fuera; las de `lugares-revision2.json`
+  quedan sin usar). En las temporadas que juegue el juego (2026 en
+  adelante), él guarda sus 5: eso el archivo no lo puede cambiar.
+- v3.7.3.5, huella `c0be4d50c298cdc7...`. Comprobado: validación 0 errores;
+  auditoría con las 5 alertas de siempre; listas del 14/12, 110 de 110 y 1
+  de 1; fichas: 197 premiados, completas (Luna, Suñé y Catalano ya tienen
+  foto y dorsal). Contra la v3.7.3.4: los mismos 14.806 jugadores; temporada
+  regular con los mismos partidos, minutos y puntos en todas las filas (la
+  caja cambia solo en los 6 de la lista con nacimiento o puesto nuevo, y por
+  eso las avanzadas de sus 43 temporadas se mueven ±0,1); 3 jugadores con
+  dos clubes en un año cambian el orden de sus dos filas (Corbalán 1975,
+  Ovelar 1979, Piccard); filas de playoffs de 6.414 a 7.531; 159 filas de
+  club cambian solo las rondas ganadas; 267 picks de draft se corren uno
+  (Catalano pasa del draft 1985 al 1975 por su nacimiento).
+- Sale de la carpeta la v3.7.3.2 (`versiones.md`).
 
 **14/12/2026 (sigue): v3.7.3.4 (llaves de 8 en 1931-2025 y lo de los borradores v.3.7.3.3.1 a v.3.7.3.3.3).**
 El usuario, después del análisis de los playoffs de 8: "Total libertad

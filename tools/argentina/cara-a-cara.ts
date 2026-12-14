@@ -23,11 +23,13 @@
 // ("campeonato": false) no entran; los partidos contra clubes que no están en
 // el archivo (local o visitante null) y el que el tribunal dio por perdido a
 // los dos (1988/89) cuentan en la fila de temporada pero no en el cara a cara
-// (el control los suma aparte); "playoffs": todas las rondas de la llave.
+// (el control los suma aparte); "playoffs": todas las rondas de la llave
+// (desde la v3.7.3.5, cada serie al mejor de 3 con sus partidos).
 // Desde la v3.7.2, 1990-2025 de la planilla de RSSSF del usuario
 // (rsssf-planilla.py): igual que 1967-1989.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { partidoEnPuntos } from "./conversion/escala.ts";
+import { juegosEnPuntos, llavesHistoricas } from "./conversion/series.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -168,36 +170,50 @@ for (const s of temporadasConPartidos) {
 }
 
 // 2. La llave de cada temporada histórica: desde la v3.1, todas sus rondas
-// (1967-1985 tienen tres)
+// (1967-1985 tienen tres); desde la v3.7.3.5 (14/12/2026), las llaves de 8 de
+// 1931 a 2025 al mejor de 3 (llaves-de-8-historicas.json): por cada serie,
+// los partidos ganados y perdidos y los puntos de todos sus partidos (los
+// mismos que usa playoffs.ts, conversion/series.ts)
 let finales = 0;
 let cruces = 0;
-for (const ps of league.playoffSeries ?? []) {
-	if (ps.season >= season) {
+const conSerie = new Set<number>();
+for (const ll of llavesHistoricas()) {
+	const s: number = ll.temporada;
+	if (s >= season) {
 		continue;
 	}
-	if (!ps.series.at(-1)?.[0]?.away) {
-		throw new Error(`${ps.season}: llave sin final`);
-	}
-	ps.series.forEach((ronda: any[], r: number) => {
-		for (const c of ronda) {
-			const [a, b] = c.home.tid < c.away.tid ? [c.home, c.away] : [c.away, c.home];
-			const h = entradaDe(ps.season);
-			h.playoffs[a.tid] ??= {};
-			if (h.playoffs[a.tid][b.tid]) {
-				throw new Error(`${ps.season}: dos cruces entre los mismos clubes`);
+	ll.rondas.forEach((ronda: any[], r: number) =>
+		ronda.forEach((c: any, i: number) => {
+			const juegos = juegosEnPuntos(s, r, i, c);
+			const [x, y] = [c.local, c.visitante].sort((p: string, q: string) => tidDe.get(p)! - tidDe.get(q)!);
+			const h = entradaDe(s);
+			const tx = tidDe.get(x)!;
+			const ty = tidDe.get(y)!;
+			h.playoffs[tx] ??= {};
+			if (h.playoffs[tx][ty]) {
+				throw new Error(`${s}: dos cruces entre los mismos clubes`);
 			}
-			h.playoffs[a.tid][b.tid] = {
+			const ptsDe = (a: string) => juegos.reduce((t, j) => t + (j.local === a ? j.pts[0] : j.pts[1]), 0);
+			const won = juegos.filter((j) => j.ganador === x).length;
+			h.playoffs[tx][ty] = {
 				round: r,
-				result: a.won > b.won ? "won" : "lost",
-				won: a.won,
-				lost: b.won,
-				pts: a.pts ?? 0,
-				oppPts: b.pts ?? 0,
+				result: c.ganador === x ? "won" : "lost",
+				won,
+				lost: juegos.length - won,
+				pts: ptsDe(x),
+				oppPts: ptsDe(y),
 			};
 			cruces += 1;
-		}
-	});
+		}),
+	);
+	conSerie.add(s);
 	finales += 1;
+}
+// Cada llave del archivo tiene su serie (y al revés)
+for (const ps of league.playoffSeries ?? []) {
+	if (ps.season < season && !conSerie.has(ps.season)) {
+		throw new Error(`${ps.season}: llave sin series en llaves-de-8-historicas.json`);
+	}
 }
 
 if (league.headToHeads?.length) {
