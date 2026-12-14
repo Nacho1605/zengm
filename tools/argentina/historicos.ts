@@ -54,6 +54,7 @@ import { golesNormales, partidosDePlayoffs, playoffsDeClub, ULTIMA_TEMPORADA as 
 import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
 import { ajustarPorPremios, ganadoresDelPremio, puestosPorPremios, type Historico } from "./premios-valores.ts";
+import { cambiosDeDireccion, MAX_CAMBIOS, sinMontanaRusa } from "./montana-rusa.ts";
 import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 import { claveHistorico, claveUsuario, filasUsuario, USUARIO, usuarioDe } from "./historicos-usuario.ts";
 
@@ -241,6 +242,9 @@ for (const h of conDeltaJer) {
 			console.log(`OVR del usuario: ${u.nombre} ${s} ${t.ovr} → ${nuevo}`);
 			t.ovrTanda = t.ovr;
 			t.ovr = nuevo;
+			if (x.ovr !== undefined) {
+				t.ovrDelUsuario = true; // la montaña rusa no lo mueve
+			}
 		}
 	}
 	for (const k of Object.keys(USUARIO)) {
@@ -597,7 +601,7 @@ for (const h of historicos) {
 		const ovr = t.ovr !== undefined ? t.ovr + deltaJer(h.e) : Math.round(((antes ?? despues).ovr + (despues ?? antes).ovr) / 2);
 		const t34 = Math.min(t.titular, 34);
 		const e34 = Math.min(t.pj - t.titular, Math.max(34 - t34, 0));
-		h.e.temporadas.push({ temporada: t.temporada, pj: t.pj, ovr, min: t34 * 90 + e34 * 25, golesForma: t.pj > 0 ? Math.round((t.goles * (t34 + e34)) / t.pj) : 0, usuario: true });
+		h.e.temporadas.push({ temporada: t.temporada, pj: t.pj, ovr, min: t34 * 90 + e34 * 25, golesForma: t.pj > 0 ? Math.round((t.goles * (t34 + e34)) / t.pj) : 0, usuario: true, ...(t.ovr !== undefined ? { ovrDelUsuario: true } : {}) });
 		h.e.carrera.push(filas[i]);
 		h.e.posTemp[t.temporada] = t.pos ?? h.e.pos;
 		if (pjAst > 0 && t.pj > 0) {
@@ -609,6 +613,47 @@ for (const h of historicos) {
 	h.e.carrera.sort((a: any, b: any) => a.temporada - b.temporada);
 	const ef = golesEfectivos(temporadasGoles(h), previasGoles);
 	h.e.carrera.forEach((f: any, i: number) => golesEf.set(f, ef[i]!));
+}
+// Sin montaña rusa con la regla del visualizador del usuario (desde el
+// 14/12/2026; montana-rusa.ts): con todo el OVR ya puesto (premios, jerarquía,
+// topes y temporadas del usuario), ningún retirado con 4 cambios de dirección
+// de 3 puntos o más. Lo puesto a mano no se mueve; las temporadas con premio,
+// la mejor de la carrera y las de muchos partidos, lo menos posible
+{
+	let corregidos = 0;
+	let movidas = 0;
+	for (const h of historicos) {
+		const ts = h.e.temporadas;
+		if (cambiosDeDireccion(ts.map((t: any) => t.ovr)) <= MAX_CAMBIOS) {
+			continue;
+		}
+		const tope = usuarioDe(h.e)?.tope?.ovr;
+		const pico = Math.max(...ts.map((t: any) => t.ovr));
+		const serie = ts.map((t: any) => ({
+			ovr: t.ovr,
+			peso: (1 + Math.min(t.pj ?? 0, 30) / 30) * (porPremios.premiadosDe.get(t.temporada)?.has(h) ? 3 : 1) * (t.ovr === pico ? 2 : 1),
+			...(t.ovrDelUsuario ? { fija: true } : {}),
+			...(tope !== undefined ? { tope } : {}),
+		}));
+		const nuevos = sinMontanaRusa(serie);
+		const antes = ts.map((t: any) => t.ovr);
+		ts.forEach((t: any, i: number) => {
+			if (nuevos[i] !== t.ovr) {
+				t.ovrConMontanaRusa = t.ovr;
+				t.ovr = nuevos[i];
+				movidas++;
+			}
+		});
+		corregidos++;
+		console.log(
+			`Montaña rusa: ${h.nombre} (${h.nac}) ${cambiosDeDireccion(antes)} → ${cambiosDeDireccion(nuevos)} cambios de dirección; ${antes.join(" ")} → ${nuevos.join(" ")}`,
+		);
+	}
+	const quedan = historicos.filter((h) => cambiosDeDireccion(h.e.temporadas.map((t: any) => t.ovr)) > MAX_CAMBIOS);
+	if (quedan.length) {
+		throw new Error(`Montaña rusa: quedan ${quedan.length} (${quedan.map((h) => h.nombre).join(", ")})`);
+	}
+	console.log(`Montaña rusa (regla del visualizador: 4 cambios de dirección de 3 o más): ${corregidos} retirados corregidos, ${movidas} temporadas movidas; quedan 0`);
 }
 // Piso de asistencias (desde la v3.5.18, "asistencias" en
 // historicos/temporadas-usuario.json; Palma): en cada temporada estimada, al

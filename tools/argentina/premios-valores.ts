@@ -399,6 +399,9 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 		avisos,
 		playmaker,
 		frenos,
+		// quién tuvo algún premio cada temporada (desde el 14/12/2026: la
+		// corrección de la montaña rusa mueve esas temporadas lo menos posible)
+		premiadosDe,
 		subidas: [...propio.values()].filter((d) => d > 0).length,
 		bajadas: [...propio.values()].filter((d) => d < 0).length,
 		alLado: alLado.size,

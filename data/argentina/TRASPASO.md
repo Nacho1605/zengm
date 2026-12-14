@@ -74,6 +74,8 @@ nombres y nacimientos; Rubén Suñé, Aarón Wergifker y Patricio Mac Allister
 con su nombre nuevo), todas las llaves de 1931 a 2025 naturales (cuartos
 1-8, 4-5, 3-6 y 2-7) y al mejor de 3, el FMVP sin lugares 2 a 5 y un tope de
 61 puntos por partido de playoffs (bitácora del 14/12).
+Después: el borrador v.3.7.3.5.1, sin montañas rusas con la regla del
+visualizador del usuario (`montana-rusa.ts`; bitácora del 14/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1309,6 +1311,47 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**14/12/2026 (sigue): borrador v.3.7.3.5.1 (cero montañas rusas) y pregunta sobre la trayectoria, los movimientos, las lesiones y los sueldos de los históricos.**
+El usuario, con capturas de su visualizador: "Habíamos quedado en que no
+debían haber 'roller-coasters' en el juego – hay diez... el número ideal
+sigue siendo cero", y "¿Es posible corregir los datos de las imágenes #2 y
+#3?" (Bradley Beal en una liga simulada, con trayectoria, pases, eventos,
+lesiones y sueldos; Emilio Baldonedo en la nuestra, solo "Retired · Hall of
+Fame").
+- La regla del visualizador (`js/views/development.js`, "coaster"): en la
+  curva de OVR (una fila de ratings por temporada, hasta la última con
+  partidos), los saltos de 3 o más; 4 cambios de dirección o más = montaña
+  rusa (los saltos de 1 o 2 no cuentan). El suavizado de las tandas (04/12)
+  miraba otra cosa (zigzag de más de 6); los 10 venían de ahí más los
+  premios.
+- `tools/argentina/montana-rusa.ts` (nuevo), dentro de `historicos.ts`
+  después de las temporadas del usuario: el menor cambio que deja 3 cambios
+  de dirección o menos (programación dinámica; cuestan más las temporadas
+  con muchos partidos, con premio y la mejor de la carrera; lo puesto a mano
+  no se mueve; ningún OVR pasa su tope). `premios-valores.ts` devuelve
+  también `premiadosDe`. Si queda alguno, el armado frena.
+- Borrador v.3.7.3.5.1: 10 corregidos, 12 temporadas movidas 1 o 2 puntos
+  (Gatti 1979 73→74; Alfaro 1978 68→70 y 1980 65→66; Biasutto 1976 70→72;
+  Commisso 1985 59→60; Fischer 1977 61→62; Giusti 1984 60→61 y 1985 62→63;
+  Maldonado 1961 64→65; Mouriño 1955 64→66; Varacka 1959 65→66; Zito 1935
+  63→64). Comprobado con las funciones del propio visualizador
+  (`visualizador-montana-rusa.cjs`, nuevo): 9.912 curvas, la v3.7.3.5 da 10
+  (las de la captura) y el borrador 0. Validación 0 errores; auditoría con
+  las 5 alertas de siempre. Contra la v3.7.3.5: cambian solo los jugadores
+  (ratings de esos 10; las estadísticas de esas temporadas, que salen del
+  OVR; los playoffs de Boca 1976 se sortean de nuevo, porque el sorteo usa
+  el OVR del año; las avanzadas de esos años se mueven; Estrellas 1978:
+  entra Alfaro, sale Félix Orte). Página de retirados republicada (las otras
+  no cambian).
+- Lo segundo (respuesta, sin construir): el archivo no trae eventos (0), ni
+  "transactions", ni lesiones, ni sueldos de los retirados; el visualizador
+  arma la trayectoria con los eventos o con "transactions" (y, si hay
+  eventos desde un año, deduce los cambios de club de antes por las
+  estadísticas: "season-to-season move"); el juego muestra los eventos del
+  jugador en su sección "Transactions". Posible con datos reales: draft y
+  cambios de club (de los anuarios), retiro y Salón de la Fama, como
+  eventos y "transactions". Lesiones y sueldos: sin datos, solo inventados.
 
 **14/12/2026 (sigue): v3.7.3.5 (lista de retirados, llaves naturales al mejor de 3, un solo FMVP y tope de 61 por partido de playoffs).**
 El usuario mandó una lista de retirados (47 líneas) y pidió: "eliminar por
