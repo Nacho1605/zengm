@@ -1299,6 +1299,41 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**14/12/2026: fotos que no se ven en el visualizador y recuento de las imágenes por origen (sin versión nueva).**
+El usuario: "¿Se perdieron imágenes en esta nueva versión? El visualizador ya
+no me muestra la foto de Adolfo Pedernera ni la de Omar Larrosa, entre
+otros". No: las 1.657 fotos de jugadores son las mismas, jugador por
+jugador, en la v3.7.3.1, la v3.7.3.3 y el borrador v.3.7.3.3.1 (0
+diferencias); el link de Pedernera (footballdatabase.eu) está igual desde la
+v3.3.4 y el de Larrosa (i.ibb.co) desde la lista del 09/12. Con el
+visualizador real (Playwright, v3.7.3.3) las dos páginas piden la foto con
+el link correcto; desde la sesión no se ve si llega (esos sitios no están en
+la red permitida). El visualizador no vuelve a pedir una foto que falló
+hasta recargar la página. Se le pidió recargar y abrir los dos links.
+Después: "Hacé un recuento de todas las imágenes que hay en el archivo y
+organizamelas según origen para que pueda subirlas todas a IMGUR".
+`tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA]`
+→ `fotos/imagenes-por-origen-2026-12-14.xlsx` (v3.7.3.3): 1.959 links
+distintos en 44 orígenes (1.656 de fotos de jugadores, 301 de escudos de hoy
+y de cada temporada, grandes y chicos, y 2 banderas propias); Transfermarkt
+1.303, Wikimedia 251, 365Scores 31, Blogger 25, el resto de 1 a 6; 281 ya en
+Imgur; 1.678 para subir. Columna H amarilla para el link nuevo de Imgur;
+cuando la devuelva, cambiar los links (fotos de planteles,
+`libres-2026.json`, `historicos/desde-juego.json`, `leyendas.json`; escudos,
+`escudos/escudos.json` y los de hoy). La foto de Néstor Scotta está metida
+en el archivo (data:image, no es un link): `fotos/nestor-scotta-2079.jpg`.
+- **Encontrado al contar:** la foto de Alfredo Ricardo Pérez (1929, ROS y
+  RIV; lista del 10/12) también la tiene Alfredo Pérez (1951, HCR, una
+  temporada), con su dorsal, muerte, altura, peso y personalidad: al
+  cambiarle el nombre a "Alfredo" quedó con la misma clave que el otro en
+  `historicos/desde-juego.json` (`claveHistorico` usa el año solo si la tanda
+  lo marca "homonimo", y la tanda los compara con el nombre del anuario). Lo
+  mismo con Carlos Alberto Vidal (1947 y "Pinza", 1963): solo la
+  personalidad. Arreglo propuesto, sin hacer (esperando al usuario): marcar
+  como homónimos los que quedan con el mismo nombre después de corregirlo,
+  pasar las claves a "Alfredo Pérez (1929)" y "Carlos Alberto Vidal (AÑO)",
+  rehacer las tandas y armar un borrador.
+
 **14/12/2026: tarjetas del visualizador y DPOY 1947 otra vez Rossi (borrador v.3.7.3.3.1, huella 97a02bf745c54bfe...; sin versión nueva, falta el "armá").**
 El usuario: "Revisá las tarjetas del visualizador con la nueva versión y
 devolvele el DPOY 1947 a Rossi".
