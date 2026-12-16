@@ -5448,6 +5448,17 @@
 				"W"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Manuel Ramos": {
+			"foto": "https://i.imgur.com/D4Y8n1M.png",
+			"numero": "1",
+			"nacimiento": 1952,
+			"college": "Club Atlético Central Norte (Tucumán)",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

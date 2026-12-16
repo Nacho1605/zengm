@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 14/12/2026. Última versión: **v3.7.3.7**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.7_futbol.json`, sha256
-`3d326db0952e4e802feb5e3de8fc0896729de59f2b50b11dc7de2a8a59c1ba94`; las anteriores, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 16/12/2026. Última versión: **v3.7.3.8**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.8_futbol.json`, sha256
+`ab58fa222f4e16110623773a8bfb20664389369a6f3526f7460a846dd6d55f19`; las anteriores, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -87,6 +87,8 @@ La v3.7.3.7 (14/12) trae una lista de escudos (Huracán Las Heras desde
 Después: el borrador v.3.7.3.7.1, con otra lista de escudos (Boca
 1931-1932) y otra de retirados (35 jugadores; tres homónimos separados por
 las notas del usuario; bitácora del 16/12).
+La v3.7.3.8 (16/12) trae ese borrador y el MIP 1988 de Carlos Alberto
+García a Juan Manuel Ramos (bitácora del 16/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1322,6 +1324,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**16/12/2026 (sigue): v3.7.3.8, MIP 1988 a Juan Manuel Ramos.**
+Con el borrador v.3.7.3.7.1, Carlos Alberto García (GIM 1988-1989, el de la
+nota) quedaba con el MIP 1988 en su primera temporada en la liga. El usuario
+preguntó por el segundo lugar ("Decime el nombre para que cargue la foto y
+cuando lo haga armás"): Juan Manuel Ramos (1955), arquero de Racing de
+Córdoba (OVR 62 en 1985 con Belgrano, 70 en 1988). Mandó su línea ("Con esto
+hacemos el armado de la nueva versión"): foto, dorsal 1, nacimiento 1952 y
+College Club Atlético Central Norte (Tucumán); guardada tal cual en
+`retirados/listas/2026-12-16-2.txt` y aplicada con `retirados-lista.ts`
+(personalidad al azar: $ W). El MIP, en `premios/listas/2026-12-16-37-mip-1988.txt`
+(escrita por Claude en el formato de la lista) con `premios-lista.ts`; los
+lugares 2 a 5 quedan Roque Alfaro, Carlos Alfaro Moreno, Jorge Pautasso y
+Luis Alberto Díaz. Con el nacimiento nuevo cambian algunos números de la
+carrera de Ramos (el gemelo va por edad): el título de líder de tapones de
+1982 pasa de Ramos a Víctor Hugo Civarelli, y las avanzadas de sus
+compañeros en esos años. Armado completo (1 minuto). Comprobado: validación
+0 errores; auditoría 61 controles con los 5 avisos de siempre; control de
+las listas: la del 16/12, 212 cambios, 1 "sin aplicar" que no es error (el
+College de Paruzzo, "Club Atlético Concepción (Tucumán)", es el club ACO del
+archivo y `colleges.ts` lo escribe con su nombre oficial, "Club Atlético
+Concepción (Banda del Río Salí, Tucumán)"), y 3 notas (los homónimos, ya
+separados); la de Ramos, 5 cambios, 0 sin aplicar; fichas de los premiados
+197 de 197. Contra la v3.7.3.7: los mismos pid y 3 nuevos (16820 a 16822),
+11 con nombre nuevo; contra el borrador, solo Ramos, los premios de arriba y
+las avanzadas de 1978-1988 de sus clubes. Páginas republicadas en los
+mismos links; v3.7.3.5 fuera de la carpeta.
 
 **16/12/2026: borrador v.3.7.3.7.1, escudo de Boca 1931-1932 y lista de 35 retirados con tres homónimos separados.**
 El usuario mandó una lista de escudos ("BOC 1931-1932: https://i.imgur.com/77L5Dd8.png",
