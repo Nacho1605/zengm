@@ -123,9 +123,6 @@
 		"Norberto Méndez": [
 			"gambeta+"
 		],
-		"Ricardo Alfredo Vaghi": [
-			"tactico"
-		],
 		"Fernando Bello": [
 			"patadura"
 		],
@@ -729,6 +726,16 @@
 		],
 		"Mario Alfredo Pavez": [
 			"gambeta"
+		],
+		"Ricardo Vaghi": [
+			"tactico"
+		],
+		"José Luis Pavoni": [
+			"recuperador"
+		],
+		"José Luis Cuciuffo": [
+			"recuperador",
+			"llegada"
 		]
 	}
 }

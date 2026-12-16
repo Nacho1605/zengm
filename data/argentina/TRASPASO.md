@@ -84,6 +84,9 @@ lista "Novatos del año") y la trayectoria real de los retirados
 la Fama, como eventos del juego y transacciones; bitácora del 14/12).
 La v3.7.3.7 (14/12) trae una lista de escudos (Huracán Las Heras desde
 1931) y otra de retirados (39 jugadores; bitácora del 14/12).
+Después: el borrador v.3.7.3.7.1, con otra lista de escudos (Boca
+1931-1932) y otra de retirados (35 jugadores; tres homónimos separados por
+las notas del usuario; bitácora del 16/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1319,6 +1322,44 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**16/12/2026: borrador v.3.7.3.7.1, escudo de Boca 1931-1932 y lista de 35 retirados con tres homónimos separados.**
+El usuario mandó una lista de escudos ("BOC 1931-1932: https://i.imgur.com/77L5Dd8.png",
+reemplaza al de la lista 2026-12-10-3) y una de retirados (35 líneas: fotos,
+dorsales, nacimientos, muertes, alturas, pesos, College, draft, país,
+personalidad, rasgos y 11 nombres de pila más cortos), sin "Armá". Guardadas
+tal cual en `escudos/listas/2026-12-16.txt` y
+`retirados/listas/2026-12-16.txt`, aplicadas con `escudos-lista.ts` y
+`retirados-lista.ts` (avisos: los 5 de siempre y Harry Hayes (1919), de la
+lista del 14/12, que ahora es "Hayes Jr.": su personalidad ya estaba; muerte
+"?" sorteada: Frutos 2013, Rojas 1961, Alfonso 1975, Matas 1993; Jorge
+Héctor Olmedo pasa a "Jorge Olmedo", como el de 1915: "mismoNombre", claves
+con el nacimiento). Tres notas de homónimos, separados con `SEPARAR` (y
+`SEPARAR_CALCULO` en `historicos-ovr-temporada.py`, así cada uno tiene su
+carrera y su suavizado; la vara de cada año no cambia); el de la nota
+conserva el pid y lo anotado, el otro va al final de todas las tandas
+("alFinal", pid 16820 a 16822: no se corre ningún pid):
+- Carlos Alberto Vidal (1947): "solo jugó en FCO y CIP"; el otro (ROS, ATU,
+  GIM, INS y ARG, 1975-1981) queda como Carlos Alberto Vidal (1955), con el
+  equipo ideal de medios y la Estrella de 1980 (ARG);
+- Rodolfo Domínguez (1947): "debuta en 1971 en RAC y juega en FCO y SMT";
+  la planilla le da 3 partidos con Racing en el Nacional 1970 (van con él);
+  el otro (ATL, CNO y SMM, 1967-1974) queda como Rodolfo Domínguez (1947);
+  la clave de lo anotado pasa a "Rodolfo Domínguez (1950)" (el nacimiento
+  de la tanda, debut 1970);
+- Carlos Alberto García (1953): "jugó en GIM" (1988-1989); el otro (GJU,
+  AHZ, CNO y GYT, 1973-1981) queda como Carlos Alberto García (1953); la
+  clave pasa a "Carlos Alberto García (1968)". Su MIP de 1988 queda en su
+  primera temporada en la liga (duda para el usuario).
+"Carlos Alberto Vidal (1963)" ("Pinza") deja de ser "mismoNombre" (el de
+1947 ya es homónimo con año): su clave pasa a "Carlos Alberto Vidal".
+Tandas rehechas (solo cambia la 3: 11 nombres, los tres separados, los tres
+nuevos y las marcas de Olmedo y Vidal) y `puestos-temporada.py` (solo los
+tres separados). Borrador en el scratchpad (control previo sin problemas;
+contra la v3.7.3.7: los mismos pid y 3 nuevos; 11 con nombre nuevo); fichas
+de los premiados 197 de 197; páginas regeneradas con él, rotuladas
+"v3.7.3.7 + tu lista del 16/12 (borrador, sin versión nueva)" y
+republicadas en los mismos links.
 
 **14/12/2026 (sigue): v3.7.3.7, escudo de Huracán Las Heras y lista de 39 retirados.**
 El usuario mandó una lista de escudos ("HLH 1931-: https://i.imgur.com/A6kcwCj.png"),

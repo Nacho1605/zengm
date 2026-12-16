@@ -1,0 +1,35 @@
+RET Miguel Ángel Brindisi (1950): foto → https://i.imgur.com/lpgzGiH.png
+RET Ricardo Alfredo Vaghi (1916): nombre Ricardo Alfredo → Ricardo
+RET Roberto Artemio Gramajo (1947): nombre Roberto Artemio → Roberto; foto → https://i.imgur.com/4nfvx2X.png; dorsal – → 7; muerte – → 2023
+RET Jorge Félix Alcalde (1919): nombre Jorge Félix → Jorge; foto → https://i.imgur.com/PvOQxH5.png; dorsal – → 9; país Argentina → Peru; nacimiento 1919 → 1911; muerte – → 1990; altura 179 → 185; peso 73 → 80; college Club Atlético Lanús → Club Sport Boys Association; draft (club) RIV → –; draft (año) 1938 → 1933
+RET Juan Ramón Comas (1962): foto → https://i.imgur.com/PgMUBKB.png; dorsal – → 7
+RET José Luis Pavoni (1953): foto → https://i.imgur.com/TRr5y1d.png; dorsal – → 2; nacimiento 1953 → 1954; altura 185 → 175; peso 79 → 82; + recuperador
+RET Ángel Antonio Berni (1933): nombre Ángel Antonio → Ángel; foto → https://i.imgur.com/RtA0M1k.png; dorsal – → 7; nacimiento 1933 → 1931; muerte – → 2017; altura 171 → 170; peso 67 → 70; college Sportivo Luqueño → Club Olimpia; draft (año) 1952 → 1949
+RET Horacio Raúl Cordero (1950): nombre Horacio Raúl → Horacio; foto → https://i.imgur.com/sMkYAaT.png; dorsal – → 10
+RET Héctor Alberto Chazarreta (1956): nombre Héctor Alberto → Héctor; foto → https://i.imgur.com/1YfPLFy.png; dorsal – → 8; nacimiento 1956 → 1955; college Club Atlético Ledesma (Libertador General San Martín, Jujuy) → Club Social y Deportivo Tucumán Central
+RET Jorge Alberto Ortega (1959): foto → https://i.imgur.com/at15oHY.png; dorsal – → 8; nacimiento 1959 → 1961; altura 173 → 178; peso 69 → 76
+RET Roberto Marcelo Salomone (1944): nombre Roberto Marcelo → Roberto; foto → https://i.imgur.com/1oJoRIG.png; dorsal – → 7; college Atuel Norte (Mendoza) → Club Sportivo Atuel Norte (Mendoza)
+RET José Luis Cuciuffo (1960): foto → https://i.imgur.com/ThGdwdx.jpg; dorsal – → 6; nacimiento 1960 → 1961; muerte – → 2004; altura 180 → 176; peso 74 → 72; college Huracán (Córdoba) → Club Atlético Huracán (La France); personalidad – → F; + recuperador, + llegada
+RET Pedro Prospitti (1941): foto → https://i.imgur.com/OUodyD0.png; dorsal – → 10; muerte – → 1996; college Club Estudiantes de La Plata → Club Unión Alem Progresista (Allen)
+RET Osvaldo José Lamelza (1947): foto → https://i.imgur.com/iOTg7Zm.png; dorsal – → 7; nacimiento 1947 → 1944; college Atlético Club San Martín (Mendoza) → Club Villa Dálmine
+RET Jorge Carlos Pellegrini (1955): foto → https://i.imgur.com/EVObtq1.png; dorsal – → 2; nacimiento 1955 → 1956; altura 182 → 180
+RET Carlos Alberto Vidal (1947): foto → https://i.imgur.com/tw9FqFD.png; dorsal – → 9; nacimiento 1947 → 1949; nota: Tiene un homónimo con datos erróneos. Este jugador solo jugó en FCO y CIP.
+RET Rodolfo Domínguez (1947): foto → https://i.imgur.com/EeKXemH.png; dorsal – → 5; nacimiento 1947 → 1951; muerte – → 2020; college Sportivo Porvenir (San Rafael) → Racing Club; draft (club) ATL → RAC; draft (año) 1966 → 1970; nota: Este jugador tiene un homónimo erróneo. Este debuta en 1971 en RAC y juega en FCO y SMT. El otro jugador jugó en ATL, CNO y SMM.
+RET Raúl Frutos (1922): foto → https://i.imgur.com/UDBRzy2.png; dorsal – → 9; muerte – → ?
+RET José Barreiro (1922): foto → https://i.imgur.com/wDTdrL6.png; dorsal – → 8; nacimiento 1922 → 1920; muerte – → 2000; college Club Atlético Chacarita Juniors → Club Atlético Boca Juniors
+RET Florencio Caffaratti (1918): foto → https://i.imgur.com/NQ3j5Ma.png
+RET Waldino Aguirre (1921): foto → https://i.imgur.com/j0mQSeH.png; dorsal – → 10; nacimiento 1921 → 1920; muerte – → 1977; altura 173 → 165; peso 69 → 63; draft (club) ROS → CCR; draft (año) 1940 → 1937
+RET José Luis Petti (1956): foto → https://i.imgur.com/SssQtWO.png; dorsal – → 10; nacimiento 1956 → 1955; draft (año) 1975 → 1973
+RET Ricardo Ramón Palma (1944): nombre Ricardo Ramón → Ricardo; foto → https://i.imgur.com/EjWEliW.png; dorsal – → 8; nacimiento 1944 → 1945; muerte – → 2024
+RET Jorge Héctor Olmedo (1946): nombre Jorge Héctor → Jorge; foto → https://i.imgur.com/ndIYkBf.png; dorsal – → 9; nacimiento 1946 → 1944; muerte – → 2009; draft (club) CHA → STE; draft (año) 1965 → 1963
+RET Edgardo Luis Paruzzo (1956): foto → https://i.imgur.com/6tbHVYS.png; dorsal – → 11; nacimiento 1956 → 1954; muerte – → 2024; college Federación Tucumana → Club Atlético Concepción (Tucumán)
+RET Luis Vicente Rojas (1912): foto → https://i.imgur.com/I0cD2ce.png; dorsal – → 9; muerte – → ?; college Belgrano (Zárate) → Club Atlético Belgrano (Zárate)
+RET Ernesto Bernardo Álvarez (1928): nombre Ernesto Bernardo → Ernesto; dorsal – → 8; país Argentina → Chile; muerte – → 2010; college América (Fuentes) → Club Atlético América (Fuentes)
+RET Carlos Alberto García (1953): foto → https://i.imgur.com/HJ7Tpee.png; dorsal – → 10; nacimiento 1953 → 1965; college Club Atlético Gimnasia y Esgrima (Jujuy) → Club Gimnasia y Esgrima La Plata; draft (club) GJU → GIM; draft (año) 1972 → 1987; nota: Este jugador tiene un homónimo. Este, jugó en GIM; el otro, en GYT, CNO, AHZ y GJU.
+RET Ángel Eduardo Alfonso (1912): foto → https://i.imgur.com/5fuwpvT.png; dorsal – → 9; muerte – → ?; college Ligas independientes → Club Atlético Lanús
+RET Rogelio Barros (1918): foto → https://i.imgur.com/sJ5xRns.jpeg; dorsal – → 8; nacimiento 1918 → 1915; draft (año) 1937 → 1934; personalidad – → F
+RET Néstor Rubén Di Luca (1960): nombre Néstor Rubén → Néstor; foto → https://i.imgur.com/iijXpXY.png; dorsal – → 9; nacimiento 1960 → 1955; college Boca (Tres Arroyos) → Club Atlético Independiente; draft (club) SLM → IND; draft (año) 1979 → 1976
+RET Humberto Daniel Gutiérrez (1963): foto → https://i.imgur.com/0Mx7DVw.png; dorsal – → 9; nacimiento 1963 → 1961; muerte – → 1998; college Juventud Unida (Tartagal) → Club Deportivo Juventud Unida (Tartagal); draft (club) SMT → LED; draft (año) 1982 → 1981
+RET Benito Matas (1916): foto → https://i.imgur.com/eJiTKzD.png; dorsal – → 8; nacimiento 1916 → 1913; muerte – → ?
+RET Omar Alberto Bastia (1965): foto → https://i.imgur.com/3HTunqR.png; dorsal – → 11; nacimiento 1965 → 1963; altura 172 → 175; peso 68 → 71
+RET Omar Alberto Alegre (1961): foto → https://i.imgur.com/4ggZpzB.png; dorsal – → 10; nacimiento 1961 → 1962

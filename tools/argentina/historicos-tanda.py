@@ -431,11 +431,21 @@ SEPARAR = {
     # Banfield 1968-1970 y San Lorenzo (MdP) 1973 es otro. Jugaron a la vez en
     # 1970 (BAN y RIV) y 1973 (RIV y SLM): cálculo aparte con SEPARAR_CALCULO
     "LOPEZ, Juan José": [{"RIV", "TAL", "BOC", "ARG"}, {"BAN", "SLM"}],
+    # Desde la lista de retirados del 16/12/2026 (notas del usuario): "Carlos
+    # Alberto Vidal (1947): Tiene un homónimo con datos erróneos. Este jugador
+    # solo jugó en FCO y CIP"; "Rodolfo Domínguez (1947): ... Este debuta en
+    # 1971 en RAC y juega en FCO y SMT. El otro jugador jugó en ATL, CNO y
+    # SMM"; "Carlos Alberto García (1953): ... Este, jugó en GIM; el otro, en
+    # GYT, CNO, AHZ y GJU". El primero de cada uno es el de la nota: conserva
+    # el pid y lo anotado
+    "VIDAL, Carlos Alberto": [{"FCO", "CIP"}, {"ROS", "ATU", "GIM", "INS", "ARG"}],
+    "DOMINGUEZ, Rodolfo": [{"RAC", "FCO", "SMT"}, {"ATL", "CNO", "SMM"}],
+    "GARCIA, Carlos Alberto": [{"GIM"}, {"GYT", "CNO", "AHZ", "GJU"}],
 }
 # Los que se separan después de la tanda 5 (v3.6.0) van al final de todas las
 # tandas ("alFinal" en la tanda: historicos.ts los crea después de la tanda 5),
 # así tampoco cambia el pid ni el pick de los de la tanda 5
-SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique", "LOPEZ, Juan José"}
+SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique", "LOPEZ, Juan José", "VIDAL, Carlos Alberto", "DOMINGUEZ, Rodolfo", "GARCIA, Carlos Alberto"}
 
 
 # Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se

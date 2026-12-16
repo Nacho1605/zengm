@@ -75,6 +75,12 @@ SEPARAR_CALCULO = {
     # (desde la lista de los MID, 10/12/2026: también en 1967-1989, en la
     # hoja Jugadores de la parte 2 y en las formaciones de la parte 3)
     "LOPEZ, Juan José": ({"Banfield", "San Lorenzo (MdP)"}, 2),
+    # (desde la lista de retirados del 16/12/2026, notas del usuario: Vidal y
+    # Domínguez jugaron a la vez que su homónimo; García no, pero así cada uno
+    # tiene su carrera y su suavizado, sin los años del otro)
+    "VIDAL, Carlos Alberto": ({"Rosario Central", "Atlético Tucumán", "Gimnasia y Esg. (LP)", "Instituto (Córdoba)", "Argentinos Juniors"}, 2),
+    "DOMINGUEZ, Rodolfo": ({"Atlanta", "San Martín (Mendoza)", "Central Norte (Salta)"}, 2),
+    "GARCIA, Carlos Alberto": ({"Gimnasia y Esg. (Jujuy)", "Altos Hornos Zapla", "Central Norte (Salta)", "Gimnasia y Tiro (Salta)"}, 2),
 }
 # Homónimos que el hueco de 10 años no separa (desde el 10/12/2026): desde ese
 # año, las filas del nombre son del segundo ("ANUARIO#N"; el corte, en CORTES
