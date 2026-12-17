@@ -1,15 +1,15 @@
 {
-	"_nota": "Muertes trágicas de los retirados (el usuario, 17/12/2026; su relato, tal cual, en tragedias/2026-12-17.txt). trayectoria.ts le pone a cada uno el evento \"tragedy\" del juego (el que lee la página Tragic Deaths), en su año de muerte (diedYear del archivo), sin club (los dos murieron fuera de la liga). JUGADOR = el nombre con link a la ficha. Por nombre y nacimiento. Desde el 17/12 (el usuario: \"similar al de las que vienen predeterminadas en el juego... eliminar detalles o acortar la redacción\"), una sola frase corta, como las del juego.",
+	"_nota": "Muertes trágicas de los retirados (el usuario, 17/12/2026; su relato, tal cual, en tragedias/2026-12-17.txt). trayectoria.ts le pone a cada uno el evento \"tragedy\" del juego (el que lee la página Tragic Deaths), en su año de muerte (diedYear del archivo), sin club (los dos murieron fuera de la liga). JUGADOR = el nombre con link a la ficha. Por nombre y nacimiento. Desde el 17/12 (el usuario: \"similar al de las que vienen predeterminadas en el juego... eliminar detalles o acortar la redacción\"), una sola frase corta, como las del juego. Desde el 17/12 (sigue), en inglés, como los del juego (el usuario: \"Los textos pasan al inglés\"); Mouriño sin el Green Cross (el usuario: \"murió en un accidente de avión intentando cruzar la cordillera de Chile\").",
 	"tragedias": [
 		{
 			"nombre": "Eliseo Mouriño",
 			"nacimiento": 1927,
-			"texto": "JUGADOR murió cuando el avión del Green Cross de Chile se estrelló en la cordillera."
+			"texto": "JUGADOR died in a plane crash while trying to cross the Chilean Andes."
 		},
 		{
 			"nombre": "Félix Orte",
 			"nacimiento": 1956,
-			"texto": "JUGADOR fue asesinado de un disparo en la puerta de su casa de Lomas de Zamora."
+			"texto": "JUGADOR was killed by a gunshot at the door of his house in Lomas de Zamora."
 		}
 	]
 }
