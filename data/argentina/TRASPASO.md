@@ -1353,6 +1353,38 @@ todos, 1964): antes de los cambios, todo el que jugaba fue titular (titularidade
 = partidos) y el filtro de suplente del juego no deja a ninguno. Pendiente:
 qué aplicar (nada, todo o algunos premios).
 
+**17/12/2026 (sigue): segunda revisión combinada, por premio (sin aplicar).**
+El usuario: "Yo haría una segunda revisión de premios, no solo con las
+fórmulas oficiales, sino combinándolas. Antes de 1967, el SUB lo debe ganar
+un jugador que no sea titular habitual, no necesariamente un suplente de
+'entrar y salir'" y "yo lo ordenaría por premio más que por año".
+`tools/argentina/premios-combinada.py` junta, sobre los mismos candidatos,
+la fórmula del juego (`premios-formula.ts`, que ahora guarda el puntaje de
+cada uno) y la lectura de los partidos (`premios-revision2.py` con un quinto
+argumento, LECTURAS.json): cada una en desvíos, sumadas; un ganador cambia
+solo si otro le gana en las dos y queda 1,0 adelante; si no coinciden, queda
+el del usuario (duda si la diferencia es grande). No se tocan el Golden Boot
+(goles reales), los MVP del Olimpia de Plata (con el premio de su puesto) ni
+el FMVP (solo por la regla del MVP del campeón); 1931, ROY y All-Rookie como
+están. SUB antes de 1967: entre un sexto y el 60 % (inclusive) de los
+partidos de su club ese año, sin arqueros (como sus SUB: Yudica 1960, 57 %;
+Menotti 1964, 60 %); los dos tools pasaron de "< 0,6" a "<= 0,6". DPOY: el
+mejor de los ganadores de los premios de puesto (su fórmula, contra los de
+su puesto; la del juego deja a los arqueros abajo de todo). MIP nuevo: con
+OVR en subida. Equipos ideales: el DPOY a su equipo (mediocampista, TOTS-M),
+el MVP o premio de puesto que cambia al suyo, los premiados no salen, tope de
+2 por club entre los que entran (3 el campeón). Resultado: de 853 premios
+individuales, cambian 114; de 1.180 lugares de equipos, 108. Informe:
+`premios/revision-combinada-2026-12-17.md`; propuesta:
+`premios/revision-combinada-propuesta-2026-12-17.json` y la lista
+`premios/listas/propuesta-2026-12-17-revision-combinada.txt` (NO aplicada;
+probada sobre una copia: `premios-lista.ts`, `control-previo.ts` y
+`premios-a-mano.ts` sobre la v3.7.4, sin problemas; `a-mano.json` quedó
+igual). El informe de solo fórmulas (`formulas-por-anio-2026-12-17.md`)
+ahora va por premio y con la regla nueva del SUB. Pendiente: qué aplica. Si
+cambian ganadores, rehacer los lugares 2 a 5 (`premios-revision2.py` →
+`lugares-revision2.json`).
+
 **17/12/2026 (sigue): v3.7.4, Estrellas por capitanes, divisiones de
 1967-2025 y 32 partidos.** El usuario mandó cinco puntos (con capturas): (1)
 pasar a 2027 con los dos ascendidos (GOD y MAD o COL; ERC y ALD a la agencia

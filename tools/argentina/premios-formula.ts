@@ -16,12 +16,20 @@
 //   dos clubes, sumadas (PER, BPM y % de asistencias, por minutos) y el club, el
 //   último; winp = el del club ((G + E/2) / PJ); seasonFraction = 1;
 // - ROY y All-Rookie: primera temporada con partidos; SUB: titular en menos de
-//   la mitad de sus partidos; MIP: 2 × hoy − el año anterior − su mejor año,
+//   la mitad de sus partidos (antes de 1967, sin cambios, todos los que jugaban
+//   eran titulares: el que no fue titular habitual, entre un sexto y el 60 % de
+//   los partidos de su club, sin arqueros; el usuario, 17/12: "Antes de 1967,
+//   el SUB lo debe ganar un jugador que no sea titular habitual, no
+//   necesariamente un suplente de 'entrar y salir'"); MIP: 2 × hoy − el año anterior − su mejor año,
 //   con los filtros de minutos del juego (20' por partido × 1,37 de largo);
 // - premios individuales: el primero; equipos ideales: los cinco primeros.
 // Sin FMVP (el juego lo da con los partidos de la final, que el archivo no
 // guarda por separado: queda el mejor del campeón), ni el de cada zona ni el
 // LMVP (no hay antes de 2026).
+//
+// El informe va por premio y, dentro de cada uno, por año (el usuario, 17/12:
+// "yo lo ordenaría por premio más que por año"). SALIDA.json lleva, además,
+// el puntaje de la fórmula de cada candidato (para premios-combinada.py).
 //
 // Uso: node tools/argentina/premios-formula.ts ARCHIVO.json INFORME.md [SALIDA.json]
 import { readFileSync, writeFileSync } from "node:fs";
@@ -36,6 +44,7 @@ const L = JSON.parse(readFileSync(archivo, "utf8"));
 const DESDE = 1931;
 const HASTA = 1989;
 const SIN_CUENTA = new Set(["ZPOY", "LMVP", "FMVP"]);
+const CAMBIOS_DESDE = 1967; // antes, sin cambios: SUB = el que no fue titular habitual
 const LARGO = Math.sqrt(90 / 48); // quarterLengthFactor: 2 tiempos de 45'
 const MPG_MIP = 20;
 
@@ -90,7 +99,7 @@ const fila = (rs: any[]) => {
 	return { v, tid };
 };
 
-type Jug = { p: any; pos: string; v: Record<string, number>; tid: number; filas: Map<number, Record<string, number>>; primera: number };
+type Jug = { p: any; pos: string; v: Record<string, number>; tid: number; filas: Map<number, Record<string, number>>; primera: number; clubPj: number };
 const porAnio = new Map<number, Jug[]>();
 for (const p of L.players) {
 	const porTemp = new Map<number, any[]>();
@@ -113,7 +122,9 @@ for (const p of L.players) {
 		}
 		const pos = (p.ratings ?? []).findLast((r: any) => r.season === s)?.pos ?? p.ratings?.at(-1)?.pos;
 		const { v, tid } = fila(rs);
-		porAnio.set(s, [...(porAnio.get(s) ?? []), { p, pos, v, tid, filas, primera }]);
+		// Partidos del club (con dos clubes, el que más jugó), como la revisión de los partidos
+		const clubPj = Math.max(1, ...rs.map((r: any) => temporadaClub.get(`${r.tid}|${s}`)?.gp ?? 0));
+		porAnio.set(s, [...(porAnio.get(s) ?? []), { p, pos, v, tid, filas, primera, clubPj }]);
 	}
 }
 
@@ -145,7 +156,15 @@ const quien = (pid: number, tid?: number) => {
 	return p ? `${nombreDe(p)} (${tid !== undefined ? abbrev.get(tid) : "?"})` : `pid ${pid}`;
 };
 
-type Fila = { anio: number; premio: string; equipo: boolean; actual: { pid: number; tid: number }[]; formula: { pid: number; tid: number; score: number }[]; lugarActual: (number | null)[] };
+type Fila = {
+	anio: number;
+	premio: string;
+	equipo: boolean;
+	actual: { pid: number; tid: number }[];
+	formula: { pid: number; tid: number; score: number }[];
+	lugarActual: (number | null)[];
+	puntos: [number, number][];
+};
 const resultados: Fila[] = [];
 const anios = [...porAnio.keys()].sort((a, b) => a - b);
 for (const s of anios) {
@@ -163,7 +182,9 @@ for (const s of anios) {
 			continue;
 		}
 		let elegibles = jugadores;
-		if (premio.bench && hayTitulares) {
+		if (premio.bench && s < CAMBIOS_DESDE) {
+			elegibles = elegibles.filter((j) => j.pos !== "C" && j.v.gp / j.clubPj >= 1 / 6 && j.v.gp / j.clubPj <= 0.6);
+		} else if (premio.bench && hayTitulares) {
 			elegibles = elegibles.filter((j) => j.v.gs === 0 || j.v.gp / j.v.gs > 2);
 		}
 		if (premio.rookie) {
@@ -206,7 +227,15 @@ for (const s of anios) {
 			? (guardado.winner?.[0] ?? []).filter((w: any) => w.pid !== undefined)
 			: (guardado.winner ?? []).slice(0, 1).filter((w: any) => w.pid !== undefined);
 		const lugar = new Map(puntos.map((x, i) => [x.j.p.pid, i + 1]));
-		resultados.push({ anio: s, premio: corto, equipo, actual, formula, lugarActual: actual.map((w) => lugar.get(w.pid) ?? null) });
+		resultados.push({
+			anio: s,
+			premio: corto,
+			equipo,
+			actual,
+			formula,
+			lugarActual: actual.map((w) => lugar.get(w.pid) ?? null),
+			puntos: puntos.map((x) => [x.j.p.pid, Math.round(x.score * 1e4) / 1e4]),
+		});
 	}
 }
 
@@ -252,35 +281,49 @@ for (const k of ORDEN) {
 		lineas.push(`| ${NOMBRE[k] ?? k}${["TOTS-A", "TOTS-M", "TOTS-D", "All-Rookie"].includes(k) ? " (lugares)" : ""} | ${x.iguales} | ${x.cambian} |`);
 	}
 }
-lineas.push("", "Entre paréntesis después de tu ganador: en qué lugar lo deja la fórmula (— = no entra: por ejemplo, no es suplente, debutante o no tiene temporada anterior).", "");
-for (const s of anios) {
-	const deAnio = resultados.filter((r) => r.anio === s).sort((a, b) => ORDEN.indexOf(a.premio) - ORDEN.indexOf(b.premio));
+lineas.push("", "Por premio y, dentro de cada uno, por año. Entre paréntesis después de tu ganador: en qué lugar lo deja la fórmula (— = no entra: por ejemplo, no es suplente, debutante o no tiene temporada anterior). Partidos del año: los del club que más jugó.", "");
+for (const k of ORDEN) {
+	const dePremio = resultados.filter((r) => r.premio === k).sort((a, b) => a.anio - b.anio);
+	if (dePremio.length === 0) {
+		continue;
+	}
+	const nombre = NOMBRE[k] ?? k;
 	const cambios: string[] = [];
-	for (const r of deAnio) {
-		const nombre = NOMBRE[r.premio] ?? r.premio;
+	const iguales: number[] = [];
+	for (const r of dePremio) {
+		const pj = `${r.anio} (${partidosDelAnio.get(r.anio)} PJ)`;
 		if (r.equipo) {
 			const a = new Set(r.actual.map((w) => w.pid));
 			const f = new Set(r.formula.map((w) => w.pid));
 			const entran = r.formula.filter((w) => !a.has(w.pid));
 			const salen = r.actual.filter((w) => !f.has(w.pid));
 			if (entran.length > 0) {
-				cambios.push(`- ${nombre}: entran ${entran.map((w) => quien(w.pid, w.tid)).join(", ")}; salen ${salen.map((w) => quien(w.pid, w.tid)).join(", ")}`);
+				cambios.push(`- ${pj}: entran ${entran.map((w) => quien(w.pid, w.tid)).join(", ")}; salen ${salen.map((w) => quien(w.pid, w.tid)).join(", ")}`);
+			} else {
+				iguales.push(r.anio);
 			}
 		} else if (r.actual[0]?.pid !== r.formula[0]?.pid) {
 			const lugar = r.lugarActual[0];
 			const actual = r.actual[0] ? `${quien(r.actual[0].pid, r.actual[0].tid)} (${lugar ? `${lugar}.º` : "—"})` : "nadie";
 			const nuevo = r.formula[0] ? quien(r.formula[0].pid, r.formula[0].tid) : "nadie";
-			cambios.push(`- ${nombre}: ${actual} → ${nuevo}`);
+			cambios.push(`- ${pj}: ${actual} → ${nuevo}`);
+		} else {
+			iguales.push(r.anio);
 		}
 	}
-	const iguales = deAnio.filter((r) => !r.equipo && r.actual[0]?.pid === r.formula[0]?.pid).length;
-	lineas.push(`## ${s} (${partidosDelAnio.get(s)} partidos)`, "");
+	lineas.push(`## ${nombre}`, "");
 	lineas.push(cambios.length > 0 ? cambios.join("\n") : "- Sin cambios.");
-	lineas.push("", `Iguales: ${iguales} de ${deAnio.filter((r) => !r.equipo).length} individuales.`, "");
+	lineas.push("", `Iguales (${iguales.length}): ${iguales.length > 0 ? iguales.join(", ") : "ninguno"}.`, "");
 }
 writeFileSync(informe, `${lineas.join("\n")}\n`);
 if (salidaJson) {
-	writeFileSync(salidaJson, `${JSON.stringify({ partidosDelAnio: Object.fromEntries([...partidosDelAnio].filter(([s]) => s >= DESDE && s <= HASTA)), resultados }, null, 1)}\n`);
+	// La parte de los partidos de su club que jugó cada uno, por año (para ver
+	// quién era titular habitual)
+	const cuotas: Record<number, Record<number, number>> = {};
+	for (const [s, js] of porAnio) {
+		cuotas[s] = Object.fromEntries(js.map((j) => [j.p.pid, Math.round((j.v.gp / j.clubPj) * 1000) / 1000]));
+	}
+	writeFileSync(salidaJson, `${JSON.stringify({ partidosDelAnio: Object.fromEntries([...partidosDelAnio].filter(([s]) => s >= DESDE && s <= HASTA)), cuotas, resultados })}\n`);
 }
 console.log(
 	`Premios con la fórmula, ${anios[0]}-${anios.at(-1)}: ${individuales} individuales, ${individualesCambian} cambiarían; equipos ideales, ${lugaresEquipoCambian} de ${lugaresEquipo} lugares`,

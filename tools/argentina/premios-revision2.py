@@ -11,7 +11,7 @@
 # acepta.
 #
 # Uso:
-#   python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json SALIDA.md PROPUESTA.json
+#   python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json SALIDA.md PROPUESTA.json [LECTURAS.json]
 # DATOS.json: el de premios-revision2-datos.py.
 #
 # La lectura de cada premio está explicada en el MD (sección "Cómo leí cada
@@ -27,6 +27,9 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 D = RAIZ / "data/argentina"
 ARCHIVO, DATOS, SALIDA, PROPUESTA = sys.argv[1:5]
+# (17/12) Con un quinto argumento, también el orden de la lectura de cada premio
+# y año (para la revisión combinada con las fórmulas, premios-combinada.py)
+LECTURAS = sys.argv[5] if len(sys.argv) > 5 else None
 L = json.load(open(ARCHIVO))
 X = json.load(open(DATOS))
 norm = lambda s: " ".join(unicodedata.normalize("NFD", str(s)).encode("ascii", "ignore").decode().lower().replace("'", " ").replace("-", " ").split())
@@ -437,10 +440,11 @@ def ranking(s, q, ganador=None):
             return sorted(r, key=lambda x: -x["_l"])
         else:
             # casi no había cambios: los de rotación (entre un sexto y el 60 %
-            # de los partidos de su club), sin los arqueros suplentes que no
+            # de los partidos de su club; el 60 % justo entra desde el 17/12:
+            # Menotti 1964, 18 de 30, SUB del usuario), sin los arqueros suplentes que no
             # entraron desde el banco. Pesa lo que hizo en sus partidos, no el
             # nombre: la estrella que se perdió partidos no es un suplente
-            g = [x for x in POR_S[s] if 1 / 6 <= x["pj"] / x["club_pj"] < 0.6 and (x["pos"] != "C" or x["entro"] > 0)]
+            g = [x for x in POR_S[s] if 1 / 6 <= x["pj"] / x["club_pj"] <= 0.6 and (x["pos"] != "C" or x["entro"] > 0)]
             pesos = dict(ovr=0.5, prod=1.5, min=0.25, club=0.5, lista=0.0)
         g = con_ganador(g, s, ganador)
         return lectura(g, prod_mixta(g), q, pesos)
@@ -846,3 +850,59 @@ PROP_JSON = {"_nota": "Segunda revisión de los premios 1931-1989 (13/12/2026): 
                                      for q, v in d.items() if v} for s, d in PROP_OUT.items()}}
 json.dump(PROP_JSON, open(PROPUESTA, "w"), ensure_ascii=False, indent=1)
 print(f"premios {tot}: {dict(VERDICT)}; dudas {len(DUDAS)}: {dict(porq)}; reglas {nreg}; sin pid {sum(sin_pid.values())}; lista sin encontrar {len(LISTA_SIN)}")
+
+# ---------------------------------------------------------------------------
+# 10. (17/12) El orden de la lectura de cada premio y año, para la revisión
+# combinada con las fórmulas del juego (premios-combinada.py). "DPOY*": el
+# DPOY con todos los arqueros titulares (el del Guante puede cambiar); los
+# equipos ideales, por las líneas de LINEA_EQ con sus miembros de hoy; el
+# All-Rookie, los debutantes del ROY con sus miembros de hoy.
+if LECTURAS:
+    def fila_out(x, q, score):
+        return dict(pid=x["pid"], ab=x["ab"], pos=x["pos"], ovr=x["ovr"], l=round(score, 4), pj=x["pj"], club_pj=x["club_pj"],
+                    cuota=round(x["cuota"], 3), goles=x["goles"], pases=x["pases"], dato=dato(x, q), marcas=marcas(x),
+                    campeon=bool(x["c"]["campeon"]), fuera=bool(x.get("_fuera_grupo")), defensivo=bool(x["pos"] != "C" and defensivo(x)) if q.startswith("DPOY") else None)
+
+    def score_de(x, q, i):
+        if q == "Golden Boot":
+            return x["goles"]
+        if q == "Playmaker":
+            return (x["pases"] or 0) if x["s"] <= 1966 else -i
+        if q == "MIP":
+            return x["_mip"]
+        return x["_l"]
+
+    _defensivo = defensivo
+    OUT = {}
+    for s in range(1931, HASTA + 1):
+        OUT[s] = {"campeon": next((c["ab"] for c in X["clubes"] if c["s"] == s and c["campeon"]), None),
+                  "olimpia": [pid for rk, pid in GANA[s].get("MVP", []) if rk == 1 and es_olimpia(s, pid)], "premios": {}}
+        for q in PREMIOS + ["DPOY*"]:
+            q0 = q.rstrip("*")
+            ganador = next((pid for rk, pid in GANA[s].get(q0, []) if rk == 1), None)
+            if q == "DPOY*":
+                defensivo = lambda x: True if x["pos"] == "C" else _defensivo(x)
+            r = ranking(s, q0, ganador)
+            OUT[s]["premios"][q] = [fila_out(x, q, score_de(x, q0, i)) for i, x in enumerate(r)]
+            defensivo = _defensivo
+        for q in ("TOTS-D", "TOTS-M", "TOTS-A", "All-Rookie"):
+            miembros = [pid for rk, pid in GANA[s].get(q, [])]
+            if q == "All-Rookie":
+                g = [x for x in POR_S[s] if DEBUT[x["pid"]] == s and x["cuota"] >= 0.25]
+            else:
+                g = [x for x in titulares(s) if x["pos"] in LINEA_EQ(q, s)]
+            for x in g:
+                x.pop("_fuera_grupo", None)
+            for pid in miembros:
+                if (pid, s) in FILA and FILA[(pid, s)] not in g:
+                    FILA[(pid, s)]["_fuera_grupo"] = True
+                    g.append(FILA[(pid, s)])
+            if q == "All-Rookie":
+                r = lectura(g, prod_mixta(g), "ROY", dict(club=0.25, lista=0.5))
+            else:
+                r = lectura(g, prod_mixta(g), None)
+            OUT[s]["premios"][q] = [fila_out(x, q, x["_l"]) for x in r]
+            for x in g:
+                x.pop("_fuera_grupo", None)
+    json.dump(OUT, open(LECTURAS, "w"), ensure_ascii=False)
+    print(f"lecturas: {sum(len(v['premios']) for v in OUT.values())} premios-año en {LECTURAS}")
