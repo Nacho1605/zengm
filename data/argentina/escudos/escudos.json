@@ -27,33 +27,177 @@
 		"abr": "BOC",
 		"desde": 1931,
 		"hasta": 1932,
-		"link": "https://i.imgur.com/77L5Dd8.png",
+		"link": "https://i.postimg.cc/7GQrG4zp/Boca-Juniors-%281915-1932%29.png",
 		"chico": null,
-		"lista": "2026-12-16"
+		"lista": "2026-12-17-BOC"
 	},
 	{
 		"abr": "BOC",
 		"desde": 1933,
-		"hasta": 1955,
-		"link": "https://i.imgur.com/JGiVIXy.png",
+		"hasta": 1957,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-17-BOC"
 	},
 	{
 		"abr": "BOC",
-		"desde": 1956,
-		"hasta": 1969,
-		"link": "https://i.imgur.com/FxR1XKD.png",
-		"chico": null,
-		"lista": "2026-12-10-3"
+		"desde": 1958,
+		"hasta": 1958,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": "https://i.postimg.cc/7GQrG4zp/Boca-Juniors-%281915-1932%29.png",
+		"lista": "2026-12-17-BOC"
 	},
 	{
 		"abr": "BOC",
-		"desde": 1970,
+		"desde": 1959,
+		"hasta": 1962,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1963,
+		"hasta": 1963,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": "https://i.postimg.cc/ftgQtsXs/Boca-Juniors-%281963%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1964,
+		"hasta": 1977,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1978,
+		"hasta": 1978,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": "https://i.postimg.cc/bDFfDPb8/Boca-Juniors-%281978%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1979,
+		"hasta": 1980,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1981,
+		"hasta": 1982,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": "https://i.postimg.cc/hz3RznxS/Boca-Juniors-%281981-1983%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1983,
+		"hasta": 1992,
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1993,
 		"hasta": 1996,
-		"link": "https://i.imgur.com/gm1yS3f.png",
+		"link": "https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png",
+		"chico": "https://i.postimg.cc/47FR7Gtf/Boca-Juniors-%281993-1996%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1997,
+		"hasta": 1998,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 1999,
+		"hasta": 2000,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/3WDYPshH/Boca-Juniors-%281999-2001%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2001,
+		"hasta": 2004,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/xJFVJQH1/Boca-Juniors-%282001-2006%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2005,
+		"hasta": 2005,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/vgmdZT4k/Boca-Juniors-%282005-06%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2006,
+		"hasta": 2006,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/7GQrG4zV/Boca-Juniors-%282006-2010%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2007,
+		"hasta": 2008,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/phdtLrm7/Boca-Juniors-%282007-2009%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2009,
+		"hasta": 2010,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/5YkWYJzm/Boca-Juniors-%282009-10%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2011,
+		"hasta": 2020,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2021,
+		"hasta": 2022,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": "https://i.postimg.cc/FdnXdvSD/Boca-Juniors-%282021-22%29.png",
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2023,
+		"hasta": 2024,
+		"link": "https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
+	},
+	{
+		"abr": "BOC",
+		"desde": 2025,
+		"hasta": null,
+		"link": "https://i.postimg.cc/ftgQtsdH/Boca-Juniors-%282025-%29.png",
+		"chico": null,
+		"lista": "2026-12-17-BOC"
 	},
 	{
 		"abr": "HUR",
