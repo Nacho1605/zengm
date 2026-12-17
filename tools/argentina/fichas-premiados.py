@@ -117,7 +117,7 @@ if PUESTO or EQUIPOS:
         L = [f"# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
              f"{len(filas)} retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a {len(faltan)} les falta algo. "
              "Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "
-             "\"también\" dice sus otros premios por puesto. El Guante de Oro (arqueros) ya está completo.", ""]
+             "\"también\" dice sus otros premios por puesto. El Guante de Oro (arqueros) va en la lista principal (sin --puesto).", ""]
     else:
         L = [f"# Equipos ideales de 1931-1989: jugadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
              f"{len(filas)} retirados estuvieron en algún equipo ideal (TOTS-A, TOTS-M o TOTS-D); a {len(faltan)} les falta algo. "
