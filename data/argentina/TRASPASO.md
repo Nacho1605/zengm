@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 17/12/2026. Última versión: **v3.7.4**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.4_futbol.json`, sha256
-`0ea7035f03543e54ef86d767e6f8e9625df803f8e365e5644a370a64bdf9f5b7`; las anteriores, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 17/12/2026. Última versión: **v3.7.4.1**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.4.1_futbol.json`, sha256
+`fd6e336e24cc05cacb160ae5b17afcbcf757e2e79f7e18d7f994cad3e8432671`; las anteriores, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -89,6 +89,11 @@ Después: el borrador v.3.7.3.7.1, con otra lista de escudos (Boca
 las notas del usuario; bitácora del 16/12).
 La v3.7.3.8 (16/12) trae ese borrador y el MIP 1988 de Carlos Alberto
 García a Juan Manuel Ramos (bitácora del 16/12).
+Las v3.7.3.9 y v3.7.3.10 (17/12), las muertes trágicas de Orte y Mouriño;
+la v3.7.4, las Estrellas por capitanes, las divisiones de 1967-2025 y 32
+partidos desde 2026; la v3.7.4.1, la decisión del usuario sobre la revisión
+combinada de los premios de 1931-1989 (63 premios y 128 lugares de los
+equipos ideales, con 2 del mismo club como mucho; bitácora del 17/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1384,6 +1389,19 @@ igual). El informe de solo fórmulas (`formulas-por-anio-2026-12-17.md`)
 ahora va por premio y con la regla nueva del SUB. Pendiente: qué aplica. Si
 cambian ganadores, rehacer los lugares 2 a 5 (`premios-revision2.py` →
 `lugares-revision2.json`).
+
+**17/12/2026 (sigue): v3.7.4.1, la decisión de premios.** El usuario: "Armá
+la v3.7.4.1 ahora y después vemos lo de las fotos. Hacemos una pausa por
+hoy." Trae el borrador de la entrada de abajo, sin otros cambios: el armado
+da la misma huella que el borrador (`fd6e336e…`). Comprobado: validación 0
+errores; auditoría, 61 controles, 5 con las alertas de siempre (el mismo
+resumen que la v3.7.4); control de la lista de retirados del 17/12-2, 0 sin
+aplicar; contra la v3.7.4, los mismos 14.809 jugadores con los mismos pid;
+cambian los premios (417 jugadores), el OVR de los históricos que mueven los
+premios (275), las Estrellas (`allStars`) y las estadísticas avanzadas que
+se calculan con el club entero (PER, ORtg, DRtg, BPM...). Pendiente: las
+fotos y dorsales de los 8 premiados nuevos (4 del Guante y 4 de premios de
+puesto) y los de los equipos ideales (174 de 432). Sale la v3.7.3.9.
 
 **17/12/2026 (sigue): decisión del usuario sobre la revisión combinada,
 aplicada (borrador v3.7.4.1, sin versión nueva).** El usuario contestó premio
