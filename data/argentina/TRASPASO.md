@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 17/12/2026. Última versión: **v3.7.3.10**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.10_futbol.json`, sha256
-`d6c66961d91041080d1ca62e08723b8c66c13776fd88003b68679edac98bc785`; las anteriores, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 17/12/2026. Última versión: **v3.7.4**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.4_futbol.json`, sha256
+`0ea7035f03543e54ef86d767e6f8e9625df803f8e365e5644a370a64bdf9f5b7`; las anteriores, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -1324,6 +1324,45 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**17/12/2026 (sigue): v3.7.4, Estrellas por capitanes, divisiones de
+1967-2025 y 32 partidos.** El usuario mandó cinco puntos (con capturas): (1)
+pasar a 2027 con los dos ascendidos (GOD y MAD o COL; ERC y ALD a la agencia
+libre): se puede, espera sus datos de la temporada 2026 después del sábado;
+(2) el visualizador mostraba las muertes de 1989 y 1961: tenía abierta la
+copia de la v3.7.3.9 (lee `diedYear` del archivo; en la v3.7.3.10 están
+1988 y 1960); (3) la página All-Star del juego decía "All-Star teams not
+found"; (4) las temporadas de antes de 2026 sin divisiones; (5) 43 partidos
+por año y no 32. Sobre el (3) preguntó si por conferencias no quedaban
+disparejos (sí: 1967-1989, 630 Estrellas metropolitanas y 198 del interior;
+1969, 35 a 1) y aceptó "hacerlo por capitanes". "Con esto, comienza el
+armado de la v3.7.4 con los puntos 3, 4 y 5 cargados correctamente."
+- (3) `estrellas.ts` escribe la tienda `allStars` (la que lee la página
+  All-Star): una entrada por temporada de 1931 a 1989, tipo "draft" como el
+  del juego: capitanes los dos de más OVR del año, eligen por turno entre los
+  demás por OVR (40/30/20/10 % entre los cuatro primeros, semilla fija por
+  año), "Team Apellido", sin partido ni MVP; el club, el de más partidos ese
+  año. Los 36 de cada temporada son los mismos que tienen la Estrella.
+- (4) `titulos.ts`: cada fila de 1967-2025 lleva la división (región) de hoy
+  del club, y la configuración de cada año lista solo las divisiones con
+  clubes (34 tramos; 1967: Capital Federal, Conurbano, Buenos Aires, Santa
+  Fe, Chaqueña y Cuyo); el mejor récord de cada división en la entrada de
+  premios del año.
+- (5) `numGames` con historia: 43 hasta 2025 (la historia no cambia) y 32
+  desde 2026 (28 de zona y 4 contra la otra). La gala del juego (2026 en
+  adelante) lleva los umbrales de minutos y partidos × 32/43 (2700' → 2010',
+  1800' → 1340', 900' → 670', 600' → 445', 20 partidos → 15;
+  `premios.ts`); la copia de la gala en cada temporada vieja sigue con los
+  de 43 (`PREMIOS_HISTORIA`, en `premios-a-mano.ts`), así el visualizador ve
+  lo mismo. `premios-para-importar.json`, al día. `auditar.ts` toma los
+  partidos de cada año.
+Comprobado: validación 0 errores; auditoría, 61 controles, 5 con las
+alertas de siempre (Fixture: 32 partidos, 28 de zona); control de la lista
+del 17/12-2, 0 sin aplicar; fichas 197/197; contra la v3.7.3.10, los mismos
+pid, ningún jugador ni evento distinto; cambian solo `allStars` (nueva), la
+división de 1.049 filas de 1967-2025, el mejor récord por división de 59
+temporadas, `divs`, `numGames` y los umbrales de la gala. Sale la
+v3.7.3.8.
 
 **17/12/2026 (sigue): v3.7.3.10, Orte y Mouriño mueren en actividad.** El
 usuario: "Armá una corrección. Vamos a poner las fechas en 1988 y 1960,

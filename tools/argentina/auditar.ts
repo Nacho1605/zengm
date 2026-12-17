@@ -940,7 +940,20 @@ control(
 				}
 			}
 		}
-		const numGames = Array.isArray(ga.numGames) ? ga.numGames.at(-1).value : ga.numGames;
+		// numGames con historia desde la v3.7.4 (43 antes de 2026, 32 desde
+		// 2026): el de cada año
+		const numGamesEn = (s: number) => {
+			if (!Array.isArray(ga.numGames)) {
+				return ga.numGames;
+			}
+			let r = ga.numGames[0].value;
+			for (const x of ga.numGames) {
+				if (x.start === null || x.start <= s) {
+					r = x.value;
+				}
+			}
+			return r;
+		};
 		for (const [s, m] of filas) {
 			const dueños = new Map<any, number>();
 			for (const [tipo, stat] of Object.entries(LIDER)) {
@@ -948,7 +961,7 @@ control(
 				let lideres: any[] = [];
 				for (const [p, rs] of m) {
 					const gp = rs.reduce((a: number, r: any) => a + r.gp, 0);
-					const gpEquipo = rs.length > 1 ? numGames : (gpClub.get(`${rs[0].tid}|${s}`) ?? numGames);
+					const gpEquipo = rs.length > 1 ? numGamesEn(s) : (gpClub.get(`${rs[0].tid}|${s}`) ?? numGamesEn(s));
 					const v = rs.reduce((a: number, r: any) => a + (stat === "trb" ? (r.orb ?? 0) + (r.drb ?? 0) : (r[stat] ?? 0)), 0) / gp;
 					if (gp / gpEquipo < 58 / 82 || !(v > 0)) {
 						continue;

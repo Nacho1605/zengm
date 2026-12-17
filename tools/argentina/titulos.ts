@@ -657,19 +657,43 @@ for (const ps of league.playoffSeries) {
 // la entrada de premios de cada año, el mejor récord de cada conferencia (el
 // de más puntos; con empate, el campeón, la diferencia de gol y los goles a
 // favor; el mejor del año, siempre el de su conferencia)
+// Desde la v3.7.4 (17/12/2026; el usuario: "A pesar de estar divididas por
+// conferencias, las temporadas previas a 2026 no están divididas por
+// divisiones"), cada fila lleva también la división (región) de hoy del club,
+// la de las 10 de 2026 (Capital Federal, Conurbano, Buenos Aires, Córdoba...),
+// y la configuración de cada año de 1967 a 2025 lista solo las divisiones con
+// algún club ese año (la tabla del juego muestra todas las de la lista, aunque
+// estén vacías); los años seguidos con las mismas, en una sola entrada. El
+// mejor récord de cada división va a la entrada de premios del año (el de la
+// conferencia o el del año, si es de esa división). Hasta la v3.7.3.10, una
+// división por conferencia (Metropolitano y Federal)
 const CONFERENCIAS_DESDE = 1967;
 const confDe = new Map<number, number>(league.teams.map((t: any) => [t.tid, t.cid]));
 if ([...confDe.values()].some((c) => c !== 0 && c !== 1)) {
 	throw new Error("Conferencias: hay un club sin conferencia 0 o 1");
 }
+const divs2026: { did: number; cid: number; name: string }[] = (() => {
+	const v = ga.divs;
+	const lista = Array.isArray(v) && v[0] && "start" in v[0] ? (v.find((x: any) => x.start === season) ?? v.at(-1)).value : v;
+	return lista;
+})();
+const cidDeDiv = new Map<number, number>(divs2026.map((d) => [d.did, d.cid]));
+const divDe = new Map<number, number>(league.teams.map((t: any) => [t.tid, t.did]));
+for (const t of league.teams) {
+	if (cidDeDiv.get(t.did) !== t.cid) {
+		throw new Error(`Divisiones: ${t.abbrev} tiene la división ${t.did}, que no es de su conferencia (${t.cid})`);
+	}
+}
 const conConferencia = (s: number) => s >= CONFERENCIAS_DESDE && s < season;
 let filasConConferencia = 0;
+const divisionesDelAnio = new Map<number, Set<number>>();
 for (const t of league.teams) {
 	for (const row of t.seasons ?? []) {
 		if (conConferencia(row.season)) {
 			row.cid = t.cid;
-			row.did = t.cid;
+			row.did = t.did;
 			filasConConferencia += 1;
+			divisionesDelAnio.set(row.season, (divisionesDelAnio.get(row.season) ?? new Set()).add(t.did));
 		}
 	}
 }
@@ -690,6 +714,7 @@ for (const a of league.awards) {
 	}
 	const s: number = a.season;
 	const mejores: Record<string, number> = {};
+	const mejoresDiv: Record<string, number> = {};
 	for (const cid of [0, 1]) {
 		const filas = league.teams
 			.filter((t: any) => t.cid === cid)
@@ -712,9 +737,17 @@ for (const a of league.awards) {
 			return 0;
 		});
 		mejores[String(cid)] = confDe.get(a.bestRecord) === cid ? a.bestRecord : filas[0].t.tid;
+		// Desde la v3.7.4, el de cada división de la conferencia: el de la
+		// conferencia si es de esa división; si no, el primero de la división
+		for (const did of [...(divisionesDelAnio.get(s) ?? [])].filter((d) => cidDeDiv.get(d) === cid)) {
+			const deDiv = filas.filter((x: any) => x.t.did === did);
+			if (deDiv.length > 0) {
+				mejoresDiv[String(did)] = divDe.get(mejores[String(cid)]!) === did ? mejores[String(cid)]! : deDiv[0].t.tid;
+			}
+		}
 	}
 	a.bestRecordConfs = mejores;
-	a.bestRecordDivs = { ...mejores };
+	a.bestRecordDivs = mejoresDiv;
 	premiosConConferencia += 1;
 }
 console.log(
@@ -728,16 +761,33 @@ conHistoria("confs", [
 	{ start: null, value: [{ cid: 0, name: "Primera División", abbrev: "Primera" }] },
 	{ start: CONFERENCIAS_DESDE, value: CONFERENCIAS },
 ]);
-conHistoria("divs", [
+// Divisiones de cada año desde 1967: las de 2026 que tienen algún club ese
+// año (en el orden de 2026); los años seguidos con las mismas, juntos
+const divsPorAnio: { start: number | null; value: any }[] = [
 	{ start: null, value: [{ did: 0, cid: 0, name: "Primera División" }] },
-	{
-		start: CONFERENCIAS_DESDE,
-		value: [
-			{ did: 0, cid: 0, name: "Metropolitano" },
-			{ did: 1, cid: 1, name: "Federal" },
-		],
-	},
-]);
+];
+for (let s = CONFERENCIAS_DESDE; s < season; s++) {
+	const hay = divisionesDelAnio.get(s);
+	if (!hay || hay.size === 0) {
+		throw new Error(`Divisiones: ${s} sin clubes`);
+	}
+	const value = divs2026.filter((d) => hay.has(d.did)).map((d) => ({ ...d }));
+	if (JSON.stringify(value) !== JSON.stringify(divsPorAnio.at(-1)!.value)) {
+		divsPorAnio.push({ start: s, value });
+	}
+}
+conHistoria("divs", divsPorAnio);
+console.log(
+	`Divisiones de hoy en las temporadas de ${CONFERENCIAS_DESDE} a ${season - 1}: ${divsPorAnio.length - 1} tramos con distinto juego de divisiones (solo las que tienen clubes cada año)`,
+);
+// Partidos por temporada (desde la v3.7.4, 17/12/2026; el usuario: "son 43,
+// pero no sé si se acomodan a la realidad activa de la Liga Argentina en
+// 2026/27, que, si no me equivoco, es de 32"): desde 2026, 32 (28 contra los
+// de la zona, numGamesConf, y 4 contra la otra); antes, 43, como hasta la
+// v3.7.3.10 (el juego lo usa para el mínimo de partidos de los líderes de
+// cada año y las herramientas para los títulos de líder: así la historia no
+// cambia)
+conHistoria("numGames", [{ start: null, value: 43 }], 32);
 conHistoria("pointsFormula", [
 	{ start: null, value: "2*W+T" },
 	{ start: 1989, value: "3*W+T" },

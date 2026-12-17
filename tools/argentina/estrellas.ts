@@ -26,11 +26,14 @@
 //   excepciones: SIN_ESTRELLA queda vacío, por si vuelve a hacer falta.
 //
 // El juego guarda la Estrella como premio del jugador ({season, type:
-// "All-Star"}): sale en la ficha y cuenta en el GOAT (allStar).
+// "All-Star"}): sale en la ficha y cuenta en el GOAT (allStar). Desde la
+// v3.7.4, también los dos equipos de cada temporada, por capitanes (tienda
+// "allStars", la que lee la página All-Star del juego; al final del archivo).
 //
 // Uso (lo corre armar-v2.sh): node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json
 import { readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno } from "./premios-cortos.ts";
+import { azar } from "./ratings-futbol.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -131,6 +134,7 @@ const errores: string[] = [];
 let porPremio = 0;
 let porCuenta = 0;
 const avisos: string[] = [];
+const estrellasDe = new Map<number, any[]>();
 for (const s of temporadas) {
 	// Los excluidos: el jugador del premio sin Estrella, en esa temporada
 	const fuera = new Set<any>();
@@ -240,6 +244,7 @@ for (const s of temporadas) {
 	if (elegidos.size !== LIMITE) {
 		errores.push(`${s}: ${elegidos.size} Estrellas (el límite es ${LIMITE})`);
 	}
+	estrellasDe.set(s, [...elegidos]);
 	for (const p of elegidos) {
 		p.awards.push({ season: s, type: "All-Star" });
 		p.awards.sort((a: any, b: any) => a.season - b.season);
@@ -247,12 +252,69 @@ for (const s of temporadas) {
 	porPremio += deP;
 	porCuenta += elegidos.size - deP;
 }
+// Los dos equipos de cada temporada (desde la v3.7.4, 17/12/2026; el usuario:
+// "cuando uno quiere ingresar al apartado 'All-Star' desde el juego, este no
+// tiene cargado nada", y "Me parece una buena idea hacerlo por capitanes"):
+// la página All-Star del juego lee la tienda "allStars" y sin una entrada de
+// la temporada dice "All-Star teams not found". Por conferencias quedaban
+// disparejos (1967-1989: 630 Estrellas de clubes metropolitanos y 198 del
+// interior; 1969, 35 a 1), así que es por capitanes, como el tipo "draft" del
+// juego (src/worker/core/allStar/create.ts y draftOne.ts): los dos de más OVR
+// del año son los capitanes y eligen por turno (el equipo con menos jugadores;
+// empate, el del primer capitán) entre los demás, ordenados por el OVR del
+// año: el primero el 40 % de las veces, el segundo el 30 %, el tercero el 20 %
+// y el cuarto el 10 %, con azar de semilla fija por temporada. Nombre del
+// equipo: "Team" y el apellido del capitán (el juego usa el nombre de pila);
+// un solo nombre, ese; dos iguales, " 2" al segundo. Sin partido: el juego
+// muestra los equipos, sin resultado ni MVP del partido. El club de cada uno
+// es el de la temporada regular con más partidos ese año.
+const ovrDe = (p: any, s: number) => (p.ratings ?? []).find((r: any) => r.season === s)?.ovr ?? 0;
+const clubDe = (p: any, s: number) => {
+	const filas = (p.stats ?? []).filter((r: any) => r.season === s && !r.playoffs && r.gp > 0);
+	if (filas.length === 0) {
+		throw new Error(`${s}: ${nombreDe(p)} es Estrella y no tiene partidos de temporada regular ese año`);
+	}
+	return filas.reduce((a: any, b: any) => (b.gp > a.gp || (b.gp === a.gp && (b.gs ?? 0) > (a.gs ?? 0)) ? b : a)).tid as number;
+};
+const partidosDe = (p: any, s: number) =>
+	(p.stats ?? []).filter((r: any) => r.season === s && !r.playoffs).reduce((a: number[], r: any) => [a[0]! + (r.gp ?? 0), a[1]! + (r.gs ?? 0)], [0, 0]);
+const equipoDe = (p: any) => (p.lastName ? p.lastName : p.firstName);
+L.allStars = [];
+for (const s of temporadas) {
+	const orden = (estrellasDe.get(s) ?? []).sort((a, b) => {
+		const [gpA, gsA] = partidosDe(a, s);
+		const [gpB, gsB] = partidosDe(b, s);
+		return ovrDe(b, s) - ovrDe(a, s) || gsB - gsA || gpB - gpA || a.pid - b.pid;
+	});
+	const info = (p: any) => ({ pid: p.pid, tid: clubDe(p, s), name: nombreDe(p) });
+	const [c1, c2, ...resto] = orden.map(info);
+	const teams: [any[], any[]] = [[c1], [c2]];
+	const r = azar(`allstars-${s}`);
+	while (resto.length > 0) {
+		const lado = teams[0].length > teams[1].length ? 1 : 0;
+		const x = r();
+		const i = Math.min(resto.length - 1, x < 0.4 ? 0 : x < 0.7 ? 1 : x < 0.9 ? 2 : 3);
+		teams[lado].push(resto.splice(i, 1)[0]);
+	}
+	const n1 = `Team ${equipoDe(orden[0])}`;
+	let n2 = `Team ${equipoDe(orden[1])}`;
+	if (n2 === n1) {
+		n2 = `${n2} 2`;
+	}
+	if (teams[0].length !== LIMITE / 2 || teams[1].length !== LIMITE / 2) {
+		errores.push(`${s}: equipos de ${teams[0].length} y ${teams[1].length} (tienen que ser de ${LIMITE / 2})`);
+	}
+	L.allStars.push({ season: s, teamNames: [n1, n2], teams, remaining: [], finalized: true, type: "draft" });
+}
 if (errores.length > 0) {
 	throw new Error(`Estrellas, ${errores.length} problemas:\n${errores.join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));
 console.log(
 	`Estrellas: ${temporadas.length} temporadas (${temporadas[0]}-${temporadas.at(-1)}), ${LIMITE} por temporada: ${porPremio} por los premios (${PREMIOS.join(", ")}) y ${porCuenta} ${CUENTA_DEL_JUEGO ? "por la cuenta del juego (2,5 × EWA + WS; ESTRELLAS=cuenta)" : `por el OVR del año (${porFigura} entre los ${FIGURAS} mejores; por línea, ${LINEAS.map((l) => `${l} ${porLinea.get(l) ?? 0}`).join(", ")})`}`,
+);
+console.log(
+	`All-Star por capitanes: ${L.allStars.length} temporadas, dos equipos de ${LIMITE / 2} (${L.allStars.slice(0, 2).map((a: any) => `${a.season} ${a.teamNames.join(" vs. ")}`).join("; ")}...)`,
 );
 for (const a of avisos) {
 	console.log(`  ${a}`);

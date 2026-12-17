@@ -27,6 +27,7 @@
 // con "un jugador repetido" en cada equipo ideal).
 import { readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
+import { PREMIOS_HISTORIA } from "./premios.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -216,7 +217,17 @@ for (const s of temporadas) {
 		}
 		// En la página de la temporada, si la tiene (titulos.ts)
 		if (entradaLiga) {
-			const { group, winner, ...ajustes } = gala;
+			// Fórmulas con los umbrales de 43 partidos (desde la v3.7.4, la gala
+			// del juego es para 32: premios.ts, PREMIOS_HISTORIA)
+			const historia = PREMIOS_HISTORIA[GALA.indexOf(gala)];
+			if (!historia || historia.name !== gala.name) {
+				throw new Error(`${gala.name}: no está en el mismo lugar de PREMIOS_HISTORIA`);
+			}
+			const { group, winner, ...ajustes } = {
+				...gala,
+				...("formula" in historia ? { formula: historia.formula } : {}),
+				...("formulaByPos" in historia ? { formulaByPos: historia.formulaByPos } : {}),
+			};
 			const lista = gs.map(({ p, tid }: any) => ({ pid: p.pid, tid }));
 			entradaLiga.awards.push({ ...ajustes, winner: equipo ? [lista] : lista });
 		}

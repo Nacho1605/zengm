@@ -181,7 +181,7 @@ python3 tools/argentina/premios-objetivos.py D.json data/argentina/tablas-histor
 python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--revisar LISTA_USUARIO.txt REVISION.md]  # propuesta de premios 1967-1989 por algoritmo (07/12): cinco candidatos y menciones, dos quintetos, contra los anuarios y la lista mundial; no toca el archivo (premios/propuesta-1967-1989-2026-12-07.md); con --revisar, revisa una lista del usuario: lugar de cada elegido, reglas, huecos y el Olimpia (premios/revision-lista-1967-1989-2026-12-07.md)
 # (10/12) jugadores que la planilla escribe de dos formas (los 11 brasileños; Vicente de la Mata II, con CORTES en historicos-tanda.py y SEPARAR_CALCULO_DESDE en historicos-ovr-temporada.py porque el padre tiene el mismo nombre): data/argentina/historicos/unir.json + tools/argentina/anuario_unir.py (lo usan las 4 herramientas que leen las planillas); la vara de cada año, sin juntar; "huecos": el pid y el pick que dejan (así no se corre el pid de nadie: la página de retirados sigue a cada uno por su pid). Después de juntar: rehacer las tandas (ahora 2 minutos), puestos-temporada.py y asistencias-verificar.py, y comparar por pid
 python3 tools/argentina/playmaker-candidatos.py  # (09/12) candidatos y menciones del Playmaker 1967-1989 de la propuesta → premios/playmaker-candidatos-1967-1989.json; historicos.ts les da los totales de asistencias más altos de su año, en orden, con el Playmaker a mano primero (asistencias estimadas: "no los uses como regla de oro", el usuario)
-node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json  # (08/12) All-Star de 1931-1989: los de los premios y el resto hasta 36 (desde la v3.6.10, por el OVR del año: los 12 mejores siempre y el resto por línea, 4 arqueros; ESTRELLAS=cuenta, con la cuenta del juego como antes) (lo corre armar-v2.sh, antes de puesto-oficial.ts)
+node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json  # (08/12) All-Star de 1931-1989: los de los premios y el resto hasta 36 (desde la v3.6.10, por el OVR del año: los 12 mejores siempre y el resto por línea, 4 arqueros; ESTRELLAS=cuenta, con la cuenta del juego como antes; desde la v3.7.4, también los dos equipos de cada año por capitanes, la tienda allStars que lee la página All-Star del juego: los dos de más OVR eligen por turno, "Team Apellido", sin partido) (lo corre armar-v2.sh, antes de puesto-oficial.ts)
 python3 tools/argentina/estrellas-historicas.py PRE.json ARCHIVO.json SALIDA.json [INFORME.md]  # (08/12) Estrellas que el juego elegiría en 1931-1989 (2,5 × EWA + WS, los 36 mejores); PRE = colleges.json del armado (antes de puesto-oficial.ts)
 python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
 node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
@@ -1015,6 +1015,16 @@ Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
   por conferencia; las regiones, solo en 2026), "confs" y "divs" con
   historia (zona única hasta 1966), la conferencia en los cruces de las
   llaves y el mejor récord de cada conferencia en los premios del año.
+  **Divisiones desde la v3.7.4** (el usuario: "las temporadas previas a 2026
+  no están divididas por divisiones"): cada fila de 1967-2025 lleva la
+  división (región) de hoy del club y cada año lista solo las divisiones con
+  clubes (la tabla del juego muestra las vacías); mejor récord por división.
+  **32 partidos desde 2026** (v3.7.4; el usuario: "la realidad activa de la
+  Liga Argentina en 2026/27... es de 32"): `numGames` con historia, 43 hasta
+  2025 (así la historia no cambia) y 32 desde 2026 (28 de zona, 4 contra la
+  otra); la gala del juego, con los umbrales de minutos × 32/43
+  (`premios.ts`); la copia de cada temporada vieja, con los de 43
+  (`PREMIOS_HISTORIA`).
   Ver `titulos-historicos-2026-12-01.md`. Desde la
   v2.34.4: entrada de premios (vacía) por temporada con campeón (si no, la
   página de la temporada da "Invalid season"); tablas de posiciones en

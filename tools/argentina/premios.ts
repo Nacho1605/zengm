@@ -16,7 +16,11 @@
 //   defensivo (0 = promedio) y % de victorias.
 // - Participación: minutos jugados sobre un umbral, con tope 1 y elevada a una
 //   potencia: el que jugó poco no gana aunque sus números por minuto sean
-//   enormes. 2700' = 30 partidos completos de 43.
+//   enormes. 2700' = 30 partidos completos de 43; desde la v3.7.4 (32
+//   partidos por temporada desde 2026, 28 de zona y 4 contra la otra), todos
+//   los umbrales de minutos y partidos en la misma proporción (× 32/43, ver
+//   enTemporada): 2700' → 2010', 1800' → 1340', 900' → 670', 600' → 445' y
+//   20 partidos → 15. Las fórmulas se calibraron con 43.
 // - Cada puesto pesa distinto lo ofensivo y lo defensivo. En el motor, los
 //   centrales y el arquero juntan rebotes y tapones (su BPM defensivo sube) y
 //   los mediapuntas, asistencias: por eso los premios que mezclan puestos
@@ -61,8 +65,15 @@ export const PRESTIGIO: Record<string, number> = {
 const PUESTOS = Object.keys(PESOS);
 const FUERA = "-1000 + 0*gp";
 
+// Umbral de minutos calibrado con 43 partidos, llevado a la temporada de hoy
+// (redondeado a 5')
+const PARTIDOS_CALIBRACION = 43;
+const PARTIDOS_TEMPORADA = 32;
+// Partidos con los que se arma la lista (conPartidos, al final)
+let partidosTemporada = PARTIDOS_TEMPORADA;
+const enTemporada = (minutos: number) => Math.round((minutos * partidosTemporada) / PARTIDOS_CALIBRACION / 5) * 5;
 const participacion = (umbral: number, potencia: number) =>
-	`min(1, gp*min/${umbral})^${potencia}`;
+	`min(1, gp*min/${enTemporada(umbral)})^${potencia}`;
 // Rendimiento según el puesto: ataque (PER y BPM ofensivo) y defensa (BPM
 // defensivo), los dos con promedio cerca de 2
 const nucleo = (pos: string) => {
@@ -105,7 +116,7 @@ const premio = (
 	resto: Record<string, unknown>,
 ) => ({ shortName, name, showStats, ...resto });
 
-export const PREMIOS = [
+const armarPremios = () => [
 	// --- Los grandes
 	premio("BDO", "Ballon d'Or", "offense", {
 		actAs: "mvp",
@@ -159,7 +170,7 @@ export const PREMIOS = [
 			porPuesto(
 				{ F: 1, SF: 1, PG: 1, SG: 0.95, G: 0.95, GF: 0.9, FC: 0.85, PF: 0.85 },
 				(_pos, f) =>
-					`${f} * min(1, gp/20) * ${participacion(900, 1.2)} * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)`,
+					`${f} * min(1, gp/${Math.round((20 * partidosTemporada) / PARTIDOS_CALIBRACION)}) * ${participacion(900, 1.2)} * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)`,
 			),
 		),
 	}),
@@ -168,7 +179,7 @@ export const PREMIOS = [
 		// Mejora de nivel, no de minutos: el umbral bajo (600') hace que pasar de
 		// suplente a titular no cuente como progreso (en 2027 lo ganaba José
 		// Sosa, de 42 años, por haber jugado más)
-		formula: "min(1, gp*min/600)^0.5 * (per/15 + (obpm + dbpm + 3)/3)",
+		formula: `${participacion(600, 0.5)} * (per/15 + (obpm + dbpm + 3)/3)`,
 	}),
 	// --- Los mejores de cada puesto
 	premio("STR", "Striker of the Year", "offense", {
@@ -231,3 +242,19 @@ export const PREMIOS = [
 		formulaByPos: porPuesto({ ...PRESTIGIO, C: 0.45 }, (pos, f) => temporada(pos, f, 1800)),
 	}),
 ];
+const conPartidos = (partidos: number) => {
+	const antes = partidosTemporada;
+	partidosTemporada = partidos;
+	try {
+		return armarPremios();
+	} finally {
+		partidosTemporada = antes;
+	}
+};
+// La gala del juego (2026 en adelante): umbrales para 32 partidos
+export const PREMIOS = conPartidos(PARTIDOS_TEMPORADA);
+// La copia de la gala que guarda la entrada de premios de cada temporada
+// anterior a 2026 (premios-a-mano.ts; la lee el visualizador del usuario para
+// sus carreras de premios): con los umbrales de 43, como hasta la v3.7.3.10,
+// así la historia no cambia
+export const PREMIOS_HISTORIA = conPartidos(PARTIDOS_CALIBRACION);
