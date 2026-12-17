@@ -1,0 +1,15 @@
+{
+	"_nota": "Muertes trágicas de los retirados (el usuario, 17/12/2026; su relato, tal cual, en tragedias/2026-12-17.txt). trayectoria.ts le pone a cada uno el evento \"tragedy\" del juego (el que lee la página Tragic Deaths), en su año de muerte (diedYear del archivo), sin club (los dos murieron fuera de la liga). JUGADOR = el nombre con link a la ficha. Por nombre y nacimiento.",
+	"tragedias": [
+		{
+			"nombre": "Eliseo Mouriño",
+			"nacimiento": 1927,
+			"texto": "JUGADOR murió el 3 de abril de 1961, a las 23:57, cuando el Douglas DC-3 que llevaba a parte del plantel, el entrenador y el kinesiólogo de Green Cross de Chile, además de tres árbitros, se estrelló contra la ladera noreste del cerro Las Ánimas, en el Nevado de Longaví (Linares, Región del Maule, Chile)."
+		},
+		{
+			"nombre": "Félix Orte",
+			"nacimiento": 1956,
+			"texto": "JUGADOR fue asesinado de un disparo en el rostro en la madrugada del 19 de noviembre de 1989, en la vereda de su casa de Lomas de Zamora, al volver de un cumpleaños de 15 con su mujer y su hija. No fue un asalto: tenía puestos la cadenita con la cruz y sus anillos de oro. La investigación determinó que fue un crimen por encargo, pero entre móviles y pistas falsas nunca hubo una prueba concreta."
+		}
+	]
+}

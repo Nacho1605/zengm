@@ -24,7 +24,9 @@
 //   último club;
 // - Salón de la Fama: el evento "hallOfFame" en el año de su inducción (el
 //   premio "Inducted into the Hall of Fame" que pone salon-de-la-fama.ts),
-//   con todos sus clubes.
+//   con todos sus clubes;
+// - muerte trágica (desde el 17/12/2026): el evento "tragedy" de los de
+//   historicos/tragedias.json, en su año de muerte (ver más abajo).
 // Si el draft es del mismo año que su debut con otro club (los drafts de
 // antes de 1931 que pasaron a 1931), el draft va en la pretemporada, antes
 // de la firma: así el orden se lee bien.
@@ -193,6 +195,42 @@ for (const p of L.players) {
 	}
 }
 
+// Muertes trágicas (el usuario, 17/12/2026: Félix Orte y Eliseo Mouriño;
+// historicos/tragedias.json): el evento "tragedy" del juego, el que lee la
+// página Tragic Deaths (con el texto de la causa), en su año de muerte y sin
+// club (los dos murieron fuera de la liga). El retiro queda: fue un año antes.
+const tragedias = JSON.parse(
+	readFileSync(new URL("../../data/argentina/historicos/tragedias.json", import.meta.url), "utf8"),
+).tragedias;
+let cuentaTragedias = 0;
+for (const t of tragedias) {
+	const candidatos = L.players.filter(
+		(p: any) => p.tid === RETIRADO && nombreDe(p) === t.nombre && p.born?.year === t.nacimiento,
+	);
+	if (candidatos.length !== 1) {
+		problemas.push(`Tragedia de ${t.nombre} (${t.nacimiento}): ${candidatos.length} retirados con ese nombre y nacimiento`);
+		continue;
+	}
+	const p = candidatos[0];
+	if (typeof p.diedYear !== "number") {
+		problemas.push(`Tragedia de ${t.nombre} (pid ${p.pid}): sin año de muerte`);
+		continue;
+	}
+	nuevos.push({
+		evento: {
+			type: "tragedy",
+			text: t.texto.replace("JUGADOR", urlJugador(p)),
+			pids: [p.pid],
+			tids: [],
+			season: p.diedYear,
+			score: 20,
+		},
+		orden: 4.5,
+		p,
+	});
+	cuentaTragedias += 1;
+}
+
 // Orden cronológico: temporada, momento dentro de la temporada, pid
 nuevos.sort(
 	(a, b) =>
@@ -222,5 +260,5 @@ writeFileSync(salida, JSON.stringify(L));
 console.log(
 	`Trayectoria de los retirados: ${cuenta.jugadores} jugadores; ${nuevos.length} eventos ` +
 		`(draft ${cuenta.draft}; firmó como libre ${cuenta.freeAgent}, ${cuenta.mitad} a mitad de temporada; ` +
-		`retiro ${cuenta.retired}; Salón de la Fama ${cuenta.hallOfFame}); eid ${eidMax - nuevos.length + 1} a ${eidMax}`,
+		`retiro ${cuenta.retired}; Salón de la Fama ${cuenta.hallOfFame}; muertes trágicas ${cuentaTragedias}); eid ${eidMax - nuevos.length + 1} a ${eidMax}`,
 );

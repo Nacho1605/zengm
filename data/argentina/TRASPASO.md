@@ -1325,6 +1325,21 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**17/12/2026: muertes trágicas de Félix Orte y Eliseo Mouriño (sin versión
+nueva; entran con el próximo "armá").** El usuario: "Hasta ahora, deberíamos
+tener dos en toda la liga" y, con el relato de cada una, "vos harás el
+resto". La página Tragic Deaths del juego muestra solo a los que tienen un
+evento "tragedy" (el que escribe el juego al matar a un jugador, con el
+texto de la causa); el año de muerte solo no alcanza. Relato tal cual en
+`historicos/tragedias/2026-12-17.txt`; el texto resumido (solo con lo que
+dijo el usuario) en `historicos/tragedias.json`; `trayectoria.ts` le pone a
+cada uno el evento en su año de muerte (diedYear), sin club (murieron fuera
+de la liga: Mouriño en Green Cross de Chile) y con el retiro como estaba (un
+año antes). Probado sobre el intermedio de la v3.7.3.8: 2 eventos nuevos;
+el resto del archivo igual salvo la numeración de los eventos. Duda
+pendiente: Orte tiene muerte 1988 en la ficha (lista del 10/12) y el relato
+dice 19 de noviembre de 1989. Sin cambio: lo decide el usuario.
+
 **16/12/2026 (sigue): v3.7.3.8, MIP 1988 a Juan Manuel Ramos.**
 Con el borrador v.3.7.3.7.1, Carlos Alberto García (GIM 1988-1989, el de la
 nota) quedaba con el MIP 1988 en su primera temporada en la liga. El usuario
