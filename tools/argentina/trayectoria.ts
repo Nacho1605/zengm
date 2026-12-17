@@ -26,7 +26,8 @@
 //   premio "Inducted into the Hall of Fame" que pone salon-de-la-fama.ts),
 //   con todos sus clubes;
 // - muerte trágica (desde el 17/12/2026): el evento "tragedy" de los de
-//   historicos/tragedias.json, en su año de muerte (ver más abajo).
+//   historicos/tragedias.json, en su año de muerte, con su club y sin evento
+//   de retiro: murieron en actividad (ver más abajo).
 // Si el draft es del mismo año que su debut con otro club (los drafts de
 // antes de 1931 que pasaron a 1931), el draft va en la pretemporada, antes
 // de la firma: así el orden se lee bien.
@@ -197,8 +198,12 @@ for (const p of L.players) {
 
 // Muertes trágicas (el usuario, 17/12/2026: Félix Orte y Eliseo Mouriño;
 // historicos/tragedias.json): el evento "tragedy" del juego, el que lee la
-// página Tragic Deaths (con el texto de la causa), en su año de muerte y sin
-// club (los dos murieron fuera de la liga). El retiro queda: fue un año antes.
+// página Tragic Deaths (con el texto de la causa), en su año de muerte. Desde
+// el 17/12 (sigue; el usuario: "como si hubieran fallecido en activo en
+// Primera División – es decir, nunca se retiraron oficialmente"), mueren en
+// su última temporada, con su club: el evento lleva ese club y no hay evento
+// de retiro (como en el juego, que al matar a un jugador lo retira sin
+// avisarlo). Frena si la muerte no es su último año (retiro y última fila).
 const tragedias = JSON.parse(
 	readFileSync(new URL("../../data/argentina/historicos/tragedias.json", import.meta.url), "utf8"),
 ).tragedias;
@@ -212,16 +217,24 @@ for (const t of tragedias) {
 		continue;
 	}
 	const p = candidatos[0];
-	if (typeof p.diedYear !== "number") {
-		problemas.push(`Tragedia de ${t.nombre} (pid ${p.pid}): sin año de muerte`);
+	const ultima = (p.stats ?? []).filter((s: any) => !s.playoffs && s.tid >= 0).at(-1);
+	if (typeof p.diedYear !== "number" || p.retiredYear !== p.diedYear || ultima?.season !== p.diedYear) {
+		problemas.push(
+			`Tragedia de ${t.nombre} (pid ${p.pid}): muerte ${p.diedYear}, retiro ${p.retiredYear} y última temporada ${ultima?.season}; tienen que coincidir`,
+		);
 		continue;
+	}
+	const retiro = nuevos.findIndex((n) => n.p === p && n.evento.type === "retired");
+	if (retiro >= 0) {
+		nuevos.splice(retiro, 1);
+		cuenta.retired -= 1;
 	}
 	nuevos.push({
 		evento: {
 			type: "tragedy",
 			text: t.texto.replace("JUGADOR", urlJugador(p)),
 			pids: [p.pid],
-			tids: [],
+			tids: [ultima.tid],
 			season: p.diedYear,
 			score: 20,
 		},

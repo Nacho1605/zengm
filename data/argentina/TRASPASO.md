@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 17/12/2026. Última versión: **v3.7.3.9**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.3.9_futbol.json`, sha256
-`4be70417c719ae564a02df570c53b41f442105defd31afe11482d210b89d8c2e`; las anteriores, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 17/12/2026. Última versión: **v3.7.3.10**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.3.10_futbol.json`, sha256
+`d6c66961d91041080d1ca62e08723b8c66c13776fd88003b68679edac98bc785`; las anteriores, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -1324,6 +1324,19 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**17/12/2026 (sigue): v3.7.3.10, Orte y Mouriño mueren en actividad.** El
+usuario: "Armá una corrección. Vamos a poner las fechas en 1988 y 1960,
+respectivamente, como si hubieran fallecido en activo en Primera División –
+es decir, nunca se retiraron oficialmente." Lista `retirados/listas/
+2026-12-17-2.txt` (escrita por Claude: muerte 1989 → 1988 y 1961 → 1960);
+`trayectoria.ts`: el evento "tragedy" lleva el último club (BAN 1988 y BOC
+1960) y se quita el evento "retired" de los dos (el juego, al matar a un
+jugador, lo retira sin avisarlo); frena si la muerte no coincide con el
+retiro y la última temporada. Comprobado: validación 0 errores; auditoría,
+61 controles, 5 con las alertas de siempre; control de la lista, 0 sin
+aplicar; fichas 197/197; contra la v3.7.3.9, los mismos pid y solo cambian
+las dos muertes, los dos eventos y la numeración. Sale la v3.7.3.7.
 
 **17/12/2026 (sigue): v3.7.3.9, las dos muertes trágicas.** El usuario:
 "Los textos pasan al inglés y cambiamos la redacción del texto de Eliseo

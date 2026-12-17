@@ -1,0 +1,3 @@
+(Escrita por Claude con la decisión del usuario del 17/12/2026: "Vamos a poner las fechas en 1988 y 1960, respectivamente, como si hubieran fallecido en activo en Primera División – es decir, nunca se retiraron oficialmente.")
+RET Félix Orte (1956): muerte 1989 → 1988
+RET Eliseo Mouriño (1927): muerte 1961 → 1960
