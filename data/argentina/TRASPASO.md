@@ -1338,6 +1338,21 @@ los premios 1931-1989": pendiente de su respuesta (los ganadores son sus
 listas con las revisiones que aceptó, no salen de las fórmulas; la pregunta:
 mostrarle primero los cambios o reemplazarlos directamente).
 
+**17/12/2026 (sigue): cambios sugeridos por las fórmulas, año por año (sin
+aplicar).** El usuario: "Mostrame los cambios sugeridos año por año con este
+nuevo esquema". `tools/argentina/premios-formula.ts ARCHIVO INFORME.md
+[SALIDA.json]` hace la cuenta del juego (`processAwards`: fórmula por puesto,
+fila de temporada regular sumada entre clubes, filtros de suplente, novato y
+MIP) con la gala de los partidos de cada año, sobre la v3.7.4, y la compara
+con lo guardado; no toca el archivo. Informe:
+`premios/formulas-por-anio-2026-12-17.md`. De 794 premios individuales,
+cambiaría el ganador en 508; en los equipos ideales, 773 de 1.180 lugares.
+Sin el FMVP (el juego lo da con los partidos de la final, que el archivo no
+guarda aparte). Hallazgo: el SUB da "nadie" en 27 años (1931-1958 casi
+todos, 1964): antes de los cambios, todo el que jugaba fue titular (titularidades
+= partidos) y el filtro de suplente del juego no deja a ninguno. Pendiente:
+qué aplicar (nada, todo o algunos premios).
+
 **17/12/2026 (sigue): v3.7.4, Estrellas por capitanes, divisiones de
 1967-2025 y 32 partidos.** El usuario mandó cinco puntos (con capturas): (1)
 pasar a 2027 con los dos ascendidos (GOD y MAD o COL; ERC y ALD a la agencia
