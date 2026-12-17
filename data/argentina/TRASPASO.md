@@ -1385,6 +1385,42 @@ ahora va por premio y con la regla nueva del SUB. Pendiente: qué aplica. Si
 cambian ganadores, rehacer los lugares 2 a 5 (`premios-revision2.py` →
 `lugares-revision2.json`).
 
+**17/12/2026 (sigue): decisión del usuario sobre la revisión combinada,
+aplicada (borrador v3.7.4.1, sin versión nueva).** El usuario contestó premio
+por premio ("Mantenemos" / "Cambiamos"; los años antes del guion, cambios;
+después, dudas), el SUB todo como estaba ("no me gusta tu nueva
+metodología"), el MIP 1988 a Claudio Omar García (VEL; "no Roque Alfaro") y
+para los equipos ideales y el All-Rookie "total libertad creativa siempre y
+cuando se cumplan nuestras reglas previas de máximo dos jugadores de cada
+equipo por selección". Su mensaje tal cual:
+`premios/listas/2026-12-17-38-decision-revision-combinada.txt`; pasado a
+`premios/revision-combinada-decision-2026-12-17.json` (el 1988 del MIP sale
+de "Mantenemos" y va en "a_mano"). `premios-combinada.py` con un séptimo
+argumento (la decisión) aplica: 63 premios individuales (MVP 2, DPOY 5,
+Guante 6, ROY 7, MIP 16, STR 1, WNG 3, N10 3, MID 6, FB 6, CB 8) y 128
+lugares de los equipos (el tope de 2 por club, también para el campeón:
+había 34 selecciones con 3 del mismo club). DPOY por la regla (el suyo
+pierde el premio de su puesto y el DPOY pasa al nuevo ganador): 1933 Díaz
+de Lecea, 1957 Rossi y 1970 Frassoldatti. No nombrados, quedan: MVP 1952
+Loustau, FB 1980 Tarantini y CB 1938 Coletta. Informe:
+`premios/revision-combinada-aplicada-2026-12-17.md` (y `.json`); lista:
+`premios/listas/2026-12-17-39-revision-combinada-aceptada.txt`, pasada a
+`a-mano.json` con `premios-lista.ts` (170 cambios). Control de los equipos
+sobre `a-mano.json`, 1931-1989: 5 por equipo, como mucho 2 por club, nadie
+en dos equipos el mismo año, el ROY en el All-Rookie y el DPOY en su equipo
+(salvo arquero): 0 fallas. Lugares 2 a 5: las 63 entradas que cambiaron de
+ganador en `lugares-revision2.json`, rehechas con `premios-revision2.py`
+sobre el borrador (las demás, igual). `control-previo.ts`: sin problemas;
+dos armados del borrador sin errores (el segundo, con los lugares nuevos:
+sha256 `fd6e336e24cc05cacb160ae5b17afcbcf757e2e79f7e18d7f994cad3e8432671`;
+3176 lugares, 3173 de la segunda revisión; los premios mueven el OVR de 1857
+temporadas). Fichas: faltan foto y dorsal a 4 ganadores nuevos del Guante
+(Rotman 1937, Rugilo 1948, Righi 1965, Moriconi 1989) y a 4 de premios de
+puesto (Dañil 1931, Larraquy 1977, Wolff 1972, Rocchia 1974); en los equipos
+ideales, 174 de 432 (20 nuevos). Páginas de retirados, premios y escalera
+rehechas con el borrador y actualizadas en los mismos links. Pendiente:
+armar la v3.7.4.1 con "armá".
+
 **17/12/2026 (sigue): v3.7.4, Estrellas por capitanes, divisiones de
 1967-2025 y 32 partidos.** El usuario mandó cinco puntos (con capturas): (1)
 pasar a 2027 con los dos ascendidos (GOD y MAD o COL; ERC y ALD a la agencia

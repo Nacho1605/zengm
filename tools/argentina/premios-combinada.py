@@ -39,13 +39,18 @@
 # premios-lista.ts (solo si el usuario la acepta).
 #
 # Uso:
-#   python3 -I tools/argentina/premios-combinada.py ARCHIVO.json FORMULA.json LECTURAS.json INFORME.md PROPUESTA.json LISTA.txt
+#   python3 -I tools/argentina/premios-combinada.py ARCHIVO.json FORMULA.json LECTURAS.json INFORME.md PROPUESTA.json LISTA.txt [DECISION.json]
 import json
 import statistics
 import sys
 from collections import Counter, defaultdict
 
 ARCHIVO, FORMULA, LECTURAS, INFORME, PROPUESTA, LISTA = sys.argv[1:7]
+# (17/12) Con un séptimo argumento, la decisión del usuario sobre la propuesta
+# (premios/revision-combinada-decision-FECHA.json): INFORME, PROPUESTA y LISTA
+# pasan a ser lo que se aplica (sus cambios, las reglas que arrastran y los
+# equipos ideales con el tope de 2 del mismo club por selección).
+DEC = json.load(open(sys.argv[7])) if len(sys.argv) > 7 else None
 L = json.load(open(ARCHIVO))
 F = json.load(open(FORMULA))
 LEC = {int(s): v for s, v in json.load(open(LECTURAS)).items()}
@@ -176,6 +181,7 @@ def decidir(m, actual):
 PUESTO = ["Golden Glove", "CB", "FB", "MID", "N10", "WNG", "STR"]
 OTROS = ["MVP", "Golden Boot", "Playmaker", "ROY", "SUB", "MIP"]
 FINAL = {}  # (s, q) -> pid
+PROP = {}  # (s, q) -> (tipo, pid): lo que propone la revisión (cambio, regla, duda, real)
 NOTAS = defaultdict(list)  # q -> [(s, tipo, texto)]   tipo: cambio, regla, duda
 MED = {}
 
@@ -249,6 +255,7 @@ for s in ANIOS:
             FINAL[(s, q)] = actual
             nuevo, duda = decidir(m, actual)
             if nuevo or duda:
+                PROP[(s, q)] = ("real", nuevo or duda)
                 NOTAS[q].append((s, "real", f"**{s}**: queda {quien(s, actual)}, Olimpia de Plata ({lugar_txt(m, actual)}); "
                                  f"las dos miradas darían a {quien(s, nuevo or duda)} ({lugar_txt(m, nuevo or duda)})"))
             continue
@@ -256,6 +263,7 @@ for s in ANIOS:
             FINAL[(s, q)] = actual
             nuevo, duda = decidir(m, actual)
             if nuevo or duda:
+                PROP[(s, q)] = ("real", nuevo or duda)
                 NOTAS[q].append((s, "real", f"**{s}**: queda {quien(s, actual)}, Olimpia de Plata ({lugar_txt(m, actual)}); "
                                  f"las dos miradas darían a {quien(s, nuevo or duda)} ({lugar_txt(m, nuevo or duda)})"))
             continue
@@ -265,11 +273,13 @@ for s in ANIOS:
         nuevo, duda = decidir(m, actual)
         if nuevo and nuevo != actual:
             FINAL[(s, q)] = nuevo
+            PROP[(s, q)] = ("cambio", nuevo)
             motivo = "el tuyo no entra en la regla" if actual is not None and actual not in m else None
             NOTAS[q].append((s, "cambio", una_linea_cambio(s, q, actual, nuevo, m, motivo)))
         else:
             FINAL[(s, q)] = actual
             if duda:
+                PROP[(s, q)] = ("duda", duda)
                 NOTAS[q].append((s, "duda", una_linea_duda(s, q, actual, duda, m)))
 
     # DPOY: el mejor de los ganadores del premio de su puesto (con la lectura
@@ -287,18 +297,22 @@ for s in ANIOS:
         nuevo, duda = decidir(cand, actual)
         if nuevo and nuevo != actual:
             FINAL[(s, q)] = nuevo
+            PROP[(s, q)] = ("cambio", nuevo)
             NOTAS[q].append((s, "cambio", una_linea_cambio(s, q, actual, nuevo, m)))
         else:
             FINAL[(s, q)] = actual
             if duda:
+                PROP[(s, q)] = ("duda", duda)
                 NOTAS[q].append((s, "duda", una_linea_duda(s, q, actual, duda, m)))
     elif actual not in actuales_puesto:
         # ya hoy no es el ganador de un premio de puesto: queda (tu excepción)
         FINAL[(s, q)] = actual
+        PROP[(s, q)] = ("aparte", actual)
         NOTAS[q].append((s, "aparte", f"**{s}**: queda {quien(s, actual)}: hoy no gana el premio de su puesto (tu excepción)"))
     elif cand:
         nuevo = max(cand.values(), key=lambda d: d["c"])["x"]["pid"]
         FINAL[(s, q)] = nuevo
+        PROP[(s, q)] = ("regla", nuevo)
         perdio = next((f"{k} → {quien(s, FINAL[(s, k)], club=False)}" for k in ("Golden Glove", "CB", "FB", "MID") if (GANA[s].get(k) or [None])[0] == actual), "su premio de puesto")
         NOTAS[q].append((s, "regla", una_linea_cambio(s, q, actual, nuevo, m, f"regla: el tuyo pierde el {perdio}; el DPOY sale de los ganadores de los premios de puesto")))
     else:
@@ -312,7 +326,77 @@ for s in ANIOS:
     camp = {x["pid"] for x in pr.get("FMVP", []) if x["campeon"]}
     if s != 1936 and mvp is not None and mvp != (GANA[s].get("MVP") or [None])[0] and mvp in camp and mvp != actual:
         FINAL[(s, q)] = mvp
+        PROP[(s, q)] = ("regla", mvp)
         NOTAS[q].append((s, "regla", f"**{s}**: {quien(s, actual)} → **{quien(s, mvp)}** (regla: el MVP nuevo es del campeón)"))
+
+# ---------------------------------------------------------------------------
+# (17/12) La decisión del usuario: sus cambios, lo que no nombró (queda), su
+# nota a mano y las reglas que arrastran (DPOY y FMVP)
+ORDEN_IND = ["MVP", "DPOY", "Golden Glove", "Golden Boot", "Playmaker", "FMVP", "ROY", "SUB", "MIP", "STR", "WNG", "N10", "MID", "FB", "CB"]
+APLICADO = defaultdict(list)  # q -> [(s, tipo, texto)]
+PROBLEMAS = []
+NO_NOMBRADOS = []
+if DEC:
+    PROPUESTO = dict(FINAL)
+    FINAL = {}
+    for q in ORDEN_IND:
+        d = DEC.get(q, {})
+        listas = {k: set(d.get(k, [])) for k in ("mantiene", "mantiene_dudas", "cambia", "cambia_dudas")}
+        # cada año nombrado tiene que estar en ese grupo de la revisión
+        for k, anios in listas.items():
+            esperado = ("cambio", "regla") if k in ("mantiene", "cambia") else ("duda", "real", "aparte")
+            for s in sorted(anios):
+                tipo = PROP.get((s, q), (None, None))[0]
+                if tipo not in esperado:
+                    PROBLEMAS.append(f"{q} {s}: está en '{k}', pero en la revisión es {tipo or 'sin cambio ni duda'}")
+        for s in ANIOS:
+            actual = (GANA[s].get(q) or [None])[0]
+            FINAL[(s, q)] = actual
+            if (s, q) not in PROP or d.get("todos") == "mantiene":
+                continue
+            tipo, cand = PROP[(s, q)]
+            if (tipo in ("cambio", "regla") and s in listas["cambia"]) or (tipo in ("duda", "real") and s in listas["cambia_dudas"]):
+                FINAL[(s, q)] = cand
+                APLICADO[q].append((s, "tuyo", f"**{s}**: {quien(s, actual) if actual else 'nadie'} → **{quien(s, cand)}**"))
+            elif tipo != "aparte" and not any(s in v for v in listas.values()) and not any(e["premio"] == q and e["anio"] == s for e in DEC.get("a_mano", [])):
+                NO_NOMBRADOS.append((q, s, tipo, actual, cand))
+    for e in DEC.get("a_mano", []):
+        s, q = e["anio"], e["premio"]
+        pid = next((x["pid"] for rows in LEC[s]["premios"].values() for x in rows if nombre(x["pid"]) == e["nombre"]), None)
+        if pid is None:
+            PROBLEMAS.append(f"{q} {s}: {e['nombre']} no está entre los jugadores de ese año")
+            continue
+        actual = (GANA[s].get(q) or [None])[0]
+        FINAL[(s, q)] = pid
+        APLICADO[q] = [x for x in APLICADO[q] if x[0] != s]
+        APLICADO[q].append((s, "tuyo", f"**{s}**: {quien(s, actual)} → **{quien(s, pid)}** (tu nota)"))
+    # DPOY: si el tuyo pierde el premio de su puesto, el DPOY pasa al nuevo
+    # ganador de ese premio (tu regla: el DPOY es el mejor de su puesto)
+    PUESTO_DPOY = ("Golden Glove", "CB", "FB", "MID")
+    for s in ANIOS:
+        dp = FINAL.get((s, "DPOY"))
+        dp0 = (GANA[s].get("DPOY") or [None])[0]
+        if dp is None:
+            continue
+        tenia = [k for k in PUESTO_DPOY if (GANA[s].get(k) or [None])[0] == dp]
+        tiene = [k for k in PUESTO_DPOY if FINAL.get((s, k)) == dp]
+        if dp == dp0 and tenia and not tiene:
+            k = tenia[0]
+            nuevo = FINAL[(s, k)]
+            FINAL[(s, "DPOY")] = nuevo
+            APLICADO["DPOY"].append((s, "regla", f"**{s}**: {quien(s, dp)} → **{quien(s, nuevo)}** (regla: el tuyo pierde el {k}, que pasa a {nombre(nuevo)}; el DPOY es el mejor de su puesto)"))
+        elif dp != dp0 and not tiene:
+            PROBLEMAS.append(f"DPOY {s}: {nombre(dp)} no gana el premio de su puesto")
+    # FMVP: si el MVP nuevo es del campeón, el FMVP es el MVP (1936 aparte)
+    for s in ANIOS:
+        mvp, mvp0 = FINAL.get((s, "MVP")), (GANA[s].get("MVP") or [None])[0]
+        camp = {x["pid"] for x in LEC[s]["premios"].get("FMVP", []) if x["campeon"]}
+        f0 = FINAL.get((s, "FMVP"))
+        if s != 1936 and mvp is not None and mvp != mvp0 and mvp in camp and f0 != mvp and s not in DEC.get("FMVP", {}).get("mantiene", []):
+            FINAL[(s, "FMVP")] = mvp
+            APLICADO["FMVP"].append((s, "regla", f"**{s}**: {quien(s, f0)} → **{quien(s, mvp)}** (regla: el MVP nuevo es del campeón)"))
+    for q in APLICADO:
+        APLICADO[q].sort(key=lambda x: x[0])
 
 # ---------------------------------------------------------------------------
 # Equipos ideales
@@ -349,8 +433,20 @@ for s in ANIOS:
         if s == 1931 and q == "All-Rookie":
             FIN_EQ[(s, q)] = list(GANA[s].get(q, []))
             continue
+        # tope por club: con la decisión del 17/12, 2 en cada selección (el
+        # usuario: "máximo dos jugadores de cada equipo por selección"), también
+        # para los que ya estaban; antes, 3 el campeón entre los que entran
+        if DEC:
+            tope = lambda cl: DEC.get("equipos", {}).get("tope_por_club", 2)
+        else:
+            tope = lambda cl: (3 if cl == camp else 2) if q != "All-Rookie" else 99
+        club_eq = lambda pid: m[pid]["x"]["ab"] if pid in m else club_de(s, pid)
         actuales = [pid for pid in GANA[s].get(q, [])]
-        usados_q = usados if q != "All-Rookie" else set()
+        # los miembros de hoy y los obligados de los equipos que vienen después
+        # quedan reservados para esos equipos (un jugador, un solo equipo)
+        siguen = [e for e in ("TOTS-D", "TOTS-M", "TOTS-A") if q != "All-Rookie" and ("TOTS-D", "TOTS-M", "TOTS-A").index(e) > ("TOTS-D", "TOTS-M", "TOTS-A").index(q)]
+        reservados = {pid for e in siguen for pid in GANA[s].get(e, [])} | {pid for pid, (e, k) in oblig.items() if e in siguen}
+        usados_q = (usados | reservados) if q != "All-Rookie" else set()
         miembros = [pid for pid in actuales if pid not in usados_q and (q == "All-Rookie" or m.get(pid, {}).get("x", {}).get("pos") != "C")]
         # los que ganaron un premio individual ese año no salen de su equipo
         fijos = {pid for pid in miembros if q != "All-Rookie" and pid in PREMIADOS}
@@ -368,6 +464,39 @@ for s in ANIOS:
                 else:
                     CAMBIOS_EQ[q].append((s, f"**{s}**: entra **{quien(s, pid)}** (regla: {'el ' + k if k != 'ROY' else 'el ROY'} va a su equipo)", "regla"))
                 miembros.append(pid)
+        if DEC:
+            # el tope por club: sale el de menos peso (DPOY, MVP y premiados
+            # al final) y entra el mejor de afuera que no pase el tope
+            dpoy_s, mvp_s = FINAL.get((s, "DPOY")), FINAL.get((s, "MVP"))
+            peso = lambda pid: (3 if pid == dpoy_s else 2 if pid == mvp_s else 1 if pid in PREMIADOS else 0, m[pid]["c"] if pid in m else -99)
+            while True:
+                cl_n = Counter(club_eq(pid) for pid in miembros)
+                sobra = [cl for cl, n in cl_n.items() if n > tope(cl)]
+                if not sobra:
+                    break
+                sale = min((pid for pid in miembros if club_eq(pid) == sobra[0]), key=peso)
+                miembros.remove(sale)
+                fijos.discard(sale)
+                cl_n = Counter(club_eq(pid) for pid in miembros)
+                afuera = sorted((d for pid, d in m.items() if pid not in miembros and pid not in usados_q and (q == "All-Rookie" or d["x"]["pos"] != "C")
+                                 and cl_n[d["x"]["ab"]] < tope(d["x"]["ab"])), key=lambda d: -d["c"])
+                if afuera:
+                    b = afuera[0]
+                    miembros.append(b["x"]["pid"])
+                    CAMBIOS_EQ[q].append((s, f"**{s}**: entra **{quien(s, b['x']['pid'])}** por {quien(s, sale)} (tope de 2 por club: había {cl_n[sobra[0]] + 1} de {sobra[0]}). "
+                                             f"Entra: {lugar_txt(m, b['x']['pid'])}; {nombre(b['x']['pid'])}: {b['x']['dato']}{b['x']['marcas']}", "tope"))
+                else:
+                    CAMBIOS_EQ[q].append((s, f"**{s}**: sale {quien(s, sale)} (tope de 2 por club) y no hay con quién completar", "tope"))
+        # si quedó incompleto, el mejor de afuera que no pase el tope
+        while len(miembros) < 5:
+            cl_n = Counter(club_eq(pid) for pid in miembros)
+            afuera = sorted((d for pid, d in m.items() if pid not in miembros and pid not in usados_q and (q == "All-Rookie" or d["x"]["pos"] != "C")
+                             and cl_n[d["x"]["ab"]] < tope(d["x"]["ab"])), key=lambda d: -d["c"])
+            if not afuera:
+                break
+            b = afuera[0]
+            miembros.append(b["x"]["pid"])
+            CAMBIOS_EQ[q].append((s, f"**{s}**: entra **{quien(s, b['x']['pid'])}** (completa el equipo). Entra: {lugar_txt(m, b['x']['pid'])}; {nombre(b['x']['pid'])}: {b['x']['dato']}{b['x']['marcas']}", "completa"))
         # cambios: el mejor de afuera por el más flojo de adentro, si le gana en las dos miradas
         for _ in range(5):
             clubes = Counter(m[pid]["x"]["ab"] for pid in miembros if pid in m)
@@ -377,7 +506,6 @@ for s in ANIOS:
                 break
             sale = min(blandos, key=lambda pid: m[pid]["c"])
             a = m[sale]
-            tope = lambda cl: (3 if cl == camp else 2) if q != "All-Rookie" else 99
             ok = [d for d in afuera if d["zl"] > a["zl"] and d["zf"] > a["zf"] and d["c"] - a["c"] >= UMBRAL
                   and clubes[d["x"]["ab"]] - (1 if a["x"]["ab"] == d["x"]["ab"] else 0) < tope(d["x"]["ab"])]
             if not ok:
@@ -473,6 +601,47 @@ for q in EQUIPOS:
     w("")
     w(f"Quedan igual ({len(queda)} años): {', '.join(map(str, queda))}.")
     w("")
+if DEC:
+    # Lo que se aplica (la decisión del usuario), por premio
+    W = []
+    w = W.append
+    camb_ind = sum(1 for s in ANIOS for q in ORDEN if GANA[s].get(q) and FINAL.get((s, q)) != GANA[s][q][0])
+    camb_eq = sum(len(set(FIN_EQ[(s, q)]) - set(GANA[s].get(q, []))) for s in ANIOS for q in EQUIPOS)
+    w("# Premios 1931-1989: lo que se aplica de la segunda revisión combinada (17/12/2026)")
+    w("")
+    w("Tu decisión sobre `premios/revision-combinada-2026-12-17.md` (tu mensaje tal cual: `premios/listas/2026-12-17-38-decision-revision-combinada.txt`; "
+      "pasada a `premios/revision-combinada-decision-2026-12-17.json`). Lo que no nombraste queda como estaba. "
+      "Los equipos ideales y el All-Rookie, con libertad creativa y el tope de 2 del mismo club por selección.")
+    w("")
+    w(f"**Resumen:** cambian {camb_ind} premios individuales y {camb_eq} lugares de los equipos ideales y el All-Rookie.")
+    w("")
+    if NO_NOMBRADOS:
+        w("No los nombraste, quedan como estaban: " + "; ".join(
+            f"{q} {s} ({quien(s, a) if a else 'nadie'}; la revisión decía {quien(s, c)})" for q, s, tipo, a, c in NO_NOMBRADOS) + ".")
+        w("")
+    if PROBLEMAS:
+        w("**Para mirar:** " + "; ".join(PROBLEMAS) + ".")
+        w("")
+    for q in ORDEN:
+        if not APLICADO[q]:
+            continue
+        w(f"## {q}")
+        w("")
+        for s, tipo, txt in APLICADO[q]:
+            w(f"- {txt}")
+        w("")
+    for q in EQUIPOS:
+        cs = CAMBIOS_EQ[q]
+        if not cs:
+            continue
+        n = Counter(t for (_, _, t) in cs)
+        w(f"## {q}")
+        w("")
+        w("Por qué: " + ", ".join(f"{v} {dict(cambio='por las dos miradas', regla='por un premio', tope='por el tope de 2 por club', completa='para completar el equipo').get(k, k)}" for k, v in n.items()) + ".")
+        w("")
+        for s, txt, _ in cs:
+            w(f"- {txt}")
+        w("")
 open(INFORME, "w").write("\n".join(W) + "\n")
 
 # Propuesta y lista
@@ -480,6 +649,12 @@ prop = {"_nota": "Segunda revisión combinada de los premios 1931-1989 (17/12/20
                  "Sin aplicar: el archivo sigue con premios/a-mano.json hasta que el usuario la acepte.", "temporadas": {}}
 lineas = ["(Propuesta de Claude, 17/12/2026, de la segunda revisión combinada de los premios 1931-1989 "
           "(premios/revision-combinada-2026-12-17.md). NO aplicada: se aplica con premios-lista.ts solo si el usuario dice que sí.)"]
+if DEC:
+    prop["_nota"] = ("Lo que se aplica de la segunda revisión combinada de los premios 1931-1989 (17/12/2026): la decisión del usuario "
+                     "(premios/revision-combinada-decision-2026-12-17.json), las reglas que arrastra y los equipos ideales con el tope de 2 por club.")
+    lineas = ["(17/12/2026: lo que acepta el usuario de la segunda revisión combinada de los premios 1931-1989 "
+              "(premios/revision-combinada-aplicada-2026-12-17.md): sus cambios, las reglas que arrastran (DPOY, FMVP) y los equipos ideales "
+              "y el All-Rookie con el tope de 2 del mismo club por selección; su mensaje tal cual en 2026-12-17-38-decision-revision-combinada.txt.)"]
 NOMBRE_LISTA = {"MVP": "BDO", "Playmaker": "Playmaker Award"}
 for s in ANIOS:
     d = {}
@@ -504,3 +679,7 @@ for q in ORDEN:
 for q in EQUIPOS:
     print(f"  {q}: " + ", ".join(f"{k} {v}" for k, v in Counter(t for (s, _, t) in CAMBIOS_EQ[q]).items()))
 print(f"SUB de antes de 1967 fuera de la regla: {len(SUB_FUERA)}")
+if DEC:
+    print("Aplicado: " + ", ".join(f"{q} {len(v)}" for q, v in APLICADO.items() if v))
+    print(f"No nombrados: {[(q, s) for q, s, *_ in NO_NOMBRADOS]}")
+    print(f"Problemas: {PROBLEMAS}")

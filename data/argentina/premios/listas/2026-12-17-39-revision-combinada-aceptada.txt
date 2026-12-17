@@ -1,0 +1,285 @@
+(17/12/2026: lo que acepta el usuario de la segunda revisión combinada de los premios 1931-1989 (premios/revision-combinada-aplicada-2026-12-17.md): sus cambios, las reglas que arrastran (DPOY, FMVP) y los equipos ideales y el All-Rookie con el tope de 2 del mismo club por selección; su mensaje tal cual en 2026-12-17-38-decision-revision-combinada.txt.)
+
+PREMIOS 1931
+MID: Manuel Dañil (RIV)
+TOTS-D: José Hipólito Fossa (SLO); Juan Carlos Iribarren (1912) (RIV); Ramón Alfredo Mutis (BOC); Ludovico Bidoglio (BOC); Félix Venancio Pacheco (SLO)
+TOTS-A: Enrique Guaita (EST); Herminio Masantonio (HUR); Francisco Varallo (BOC); Alberto Zozaya (EST); Antonio Américo Alberino (BOC)
+
+PREMIOS 1933
+DPOY: Fermín Díaz de Lecea (IND)
+CB: Fermín Díaz de Lecea (IND)
+All-Rookie: Fernando Bello (IND); Alberto Chividini (SLO); Martim (BOC); Federico Tello (RIV); Iván Mayo (VEL)
+
+PREMIOS 1934
+TOTS-A: Evaristo Barrera (RAC); Delfín Benítez Cáceres (BOC); Agustín Cosso (VEL); Bernabé Ferreyra (1909) (RIV); Vicente Cusatti (BOC)
+All-Rookie: Rubén Cavadini (SLO); Vicente Cusatti (BOC); Alves Do Río Moisés (BOC); Roberto Jorge Novara (VEL); Arsenio Erico (IND)
+
+PREMIOS 1935
+MIP: Juan Estrada (HUR)
+WNG: Carlos Peucelle (RIV)
+TOTS-A: Delfín Benítez Cáceres (BOC); Agustín Cosso (VEL); Bernabé Ferreyra (1909) (RIV); Francisco Varallo (BOC); Carlos Peucelle (RIV)
+
+PREMIOS 1936
+TOTS-M: Ismael Salvador Arrese (SLO); José María Minella (RIV); Mario Rosario Scavone (SLO); Aarón Wergifker (RIV); Ernesto Lazzatti (BOC)
+TOTS-A: José Manuel Moreno (RIV); Evaristo Barrera (RAC); Carlos Peucelle (RIV); Francisco Varallo (BOC); Enrique Guaita (RAC)
+
+PREMIOS 1937
+Golden Glove: Jaime José Rotman (VEL)
+TOTS-A: Arsenio Erico (IND); José Manuel Moreno (RIV); Enrique García (1912) (RAC); Carlos Peucelle (RIV); Herminio Masantonio (HUR)
+All-Rookie: Dante Jorge Bianchi (RAC); Ramón Bresoli (ATL); Vicente de la Mata (IND); Alfredo Díaz (RAC); Floreal Libertario Garro (GIM)
+
+PREMIOS 1938
+TOTS-A: Arsenio Erico (IND); José Manuel Moreno (RIV); Vicente de la Mata (IND); Carlos Peucelle (RIV); Enrique García (1912) (RAC)
+All-Rookie: Dalmiro Farías (EST); José Guillermo Fernández (ALM); Manuel Pelegrina (EST); Roberto Rodríguez (1918) (CHA); Ricardo Octavio Stagi (ALM)
+
+PREMIOS 1939
+CB: Víctor Valussi (BOC)
+TOTS-M: Manuel José Giudice (HUR); Raúl Leguizamón (IND); Antonio Sastre (1911) (IND); Jorge Antonio Titonell (HUR); Ángel Perucca (NOB)
+All-Rookie: Manuel José Giudice (HUR); Isidro Lángara (SLO); Ángel Perucca (NOB); José Próspero Fabrini (NOB); Plácido Guillermo Rodríguez (HUR)
+
+PREMIOS 1940
+TOTS-A: Arsenio Erico (IND); Emilio Baldonedo (HUR); Delfín Benítez Cáceres (RAC); Isidro Lángara (SLO); Enrique García (1912) (RAC)
+All-Rookie: José Pedro Battagliero (1916) (ATL); Juan Carlos Heredia (1920) (ROS); Correa Dos Santos Jurandyr (FCO); Carmelo Sangenito (FCO); Juan Silvano Ferreyra (NOB)
+
+PREMIOS 1941
+TOTS-M: Ángel Perucca (NOB); José Ramos (RIV); Norberto Yácono (RIV); Ángel Zubieta (SLO); Ernesto Lazzatti (BOC)
+All-Rookie: René Pontoni (NOB); Rinaldo Martino (SLO); José Belermino Canteli (NOB); Mario Boyé (BOC); Francisco Aguirre (ATL)
+
+PREMIOS 1942
+TOTS-A: José Manuel Moreno (RIV); Adolfo Pedernera (RIV); René Pontoni (NOB); Rinaldo Martino (SLO); Manuel Pelegrina (EST)
+All-Rookie: Francisco de la Mata (SLO); Daniel Domingo Lazarte (TIG); José Eusebio Soriano (BAN); Fortunato Ramón de Sagastizabal (EST); Félix Loustau (RIV)
+
+PREMIOS 1943
+CB: Jorge Alberti (HUR)
+TOTS-A: Ángel Labruna (RIV); Adolfo Pedernera (RIV); Mario Boyé (BOC); Jaime Sarlanga (BOC); Roberto Martino (ATL)
+
+PREMIOS 1944
+All-Rookie: Juan José Ferraro (VEL); José María Fracuelli (RAC); Atilio Mellone (HUR); Armando Mauricio Ovide (VEL); Juan Manuel Filgueiras (RAC)
+
+PREMIOS 1945
+TOTS-D: José Salomón (RAC); Rodolfo Justo Dezorzi (BOC); Ricardo Vaghi (RIV); José Alberto Vanzini (SLO); Eduardo Enrique Rodríguez (RIV)
+TOTS-A: Ángel Labruna (RIV); Rinaldo Martino (SLO); Mario Boyé (BOC); Félix Loustau (RIV); Arsenio Erico (IND)
+
+PREMIOS 1946
+TOTS-M: Carlos Sosa (BOC); Natalio Pescia (BOC); Norberto Yácono (RIV); Ángel Zubieta (SLO); Néstor Rossi (RIV)
+TOTS-A: René Pontoni (SLO); Rinaldo Martino (SLO); Mario Boyé (BOC); Félix Loustau (RIV); Manuel Pelegrina (EST)
+
+PREMIOS 1947
+CB: José Marante (BOC)
+TOTS-M: José Ramos (RIV); Néstor Rossi (RIV); Oscar Carlos Sastre (IND); Luis Villa (EST); Saúl Ongaro (RAC)
+TOTS-A: René Pontoni (SLO); Alfredo Di Stéfano (RIV); Mario Boyé (BOC); Félix Loustau (RIV); Camilo Cervino (IND)
+All-Rookie: Edgardo Napoleón Botto (TIG); Humberto De Luca (CHA); Roberto Eugenio Dutruel (CHA); Héctor Rial (SLO); Santiago Vernazza (PLA)
+
+PREMIOS 1948
+Golden Glove: Miguel Armando Rugilo (VEL)
+MIP: Benjamín Santos (ROS)
+TOTS-M: Alberto Bouche (EST); Ernesto Gutiérrez (RAC); Saúl Ongaro (RAC); Luis Villa (EST); Ángel Perucca (SLO)
+TOTS-A: Camilo Cervino (IND); Ricardo Infante (EST); Norberto Méndez (RAC); Llamil Simes (RAC); Manuel Pelegrina (EST)
+
+PREMIOS 1949
+TOTS-A: Ángel Labruna (RIV); Rubén Bravo (RAC); Norberto Méndez (RAC); Santiago Vernazza (PLA); Raúl Osvaldo Contini (NOB)
+All-Rookie: Roque Marrapodi (FCO); José Domingo Martorelli (SLO); Elio Rubén Montaño (NOB); Adolfo Pascual Trejo (HUR); Claudio González (FCO)
+
+PREMIOS 1950
+MIP: Alberto Piovano (FCO)
+
+PREMIOS 1951
+MIP: Oscar Coll (PLA)
+
+PREMIOS 1952
+MID: Eliseo Mouriño (BAN)
+TOTS-A: Ernesto Grillo (IND); Félix Loustau (RIV); Eduardo Ricagni (1926) (HUR); Santiago Vernazza (RIV); Manuel Pelegrina (EST)
+All-Rookie: Héctor Mario Catoira (LAN); Norberto Conde (VEL); Rodolfo Micheli (IND); Adalberto Rodríguez (BAN); Manuel Alberto Murúa (PLA)
+
+PREMIOS 1953
+ROY: Oscar Alberto Massei (ROS)
+MIP: Eliseo Prado (RIV)
+CB: Pedro Dellacha (RAC)
+TOTS-A: Ángel Labruna (RIV); Norberto Conde (VEL); Raúl Francisco Gutiérrez (GIM); Eliseo Prado (RIV); Rodolfo Micheli (IND)
+
+PREMIOS 1954
+BDO: José Borello (BOC)
+TOTS-M: Francisco Juan Lombardo (BOC); Eliseo Mouriño (BOC); José Varacka (IND); Julio Venini (RIV); Doroteo Mario Civico (PLA)
+
+PREMIOS 1955
+Golden Glove: Amadeo Carrizo (RIV)
+TOTS-A: Ángel Labruna (RIV); Francisco Loiácono (GIM); Humberto Maschio (RAC); Oscar Alberto Massei (ROS); Ernesto Cucchiaroni (BOC)
+All-Rookie: Eugenio Aguilar (TIG); Héctor Abraham Molina (EST); Julio Héctor Ravelli (CHA); Antonio Roma (FCO); Oreste Osmar Corbatta (RAC)
+
+PREMIOS 1956
+BDO: Oreste Osmar Corbatta (RAC)
+MIP: Carmelo Simeone (VEL)
+N10: Ernesto Grillo (IND)
+TOTS-D: Pedro Dellacha (RAC); Federico Roberto Edwards (BOC); Alfredo Pérez (1929) (RIV); Federico Vairo (RIV); Oscar Antonio Huss (VEL)
+TOTS-A: Antonio Angelillo (BOC); Oreste Osmar Corbatta (RAC); Humberto Maschio (RAC); Enrique Omar Sivori (RIV); Ernesto Grillo (IND)
+All-Rookie: Juan Alberto Castro (ROS); Ricardo Fortunato Giménez (ROS); Rodolfo Antonio Mascarello (ARG); Alfredo Rojas (LAN); José Carrillo (SLO)
+
+PREMIOS 1957
+DPOY: Néstor Rossi (RIV)
+MID: Néstor Rossi (RIV)
+TOTS-A: José Sanfilippo (SLO); Roberto Zárate (RIV); Oreste Osmar Corbatta (RAC); Norberto Menéndez (RIV); Ángel Osvaldo Cigna (SLO)
+
+PREMIOS 1958
+All-Rookie: Javier Ambrois (BOC); Eduardo Pascual Federico (CCR); Indalecio Antonio López (CCR); Rubén Héctor Sosa (RAC); Raúl Alberto Paez (SLO)
+
+PREMIOS 1959
+ROY: Julio Orfilio Acosta (FCO)
+All-Rookie: Agustín Pedro Ambrosich (NOB); Anacleto Peano (NOB); Miguel Ángel Sánchez (LAN); José Rosendo Toledo (EST); Julio Orfilio Acosta (FCO)
+
+PREMIOS 1960
+WNG: Oreste Osmar Corbatta (RAC)
+TOTS-A: José Sanfilippo (SLO); Roberto Zárate (RIV); Osvaldo Carceo (ARG); Rubén Héctor Sosa (RAC); Oreste Osmar Corbatta (RAC)
+
+PREMIOS 1961
+MID: Antonio Rattín (BOC)
+TOTS-M: Roberto Blanco (RAC); Carlos Timoteo Griguol (ATL); Guillermo Reynoso (SLO); Federico Sacchi (RAC); Antonio Rattín (BOC)
+All-Rookie: Carlos Luis Borges (RAC); Juan Carlos Mesias (RAC); Moacir (RIV); Orlando Peçanha (BOC); Luis Eduardo Suárez (IND)
+
+PREMIOS 1962
+ROY: Adalberto Marchesi (HUR)
+N10: José Sanfilippo (SLO)
+All-Rookie: Enrique Fernández (ROS); Jorge Hugo Fernández (ATL); Juan Carlos Guzmán (CHA); Adalberto Marchesi (HUR); Juan Carlos Carone (ATL)
+
+PREMIOS 1963
+TOTS-M: César Luis Menotti (ROS); Pedro Prospitti (EST); Ángel Clemente Rojas (BOC); Tomás Rolan (IND); Antonio Rattín (BOC)
+TOTS-A: Luis Artime (RIV); Ermindo Onega (RIV); Mario Rodríguez Varela (IND); Juan Carlos Carone (ATL); Juan Carlos Lallana (ARG)
+All-Rookie: Roberto Fernando Frojuelo Roberto (RIV); Ángel Clemente Rojas (BOC); Julio San Lorenzo (RAC); Adolfo Vázquez (BAN); Oscar Osvaldo Calics (BAN)
+
+PREMIOS 1964
+TOTS-D: José Rafael Albrecht (SLO); Silvio Marzolini (BOC); Orlando Peçanha (BOC); José Bernabé Leonardi (FCO); José Ramos Delgado (RIV)
+TOTS-M: Carlos Timoteo Griguol (ATL); Roberto Matosas (RIV); Osvaldo Luis Mura (IND); Antonio Rattín (BOC); Mario Rodríguez Varela (IND)
+
+PREMIOS 1965
+Golden Glove: Ediberto Luis Righi (BAN)
+CB: José Rafael Albrecht (SLO)
+TOTS-D: Roberto Perfumo (RAC); Silvio Marzolini (BOC); Roberto Matosas (RIV); José Ramos Delgado (RIV); José Rafael Albrecht (SLO)
+TOTS-M: José Pastoriza (RAC); Vladislao Cap (RIV); Eduardo Raúl Flores (EST); Antonio Rattín (BOC); Daniel Willington (VEL)
+
+PREMIOS 1966
+MIP: Jaime Martinoli (RAC)
+TOTS-D: Roberto Perfumo (RAC); Rubén Díaz (RAC); Silvio Marzolini (BOC); Roberto Matosas (RIV); Roberto Domingo Rogel (GIM)
+
+PREMIOS 1967
+ROY: Héctor Salvador Minniti (LAN)
+TOTS-D: Ramón Aguirre Suárez (EST); Oscar Malbernat (EST); Aurelio José Pascuttini (ROS); Roberto Matosas (RIV); Roberto Perfumo (RAC)
+All-Rookie: Héctor Yazalde (IND); Héctor Salvador Minniti (LAN); Jorge Osvaldo Pérez (VEL); Jorge Recio (PLA); Rubén Suñé (BOC)
+
+PREMIOS 1968
+MIP: Carlos José Veglio (SLO)
+TOTS-D: José Rafael Albrecht (SLO); Julio Meléndez (BOC); Aurelio José Pascuttini (ROS); Antonio Rosl (SLO); Rubén Suñé (BOC)
+
+PREMIOS 1969
+MID: Miguel Ángel Brindisi (HUR)
+TOTS-M: Miguel Ángel Raimondo (IND); Leonardo Recúpero (CHA); Carlos Manuel Rodríguez (RIV); Miguel Ángel Brindisi (HUR); Norberto Madurga (BOC)
+All-Rookie: Miguel Ángel Benito (QUI); Luis Garisto (IND); Juan Pablo Garzon (UNI); Wálter Machado da Silva (RAC); Eduardo Andrés Maglioni (IND)
+
+PREMIOS 1970
+DPOY: Franco Frassoldatti (CHA)
+FB: Franco Frassoldatti (CHA)
+TOTS-M: Victorio Nicolás Cocco (SLO); Ángel Landucci (ROS); Norberto Madurga (BOC); Daniel Onega (RIV); Raúl Alberto Poncio (CHA)
+All-Rookie: Carlos Alberto Fenoy (NOB); Luciano Frattura (ATL); Ángel Landucci (ROS); Daniel José Tagliani (BAN); Adolfo Fernández Vázquez (ATL)
+
+PREMIOS 1971
+DPOY: Ricardo Pavoni (IND)
+MIP: Antonio García Ameijenda (SLO)
+TOTS-D: Miguel Ángel López (1942) (IND); Ricardo Pavoni (IND); Enrique Ernesto Wolff (RAC); Jorge Alberto Buzzo (CHA); Franco Frassoldatti (CHA)
+TOTS-M: José Pastoriza (IND); Miguel Ángel Benito (VEL); Miguel Ángel Raimondo (IND); Mario Zanabria (NOB); Ángel Landucci (ROS)
+All-Rookie: Héctor Hugo Eugui (ARG); Marcelo Jorge Moreno (FCO); Santiago Santamaría (NOB); Hugo Osvaldo Peña (ARG); Héctor Carlos Pelaez (FCO)
+
+PREMIOS 1972
+FB: Enrique Ernesto Wolff (RAC)
+TOTS-M: Norberto Alonso (RIV); Miguel Ángel Brindisi (HUR); Carlos Babington (HUR); Osvaldo Rubén Potente (BOC); Roberto Telch (SLO)
+All-Rookie: Edgar Fernández (COL); Carlos Ángel López (RIV); Héctor Roganti (HUR); Enzo Trossero (COL); Carlos Alfredo Guerini (BEL)
+
+PREMIOS 1973
+MIP: Juan Antonio Gómez Voglino (ATL)
+FB: Ricardo Pavoni (IND)
+TOTS-D: Daniel Buglione (HUR); Jorge Carrascosa (HUR); Daniel Pedro Killer (ROS); Roberto Mouzo (BOC); Ricardo Pavoni (IND)
+TOTS-M: Miguel Ángel Brindisi (HUR); Carlos Babington (HUR); Juan Antonio Gómez Voglino (ATL); Osvaldo Rubén Potente (BOC); Eduardo Miguel Solari (ROS)
+
+PREMIOS 1974
+FB: Ricardo Pavoni (IND)
+CB: Juan Domingo Antonio Rocchia (FCO)
+TOTS-D: José Jorge González (ROS); Jorge Mario Olguin (SLO); Vicente Alberto Pernia (BOC); Juan Domingo Antonio Rocchia (FCO); Ricardo Pavoni (IND)
+TOTS-A: Mario Alberto Kempes (ROS); Héctor Scotta (SLO); Roberto Cecilio Raúl Cabral (ROS); Carlos María García Cambon (BOC); Carlos Morete (RIV)
+All-Rookie: Daniel Alberto Passarella (RIV); Oscar Fachetti (TAL); Domingo Iellamo (FCO); Miguel Ángel Puppo (VEL); Oscar Rogelio Quiroga (TAL)
+
+PREMIOS 1975
+STR: Mario Alberto Kempes (ROS)
+TOTS-D: Roberto Perfumo (RIV); Pablo Agustín Comelles (RIV); Franco Frassoldatti (EST); Daniel José Tagliani (VEL); Rubén Oscar Pagnanini (EST)
+TOTS-M: Norberto Alonso (RIV); Miguel Ángel Brindisi (HUR); Juan José López (1950) (RIV); Osvaldo Rubén Potente (BOC); Víctor Marchetti (UNI)
+TOTS-A: Mario Alberto Kempes (ROS); Héctor Scotta (SLO); René Houseman (HUR); Carlos Morete (RIV); Rubén Galletti (EST)
+All-Rookie: Mariano Biondi (TEM); Hugo Luis Cabezas (EST); Percy Rojas (IND); Jorge Sanabria (HUR); Anastasio Malaquin (VEL)
+
+PREMIOS 1976
+ROY: Pedro Alberto Coronel (STE)
+All-Rookie: Abelardo Cheves (HUR); Julio César Falcioni (VEL); Walter José Mainonis (QUI); Horacio Antonio Milozzi (QUI); Pedro Alberto Coronel (STE)
+
+PREMIOS 1977
+MIP: Roque Avallay (CHA)
+MID: Pedro Larraquy (VEL)
+FB: José Jorge González (ROS)
+TOTS-D: Daniel Alberto Passarella (RIV); Enzo Trossero (IND); José Daniel Van Tuyne (ROS); Hugo Eduardo Villaverde (IND); José Jorge González (ROS)
+TOTS-M: Ricardo Bochini (IND); Roque Alfaro (NOB); Juan José López (1950) (RIV); Víctor Marchetti (RIV); Pedro Larraquy (VEL)
+TOTS-A: Daniel Bertoni (IND); René Houseman (HUR); Norberto Outes (IND); Sergio Apolo Robles (NOB); Ernesto Mastrángelo (BOC)
+All-Rookie: Héctor Arrieta (IND); Enrique Mario Belloni (PLA); Alberto Oscar Curini (ATL); Roberto Rigante (IND); Lorenzo Ovidio Ojeda (LAN)
+
+PREMIOS 1979
+TOTS-D: Daniel Alberto Passarella (RIV); Oscar Feliciano Craiyacich (ROS); Eduardo Saporiti (RIV); Ricardo Ernesto Fertonani (COL); Pablo de las Mercedes Cardenas (RAC)
+TOTS-A: Antonio Alzamendi (IND); Félix Orte (ROS); Guillermo Trama (ROS); Sergio Fortunato (EST); Hugo Gottardi (EST)
+
+PREMIOS 1980
+TOTS-D: Daniel Alberto Passarella (RIV); Edgardo Bauza (ROS); Heriberto Luis Correa (PLA); Alberto Tarantini (RIV); Osvaldo Cortés (PLA)
+TOTS-M: Diego Maradona (ARG); Norberto Alonso (RIV); Patricio José Hernandez (EST); Juan José López (1950) (RIV); Jorge Daniel Ribolzi (BOC)
+All-Rookie: Juan Alberto Acosta Silva (NOB); Mario Gualberto Alles (ARG); Pierino Lattuada (UNI); Daniel Edgardo Omar Teglia (ROS); Oscar Ruggeri (BOC)
+
+PREMIOS 1981
+TOTS-A: Antonio Alzamendi (IND); Raúl de la Cruz Chaparro (INS); Miguel Ángel Juárez (FCO); José Raúl Iglesias (SAR); Miguel Ángel Brindisi (BOC)
+
+PREMIOS 1982
+MIP: Roberto Gasparini (CAR)
+N10: Roberto Gasparini (CAR)
+TOTS-D: José Luis Brown (EST); Abel Herrera (EST); Enzo Trossero (IND); Hugo Eduardo Villaverde (IND); Héctor Cúper (FCO)
+TOTS-M: Jorge Burruchaga (IND); Roberto Gasparini (CAR); Ricardo Giusti (IND); Miguel Ángel Russo (EST); Víctor Ramos (NOB)
+
+PREMIOS 1983
+TOTS-D: Oscar Agonil (FCO); Néstor Clausen (IND); Héctor Cúper (FCO); Hugo Eduardo Villaverde (IND); Jorge Alberto García (RIV)
+TOTS-M: Norberto Alonso (VEL); Ricardo Bochini (IND); Rubén Darío Insúa (SLO); Claudio Marangoni (IND); Roberto Gasparini (CAR)
+All-Rookie: Enzo Francescoli (RIV); Marcelo Alberto Aldape (TEM); Osvaldo René Biain (SLO); Hugo Mario Noremberg (FCO); Jorge Nicolás Higuain (SLO)
+
+PREMIOS 1984
+ROY: Gustavo Adrián Yalve (CHA)
+MIP: Ángel Guillermo Hoyos (TAL)
+TOTS-M: Enzo Francescoli (RIV); Sergio Batista (ARG); Roberto Gasparini (CAR); José Daniel Ponce (EST); Carlos Alberto Arregui (FCO)
+
+PREMIOS 1985
+ROY: Victor Hugo Crema (ERC)
+TOTS-M: Enzo Francescoli (RIV); Sergio Batista (ARG); Mario Hernán Videla (ARG); Claudio Morresi (HUR); Mario Finarolli (TEM)
+TOTS-A: Luis Amuchástegui (RIV); Jorge Alberto Comas (1960) (VEL); José Raúl Iglesias (EST); Pedro Pablo Pasculli (ARG); Sergio Almirón (NOB)
+
+PREMIOS 1986
+MIP: Daniel Guadalupe Pighin (GIM)
+TOTS-D: Oscar Ruggeri (RIV); Norberto Horacio D'Angelo (CDE); Alejandro Montenegro (RIV); Jorge Theiler (NOB); Luis Rogelio Luquez (GIM)
+TOTS-M: Ricardo Bochini (IND); Américo Gallego (RIV); Claudio Morresi (RIV); Carlos Daniel Tapia (BOC); Gerardo Martino (NOB)
+All-Rookie: Daniel Fabio Andrada (CDE); Norberto Ortega Sánchez (SLO); Richard Edunio Tavares (CAR); José Alberto Batista (CDE); Gustavo Daniel Fernández (GIM)
+
+PREMIOS 1987
+DPOY: Héctor Cúper (FCO)
+CB: Héctor Cúper (FCO)
+TOTS-M: Ricardo Bochini (IND); Miguel Ángel Colombatti (RAC); Gerardo Martino (NOB); Omar Arnaldo Palma (ROS); José Carlos Fantaguzzi (FCO)
+TOTS-A: Jorge Alberto Comas (1960) (BOC); Gustavo Dezotti (NOB); Alfredo Oscar Graciani (BOC); Franco Enrique Navarro (IND); Oscar Dertycia (INS)
+
+PREMIOS 1988
+Golden Glove: Ubaldo Fillol (RAC)
+MIP: Claudio Omar García (VEL)
+WNG: José Luis Rodríguez (1965) (CDE)
+FB: Oscar Agonil (FCO)
+TOTS-D: Luis Enrique Malvarez (SLO); Jorge Pautasso (NOB); Jorge Theiler (NOB); Claudio Hugo Zacarías (SLO); Oscar Agonil (FCO)
+TOTS-M: Roque Alfaro (NOB); Blas Armando Giunta (SLO); Gerardo Martino (NOB); Jorge Manuel Díaz (ROS); Juan José Meza (VEL)
+All-Rookie: Jorge Da Silva (RIV); Rubén Paz (RAC); Jorge Manuel Díaz (ROS); Raúl José Espindola (ARG); Carlos Alberto Argüeso (ARM)
+
+PREMIOS 1989
+Golden Glove: Gustavo Adolfo Moriconi (GIM)
+MIP: Néstor Gorosito (SLO)
+TOTS-D: Juan Simón (BOC); Pedro Damián Monzon (IND); Guillermo Daniel Ríos (IND); Sergio Zanetti (CDE); José Alberto Batista (CDE)
+All-Rookie: Wilmar Cabrera (MAN); Juan Carlos Ramírez (EST); Antonio Humberto Vattimos (TAL); Sergio Zanetti (CDE); Rubén Martín Ruiz Díaz (TAL)

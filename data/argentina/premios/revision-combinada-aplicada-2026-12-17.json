@@ -1,0 +1,3449 @@
+{
+ "_nota": "Lo que se aplica de la segunda revisión combinada de los premios 1931-1989 (17/12/2026): la decisión del usuario (premios/revision-combinada-decision-2026-12-17.json), las reglas que arrastra y los equipos ideales con el tope de 2 por club.",
+ "temporadas": {
+  "1931": {
+   "MID": [
+    {
+     "pid": 9499,
+     "nombre": "Manuel Dañil",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 10462,
+     "nombre": "José Hipólito Fossa",
+     "club": "SLO"
+    },
+    {
+     "pid": 11512,
+     "nombre": "Juan Carlos Iribarren",
+     "club": "RIV"
+    },
+    {
+     "pid": 13161,
+     "nombre": "Ramón Alfredo Mutis",
+     "club": "BOC"
+    },
+    {
+     "pid": 16640,
+     "nombre": "Ludovico Bidoglio",
+     "club": "BOC"
+    },
+    {
+     "pid": 13536,
+     "nombre": "Félix Venancio Pacheco",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 11229,
+     "nombre": "Enrique Guaita",
+     "club": "EST"
+    },
+    {
+     "pid": 12585,
+     "nombre": "Herminio Masantonio",
+     "club": "HUR"
+    },
+    {
+     "pid": 16093,
+     "nombre": "Francisco Varallo",
+     "club": "BOC"
+    },
+    {
+     "pid": 16573,
+     "nombre": "Alberto Zozaya",
+     "club": "EST"
+    },
+    {
+     "pid": 7123,
+     "nombre": "Antonio Américo Alberino",
+     "club": "BOC"
+    }
+   ]
+  },
+  "1933": {
+   "DPOY": [
+    {
+     "pid": 11836,
+     "nombre": "Fermín Díaz de Lecea",
+     "club": "IND"
+    }
+   ],
+   "CB": [
+    {
+     "pid": 11836,
+     "nombre": "Fermín Díaz de Lecea",
+     "club": "IND"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7895,
+     "nombre": "Fernando Bello",
+     "club": "IND"
+    },
+    {
+     "pid": 9018,
+     "nombre": "Alberto Chividini",
+     "club": "SLO"
+    },
+    {
+     "pid": 12478,
+     "nombre": "Martim",
+     "club": "BOC"
+    },
+    {
+     "pid": 15782,
+     "nombre": "Federico Tello",
+     "club": "RIV"
+    },
+    {
+     "pid": 12648,
+     "nombre": "Iván Mayo",
+     "club": "VEL"
+    }
+   ]
+  },
+  "1934": {
+   "TOTS-A": [
+    {
+     "pid": 7747,
+     "nombre": "Evaristo Barrera",
+     "club": "RAC"
+    },
+    {
+     "pid": 7926,
+     "nombre": "Delfín Benítez Cáceres",
+     "club": "BOC"
+    },
+    {
+     "pid": 9293,
+     "nombre": "Agustín Cosso",
+     "club": "VEL"
+    },
+    {
+     "pid": 10307,
+     "nombre": "Bernabé Ferreyra",
+     "club": "RIV"
+    },
+    {
+     "pid": 9405,
+     "nombre": "Vicente Cusatti",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8861,
+     "nombre": "Rubén Cavadini",
+     "club": "SLO"
+    },
+    {
+     "pid": 9405,
+     "nombre": "Vicente Cusatti",
+     "club": "BOC"
+    },
+    {
+     "pid": 12920,
+     "nombre": "Alves Do Río Moisés",
+     "club": "BOC"
+    },
+    {
+     "pid": 13309,
+     "nombre": "Roberto Jorge Novara",
+     "club": "VEL"
+    },
+    {
+     "pid": 6921,
+     "nombre": "Arsenio Erico",
+     "club": "IND"
+    }
+   ]
+  },
+  "1935": {
+   "MIP": [
+    {
+     "pid": 10059,
+     "nombre": "Juan Estrada",
+     "club": "HUR"
+    }
+   ],
+   "WNG": [
+    {
+     "pid": 13994,
+     "nombre": "Carlos Peucelle",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 7926,
+     "nombre": "Delfín Benítez Cáceres",
+     "club": "BOC"
+    },
+    {
+     "pid": 9293,
+     "nombre": "Agustín Cosso",
+     "club": "VEL"
+    },
+    {
+     "pid": 10307,
+     "nombre": "Bernabé Ferreyra",
+     "club": "RIV"
+    },
+    {
+     "pid": 16093,
+     "nombre": "Francisco Varallo",
+     "club": "BOC"
+    },
+    {
+     "pid": 13994,
+     "nombre": "Carlos Peucelle",
+     "club": "RIV"
+    }
+   ]
+  },
+  "1936": {
+   "TOTS-M": [
+    {
+     "pid": 7507,
+     "nombre": "Ismael Salvador Arrese",
+     "club": "SLO"
+    },
+    {
+     "pid": 12870,
+     "nombre": "José María Minella",
+     "club": "RIV"
+    },
+    {
+     "pid": 15321,
+     "nombre": "Mario Rosario Scavone",
+     "club": "SLO"
+    },
+    {
+     "pid": 16412,
+     "nombre": "Aarón Wergifker",
+     "club": "RIV"
+    },
+    {
+     "pid": 11829,
+     "nombre": "Ernesto Lazzatti",
+     "club": "BOC"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6922,
+     "nombre": "José Manuel Moreno",
+     "club": "RIV"
+    },
+    {
+     "pid": 7747,
+     "nombre": "Evaristo Barrera",
+     "club": "RAC"
+    },
+    {
+     "pid": 13994,
+     "nombre": "Carlos Peucelle",
+     "club": "RIV"
+    },
+    {
+     "pid": 16093,
+     "nombre": "Francisco Varallo",
+     "club": "BOC"
+    },
+    {
+     "pid": 11229,
+     "nombre": "Enrique Guaita",
+     "club": "RAC"
+    }
+   ]
+  },
+  "1937": {
+   "Golden Glove": [
+    {
+     "pid": 14911,
+     "nombre": "Jaime José Rotman",
+     "club": "VEL"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6921,
+     "nombre": "Arsenio Erico",
+     "club": "IND"
+    },
+    {
+     "pid": 6922,
+     "nombre": "José Manuel Moreno",
+     "club": "RIV"
+    },
+    {
+     "pid": 10668,
+     "nombre": "Enrique García",
+     "club": "RAC"
+    },
+    {
+     "pid": 13994,
+     "nombre": "Carlos Peucelle",
+     "club": "RIV"
+    },
+    {
+     "pid": 12585,
+     "nombre": "Herminio Masantonio",
+     "club": "HUR"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8044,
+     "nombre": "Dante Jorge Bianchi",
+     "club": "RAC"
+    },
+    {
+     "pid": 8259,
+     "nombre": "Ramón Bresoli",
+     "club": "ATL"
+    },
+    {
+     "pid": 9529,
+     "nombre": "Vicente de la Mata",
+     "club": "IND"
+    },
+    {
+     "pid": 9738,
+     "nombre": "Alfredo Díaz",
+     "club": "RAC"
+    },
+    {
+     "pid": 10744,
+     "nombre": "Floreal Libertario Garro",
+     "club": "GIM"
+    }
+   ]
+  },
+  "1938": {
+   "TOTS-A": [
+    {
+     "pid": 6921,
+     "nombre": "Arsenio Erico",
+     "club": "IND"
+    },
+    {
+     "pid": 6922,
+     "nombre": "José Manuel Moreno",
+     "club": "RIV"
+    },
+    {
+     "pid": 9529,
+     "nombre": "Vicente de la Mata",
+     "club": "IND"
+    },
+    {
+     "pid": 13994,
+     "nombre": "Carlos Peucelle",
+     "club": "RIV"
+    },
+    {
+     "pid": 10668,
+     "nombre": "Enrique García",
+     "club": "RAC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 10117,
+     "nombre": "Dalmiro Farías",
+     "club": "EST"
+    },
+    {
+     "pid": 10214,
+     "nombre": "José Guillermo Fernández",
+     "club": "ALM"
+    },
+    {
+     "pid": 13787,
+     "nombre": "Manuel Pelegrina",
+     "club": "EST"
+    },
+    {
+     "pid": 16607,
+     "nombre": "Roberto Rodríguez",
+     "club": "CHA"
+    },
+    {
+     "pid": 15617,
+     "nombre": "Ricardo Octavio Stagi",
+     "club": "ALM"
+    }
+   ]
+  },
+  "1939": {
+   "CB": [
+    {
+     "pid": 16081,
+     "nombre": "Víctor Valussi",
+     "club": "BOC"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 10931,
+     "nombre": "Manuel José Giudice",
+     "club": "HUR"
+    },
+    {
+     "pid": 11849,
+     "nombre": "Raúl Leguizamón",
+     "club": "IND"
+    },
+    {
+     "pid": 15271,
+     "nombre": "Antonio Sastre",
+     "club": "IND"
+    },
+    {
+     "pid": 15826,
+     "nombre": "Jorge Antonio Titonell",
+     "club": "HUR"
+    },
+    {
+     "pid": 13973,
+     "nombre": "Ángel Perucca",
+     "club": "NOB"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 10931,
+     "nombre": "Manuel José Giudice",
+     "club": "HUR"
+    },
+    {
+     "pid": 11757,
+     "nombre": "Isidro Lángara",
+     "club": "SLO"
+    },
+    {
+     "pid": 13973,
+     "nombre": "Ángel Perucca",
+     "club": "NOB"
+    },
+    {
+     "pid": 10083,
+     "nombre": "José Próspero Fabrini",
+     "club": "NOB"
+    },
+    {
+     "pid": 14722,
+     "nombre": "Plácido Guillermo Rodríguez",
+     "club": "HUR"
+    }
+   ]
+  },
+  "1940": {
+   "TOTS-A": [
+    {
+     "pid": 6921,
+     "nombre": "Arsenio Erico",
+     "club": "IND"
+    },
+    {
+     "pid": 7667,
+     "nombre": "Emilio Baldonedo",
+     "club": "HUR"
+    },
+    {
+     "pid": 7926,
+     "nombre": "Delfín Benítez Cáceres",
+     "club": "RAC"
+    },
+    {
+     "pid": 11757,
+     "nombre": "Isidro Lángara",
+     "club": "SLO"
+    },
+    {
+     "pid": 10668,
+     "nombre": "Enrique García",
+     "club": "RAC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7828,
+     "nombre": "José Pedro Battagliero",
+     "club": "ATL"
+    },
+    {
+     "pid": 11354,
+     "nombre": "Juan Carlos Heredia",
+     "club": "ROS"
+    },
+    {
+     "pid": 11629,
+     "nombre": "Correa Dos Santos Jurandyr",
+     "club": "FCO"
+    },
+    {
+     "pid": 15174,
+     "nombre": "Carmelo Sangenito",
+     "club": "FCO"
+    },
+    {
+     "pid": 10317,
+     "nombre": "Juan Silvano Ferreyra",
+     "club": "NOB"
+    }
+   ]
+  },
+  "1941": {
+   "TOTS-M": [
+    {
+     "pid": 13973,
+     "nombre": "Ángel Perucca",
+     "club": "NOB"
+    },
+    {
+     "pid": 14352,
+     "nombre": "José Ramos",
+     "club": "RIV"
+    },
+    {
+     "pid": 16431,
+     "nombre": "Norberto Yácono",
+     "club": "RIV"
+    },
+    {
+     "pid": 16576,
+     "nombre": "Ángel Zubieta",
+     "club": "SLO"
+    },
+    {
+     "pid": 11829,
+     "nombre": "Ernesto Lazzatti",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 6925,
+     "nombre": "René Pontoni",
+     "club": "NOB"
+    },
+    {
+     "pid": 6926,
+     "nombre": "Rinaldo Martino",
+     "club": "SLO"
+    },
+    {
+     "pid": 8563,
+     "nombre": "José Belermino Canteli",
+     "club": "NOB"
+    },
+    {
+     "pid": 8220,
+     "nombre": "Mario Boyé",
+     "club": "BOC"
+    },
+    {
+     "pid": 7060,
+     "nombre": "Francisco Aguirre",
+     "club": "ATL"
+    }
+   ]
+  },
+  "1942": {
+   "TOTS-A": [
+    {
+     "pid": 6922,
+     "nombre": "José Manuel Moreno",
+     "club": "RIV"
+    },
+    {
+     "pid": 6924,
+     "nombre": "Adolfo Pedernera",
+     "club": "RIV"
+    },
+    {
+     "pid": 6925,
+     "nombre": "René Pontoni",
+     "club": "NOB"
+    },
+    {
+     "pid": 6926,
+     "nombre": "Rinaldo Martino",
+     "club": "SLO"
+    },
+    {
+     "pid": 13787,
+     "nombre": "Manuel Pelegrina",
+     "club": "EST"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 9528,
+     "nombre": "Francisco de la Mata",
+     "club": "SLO"
+    },
+    {
+     "pid": 11823,
+     "nombre": "Daniel Domingo Lazarte",
+     "club": "TIG"
+    },
+    {
+     "pid": 15528,
+     "nombre": "José Eusebio Soriano",
+     "club": "BAN"
+    },
+    {
+     "pid": 16596,
+     "nombre": "Fortunato Ramón de Sagastizabal",
+     "club": "EST"
+    },
+    {
+     "pid": 12108,
+     "nombre": "Félix Loustau",
+     "club": "RIV"
+    }
+   ]
+  },
+  "1943": {
+   "CB": [
+    {
+     "pid": 7125,
+     "nombre": "Jorge Alberti",
+     "club": "HUR"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6923,
+     "nombre": "Ángel Labruna",
+     "club": "RIV"
+    },
+    {
+     "pid": 6924,
+     "nombre": "Adolfo Pedernera",
+     "club": "RIV"
+    },
+    {
+     "pid": 8220,
+     "nombre": "Mario Boyé",
+     "club": "BOC"
+    },
+    {
+     "pid": 15254,
+     "nombre": "Jaime Sarlanga",
+     "club": "BOC"
+    },
+    {
+     "pid": 12567,
+     "nombre": "Roberto Martino",
+     "club": "ATL"
+    }
+   ]
+  },
+  "1944": {
+   "All-Rookie": [
+    {
+     "pid": 10278,
+     "nombre": "Juan José Ferraro",
+     "club": "VEL"
+    },
+    {
+     "pid": 10467,
+     "nombre": "José María Fracuelli",
+     "club": "RAC"
+    },
+    {
+     "pid": 12720,
+     "nombre": "Atilio Mellone",
+     "club": "HUR"
+    },
+    {
+     "pid": 13509,
+     "nombre": "Armando Mauricio Ovide",
+     "club": "VEL"
+    },
+    {
+     "pid": 10357,
+     "nombre": "Juan Manuel Filgueiras",
+     "club": "RAC"
+    }
+   ]
+  },
+  "1945": {
+   "TOTS-D": [
+    {
+     "pid": 6930,
+     "nombre": "José Salomón",
+     "club": "RAC"
+    },
+    {
+     "pid": 9688,
+     "nombre": "Rodolfo Justo Dezorzi",
+     "club": "BOC"
+    },
+    {
+     "pid": 16029,
+     "nombre": "Ricardo Vaghi",
+     "club": "RIV"
+    },
+    {
+     "pid": 16086,
+     "nombre": "José Alberto Vanzini",
+     "club": "SLO"
+    },
+    {
+     "pid": 14662,
+     "nombre": "Eduardo Enrique Rodríguez",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6923,
+     "nombre": "Ángel Labruna",
+     "club": "RIV"
+    },
+    {
+     "pid": 6926,
+     "nombre": "Rinaldo Martino",
+     "club": "SLO"
+    },
+    {
+     "pid": 8220,
+     "nombre": "Mario Boyé",
+     "club": "BOC"
+    },
+    {
+     "pid": 12108,
+     "nombre": "Félix Loustau",
+     "club": "RIV"
+    },
+    {
+     "pid": 6921,
+     "nombre": "Arsenio Erico",
+     "club": "IND"
+    }
+   ]
+  },
+  "1946": {
+   "TOTS-M": [
+    {
+     "pid": 6931,
+     "nombre": "Carlos Sosa",
+     "club": "BOC"
+    },
+    {
+     "pid": 6932,
+     "nombre": "Natalio Pescia",
+     "club": "BOC"
+    },
+    {
+     "pid": 16431,
+     "nombre": "Norberto Yácono",
+     "club": "RIV"
+    },
+    {
+     "pid": 16576,
+     "nombre": "Ángel Zubieta",
+     "club": "SLO"
+    },
+    {
+     "pid": 14901,
+     "nombre": "Néstor Rossi",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6925,
+     "nombre": "René Pontoni",
+     "club": "SLO"
+    },
+    {
+     "pid": 6926,
+     "nombre": "Rinaldo Martino",
+     "club": "SLO"
+    },
+    {
+     "pid": 8220,
+     "nombre": "Mario Boyé",
+     "club": "BOC"
+    },
+    {
+     "pid": 12108,
+     "nombre": "Félix Loustau",
+     "club": "RIV"
+    },
+    {
+     "pid": 13787,
+     "nombre": "Manuel Pelegrina",
+     "club": "EST"
+    }
+   ]
+  },
+  "1947": {
+   "CB": [
+    {
+     "pid": 12387,
+     "nombre": "José Marante",
+     "club": "BOC"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 14352,
+     "nombre": "José Ramos",
+     "club": "RIV"
+    },
+    {
+     "pid": 14901,
+     "nombre": "Néstor Rossi",
+     "club": "RIV"
+    },
+    {
+     "pid": 15273,
+     "nombre": "Oscar Carlos Sastre",
+     "club": "IND"
+    },
+    {
+     "pid": 16283,
+     "nombre": "Luis Villa",
+     "club": "EST"
+    },
+    {
+     "pid": 13414,
+     "nombre": "Saúl Ongaro",
+     "club": "RAC"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6925,
+     "nombre": "René Pontoni",
+     "club": "SLO"
+    },
+    {
+     "pid": 6927,
+     "nombre": "Alfredo Di Stéfano",
+     "club": "RIV"
+    },
+    {
+     "pid": 8220,
+     "nombre": "Mario Boyé",
+     "club": "BOC"
+    },
+    {
+     "pid": 12108,
+     "nombre": "Félix Loustau",
+     "club": "RIV"
+    },
+    {
+     "pid": 8943,
+     "nombre": "Camilo Cervino",
+     "club": "IND"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8207,
+     "nombre": "Edgardo Napoleón Botto",
+     "club": "TIG"
+    },
+    {
+     "pid": 9542,
+     "nombre": "Humberto De Luca",
+     "club": "CHA"
+    },
+    {
+     "pid": 9933,
+     "nombre": "Roberto Eugenio Dutruel",
+     "club": "CHA"
+    },
+    {
+     "pid": 14468,
+     "nombre": "Héctor Rial",
+     "club": "SLO"
+    },
+    {
+     "pid": 16206,
+     "nombre": "Santiago Vernazza",
+     "club": "PLA"
+    }
+   ]
+  },
+  "1948": {
+   "Golden Glove": [
+    {
+     "pid": 14942,
+     "nombre": "Miguel Armando Rugilo",
+     "club": "VEL"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 15225,
+     "nombre": "Benjamín Santos",
+     "club": "ROS"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 8209,
+     "nombre": "Alberto Bouche",
+     "club": "EST"
+    },
+    {
+     "pid": 11295,
+     "nombre": "Ernesto Gutiérrez",
+     "club": "RAC"
+    },
+    {
+     "pid": 13414,
+     "nombre": "Saúl Ongaro",
+     "club": "RAC"
+    },
+    {
+     "pid": 16283,
+     "nombre": "Luis Villa",
+     "club": "EST"
+    },
+    {
+     "pid": 13973,
+     "nombre": "Ángel Perucca",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 8943,
+     "nombre": "Camilo Cervino",
+     "club": "IND"
+    },
+    {
+     "pid": 11490,
+     "nombre": "Ricardo Infante",
+     "club": "EST"
+    },
+    {
+     "pid": 12741,
+     "nombre": "Norberto Méndez",
+     "club": "RAC"
+    },
+    {
+     "pid": 15459,
+     "nombre": "Llamil Simes",
+     "club": "RAC"
+    },
+    {
+     "pid": 13787,
+     "nombre": "Manuel Pelegrina",
+     "club": "EST"
+    }
+   ]
+  },
+  "1949": {
+   "TOTS-A": [
+    {
+     "pid": 6923,
+     "nombre": "Ángel Labruna",
+     "club": "RIV"
+    },
+    {
+     "pid": 8255,
+     "nombre": "Rubén Bravo",
+     "club": "RAC"
+    },
+    {
+     "pid": 12741,
+     "nombre": "Norberto Méndez",
+     "club": "RAC"
+    },
+    {
+     "pid": 16206,
+     "nombre": "Santiago Vernazza",
+     "club": "PLA"
+    },
+    {
+     "pid": 9167,
+     "nombre": "Raúl Osvaldo Contini",
+     "club": "NOB"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 12388,
+     "nombre": "Roque Marrapodi",
+     "club": "FCO"
+    },
+    {
+     "pid": 12574,
+     "nombre": "José Domingo Martorelli",
+     "club": "SLO"
+    },
+    {
+     "pid": 12975,
+     "nombre": "Elio Rubén Montaño",
+     "club": "NOB"
+    },
+    {
+     "pid": 15927,
+     "nombre": "Adolfo Pascual Trejo",
+     "club": "HUR"
+    },
+    {
+     "pid": 11067,
+     "nombre": "Claudio González",
+     "club": "FCO"
+    }
+   ]
+  },
+  "1950": {
+   "MIP": [
+    {
+     "pid": 14061,
+     "nombre": "Alberto Piovano",
+     "club": "FCO"
+    }
+   ]
+  },
+  "1951": {
+   "MIP": [
+    {
+     "pid": 9102,
+     "nombre": "Oscar Coll",
+     "club": "PLA"
+    }
+   ]
+  },
+  "1952": {
+   "MID": [
+    {
+     "pid": 13100,
+     "nombre": "Eliseo Mouriño",
+     "club": "BAN"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 11206,
+     "nombre": "Ernesto Grillo",
+     "club": "IND"
+    },
+    {
+     "pid": 12108,
+     "nombre": "Félix Loustau",
+     "club": "RIV"
+    },
+    {
+     "pid": 14475,
+     "nombre": "Eduardo Ricagni",
+     "club": "HUR"
+    },
+    {
+     "pid": 16206,
+     "nombre": "Santiago Vernazza",
+     "club": "RIV"
+    },
+    {
+     "pid": 13787,
+     "nombre": "Manuel Pelegrina",
+     "club": "EST"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8857,
+     "nombre": "Héctor Mario Catoira",
+     "club": "LAN"
+    },
+    {
+     "pid": 9154,
+     "nombre": "Norberto Conde",
+     "club": "VEL"
+    },
+    {
+     "pid": 12834,
+     "nombre": "Rodolfo Micheli",
+     "club": "IND"
+    },
+    {
+     "pid": 14635,
+     "nombre": "Adalberto Rodríguez",
+     "club": "BAN"
+    },
+    {
+     "pid": 13147,
+     "nombre": "Manuel Alberto Murúa",
+     "club": "PLA"
+    }
+   ]
+  },
+  "1953": {
+   "ROY": [
+    {
+     "pid": 12601,
+     "nombre": "Oscar Alberto Massei",
+     "club": "ROS"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 14167,
+     "nombre": "Eliseo Prado",
+     "club": "RIV"
+    }
+   ],
+   "CB": [
+    {
+     "pid": 9646,
+     "nombre": "Pedro Dellacha",
+     "club": "RAC"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6923,
+     "nombre": "Ángel Labruna",
+     "club": "RIV"
+    },
+    {
+     "pid": 9154,
+     "nombre": "Norberto Conde",
+     "club": "VEL"
+    },
+    {
+     "pid": 11317,
+     "nombre": "Raúl Francisco Gutiérrez",
+     "club": "GIM"
+    },
+    {
+     "pid": 14167,
+     "nombre": "Eliseo Prado",
+     "club": "RIV"
+    },
+    {
+     "pid": 12834,
+     "nombre": "Rodolfo Micheli",
+     "club": "IND"
+    }
+   ]
+  },
+  "1954": {
+   "MVP": [
+    {
+     "pid": 8170,
+     "nombre": "José Borello",
+     "club": "BOC"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 11976,
+     "nombre": "Francisco Juan Lombardo",
+     "club": "BOC"
+    },
+    {
+     "pid": 13100,
+     "nombre": "Eliseo Mouriño",
+     "club": "BOC"
+    },
+    {
+     "pid": 16090,
+     "nombre": "José Varacka",
+     "club": "IND"
+    },
+    {
+     "pid": 16185,
+     "nombre": "Julio Venini",
+     "club": "RIV"
+    },
+    {
+     "pid": 9056,
+     "nombre": "Doroteo Mario Civico",
+     "club": "PLA"
+    }
+   ]
+  },
+  "1955": {
+   "Golden Glove": [
+    {
+     "pid": 6933,
+     "nombre": "Amadeo Carrizo",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6923,
+     "nombre": "Ángel Labruna",
+     "club": "RIV"
+    },
+    {
+     "pid": 11970,
+     "nombre": "Francisco Loiácono",
+     "club": "GIM"
+    },
+    {
+     "pid": 12588,
+     "nombre": "Humberto Maschio",
+     "club": "RAC"
+    },
+    {
+     "pid": 12601,
+     "nombre": "Oscar Alberto Massei",
+     "club": "ROS"
+    },
+    {
+     "pid": 9365,
+     "nombre": "Ernesto Cucchiaroni",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7039,
+     "nombre": "Eugenio Aguilar",
+     "club": "TIG"
+    },
+    {
+     "pid": 12928,
+     "nombre": "Héctor Abraham Molina",
+     "club": "EST"
+    },
+    {
+     "pid": 14377,
+     "nombre": "Julio Héctor Ravelli",
+     "club": "CHA"
+    },
+    {
+     "pid": 14803,
+     "nombre": "Antonio Roma",
+     "club": "FCO"
+    },
+    {
+     "pid": 9186,
+     "nombre": "Oreste Osmar Corbatta",
+     "club": "RAC"
+    }
+   ]
+  },
+  "1956": {
+   "MVP": [
+    {
+     "pid": 9186,
+     "nombre": "Oreste Osmar Corbatta",
+     "club": "RAC"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 15457,
+     "nombre": "Carmelo Simeone",
+     "club": "VEL"
+    }
+   ],
+   "N10": [
+    {
+     "pid": 11206,
+     "nombre": "Ernesto Grillo",
+     "club": "IND"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 9646,
+     "nombre": "Pedro Dellacha",
+     "club": "RAC"
+    },
+    {
+     "pid": 9955,
+     "nombre": "Federico Roberto Edwards",
+     "club": "BOC"
+    },
+    {
+     "pid": 13893,
+     "nombre": "Alfredo Pérez",
+     "club": "RIV"
+    },
+    {
+     "pid": 16031,
+     "nombre": "Federico Vairo",
+     "club": "RIV"
+    },
+    {
+     "pid": 11434,
+     "nombre": "Oscar Antonio Huss",
+     "club": "VEL"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 7351,
+     "nombre": "Antonio Angelillo",
+     "club": "BOC"
+    },
+    {
+     "pid": 9186,
+     "nombre": "Oreste Osmar Corbatta",
+     "club": "RAC"
+    },
+    {
+     "pid": 12588,
+     "nombre": "Humberto Maschio",
+     "club": "RAC"
+    },
+    {
+     "pid": 15478,
+     "nombre": "Enrique Omar Sivori",
+     "club": "RIV"
+    },
+    {
+     "pid": 11206,
+     "nombre": "Ernesto Grillo",
+     "club": "IND"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8827,
+     "nombre": "Juan Alberto Castro",
+     "club": "ROS"
+    },
+    {
+     "pid": 10899,
+     "nombre": "Ricardo Fortunato Giménez",
+     "club": "ROS"
+    },
+    {
+     "pid": 12586,
+     "nombre": "Rodolfo Antonio Mascarello",
+     "club": "ARG"
+    },
+    {
+     "pid": 14755,
+     "nombre": "Alfredo Rojas",
+     "club": "LAN"
+    },
+    {
+     "pid": 8696,
+     "nombre": "José Carrillo",
+     "club": "SLO"
+    }
+   ]
+  },
+  "1957": {
+   "DPOY": [
+    {
+     "pid": 14901,
+     "nombre": "Néstor Rossi",
+     "club": "RIV"
+    }
+   ],
+   "MID": [
+    {
+     "pid": 14901,
+     "nombre": "Néstor Rossi",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6928,
+     "nombre": "José Sanfilippo",
+     "club": "SLO"
+    },
+    {
+     "pid": 6929,
+     "nombre": "Roberto Zárate",
+     "club": "RIV"
+    },
+    {
+     "pid": 9186,
+     "nombre": "Oreste Osmar Corbatta",
+     "club": "RAC"
+    },
+    {
+     "pid": 12768,
+     "nombre": "Norberto Menéndez",
+     "club": "RIV"
+    },
+    {
+     "pid": 9038,
+     "nombre": "Ángel Osvaldo Cigna",
+     "club": "SLO"
+    }
+   ]
+  },
+  "1958": {
+   "All-Rookie": [
+    {
+     "pid": 7310,
+     "nombre": "Javier Ambrois",
+     "club": "BOC"
+    },
+    {
+     "pid": 10143,
+     "nombre": "Eduardo Pascual Federico",
+     "club": "CCR"
+    },
+    {
+     "pid": 12026,
+     "nombre": "Indalecio Antonio López",
+     "club": "CCR"
+    },
+    {
+     "pid": 15564,
+     "nombre": "Rubén Héctor Sosa",
+     "club": "RAC"
+    },
+    {
+     "pid": 13552,
+     "nombre": "Raúl Alberto Paez",
+     "club": "SLO"
+    }
+   ]
+  },
+  "1959": {
+   "ROY": [
+    {
+     "pid": 6990,
+     "nombre": "Julio Orfilio Acosta",
+     "club": "FCO"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7313,
+     "nombre": "Agustín Pedro Ambrosich",
+     "club": "NOB"
+    },
+    {
+     "pid": 13756,
+     "nombre": "Anacleto Peano",
+     "club": "NOB"
+    },
+    {
+     "pid": 15142,
+     "nombre": "Miguel Ángel Sánchez",
+     "club": "LAN"
+    },
+    {
+     "pid": 15841,
+     "nombre": "José Rosendo Toledo",
+     "club": "EST"
+    },
+    {
+     "pid": 6990,
+     "nombre": "Julio Orfilio Acosta",
+     "club": "FCO"
+    }
+   ]
+  },
+  "1960": {
+   "WNG": [
+    {
+     "pid": 9186,
+     "nombre": "Oreste Osmar Corbatta",
+     "club": "RAC"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 6928,
+     "nombre": "José Sanfilippo",
+     "club": "SLO"
+    },
+    {
+     "pid": 6929,
+     "nombre": "Roberto Zárate",
+     "club": "RIV"
+    },
+    {
+     "pid": 8609,
+     "nombre": "Osvaldo Carceo",
+     "club": "ARG"
+    },
+    {
+     "pid": 15564,
+     "nombre": "Rubén Héctor Sosa",
+     "club": "RAC"
+    },
+    {
+     "pid": 9186,
+     "nombre": "Oreste Osmar Corbatta",
+     "club": "RAC"
+    }
+   ]
+  },
+  "1961": {
+   "MID": [
+    {
+     "pid": 14373,
+     "nombre": "Antonio Rattín",
+     "club": "BOC"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 8108,
+     "nombre": "Roberto Blanco",
+     "club": "RAC"
+    },
+    {
+     "pid": 11201,
+     "nombre": "Carlos Timoteo Griguol",
+     "club": "ATL"
+    },
+    {
+     "pid": 14458,
+     "nombre": "Guillermo Reynoso",
+     "club": "SLO"
+    },
+    {
+     "pid": 15018,
+     "nombre": "Federico Sacchi",
+     "club": "RAC"
+    },
+    {
+     "pid": 14373,
+     "nombre": "Antonio Rattín",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8173,
+     "nombre": "Carlos Luis Borges",
+     "club": "RAC"
+    },
+    {
+     "pid": 12811,
+     "nombre": "Juan Carlos Mesias",
+     "club": "RAC"
+    },
+    {
+     "pid": 12912,
+     "nombre": "Moacir",
+     "club": "RIV"
+    },
+    {
+     "pid": 13434,
+     "nombre": "Orlando Peçanha",
+     "club": "BOC"
+    },
+    {
+     "pid": 15664,
+     "nombre": "Luis Eduardo Suárez",
+     "club": "IND"
+    }
+   ]
+  },
+  "1962": {
+   "ROY": [
+    {
+     "pid": 12400,
+     "nombre": "Adalberto Marchesi",
+     "club": "HUR"
+    }
+   ],
+   "N10": [
+    {
+     "pid": 6928,
+     "nombre": "José Sanfilippo",
+     "club": "SLO"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 10192,
+     "nombre": "Enrique Fernández",
+     "club": "ROS"
+    },
+    {
+     "pid": 10209,
+     "nombre": "Jorge Hugo Fernández",
+     "club": "ATL"
+    },
+    {
+     "pid": 11325,
+     "nombre": "Juan Carlos Guzmán",
+     "club": "CHA"
+    },
+    {
+     "pid": 12400,
+     "nombre": "Adalberto Marchesi",
+     "club": "HUR"
+    },
+    {
+     "pid": 8660,
+     "nombre": "Juan Carlos Carone",
+     "club": "ATL"
+    }
+   ]
+  },
+  "1963": {
+   "TOTS-M": [
+    {
+     "pid": 12774,
+     "nombre": "César Luis Menotti",
+     "club": "ROS"
+    },
+    {
+     "pid": 14197,
+     "nombre": "Pedro Prospitti",
+     "club": "EST"
+    },
+    {
+     "pid": 14756,
+     "nombre": "Ángel Clemente Rojas",
+     "club": "BOC"
+    },
+    {
+     "pid": 14781,
+     "nombre": "Tomás Rolan",
+     "club": "IND"
+    },
+    {
+     "pid": 14373,
+     "nombre": "Antonio Rattín",
+     "club": "BOC"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 7527,
+     "nombre": "Luis Artime",
+     "club": "RIV"
+    },
+    {
+     "pid": 13412,
+     "nombre": "Ermindo Onega",
+     "club": "RIV"
+    },
+    {
+     "pid": 14700,
+     "nombre": "Mario Rodríguez Varela",
+     "club": "IND"
+    },
+    {
+     "pid": 8660,
+     "nombre": "Juan Carlos Carone",
+     "club": "ATL"
+    },
+    {
+     "pid": 11722,
+     "nombre": "Juan Carlos Lallana",
+     "club": "ARG"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 14599,
+     "nombre": "Roberto Fernando Frojuelo Roberto",
+     "club": "RIV"
+    },
+    {
+     "pid": 14756,
+     "nombre": "Ángel Clemente Rojas",
+     "club": "BOC"
+    },
+    {
+     "pid": 15095,
+     "nombre": "Julio San Lorenzo",
+     "club": "RAC"
+    },
+    {
+     "pid": 16122,
+     "nombre": "Adolfo Vázquez",
+     "club": "BAN"
+    },
+    {
+     "pid": 8471,
+     "nombre": "Oscar Osvaldo Calics",
+     "club": "BAN"
+    }
+   ]
+  },
+  "1964": {
+   "TOTS-D": [
+    {
+     "pid": 7142,
+     "nombre": "José Rafael Albrecht",
+     "club": "SLO"
+    },
+    {
+     "pid": 12580,
+     "nombre": "Silvio Marzolini",
+     "club": "BOC"
+    },
+    {
+     "pid": 13434,
+     "nombre": "Orlando Peçanha",
+     "club": "BOC"
+    },
+    {
+     "pid": 11879,
+     "nombre": "José Bernabé Leonardi",
+     "club": "FCO"
+    },
+    {
+     "pid": 14346,
+     "nombre": "José Ramos Delgado",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 11201,
+     "nombre": "Carlos Timoteo Griguol",
+     "club": "ATL"
+    },
+    {
+     "pid": 12629,
+     "nombre": "Roberto Matosas",
+     "club": "RIV"
+    },
+    {
+     "pid": 13131,
+     "nombre": "Osvaldo Luis Mura",
+     "club": "IND"
+    },
+    {
+     "pid": 14373,
+     "nombre": "Antonio Rattín",
+     "club": "BOC"
+    },
+    {
+     "pid": 14700,
+     "nombre": "Mario Rodríguez Varela",
+     "club": "IND"
+    }
+   ]
+  },
+  "1965": {
+   "Golden Glove": [
+    {
+     "pid": 14503,
+     "nombre": "Ediberto Luis Righi",
+     "club": "BAN"
+    }
+   ],
+   "CB": [
+    {
+     "pid": 7142,
+     "nombre": "José Rafael Albrecht",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 2068,
+     "nombre": "Roberto Perfumo",
+     "club": "RAC"
+    },
+    {
+     "pid": 12580,
+     "nombre": "Silvio Marzolini",
+     "club": "BOC"
+    },
+    {
+     "pid": 12629,
+     "nombre": "Roberto Matosas",
+     "club": "RIV"
+    },
+    {
+     "pid": 14346,
+     "nombre": "José Ramos Delgado",
+     "club": "RIV"
+    },
+    {
+     "pid": 7142,
+     "nombre": "José Rafael Albrecht",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2071,
+     "nombre": "José Pastoriza",
+     "club": "RAC"
+    },
+    {
+     "pid": 8569,
+     "nombre": "Vladislao Cap",
+     "club": "RIV"
+    },
+    {
+     "pid": 10397,
+     "nombre": "Eduardo Raúl Flores",
+     "club": "EST"
+    },
+    {
+     "pid": 14373,
+     "nombre": "Antonio Rattín",
+     "club": "BOC"
+    },
+    {
+     "pid": 16418,
+     "nombre": "Daniel Willington",
+     "club": "VEL"
+    }
+   ]
+  },
+  "1966": {
+   "MIP": [
+    {
+     "pid": 12569,
+     "nombre": "Jaime Martinoli",
+     "club": "RAC"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 2068,
+     "nombre": "Roberto Perfumo",
+     "club": "RAC"
+    },
+    {
+     "pid": 9797,
+     "nombre": "Rubén Díaz",
+     "club": "RAC"
+    },
+    {
+     "pid": 12580,
+     "nombre": "Silvio Marzolini",
+     "club": "BOC"
+    },
+    {
+     "pid": 12629,
+     "nombre": "Roberto Matosas",
+     "club": "RIV"
+    },
+    {
+     "pid": 14749,
+     "nombre": "Roberto Domingo Rogel",
+     "club": "GIM"
+    }
+   ]
+  },
+  "1967": {
+   "ROY": [
+    {
+     "pid": 12872,
+     "nombre": "Héctor Salvador Minniti",
+     "club": "LAN"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 7054,
+     "nombre": "Ramón Aguirre Suárez",
+     "club": "EST"
+    },
+    {
+     "pid": 12287,
+     "nombre": "Oscar Malbernat",
+     "club": "EST"
+    },
+    {
+     "pid": 13696,
+     "nombre": "Aurelio José Pascuttini",
+     "club": "ROS"
+    },
+    {
+     "pid": 12629,
+     "nombre": "Roberto Matosas",
+     "club": "RIV"
+    },
+    {
+     "pid": 2068,
+     "nombre": "Roberto Perfumo",
+     "club": "RAC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 2078,
+     "nombre": "Héctor Yazalde",
+     "club": "IND"
+    },
+    {
+     "pid": 12872,
+     "nombre": "Héctor Salvador Minniti",
+     "club": "LAN"
+    },
+    {
+     "pid": 13915,
+     "nombre": "Jorge Osvaldo Pérez",
+     "club": "VEL"
+    },
+    {
+     "pid": 14400,
+     "nombre": "Jorge Recio",
+     "club": "PLA"
+    },
+    {
+     "pid": 15692,
+     "nombre": "Rubén Suñé",
+     "club": "BOC"
+    }
+   ]
+  },
+  "1968": {
+   "MIP": [
+    {
+     "pid": 16162,
+     "nombre": "Carlos José Veglio",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 7142,
+     "nombre": "José Rafael Albrecht",
+     "club": "SLO"
+    },
+    {
+     "pid": 12711,
+     "nombre": "Julio Meléndez",
+     "club": "BOC"
+    },
+    {
+     "pid": 13696,
+     "nombre": "Aurelio José Pascuttini",
+     "club": "ROS"
+    },
+    {
+     "pid": 14890,
+     "nombre": "Antonio Rosl",
+     "club": "SLO"
+    },
+    {
+     "pid": 15692,
+     "nombre": "Rubén Suñé",
+     "club": "BOC"
+    }
+   ]
+  },
+  "1969": {
+   "MID": [
+    {
+     "pid": 2073,
+     "nombre": "Miguel Ángel Brindisi",
+     "club": "HUR"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 14300,
+     "nombre": "Miguel Ángel Raimondo",
+     "club": "IND"
+    },
+    {
+     "pid": 14401,
+     "nombre": "Leonardo Recúpero",
+     "club": "CHA"
+    },
+    {
+     "pid": 14656,
+     "nombre": "Carlos Manuel Rodríguez",
+     "club": "RIV"
+    },
+    {
+     "pid": 2073,
+     "nombre": "Miguel Ángel Brindisi",
+     "club": "HUR"
+    },
+    {
+     "pid": 12232,
+     "nombre": "Norberto Madurga",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7957,
+     "nombre": "Miguel Ángel Benito",
+     "club": "QUI"
+    },
+    {
+     "pid": 10732,
+     "nombre": "Luis Garisto",
+     "club": "IND"
+    },
+    {
+     "pid": 10750,
+     "nombre": "Juan Pablo Garzon",
+     "club": "UNI"
+    },
+    {
+     "pid": 12208,
+     "nombre": "Wálter Machado da Silva",
+     "club": "RAC"
+    },
+    {
+     "pid": 12259,
+     "nombre": "Eduardo Andrés Maglioni",
+     "club": "IND"
+    }
+   ]
+  },
+  "1970": {
+   "DPOY": [
+    {
+     "pid": 10491,
+     "nombre": "Franco Frassoldatti",
+     "club": "CHA"
+    }
+   ],
+   "FB": [
+    {
+     "pid": 10491,
+     "nombre": "Franco Frassoldatti",
+     "club": "CHA"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 9081,
+     "nombre": "Victorio Nicolás Cocco",
+     "club": "SLO"
+    },
+    {
+     "pid": 11754,
+     "nombre": "Ángel Landucci",
+     "club": "ROS"
+    },
+    {
+     "pid": 12232,
+     "nombre": "Norberto Madurga",
+     "club": "BOC"
+    },
+    {
+     "pid": 13411,
+     "nombre": "Daniel Onega",
+     "club": "RIV"
+    },
+    {
+     "pid": 14136,
+     "nombre": "Raúl Alberto Poncio",
+     "club": "CHA"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 10158,
+     "nombre": "Carlos Alberto Fenoy",
+     "club": "NOB"
+    },
+    {
+     "pid": 10493,
+     "nombre": "Luciano Frattura",
+     "club": "ATL"
+    },
+    {
+     "pid": 11754,
+     "nombre": "Ángel Landucci",
+     "club": "ROS"
+    },
+    {
+     "pid": 15710,
+     "nombre": "Daniel José Tagliani",
+     "club": "BAN"
+    },
+    {
+     "pid": 10164,
+     "nombre": "Adolfo Fernández Vázquez",
+     "club": "ATL"
+    }
+   ]
+  },
+  "1971": {
+   "DPOY": [
+    {
+     "pid": 13739,
+     "nombre": "Ricardo Pavoni",
+     "club": "IND"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 10641,
+     "nombre": "Antonio García Ameijenda",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 12057,
+     "nombre": "Miguel Ángel López",
+     "club": "IND"
+    },
+    {
+     "pid": 13739,
+     "nombre": "Ricardo Pavoni",
+     "club": "IND"
+    },
+    {
+     "pid": 16422,
+     "nombre": "Enrique Ernesto Wolff",
+     "club": "RAC"
+    },
+    {
+     "pid": 8377,
+     "nombre": "Jorge Alberto Buzzo",
+     "club": "CHA"
+    },
+    {
+     "pid": 10491,
+     "nombre": "Franco Frassoldatti",
+     "club": "CHA"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2071,
+     "nombre": "José Pastoriza",
+     "club": "IND"
+    },
+    {
+     "pid": 7957,
+     "nombre": "Miguel Ángel Benito",
+     "club": "VEL"
+    },
+    {
+     "pid": 14300,
+     "nombre": "Miguel Ángel Raimondo",
+     "club": "IND"
+    },
+    {
+     "pid": 16487,
+     "nombre": "Mario Zanabria",
+     "club": "NOB"
+    },
+    {
+     "pid": 11754,
+     "nombre": "Ángel Landucci",
+     "club": "ROS"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 10073,
+     "nombre": "Héctor Hugo Eugui",
+     "club": "ARG"
+    },
+    {
+     "pid": 13059,
+     "nombre": "Marcelo Jorge Moreno",
+     "club": "FCO"
+    },
+    {
+     "pid": 15196,
+     "nombre": "Santiago Santamaría",
+     "club": "NOB"
+    },
+    {
+     "pid": 13805,
+     "nombre": "Hugo Osvaldo Peña",
+     "club": "ARG"
+    },
+    {
+     "pid": 13784,
+     "nombre": "Héctor Carlos Pelaez",
+     "club": "FCO"
+    }
+   ]
+  },
+  "1972": {
+   "FB": [
+    {
+     "pid": 16422,
+     "nombre": "Enrique Ernesto Wolff",
+     "club": "RAC"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2072,
+     "nombre": "Norberto Alonso",
+     "club": "RIV"
+    },
+    {
+     "pid": 2073,
+     "nombre": "Miguel Ángel Brindisi",
+     "club": "HUR"
+    },
+    {
+     "pid": 7615,
+     "nombre": "Carlos Babington",
+     "club": "HUR"
+    },
+    {
+     "pid": 14159,
+     "nombre": "Osvaldo Rubén Potente",
+     "club": "BOC"
+    },
+    {
+     "pid": 15777,
+     "nombre": "Roberto Telch",
+     "club": "SLO"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 10183,
+     "nombre": "Edgar Fernández",
+     "club": "COL"
+    },
+    {
+     "pid": 12006,
+     "nombre": "Carlos Ángel López",
+     "club": "RIV"
+    },
+    {
+     "pid": 14747,
+     "nombre": "Héctor Roganti",
+     "club": "HUR"
+    },
+    {
+     "pid": 15955,
+     "nombre": "Enzo Trossero",
+     "club": "COL"
+    },
+    {
+     "pid": 11248,
+     "nombre": "Carlos Alfredo Guerini",
+     "club": "BEL"
+    }
+   ]
+  },
+  "1973": {
+   "MIP": [
+    {
+     "pid": 10978,
+     "nombre": "Juan Antonio Gómez Voglino",
+     "club": "ATL"
+    }
+   ],
+   "FB": [
+    {
+     "pid": 13739,
+     "nombre": "Ricardo Pavoni",
+     "club": "IND"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 8314,
+     "nombre": "Daniel Buglione",
+     "club": "HUR"
+    },
+    {
+     "pid": 8682,
+     "nombre": "Jorge Carrascosa",
+     "club": "HUR"
+    },
+    {
+     "pid": 11656,
+     "nombre": "Daniel Pedro Killer",
+     "club": "ROS"
+    },
+    {
+     "pid": 13102,
+     "nombre": "Roberto Mouzo",
+     "club": "BOC"
+    },
+    {
+     "pid": 13739,
+     "nombre": "Ricardo Pavoni",
+     "club": "IND"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2073,
+     "nombre": "Miguel Ángel Brindisi",
+     "club": "HUR"
+    },
+    {
+     "pid": 7615,
+     "nombre": "Carlos Babington",
+     "club": "HUR"
+    },
+    {
+     "pid": 10978,
+     "nombre": "Juan Antonio Gómez Voglino",
+     "club": "ATL"
+    },
+    {
+     "pid": 14159,
+     "nombre": "Osvaldo Rubén Potente",
+     "club": "BOC"
+    },
+    {
+     "pid": 15493,
+     "nombre": "Eduardo Miguel Solari",
+     "club": "ROS"
+    }
+   ]
+  },
+  "1974": {
+   "FB": [
+    {
+     "pid": 13739,
+     "nombre": "Ricardo Pavoni",
+     "club": "IND"
+    }
+   ],
+   "CB": [
+    {
+     "pid": 14612,
+     "nombre": "Juan Domingo Antonio Rocchia",
+     "club": "FCO"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 11096,
+     "nombre": "José Jorge González",
+     "club": "ROS"
+    },
+    {
+     "pid": 13383,
+     "nombre": "Jorge Mario Olguin",
+     "club": "SLO"
+    },
+    {
+     "pid": 13960,
+     "nombre": "Vicente Alberto Pernia",
+     "club": "BOC"
+    },
+    {
+     "pid": 14612,
+     "nombre": "Juan Domingo Antonio Rocchia",
+     "club": "FCO"
+    },
+    {
+     "pid": 13739,
+     "nombre": "Ricardo Pavoni",
+     "club": "IND"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 2074,
+     "nombre": "Mario Alberto Kempes",
+     "club": "ROS"
+    },
+    {
+     "pid": 2075,
+     "nombre": "Héctor Scotta",
+     "club": "SLO"
+    },
+    {
+     "pid": 8403,
+     "nombre": "Roberto Cecilio Raúl Cabral",
+     "club": "ROS"
+    },
+    {
+     "pid": 10642,
+     "nombre": "Carlos María García Cambon",
+     "club": "BOC"
+    },
+    {
+     "pid": 13069,
+     "nombre": "Carlos Morete",
+     "club": "RIV"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 2069,
+     "nombre": "Daniel Alberto Passarella",
+     "club": "RIV"
+    },
+    {
+     "pid": 10086,
+     "nombre": "Oscar Fachetti",
+     "club": "TAL"
+    },
+    {
+     "pid": 11466,
+     "nombre": "Domingo Iellamo",
+     "club": "FCO"
+    },
+    {
+     "pid": 14221,
+     "nombre": "Miguel Ángel Puppo",
+     "club": "VEL"
+    },
+    {
+     "pid": 14274,
+     "nombre": "Oscar Rogelio Quiroga",
+     "club": "TAL"
+    }
+   ]
+  },
+  "1975": {
+   "STR": [
+    {
+     "pid": 2074,
+     "nombre": "Mario Alberto Kempes",
+     "club": "ROS"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 2068,
+     "nombre": "Roberto Perfumo",
+     "club": "RIV"
+    },
+    {
+     "pid": 9137,
+     "nombre": "Pablo Agustín Comelles",
+     "club": "RIV"
+    },
+    {
+     "pid": 10491,
+     "nombre": "Franco Frassoldatti",
+     "club": "EST"
+    },
+    {
+     "pid": 15710,
+     "nombre": "Daniel José Tagliani",
+     "club": "VEL"
+    },
+    {
+     "pid": 13560,
+     "nombre": "Rubén Oscar Pagnanini",
+     "club": "EST"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2072,
+     "nombre": "Norberto Alonso",
+     "club": "RIV"
+    },
+    {
+     "pid": 2073,
+     "nombre": "Miguel Ángel Brindisi",
+     "club": "HUR"
+    },
+    {
+     "pid": 12043,
+     "nombre": "Juan José López",
+     "club": "RIV"
+    },
+    {
+     "pid": 14159,
+     "nombre": "Osvaldo Rubén Potente",
+     "club": "BOC"
+    },
+    {
+     "pid": 12405,
+     "nombre": "Víctor Marchetti",
+     "club": "UNI"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 2074,
+     "nombre": "Mario Alberto Kempes",
+     "club": "ROS"
+    },
+    {
+     "pid": 2075,
+     "nombre": "Héctor Scotta",
+     "club": "SLO"
+    },
+    {
+     "pid": 11423,
+     "nombre": "René Houseman",
+     "club": "HUR"
+    },
+    {
+     "pid": 13069,
+     "nombre": "Carlos Morete",
+     "club": "RIV"
+    },
+    {
+     "pid": 10579,
+     "nombre": "Rubén Galletti",
+     "club": "EST"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8081,
+     "nombre": "Mariano Biondi",
+     "club": "TEM"
+    },
+    {
+     "pid": 8394,
+     "nombre": "Hugo Luis Cabezas",
+     "club": "EST"
+    },
+    {
+     "pid": 14769,
+     "nombre": "Percy Rojas",
+     "club": "IND"
+    },
+    {
+     "pid": 15100,
+     "nombre": "Jorge Sanabria",
+     "club": "HUR"
+    },
+    {
+     "pid": 12282,
+     "nombre": "Anastasio Malaquin",
+     "club": "VEL"
+    }
+   ]
+  },
+  "1976": {
+   "ROY": [
+    {
+     "pid": 9227,
+     "nombre": "Pedro Alberto Coronel",
+     "club": "STE"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 9002,
+     "nombre": "Abelardo Cheves",
+     "club": "HUR"
+    },
+    {
+     "pid": 10096,
+     "nombre": "Julio César Falcioni",
+     "club": "VEL"
+    },
+    {
+     "pid": 12275,
+     "nombre": "Walter José Mainonis",
+     "club": "QUI"
+    },
+    {
+     "pid": 12867,
+     "nombre": "Horacio Antonio Milozzi",
+     "club": "QUI"
+    },
+    {
+     "pid": 9227,
+     "nombre": "Pedro Alberto Coronel",
+     "club": "STE"
+    }
+   ]
+  },
+  "1977": {
+   "MIP": [
+    {
+     "pid": 7560,
+     "nombre": "Roque Avallay",
+     "club": "CHA"
+    }
+   ],
+   "MID": [
+    {
+     "pid": 11780,
+     "nombre": "Pedro Larraquy",
+     "club": "VEL"
+    }
+   ],
+   "FB": [
+    {
+     "pid": 11096,
+     "nombre": "José Jorge González",
+     "club": "ROS"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 2069,
+     "nombre": "Daniel Alberto Passarella",
+     "club": "RIV"
+    },
+    {
+     "pid": 15955,
+     "nombre": "Enzo Trossero",
+     "club": "IND"
+    },
+    {
+     "pid": 16082,
+     "nombre": "José Daniel Van Tuyne",
+     "club": "ROS"
+    },
+    {
+     "pid": 16339,
+     "nombre": "Hugo Eduardo Villaverde",
+     "club": "IND"
+    },
+    {
+     "pid": 11096,
+     "nombre": "José Jorge González",
+     "club": "ROS"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2076,
+     "nombre": "Ricardo Bochini",
+     "club": "IND"
+    },
+    {
+     "pid": 7173,
+     "nombre": "Roque Alfaro",
+     "club": "NOB"
+    },
+    {
+     "pid": 12043,
+     "nombre": "Juan José López",
+     "club": "RIV"
+    },
+    {
+     "pid": 12405,
+     "nombre": "Víctor Marchetti",
+     "club": "RIV"
+    },
+    {
+     "pid": 11780,
+     "nombre": "Pedro Larraquy",
+     "club": "VEL"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 8019,
+     "nombre": "Daniel Bertoni",
+     "club": "IND"
+    },
+    {
+     "pid": 11423,
+     "nombre": "René Houseman",
+     "club": "HUR"
+    },
+    {
+     "pid": 13504,
+     "nombre": "Norberto Outes",
+     "club": "IND"
+    },
+    {
+     "pid": 14606,
+     "nombre": "Sergio Apolo Robles",
+     "club": "NOB"
+    },
+    {
+     "pid": 12609,
+     "nombre": "Ernesto Mastrángelo",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7510,
+     "nombre": "Héctor Arrieta",
+     "club": "IND"
+    },
+    {
+     "pid": 7899,
+     "nombre": "Enrique Mario Belloni",
+     "club": "PLA"
+    },
+    {
+     "pid": 9400,
+     "nombre": "Alberto Oscar Curini",
+     "club": "ATL"
+    },
+    {
+     "pid": 14500,
+     "nombre": "Roberto Rigante",
+     "club": "IND"
+    },
+    {
+     "pid": 13373,
+     "nombre": "Lorenzo Ovidio Ojeda",
+     "club": "LAN"
+    }
+   ]
+  },
+  "1979": {
+   "TOTS-D": [
+    {
+     "pid": 2069,
+     "nombre": "Daniel Alberto Passarella",
+     "club": "RIV"
+    },
+    {
+     "pid": 9325,
+     "nombre": "Oscar Feliciano Craiyacich",
+     "club": "ROS"
+    },
+    {
+     "pid": 15239,
+     "nombre": "Eduardo Saporiti",
+     "club": "RIV"
+    },
+    {
+     "pid": 10334,
+     "nombre": "Ricardo Ernesto Fertonani",
+     "club": "COL"
+    },
+    {
+     "pid": 8618,
+     "nombre": "Pablo de las Mercedes Cardenas",
+     "club": "RAC"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 2080,
+     "nombre": "Antonio Alzamendi",
+     "club": "IND"
+    },
+    {
+     "pid": 13449,
+     "nombre": "Félix Orte",
+     "club": "ROS"
+    },
+    {
+     "pid": 15916,
+     "nombre": "Guillermo Trama",
+     "club": "ROS"
+    },
+    {
+     "pid": 10461,
+     "nombre": "Sergio Fortunato",
+     "club": "EST"
+    },
+    {
+     "pid": 11162,
+     "nombre": "Hugo Gottardi",
+     "club": "EST"
+    }
+   ]
+  },
+  "1980": {
+   "TOTS-D": [
+    {
+     "pid": 2069,
+     "nombre": "Daniel Alberto Passarella",
+     "club": "RIV"
+    },
+    {
+     "pid": 7839,
+     "nombre": "Edgardo Bauza",
+     "club": "ROS"
+    },
+    {
+     "pid": 9243,
+     "nombre": "Heriberto Luis Correa",
+     "club": "PLA"
+    },
+    {
+     "pid": 15735,
+     "nombre": "Alberto Tarantini",
+     "club": "RIV"
+    },
+    {
+     "pid": 9262,
+     "nombre": "Osvaldo Cortés",
+     "club": "PLA"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 824,
+     "nombre": "Diego Maradona",
+     "club": "ARG"
+    },
+    {
+     "pid": 2072,
+     "nombre": "Norberto Alonso",
+     "club": "RIV"
+    },
+    {
+     "pid": 11373,
+     "nombre": "Patricio José Hernandez",
+     "club": "EST"
+    },
+    {
+     "pid": 12043,
+     "nombre": "Juan José López",
+     "club": "RIV"
+    },
+    {
+     "pid": 14474,
+     "nombre": "Jorge Daniel Ribolzi",
+     "club": "BOC"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 6976,
+     "nombre": "Juan Alberto Acosta Silva",
+     "club": "NOB"
+    },
+    {
+     "pid": 7192,
+     "nombre": "Mario Gualberto Alles",
+     "club": "ARG"
+    },
+    {
+     "pid": 11812,
+     "nombre": "Pierino Lattuada",
+     "club": "UNI"
+    },
+    {
+     "pid": 15769,
+     "nombre": "Daniel Edgardo Omar Teglia",
+     "club": "ROS"
+    },
+    {
+     "pid": 2070,
+     "nombre": "Oscar Ruggeri",
+     "club": "BOC"
+    }
+   ]
+  },
+  "1981": {
+   "TOTS-A": [
+    {
+     "pid": 2080,
+     "nombre": "Antonio Alzamendi",
+     "club": "IND"
+    },
+    {
+     "pid": 8974,
+     "nombre": "Raúl de la Cruz Chaparro",
+     "club": "INS"
+    },
+    {
+     "pid": 11612,
+     "nombre": "Miguel Ángel Juárez",
+     "club": "FCO"
+    },
+    {
+     "pid": 11472,
+     "nombre": "José Raúl Iglesias",
+     "club": "SAR"
+    },
+    {
+     "pid": 2073,
+     "nombre": "Miguel Ángel Brindisi",
+     "club": "BOC"
+    }
+   ]
+  },
+  "1982": {
+   "MIP": [
+    {
+     "pid": 10756,
+     "nombre": "Roberto Gasparini",
+     "club": "CAR"
+    }
+   ],
+   "N10": [
+    {
+     "pid": 10756,
+     "nombre": "Roberto Gasparini",
+     "club": "CAR"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 8288,
+     "nombre": "José Luis Brown",
+     "club": "EST"
+    },
+    {
+     "pid": 11378,
+     "nombre": "Abel Herrera",
+     "club": "EST"
+    },
+    {
+     "pid": 15955,
+     "nombre": "Enzo Trossero",
+     "club": "IND"
+    },
+    {
+     "pid": 16339,
+     "nombre": "Hugo Eduardo Villaverde",
+     "club": "IND"
+    },
+    {
+     "pid": 9393,
+     "nombre": "Héctor Cúper",
+     "club": "FCO"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 814,
+     "nombre": "Jorge Burruchaga",
+     "club": "IND"
+    },
+    {
+     "pid": 10756,
+     "nombre": "Roberto Gasparini",
+     "club": "CAR"
+    },
+    {
+     "pid": 10942,
+     "nombre": "Ricardo Giusti",
+     "club": "IND"
+    },
+    {
+     "pid": 14994,
+     "nombre": "Miguel Ángel Russo",
+     "club": "EST"
+    },
+    {
+     "pid": 14363,
+     "nombre": "Víctor Ramos",
+     "club": "NOB"
+    }
+   ]
+  },
+  "1983": {
+   "TOTS-D": [
+    {
+     "pid": 7023,
+     "nombre": "Oscar Agonil",
+     "club": "FCO"
+    },
+    {
+     "pid": 9064,
+     "nombre": "Néstor Clausen",
+     "club": "IND"
+    },
+    {
+     "pid": 9393,
+     "nombre": "Héctor Cúper",
+     "club": "FCO"
+    },
+    {
+     "pid": 16339,
+     "nombre": "Hugo Eduardo Villaverde",
+     "club": "IND"
+    },
+    {
+     "pid": 10680,
+     "nombre": "Jorge Alberto García",
+     "club": "RIV"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2072,
+     "nombre": "Norberto Alonso",
+     "club": "VEL"
+    },
+    {
+     "pid": 2076,
+     "nombre": "Ricardo Bochini",
+     "club": "IND"
+    },
+    {
+     "pid": 11501,
+     "nombre": "Rubén Darío Insúa",
+     "club": "SLO"
+    },
+    {
+     "pid": 12385,
+     "nombre": "Claudio Marangoni",
+     "club": "IND"
+    },
+    {
+     "pid": 10756,
+     "nombre": "Roberto Gasparini",
+     "club": "CAR"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 2077,
+     "nombre": "Enzo Francescoli",
+     "club": "RIV"
+    },
+    {
+     "pid": 7152,
+     "nombre": "Marcelo Alberto Aldape",
+     "club": "TEM"
+    },
+    {
+     "pid": 8038,
+     "nombre": "Osvaldo René Biain",
+     "club": "SLO"
+    },
+    {
+     "pid": 13302,
+     "nombre": "Hugo Mario Noremberg",
+     "club": "FCO"
+    },
+    {
+     "pid": 11407,
+     "nombre": "Jorge Nicolás Higuain",
+     "club": "SLO"
+    }
+   ]
+  },
+  "1984": {
+   "ROY": [
+    {
+     "pid": 16435,
+     "nombre": "Gustavo Adrián Yalve",
+     "club": "CHA"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 11424,
+     "nombre": "Ángel Guillermo Hoyos",
+     "club": "TAL"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2077,
+     "nombre": "Enzo Francescoli",
+     "club": "RIV"
+    },
+    {
+     "pid": 2083,
+     "nombre": "Sergio Batista",
+     "club": "ARG"
+    },
+    {
+     "pid": 10756,
+     "nombre": "Roberto Gasparini",
+     "club": "CAR"
+    },
+    {
+     "pid": 14127,
+     "nombre": "José Daniel Ponce",
+     "club": "EST"
+    },
+    {
+     "pid": 7503,
+     "nombre": "Carlos Alberto Arregui",
+     "club": "FCO"
+    }
+   ]
+  },
+  "1985": {
+   "ROY": [
+    {
+     "pid": 9329,
+     "nombre": "Victor Hugo Crema",
+     "club": "ERC"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2077,
+     "nombre": "Enzo Francescoli",
+     "club": "RIV"
+    },
+    {
+     "pid": 2083,
+     "nombre": "Sergio Batista",
+     "club": "ARG"
+    },
+    {
+     "pid": 16253,
+     "nombre": "Mario Hernán Videla",
+     "club": "ARG"
+    },
+    {
+     "pid": 13085,
+     "nombre": "Claudio Morresi",
+     "club": "HUR"
+    },
+    {
+     "pid": 10366,
+     "nombre": "Mario Finarolli",
+     "club": "TEM"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 7326,
+     "nombre": "Luis Amuchástegui",
+     "club": "RIV"
+    },
+    {
+     "pid": 9132,
+     "nombre": "Jorge Alberto Comas",
+     "club": "VEL"
+    },
+    {
+     "pid": 11472,
+     "nombre": "José Raúl Iglesias",
+     "club": "EST"
+    },
+    {
+     "pid": 13694,
+     "nombre": "Pedro Pablo Pasculli",
+     "club": "ARG"
+    },
+    {
+     "pid": 7208,
+     "nombre": "Sergio Almirón",
+     "club": "NOB"
+    }
+   ]
+  },
+  "1986": {
+   "MIP": [
+    {
+     "pid": 14036,
+     "nombre": "Daniel Guadalupe Pighin",
+     "club": "GIM"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 2070,
+     "nombre": "Oscar Ruggeri",
+     "club": "RIV"
+    },
+    {
+     "pid": 9433,
+     "nombre": "Norberto Horacio D'Angelo",
+     "club": "CDE"
+    },
+    {
+     "pid": 12982,
+     "nombre": "Alejandro Montenegro",
+     "club": "RIV"
+    },
+    {
+     "pid": 15811,
+     "nombre": "Jorge Theiler",
+     "club": "NOB"
+    },
+    {
+     "pid": 12191,
+     "nombre": "Luis Rogelio Luquez",
+     "club": "GIM"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2076,
+     "nombre": "Ricardo Bochini",
+     "club": "IND"
+    },
+    {
+     "pid": 10571,
+     "nombre": "Américo Gallego",
+     "club": "RIV"
+    },
+    {
+     "pid": 13085,
+     "nombre": "Claudio Morresi",
+     "club": "RIV"
+    },
+    {
+     "pid": 15729,
+     "nombre": "Carlos Daniel Tapia",
+     "club": "BOC"
+    },
+    {
+     "pid": 12561,
+     "nombre": "Gerardo Martino",
+     "club": "NOB"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 7332,
+     "nombre": "Daniel Fabio Andrada",
+     "club": "CDE"
+    },
+    {
+     "pid": 13450,
+     "nombre": "Norberto Ortega Sánchez",
+     "club": "SLO"
+    },
+    {
+     "pid": 15757,
+     "nombre": "Richard Edunio Tavares",
+     "club": "CAR"
+    },
+    {
+     "pid": 7822,
+     "nombre": "José Alberto Batista",
+     "club": "CDE"
+    },
+    {
+     "pid": 10196,
+     "nombre": "Gustavo Daniel Fernández",
+     "club": "GIM"
+    }
+   ]
+  },
+  "1987": {
+   "DPOY": [
+    {
+     "pid": 9393,
+     "nombre": "Héctor Cúper",
+     "club": "FCO"
+    }
+   ],
+   "CB": [
+    {
+     "pid": 9393,
+     "nombre": "Héctor Cúper",
+     "club": "FCO"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 2076,
+     "nombre": "Ricardo Bochini",
+     "club": "IND"
+    },
+    {
+     "pid": 9120,
+     "nombre": "Miguel Ángel Colombatti",
+     "club": "RAC"
+    },
+    {
+     "pid": 12561,
+     "nombre": "Gerardo Martino",
+     "club": "NOB"
+    },
+    {
+     "pid": 13600,
+     "nombre": "Omar Arnaldo Palma",
+     "club": "ROS"
+    },
+    {
+     "pid": 10110,
+     "nombre": "José Carlos Fantaguzzi",
+     "club": "FCO"
+    }
+   ],
+   "TOTS-A": [
+    {
+     "pid": 9132,
+     "nombre": "Jorge Alberto Comas",
+     "club": "BOC"
+    },
+    {
+     "pid": 9689,
+     "nombre": "Gustavo Dezotti",
+     "club": "NOB"
+    },
+    {
+     "pid": 11167,
+     "nombre": "Alfredo Oscar Graciani",
+     "club": "BOC"
+    },
+    {
+     "pid": 13216,
+     "nombre": "Franco Enrique Navarro",
+     "club": "IND"
+    },
+    {
+     "pid": 9672,
+     "nombre": "Oscar Dertycia",
+     "club": "INS"
+    }
+   ]
+  },
+  "1988": {
+   "Golden Glove": [
+    {
+     "pid": 2063,
+     "nombre": "Ubaldo Fillol",
+     "club": "RAC"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 10663,
+     "nombre": "Claudio Omar García",
+     "club": "VEL"
+    }
+   ],
+   "WNG": [
+    {
+     "pid": 14689,
+     "nombre": "José Luis Rodríguez",
+     "club": "CDE"
+    }
+   ],
+   "FB": [
+    {
+     "pid": 7023,
+     "nombre": "Oscar Agonil",
+     "club": "FCO"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 12306,
+     "nombre": "Luis Enrique Malvarez",
+     "club": "SLO"
+    },
+    {
+     "pid": 13730,
+     "nombre": "Jorge Pautasso",
+     "club": "NOB"
+    },
+    {
+     "pid": 15811,
+     "nombre": "Jorge Theiler",
+     "club": "NOB"
+    },
+    {
+     "pid": 16465,
+     "nombre": "Claudio Hugo Zacarías",
+     "club": "SLO"
+    },
+    {
+     "pid": 7023,
+     "nombre": "Oscar Agonil",
+     "club": "FCO"
+    }
+   ],
+   "TOTS-M": [
+    {
+     "pid": 7173,
+     "nombre": "Roque Alfaro",
+     "club": "NOB"
+    },
+    {
+     "pid": 10937,
+     "nombre": "Blas Armando Giunta",
+     "club": "SLO"
+    },
+    {
+     "pid": 12561,
+     "nombre": "Gerardo Martino",
+     "club": "NOB"
+    },
+    {
+     "pid": 9767,
+     "nombre": "Jorge Manuel Díaz",
+     "club": "ROS"
+    },
+    {
+     "pid": 12824,
+     "nombre": "Juan José Meza",
+     "club": "VEL"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 2087,
+     "nombre": "Jorge Da Silva",
+     "club": "RIV"
+    },
+    {
+     "pid": 2089,
+     "nombre": "Rubén Paz",
+     "club": "RAC"
+    },
+    {
+     "pid": 9767,
+     "nombre": "Jorge Manuel Díaz",
+     "club": "ROS"
+    },
+    {
+     "pid": 10028,
+     "nombre": "Raúl José Espindola",
+     "club": "ARG"
+    },
+    {
+     "pid": 7463,
+     "nombre": "Carlos Alberto Argüeso",
+     "club": "ARM"
+    }
+   ]
+  },
+  "1989": {
+   "Golden Glove": [
+    {
+     "pid": 13078,
+     "nombre": "Gustavo Adolfo Moriconi",
+     "club": "GIM"
+    }
+   ],
+   "MIP": [
+    {
+     "pid": 11158,
+     "nombre": "Néstor Gorosito",
+     "club": "SLO"
+    }
+   ],
+   "TOTS-D": [
+    {
+     "pid": 2084,
+     "nombre": "Juan Simón",
+     "club": "BOC"
+    },
+    {
+     "pid": 13022,
+     "nombre": "Pedro Damián Monzon",
+     "club": "IND"
+    },
+    {
+     "pid": 14529,
+     "nombre": "Guillermo Daniel Ríos",
+     "club": "IND"
+    },
+    {
+     "pid": 16494,
+     "nombre": "Sergio Zanetti",
+     "club": "CDE"
+    },
+    {
+     "pid": 7822,
+     "nombre": "José Alberto Batista",
+     "club": "CDE"
+    }
+   ],
+   "All-Rookie": [
+    {
+     "pid": 8426,
+     "nombre": "Wilmar Cabrera",
+     "club": "MAN"
+    },
+    {
+     "pid": 14329,
+     "nombre": "Juan Carlos Ramírez",
+     "club": "EST"
+    },
+    {
+     "pid": 16120,
+     "nombre": "Antonio Humberto Vattimos",
+     "club": "TAL"
+    },
+    {
+     "pid": 16494,
+     "nombre": "Sergio Zanetti",
+     "club": "CDE"
+    },
+    {
+     "pid": 14950,
+     "nombre": "Rubén Martín Ruiz Díaz",
+     "club": "TAL"
+    }
+   ]
+  }
+ }
+}

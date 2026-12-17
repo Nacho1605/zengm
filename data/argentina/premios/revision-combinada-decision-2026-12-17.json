@@ -1,0 +1,350 @@
+{
+ "_nota": "Decisión del usuario sobre la segunda revisión combinada (17/12/2026; su mensaje tal cual en premios/listas/2026-12-17-38-decision-revision-combinada.txt). Por premio: 'cambia' = cambios de la revisión que acepta; 'cambia_dudas' = dudas en las que acepta al otro; 'mantiene' y 'mantiene_dudas' = los que rechaza (queda el suyo). Lo que no nombró, queda. MIP 1988: escribió el año en 'Mantenemos' y en 'Cambiamos' con la nota '(Claudio Omar García – no Roque Alfaro)': va la nota (a_mano). Equipos ideales y All-Rookie: libertad creativa con el tope de 2 del mismo club por selección.",
+ "MVP": {
+  "mantiene": [
+   1949,
+   1950,
+   1951,
+   1963,
+   1966,
+   1983,
+   1985
+  ],
+  "mantiene_dudas": [
+   1935,
+   1940,
+   1941,
+   1946,
+   1953,
+   1961,
+   1965,
+   1968,
+   1970,
+   1972,
+   1973,
+   1974,
+   1976,
+   1977,
+   1978,
+   1982,
+   1988
+  ],
+  "cambia": [
+   1954,
+   1956
+  ],
+  "cambia_dudas": []
+ },
+ "DPOY": {
+  "mantiene": [
+   1954,
+   1956,
+   1969,
+   1981,
+   1982
+  ],
+  "mantiene_dudas": [
+   1937,
+   1939,
+   1955,
+   1968,
+   1977,
+   1985
+  ],
+  "cambia": [
+   1971,
+   1987
+  ],
+  "cambia_dudas": []
+ },
+ "Golden Glove": {
+  "mantiene": [],
+  "mantiene_dudas": [
+   1936,
+   1939,
+   1966,
+   1982,
+   1986
+  ],
+  "cambia": [
+   1937,
+   1948,
+   1989
+  ],
+  "cambia_dudas": [
+   1955,
+   1965,
+   1988
+  ]
+ },
+ "Playmaker": {
+  "mantiene": [
+   1977,
+   1978,
+   1979,
+   1980,
+   1981,
+   1983,
+   1989
+  ],
+  "mantiene_dudas": [],
+  "cambia": [],
+  "cambia_dudas": []
+ },
+ "FMVP": {
+  "mantiene": [
+   1949,
+   1950,
+   1966
+  ],
+  "mantiene_dudas": [],
+  "cambia": [],
+  "cambia_dudas": []
+ },
+ "ROY": {
+  "mantiene": [
+   1942,
+   1971,
+   1974,
+   1977
+  ],
+  "mantiene_dudas": [
+   1933,
+   1935,
+   1949,
+   1952,
+   1961,
+   1964,
+   1968,
+   1970,
+   1986,
+   1987,
+   1989
+  ],
+  "cambia": [
+   1959,
+   1962,
+   1967,
+   1984
+  ],
+  "cambia_dudas": [
+   1953,
+   1976,
+   1985
+  ]
+ },
+ "SUB": {
+  "todos": "mantiene"
+ },
+ "MIP": {
+  "mantiene": [
+   1932,
+   1939,
+   1940,
+   1941,
+   1944,
+   1960,
+   1962,
+   1963,
+   1967,
+   1969,
+   1974,
+   1978,
+   1979,
+   1980,
+   1981
+  ],
+  "mantiene_dudas": [
+   1936,
+   1938,
+   1942,
+   1943,
+   1949,
+   1952,
+   1955,
+   1961,
+   1964,
+   1975,
+   1976,
+   1983
+  ],
+  "cambia": [
+   1935,
+   1948,
+   1950,
+   1951,
+   1953,
+   1956,
+   1968,
+   1971,
+   1973,
+   1977,
+   1982,
+   1984,
+   1986
+  ],
+  "cambia_dudas": [
+   1966,
+   1989
+  ]
+ },
+ "STR": {
+  "mantiene": [
+   1955,
+   1976,
+   1979,
+   1981
+  ],
+  "mantiene_dudas": [
+   1980
+  ],
+  "cambia": [
+   1975
+  ],
+  "cambia_dudas": []
+ },
+ "WNG": {
+  "mantiene": [
+   1932,
+   1945,
+   1952,
+   1976,
+   1979,
+   1983
+  ],
+  "mantiene_dudas": [
+   1947,
+   1950,
+   1965,
+   1973,
+   1978,
+   1984,
+   1985,
+   1986
+  ],
+  "cambia": [
+   1935,
+   1960,
+   1988
+  ],
+  "cambia_dudas": []
+ },
+ "N10": {
+  "mantiene": [
+   1949,
+   1950,
+   1967,
+   1989
+  ],
+  "mantiene_dudas": [
+   1941,
+   1953,
+   1969,
+   1973,
+   1985
+  ],
+  "cambia": [
+   1962
+  ],
+  "cambia_dudas": [
+   1956,
+   1982
+  ]
+ },
+ "MID": {
+  "mantiene": [
+   1968,
+   1975,
+   1984
+  ],
+  "mantiene_dudas": [
+   1943,
+   1946,
+   1949,
+   1950,
+   1966,
+   1967,
+   1970,
+   1974,
+   1980,
+   1983,
+   1985
+  ],
+  "cambia": [
+   1931,
+   1961,
+   1969
+  ],
+  "cambia_dudas": [
+   1952,
+   1957,
+   1977
+  ]
+ },
+ "FB": {
+  "mantiene": [
+   1969,
+   1983
+  ],
+  "mantiene_dudas": [
+   1968,
+   1975,
+   1976,
+   1978,
+   1979,
+   1981,
+   1984,
+   1986
+  ],
+  "cambia": [
+   1977
+  ],
+  "cambia_dudas": [
+   1970,
+   1972,
+   1973,
+   1974,
+   1988
+  ]
+ },
+ "CB": {
+  "mantiene": [
+   1957,
+   1969,
+   1970,
+   1971
+  ],
+  "mantiene_dudas": [
+   1946,
+   1948,
+   1955,
+   1966,
+   1972,
+   1980,
+   1981,
+   1988
+  ],
+  "cambia": [
+   1987
+  ],
+  "cambia_dudas": [
+   1933,
+   1939,
+   1943,
+   1947,
+   1953,
+   1965,
+   1974
+  ]
+ },
+ "a_mano": [
+  {
+   "premio": "MIP",
+   "anio": 1988,
+   "nombre": "Claudio Omar García"
+  }
+ ],
+ "equipos": {
+  "tope_por_club": 2
+ }
+}
