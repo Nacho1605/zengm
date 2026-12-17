@@ -1336,9 +1336,13 @@ dijo el usuario) en `historicos/tragedias.json`; `trayectoria.ts` le pone a
 cada uno el evento en su año de muerte (diedYear), sin club (murieron fuera
 de la liga: Mouriño en Green Cross de Chile) y con el retiro como estaba (un
 año antes). Probado sobre el intermedio de la v3.7.3.8: 2 eventos nuevos;
-el resto del archivo igual salvo la numeración de los eventos. Duda
-pendiente: Orte tiene muerte 1988 en la ficha (lista del 10/12) y el relato
-dice 19 de noviembre de 1989. Sin cambio: lo decide el usuario.
+el resto del archivo igual salvo la numeración de los eventos. Orte
+tenía muerte 1988 en la ficha (lista del 10/12) y el relato dice 19 de
+noviembre de 1989; el usuario: "La muerte de Orte pasa a 1989" (lista
+`retirados/listas/2026-12-17.txt`, escrita por Claude). Después, los textos
+acortados a una frase, como los del juego (el usuario: "similar al de las
+que vienen predeterminadas en el juego – si es necesario, eliminar detalles
+o acortar la redacción"); siguen en español.
 
 **16/12/2026 (sigue): v3.7.3.8, MIP 1988 a Juan Manuel Ramos.**
 Con el borrador v.3.7.3.7.1, Carlos Alberto García (GIM 1988-1989, el de la
