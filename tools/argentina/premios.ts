@@ -255,6 +255,9 @@ const conPartidos = (partidos: number) => {
 export const PREMIOS = conPartidos(PARTIDOS_TEMPORADA);
 // La copia de la gala que guarda la entrada de premios de cada temporada
 // anterior a 2026 (premios-a-mano.ts; la lee el visualizador del usuario para
-// sus carreras de premios): con los umbrales de 43, como hasta la v3.7.3.10,
-// así la historia no cambia
+// sus carreras de premios). Desde el 17/12/2026 (el usuario: "Las temporadas
+// viejas deberían tener las fórmulas correspondientes a la cantidad de
+// partidos que se disputaron en cada año"), con los umbrales de los partidos
+// de ese año; en la v3.7.4, con los de 43 (PREMIOS_HISTORIA)
+export const premiosConPartidos = (partidos: number) => conPartidos(partidos);
 export const PREMIOS_HISTORIA = conPartidos(PARTIDOS_CALIBRACION);

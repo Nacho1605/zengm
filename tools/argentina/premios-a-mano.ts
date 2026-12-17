@@ -27,7 +27,7 @@
 // con "un jugador repetido" en cada equipo ideal).
 import { readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
-import { PREMIOS_HISTORIA } from "./premios.ts";
+import { premiosConPartidos } from "./premios.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -78,6 +78,27 @@ for (const p of L.players) {
 const tidDe = new Map<string, number>(L.teams.map((t: any) => [t.abbrev, t.tid]));
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 const GALA: any[] = ga.awards;
+// Partidos de cada temporada vieja: los del club que más jugó (temporada
+// regular), para las fórmulas que se guardan en la página de la temporada
+const partidosDelAnio = new Map<number, number>();
+for (const t of L.teams) {
+	for (const r of t.seasons ?? []) {
+		if ((r.gp ?? 0) > (partidosDelAnio.get(r.season) ?? 0)) {
+			partidosDelAnio.set(r.season, r.gp);
+		}
+	}
+}
+const galasPorAnio = new Map<number, any[]>();
+const galaDelAnio = (s: number) => {
+	const n = partidosDelAnio.get(s);
+	if (!n) {
+		throw new Error(`${s}: sin partidos en las tablas para las fórmulas de los premios`);
+	}
+	if (!galasPorAnio.has(s)) {
+		galasPorAnio.set(s, premiosConPartidos(n));
+	}
+	return galasPorAnio.get(s)!;
+};
 const galaDe = (premio: string) =>
 	GALA.find((a) => norm(cortoInterno(a.shortName)) === norm(cortoInterno(premio)) || norm(a.name) === norm(premio));
 const clubesEn = (p: any, s: number) =>
@@ -217,11 +238,15 @@ for (const s of temporadas) {
 		}
 		// En la página de la temporada, si la tiene (titulos.ts)
 		if (entradaLiga) {
-			// Fórmulas con los umbrales de 43 partidos (desde la v3.7.4, la gala
-			// del juego es para 32: premios.ts, PREMIOS_HISTORIA)
-			const historia = PREMIOS_HISTORIA[GALA.indexOf(gala)];
+			// Fórmulas con los umbrales de los partidos de ese año (desde el
+			// 17/12/2026, el usuario: "Si en la temporada hubo 30 partidos, se
+			// hará la fórmula para 30"): los del club que más jugó ese año (la
+			// temporada regular entera; en los años con Metropolitano y Nacional
+			// los del interior jugaron menos). En la v3.7.4, los de 43
+			// (PREMIOS_HISTORIA); desde la v3.7.4 la gala del juego es para 32
+			const historia = galaDelAnio(s)[GALA.indexOf(gala)];
 			if (!historia || historia.name !== gala.name) {
-				throw new Error(`${gala.name}: no está en el mismo lugar de PREMIOS_HISTORIA`);
+				throw new Error(`${gala.name}: no está en el mismo lugar de la gala de ${s}`);
 			}
 			const { group, winner, ...ajustes } = {
 				...gala,

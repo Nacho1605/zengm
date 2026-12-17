@@ -1325,6 +1325,19 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**17/12/2026 (sigue): fórmulas de premios de cada temporada vieja con sus
+partidos (sin versión nueva; entra con el próximo "armá").** El usuario:
+"Las temporadas viejas deberían tener las fórmulas correspondientes a la
+cantidad de partidos que se disputaron en cada año... Si en la temporada
+hubo 30 partidos, se hará la fórmula para 30". `premios-a-mano.ts` guarda en
+la página de cada temporada de 1931-1989 la gala con los umbrales de los
+partidos del club que más jugó ese año (`premiosConPartidos` en
+`premios.ts`; 1985: 10, la mayoría 8; 1975: 61, el interior 16). La gala
+del juego sigue para 32. Pidió también "recalcular los ganadores de todos
+los premios 1931-1989": pendiente de su respuesta (los ganadores son sus
+listas con las revisiones que aceptó, no salen de las fórmulas; la pregunta:
+mostrarle primero los cambios o reemplazarlos directamente).
+
 **17/12/2026 (sigue): v3.7.4, Estrellas por capitanes, divisiones de
 1967-2025 y 32 partidos.** El usuario mandó cinco puntos (con capturas): (1)
 pasar a 2027 con los dos ascendidos (GOD y MAD o COL; ERC y ALD a la agencia
