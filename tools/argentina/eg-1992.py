@@ -157,6 +157,11 @@ def jugaron(p, club, problemas, donde):
         if texto == "Sin dato (página cortada).":  # la captura no llega a la nota (Ferro, fecha 6): juega entero
             avisos_cambio.append(f"{donde} {club}: ({marca}) {sale['jugador']}, nota cortada en la captura; se toma el partido entero")
             continue
+        m = re.fullmatch(r"Se retiró lesionado a los (\d+)'\.", texto)
+        if m:  # salió sin reemplazo (Trobbiani, Talleres, fecha 9)
+            sale["hasta"] = int(m[1])
+            sale["sale"] = "lesionado"
+            continue
         m = RE_EXPULSION.fullmatch(texto)
         if m:
             sale["hasta"] = int(m[1])

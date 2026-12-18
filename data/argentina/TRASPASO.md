@@ -1358,6 +1358,17 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**18/12/2026 (sigue): 1991-92, fecha 9 del Apertura 1991 (sin
+Mandiyú-River).** Sexta tanda de capturas: 9 de los 10 partidos de la 9ª,
+los equipos de las fechas 8, 9 y 10 y los rankings después de la 8ª, la 9ª
+y la 10ª (el equipo de la 10ª queda en `ranking-apertura-1991.md` hasta que
+lleguen sus partidos). `eg-1992.py` lee ahora "Se retiró lesionado a los
+N'" (Trobbiani, Talleres: entró a los 45' y salió a los 47' sin
+reemplazo). Dos rayas en la captura tachan "Prátola (5), Trotta"
+(Estudiantes) y "(xxx) Reemplazado por" (Boca): van como están impresos.
+Control: 89 partidos, 0 problemas; rankings explicados salvo tres de la
+revista. Sin cruza ni armado.
+
 **18/12/2026 (sigue): 1991-92, fechas 7 y 8 del Apertura 1991.** Quinta
 tanda de capturas: las dos fechas enteras, el equipo de la 7ª y el ranking
 después de la 7ª (coincide en los 26). Grafías de la revista corregidas con
