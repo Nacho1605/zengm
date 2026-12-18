@@ -1,8 +1,8 @@
 # El Gráfico: Torneo Apertura 1991, 14ª fecha (27 y 28-11-1991). Capturas del
 # usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas ampliadas).
-# Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py. Falta un
-# partido (River-Estudiantes, o al revés: la segunda página llega hasta la
-# tercera columna) y el equipo de la fecha. Las páginas vienen cortadas
+# Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
+# Estudiantes-River (postergado) llegó aparte, en otra página del usuario;
+# falta el equipo de la fecha. Las páginas vienen cortadas
 # abajo: en algunos partidos falta la calificación.
 
 torneo: Apertura 1991
@@ -141,3 +141,19 @@ RAC suplentes: Bartero, Zaccanti, Marini, Jorge Manuel Díaz.
 RAC DT: Osvaldo Alberto Sosa.
 RAC (x) Reemplazado por Fleita (4) a los 60'.
 calificación: Malo
+
+## EST 2 - 2 RIV
+# De la página que el usuario mandó aparte (18/12/2026), "De la 14ª fecha".
+cancha: Independiente (local Estudiantes) | total: no fue suministrado
+goles EST: Aredes 68', Trotta 74'
+goles RIV: Berti 32', Silvani 34'
+EST: Yorno (5); Erbín (5), Iribarren (5), Trotta (6), Juan Carlos Ramírez (6); Balugano (5), Soto (4), Peinado (5), Aredes (6); Ponte (4) (x), Vera (5) (xx).
+EST suplentes: Merlo, Prátola, Pezoa.
+EST DT: Eduardo Raúl Flores.
+EST (x) Reemplazado por Vilallonga (6) a los 55'.
+EST (xx) Reemplazado por Leeb (-) a los 79'.
+RIV: Miguel (6); Fabián Armando Basualdo (5), Higuaín (5), Astrada (5), Gordillo (5); Hernán Edgardo Díaz (7), Zapata (5), Berti (5); Medina Bello (4), Ramón Angel Díaz (5), Silvani (6).
+RIV suplentes: Burella, Garay, Clérico, Lavallén, Spontón.
+RIV DT: Daniel Alberto Passarella.
+detalle: a los 68', Miguel le detuvo un penal a Trotta. River ya era campeón.
+calificación: Discreto | campo: bueno | juez: Lamolina (5)

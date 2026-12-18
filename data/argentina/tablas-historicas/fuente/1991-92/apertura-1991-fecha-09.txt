@@ -1,8 +1,8 @@
 # El Gráfico: Torneo Apertura 1991, 9ª fecha (25, 26 y 27-10-1991). Capturas
 # del usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas
 # ampliadas). Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
-# Falta un partido (Mandiyú-River: la segunda página llega hasta la tercera
-# columna). Las páginas vienen cortadas abajo: en varios partidos faltan la
+# Mandiyú-River (postergado, jugado el 5-12-1991) llegó aparte, en otra
+# página del usuario. Las páginas vienen cortadas abajo: en varios partidos faltan la
 # calificación o el juez; el de BEL-TAL sale del equipo de la fecha
 # (Loustau 8).
 
@@ -152,6 +152,24 @@ HUR suplentes: Wirtz, Maciel, Amodeo, De Felippe.
 HUR DT: Carlos Alberto Babington.
 HUR (x) Expulsado a los 22' por agresión.
 HUR (xx) Reemplazado por Guillermo Domingo Alonso (5) a los 61'.
+
+## MAN 0 - 0 RIV
+# De la página que el usuario mandó aparte (18/12/2026), "De la 9ª fecha".
+# La figura: Comizzo (7).
+jugado: 05/12/1991 | cancha: Huracán, Corrientes | total: ₳ 821.625.000
+MAN: Rocco (6); Pedro Daniel Barrios (6); Pablo Sixto Suárez (6), Vattimos (5), Luis Neri Caballero (5), Míguez (6); Perdomo (5) (x), Restelli (6), Alvarenga (7); Félix Ricardo Torres (5), Alfredo Damián Mendoza (5).
+# Suplente de Mandiyú: "Yanzon" en la revista.
+MAN suplentes: Medrán, César Javier Vega, Elio Rodríguez, Yanzón.
+MAN DT: Oscar López.
+# "Jorge Carlos Alberto Domínguez" en la revista (en las otras fechas, "Jorge Alberto Carlos").
+MAN (x) Reemplazado por Jorge Alberto Carlos Domínguez (-) a los 74'.
+RIV: Comizzo (7); Fabián Armando Basualdo (6), Higuaín (6), Guillermo Daniel Rivarola (6), Carlos Alberto Enrique (5); Toresani (6), Claut (5), Hernán Edgardo Díaz (5), Berti (5) (x); Medina Bello (5) (xx), Ramón Angel Díaz (5).
+RIV suplentes: José Miguel, Gordillo, Zapata.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Reemplazado por Silvani (6) a los 54'.
+RIV (xx) Reemplazado por Lavallén (-) a los 87'.
+detalle: a los 57' Crespi anuló un gol de Silvani (la revista: "por una mano que no existió").
+calificación: Mediocre | campo: muy pesado | juez: Crespi (5)
 
 ## Equipo de la fecha
 Islas (7) IND; Zaccanti (7) RAC, Bustos (7) CDE, Ruggeri (7) VEL, Del Pino (6) BEL; Heredia (7) BEL, Quiroz (7) HUR, J. H. Basualdo (7) RAC, Dalla Libera (8) PLA; A. F. Acosta (8) SLO, Ibáñez (9) IND.

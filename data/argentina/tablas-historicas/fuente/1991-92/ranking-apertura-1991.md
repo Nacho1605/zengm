@@ -245,3 +245,69 @@ de antes); Mac Allister 6,00 (12) después de la 12ª (después de la 11ª y
 de la 13ª coincide); Heredia (Belgrano), 2 puntos menos desde la 10ª (sus
 puntajes de la 10ª, 11ª y 12ª, 7, 6 y 6, leídos ampliados); Primo 6,44 (9)
 después de la 15ª (lo transcripto da 6,40 en 10: un 6 de más o de menos).
+
+## Después de la 16ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,62 (14) | ISLAS (Independ.) 6,40 (15) | PUMPIDO (Unión) 6,31 (16) |
+| Defensor | CRAVIOTTO (Indepen.) 6,00 (16) | BOGGIO (R. Central) 5,88 (16) | BATISTA (Español) 5,86 (14) |
+| Defensor | HIGUAIN (River) 6,25 (13) | CACERES (Argentinos) 6,13 (15) | RIVAROLA (Talleres) 6,07 (14) |
+| Defensor | VAZQUEZ (Ferro) 6,40 (15) | RUGGERI (Vélez) 6,31 (16) | ORELLANO (Platense) 5,80 (15) |
+| Defensor | MAC ALLISTER (Arg.) 6,06 (16) | VAZQUEZ (Talleres) 5,88 (16) | UBEDA (R. Central) 5,81 (16) |
+| Volante | RIVADERO (Talleres) 5,94 (16) | HEREDIA (Belgrano) 5,88 (16) | IVANOVIC (Vélez) 5,64 (11) |
+| Volante | PRIMO (Belgrano) 6,38 (10) | GIUNTA (Boca) 6,20 (15) | GANCEDO (Argentinos) 6,13 (16) |
+| Volante | CARRANZA (Racing) 6,19 (16) | ORTEGA SANCHEZ (Vélez) 5,83 (12) | ODRIOZOLA (Gimnasia) 5,81 (16) |
+| Volante | BORRELLI (River) 6,09 (11) | BISCONTI (R. Central) 5,81 (16) | LATORRE (Boca) 5,77 (13) |
+| Delantero | R. A. DIAZ (River) 6,36 (15) | SATURNO (Huracán) 6,06 (16) | MANNARINO (Gimn.) 5,87 (15) |
+| Delantero | IBAÑEZ (Indep.) 6,09 (11) | GONZALEZ (Vélez) 6,00 (16) | RODRIGUEZ (Español) 5,87 (15) |
+
+Después de la 17ª fecha: el equipo y el ranking no están en las capturas.
+
+## Después de la 18ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,56 (16) | ISLAS (Independ.) 6,41 (17) | PUMPIDO (Unión) 6,33 (18) |
+| Defensor | CRAVIOTTO (Indepen.) 5,89 (18) | J. A. BATISTA (Español) 5,87 (15) | PEREYRA (Platense) 5,87 (15) |
+| Defensor | GAMBOA (Newell's) 6,36 (11) | S. F. VAZQUEZ (Ferro) 6,31 (16) | HIGUAIN (River) 6,21 (14) |
+| Defensor | RUGGERI (Vélez) 6,22 (18) | ORELLANO (Platense) 5,76 (17) | COLOCCINI (Talleres) 5,75 (12) |
+| Defensor | MAC ALLISTER (Arg.) 6,11 (18) | UBEDA (R. Central) 5,89 (18) | E. VAZQUEZ (Talleres) 5,83 (18) |
+| Volante | RIVADERO (Talleres) 5,94 (17) | PERALTA (Español) 5,93 (15) | HEREDIA (Belgrano) 5,72 (18) |
+| Volante | PRIMO (Belgrano) 6,17 (12) | GIUNTA (Boca) 6,13 (16) | GANCEDO (Argentinos) 6,06 (18) |
+| Volante | ALVARENGA (Mandiyú) 6,36 (11) | BORRELLI (River) 6,09 (11) | ODRIOZOLA (Gimnasia) 5,89 (18) |
+| Volante | CARRANZA (Racing) 6,22 (18) | BISCONTI (R. Central) 5,89 (16) | R. W. PAZ (Racing) 5,86 (14) |
+| Delantero | R. A. DIAZ (River) 6,27 (15) | SATURNO (Huracán) 5,94 (18) | E. F. GONZALEZ (Vélez) 5,94 (17) |
+| Delantero | J. L. RODRIGUEZ (Esp.) 6,06 (17) | GARECA (Vélez) 5,82 (11) | GUERRA (Gimnasia) 5,82 (17) |
+
+## Después de la 19ª fecha (final)
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,56 (16) | ISLAS (Independ.) 6,44 (18) | PUMPIDO (Unión) 6,32 (19) |
+| Defensor | F. A. BASUALDO (River) 5,92 (12) | CRAVIOTTO (Indepen.) 5,89 (19) | O. J. PEREYRA (Talleres) 5,88 (16) |
+| Defensor | GAMBOA (Newell's) 6,33 (12) | S. F. VAZQUEZ (Ferro) 6,29 (17) | HIGUAIN (River) 6,13 (15) |
+| Defensor | RUGGERI (Vélez) 6,22 (18) | ORELLANO (Platense) 5,83 (18) | COLOCCINI (Talleres) 5,75 (12) |
+| Defensor | MAC ALLISTER (Arg.) 6,16 (19) | UBEDA (R. Central) 5,84 (19) | GORDILLO (River) 5,83 (12) |
+| Volante | RIVADERO (Talleres) 6,06 (18) | PERALTA (Español) 6,00 (16) | H. E. DIAZ (River) 5,69 (13) |
+| Volante | QUIROZ (Huracán) 6,30 (13) | GIUNTA (Boca) 6,13 (16) | PRIMO (Belgrano) 6,08 (13) |
+| Volante | ALVARENGA (Mandiyú) 6,30 (12) | R. W. PAZ (Racing) 5,87 (15) | BISCONTI (R. Central) 5,84 (19) |
+| Volante | CARRANZA (Racing) 6,21 (19) | ODRIOZOLA (Gimnasia) 5,84 (19) | ORTEGA SANCHEZ (Vélez) 5,73 (15) |
+| Delantero | SATURNO (Huracán) 6,06 (19) | E. F. GONZALEZ (Vélez) 5,94 (18) | GUERRA (Gimnasia) 5,83 (18) |
+| Delantero | R. A. DIAZ (River) 6,29 (17) | J. L. RODRIGUEZ (Español) 6,00 (18) | IBAÑEZ (Independiente) 5,93 (14) |
+
+Control contra lo transcripto (después de la 16ª, 18ª y 19ª): 27, 23 y 24
+de 33 iguales. Explicadas: R. A. Díaz con Hernán Díaz (River, mismo
+apellido); Bisconti (16) después de la 18ª, cantidad mal impresa con el
+promedio igual; Quiroz y Saturno después de la 19ª, centésimos (82/13 =
+6,307 y 115/19 = 6,052); Pereyra "(Platense)" después de la 18ª es O. J.
+Pereyra, de Talleres. De la revista: Comizzo 6,62 (14) después de la 16ª
+(no es un promedio posible en 14 partidos; después de la 18ª coincide);
+Higuaín, un partido menos después de la 16ª y la 18ª (después de la 19ª
+coincide); Heredia, los mismos 2 puntos menos de antes; Primo, un partido
+menos, como antes; Gancedo, como antes; Rivadero, la revista no le sumó el
+7 de la 18ª (Talleres-Estudiantes: después de la 18ª, 101 en 17; después
+de la 19ª, 109 en 18; el equipo de la 19ª le pone 7 y en su partido tiene
+8); Ruggeri, la revista no le sumó el 5 de la 19ª; Alvarenga y Gareca, un
+punto de diferencia (sus puntajes de las fechas 9, 16, 17, 18 y 19, leídos
+ampliados); O. J. Pereyra, la revista le cuenta un partido más (un 6).

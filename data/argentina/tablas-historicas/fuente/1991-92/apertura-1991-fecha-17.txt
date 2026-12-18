@@ -1,0 +1,173 @@
+# El Gráfico: Torneo Apertura 1991, 17ª fecha (11 y 12/12/1991). Capturas
+# del usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas
+# ampliadas). Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
+# Las páginas vienen cortadas abajo: en algunos partidos falta la
+# calificación. No vinieron el equipo ni el ranking de esta fecha.
+
+torneo: Apertura 1991
+fecha: 17
+
+## MAN 3 - 0 QUI
+cancha: Huracán, Corrientes (local Mandiyú) | total: ₳ 37.300.000
+goles MAN: L. A. Ramos 44', L. A. Ramos 45', L. A. Ramos 82' (cabeza)
+MAN: Rocco (7); Pedro Daniel Barrios (6); Pablo Sixto Suárez (6), Váttimos (6), Luis Neri Caballero (6), Míguez (7); Perdomo (6), Elio Rodríguez (5), Alvarenga (6) (x); Luis Alberto Ramos (8), Félix Ricardo Torres (5) (xx).
+MAN suplentes: Medrán, Vega, Juan Carlos Juárez.
+MAN DT: Oscar López.
+MAN (x) Reemplazado por Yanzón (-) a los 80'.
+MAN (xx) Reemplazado por Orta (-) a los 72'.
+QUI: Silva (5); Grelak (4); Vivas (5), Tavares (5), Ingrao (5), Jorge Alberto Merlo (4) (x); Commisso (5), Alberto Cristian Rodríguez (6) (xx), Colombo (5), Decoud (5), Mir (5).
+QUI suplentes: Mulet, Escalante, Vanemerak, Di Diego.
+QUI DT: José Manuel Ramos Delgado.
+QUI (x) Reemplazado por Kalujerovich (5) a los 52'.
+QUI (xx) Expulsado a los 80' por juego brusco.
+
+## RIV 0 - 1 ARG
+cancha: River Plate | total: ₳ 2.727.250.000
+goles ARG: Cagna 60'
+RIV: Comizzo (6) (x); Fabián Armando Basualdo (5) (xx), Higuaín (6), Guillermo Daniel Rivarola (5), Carlos Alberto Enrique (4); Toresani (5), Zapata (5), Hernán Edgardo Díaz (5), Berti (5); Medina Bello (4), Silvani (5).
+RIV suplentes: Astrada, Lavallén, Spontón.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Reemplazado por Miguel (6) a los 69'.
+RIV (xx) Reemplazado por Gordillo (-) a los 75'.
+ARG: Goyén (6); Fernando Ariel Batista (5) (x), Cejas (5), Osvaldo Gregorio Rodríguez (5), Carlos Javier Mac Allister (6); Netto (5), Fernando Gabriel Cáceres (5), Gancedo (6), Cagna (7); Antonio Vidal González (4) (xx), Trapasso (5).
+ARG suplentes: César Roberto Mendoza, Walter Javier Paz, Mogrovejo.
+ARG DT: José Yudica.
+ARG (x) Reemplazado por Juan Andrés Gómez (-) a los 77'.
+ARG (xx) Reemplazado por Ramallo (-) a los 87'.
+calificación: Discreto
+
+## EST 1 - 0 BOC
+cancha: Estudiantes, La Plata | total: ₳ 793.585.000
+# El gol de Trotta, de tiro libre.
+goles EST: Trotta 84'
+EST: Yorno (6); Erbín (5), Iribarren (6), Trotta (6), Juan Carlos Ramírez (6); Peinado (5), Soto (5), Aredes (5), Jorge Alberto Ortega (6) (x); Ponte (5) (xx), Freddy Osmar Vera (6).
+EST suplentes: Merlo, Fontana, Balugano.
+EST DT: Eduardo Raúl Flores.
+EST (x) Reemplazado por Balugano (-) a los 89'.
+EST (xx) Reemplazado por Vilallonga (5) a los 58'.
+BOC: Navarro Montoya (7); Soñora (5), Simón (6), Giuntini (5), Moya (6); Pico (5), Giunta (5) (x), Palavecino (5) (xx), Rentera (5) (xxx); Latorre (5), Cabañas (5).
+BOC suplentes: Pogany, Marchesini, Boldrini.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Expulsado a los 30' por juego brusco.
+BOC (xx) Reemplazado por Abramovich (5) a los 45'.
+BOC (xxx) Reemplazado por Apud (-) a los 77'.
+calificación: Mediocre
+
+## BEL 0 - 1 GIM
+cancha: Estadio Córdoba (local Belgrano) | total: no fue suministrado
+# El gol de Odriozola, de tiro libre.
+goles GIM: Odriozola 57'
+BEL: Sodero (5); Rosané (5), Bonetto (5), Loza (6), Del Pino (5); Víctor Hugo Heredia (4) (x), Primo (5), Monserrat (4), Luis Ernesto Sosa (6); Spallina (4), Oscar Armando Gómez (4) (xx).
+BEL suplentes: Ducca, Marcelo Alejandro Flores, Daniel Lucio Alonso.
+BEL DT: Carlos Angel Biasutto.
+BEL (x) Reemplazado por Julio César Gaona (5) a los 62'.
+BEL (xx) Reemplazado por Olalla (4) a los 56'.
+GIM: Noce (5); Sanguinetti (5), Morant (6), Darío Hernán Ortiz (6), Dopazo (6); Bianco (5) (x), Miranda (6), Odriozola (7); Mannarino (6), Fabián Oscar Fernández (5) (xx), Hugo Romeo Guerra (5).
+# Suplente de Gimnasia: "Barros" en la revista.
+GIM suplentes: Cristante, Marcelo Rubén Ríos, Barros Schelotto.
+GIM DT: Gregorio Elso Pérez.
+GIM (x) Reemplazado por Saraiba (-) a los 78'.
+GIM (xx) Reemplazado por Piro (5) a los 64'.
+
+## VEL 0 - 2 RAC
+cancha: Vélez Sarsfield | total: no fue suministrado
+goles RAC: Zaccanti 34', Zaccanti 79'
+VEL: Cousillas (8); Carlos Eduardo Vásquez (6) (x), Lucca (5), Ruggeri (5), Cardozo (4); Ivanovic (4) (xx), Mancuso (5), Ortega Sánchez (5); José Oscar Flores (5), Gareca (6), Esteban Fernando González (5) (xxx).
+VEL suplentes: Guzmán, Almandoz, Marcelo Adrián Gómez.
+VEL DT: Héctor Mario Bentrón.
+VEL (x) Lesionado, reemplazado por Bidevich (4) (xxxx) a los 21'.
+VEL (xx) Reemplazado por Jorge Gabriel Vázquez (5) a los 60'.
+VEL (xxx) Expulsado a los 83' por juego brusco.
+VEL (xxxx) Expulsado a los 85' por juego brusco.
+# "Zacanti" en la formación de la revista (en los goles, "Zaccanti").
+RAC: Roa (6); Zaccanti (8) (x), Borelli (7), Vallejos (6), Kohary (8); Guendulain (6), Basualdo (6), Rubén Walter Paz (7), Carranza (7); Claudio Omar García (6), Fleita (6).
+RAC suplentes: Bartero, Marini, Jorge Manuel Díaz, Abaurre.
+RAC DT: Osvaldo Sosa.
+RAC (x) Reemplazado por Pellejero (-) a los 89'.
+calificación: Bueno
+
+## FCO 1 - 3 ROS
+cancha: Ferro Carril Oeste | total: ₳ 64.605.000
+goles FCO: Pobersnik 82'
+goles ROS: Delgado 13', Delgado 90', Mahía 27'
+FCO: Cancelarich (7); Daniel Osvaldo Alvarez (5) (x), Víctor Gustavo Molina (5), Turdó (4), Garré (5); Cristofanelli (6), Hugo Leonardo Pérez (5), Alegre (5); Forte (5), Taffarel (5), Pobersnik (5).
+FCO suplentes: Burgos, Ayala, Mandrini, Acuña.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Biazotti (5) a los 69'.
+# "Marcelo Alfredo Delgado" en la revista (en las otras fechas, "Marcelo Alejandro").
+ROS: Protti (6); Boggio (5), Cuffaro Russo (6), Trivisonno (6), Claudio Fernando Ubeda (6); Forletta (5), Cristian Ricardo Daniele (6), Bisconti (8), Ramiro Castillo (6) (x); Marcelo Alejandro Delgado (7), Mahía (6) (xx).
+# Suplente de Central: "Bonano" en la revista.
+ROS suplentes: Bonanno, Adrián Fernando Daniele, Nazabal.
+ROS DT: Angel Tulio Zof.
+ROS (x) Reemplazado por Galloni (-) a los 87'.
+ROS (xx) Reemplazado por Uliambre (-) a los 90'.
+calificación: Intenso
+
+## IND 2 - 1 TAL
+cancha: Independiente | total: ₳ 50.695.200
+goles IND: Ubaldi 28', Siviski 69'
+goles TAL: J. C. Ruiz Díaz 78'
+IND: Islas (7); Altamirano (5), Monzón (4), Craviotto (5), Meijide (4); Néstor Fernando Villarreal (5) (x), Desio (6), Garnero (6), Siviski (7); Ubaldi (6) (xx), Juan Carlos Ibáñez (5) (xxx).
+IND suplentes: Irusta, Grondona, Zabala.
+IND DT: Ricardo Enrique Bochini - Carlos Guillermo Fren.
+IND (x) Expulsado a los 72' por juego brusco.
+IND (xx) Reemplazado por Marcelo Fabián Morales (-) a los 75'.
+IND (xxx) Reemplazado por Gustavo Adrián López (6) a los 65'.
+# "Kesman" en la revista.
+TAL: Zeoli (6); Carlos Ceferino Díaz (5) (x), Catalino Rivarola (5), Kesmann (5), Elvio Vázquez (5); Catinot (6), Rivadero (6) (xx), Ludueña (5), Horacio García (5); Juan Carlos Ruiz Díaz (5), Bevilacqua (5).
+TAL suplentes: Eduardo Esteban Domínguez, Jorge Osvaldo Pereyra, Fornero.
+TAL DT: Eduardo Luján Manera.
+TAL (x) Reemplazado por Dalto (-) a los 74'.
+TAL (xx) Reemplazado por Trobbiani (5) a los 59'.
+calificación: Discreto
+
+## CDE 2 - 1 UNI
+cancha: Deportivo Español | total: ₳ 28.690.000
+goles CDE: Caviglia 29' (cabeza), J. L. Rodríguez 59'
+goles UNI: Giusti 90'
+CDE: Catalano (6); José Alberto Batista (6), Carlos Julio Bustos (6), Luongo (5), Zanetti (5); Sassone (5), Peralta (6), Albornoz (5) (x), Parodi (5) (xx), Caviglia (5) (xxx), José Luis Rodríguez (8).
+CDE suplentes: Vivaldo, Galoppo, Guillermo Zárate.
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Expulsado a los 52' por juego brusco.
+CDE (xx) Lesionado, reemplazado por Agoglia (5) a los 65'.
+CDE (xxx) Reemplazado por Luis Alberto Correa (-) a los 79'.
+UNI: Pumpido (7); Leguizamón (5), Tomé (4) (x), Mayor (6), Armando (5); Giusti (6), Cornaglia (5) (xx), Talarico (5) (xxx), Llane (5); Dante Alberto Fernández (5), Centurión (6).
+UNI suplentes: Palet, Magnín, Italo Enrique Ortiz.
+UNI DT: Humberto Zuccarelli.
+UNI (x) Expulsado a los 37' por infracción como último hombre.
+UNI (xx) Reemplazado por Cabrol (5) a los 60'.
+UNI (xxx) Reemplazado por Luna (5) a los 67'.
+
+## HUR 0 - 1 PLA
+cancha: Huracán | total: ₳ 189.955.000
+goles PLA: Cascini 83'
+HUR: Puentedura (6); Brítez (5), Cúper (7), Balsa (5), Unali (5); Javier Oscar López (6) (x), Quiroz (7), Patricio José Hernández (4), De Felippe (5) (xx), Herrero (4) (xxx); Saturno (5).
+HUR suplentes: Wirtz, Maciel, Rodolfo Gustavo Flores.
+HUR DT: Alberto Luis Fanesi.
+HUR (x) Reemplazado por Borghi (4) a los 70'.
+HUR (xx) Reemplazado por Hugo Alberto Morales (4) a los 45'.
+HUR (xxx) Se retiró lesionado a los 74'.
+PLA: Serrano (6); Bellini (6), Baena (6), Orellano (5), Broggi (5) (x); Romagnoli (5), Cascini (6), Dalla Líbera (6), Alejandro Marcelo Russo (5) (xx); Cravero (6), Diego Gustavo Díaz (5) (xxx).
+PLA suplentes: Golinowski, Mayo, Homann.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Expulsado a los 71' por juego brusco.
+PLA (xx) Reemplazado por Loyola (-) a los 75'.
+PLA (xxx) Reemplazado por Lavezzi (5) a los 45'.
+calificación: Malo
+
+## NOB 1 - 1 SLO
+cancha: Newell's, Rosario | total: no fue suministrado
+goles NOB: Berizzo 38' (penal)
+goles SLO: R. O. García 68'
+# "Biuhuriet" en la revista.
+NOB: Scoponi (7); Saldaña (5), Gamboa (6), Pochettino (5), Berizzo (6); Garfagnoli (5) (x), Llop (5), Bihurriet (5), Marcelo Alejandro Escudero (5) (xx); Zamora (6) (xxx), Domizi (5).
+NOB suplentes: Romero, D'Agostino, Calcaterra.
+NOB DT: Marcelo Alejandro Bielsa.
+NOB (x) Reemplazado por Raggio (-) a los 73'.
+NOB (xx) Reemplazado por Villagra (-) a los 78'.
+NOB (xxx) Expulsado a los 82' por agresión.
+SLO: Rubén Martín Ruiz Díaz (6); Zandoná (6), Simionato (5) (x), Ballarino (4), Zacarías (5); Matosas (5), Carrizo (5), Aguilar (5), Roberto Oscar García (7); Rubén Darío Rossi (6), Czornomaz (6).
+SLO suplentes: Labarre, Cardinal, Fabián Alberto Castro, Monarriz.
+SLO DT: Fernando José Areán.
+# La página viene cortada en el minuto del cambio de Simionato.
+SLO (x) Reemplazado por Gustavo Gabriel González (6).

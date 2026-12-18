@@ -1,0 +1,175 @@
+# El Gráfico: Torneo Apertura 1991, 19ª y última fecha (22-12-1991).
+# Capturas del usuario del 18/12/2026 (dos páginas), pasadas tal cual
+# (leídas ampliadas). Formato como en la fecha 2. Lo lee
+# tools/argentina/eg-1992.py. Las páginas vienen cortadas abajo: en algunos
+# partidos falta la calificación.
+
+torneo: Apertura 1991
+fecha: 19
+
+## RIV 5 - 1 QUI
+cancha: River Plate | total: ₳ 511.900.000
+goles RIV: R. A. Díaz 47', R. A. Díaz 51', R. A. Díaz 72', H. E. Díaz 55', Spontón 85' (penal)
+goles QUI: Decoud 59'
+# "Ramón Ismael Medina Bello" en la revista (en el plantel de River de la revista, "Ramón Angel").
+RIV: José Miguel (8); Fabián Armando Basualdo (7), Roberto Adrián Clérico (5), Astrada (6), Gordillo (6); Hernán Edgardo Díaz (6), Zapata (6), Berti (5) (x); Medina Bello (5), Ramón Angel Díaz (8), Silvani (5) (xx).
+RIV suplentes: Burella, Garay, Arnaldo Ariel Ortega.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Reemplazado por Lavallén (5) a los 64'.
+RIV (xx) Reemplazado por Claudio Ariel Spontón (5) a los 45'.
+QUI: Carlos Ernesto Silva (6); Vivas (6), Grelak (4), Ingrao (5), Jorge Alberto Merlo (4); Sergio Enrique Albornoz (6) (x), Vanemerak (5), Alberto Cristian Rodríguez (6), Emilio Nicolás Commisso (6); Decoud (7), Colombo (6).
+QUI suplentes: Mulet, Kalujerovich, Delfino, Rodolfo Mauricio López.
+QUI DT: José Manuel Ramos Delgado.
+QUI (x) Reemplazado por Di Diego (6) a los 62'.
+calificación: Bueno
+
+## EST 0 - 2 SLO
+cancha: Estudiantes, La Plata | total: ₳ 482.045.000
+# El gol de Zandoná, de tiro libre.
+goles SLO: Zandoná 26', A. F. Acosta 76'
+EST: Yorno (6); Erbín (5), Iribarren (5), Trotta (6), Juan Carlos Ramírez (7); Balugano (5), Soto (5), Aredes (6), Peinado (6); Ponte (4) (x), Vilallonga (4) (xx).
+EST suplentes: Néstor José Merlo, Prátola, Leeb.
+EST DT: Eduardo Raúl Flores.
+EST (x) Reemplazado por Noremberg (4) a los 58'.
+EST (xx) Reemplazado por Maydana (5) a los 65'.
+SLO: Rubén Martín Ruiz Díaz (6) (x); Zandoná (6) (xx), Ballarino (6), Zacarías (6), Aguilar (6); Matosas (6), Miguel Angel Barrios (5) (xxx), Ponce (6), Roberto Oscar García (6); Alberto Federico Acosta (7), Coronel (5) (xxxx).
+SLO suplentes: Labarre, Cardinal, Fabián Alberto Castro.
+SLO DT: Fernando José Areán.
+SLO (x) Se retiró lesionado a los 85'.
+SLO (xx) Lesionado, reemplazado por Monarriz (-) a los 80'.
+SLO (xxx) Expulsado a los 62' por juego brusco.
+# "Cardina" en la revista.
+SLO (xxxx) Reemplazado por Cardinal (5) a los 67'.
+detalle: SLO (x) El arco fue ocupado por Acosta (desde los 85').
+
+## TAL 0 - 1 BOC
+cancha: Estadio Córdoba | total: ₳ 2.117.250.000
+goles BOC: Boldrini 20'
+TAL: Zeoli (7); Osvaldo Jorge Pereyra (6), Catalino Rivarola (5), Kesmann (5), Elvio Vázquez (5); Catinot (5) (x), Ludueña (5), Rivadero (8), Horacio García (5) (xx); Bevilacqua (5), Juan Carlos Ruiz Díaz (4).
+TAL suplentes: Eduardo Esteban Domínguez, Carlos Ceferino Díaz, Obulgen.
+TAL DT: Eduardo Luján Manera.
+TAL (x) Reemplazado por Ricardo Montenegro (6) a los 45'.
+TAL (xx) Reemplazado por Dalto (5) a los 62'.
+BOC: Navarro Montoya (7); Soñora (7), Simón (6), Giuntini (6), Hrabina (5); Pico (5), Cenci (5), Rentera (6) (x), Apud (5) (xx); Latorre (6), Boldrini (6).
+BOC suplentes: Pogany, Marchesini, Abramovich.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Reemplazado por Amato (-) a los 85'.
+BOC (xx) Reemplazado por Palavecino (5) a los 62'.
+calificación: Bueno
+
+## HUR 3 - 1 UNI
+cancha: Huracán | total: ₳ 112.560.000
+goles HUR: R. G. Flores 17', Amodeo 22', J. O. López 85'
+goles UNI: Armando 11' (cabeza)
+# "Unalí" en la revista.
+HUR: Puentedura (6); Brítez (6), Cúper (6), Serrizuela (5) (x), Unali (6); Amodeo (7), Quiroz (7), Patricio José Hernández (6), Javier Oscar López (5); Saturno (8), Rodolfo Gustavo Flores (6) (xx).
+# Suplente de Huracán: "Wirzt" en la revista.
+HUR suplentes: Wirtz, Maciel, De Felippe.
+HUR DT: Alberto Luis Fanesi.
+HUR (x) Lesionado, reemplazado por Balsa (6) a los 45'.
+HUR (xx) Lesionado, reemplazado por Hugo Alberto Morales (-) a los 80'.
+# Luna, sin puntaje en la revista.
+UNI: Nery Alberto Pumpido (6); Magnín (5), Sciacqua (5), Mayor (5), Armando (6); Italo Enrique Ortiz (5) (x), Llane (5) (xx), Talarico (4), Cabrol (6); Luna (-) (xxx), Centurión (5).
+UNI suplentes: Varisco, Leguizamón, Cornaglia.
+UNI DT: Humberto Zuccarelli.
+UNI (x) Reemplazado por Ceballos (5) a los 59'.
+UNI (xx) Expulsado a los 64' por juego brusco.
+UNI (xxx) Reemplazado por Dante Alberto Fernández (5) a los 68'.
+calificación: Intenso
+
+## NOB 0 - 0 PLA
+cancha: Newell's, Rosario | total: ₳ 223.490.000
+NOB: Scoponi (6); Saldaña (5), Gamboa (6), Pochettino (5), Berizzo (6); Gustavo Rubén Villagra (5) (x), Juan Manuel Llop (6), Lunari (6), Marcelo Alejandro Escudero (5); Bihurriet (5) (xx), Domizi (5).
+NOB suplentes: Jaime, Stachiotti, Garfagnoli.
+NOB DT: Marcelo Alberto Bielsa.
+NOB (x) Reemplazado por Raggio (-) a los 78'.
+NOB (xx) Reemplazado por Calcaterra (6) a los 46'.
+PLA: Serrano (7); Bellini (5), Baena (6), Orellano (7), Loyola (4) (x); Cascini (6), Cravero (4) (xx), Dalla Líbera (6), Romagnoli (5) (xxx); Diego Gustavo Díaz (5), Homann (5).
+PLA suplentes: Golinowsky, Lavezzi, Robledo.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Reemplazado por Claudio Morresi (6) a los 67'.
+PLA (xx) Expulsado a los 28' por exceso verbal.
+PLA (xxx) Lesionado, reemplazado por Bazán (-) a los 77'.
+calificación: Intenso
+
+## VEL 2 - 2 BEL
+cancha: Vélez Sarsfield | total: ₳ 175.710.000
+goles VEL: Gareca 22' (cabeza), E. F. González 74' (cabeza)
+goles BEL: Spallina 33', Spallina 80'
+VEL: Cousillas (5); Almandoz (6), Ruggeri (5), Pellegrino (5), Raúl Ernesto Cardozo (5); Marcelo Adrián Gómez (5) (x), Mancuso (5), Jorge Gabriel Vázquez (5), Ortega Sánchez (6) (xx); Ricardo Alberto Gareca (6), Esteban Fernando González (6).
+VEL suplentes: Guzmán, Portanova, Zalazar.
+VEL DT: Héctor Mario Bentrón.
+VEL (x) Reemplazado por Ivanovic (6) a los 45'.
+VEL (xx) Reemplazado por José Oscar Flores (5) a los 45'.
+BEL: Sodero (5); Rosané (5), Marcelo Alejandro Flores (6), Loza (5), Jacquet (6); Víctor Hugo Heredia (5) (x), Lucio Daniel Alonso (5) (xx), Primo (5), Blas Agustín Romero (6); Spallina (7), Luis Ernesto Sosa (5).
+BEL suplentes: Ducca, Julio César Gaona, José Luis Leyva.
+BEL DT: Carlos Angel Biasutto.
+BEL (x) Reemplazado por Monserrat (5) a los 45'.
+BEL (xx) Reemplazado por José Alberto Flores (5) a los 45'.
+calificación: Aceptable
+
+## MAN 3 - 1 ROS
+jugado: 22/12/1991 | cancha: Huracán, Corrientes (local Mandiyú) | total: ₳ 110.997.000
+goles MAN: P. D. Barrios 8', F. R. Torres 16', F. R. Torres 54'
+goles ROS: Mahía 11'
+MAN: Rocco (6); Pedro Daniel Barrios (6); Yanzón (6) (x), Juan Carlos Juárez (6), Luis Neri Caballero (6), Lugo (5); Perdomo (6), Elio Rodríguez (6) (xx), Alvarenga (6); Félix Ricardo Torres (8), Alfredo Damián Mendoza (6).
+MAN suplentes: Medrán, Artal, Mambrín.
+MAN DT: Oscar López.
+MAN (x) Lesionado, reemplazado por Vega (5) a los 56'.
+MAN (xx) Lesionado, reemplazado por Orta (-) a los 72'.
+ROS: Protti (5); Boggio (4), Cuffaro Russo (4), Trivisonno (5), Ubeda (5); Forletta (5) (x), Onaindia (5) (xx), Bisconti (5), Castillo (4); Marcelo Alejandro Delgado (4), Mahía (6).
+# Suplentes de Central: "Bonano" y "Adrián Fernando Danielo" en la revista.
+ROS suplentes: Bonanno, Adrián Fernando Daniele, Galloni.
+ROS DT: Angel Tulio Zof.
+ROS (x) Reemplazado por Cristian Ricardo Daniele (5) a los 65'.
+ROS (xx) Reemplazado por Carnevali (5) a los 65'.
+
+## IND 1 - 1 ARG
+jugado: 22/12/1991 | cancha: Independiente, Avellaneda | total: ₳ 41.943.000
+goles IND: Siviski 35' (cabeza)
+goles ARG: Netto 1'
+IND: Islas (7); Altamirano (5), Craviotto (6), Arzeno (5), Meijide (6); Néstor Fernando Villarreal (7), Desio (5), Garnero (6); Ubaldi (5), Siviski (7), Juan Carlos Ibáñez (5) (x).
+IND suplentes: Irusta, Marcelo Alberto Barrera, Marcelo Fabián Morales, Grondona.
+IND DT: Ricardo Enrique Bochini - Carlos Guillermo Fren.
+IND (x) Reemplazado por Gustavo Adrián López (6) a los 45'.
+ARG: Goyén (6) (x); Fernando Ariel Batista (5), Cejas (6), Osvaldo Gregorio Rodríguez (6), Carlos Javier Mac Allister (7); Netto (6), Fernando Gabriel Cáceres (6), Gancedo (5), Cagna (5); Antonio Vidal González (5), Trapasso (5) (xx).
+ARG suplentes: Juan Andrés Gómez, Ramallo, Mogrovejo.
+ARG DT: José Yudica.
+ARG (x) Lesionado, reemplazado por César Roberto Mendoza (6) a los 50'.
+ARG (xx) Reemplazado por Walter Javier Paz (5) a los 63'.
+calificación: Aceptable
+
+## FCO 3 - 1 GIM
+jugado: 22/12/1991 | cancha: Boca Juniors (local Ferro Carril Oeste) | total: ₳ 333.725.000
+goles FCO: Cristofanelli 31', Biazotti 69', H. L. Pérez 79'
+goles GIM: H. R. Guerra 53' (cabeza)
+FCO: Burgos (7); Víctor Gustavo Molina (5), Sergio Fabián Vázquez (6), Turdó (5), Garré (5); Cristofanelli (6) (x), Hugo Leonardo Pérez (6), Acuña (6), Fabián Leonardo Alegre (5); Biazotti (7), Pobersnik (5) (xx).
+FCO suplentes: Méndez, Daniel Osvaldo Fernández, Radaelli.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Mandrini (-) a los 79'.
+FCO (xx) Reemplazado por Forte (-) a los 82'.
+GIM: Noce (5); Sanguinetti (5), Galvagni (4), Darío Hernán Ortiz (4), Dopazo (5); Miranda (5), Bianco (6), Odriozola (5); Fabián Oscar Fernández (5) (x), Guerra (6), Marcelo Rubén Ríos (4) (xx).
+GIM suplentes: Cristante, Saraiba, Piro.
+GIM DT: Gregorio Elso Pérez.
+# "Barros Schellotto" en la revista.
+GIM (x) Reemplazado por Barros Schelotto (-) a los 75'.
+GIM (xx) Reemplazado por Fernando Eduardo Castro (6) a los 45'.
+
+## CDE 0 - 1 RAC
+jugado: 22/12/1991 | cancha: Español | total: ₳ 210.300.000
+goles RAC: R. W. Paz 88'
+CDE: Catalano (6); Guillermo Zárate (5), Carlos Julio Bustos (6), Luongo (5), Zanetti (6); Sassone (5), Raúl Alejandro Peralta (7), Albornoz (6); Parodi (5) (x), Caviglia (5) (xx), José Luis Rodríguez (5).
+CDE suplentes: Vivaldo, Michelini, Luis Alberto Correa.
+# DT de Español: "Oscar Armando Caballero" en la revista (en las otras fechas, "Cavallero").
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Reemplazado por Kenig (5) a los 66'.
+CDE (xx) Reemplazado por Agoglia (-) a los 78'.
+RAC: Roa (6); Zaccanti (6), Borelli (7), Vallejos (5), Kohary (5); Guendulain (5), José Horacio Basualdo (5), Rubén Walter Paz (6), Carranza (6); Claudio Omar García (6), Fleita (5) (x).
+RAC suplentes: Bartero, Pellejero, Marini, Jorge Manuel Díaz.
+RAC DT: Osvaldo Alberto Sosa.
+RAC (x) Reemplazado por Akselman (7) a los 69'.
+
+## Equipo de la fecha
+# Rivadero, 7 en el equipo de la fecha y 8 en su partido (Talleres-Boca).
+Miguel (8) RIV; Soñora (7) BOC, Borelli (7) RAC, Orellano (7) PLA, J. C. Ramírez (7) EST; Villarreal (7) IND, Quiroz (7) HUR, Rivadero (7) TAL; Saturno (8) HUR, R. A. Díaz (8) RIV, F. R. Torres (8) MAN.
+árbitro: Ricardo Calabria (7), por su actuación en River vs. Quilmes.
