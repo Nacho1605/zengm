@@ -1,9 +1,9 @@
 # El Gráfico: Torneo Clausura 1992, 14ª fecha (22 y 23/5/1992). Capturas
 # del usuario del 18/12/2026 (dos páginas y el equipo de la fecha), pasadas
 # tal cual (leídas ampliadas). Formato como en el Apertura (fecha 2). Lo lee
-# tools/argentina/eg-1992.py. Totales en pesos ($). Falta Boca - Racing:
-# no vino en las capturas (el usuario: "Me perdí unos pares de equipos de
-# las fechas"). Grafías normalizadas a las de las otras fechas: Bonano →
+# tools/argentina/eg-1992.py. Totales en pesos ($). Racing - Boca se jugó
+# el 10/6 y vino en la tanda del 18/12 de las fechas 15 a 19 (página de la
+# 16ª: "De la 14ª fecha"); va al final. Grafías normalizadas a las de las otras fechas: Bonano →
 # Bonanno (ROS), Latrechina → Latrecchina y Lezcano → Lescano (QUI),
 # Serriezuela → Serrizuela y Láspina → Laspina (HUR), Kesman → Kesmann y
 # "Favio Héctor Zárate" → Fabio Héctor Zárate (TAL), "Jorge Alberto Carlos
@@ -153,6 +153,21 @@ PLA DT: Jorge Pedro Marchetta.
 PLA (x) Lesionado, reemplazado por Martín Alejandro Míguez (-) a los 75'.
 PLA (xx) Lesionado, reemplazado por Homann (5) a los 65'.
 calificación: Mediocre
+
+
+## RAC 0 - 0 BOC
+jugado: 10/6/1992 | cancha: Racing, Avellaneda | total: $ 132.546
+RAC: Roa (6); Borelli (7); Vallejos (-) (x), Jorge Federico Reinoso (6), Fabbri (6); Guendulain (5) (xx), José Horacio Basualdo (6), Rubén Walter Paz (4), Carranza (8); Claudio Omar García (5), Carlos Luis Torres (4).
+RAC suplentes: Bartero, Tapia, Sergio Rolando Bustos.
+RAC DT: Humberto Mario Grondona.
+RAC (x) Lesionado, reemplazado por Zaccanti (5) a los 10'.
+RAC (xx) Lesionado, reemplazado por Marini (5) a los 66'.
+BOC: Navarro Montoya (7); Soñora (5), Simón (5), Giuntini (7), Abramovich (5); Pico (5), José Luis Villarreal (5) (x), Márcico (5) (xx), Diego Fernando Latorre (-) (xxx), Amato (4), Cabañas (5).
+BOC suplentes: Pogany, Marchesini, Apud.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Reemplazado por Saturno (-) a los 74'.
+BOC (xx) Expulsado a los 85' por agresión.
+BOC (xxx) Lesionado, reemplazado por Giunta (5) a los 7'.
 
 ## Equipo de la fecha
 Pumpido (8) UNI; J. A. Batista (7) CDE, Gamboa (6) NOB, Almandoz (7) VEL, Dopazo (6) GIM; Zapata (7) RIV, Morán (7) MAN, Martino (8) NOB, Neffa (8) UNI; Ramos (8) MAN, J. L. Rodríguez (8) CDE.

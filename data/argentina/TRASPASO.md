@@ -1210,8 +1210,9 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     partidos está pensado para temporadas de 34; las de dos torneos
     (19 + 19) llegan al tope de 43.
 19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12): falta 1991-92
-    (a mano, con las imágenes del usuario, en curso: Apertura 1991 entero y
-    Clausura 1992 hasta la 14ª fecha, sin Boca-Racing de la 14ª, en `tablas-historicas/fuente/1991-92/`; los 392 partidos ya están en
+    (a mano, con las imágenes del usuario: Apertura 1991 y Clausura 1992
+    completos desde el 18/12, en `tablas-historicas/fuente/1991-92/`; falta
+    cruzarlos con las tandas y armar; los 392 partidos ya están en
     `partidos-historicos/1992.json`; faltan quiénes jugaron y sus goles; al
     cargarlos, sacar 1992 de `SIN_JUGADORES` en `conversion/playoffs.ts`, de
     `SIN` en `avanzadas.ts`, `lideres.ts` y `auditar.ts`, y de `FALTA` en
@@ -1358,6 +1359,30 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): 1991-92, fechas 15 a 19 del Clausura 1992 (Clausura
+completo).** Undécima tanda de capturas (18 imágenes; el usuario: "Creo que
+con esto podemos dar por terminado el Torneo Clausura 1992"): las fechas 15
+a 19 (`clausura-1992-fecha-15.txt` a `-19.txt`), Racing 0-0 Boca de la 14ª
+(jugado el 10/6, en la tanda; pasado a `-14.txt`), los equipos de la 15ª,
+16ª y 17ª (faltan los de la 5ª a la 10ª, la 18ª y la 19ª) y, en
+`ranking-clausura-1992.md`, los mejores de mayo, el ranking final del
+Clausura (números, árbitros, top-ten, el mejor de cada equipo), los mejores
+de las 19 fechas y "Las claves del campeón" (solo la imagen), con las
+capturas en `imagenes/`. Control de esos rankings contra lo transcripto: 40
+de 44 jugadores iguales; las otras 4, explicadas en el archivo (un punto de
+Borelli, sin explicar). Quilmes-Ferro de la 15ª se suspendió a los 82' y se
+terminó el 24/6 con otros jugadores (en `1992.json`, dos filas): van como
+dos bloques del mismo partido, "suspendido: 82'" y "continuacion: 82'";
+`eg-1992.py` los une a sus dos filas y en la continuación los titulares
+juegan desde el 82' (el partido cuenta una vez). Decisiones: Ferro-Unión de
+la 16ª, la nota "(xxx) Se retiró lesionado a los 89'" va a Neffa (Unión,
+el único con esa marca); Unión-Español de la 17ª, el segundo "(x)" de Unión
+es el (xx) de Néstor Osvaldo González; Gimnasia de la 18ª, "Barros
+Schelotto" es Guillermo; DT nuevos de San Lorenzo (Ricardo Calabria) y
+Mandiyú (Waldino Casco) desde la 18ª, como lo da la revista. Control
+(`eg-1992.py`): 380 de 380 partidos (la temporada 1991-92 entera), 0
+problemas. Sin cruza ni armado.
 
 **18/12/2026 (sigue): 1991-92, fechas 3 a 14 del Clausura 1992.** Décima
 tanda de capturas (40 imágenes): las fechas 3 a 14 del Clausura

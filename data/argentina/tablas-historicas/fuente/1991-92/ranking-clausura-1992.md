@@ -2,7 +2,9 @@
 
 Capturas del usuario del 18/12/2026 (copias en `imagenes/`:
 `equipo-del-clausura-1992-fecha-3.webp`, `-fecha-4.webp`,
-`mejores-de-abril.webp`, `ranking-de-abril.webp` y `ranking-de-mayo.webp`).
+`mejores-de-abril.webp`, `ranking-de-abril.webp`, `ranking-de-mayo.webp`,
+`mejores-de-mayo.webp`, `claves-del-campeon-newells.webp`,
+`ranking-del-clausura-1992.webp` y `mejores-del-clausura-1992.webp`).
 Entre paréntesis, los partidos. Sirve de control de los puntajes
 transcriptos (no lo lee ninguna herramienta). Nombres y abreviaturas, como
 los imprime la revista.
@@ -207,3 +209,159 @@ Sarsfield, Esteban Fernando González 6,25 (4).
 
 (Boca - Racing de la 14ª no vino en las capturas: el ranking de mayo lo
 cuenta.)
+
+## Los mejores de mayo (fechas 11 a 14)
+
+"Estos son los mejores, puesto por puesto, de las cuatro fechas disputadas
+durante el mes de mayo por el Torneo Clausura 1992." (Captura del usuario
+del 18/12/2026, `imagenes/mejores-de-mayo.webp`.)
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | PUMPIDO (Unión) 6,50 (4) | ISLAS (Independiente) 6,50 (4) | SCOPONI (Newell's) 6,50 (4) |
+| Defensor | BELLINI (Platense) 6,50 (4) | J. A. BATISTA 6,25 (4) | CRAVIOTTO (Indep.) 5,50 (4) |
+| Defensor | GAMBOA (Newell's) 6,50 (4) | SIMON (Boca) 6,33 (3) | BAENA (Platense) 6,00 (4) |
+| Defensor | LLOP (Newell's) 6,75 (4) | GIUNTINI (Boca) 6,33 (3) | ORELLANO (Platense) 6,00 (4) |
+| Defensor | DISTEFANO (Racing) 6,33 (3) | E. VAZQUEZ (Talleres) 6,00 (4) | POCHETTINO (Newell's) 5,75 (4) |
+| Volante | ZAPATA (River) 6,75 (4) | BIANCO (Gimnasia) 6,00 (4) | M. A. GOMEZ (Gimnasia) 6,00 (4) |
+| Volante | H. L. PEREZ (Ferro) 6,75 (4) | PRIMO (Belgrano) 6,25 (4) | QUIROZ (Huracán) 6,00 (4) |
+| Volante | MARTINO (Newell's) 6,75 (4) | BARRELLA (Español) 6,00 (4) | MANCUSO (Vélez) 6,00 (4) |
+| Volante | NEFFA (Unión) 6,75 (4) | CARRANZA (Racing) 6,33 (3) | MARCICO (Boca) 6,00 (3) |
+| Delantero | A. A. ORTEGA (River) 6,50 (4) | SAEZ (Argentinos) 6,33 (3) | CENTURION (Unión) 6,25 (4) |
+| Delantero | J. L. RODRIGUEZ (Español) 6,33 (3) | E. F. GONZALEZ (Vélez) 6,25 (4) | A. D. MENDOZA (Newell's) 6,25 (4) |
+
+("M. A. Gómez (Gimnasia)", así en la revista: Marcelo Adrián Gómez es de
+Vélez.)
+
+## Las claves del campeón (Newell's)
+
+Página con los dibujos del equipo de Newell's (ataque y defensa), sin
+números: `imagenes/claves-del-campeon-newells.webp`. No se transcribe.
+
+## El ranking del Torneo Clausura (final, 19 fechas)
+
+Captura del usuario del 18/12/2026, `imagenes/ranking-del-clausura-1992.webp`.
+
+Números: goles 370; jugadores utilizados 490 (25,5 por equipo); partidos
+190; promedio de gol por partido 1,95; goles locales 212, visitantes 158;
+en el primer tiempo 172, en el segundo 198; goleadores del torneo: Latorre
+y Scotto, 9 tantos; triunfos locales 74, visitantes 44; empates 72;
+penales ejecutados 39, convertidos 26 (67 %), atajados 7 (18 %), desviados
+6 (15 %).
+
+Los más y los menos: expulsados 111 (locales 55, visitantes 56); equipo que
+utilizó más jugadores: San Lorenzo, 39; menos: Boca y Español, 19; con más
+expulsados: River, 10; con menos: Ferro, 2; más puntos: Newell's, 29; menos:
+Quilmes, 9 ("le descontaron dos puntos al final del torneo"); ganó más
+partidos: Newell's, 11 (58 %); ganaron menos: Estudiantes y Unión, 2 (11 %);
+perdió más: Quilmes, 12 (63 %); perdieron menos: Español y Newell's, 1; más
+penales ejecutados: Estudiantes, Platense, River y Unión, 4 cada uno; más
+penales en contra: Independiente, 5 ("sólo le convirtieron dos"); mejor
+promedio de gol: River, 1,63 por partido; peor: San Lorenzo y Unión, 0,58;
+mayor promedio de goles en contra: Quilmes, 1,68; partidos de más goles:
+Gimnasia 3 - Mandiyú 3, Platense 5 - Estudiantes 1, Estudiantes 5 - Quilmes
+1; más expulsados: River - Newell's, 4; mayor recaudación: River - Boca, $
+1.655.467 (54.533 generales y 20.641 plateas); menor: Quilmes - Mandiyú, $
+1.945 (314 generales y 23 plateas).
+
+El campeón: "Newell's Old Boys, ganador del segundo torneo de la temporada
+1991/92, festejando el título en cancha de Platense... El equipo rosarino
+sumó 29 puntos y perdió un solo partido (con los suplentes en La Plata, 0-1
+ante Estudiantes de esa ciudad)."
+
+Los árbitros (promedio, partidos, penales, expulsados):
+
+| Árbitro | Prom. | Part. | Pen. | Expuls. |
+|---|---|---|---|---|
+| Albiero | 8,00 | 1 | - | - |
+| Bava | 6,28 | 14 | 1 | 3 |
+| Biscay | 5,73 | 15 | 2 | 12 |
+| Cañón | 6,00 | 1 | - | 1 |
+| Castrilli | 5,07 | 15 | 5 | 9 |
+| Crespi | 5,60 | 15 | 4 | 19 |
+| Dellacasa | 5,50 | 8 | - | 2 |
+| Demaro | 5,33 | 6 | 5 | 6 |
+| Gallina | 5,50 | 8 | 3 | 8 |
+| Gnecco | 6,00 | 1 | - | 1 |
+| Hay | 5,50 | 18 | 5 | 12 |
+| Lamolina | 5,83 | 12 | 2 | 7 |
+| Loustau | 6,40 | 10 | 3 | 7 |
+| Marconi | 5,64 | 14 | 2 | 1 |
+| Mastrángelo | 5,90 | 10 | 2 | 6 |
+| Muñoz | 8,00 | 1 | - | - |
+| Oliveto | 5,75 | 4 | - | - |
+| Padilla | 5,71 | 7 | 2 | 2 |
+| Pasturenzi | 5,00 | 2 | - | - |
+| A. Pérez | 5,00 | 7 | 1 | - |
+| Rodríguez Rojas | 7,00 | 1 | - | - |
+| Rossi | 7,00 | 1 | - | 2 |
+| Salado | 6,00 | 1 | - | - |
+| Sanabria | 6,00 | 1 | - | - |
+| Scime | 4,00 | 2 | - | 3 |
+| Velázquez | 6,00 | 1 | 1 | - |
+| Vigliano | 5,77 | 13 | 1 | 5 |
+| Zalazar | 6,00 | 1 | - | - |
+
+(Suman 190 partidos y 39 penales, como el total; los expulsados suman 106,
+no 111.)
+
+Los top-ten ("los diez mejores jugadores del Torneo Clausura 1992. Para ser
+considerados debieron actuar en el 60 % de las diecinueve fechas
+disputadas"):
+
+1. GIUNTINI (Boca) 6,58 (19)
+2. ISLAS (Independiente) 6,58 (19)
+3. MARCICO (Boca) 6,54 (13)
+4. A. A. ORTEGA (River) 6,42 (12)
+5. LLOP (Newell's) 6,39 (18)
+6. DALLA LIBERA (Platense) 6,37 (16)
+7. SCOTTO (Platense) 6,28 (18)
+8. CATALANO (Español) 6,26 (19)
+9. GAMBOA (Newell's) 6,25 (12)
+10. C. A. ROA (Racing) 6,21 (19)
+
+Los mejores, equipo por equipo: Argentinos Juniors, Diego Cagna 5,80 (15);
+Belgrano (Córdoba), Roberto Carlos Monserrat 6,12 (16); Boca Juniors,
+Alejandro Víctor Giuntini 6,58 (19); Español, Pedro Catalano 6,26 (19);
+Estudiantes, Néstor Raúl Merlo 6,00 (12); Ferro Carril Oeste, Fabián Oscar
+Cancelarich 5,89 (18); Gimnasia, Rolando Hernán Cristante 6,07 (15);
+Huracán, Carlos Gabriel Amodeo 5,93 (15); Independiente, Luis Alberto Islas
+6,58 (19); Mandiyú (Corrientes), Luis Neri Caballero 5,68 (19); Newell's Old
+Boys, Juan Manuel Llop 6,39 (18); Platense, Mariano David Dalla Líbera 6,37
+(16); Quilmes, Leonardo Javier Colombo 5,81 (16); Racing Club, Carlos Angel
+Roa 6,21 (19); River Plate, Ariel Arnaldo Ortega 6,42 (12); Rosario
+Central, Cristian Ricardo Daniele 5,81 (16); San Lorenzo, Flavio Gabriel
+Zandoná 5,46 (13); Talleres (Córdoba), Adolfo Javier Zeoli 6,08 (13); Unión
+(Santa Fe), Nery Alberto Pumpido 6,17 (18); Vélez Sarsfield, Alejandro
+Víctor Mancuso 5,78 (18).
+
+("Néstor Raúl Merlo", así en la revista; en las fechas, Néstor José Merlo.)
+
+## Los mejores del Clausura (19 fechas)
+
+"Estos son los mejores, puesto por puesto, de las diecinueve fechas
+disputadas por el Torneo Clausura 1992." (`imagenes/mejores-del-clausura-1992.webp`.)
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | ISLAS (Independiente) 6,58 (19) | CATALANO (Español) 6,26 (19) | ROA (Racing) 6,21 (19) |
+| Defensor | POCHETTINO (Newell's) 6,06 (17) | J. A. BATISTA (Español) 6,06 (17) | CRAVIOTTO (Indep'te.) 5,75 (16) |
+| Defensor | GAMBOA (Newell's) 6,25 (12) | BORELLI (Racing) 6,15 (13) | BAENA (Platense) 6,00 (19) |
+| Defensor | GIUNTINI (Boca) 6,58 (19) | LLOP (Newell's) 6,30 (18) | ORELLANO (Platense) 6,00 (19) |
+| Defensor | ZANETTI (Español) 5,79 (19) | MEIJIDE (Independiente) 5,60 (15) | DOPAZO (Gimnasia) 5,58 (19) |
+| Volante | J. L. VILLARREAL (Boca) 5,94 (18) | AMODEO (Huracán) 5,93 (15) | ZAPATA (River) 5,91 (11) |
+| Volante | BIANCO (Gimnasia) 6,00 (17) | PRIMO (Belgrano) 5,94 (17) | CASCINI (Platense) 5,89 (18) |
+| Volante | DALLA LIBERA (Platense) 6,37 (16) | MONSERRAT (Belgrano) 6,12 (16) | BARRELLA (Español) 5,80 (15) |
+| Volante | MARCICO (Boca) 6,54 (13) | SCOTTO (Platense) 6,28 (18) | NEFFA (Unión) 6,06 (16) |
+| Delantero | A. A. ORTEGA (River) 6,42 (12) | SILVANI (River) 5,92 (12) | ZAMORA (Newell's) 5,77 (13) |
+| Delantero | GUERRA (Gimnasia) 5,89 (19) | A. D. MENDOZA (Newell's) 5,88 (17) | LATORRE (Boca) 5,80 (15) |
+
+(Llop: 6,39 en los top-ten y 6,30 acá, así en la revista.)
+
+Control contra lo transcripto (los 33 de "Los mejores del Clausura", los
+top-ten y los mejores de cada equipo; 44 distintos): 40 iguales. Explicadas:
+Dalla Líbera 102/16 = 6,375 y Monserrat 98/16 = 6,125 (la revista corta
+los centésimos); Llop, 115/18 = 6,39, como en los top-ten (el 6,30 de "Los
+mejores" es de la revista). Sin explicar: Borelli, 81 en 13 (6,23) contra
+6,15 de la revista (80): un punto; sus 7 de la 15ª y la 17ª coinciden con
+el equipo de la fecha.

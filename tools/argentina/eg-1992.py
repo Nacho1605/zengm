@@ -17,6 +17,13 @@
 #   1991-92); otra grafía en su club; dudosos y sin anuario.
 # Con --json escribe lo leído (minutos, puntajes, goles) para armar la
 # temporada cuando estén todas las fechas. No toca el archivo.
+#
+# Partido suspendido y continuado otro día (Quilmes - Ferro, 15ª del
+# Clausura: suspendido a los 82', los 8 minutos que faltaban el 24/6, con
+# otros jugadores): dos bloques con el mismo partido, el primero con
+# "suspendido: 82'" y el segundo con "continuacion: 82'" (empieza en ese
+# minuto; los cambios, con el minuto del partido). En 1992.json son dos
+# filas: la suspendida ("Suspended" en sus notas) y la que se completó.
 import json
 import re
 import sys
@@ -125,7 +132,8 @@ def jugaron(p, club, problemas, donde):
     """Cada jugador que entró a la cancha: minutos, puntaje, titular."""
     e = p["equipos"][club]
     fin = int(p["suspendido"].rstrip("'")) if "suspendido" in p else 90
-    lista = [dict(t, titular=True, desde=0, hasta=fin) for t in e["titulares"]]
+    inicio = int(p["continuacion"].rstrip("'")) if "continuacion" in p else 0
+    lista = [dict(t, titular=True, desde=inicio, hasta=fin) for t in e["titulares"]]
     if len(lista) != 11:
         problemas.append(f"{donde} {club}: {len(lista)} titulares")
     marcas = {t["marca"]: t for t in lista if t["marca"]}
@@ -283,6 +291,8 @@ def main():
         for p in fe["partidos"]:
             donde = f"{fe['torneo']} f{fe['fecha']} {p['local']}-{p['visitante']}"
             r = [x for x in partidos_rsssf if x["torneo"] == fe["torneo"] and x["local"] == p["local"] and x["visitante"] == p["visitante"]]
+            if len(r) == 2 and ("suspendido" in p or "continuacion" in p):  # suspendido y continuado otro día
+                r = [x for x in r if ("Suspended" in x.get("notasRsssf", "")) == ("suspendido" in p)]
             if len(r) != 1:
                 problemas.append(f"{donde}: no está en 1992.json")
             else:
@@ -335,10 +345,10 @@ def main():
                                       + (f"; parecidos: {', '.join(otros[:3])}" if otros else ""))
                     clave = (club, j.get("historico") or j["jugador"])
                     jugadores[clave]["partidos"].append({"torneo": fe["torneo"], "fecha": fe["fecha"], "rival": p["visitante"] if i == 0 else p["local"],
-                                                         "titular": j["titular"], "minutos": j["minutos"], "puntaje": j["puntaje"],
+                                                         "titular": j["titular"], "minutos": j["minutos"], **({"continuacion": True} if "continuacion" in p else {}), "puntaje": j["puntaje"],
                                                          "goles": len(j.get("goles", [])), "golesEnContra": len(j.get("golesEnContra", [])), "linea": j["linea"]})
                 p["equipos"][club]["jugaron"] = lista
-    n_p = sum(len(fe["partidos"]) for fe in fechas)
+    n_p = sum(1 for fe in fechas for p in fe["partidos"] if "continuacion" not in p)  # la continuación de un suspendido no es otro partido
     lineas_md.append(f"# 1991-92 desde El Gráfico: control de las fechas transcriptas\n")
     lineas_md.append(f"Fechas: {', '.join(f'{fe['torneo']} {fe['fecha']}' for fe in fechas)}. Partidos: {n_p} (de 380).\n")
     lineas_md.append(f"Jugadores por partido unidos a un histórico de su club (1990-1993): {enlaces['club']}; de otro club ({CERCA[0]}-{CERCA[1]}): {enlaces['otro club']}; "
