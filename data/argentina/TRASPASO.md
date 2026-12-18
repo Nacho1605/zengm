@@ -1211,7 +1211,7 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     (19 + 19) llegan al tope de 43.
 19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12): falta 1991-92
     (a mano, con las imágenes del usuario, en curso: Apertura 1991 entero y
-    Clausura 1992 hasta la 2ª fecha en `tablas-historicas/fuente/1991-92/`; los 392 partidos ya están en
+    Clausura 1992 hasta la 14ª fecha, sin Boca-Racing de la 14ª, en `tablas-historicas/fuente/1991-92/`; los 392 partidos ya están en
     `partidos-historicos/1992.json`; faltan quiénes jugaron y sus goles; al
     cargarlos, sacar 1992 de `SIN_JUGADORES` en `conversion/playoffs.ts`, de
     `SIN` en `avanzadas.ts`, `lideres.ts` y `auditar.ts`, y de `FALTA` en
@@ -1358,6 +1358,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): 1991-92, fechas 3 a 14 del Clausura 1992.** Décima
+tanda de capturas (40 imágenes): las fechas 3 a 14 del Clausura
+(`clausura-1992-fecha-03.txt` a `-14.txt`; 119 partidos: falta Boca-Racing
+de la 14ª, que no vino; el usuario: "Me perdí unos pares de equipos de las
+fechas – de cualquier modo, se pueden intuir"), los equipos de las fechas
+3, 4, 11, 12, 13 y 14 (faltan los de la 5ª a la 10ª), Talleres-Mandiyú de
+la 13ª (jugado el 18/5, en la página de la 14ª), los planteles "Nombre por
+nombre" de ROS, SLO, TAL, UNI y VEL (`planteles-clausura-1992.json`, ahora
+los 20 clubes, 464 jugadores), "Hoy por hoy" (`hoy-por-hoy-1992.json`) y
+los rankings del Clausura (equipo del Clausura después de la 3ª y la 4ª, los
+mejores y el ranking de abril y el de mayo: `ranking-clausura-1992.md`), con
+las capturas en `imagenes/`. Notas cortadas en la captura, como "Sin dato
+(página cortada)": BEL (xxx) en la 9ª y la (x) de Newell's en River 0-5
+Newell's (12ª); la otra, (xx), se toma como Tudor por Domizi sin minuto
+(Tudor hizo un gol y entró por uno de los dos; el control toma el 45').
+Español es CDE (no ESP) y los goles de "Barros Schelotto" van como "G.
+Barros Schelotto" (la formación dice Guillermo). Platense-Vélez (13ª): la revista marca (xx) en Carlos Ramón
+González y pone la nota (x), sin más: se toma que Diego Gustavo Díaz lo
+reemplazó. El usuario: "Oscar Más es hermano de Luis María Más (BOC 1963,
+1966-67)": "parientes" en `historicos/desde-juego.json` (entra con el
+próximo armado); y "En la séptima fecha, BOC compra a Alberto Márcico" (en
+las capturas ya juega en Boca desde la 6ª, Boca 2-0 Platense). Grafías
+normalizadas en el encabezado de cada fecha (Bonano → Bonanno, Latrechina →
+Latrecchina, "Fabio Zárate" → Fabio Héctor Zárate, Asensio → Asencio...).
+Control (`eg-1992.py`): 329 de 380 partidos, 0 problemas. Sin cruza ni armado.
 
 **18/12/2026 (sigue): 1991-92, Apertura 1991 completo y fechas 1 y 2 del
 Clausura 1992, con datos aparte.** Octava y novena tanda de capturas (17 y

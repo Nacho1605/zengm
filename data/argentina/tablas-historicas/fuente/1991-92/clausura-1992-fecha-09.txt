@@ -1,0 +1,170 @@
+# El Gráfico: Torneo Clausura 1992, 9ª fecha (17 y 19/4/1992). Capturas del
+# usuario del 18/12/2026 (dos páginas; el equipo de la fecha no vino),
+# pasadas tal cual (leídas ampliadas). Formato como en el Apertura (fecha
+# 2). Lo lee tools/argentina/eg-1992.py. Totales en pesos ($). Grafías
+# normalizadas a las de las otras fechas: Bonano → Bonanno (ROS), Fornaro
+# → Fornero, Kesman → Kesmann y "Favio Héctor Zárate" → Fabio Héctor
+# Zárate (TAL), Lezcano → Lescano, Latrechina → Latrecchina y "Víctor Hugo
+# Avalos" → Víctor Hugo Avalos Acosta (QUI), "Gustavo Brandt" → Brandt
+# (UNI), "Hernán Darío Ortiz" → Darío Hernán Ortiz y "Hugo Romeo Guerra"
+# → Guerra (GIM), Greco → Grecco (CDE). Argentinos con DT nuevo: Patricio
+# José Hernández; Estudiantes: Juan Ramón Verón. La captura de Talleres -
+# Belgrano viene cortada abajo: falta quién reemplazó a Artime.
+
+torneo: Clausura 1992
+fecha: 9
+
+## PLA 5 - 0 ROS
+cancha: Platense, Vicente López | total: $ 30.034,56
+goles PLA: Cravero 33', Scotto 39' (penal), Scotto 54', Scotto 61', Cascini 69'
+PLA: Serrano (6); Bellini (7), Baena (6), Orellano (7), Broggi (6); Cravero (7), Cascini (7) (x), Dalla Líbera (8), Scotto (9); Carlos Ramón González (7), Marcelo Fabián Rufini (6) (xx).
+PLA suplentes: Golinowski, Mayo, Romagnoli.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Reemplazado por Martín Alejandro Míguez (-) a los 85'.
+PLA (xx) Reemplazado por Néstor Julián Cáceres (-) a los 85'.
+ROS: Bonanno (4) (x); Forletta (4), Falaschi (5), Ubeda (5), Boggio (5) (xx); Onaindia (4) (xxx), Cristian Ricardo Daniele (5), Galloni (4) (xxxx), Bisconti (5); Marcelo Alejandro Delgado (5), Uliambre (4) (xxxxx).
+ROS suplentes: Protti, Pighín, Andrade.
+ROS DT: Eduardo Miguel Solari.
+ROS (x) Expulsado a los 82' por protestar.
+ROS (xx) Lesionado, reemplazado por Trivisonno (4) a los 45'.
+ROS (xxx) Expulsado a los 40' por agresión.
+ROS (xxxx) Reemplazado por Rodolfo Ramón García (-) a los 73'.
+ROS (xxxxx) Expulsado a los 44' por agresión.
+
+## HUR 0 - 2 BOC
+cancha: Huracán | total: $ 159.752
+goles BOC: J. L. Villarreal 16' (penal), Latorre 28'
+HUR: Puentedura (5); Maciel (4), Cúper (4), Serrizuela (4), Unali (4); Javier Oscar López (5), Quiroz (4) (x), Amodeo (6), Hugo Alberto Morales (5); Pelletti (5), Cruz (4).
+HUR suplentes: Marcos Juan Gutiérrez, Corbalán, Gabriel Osvaldo Rinaldi, De Felippe, Rodolfo Gustavo Flores.
+HUR DT: Alberto Luis Fanesi.
+HUR (x) Expulsado a los 41' por juego brusco.
+BOC: Navarro Montoya (7); Soñora (6), Simón (7), Giuntini (8), Abramovich (6); José Luis Villarreal (8), Giunta (7), Apud (6) (x); Saturno (5) (xx), Márcico (7), Latorre (7).
+BOC suplentes: Martín Horacio Herrera, Marchesini, Pico.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Reemplazado por Rentera (-) a los 79'.
+BOC (xx) Reemplazado por Cabañas (7) a los 66'.
+calificación: Bueno
+
+## TAL 1 - 2 BEL
+cancha: Estadio Córdoba (local Talleres) | total: $ 587.490
+goles TAL: Rivadero 74'
+goles BEL: Monserrat 7', Artime 67'
+TAL: Eduardo Esteban Domínguez (5); Osvaldo Jorge Pereyra (5) (x), Catalino Rivarola (4) (xx), Goldman (4), Elvio Vázquez (6); Rivadero (6), Catinot (6), Dalto (5) (xxx), Fornero (5); Juan Carlos Ruiz Díaz (5), Bevilacqua (4) (xxxx).
+TAL suplentes: Bove, Carlos Ceferino Díaz, Kesmann.
+TAL DT: José Omar Pastoriza.
+TAL (x) Reemplazado por Horacio García (6) a los 45'.
+TAL (xx) Expulsado a los 64' por juego brusco.
+TAL (xxx) Expulsado a los 57' por juego brusco.
+TAL (xxxx) Reemplazado por Fabio Héctor Zárate (6) a los 65'.
+BEL: Sodero (6); Rosané (5), Bonetto (5), Loza (7), Del Pino (6); Avalos (5) (x), Primo (6), Luis Ernesto Sosa (5) (xx), Monserrat (7); Artime (7) (xxx), Spallina (5).
+BEL suplentes: Ducca, Laciar, José Alberto Flores.
+BEL DT: Victorio Nicolás Cocco.
+BEL (x) Expulsado a los 66' por juego brusco.
+BEL (xx) Reemplazado por Blas Agustín Romero (-) a los 72'.
+BEL (xxx) Sin dato (página cortada).
+# (xxx) Impreso "Lesionado," y la captura se corta ahí: falta el reemplazante y el minuto.
+
+## RIV 2 - 0 MAN
+jugado: 17/4/1992 | cancha: River Plate | total: $ 124.707,50
+goles RIV: R. A. Díaz 16', R. A. Díaz 89' (penal)
+RIV: Comizzo (8); Fabián Armando Basualdo (5), Higuaín (6), Fernando Gabriel Cáceres (5), Gordillo (6); Zapata (5), Astrada (5), Oscar Román Acosta (5) (x), Sergio Angel Berti (6); Ramón Angel Díaz (6), Silvani (7) (xx).
+RIV suplentes: Miguel, Guillermo Daniel Rivarola, Spontón.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Reemplazado por Ariel Arnaldo Ortega (7) a los 45'.
+RIV (xx) Reemplazado por Claut (-) a los 79'.
+MAN: Medrán (5); Váttimos (5), Pedro Daniel Barrios (6), Luis Neri Caballero (6), Sergio Fernando Míguez (6); Ramón Víctor Castro (7), Restelli (7), Olarticoechea (6), Morán (5); Jorge Domínguez (5), Luis Alberto Ramos (6).
+# Impreso "Jorge Alberto Carlos Domínguez" (su nombre completo en el plantel). Mandiyú, sin cambios impresos.
+MAN suplentes: Gauto, Lugo, Pablo Sixto Suárez, Juan Carlos Juárez, Yanzón.
+MAN DT: Oscar López.
+calificación: Intenso
+
+## QUI 2 - 1 UNI
+cancha: Quilmes | total: $ 16.197
+goles QUI: Colombo 42', Vivas 62' (cabeza)
+goles UNI: Neffa 47'
+QUI: Mulet (6); Vivas (6), Grelak (5), Leonardo Roberto Morales (6), Kalujerovich (5); Sergio Enrique Albornoz (5), Alberto Cristian Rodríguez (5), Lescano (6), Colombo (6); Latrecchina (5), Juan Esteban Peralta (-) (x).
+QUI suplentes: Carlos Enrique Silva, Luis Rolando Velázquez, Rodolfo Mauricio López.
+QUI DT: Carlos Alberto Trullet.
+QUI (x) Lesionado, reemplazado por Víctor Hugo Avalos Acosta (5) (xx) a los 3'.
+QUI (xx) Reemplazado por Alessi (4) a los 62'.
+UNI: Pumpido (5); Magnín (4), Galvagni (5), Tomé (5) (x), Brandt (5); Giusti (5), Llane (5), Neffa (7), Cabrol (4); Fabián Oscar Luna (4), Cometto (4) (xx).
+UNI suplentes: Varisco, Mayor, Néstor Osvaldo González.
+UNI DT: Humberto Zuccarelli.
+UNI (x) Reemplazado por Favre (5) a los 45'.
+UNI (xx) Reemplazado por Marzo (-) a los 79'.
+calificación: Discreto
+
+## NOB 1 - 1 CDE
+cancha: Newell's, Rosario | total: no suministrado
+goles NOB: Tudor 53'
+goles CDE: Caviglia 23'
+NOB: Scoponi (6); Raggio (6), Llop (7), Berizzo (5), Pochettino (6); Juan José Rossi (6), Alfredo Jesús Berti (5), Lunari (5) (x); Domizi (6), Alfredo Damián Mendoza (6), Christian Enrique Ruffini (-) (xx).
+NOB suplentes: Luis Claudio Romero, Garfagnoli, Gustavo Rubén Villagra.
+NOB DT: Marcelo Alberto Bielsa.
+NOB (x) Reemplazado por Stachiotti (4) a los 70'.
+NOB (xx) Lesionado, reemplazado por Tudor (6) a los 17'.
+CDE: Catalano (5); José Alberto Batista (6), Arzubialde (6), Luongo (5), Zanetti (5); Michelini (6), Luis Alberto Correa (6), Barrella (5) (x), Raúl Alejandro Peralta (5) (xx); Parodi (5); Caviglia (6).
+CDE suplentes: Vivaldo, Grecco, Agoglia.
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Reemplazado por Sassone (-) a los 85'.
+CDE (xx) Reemplazado por Ergo (-) a los 87'.
+calificación: Discreto
+
+## IND 1 - 0 FCO
+cancha: Independiente, Avellaneda | total: $ 17.370
+goles IND: Grondona 57'
+IND: Islas (7); Altamirano (5), Arzeno (6), Moas (5) (x), Meijide (6); Siviski (5) (xx), Lenguita (5), Gustavo Héctor Grondona (6), Desio (6); Ubaldi (7), Hicks (5).
+IND suplentes: Irusta, Boldorini, Rambert.
+IND DT: Ricardo Elbio Pavoni.
+IND (x) Reemplazado por Guillermo Daniel Ríos (5) a los 45'.
+IND (xx) Reemplazado por Fuertes (-) a los 76'.
+FCO: Cancelarich (5); Víctor Gustavo Molina (4), Ayala (6), Turdó (7), Garré (5); Cristofanelli (5), Hugo Leonardo Pérez (6), Fabián Leonardo Alegre (5), Jorge Osmar Acuña (5) (x); Forte (6), Adrián Alberto Bianchi (5) (xx).
+FCO suplentes: Burgos, Mandrini, Tisocco.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Daniel Osvaldo Fernández (-) a los 75'.
+FCO (xx) Reemplazado por Daniel Antonio González (-) a los 75'.
+calificación: Discreto
+
+## EST 1 - 1 VEL
+cancha: Estudiantes, La Plata | total: $ 26.324
+goles EST: F. R. Torres 74'
+goles VEL: E. F. González 10'
+EST: Néstor José Merlo (5); Juan Carlos Ramírez (7), Erbín (6), Fontana (6), Squadrone (5); Peinado (5) (x), Soto (4), Aredes (6), Capria (4); Félix Ricardo Torres (5), Mosquera (4) (xx).
+EST suplentes: Sanelli, Prátola, Luis Ceferino Suárez.
+EST DT: Juan Ramón Verón.
+EST (x) Reemplazado por Pezoa (-) a los 87'.
+EST (xx) Reemplazado por Serfaty (-) a los 77'.
+VEL: Chilavert (6); Trotta (6), Pellegrino (6), Ruggeri (6), Raúl Ernesto Cardozo (5); Ivanovic (6) (x), Mancuso (6), Jorge Gabriel Vázquez (5) (xx), Bassedas (7); Gareca (4), Esteban Fernando González (5).
+VEL suplentes: Docabo, Carlos Eduardo Vásquez, José Oscar Flores.
+VEL DT: Eduardo Luján Manera.
+VEL (x) Lesionado, reemplazado por Compagnucci (5) a los 63'.
+VEL (xx) Reemplazado por Ortega Sánchez (-) a los 77'.
+calificación: Discreto
+
+## ARG 0 - 0 RAC
+cancha: Vélez Sarsfield (local Argentinos) | total: $ 41.186
+ARG: Goyén (6); Germano (5), Traverso (6), Juan Andrés Gómez (6), Asencio (4) (x); Fernando Ariel Batista (5), Gancedo (5), Sergio Daniel López (5); Mogrovejo (5) (xx), Leonardo Andrés Fernández (5) (xxx), Netto (5).
+ARG suplentes: César Roberto Mendoza, Osvaldo Gregorio Rodríguez, Fernando Alberto López.
+ARG DT: Patricio José Hernández.
+ARG (x) Expulsado a los 79' por juego brusco.
+ARG (xx) Lesionado, reemplazado por Sáez (5) a los 45'.
+ARG (xxx) Reemplazado por Walter Javier Paz (-) a los 72'.
+RAC: Roa (6); Jorge Federico Reinoso (5), Sergio Fabián Vázquez (5), Fabbri (6), Kohary (5); Guendulain (5), José Horacio Basualdo (5), Rubén Walter Paz (6), Mauricio Antonio Tapia (4) (x); Claudio Omar García (5), Carranza (7) (xx).
+RAC suplentes: Bartero, Vallejos, Allegue.
+RAC DT: Osvaldo Alberto Sosa.
+RAC (x) Reemplazado por Akselman (5) a los 53'.
+RAC (xx) Lesionado, reemplazado por Carlos Luis Torres (5) a los 67'.
+
+## SLO 0 - 0 GIM
+cancha: Ferro Carril Oeste (local San Lorenzo) | total: $ 23.394
+SLO: Labarre (6); Riquelme (5), Zandoná (6), Ballarino (5), Manuel Santos Aguilar (5) (x); Matosas (5), Fabián Gustavo Carrizo (5), Gorosito (5), Jorge Roberto Rinaldi (5) (xx); Rubén Darío Rossi (4), Alberto Federico Acosta (5).
+SLO suplentes: Regules, Simionato, Cardinal.
+SLO DT: Juan Carlos Carotti.
+SLO (x) Reemplazado por Coronel (-) a los 82'.
+SLO (xx) Reemplazado por José Daniel Ponce (-) a los 87'.
+GIM: Cristante (6); Sanguinetti (6), San Esteban (5), Darío Hernán Ortiz (5), Dopazo (5) (x); Bianco (6), Perdomo (5), Mónaco (6), Gerardo William Miranda (5) (xx); Guerra (6), Barros Schelotto (5) (xxx).
+GIM suplentes: Noce, Morant, Fabián Oscar Fernández.
+GIM DT: Gregorio Elso Pérez.
+GIM (x) Expulsado a los 65' por protestar.
+GIM (xx) Reemplazado por Giustozzi (-) a los 87'.
+GIM (xxx) Reemplazado por Saraiba (5) a los 67'.

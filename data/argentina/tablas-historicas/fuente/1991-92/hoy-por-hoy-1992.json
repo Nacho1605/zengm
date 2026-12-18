@@ -1,0 +1,37 @@
+{
+ "fuente": "El Gráfico, Clausura 1992, recuadro 'Hoy por hoy' (parientes de jugadores y técnicos). Captura del usuario del 18/12/2026 (imagenes/hoy-por-hoy.png), leída ampliada, tal cual. Aparte, nota del usuario del mismo mensaje.",
+ "entradas": [
+  "SERGIO FABIAN ZARATE. Hermano: Ariel (Ambos en el Nuremberg).",
+  "JOSE YUDICA. DT de Argentinos. Hijo: José Yudica (PF de Argentinos). Cuñado: Claudio Hugo Zacarías (San Lorenzo).",
+  "JULIO DANIEL ASAD (DT de Defensores de Belgrano). Hermano: Jorge (San Lorenzo). Primo: Omar Andrés Asad (Vélez).",
+  "CARLOS TIMOTEO GRIGUOL (DT de Ferro). Primo: Mario Griguol (DT en las inferiores de Ferro). Yerno: Víctor Hugo Marchesini (Boca).",
+  "HUGO LEONARDO PEREZ (Ferro). Primo: Carlos Javier Netto (Argentinos).",
+  "CARLOS ALBERTO ENRIQUE (River) Hermano: Héctor Adolfo Enrique (Lanús).",
+  "SERGIO ANGEL BERTI (River). Primo: Alfredo Jesús Berti (Newell's).",
+  "LUIS FABIAN ARTIME (Belgrano). Hermano: Javier (PF de Rosario Central).",
+  "EDUARDO MIGUEL SOLARI (DT de R. Central). Hermano: Jorge Raúl (DT del Tenerife de España).",
+  "CARLOS JAVIER MAC ALLISTER (Argentinos). Hermano: Carlos Patricio (Mitsubishi, Japón).",
+  "CLAUDIO ARIEL SPONTON (River). Hermano: Flavio (Inferiores de Platense).",
+  "LEONARDO JAVIER COLOMBO (Quilmes). Hermano: José Raúl (Cañuelas).",
+  "IVAN CESAR GABRICH (Newells). Primo: Jorge Luján Gabrich (Veracruz de México).",
+  "DIEGO FERNANDO LATORRE (Boca). Hermano: Hernán Pablo (Reserva Racing).",
+  "PEDRO IGNACIO SALABERRY (Vélez). Hermano: Marcelo Javier (Inferiores de Racing).",
+  "WALTER REINALDO PICO (Boca). Hermano: Darío Alejandro (Inferiores Español).",
+  "GUSTAVO HECTOR GRNDONA (Independiente). Padre: Héctor Grondona (presidente de Arsenal). Tío: Julio Humberto Grondona (Presidente de la AFA). Primo: Humberto (DT reserva de Racing).",
+  "GUSTAVO Y GUILLERMO BARROS SCHELOTTO Hermanos mellizos (Gimnasia y Esgrima La Plata). Padre: Hugo Barros Schelotto (Médico del plantel profesional de Gimnasia y Esgrima La Plata).",
+  "DIEGO ARMANDO MARADONA (Nápoli). Hermanos: Hugo Hernán (PJM, Japón) y Raúl Alfredo (Defensa y Justicia).",
+  "CRISTIAN RICARDO DANIELE (Rosario Central). Hermano: Ariel (R. Central.",
+  "FELIPE ADRIAN BELLINI (Platense). Hermano: Diego Aníbal (Laferrere).",
+  "DARIO JAVIER FRANCO (Zaragoza de España). Hermano: Hernán (Inferiores de Newell's).",
+  "JUAN CARLOS IBAÑEZ (Independiente). Hermano: Miguel Angel (Reserva Independiente).",
+  "AMILCAR IVANOVIC (Vélez). Hermano: Flavio (Reserva Racing).",
+  "RAMON DIAZ (River). Primo: Heraldo Ceferino Díaz (San Miguel)."
+ ],
+ "notas_del_usuario": [
+  "En una de estas ediciones se establece también que Oscar Más es hermano de Luis María Más (BOC 1963, 1966-67). (Aplicado: 'parientes' de Oscar Más en historicos/desde-juego.json.)",
+  "En la séptima fecha, BOC compra a Alberto Márcico."
+ ],
+ "notas": [
+  "Tal cual: 'GRNDONA' (Grondona), 'Hermano: Ariel (R. Central.' sin cerrar. El juego solo vincula padre, hijo y hermano entre jugadores: de esta lista, entre jugadores de la liga de 1992 solo valdrían los hermanos (Ariel y Cristian Ricardo Daniele, si Ariel es Adrián Fernando, y los mellizos Barros Schelotto, Gustavo sin partidos en el Clausura hasta acá); se decide al cruzar con las tandas."
+ ]
+}
