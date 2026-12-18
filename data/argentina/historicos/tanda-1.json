@@ -4606,7 +4606,7 @@
 					"como": "contra los de su línea ese año",
 					"min": 3060,
 					"golesForma": 0,
-					"suavizado": 77.9,
+					"suavizado": 77.8,
 					"carrera": 2.0,
 					"ovr": 80
 				},
@@ -4620,39 +4620,39 @@
 					"como": "contra los de su línea ese año",
 					"min": 2160,
 					"golesForma": 0,
-					"suavizado": 74.0,
+					"suavizado": 73.9,
 					"carrera": 2.0,
 					"ovr": 76
 				},
 				{
 					"temporada": 1990,
 					"pj": 24,
-					"base": 60.5,
+					"base": 60.2,
 					"como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
 					"min": 2160,
 					"golesForma": 0,
 					"analisis": 8.6,
 					"jerarquia": 0,
-					"calculado": 69.1,
+					"calculado": 68.8,
 					"posEG": "C",
-					"suavizado": 69.8,
+					"suavizado": 69.9,
 					"carrera": 2.0,
 					"ovr": 72
 				},
 				{
 					"temporada": 1991,
 					"pj": 19,
-					"base": 56.8,
+					"base": 58.3,
 					"como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
 					"min": 1645,
 					"golesForma": 0,
 					"analisis": 8.6,
 					"jerarquia": 0,
-					"calculado": 65.4,
+					"calculado": 66.9,
 					"posEG": "C",
-					"suavizado": 66.0,
+					"suavizado": 66.9,
 					"carrera": 2.0,
-					"ovr": 68
+					"ovr": 69
 				}
 			],
 			"carrera": [

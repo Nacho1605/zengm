@@ -28,7 +28,13 @@
 # - titularidades: el anuario no las da. Se estiman con lo que muestran los
 #   campeonatos de 1985/86 a 1988/89 (parte 2 de los anuarios 1967-1989): la
 #   proporción de partidos de titular según los partidos del año (de 4 en 4),
-#   aparte los arqueros.
+#   aparte los arqueros;
+# - promedio de El Gráfico (desde el 18/12/2026, después de la v3.8.0; el
+#   usuario: "Usá el promedio de puntajes de El Gráfico para ayudar a calcular
+#   el OVR – es una suerte de puntaje Sofascore primitivo"): "prom" y "calif"
+#   en cada fila, el promedio de los partidos calificados de la temporada (desde
+#   1992-93, de los dos torneos, cada uno por sus calificados; si la planilla no
+#   da los calificados, sus partidos). 1996-97 no tiene promedios.
 import json
 import re
 import unicodedata
@@ -179,6 +185,19 @@ def leer(planilla, nombres_1967_1989=()):
         arq = r[4] == "Arquero"
         tit = round(pj * parte.get((arq, min(pj, 38) // 4), 1.0)) if pj else 0
         f = {"temporada": s, "club": r[1], "abrev": clubes[r[1]], "jugador": nombre, "linea": LINEA[r[4]], "pj": pj, "titular": tit, "entro": pj - tit, "goles": goles, "pagina": r[3]}
+        # Promedio de El Gráfico: (promedio, calificados, partidos) de la
+        # temporada o de cada torneo
+        partes = [(r[24], r[25], r[21]), (r[29], r[30], r[26])] if r[24] is not None or r[29] is not None else [(r[19], r[20], r[15])]
+        suma = n_cal = 0
+        for prom, cal, pj_p in partes:
+            if prom is None:
+                continue
+            n_p = cal if cal else (pj_p or 0)
+            suma += prom * n_p
+            n_cal += n_p
+        if n_cal > 0:
+            f["prom"] = suma / n_cal
+            f["calif"] = n_cal
         tope = pj_club[s][clubes[r[1]]]
         if not tope:
             raise SystemExit(f"El Gráfico: {r[1]} no está en la tabla de {s}")

@@ -656,7 +656,26 @@ if opcion("--anuarios") and opcion("--formaciones"):
 #   4 partidos o más) y delantero (centrodelantero con un gol cada 3 partidos
 #   o más; si no, puntero), con sus goles de las temporadas de El Gráfico;
 # - las temporadas van por el nombre de El Gráfico (historicos-tanda.py las
-#   lleva al histórico que siguen, historicos/eg-enlaces.json).
+#   lleva al histórico que siguen, historicos/eg-enlaces.json);
+# - el promedio de puntajes de El Gráfico (desde el 18/12/2026, después de la
+#   v3.8.0; el usuario: "Usá el promedio de puntajes de El Gráfico para ayudar
+#   a calcular el OVR – es una suerte de puntaje Sofascore primitivo, como el
+#   que usamos para los actuales"): entra como el Sofascore en los OVR de 2026.
+#   Su peso en cada línea es el que tiene el Sofascore al lado de los números
+#   en los de 2026 con 15 partidos o más y Sofascore (regresión del OVR en las
+#   dos medidas, cada una contra los de su línea: arqueros 0,27, defensores
+#   0,36, medios 0,39, atacantes 0,30; se calcula acá con D.json). El promedio
+#   se acerca al de su línea ese año según los partidos calificados (con
+#   K_PROM partidos, mitad y mitad), se compara con los de su línea (z) y se
+#   mezcla con el z de los números; la mezcla se vuelve a llevar a desvío 1
+#   entre los de 15 partidos o más, así la escala de cada línea no cambia. Al
+#   que no tiene promedio se le pone el que corresponde a sus números (z × la
+#   correlación de las dos medidas ese año). 1996-97, sin promedios: solo los
+#   números, como en la v3.8.0. PROMEDIO_EG=no calcula como la v3.8.0.
+import os
+
+K_PROM = 5
+USAR_PROM = os.environ.get("PROMEDIO_EG", "si") != "no"
 det90 = {}
 pos90 = {}
 if opcion("--1990"):
@@ -708,9 +727,12 @@ if opcion("--1990"):
         k_ = f"{n_}#{enl['homonimo']}"
         return k_ if k_ in ORIGINAL else n_
 
-    tem90 = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter(), "lineas": Counter()})
+    tem90 = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter(), "lineas": Counter(), "promSuma": 0.0, "calif": 0})
     for f in EG_FILAS:
         t = tem90[(f["temporada"], f["jugador"])]
+        if f.get("calif"):
+            t["promSuma"] += f["prom"] * f["calif"]
+            t["calif"] += f["calif"]
         t["pj"] += f["pj"]
         t["tit"] += f["titular"]
         t["entro"] += f["entro"]
@@ -778,20 +800,59 @@ if opcion("--1990"):
         gr = "ARQ" if g_ == "ARQ" else GRUPO67[g_]
         val90[(s_, gr)].append((v, n_, t["pj"]))
         det90[(s_, n_)] = dict(pos=pos_s, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
+        if t["calif"] and USAR_PROM:
+            det90[(s_, n_)].update(prom=t["promSuma"] / t["calif"], calif=t["calif"])
+    # Peso del promedio en cada línea: el del Sofascore en los OVR de 2026
+    PESO_PROM = {}
+    for gr in LINEA:
+        xs = [d for d in D if GRUPO67[d["g"]] == gr and d["pj"] >= REGULAR and d.get("sofa")]
+        zs = lambda a: (a - a.mean()) / a.std()  # noqa: E731
+        v_ = np.array([modelo(d) for d in xs])
+        so = np.array([d["sofa"] for d in xs], float)
+        o_ = np.array([d["ovr"] for d in xs], float)
+        co = np.linalg.lstsq(np.c_[np.ones(len(xs)), zs(v_), zs(so)], zs(o_), rcond=None)[0]
+        PESO_PROM[gr] = float(co[2] / (co[1] + co[2]))
+    rho90 = {}
     for (s_, gr), xs in val90.items():
-        reg = sorted((v for v, _, pj in xs if pj >= REGULAR), reverse=True)
+        reg = [v for v, _, pj in xs if pj >= REGULAR]
         mu, sd = np.mean(reg), np.std(reg) or 1
         m26, s26, _, _ = REF67[gr]
-        for v, n_, pj in xs:
-            d = det90[(s_, n_)]
-            d["z"] = (v - mu) / sd
+        ds = [(det90[(s_, n_)], pj) for _, n_, pj in xs]
+        for d, _ in ds:
+            d["zNum"] = (d["v"] - mu) / sd
+            d["z"] = d["zNum"]
+        reg_p = [d for d, pj in ds if pj >= REGULAR and d.get("calif")]
+        if len(reg_p) >= 5:
+            mp = np.mean([d["prom"] for d in reg_p])
+            for d, _ in ds:
+                if d.get("calif"):
+                    d["promAj"] = (d["calif"] * d["prom"] + K_PROM * mp) / (d["calif"] + K_PROM)
+            a = np.array([d["promAj"] for d in reg_p])
+            for d, _ in ds:
+                if d.get("calif"):
+                    d["zProm"] = (d["promAj"] - a.mean()) / (a.std() or 1)
+            rho = float(np.corrcoef([d["zNum"] for d in reg_p], [d["zProm"] for d in reg_p])[0, 1])
+            rho90[(s_, gr)] = rho
+            w = PESO_PROM[gr]
+            for d, _ in ds:
+                d["mezcla"] = (1 - w) * d["zNum"] + w * d.get("zProm", rho * d["zNum"])
+            c = np.array([d["mezcla"] for d, pj in ds if pj >= REGULAR])
+            for d, _ in ds:
+                d["z"] = (d["mezcla"] - c.mean()) / (c.std() or 1)
+        reg_z = [d["z"] for d, pj in ds if pj >= REGULAR]
+        for d, pj in ds:
             d["base"] = m26 + d["z"] * s26
-            d["lugar"] = sum(1 for x in reg if x > v) + 1 if pj >= REGULAR else None
-            d["de"] = len(reg)
+            d["lugar"] = sum(1 for x in reg_z if x > d["z"]) + 1 if pj >= REGULAR else None
+            d["de"] = len(reg_z)
     L.append("## 1990-1997: los anuarios de El Gráfico (sin 1991-92)")
     L.append("")
     L.append(f"Temporadas: {len(det90)}; puesto de la carrera: " + ", ".join(f"{k} {v}" for k, v in Counter(x['como'] for x in pos90.values()).items()) + ".")
     L.append("")
+    if USAR_PROM:
+        L.append("Promedio de El Gráfico: peso por línea (el del Sofascore en 2026) " + ", ".join(f"{LINEA[g]} {PESO_PROM[g]:.2f}" for g in LINEA) + f"; K_PROM = {K_PROM} partidos calificados; con promedio: {sum(1 for d in det90.values() if d.get('calif'))} de {len(det90)} temporadas.")
+        L.append("")
+        L.append("Correlación de los números con el promedio, por año y línea (15 partidos o más): " + "; ".join(f"{s_} {LINEA[g]} {r:.2f}" for (s_, g), r in sorted(rho90.items())) + ".")
+        L.append("")
     L.append("| Año | Arquero | Defensor | Medio | Atacante |")
     L.append("|---|---|---|---|---|")
     for s_ in sorted({s for s, _ in det90}):

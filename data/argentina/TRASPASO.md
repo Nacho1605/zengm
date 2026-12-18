@@ -1218,8 +1218,8 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     mundial de 1990-1994; los 67 casos para mirar de
     `tablas-historicas/eg-enlaces-2026-12-18.md`; los nacimientos reales de El
     Gráfico para los que ya estaban (hoy, estimados); el retiro de los que
-    siguen después de 1997 (hoy, 1997); si el promedio de El Gráfico entra
-    en el OVR (pregunta al usuario del 18/12).
+    siguen después de 1997 (hoy, 1997). El promedio de El Gráfico entra en
+    el OVR desde el borrador v.3.8.0.1 (el usuario, 18/12: "¡Sí!").
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1345,6 +1345,31 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): promedio de El Gráfico en el OVR de 1990-1996
+(borrador v.3.8.0.1, sin versión nueva).** El usuario: "¡Sí! Usá el promedio
+de puntajes de El Gráfico para ayudar a calcular el OVR – es una suerte de
+puntaje Sofascore primitivo, como el que usamos para los actuales."
+`anuario_eg.py` lee el promedio y los partidos calificados de cada fila (de la
+temporada o, desde 1992-93, de cada torneo); `historicos-ovr-temporada.py`
+lo mezcla con los números como pesa el Sofascore en los OVR de 2026 (regresión
+en D.json, los de 15 partidos o más con Sofascore: arqueros 0,27, defensores
+0,36, medios 0,39, atacantes 0,30; un tercio en general), con el promedio
+acercado al de su línea según los calificados (K_PROM = 5) y la mezcla
+llevada otra vez a desvío 1 (la escala de cada línea no cambia). 1996-97 no
+tiene promedios: queda igual. `PROMEDIO_EG=no` calcula como la v3.8.0.
+Resultado (temporadas de 15 partidos o más): ±2,8 puntos en promedio, como
+mucho ±9 (sube Fabbri 1994, 65 → 74; Ayala 1994, 62 → 71; Marangoni 1990, 57
+→ 66; baja Desio 1993, 65 → 56; Toresani 1994, 65 → 57). Tandas rehechas:
+cambian 3.084 temporadas de 1990-1997 y, antes de 1990, solo 394 de 295 de
+los que siguen (suavizado con sus vecinas; 1,4 puntos en promedio). Borrador
+`v.3.8.0.1` (scratchpad): armado sin problemas, montaña rusa 0; páginas de
+retirados, premios y escalera rehechas con él y rotuladas "borrador, sin
+versión nueva". También: 1991-92 a mano (el usuario consigue las páginas de El
+Gráfico fecha por fecha): Apertura 1991 y Clausura 1992, 19 fechas cada uno
+(Quilmes-Ferro de la fecha 15 del Clausura, suspendido a los 82' y terminado
+el 24/06); la Liguilla Pre-Libertadores no hace falta (los anuarios de los
+otros años no la cuentan).
 
 **18/12/2026 (sigue): v3.8.0, los anuarios de El Gráfico 1989-90 a
 1996-97.** El usuario: "No arranquemos aún con la 1991-92. Hacé el armado del
