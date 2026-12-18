@@ -1,0 +1,105 @@
+# El Gráfico: Torneo Apertura 1991, 1ª fecha (jugada después de la 2ª y la
+# 3ª: 10 y 11-9-1991; Belgrano-Ferro, San Lorenzo-Talleres y Boca-Vélez, el
+# 18 y 19-9). Capturas del usuario del 18/12/2026, pasadas tal cual. Faltan
+# Platense-Independiente, Belgrano-Ferro, San Lorenzo-Talleres y Boca-Vélez.
+# Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
+
+torneo: Apertura 1991
+fecha: 1
+
+## GIM 1 - 0 CDE
+jugado: 10/09/1991 | cancha: Gimnasia, La Plata | total: ₳ 274.970.000
+goles GIM: Odriozola 36' (cabeza)
+GIM: Noce (6) (x); Sanguinetti (5), Piro (5), Darío Hernán Ortiz (5), Dopaso (5); Pablo César Fernández (6), Bianco (7), Gerardo William Miranda (5), Odriozola (8); Mannarino (6) (xx), Hugo Romeo Guerra (7) (xxx).
+GIM suplentes: Saraiba, Piaggio, Barros Schelotto.
+GIM DT: Gregorio Elso Pérez.
+GIM (x) Lesionado, reemplazado por Cristante (6) a los 45'.
+GIM (xx) Reemplazado por Giustozzi (-) a los 85'.
+GIM (xxx) Expulsado a los 89' por demorar el juego.
+CDE: Catalano (6); Guillermo Zárate (5), Carlos Julio Bustos (5), Luongo (5) (x), Zanetti (5); Ergo (5), Luis Alberto Correa (5), Peralta (6), Albornoz (5) (xx); Parodi (6), José Luis Rodríguez (5).
+CDE suplentes: Vivaldo, Grecco, Cariaga.
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Lesionado, reemplazado por Sassone (5) a los 21'.
+CDE (xx) Reemplazado por Kenig (6) a los 51'.
+calificación: Bueno | campo: bueno | juez: Mastrángelo (7)
+
+## QUI 0 - 1 NOB
+jugado: 10/09/1991 | cancha: Quilmes | total: ₳ 361.770.000
+goles NOB: Pochettino 31' (cabeza)
+QUI: Mulet (4); Vivas (6), Escalante (4), Ingrao (5), Cristian Ernesto Montenegro (4); Vanemerak (6), Alberto Cristian Rodríguez (5), Marcelo Alfredo Benítez (6) (x), Colombo (6); Decoud (6), Marcelo Fabián Rufini (5) (xx).
+QUI suplentes: Silva, Tavares, Commisso.
+QUI DT: Hugo Manuel García.
+QUI (x) Reemplazado por Di Diego (-) a los 78'.
+QUI (xx) Reemplazado por Delfino (5) a los 64'.
+# La revista marca al DT: "Marcelo Alberto Bielsa (xxx)" y "(xxx) Expulsado a
+# los 83' por exceso verbal" (va en el detalle).
+NOB: Luis Claudio Romero (6); Fullana (6), Gamboa (7), Pochettino (7); Garfagnoli (5), Llop (6), Berizzo (6), Martino (6) (x); Domizi (6), Sáez (5) (xx), Cristian Enrique Ruffini (5).
+NOB suplentes: Jaime, Escudero, Cristian Daniel Roldán.
+NOB DT: Marcelo Alberto Bielsa.
+NOB (x) Reemplazado por Raggio (-) a los 89'.
+NOB (xx) Reemplazado por Juan César Gabrich (5) a los 45'.
+calificación: Intenso | campo: muy bueno | juez: Scime (7)
+detalle: (xxx) Bielsa, el DT de Newell's, expulsado a los 83' por exceso verbal.
+
+## UNI 1 - 2 RIV
+jugado: 10/09/1991 | cancha: Unión, Santa Fe | total: ₳ 713.970.000
+goles UNI: Centurión 6' (cabeza)
+goles RIV: Berti 32', R. A. Díaz 75'
+UNI: Pumpido (7); Gustavo Ariel Brandt (4), Leguizamón (6), Tomé (5), Armando (5); Néstor Osvaldo González (5), Cornaglia (-) (x), Ricardo Omar Giusti (5), Cabrol (5); Centurión (5) (xx), Dante Alberto Fernández (4) (xxx).
+UNI suplentes: Palet, Llane, Fabián Oscar Luna.
+UNI DT: Carlos Alberto Trullet.
+UNI (x) Lesionado, reemplazado por Ligori (4) a los 19'.
+UNI (xx) Expulsado a los 48' por agresión.
+UNI (xxx) Reemplazado por Talarico (5) a los 57'.
+RIV: Angel David Comizzo (5); Fabián Armando Basualdo (7), Juan Amador Sánchez (5), Guillermo Daniel Rivarola (6), Gordillo (5); Julio César Toresani (6) (x), Astrada (6), Juan José Borrelli (6), Berti (6) (xx); Medina Bello (6), Ramón Angel Díaz (7).
+RIV suplentes: Miguel, Claut, Zapata.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Reemplazado por Hernán Edgardo Díaz (-) a los 78'.
+RIV (xx) Reemplazado por Silvani (5) a los 59'.
+calificación: Intenso | campo: muy bueno | juez: Gnecco (5)
+
+## ROS 0 - 0 HUR
+jugado: 10/09/1991 | cancha: Rosario Central | total: ₳ 593.770.000
+ROS: Protti (6); Boggio (6), Cuffaro Russo (5), Trivisonno (6), Ubeda (6); Forletta (4) (x), Andrade (6), Bisconti (5) (xx), Ramiro Castillo (7); Marcelo Alejandro Delgado (5), Mahía (4).
+ROS suplentes: Bonanno, Daniele, Santoro.
+ROS DT: Angel Tulio Zof.
+ROS (x) Reemplazado por Onaindia (6) a los 68'.
+ROS (xx) Reemplazado por Rodolfo García (-) a los 71'.
+HUR: Puentedura (6); Maciel (6), Cúper (5), Serrizuela (6), Unali (6); De Felippe (6) (x), Quiroz (6), Borghi (7), Patricio José Hernández (6) (xx); Saturno (6), Hugo Alberto Morales (5).
+HUR suplentes: Marcos Juan Gutiérrez, Balsa, Szulz.
+HUR DT: Carlos Alberto Babington.
+HUR (x) Reemplazado por Javier Oscar López (5) a los 68'.
+HUR (xx) Reemplazado por Herrero (-) a los 80'.
+calificación: Intenso | campo: muy bueno | juez: Biscay (6)
+
+## ARG 0 - 0 EST
+jugado: 10/09/1991 | cancha: Atlanta (local Argentinos) | total: ₳ 96.260.000
+ARG: Carlos Mario Goyén (6); Fernando Ariel Batista (5), Fernando Gabriel Cáceres (6), Osvaldo Gregorio Rodríguez (5), Carlos Javier Mac Allister (6); Netto (6), Gancedo (5), Walter Javier Paz (5), Cagna (5); Ramallo (4), Trapasso (6) (x).
+ARG suplentes: César Roberto Mendoza, Cejas, Nievas, Zermattén.
+ARG DT: José Yudica.
+ARG (x) Reemplazado por Antonio Vidal González (5) a los 60'.
+EST: Yorno (6); Prátola (6), Iribarren (5), Trotta (6), Juan Carlos Ramírez (7); Balugano (5) (x), Peinado (5) (xx), Capria (5), Jorge Alberto Ortega (5); Noremberg (6) (xxx), Diego Martín Vilallonga (4).
+EST suplentes: Néstor José Merlo, Ochoaizpur, Vera.
+EST DT: Humberto Zuccarelli.
+EST (x) Expulsado a los 80' por protestar.
+EST (xx) Reemplazado por Soto (-) a los 79'.
+EST (xxx) Reemplazado por Aredes (5) a los 54'.
+calificación: Malo | campo: bueno | juez: Lamolina (6)
+
+## RAC 2 - 3 MAN
+jugado: 11/09/1991 | cancha: Racing | total: ₳ 195.305.836
+goles RAC: Abaurre 35', Carranza 80'
+goles MAN: L. Ramos 10', Mendoza 29', F. Torres 48'
+RAC: Ignacio González (4); Reinoso (5), Borelli (5), Fabbri (6), Ventoso (4); Guendulain (5), Marini (5), Carranza (6); Claudio García (5) (x), Mauricio Tapia (5) (xx), Abaurre (5) (xxx).
+RAC suplentes: Marcelo Rodríguez, Marcelo Benítez, Avalos.
+RAC DT: Roberto Perfumo.
+RAC (x) Expulsado a los 74' por insultar al juez de línea.
+RAC (xx) Reemplazado por Vargas (5) a los 65'.
+RAC (xxx) Reemplazado por Núñez (5) a los 61'.
+MAN: Medrán (6); Vattimos (6), Pedro Barrios (7), Caballero (7), Míguez (7); Juárez (5) (x), Elio Rodríguez (7), Perdomo (6), Mendoza (5) (xx); Félix Torres (7), Luis Ramos (7) (xxx).
+MAN suplentes: Osuna, Lugo, Orta.
+MAN DT: Oscar López.
+MAN (x) Reemplazado por César Vega (-) a los 84'.
+MAN (xx) Expulsado a los 65'.
+MAN (xxx) Reemplazado por Jansón (-) a los 81'.
+calificación: Aceptable | campo: bueno | juez: Loustau (5)

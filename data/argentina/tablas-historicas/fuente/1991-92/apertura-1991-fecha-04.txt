@@ -1,0 +1,10 @@
+# El Gráfico: Torneo Apertura 1991, 4ª fecha. Por ahora solo el equipo de la
+# fecha (captura del usuario del 18/12/2026); los partidos, cuando lleguen.
+# Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
+
+torneo: Apertura 1991
+fecha: 4
+
+## Equipo de la fecha
+Mulet (8) QUI; Gordillo (6) RIV, Cáceres (7) ARG, Ruggeri (6) VEL, Mac Allister (7) ARG; Cagna (7) ARG, Astrada (7) RIV, Gancedo (9) ARG, Berti (7) RIV; Medina Bello (7) RIV, Mannarino (7) GIM.
+árbitro: Jorge Vigliano (8), por su actuación en Talleres (Córdoba) vs. Quilmes.

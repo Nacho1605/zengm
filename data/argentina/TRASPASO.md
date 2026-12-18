@@ -1225,7 +1225,13 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     Liguilla no hace falta); Claude las pasa tal cual a
     `tablas-historicas/fuente/1991-92/TORNEO-fecha-NN.txt` y
     `tools/argentina/eg-1992.py` las controla (informe `control.md` en esa
-    carpeta). Hecha: Apertura 1991, fecha 2.
+    carpeta). Hechas: Apertura 1991, fechas 2 y 3 enteras, la 1 sin 4
+    partidos (PLA-IND, BEL-FCO, SLO-TAL, BOC-VEL) y el equipo de la 4ª;
+    "El ranking del Apertura" de la revista, en `ranking-apertura-1991.md`
+    (control de los puntajes). El usuario, 18/12: primero la carga de todas
+    las fechas; la cruza con las tandas y el armado, después (ahorrar
+    tokens; bajó el esfuerzo a Alto). Leer cada página ampliada (columnas al
+    doble): leída de corrido salieron 21 errores en 26 partidos.
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1351,6 +1357,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): 1991-92, fechas 1 y 3 del Apertura 1991.** Capturas del
+usuario: fecha 3 entera (10 partidos; Racing-River suspendido a los 73' por el
+proyectil a Comizzo: 0-0 en la revista, 0-1 en `1992.json`, el del Tribunal;
+los minutos, hasta el 73'), fecha 1 sin 4 partidos, el equipo de la 4ª fecha
+y "El ranking del Apertura" después de la 3ª y la 4ª. `eg-1992.py` lee ahora
+goles en contra (Zeoli, Platense-Talleres), partidos suspendidos, el que
+entró y después salió (D'Ascanio, Central) y un cambio sin minuto (Hernán
+Díaz por Borrelli, River, fecha 3: se toma el 45'). La primera lectura, de
+corrido, tuvo 21 errores (puntajes, un minuto, una marca y puntajes donde la
+revista no da): se releyó cada columna ampliada al doble y se corrigieron; el
+ranking de la revista después de la 3ª fecha coincide en los 29 jugadores que
+se pueden comparar (los otros 4: Pochettino 6,56, error de la revista;
+Pereyra figura "Ferreyra" en la fecha 2; los dos Díaz de Talleres y de River
+se mezclan por apellido). 0 problemas en el control. Sin cruza ni armado (el
+usuario: "primero hacer la carga de datos").
 
 **18/12/2026 (sigue): 1991-92 desde las páginas de El Gráfico, fecha 2 del
 Apertura 1991.** El usuario mandó las páginas de la 2ª fecha ("La temporada

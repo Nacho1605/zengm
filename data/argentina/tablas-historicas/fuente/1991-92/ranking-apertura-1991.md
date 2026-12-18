@@ -1,0 +1,42 @@
+# "El ranking del Apertura" (El Gráfico), tal cual
+
+Capturas del usuario del 18/12/2026. "A partir de esta edición —además del
+equipo de la fecha— ofreceremos otro con dos suplentes por puesto: es la
+selección de los mejores promedios del Torneo Apertura. (Entran en el ranking
+todos los jugadores que hayan actuado como mínimo en el 60 % de los
+partidos)." Entre paréntesis, los partidos. Sirve de control de los puntajes
+transcriptos (no lo lee ninguna herramienta).
+
+## Después de la 3ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | PUMPIDO (Unión) 6,66 (3) | NOCE (Gimnasia) 6,33 (3) | PROTTI (R. Central) 6,33 (3) |
+| Defensor | BOGGIO (R. Central) 6,00 (3) | BASUALDO (River) 6,00 (2) | PEREYRA (Talleres) 6,00 (2) |
+| Defensor | GAMBOA (Newell's) 7,00 (3) | C. RIVAROLA (Talleres) 6,50 (2) | SIMON (Boca) 6,50 (2) |
+| Defensor | S. F. VAZQUEZ (Ferro) 7,00 (2) | POCHETTINO (Newell's) 6,56 (3) | RUGGERI (Vélez) 6,50 (2) |
+| Defensor | UBEDA (R. Central) 6,66 (3) | MIGUEZ (Mandiyú) 6,50 (2) | E. VAZQUEZ (Talleres) 6,50 (2) |
+| Volante | ANDRADE (R. Central) 6,66 (3) | LENGUITA (Independiente) 6,50 (2) | PERDOMO (Mandiyú) 6,33 (3) |
+| Volante | LUDUEÑA (Talleres) 7,00 (2) | D. L. ALONSO (Belgrano) 6,50 (2) | GIUNTA (Boca) 6,50 (2) |
+| Volante | R. CASTILLO (R. Central) 8,00 (2) | BORRELLI (River) 6,33 (3) | ODRIOZOLA (Gimnasia) 6,33 (3) |
+| Volante | BISCONTI (R. Central) 6,33 (3) | BORGHI (Huracán) 6,33 (3) | COLOMBO (Quilmes) 6,33 (3) |
+| Delantero | J. C. RUIZ DIAZ (Talleres) 7,50 (2) | MANNARINO (Gimnasia) 6,33 (3) | SATURNO (Huracán) 6,00 (3) |
+| Delantero | R. A. DIAZ (River) 6,66 (3) | GUERRA (Gimnasia) 6,00 (3) | ARTIME (Independiente) 6,00 (2) |
+
+(Pochettino 6,56 (3), así en la revista.)
+
+## Después de la 4ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | PUMPIDO (Unión) 6,50 (4) | ISLAS (Indep.) 6,33 (3) | CATALANO (Español) 6,25 (4) |
+| Defensor | PEREYRA (Talleres) 6,25 (4) | BOGGIO (R. Central) 6,00 (4) | SANTILLAN (Ferro) 5,75 (4) |
+| Defensor | GAMBOA (Newell's) 7,00 (3) | CACERES (Arg.) 6,50 (4) | BARRIOS (Mandiyú) 6,25 (4) |
+| Defensor | VAZQUEZ (Ferro) 7,00 (4) | POCHETTINO (Newell's) 6,67 (3) | CABALLERO (Mand.) 6,25 (4) |
+| Defensor | MIGUEZ (Mandiyú) 6,66 (3) | MAC ALLISTER (Arg.) 6,50 (4) | UBEDA (Central) 6,50 (4) |
+| Volante | ANDRADE (Central) 6,67 (3) | PERDOMO (Mandiyú) 6,33 (3) | RIVADERO (Talleres) 6,00 (4) |
+| Volante | GIUNTA (Boca) 6,75 (4) | LUDUEÑA (Talleres) 6,67 (3) | GANCEDO (Arg.) 6,50 (4) |
+| Volante | BORRELLI (River) 6,50 (4) | CABAÑAS (Boca) 6,33 (3) | ODRIOZOLA (GELP) 6,25 (4) |
+| Volante | CASTILLO (Central) 7,33 (3) | COLOMBO (Quilmes) 6,33 (3) | BORGHI (Huracán) 6,25 (4) |
+| Delantero | MANNARINO (GELP) 6,50 (4) | RUIZ DIAZ (Talleres) 6,50 (4) | AMATO (Boca) 6,00 (3) |
+| Delantero | R. A. DIAZ (River) 6,50 (4) | BEVILACQUA (Tall.) 6,33 (3) | KENIG (Español) 6,33 (3) |

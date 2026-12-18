@@ -34,8 +34,8 @@ CERCA = (1985, 1999)  # temporadas en las que se busca al jugador fuera de su cl
 NOMBRE = r"[^()]+?"
 RE_JUG = re.compile(r"^\s*(" + NOMBRE + r")\s*\((\d+|-)\)\s*((?:\(x+\)\s*)?)$")
 RE_NOTA = re.compile(r"^(?:\((x+)\)\s*)?(.*)$")
-RE_CAMBIO = re.compile(r"^(Lesionado, reemplazado|Reemplazado) por (" + NOMBRE + r")\s*\((\d+|-)\) a los (\d+)'\.$")
-RE_EXPULSION = re.compile(r"^Expulsado a los (\d+)' por ([^;.]+)[.;]\s*(?:(" + NOMBRE + r") ocupó el arco\.)?$")
+RE_CAMBIO = re.compile(r"^(Lesionado, reemplazado|Reemplazado) por (" + NOMBRE + r")\s*\((\d+|-)\)\s*(?:\((x+)\)\s*)?(?:a los (\d+)')?\.$")
+RE_EXPULSION = re.compile(r"^Expulsado a los (\d+)'(?: por ([^;.]+))?[.;]\s*(?:(" + NOMBRE + r") ocupó el arco\.)?$")
 RE_GOL = re.compile(r"^(.+?) (\d+)'(?: \(([^)]+)\))?$")
 
 
@@ -118,10 +118,14 @@ def leer_fecha(ruta):
     return {"archivo": ruta.name, "torneo": torneo, "fecha": fecha, "partidos": partidos, "equipoDeLaFecha": equipo_fecha}
 
 
+avisos_cambio = []
+
+
 def jugaron(p, club, problemas, donde):
     """Cada jugador que entró a la cancha: minutos, puntaje, titular."""
     e = p["equipos"][club]
-    lista = [dict(t, titular=True, desde=0, hasta=90) for t in e["titulares"]]
+    fin = int(p["suspendido"].rstrip("'")) if "suspendido" in p else 90
+    lista = [dict(t, titular=True, desde=0, hasta=fin) for t in e["titulares"]]
     if len(lista) != 11:
         problemas.append(f"{donde} {club}: {len(lista)} titulares")
     marcas = {t["marca"]: t for t in lista if t["marca"]}
@@ -140,17 +144,21 @@ def jugaron(p, club, problemas, donde):
         sale = marcas[marca]
         m = RE_CAMBIO.fullmatch(texto)
         if m:
-            minuto = int(m[4])
+            if m[5] is None:  # la revista no da el minuto (Borrelli, River, fecha 3): el entretiempo
+                avisos_cambio.append(f"{donde} {club}: {m[2].strip()} entra sin minuto en la revista; se toma el 45'")
+            minuto = int(m[5] or 45)
             sale["hasta"] = minuto
             sale["sale"] = "lesionado" if m[1].startswith("Lesionado") else "cambio"
             lista.append({"jugador": m[2].strip(), "puntaje": None if m[3] == "-" else int(m[3]), "titular": False,
-                          "desde": minuto, "hasta": 90, "entraPor": sale["jugador"], "linea": sale["linea"]})
+                          "desde": minuto, "hasta": fin, "entraPor": sale["jugador"], "linea": sale["linea"]})
+            if m[4]:  # el que entró también salió (D'Ascanio, Central, fecha 3)
+                marcas[m[4]] = lista[-1]
             continue
         m = RE_EXPULSION.fullmatch(texto)
         if m:
             sale["hasta"] = int(m[1])
             sale["sale"] = "expulsado"
-            sale["motivo"] = m[2].strip()
+            sale["motivo"] = (m[2] or "").strip()
             if m[3]:
                 sale["alArco"] = m[3].strip()
             continue
@@ -273,25 +281,30 @@ def main():
                 r = r[0]
                 if r["fecha"] != fe["fecha"]:
                     problemas.append(f"{donde}: en 1992.json es de la fecha {r['fecha']}")
-                if r["goles"] != p["goles"]:
+                if r["goles"] != p["goles"] and "suspendido" in p:
+                    avisos.append(f"{donde}: suspendido a los {p['suspendido']} con {p['goles']}; en 1992.json {r['goles']} (el resultado que dio el Tribunal; los minutos, los jugados)")
+                elif r["goles"] != p["goles"]:
                     problemas.append(f"{donde}: {p['goles']} y en 1992.json {r['goles']}")
                 if "jugado" in p and p["jugado"] != r["dia"]:
                     avisos.append(f"{donde}: la revista dice {p['jugado']}; RSSSF, {r['dia']} (queda el de la revista)")
                 p["dia"] = p.get("jugado", r["dia"])
+            listas = {c: jugaron(p, c, problemas, donde) for c in (p["local"], p["visitante"])}
             for i, club in enumerate((p["local"], p["visitante"])):
-                lista = jugaron(p, club, problemas, donde)
+                lista = listas[club]
+                rival = listas[p["visitante"] if i == 0 else p["local"]]
                 if len(p["goleadores"][club]) != p["goles"][i]:
                     problemas.append(f"{donde} {club}: {len(p['goleadores'][club])} goleadores para {p['goles'][i]} goles")
                 for g in p["goleadores"][club]:
-                    quien = [j for j in lista if coincide(g["jugador"], j["jugador"]) and
+                    en_contra = g["tipo"] == "en contra"
+                    quien = [j for j in (rival if en_contra else lista) if coincide(g["jugador"], j["jugador"]) and
                              all(x[0] == y[0] for x, y in zip(norm(g["jugador"])[:-1], norm(j["jugador"])[:-1]))]
                     if len(quien) != 1:
                         problemas.append(f"{donde} {club}: el gol de {g['jugador']} no tiene dueño claro ({len(quien)})")
                         continue
                     j = quien[0]
-                    if not j["desde"] <= g["minuto"] <= j["hasta"] + (1 if j["hasta"] == 90 else 0):
+                    if not j["desde"] <= g["minuto"] <= j["hasta"] + (1 if j["hasta"] >= 90 else 0):
                         problemas.append(f"{donde} {club}: {g['jugador']} hace un gol a los {g['minuto']}' sin estar en la cancha")
-                    j.setdefault("goles", []).append(g["minuto"])
+                    j.setdefault("golesEnContra" if en_contra else "goles", []).append(g["minuto"])
                 for j in lista:
                     k, tipo, otros = enlazar(j["jugador"], club, anuario, historicos)
                     enlaces[tipo] += 1
@@ -315,7 +328,7 @@ def main():
                     clave = (club, j.get("historico") or j["jugador"])
                     jugadores[clave]["partidos"].append({"torneo": fe["torneo"], "fecha": fe["fecha"], "rival": p["visitante"] if i == 0 else p["local"],
                                                          "titular": j["titular"], "minutos": j["minutos"], "puntaje": j["puntaje"],
-                                                         "goles": len(j.get("goles", [])), "linea": j["linea"]})
+                                                         "goles": len(j.get("goles", [])), "golesEnContra": len(j.get("golesEnContra", [])), "linea": j["linea"]})
                 p["equipos"][club]["jugaron"] = lista
     n_p = sum(len(fe["partidos"]) for fe in fechas)
     lineas_md.append(f"# 1991-92 desde El Gráfico: control de las fechas transcriptas\n")
@@ -325,6 +338,7 @@ def main():
     lineas_md.append("## Problemas\n")
     lineas_md += [f"- {x}" for x in problemas] or ["- ninguno"]
     lineas_md.append("\n## Avisos\n")
+    avisos = avisos_cambio + avisos
     lineas_md += [f"- {x}" for x in avisos] or ["- ninguno"]
     texto = "\n".join(lineas_md) + "\n"
     if informe:
