@@ -1,0 +1,32 @@
+{
+  "fuente": "El Gráfico, 'Todo lo que quiere saber de los 22 campeones' (River Plate, Apertura 1991). Capturas del usuario del 18/12/2026 (imagenes/river-campeon-apertura-1991-a.webp y -b.webp), pasadas tal cual. Partidos y goles: en Primera, hasta el Apertura 1991. 'Precedencia' (así en la revista) = club del que llegó. Sin goles = celda vacía (arqueros) o raya.",
+  "jugadores": [
+    {"linea": "Arqueros", "nombre": "COMIZZO, Angel David", "nacimiento": "Reconquista (Santa Fe), 27-4-62", "debut": "1983, Talleres", "partidos": 176, "goles": null, "procedencia": "U.A.N.L. (México)", "peso": 72, "altura": 1.85, "apodo": "Flaco"},
+    {"linea": "Arqueros", "nombre": "MIGUEL, José", "nacimiento": "Témperley, 6-3-69", "debut": "1986, River Plate", "partidos": 25, "goles": null, "procedencia": "River Plate", "peso": 77, "altura": 1.82, "apodo": "Gato"},
+    {"linea": "Defensores", "nombre": "BASUALDO, Fabián Armando", "nacimiento": "Rosario, 26-2-64", "debut": "1982, Newell's", "partidos": 317, "goles": 3, "procedencia": "Newell's", "peso": 68, "altura": 1.74, "apodo": "Teti"},
+    {"linea": "Defensores", "nombre": "ENRIQUE, Carlos Alberto", "nacimiento": "Adrogué, 12-12-63", "debut": "1982, Independiente", "partidos": 269, "goles": 3, "procedencia": "Independiente", "peso": 71, "altura": 1.71, "apodo": "Loco"},
+    {"linea": "Defensores", "nombre": "GARAY, Alberto Eduardo", "nacimiento": "José C. Paz (B.A.), 1-3-71", "debut": "1991, River Plate", "partidos": 3, "goles": 0, "procedencia": "River Plate", "peso": 70, "altura": 1.70, "apodo": "Negro"},
+    {"linea": "Defensores", "nombre": "GORDILLO, Jorge Manuel", "nacimiento": "Capital, 27-1-62", "debut": "1981, River Plate", "partidos": 217, "goles": 4, "procedencia": "River Plate", "peso": 68, "altura": 1.65, "apodo": "Tapón"},
+    {"linea": "Defensores", "nombre": "HIGUAIN, Jorge Nicolás", "nacimiento": "Capital, 8-6-57", "debut": "1983, San Lorenzo", "partidos": 267, "goles": 21, "procedencia": "Brest (Francia)", "peso": 73, "altura": 1.80, "apodo": "Pipa"},
+    {"linea": "Defensores", "nombre": "RIVAROLA, Guillermo Daniel", "nacimiento": "Villa Huidobra (Córdoba), 11-10-68", "debut": "1991, River Plate", "partidos": 17, "goles": 3, "procedencia": "Cipolletti (Río Negro)", "peso": 75, "altura": 1.73, "apodo": "Cogote"},
+    {"linea": "Defensores", "nombre": "SANCHEZ, Juan Amador", "nacimiento": "Totora (Santa Fe), 26-1-61", "debut": "1981, Huracán", "partidos": 271, "goles": 3, "procedencia": "Platense", "peso": 74, "altura": 1.73, "apodo": null},
+    {"linea": "Volantes", "nombre": "ASTRADA, Leonardo Rubén", "nacimiento": "Capital, 6-1-70", "debut": "1989, River Plate", "partidos": 66, "goles": 4, "procedencia": "River Plate", "peso": 71, "altura": 1.76, "apodo": "Negro"},
+    {"linea": "Volantes", "nombre": "BERTI, Sergio Angel", "nacimiento": "Villa Constitución (Santa Fe), 17-2-69", "debut": "1989, Boca Juniors", "partidos": 48, "goles": 13, "procedencia": "Boca Juniors", "peso": 74, "altura": 1.80, "apodo": "Brujo"},
+    {"linea": "Volantes", "nombre": "BORRELLI, Juan José", "nacimiento": "San Isidro, 8-10-70", "debut": "1988, River Plate", "partidos": 90, "goles": 9, "procedencia": "River Plate", "peso": 67, "altura": 1.70, "apodo": "Juanjo"},
+    {"linea": "Volantes", "nombre": "CLAUT, Orlando Javier", "nacimiento": "Capital, 8-6-70", "debut": "1990, River Plate", "partidos": 12, "goles": 1, "procedencia": "River Plate", "peso": 72, "altura": 1.78, "apodo": "Mono"},
+    {"linea": "Volantes", "nombre": "DIAZ, Hernán Edgardo", "nacimiento": "Barrancas (Santa Fe), 26,2-65", "debut": "1986, Rosario Central", "partidos": 158, "goles": 8, "procedencia": "Rosario Central", "peso": 68, "altura": 1.78, "apodo": "Hormiga"},
+    {"linea": "Volantes", "nombre": "LAVALLEN, Pablo Hernán", "nacimiento": "Capital, 7-9-72", "debut": "1991, River Plate", "partidos": 6, "goles": 0, "procedencia": "River Plate", "peso": 66, "altura": 1.75, "apodo": null},
+    {"linea": "Volantes", "nombre": "TORESANI, Julio César", "nacimiento": "Santa Fe, 5-12-67", "debut": "1986, Unión", "partidos": 134, "goles": 22, "procedencia": "Unión", "peso": 75, "altura": 1.73, "apodo": "Huevo"},
+    {"linea": "Volantes", "nombre": "ZAPATA, Gustavo Miguel", "nacimiento": "San Miguel (B.A., 15-10-67", "debut": "1986, River Plate", "partidos": 71, "goles": 1, "procedencia": "Témplerley", "peso": 78, "altura": 1.77, "apodo": "Cabezón"},
+    {"linea": "Delanteros", "nombre": "DIAZ, Ramón Angel", "nacimiento": "La Rioja, 29-8-59", "debut": "1978, River Plate", "partidos": 138, "goles": 68, "procedencia": "Mónaco (Francia)", "peso": 71, "altura": 1.73, "apodo": "Pelado"},
+    {"linea": "Delanteros", "nombre": "MEDINA BELLO, Ramón", "nacimiento": "Gualeguay (Entre Ríos), 29-4-66", "debut": "1986, Racing Club", "partidos": 188, "goles": 44, "procedencia": "Racing Club", "peso": 78, "altura": 1.75, "apodo": "Mencho"},
+    {"linea": "Delanteros", "nombre": "ORTEGA, Ariel Arnaldo", "nacimiento": "Ledesma (Jujuy), 4-3-74", "debut": "1991, River Plate", "partidos": 1, "goles": 0, "procedencia": "River Plate", "peso": 66, "altura": 1.68, "apodo": "Jujeño"},
+    {"linea": "Delanteros", "nombre": "SILVANI, Walter Gustavo", "nacimiento": "Quilmes, 11-5-71", "debut": "1989, River Plate", "partidos": 46, "goles": 7, "procedencia": "Rive Plate", "peso": 78, "altura": 1.86, "apodo": "Cuqui"},
+    {"linea": "Delanteros", "nombre": "SPONTON, Claudio Ariel", "nacimiento": "Malabrigo (Santa Fe), 14-9-68", "debut": "1988, Platense", "partidos": 115, "goles": 14, "procedencia": "Platense", "peso": 65, "altura": 1.69, "apodo": "Richard"}
+  ],
+  "notas": [
+    "Tal cual la revista, con sus erratas: 'Témplerley' (Zapata), 'Rive Plate' (Silvani), '26,2-65' (H. E. Díaz), 'San Miguel (B.A.,' sin cerrar (Zapata).",
+    "Ortega figura como 'ORTEGA, Ariel Arnaldo'; en la fecha 18 del Apertura la planilla del partido dice 'Arnaldo Ariel Ortega'.",
+    "Ramón Díaz: 138 partidos y 68 goles en la Argentina (River 1978-1981 y 1991): cuadra con 'Números pelados' (14+22+40+47+17 = 140 partidos y 5+12+22+18+14 = 71 goles: la tabla de la carrera da 2 partidos y 3 goles más; quizás el resumen cuenta algo que esta no)."
+  ]
+}

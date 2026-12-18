@@ -1,0 +1,22 @@
+{
+  "fuente": "El Gráfico, 'Números pelados' (Ramón Díaz). Captura del usuario del 18/12/2026 (imagenes/ramon-diaz-numeros.png), leída ampliada, tal cual. Solo partidos oficiales del campeonato anual de cada país, en Primera División.",
+  "temporadas": [
+    ["1978", "River Plate", "Argentina", 14, 5],
+    ["1979", "River Plate", "Argentina", 22, 12],
+    ["1980", "River Plate", "Argentina", 40, 22],
+    ["1981", "River Plate", "Argentina", 47, 18],
+    ["1982-83", "Napoli", "Italia", 25, 3],
+    ["1983-84", "Avellino", "Italia", 24, 7],
+    ["1984-85", "Avellino", "Italia", 27, 5],
+    ["1985-86", "Avellino", "Italia", 27, 10],
+    ["1986-87", "Fiorentina", "Italia", 29, 10],
+    ["1987-88", "Fiorentina", "Italia", 24, 7],
+    ["1988-89", "Internazionale", "Italia", 33, 12],
+    ["1989-90", "Monaco", "Francia", 28, 15],
+    ["1990-91", "Monaco", "Francia", 33, 9],
+    ["1991", "River Plate", "Argentina", 17, 14]
+  ],
+  "total": {"partidos": 390, "goles": 149},
+  "control": "La suma de las filas da 390 partidos y 149 goles, igual que el total.",
+  "texto": "Este resumen contabiliza los partidos oficiales del campeonato anual de cada país, en Primera División. No se computaron encuentros amistosos ni los disputados por torneos internacionales. En la Selección Argentina (1979-1982) jugó 24 partidos y convirtió 12 goles. En la Copa Libertadores, para River Plate, disputó 12 encuentros y señaló 7 tantos; en la Supercopa (1991) jugó 6 partidos y convirtió 1 gol. En las Copas de Europa (Recopa y de la UEFA), integrando los equipos de Napoli, Fiorentina, Inter y Mónaco, sumó 20 cotejos y metió 8 goles. Además Ramón Díaz fue cinco veces campeón con River (Metropolitano y Nacional 1979, Cuarto Centenario 1980, Nacional 1981 y Apertura 1991), 1 con el Inter (Scudetto 1988-89), una con el Mónaco (Copa de Francia 1991) y una vez Campeón Mundial Juvenil con Argentina (1979)."
+}

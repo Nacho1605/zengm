@@ -1,0 +1,167 @@
+# El Gráfico: Torneo Clausura 1992, 1ª fecha (21, 22 y 23-2-1992). Capturas
+# del usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas
+# ampliadas). Formato como en el Apertura (fecha 2). Lo lee
+# tools/argentina/eg-1992.py. Los totales ya en pesos ($). Las páginas
+# vienen cortadas abajo: en algunos partidos falta la calificación.
+
+torneo: Clausura 1992
+fecha: 1
+
+## VEL 1 - 0 BOC
+cancha: Vélez Sarsfield | total: $ 314.016
+goles VEL: Trotta 68'
+VEL: Chilavert (6); Bidevich (4), Trotta (6), Ruggeri (7), Raúl Ernesto Cardozo (6); Ivanovic (5), Mancuso (7), Bassedas (5), Ortega Sánchez (6); Gareca (6), José Oscar Flores (6).
+VEL suplentes: Docabo, Marcelo Adrián Gómez, Pellegrino, Gustavo Andrés Zalazar, Sallaberry.
+VEL DT: Eduardo Luján Manera.
+BOC: Navarro Montoya (4); Soñora (4), Simón (5), Giuntini (7), Abramovich (4); José Luis Villarreal (6), Giunta (5), Rentera (6), Latorre (4) (x); Saturno (4) (xx), Cabañas (4).
+BOC suplentes: Pogany, Marchesini, Pico.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Reemplazado por Boldrini (-) a los 81'.
+BOC (xx) Lesionado, reemplazado por Apud (5) a los 36'.
+calificación: Intenso
+
+## EST 2 - 2 ARG
+cancha: Estudiantes, La Plata | total: $ 40.571
+goles EST: F. R. Torres 74', Noremberg 79'
+goles ARG: Trapasso 43', Gancedo 71'
+EST: Yorno (5); Prátola (5), Erbín (5), Juan Marcelo Ceferino Fontana (6), Juan Carlos Ramírez (5); Peinado (5) (x), Soto (5), Ortega (5) (xx), Aredes (6), Félix Ricardo Torres (7), Vera (6).
+EST suplentes: Néstor José Merlo, Iribarren, Pezoa, Ponte.
+EST DT: Eduardo Raúl Flores.
+EST (x) Expulsado a los 77' por protestar.
+EST (xx) Reemplazado por Noremberg (6) a los 63'.
+ARG: Goyén (5); Fernando Ariel Batista (5), Cejas (6), Juan Andrés Gómez (5), Osvaldo Gregorio Rodríguez (6); Netto (6), Gancedo (7), Cagna (6), Walter Javier Paz (6); Sáez (5) (x), Trapasso (6).
+ARG suplentes: César Roberto Mendoza, Traverso, Ascensio, Enrique Omar Sánchez.
+ARG DT: José Yudica.
+ARG (x) Reemplazado por Arce (5) a los 68'.
+calificación: Intenso
+
+## FCO 2 - 1 BEL
+cancha: Ferro Carril Oeste | total: $ 9.076
+goles FCO: Taffarel 9' (cabeza), Turdó 83' (cabeza)
+goles BEL: Romero 47'
+FCO: Cancelarich (6); Víctor Gustavo Molina (5), Ayala (5), Turdó (6), Garré (5); Jorge Osmar Acuña (5) (x), Cristofanelli (6), Hugo Leonardo Pérez (6), Alegre (4); Biazotti (4), Taffarel (6) (xx).
+FCO suplentes: Burgos, Daniel Fernández, Ottero.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Forte (5) a los 65'.
+FCO (xx) Reemplazado por Pobersnik (-) a los 88'.
+BEL: Sodero (5); Rosané (4) (x), Marcelo Flores (4), Loza (5), Del Pino (5); Monserrat (6), Norberto Fernández (5), Gaona (5), Luis Ernesto Sosa (5) (xx); Luis Fabián Artime (5), Blas Romero (5) (xxx).
+BEL suplentes: Ducca, Jacquet, Leiva.
+BEL DT: Carlos Angel Biasutto.
+# "Expulsado por juego brusco a los 73'" en la revista.
+BEL (x) Expulsado a los 73' por juego brusco.
+BEL (xx) Reemplazado por Víctor Hugo Heredia (-) a los 79'.
+BEL (xxx) Reemplazado por José Alberto Flores (-) a los 73'.
+
+## CDE 2 - 1 GIM
+cancha: Español | total: $ 10.703,50
+goles CDE: Albornoz 34', Barrella 51'
+goles GIM: Miranda 23'
+CDE: Catalano (6); José Alberto Batista (5) (x), Carlos Julio Bustos (6), Luongo (6), Zanetti (6); Michelini (5), Raúl Alejandro Peralta (7), Barrella (7), Parodi (5) (xx); Albornoz (6) (xxx), José Luis Rodríguez (6).
+CDE suplentes: Vivaldo, Arzubialde, Decoud.
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Reemplazado por Sassone (-) a los 76'.
+CDE (xx) Expulsado a los 50' por agresión.
+CDE (xxx) Reemplazado por Caviglia (-) a los 75'.
+GIM: Cristante (5); Saraiba (5) (x), San Esteban (5), Darío Hernán Ortiz (6), Dopazo (6); Miranda (6), Bianco (6), Odriozola (6), Giustozzi (6); Guerra (5), Fernando Eduardo Castro (5) (xx).
+GIM suplentes: Noce, Sanguinetti, Mónaco.
+GIM DT: Gregorio Elso Pérez.
+GIM (x) Reemplazado por Piro (5) a los 61'.
+GIM (xx) Reemplazado por Barros Schelotto (6) a los 61'.
+
+## NOB 2 - 0 QUI
+jugado: 22/02/1992 | cancha: Newell's, Rosario | total: $ 43.033
+goles NOB: Domizi 2', Mendoza 27'
+NOB: Scoponi (5); Saldaña (6), Gamboa (7), Pochettino (6), Berizzo (5); Llop (6), Rossi (5), Martino (6) (x), Zamora (6); Domizi (6), Alfredo Damián Mendoza (7) (xx).
+NOB suplentes: Luis Claudio Romero, Stachiotti, Alfredo Jesús Berti.
+NOB DT: Marcelo Alberto Bielsa.
+NOB (x) Reemplazado por Lunari (-) a los 66'.
+NOB (xx) Lesionado, reemplazado por Tudor (5) a los 60'.
+QUI: Carlos Ernesto Silva (4) (x); Vivas (6), Grelak (5), Albornoz (4), Cristian Montenegro (5) (xx); Alberto Cristian Rodríguez (5), Escalante (5), Kalujerovich (5), Colombo (6); Juan Esteban Peralta (6), Avalos (5).
+QUI suplentes: Luis Rolando Velázquez, José Luis Acosta, Di Diego.
+QUI DT: Carlos Alberto Trullet.
+QUI (x) Lesionado, reemplazado por Salinas (6) a los 45'.
+QUI (xx) Reemplazado por Latrecchina (5) a los 64'.
+
+## RIV 2 - 1 UNI
+jugado: 21/02/1992 | cancha: River Plate | total: $ 23.517,50
+goles RIV: Berti 14' (cabeza), Toresani 84'
+# El gol de Neffa, olímpico.
+goles UNI: Neffa 68'
+RIV: Comizzo (6); Fabián Armando Basualdo (5), Fernando Gabriel Cáceres (5), Cocca (5), Lavallén (6); Zapata (5) (x), Almeida (6), Berti (6) (xx), Toresani (6); Ramón Angel Díaz (7), Silvani (5).
+RIV suplentes: Miguel, Gordillo, Claut.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Reemplazado por Arnaldo Ariel Ortega (-) a los 71'.
+RIV (xx) Reemplazado por Hernán Edgardo Díaz (-) a los 88'.
+UNI: Pumpido (6), Brandt (5), Galvagni (5), Mayor (5), Armando (5) (x); Giusti (5), Cornaglia (5), Néstor Osvaldo González (5), Neffa (7); Cabrol (5) (xx), Centurión (5).
+UNI suplentes: Varisco, Tomé, Saiz.
+# DT de Unión: "Zucarelli" en la revista.
+UNI DT: Humberto Zuccarelli.
+UNI (x) Reemplazado por Magnín (-) a los 77'.
+UNI (xx) Reemplazado por Fabián Oscar Luna (6) a los 45'.
+calificación: Intenso
+
+## TAL 2 - 0 SLO
+cancha: Estadio Córdoba | total: $ 81.400
+goles TAL: Bevilacqua 4' (cabeza), C. Rivarola 60' (cabeza)
+TAL: Zeoli (6); Osvaldo Jorge Pereyra (6), Catalino Rivarola (7), Coloccini (6), Elvio Vázquez (6); Rivadero (8), Catinot (6), Horacio García (7) (x), Carrera (7); Juan Carlos Ruiz Díaz (5), Bevilacqua (7).
+TAL suplentes: Eduardo Esteban Domínguez, Kesmann, Olivera, Joaquín Andrés González.
+TAL DT: José Omar Pastoriza.
+TAL (x) Reemplazado por Ricardo Montenegro (5) a los 67'.
+SLO: Labarre (5); Gerardo Marcos Rodríguez (4), Simionato (6), Ballarino (5), Aguilar (5); Monárriz (5) (x), Cardinal (5), Ponce (6), Gustavo Gabriel González (5), Fabián Alberto Castro (5) (xx), Coronel (7).
+SLO suplentes: Rubén Martín Ruiz Díaz, Zacarías, Gabriel Ricardo Rodríguez.
+SLO DT: Fernando José Areán.
+SLO (x) Reemplazado por Nardozza (5) a los 63'.
+SLO (xx) Reemplazado por Ricatti (5) a los 60'.
+
+## IND 2 - 1 PLA
+cancha: Independiente, Avellaneda | total: $ 38.860
+goles IND: Hicks 28', Craviotto 86'
+goles PLA: Cascini 66'
+IND: Islas (6); Altamirano (6), Craviotto (6), Moas (5), Meijide (6); Néstor Fernando Villarreal (5), Lenguita (6), Garnero (6) (x), Gustavo Adrián López (6); Hicks (7), Juan Carlos Ibáñez (6).
+IND suplentes: Irusta, Barrera, Boldrini, Ubaldi.
+IND DT: Ricardo Enrique Bochini - Carlos Guillermo Fren.
+IND (x) Reemplazado por Siviski (-) a los 77'.
+PLA: Serrano (6); Bellini (4), Baena (6), Orellano (6), Broggi (5); Dalla Líbera (6), Cascini (6) (x), Morresi (5) (xx), Romagnoli (5); Scotto (6), Carlos Ramón González (6) (xxx).
+PLA suplentes: Golinowski, Loyola, Cáceres.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Expulsado a los 77' por juego brusco.
+PLA (xx) Reemplazado por Homann (5) a los 60'.
+# "Miguez" en la revista.
+PLA (xxx) Reemplazado por Míguez (-) a los 78'.
+calificación: Aceptable
+
+## MAN 1 - 2 RAC
+cancha: Huracán, Corrientes (local Mandiyú) | total: $ 37.480
+goles MAN: J. A. Domínguez 84' (cabeza)
+goles RAC: Torres 59', Torres 63' (cabeza)
+MAN: Medrán (5); Váttimos (7), Pedro Daniel Barrios (5), Caballero (6), Míguez (6); Morán (5), Juan Carlos Juárez (5), Ramón Víctor Castro (5) (x), Pablo Sixto Suárez (5) (xx); Domínguez (6), Luis Alberto Ramos (6).
+MAN suplentes: Rocco, Lugo, Elio Rodríguez.
+MAN DT: Oscar López.
+MAN (x) Reemplazado por Olarticoechea (6) a los 68'.
+MAN (xx) Reemplazado por Orta (5) a los 66'.
+RAC: Roa (6); Zaccanti (5) (x), Sergio Fabián Vázquez (6), Borelli (6), Reinoso (6); Guendulain (6), José Horacio Basualdo (6), Rubén Walter Paz (6); Claudio Omar García (7), Carlos Luis Torres (7) (xx), Carranza (5) (xxx).
+RAC suplentes: Bartero, Vallejos, Marini.
+RAC DT: Osvaldo Alberto Sosa.
+RAC (x) Expulsado a los 76' por juego brusco.
+RAC (xx) Reemplazado por Kohary (-) a los 77'.
+RAC (xxx) Reemplazado por Akselman (-) a los 86'.
+
+## HUR 2 - 0 ROS
+cancha: Huracán | total: $ 27.424,50
+goles HUR: Cruz 59', Cruz 73' (cabeza)
+# "De Felipe" en la revista.
+HUR: Puentedura (6); Maciel (5), Cúper (6), Serrizuela (5), Unali (6); Amodeo (6), Quiroz (5) (x), De Felippe (5) (xx), Javier Oscar López (4); Cruz (7), Hugo Alberto Morales (6) (xxx).
+HUR suplentes: Wirtz, Gabriel Osvaldo Rinaldi, Pelletti.
+HUR DT: Alberto Luis Fanesi.
+HUR (x) Lesionado, reemplazado por Herrero (5) a los 45'.
+HUR (xx) Expulsado a los 67' por simular.
+HUR (xxx) Reemplazado por Balsa (-) a los 83'.
+detalle: HUR (xxxx) Fanesi, el DT de Huracán, expulsado por protestar fallos.
+ROS: Bonanno (4); Boggio (4), Bauza (6), Trivisonno (5), Ubeda (5); Andrade (6), Pighín (4), Rodolfo Ramón García (4) (x), Madelón (5); Bisconti (6), Galloni (5).
+ROS suplentes: Protti, Falaschi, Cristian Ricardo Daniele, D'Ascanie.
+ROS DT: Eduardo Miguel Solari.
+ROS (x) Reemplazado por Mahía (5) a los 67'.
+
+## Equipo de la fecha
+Chilavert (6) VEL; Saldaña (6) NOB, C. Rivarola (7) TAL, Ruggeri (7) VEL, Lavallén (6) RIV; Rivadero (8) TAL, Gancedo (7) ARG, Neffa (7) UNI; Hicks (7) IND, R. A. Díaz (7) RIV, Cruz (7) HUR.
+árbitro: Aníbal Hay (7), por su actuación en Talleres-San Lorenzo.

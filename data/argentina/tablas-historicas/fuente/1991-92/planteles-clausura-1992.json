@@ -1,0 +1,3574 @@
+{
+ "fuente": "El Gráfico, guía del Clausura 1992, 'Nombre por nombre' de cada club (páginas 4 a 16, 19 y 20 de la revista). Capturas del usuario del 18/12/2026 (imagenes/plantel-clausura-1992-CLUB.webp), leídas ampliadas y pasadas tal cual, con las erratas de la revista (anotadas en 'notas'). Faltan ROS, SLO, TAL, UNI y VEL (páginas 17 y 18, no vinieron). 'apertura91' = partidos y goles en el Apertura 1991 (arqueros: goles recibidos); null = raya.",
+ "clubes": {
+  "ARG": {
+   "pagina": 4,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "GOYEN, Carlos Mario",
+     "nacimiento": "Montevideo (Uruguay), 14-8-55",
+     "procedencia": "Junior (Colombia)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 17
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "MENDOZA, César Roberto",
+     "nacimiento": "Asunción (Paraguay), 8-12-56",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 2,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BATISTA, Fernando Ariel",
+     "nacimiento": "Capital, 20-8-70 20-8-70",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "CEJAS, Héctor Guillermo",
+     "nacimiento": "Añatuya (Sgo.del Estero, 21-9-60",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GOMEZ, Juan Andrés",
+     "nacimiento": "Curuzú Cuatiá (Corrientes), 25-1-71",
+     "procedencia": "River Plate",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MAC ALLISTER, Carlos Javier",
+     "nacimiento": "Santa Rosa (La Pampa), 6-3-68",
+     "procedencia": "Gral. Belgrano",
+     "apertura91": {
+      "partidos": 19,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "RODRIGUEZ, Osvaldo Gregorio",
+     "nacimiento": "Moreno (BA), 5-4-67",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CAGNA, Diego",
+     "nacimiento": "Capital, 19-4-71",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GANCEDO, Leonel Fernando",
+     "nacimiento": "Capital, 23-1-71",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "NETTO, Javier Carlos",
+     "nacimiento": "Lanús,24-7-70",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PAZ, Walter Javier",
+     "nacimiento": "Capital, 4-3-73",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "TRAVERSO, Alberto",
+     "nacimiento": "San Martín (BA), 17-4-72",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ZERMATTEN, Walter Fabián",
+     "nacimiento": "Isidro Casanova, 14-10-71",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "GONZALEZ, Antonio Vidal",
+     "nacimiento": "Candelaria (Misiones), 22-4-64",
+     "procedencia": "San Martín (Tucumán)",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "FERNANDEZ, Leonardo Andrés",
+     "nacimiento": "E. Villa Constituc. (SF), 3-1-70",
+     "procedencia": "River Plate",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MOGROVEJO, Roberto Arturo",
+     "nacimiento": "Capital, 15-6-72",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "PEREYRA, Gustago Javier",
+     "nacimiento": "Beccar (BA), 10-10-71",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 2,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "RAMALLO, Roberto Fabián",
+     "nacimiento": "Caseros (BA), 1-10-65",
+     "procedencia": "Estudiantes (BA)",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SAEZ, Lorenzo Oscar",
+     "nacimiento": "Marcos Juárez (Cba), 6-7-69",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SANCHEZ, Enrique Omar",
+     "nacimiento": "Capital, 6-5-63",
+     "procedencia": "Querétaro (México)",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "TRAPASSO, Christian Javier",
+     "nacimiento": "Capital, 1-6-70",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 4
+     }
+    }
+   ]
+  },
+  "BEL": {
+   "pagina": 5,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "DUCCA, José Luis",
+     "nacimiento": "Necochea, 22-3-56",
+     "procedencia": "Unión (Santa Fe)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "REY, Pablo Marcelo",
+     "nacimiento": "San Juan, 10-4-69",
+     "procedencia": "Belgrano",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "SODERO, Osvaldo Javier",
+     "nacimiento": "Villa María (Córdoba) 17-7-64",
+     "procedencia": "Belgrano",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 17
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "DEL PINO, Germán Gabriel",
+     "nacimiento": "Villa María (Córdoba), 28-9-70",
+     "procedencia": "Dalmine",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "FLORES, José Alberto",
+     "nacimiento": "Villa Allende (Córdoba), 12-5-64",
+     "procedencia": "Matienzo (Córdoba)",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "FLORES, Marcelo Alejandro",
+     "nacimiento": "Leones (Córdoba), 1-6-67",
+     "procedencia": "Sarmiento (Córdoba)",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "JACQUET, Justo Pastor",
+     "nacimiento": "Asunción (Paraguay), 9-9-61",
+     "procedencia": "Cerro Porteño",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "LOZA, César Daniel",
+     "nacimiento": "Córdoba, 30-10-71",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "NIETO, Enrique Roberto",
+     "nacimiento": "Villa Siburu (Córdoba), 4-3-57",
+     "procedencia": "Instituto",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ROSANE, Nelson Osvaldo",
+     "nacimiento": "Realicó (La Pampa), 17-6-68",
+     "procedencia": "Nueva Chicago",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "AVALOS, Marcelo Gustavo",
+     "nacimiento": "Las Junturas (Córdoba), 30-9-67",
+     "procedencia": "Las Palmas (Córdoba)",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALONSO, Lucio Daniel",
+     "nacimiento": "Córdoba, 10-8-63",
+     "procedencia": "Huracán (Córdoba)",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "FERNANDEZ, Norberto Antonio",
+     "nacimiento": "Córdoba, 3-8-73",
+     "procedencia": "Belgrano",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GAONA, Julio César",
+     "nacimiento": "Villa Celina (BA), 5-2-64",
+     "procedencia": "Boca Juniors",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GOMEZ, Oscar Armando",
+     "nacimiento": "Resistencia (Chaco), 17-8-68",
+     "procedencia": "Chaco For Ever",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "HEREDIA, Víctor Hugo",
+     "nacimiento": "Córdoba, 17-8-57",
+     "procedencia": "Gimnasia (LP)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MONSERRAT, Roberto Carlos",
+     "nacimiento": "Córdoba, 13-9-68",
+     "procedencia": "Belgrano",
+     "apertura91": {
+      "partidos": 13,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PRIMO, Daniel Guillermo Enrique",
+     "nacimiento": "Porteña (Córdoba), 2-7-69",
+     "procedencia": "Belgrano (San Francisco)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ROMERO, Blas Agustín",
+     "nacimiento": "San Lorenzo (Paraguay), 2-2-66",
+     "procedencia": "Libertad (Paraguay)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SOSA, Luis Ernesto",
+     "nacimiento": "Montevideo (Uruguay), 19-3-64",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 13,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ARTIME, Luis Fabián",
+     "nacimiento": "Capital, 15-12-65",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "LEYVA, José Luis",
+     "nacimiento": "Capital, 9-11-62",
+     "procedencia": "Veracruz (México)",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "OLALLA, Pedro Manuel",
+     "nacimiento": "La Trinidad (Tucumán), 20-11-62",
+     "procedencia": "América (Colombia)",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 3
+     }
+    }
+   ],
+   "notas": [
+    "La fecha de Monserrat va en la columna del nombre (\"Roberto Carlos 13-9-68\"); el lugar dice \"Córdoba,\".",
+    "Spallina, titular en las fechas 1 y 2 del Clausura, no figura en la lista de la revista."
+   ]
+  },
+  "BOC": {
+   "pagina": 6,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "NAVARRO MONTOYA, Carlos Fernando",
+     "nacimiento": "Medellín (Colombia), 26-2-66",
+     "procedencia": "Vélez",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 15
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "POGANY, Esteban Ernesto",
+     "nacimiento": "San Nicolás (BA), 7-10-54",
+     "procedencia": "San Lorenzo",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ABRAMOVICH, Luis Ernesto",
+     "nacimiento": "Capital, 26-3-62",
+     "procedencia": "Chacarita",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GIUNTINI, Alejandro Víctor",
+     "nacimiento": "Mar del Plata, 10-7-67",
+     "procedencia": "Bolívar (Bolivia)",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "HRABINA, Enrique Oscar",
+     "nacimiento": "Capital, 9-11-61",
+     "procedencia": "San Lorenzo",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MARCHESINI, Víctor Hugo",
+     "nacimiento": "Gualeguaychú (ER), 3-11-60",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 13,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MOYA, Carlos Daniel",
+     "nacimiento": "Godoy Cruz (Mendoza), 2-5-69",
+     "procedencia": "Godoy Cruz",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MUSLADINI, Hugo Daniel",
+     "nacimiento": "Capital, 19-5-65",
+     "procedencia": "San Martín (Tucumán)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SIMON, Juan Ernesto",
+     "nacimiento": "Rosario (SF), 2-3-60",
+     "procedencia": "Racing de Estrasburgo (Francia)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SOÑORA, Diego Luis",
+     "nacimiento": "Merlo (BA), 17-7-69",
+     "procedencia": "Boca",
+     "apertura91": {
+      "partidos": 19,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "STAFUZA, Ivar Gerardo",
+     "nacimiento": "Reconquista (SF), 6-11-61",
+     "procedencia": "Boca",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "APUD, Antonio",
+     "nacimiento": "San Miguel (Tucumán), 17-9-67",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CABRERA, Claudio Martín",
+     "nacimiento": "Capital, 20-11-62",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GIUNTA, Blas Armando",
+     "nacimiento": "Capital, 6-9-63",
+     "procedencia": "Murcia (España)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LATORRE, Diego Fernando",
+     "nacimiento": "Capital, 4-8-69",
+     "procedencia": "Boca",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PALAVECINO, Rubén Osvaldo",
+     "nacimiento": "Capital, 27-2-70",
+     "procedencia": "Boca",
+     "apertura91": {
+      "partidos": 12,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PICO, Walter Reinaldo",
+     "nacimiento": "Haedo (BA), 18-3-69",
+     "procedencia": "Boca",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "RENTERA, Ricardo Nicolás",
+     "nacimiento": "Desiderio Tello (La Rioja), 9-1-66",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "VILLARREAL, José Luis",
+     "nacimiento": "Córdoba, 17-3-66",
+     "procedencia": "Belgrano (Córdoba)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "AMATO, Gabriel Omar",
+     "nacimiento": "Mar del Plata, 22-10-70",
+     "procedencia": "Gimnasia (LP)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "BOLDRINI, Ariel Eduardo",
+     "nacimiento": "Berrotarán (Córdoba), 26-7-65",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "CABAÑAS, Roberto",
+     "nacimiento": "Pilar (Paraguay), 11-4-61",
+     "procedencia": "Lyon (Francia)",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 7
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MOHAMED, Antonio Ricardo",
+     "nacimiento": "Capital, 2-4-70",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MORALES, Julio Daniel",
+     "nacimiento": "Montevideo (Uruguay), 5-2-65",
+     "procedencia": "Bella Vista (Uruguay)",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SATURNO, Sergio Omar",
+     "nacimiento": "Capital, 18-9-60",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 8
+     }
+    }
+   ]
+  },
+  "CDE": {
+   "pagina": 7,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "CATALANO, Pedro",
+     "nacimiento": "Capital, 29-12-51",
+     "procedencia": "Villa Dálmine",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 25
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "VIVALDO, Jorge Antonio",
+     "nacimiento": "Luján (BA), 12-2-67",
+     "procedencia": "Arsenal",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ARZUBIALDE, Héctor Carlos",
+     "nacimiento": "Alta Gracia (Cba), 22-8-64",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BATISTA, José Alberto",
+     "nacimiento": "Colonia (Uruguay), 6-3-62",
+     "procedencia": "Cerro (Uruguay)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BUSTOS, Carlos Julio",
+     "nacimiento": "Córdoba, 16-4-66",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GALOPPO, Marcelino René",
+     "nacimiento": "Freyre (Cba), 8-5-70",
+     "procedencia": "Racing (Córdoba)",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "LUONGO, Rafael Alberto",
+     "nacimiento": "Capital, 14-2-64",
+     "procedencia": "San Lorenzo",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MICHELINI, Pablo Andrés",
+     "nacimiento": "Sunchales (SF), 7-10-73",
+     "procedencia": "Español",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ROGEL, Gastón Alejandro",
+     "nacimiento": "Capital, 30-3-71",
+     "procedencia": "Español",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ZANETTI, Sergio Ariel",
+     "nacimiento": "Avellaneda, 22-11-67",
+     "procedencia": "Talleres (R. de Escalada)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ZARATE, Guillermo",
+     "nacimiento": "San Nicolás, 12-12-55",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALBORNOZ, José Fabián",
+     "nacimiento": "Córdoba, 18-12-70",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "BARRELLA, José Antonio",
+     "nacimiento": "Lanús, 3-8-65",
+     "procedencia": "Racing (Córdoba)",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CORREA, Luis Alberto",
+     "nacimiento": "Zavalla (SF), 6-9-56",
+     "procedencia": "Dto. Roca (Río Negro)",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ERGO, Daniel Alberto",
+     "nacimiento": "Oncativo (Cba), 2-5-66",
+     "procedencia": "Racing (Córdoba)",
+     "apertura91": {
+      "partidos": 12,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PERALTA, Raúl Alejandro",
+     "nacimiento": "Córdoba, 6-8-69",
+     "procedencia": "Talleres (Córdoba)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SASSONE, Néstor Aníbal",
+     "nacimiento": "Baradero (BA), 9-3-61",
+     "procedencia": "Banfield",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "AGOGLIA, Nelson Omar",
+     "nacimiento": "Capital, 10-5-73",
+     "procedencia": "Español",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "CAVIGLIA, Marcelo Omar",
+     "nacimiento": "Morón, 13-2-66",
+     "procedencia": "Temperley",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "DECOUD, Norberto Darío",
+     "nacimiento": "Wilde (BA), 24-11-68",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "PARODI, Walter Adrián",
+     "nacimiento": "Capital, 2-5-65",
+     "procedencia": "Colón (Santa Fe)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "RODRIGUEZ, José Luis",
+     "nacimiento": "Capital, 21-7-63",
+     "procedencia": "Betis (España)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 2
+     }
+    }
+   ]
+  },
+  "EST": {
+   "pagina": 8,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "MERLO, Néstor José",
+     "nacimiento": "Capital, 31-7-60",
+     "procedencia": "Chaco For Ever",
+     "apertura91": {
+      "partidos": 3,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "SANELLI, Juan Gabriel",
+     "nacimiento": "La Plata, 27-4-69",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "YORNO, Arturo Marcelo",
+     "nacimiento": "Necochea (BA), 5-2-61",
+     "procedencia": "Cipolletti (Río Negro)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 17
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ERBIN, Pablo Carlos",
+     "nacimiento": "25 de Mayo (BA), 7-2-65",
+     "procedencia": "Cruz Azul (México)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "IRIBARREN, Ricardo Jorge",
+     "nacimiento": "Berisso (BA), 2-11-67",
+     "procedencia": "L. Universitaria (Ecuador)",
+     "apertura91": {
+      "partidos": 11,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "OCHOAIZPUR, Fernando Néstor",
+     "nacimiento": "Junín (BA), 18-3-71",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "PRATOLA, Edgardo Fabián",
+     "nacimiento": "La Plata (BA), 20-5-69",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "RAMIREZ, Juan Carlos",
+     "nacimiento": "S.A. de Giles (BA), 7-3-65",
+     "procedencia": "Lanús",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "AREDES, Raúl Heriberto",
+     "nacimiento": "San Miguel (Tuc.), 15-12-64",
+     "procedencia": "Unión (Santa Fe)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "BALUGANO, Gustavo Pablo",
+     "nacimiento": "Zárate (BA), 26-10-66",
+     "procedencia": "Dálmine",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CAPRIA, Rubén Oscar",
+     "nacimiento": "Gral. Belgrano (BA), 6-1-70",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 11,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LEEB, Carlos Fabián",
+     "nacimiento": "Villa Diamante (BA), 18-7-68",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ORTEGA, Jorge Alberto",
+     "nacimiento": "Ledesma (Jujuy), 3-2-61",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PARIS, Claudio Martín",
+     "nacimiento": "Mar del Plata, 31-3-73",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PEINADO, Daniel Fernando",
+     "nacimiento": "San Rafael (Mza.), 28-9-67",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SOTO, José Francisco",
+     "nacimiento": "La Plata (BA), 12-4-70",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SUAREZ, Luis Ceferino",
+     "nacimiento": "La Banda (Sgo.del Estero), 29-1-69",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ALMIRON, Sergio Omar",
+     "nacimiento": "Rosario (SF), 16-11-58",
+     "procedencia": "U.A.N.León (México)",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MAYDANA, Marcelo Alejandro",
+     "nacimiento": "San Martín (BA), 14-6-70",
+     "procedencia": "Argentino de Quilmes",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "NOREMBERG, Hugo Mario",
+     "nacimiento": "Oberá (Misiones), 15-6-62",
+     "procedencia": "Genclerbirligi (Turquía)",
+     "apertura91": {
+      "partidos": 8,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "PONTE, Roberto Carlos",
+     "nacimiento": "San Nicolás (BA), 23-2-72",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SERFATY, Leonardo Daniel",
+     "nacimiento": "Mar del Plata, 2-1-73",
+     "procedencia": "Estudiantes",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "TORRES, Félix Ricardo",
+     "nacimiento": "Asunción (Paraguay), 28-4-64",
+     "procedencia": "Mandiyú",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 6
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "VERA, Freddy Osmar",
+     "nacimiento": "Formosa, 14-8-68",
+     "procedencia": "G.A.Franco (Misiones)",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "VILALLONGA, Diego Martín",
+     "nacimiento": "San Rafael (Mza.), 8-10-70",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "Fontana (Juan Marcelo Ceferino), titular en las fechas 1 y 2 del Clausura, no figura en la lista de la revista."
+   ]
+  },
+  "FCO": {
+   "pagina": 9,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "BURGOS, Germán Adrián Ramón",
+     "nacimiento": "Mar del Plata, 16-4-69",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "CANCELARICH, Fabián Oscar",
+     "nacimiento": "Los Nogales (SF), 30-12-65",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 14
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "FERNANDEZ, Daniel Osvaldo",
+     "nacimiento": "Monte Maíz (Cba.), 21-11-63",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GARRE, Oscar Alfredo",
+     "nacimiento": "Capital, 19-12-56",
+     "procedencia": "Hapoel Ber Sheva (Israel)",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MOLINA, Víctor Gustavo",
+     "nacimiento": "Capital, 19-3-69",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SANTILLAN, Luis Alberto",
+     "nacimiento": "Capital, 4-1-71",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 9,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "TURDO, Alfredo Daniel",
+     "nacimiento": "Venado Tuerto (SF), 19-8-69",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 13,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "VAZQUEZ, Sergio Fabián",
+     "nacimiento": "Capital, 23-11-65",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ACUÑA, Jorge Osmar",
+     "nacimiento": "La Paz (ER), 17-6-63",
+     "procedencia": "Vélez",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALEGRE, Fabián Leonardo",
+     "nacimiento": "Ezpeleta (BA), 28-8-56",
+     "procedencia": "Berazategui",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CRISTOFANELLI, Claudio Adrián",
+     "nacimiento": "Rosario, 13-9-63",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MANDRINI, Sergio Aníbal",
+     "nacimiento": "Olavarría (BA), 13-6-69",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MOLINA, Roberto Antonio",
+     "nacimiento": "Mendoza, 28-10-71",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "OTTERO, Sergio Francisco",
+     "nacimiento": "Morón (BA), 18-7-69",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PEREZ, Hugo Leonardo",
+     "nacimiento": "Avellaneda, 6-9-68",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "BIANCHI, Adrián Alberto",
+     "nacimiento": "Capital, 25-4-64",
+     "procedencia": "Vélez",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "BIAZOTTI, Humberto Fabián",
+     "nacimiento": "Pergamino (BA), 10-2-70",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "FORTE, José Alfredo",
+     "nacimiento": "Mar del Plata, 9-9-68",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "POBERSNIK, Mario Gabriel",
+     "nacimiento": "Ramos Mejía (BA), 18-7-71",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "TAFFAREL, Adrián Blas",
+     "nacimiento": "Rosario (SF), 10-1-66",
+     "procedencia": "Chaco For Ever",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 5
+     }
+    }
+   ],
+   "notas": [
+    "Sergio Fabián Vázquez figura en Ferro, pero en la fecha 2 del Clausura jugó para Racing (y la revista lo pone en la lista de Racing si aparece ahí). Ayala, titular de Ferro en la fecha 2, no figura en la lista."
+   ]
+  },
+  "GIM": {
+   "pagina": 10,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "CRISTANTE, Rolando Hernán",
+     "nacimiento": "La Plata, 16-9-69",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 7,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "GREGORUTTI, Jorge Javier",
+     "nacimiento": "Victoria (ER), 4-9-70",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "NOCE, Enzo Leonardo",
+     "nacimiento": "La Plata, 7-4-69",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 13,
+      "goles": 13
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "DOPAZO, Sergio Daniel",
+     "nacimiento": "Chacabuco (BA), 8-11-68",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 19,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MORANT, Pablo Javier",
+     "nacimiento": "Esquel (Chubut), 30-6-70",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 6,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ORTIZ, Darío Hernán",
+     "nacimiento": "Mendoza, 14-7-67",
+     "procedencia": "Indep.Rivadavia (Mendoza)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "PIRO, Pablo Gustavo",
+     "nacimiento": "Mar del Plata, 5-12-70",
+     "procedencia": "Quilmes (Mar del Plata)",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SAN ESTEBAN, Jorge Héctor",
+     "nacimiento": "La Plata, 28/6/72",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SANGUINETTI, Guillermo Oscar",
+     "nacimiento": "Montevideo (Uruguay), 21-6-66",
+     "procedencia": "Racing(Uruguay)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SARAIBA, Fernando",
+     "nacimiento": "Montevideo (Uruguay), 29-9-67",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ARTURI, Claudio Fabián",
+     "nacimiento": "La Plata, 11-6-71",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "BIANCO, José María",
+     "nacimiento": "Rosario (SF), 14-9-61",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "FERNANDEZ, Pablo César",
+     "nacimiento": "La Plata, 30-5-71",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GARCIA, Carlos Alberto",
+     "nacimiento": "Berisso (BA), 9-5-65",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GIUSTOZZI, Gustavo Orlando",
+     "nacimiento": "Mar del Plata, 13-8-70",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MIRANDA, Gerardo William",
+     "nacimiento": "Montevideo (Uruguay), 30-8-63",
+     "procedencia": "Nacional (Uruguay)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ODRIOZOLA, Carlos Javier",
+     "nacimiento": "Coronel Suárez (BA), 4-10-68",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 5
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PERDOMO, José Batlle",
+     "nacimiento": "Salto (Uruguay), 5-1-61",
+     "procedencia": "Betis (España)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PIAGGIO, Rubén Darío",
+     "nacimiento": "Gral. Villegas (BA), 2-4-70",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "BARROS SCHELLOTTO, Guillermo",
+     "nacimiento": "La Plata, 4-5-73",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "CASTRO, Fernando Eduardo",
+     "nacimiento": "Capital, 22-8-69",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "FERNANDEZ, Fabián Oscar",
+     "nacimiento": "Coronel Suárez (BA), 20-10-68",
+     "procedencia": "Sarmiento (Coronel Suárez)",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "GUERRA, Hugo Romeo",
+     "nacimiento": "Canelones (Uruguay), 18-3-66",
+     "procedencia": "Colón (Uruguay)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 8
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MANNARINO, Rolando Francisco",
+     "nacimiento": "La Plata, 13-6-67",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "RIOS, Marcelo Rubén",
+     "nacimiento": "Mar del Plata, 23-2-71",
+     "procedencia": "Gimnasia",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "El único Fernández delantero es Fabián Oscar: el \"Fabio Damián Fernández\" de la fecha 2 del Clausura (entró por Guerra) es él."
+   ]
+  },
+  "HUR": {
+   "pagina": 11,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "GUTIERREZ, Marcos Juan",
+     "nacimiento": "Ledesma (Jujuy), 30-11-70",
+     "procedencia": "Atl.Ledesma",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "PUENTEDURA, Gabriel Leopoldo",
+     "nacimiento": "San Miguel (Tucumán), 27-2-57",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 21
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "WIRZT, Miguel Angel",
+     "nacimiento": "San Nicolás (BA), 25-11-61",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BALSA, Héctor Rodolfo",
+     "nacimiento": "Capital, 10-3-72",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BRITEZ, Ramón Sebastián",
+     "nacimiento": "Formosa, 19-1-69",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "CORBALAN, Hugo Rolando",
+     "nacimiento": "San Miguel (Tuc.), 8-11-70",
+     "procedencia": "Atlético Tucumán",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "CUPER, Héctor Raúl",
+     "nacimiento": "Chabás (SF), 16-11-55",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 19,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MACIEL, Gustavo Fabián",
+     "nacimiento": "Morón (BA), 4-8-66",
+     "procedencia": "Italiano",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "RINALDI, Gabriel Osvaldo",
+     "nacimiento": "Capital, 17-12-70",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SERRIZUELA, José Tiburcio",
+     "nacimiento": "Tala Pozo (Tuc.), 10-6-62",
+     "procedencia": "Veracruz (México)",
+     "apertura91": {
+      "partidos": 11,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SZULZ, Gustavo Marcelo",
+     "nacimiento": "Capital, 3-1-65",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "UNALI, Dante Rubén",
+     "nacimiento": "San Miguel (Tuc.), 10-12-66",
+     "procedencia": "Mandiyú",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALMIRON, Alfredo Antonio",
+     "nacimiento": "Capital, 20-2-70",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "AMODEO, Carlos Gabriel",
+     "nacimiento": "Capital, 26-3-63",
+     "procedencia": "O.Petrolero (Bolivia)",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "DE FELIPPE, Walter Fabián",
+     "nacimiento": "Capital, 25-5-68",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "HERNANDEZ, Patricio José",
+     "nacimiento": "San Nicolás (BA), 16-8-56",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "HERRERO, Héctor Manuel",
+     "nacimiento": "Rosario (SF), 9-8-62",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LOPEZ, Javier Oscar",
+     "nacimiento": "Santa Fe, 23-3-66",
+     "procedencia": "Colón",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "QUIROZ, Fernando Héctor",
+     "nacimiento": "Capital, 19-6-68",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ALONSO, Guillermo Domingo",
+     "nacimiento": "Capital, 15-2-66",
+     "procedencia": "Lanús",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "CRUZ, Jorge Enrique",
+     "nacimiento": "Tulva (Colombia), 3-3-66",
+     "procedencia": "Chaco For Ever",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "FLORES, Rodolfo Gustavo",
+     "nacimiento": "Capital, 8-5-72",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 2,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MORALES, Hugo Alberto",
+     "nacimiento": "Capital, 30-7-74",
+     "procedencia": "Huracán",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "PELLETTI, Walter Luis",
+     "nacimiento": "Fray Bentos (Uruguay), 31-5-66",
+     "procedencia": "Wanderers (Uruguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "\"WIRZT\" tal cual (en las fichas de los partidos, Wirtz). El Hernández que entró en la fecha 2 del Clausura es Patricio José (el único de Huracán)."
+   ]
+  },
+  "IND": {
+   "pagina": 12,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "IRUSTA, Gustavo Rolando",
+     "nacimiento": "Capital, 31-1-69",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "ISLAS, Luis Alberto",
+     "nacimiento": "Capital, 22-12-65",
+     "procedencia": "Logroñés (España)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 21
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "VELAZQUEZ, César Alfredo",
+     "nacimiento": "Asunción (Paraguay), 16-9-72",
+     "procedencia": "Libertad (Paraguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ALTAMIRANO, Ricardo Daniel",
+     "nacimiento": "Laguna Paiva (SF), 12-12-65",
+     "procedencia": "Unión Santa Fe",
+     "apertura91": {
+      "partidos": 16,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ARZENO, Claudio David",
+     "nacimiento": "Villa María (Cba.), 16-10-70",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BARRERA, Marcelo Adrián",
+     "nacimiento": "Quilmes, 14-5-68",
+     "procedencia": "Arg. de Quilmes",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "CRAVIOTTO, Néstor Oscar",
+     "nacimiento": "La Plata, 3-10-63",
+     "procedencia": "Estudiantes (LP)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MEIJIDE, Gerardo Gabriel",
+     "nacimiento": "Capital, 29-4-70",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MOAS, Ever Alejandro",
+     "nacimiento": "Montevideo (Uruguay), 25-3-69",
+     "procedencia": "Danubio (Uruguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "PIVA, Abel Ramón",
+     "nacimiento": "Rosario (SF), 28-10-69",
+     "procedencia": "Arg. de Rosario",
+     "apertura91": {
+      "partidos": 7,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "RIOS, Guillermo Daniel",
+     "nacimiento": "Gualeguaychú (Entre Ríos), 6-6-63",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "DESIO, Hermes",
+     "nacimiento": "Corral de Bustos (Cba.), 20-1-70",
+     "procedencia": "Renato Cesarini",
+     "apertura91": {
+      "partidos": 13,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GARNERO, Daniel Oscar",
+     "nacimiento": "Avellaneda (BA), 1-4-69",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GRONDONA, Gustavo Héctor",
+     "nacimiento": "Capital, 16-6-68",
+     "procedencia": "Arsenal",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LENGUITA, Fabio Gabriel",
+     "nacimiento": "Wilde (BA), 22-4-69",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LOPEZ, Gustavo Adrián",
+     "nacimiento": "Valentín Alsina (BA), 13-4-73",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SIVISKI, Darío Andrés",
+     "nacimiento": "Avellaneda (BA), 20-12-62",
+     "procedencia": "Servette (Suiza)",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "VILLARREAL, Néstor Fernando",
+     "nacimiento": "Mar del Plata, 11-8-68",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "HICKS, Ramón Angel María",
+     "nacimiento": "Asunción (Paraguay), 30-5-62",
+     "procedencia": "Cerro Porteño Paraguay",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "IBAÑEZ, Juan Carlos",
+     "nacimiento": "Gral.San Martín (Chaco), 20-3-69",
+     "procedencia": "El Porvenir",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 5
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "UBALDI, Martín Félix",
+     "nacimiento": "Ramos Mejía (BA), 11-11-69",
+     "procedencia": "Independiente",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ZABALA, César Fabián",
+     "nacimiento": "Sunchales (SF), 7-7-70",
+     "procedencia": "Racing (Cba.)",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    }
+   ]
+  },
+  "MAN": {
+   "pagina": 13,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "MEDRAN, Luis Roberto",
+     "nacimiento": "Rafaela (SF), 10-7-57",
+     "procedencia": "Unión",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 10
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "OSUNA, José Luis",
+     "nacimiento": "Corrientes, 22-12-66",
+     "procedencia": "Mandiyú",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "ROCCO, Leonel",
+     "nacimiento": "Montevideo (Uruguay), 18-9-66",
+     "procedencia": "Progreso (Uruguay)",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 10
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BARRIOS, Pedro Daniel",
+     "nacimiento": "Maldonado (Uruguay), 12-9-61",
+     "procedencia": "Nacional (Uruguay)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "CABALLERO, Luis Neri",
+     "nacimiento": "Asunción (Paraguay), 17-9-63",
+     "procedencia": "Guaraní (Paraguay)",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "LUGO, Roberto Orlando",
+     "nacimiento": "Gral. Hayes (Paraguay), 25-6-67",
+     "procedencia": "River Paraguay",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MIGUEZ, Sergio Fernando",
+     "nacimiento": "San Isidro (BA), 6-9-67",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SUAREZ, Pablo Sixto",
+     "nacimiento": "Corrientes, 18-12-66",
+     "procedencia": "Mandiyú",
+     "apertura91": {
+      "partidos": 9,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "VATTIMOS, Antonio Humberto",
+     "nacimiento": "Capital, 24-5-65",
+     "procedencia": "Vélez",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALVARENGA, Guido Virgilio",
+     "nacimiento": "Asunción (Paraguay), 24-8-70",
+     "procedencia": "Sport Colombia (Paraguay)",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CASTRO, Ramón Víctor",
+     "nacimiento": "Montevideo, 13-6-64",
+     "procedencia": "Wanderers (Uruguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "JUAREZ, Juan Carlos",
+     "nacimiento": "San Miguel (Tuc.), 26-5-70",
+     "procedencia": "San Martín (Tucumán)",
+     "apertura91": {
+      "partidos": 11,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MORAN, Héctor Eduardo",
+     "nacimiento": "Durazno (Uruguay), 13-2-62",
+     "procedencia": "Nacional (Uruguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "OLARTICOECHEA, Julio Jorge",
+     "nacimiento": "Saladillo (BA), 18-10-58",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "RESTELLI, José Luis",
+     "nacimiento": "Rafaela (SF), 16-3-65",
+     "procedencia": "9 de Julio (Rafaela)",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "RODRIGUEZ, Elio",
+     "nacimiento": "Rocha (Uruguay), 13-11-62",
+     "procedencia": "Liverpool (Uruguay)",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "YANZON, Juan Alberto",
+     "nacimiento": "Caucete (SJ), 8-2-67",
+     "procedencia": "San Martín San Juan",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "DOMINGUEZ, Jorge Alberto Carlos",
+     "nacimiento": "Capital, 7-3-59",
+     "procedencia": "Nimes (Francia)",
+     "apertura91": {
+      "partidos": 7,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ORTA, Mario Teófilo",
+     "nacimiento": "Montevideo (Uruguay), 27-7-67",
+     "procedencia": "Saprissa (Costa Rica)",
+     "apertura91": {
+      "partidos": 6,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "RAMOS, Luis Alberto",
+     "nacimiento": "Posadas (Misiones), 22-3-65",
+     "procedencia": "La Picada (Mis.)",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 5
+     }
+    }
+   ],
+   "notas": [
+    "Gustavo Díaz Alonso, titular de Mandiyú en la fecha 2 del Clausura, no figura en la lista de la revista."
+   ]
+  },
+  "NOB": {
+   "pagina": 14,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "ROMERO, Luis Claudio",
+     "nacimiento": "Rosario, 27-4-68",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 4,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "SCOPONI, Norberto Hugo",
+     "nacimiento": "Rosario, 13-1-61",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 15,
+      "goles": 15
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BERIZZO, Eduardo",
+     "nacimiento": "Cruz Alta (Cba.), 13-11-69",
+     "procedencia": "Newerton (Cruz Alta)",
+     "apertura91": {
+      "partidos": 15,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "D'AGOSTINO, Miguel Angel",
+     "nacimiento": "Paraná (ER), 1-1-72",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "FULLANA, Miguel Angel",
+     "nacimiento": "Firmar (SF), 9-12-66",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 9,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GAMBOA, Fernando Andrés",
+     "nacimiento": "Inriville (Córdoba), 28-10-70",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 12,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "POCHETTINO, Mauricio Roberto",
+     "nacimiento": "Murphy (SF), 2-3-72",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "RAGGIO, Gustavo Daniel",
+     "nacimiento": "Villa Constitución (SF), 27-10-71",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ESCUDERO, Marcelo Alejandro",
+     "nacimiento": "Punta Alta (BA), 25-7-72",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GARFAGNOLI, Fabián Alberto",
+     "nacimiento": "Fighiera (SF), 17-8-70",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LUNARI, Ricardo Gabriel",
+     "nacimiento": "San José de la Esquina (SF), 6-2-70",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LLOP, Juan Manuel",
+     "nacimiento": "Arroyo Dulce (BA), 1-6-83",
+     "procedencia": "Estudiantes (Río Cuarto)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MARTINO, Gerardo Daniel",
+     "nacimiento": "Rosario, 20-11-62",
+     "procedencia": "Tenerife (España)",
+     "apertura91": {
+      "partidos": 12,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ROLDAN, Cristian Darío",
+     "nacimiento": "Rosario, 2-2-71",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 12,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ROSSI, Juan José",
+     "nacimiento": "Rosario, 4-5-63",
+     "procedencia": "U. A. Nueva León (México)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SALDAÑA, Julio César",
+     "nacimiento": "Arrecifes (BA), 14-11-67",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "VILLAGRA, Gustavo Rubén",
+     "nacimiento": "Palpalá (Jujuy), 13-2-70",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 8,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ZAMORA, Julio Alberto",
+     "nacimiento": "Rosario (SF), 1-3-66",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 6,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "BIHURRIET, Rubén Emilio",
+     "nacimiento": "Trenque Lauquen (BA), 10-8-71",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 4,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "CERINO, Roberto Jorge",
+     "nacimiento": "San Nicolás (SF), 28-4-71",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "DOMIZI, Cristian Eduardo",
+     "nacimiento": "Rosario, 9-7-69",
+     "procedencia": "C. Córdoba (Rosario)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "GABRICH, Iván César",
+     "nacimiento": "Firmat (SF), 28-8-72",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MENDOZA, Alfredo Damián",
+     "nacimiento": "Villa Encarnación (Paraguay),31-12-62",
+     "procedencia": "Mandiyú (Corrientes)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "RUFFINI, Cristian Enrique",
+     "nacimiento": "Las Rosas (SF), 27-7-71",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "TUDOR, Lukas Nicolás",
+     "nacimiento": "Santiago (Chile), 21-2-69",
+     "procedencia": "Sion (Suiza)",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "Tal cual: \"Firmar (SF)\" (Fullana; ¿Firmat?), Llop \"1-6-83\" (errata de la revista; con 8 años no pudo jugar 17 partidos), Saldaña \"18—2\". Stachiotti, titular en las fechas 1 y 2 del Clausura, no figura en la lista."
+   ]
+  },
+  "PLA": {
+   "pagina": 15,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "ACUÑA, Daniel Jorge",
+     "nacimiento": "Capital, 4-9-69",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "GOLINOWSKY, Marcelo Fabián",
+     "nacimiento": "Isidro Casanova, 21-4-64",
+     "procedencia": "Almirante Brown",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "SERRANO, Manuel Esteban",
+     "nacimiento": "Candelaria (San Luis), 21-5-64",
+     "procedencia": "Racing (Córdoba)",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 14
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BAENA, Javier Adrián",
+     "nacimiento": "Capital, 5-4-68",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BELLINI, Felipe Adrián",
+     "nacimiento": "Capital, 25-3-64",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BROGGI, Marcelo Ernesto",
+     "nacimiento": "Gualeguaychú (ER), 10-2-72",
+     "procedencia": "Ferro",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "LOYOLA, Daniel Alberto",
+     "nacimiento": "Godoy Cruz (Mza), 26-6-72",
+     "procedencia": "Luján (Mendoza)",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MALDONADO, Alfredo Daniel",
+     "nacimiento": "Munro (BA), 25-2-70",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MAYO, Daniel Marcelo",
+     "nacimiento": "Florida (BA), 28-11-72",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ORELLANO, Ariel Gustavo",
+     "nacimiento": "Guaymallén (Mendoza), 7-12-65",
+     "procedencia": "Dep. Guaymallén (Mendoza)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CAMERONI, Pablo Daniel",
+     "nacimiento": "Capital, 6-11-73",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CASCINI, Raúl Alfredo",
+     "nacimiento": "San Fernando (BA), 7-2-67",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CRAVERO, Daniel Oscar",
+     "nacimiento": "Rafaela (SF), 28-7-65",
+     "procedencia": "Chaco For Ever",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "DALLA LIBERA, Mariano David",
+     "nacimiento": "Los Polvorines (BA), 4-3-64",
+     "procedencia": "Atlas (México)",
+     "apertura91": {
+      "partidos": 12,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "HOMANN, Henry Héctor",
+     "nacimiento": "Cipolletti (Río Negro), 10-7-68",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 4,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LAVEZZI, Fernando Daniel",
+     "nacimiento": "Capital, 7-3-72",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 8,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MORRESI, Claudio Alberto",
+     "nacimiento": "Capital, 30-4-62",
+     "procedencia": "Santos (México)",
+     "apertura91": {
+      "partidos": 8,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ROMAGNOLI, Marcelo Fabián",
+     "nacimiento": "Capital, 15-8-70",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "CACERES, Néstor Julián",
+     "nacimiento": "Lomas de Zamora, 20-11-67",
+     "procedencia": "Victoriano Arenas",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "DIAZ, Diego Gustavo",
+     "nacimiento": "Capital, 29-1-68",
+     "procedencia": "San Lorenzo",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "GONZALEZ, Carlos Ramón",
+     "nacimiento": "Mercedes (Corrientes), 16-8-65",
+     "procedencia": "Almirante Brown",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 4
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "RUSSO, Alejandro Marcelo",
+     "nacimiento": "Ensenada (BA), 12-2-68",
+     "procedencia": "Argentinos",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SCOTTO, Darío Oscar",
+     "nacimiento": "Ramos Mejía, (BA) 1-9-69",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 14,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SELENZO, Leonardo Daniel",
+     "nacimiento": "Rosario (SF), 25-8-72",
+     "procedencia": "Junior (Colombia)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "Martín Alejandro Míguez, titular en la fecha 2 del Clausura, no figura en la lista. \"GOLINOWSKY\" tal cual (Golinowski en las fichas de los partidos)."
+   ]
+  },
+  "QUI": {
+   "pagina": 16,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "MULET, Alejandro Gustavo",
+     "nacimiento": "Capital, 13-1-69",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 4,
+      "goles": 5
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "SALINAS, Miguel Angel",
+     "nacimiento": "A. del Valle (Mis.), 10-11-69",
+     "procedencia": "Vélez",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "SILVA, Carlos Ernesto",
+     "nacimiento": "Montevideo (Uruguay), 1-12-64",
+     "procedencia": "Morón",
+     "apertura91": {
+      "partidos": 15,
+      "goles": 20
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ESCALANTE, Guillermo Fabián",
+     "nacimiento": "Capital, 8-1-66",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GRELAK, Alfredo Daniel",
+     "nacimiento": "Capital, 20-9-70",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "KALUJEROVICH, Emilio Angel",
+     "nacimiento": "Quilmes, 21-7-67",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "MONTENEGRO, Cristian Ernesto",
+     "nacimiento": "Avellaneda, 23-5-72",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "VELAZQUEZ, Luis Rolando",
+     "nacimiento": "Quilmes, 25-6-72",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "VIVAS, Nelson David",
+     "nacimiento": "San Nicolás (BA), 18-10-69",
+     "procedencia": "Olimpo (Bahía Blanca)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALBORNOZ, Sergio Enrique",
+     "nacimiento": "La Plata, 14-4-72",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ACOSTA, José Luis",
+     "nacimiento": "Casilda (SF), 18-3-64",
+     "procedencia": "Atl. Tucumán",
+     "apertura91": {
+      "partidos": 7,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "COLOMBO, Leonardo Javier",
+     "nacimiento": "Cañuelas (BA), 16-2-70",
+     "procedencia": "Cañuelas",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "DI DIEGO, Martín Alejandro",
+     "nacimiento": "Quilmes, 28-7-71",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LESCANO, Mauricio",
+     "nacimiento": "Quilmes, 8-8-72",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LOPEZ, Rodolfo Mauricio",
+     "nacimiento": "Quilmes, 22-2-74",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "RODRIGUEZ, Alberto Cristian",
+     "nacimiento": "Quilmes, 1-5-68",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "AVALOS, Víctor Hugo",
+     "nacimiento": "Asunción (Paraguay), 6-11-71",
+     "procedencia": "Dep. Recoleta (Paraguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "KRUEGER, Guillermo Hernán",
+     "nacimiento": "Quilmes, 1-3-72",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "LATRECHINA, Carlos Roberto",
+     "nacimiento": "Capital, 16-8-73",
+     "procedencia": "Quilmes",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "PERALTA, Juan Esteban",
+     "nacimiento": "Asunción (Paraguay), 26-12-69",
+     "procedencia": "San Lorenzo (Paraguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "\"LATRECHINA\" tal cual (Latrecchina en las fichas de los partidos)."
+   ]
+  },
+  "RAC": {
+   "pagina": 19,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "BARTERO, Jorge Osvaldo",
+     "nacimiento": "Capital, 28-12-57",
+     "procedencia": "Unión (SF)",
+     "apertura91": {
+      "partidos": 6,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "GONZALEZ, Ignacio Carlos",
+     "nacimiento": "Sarandí (BA), 17-12-71",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 2,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "ROA, Carlos Angel",
+     "nacimiento": "Santa Fe, 15-8-69",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 7
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BENITEZ, Marcelo Javier",
+     "nacimiento": "Liebig (ER), 9-1-71",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 2,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BORELLI, Jorge Horacio",
+     "nacimiento": "Ramos Mejía (BA), 2-11-64",
+     "procedencia": "Univ. Nva. León (México)",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "FABBRI, Néstor Ariel",
+     "nacimiento": "Capital, 29-4-68",
+     "procedencia": "All Boys",
+     "apertura91": {
+      "partidos": 11,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "KOHARY, Carlos Esteban",
+     "nacimiento": "Capital, 23-4-70",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 9,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "REINOSO, Jorge Federico",
+     "nacimiento": "La Banda del Río Salí (Tuc.), 29-3-67",
+     "procedencia": "Instituto",
+     "apertura91": {
+      "partidos": 10,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "VALLEJOS, Abelardo Eliseo",
+     "nacimiento": "Córdoba, 2-4-63",
+     "procedencia": "Mandiyú",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "VENTOSO, Sandro Omar",
+     "nacimiento": "Avellaneda, 20-12-72",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ZACCANTI, Cosme Julián",
+     "nacimiento": "San Nicolás (BA), 1-5-66",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 8,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "AKSELMAN, Christian Javier",
+     "nacimiento": "Capital, 17-8-74",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALLEGUE, Alejandro Eliseo",
+     "nacimiento": "Capital, 6-11-71",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "BASUALDO, José Horacio",
+     "nacimiento": "Campana (BA), 20-6-63",
+     "procedencia": "Stuttgart (Alemania)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "BUSTOS, Sergio Rolando",
+     "nacimiento": "Capital, 20-12-72",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CARRANZA, Luis Alberto",
+     "nacimiento": "Quilmes, 15-6-72",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 19,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GUENDULAIN, Guillermo Pablo",
+     "nacimiento": "Río Cuarto (Cba.), 19-4-65",
+     "procedencia": "Gimnasia (LP)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "MARINI, Claudio Javier",
+     "nacimiento": "Quilmes, 15-5-72",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 11,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "PAZ, Rubén Walter",
+     "nacimiento": "Artigas (Uruguay), 8-8-59",
+     "procedencia": "Genoa (Italia)",
+     "apertura91": {
+      "partidos": 15,
+      "goles": 5
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "TAPIA, Mauricio Antonio",
+     "nacimiento": "Tandil, 20-8-70",
+     "procedencia": "Independiente (Neuquén)",
+     "apertura91": {
+      "partidos": 2,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ABAURRE, Juan Alejandro",
+     "nacimiento": "Godoy Cruz (Mza.), 11-9-72",
+     "procedencia": "Godoy Cruz",
+     "apertura91": {
+      "partidos": 10,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "FLEITA, Juan Ramón",
+     "nacimiento": "Las Toscas (SF), 23-6-72",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 9,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "GARCIA, Claudio Omar",
+     "nacimiento": "Capital, 24-8-63",
+     "procedencia": "Lyon (Francia)",
+     "apertura91": {
+      "partidos": 12,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "NUÑEZ, Daniel Omar",
+     "nacimiento": "Rosario (SF), 11-11-64",
+     "procedencia": "C. Córdoba (Rosario)",
+     "apertura91": {
+      "partidos": 5,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "TORRES, Carlos Luis",
+     "nacimiento": "Asunción (Paraguay), 20-3-68",
+     "procedencia": "Olimpia (Paraguay)",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    }
+   ],
+   "notas": [
+    "Sergio Fabián Vázquez, titular de Racing en la fecha 2 del Clausura, no figura en esta lista: está en la de Ferro (la revista lo dejó en su club del Apertura)."
+   ]
+  },
+  "RIV": {
+   "pagina": 20,
+   "jugadores": [
+    {
+     "linea": "Arqueros",
+     "nombre": "COMIZZO, Angel David",
+     "nacimiento": "Reconquista (SF), 27-4-62",
+     "procedencia": "U. Nuevo León (México)",
+     "apertura91": {
+      "partidos": 16,
+      "goles": 8
+     }
+    },
+    {
+     "linea": "Arqueros",
+     "nombre": "MIGUEL, José",
+     "nacimiento": "Témperley, 23-6-69",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 4,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "BASUALDO, Fabián Armando",
+     "nacimiento": "Rosario, 26-2-64",
+     "procedencia": "Newell's",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "CACERES, Fernando Gabriel",
+     "nacimiento": "San Isidro (BA), 7-2-69",
+     "procedencia": "Argentinos Juniors",
+     "apertura91": {
+      "partidos": 18,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "COCCA, Diego Martín",
+     "nacimiento": "Capital, 11-2-72",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "ENRIQUE, Carlos Alberto",
+     "nacimiento": "Adrogué (BA), 12-12-63",
+     "procedencia": "Independieinte",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "GORDILLO, Jorge Manuel",
+     "nacimiento": "Capital, 27-1-62",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 13,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "HIGUAIN, Jorge Nicolás",
+     "nacimiento": "Capital, 8-6-67",
+     "procedencia": "Brest (Francia)",
+     "apertura91": {
+      "partidos": 15,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "RIVAROLA, Guillermo Daniel",
+     "nacimiento": "Villa Huidobro (Córdoba), 11-10-68",
+     "procedencia": "Cipolletti (Río Negro)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 3
+     }
+    },
+    {
+     "linea": "Defensores",
+     "nombre": "SANCHEZ, Juan Amador",
+     "nacimiento": "Totoras (SF), 26-1-61",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ALMEIDA, Matías Jesús",
+     "nacimiento": "Azul (BA), 21-12-73",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ASTRADA, Leonardo Rubén",
+     "nacimiento": "Capital, 6-1-70",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "BERTI, Sergio Daniel",
+     "nacimiento": "Villa Constitución (SF), 17-2-69",
+     "procedencia": "Boca",
+     "apertura91": {
+      "partidos": 15,
+      "goles": 6
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "CLAUT, Ornaldo Javier",
+     "nacimiento": "Capital, 8-6-70",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 3,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "DIAZ, Hernán Edgardo",
+     "nacimiento": "Barrancas (SF), 26-2-65",
+     "procedencia": "Rosario Central",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "GARAY, Alberto Eduardo",
+     "nacimiento": "José C. Paz (BA), 1-3-71",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "LAVALLEN, Pablo Hernán",
+     "nacimiento": "Capital, 7-9-71",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 6,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "SICILIANO, Diego Claudio",
+     "nacimiento": "Ciudadela (BA), 16-4-71",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": null,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "TORESANI, Julio César",
+     "nacimiento": "Santa Fe, 5-2-67",
+     "procedencia": "Unión (Santa Fe)",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Volantes",
+     "nombre": "ZAPATA, Gustavo Miguel",
+     "nacimiento": "San Miguel (BA), 15-10-67",
+     "procedencia": "Témperley",
+     "apertura91": {
+      "partidos": 14,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "DIAZ, Ramón Angel",
+     "nacimiento": "La Rioja, 29-8-59",
+     "procedencia": "Mónaco (Francia)",
+     "apertura91": {
+      "partidos": 17,
+      "goles": 14
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "MEDINA BELLO, Ramón Angel",
+     "nacimiento": "Gualeguay (ER), 29-4-66",
+     "procedencia": "Racing",
+     "apertura91": {
+      "partidos": 18,
+      "goles": 2
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "ORTEGA, Ariel Arnaldo",
+     "nacimiento": "Ledesma (Jujuy), 4-3-74",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 1,
+      "goles": null
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SILVANI, Walter Gustavo",
+     "nacimiento": "Quilmes, 11-5-71",
+     "procedencia": "River",
+     "apertura91": {
+      "partidos": 11,
+      "goles": 1
+     }
+    },
+    {
+     "linea": "Delanteros",
+     "nombre": "SPONTON, Claudio Ariel",
+     "nacimiento": "Malabrigo (SF), 14-9-68",
+     "procedencia": "Platense",
+     "apertura91": {
+      "partidos": 4,
+      "goles": 1
+     }
+    }
+   ],
+   "notas": [
+    "Distinto de la tabla de los 22 campeones (river-campeon-apertura-1991.json), tal cual en cada una: Miguel 23-6-69 / 6-3-69; Higuaín 8-6-67 / 8-6-57; Berti \"Sergio Daniel\" / \"Sergio Angel\"; Claut \"Ornaldo\" / \"Orlando\"; Lavallén 7-9-71 / 7-9-72; Toresani 5-2-67 / 5-12-67; Medina Bello \"Ramón Angel\" / \"Ramón\"; Rivarola \"Villa Huidobro\" / \"Villa Huidobra\"; Sánchez \"Totoras\" / \"Totora\". \"Independieinte\" tal cual."
+   ]
+  }
+ }
+}

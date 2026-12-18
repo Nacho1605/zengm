@@ -1210,7 +1210,8 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     partidos está pensado para temporadas de 34; las de dos torneos
     (19 + 19) llegan al tope de 43.
 19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12): falta 1991-92
-    (a mano, con las imágenes del usuario: los 392 partidos ya están en
+    (a mano, con las imágenes del usuario, en curso: Apertura 1991 entero y
+    Clausura 1992 hasta la 2ª fecha en `tablas-historicas/fuente/1991-92/`; los 392 partidos ya están en
     `partidos-historicos/1992.json`; faltan quiénes jugaron y sus goles; al
     cargarlos, sacar 1992 de `SIN_JUGADORES` en `conversion/playoffs.ts`, de
     `SIN` en `avanzadas.ts`, `lideres.ts` y `auditar.ts`, y de `FALTA` en
@@ -1357,6 +1358,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): 1991-92, Apertura 1991 completo y fechas 1 y 2 del
+Clausura 1992, con datos aparte.** Octava y novena tanda de capturas (17 y
+20 imágenes; desde ahora el límite es de 20 por mensaje): Mandiyú-River
+(9ª), Estudiantes-River (14ª), las fechas 16 a 19, los equipos de la 16ª,
+18ª y 19ª y los rankings después de la 16ª, 18ª y 19ª (el equipo y el
+ranking de la 17ª y el equipo de la 14ª no vinieron); las fechas 1 y 2 del
+Clausura 1992 (`clausura-1992-fecha-01.txt` y `-02.txt`; equipo solo de la
+1ª). Decisión: Balugano (EST, 16ª) sale a los 74' y no a los 72' como dice la
+revista, porque su reemplazante Vera hizo un gol a los 74'. Control: 210 de
+380 partidos, 0 problemas. Rankings del Apertura: 24 de 33 iguales después
+de la 19ª; lo demás, homónimos en un club, cantidades mal impresas y faltas
+de la revista (Rivadero sin su 7 de la 18ª, Ruggeri sin su 5 de la 19ª).
+Datos aparte, en `tablas-historicas/fuente/1991-92/`, con las capturas
+tal cual en `imagenes/`: los 22 campeones de River (nacimiento, debut,
+partidos y goles en Primera, procedencia, peso, altura y apodo;
+`river-campeon-apertura-1991.json`), los Olimpia 1991 (Fútbol: Oscar
+Ruggeri, con Batistuta y Ramón Díaz; `olimpia-1991.json`), la carrera de
+Ramón Díaz (`ramon-diaz-numeros-pelados.json`) y los planteles "Nombre por
+nombre" del Clausura 1992 de 15 clubes (346 jugadores, con nombre completo,
+lugar y fecha de nacimiento, procedencia y partidos y goles del Apertura;
+`planteles-clausura-1992.json`; faltan ROS, SLO, TAL, UNI y VEL). Sirven
+para la cruza: nombres completos, nacimientos reales y control de partidos.
+Erratas que se ven al cruzarlos: "Fabio Damián Fernández" (GIM, 2ª del
+Clausura) es Fabián Oscar; los dos cuadros de River no coinciden en seis
+nacimientos y nombres (anotados en el archivo). Sin cruza ni armado.
 
 **18/12/2026 (sigue): 1991-92, fechas 10 a 15 del Apertura 1991 (sin
 River-Estudiantes de la 14ª).** Séptima tanda de capturas (16 imágenes en un

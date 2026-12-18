@@ -1,8 +1,8 @@
 # 1991-92 desde El Gráfico: control de las fechas transcriptas
 
-Fechas: Apertura 1991 1, Apertura 1991 2, Apertura 1991 3, Apertura 1991 4, Apertura 1991 5, Apertura 1991 6, Apertura 1991 7, Apertura 1991 8, Apertura 1991 9, Apertura 1991 10, Apertura 1991 11, Apertura 1991 12, Apertura 1991 13, Apertura 1991 14, Apertura 1991 15, Apertura 1991 16, Apertura 1991 17, Apertura 1991 18, Apertura 1991 19. Partidos: 190 (de 380).
+Fechas: Apertura 1991 1, Apertura 1991 2, Apertura 1991 3, Apertura 1991 4, Apertura 1991 5, Apertura 1991 6, Apertura 1991 7, Apertura 1991 8, Apertura 1991 9, Apertura 1991 10, Apertura 1991 11, Apertura 1991 12, Apertura 1991 13, Apertura 1991 14, Apertura 1991 15, Apertura 1991 16, Apertura 1991 17, Apertura 1991 18, Apertura 1991 19, Clausura 1992 1, Clausura 1992 2. Partidos: 210 (de 380).
 
-Jugadores por partido unidos a un histórico de su club (1990-1993): 3600; de otro club (1985-1999): 915; con otra grafía: 12; dudosos: 94; sin anuario: 213.
+Jugadores por partido unidos a un histórico de su club (1990-1993): 3964; de otro club (1985-1999): 1008; con otra grafía: 17; dudosos: 110; sin anuario: 243.
 
 ## Problemas
 
@@ -1255,3 +1255,150 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 3600; de ot
 - Apertura 1991 f19 FCO-GIM GIM: Marcelo Rubén Ríos = RIOS, Marcelo (1971) (otra grafía o nombre de pila; en 1990-1993: GIM 1991)
 - Apertura 1991 f19 FCO-GIM GIM: Fernando Eduardo Castro = CASTRO, Fernando Eduardo (1969), cerca de 1992 solo con RIV 1991, RAC 1994
 - Apertura 1991 f19 CDE-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Clausura 1992 f1 VEL-BOC VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Clausura 1992 f1 VEL-BOC VEL: Ortega Sánchez = ORTEGA SANCHEZ, Norberto (1966), cerca de 1992 solo con SLO 1986, SLO 1987, SLO 1988, RAC 1989, SLO 1989, RAC 1991, TAL 1993, ARG 1994, SLO 1995, SLO 1996, PLA 1997
+- Clausura 1992 f1 VEL-BOC BOC: Rentera = RENTERA, Ricardo Nicolás (1965), cerca de 1992 solo con INS 1985, INS 1986, INS 1987, INS 1988, INS 1989, ARG 1990, INS 1990, ARG 1991, VEL 1993, VEL 1994, BEL 1995, VEL 1996
+- Clausura 1992 f1 VEL-BOC BOC: Boldrini = BOLDRINI, Ariel Eduardo (1968), cerca de 1992 solo con PLA 1988, PLA 1989, PLA 1990, NOB 1991, TAL 1993, TAL 1995
+- Clausura 1992 f1 EST-ARG EST: Ortega puede ser ORTEGA, Ariel Arnaldo (1974) o ORTEGA, Jorge Alberto (1959)
+- Clausura 1992 f1 EST-ARG EST: Félix Ricardo Torres = TORRES, Félix Ricardo (1964), cerca de 1992 solo con MAN 1990, MAN 1991, RAC 1993, PLA 1994
+- Clausura 1992 f1 EST-ARG EST: Noremberg = NOREMBERG, Hugo Mario (1963), cerca de 1992 solo con FCO 1985, FCO 1986, CFE 1990, FCO 1993
+- Clausura 1992 f1 EST-ARG ARG: Arce puede ser ARCE, Juan Raúl (1974) o ARCE, Julio Luis (1965)
+- Clausura 1992 f1 FCO-BEL FCO: Jorge Osmar Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Clausura 1992 f1 FCO-BEL FCO: Hugo Leonardo Pérez = PEREZ, Hugo Leonardo (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, RAC 1991, IND 1993, IND 1994, IND 1995
+- Clausura 1992 f1 FCO-BEL FCO: Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Clausura 1992 f1 FCO-BEL BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Clausura 1992 f1 FCO-BEL BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Clausura 1992 f1 FCO-BEL BEL: Gaona = GAONA, Julio César (1961), cerca de 1992 solo con PLA 1986, UNI 1986, CDE 1987, CDE 1988, CDE 1989, BOC 1990, BOC 1991, CDE 1993, CDE 1994
+- Clausura 1992 f1 FCO-BEL BEL: Blas Romero no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 FCO-BEL BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Clausura 1992 f1 FCO-BEL BEL: José Alberto Flores no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 CDE-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Clausura 1992 f1 CDE-GIM GIM: Fernando Eduardo Castro = CASTRO, Fernando Eduardo (1969), cerca de 1992 solo con RIV 1991, RAC 1994
+- Clausura 1992 f1 CDE-GIM GIM: Piro no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 NOB-QUI: la revista dice 22/02/1992; RSSSF, 23/02/1992 (queda el de la revista)
+- Clausura 1992 f1 NOB-QUI NOB: Tudor no está en los anuarios de 1985 a 1999; parecidos: TURDO, Alfredo Daniel (1969)
+- Clausura 1992 f1 NOB-QUI QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Clausura 1992 f1 NOB-QUI QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Clausura 1992 f1 NOB-QUI QUI: Grelak = GRELAK, Alfredo Daniel (1970), cerca de 1992 solo con HCO 1997
+- Clausura 1992 f1 NOB-QUI QUI: Albornoz = ALBORNOZ, José Fabián (1967), cerca de 1992 solo con TAL 1987, TAL 1989, TAL 1990, CDE 1991, CDE 1993, RIV 1993, RIV 1994, RAC 1995, RIV 1995, GIM 1996, GIM 1997, IND 1997
+- Clausura 1992 f1 NOB-QUI QUI: Cristian Montenegro no está en los anuarios de 1985 a 1999; parecidos: MONTELONGO, José Hugo (1966), MONTERO, Gustavo Atuel (1969)
+- Clausura 1992 f1 NOB-QUI QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 NOB-QUI QUI: Escalante no está en los anuarios de 1985 a 1999; parecidos: ESCALANTE, Héctor Eduardo (1942), ESCALANTE, Oscar Hugo (1949)
+- Clausura 1992 f1 NOB-QUI QUI: Kalujerovich no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 NOB-QUI QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Clausura 1992 f1 NOB-QUI QUI: Juan Esteban Peralta no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 NOB-QUI QUI: Avalos puede ser AVALOS, Adrián (1974) o AVALOS, Jorge Luis (1964)
+- Clausura 1992 f1 NOB-QUI QUI: Salinas = SALINAS, Miguel Angel (1969), cerca de 1992 solo con VEL 1991
+- Clausura 1992 f1 NOB-QUI QUI: Latrecchina no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 RIV-UNI RIV: Almeida = ALMEYDA, Matías Jesús (1973) (otra grafía o nombre de pila; en 1990-1993: RIV 1993)
+- Clausura 1992 f1 RIV-UNI UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Clausura 1992 f1 RIV-UNI UNI: Brandt puede ser BRANDT, Fernando Javier (1968) o BRANDT, Gustavo Ariel (1968)
+- Clausura 1992 f1 RIV-UNI UNI: Galvagni = GALVAGNI, Claudio Alberto (1967), cerca de 1992 solo con GIM 1987, GIM 1988, GIM 1989, GIM 1990, GIM 1991, ROS 1993, GIM 1994, GIM 1995, GIM 1996
+- Clausura 1992 f1 RIV-UNI UNI: Mayor = MAYOR, Carlos Alberto (1965), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, ARG 1989, ARG 1990, GIM 1991
+- Clausura 1992 f1 RIV-UNI UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Clausura 1992 f1 RIV-UNI UNI: Cornaglia = CORNAGLIA, Adelqui Mario (1961), cerca de 1992 solo con PLA 1986, ROS 1987, ROS 1988, ROS 1989, ROS 1990, ROS 1991
+- Clausura 1992 f1 RIV-UNI UNI: Néstor Osvaldo González = GONZALEZ, Néstor Osvaldo (1967), cerca de 1992 solo con EST 1987, EST 1988, EST 1989, EST 1991, LAN 1993, LAN 1994, LAN 1995, LAN 1996
+- Clausura 1992 f1 RIV-UNI UNI: Neffa = NEFFA, Gustavo Alfredo (1971), cerca de 1992 solo con BOC 1993, BOC 1994, EST 1996
+- Clausura 1992 f1 RIV-UNI UNI: Centurión = CENTURION, Ramón Miguel (1961), cerca de 1992 solo con UNI 1985, BOC 1986, RIV 1986, RIV 1987, RIV 1988, RIV 1989, RIV 1990, EST 1991
+- Clausura 1992 f1 RIV-UNI UNI: Fabián Oscar Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Clausura 1992 f1 TAL-SLO TAL: Zeoli = ZEOLI, Adolfo Javier (1962), cerca de 1992 solo con MAN 1991, RIV 1993
+- Clausura 1992 f1 TAL-SLO TAL: Osvaldo Jorge Pereyra = PEREYRA, Osvaldo Jorge (1964), cerca de 1992 solo con CHA 1985, CHA 1986, PLA 1988, PLA 1989, PLA 1990, PLA 1991
+- Clausura 1992 f1 TAL-SLO TAL: Coloccini = COLOCCINI, Osvaldo Inre (1958), cerca de 1992 solo con VEL 1985, VEL 1986, SLO 1989, VEL 1990, ARG 1991
+- Clausura 1992 f1 TAL-SLO TAL: Catinot = CATINOT, Ariel Edgardo (1967), cerca de 1992 solo con UNI 1987, UNI 1988, INS 1990
+- Clausura 1992 f1 TAL-SLO TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Clausura 1992 f1 TAL-SLO TAL: Carrera = CARRERA, Marcelo Ariel (1963), cerca de 1992 solo con IND 1986
+- Clausura 1992 f1 TAL-SLO SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Clausura 1992 f1 TAL-SLO SLO: Gustavo Gabriel González = GONZALEZ, Gustavo Hugo (1969) (otra grafía o nombre de pila; en 1990-1993: SLO 1990, SLO 1991)
+- Clausura 1992 f1 TAL-SLO SLO: Fabián Alberto Castro no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 TAL-SLO SLO: Coronel = CORONEL, Gustavo José (1968), cerca de 1992 solo con INS 1990, BOC 1991
+- Clausura 1992 f1 IND-PLA IND: Hicks no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 IND-PLA IND: Siviski = SIVISKI, Darío Andrés (1963), cerca de 1992 solo con TEM 1986, SLO 1987, SLO 1988, SLO 1989, SLO 1990, SLO 1991, EST 1993
+- Clausura 1992 f1 IND-PLA PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Clausura 1992 f1 IND-PLA PLA: Morresi = MORRESI, Claudio Alberto (1960), cerca de 1992 solo con HUR 1985, HUR 1986, RIV 1986, RIV 1987, RIV 1988, VEL 1989, VEL 1990, VEL 1991
+- Clausura 1992 f1 IND-PLA PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 IND-PLA PLA: Homann = HOMANN, Henry Héctor (1968), cerca de 1992 solo con RAC 1991
+- Clausura 1992 f1 MAN-RAC MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Clausura 1992 f1 MAN-RAC MAN: Juan Carlos Juárez = JUAREZ, Juan Carlos (1969), cerca de 1992 solo con SMT 1989, SLO 1993, MAN 1994, MAN 1995
+- Clausura 1992 f1 MAN-RAC MAN: Ramón Víctor Castro = CASTRO, Ramón Víctor (1964), cerca de 1992 solo con CDE 1994
+- Clausura 1992 f1 MAN-RAC MAN: Domínguez puede ser DOMINGUEZ, Alfonso Enrique (1965) o DOMINGUEZ, Eduardo Esteban (1969)
+- Clausura 1992 f1 MAN-RAC RAC: Sergio Fabián Vázquez = VAZQUEZ, Sergio Fabián (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, FCO 1991, ROS 1993, BAN 1997
+- Clausura 1992 f1 MAN-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Clausura 1992 f1 HUR-ROS HUR: Serrizuela = SERRIZUELA, José Tiburcio (1967), cerca de 1992 solo con CAR 1987, CAR 1988, RIV 1989, RIV 1990, RIV 1991, IND 1994, IND 1995, IND 1996, RAC 1997
+- Clausura 1992 f1 HUR-ROS ROS: Bonanno = BONANO, Roberto Oscar (1970) (otra grafía o nombre de pila; en 1990-1993: ROS 1993)
+- Clausura 1992 f1 HUR-ROS ROS: Pighín = PIGHIN, Daniel Guadalupe (1965), cerca de 1992 solo con GIM 1985, GIM 1986, GIM 1987, GIM 1988, GIM 1989, EST 1993, EST 1994
+- Clausura 1992 f2 GIM-MAN GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Clausura 1992 f2 GIM-MAN GIM: Fernando Eduardo Castro = CASTRO, Fernando Eduardo (1969), cerca de 1992 solo con RIV 1991, RAC 1994
+- Clausura 1992 f2 GIM-MAN GIM: Fabio Damián Fernández no está en los anuarios de 1985 a 1999; parecidos: HERNANDEZ, Patricio José (1954), HERNANDEZ, Miguel Robinson (1964)
+- Clausura 1992 f2 GIM-MAN GIM: Piro no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 GIM-MAN MAN: Rocco no está en los anuarios de 1985 a 1999; parecidos: ROCCO, Domingo Pedro (1918), BOCCO, Pablo Alberto (1974)
+- Clausura 1992 f2 GIM-MAN MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Clausura 1992 f2 GIM-MAN MAN: Gustavo Díaz Alonso no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 GIM-MAN MAN: Ramón Víctor Castro = CASTRO, Ramón Víctor (1964), cerca de 1992 solo con CDE 1994
+- Clausura 1992 f2 GIM-MAN MAN: Jorge Alberto Carlos Domínguez no está en los anuarios de 1985 a 1999; parecidos: MIGUEZ, Sergio Fernando (1967), MIGUEZ, Martín Alejandro (1971)
+- Clausura 1992 f2 ROS-RIV ROS: Bonanno = BONANO, Roberto Oscar (1970) (otra grafía o nombre de pila; en 1990-1993: ROS 1993)
+- Clausura 1992 f2 ROS-RIV ROS: Pighín = PIGHIN, Daniel Guadalupe (1965), cerca de 1992 solo con GIM 1985, GIM 1986, GIM 1987, GIM 1988, GIM 1989, EST 1993, EST 1994
+- Clausura 1992 f2 ROS-RIV ROS: Castillo = CASTILLO, Ramiro (1968), cerca de 1992 solo con INS 1988, ARG 1989, ARG 1990, RIV 1991, PLA 1994, PLA 1995
+- Clausura 1992 f2 PLA-EST PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Clausura 1992 f2 PLA-EST PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 PLA-EST PLA: Homann = HOMANN, Henry Héctor (1968), cerca de 1992 solo con RAC 1991
+- Clausura 1992 f2 PLA-EST EST: Ortega puede ser ORTEGA, Ariel Arnaldo (1974) o ORTEGA, Jorge Alberto (1959)
+- Clausura 1992 f2 PLA-EST EST: Félix Ricardo Torres = TORRES, Félix Ricardo (1964), cerca de 1992 solo con MAN 1990, MAN 1991, RAC 1993, PLA 1994
+- Clausura 1992 f2 PLA-EST EST: Vilallonga = VILALLONGA, Diego Martín (1970), cerca de 1992 solo con IND 1991, IND 1993, IND 1994, LAN 1994, LAN 1995, RAC 1997
+- Clausura 1992 f2 PLA-EST EST: Noremberg = NOREMBERG, Hugo Mario (1963), cerca de 1992 solo con FCO 1985, FCO 1986, CFE 1990, FCO 1993
+- Clausura 1992 f2 QUI-IND QUI: Silva puede ser SILVA, Carlos Ernesto (1964) o SILVA, Héctor Omar (1961)
+- Clausura 1992 f2 QUI-IND QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Clausura 1992 f2 QUI-IND QUI: Grelak = GRELAK, Alfredo Daniel (1970), cerca de 1992 solo con HCO 1997
+- Clausura 1992 f2 QUI-IND QUI: Escalante no está en los anuarios de 1985 a 1999; parecidos: ESCALANTE, Héctor Eduardo (1942), ESCALANTE, Oscar Hugo (1949)
+- Clausura 1992 f2 QUI-IND QUI: Kalujerovich no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 QUI-IND QUI: Sergio Enrique Albornoz = ALBORNOZ, Sergio Enrique (1972), cerca de 1992 solo con CDE 1997
+- Clausura 1992 f2 QUI-IND QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 QUI-IND QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Clausura 1992 f2 QUI-IND QUI: Latrecchina no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 QUI-IND QUI: Juan Esteban Peralta no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 QUI-IND QUI: Víctor Hugo Avalos no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 QUI-IND QUI: José Luis Acosta no está en los anuarios de 1985 a 1999; parecidos: COSTAS, Gustavo Adolfo (1962)
+- Clausura 1992 f2 QUI-IND QUI: Rodolfo Mauricio López = LOPEZ, Rodolfo Mauricio (1974), cerca de 1992 solo con PLA 1995, ROS 1995
+- Clausura 1992 f2 QUI-IND IND: Hicks no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 QUI-IND IND: Siviski = SIVISKI, Darío Andrés (1963), cerca de 1992 solo con TEM 1986, SLO 1987, SLO 1988, SLO 1989, SLO 1990, SLO 1991, EST 1993
+- Clausura 1992 f2 VEL-FCO VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Clausura 1992 f2 VEL-FCO VEL: Ortega Sánchez = ORTEGA SANCHEZ, Norberto (1966), cerca de 1992 solo con SLO 1986, SLO 1987, SLO 1988, RAC 1989, SLO 1989, RAC 1991, TAL 1993, ARG 1994, SLO 1995, SLO 1996, PLA 1997
+- Clausura 1992 f2 VEL-FCO FCO: Hugo Leonardo Pérez = PEREZ, Hugo Leonardo (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, RAC 1991, IND 1993, IND 1994, IND 1995
+- Clausura 1992 f2 VEL-FCO FCO: Fabián Leonardo Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Clausura 1992 f2 VEL-FCO FCO: Jorge Osmar Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Clausura 1992 f2 ARG-TAL ARG: Arce puede ser ARCE, Juan Raúl (1974) o ARCE, Julio Luis (1965)
+- Clausura 1992 f2 ARG-TAL ARG: Sánchez puede ser SANCHEZ, Eduardo Roberto (1957) o SANCHEZ, Juan Amador (1961) o SANCHEZ, Mario Alberto (1969) o SANCHEZ, Pablo Andrés (1973)
+- Clausura 1992 f2 ARG-TAL TAL: Zeoli = ZEOLI, Adolfo Javier (1962), cerca de 1992 solo con MAN 1991, RIV 1993
+- Clausura 1992 f2 ARG-TAL TAL: Pereyra puede ser PEREYRA, Ariel Gustavo (1973) o PEREYRA, Gustavo Javier (1971) o PEREYRA, Osvaldo Jorge (1964)
+- Clausura 1992 f2 ARG-TAL TAL: Coloccini = COLOCCINI, Osvaldo Inre (1958), cerca de 1992 solo con VEL 1985, VEL 1986, SLO 1989, VEL 1990, ARG 1991
+- Clausura 1992 f2 ARG-TAL TAL: Catinot = CATINOT, Ariel Edgardo (1967), cerca de 1992 solo con UNI 1987, UNI 1988, INS 1990
+- Clausura 1992 f2 ARG-TAL TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Clausura 1992 f2 ARG-TAL TAL: Carrera = CARRERA, Marcelo Ariel (1963), cerca de 1992 solo con IND 1986
+- Clausura 1992 f2 RAC-HUR: la revista dice 28/2/1992; RSSSF, 28/02/1992 (queda el de la revista)
+- Clausura 1992 f2 RAC-HUR RAC: Sergio Fabián Vázquez = VAZQUEZ, Sergio Fabián (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, FCO 1991, ROS 1993, BAN 1997
+- Clausura 1992 f2 RAC-HUR RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Clausura 1992 f2 RAC-HUR HUR: Serrizuela = SERRIZUELA, José Tiburcio (1967), cerca de 1992 solo con CAR 1987, CAR 1988, RIV 1989, RIV 1990, RIV 1991, IND 1994, IND 1995, IND 1996, RAC 1997
+- Clausura 1992 f2 RAC-HUR HUR: Hernández puede ser HERNANDEZ, Miguel Robinson (1964) o HERNANDEZ, Patricio José (1954)
+- Clausura 1992 f2 BOC-SLO BOC: Rentera = RENTERA, Ricardo Nicolás (1965), cerca de 1992 solo con INS 1985, INS 1986, INS 1987, INS 1988, INS 1989, ARG 1990, INS 1990, ARG 1991, VEL 1993, VEL 1994, BEL 1995, VEL 1996
+- Clausura 1992 f2 BOC-SLO BOC: Boldrini = BOLDRINI, Ariel Eduardo (1968), cerca de 1992 solo con PLA 1988, PLA 1989, PLA 1990, NOB 1991, TAL 1993, TAL 1995
+- Clausura 1992 f2 BOC-SLO BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Clausura 1992 f2 BOC-SLO SLO: Miguel Angel Barrios = BARRIOS, Miguel Angel (1966), cerca de 1992 solo con CAR 1986, CAR 1987, CAR 1988, CAR 1989, CAR 1990
+- Clausura 1992 f2 BOC-SLO SLO: Gustavo Gabriel González = GONZALEZ, Gustavo Hugo (1969) (otra grafía o nombre de pila; en 1990-1993: SLO 1990, SLO 1991)
+- Clausura 1992 f2 BOC-SLO SLO: Fabián Alberto Castro no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 BOC-SLO SLO: Coronel = CORONEL, Gustavo José (1968), cerca de 1992 solo con INS 1990, BOC 1991
+- Clausura 1992 f2 BEL-CDE BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Clausura 1992 f2 BEL-CDE BEL: José Alberto Flores no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 BEL-CDE BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Clausura 1992 f2 BEL-CDE BEL: Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Clausura 1992 f2 BEL-CDE BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Clausura 1992 f2 BEL-CDE BEL: Avalos puede ser AVALOS, Adrián (1974) o AVALOS, Jorge Luis (1964)
+- Clausura 1992 f2 UNI-NOB: la revista dice 29/2/1992; RSSSF, 29/02/1992 (queda el de la revista)
+- Clausura 1992 f2 UNI-NOB UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Clausura 1992 f2 UNI-NOB UNI: Galvagni = GALVAGNI, Claudio Alberto (1967), cerca de 1992 solo con GIM 1987, GIM 1988, GIM 1989, GIM 1990, GIM 1991, ROS 1993, GIM 1994, GIM 1995, GIM 1996
+- Clausura 1992 f2 UNI-NOB UNI: Mayor = MAYOR, Carlos Alberto (1965), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, ARG 1989, ARG 1990, GIM 1991
+- Clausura 1992 f2 UNI-NOB UNI: Brandt puede ser BRANDT, Fernando Javier (1968) o BRANDT, Gustavo Ariel (1968)
+- Clausura 1992 f2 UNI-NOB UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Clausura 1992 f2 UNI-NOB UNI: Cornaglia = CORNAGLIA, Adelqui Mario (1961), cerca de 1992 solo con PLA 1986, ROS 1987, ROS 1988, ROS 1989, ROS 1990, ROS 1991
+- Clausura 1992 f2 UNI-NOB UNI: Néstor Osvaldo González = GONZALEZ, Néstor Osvaldo (1967), cerca de 1992 solo con EST 1987, EST 1988, EST 1989, EST 1991, LAN 1993, LAN 1994, LAN 1995, LAN 1996
+- Clausura 1992 f2 UNI-NOB UNI: Neffa = NEFFA, Gustavo Alfredo (1971), cerca de 1992 solo con BOC 1993, BOC 1994, EST 1996
+- Clausura 1992 f2 UNI-NOB UNI: Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Clausura 1992 f2 UNI-NOB UNI: Centurión = CENTURION, Ramón Miguel (1961), cerca de 1992 solo con UNI 1985, BOC 1986, RIV 1986, RIV 1987, RIV 1988, RIV 1989, RIV 1990, EST 1991
