@@ -1392,6 +1392,28 @@ ahora va por premio y con la regla nueva del SUB. Pendiente: qué aplica. Si
 cambian ganadores, rehacer los lugares 2 a 5 (`premios-revision2.py` →
 `lugares-revision2.json`).
 
+**18/12/2026 (sigue): anuarios de El Gráfico 1989-90 a 1996-97 (sin
+cargar).** El usuario: "¡Han aparecido nuevos anuarios! (Falta una
+temporada, pero eso podemos hacerlo a mano, imagen por imagen, fecha por
+fecha, en esta misma sesión, sin recurrir al proyecto 'Anuarios')". Planilla:
+`tablas-historicas/fuente/anuarios_el_grafico_1989_1997.xlsx` (hojas Fichas,
+Puntajes, Rankings, Técnicos, Clubes, Notas y los controles de quien la
+armó): 7 temporadas (1989-90, 1990-91 y 1992-93 a 1996-97; falta 1991-92),
+4.178 filas jugador-club-temporada de 1.811 jugadores (1.503 filas de
+jugadores que ya están en los anuarios 1967-1989), con nacimiento, debut,
+procedencia, partidos, goles, goles recibidos de los arqueros y el promedio
+de El Gráfico (salvo 1996-97), por torneo desde 1992-93; rankings de El
+Gráfico (equipo ideal, top ten, mejor de cada club, mejores por puesto).
+Control propio: `tools/argentina/anuarios-eg-verificar.py` (contra nuestras
+tablas de 1990-1997): 240 club-torneo; partidos 238 bien (Boca y Newell's
+1990-91, 40 de 38: la final); goles 227 bien (dentro de 3 menos que el club:
+goles en contra); goles recibidos 193 bien. Dudas: Reinoso (RAC) Clausura
+1993, 16 goles en 16 partidos con un club que hizo 22 (los jugadores suman
+38); 1989-90 sin goles recibidos de los arqueros de IND, PLA, RAC, SLO y VEL
+("el anuario no da goles recibidos"). Para 1991-92 ya están los 392 partidos
+(RSSSF, `partidos-historicos/1992.json`: Apertura 1991, Clausura 1992 y la
+Liguilla); faltan quiénes jugaron. Pendiente: qué se carga y cómo.
+
 **18/12/2026: v3.7.4.2, escudos de Boca y River (oficial y chico).** El
 usuario mandó dos cronologías de escudos de un foro (Boca y River, con muchos
 períodos que se pisan; transcriptas en `escudos/cronologias/BOC-2026-12-17.txt`
