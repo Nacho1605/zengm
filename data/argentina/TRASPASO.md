@@ -1220,6 +1220,12 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     Gráfico para los que ya estaban (hoy, estimados); el retiro de los que
     siguen después de 1997 (hoy, 1997). El promedio de El Gráfico entra en
     el OVR desde el borrador v.3.8.0.1 (el usuario, 18/12: "¡Sí!").
+    1991-92 en curso (18/12): el usuario manda las páginas de El Gráfico de
+    cada fecha (Apertura 1991 y Clausura 1992, 19 fechas cada uno; la
+    Liguilla no hace falta); Claude las pasa tal cual a
+    `tablas-historicas/fuente/1991-92/TORNEO-fecha-NN.txt` y
+    `tools/argentina/eg-1992.py` las controla (informe `control.md` en esa
+    carpeta). Hecha: Apertura 1991, fecha 2.
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1345,6 +1351,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): 1991-92 desde las páginas de El Gráfico, fecha 2 del
+Apertura 1991.** El usuario mandó las páginas de la 2ª fecha ("La temporada
+1991-92 comenzó rara, porque los primeros partidos que se jugaron fueron los
+de la segunda fecha, no los de la primera"; en `1992.json` la 1ª fecha es del
+10 al 19/09/1991 y la 2ª del 29/08 al 01/09) y preguntó si alcanza: sí. Cada
+partido trae los titulares con su puntaje y su línea, los cambios con el
+minuto (y si fue por lesión), los expulsados, los goles con el minuto, DT,
+cancha, juez y la calificación; aparte, el equipo de la fecha. Transcripción
+tal cual en `tablas-historicas/fuente/1991-92/apertura-1991-fecha-02.txt`
+(formato en su encabezado; las dos rarezas de la revista, anotadas: la nota de
+Grondona sin "(x)" y la línea de Quilmes sin ";"). `eg-1992.py` (nuevo) la
+lee y controla: los 10 resultados coinciden con RSSSF (River-Central: la
+revista dice 30/08, RSSSF 29/08; queda el de la revista), los goleadores suman
+los goles y estaban en la cancha, 11 titulares y cada marca con su nota (0
+problemas). Cada jugador se une a un histórico de las tandas (el de su club en
+1990-1993; si no, el que jugó en otro club en 1990-1993 o entre 1985 y 1999,
+con edad para jugar; si no, otra grafía): de 254 jugadores-partido, 195 de su
+club, 42 de otro club, 3 con otra grafía (Forleta = FORLETTA; Osvaldo Jorge
+Ferreyra = PEREYRA, Osvaldo Jorge, Platense hasta 1991; Gustavo Gabriel
+González = GONZALEZ, Gustavo Hugo, San Lorenzo), 4 dudosos (Brandt, Unión:
+Fernando Javier o Gustavo Ariel, los dos de 1968; Amato, Boca: Gabriel Omar o
+Mauro Javier; Fornero, Talleres, y Alegre, Ferro: parecen el mismo jugador
+dos veces en las tandas, con otro nacimiento o el nombre de pila al revés) y
+10 sin anuario (casi todos de Quilmes y Belgrano, que no estaban en Primera en
+1990-91 ni 1992-93: serían jugadores nuevos). Sin armado ni versión.
 
 **18/12/2026 (sigue): promedio de El Gráfico en el OVR de 1990-1996
 (borrador v.3.8.0.1, sin versión nueva).** El usuario: "¡Sí! Usá el promedio
