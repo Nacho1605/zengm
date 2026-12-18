@@ -6,7 +6,20 @@
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-tanda.py D.json JUGADORES_1932_1966.xlsx ANUARIOS_1967_1989.xlsx SALIDA.json \
 #       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--metodo-02-12] [--tanda 2|3|4|5]
-#       [--1931 ANUARIO_1931.xlsx]
+#       [--1931 ANUARIO_1931.xlsx] [--1990 ANUARIOS_EL_GRAFICO_1989_1997.xlsx] [--tanda 6]
+#
+# --1990 (desde la v3.8.0, 18/12/2026; el usuario: "¡Han aparecido nuevos
+# anuarios!" y "Hacé el armado del nuevo archivo con los nuevos anuarios"): los
+# anuarios de El Gráfico de 1989-90 a 1996-97 (sin 1991-92), con
+# tools/argentina/anuario_eg.py. A los históricos que siguen en esos años
+# (historicos/eg-enlaces.json, de anuarios-eg-enlaces.py) se les suman sus
+# temporadas, con el OVR de historicos-ovr-temporada.py (contra los de su
+# línea ese año, como 1967-1989) y el puesto de cada una ("posEG"); los
+# nuevos van a la tanda 6 (--tanda 6), después de todos los demás: así ningún
+# pid cambia. Con los anuarios hasta 1997, el borde de la carrera (sin
+# descuento) es 1997, y también 1991 y 1993 (falta 1991-92); 1989 lo sigue
+# siendo: el que no sigue en 1989-90 queda como estaba (muchos se fueron
+# afuera, como Balbo a Italia: no es un dato nuevo sobre ellos).
 #
 # --1931 (07/12/2026; el usuario: "Este es, oficialmente, el COMIENZO de la
 # historia de la liga: la primera temporada"): el anuario de 1931, con las
@@ -95,7 +108,14 @@ if METODO_0212 and FORMACIONES:
     raise SystemExit("--metodo-02-12 va sin --formaciones")
 NUMERO = int(_ARGS[_ARGS.index("--tanda") + 1]) if "--tanda" in _ARGS else 1
 A1931 = _ARGS[_ARGS.index("--1931") + 1] if "--1931" in _ARGS else None
+EG = _ARGS[_ARGS.index("--1990") + 1] if "--1990" in _ARGS else None
+if NUMERO == 6 and not EG:
+    raise SystemExit("--tanda 6 va con --1990")
 PRIMERA = 1931  # la primera temporada de la liga
+# Los bordes de las planillas (sin descuento por la carrera, por_carrera): el
+# último año con anuarios y los que quedan pegados al que falta (1991-92)
+ULTIMO = 1997 if EG else 1989
+FALTA = {1992} if EG else set()
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
 # tabla de goleadores históricos del usuario cuando están; los demás, como los
@@ -223,12 +243,16 @@ elif NUMERO in (3, 5) and not FORMACIONES:
     raise SystemExit("Las tandas 3 y 5 van con --formaciones")
 elif NUMERO == 5 and not A1931:
     raise SystemExit("La tanda 5 va con --1931")
+elif NUMERO == 6:
+    if not FORMACIONES:
+        raise SystemExit("La tanda 6 va con --formaciones (--1990 lo pide)")
+    TANDA = []  # (la arma más abajo, con los nuevos de El Gráfico)
 elif NUMERO not in (1, 3, 4, 5):
     raise SystemExit(f"No hay tanda {NUMERO}")
 PAISES = {"ARG": "Argentina", "PAR": "Paraguay", "URU": "Uruguay", "CHI": "Chile", "BRA": "Brasil", "PER": "Perú", "ESP": "España", "COL": "Colombia", "BOL": "Bolivia", "ECU": "Ecuador", "ITA": "Italia", "VEN": "Venezuela"}
 
 argv = sys.argv
-sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B] + (["--formaciones", FORMACIONES] if FORMACIONES else []) + (["--1931", A1931] if A1931 else [])
+sys.argv = [argv[0], D_JSON, PLANILLA_A, os.devnull, "--anuarios", PLANILLA_B] + (["--formaciones", FORMACIONES] if FORMACIONES else []) + (["--1931", A1931] if A1931 else []) + (["--1990", EG] if EG else [])
 g = runpy.run_path(str(RAIZ / "tools/argentina/historicos-ovr-temporada.py"))
 sys.argv = argv
 detalle, arq, JUG, JA, CAMP = g["detalle"], g["arq"], g["JUG"], g["JA"], g["CAMP"]
@@ -252,6 +276,48 @@ def analisis_de(clave, s):
     return a.get("constante", 0) + a.get("revision", 0) + a.get("pases", {}).get(str(s), 0) + a.get("temporadas", {}).get(str(s), 0)
 det67 = g.get("det67", {})
 LUGARES31 = g.get("lugares31", {})
+# El Gráfico 1989-90 a 1996-97 (--1990): cada temporada por el nombre de El
+# Gráfico (det90), el puesto de cada uno (pos90) y quién es quién (enlaces)
+det90, pos90, EG_PERSONAS = g.get("det90", {}), g.get("pos90", {}), g.get("EG_PERSONAS", {})
+ENLACES_EG = g.get("ENLACES", {"enlaces": {}, "nuevos": {}})
+EG_DE = defaultdict(list)  # (anuario, homonimo) del histórico -> nombres de El Gráfico
+for _n, _x in ENLACES_EG["enlaces"].items():
+    EG_DE[(_x["anuario"], _x["homonimo"])].append(_n)
+EG_USADOS = set()
+
+
+def temporadas_eg(nombres):
+    """Filas de carrera y temporadas de El Gráfico de un jugador (uno o más
+    nombres de El Gráfico: las grafías que la planilla no junta, como Lanari)."""
+    carrera = defaultdict(lambda: {"pj": 0, "titular": 0, "entro": 0, "goles": 0, "clubAnuario": None})
+    for n in nombres:
+        for f in EG_PERSONAS[n]["filas"]:
+            c = carrera[(f["temporada"], f["abrev"])]
+            c["clubAnuario"] = f["club"]
+            for k in ("pj", "titular", "entro", "goles"):
+                c[k] += f[k]
+    filas = [{"temporada": s, "club": ab, "clubAnuario": c["clubAnuario"], "pj": c["pj"], "titular": c["titular"], "entro": c["entro"], "goles": c["goles"], "elGrafico": True}
+             for (s, ab), c in sorted(carrera.items()) if c["pj"] > 0]
+    temps = {}
+    for s in sorted({f["temporada"] for f in filas}):
+        ds = [det90[(s, n)] for n in nombres if (s, n) in det90 and det90[(s, n)]["pj"] > 0]
+        pj = sum(f["pj"] for f in filas if f["temporada"] == s)
+        tit = sum(f["titular"] for f in filas if f["temporada"] == s)
+        entro = sum(f["entro"] for f in filas if f["temporada"] == s)
+        goles = sum(f["goles"] for f in filas if f["temporada"] == s)
+        base = sum(d["base"] * d["pj"] for d in ds) / sum(d["pj"] for d in ds)
+        t34 = min(tit, 34)
+        e34 = min(entro, max(34 - t34, 0))
+        temps[s] = {
+            "temporada": s,
+            "pj": pj,
+            "base": round(base, 1),
+            "como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
+            "min": t34 * 90 + e34 * 25,
+            "golesForma": round(goles * (t34 + e34) / max(pj, 1) * gpm26 / gpm.get(s, gpm26)),
+            "posEG": max(ds, key=lambda d: d["pj"])["pos"],
+        }
+    return filas, temps
 
 
 def suavizar(serie, lam=0.1, zigzag=0.3, salto=8, plena=30):
@@ -299,7 +365,9 @@ def por_carrera(pj_total, primera, ultima):
     """Lo que suma la carrera: 1,5 por cada vez que se duplican sus partidos
     sobre 150, de -4 a +2; sin descuento si toca un borde de las planillas."""
     L = 1.5 * np.log2(max(pj_total, 1) / 150)
-    if primera <= 1932 or ultima >= 1989:
+    # (con El Gráfico, desde la v3.8.0: 1997, los años pegados al que falta y,
+    # como antes, 1989: el que no sigue en 1989-90 pudo irse afuera)
+    if primera <= 1932 or ultima >= ULTIMO or ultima == 1989 or ultima + 1 in FALTA or primera - 1 in FALTA:
         L = max(L, 0.0)
     return float(min(max(L, -4.0), 2.0))
 LEY = json.load(open(DATOS / "leyendas.json"))["jugadores"]
@@ -560,9 +628,7 @@ def pais_por_procedencia(proc):
 
 
 SUST = defaultdict(Counter)  # tanda 3: puesto de los que solo entraron (el del titular que salió)
-if NUMERO in (3, 5):
-    import openpyxl
-
+if NUMERO in (3, 5, 6):
     for e in LEY:
         contar_formas(f"{e['nombre']} {e['apellido']}")
     for gl in GOLEADORES:
@@ -574,6 +640,12 @@ if NUMERO in (3, 5):
         contar_formas(f"{p.get('firstName', '')} {p.get('lastName', '')}")
     for n in FILAS_DE:
         contar_formas(n.partition(",")[2], planillas=True)
+    # (tanda 6: también los nombres de pila de El Gráfico)
+    for n in EG_PERSONAS if NUMERO == 6 else []:
+        contar_formas(n.partition(",")[2], planillas=True)
+if NUMERO in (3, 5):
+    import openpyxl
+
     wf = openpyxl.load_workbook(FORMACIONES, read_only=True, data_only=True)
     ORDEN = g["ORDEN"]
     sale = defaultdict(list)
@@ -863,6 +935,39 @@ for item in TANDA:
             "min": t34 * 90 + e34 * 25,
             "golesForma": round(goles * (t34 + e34) / max(pj, 1) * gpm26 / gpm.get(s, gpm26)),
         }
+    # El Gráfico 1989-90 a 1996-97 (--1990, desde la v3.8.0): las temporadas
+    # del que sigue jugando (historicos/eg-enlaces.json), con la jerarquía y el
+    # análisis como las demás. El puesto de la carrera, el nacimiento, la
+    # altura y el draft quedan como estaban
+    eg_n = EG_DE.get((anuario, extra.get("homonimo")), [])
+    arquero_eg = False
+    if eg_n:
+        malos = [n for n in eg_n if ENLACES_EG["enlaces"][n]["tanda"] != NUMERO]
+        if malos:
+            raise SystemExit(f"{anuario}: eg-enlaces.json lo pone en otra tanda ({malos})")
+        EG_USADOS.update(eg_n)
+        filas_eg, temps_eg = temporadas_eg(eg_n)
+        if {f["temporada"] for f in filas_eg} & anios_j:
+            raise SystemExit(f"{anuario}: temporadas de El Gráfico que ya estaban")
+        hom = extra.get("homonimo")
+        clave_a = f"{anuario}#{hom}" if hom and hom > 1 else anuario
+        jer = JER.get(clave_a, {}).get("jerarquia", 0)
+        arq_eg = sum(f["pj"] for f in filas_eg if temps_eg[f["temporada"]]["posEG"] == "C")
+        if (arq_eg * 2 >= sum(f["pj"] for f in filas_eg)) != es_arquero:
+            # Arqueros que en 1932-1989 solo tienen un partido de suplente, con el
+            # puesto del que salió (Roa, Irusta, Eduardo Domínguez): arqueros
+            # en toda la carrera ("arqueroElGrafico")
+            if not es_arquero and sum(f["pj"] for f in filas) <= 3:
+                arquero_eg = True
+                print(f"{anuario}: arquero en El Gráfico ({sum(f['pj'] for f in filas)} partidos de campo en 1932-1989): arquero en toda la carrera")
+            else:
+                print(f"AVISO: {anuario}: {'arquero' if es_arquero else 'de campo'} en 1932-1989 y no en El Gráfico")
+        for s, t in temps_eg.items():
+            ana = round(analisis_de(clave_a, s), 1)
+            temporadas[s] = {**{k: v for k, v in t.items() if k != "posEG"}, "analisis": ana, "jerarquia": jer, "calculado": round(t["base"] + ana + jer, 1), "posEG": t["posEG"]}
+        filas = filas + filas_eg
+        if arquero_eg:
+            pos, es_arquero = "C", True
     if not METODO_0212:
         orden = sorted(temporadas)
         suave = suavizar([(s, temporadas[s]["calculado"], temporadas[s]["pj"]) for s in orden])
@@ -928,6 +1033,8 @@ for item in TANDA:
         entrada["alFinal"] = True
     if pos_estimado:
         entrada["puestoEstimado"] = True
+    if arquero_eg:
+        entrada["arqueroElGrafico"] = True
     if pos_anuarios != pos:
         entrada["posAnuarios"] = pos_anuarios
     if ley:
@@ -969,6 +1076,104 @@ for item in TANDA:
     if not tres:
         serie = ", ".join(f"{t['temporada']} {t['ovr']}{'*' if t.get('suavizada') else ''}" for t in entrada["temporadas"])
         print(f"{nombre} {apellido} ({pos}, {nac}{'?' if not ley else ''}, {entrada.get('altura', 'altura del archivo')} cm): {serie}")
+if EG and NUMERO <= 5:
+    faltan = sorted(n for n, x in ENLACES_EG["enlaces"].items() if x["tanda"] == NUMERO and n not in EG_USADOS)
+    if faltan:
+        raise SystemExit(f"eg-enlaces.json: {len(faltan)} sin su histórico en la tanda {NUMERO}: {faltan[:10]}")
+    print(f"El Gráfico: {sum(1 for e in tanda if any(f.get('elGrafico') for f in e['carrera']))} jugadores de la tanda {NUMERO} siguen en 1990-1997 ({len(EG_USADOS)} nombres de El Gráfico)")
+
+# Tanda 6 (desde la v3.8.0): los nuevos de El Gráfico 1989-90 a 1996-97, en el
+# orden de eg-enlaces.json. Como la tanda 3, con lo que da la ficha de El
+# Gráfico: nacimiento y país de nacimiento reales (el país, por el lugar);
+# puesto por temporada (posEG: el de los rankings de El Gráfico o uno por la
+# línea, "puestoEstimado"); College: la procedencia (1989-90 y 1990-91) o el
+# club de debut; draft: el club de su primera temporada y el año de antes (los
+# que llegaron en 1992-93 y debutaron en 1991 o 1992, la de 1991-92, que
+# falta); sin draft los nacidos afuera. El homónimo de uno de las tandas 1 a 5
+# lleva el número que sigue
+if NUMERO == 6:
+    import anuario_eg
+
+    hom_max = defaultdict(int)
+    for _f in Path(SALIDA).parent.glob("tanda-*.json"):
+        if 1 <= int(re.search(r"\d+", _f.name).group()) <= 5:
+            for e in json.load(open(_f))["jugadores"]:
+                hom_max[e["anuario"]] = max(hom_max[e["anuario"]], e.get("homonimo") or 1)
+    sin_partidos = []
+    for n, x in ENLACES_EG["nuevos"].items():
+        p = EG_PERSONAS[n]
+        if bool(x.get("homonimos")) != (hom_max[n] > 0):
+            raise SystemExit(f"{n}: eg-enlaces.json y las tandas no coinciden en los homónimos")
+        filas_eg, temps = temporadas_eg([n])
+        if not filas_eg:
+            sin_partidos.append(n)
+            continue
+        hom = hom_max[n] + 1 if hom_max[n] else None
+        clave_a = f"{n}#{hom}" if hom else n
+        jer = JER.get(clave_a, {}).get("jerarquia", 0)
+        for s, t in temps.items():
+            ana = round(analisis_de(clave_a, s), 1)
+            t.update({"analisis": ana, "jerarquia": jer, "calculado": round(t["base"] + ana + jer, 1)})
+        orden = sorted(temps)
+        suave = suavizar([(s, temps[s]["calculado"], temps[s]["pj"]) for s in orden])
+        L = por_carrera(sum(f["pj"] for f in filas_eg), min(orden), max(orden))
+        for s, y in zip(orden, suave):
+            t = temps[s]
+            t["suavizado"] = round(y, 1)
+            t["carrera"] = round(L, 1)
+            v = y + L
+            if v < 20:
+                t["sinPiso"] = round(v, 1)
+            t["ovr"] = round(piso_suave(v))
+        cuenta = Counter()
+        for s in orden:
+            cuenta[temps[s]["posEG"]] += temps[s]["pj"]
+        pos = cuenta.most_common(1)[0][0]
+        deb = min(orden)
+        if deb == 1993 and p["debutAnio"] in (1991, 1992):
+            deb = 1992
+        pais = anuario_eg.pais(p["lugar"])
+        nombre, apellido = nombre_juego(n)
+        primera = min(filas_eg, key=lambda f: (f["temporada"], -f["pj"]))
+        entrada = {
+            "anuario": n,
+            "nombre": nombre,
+            "apellido": apellido,
+            "pais": pais,
+            "pos": pos,
+            "nacimiento": p["nacimiento"] or deb - 20,
+            "temporadas": [temps[s] for s in orden],
+            "carrera": filas_eg,
+            "retiro": max(orden),
+            "soloElGrafico": True,
+        }
+        if hom:
+            entrada["homonimo"] = hom
+        if not p["nacimiento"]:
+            entrada["nacimientoEstimado"] = True
+        if pos90[n]["como"] == "linea":
+            entrada["puestoEstimado"] = True
+        entrada["altura"] = round(ALTURA[pos] - 3 + diferencia(n))
+        entrada["alturaEstimada"] = True
+        entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": max(deb - 1, PRIMERA)}
+        proc = min(p["procedencia"])[1] if p["procedencia"] else None
+        if proc:
+            entrada["procedencia"] = proc
+            if proc in CLUBES:
+                entrada["collegeClub"] = CLUBES[proc]
+            else:
+                entrada["college"] = proc
+        else:
+            entrada["collegeClub"] = primera["club"]
+        entrada["lugarDeNacimiento"] = p["lugar"]
+        tanda.append(entrada)
+    if sin_partidos:
+        print(f"Tanda 6: {len(sin_partidos)} sin partidos en El Gráfico (afuera): {sin_partidos[:10]}")
+    ovrs = [t["ovr"] for e in tanda for t in e["temporadas"]]
+    mejores = [max(t["ovr"] for t in e["temporadas"]) for e in tanda]
+    print(f"Tanda 6: {len(tanda)} jugadores ({sum(1 for e in tanda if e.get('homonimo'))} homónimos de uno de 1931-1989); {len(ovrs)} temporadas; OVR de {min(ovrs)} a {max(ovrs)}; "
+          f"mejor OVR de cada uno: {min(mejores)} a {max(mejores)}; puesto por la línea: {sum(1 for e in tanda if e.get('puestoEstimado'))}; "
+          f"arqueros: {sum(1 for e in tanda if e['pos'] == 'C')}; del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}; nacimiento estimado: {sum(1 for e in tanda if e.get('nacimientoEstimado'))}")
 if NUMERO in (3, 5):
     ovrs = [t["ovr"] for e in tanda for t in e["temporadas"]]
     mejores = [max(t["ovr"] for t in e["temporadas"]) for e in tanda]
@@ -978,6 +1183,7 @@ if NUMERO in (3, 5):
           f"del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}")
 
 NOTA_TANDA = {
+    6: " Sexta tanda (desde la v3.8.0, 18/12/2026; el usuario: 'Hacé el armado del nuevo archivo con los nuevos anuarios'): los nuevos de los anuarios de El Gráfico de 1989-90 a 1996-97 (sin 1991-92), en el orden de historicos/eg-enlaces.json; nacimiento y lugar de nacimiento de la ficha ('lugarDeNacimiento'; 'nacimientoEstimado': la ficha no lo da o no cuadra con el debut); 'posEG': el puesto de cada temporada (rankings de El Gráfico o, con 'puestoEstimado', uno por la línea); 'soloElGrafico': sin puestos-por-temporada.json; 'homonimo': el que sigue al de las tandas 1 a 5 con el mismo nombre.",
     5: " Quinta tanda (07/12/2026, el anuario de 1931 del usuario: 'Este es, oficialmente, el COMIENZO de la historia de la liga: la primera temporada'): los que solo jugaron en 1931 (o en 1931 y, después de un hueco de 10 años, otro con el mismo nombre: 'homonimo', el último), como la tercera tanda; draft 1931.",
     3: " Tercera tanda (04/12/2026, el usuario: 'quiero que carguemos en la v3.5.0 los 9.000+ jugadores'; 'para los históricos NO hay ni piso ni techo'): todos los de las planillas, menos los de las tandas 1 y 2 y las leyendas de la base que siguieron después de 1990. Nombre con las tildes más comunes; 'homonimo': el mismo nombre separado por un hueco de 10 años o más; 'procedencia': de dónde llegó a su primer club (College); 'paisEstimado': por la procedencia; 'puestoEstimado': sin formaciones.",
     4: " Cuarta tanda (07/12/2026, el usuario, con su lista de premios 1967-1989: 'hay jugadores que no están cargados en el archivo (cárgalos)'): las leyendas de la base que siguieron jugando después de 1990, con su carrera de las planillas (hasta 1989), su puesto del archivo ('posAnuarios': el de las planillas, si es otro) y el retiro de la base.",
@@ -996,8 +1202,11 @@ def _nombre_clave(e):
 
 
 _cuenta_nombres = Counter(_nombre_clave(e) for e in tanda if not e.get("homonimo"))
+# (las tandas 1 a 5 no miran la 6, desde la v3.8.0: un nuevo de El Gráfico con
+# el nombre de uno de antes no le cambia la clave al de antes; la marca va al
+# nuevo)
 for _f in sorted(Path(SALIDA).parent.glob("tanda-*.json")):
-    if _f.resolve() != Path(SALIDA).resolve():
+    if _f.resolve() != Path(SALIDA).resolve() and (NUMERO >= 6 or int(re.search(r"\d+", _f.name).group()) <= 5):
         _cuenta_nombres.update(_nombre_clave(e) for e in json.load(open(_f))["jugadores"] if not e.get("homonimo"))
 for e in tanda:
     if not e.get("homonimo") and _cuenta_nombres[_nombre_clave(e)] > 1:
@@ -1013,7 +1222,7 @@ json.dump(
     },
     open(SALIDA + ".tmp", "w"),
     ensure_ascii=False,
-    **({"separators": (",", ":")} if NUMERO in (3, 5) else {"indent": "\t"}),
+    **({"separators": (",", ":")} if NUMERO in (3, 5, 6) else {"indent": "\t"}),
 )
 # De una vez (14/12/2026): las cinco tandas se rehacen en paralelo y cada una
 # lee las otras ("mismoNombre"); así nunca leen una a medio escribir

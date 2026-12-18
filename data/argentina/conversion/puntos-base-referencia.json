@@ -1,0 +1,50 @@
+{
+ "_nota": "OVR de referencia de cada puesto para puntos-base.ts (media y desvío de las temporadas de 15 partidos o más de las tandas 1 a 3), fija desde la v3.8.0: la de las tandas de la v3.7.4.2. Así, sumar las temporadas de El Gráfico (1990-1997) o retocar el OVR de un jugador no mueve los puntos de base de los demás.",
+ "puestos": {
+  "F": {
+   "media": 56.334348819497336,
+   "desvio": 10.182351893095298,
+   "temporadas": 1313
+  },
+  "PG": {
+   "media": 57.08679833679834,
+   "desvio": 9.777581188993407,
+   "temporadas": 1924
+  },
+  "SF": {
+   "media": 56.00355871886121,
+   "desvio": 9.023780540975578,
+   "temporadas": 2529
+  },
+  "FC": {
+   "media": 59.168685121107266,
+   "desvio": 6.832024782665457,
+   "temporadas": 1156
+  },
+  "GF": {
+   "media": 57.59968602825746,
+   "desvio": 6.879761224134725,
+   "temporadas": 2548
+  },
+  "C": {
+   "media": 63.69131556319862,
+   "desvio": 6.948909629925681,
+   "temporadas": 1163
+  },
+  "G": {
+   "media": 58.55161023947151,
+   "desvio": 7.794296140154264,
+   "temporadas": 1211
+  },
+  "PF": {
+   "media": 59.420109119251755,
+   "desvio": 6.733923216809481,
+   "temporadas": 1283
+  },
+  "SG": {
+   "media": 56.61940298507463,
+   "desvio": 6.853035906524237,
+   "temporadas": 670
+  }
+ }
+}

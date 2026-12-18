@@ -50,7 +50,7 @@ const topeDe = (e: any, f: any): number | undefined => {
 	return m.get(f);
 };
 import { completarTemporada } from "./conversion/carrera.ts";
-import { golesNormales, partidosDePlayoffs, playoffsDeClub, ULTIMA_TEMPORADA as ULTIMA_PLAYOFFS, type Jugador as JugadorPlayoff } from "./conversion/playoffs.ts";
+import { conJugadores, golesNormales, partidosDePlayoffs, playoffsDeClub, ULTIMA_TEMPORADA as ULTIMA_PLAYOFFS, type Jugador as JugadorPlayoff } from "./conversion/playoffs.ts";
 import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
 import { ajustarPorPremios, ganadoresDelPremio, puestosPorPremios, type Historico } from "./premios-valores.ts";
@@ -263,6 +263,10 @@ const PAIS_JUEGO: Record<string, string> = {
 	Italia: "Italy",
 	México: "Mexico",
 	Francia: "France",
+	// (desde la v3.8.0, los nacidos afuera de El Gráfico 1989-1997)
+	Camerún: "Cameroon",
+	Sudáfrica: "South Africa",
+	Malaui: "Malawi",
 };
 // Nombre de Transfermarkt de cada puesto, para pasar el segundo puesto de una
 // temporada como posición secundaria (ratings-futbol.ts: "posicion")
@@ -285,26 +289,41 @@ const NOMBRE_TM: Record<string, string> = {
 const PPT: Record<string, { carrera: string; temporadas: Record<string, { pos: string; otro?: string }> }> = JSON.parse(
 	readFileSync(new URL("historicos/puestos-por-temporada.json", dir), "utf8"),
 ).jugadores;
+// Desde la v3.8.0, las temporadas de El Gráfico (1990-1997): el puesto de la
+// tanda ("posEG"); los de la tanda 6 ("soloElGrafico") no están en el archivo
+// de puestos. El de la carrera: el del archivo de puestos, con los partidos de
+// 1931-1989, contra los de El Gráfico de cada puesto; los arqueros que El
+// Gráfico confirma ("arqueroElGrafico": un partido de suplente de campo en 1988
+// o 1989), arqueros en todas
 for (const h of historicos) {
-	const pt = PPT[`${h.e.anuario}|${h.e.nacimiento}`];
-	if (!pt) {
+	const pt = h.e.soloElGrafico ? undefined : PPT[`${h.e.anuario}|${h.e.nacimiento}`];
+	if (!pt && !h.e.soloElGrafico) {
 		throw new Error(`${h.nombre}: falta en historicos/puestos-por-temporada.json`);
 	}
 	h.e.posTemp = {};
 	h.e.posOtro = {};
+	const cuenta = new Map<string, number>();
+	const sumar = (pos: string, pj: number) => cuenta.set(pos, (cuenta.get(pos) ?? 0) + pj);
 	for (const t of h.e.temporadas) {
-		const x = pt.temporadas[t.temporada];
+		if (t.posEG) {
+			h.e.posTemp[t.temporada] = h.e.arqueroElGrafico ? "C" : t.posEG;
+			sumar(h.e.posTemp[t.temporada], t.pj);
+			continue;
+		}
+		const x = pt?.temporadas[t.temporada];
 		if (!x) {
 			throw new Error(`${h.nombre} ${t.temporada}: falta en historicos/puestos-por-temporada.json`);
 		}
-		h.e.posTemp[t.temporada] = x.pos;
-		if (x.otro) {
+		h.e.posTemp[t.temporada] = h.e.arqueroElGrafico ? "C" : x.pos;
+		if (x.otro && !h.e.arqueroElGrafico) {
 			h.e.posOtro[t.temporada] = x.otro;
 		}
+		sumar(h.e.arqueroElGrafico ? "C" : pt!.carrera, t.pj);
 	}
-	if (h.e.pid === undefined && pt.carrera !== h.e.pos) {
-		h.e.posAnuarios = h.e.pos;
-		h.e.pos = pt.carrera;
+	const carrera = h.e.temporadas.some((t: any) => t.posEG) ? [...cuenta].sort((a, b) => b[1] - a[1])[0]![0] : pt!.carrera;
+	if (h.e.pid === undefined && carrera !== h.e.pos) {
+		h.e.posAnuarios ??= h.e.pos;
+		h.e.pos = carrera;
 	}
 }
 // Puestos que corrigió el usuario (desde la v3.5.6, historicos/puestos.json,
@@ -455,7 +474,8 @@ if (CONFIG_PARTIDOS.reales) {
 	const gpTabla = new Map<string, number>();
 	for (const archivo of readdirSync(new URL("tablas-historicas/", dir)).filter((x) => /^\d{4}\.json$/.test(x))) {
 		const t = JSON.parse(readFileSync(new URL(`tablas-historicas/${archivo}`, dir), "utf8"));
-		if (t.temporada > 1989) {
+		// (desde la v3.8.0, también los anuarios de El Gráfico, hasta 1997)
+		if (t.temporada > 1997) {
 			continue;
 		}
 		for (const torneo of t.torneos ?? [{ filas: t.filas }]) {
@@ -544,7 +564,10 @@ const asistencias = asistenciasHistoricas(
 // goles se acercan a lo normal del jugador o de su puesto en su época
 const temporadasGoles = (h: Historico) =>
 	h.e.carrera.map((f: any) => ({ pos: h.e.posTemp[f.temporada] ?? h.e.pos, temporada: f.temporada, pj: f.pj, titular: f.titular, goles: f.goles }));
-const previasGoles = calcularPrevias(historicos.map(temporadasGoles));
+// (desde la v3.8.0, lo normal de cada puesto y época, solo con 1931-1989, como
+// antes de El Gráfico: así no cambian los goles efectivos de los que no siguen
+// después de 1989; 1990-1997 toma lo normal de la década de 1980)
+const previasGoles = calcularPrevias(historicos.map((h) => temporadasGoles(h).filter((t: any) => t.temporada <= 1989)));
 const golesEf = new Map<any, number>();
 {
 	let antes = 0;
@@ -909,9 +932,12 @@ let anillos = 0;
 // Los que se separaron después de la tanda 5 ("alFinal" en la tanda; desde la
 // lista del usuario del 08/12/2026: Comas y José Luis Rodríguez), después de
 // todas las tandas: así no cambia el pid ni el pick de los de la tanda 5
+// (y los nuevos de El Gráfico, la tanda 6, después de esos: desde la v3.8.0)
+const numeroTanda = (archivo: string) => Number(archivo.match(/\d+/)![0]);
 const enOrden = [
-	...cargadas.map(({ jugadores }) => ({ jugadores: jugadores.filter((e) => !e.alFinal) })),
+	...cargadas.filter(({ archivo }) => numeroTanda(archivo) <= 5).map(({ jugadores }) => ({ jugadores: jugadores.filter((e) => !e.alFinal) })),
 	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinal)) },
+	...cargadas.filter(({ archivo }) => numeroTanda(archivo) > 5).map(({ jugadores }) => ({ jugadores })),
 ];
 // Los que se juntan (historicos/unir.json, desde el 10/12/2026: los 11
 // brasileños): la forma que se va deja un hueco en su lugar de la tanda 3 (su
@@ -1276,7 +1302,7 @@ const ordenarClubesDelAnio = (p: any) => {
 			// eliminatorias, finales y desempates que salieron de la temporada
 			// regular; así juegan los playoffs los mismos que antes)
 			const a = f.anuarioTotal ?? f;
-			if (f.temporada > ULTIMA_PLAYOFFS || !(a.pj > 0) || !partidos.has(k)) {
+			if (!conJugadores(f.temporada) || !(a.pj > 0) || !partidos.has(k)) {
 				continue;
 			}
 			const tid = tidDe(f.club);
@@ -1327,7 +1353,9 @@ const ordenarClubesDelAnio = (p: any) => {
 			porClub.set(k, [...(porClub.get(k) ?? []), { p, j }]);
 		}
 	}
-	const normales = golesNormales([...porClub.values()].flat().map((x) => x.j));
+	// (lo normal de cada puesto con los playoffs de 1931-1989, como antes de El
+	// Gráfico: así no cambian los de esos años; desde la v3.8.0)
+	const normales = golesNormales([...porClub].filter(([k]) => Number(k.split("|")[0]) <= 1989).flatMap(([, xs]) => xs.map((x) => x.j)));
 	let filasPO = 0;
 	const subidasFigura: string[] = [];
 	const jugadoresPO = new Set<any>();

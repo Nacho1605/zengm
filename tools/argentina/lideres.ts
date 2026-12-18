@@ -52,7 +52,10 @@ const valorEn = (v: any, s: number) => {
 };
 
 const DESDE = 1931;
-const HASTA = 1989;
+// (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; sin 1991-92,
+// que no está: en 1992 solo hay temporadas sueltas que dio el usuario)
+const HASTA = 1997;
+const SIN = new Set([1992]);
 const MINIMO = 58 / 82;
 const TITULOS = [
 	{ stat: "trb", nombre: "League Rebounding Leader", texto: "rebotes" },
@@ -82,7 +85,7 @@ const puestoDe = (p: any, s: number) => (p.ratings ?? []).find((r: any) => r.sea
 const filas = new Map<number, Map<any, any[]>>();
 for (const p of league.players) {
 	for (const r of p.stats ?? []) {
-		if (r.playoffs || r.season < DESDE || r.season > HASTA || !(r.gp > 0)) {
+		if (r.playoffs || r.season < DESDE || r.season > HASTA || SIN.has(r.season) || !(r.gp > 0)) {
 			continue;
 		}
 		const deAnio = filas.get(r.season) ?? new Map<any, any[]>();

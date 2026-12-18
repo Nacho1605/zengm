@@ -42,6 +42,8 @@
 //
 // Las temporadas de después de 1989 (las 12 carreras modernas de la planilla
 // de libres) quedan como estaban: sus clubes no tienen a todos los jugadores.
+// Desde la v3.8.0, con los anuarios de El Gráfico, hasta 1997 (salvo 1992:
+// 1991-92 no está); después de 1997, como estaban.
 
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -52,7 +54,10 @@ if (!entrada || !salida) {
 }
 
 const DESDE = 1931;
-const HASTA = 1989;
+// (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; sin 1991-92,
+// que no está: en 1992 solo hay temporadas sueltas que dio el usuario)
+const HASTA = 1997;
+const SIN = new Set([1992]);
 
 const league = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = league.gameAttributes;
@@ -128,7 +133,7 @@ const puestoDe = (p: any, season: number) => {
 const grupos = new Map<string, Fila[]>();
 for (const p of league.players) {
 	for (const s of p.stats ?? []) {
-		if (s.season < DESDE || s.season > HASTA) {
+		if (s.season < DESDE || s.season > HASTA || SIN.has(s.season)) {
 			continue;
 		}
 		const clave = `${s.season}|${s.playoffs ? 1 : 0}`;

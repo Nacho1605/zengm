@@ -69,7 +69,11 @@ const FIGURA_RITMO = 1.2;
 const DEFENSA = new Set(["FC", "PF", "GF", "G"]);
 // Tope de puntos de un jugador en un partido de playoffs (desde la v3.7.3.5)
 export const TOPE_PARTIDO = 61;
-export const ULTIMA_TEMPORADA = 1989;
+// (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; sin 1991-92,
+// que no está: sus clubes no tienen jugadores)
+export const ULTIMA_TEMPORADA = 1997;
+export const SIN_JUGADORES = new Set([1992]);
+export const conJugadores = (s: number) => s <= ULTIMA_TEMPORADA && !SIN_JUGADORES.has(s);
 
 // Azar con semilla: FNV-1a del texto y mulberry32 (como carrera.ts)
 const azar = (texto: string) => {
@@ -138,7 +142,7 @@ export const partidosDePlayoffs = () => {
 	// puntos de series.ts (los mismos del cara a cara)
 	for (const ll of llavesHistoricas()) {
 		const s: number = ll.temporada;
-		if (s > ULTIMA_TEMPORADA) {
+		if (!conJugadores(s)) {
 			continue;
 		}
 		ll.rondas.forEach((ronda: any[], r: number) =>

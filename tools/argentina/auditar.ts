@@ -852,7 +852,8 @@ control(
 // el 12/12/2026, también los lugares 2 a 5 de las votaciones (premios-lugares.ts:
 // en la página de la temporada, en ese lugar) y los títulos de líder de
 // rebotes, quites y tapones de 1931-1989 (lideres.ts: uno por año, al que el
-// juego pone en negrita, y nadie con los tres el mismo año)
+// juego pone en negrita, y nadie con los tres el mismo año; desde la v3.8.0,
+// 1931-1997 sin 1992: los anuarios de El Gráfico)
 {
 	const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
 	const aMano = JSON.parse(
@@ -920,7 +921,7 @@ control(
 			}
 		}
 	}
-	// Títulos de líder: uno por estadística y año (1931-1989), al líder del
+	// Títulos de líder: uno por estadística y año (1931-1997 sin 1992), al líder del
 	// juego (por partido, con 58/82 de los partidos de su club; con dos clubes,
 	// de los de la temporada) y nadie con los tres el mismo año
 	{
@@ -933,7 +934,7 @@ control(
 		const filas = new Map<number, Map<any, any[]>>();
 		for (const p of P) {
 			for (const r of p.stats ?? []) {
-				if (!r.playoffs && r.gp > 0 && r.season >= 1931 && r.season <= 1989) {
+				if (!r.playoffs && r.gp > 0 && r.season >= 1931 && r.season <= 1997 && r.season !== 1992) {
 					const m = filas.get(r.season) ?? new Map<any, any[]>();
 					m.set(p, [...(m.get(p) ?? []), r]);
 					filas.set(r.season, m);
@@ -987,7 +988,7 @@ control(
 		}
 		for (const k of titulos.keys()) {
 			if (!filas.has(Number(k.split("|")[0]))) {
-				problemas.push(`${k}: título de líder fuera de 1931-1989`);
+				problemas.push(`${k}: título de líder fuera de 1931-1997 (sin 1992)`);
 			}
 		}
 	}

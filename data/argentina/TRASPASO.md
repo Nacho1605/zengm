@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 18/12/2026. Última versión: **v3.7.4.2**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.4.2_futbol.json`, sha256
-`0462571e6533f47cb68be90606b62ae4f84922f962d16097f01132f76e1ef912`; las anteriores, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 18/12/2026. Última versión: **v3.8.0**
+(`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
+`b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -96,6 +96,9 @@ combinada de los premios de 1931-1989 (63 premios y 128 lugares de los
 equipos ideales, con 2 del mismo club como mucho; bitácora del 17/12).
 La v3.7.4.2 (18/12), los escudos por época de Boca y River, con escudo
 oficial y escudo chico (bitácora del 18/12).
+La v3.8.0 (18/12), los anuarios de El Gráfico 1989-90 a 1996-97 (sin
+1991-92): 1.212 jugadores nuevos (tanda 6) y 512 de las tandas con su carrera
+hasta 1997 (bitácora del 18/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1206,6 +1209,17 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     446). También: el ×43/34 de los
     partidos está pensado para temporadas de 34; las de dos torneos
     (19 + 19) llegan al tope de 43.
+19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12): falta 1991-92
+    (a mano, con las imágenes del usuario: los 392 partidos ya están en
+    `partidos-historicos/1992.json`; faltan quiénes jugaron y sus goles; al
+    cargarlos, sacar 1992 de `SIN_JUGADORES` en `conversion/playoffs.ts`, de
+    `SIN` en `avanzadas.ts`, `lideres.ts` y `auditar.ts`, y de `FALTA` en
+    `historicos-tanda.py`); premios y Estrellas de 1990-1997; la lista
+    mundial de 1990-1994; los 67 casos para mirar de
+    `tablas-historicas/eg-enlaces-2026-12-18.md`; los nacimientos reales de El
+    Gráfico para los que ya estaban (hoy, estimados); el retiro de los que
+    siguen después de 1997 (hoy, 1997); si el promedio de El Gráfico entra
+    en el OVR (pregunta al usuario del 18/12).
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1331,6 +1345,73 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**18/12/2026 (sigue): v3.8.0, los anuarios de El Gráfico 1989-90 a
+1996-97.** El usuario: "No arranquemos aún con la 1991-92. Hacé el armado del
+nuevo archivo con los nuevos anuarios (nueva versión, no parche) y dejo a tu
+criterio qué hacer con el caso Reinoso y arqueros 1989-90." Decisiones de
+Claude: Reinoso (RAC), Clausura 1993, 0 goles (`CORRECCIONES` en
+`anuario_eg.py`: con sus 16 los jugadores sumaban 38 de los 22 del club); los
+arqueros de 1989-90 sin goles recibidos quedan así (los goles recibidos de
+los arqueros no se usan en nada).
+- Lectura: `tools/argentina/anuario_eg.py` (una persona por nombre, unida por
+  el nacimiento; partidos con tope en los del club).
+- Enlaces: `tools/argentina/anuarios-eg-enlaces.py` →
+  `historicos/eg-enlaces.json` e informe
+  `tablas-historicas/eg-enlaces-2026-12-18.md`: 516 nombres de El Gráfico con
+  un jugador de las tandas (512 jugadores: Lanari y Osvaldo Gregorio
+  Rodríguez, con dos formas cada uno), 1.212 nuevos, 10 en pausa (no se
+  cargan: siguen en pausa), 5 sin ningún partido (afuera) y 67 casos para
+  mirar. El orden de los nuevos se conserva entre corridas (así los pid no se
+  corren cuando llegue 1991-92).
+- OVR de 1990-1997: `historicos-ovr-temporada.py --1990`, cada temporada
+  contra los de su línea ese año, como 1967-1989; sin el promedio de El
+  Gráfico (pregunta para el usuario). Puesto de cada temporada: el del
+  ranking por puesto de El Gráfico o el de su línea.
+- Tandas: `historicos-tanda.py ... --1990 PLANILLA_EG` en las seis. Las cinco
+  de siempre suman las temporadas 1990-1997 de los que siguieron (tanda 1:
+  Fillol; tanda 3: 490; tanda 4: 21 leyendas); la tanda 6 (`--tanda 6`), los
+  1.212 nuevos (2.609 temporadas, OVR de 12 a 76, 79 arqueros, 161 del
+  exterior, 3 sin nacimiento: debut a los 20). El borde de 1989 sigue para
+  los que no siguen (Balbo: idénticos). Los que juegan después de 1997 se
+  retiran en 1997 por ahora (salvo el retiro que dio el usuario: Alfaro
+  Moreno 2002). Roa, Irusta y Eduardo Domínguez pasan a arqueros
+  ("arqueroElGrafico": en los anuarios de antes figuraban en otro puesto, con
+  3 partidos o menos). Las temporadas cortas de 1931-1989 de los 512 se
+  suavizan ahora con sus vecinas reales (Uliambre 1989, 2 partidos, 25 → 74;
+  Berizzo 1989, 22 → 60).
+- `historicos/temporadas-usuario.json`: las temporadas que había dado el
+  usuario y que el anuario ahora trae (Alfaro Moreno 1990, 1991 y 1993;
+  Burruchaga 1995-1997; Paz 1991 y 1993) pasan a "reemplazadasPorElGrafico"
+  (no se borran; Paz y Burruchaga, mismos partidos y goles; Alfaro 1990, 34 y
+  13 del usuario contra 28 y 10 del anuario).
+- Herramientas hasta 1997 sin 1992: `conversion/playoffs.ts`
+  (`conJugadores`), `conversion/avanzadas.ts`, `lideres.ts` y `auditar.ts`;
+  `historicos.ts` (la tanda 6 después de los "alFinal": ningún pid se corre;
+  países Camerún, Sudáfrica y Malaui; lo normal de los goles y de los
+  playoffs, con 1931-1989 solo; puesto de carrera con las temporadas de El
+  Gráfico); `control-previo.ts` (puestos de la tanda 6).
+- Referencia fija de los puntos de base (`conversion/puntos-base-referencia.json`,
+  la de las tandas de la v3.7.4.2; `puntos-base.ts`): con las temporadas
+  nuevas la media de OVR de cada puesto se corría unas centésimas y cambiaban
+  los puntos de 1.559 temporadas de jugadores que no siguen; con la fija, 74
+  (los 16 de abajo y los playoffs de sus clubes). `REFERENCIA_PUNTOS=tandas`
+  calcula como antes.
+- Comprobado: control previo sin problemas (11.136 históricos); validación,
+  0 errores; auditoría, 61 controles y las mismas 5 alertas de la v3.7.4.2;
+  control de la lista de retirados del 17/12-2, 0 sin aplicar. Contra la
+  v3.7.4.2: ningún pid falta ni cambia de nombre; 1.212 pid nuevos (16823 en
+  adelante). De los que no siguen, 16 mueven 1 o 2 puntos su OVR de
+  1980-1989 por los premios a mano (el empujón se mide contra los de su año,
+  y ahora los debutantes de 1988-89 que siguieron tienen su OVR real; Wilmar
+  Cabrera 1989, ROY, 65 → 70). Cambian de dueño 23 Estrellas (1980-1989) y
+  10 títulos de líder de 1982-1989. Montaña rusa: 9 corregidos, 0 quedan.
+  1990-1997: entre 523 y 630 filas por año, campeones y anillos (181) y
+  playoffs con jugadores; 1992, solo Paz. Fichas: 194 premiados, los mismos 4
+  sin foto ni dorsal.
+- Falta: premios y Estrellas de 1990-1997; la lista mundial de 1990-1994 no
+  cuenta todavía; los nacimientos de El Gráfico no se aplicaron a los que ya
+  estaban; 1991-92, a mano con las imágenes del usuario. Sale la v3.7.4.
 
 **17/12/2026 (sigue): fórmulas de premios de cada temporada vieja con sus
 partidos (sin versión nueva; entra con el próximo "armá").** El usuario:

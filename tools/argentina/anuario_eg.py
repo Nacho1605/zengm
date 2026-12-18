@@ -1,0 +1,253 @@
+# Anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92; planilla del usuario
+# del 18/12/2026: tablas-historicas/fuente/anuarios_el_grafico_1989_1997.xlsx).
+# Lo usan historicos-ovr-temporada.py, historicos-tanda.py y
+# anuarios-eg-enlaces.py (--1990). Solo lee.
+#
+# Desde la v3.8.0 (el usuario: "Hacé el armado del nuevo archivo con los nuevos
+# anuarios (nueva versión, no parche) y dejo a tu criterio qué hacer con el caso
+# Reinoso y arqueros 1989-90"):
+# - temporada = el año en que termina (1989-90 → 1990), como las tablas;
+# - una fila por jugador, temporada y club, con los partidos y los goles de los
+#   dos torneos sumados (la hoja Fichas ya los suma desde 1992-93);
+# - Reinoso (Racing, Clausura 1993): 0 goles. El anuario le da 16 en 16
+#   partidos; es defensor, su trayectoria no suma goles y, sin esos 16, los
+#   goleadores de Racing suman los 22 goles del club (control propio,
+#   anuarios-eg-verificar.py). La planilla lo anota ("probable error");
+# - arqueros sin goles recibidos (cinco clubes de 1989-90: "El anuario no da
+#   goles recibidos"): quedan así. El archivo no usa los goles recibidos de
+#   ningún arquero (el OVR sale de los partidos, el club y su año);
+# - nombres: la planilla unió las grafías del mismo jugador cuando el nombre ya
+#   estaba en 1967-1989; las otras (mismo nacimiento y apellido, con un nombre
+#   de pila en común: "CIANCAGLINI"/"CIANCANGLINI", "NETTO, Carlos Javier" y
+#   "NETTO, Javier Carlos") se juntan acá, en la forma de 1967-1989 o la de más
+#   filas. Los mellizos Barros Schelotto (mismo nacimiento, ningún nombre en
+#   común) siguen siendo dos;
+# - partidos de más (Boca y Newell's 1990-91: 40 de 38, con la final): ningún
+#   jugador pasa los partidos de la tabla de su club en el año; se resta de
+#   los que entraron, después de los de titular;
+# - titularidades: el anuario no las da. Se estiman con lo que muestran los
+#   campeonatos de 1985/86 a 1988/89 (parte 2 de los anuarios 1967-1989): la
+#   proporción de partidos de titular según los partidos del año (de 4 en 4),
+#   aparte los arqueros.
+import json
+import re
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import openpyxl
+
+RAIZ = Path(__file__).resolve().parents[2]
+DATOS = RAIZ / "data/argentina"
+PLANILLA_67 = DATOS / "tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx"
+LINEA = {"Arquero": "ARQ", "Defensor": "DEF", "Volante": "MED", "Delantero": "ATA"}
+# (temporada, club, jugador) → columnas corregidas
+CORRECCIONES = {
+    ("1992-93", "Racing Club", "REINOSO, Jorge Federico"): {"golesC": 0},
+}
+# Mismo nacimiento y apellido con un nombre en común que NO son el mismo
+# jugador (se revisan a mano con cada planilla nueva)
+NO_UNIR = set()
+
+
+def temporada(s):
+    m = re.fullmatch(r"(\d{4})-(\d{2})", s)
+    return int(m.group(1)[:2] + m.group(2))
+
+
+def sin_acento(x):
+    return "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn").upper()
+
+
+def _parecido(a, b):
+    """Apellidos iguales salvo una letra (CIANCAGLINI/CIANCANGLINI,
+    DE FELIPE/DE FELIPPE) o uno contenido en el otro (MORALES/MORALES SANTOS)."""
+    a, b = sin_acento(a), sin_acento(b)
+    if a == b or a.startswith(b + " ") or b.startswith(a + " "):
+        return True
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) <= 1
+    corto, largo = sorted((a, b), key=len)
+    return any(largo[:i] + largo[i + 1 :] == corto for i in range(len(largo)))
+
+
+def _de_pila(n):
+    return {w for w in re.split(r"[\s.]+", sin_acento(n.partition(",")[2])) if len(w) > 1}
+
+
+def _parte_titular():
+    """Proporción de titular por partidos del año (de 4 en 4), 1985/86-1988/89."""
+    wa = openpyxl.load_workbook(PLANILLA_67, read_only=True, data_only=True)
+    tem = defaultdict(lambda: [0, 0, False])
+    for r in wa["Jugadores"].iter_rows(min_row=2, values_only=True):
+        if r and str(r[0]) in ("1985/86", "1986/87", "1987/88", "1988/89") and "Campeonato" in str(r[1]):
+            t = tem[(r[0], r[3])]
+            t[0] += r[6] or 0
+            t[1] += r[7] or 0
+            t[2] = t[2] or r[5] == "Arquero"
+    acc = defaultdict(lambda: [0, 0])
+    for pj, tit, arq in tem.values():
+        if pj:
+            a = acc[(arq, min(pj, 38) // 4)]
+            a[0] += pj
+            a[1] += tit
+    return {k: tit / pj for k, (pj, tit) in acc.items()}
+
+
+def leer(planilla, nombres_1967_1989=()):
+    """Las fichas de la planilla: (filas, personas, avisos).
+
+    filas: una por jugador, temporada y club: dict con temporada (int), club
+    (como en clubes-anuarios.json), jugador (nombre unificado), linea (ARQ,
+    DEF, MED, ATA), pj, titular, entro, goles.
+    personas: por nombre unificado, lo que da la ficha (nacimiento, lugar,
+    debut, procedencia, "figura" en 1967-1989) y sus formas."""
+    wb = openpyxl.load_workbook(planilla, read_only=True, data_only=True)
+    F = [r for r in wb["Fichas"].iter_rows(min_row=2, values_only=True) if r and r[0]]
+    avisos = []
+    # Grafías del mismo jugador: mismo nacimiento, apellido parecido y un nombre
+    # de pila en común
+    por_nac = defaultdict(set)
+    filas_de = Counter(r[5] for r in F)
+    for r in F:
+        if r[9]:
+            por_nac[r[9].date()].add(r[5])
+    union = {}
+
+    def raiz(n):
+        while union.get(n, n) != n:
+            n = union[n]
+        return n
+
+    for nac, ns in por_nac.items():
+        ns = sorted(ns)
+        for i, a in enumerate(ns):
+            for b in ns[i + 1 :]:
+                if (a, b) in NO_UNIR or (b, a) in NO_UNIR:
+                    continue
+                if _parecido(a.partition(",")[0], b.partition(",")[0]) and _de_pila(a) & _de_pila(b):
+                    ra, rb = raiz(a), raiz(b)
+                    if ra != rb:
+                        union[rb] = ra
+    grupos = defaultdict(set)
+    for n in filas_de:
+        grupos[raiz(n)].add(n)
+    canon = {}
+    for ns in grupos.values():
+        en67 = [n for n in ns if n in nombres_1967_1989]
+        if len(en67) > 1:
+            raise SystemExit(f"El Gráfico: {sorted(en67)} serían el mismo jugador y son dos en 1967-1989")
+        c = en67[0] if en67 else max(sorted(ns), key=lambda n: (filas_de[n], len(n)))
+        for n in ns:
+            canon[n] = c
+        if len(ns) > 1:
+            avisos.append(f"mismo jugador escrito de {len(ns)} formas: {' / '.join(sorted(ns))} → {c}")
+
+    parte = _parte_titular()
+    clubes = json.load(open(DATOS / "clubes-anuarios.json"))["clubes"]
+    # Partidos de cada club en la tabla del año (todos sus torneos)
+    pj_club = {}
+    for s in {temporada(r[0]) for r in F}:
+        t = json.load(open(DATOS / f"tablas-historicas/{s}.json"))
+        acc = Counter()
+        for tor in t.get("torneos", [t]):
+            for x in tor["filas"]:
+                acc[x["abbrev"]] += x["general"]["pj"]
+        pj_club[s] = acc
+    usadas = set()
+    filas = []
+    personas = {}
+    for r in F:
+        clave = (r[0], r[1], r[5])
+        c = CORRECCIONES.get(clave, {})
+        if c:
+            usadas.add(clave)
+        s = temporada(r[0])
+        nombre = canon[r[5]]
+        if r[1] not in clubes:
+            raise SystemExit(f"El Gráfico: club sin abreviatura: {r[1]}")
+        if r[21] is not None or r[26] is not None:
+            pj = (r[21] or 0) + (r[26] or 0)
+            goles = c.get("golesA", r[22] or 0) + c.get("golesC", r[27] or 0)
+        else:
+            pj = r[15] or 0
+            goles = c.get("goles", r[16] or 0)
+        if pj != (r[15] or 0):
+            raise SystemExit(f"El Gráfico: {clave}: partidos de los torneos ≠ partidos de la temporada")
+        arq = r[4] == "Arquero"
+        tit = round(pj * parte.get((arq, min(pj, 38) // 4), 1.0)) if pj else 0
+        f = {"temporada": s, "club": r[1], "abrev": clubes[r[1]], "jugador": nombre, "linea": LINEA[r[4]], "pj": pj, "titular": tit, "entro": pj - tit, "goles": goles, "pagina": r[3]}
+        tope = pj_club[s][clubes[r[1]]]
+        if not tope:
+            raise SystemExit(f"El Gráfico: {r[1]} no está en la tabla de {s}")
+        if f["pj"] > tope:
+            de_mas = f["pj"] - tope
+            avisos.append(f"{s} {r[1]} {nombre}: {f['pj']} partidos y la tabla del club da {tope}: se restan {de_mas}")
+            quita = min(de_mas, f["entro"])
+            f["entro"] -= quita
+            f["titular"] -= de_mas - quita
+            f["pj"] = tope
+        filas.append(f)
+        p = personas.setdefault(nombre, {"formas": set(), "nacimientos": Counter(), "lugares": Counter(), "debut": Counter(), "procedencia": [], "figura": set(), "filas": []})
+        p["formas"].add(r[5])
+        if r[9]:
+            p["nacimientos"][r[9].year] += 1
+        if r[8]:
+            p["lugares"][r[8]] += 1
+        deb_anio = r[11]
+        deb_club = r[12]
+        if deb_anio is None and isinstance(deb_club, str):
+            m = re.search(r",\s*(\d{4})\s*$", deb_club)
+            if m:
+                deb_anio, deb_club = int(m.group(1)), deb_club[: m.start()].strip()
+        if deb_anio:
+            p["debut"][(int(deb_anio), deb_club)] += 1
+        if r[14]:
+            p["procedencia"].append((s, r[14]))
+        p["figura"].add(r[33])
+        p["filas"].append(f)
+    faltan = set(CORRECCIONES) - usadas
+    if faltan:
+        raise SystemExit(f"El Gráfico: correcciones sin su fila: {sorted(faltan)}")
+    for n, p in personas.items():
+        if len(p["figura"]) > 1:
+            avisos.append(f"{n}: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'")
+        p["figura"] = "Sí" in p["figura"]
+        # El nacimiento: el año que más se repite; si empatan, el de un debut
+        # entre los 16 y los 24 años
+        deb = min((a for a, _ in p["debut"]), default=min(f["temporada"] for f in p["filas"]) - 1)
+        p["debutAnio"] = deb
+        p["debutClub"] = p["debut"].most_common(1)[0][0][1] if p["debut"] else None
+        if p["nacimientos"]:
+            orden = sorted(p["nacimientos"].items(), key=lambda kv: (-kv[1], not 16 <= deb - kv[0] <= 24, abs(deb - kv[0] - 20)))
+            p["nacimiento"] = orden[0][0]
+            if not 14 <= deb - p["nacimiento"] <= 36:
+                avisos.append(f"{n}: nacimiento {p['nacimiento']} y debut {deb}: no cuadra; se estima el nacimiento con el debut")
+                p["nacimiento"] = None
+        else:
+            p["nacimiento"] = None
+        p["lugar"] = p["lugares"].most_common(1)[0][0] if p["lugares"] else None
+    return filas, personas, avisos
+
+
+# País por el lugar de nacimiento ("Montevideo (Uruguay)", "Medellín
+# (Colombia)", "Asunción (Parag.)"); sin país entre paréntesis, la Argentina
+# (salvo las capitales de afuera escritas solas: "Montevideo", "Asunción")
+PAISES = {"Uruguay": "Uruguay", "Urug.": "Uruguay", "Uru.": "Uruguay", "Paraguay": "Paraguay", "Parag.": "Paraguay", "Brasil": "Brasil",
+          "Chile": "Chile", "Perú": "Perú", "Peru": "Perú", "Bolivia": "Bolivia", "Colombia": "Colombia", "Ecuador": "Ecuador",
+          "Venezuela": "Venezuela", "México": "México", "Mexico": "México", "España": "España", "Italia": "Italia", "Francia": "Francia",
+          "Portugal": "Portugal", "EE.UU.": "Estados Unidos", "Estados Unidos": "Estados Unidos", "Alemania": "Alemania",
+          "Costa Rica": "Costa Rica", "Honduras": "Honduras", "Guatemala": "Guatemala", "Panamá": "Panamá", "Ghana": "Ghana",
+          "Nigeria": "Nigeria", "Camerún": "Camerún", "Bulgaria": "Bulgaria", "Sudáfrica": "Sudáfrica"}
+SOLAS = {"Montevideo": "Uruguay", "Asunción": "Paraguay", "Medellín": "Colombia", "Malawi": "Malaui"}
+
+
+def pais(lugar):
+    if not lugar:
+        return "Argentina"
+    m = re.search(r"\(([^()]+)\)\s*$", lugar)
+    if m:
+        return PAISES.get(m.group(1).strip(), "Argentina")
+    return SOLAS.get(lugar.strip(), "Argentina")

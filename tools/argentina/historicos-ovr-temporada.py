@@ -5,7 +5,7 @@
 #   python3 tools/argentina/revision-datos.py ARCHIVO.json D.json
 #   python3 tools/argentina/historicos-ovr-temporada.py D.json JUGADORES_1932_1966.xlsx SALIDA.md \
 #       [--anuarios ANUARIOS_1967_1989.xlsx] [--temporadas 1937,1938,1945] [--jugadores "APELLIDO, Nombre;..."]
-#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--1931 ANUARIO_1931.xlsx]
+#       [--formaciones GOLES_FORMACIONES_1967_1989.xlsx] [--1931 ANUARIO_1931.xlsx] [--1990 ANUARIOS_EL_GRAFICO_1989_1997.xlsx]
 #
 # Con --anuarios y --formaciones (desde el 04/12/2026), también los de campo
 # de 1967-1989, con el puesto de cada temporada por el Orden de las
@@ -640,6 +640,166 @@ if opcion("--anuarios") and opcion("--formaciones"):
     L.append("Series (base + jerarquía de cada temporada; * menos de 15 partidos, que al cargarlas se suavizan con sus vecinas):")
     L.append("")
     L.extend(series)
+    L.append("")
+
+# 1990-1997 (desde la v3.8.0): los anuarios de El Gráfico de 1989-90 a 1996-97
+# (sin 1991-92; --1990, con --anuarios y --formaciones). El mismo cálculo que
+# los de 1967-1989: cada temporada contra los de su línea ese año (15 partidos
+# o más), a la escala de hoy, sin la edad (todos con 27). Lo que cambia:
+# - titularidades estimadas (el anuario no las da; anuario_eg.py);
+# - el puesto: El Gráfico da solo la línea (arquero, defensor, volante,
+#   delantero). Vale el de su carrera en 1932-1989 si es de esa línea (el
+#   lateral puede figurar de volante; el enganche, de volante o delantero); si
+#   no, el que dan los rankings de El Gráfico ese año ("Mejores por puesto" de
+#   1995-96 y 1996-97 y los grupos del ranking de 1989-90 y 1990-91); y si no,
+#   uno por la línea: defensor central, volante mixto (enganche con un gol cada
+#   4 partidos o más) y delantero (centrodelantero con un gol cada 3 partidos
+#   o más; si no, puntero), con sus goles de las temporadas de El Gráfico;
+# - las temporadas van por el nombre de El Gráfico (historicos-tanda.py las
+#   lleva al histórico que siguen, historicos/eg-enlaces.json).
+det90 = {}
+pos90 = {}
+if opcion("--1990"):
+    if not det67:
+        raise SystemExit("--1990 va con --anuarios y --formaciones")
+    import anuario_eg
+
+    N67 = {r[3] for r in JA}
+    EG_FILAS, EG_PERSONAS, _ = anuario_eg.leer(opcion("--1990"), N67)
+    ENLACES = json.load(open(DATOS / "historicos/eg-enlaces.json"))
+    LINEA_POS = {"ARQ": {"C"}, "DEF": {"FC", "PF", "GF"}, "MED": {"G", "SG", "PG", "GF"}, "ATA": {"SF", "F", "PG"}}
+    # El puesto de la carrera en 1932-1989, por el nombre con que el cálculo lee
+    # al histórico ("ANUARIO#N" si es el segundo de un homónimo que jugó a la vez)
+    carrera_pos = defaultdict(Counter)
+    for (s_, n_), d_ in det67.items():
+        if d_.get("pos"):
+            carrera_pos[n_][d_["pos"]] += d_["pj"]
+    for (s_, n_), d_ in arq.items():
+        carrera_pos[n_]["C"] += d_["pj"]
+    for (s_, n_), d_ in detalle.items():
+        carrera_pos[n_][d_["pos"]] += d_["pj"]
+    # Rankings de El Gráfico con el puesto
+    RANK = {"Grupo 2": "GF", "Grupo 3": "FC", "Grupo 4": "SG", "Grupo 5": "G", "Lateral derecho": "GF", "Lateral izquierdo": "GF",
+            "Central derecho": "FC", "Central izquierdo": "PF", "Volante central": "G", "Volante derecho": "SG", "Volante izquierdo": "SG",
+            "Volante de enganche": "PG", "Delantero derecho": "SF", "Delantero izquierdo": "SF"}
+    weg = openpyxl.load_workbook(opcion("--1990"), read_only=True, data_only=True)
+    rank_pos = {}
+    for r in weg["Rankings"].iter_rows(min_row=2, values_only=True):
+        if r and r[3] in RANK:
+            rank_pos.setdefault((anuario_eg.temporada(r[0]), r[5]), RANK[r[3]])
+    # (los nombres de los rankings, unificados como en las fichas)
+    canon = {f: n for n, p_ in EG_PERSONAS.items() for f in p_["formas"]}
+    rank_pos = {(s_, canon.get(n_, n_)): v for (s_, n_), v in rank_pos.items()}
+    ppg90 = {}
+    for s_ in {f["temporada"] for f in EG_FILAS}:
+        t_ = json.load(open(DATOS / f"tablas-historicas/{s_}.json"))
+        acc = defaultdict(lambda: [0, 0, 0])
+        for tor in t_.get("torneos", [t_]):
+            for r in tor["filas"]:
+                a = acc[r["abbrev"]]
+                a[0] += r["general"]["g"]
+                a[1] += r["general"]["e"]
+                a[2] += r["general"]["pj"]
+        for ab, (g_, e_, pj_) in acc.items():
+            ppg90[(s_, ab)] = (3 * g_ + e_) / pj_
+
+    def calc_de(enl):
+        n_ = enl["anuario"]
+        k_ = f"{n_}#{enl['homonimo']}"
+        return k_ if k_ in ORIGINAL else n_
+
+    tem90 = defaultdict(lambda: {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter(), "lineas": Counter()})
+    for f in EG_FILAS:
+        t = tem90[(f["temporada"], f["jugador"])]
+        t["pj"] += f["pj"]
+        t["tit"] += f["titular"]
+        t["entro"] += f["entro"]
+        t["goles"] += f["goles"]
+        t["clubes"][f["abrev"]] += f["pj"]
+        t["lineas"][f["linea"]] += f["pj"] or 1
+    # El puesto de cada uno (el de su carrera) y el de cada temporada
+    for n_, p_ in EG_PERSONAS.items():
+        lin = Counter()
+        pj_t = goles_t = 0
+        for f in p_["filas"]:
+            lin[f["linea"]] += f["pj"] or 1
+            pj_t += f["pj"]
+            goles_t += f["goles"]
+        linea = lin.most_common(1)[0][0]
+        enl = ENLACES["enlaces"].get(n_)
+        previo = carrera_pos.get(calc_de(enl)) if enl else None
+
+        def por_linea(li, pj_, gol_):
+            if li == "ARQ":
+                return "C"
+            if li == "DEF":
+                return "FC"
+            if li == "MED":
+                return "PG" if pj_ >= 5 and gol_ / pj_ >= 0.25 else "SG"
+            return "F" if pj_ < 5 or gol_ / pj_ >= 1 / 3 else "SF"
+
+        def compatible(pos_, li):
+            return pos_ in LINEA_POS[li] and (pos_ == "C") == (li == "ARQ")
+
+        base = None
+        if previo:
+            de_linea = [(k, v) for k, v in previo.most_common() if compatible(k, linea)]
+            if de_linea:
+                base, como = de_linea[0][0], "carrera"
+        if base is None:
+            rk = Counter(rank_pos[(f["temporada"], n_)] for f in p_["filas"] if (f["temporada"], n_) in rank_pos)
+            rk = [(k, v) for k, v in rk.most_common() if compatible(k, linea)]
+            base, como = (rk[0][0], "ranking") if rk else (por_linea(linea, pj_t, goles_t), "linea")
+        pos90[n_] = {"carrera": base, "como": como, "temporadas": {}}
+        for s_ in sorted({f["temporada"] for f in p_["filas"]}):
+            t = tem90[(s_, n_)]
+            li = t["lineas"].most_common(1)[0][0]
+            rk = rank_pos.get((s_, n_))
+            if rk and compatible(rk, li):
+                pos_s = rk
+            elif compatible(base, li):
+                pos_s = base
+            else:
+                pos_s = por_linea(li, t["pj"], t["goles"])
+            pos90[n_]["temporadas"][s_] = pos_s
+    val90 = defaultdict(list)
+    for (s_, n_), t in tem90.items():
+        pos_s = pos90[n_]["temporadas"][s_]
+        g_ = "ARQ" if pos_s == "C" else G[pos_s]
+        club = t["clubes"].most_common(1)[0][0]
+        tit = min(t["tit"], 34)
+        entro = min(t["entro"], max(34 - tit, 0))
+        factor = (tit + entro) / max(t["pj"], 1)
+        goles = 0 if g_ == "ARQ" else t["goles"] * factor * gpm26 / gpm.get(s_, gpm26)
+        c = camp.get(s_, {})
+        copa = 0.8 if c.get("campeon") == club else 0.2 if club in c.get("subcampeon", []) else 0.0
+        x = dict(g=g_, edad=27, pj=tit + entro, min=tit * 90 + entro * 25, entro=entro, goles=goles, medio=False, ppg=ppg90.get((s_, club), 1.38), copa=copa)
+        v = modelo(x)
+        gr = "ARQ" if g_ == "ARQ" else GRUPO67[g_]
+        val90[(s_, gr)].append((v, n_, t["pj"]))
+        det90[(s_, n_)] = dict(pos=pos_s, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
+    for (s_, gr), xs in val90.items():
+        reg = sorted((v for v, _, pj in xs if pj >= REGULAR), reverse=True)
+        mu, sd = np.mean(reg), np.std(reg) or 1
+        m26, s26, _, _ = REF67[gr]
+        for v, n_, pj in xs:
+            d = det90[(s_, n_)]
+            d["z"] = (v - mu) / sd
+            d["base"] = m26 + d["z"] * s26
+            d["lugar"] = sum(1 for x in reg if x > v) + 1 if pj >= REGULAR else None
+            d["de"] = len(reg)
+    L.append("## 1990-1997: los anuarios de El Gráfico (sin 1991-92)")
+    L.append("")
+    L.append(f"Temporadas: {len(det90)}; puesto de la carrera: " + ", ".join(f"{k} {v}" for k, v in Counter(x['como'] for x in pos90.values()).items()) + ".")
+    L.append("")
+    L.append("| Año | Arquero | Defensor | Medio | Atacante |")
+    L.append("|---|---|---|---|---|")
+    for s_ in sorted({s for s, _ in det90}):
+        celdas = []
+        for gr in ("ARQ", "DEF", "MED", "ATA"):
+            xs = [(d["base"], n_, d) for (ss, n_), d in det90.items() if ss == s_ and d["gr"] == gr and d.get("lugar") == 1]
+            celdas.append(f"{nombre_corto(xs[0][1])} ({xs[0][2]['club']}) {xs[0][0]:.0f}" if xs else "—")
+        L.append(f"| {s_} | " + " | ".join(celdas) + " |")
     L.append("")
 
 open(SALIDA, "w").write("\n".join(L) + "\n")

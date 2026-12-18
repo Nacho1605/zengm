@@ -85,9 +85,19 @@ const poisson = (r: () => number, lambda: number) => {
 };
 
 // OVR de referencia de cada puesto: las temporadas de 15 partidos o más de
-// los históricos de las tandas (los mismos de siempre, con el OVR de la tanda)
+// los históricos de las tandas 1 a 3, con el OVR de la tanda. Desde la
+// v3.8.0, fija (conversion/puntos-base-referencia.json, la de las tandas de
+// la v3.7.4.2): con las temporadas de El Gráfico (1990-1997) la media de cada
+// puesto se corría unas centésimas y cambiaban los puntos de base de casi
+// todos los retirados de 1931-1989. Así, sumar temporadas o retocar el OVR de
+// uno no mueve a los demás. Hasta la v3.7.4.2 se calculaba con las tandas de
+// cada armado (con REFERENCIA_PUNTOS=tandas, como antes).
 let referencia: Map<string, { media: number; desvio: number }> | undefined;
 const ovrReferencia = (pos: string) => {
+	if (!referencia && process.env.REFERENCIA_PUNTOS !== "tandas") {
+		const fija = JSON.parse(readFileSync(new URL("conversion/puntos-base-referencia.json", dir), "utf8")).puestos as Record<string, { media: number; desvio: number }>;
+		referencia = new Map(Object.entries(fija).map(([p, v]) => [p, { media: v.media, desvio: v.desvio }]));
+	}
 	if (!referencia) {
 		const xs = new Map<string, number[]>();
 		for (const k of [1, 2, 3]) {

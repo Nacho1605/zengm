@@ -1,0 +1,6894 @@
+{
+	"_nota": "Quién es quién en los anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92), lo escribe tools/argentina/anuarios-eg-enlaces.py y lo lee historicos-tanda.py --1990 (desde la v3.8.0). 'enlaces': el nombre de El Gráfico → el histórico de las tandas que sigue (anuario, homonimo, tanda). 'nuevos': jugadores nuevos (tanda 6). 'enPausa': retirados en pausa (retirados/en-pausa.json), afuera. 'sinPartidos': nuevos que figuran sin ningún partido, afuera.",
+	"enlaces": {
+		"ABDENEVE, Luis Ramón": {
+			"anuario": "ABDENEVE, Luis Ramón",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ABRAMOVICH, Luis Ernesto": {
+			"anuario": "ABRAMOVICH, Luis Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ACOSTA, Alberto Federico": {
+			"anuario": "ACOSTA, Alberto Federico",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"ACOSTA, Gustavo Jorge": {
+			"anuario": "ACOSTA, Gustavo Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ACOSTA, Oscar Román": {
+			"anuario": "ACOSTA, Oscar Román",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"ACUÑA, Jorge Osmar": {
+			"anuario": "ACUÑA, Jorge Osmar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AGONIL, Oscar Américo": {
+			"anuario": "AGONIL, Oscar Américo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AGUILAR, Manuel Santos": {
+			"anuario": "AGUILAR, Manuel Santos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AGÜERO, Rubén José": {
+			"anuario": "AGÜERO, Rubén José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AHMED, Daniel Héctor": {
+			"anuario": "AHMED, Daniel Héctor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AIREZ, Mauro Gabriel": {
+			"anuario": "AIREZ, Mauro Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALBARENQUE, José Luis": {
+			"anuario": "ALBARENQUE, José Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALBERTO, Mario Eduardo": {
+			"anuario": "ALBERTO, Mario Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALBORNOZ, José Fabián": {
+			"anuario": "ALBORNOZ, José Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALEGRE, Omar Alberto": {
+			"anuario": "ALEGRE, Omar Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALFARO MORENO, Carlos Alejandro": {
+			"anuario": "ALFARO MORENO, Carlos Alejandro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALFARO, Raúl Roque": {
+			"anuario": "ALFARO, Raúl Roque",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALMANDOZ, Héctor Alfredo": {
+			"anuario": "ALMANDOZ, Héctor Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALONSO, Guillermo Domingo": {
+			"anuario": "ALONSO, Guillermo Domingo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALTAMIRANO, Ricardo Daniel": {
+			"anuario": "ALTAMIRANO, Ricardo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALVAREZ, Adrián Fabio": {
+			"anuario": "ALVAREZ, Adrián Fabio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALVAREZ, Ramón Benito": {
+			"anuario": "ALVAREZ, Ramón Benito",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ALZAMENDI, Antonio": {
+			"anuario": "ALZAMENDI, Antonio",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"AMARILLA, Daniel Osvaldo": {
+			"anuario": "AMARILLA, Daniel Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AMODEO, Carlos Gabriel": {
+			"anuario": "AMODEO, Carlos Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AMUCHASTEGUI, Luis Antonio": {
+			"anuario": "AMUCHASTEGUI, Luis Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ANDRADA, Daniel Fabio": {
+			"anuario": "ANDRADA, Daniel Fabio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ANDRADA, Victor Hugo": {
+			"anuario": "ANDRADA, Victor Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ANDRADE, Silvio Ricardo": {
+			"anuario": "ANDRADE, Silvio Ricardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ANGELELLO, César Domingo": {
+			"anuario": "ANGELELLO, César Domingo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"APONTE, Mariano Javier": {
+			"anuario": "APONTE, Mariano Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"APUD, Antonio": {
+			"anuario": "APUD, Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ARE, Ariel Mario": {
+			"anuario": "ARE, Ariel Mario",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ARECO, Juan Carlos": {
+			"anuario": "ARECO, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AREDES, Raúl Heriberto": {
+			"anuario": "AREDES, Raúl Heriberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"ARGÜELLO, Juan Carlos": {
+			"anuario": "ARGÜELLO, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"ARGÜESO, Claudio Ezequiel": {
+			"anuario": "ARGÜESO, Claudio Ezequiel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ARMANDO, Raúl Agustín": {
+			"anuario": "ARMANDO, Raúl Agustín",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ARTIME, Luis Fabián": {
+			"anuario": "ARTIME, Luis Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"ARZUBIALDE, Héctor Carlos": {
+			"anuario": "ARZUBIALDE, Héctor Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ASTEGIANO, Marcelo Fabián": {
+			"anuario": "ASTEGGIANO, Marcelo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"ATTADIA, Horacio Alberto": {
+			"anuario": "ATTADIA, Horacio Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"AVALOS, Jorge Luis": {
+			"anuario": "AVALOS, Jorge Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BAENA, Javier Adrián": {
+			"anuario": "BAENA, Javier Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BALBIS, Jorge Raúl": {
+			"anuario": "BALBIS, Jorge Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BALERIO, Julio César": {
+			"anuario": "BALERIO, Julio César",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BALLARINO, Mario Alfonso": {
+			"anuario": "BALLARINO, Mario Alfonso",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BARBAS, Juan Alberto": {
+			"anuario": "BARBAS, Juan Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BARBERON, Alejandro Esteban": {
+			"anuario": "BARBERON, Alejandro Esteban",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BARRELLA, José Antonio": {
+			"anuario": "BARRELLA, José Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BARRERA, Rolando Ramón": {
+			"anuario": "BARRERA, Rolando Ramón",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"BARRIOS, Miguel Angel": {
+			"anuario": "BARRIOS, Miguel Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BARRIOS, Pedro Daniel": {
+			"anuario": "BARRIOS, Pedro Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BARTERO, Jorge Osvaldo": {
+			"anuario": "BARTERO, Jorge Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BASIGALUP, Eduardo Esteban": {
+			"anuario": "BASIGALUP, Eduardo Esteban",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BASUALDO, Fabián Armando": {
+			"anuario": "BASUALDO, Fabián Armando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BASUALDO, José Horacio": {
+			"anuario": "BASUALDO, José Horacio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BATISTA, Fernando Ariel": {
+			"anuario": "BATISTA, Fernando Ariel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BATISTA, José Alberto": {
+			"anuario": "BATISTA, José Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BATISTA, Sergio Daniel": {
+			"anuario": "BATISTA, Sergio Daniel",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"BATISTUTA, Gabriel Omar": {
+			"anuario": "BATISTUTA, Gabriel Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"BATTAGLIA, Jorge Antonio": {
+			"anuario": "BATTAGLIA, Jorge Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BAUZA, Edgardo Norberto": {
+			"anuario": "BAUZA, Edgardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"BELLINI, Felipe Adrián": {
+			"anuario": "BELLINI, Felipe Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BELLO, Walter Ramón": {
+			"anuario": "BELLO, Walter Ramón",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"BENITEZ, Arsenio Ramón": {
+			"anuario": "BENITEZ, Arsenio Ramón",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BENITEZ, Marcelo Alfredo": {
+			"anuario": "BENITEZ, Marcelo Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BERIZZO, Eduardo": {
+			"anuario": "BERIZZO, Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BERNUNCIO, Ramón Angel": {
+			"anuario": "BERNUNCIO, Ramón Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BERTERO, Carlos Héctor": {
+			"anuario": "BERTERO, Carlos Héctor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BERTI, Sergio Angel": {
+			"anuario": "BERTI, Sergio Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BEVILACQUA, Mario Eduardo": {
+			"anuario": "BEVILACQUA, Mario Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BIANCHI, Adrián Alberto": {
+			"anuario": "BIANCHI, Adrián Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BIANCO, José María": {
+			"anuario": "BIANCO, José María",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BISCONTI, David Carlos Nazareno": {
+			"anuario": "BISCONTI, David Carlos Nazareno",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BLANCHART, José Orlando": {
+			"anuario": "BLANCHART, José Orlando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BLASON, Abel Darío": {
+			"anuario": "BLASON, Abel Darío",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"BOBADILLA, Rafael": {
+			"anuario": "BOBADILLA, Rafael",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BOCHINI, Ricardo Enrique": {
+			"anuario": "BOCHINI, Ricardo Enrique",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"BOGADO, Juan José": {
+			"anuario": "BOGADO, Juan José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BOLDRINI, Ariel Eduardo": {
+			"anuario": "BOLDRINI, Ariel Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BONETTO, Marcelo Hugo": {
+			"anuario": "BONETTO, Marcelo Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"BORELLI, Jorge Horacio": {
+			"anuario": "BORELLI, Jorge Horacio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BORGHI, Claudio Daniel": {
+			"anuario": "BORGHI, Claudio Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BORRELLI, Enrique Ezequiel": {
+			"anuario": "BORRELLI, Enrique Ezequiel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BORRELLI, Juan José": {
+			"anuario": "BORRELLI, Juan José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BOTANA, Marcelo Aníbal": {
+			"anuario": "BOTANA, Marcelo Aníbal",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BRANDT, Gustavo Ariel": {
+			"anuario": "BRANDT, Gustavo Ariel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BROGGI, Marcelo Ernesto": {
+			"anuario": "BROGGI, Marcelo Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BROWN, José Luis": {
+			"anuario": "BROWN, José Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"BURRUCHAGA, Jorge Luis": {
+			"anuario": "BURRUCHAGA, Jorge Luis",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"BUSTOS, Carlos Julio": {
+			"anuario": "BUSTOS, Carlos Julio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CABALLERO, Jorge Antonio": {
+			"anuario": "CABALLERO, Jorge Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CABRAL, Omar Joaquín": {
+			"anuario": "CABRAL, Omar Joaquín",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CABRERA, Claudio Martín": {
+			"anuario": "CABRERA, Claudio Martín",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CACERES, Fernando Gabriel": {
+			"anuario": "CACERES, Fernando Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CAGNA, Diego": {
+			"anuario": "CAGNA, Diego",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CALBANESE, Fernando Gabriel": {
+			"anuario": "CALBANESE, Fernando Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CALLIPO, Norberto Sebastián": {
+			"anuario": "CALLIPO, Norberto Sebastián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CAMPAGNA, Darío José": {
+			"anuario": "CAMPAGNA, Darío José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CAMPOS, José Ernesto": {
+			"anuario": "CAMPOS, José Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CANCELARICH, Fabián Oscar": {
+			"anuario": "CANCELARICH, Fabián Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CANDIA, Carlos Alberto": {
+			"anuario": "CANDIA, Carlos Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CANIGGIA, Claudio Paul": {
+			"anuario": "CANIGGIA, Claudio Paul",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CAPOZUCCHI, Walter Aldo": {
+			"anuario": "CAPOZUCCHI, Walter Aldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CAPRIA, Rubén Oscar": {
+			"anuario": "CAPRIA, Rubén Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CARDOSO, Rodolfo Esteban": {
+			"anuario": "CARDOSO, Rodolfo Esteban",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CARDOZO, Raúl Ernesto": {
+			"anuario": "CARDOZO, Raúl Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CARIAGA, Mario Enrique": {
+			"anuario": "CARIAGA, Mario Enrique",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CARRASCO, Héctor Gabriel": {
+			"anuario": "CARRASCO, Héctor Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CARRIZO, Fabián Gustavo": {
+			"anuario": "CARRIZO, Fabián Gustavo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CASAJOUS, Hugo Omar": {
+			"anuario": "CAZAJOUS, Hugo Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"CASTILLO, Ramiro": {
+			"anuario": "CASTILLO, Ramiro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CASTRO, José Antonio": {
+			"anuario": "CASTRO, José Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CATALANO, Pedro": {
+			"anuario": "CATALANO, Pedro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CATALDO, Juan Carlos": {
+			"anuario": "CATALDO, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CATINOT, Ariel Edgardo": {
+			"anuario": "CATINOT, Ariel Edgardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CAVIGLIA, Marcelo Omar": {
+			"anuario": "CAVIGLIA, Marcelo Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CAÑETE, Adolfino": {
+			"anuario": "CAÑETE, Adolfino",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CEBALLOS, Julio Héctor": {
+			"anuario": "CEBALLOS, Julio Héctor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CEJAS, Héctor Guillermo": {
+			"anuario": "CEJAS, Héctor Guillermo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CELIZ, Sergio José": {
+			"anuario": "CELIZ, Sergio José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CENTURION, Ramón Miguel": {
+			"anuario": "CENTURION, Ramón Miguel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CERRO, Diego Enrique": {
+			"anuario": "CERRO, Diego Enrique",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CESAR, Raúl Andrés": {
+			"anuario": "CESAR, Raúl Andrés",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CHAMOT, José Antonio": {
+			"anuario": "CHAMOT, José Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CHAZARRETA, Héctor Alberto": {
+			"anuario": "CHAZARRETA, Héctor Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CHENA, Claudio Ubaldo": {
+			"anuario": "CHENA, Claudio Ubaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CHILAVERT, José Luis Félix": {
+			"anuario": "CHILAVERT, José Luis Félix",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "hueco"
+		},
+		"CIRAOLO, Rubén Darío": {
+			"anuario": "CIRAOLO, Rubén Darío",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CIVARELLI, Victor Hugo": {
+			"anuario": "CIVARELLI, Victor Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CLAUSEN, Néstor Rolando": {
+			"anuario": "CLAUSEN, Néstor Rolando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COLOCCINI, Osvaldo Inre": {
+			"anuario": "COLOCCINI, Osvaldo Inre",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COLOMBATTI, Miguel Angel": {
+			"anuario": "COLOMBATTI, Miguel Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COMAS, Juan Ramón": {
+			"anuario": "COMAS, Juan Ramón",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COMIZZO, Angel David": {
+			"anuario": "COMIZZO, Angel David",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COMMISSO, Emilio Nicolás": {
+			"anuario": "COMMISSO, Emilio Nicolás",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COMPAGNUCCI, Carlos Horacio": {
+			"anuario": "COMPAGNUCCI, Carlos Horacio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CORNAGLIA, Adelqui Mario": {
+			"anuario": "CORNAGLIA, Adelqui Mario",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CORREA, Luis Alberto": {
+			"anuario": "CORREA, Luis Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CORSI, Renato": {
+			"anuario": "CORSI, Renato",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CORTEZ, Mario Alberto": {
+			"anuario": "CORTEZ, Mario Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CORTI, Enrique Ernesto": {
+			"anuario": "CORTI, Enrique Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COSTAS, Gustavo Adolfo": {
+			"anuario": "COSTAS, Gustavo Adolfo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COUSILLAS, Rubén Osvaldo": {
+			"anuario": "COUSILLAS, Rubén Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"COZZONI, Ariel Osvaldo": {
+			"anuario": "COZZONI, Ariel Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CRAVIOTTO, Néstor Oscar": {
+			"anuario": "CRAVIOTTO, Néstor Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CRISTOFANELLI, Claudio Adrián": {
+			"anuario": "CRISTOFANELLI, Claudio Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CUCIUFFO, José Luis": {
+			"anuario": "CUCIUFFO, José Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CUFFARO RUSSO, Ariel Rubén": {
+			"anuario": "CUFFARO RUSSO, Ariel Rubén",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"CUPER, Héctor Raúl": {
+			"anuario": "CUPER, Héctor Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"CZORNOMAZ, Adrián Carlos": {
+			"anuario": "CZORNOMAZ, Adrián Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DALLA LIBERA, Mariano David": {
+			"anuario": "DALLA LIBERA, Mariano David",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DANIELE, Adrián Fernando": {
+			"anuario": "DANIELE, Adrián Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DAZA, Juan Carlos": {
+			"anuario": "DAZA, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DE VICENTE, Néstor Adrián": {
+			"anuario": "DE VICENTE, Néstor Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DECOUD, Darío Norberto": {
+			"anuario": "DECOUD, Darío Norberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DEL MUL, Lucio Román": {
+			"anuario": "DEL MUL, Lucio Román",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DELGADO, Rogelio Wilfrido": {
+			"anuario": "DELGADO, Rogelio Wilfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"DENIS, Alberto Oscar": {
+			"anuario": "DENIS, Oscar Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"DEPIETRI, Roberto Andrés": {
+			"anuario": "DEPIETRI, Roberto Andrés",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DI LEO, José Daniel": {
+			"anuario": "DI LEO, José Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DI MARCO, Felipe": {
+			"anuario": "DI MARCO, Felipe",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"DIALEVA, Pablo Germán": {
+			"anuario": "DIALEVA, Pablo Germán",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DIAZ, Carlos Ceferino": {
+			"anuario": "DIAZ, Carlos Ceferino",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DIAZ, Hernán Edgardo": {
+			"anuario": "DIAZ, Hernán Edgardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"DIAZ, Ramón Angel": {
+			"anuario": "DIAZ, Ramón Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DOCABO, Juan Carlos": {
+			"anuario": "DOCABO, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DOMENECH, Adrián": {
+			"anuario": "DOMENECH, Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DOMINGUEZ, Eduardo Esteban": {
+			"anuario": "DOMINGUEZ, Eduardo Esteban",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"DOPAZO, Sergio Daniel": {
+			"anuario": "DOPAZO, Sergio Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"DUCCA, José Luis": {
+			"anuario": "DUCCA, José Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ECHANIZ, Gustavo Pedro": {
+			"anuario": "ECHANIZ, Gustavo Pedro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ENRIQUE, Carlos Alberto": {
+			"anuario": "ENRIQUE, Carlos Alberto",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"ENRIQUE, Héctor Adolfo": {
+			"anuario": "ENRIQUE, Héctor Adolfo",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"ERBIN, Pablo Carlos": {
+			"anuario": "ERBIN, Pablo Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"EREROS, Carlos Adolfo": {
+			"anuario": "EREROS, Carlos Adolfo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ERGO, Daniel Alberto Romero": {
+			"anuario": "ERGO, Daniel Alberto Romero",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ESCOBEDO, Luis Alejandro": {
+			"anuario": "ESCOBEDO, Luis Alejandro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"ESCUDERO, Osvaldo Salvador": {
+			"anuario": "ESCUDERO, Osvaldo Salvador",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ESPINA, Marcelo Fabián": {
+			"anuario": "ESPINA, Marcelo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ESPINDOLA, Silvano F.": {
+			"anuario": "ESPINDOLA, Silvano Francisco",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"ESPINOLA, Eusebio": {
+			"anuario": "ESPINOLA, Eusebio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ESQUIVEL, Mauricio": {
+			"anuario": "ESQUIVEL, Mauricio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FABBIAN, Cristian Alberto": {
+			"anuario": "FABBIAN, Cristian Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FABBRI, Néstor Ariel": {
+			"anuario": "FABBRI, Néstor Ariel",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"FALCIONI, Julio César": {
+			"anuario": "FALCIONI, Julio César",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FANTAGUZZI, José Carlos": {
+			"anuario": "FANTAGUZZI, José Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"FERLATTI, Gustavo Daniel": {
+			"anuario": "FERLATTI, Gustavo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FERNANDEZ, Daniel Osvaldo": {
+			"anuario": "FERNANDEZ, Daniel Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FERNANDEZ, Pablo César": {
+			"anuario": "FERNANDEZ, Pablo César",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FERREYRA, Victor Hugo": {
+			"anuario": "FERREYRA, Victor Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FILLOL, Ubaldo Matildo": {
+			"anuario": "FILLOL, Ubaldo Matildo",
+			"homonimo": null,
+			"tanda": 1,
+			"como": "club"
+		},
+		"FIORI, Walter Omar": {
+			"anuario": "FIORI, Walter Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FORTE, José Alfredo": {
+			"anuario": "FORTE, José Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FORTUNATO, Carlos Alberto": {
+			"anuario": "FORTUNATO, Carlos Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FRANCESCOLI, Enzo": {
+			"anuario": "FRANCESCOLI, Enzo",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"FRANCO, Darío Javier": {
+			"anuario": "FRANCO, Darío Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FREYRE, Celso Antonio": {
+			"anuario": "FREYRE, Celso Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FULLANA, Miguel Angel": {
+			"anuario": "FULLANA, Miguel Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"FUNES, Juan Gilberto": {
+			"anuario": "FUNES, Juan Gilberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GALEAZZI, Marcelo Alejandro": {
+			"anuario": "GALEAZZI, Marcelo Alejandro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GALLEGO, José Adrián": {
+			"anuario": "GALLEGO, José Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GALLONI, Hugo Aníbal": {
+			"anuario": "GALLONI, Hugo Aníbal",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GALVAGNI, Claudio Alberto": {
+			"anuario": "GALVAGNI, Claudio Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GAMBIER, Miguel Angel": {
+			"anuario": "GAMBIER, Miguel Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GAMBOA, Fernando Andrés": {
+			"anuario": "GAMBOA, Fernando Andrés",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GAONA, Julio César": {
+			"anuario": "GAONA, Julio César",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GARCIA, Carlos Alberto": {
+			"anuario": "GARCIA, Carlos Alberto",
+			"homonimo": 1,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GARCIA, Claudio Omar": {
+			"anuario": "GARCIA, Claudio Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GARCIA, Ricardo Claudio Fabián": {
+			"anuario": "GARCIA, Ricardo Claudio Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GARECA, Ricardo Alberto": {
+			"anuario": "GARECA, Ricardo Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GARGINI, Roberto Walter": {
+			"anuario": "GARGINI, Roberto Walter",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GARRE, Oscar Alfredo": {
+			"anuario": "GARRE, Oscar Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GASPARI, Jorge Osvaldo": {
+			"anuario": "GASPARI, Jorge Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GASPARINI, Amadeo": {
+			"anuario": "GASPARINI, Amadeo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GASPARINI, Roberto Daniel": {
+			"anuario": "GASPARINI, Roberto Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GENARO, Sergio Luis": {
+			"anuario": "GENARO, Sergio Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GIMENEZ, Fabio Miguel": {
+			"anuario": "GIMENEZ, Fabio Miguel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GIUNTA, Blas Armando": {
+			"anuario": "GIUNTA, Blas Armando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GIUNTINI, Alejandro Victor": {
+			"anuario": "GIUNTINI, Alejandro Victor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GIUSTI, Ricardo Omar": {
+			"anuario": "GIUSTI, Ricardo Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GOMEZ, Pablo Antonio": {
+			"anuario": "GOMEZ, Pablo Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GOMEZ, Rubén Darío": {
+			"anuario": "GOMEZ, Rubén Darío",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GONZALEZ VERON, Daniel Alberto": {
+			"anuario": "GONZALEZ VERON, Daniel Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GONZALEZ, Antonio Vidal": {
+			"anuario": "GONZALEZ, Antonio Vidal",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GONZALEZ, Carlos Alcides": {
+			"anuario": "GONZALEZ, Carlos Alcides",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GONZALEZ, Daniel Antonio": {
+			"anuario": "GONZALEZ, Daniel Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GONZALEZ, Esteban Fernando": {
+			"anuario": "GONZALEZ, Esteban Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GONZALEZ, Néstor Osvaldo": {
+			"anuario": "GONZALEZ, Néstor Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GONZALEZ, Sergio Nelson": {
+			"anuario": "GONZALEZ, Sergio Nelson",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GORDILLO, Jorge Manuel": {
+			"anuario": "GORDILLO, Jorge Manuel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GOROSITO, Néstor Raúl": {
+			"anuario": "GOROSITO, Néstor Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GOYCOCHEA, Sergio Javier": {
+			"anuario": "GOYCOCHEA, Sergio Javier",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"GOYEN, Carlos Mario": {
+			"anuario": "GOYEN, Carlos Mario",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GRACIANI, Alfredo Oscar": {
+			"anuario": "GRACIANI, Alfredo Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GRIONI, Marcelo Fabián": {
+			"anuario": "GRIONI, Marcelo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"GUENDULAIN, Guillermo Pablo": {
+			"anuario": "GUENDULAIN, Guillermo Pablo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GUILLEN, Francisco Eduardo": {
+			"anuario": "GUILLEN, Francisco Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GURRIERI, Sergio Esteban": {
+			"anuario": "GURRIERI, Sergio Esteban",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"GUTIERREZ, Humberto Daniel": {
+			"anuario": "GUTIERREZ, Humberto Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HEREDIA, Victor Hugo": {
+			"anuario": "HEREDIA, Victor Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HERNANDEZ, Patricio José": {
+			"anuario": "HERNANDEZ, Patricio José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HERRERO, Héctor Manuel": {
+			"anuario": "HERRERO, Héctor Manuel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HIGUAIN, Jorge Nicolás": {
+			"anuario": "HIGUAIN, Jorge Nicolás",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HOYOS, Angel Guillermo": {
+			"anuario": "HOYOS, Angel Guillermo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HRABINA, Enrique Oscar": {
+			"anuario": "HRABINA, Enrique Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"HUMOLLER, Horacio Aldo": {
+			"anuario": "HUMOLLER, Horacio Aldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"IBARRA, Daniel Eduardo": {
+			"anuario": "IBARRA, Daniel Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"IGLESIAS, José Raúl": {
+			"anuario": "IGLESIAS, José Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"INGRAO, Osvaldo Rubén": {
+			"anuario": "INGRAO, Osvaldo Rubén",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"INSUA, Rubén Darío": {
+			"anuario": "INSUA, Rubén Darío",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"IRIBARREN, Ricardo Jorge": {
+			"anuario": "IRIBARREN, Ricardo Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"IRUSTA, Gustavo Rolando": {
+			"anuario": "IRUSTA, Gustavo Rolando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ISCHIA, Carlos Luis": {
+			"anuario": "ISCHIA, Carlos Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ISLAS, Luis Alberto": {
+			"anuario": "ISLAS, Luis Alberto",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"ITABEL, Leonardo Fabián": {
+			"anuario": "ITABEL, Leonardo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"IVANOVIC, Amílcar Jorge": {
+			"anuario": "IVANOVIC, Amílcar Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"JANSA, Jorge Alberto": {
+			"anuario": "JANSA, Jorge Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"JIMENEZ, Mario Alberto": {
+			"anuario": "JIMENEZ, Mario Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"JONES, Carlos Gustavo": {
+			"anuario": "JONES, Carlos Gustavo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"JUAREZ, Alfredo Santiago": {
+			"anuario": "JUAREZ, Alfredo Santiago",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"JUAREZ, Gustavo Alberto": {
+			"anuario": "JUAREZ, Gustavo Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"JUAREZ, Juan Carlos": {
+			"anuario": "JUAREZ, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"KOLEFF, Eduardo Fabián": {
+			"anuario": "KOLEFF, Eduardo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"KRAUSEMAN, Roberto": {
+			"anuario": "KRAUSEMANN, Roberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"KUCHEN, Daniel Luis": {
+			"anuario": "KUCHEN, Daniel Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"KUYUMCHOGLU, Fernando": {
+			"anuario": "KUYUMCHOGLU, Fernando Juan",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"KUZEMKA, Ricardo Daniel": {
+			"anuario": "KUZEMKA, Ricardo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LA FATA, Edgardo José": {
+			"anuario": "LA FATA, Edgardo José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LAMADRID, Hugo Humberto": {
+			"anuario": "LAMADRID, Hugo Humberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LANARI, Alejandro": {
+			"anuario": "LANARI, Alejandro Fabio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"LANARI, Alejandro Fabio": {
+			"anuario": "LANARI, Alejandro Fabio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LANZIDEI, Fernando Fabián": {
+			"anuario": "LANZIDEI, Fernando Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"LATORRE, Diego Fernando": {
+			"anuario": "LATORRE, Diego Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LEANI, Daniel Oscar": {
+			"anuario": "LEANI, Daniel Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LLANE, Alfredo Jorge": {
+			"anuario": "LLANE, Alfredo Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LLOP, Juan Manuel": {
+			"anuario": "LLOP, Juan Manuel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LOBO, Mario Humberto": {
+			"anuario": "LOBO, Mario Humberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LOPEZ BAEZ, Javier": {
+			"anuario": "LOPEZ BAEZ, Javier Edgardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"LOPEZ, Jorge Orlando": {
+			"anuario": "LOPEZ, Jorge Orlando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LORENZO, Néstor Gabriel": {
+			"anuario": "LORENZO, Néstor Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LOZANO, Walter Oscar": {
+			"anuario": "LOZANO, Walter Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LUCCA, Mario Bruno": {
+			"anuario": "LUCCA, Mario Bruno",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LUDUEÑA, Miguel Angel": {
+			"anuario": "LUDUEÑA, Miguel Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"LUONGO, Rafael Alberto": {
+			"anuario": "LUONGO, Rafael Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MAC ALLISTER, Carlos Javier": {
+			"anuario": "MAC ALLISTER, Carlos Javier",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"MAC ALLISTER, Carlos Patricio": {
+			"anuario": "MAC ALLISTER, Carlos Patricio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MACAT, Carlos Alberto": {
+			"anuario": "MACAT, Carlos Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"MACIEL, Gustavo Javier": {
+			"anuario": "MACIEL, Gustavo Javier Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"MACIEL, Sergio Silvano": {
+			"anuario": "MACIEL, Sergio Silvano",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MADELON, Leonardo Carol": {
+			"anuario": "MADELON, Leonardo Carol",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"MALDONADO, Héctor Eduardo": {
+			"anuario": "MALDONADO, Héctor Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MALVAREZ, Luis Enrique": {
+			"anuario": "MALVAREZ, Luis Enrique",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MAMBRIN, Omar Ubaldo": {
+			"anuario": "MAMBRIN, Omar Ubaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"MAMMANA, Luis Oscar": {
+			"anuario": "MAMMANA, Luis Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MANCUSO, Alejandro Victor": {
+			"anuario": "MANCUSO, Alejandro Victor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MANNARINO, Rolando Francisco": {
+			"anuario": "MANNARINO, Rolando Francisco",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARADONA, Diego Armando": {
+			"anuario": "MARADONA, Diego Armando",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"MARANGONI, Claudio Oscar": {
+			"anuario": "MARANGONI, Claudio Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARCHESINI, Victor Hugo": {
+			"anuario": "MARCHESINI, Victor Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARCHI, Sergio Raúl": {
+			"anuario": "MARCHI, Sergio Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARCICO, Alberto José": {
+			"anuario": "MARCICO, Alberto José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"MARQUEZ, Jorge Marcelo": {
+			"anuario": "MARQUEZ, Jorge Marcelo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARQUEZ, Osvaldo Miguel": {
+			"anuario": "MARQUEZ, Osvaldo Miguel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"MARRERO, Aníbal Servando": {
+			"anuario": "MARRERO, Aníbal Servando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARTELLOTTO, Germán Ricardo": {
+			"anuario": "MARTELLOTTO, Germán Ricardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARTINEZ, Daniel": {
+			"anuario": "MARTINEZ, Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MARTINO, Gerardo Daniel": {
+			"anuario": "MARTINO, Gerardo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MASSACESSI, Pedro Fernando": {
+			"anuario": "MASSACESSI, Pedro Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MATTIS, Ricardo Omar": {
+			"anuario": "MATTIS, Ricardo Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MAURI, Jorge Marcelo": {
+			"anuario": "MAURI, Jorge Marcelo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MAYOR, Carlos Alberto": {
+			"anuario": "MAYOR, Carlos Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MEDINA BELLO, Ramón Ismael": {
+			"anuario": "MEDINA BELLO, Ramón Ismael",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"MEDRAN, Roberto Luis": {
+			"anuario": "MEDRAN, Roberto Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MENDOZA, César Roberto": {
+			"anuario": "MENDOZA, César Roberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MERLO, Jorge Alberto": {
+			"anuario": "MERLO, Jorge Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MEZA, Juan José": {
+			"anuario": "MEZA, Juan José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MIGUEL, José": {
+			"anuario": "MIGUEL, José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MIGUEZ, Sergio Fernando": {
+			"anuario": "MIGUEZ, Sergio Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MIRANDA, Héctor Daniel": {
+			"anuario": "MIRANDA, Héctor Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MONARRIZ, Diego Oscar": {
+			"anuario": "MONARRIZ, Diego Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MONER, Fernando Daniel": {
+			"anuario": "MONER, Fernando Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"MONTENEGRO, Alejandro Alfredo": {
+			"anuario": "MONTENEGRO, Alejandro Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MONZON, Pedro Damián": {
+			"anuario": "MONZON, Pedro Damián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MORALES SANTOS, Carlos Leonardo": {
+			"anuario": "MORALES SANTOS, Carlos Leonardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MORALES, Marcelo Fabián": {
+			"anuario": "MORALES, Marcelo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MORENO, Luis Alberto": {
+			"anuario": "MORENO, Luis Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MORICONI, Gustavo Adolfo": {
+			"anuario": "MORICONI, Gustavo Adolfo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MORRESI, Claudio Alberto": {
+			"anuario": "MORRESI, Claudio Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MUGIONE, Aníbal Fabián": {
+			"anuario": "MUGIONE, Aníbal Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"MUSLADINI, Hugo Daniel": {
+			"anuario": "MUSLADINI, Hugo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NANNINI, Alejandro Gabriel": {
+			"anuario": "NANNINI, Alejandro Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NARDONI, Máximo Raúl": {
+			"anuario": "NARDONI, Máximo Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NAVARRO MONTOYA, Carlos Fernando": {
+			"anuario": "NAVARRO MONTOYA, Carlos Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NAVARRO, Franco Enrique": {
+			"anuario": "NAVARRO, Franco Enrique",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NAVARRO, Rubens Enrique": {
+			"anuario": "NAVARRO, Rubens Enrique",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"NICOSIA, Guillermo Fabián": {
+			"anuario": "NICOSIA, Guillermo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NIETO, Enrique Roberto": {
+			"anuario": "NIETO, Enrique Roberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NOREMBERG, Hugo Mario": {
+			"anuario": "NOREMBERG, Hugo Mario",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"NORIEGA, Pascual Alfredo": {
+			"anuario": "NORIEGA, Pascual Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"OBULGEN, Juan Mario": {
+			"anuario": "OBULGEN, Juan Mario",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ODRIOZOLA, Carlos Javier": {
+			"anuario": "ODRIOZOLA, Carlos Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"OJEDA, Lorenzo Ovidio": {
+			"anuario": "OJEDA, Lorenzo Ovidio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"OLARAN, Carlos Isidro": {
+			"anuario": "OLARAN, Carlos Isidro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"OLARTICOECHEA, Julio Jorge": {
+			"anuario": "OLARTICOECHEA, Julio Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"OLIVERA, Oscar Alberto": {
+			"anuario": "OLIVERA, Oscar Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ORELLANO, Ariel Gustavo": {
+			"anuario": "ORELLANO, Ariel Gustavo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ORTEGA SANCHEZ, Norberto": {
+			"anuario": "ORTEGA SANCHEZ, Norberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ORTEGA, Jorge Alberto": {
+			"anuario": "ORTEGA, Jorge Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"OSORIO, Oscar Alfredo": {
+			"anuario": "OSORIO, Oscar Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"OSTERRIETH, Claudio Aníbal": {
+			"anuario": "OSTERRIETH, Claudio Aníbal",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"OZAN, Américo Siviardo": {
+			"anuario": "OZAN, Américo Siviardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PALMA, Omar Arnaldo": {
+			"anuario": "PALMA, Omar Arnaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PANCIROLI, Carlos Alberto": {
+			"anuario": "PANCIROLI, Carlos Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PARODI, Walter Adrián": {
+			"anuario": "PARODI, Walter Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PARRADO, Hugo Miguel": {
+			"anuario": "PARRADO, Hugo Miguel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PASCULLI, Pedro Pablo": {
+			"anuario": "PASCULLI, Pedro Pablo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PASSET, Oscar Fernando": {
+			"anuario": "PASSET, Oscar Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PASSUCCI, Roberto Aníbal": {
+			"anuario": "PASSUCCI, Roberto Aníbal",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PASTORINI, Marcelo Andrés": {
+			"anuario": "PASTORINI, Marcelo Andrés",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"PAUTASSO, Jorge Remigio": {
+			"anuario": "PAUTASSO, Jorge Remigio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PAZ, Adrián Gustavo": {
+			"anuario": "PAZ, Adrián Gustavo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PAZ, Rubén Walter": {
+			"anuario": "PAZ, Rubén Walter",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"PEDERNERA, Julio Omar": {
+			"anuario": "PEDERNERA, Julio Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"PEINADO, Daniel Fernando": {
+			"anuario": "PEINADO, Daniel Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PERALTA, Raúl Alejandro": {
+			"anuario": "PERALTA, Raúl Alejandro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PERAZZO, Walter Osvaldo": {
+			"anuario": "PERAZZO, Walter Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PERCUDANI, José Alberto": {
+			"anuario": "PERCUDANI, José Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PERDOMO, Ricardo Javier": {
+			"anuario": "PERDOMO, Ricardo Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PEREIRA, Eduardo": {
+			"anuario": "PEREIRA, Eduardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PEREYRA, Osvaldo Jorge": {
+			"anuario": "PEREYRA, Osvaldo Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PEREZ, Hugo Leonardo": {
+			"anuario": "PEREZ, Hugo Leonardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PEREZ, Sergio Javier": {
+			"anuario": "PEREZ, Sergio Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PERRONE, Gabriel Gustavo": {
+			"anuario": "PERRONE, Gabriel Gustavo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PIAZZALONGA, Luis Alberto": {
+			"anuario": "PIAZZALONGA, Luis Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"PICCOLI, Néstor Omar": {
+			"anuario": "PICCOLI, Néstor Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PICO, Walter Reinaldo": {
+			"anuario": "PICO, Walter Reinaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PIGHIN, Daniel Guadalupe": {
+			"anuario": "PIGHIN, Daniel Guadalupe",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PIZZI, Juan Antonio": {
+			"anuario": "PIZZI, Juan Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"POCHETTINO, José Luis": {
+			"anuario": "POCHETTINO, José Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"POGANY, Esteban Ernesto": {
+			"anuario": "POGANY, Esteban Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PONCE, José Daniel": {
+			"anuario": "PONCE, José Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PORTILLO, Claudio Gustavo": {
+			"anuario": "PORTILLO, Claudio Gustavo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PRATOLA, Edgardo Fabián": {
+			"anuario": "PRATOLA, Edgardo Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PRESA, Alejandro Fabián": {
+			"anuario": "PRESA, Alejandro Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PRONO, Carlos Enrique": {
+			"anuario": "PRONO, Carlos Enrique",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PROTTI, Sergio Hugo": {
+			"anuario": "PROTTI, Sergio Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"PUENTEDURA, Gabriel Leopoldo": {
+			"anuario": "PUENTEDURA, Gabriel Leopoldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"PUMPIDO, Nery Alberto": {
+			"anuario": "PUMPIDO, Nery Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"QUIROGA, Pablo Oscar": {
+			"anuario": "QUIROGA, Pablo Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"QUIÑONES, Marcelo Daniel": {
+			"anuario": "QUIÑONES, Marcelo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RABUÑAL, Victor Manuel": {
+			"anuario": "RABUÑAL, Victor Manuel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RAMIREZ, Juan Carlos": {
+			"anuario": "RAMIREZ, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RAMOS, Luis Alberto": {
+			"anuario": "RAMOS, Luis Alberto",
+			"homonimo": 2,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RAMOS, Victor Rogelio": {
+			"anuario": "RAMOS, Victor Rogelio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"REDONDO, Carlos Fernando": {
+			"anuario": "REDONDO, Fernando Carlos",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "otra grafía"
+		},
+		"REGGIARDO, Marcelo Jorge": {
+			"anuario": "REGGIARDO, Marcelo Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"REINA, Jorge Fabián": {
+			"anuario": "REINA, Jorge Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"REINOSO, Gerardo Manuel": {
+			"anuario": "REINOSO, Gerardo Manuel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"REINOSO, Jorge Federico": {
+			"anuario": "REINOSO, Jorge Federico",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RENTERA, Ricardo Nicolás": {
+			"anuario": "RENTERA, Ricardo Nicolás",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RICATTI, Leonardo Adrián": {
+			"anuario": "RICATTI, Leonardo Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RIFOURCAT, Alfredo Oscar": {
+			"anuario": "RIFOURCAT, Alfredo Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RIGGIO, Víctor Alfredo": {
+			"anuario": "RIGGIO, Alfredo Victor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"RINALDI, Jorge Roberto": {
+			"anuario": "RINALDI, Jorge Roberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RIOS, Guillermo Daniel": {
+			"anuario": "RIOS, Guillermo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RIQUELME, Daniel Osvaldo": {
+			"anuario": "RIQUELME, Daniel Osvaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROA, Carlos Angel": {
+			"anuario": "ROA, Carlos Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROBLES, Pedro Pablo": {
+			"anuario": "ROBLES, Pedro Pablo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RODRIGUEZ, Elio": {
+			"anuario": "RODRIGUEZ, Elio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RODRIGUEZ, Guillermo": {
+			"anuario": "RODRIGUEZ, Guillermo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RODRIGUEZ, José Luis": {
+			"anuario": "RODRIGUEZ, José Luis",
+			"homonimo": 1,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RODRIGUEZ, Leonardo Adrián": {
+			"anuario": "RODRIGUEZ, Leonardo Adrián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RODRIGUEZ, Osvaldo G.": {
+			"anuario": "RODRIGUEZ, Osvaldo Gregorio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"RODRIGUEZ, Osvaldo Gregorio": {
+			"anuario": "RODRIGUEZ, Osvaldo Gregorio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROJAS, Walter Gabriel": {
+			"anuario": "ROJAS, Walter Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROJO, Gerardo Martín": {
+			"anuario": "ROJO, Gerardo Martín",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROLDAN, Juan Carlos": {
+			"anuario": "ROLDAN, Juan Carlos",
+			"homonimo": 2,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROLDAN, Raúl Alfredo": {
+			"anuario": "ROLDAN, Raúl Alfredo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROSAS, Carlos Ramón": {
+			"anuario": "ROSAS, Carlos Ramón",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ROSSI, Juan José": {
+			"anuario": "ROSSI, Juan José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RUDMAN, Silvio Gabriel": {
+			"anuario": "RUDMAN, Silvio Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RUGGERI, Oscar Alfredo": {
+			"anuario": "RUGGERI, Oscar Alfredo",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"RUIDIAZ, Alejandro": {
+			"anuario": "RUIDIAZ, Alejandro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RUIZ DIAZ, Horacio René": {
+			"anuario": "RUIZ DIAZ, Horacio René",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RUIZ DIAZ, Rubén Martín": {
+			"anuario": "RUIZ DIAZ, Rubén Martín",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RUSSO, Alejandro Marcelo": {
+			"anuario": "RUSSO, Alejandro Marcelo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"RUSSO, Carlos Gerardo": {
+			"anuario": "RUSSO, Carlos Gerardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SAEZ, Lorenzo Oscar": {
+			"anuario": "SAEZ, Lorenzo Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SALABERRY, Pedro Ignacio": {
+			"anuario": "SALLABERRY, Pedro Ignacio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"SANCHEZ, Eduardo Roberto": {
+			"anuario": "SANCHEZ, Eduardo Roberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SANCHEZ, Juan Amador": {
+			"anuario": "SANCHEZ, Juan Amador",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SANTORO, Ariel Francisco": {
+			"anuario": "SANTORO, Ariel Francisco",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SANTORO, Claudio Vicente": {
+			"anuario": "SANTORO, Claudio Vicente Luján",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"SARAIBA, Fernando": {
+			"anuario": "SARAIBA, Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SASSONE, Néstor Aníbal": {
+			"anuario": "SASSONE, Néstor Aníbal",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SATURNO, Sergio Omar": {
+			"anuario": "SATURNO, Sergio Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SCATOLARO, Luis Américo": {
+			"anuario": "SCATOLARO, Luis Américo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SCOPONI, Norberto Hugo": {
+			"anuario": "SCOPONI, Norberto Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SCOTTO, Darío Oscar": {
+			"anuario": "SCOTTO, Darío Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SEGOVIA, Juan Carlos": {
+			"anuario": "SEGOVIA, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SERRANO, Manuel Esteban": {
+			"anuario": "SERRANO, Manuel Esteban",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SERRIZUELA, José Tiburcio": {
+			"anuario": "SERRIZUELA, José Tiburcio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SILVA, Héctor Omar": {
+			"anuario": "SILVA, Héctor Omar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SIMEONE, Diego Pablo": {
+			"anuario": "SIMEONE, Diego Pablo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SIMON, Juan Ernesto": {
+			"anuario": "SIMON, Juan Ernesto",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"SIVISKI, Darío Andrés": {
+			"anuario": "SIVISKI, Darío Andrés",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SOSA, Daniel Osvaldo": {
+			"anuario": "SOSA, Osvaldo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"SOTOMAYOR, Victor Hugo": {
+			"anuario": "SOTOMAYOR, Victor Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"SOÑORA, Diego Luis": {
+			"anuario": "SOÑORA, Diego Luis",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"SPERANDIO, Daniel Adolfo": {
+			"anuario": "SPERANDIO, Daniel Adolfo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SPONTON, Claudio Ariel": {
+			"anuario": "SPONTON, Claudio Ariel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"STACHIOTTI, Sergio Oscar": {
+			"anuario": "STACHIOTTI, Sergio Oscar",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"STAFUZA, Ivar Gerardo": {
+			"anuario": "STAFUZA, Ivar Gerardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SUAREZ, Luis Ceferino": {
+			"anuario": "SUAREZ, Luis Ceferino",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SUAREZ, Pablo Sixto": {
+			"anuario": "SUAREZ, Pablo Sixto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SUESCUN, Fabián Ariel": {
+			"anuario": "SUESCUN, Fabián Ariel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"SZULZ, Gustavo Marcelo": {
+			"anuario": "SZULZ, Gustavo Marcelo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TAFFAREL, Adrián Blas": {
+			"anuario": "TAFFAREL, Adrián Blas",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TALARICO, Fabio Mario": {
+			"anuario": "TALARICO, Fabio Mario",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TANUCCI, Rubén Alejandro": {
+			"anuario": "TANUCCI, Rubén Alejandro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TAPIA, Carlos Daniel": {
+			"anuario": "TAPIA, Carlos Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TAVARES, Richard Edunio": {
+			"anuario": "TAVARES, Richard Edunio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"TAVERNA, Jorge Alberto": {
+			"anuario": "TAVERNA, Jorge Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TEDINI, Oscar Roberto": {
+			"anuario": "TEDINI, Oscar Roberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TEMPONE, Gustavo Ernesto": {
+			"anuario": "TEMPONE, Gustavo Ernesto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"THEILER, Jorge Walter": {
+			"anuario": "THEILER, Jorge Walter",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TILGER, Daniel Alberto": {
+			"anuario": "TILGER, Daniel Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TOGNARELLI, Gustavo Daniel": {
+			"anuario": "TOGNARELLI, Gustavo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"TOLEDO, Norberto Hugo": {
+			"anuario": "TOLEDO, Norberto Hugo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"TOME, Luis Ignacio": {
+			"anuario": "TOME, Luis Ignacio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TORESANI, Julio César": {
+			"anuario": "TORESANI, Julio César",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TRAPASSO, Christian Javier": {
+			"anuario": "TRAPASSO, Christian Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TRIVISONNO, Marcelo Angel": {
+			"anuario": "TRIVISONNO, Marcelo Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TROGLIO, Pedro Antonio": {
+			"anuario": "TROGLIO, Pedro Antonio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"TROTTA, Roberto Luis": {
+			"anuario": "TROTTA, Roberto Luis",
+			"homonimo": null,
+			"tanda": 4,
+			"como": "club"
+		},
+		"UBALDI, Martín Félix": {
+			"anuario": "UBALDI, Martín Félix",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ULIAMBRE, Pedro Damián": {
+			"anuario": "ULIAMBRE, Pedro Damián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"UNALI, Dante Rubén": {
+			"anuario": "UNALI, Dante Rubén",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"URRUTI, Juan José": {
+			"anuario": "URRUTI, Juan José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"VALLEJOS, Abelardo Eliseo": {
+			"anuario": "VALLEJOS, Abelardo Eliseo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VANEMERAK, Mario Alberto": {
+			"anuario": "VANEMERAK, Mario Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VARGAS, Héctor": {
+			"anuario": "VARGAS, Héctor",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VARGAS, Sergio Bernabé": {
+			"anuario": "VARGAS, Sergio Bernabé",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VATTIMOS, Antonio Humberto": {
+			"anuario": "VATTIMOS, Antonio Humberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VAZQUEZ, Elvio": {
+			"anuario": "VAZQUEZ, Elvio",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VAZQUEZ, Fabián Alberto": {
+			"anuario": "VAZQUEZ, Fabián Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VAZQUEZ, Jorge Alberto": {
+			"anuario": "VAZQUEZ, Jorge Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VAZQUEZ, Sergio Fabián": {
+			"anuario": "VAZQUEZ, Sergio Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VEGA, César Javier": {
+			"anuario": "VEGA, César Javier",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VERON, Juan Carlos": {
+			"anuario": "VERON, Juan Carlos",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VIANA, Carlos Leonardo": {
+			"anuario": "VIANA, Carlos Leonardo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VIDELA, Mario Hernán": {
+			"anuario": "VIDELA, Mario Hernán",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "hueco"
+		},
+		"VIETA, José María": {
+			"anuario": "VIETA, José María",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VILLALBA, Carmelo Daniel": {
+			"anuario": "VILLALBA, Carmelo Daniel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VILLARREAL, José Luis": {
+			"anuario": "VILLARREAL, José Luis",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VILLARREAL, Luis Alberto": {
+			"anuario": "VILLARREAL, Luis Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VILLARREAL, Néstor Fernando": {
+			"anuario": "VILLARREAL, Néstor Fernando",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VILLAZAN, Jorge": {
+			"anuario": "VILLAZAN, Jorge",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"VILLEGAS, Mario Raúl": {
+			"anuario": "VILLEGA, Mario Raúl",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "otra grafía"
+		},
+		"VIVALDA, Alberto Pedro": {
+			"anuario": "VIVALDA, Alberto Pedro",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"WENSEL, Raúl Edmundo": {
+			"anuario": "WENSEL, Raúl Edmundo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"WERMER, Daniel José": {
+			"anuario": "WERMER, Daniel José",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"WIKTOR, Ariel Adalberto": {
+			"anuario": "WIKTOR, Ariel Adalberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"WIRZT, Miguel Angel": {
+			"anuario": "WIRZT, Miguel Angel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"YORNO, Arturo Marcelo": {
+			"anuario": "YORNO, Arturo Marcelo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZACCANTI, Cosme Julián Ubaldo": {
+			"anuario": "ZACCANTI, Cosme Julián Ubaldo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZALAZAR, Gustavo Andrés": {
+			"anuario": "ZALAZAR, Gustavo Andrés",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZAMBRINI, José María": {
+			"anuario": "ZAMBRINI, José María",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZAMORA, Julio Alberto": {
+			"anuario": "ZAMORA, Julio Alberto",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZANDONA, Flavio Gabriel": {
+			"anuario": "ZANDONA, Flavio Gabriel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZANETTI, Sergio Ariel": {
+			"anuario": "ZANETTI, Sergio Ariel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZAPATA, Gustavo Miguel": {
+			"anuario": "ZAPATA, Gustavo Miguel",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZARATE, Guillermo": {
+			"anuario": "ZARATE, Guillermo",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		},
+		"ZARATE, Sergio Fabián": {
+			"anuario": "ZARATE, Sergio Fabián",
+			"homonimo": null,
+			"tanda": 3,
+			"como": "club"
+		}
+	},
+	"nuevos": {
+		"ABBONDANCIERI, Roberto Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"ABDALA, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ABRAHAM, Luis Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"ABREU, Washington Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"ABRIGO, Miguel Angel": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1980,
+					"ultima": 1980
+				}
+			]
+		},
+		"ACEVEDO, Cristian Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"ACEVEY, Domingo": {
+			"como": "no está en 1932-1989"
+		},
+		"ACOSTA, Horacio Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"ACOTTO, Víctor Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"ACUÑA, Roberto Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"ADEMIR": {
+			"como": "no está en 1932-1989"
+		},
+		"AGOGLIA, Nelson Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUERRE, Raphael": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUIRRE, Francisco Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUIRRE, Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUIRRE, Leonardo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUIRRE, Mariano": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUIRRE, Martín Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"AGUIRREZ, Pedro Domingo": {
+			"como": "no está en 1932-1989"
+		},
+		"AIMAR, Pablo César": {
+			"como": "no está en 1932-1989"
+		},
+		"AIRA, Alfredo Atilio": {
+			"como": "no está en 1932-1989"
+		},
+		"AKSELMAN, Christian Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"ALARCON, Damián Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ALARCON, Diego Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ALARCON, Juan Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"ALARCON, Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"ALARCON, Miguel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ALAYES, Agustín": {
+			"como": "no está en 1932-1989"
+		},
+		"ALBORNOZ, Sergio Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"ALDERETE, Sebastián Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ALEGRE, Alfredo Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ALEGRE, Fabián Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ALEGRE, Juan Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"ALEGRE, Leonardo Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"ALESSANDRIA, Lucas Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"ALFARO, Cristian Gerard": {
+			"como": "no está en 1932-1989"
+		},
+		"ALFONSO AVALOS, Jorge Rolando": {
+			"como": "no está en 1932-1989"
+		},
+		"ALFONSO, Oscar Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ALLEGUE, Alejandro Eliseo": {
+			"como": "no está en 1932-1989"
+		},
+		"ALMEYDA, Matías Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"ALMIRON, Favio Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ALMIRON, José Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"ALONSO, Daniel Lucio": {
+			"como": "no está en 1932-1989"
+		},
+		"ALONSO, Norberto Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"ALSINA, Oscar Milton": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVARENGA, Guido Virgilio": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVAREZ, Carlos Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVAREZ, Héctor Horacio": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVAREZ, José Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVAREZ, Néstor Julio": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVAREZ, Rodrigo Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVEZ, Fernando Harry": {
+			"como": "no está en 1932-1989"
+		},
+		"ALVEZ, Jorge Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"AMATO, Gabriel Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"AMATO, Mauro Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"AMAYA, Cristian Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"AMAYA, Daniel Humberto": {
+			"como": "no está en 1932-1989"
+		},
+		"AMAYA, Miguel Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"AMELI, Horacio Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ANADON, Gerardo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ANDERSEN, Carlos Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"ANDREI": {
+			"como": "no está en 1932-1989"
+		},
+		"ANDUJAR, Jorge Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"ANGELUCCI, Gilberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ANIVOLE, Pablo Cruz": {
+			"como": "no está en 1932-1989"
+		},
+		"AQUINO, César Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"AQUINO, Rodolfo Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"ARAGON, Cristian Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"ARANGIO, Carlos Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"ARAUJO, Christian Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"ARAUJO, Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"ARBARELLO, Javier Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ARCE, Juan Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"ARCE, Lino Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ARCI, Gustavo Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ARESO, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"AREVALO, Oscar Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ARIAS SANCHEZ, Marsol": {
+			"como": "no está en 1932-1989"
+		},
+		"ARIAS, Sergio Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"ARMENTANO, Mariano Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ARRIETA, Luis César": {
+			"como": "no está en 1932-1989"
+		},
+		"ARRUABARRENA, Horacio Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"ARRUABARRENA, Rodolfo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"ARTAL, Guillermo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ARTAZA, Gustavo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"ARZENO, Claudio David": {
+			"como": "no está en 1932-1989"
+		},
+		"ASAD, Omar Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ASENCIO, Leonardo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"ASTRADA, Leonardo Rubén": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"ASULA, Gustavo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"AUGUSTO, Iván": {
+			"como": "no está en 1932-1989"
+		},
+		"AURELI, Leandro Román": {
+			"como": "no está en 1932-1989"
+		},
+		"AURELIO, Carlos Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"AVALOS, Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"AVEDIKIAN, Manuel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"AVILA, Adrián Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"AVILA, Roque Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"AYALA, Celso Rafael": {
+			"como": "no está en 1932-1989"
+		},
+		"AYALA, Roberto Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"AYUSO, Estanislao Agustín": {
+			"como": "no está en 1932-1989"
+		},
+		"AZCONZABAL, Juan Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"BAEZ, Edgar Feliciano": {
+			"como": "no está en 1932-1989"
+		},
+		"BAEZ, Walter Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BAILLIE, Héctor Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"BALDIVIESO, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"BALSA, Héctor Rodolfo": {
+			"como": "no está en 1932-1989"
+		},
+		"BALUGANO, Gustavo Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"BANEGAS, Héctor Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"BANEGAS, Pablo Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"BANGERT, Carlos Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BARALLE, Mario Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"BARATUCCI, Luis Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"BARBIERI, Sergio Walter": {
+			"como": "no está en 1932-1989"
+		},
+		"BARCA, Jorge Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"BARIJHO, Antonio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"BARRANCO, Gonzalo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"BARRERA, Marcelo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"BARRIONUEVO, Juan Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"BARRIOS, Darío Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"BARRIOS, Teófilo": {
+			"como": "no está en 1932-1989"
+		},
+		"BARROS SCHELLOTTO, Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"BARROS SCHELOTTO, Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"BARTOLUCCI, Uriel Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BARZOLA, José Adolfo": {
+			"como": "no está en 1932-1989"
+		},
+		"BASAVILBASO, Federico": {
+			"como": "no está en 1932-1989"
+		},
+		"BASAY, Ivo Alexi": {
+			"como": "no está en 1932-1989"
+		},
+		"BASILICO, Juan Jose": {
+			"como": "no está en 1932-1989"
+		},
+		"BASSEDAS, Christian Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"BASSO, Mauricio Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"BATALLA, Juan Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"BATISTA, Carlos Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"BAYON, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"BAZAN, José María": {
+			"como": "no está en 1932-1989"
+		},
+		"BEDROSSIAN, Patricio Avedis Armenak": {
+			"como": "no está en 1932-1989"
+		},
+		"BELETTI, Cristian Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"BELLINO, Gabriel Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"BELLOSO, Gonzalo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"BELTRAMO, Ariel Ceferino": {
+			"como": "no está en 1932-1989"
+		},
+		"BENEDETTI, Damián Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BENETTI, Claudio Edgar": {
+			"como": "no está en 1932-1989"
+		},
+		"BENGOA, Gustavo Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"BENGOECHEA, Pablo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"BENINCA, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"BENITEZ, Arsenio": {
+			"como": "no está en 1932-1989"
+		},
+		"BENITEZ, Marcelo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"BENITEZ, Miguel Angel": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1973,
+					"ultima": 1973
+				}
+			]
+		},
+		"BENNETT, Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"BERDEJO, Ramón Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"BERMEJO, Martín Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"BERNUNCIO, Rubén Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"BERTERAME, Ricardo Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"BERTI, Alfredo Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"BERTOLA, Carlos Julio": {
+			"como": "no está en 1932-1989"
+		},
+		"BERTOLINI, Rolando Claudio": {
+			"como": "no está en 1932-1989"
+		},
+		"BERZA, Fabián Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BESSONE, Federico": {
+			"como": "no está en 1932-1989"
+		},
+		"BEZOMBE, Pablo Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BIAGGIO, Claudio Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"BIAGINI, Leonardo Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"BIANCHI, Rafael Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"BIANCONI BO, Germán Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"BIASOTTO, Hernán Armando": {
+			"como": "no está en 1932-1989"
+		},
+		"BIAZOTTI, Humberto Fabián": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"BIDEVICH, Horacio Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"BILBAO, Rodrigo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"BINETTI, Cristian Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"BINI, Daniel Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"BISCAY, Matías": {
+			"como": "no está en 1932-1989"
+		},
+		"BIZZARRI, Albano": {
+			"como": "no está en 1932-1989"
+		},
+		"BLANCO, Héctor Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"BLANCO, Marcelo Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"BLANCO, Néstor César": {
+			"como": "no está en 1932-1989"
+		},
+		"BOASSO, Martín Mariano": {
+			"como": "no está en 1932-1989"
+		},
+		"BOCCHIO, Víctor Matías": {
+			"como": "no está en 1932-1989"
+		},
+		"BOCCO, Pablo Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"BOGADO, Andrés Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"BOGGIO, Alberto Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"BOLDORINI, Wálter Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"BONANO, Roberto Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"BORGES, Marcos": {
+			"como": "no está en 1932-1989"
+		},
+		"BOSSIO, Carlos Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"BOUJON, Edgardo Fabio": {
+			"como": "no está en 1932-1989"
+		},
+		"BOVE, Christian Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"BOZZOLETTI, Adrián César": {
+			"como": "no está en 1932-1989"
+		},
+		"BRANDARIZ, Roberto Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"BRANDT, Fernando Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"BRANE, Darío Victorio": {
+			"como": "no está en 1932-1989"
+		},
+		"BRATIN, Víctor Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"BRAVO, René Rafael": {
+			"como": "no está en 1932-1989"
+		},
+		"BRESSAN, Andrés Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"BRITEZ, Gustavo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"BRITEZ, Ramón Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"BROCCARDI, Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"BRONDINO, Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"BRUSCO, José Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"BUENA, Gustavo Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"BUJAN, Hernán Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"BULJUBASICH, José María": {
+			"como": "no está en 1932-1989"
+		},
+		"BULLENTINI, Andrés Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"BURGOS, Germán Adrián Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"BUSTOS MONTOYA, Eduardo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"BUSTOS, Diego Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"BUSTOS, Fabián Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"BUSTOS, Sergio Rolando": {
+			"como": "no está en 1932-1989"
+		},
+		"CABALLERO, Luis Neri": {
+			"como": "no está en 1932-1989"
+		},
+		"CABALLERO, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"CABAÑAS, Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CABRERA, Nelson Alcides": {
+			"como": "no está en 1932-1989"
+		},
+		"CABRERA, Roberto Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"CABROL, Darío Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"CACERES, Germán Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"CACERES, Néstor Julián": {
+			"como": "no está en 1932-1989"
+		},
+		"CACERES, Walter Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"CAIAFFA, Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"CALCATERRA, Fernando Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CALDERON, José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"CALDES, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"CALVO, Luis Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"CAMERONI, Pablo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CAMILLI, Gonzalo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"CAMPAGNUOLO, Gustavo Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"CAMPI, José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"CAMPODONICO, Mariano": {
+			"como": "no está en 1932-1989"
+		},
+		"CAMPS, Patricio Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"CANGIALOSI, Daniel Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"CANOBBIO, Osvaldo Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"CANTARUTTI, Enrique Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"CANTERO, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"CANTORO, Roberto Mauro": {
+			"como": "no está en 1932-1989"
+		},
+		"CAPDEVILA, Fabián Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"CAPPELLETTI, Javier Iván": {
+			"como": "no está en 1932-1989"
+		},
+		"CAPRIA, Diego Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"CARBONARI, Horacio Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"CARDANO, Gabriel Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CARDETTI, Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"CARDINAL, Juan José": {
+			"como": "no está en 1932-1989"
+		},
+		"CARDONE, Gerardo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"CARDOZO, Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"CARNEVALI, Claudio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CARRACEDO, Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"CARRANZA, Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"CARRANZA, Luis Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CARRARIO, Silvio René": {
+			"como": "no está en 1932-1989"
+		},
+		"CARRASCO, Gustavo A.": {
+			"como": "no está en 1932-1989"
+		},
+		"CARREÑO, Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CARUSO, Sergio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CASARTELLI, Carlos David": {
+			"como": "no está en 1932-1989"
+		},
+		"CASAS, Angel Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"CASAS, Gabriel Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"CASCINI, Alfredo Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"CASSANO, Fernando Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTAGNO SUAREZ, Diego Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTANO, Maximiliano": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTAÑO, John Edison": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTELLANO, Hernán Claudio": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTELLANOS, Carlos Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTELLON, Roberto Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTILLO, Cristian Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTILLO, Hugo Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTILLO, Sergio Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTRO, Alejandro José": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTRO, Eduardo Saturnino": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTRO, Fernando Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTRO, Gustavo Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"CASTRO, Ramón Víctor": {
+			"como": "no está en 1932-1989"
+		},
+		"CATAN, Sergio": {
+			"como": "no está en 1932-1989"
+		},
+		"CATTANEO, Hernán Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"CAVALLERIS, Fabio Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"CAVALLERO, Pablo Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"CAVALLO, Darío Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"CEBALLOS, Luis Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"CEDRES, Néstor Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"CEJAS, Cristian Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"CENCI, Carlos Claudio": {
+			"como": "no está en 1932-1989"
+		},
+		"CENTENO, Cristian Bernardo": {
+			"como": "no está en 1932-1989"
+		},
+		"CERINO, Roberto Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"CESPEDES, Juan Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CHACOMA, Gustavo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"CHAILE, Carlos Wálter Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"CHAPARRO, Cristian Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"CHARLES": {
+			"como": "no está en 1932-1989"
+		},
+		"CHATRUC, José María": {
+			"como": "no está en 1932-1989"
+		},
+		"CHAVEZ, Rubén Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"CHIAPPERO, Eugenio Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"CHILAVERT, Rolando Marciano": {
+			"como": "no está en 1932-1989"
+		},
+		"CHRISTIANO": {
+			"como": "no está en 1932-1989"
+		},
+		"CIANCAGLINI, Jorge Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"CIANCIOLLO, Antonio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CIGLIC, Mariano": {
+			"como": "no está en 1932-1989"
+		},
+		"CINTO, Fernando Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"CIPPOLLATI, Cristian Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"CLAUT, Ornaldo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"CLERICO, Roberto Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"CLOTET, Carlos Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"COBELLI, Sebastián Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"COCCA, Diego Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"COIMBRA, Milton": {
+			"como": "no está en 1932-1989"
+		},
+		"COLMAN, Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"COLOMBO, Leonardo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"COLUSSO, Cristian Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"COMAS, Alex Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"COMELLES, Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"COMETTO, Walter Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"COMMINGES, Martín Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"CONSTANTINO, Silvio": {
+			"como": "no está en 1932-1989"
+		},
+		"CONTI, Mario Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"COPPOLA, Guillermo Mario": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"CORBALAN, Hugo Rolando": {
+			"como": "no está en 1932-1989"
+		},
+		"CORDERO, Fabián Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CORDERO, Jorge Baltazar": {
+			"como": "no está en 1932-1989"
+		},
+		"CORDOBA, Gastón Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"CORDOBA, Rubén Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"CORDON, Jorge Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"CORDONE, Carlos Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"CORIA, Adrián Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CORONEL, Elías Gustavo Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"CORONEL, Gustavo José": {
+			"como": "no está en 1932-1989"
+		},
+		"CORPACHE, Diego Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"CORREA, José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"CORREA, Pablo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"COUCEIRO, César Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"COUCEIRO, Marcelo Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"COUDET, Eduardo Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"COYETTE, Walter Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"CRAVERO, Daniel Oscar": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"CRESPO, Hernán Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"CRISTALDO, Luis Horacio": {
+			"como": "no está en 1932-1989"
+		},
+		"CRISTANTE, Rolando Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"CROSA, Diego Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"CRUZ, Jorge Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"CUARTAS, Gustavo Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"CUBERAS, Maximiliano Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"CUBERO, Fabián Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"CUCCIOLETTI, Diego Edgardo": {
+			"como": "no está en 1932-1989"
+		},
+		"CUFRE, Leandro Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"CURA MAZZINO, Carlos Mario": {
+			"como": "no está en 1932-1989"
+		},
+		"CURLETTO, Carlos Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"D'AGOSTINO, Miguel Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"D'AMICO, Fernando Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"D'ASCANIO, Gabriel Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"DA SILVA, Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DANIELE, Cristian Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DE FELIPPE, Walter Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"DE LEON, Hugo Eduardo": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"DE LLANO, Fernando Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"DE LORENZO, Martín Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"DE PARDO, Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"DE SOUZA, Julio Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DECIMA, Fernando Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"DEL CASTILLO, Ernesto Porfirio": {
+			"como": "no está en 1932-1989"
+		},
+		"DEL PINO, Germán Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"DEL RIO, Walter José": {
+			"como": "no está en 1932-1989"
+		},
+		"DELFINO, Daniel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"DELFINO, Leonardo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"DELGADO, Javier Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"DELGADO, Marcelo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"DELGADO, Víctor Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"DESIO, Carlos Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"DESIO, Hermes Aldo": {
+			"como": "no está en 1932-1989"
+		},
+		"DEZOTTI, Adrián Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DI CARLO, Fernando Clemente": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Agustín Bernardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Christian Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Christian Leonel": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Diego Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Gerson": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Leonardo Nicolás": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Luis Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Rafael Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"DIAZ, Walter": {
+			"como": "no está en 1932-1989"
+		},
+		"DIEZ, Nicolás Ignacio": {
+			"como": "no está en 1932-1989"
+		},
+		"DISTEFANO, Juan José": {
+			"como": "no está en 1932-1989"
+		},
+		"DJELLATIAN, Murad": {
+			"como": "no está en 1932-1989"
+		},
+		"DOBRIK, Daniel Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"DOLLBERG, Christian Juan": {
+			"como": "no está en 1932-1989"
+		},
+		"DOMENE, Darío Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"DOMINGUEZ, Alfonso Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"DOMINGUEZ, Eduardo Rodrigo": {
+			"como": "no está en 1932-1989"
+		},
+		"DOMINGUEZ, Federico Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"DOMIZI, Cristian Edgardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DOMIZI, Cristian Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"DONATO, Hugo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"DONNET, Ariel José": {
+			"como": "no está en 1932-1989"
+		},
+		"DORTA, Diego Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"DUARTE, Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"DUARTE, Diego Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"DUDA": {
+			"como": "no está en 1932-1989"
+		},
+		"DUEÑA, Gustavo Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"DUNDO, Rubén Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"DURE, Carlos Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"DUSCHER, Aldo Pedro": {
+			"como": "no está en 1932-1989"
+		},
+		"ENRIA, Claudio Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"ERCOLI, Ariel Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"ESCOBAR, Ramón Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"ESCOBAR, Ramón Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ESCUDERO, Gastón Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"ESCUDERO, Marcelo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ESCUDERO, Mario Rolando": {
+			"como": "no está en 1932-1989"
+		},
+		"ESMERADO, Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"ESNAIDER, Juan Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ESPINDOLA, Sergio Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"ESTEVEZ, Raúl Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"FABBRO, Darío Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"FACCIUTO, Damián Gonzalo": {
+			"como": "no está en 1932-1989"
+		},
+		"FACIUTTO, Damián Gonzalo": {
+			"como": "no está en 1932-1989"
+		},
+		"FAGGIANI, Daniel Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"FALASCHI, Gustavo Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"FALERO, Raúl Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"FARIA, Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"FARIAS, Alejandro Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"FAULIN, Daniel José": {
+			"como": "no está en 1932-1989"
+		},
+		"FAVARO, Eduardo Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"FAVRE, Christian": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ DI ALESSIO, Juan Ignacio": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Adrián Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Christian Román": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Cristian Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Dante Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Fabián Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Favio Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Fernando Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, José Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Leonardo Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Leonardo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Norberto Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Patricio Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Sergio Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"FERNANDEZ, Walter Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"FERRARI, Gerardo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"FERREIRA, Javier Sabino": {
+			"como": "no está en 1932-1989"
+		},
+		"FERRER, Juan José": {
+			"como": "no está en 1932-1989"
+		},
+		"FERRER, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"FERRERIRA, Cristian Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"FERREYRA, Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"FERREYRA, Martín Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"FERRO, Oscar Julio": {
+			"como": "no está en 1932-1989"
+		},
+		"FIGUEROA, Darío Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"FIGUEROA, Diego Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"FIGUEROA, Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"FILI, Jorge Fabio": {
+			"como": "no está en 1932-1989"
+		},
+		"FIORENTINI, Pablo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"FIOROTTO, Leonardo Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"FLEITA, Juan Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"FLORES, Gabriel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"FLORES, José Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"FLORES, Marcelo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"FLORES, Rodolfo Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"FONTANA, Juan Marcelo Ceferino": {
+			"como": "no está en 1932-1989"
+		},
+		"FORLETTA, Fernando Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"FORNERO, Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"FORNERO, Adrián Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"FOSSAS, Mariano Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"FRAGOLA, Gabriel Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCICA, Leonardo Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCO, Guillermo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCO, Gustavo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCO, Hernán Diego Ceferino": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCO, Héctor Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCO, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANCO, Leonardo Neorén": {
+			"como": "no está en 1932-1989"
+		},
+		"FRANGIPANE, Paolo": {
+			"como": "no está en 1932-1989"
+		},
+		"FUENTES, Eduardo Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"FUENTES, Fabricio Fabio": {
+			"como": "no está en 1932-1989"
+		},
+		"FUENTES, Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"FUERTES, Esteban Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"FURIGA, Martín Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"GABRICH, Iván César": {
+			"como": "no está en 1932-1989"
+		},
+		"GAITAN, Andrés Ernesto": {
+			"como": "no está en 1932-1989"
+		},
+		"GAITAN, Gonzalo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"GAITAN, Silvio José": {
+			"como": "no está en 1932-1989"
+		},
+		"GAITAN, Walter Nicolás": {
+			"como": "no está en 1932-1989"
+		},
+		"GALARZA, Roberto Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"GALEANO, Cecilio Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"GALETTO, Fernando Edgar": {
+			"como": "no está en 1932-1989"
+		},
+		"GALLARDO, Marcelo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"GALLETTI, Fernando Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GALLO, Germán Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"GALLUCCI, Alberto Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"GALOPPO, Marcelino René": {
+			"como": "no está en 1932-1989"
+		},
+		"GALVAN, Carlos Alberto": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1976,
+					"ultima": 1976
+				}
+			]
+		},
+		"GALVAN, Carlos Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"GALVAN, Pedro Julio": {
+			"como": "no está en 1932-1989"
+		},
+		"GAMARRA, Carlos Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GAMARRA, Gustavo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"GAMBIRASSI, Rodrigo Fabio": {
+			"como": "no está en 1932-1989"
+		},
+		"GANCEDO, Leonel Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"GAONA, Mariano": {
+			"como": "no está en 1932-1989"
+		},
+		"GARATE, Rubén Horacio": {
+			"como": "no está en 1932-1989"
+		},
+		"GARAY, Alberto Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"GARAY, Diego Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCETE, Jaime Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA ASPE, Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Alexis Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Cristian Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Jorge Alberto": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1975,
+					"ultima": 1988
+				}
+			]
+		},
+		"GARCIA, José Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Raúl Antenor": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Roberto Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Rodolfo Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"GARCIA, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"GARECA, Facundo Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"GARFAGNOLI, Fabián Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GARNERO, Daniel Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"GARNIER, Carlos Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"GARRIDO, Alberto Pascual": {
+			"como": "no está en 1932-1989"
+		},
+		"GARRONE, Andrés Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"GASTALDI, Carlos Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"GASTALDI, José Ignacio": {
+			"como": "no está en 1932-1989"
+		},
+		"GATTI, Fernando Nicolás": {
+			"como": "no está en 1932-1989"
+		},
+		"GATTI, Lucas Cassius": {
+			"como": "no está en 1932-1989"
+		},
+		"GAUCHO (Luis Carlos Tófoli)": {
+			"como": "no está en 1932-1989"
+		},
+		"GAUNA, Omar Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GAUNA, Rodrigo Esteban": {
+			"como": "no está en 1932-1989"
+		},
+		"GAZZANIGA, Daniel Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"GERBAUDO, Germán Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"GERK, Mauro Néstor": {
+			"como": "no está en 1932-1989"
+		},
+		"GERMANO, Diego Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"GERVINO, Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"GHINI, Diego Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"GIACINTI, Néstor Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"GIANNABOLI, Luciano Victorio": {
+			"como": "no está en 1932-1989"
+		},
+		"GIL, Diego Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"GIL, Silvio Adalberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GIMENEZ, Bruno": {
+			"como": "no está en 1932-1989"
+		},
+		"GIMENEZ, Carlos Domingo": {
+			"como": "no está en 1932-1989"
+		},
+		"GIMENEZ, Cristian Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"GIRAUDO, Leonardo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"GIULIDORI, Walter Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"GIUSTOZZI, Gustavo Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"GLARIA, Alejandro Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"GODOY, Alberto Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"GODOY, Héctor Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"GOLDMAN, Ariel Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ PEREYRA, Ernesto Mariano": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, César Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Javier David": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Juan Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Leonardo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Marcelo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Marcelo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Oscar Armando": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, René Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Ricardo Facundo": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Roberto Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"GOMEZ, Tony César": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"GONCALVEZ, Jorge Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Adrián Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Alejandro Santiago": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Alfredo Aníbal": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Armando Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Cristian Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Eduardo Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Gustavo Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Héctor Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Ignacio Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Jorge Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Juan Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Juan Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Pedro Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Roberto Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Roberto Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Rolando Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"GONZALEZ, Silvio Augusto": {
+			"como": "no está en 1932-1989"
+		},
+		"GORDILLO, Raúl Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"GORI, Mario José": {
+			"como": "no está en 1932-1989"
+		},
+		"GORNIAK, Enzo Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GOROSO, Martín Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"GOROSTIDI, Adrián Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GOUX, Marcelo Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"GRAF, Claudio Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"GRAFF, Carlos Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GRAFF, Patricio Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"GRAIEB, Diego Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"GRAIEB, Rodolfo Pedro": {
+			"como": "no está en 1932-1989"
+		},
+		"GRANDE, Andrés Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"GRANDI, Alejandro Sergio": {
+			"como": "no está en 1932-1989"
+		},
+		"GRAÑA, Ariel Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"GRELAK, Alfredo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"GRIONI, Darío Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"GRONDONA, Gustavo Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"GROSS, Diego Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"GUEDE, Pablo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"GUERRA, Hugo Romeo": {
+			"como": "no está en 1932-1989"
+		},
+		"GUERRERO, Francisco Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"GUERRERO, Manuel Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"GUGLIELMINPIETRO, Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"GUIBERGUIS, Pedro Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GUIRLAND, Carlos Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"GUIÑAZU, Pablo Horacio": {
+			"como": "no está en 1932-1989"
+		},
+		"GUTIERREZ, Daniel Ernesto": {
+			"como": "no está en 1932-1989"
+		},
+		"GUTIERREZ, Marcos Juan": {
+			"como": "no está en 1932-1989"
+		},
+		"GUZMAN, Sandro Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"HALLIBURTON, Juan José": {
+			"como": "no está en 1932-1989"
+		},
+		"HANUCH, Mauricio Fabio": {
+			"como": "no está en 1932-1989"
+		},
+		"HERNANDEZ, Miguel Robinson": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"HERNANDO, Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"HERRERA, Alcides Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"HERRERA, Diego Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"HERRERA, Héctor Waldemar": {
+			"como": "no está en 1932-1989"
+		},
+		"HERRERA, Marcelo Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"HERRERA, Venancio Bautista": {
+			"como": "no está en 1932-1989"
+		},
+		"HOLWEGER, Néstor Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"HOMANN, Henry Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"HUSAIN, Claudio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"HUSAIN, Darío Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"IACINO, Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"IANTORNO, Roberto Daniel": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"IBAGAZA, Ariel Miguel Santiago": {
+			"como": "no está en 1932-1989"
+		},
+		"IBAÑEZ, Juan Carlos": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1966,
+					"ultima": 1975
+				}
+			]
+		},
+		"IBAÑEZ, Miguel Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"IOTOV, Velko Nikolaev": {
+			"como": "no está en 1932-1989"
+		},
+		"IRIGOYTIA, Joaquín": {
+			"como": "no está en 1932-1989"
+		},
+		"ITURRIETA, Isidro": {
+			"como": "no está en 1932-1989"
+		},
+		"JAIME, César Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"JARA, Juan Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"JEREZ, Miguel Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"JIMENEZ AGUILERA, Américo": {
+			"como": "no está en 1932-1989"
+		},
+		"JIMENEZ, Daniel Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"JIMENEZ, Jorge Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"JOSE, Diego Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"JUAN, Mariano Alcides": {
+			"como": "no está en 1932-1989"
+		},
+		"JUAREZ, Carlos Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"JUAREZ, Daniel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"JUAREZ, Oscar Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"KANAPKIS, Fernando Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"KENIG, Alejandro Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"KESMAN, Daniel Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"KESMANN, Daniel Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"KHUMALO, Doctor Teofilus": {
+			"como": "no está en 1932-1989"
+		},
+		"KOBISTYJ, Marcelo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"KOHARY, Carlos Esteban": {
+			"como": "no está en 1932-1989"
+		},
+		"LA GROTTERIA, Cristian Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"LA PAGLIA, César Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"LABARRE, César Orlando": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"LACIAR, César Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"LACOSEGLIAZ, Claudio Rafael": {
+			"como": "no está en 1932-1989"
+		},
+		"LAFFITTE, Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"LAGORIO, Carlos Federico": {
+			"como": "no está en 1932-1989"
+		},
+		"LAMPTEY, Nii Odartey": {
+			"como": "no está en 1932-1989"
+		},
+		"LANDAIDA, Juan Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"LANFRANCHI, Roberto Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"LARREA, Alejandro Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"LARROQUE, Héctor Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"LARROSA, Guillermo Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"LASPINA, Juan Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"LAURIA CALVO, Nicolás": {
+			"como": "no está en 1932-1989"
+		},
+		"LAVALLEN, Javier Abel": {
+			"como": "no está en 1932-1989"
+		},
+		"LAVALLEN, Pablo Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"LAVEZZI, Fernando Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"LEDESMA, Marcelo Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"LEDESMA, Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"LEEB, Carlos Fabián": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"LEGUIZAMON, Oscar Rodolfo": {
+			"como": "no está en 1932-1989"
+		},
+		"LEIGA, Roberto Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"LEMA, Angel Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"LEMA, Gustavo Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"LEMMA, Walter Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"LEMMI, Iván Maximiliano": {
+			"como": "no está en 1932-1989"
+		},
+		"LENCINA, Jorge Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"LENCINA, Sebastián Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"LENGUITA, Fabio Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"LEON, Félix Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"LEPEZ, Jorge Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"LETTIERI, Gabriel Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"LEVY, Mauro Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"LEZCANO, Daniel Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"LIENDO, Gastón Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"LIGORI, Martín Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"LOBO, Luis Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"LOESCHBOR, Gabriel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"LOMBARDI, Gustavo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ BAEZ, Henry Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Ariel Maximiliano": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Carlos Romeo": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Claudio Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Enrique Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Fernando Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Gustavo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Hernán Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Javier Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Juan Carlos": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1969,
+					"ultima": 1977
+				}
+			]
+		},
+		"LOPEZ, Rodolfo Mauricio": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Sergio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"LOPEZ, Víctor Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"LORENZO, Marcos Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"LORENZON, Víctor Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"LOTITTO, Gastón Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"LOYOLA, Daniel Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"LOZA, César Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"LUCHETTI, Cristian David": {
+			"como": "no está en 1932-1989"
+		},
+		"LUGO, Roberto Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"LUIZ FERNANDO": {
+			"como": "no está en 1932-1989"
+		},
+		"LUJAMBIO, Josemir": {
+			"como": "no está en 1932-1989"
+		},
+		"LUNA, Antonio Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"LUNA, Fabián Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"LUNARI, Ricardo Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"LUPPINO, Leonardo Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"LUQUE, Gustavo Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"LUSSENHOFF, Federico Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"LUTMAN, Kurt Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"LUX, Javier Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MACERATESI, Rafael Nazareno": {
+			"como": "no está en 1932-1989"
+		},
+		"MACHIN, Edinson Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"MACIEL, Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"MACIEL, Juan Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"MAGNIN, Eduardo José": {
+			"como": "no está en 1932-1989"
+		},
+		"MAHIA, Adrián Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"MAINARDI, Carlos Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MAINARDI, Claudio Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"MAISTERRA, Hernán Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"MALDONADO, Alfredo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MALTAGLIATTI, Damián Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MALVESTITTI, Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"MANDRA, Martín Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MANDRINI, Sergio Aníbal": {
+			"como": "no está en 1932-1989"
+		},
+		"MANFREDI, Cristian Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"MANNARA, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"MANSO, Damián Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MANUSOVICH, Damián Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"MARANGONI, Rodrigo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MARCELO, Mario Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"MARECO, Ubaldo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MARI GAUTO, Walter César": {
+			"como": "no está en 1932-1989"
+		},
+		"MARINI, Adrián Claudio": {
+			"como": "no está en 1932-1989"
+		},
+		"MARINI, Claudio Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"MARINILLI, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"MARINO, Gabriel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MAROZZI, Fabio Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MARQUEZ, Favio César": {
+			"como": "no está en 1932-1989"
+		},
+		"MARRA, Darío Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"MARRO, Fernando Gustavo Sergio": {
+			"como": "no está en 1932-1989"
+		},
+		"MARTENS, Leonel Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"MARTINEZ, Gastón Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MARTINEZ, Jorge Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MARTINEZ, Sergio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MARZO, José Luis Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"MAS, Leonardo Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"MATELLAN, Aníbal Samuel": {
+			"como": "no está en 1932-1989"
+		},
+		"MATEO, Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"MATHEU, Jorge Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"MATOSAS, Gustavo Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"MATURANA, Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"MAYDANA, Marcelo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MAYO, Daniel Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"MAZZEO, Edgardo Pascual": {
+			"como": "no está en 1932-1989"
+		},
+		"MAZZINI, Fernando Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"MAZZONI, Carlos Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"MAZZONI, Javier Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"MAZZUCO, Guillermo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"MEDERO, Luis Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"MEDINA, Gabriel del Valle": {
+			"como": "no está en 1932-1989"
+		},
+		"MEDINA, Gustavo Fabio": {
+			"como": "no está en 1932-1989"
+		},
+		"MEDINA, Juan Eudoro": {
+			"como": "no está en 1932-1989"
+		},
+		"MEDRANO, Cristian Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"MEIJIDE, Gerardo Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"MELE, Claudio Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"MENA, Oscar Alcides": {
+			"como": "no está en 1932-1989"
+		},
+		"MENCIA, Rubén Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"MENDEZ, Alejandro Julián": {
+			"como": "no está en 1932-1989"
+		},
+		"MENDEZ, Sebastián Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"MENDOZA, Alfredo Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"MENDOZA, Silvio Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"MENENDEZ, Damián Gonzalo": {
+			"como": "no está en 1932-1989"
+		},
+		"MERCADO, Daniel Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"MERLO, Néstor José": {
+			"como": "no está en 1932-1989"
+		},
+		"MERLOS, Juan Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"MESKE, Hernán Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"MICHELINI, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"MIGUEZ, Martín Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MINERVINO, Gustavo José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"MINOTTO, Juan Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"MISETICH, Marcelo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MOAS, Eber Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MOGROVEJO, Roberto Arturo": {
+			"como": "no está en 1932-1989"
+		},
+		"MOHAMED, Antonio Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"MOLINA, Cristian Adán": {
+			"como": "no está en 1932-1989"
+		},
+		"MOLINA, Juan Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"MOLINA, Roberto Antonio": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1967,
+					"ultima": 1967
+				}
+			]
+		},
+		"MOLINA, Víctor Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"MONACO, Omar Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"MONASTERIO, César Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"MONDRAGON, Faryd Camilo": {
+			"como": "no está en 1932-1989"
+		},
+		"MONJE, Oscar Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"MONSERRAT, Roberto Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTEFIORE, Mariano Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTELONGO, José Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTENEGRO, Ariel Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTENEGRO, Diego Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTENEGRO, Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTERO, Gustavo Atuel": {
+			"como": "no está en 1932-1989"
+		},
+		"MONTI, Horacio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MONZON, Luis Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Angel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Carlos Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Cristian Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Eduardo José": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Hugo Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Julio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MORALES, Roger Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"MORAN, Héctor Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"MORANT, Pablo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"MORE, Víctor Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"MOREIRAS, José Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"MORENO, César Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MORENO, Leonardo Favio": {
+			"como": "no está en 1932-1989"
+		},
+		"MOREYRA, Fabio Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"MORIGI, Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"MOYA, Carlos Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MOYA, Marcelo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"MOZAS, Daniel Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"MTAWALLI, Ernest Chirwali": {
+			"como": "no está en 1932-1989"
+		},
+		"MULLER, Roberto Ulrico": {
+			"como": "no está en 1932-1989"
+		},
+		"MULLER, Víctor Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"MUÑOZ, Jorge Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"MUÑOZ, Julio Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"NAIF, Raúl Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"NARDOZZA, Jorge Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"NARTALLO, Osvaldo Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"NAVARRO, Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"NAVAS, Mauro Esteban": {
+			"como": "no está en 1932-1989"
+		},
+		"NAVEDA, Alberto Dante": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1965,
+					"ultima": 1970
+				}
+			]
+		},
+		"NAZABAL, Martín Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"NEFFA, Gustavo Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"NETTO, Carlos Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"NICOTRA, Luciano": {
+			"como": "no está en 1932-1989"
+		},
+		"NIEVAS, Gustavo Humberto": {
+			"como": "no está en 1932-1989"
+		},
+		"NIGRO, Favio Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"NIVEYRO, Sergio Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"NOCE, Enzo Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"NOGUERA, Andrés Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"NORIEGA, Raul Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"NUÑEZ, Héctor Mario": {
+			"como": "no está en 1932-1989"
+		},
+		"NUÑEZ, Wilson": {
+			"como": "no está en 1932-1989"
+		},
+		"OBREGON, Marcelo Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"OCHOAIZPUR, Fernando Néstor": {
+			"como": "no está en 1932-1989"
+		},
+		"OGGIONI, Mauricio Nicolás": {
+			"como": "no está en 1932-1989"
+		},
+		"OJEDA, Alejandro Alberto Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"OJEDA, Marcelo Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"OJEDA, Sandro Fabricio": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"OLARTE, Raúl Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"OLDRA, Daniel Walter": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"OLIVARES, Percy": {
+			"como": "no está en 1932-1989"
+		},
+		"OLIVERA, Wilson": {
+			"como": "no está en 1932-1989"
+		},
+		"OLIVERI, Luciano Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"ONAINDIA, Gustavo Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ORDOÑEZ, Diego Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"OREIRO, Hernán Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"ORELLANO, Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"ORTA, Mario Teófilo": {
+			"como": "no está en 1932-1989"
+		},
+		"ORTEGA, Ariel Arnaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"ORTIZ GAVILAN, Pablo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"ORTIZ, Darío Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"ORTIZ, Gustavo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"ORTOLA, Miguel Angel": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"OSELLA, Diego Mario Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"OSTE, Roberto Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"OSTOLAZA, Santiago Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"OSUNA, Horacio David": {
+			"como": "no está en 1932-1989"
+		},
+		"OTTERO, Sergio Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"OVIEDO, Hernán Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"OYARBIDE, Diego Ladislao": {
+			"como": "no está en 1932-1989"
+		},
+		"OYOLA, Diego Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"OZAN, Sergio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"OZZAN, Osvaldo Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"PACHECO, Alejandro Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"PADULA, Diego Gino Mauro": {
+			"como": "no está en 1932-1989"
+		},
+		"PAEZ, Javier Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"PAGES, Ricardo Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"PAIBER, César Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"PAJON, Walter Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"PALACIOS, Eumelio Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"PALAVECINO, Rubén Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"PANDOLFI, Fernando Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"PANESSI, Leonardo Ernesto": {
+			"como": "no está en 1932-1989"
+		},
+		"PARDAL, Nilton Edgar": {
+			"como": "no está en 1932-1989"
+		},
+		"PAREDES, Aldo Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"PAREDEZ, Rogelio Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"PARIS, Claudio Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"PARODI, Juan Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"PASAYO, Sergio Enrique Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"PASINI, Mariano Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"PAVONE, Gonzalo Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"PAZ, José María": {
+			"como": "no está en 1932-1989"
+		},
+		"PAZ, Pablo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"PAZ, Walter Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"PEDRAZA, Hernán Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"PELLEGRINO, Mauricio": {
+			"como": "no está en 1932-1989"
+		},
+		"PELLETTI, Walter Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"PENA, Sebastián Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"PENAYO, Silverio Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"PERALTA, Alejandro David": {
+			"como": "no está en 1932-1989"
+		},
+		"PERALTA, Fabián Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"PERALTA, Sixto Raimundo": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREIRA, Rubén Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREYRA, Ariel Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREYRA, Félix Ismael": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREYRA, Gustavo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREYRA, José Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREYRA, Mario Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREZ, David Charles": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREZ, Juan Carlos": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1953,
+					"ultima": 1953
+				}
+			]
+		},
+		"PEREZ, Luis Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREZ, Pablo Emilio": {
+			"como": "no está en 1932-1989"
+		},
+		"PEREZLINDO, Fernando Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"PERNA, Edgardo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"PERRONE, Rogelio Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"PERTOT, Arístides": {
+			"como": "no está en 1932-1989"
+		},
+		"PEZZUTI, Gastón Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"PIAGGIO, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"PIN, Daniel Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"PINEDA, Mauricio Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"PITTALUGA, Cristian Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"PIVA, Abel Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"PIZARRO, Jaime": {
+			"como": "no está en 1932-1989"
+		},
+		"PLA, Miguel Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"PLACENTE, Diego Rodolfo": {
+			"como": "no está en 1932-1989"
+		},
+		"PLACEREANO, Marcelo Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"PLADA, Noel Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"PLAZA, Sergio": {
+			"como": "no está en 1932-1989"
+		},
+		"POBERSNIK, Mario Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"POCHETTINO, Mauricio Roberto": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"PODESTA, Federico Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"POLONSKY, Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"POMPEI, Roberto Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"PONTE, Roberto Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"PONTIROLI, Marcelo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"PORRAS, Juan Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"POSETTO, Carlos José": {
+			"como": "no está en 1932-1989"
+		},
+		"POSSE, Martín Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"POTENZONI, Mauro Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"POZZUTTO, Pablo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"PRIMO, Daniel Guillermo Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"PRIOTTI, Jorge": {
+			"como": "no está en 1932-1989"
+		},
+		"PRISEAJNIUC, Sergio José": {
+			"como": "no está en 1932-1989"
+		},
+		"PUIA, Leonardo Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"QUATROCCHI, Pablo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"QUINONES, Luis Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"QUINTANA, Diego Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"QUINTEROS, Daniel Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"QUINTEROS, Gustavo Domingo": {
+			"como": "no está en 1932-1989"
+		},
+		"QUINTEROS, Jorge Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"QUIROZ, Fernando Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"RACITI, Hernán Horacio": {
+			"como": "no está en 1932-1989"
+		},
+		"RADAELLI, Fabio Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"RAGG, Bernardo Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"RAGGIO, Gustavo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"RAICES, Hernán Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMBERT, Sebastián Pascual": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMIREZ, Marcelo Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMIREZ, Mario César": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMIREZ, Ramiro Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMIREZ, Ricardo Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMOA, Jorge Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMON, Gabriel Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMOS, Leonardo Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"RAMOS, Lucio Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"REAL, Germán Gonzalo": {
+			"como": "no está en 1932-1989"
+		},
+		"REAL, Juan Cruz": {
+			"como": "no está en 1932-1989"
+		},
+		"REBOLLO, Mario Alberto": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"RECALDANI, Gustavo Edison": {
+			"como": "no está en 1932-1989"
+		},
+		"RECALDE, Sergio Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"REGGI, Gustavo Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"REINOSO, Miguel Raúl": {
+			"como": "no está en 1932-1989"
+		},
+		"RESTELLI, José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"RETAMOZO, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"REYNA, Walter Román": {
+			"como": "no está en 1932-1989"
+		},
+		"RICARDO ROCHA (Ricardo Barreto Da Rocha)": {
+			"como": "no está en 1932-1989"
+		},
+		"RIEP, Rodrigo Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"RINALDI, Gabriel Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"RIOS, Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"RIQUELME, Carlos Humberto": {
+			"como": "no está en 1932-1989"
+		},
+		"RISSIO, Silvio David": {
+			"como": "no está en 1932-1989"
+		},
+		"RISSO, Mauricio Aníbal": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVADERO, Claudio Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVAROLA, Catalino": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVAROLA, Germán Ezequiel": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVAROLA, Guillermo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVERO, Gerardo Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVERO, Iván Néstor": {
+			"como": "no está en 1932-1989"
+		},
+		"RIVERO, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"ROBERTO GAUCHO": {
+			"como": "no está en 1932-1989"
+		},
+		"ROBLEDO, Pablo Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"ROBLES, Luis Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"ROCHA, Ariel Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"ROCHI, Juan Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Carlos Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Claudio Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Damián Orlando": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Edgardo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Fernando Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Gabriel Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Héctor Ignacio": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Marcos Gerardo": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Oscar Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Osvaldo Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"RODRIGUEZ, Sergio Esteban": {
+			"como": "no está en 1932-1989"
+		},
+		"ROGEL, Gastón Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ROJAS, Claudio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"ROJAS, Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ROLDAN, Cristian Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMAGNOLI, Marcelo Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMAN, Martín Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMANCIKAS, Diego Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMAY, Emiliano Manuel": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMEO, Bernardo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMERO, Luis Claudio": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMERO, Sebastián Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"ROMOLI, Pedro Ramón": {
+			"como": "no está en 1932-1989"
+		},
+		"ROSADA, Javier Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"ROSANE, Nelson Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"ROSSI, Alex Sandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ROSSI, Julio Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"ROSSI, Rubén Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"ROTCHEN, Pablo Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"ROUILLET, Marcelo Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"ROZZI, José María": {
+			"como": "no está en 1932-1989"
+		},
+		"RUBIO, Julio Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"RUEDA, Víctor Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"RUFFINI, Cristian Enrique": {
+			"como": "no está en 1932-1989"
+		},
+		"RUGGERI, Ariel David": {
+			"como": "no está en 1932-1989"
+		},
+		"RUIZ DIAZ, Juan Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"RUIZ, Emanuel Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"RUIZ, Raúl Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"SAAVEDRA, Roberto Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"SABIR, Cristian Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"SACCONE, Mario Osvaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"SAFFORES, Joaquín Damián": {
+			"como": "no está en 1932-1989"
+		},
+		"SAIZ, Miguel Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"SALDAÑA, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"SALDAÑO, Pablo Jesús": {
+			"como": "no está en 1932-1989"
+		},
+		"SALINAS, Miguel Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"SALOMON, Cristian Gonzalo": {
+			"como": "no está en 1932-1989"
+		},
+		"SALOMON, Oscar Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"SALVATIERRA, Fabián René": {
+			"como": "no está en 1932-1989"
+		},
+		"SAMSO, Marcos Guillermo": {
+			"como": "no está en 1932-1989"
+		},
+		"SAN ESTEBAN, Jorge Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"SANABRIA, Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, Claudio Estanislao": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, Héctor Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, José Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, Mario Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, Sergio Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"SANCHEZ, Víctor Hugo": {
+			"como": "no está en 1932-1989"
+		},
+		"SANDOVAL, Gustavo David": {
+			"como": "no está en 1932-1989"
+		},
+		"SANDOVAL, Juan Aparicio": {
+			"como": "no está en 1932-1989"
+		},
+		"SANGUINETTI, Guillermo Oscar": {
+			"como": "no está en 1932-1989"
+		},
+		"SANGUINETTI, Javier Esteban": {
+			"como": "no está en 1932-1989"
+		},
+		"SANSONE, Carlos Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"SANTA CRUZ, Fabián Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"SANTA CRUZ, Mario Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"SANTILLAN, Luis Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"SANTIN, Ariel Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"SANTONI, Marcelo Arnaldo": {
+			"como": "no está en 1932-1989"
+		},
+		"SARABIA, Pedro Alcides": {
+			"como": "no está en 1932-1989"
+		},
+		"SARALEGUI, Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"SARAVIA, Carlos Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"SARAVIA, Enrique Angel": {
+			"como": "no está en 1932-1989"
+		},
+		"SARIC, Mirko": {
+			"como": "no está en 1932-1989"
+		},
+		"SARTORI, Nicolás": {
+			"como": "no está en 1932-1989"
+		},
+		"SAUCEDO, Juan Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"SAUCEDO, Sergio Antonio": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1980,
+					"ultima": 1980
+				}
+			]
+		},
+		"SAVA, Facundo": {
+			"como": "no está en 1932-1989"
+		},
+		"SCALISI, Diego Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"SCALONI, Lionel Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"SCHAFFER, José Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"SCHENKER, Marcelo Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"SCHURRER, Gabriel Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"SCIACQUA, Leonardo Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"SCIME, Carlos Miguel": {
+			"como": "no está en 1932-1989"
+		},
+		"SCIUTTO, Paulo César": {
+			"como": "no está en 1932-1989"
+		},
+		"SCOLARI, Gustavo Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"SEGOVIA, Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"SEGOVIA, Diego Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"SELENZO, Leonardo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"SEQUEIRA, José Walter": {
+			"como": "no está en 1932-1989"
+		},
+		"SERFATY, Leonardo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"SERRIZUELA, Juan José": {
+			"como": "no está en 1932-1989"
+		},
+		"SESSA, Gastón Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"SICILIANO, Diego Claudio": {
+			"como": "no está en 1932-1989"
+		},
+		"SILAS, Paulo Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"SILENZI, Darío Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"SILVA, Carlos Ernesto": {
+			"como": "no está en 1932-1989"
+		},
+		"SILVANI, Walter Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"SILVERA, César Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"SIMIONATO, Alejandro Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"SIVIERO, Gustavo Lionel": {
+			"como": "no está en 1932-1989"
+		},
+		"SMALDONE, Hugo Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"SOCA, Carlos Fabier": {
+			"como": "no está en 1932-1989"
+		},
+		"SODERO, Osvaldo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"SOLANO, Mario": {
+			"como": "no está en 1932-1989"
+		},
+		"SOLARI, Hernán René": {
+			"como": "no está en 1932-1989"
+		},
+		"SOLARI, Santiago Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"SOLBES, Ricardo Luis del Valle": {
+			"como": "no está en 1932-1989"
+		},
+		"SORIA, Aldo Marín": {
+			"como": "no está en 1932-1989"
+		},
+		"SORIA, Néstor Emilio": {
+			"como": "no está en 1932-1989"
+		},
+		"SORIA, Víctor": {
+			"como": "no está en 1932-1989"
+		},
+		"SORIN, Juan Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"SOSA, Luis Alberto": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"SOSA, Luis Ernesto": {
+			"como": "en 1967-1989 solo jugó liguillas o torneos de clasificación (fuera de las tandas)"
+		},
+		"SOSA, Roberto Carlos": {
+			"como": "no está en 1932-1989"
+		},
+		"SOTO, José Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"SOZZANI, Marcelo Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"SPALLINA, Gustavo Juan": {
+			"como": "no está en 1932-1989"
+		},
+		"SPERANDIO, Hernán Cristian": {
+			"como": "no está en 1932-1989"
+		},
+		"SPONTON, Waldo Fabricio Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"SQUADRONE, Leonardo Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"STAROPOLIS, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"STRANGES, Jorge Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"STREMIZ, Daniel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"STRUWAY, Estanislao": {
+			"como": "no está en 1932-1989"
+		},
+		"SUPICHATTI, Sergio Darío": {
+			"como": "no está en 1932-1989"
+		},
+		"TAGLIANI, Nicolás Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"TALARICO, Pablo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"TARABINI, Federico Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"TARICCO, Mauricio Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"TCHAMI, Alphonse Marie": {
+			"como": "no está en 1932-1989"
+		},
+		"TEJERA, Marcos Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"TEMPORINI, Leandro Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"TERES, Damián Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"TESTA, Leandro Guido": {
+			"como": "no está en 1932-1989"
+		},
+		"TESTA, Norberto": {
+			"como": "no está en 1932-1989"
+		},
+		"TILICO (Luis Saldivia Hitler)": {
+			"como": "no está en 1932-1989"
+		},
+		"TOLEDO, Gustavo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"TOLEDO, Víctor Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"TONELOTTO, Luis Francisco": {
+			"como": "no está en 1932-1989"
+		},
+		"TOPACIO, Gustavo Rubén": {
+			"como": "no está en 1932-1989"
+		},
+		"TORRES, Carlos Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"TORRES, Cristian Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"TORRES, César Leonardo": {
+			"como": "no está en 1932-1989"
+		},
+		"TORRES, Félix Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"TOSELLO, Danilo": {
+			"como": "no está en 1932-1989"
+		},
+		"TRAPASSO, Marcelo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"TRAVERSO, Cristian Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"TRELLEZ, John Jairo": {
+			"como": "no está en 1932-1989"
+		},
+		"TREZEGUET, David Sergio": {
+			"como": "no está en 1932-1989"
+		},
+		"TRIMARCHI, Marcelo Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"TROBBIANI, Pablo Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"TROTTA, Diego": {
+			"como": "no está en 1932-1989"
+		},
+		"TRULLET, Lautaro Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"TURCHI, Juan Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"TURDO, Alfredo Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"TUZZIO, Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"UBEDA, Claudio Fernando": {
+			"como": "no está en 1932-1989"
+		},
+		"UCERO, Fabián Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"UMPIERREZ, Sergio Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"URANGA, Ignacio Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"USURIAGA, Albeiro": {
+			"como": "no está en 1932-1989"
+		},
+		"VALDEZ, Raúl Ricardo": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1983,
+					"ultima": 1983
+				}
+			]
+		},
+		"VALENTI, Ariel Antonio": {
+			"como": "no está en 1932-1989"
+		},
+		"VALES, Gastón Andrés": {
+			"como": "no está en 1932-1989"
+		},
+		"VANZINI, Marco Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"VARELA, Walter": {
+			"como": "no está en 1932-1989"
+		},
+		"VARGAS, Alberto Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"VARGAS, Carlos Nelson": {
+			"como": "no está en 1932-1989"
+		},
+		"VARGAS, Miguel Angel": {
+			"como": "homónimo de uno de 1932-1989 (10 años o más sin jugar, o el nacimiento no cuadra)",
+			"homonimos": [
+				{
+					"tanda": 3,
+					"homonimo": null,
+					"primera": 1965,
+					"ultima": 1974
+				}
+			]
+		},
+		"VARISCO, Héctor Iván": {
+			"como": "no está en 1932-1989"
+		},
+		"VARISCO, Iván Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"VAZQUEZ, Diego Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"VAZQUEZ, Jorge Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"VELAZQUEZ, César Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"VENIER, César Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"VENTOSO, Sandro Omar": {
+			"como": "no está en 1932-1989"
+		},
+		"VERA, Freddy Osmar": {
+			"como": "no está en 1932-1989"
+		},
+		"VERA, Oscar Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"VERGEL, Javier Agustín": {
+			"como": "no está en 1932-1989"
+		},
+		"VERON, Fernando David": {
+			"como": "no está en 1932-1989"
+		},
+		"VERON, Walter Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"VESPA, Liber Ernesto": {
+			"como": "no está en 1932-1989"
+		},
+		"VIANO, Luis Alberto": {
+			"como": "no está en 1932-1989"
+		},
+		"VIDAL, Claudio Marcelo": {
+			"como": "no está en 1932-1989"
+		},
+		"VIDAL, Daniel Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"VIERA, Ricardo": {
+			"como": "no está en 1932-1989"
+		},
+		"VIGNOLO, Mariano Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"VILALLONGA, Diego Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"VILARIÑO, Rodrigo Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"VILLAGARCIA, Jorge Daniel": {
+			"como": "no está en 1932-1989"
+		},
+		"VILLAGRAN, Gilmar Gilberto": {
+			"como": "no está en 1932-1989"
+		},
+		"VILLALBA, Facundo Luis": {
+			"como": "no está en 1932-1989"
+		},
+		"VILLARREAL, Claudio Martín": {
+			"como": "no está en 1932-1989"
+		},
+		"VILLOLDO, Sebastián": {
+			"como": "no está en 1932-1989"
+		},
+		"VIQUEIRA, Walter Adrián": {
+			"como": "no está en 1932-1989"
+		},
+		"VITALI, Martín Ariel": {
+			"como": "no está en 1932-1989"
+		},
+		"VIVAS, Nelson David": {
+			"como": "no está en 1932-1989"
+		},
+		"VOJVODA, Juan Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"VUJACICH, Leonardo Emiliano": {
+			"como": "no está en 1932-1989"
+		},
+		"WERRO, Julio Alejandro": {
+			"como": "no está en 1932-1989"
+		},
+		"WILLIAMS, Leonardo Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"YAÑEZ, Damián Gustavo": {
+			"como": "no está en 1932-1989"
+		},
+		"YEGROS, Julio César": {
+			"como": "no está en 1932-1989"
+		},
+		"YLLANA, Andrés Roberto": {
+			"como": "no está en 1932-1989"
+		},
+		"ZABALA, César Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"ZAIDELIS, Luciano Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"ZAMORA, René Eduardo": {
+			"como": "no está en 1932-1989"
+		},
+		"ZANETTI, Javier Adelmar": {
+			"como": "no está en 1932-1989"
+		},
+		"ZAPATA, Ariel Hernán": {
+			"como": "no está en 1932-1989"
+		},
+		"ZAPELLA, Carlos Alcides": {
+			"como": "no está en 1932-1989"
+		},
+		"ZARAGOZA, Carlos Marcelino": {
+			"como": "no está en 1932-1989"
+		},
+		"ZARATE, Favio Héctor": {
+			"como": "no está en 1932-1989"
+		},
+		"ZAVAGNO, Luciano Germán": {
+			"como": "no está en 1932-1989"
+		},
+		"ZEBALLOS, Diego Gabriel": {
+			"como": "no está en 1932-1989"
+		},
+		"ZEGARRA, Pablo": {
+			"como": "no está en 1932-1989"
+		},
+		"ZELAYA, José Alfredo": {
+			"como": "no está en 1932-1989"
+		},
+		"ZEN BONACORSI, Adrián Federico": {
+			"como": "no está en 1932-1989"
+		},
+		"ZEOLI, Adolfo Javier": {
+			"como": "no está en 1932-1989"
+		},
+		"ZERMATTEN, Cristian Gastón": {
+			"como": "no está en 1932-1989"
+		},
+		"ZERMATTEN, Walter Fabián": {
+			"como": "no está en 1932-1989"
+		},
+		"ZINHO, Acebal Pericles": {
+			"como": "no está en 1932-1989"
+		},
+		"ÑAMANDU ARIAS, Marcelino": {
+			"como": "no está en 1932-1989"
+		}
+	},
+	"enPausa": {
+		"CRUZ, Julio Ricardo": {
+			"nombre": "Julio Cruz",
+			"nacimiento": 1975,
+			"pid": 811
+		},
+		"DA SILVA, Rubén Fernando": {
+			"nombre": "Rubén Da Silva",
+			"nacimiento": 1969,
+			"pid": 2086
+		},
+		"DESABATO, Leandro": {
+			"nombre": "Leandro Desábato",
+			"nacimiento": 1979,
+			"pid": 2140
+		},
+		"IBARRA, Hugo Benjamín": {
+			"nombre": "Hugo Ibarra",
+			"nacimiento": 1975,
+			"pid": 2139
+		},
+		"PALERMO, Martín": {
+			"nombre": "Martín Palermo",
+			"nacimiento": 1974,
+			"pid": 2127
+		},
+		"RIQUELME, Juan Román": {
+			"nombre": "Juan Román Riquelme",
+			"nacimiento": 1982,
+			"pid": 2131
+		},
+		"SALAS, José Marcelo": {
+			"nombre": "Marcelo Salas",
+			"nacimiento": 1975,
+			"pid": 2125
+		},
+		"SAMUEL, Walter Adrián": {
+			"nombre": "Walter Samuel",
+			"nacimiento": 1978,
+			"pid": 2128
+		},
+		"SCHIAVI, Rolando Carlos": {
+			"nombre": "Rolando Schiavi",
+			"nacimiento": 1973,
+			"pid": 2135
+		},
+		"VERON, Juan Sebastián": {
+			"nombre": "Juan Sebastián Verón",
+			"nacimiento": 1975,
+			"pid": 2088
+		}
+	},
+	"sinPartidos": [
+		"BENEDETICH, Néstor Fabián",
+		"DEL OLMO, Rubén Aníbal",
+		"IBAÑEZ, Oscar",
+		"MENDEZ, Enrique Waldemar",
+		"VIVALDO, Jorge Antonio"
+	]
+}

@@ -4592,7 +4592,7 @@
 					"como": "contra los de su línea ese año",
 					"min": 1170,
 					"golesForma": 0,
-					"suavizado": 76.0,
+					"suavizado": 76.2,
 					"carrera": 2.0,
 					"ovr": 78
 				},
@@ -4606,7 +4606,7 @@
 					"como": "contra los de su línea ese año",
 					"min": 3060,
 					"golesForma": 0,
-					"suavizado": 78.1,
+					"suavizado": 77.9,
 					"carrera": 2.0,
 					"ovr": 80
 				},
@@ -4620,9 +4620,39 @@
 					"como": "contra los de su línea ese año",
 					"min": 2160,
 					"golesForma": 0,
-					"suavizado": 74.8,
+					"suavizado": 74.0,
 					"carrera": 2.0,
-					"ovr": 77
+					"ovr": 76
+				},
+				{
+					"temporada": 1990,
+					"pj": 24,
+					"base": 60.5,
+					"como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
+					"min": 2160,
+					"golesForma": 0,
+					"analisis": 8.6,
+					"jerarquia": 0,
+					"calculado": 69.1,
+					"posEG": "C",
+					"suavizado": 69.8,
+					"carrera": 2.0,
+					"ovr": 72
+				},
+				{
+					"temporada": 1991,
+					"pj": 19,
+					"base": 56.8,
+					"como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
+					"min": 1645,
+					"golesForma": 0,
+					"analisis": 8.6,
+					"jerarquia": 0,
+					"calculado": 65.4,
+					"posEG": "C",
+					"suavizado": 66.0,
+					"carrera": 2.0,
+					"ovr": 68
 				}
 			],
 			"carrera": [
@@ -4796,10 +4826,31 @@
 					"titular": 24,
 					"entro": 0,
 					"goles": 0
+				},
+				{
+					"temporada": 1990,
+					"club": "VEL",
+					"clubAnuario": "Vélez Sarsfield",
+					"pj": 24,
+					"titular": 24,
+					"entro": 0,
+					"goles": 0,
+					"elGrafico": true
+				},
+				{
+					"temporada": 1991,
+					"club": "VEL",
+					"clubAnuario": "Vélez Sarsfield",
+					"pj": 19,
+					"titular": 18,
+					"entro": 1,
+					"goles": 0,
+					"elGrafico": true
 				}
 			],
-			"retiro": 1990,
-			"pid": 2063
+			"retiro": 1991,
+			"pid": 2063,
+			"retiroBase": 1990
 		}
 	]
 }

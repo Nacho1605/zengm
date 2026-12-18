@@ -74,14 +74,24 @@ for (const [s, xs] of Object.entries(AMANO.temporadas) as [string, any[]][]) {
 }
 
 // Puestos por temporada
+// (desde la v3.8.0, las de El Gráfico llevan el suyo en la tanda, "posEG"; los
+// de la tanda 6, "soloElGrafico", no están en el archivo de puestos)
 for (const e of tandas) {
+	if (e.soloElGrafico) {
+		for (const t of e.temporadas) {
+			if (!t.posEG) {
+				errores.push(`Puestos por temporada: ${nombreTanda(e)} ${t.temporada}: sin el puesto de El Gráfico`);
+			}
+		}
+		continue;
+	}
 	const pt = PPT[`${e.anuario}|${e.nacimiento}`];
 	if (!pt) {
 		errores.push(`Puestos por temporada: falta ${e.anuario}|${e.nacimiento} (${nombreTanda(e)}): correr puestos-temporada.py`);
 		continue;
 	}
 	for (const t of e.temporadas) {
-		if (!pt.temporadas[t.temporada]) {
+		if (!pt.temporadas[t.temporada] && !t.posEG) {
 			errores.push(`Puestos por temporada: falta ${nombreTanda(e)} ${t.temporada}: correr puestos-temporada.py`);
 		}
 	}

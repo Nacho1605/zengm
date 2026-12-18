@@ -1,5 +1,5 @@
 {
-	"_nota": "Temporadas y ajustes de los históricos que pidió el usuario (desde la v3.5.18, su lista de la página de retirados del 07/12/2026, guardada tal cual en retirados/listas/2026-12-07.txt). Por el nombre del anuario y el nacimiento de la tanda (como puestos-por-temporada.json). Lo aplica tools/argentina/historicos.ts (con tools/argentina/historicos-usuario.ts). 'temporadas': filas de carrera que no están en los anuarios (la temporada es el año en que termina: 1989/90 → 1990), con su OVR estimado por Claude ('ovr'; las de 0 partidos, el promedio de las temporadas de al lado, para que no quede un hueco). Solo la liga (las copas no cuentan). No entran en lo normal de cada puesto y época de los demás (goles efectivos y asistencias): sus asistencias son las de su carrera en los anuarios. 'retiro': el año del retiro. 'ovr': el OVR de una temporada de los anuarios, puesto a mano (manda sobre la tanda; después los premios todavía pueden empujarlo). 'asistencias': piso para sus asistencias estimadas de 1967-1989: en cada temporada, al menos las de su temporada de referencia por partido, en proporción a su OVR de ese año. 'tope' (desde el 10/12/2026): el OVR más alto de cualquier temporada, después de los premios y la jerarquía.",
+	"_nota": "Temporadas y ajustes de los históricos que pidió el usuario (desde la v3.5.18, su lista de la página de retirados del 07/12/2026, guardada tal cual en retirados/listas/2026-12-07.txt). Por el nombre del anuario y el nacimiento de la tanda (como puestos-por-temporada.json). Lo aplica tools/argentina/historicos.ts (con tools/argentina/historicos-usuario.ts). 'temporadas': filas de carrera que no están en los anuarios (la temporada es el año en que termina: 1989/90 → 1990), con su OVR estimado por Claude ('ovr'; las de 0 partidos, el promedio de las temporadas de al lado, para que no quede un hueco). Solo la liga (las copas no cuentan). No entran en lo normal de cada puesto y época de los demás (goles efectivos y asistencias): sus asistencias son las de su carrera en los anuarios. 'retiro': el año del retiro. 'ovr': el OVR de una temporada de los anuarios, puesto a mano (manda sobre la tanda; después los premios todavía pueden empujarlo). 'asistencias': piso para sus asistencias estimadas de 1967-1989: en cada temporada, al menos las de su temporada de referencia por partido, en proporción a su OVR de ese año. 'tope' (desde el 10/12/2026): el OVR más alto de cualquier temporada, después de los premios y la jerarquía. 'reemplazadasPorElGrafico' (desde la v3.8.0, 18/12/2026): temporadas que el usuario había dado y que ahora traen los anuarios de El Gráfico de 1989-90 a 1996-97 (sin 1991-92); manda el anuario y estas quedan guardadas tal cual, sin usarse (Alfaro Moreno 1993: el anuario la pone en 1993/94, la duda que tenía la nota).",
 	"jugadores": {
 		"CARRIZO, Amadeo Raúl|1925": {
 			"nombre": "Amadeo Carrizo",
@@ -28,11 +28,16 @@
 			"nombre": "Carlos Alfaro Moreno",
 			"retiro": 2002,
 			"temporadas": [
-				{ "temporada": 1990, "club": "IND", "pj": 34, "titular": 34, "goles": 13, "ovr": 73, "nota": "1989/90. El usuario: en Independiente (1988-1991), 38 goles en 100 partidos: 14 en 1988/89 (ya en los anuarios, con 33 partidos), 13 en 1989/90 y 8 + 3 en 1990/91. Los 67 partidos que quedan, repartidos por mitades; titular en todos, como en 1988/89 (estimado)" },
-				{ "temporada": 1991, "club": "IND", "pj": 33, "titular": 33, "goles": 11, "ovr": 71, "nota": "1990/91: Apertura 1990 (8 goles) y Clausura 1991 (3)" },
-				{ "temporada": 1993, "club": "IND", "pj": 20, "titular": 16, "goles": 6, "ovr": 67, "nota": "el usuario: 'En 1993 volvió a Independiente anotando 6 goles en 20 partidos' (va en 1993, el año que dio; duda: puede ser el Apertura 1993, que sería 1994); titularidades estimadas" },
 				{ "temporada": 2000, "club": "FCO", "pj": 15, "titular": 10, "goles": 1, "ovr": 56, "nota": "1999/2000; titularidades estimadas. Lo demás de su carrera, afuera; se retira en Ecuador en 2002" }
-			]
+			],
+			"reemplazadasPorElGrafico": {
+				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse",
+				"temporadas": [
+					{ "temporada": 1990, "club": "IND", "pj": 34, "titular": 34, "goles": 13, "ovr": 73, "nota": "1989/90. El usuario: en Independiente (1988-1991), 38 goles en 100 partidos: 14 en 1988/89 (ya en los anuarios, con 33 partidos), 13 en 1989/90 y 8 + 3 en 1990/91. Los 67 partidos que quedan, repartidos por mitades; titular en todos, como en 1988/89 (estimado)" },
+					{ "temporada": 1991, "club": "IND", "pj": 33, "titular": 33, "goles": 11, "ovr": 71, "nota": "1990/91: Apertura 1990 (8 goles) y Clausura 1991 (3)" },
+					{ "temporada": 1993, "club": "IND", "pj": 20, "titular": 16, "goles": 6, "ovr": 67, "nota": "el usuario: 'En 1993 volvió a Independiente anotando 6 goles en 20 partidos' (va en 1993, el año que dio; duda: puede ser el Apertura 1993, que sería 1994); titularidades estimadas" }
+				]
+			}
 		},
 		"BURRUCHAGA, Jorge Luis|1963": {
 			"nombre": "Jorge Burruchaga",
@@ -40,20 +45,30 @@
 				"1985": { "ovr": 68, "nota": "el usuario: 'Sus estadísticas de 1985 se completan (además de los 3 goles en 10 partidos) con 10 goles en 43 partidos en la Liga Francesa en la temporada 1985-86'. Con 10 partidos la tanda le daba 58; con el año completo, entre su 1983 (72) y su 1984 (66), subiendo (Nantes y el Mundial 86)" }
 			},
 			"temporadas": [
-				{ "temporada": 1995, "club": "IND", "pj": 11, "titular": 9, "goles": 1, "ovr": 62, "nota": "Clausura 1995, la vuelta después de la suspensión (1993-1995); titularidades estimadas" },
-				{ "temporada": 1996, "club": "IND", "pj": 27, "titular": 27, "goles": 6, "ovr": 65, "nota": "1995/96" },
-				{ "temporada": 1997, "club": "IND", "pj": 31, "titular": 31, "goles": 9, "ovr": 66, "nota": "1996/97: casi lo mismo que su 1984 (29 partidos, 10 goles; 66), a los 35" },
 				{ "temporada": 1998, "club": "IND", "pj": 20, "titular": 16, "goles": 3, "ovr": 62, "nota": "1997/98, su última; titularidades estimadas" }
-			]
+			],
+			"reemplazadasPorElGrafico": {
+				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse",
+				"temporadas": [
+					{ "temporada": 1995, "club": "IND", "pj": 11, "titular": 9, "goles": 1, "ovr": 62, "nota": "Clausura 1995, la vuelta después de la suspensión (1993-1995); titularidades estimadas" },
+					{ "temporada": 1996, "club": "IND", "pj": 27, "titular": 27, "goles": 6, "ovr": 65, "nota": "1995/96" },
+					{ "temporada": 1997, "club": "IND", "pj": 31, "titular": 31, "goles": 9, "ovr": 66, "nota": "1996/97: casi lo mismo que su 1984 (29 partidos, 10 goles; 66), a los 35" }
+				]
+			}
 		},
 		"PAZ, Rubén Walter|1960": {
 			"nombre": "Rubén Paz",
 			"retiro": 2000,
 			"temporadas": [
-				{ "temporada": 1991, "club": "RAC", "pj": 27, "titular": 25, "goles": 6, "ovr": 66, "nota": "1990/91 (más 6 partidos y 1 gol de copas, que no cuentan); casi lo mismo que su 1988/89 (27 partidos, 7 goles; 67); titularidades estimadas con las de 1988 y 1989" },
-				{ "temporada": 1992, "club": "RAC", "pj": 32, "titular": 30, "goles": 5, "ovr": 65, "nota": "1991/92 (más 4 partidos y 1 gol de copas)" },
-				{ "temporada": 1993, "club": "RAC", "pj": 15, "titular": 12, "goles": 1, "ovr": 61, "nota": "1992/93 (más 6 partidos de copas). El usuario: 'Se retira en 2000 pero no vuelve al fútbol argentino post RAC'" }
-			]
+				{ "temporada": 1992, "club": "RAC", "pj": 32, "titular": 30, "goles": 5, "ovr": 65, "nota": "1991/92 (más 4 partidos y 1 gol de copas)" }
+			],
+			"reemplazadasPorElGrafico": {
+				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse",
+				"temporadas": [
+					{ "temporada": 1991, "club": "RAC", "pj": 27, "titular": 25, "goles": 6, "ovr": 66, "nota": "1990/91 (más 6 partidos y 1 gol de copas, que no cuentan); casi lo mismo que su 1988/89 (27 partidos, 7 goles; 67); titularidades estimadas con las de 1988 y 1989" },
+					{ "temporada": 1993, "club": "RAC", "pj": 15, "titular": 12, "goles": 1, "ovr": 61, "nota": "1992/93 (más 6 partidos de copas). El usuario: 'Se retira en 2000 pero no vuelve al fútbol argentino post RAC'" }
+				]
+			}
 		},
 		"PERFUMO, Roberto Alfredo|1942": {
 			"nombre": "Roberto Perfumo",
