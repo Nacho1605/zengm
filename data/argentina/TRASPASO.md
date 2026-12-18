@@ -1358,6 +1358,15 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**18/12/2026 (sigue): 1991-92, fechas 7 y 8 del Apertura 1991.** Quinta
+tanda de capturas: las dos fechas enteras, el equipo de la 7ª y el ranking
+después de la 7ª (coincide en los 26). Grafías de la revista corregidas con
+"#" (Saldaño, Guendulaian, Yansón, Albarenga, Sivisky, Hugo Romero Guerra,
+Comisso, Neto) y dos marcas que no son de jugadores en cancha (Bielsa y
+Néstor José Merlo, suplente de Estudiantes: van al detalle). Control: 80
+partidos, 0 problemas. `eg-1992.py` ya tarda unos 2 minutos (la unión con
+las tandas). Sin cruza ni armado.
+
 **18/12/2026 (sigue): 1991-92, fechas 1 y 5 completas y fecha 6 del
 Apertura 1991.** Cuarta tanda de capturas: Platense-Independiente (fecha 1,
 jugado el 3-10), los 4 partidos que faltaban de la 5ª, la 6ª entera, su

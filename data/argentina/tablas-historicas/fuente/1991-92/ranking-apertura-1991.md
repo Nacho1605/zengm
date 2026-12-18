@@ -80,3 +80,22 @@ se mezclan por apellido. Quedan dos de la revista: Pumpido 6,67 (lo
 transcripto da 6,50: 7 en la fecha 6, bien leído) y Gancedo 6,33 (lo
 transcripto da 6,50; ya después de la 4ª la revista daba 6,50 contra 6,75;
 el 5 de la fecha 1, releído, está bien).
+
+## Después de la 7ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,50 (6) | ISLAS (Independ.) 6,50 (6) | DOCABO (Vélez) 6,43 (7) |
+| Defensor | CRAVIOTTO (Independ.) 6,00 (7) | PEREYRA (Talleres) 5,86 (7) | SANGUINETTI (Gimnasia) 5,86 (7) |
+| Defensor | GAMBOA (Newell's) 6,50 (6) | RIVAROLA (Talleres) 6,43 (7) | HIGUAIN (River) 6,33 (6) |
+| Defensor | VAZQUEZ (Ferro) 6,67 (6) | RUGGERI (Vélez) 6,14 (7) | COLOCCINI (Talleres) 6,00 (5) |
+| Defensor | UBEDA (R. Central) 6,14 (7) | MAC ALLISTER (Arg.) 6,14 (7) | GORDILLO (River) 6,00 (7) |
+| Volante | RIVADERO (Talleres) 6,14 (7) | MOLINA (Ferro) 5,86 (7) | BIANCO (Gimnasia) 5,71 (7) |
+| Volante | GIUNTA (Boca) 6,67 (6) | LUDUEÑA (Talleres) 6,50 (4) | ANDRADE (R. Central) 6,40 (5) |
+| Volante | CABAÑAS (Boca) 6,50 (4) | ODRIOZOLA (Gimnasia) 6,43 (7) | BORRELLI (River) 6,29 (7) |
+| Volante | R. CASTILLO (Central) 7,25 (4) | BERTI (River) 6,25 (4) | CAPRIA (Estudiantes) 6,00 (7) |
+| Delantero | J. C. RUIZ DIAZ (Talleres) 6,43 (7) | MANNARINO (Gimnasia) 6,29 (7) | FLORES (Vélez) 6,25 (4) |
+| Delantero | KENIG (Español) 6,20 (5) | R. A. DIAZ (River) 6,14 (7) | BEVILACQUA (Talleres) 6,00 (6) |
+
+Control contra lo transcripto (después de la 7ª): los 26 iguales (los dos
+Díaz de River se mezclan por apellido).
