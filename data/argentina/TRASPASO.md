@@ -1,8 +1,8 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 17/12/2026. Última versión: **v3.7.4.1**
-(`data/argentina/BBGM_Argentina_2026_v.3.7.4.1_futbol.json`, sha256
-`fd6e336e24cc05cacb160ae5b17afcbcf757e2e79f7e18d7f994cad3e8432671`; las anteriores, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
+Estado al 18/12/2026. Última versión: **v3.7.4.2**
+(`data/argentina/BBGM_Argentina_2026_v.3.7.4.2_futbol.json`, sha256
+`0462571e6533f47cb68be90606b62ae4f84922f962d16097f01132f76e1ef912`; las anteriores, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
 Lo último: la bitácora (§9), de arriba hacia abajo desde el 02/12.
 La v3.6.10 trae el borrador v.3.6.9.1 (jerarquías en cero y análisis del OVR
@@ -94,6 +94,8 @@ la v3.7.4, las Estrellas por capitanes, las divisiones de 1967-2025 y 32
 partidos desde 2026; la v3.7.4.1, la decisión del usuario sobre la revisión
 combinada de los premios de 1931-1989 (63 premios y 128 lugares de los
 equipos ideales, con 2 del mismo club como mucho; bitácora del 17/12).
+La v3.7.4.2 (18/12), los escudos por época de Boca y River, con escudo
+oficial y escudo chico (bitácora del 18/12).
 
 - **Planteles:** los 30 equipos con plantel 2026, Rendimiento, comentario y
   fotos (870 de 870).
@@ -1389,6 +1391,37 @@ igual). El informe de solo fórmulas (`formulas-por-anio-2026-12-17.md`)
 ahora va por premio y con la regla nueva del SUB. Pendiente: qué aplica. Si
 cambian ganadores, rehacer los lugares 2 a 5 (`premios-revision2.py` →
 `lugares-revision2.json`).
+
+**18/12/2026: v3.7.4.2, escudos de Boca y River (oficial y chico).** El
+usuario mandó dos cronologías de escudos de un foro (Boca y River, con muchos
+períodos que se pisan; transcriptas en `escudos/cronologias/BOC-2026-12-17.txt`
+y `RIV-2026-12-17.txt`) y preguntó si las revisaba. Propuesta de Claude,
+aceptada: los de antes de 1931 no se usan; el escudo oficial es la línea
+larga del club, sin huecos ni choques, y las variantes de cada época van como
+escudo chico (`imgURLSmall`); en un año compartido se queda el anterior y el
+nuevo arranca al año siguiente (salvo Boca 2025, que va con el nuevo). Boca:
+oficial 1931-1932, 1933-1996 (reemplaza los tres que había: 1933-1955,
+1956-1969 y 1970-1996, decisión del usuario), 1997-2024 y 2025 en adelante
+(también el escudo de hoy); chico en 1958 (el mismo link que 1931-1932), 1963,
+1978, 1981-1982, 1993-1996 (en la imagen lo leí 1983-1996: el usuario puso
+1993-1996), 1999-2000, 2001-2004, 2005, 2006, 2007-2008, 2009-2010 y
+2021-2022. River: oficial 1931-1933, 1934-1937, 1938-1941, 1942-1950,
+1951-1966, 1967-1984, 1985-1992, 1993, 1994-1998, 1999-2006, 2007-2022 y
+2023 en adelante (escudo de hoy); chico en 1931, 1932, 1933, 1934, 1935, 1936,
+1937-1938, 1942-1943 y 1984-1989; sin el monograma 2026-2027 (el usuario:
+"Sin monograma"). Las listas del usuario tal cual, en
+`escudos/listas-tal-cual/2026-12-17-BOC.txt` y `2026-12-18-RIV.txt`; pasadas
+al formato de `escudos-lista.ts` (el oficial partido en los años de cada
+chico: "ABR DESDE-HASTA: link | chico: link"), en `escudos/listas/
+2026-12-17-BOC.txt` (22 períodos) y `2026-12-18-RIV.txt` (21); reemplazan
+todo lo que tenían los dos clubes. Los links son de postimg (la regla del
+14/12 dice Imgur, Wikimedia o Transfermarkt; el usuario los mandó así: se le
+avisó). Comprobado: validación 0 errores; auditoría, el mismo resumen que la
+v3.7.4.1; control de la lista de retirados del 17/12-2, 0 sin aplicar;
+contra la v3.7.4.1, los jugadores idénticos y solo cambian `imgURL` e
+`imgURLSmall` de Boca (el club y 96 temporadas) y River (el club y 95: falta
+2012, en la B). Fichas: 194 premiados, los mismos 4 sin foto ni dorsal. Sale
+la v3.7.3.10.
 
 **17/12/2026 (sigue): v3.7.4.1, la decisión de premios.** El usuario: "Armá
 la v3.7.4.1 ahora y después vemos lo de las fotos. Hacemos una pausa por

@@ -234,74 +234,170 @@
 	{
 		"abr": "RIV",
 		"desde": 1931,
+		"hasta": 1931,
+		"link": "https://i.postimg.cc/pygG67W7/River-Plate-%281928-1930%29.png",
+		"chico": "https://i.postimg.cc/yWJpnBKK/River-Plate-%281930-31%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1932,
+		"hasta": 1932,
+		"link": "https://i.postimg.cc/pygG67W7/River-Plate-%281928-1930%29.png",
+		"chico": "https://i.postimg.cc/XXTHzhNM/River-Plate-%281931-32%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1933,
+		"hasta": 1933,
+		"link": "https://i.postimg.cc/pygG67W7/River-Plate-%281928-1930%29.png",
+		"chico": "https://i.postimg.cc/BtdYVySr/River-Plate-%281932-33%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1934,
+		"hasta": 1934,
+		"link": "https://i.postimg.cc/RqjsD8C0/River-Plate-%281932-1937%29.png",
+		"chico": "https://i.postimg.cc/dDzHxXQv/River-Plate-%281933-34%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1935,
+		"hasta": 1935,
+		"link": "https://i.postimg.cc/RqjsD8C0/River-Plate-%281932-1937%29.png",
+		"chico": "https://i.postimg.cc/HjfZhKWk/River-Plate-%281934-35%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1936,
+		"hasta": 1936,
+		"link": "https://i.postimg.cc/RqjsD8C0/River-Plate-%281932-1937%29.png",
+		"chico": "https://i.postimg.cc/vDpqNj8T/River-Plate-%281935-36%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1937,
+		"hasta": 1937,
+		"link": "https://i.postimg.cc/RqjsD8C0/River-Plate-%281932-1937%29.png",
+		"chico": "https://i.postimg.cc/Z017MgYC/River-Plate-%281936-1938%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1938,
 		"hasta": 1938,
-		"link": "https://i.imgur.com/2HhzDUd.png",
-		"chico": "https://i.imgur.com/pbndHj5.png",
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/23PcKJjL/River-Plate-%281938-1941%29.png",
+		"chico": "https://i.postimg.cc/Z017MgYC/River-Plate-%281936-1938%29.png",
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
 		"desde": 1939,
-		"hasta": 1940,
-		"link": "https://i.imgur.com/2HhzDUd.png",
+		"hasta": 1941,
+		"link": "https://i.postimg.cc/23PcKJjL/River-Plate-%281938-1941%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
-		"desde": 1941,
-		"hasta": 1949,
-		"link": "https://i.imgur.com/5UAWn2y.png",
-		"chico": null,
-		"lista": "2026-12-10-3"
+		"desde": 1942,
+		"hasta": 1943,
+		"link": "https://i.postimg.cc/s1t6N8fM/River-Plate-%281941-1950%29.png",
+		"chico": "https://i.postimg.cc/HjfZhKW7/River-Plate-%281942-43%29.png",
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
-		"desde": 1950,
-		"hasta": 1969,
-		"link": "https://i.imgur.com/6ZrgDZc.png",
+		"desde": 1944,
+		"hasta": 1950,
+		"link": "https://i.postimg.cc/s1t6N8fM/River-Plate-%281941-1950%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
-		"desde": 1970,
+		"desde": 1951,
+		"hasta": 1966,
+		"link": "https://i.postimg.cc/V53GVTsC/River-Plate-%281950-1966%29.png",
+		"chico": null,
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1967,
+		"hasta": 1983,
+		"link": "https://i.postimg.cc/MvVP2DXv/River-Plate-%281966-1984%29.png",
+		"chico": null,
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1984,
 		"hasta": 1984,
-		"link": "https://i.imgur.com/ndxGdAp.png",
-		"chico": null,
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/MvVP2DXv/River-Plate-%281966-1984%29.png",
+		"chico": "https://i.postimg.cc/YhYnK3jC/River-Plate-%281984-1989%29.png",
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
 		"desde": 1985,
+		"hasta": 1989,
+		"link": "https://i.postimg.cc/GHG7wQ94/River-Plate-%281984-1992%29.png",
+		"chico": "https://i.postimg.cc/YhYnK3jC/River-Plate-%281984-1989%29.png",
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1990,
 		"hasta": 1992,
-		"link": "https://i.imgur.com/Y2nfzvj.png",
+		"link": "https://i.postimg.cc/GHG7wQ94/River-Plate-%281984-1992%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
 		"desde": 1993,
-		"hasta": 1998,
-		"link": "https://i.imgur.com/KqkAscg.png",
+		"hasta": 1993,
+		"link": "https://i.postimg.cc/gn8SFDrX/River-Plate-%281992-93%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 1994,
+		"hasta": 1998,
+		"link": "https://i.postimg.cc/nCBRbkM9/River-Plate-%281993-1998%29.png",
+		"chico": null,
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
 		"desde": 1999,
 		"hasta": 2006,
-		"link": "https://i.imgur.com/wVETixE.png",
+		"link": "https://i.postimg.cc/QH14GbVT/River-Plate-%281998-2006%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "RIV",
 		"desde": 2007,
 		"hasta": 2022,
-		"link": "https://i.imgur.com/f0EDygv.png",
+		"link": "https://i.postimg.cc/xcMxDRqm/River-Plate-%282006-2022%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-18-RIV"
+	},
+	{
+		"abr": "RIV",
+		"desde": 2023,
+		"hasta": null,
+		"link": "https://i.postimg.cc/9rZ85pzT/River-Plate-%282022-%29.png",
+		"chico": null,
+		"lista": "2026-12-18-RIV"
 	},
 	{
 		"abr": "SLO",
