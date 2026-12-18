@@ -1,9 +1,9 @@
-# El Gráfico: Torneo Apertura 1991, 5ª fecha. Captura del usuario del
-# 18/12/2026 (una página: 6 de los 10 partidos), pasada tal cual (leída
-# ampliada). Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
-# La página viene cortada abajo: en VEL-HUR, BOC-CDE, FCO-MAN y BEL-RIV
-# faltan la calificación o el juez; el de ROS-EST sale del equipo de la
-# fecha (Biscay 9). Faltan los otros 4 partidos (los manda el usuario).
+# El Gráfico: Torneo Apertura 1991, 5ª fecha (28 y 29-9-1991). Capturas del
+# usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas ampliadas).
+# Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
+# Las páginas vienen cortadas abajo: en varios partidos faltan la
+# calificación o el juez; el de ROS-EST sale del equipo de la fecha
+# (Biscay 9).
 
 torneo: Apertura 1991
 fecha: 5
@@ -105,6 +105,61 @@ IND (x) Reemplazado por Gustavo Héctor Grondona (5) a los 45'.
 IND (xx) Reemplazado por Marcelo Fabián Morales (-) a los 87'.
 calificación: Discreto
 detalle: (xxx) Fren, del cuerpo técnico de Independiente, expulsado a los 86' por protestar.
+
+## GIM 1 - 0 NOB
+cancha: Gimnasia y Esgrima, La Plata | total: ₳ 245.000.000
+goles GIM: Guerra 15' (cabeza)
+GIM: Noce (6); Sanguinetti (6), Galvagni (5), Darío Hernán Ortiz (6), Dopazo (5); Pablo César Fernández (6), Bianco (5), Odriozola (7), Gerardo William Miranda (5); Mannarino (5), Guerra (6).
+GIM suplentes: Cristante, Saraiba, Piro, Barros Schelotto, Fabián Oscar Fernández.
+GIM DT: Gregorio Elso Pérez.
+NOB: Scoponi (5); Garfagnoli (5) (x), Llop (5), Gamboa (6), Fullana (5); Berizzo (5), Martino (6), Saldaña (5), Marcelo Alejandro Escudero (5) (xx); Domizi (4), Cristian Darío Roldán (5).
+NOB suplentes: Luis Claudio Romero, Raggio, Stachioti.
+NOB DT: Marcelo Alberto Bielsa.
+NOB (x) Reemplazado por Iván César Gabrich (-) a los 74'.
+NOB (xx) Reemplazado por Lunari (5) a los 45'.
+calificación: Mediocre
+
+## UNI 0 - 0 TAL
+cancha: Unión, Santa Fe | total: ₳ 351.230.000
+# "LLane" en la revista.
+UNI: Pumpido (6); Gustavo Ariel Brandt (5), Sciacqua (5), Mayor (6), Armando (7); Giusti (6), Llane (5) (x), Néstor Osvaldo González (5) (xx), Talarico (6); Fabián Oscar Luna (5), Dante Alberto Fernández (5).
+UNI suplentes: Varisco, Leguizamón, Sergio Hugo Mauri.
+UNI DT: Carlos Alberto Trullet.
+UNI (x) Reemplazado por Cabrol (6) a los 45'.
+UNI (xx) Reemplazado por Italo Ortiz (-) a los 89'.
+TAL: Zeoli (6); Osvaldo Jorge Pereyra (6), Catalino Rivarola (7), Kesmann (6), Elvio Vázquez (6); Rivadero (6), Catinot (5), Fornero (5) (x), Dalto (5) (xx); Juan Carlos Ruiz Díaz (5), Bevilacqua (5).
+TAL suplentes: Eduardo Esteban Domínguez, Carlos Ceferino Díaz, Obulgen.
+TAL DT: Eduardo Luján Manera.
+TAL (x) Reemplazado por Horacio García (-) a los 73'.
+TAL (xx) Reemplazado por Ricardo Montenegro (-) a los 89'.
+calificación: Mediocre
+
+## QUI 0 - 0 SLO
+cancha: Quilmes | total: ₳ 594.110.000
+QUI: Carlos Ernesto Silva (6); Ingrao (6), Escalante (6), Tavares (6), Vivas (5); Vanemerak (5), Alberto Cristian Rodríguez (5), Emilio Nicolás Commisso (5); Colombo (6), Delfino (5) (x), Decoud (6) (xx).
+QUI suplentes: Miguel Angel Salinas, Cristian Alejandro Montenegro, José Luis Acosta.
+QUI DT: Hugo Manuel García.
+QUI (x) Reemplazado por Di Diego (-) a los 80'.
+QUI (xx) Reemplazado por Mir (-) a los 71'.
+SLO: Rubén Martín Ruiz Díaz (6); Riquelme (6), Simionato (4), Gustavo Carrasco (4), Alejandro Alfredo Montenegro (5); Jorge Asad (5) (x), Carrizo (5), José Daniel Ponce (5), Rinaldi (5) (xx); Rubén Darío Rossi (5), Leani (5).
+SLO suplentes: Labarre, Gabriel Ricardo Rodríguez, Czornomaz.
+SLO DT: Fernando José Areán.
+SLO (x) Lesionado, reemplazado por Monárriz (5) a los 69'.
+SLO (xx) Reemplazado por Zampini (-) a los 78'.
+calificación: Malo
+
+## PLA 0 - 0 ARG
+cancha: Platense, Vicente López | total: ₳ 133.361.051
+PLA: Serrano (5); Romagnoli (4), Baena (6), Ariel Gustavo Orellano (6), Broggi (5); Cravero (5), Cascini (5), Cameroni (5) (x), Morresi (4) (xx); Scotto (5), Marcelo Alejandro Russo (5).
+PLA suplentes: Golinowski, Loyola, Bellini.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Reemplazado por Diego Gustavo Díaz (-) a los 75'.
+PLA (xx) Reemplazado por Néstor Julián Cáceres (5) a los 59'.
+ARG: Goyén (6); Fernando Ariel Batista (6), Fernando Gabriel Cáceres (6), Osvaldo Gregorio Rodríguez (6), Carlos Javier Mac Allister (5); Netto (5), Gancedo (5), Cagna (5), Walter Javier Paz (5) (x); Antonio Vidal González (4), Leonardo Andrés Fernández (4) (xx).
+ARG suplentes: Chabala, Héctor Guillermo Cejas, Ramallo.
+ARG DT: José Yudica.
+ARG (x) Reemplazado por Zermattén (6) a los 70'.
+ARG (xx) Reemplazado por Enrique Omar Sánchez (5) a los 65'.
 
 ## Equipo de la fecha
 Islas (8) IND; J. A. Batista (7) CDE, Craviotto (7) IND, Rivarola (6) RIV, C. A. Enrique (7) RIV; R. A. Molina (7) FCO, M. A. Gómez (7) VEL, Berti (7) RIV, Carranza (8) RAC; J. O. Flores (8) VEL, E. F. González (8) VEL.

@@ -1,7 +1,7 @@
 # El Gráfico: Torneo Apertura 1991, 1ª fecha (jugada después de la 2ª y la
 # 3ª: 10 y 11-9-1991; Belgrano-Ferro, San Lorenzo-Talleres y Boca-Vélez, el
-# 18 y 19-9). Capturas del usuario del 18/12/2026, pasadas tal cual (leídas
-# ampliadas). Falta Platense-Independiente.
+# 18 y 19-9; Platense-Independiente, el 3-10, en un recuadro aparte).
+# Capturas del usuario del 18/12/2026, pasadas tal cual (leídas ampliadas).
 # Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
 
 torneo: Apertura 1991
@@ -153,3 +153,21 @@ VEL DT: Héctor Rodolfo Veira.
 VEL (x) Reemplazado por José Oscar Flores (-) a los 80'.
 VEL (xx) Lesionado, reemplazado por Compagnucci (5) a los 65'.
 calificación: Intenso | campo: bueno | juez: Loustau (5)
+
+## PLA 1 - 0 IND
+# Recuadro aparte en la revista ("La figura: ORELLANO (6)"). El DT de
+# Independiente, "Carlos Guillermo Fren-Ricardo Enrique Bochini".
+jugado: 03/10/1991 | cancha: Platense, Vicente López | total: ₳ 332.417.686
+goles PLA: Morresi 40'
+PLA: Serrano (6); Bellini (5), Baena (6), Orellano (6), Broggi (5); Cravero (6), Cascini (6), Romagnoli (5) (x), Morresi (6) (xx); Scotto (6), Diego Gustavo Díaz (6) (xxx).
+PLA suplentes: Golinowski, Mayo, Loyola.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Expulsado a los 89' por juego brusco.
+PLA (xx) Reemplazado por Homann (6) a los 63'.
+PLA (xxx) Lesionado, reemplazado por Carlos Ramón González (-) a los 83'.
+IND: Islas (6); Craviotto (6), Monzón (5), Guillermo Daniel Ríos (5), Altamirano (6); Néstor Fernando Villarreal (5) (x), Siviski (5), Lenguita (5), Garnero (5); Artime (5) (xx), Ubaldi (6).
+IND suplentes: Irusta, Acevey, Ibáñez.
+IND DT: Carlos Guillermo Fren - Ricardo Enrique Bochini.
+IND (x) Reemplazado por Diego Vicente Aguirre (4) a los 57'.
+IND (xx) Reemplazado por Grondona (6) a los 70'.
+calificación: Mediocre | campo: malo | juez: Demaro (7) | cronista: Daniel Galoto

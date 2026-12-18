@@ -56,3 +56,27 @@ transcriptos (no lo lee ninguna herramienta).
 | Volante | CASTILLO 7,25 (4) | BERTI 6,25 (4) | COLOMBO 6,25 (4) |
 | Delantero | AMATO 6,25 (4) | MANNARINO 6,20 (5) | RUIZ DIAZ (Talleres) 6,20 (5) |
 | Delantero | KENIG 6,50 (4) | R. A. DIAZ 6,40 (5) | BEVILACQUA 6,00 (4) |
+
+## Después de la 6ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | PUMPIDO (Unión) 6,67 (6) | ISLAS (Independ.) 6,50 (6) | YORNO (Estud.) 6,50 (6) |
+| Defensor | CRAVIOTTO (Independ.) 6,17 (6) | PEREYRA (Talleres) 6,00 (6) | GORDILLO (River) 6,00 (6) |
+| Defensor | GAMBOA (Newell's) 6,80 (5) | CACERES (Arg.) 6,40 (5) | RIVAROLA (Talleres) 6,33 (6) |
+| Defensor | S. F. VAZQUEZ (Ferro) 6,80 (5) | POCHETTINO (Newell's) 6,25 (4) | RUGGERI (Vélez) 6,17 (6) |
+| Defensor | UBEDA (R. Central) 6,33 (6) | MAC ALLISTER (Arg.) 6,17 (6) | CARDOZO (Vélez) 6,00 (6) |
+| Volante | ANDRADE (Central) 6,50 (4) | RIVADERO (Talleres) 6,17 (6) | R. A. MOLINA (Ferro) 6,17 (6) |
+| Volante | GIUNTA (Boca) 6,67 (6) | GANCEDO (Argent.) 6,33 (6) | ASTRADA (River) 6,17 (6) |
+| Volante | ODRIOZOLA (Gimn.) 6,50 (6) | CABAÑAS (Boca) 6,50 (4) | BORRELLI (River) 6,33 (6) |
+| Volante | R. CASTILLO (Central) 7,25 (4) | BERTI (River) 6,25 (4) | CAPRIA (Estudiantes) 6,00 (6) |
+| Delantero | RUIZ DIAZ (Talleres) 6,50 (6) | MANNARINO (Gimn.) 6,33 (6) | AMATO (Boca) 6,00 (5) |
+| Delantero | KENIG (Español) 6,40 (4) | R. A. DIAZ (River) 6,17 (6) | BEVILACQUA (Talleres) 6,00 (5) |
+
+Control contra lo transcripto (después de la 6ª): 29 de 33 iguales. Kenig
+6,40 son 32 en 5 partidos (la revista pone 4; cuenta el de suplente de la
+fecha 1), Pereyra figura "Ferreyra" en la fecha 2 y los dos Molina de Ferro
+se mezclan por apellido. Quedan dos de la revista: Pumpido 6,67 (lo
+transcripto da 6,50: 7 en la fecha 6, bien leído) y Gancedo 6,33 (lo
+transcripto da 6,50; ya después de la 4ª la revista daba 6,50 contra 6,75;
+el 5 de la fecha 1, releído, está bien).

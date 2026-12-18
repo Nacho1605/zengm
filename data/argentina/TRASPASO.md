@@ -1358,6 +1358,16 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**18/12/2026 (sigue): 1991-92, fechas 1 y 5 completas y fecha 6 del
+Apertura 1991.** Cuarta tanda de capturas: Platense-Independiente (fecha 1,
+jugado el 3-10), los 4 partidos que faltaban de la 5ª, la 6ª entera, su
+equipo y el ranking después de la 6ª. En Huracán-Ferro (fecha 6) la página
+corta las notas (xxx) y (xxxx) de Ferro (Bianchi y Biazotti):
+`eg-1992.py` acepta "Sin dato (página cortada)." y los toma enteros, con
+aviso. Control: 60 partidos (las fechas 1 a 6 completas), 0 problemas;
+contra el ranking de la revista, 29 de 33 iguales y las otras explicadas
+(dos, de la revista). Sin cruza ni armado.
+
 **18/12/2026 (sigue): 1991-92, fechas 1, 4 y 5 del Apertura 1991.** Tercera
 tanda de capturas, leídas ampliadas desde el principio (columnas cortadas y
 al doble): la fecha 1 queda completa salvo Platense-Independiente, la 4

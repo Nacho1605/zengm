@@ -154,6 +154,9 @@ def jugaron(p, club, problemas, donde):
             if m[4]:  # el que entró también salió (D'Ascanio, Central, fecha 3)
                 marcas[m[4]] = lista[-1]
             continue
+        if texto == "Sin dato (página cortada).":  # la captura no llega a la nota (Ferro, fecha 6): juega entero
+            avisos_cambio.append(f"{donde} {club}: ({marca}) {sale['jugador']}, nota cortada en la captura; se toma el partido entero")
+            continue
         m = RE_EXPULSION.fullmatch(texto)
         if m:
             sale["hasta"] = int(m[1])
