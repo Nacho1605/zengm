@@ -1,7 +1,7 @@
 # El Gráfico: Torneo Apertura 1991, 1ª fecha (jugada después de la 2ª y la
 # 3ª: 10 y 11-9-1991; Belgrano-Ferro, San Lorenzo-Talleres y Boca-Vélez, el
-# 18 y 19-9). Capturas del usuario del 18/12/2026, pasadas tal cual. Faltan
-# Platense-Independiente, Belgrano-Ferro, San Lorenzo-Talleres y Boca-Vélez.
+# 18 y 19-9). Capturas del usuario del 18/12/2026, pasadas tal cual (leídas
+# ampliadas). Falta Platense-Independiente.
 # Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
 
 torneo: Apertura 1991
@@ -103,3 +103,53 @@ MAN (x) Reemplazado por César Vega (-) a los 84'.
 MAN (xx) Expulsado a los 65'.
 MAN (xxx) Reemplazado por Jansón (-) a los 81'.
 calificación: Aceptable | campo: bueno | juez: Loustau (5)
+
+## SLO 1 - 1 TAL
+jugado: 18/09/1991 | cancha: Ferro | total: ₳ 271.870.000
+goles SLO: Leani 6'
+goles TAL: Bevilacqua 73' (cabeza)
+SLO: Rubén Martín Ruiz Díaz (5); Zandoná (5), Simionato (5), Ballarino (6), Montenegro (5); Roberto Oscar García (7), Carrizo (5), Rinaldi (6), Fabián Alberto Castro (6) (x); Rossi (7), Leani (6) (xx).
+SLO suplentes: Labarre, Riquelme, Monárriz.
+SLO DT: Fernando José Areán.
+SLO (x) Reemplazado por Czornomaz (5) a los 68'.
+SLO (xx) Reemplazado por Gabriel Rodríguez (-) a los 81'.
+TAL: Zeoli (6); Pereyra (7), Catalino Rivarola (6), Coloccini (5) (x), Elvio Vázquez (5); Rivadero (6), Ludueña (6) (xx), Fornero (5) (xxx), Horacio García (5) (xxxx); Juan Carlos Ruiz Díaz (6), Bevilacqua (6).
+TAL suplentes: Domínguez, Kesmann, Catinot, Dalto.
+TAL DT: Eduardo Luján Manera.
+TAL (x) Expulsado a los 62' por tumulto.
+TAL (xx) Expulsado a los 62' por tumulto.
+TAL (xxx) Expulsado a los 62' por exceso verbal.
+TAL (xxxx) Reemplazado por Carlos Ceferino Díaz (-) a los 81'.
+calificación: Intenso | campo: muy bueno | juez: Castrilli (7)
+
+## BEL 1 - 1 FCO
+jugado: 18/09/1991 | cancha: Estadio Córdoba | total: ₳ 350.150.000
+goles BEL: V. H. Heredia 32'
+goles FCO: Biazotti 82'
+BEL: Sodero (6); Marcelo Alejandro Flores (6), José Alberto Flores (5), Nieto (4), Justo Jacquet (5); Heredia (5), Daniel Lucio Alonso (6), Gaona (5) (x), Monserrat (5); Luis Ernesto Sosa (5), Leiva (4) (xx).
+BEL suplentes: Ducca, Loza, Villagra.
+BEL DT: Carlos Angel Biasutto.
+BEL (x) Reemplazado por Primo (-) a los 80'.
+BEL (xx) Reemplazado por Omar Hugo Herrera (-) a los 76'.
+FCO: Cancelarich (5); Luis Alberto Santillán (6), Sergio Fabián Vázquez (8), Víctor Gustavo Molina (6), Garré (5); Roberto Antonio Molina (5), Hugo Leonardo Pérez (5) (x), Acuña (7); Bianchi (5) (xx), Pobersnik (5), Biazotti (6).
+FCO suplentes: Burgos, Turdó, Taffarel.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Fabián Leonardo Alegre (6) a los 68'.
+FCO (xx) Reemplazado por Forte (6) a los 68'.
+calificación: Mediocre | campo: bueno | juez: Crespi (7)
+
+## BOC 3 - 2 VEL
+jugado: 19/09/1991 | cancha: Boca Juniors | total: ₳ 859.575.000
+goles BOC: Cabañas 24', Cabañas 60' (cabeza), Cabañas 77' (cabeza)
+goles VEL: Ruggeri 7' (cabeza), Gareca 14'
+BOC: Navarro Montoya (5); Soñora (5), Simón (6), Marchesini (5), Stafuza (5); Claudio Martín Cabrera (5) (x), Giunta (7), Cabañas (8), Latorre (5) (xx); Boldrini (6), Mohamed (5).
+BOC suplentes: Pogany, Giuntini, Palavecino.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Lesionado, reemplazado por Rentera (6) a los 45'.
+BOC (xx) Lesionado, reemplazado por Amato (7) a los 45'.
+VEL: Docabo (6); Bidevich (6), Lucca (5), Ruggeri (6), Cardozo (6); Marcelo Adrián Gómez (4) (x), Mancuso (6), Ortega Sánchez (5), Jorge Gabriel Vázquez (7); Esteban Fernando González (4), Gareca (7) (xx).
+VEL suplentes: Cousillas, Almandoz, Bassedas.
+VEL DT: Héctor Rodolfo Veira.
+VEL (x) Reemplazado por José Oscar Flores (-) a los 80'.
+VEL (xx) Lesionado, reemplazado por Compagnucci (5) a los 65'.
+calificación: Intenso | campo: bueno | juez: Loustau (5)

@@ -1358,6 +1358,16 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**18/12/2026 (sigue): 1991-92, fechas 1, 4 y 5 del Apertura 1991.** Tercera
+tanda de capturas, leídas ampliadas desde el principio (columnas cortadas y
+al doble): la fecha 1 queda completa salvo Platense-Independiente, la 4
+entera y la 5 con 6 de 10 partidos (la página viene cortada abajo: faltan la
+calificación y el juez de varios). También el equipo de la 5ª fecha y el
+ranking después de la 5ª (`ranking-apertura-1991.md`). Dos rarezas de la
+revista, anotadas con "#": "Expulsado por agresión a los 88'" (Cabañas) y
+"Espulsado" (Balugano). El control: 45 partidos, 0 problemas. Sin cruza ni
+armado.
+
 **18/12/2026 (sigue): 1991-92, fechas 1 y 3 del Apertura 1991.** Capturas del
 usuario: fecha 3 entera (10 partidos; Racing-River suspendido a los 73' por el
 proyectil a Comizzo: 0-0 en la revista, 0-1 en `1992.json`, el del Tribunal;

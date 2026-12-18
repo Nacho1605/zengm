@@ -1,0 +1,111 @@
+# El Gráfico: Torneo Apertura 1991, 5ª fecha. Captura del usuario del
+# 18/12/2026 (una página: 6 de los 10 partidos), pasada tal cual (leída
+# ampliada). Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
+# La página viene cortada abajo: en VEL-HUR, BOC-CDE, FCO-MAN y BEL-RIV
+# faltan la calificación o el juez; el de ROS-EST sale del equipo de la
+# fecha (Biscay 9). Faltan los otros 4 partidos (los manda el usuario).
+
+torneo: Apertura 1991
+fecha: 5
+
+## VEL 5 - 0 HUR
+cancha: Vélez Sarsfield | total: ₳ 428.220.000
+goles VEL: J. G. Vázquez 23', Ortega Sánchez 38' (penal), E. F. González 48', Pellegrino 81', J. O. Flores 84'
+VEL: Docabo (6); Bidevich (5), Lucca (6), Ruggeri (6), Raúl Ernesto Cardozo (6); Ivanovic (6), Marcelo Adrián Gómez (7), Ortega Sánchez (6), Jorge Gabriel Vázquez (6) (x); José Oscar Flores (8) (xx), Esteban Fernando González (8).
+VEL suplentes: Cousillas, Carlos Eduardo Vázquez, Asad.
+VEL DT: Héctor Rodolfo Veira.
+VEL (x) Lesionado, reemplazado por Pellegrino (-) a los 80'.
+VEL (xx) Reemplazado por Bassedas (-) a los 86'.
+HUR: Puentedura (5); Fabián Maciel (5), Cúper (4), Serrizuela (4), Szulz (5); Amodeo (5), De Felippe (4), Héctor Manuel Herrero (5), Borghi (4), Saturno (5), Hugo Alberto Morales (5) (x).
+HUR suplentes: Marcos Juan Gutiérrez, Ramón Arsenio Benítez, Balsa, Patricio José Hernández.
+HUR DT: Carlos Alberto Babington.
+HUR (x) Lesionado, reemplazado por Guillermo Domingo Alonso (5) a los 45'.
+
+## BOC 3 - 3 CDE
+cancha: Boca Juniors | total: ₳ 613.310.000
+goles BOC: Cabañas 14', Mohamed 38', Cabañas 44'
+goles CDE: Rodríguez 16', Bustos 60', Cariaga 69'
+# Boca (xx): la revista pone "Expulsado por agresión a los 88'" (el motivo
+# antes del minuto); acá en el orden de las demás.
+BOC: Navarro Montoya (4); Soñora (5), Simón (5) (x), Marchesini (5), Carlos Daniel Moya (5); Pico (5), Giunta (6), Mohamed (7), Cabañas (7) (xx); Boldrini (5) (xxx), Amato (7).
+BOC suplentes: Martín Horacio Herrera, Claudio Martín Cabrera, Palavecino.
+# DT: "Oscar Washinton Tabárez" en la revista.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Lesionado, reemplazado por Giuntini (-) a los 72'.
+BOC (xx) Expulsado a los 88' por agresión.
+BOC (xxx) Reemplazado por Rentera (4) a los 67'.
+CDE: Catalano (5); José Alberto Batista (7), Carlos Julio Bustos (6), Galoppo (5), Zanetti (6); Ergo (6), Peralta (5), Barrella (5) (x), Caviglia (4) (xx); Kenig (7), José Luis Rodríguez (7).
+CDE suplentes: Pontiroli, Arzubialde, Luis Alberto Correa.
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Reemplazado por Cariaga (5) a los 58'.
+CDE (xx) Reemplazado por Parodi (5) (xxx) a los 58'.
+CDE (xxx) Expulsado a los 88' por agresión.
+calificación: Intenso
+
+## FCO 1 - 0 MAN
+cancha: Ferro Carril Oeste | total: ₳ 103.750.000
+goles FCO: Turdó 60'
+FCO: Cancelarich (6); Santillán (5), Víctor Gustavo Molina (5), Turdó (6), Fabián Leonardo Alegre (5); Roberto Antonio Molina (7), Hugo Leonardo Pérez (6), Jorge Osmar Acuña (6); Adrián Alberto Bianchi (6) (x), Pobersnik (5), Biazotti (6) (xx).
+FCO suplentes: Burgos, Daniel Osvaldo Fernández, Taffarel.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Ottero (-) a los 85'.
+FCO (xx) Reemplazado por Forte (-) a los 84'.
+MAN: Medrán (5); Váttimos (5), Barrios (6), Caballero (5), Míguez (5); Juan Carlos Juárez (6), Restelli (4), Olarticoechea (6) (x); Luis Alberto Ramos (5) (xx), Félix Ricardo Torres (5), Alfredo Damián Mendoza (6).
+MAN suplentes: Rocco, Vega, Pablo Sixto Suárez.
+MAN DT: Oscar López.
+MAN (x) Reemplazado por Pablo Oscar Quiroga (6) a los 65'.
+MAN (xx) Reemplazado por Yanzón (5) a los 63'.
+calificación: Intenso
+
+## ROS 2 - 0 EST
+cancha: Rosario Central | total: ₳ 456.370.000
+goles ROS: Onaindia 30', Uliambre 45'
+ROS: Protti (6); Boggio (5), Cuffaro Russo (6), Trivisonno (6), Ubeda (6); Forletta (6), Onaindia (6), Bisconti (6), Ramiro Castillo (7); Marcelo Alejandro Delgado (5), Uliambre (6).
+ROS suplentes: Bonanno, Adrián Fernando Daniele, Cristian Ricardo Daniele, Rodolfo Ramón García, Ariel Francisco Santoro.
+ROS DT: Angel Tulio Zof.
+# Estudiantes (x): "Espulsado" en la revista.
+EST: Yorno (8); Trotta (5), Iribarren (5), Erbín (6), Juan Carlos Ramírez (5); Leeb (6), Balugano (5) (x), Peinado (5) (xx), Capria (6); Vilallonga (5), Sergio Omar Almirón (4) (xxx).
+EST suplentes: Néstor José Merlo, Prátola, Noremberg.
+EST DT: Humberto Zuccarelli.
+EST (x) Expulsado a los 46' por juego brusco.
+EST (xx) Reemplazado por Aredes (5) a los 45'.
+EST (xxx) Reemplazado por Soto (5) a los 52'.
+calificación: Intenso | juez: Biscay (9)
+detalle: Bisconti malogró un penal.
+
+## BEL 0 - 3 RIV
+cancha: Estadio Córdoba | total: ₳ 2.017.000.000
+goles RIV: Rivarola 33' (penal), Rivarola 47' (penal), Berti 50'
+BEL: Sodero (7); Rosané (5) (x), José Alberto Flores (3) (xx), Nieto (6), Jacquet (4); Víctor Hugo Heredia (5), Primo (7), Blas Agustín Romero (4), Luis Ernesto Sosa (5) (xxx); Villagra (4), Leyva (4) (xxxx).
+BEL suplentes: Ducca, Norberto Antonio Fernández, Spallina.
+BEL DT: Carlos Angel Biasutto.
+BEL (x) Expulsado a los 47' por foul como último hombre.
+BEL (xx) Expulsado a los 33' por mano intencional.
+BEL (xxx) Lesionado, reemplazado por Olalla (4) a los 45'.
+BEL (xxxx) Lesionado, reemplazado por Loza (6) a los 58'.
+RIV: Comizzo (6); Gordillo (7), Higuaín (6) (x), Guillermo Daniel Rivarola (6), Enrique (7); Toresani (6), Astrada (6) (xx), Borrelli (6), Berti (7); Medina Bello (7) (xxx), Ramón Angel Díaz (6).
+RIV suplentes: Miguel, Claut, Silvani.
+RIV DT: Daniel Alberto Passarella.
+RIV (x) Expulsado a los 80' por reiteración de falta.
+RIV (xx) Reemplazado por Zapata (6) a los 64'.
+RIV (xxx) Reemplazado por Hernán Edgardo Díaz (6) a los 66'.
+
+## RAC 0 - 0 IND
+cancha: Racing, Avellaneda | total: ₳ 957.673.952
+# La revista marca al DT: "Ricardo Enrique Bochini - Carlos Guillermo Fren
+# (xxx)" y "(xxx) Expulsado a los 86' por protestar" (va en el detalle).
+RAC: Bartero (6); Abelardo Eliseo Vallejos (6), Borelli (7), Fabbri (6), Jorge Federico Reinoso (6); José Horacio Basualdo (6), Marini (5), Luis Alberto Carranza (8), Rubén Walter Paz (5); Fleita (4) (x), Suescun (4).
+RAC suplentes: Ignacio Carlos González, Zaccanti, Guendulain, Abaurre.
+RAC DT: Osvaldo Alberto Sosa.
+RAC (x) Reemplazado por Jorge Manuel Díaz (5) a los 62'.
+IND: Islas (8); Acevey (6), Craviotto (7), Guillermo Daniel Ríos (6), Altamirano (6); Néstor Fernando Villarreal (5), Lenguita (6), Siviski (6) (x), Garnero (5); Artime (4) (xx), Ubaldi (6).
+IND suplentes: Irusta, Nannini, Diego Vicente Aguirre.
+IND DT: Ricardo Enrique Bochini - Carlos Guillermo Fren.
+IND (x) Reemplazado por Gustavo Héctor Grondona (5) a los 45'.
+IND (xx) Reemplazado por Marcelo Fabián Morales (-) a los 87'.
+calificación: Discreto
+detalle: (xxx) Fren, del cuerpo técnico de Independiente, expulsado a los 86' por protestar.
+
+## Equipo de la fecha
+Islas (8) IND; J. A. Batista (7) CDE, Craviotto (7) IND, Rivarola (6) RIV, C. A. Enrique (7) RIV; R. A. Molina (7) FCO, M. A. Gómez (7) VEL, Berti (7) RIV, Carranza (8) RAC; J. O. Flores (8) VEL, E. F. González (8) VEL.
+árbitro: Juan Carlos Biscay (9), por su actuación en Rosario Central vs. Estudiantes.

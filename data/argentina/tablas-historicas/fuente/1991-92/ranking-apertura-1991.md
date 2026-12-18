@@ -40,3 +40,19 @@ transcriptos (no lo lee ninguna herramienta).
 | Volante | CASTILLO (Central) 7,33 (3) | COLOMBO (Quilmes) 6,33 (3) | BORGHI (Huracán) 6,25 (4) |
 | Delantero | MANNARINO (GELP) 6,50 (4) | RUIZ DIAZ (Talleres) 6,50 (4) | AMATO (Boca) 6,00 (3) |
 | Delantero | R. A. DIAZ (River) 6,50 (4) | BEVILACQUA (Tall.) 6,33 (3) | KENIG (Español) 6,33 (3) |
+
+## Después de la 5ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | ISLAS 6,75 (4) | YORNO 6,60 (5) | PUMPIDO 6,40 (5) |
+| Defensor | PEREYRA (Talleres) 6,20 (5) | BOGGIO 5,80 (5) | GORDILLO (River) 5,80 (5) |
+| Defensor | GAMBOA 6,75 (4) | CACERES (Arg.) 6,40 (5) | RIVAROLA (Talleres) 6,40 (5) |
+| Defensor | VAZQUEZ (Ferro) 7,00 (4) | POCHETTINO 6,67 (3) | FABBRI (Racing) 6,20 (5) |
+| Defensor | UBEDA 6,40 (5) | MIGUEZ 6,25 (4) | MAC ALLISTER 6,20 (5) |
+| Volante | ANDRADE 6,67 (3) | PERDOMO 6,33 (3) | RIVADERO 6,00 (5) |
+| Volante | LUDUEÑA 6,67 (3) | GIUNTA 6,60 (5) | ASTRADA 6,20 (5) |
+| Volante | CABAÑAS 6,50 (4) | BORRELLI 6,40 (5) | ODRIOZOLA 6,40 (5) |
+| Volante | CASTILLO 7,25 (4) | BERTI 6,25 (4) | COLOMBO 6,25 (4) |
+| Delantero | AMATO 6,25 (4) | MANNARINO 6,20 (5) | RUIZ DIAZ (Talleres) 6,20 (5) |
+| Delantero | KENIG 6,50 (4) | R. A. DIAZ 6,40 (5) | BEVILACQUA 6,00 (4) |
