@@ -1,8 +1,8 @@
 # 1991-92 desde El Gráfico: control de las fechas transcriptas
 
-Fechas: Apertura 1991 1, Apertura 1991 2, Apertura 1991 3, Apertura 1991 4, Apertura 1991 5, Apertura 1991 6, Apertura 1991 7, Apertura 1991 8, Apertura 1991 9. Partidos: 89 (de 380).
+Fechas: Apertura 1991 1, Apertura 1991 2, Apertura 1991 3, Apertura 1991 4, Apertura 1991 5, Apertura 1991 6, Apertura 1991 7, Apertura 1991 8, Apertura 1991 9, Apertura 1991 10, Apertura 1991 11, Apertura 1991 12, Apertura 1991 13, Apertura 1991 14, Apertura 1991 15. Partidos: 148 (de 380).
 
-Jugadores por partido unidos a un histórico de su club (1990-1993): 1668; de otro club (1985-1999): 435; con otra grafía: 6; dudosos: 52; sin anuario: 115.
+Jugadores por partido unidos a un histórico de su club (1990-1993): 2791; de otro club (1985-1999): 714; con otra grafía: 10; dudosos: 78; sin anuario: 172.
 
 ## Problemas
 
@@ -13,6 +13,8 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 1668; de ot
 - Apertura 1991 f3 RAC-RIV RIV: Hernán Edgardo Díaz entra sin minuto en la revista; se toma el 45'
 - Apertura 1991 f6 HUR-FCO FCO: (xxx) Bianchi, nota cortada en la captura; se toma el partido entero
 - Apertura 1991 f6 HUR-FCO FCO: (xxxx) Biazotti, nota cortada en la captura; se toma el partido entero
+- Apertura 1991 f10 NOB-MAN MAN: (xxx) Jorge Alberto Carlos Domínguez, nota cortada en la captura; se toma el partido entero
+- Apertura 1991 f13 HUR-EST EST: Luis Ceferino Suárez entra sin minuto en la revista; se toma el 45'
 - Apertura 1991 f1 GIM-CDE GIM: Piro no está en los anuarios de 1985 a 1999
 - Apertura 1991 f1 GIM-CDE GIM: Dopaso no está en los anuarios de 1985 a 1999; parecidos: DOPAZO, Sergio Daniel (1968)
 - Apertura 1991 f1 GIM-CDE GIM: Gerardo William Miranda no está en los anuarios de 1985 a 1999
@@ -624,3 +626,369 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 1668; de ot
 - Apertura 1991 f9 BOC-HUR BOC: Boldrini = BOLDRINI, Ariel Eduardo (1968), cerca de 1992 solo con PLA 1988, PLA 1989, PLA 1990, NOB 1991, TAL 1993, TAL 1995
 - Apertura 1991 f9 BOC-HUR HUR: Patricio José Hernández = HERNANDEZ, Patricio José (1954), cerca de 1992 solo con INS 1986, RIV 1987, ARG 1988, ARG 1991
 - Apertura 1991 f9 BOC-HUR HUR: Guillermo Domingo Alonso = ALONSO, Guillermo Domingo (1965), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, LAN 1991
+- Apertura 1991 f10 RIV-HUR HUR: Guillermo Domingo Alonso = ALONSO, Guillermo Domingo (1965), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, LAN 1991
+- Apertura 1991 f10 IND-CDE IND: Grondona = GRONDONA, Gustavo Héctor (1968), cerca de 1992 solo con HUR 1993, CDE 1996, CDE 1997
+- Apertura 1991 f10 IND-CDE CDE: Cariaga = CARIAGA, Mario Enrique (1957), cerca de 1992 solo con ERC 1985, UNI 1986, CDE 1987, CDE 1988, CDE 1989, EST 1990, CFE 1991
+- Apertura 1991 f10 TAL-VEL TAL: Zeoli = ZEOLI, Adolfo Javier (1962), cerca de 1992 solo con MAN 1991, RIV 1993
+- Apertura 1991 f10 TAL-VEL TAL: Osvaldo Jorge Pereyra = PEREYRA, Osvaldo Jorge (1964), cerca de 1992 solo con CHA 1985, CHA 1986, PLA 1988, PLA 1989, PLA 1990, PLA 1991
+- Apertura 1991 f10 TAL-VEL TAL: Ludueña = LUDUEÑA, Miguel Angel (1961), cerca de 1992 solo con BEL 1985, TAL 1986, TAL 1987, RAC 1988, IND 1989, IND 1990, IND 1991, PLA 1993
+- Apertura 1991 f10 TAL-VEL TAL: Fornero puede ser FORNERO, Adrián (1969) o FORNERO, Adrián Javier (1968) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f10 TAL-VEL TAL: Dalto no está en los anuarios de 1985 a 1999
+- Apertura 1991 f10 TAL-VEL TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Apertura 1991 f10 TAL-VEL VEL: Carlos Eduardo Vásquez = VASQUEZ, Carlos Eduardo (1967), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989
+- Apertura 1991 f10 TAL-VEL VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Apertura 1991 f10 TAL-VEL VEL: Ortega Sánchez = ORTEGA SANCHEZ, Norberto (1966), cerca de 1992 solo con SLO 1986, SLO 1987, SLO 1988, RAC 1989, SLO 1989, RAC 1991, TAL 1993, ARG 1994, SLO 1995, SLO 1996, PLA 1997
+- Apertura 1991 f10 PLA-RAC PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Apertura 1991 f10 PLA-RAC PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
+- Apertura 1991 f10 PLA-RAC RAC: Ventoso = VENTOSO, Sandro Omar (1972), cerca de 1992 solo con RAC 1994
+- Apertura 1991 f10 PLA-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Apertura 1991 f10 PLA-RAC RAC: Jorge Manuel Díaz = DIAZ, Jorge Manuel (1968), cerca de 1992 solo con ROS 1988, ROS 1989
+- Apertura 1991 f10 PLA-RAC RAC: Pellejero no está en los anuarios de 1985 a 1999; parecidos: PELLEJERO, José María (1930)
+- Apertura 1991 f10 PLA-RAC RAC: Abaurre no está en los anuarios de 1985 a 1999; parecidos: LABARRE, César Orlando (1968)
+- Apertura 1991 f10 NOB-MAN NOB: Tudor no está en los anuarios de 1985 a 1999; parecidos: TURDO, Alfredo Daniel (1969)
+- Apertura 1991 f10 NOB-MAN NOB: Gustavo Rubén Villagra no está en los anuarios de 1985 a 1999; parecidos: VILLAGRAN, Gilmar Gilberto (1961)
+- Apertura 1991 f10 NOB-MAN MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Apertura 1991 f10 NOB-MAN MAN: Jorge Alberto Carlos Domínguez no está en los anuarios de 1985 a 1999; parecidos: MIGUEZ, Sergio Fernando (1967), MIGUEZ, Martín Alejandro (1971)
+- Apertura 1991 f10 NOB-MAN MAN: Juan Carlos Juárez = JUAREZ, Juan Carlos (1969), cerca de 1992 solo con SMT 1989, SLO 1993, MAN 1994, MAN 1995
+- Apertura 1991 f10 QUI-ROS QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Apertura 1991 f10 QUI-ROS QUI: Jorge Alberto Merlo = MERLO, Jorge Alberto (1968), cerca de 1992 solo con GIM 1988, GIM 1989, GIM 1990, GIM 1991
+- Apertura 1991 f10 QUI-ROS QUI: Escalante no está en los anuarios de 1985 a 1999; parecidos: ESCALANTE, Héctor Eduardo (1942), ESCALANTE, Oscar Hugo (1949)
+- Apertura 1991 f10 QUI-ROS QUI: Ingrao = INGRAO, Osvaldo Rubén (1965), cerca de 1992 solo con GIM 1985, GIM 1986, IND 1987, IND 1988, UNI 1991
+- Apertura 1991 f10 QUI-ROS QUI: Kalujerovich no está en los anuarios de 1985 a 1999
+- Apertura 1991 f10 QUI-ROS QUI: José Luis Acosta no está en los anuarios de 1985 a 1999; parecidos: COSTAS, Gustavo Adolfo (1962)
+- Apertura 1991 f10 QUI-ROS QUI: Vanemerak = VANEMERAK, Mario Alberto (1962), cerca de 1992 solo con VEL 1985, VEL 1986, VEL 1987, RAC 1990
+- Apertura 1991 f10 QUI-ROS QUI: Marcelo Alfredo Benítez = BENITEZ, Marcelo Alfredo (1968), cerca de 1992 solo con BAN 1988, BEL 1995, BEL 1996
+- Apertura 1991 f10 QUI-ROS QUI: Commisso = COMMISSO, Emilio Nicolás (1956), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, TAL 1989, EST 1991
+- Apertura 1991 f10 QUI-ROS QUI: Delfino = DELFINO, Daniel Alejandro (1970), cerca de 1992 solo con BAN 1994, BAN 1995, ROS 1995, BAN 1996
+- Apertura 1991 f10 QUI-ROS QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
+- Apertura 1991 f10 QUI-ROS QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f10 QUI-ROS QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Apertura 1991 f10 QUI-ROS ROS: Onaindia = ONAINDIA, Gustavo Alberto (1969), cerca de 1992 solo con TAL 1990, TAL 1991, SMT 1993, GYT 1994
+- Apertura 1991 f10 SLO-BEL SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Apertura 1991 f10 SLO-BEL SLO: Leani = LEANI, Daniel Oscar (1964), cerca de 1992 solo con PLA 1985, PLA 1986, MAN 1989, MAN 1990, EST 1991
+- Apertura 1991 f10 SLO-BEL BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Apertura 1991 f10 SLO-BEL BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Apertura 1991 f10 SLO-BEL BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Apertura 1991 f10 SLO-BEL BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Apertura 1991 f10 SLO-BEL BEL: Olalla = OLALLA, Pedro Manuel (1967), cerca de 1992 solo con CDE 1987
+- Apertura 1991 f10 UNI-BOC UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Apertura 1991 f10 UNI-BOC UNI: Mayor = MAYOR, Carlos Alberto (1965), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, ARG 1989, ARG 1990, GIM 1991
+- Apertura 1991 f10 UNI-BOC UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Apertura 1991 f10 UNI-BOC UNI: Fabián Oscar Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Apertura 1991 f10 UNI-BOC UNI: Centurión = CENTURION, Ramón Miguel (1961), cerca de 1992 solo con UNI 1985, BOC 1986, RIV 1986, RIV 1987, RIV 1988, RIV 1989, RIV 1990, EST 1991
+- Apertura 1991 f10 UNI-BOC UNI: Italo Enrique Ortiz = ORTIZ, Italo Enrique (1967), cerca de 1992 solo con RAC 1987, RAC 1988, ARM 1989
+- Apertura 1991 f10 UNI-BOC BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Apertura 1991 f10 UNI-BOC BOC: Boldrini = BOLDRINI, Ariel Eduardo (1968), cerca de 1992 solo con PLA 1988, PLA 1989, PLA 1990, NOB 1991, TAL 1993, TAL 1995
+- Apertura 1991 f10 UNI-BOC BOC: Cabrera = CABRERA, Claudio Martín (1962), cerca de 1992 solo con HUR 1985, HUR 1986, VEL 1987, VEL 1988, VEL 1989, VEL 1990, ARG 1991
+- Apertura 1991 f10 ARG-GIM ARG: Enrique Omar Sánchez = SANCHEZ, Enrique Omar (1961), cerca de 1992 solo con IND 1986, INS 1987
+- Apertura 1991 f10 ARG-GIM ARG: Zermattén puede ser ZERMATTEN, Cristian Gastón (1974) o ZERMATTEN, Walter Fabián (1971)
+- Apertura 1991 f10 ARG-GIM GIM: Piro no está en los anuarios de 1985 a 1999
+- Apertura 1991 f10 ARG-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f10 ARG-GIM GIM: Marcelo Rubén Ríos = RIOS, Marcelo (1971) (otra grafía o nombre de pila; en 1990-1993: GIM 1991)
+- Apertura 1991 f10 EST-FCO EST: Jorge Alberto Ortega = ORTEGA, Jorge Alberto (1959), cerca de 1992 solo con CDE 1986, CDE 1987, CDE 1988, CDE 1989, ARG 1990, ARG 1991
+- Apertura 1991 f10 EST-FCO EST: Serfati = SERFATY, Leonardo Daniel (1973) (otra grafía o nombre de pila; en 1990-1993: EST 1993)
+- Apertura 1991 f10 EST-FCO EST: Vilallonga = VILALLONGA, Diego Martín (1970), cerca de 1992 solo con IND 1991, IND 1993, IND 1994, LAN 1994, LAN 1995, RAC 1997
+- Apertura 1991 f10 EST-FCO FCO: Jorge Osmar Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Apertura 1991 f10 EST-FCO FCO: Fabián Leonardo Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f11 RAC-QUI RAC: Ventoso = VENTOSO, Sandro Omar (1972), cerca de 1992 solo con RAC 1994
+- Apertura 1991 f11 RAC-QUI RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Apertura 1991 f11 RAC-QUI RAC: Abaurre no está en los anuarios de 1985 a 1999; parecidos: LABARRE, César Orlando (1968)
+- Apertura 1991 f11 RAC-QUI RAC: Suescun = SUESCUN, Fabián Ariel (1968), cerca de 1992 solo con FCO 1988, FCO 1989, FCO 1990, FCO 1991
+- Apertura 1991 f11 RAC-QUI QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Apertura 1991 f11 RAC-QUI QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Apertura 1991 f11 RAC-QUI QUI: Escalante no está en los anuarios de 1985 a 1999; parecidos: ESCALANTE, Héctor Eduardo (1942), ESCALANTE, Oscar Hugo (1949)
+- Apertura 1991 f11 RAC-QUI QUI: Ingrao = INGRAO, Osvaldo Rubén (1965), cerca de 1992 solo con GIM 1985, GIM 1986, IND 1987, IND 1988, UNI 1991
+- Apertura 1991 f11 RAC-QUI QUI: Jorge Alberto Merlo = MERLO, Jorge Alberto (1968), cerca de 1992 solo con GIM 1988, GIM 1989, GIM 1990, GIM 1991
+- Apertura 1991 f11 RAC-QUI QUI: Vanemerak = VANEMERAK, Mario Alberto (1962), cerca de 1992 solo con VEL 1985, VEL 1986, VEL 1987, RAC 1990
+- Apertura 1991 f11 RAC-QUI QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f11 RAC-QUI QUI: Commisso = COMMISSO, Emilio Nicolás (1956), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, TAL 1989, EST 1991
+- Apertura 1991 f11 RAC-QUI QUI: Marcelo Alfredo Benítez = BENITEZ, Marcelo Alfredo (1968), cerca de 1992 solo con BAN 1988, BEL 1995, BEL 1996
+- Apertura 1991 f11 RAC-QUI QUI: Delfino = DELFINO, Daniel Alejandro (1970), cerca de 1992 solo con BAN 1994, BAN 1995, ROS 1995, BAN 1996
+- Apertura 1991 f11 RAC-QUI QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
+- Apertura 1991 f11 RAC-QUI QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Apertura 1991 f11 RAC-QUI QUI: Mir = MIR, Claudio Andrés (1966), cerca de 1992 solo con UNI 1986
+- Apertura 1991 f11 CDE-EST CDE: Cariaga = CARIAGA, Mario Enrique (1957), cerca de 1992 solo con ERC 1985, UNI 1986, CDE 1987, CDE 1988, CDE 1989, EST 1990, CFE 1991
+- Apertura 1991 f11 CDE-EST EST: Jorge Alberto Ortega = ORTEGA, Jorge Alberto (1959), cerca de 1992 solo con CDE 1986, CDE 1987, CDE 1988, CDE 1989, ARG 1990, ARG 1991
+- Apertura 1991 f11 CDE-EST EST: Noremberg = NOREMBERG, Hugo Mario (1963), cerca de 1992 solo con FCO 1985, FCO 1986, CFE 1990, FCO 1993
+- Apertura 1991 f11 CDE-EST EST: Leeb = LEEB, Carlos Fabián (1968), cerca de 1992 solo con IND 1990, IND 1991
+- Apertura 1991 f11 MAN-IND MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Apertura 1991 f11 BOC-RIV BOC: Boldrini = BOLDRINI, Ariel Eduardo (1968), cerca de 1992 solo con PLA 1988, PLA 1989, PLA 1990, NOB 1991, TAL 1993, TAL 1995
+- Apertura 1991 f11 BOC-RIV BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Apertura 1991 f11 BOC-RIV BOC: Mohamed = MOHAMED, Antonio Ricardo (1970), cerca de 1992 solo con HUR 1991, IND 1993
+- Apertura 1991 f11 ROS-UNI ROS: Onaindia = ONAINDIA, Gustavo Alberto (1969), cerca de 1992 solo con TAL 1990, TAL 1991, SMT 1993, GYT 1994
+- Apertura 1991 f11 ROS-UNI UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Apertura 1991 f11 ROS-UNI UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Apertura 1991 f11 ROS-UNI UNI: Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Apertura 1991 f11 ROS-UNI UNI: Di Pangrazio no está en los anuarios de 1985 a 1999
+- Apertura 1991 f11 ROS-UNI UNI: Marzo = MARZO, José Luis Alfredo (1971), cerca de 1992 solo con UNI 1997
+- Apertura 1991 f11 BEL-ARG BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Apertura 1991 f11 BEL-ARG BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Apertura 1991 f11 BEL-ARG BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Apertura 1991 f11 BEL-ARG BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Apertura 1991 f11 BEL-ARG BEL: Olalla = OLALLA, Pedro Manuel (1967), cerca de 1992 solo con CDE 1987
+- Apertura 1991 f11 BEL-ARG BEL: Armando Roberto Gómez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f11 BEL-ARG ARG: Zermattén puede ser ZERMATTEN, Cristian Gastón (1974) o ZERMATTEN, Walter Fabián (1971)
+- Apertura 1991 f11 BEL-ARG ARG: Enrique Omar Sánchez = SANCHEZ, Enrique Omar (1961), cerca de 1992 solo con IND 1986, INS 1987
+- Apertura 1991 f11 VEL-SLO VEL: Carlos Eduardo Vázquez no está en los anuarios de 1985 a 1999; parecidos: VELAZQUEZ, César Alfredo (1972)
+- Apertura 1991 f11 VEL-SLO VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Apertura 1991 f11 VEL-SLO SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Apertura 1991 f11 VEL-SLO SLO: Leani = LEANI, Daniel Oscar (1964), cerca de 1992 solo con PLA 1985, PLA 1986, MAN 1989, MAN 1990, EST 1991
+- Apertura 1991 f11 FCO-TAL FCO: Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Apertura 1991 f11 FCO-TAL FCO: Fabián Leonardo Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f11 FCO-TAL TAL: Zeoli = ZEOLI, Adolfo Javier (1962), cerca de 1992 solo con MAN 1991, RIV 1993
+- Apertura 1991 f11 FCO-TAL TAL: Osvaldo Jorge Pereyra = PEREYRA, Osvaldo Jorge (1964), cerca de 1992 solo con CHA 1985, CHA 1986, PLA 1988, PLA 1989, PLA 1990, PLA 1991
+- Apertura 1991 f11 FCO-TAL TAL: Ludueña = LUDUEÑA, Miguel Angel (1961), cerca de 1992 solo con BEL 1985, TAL 1986, TAL 1987, RAC 1988, IND 1989, IND 1990, IND 1991, PLA 1993
+- Apertura 1991 f11 FCO-TAL TAL: Dalto no está en los anuarios de 1985 a 1999
+- Apertura 1991 f11 HUR-NOB HUR: Patricio José Hernández = HERNANDEZ, Patricio José (1954), cerca de 1992 solo con INS 1986, RIV 1987, ARG 1988, ARG 1991
+- Apertura 1991 f11 HUR-NOB HUR: Guillermo Domingo Alonso = ALONSO, Guillermo Domingo (1965), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, LAN 1991
+- Apertura 1991 f11 GIM-PLA GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f11 GIM-PLA GIM: Marcelo Rubén Ríos = RIOS, Marcelo (1971) (otra grafía o nombre de pila; en 1990-1993: GIM 1991)
+- Apertura 1991 f11 GIM-PLA PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 IND-HUR IND: Nannini = NANNINI, Alejandro Gabriel (1961), cerca de 1992 solo con PLA 1985, PLA 1986, EST 1987, PLA 1987, SLO 1988, TAL 1989, PLA 1991
+- Apertura 1991 f12 IND-HUR HUR: Patricio José Hernández = HERNANDEZ, Patricio José (1954), cerca de 1992 solo con INS 1986, RIV 1987, ARG 1988, ARG 1991
+- Apertura 1991 f12 IND-HUR HUR: Guillermo Domingo Alonso = ALONSO, Guillermo Domingo (1965), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, LAN 1991
+- Apertura 1991 f12 ARG-VEL ARG: Mac Allister puede ser MAC ALLISTER, Carlos Javier (1969) o MAC ALLISTER, Carlos Patricio (1969) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f12 ARG-VEL ARG: Enrique Omar Sánchez = SANCHEZ, Enrique Omar (1961), cerca de 1992 solo con IND 1986, INS 1987
+- Apertura 1991 f12 ARG-VEL VEL: Carlos Eduardo Vásquez = VASQUEZ, Carlos Eduardo (1967), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989
+- Apertura 1991 f12 ARG-VEL VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Apertura 1991 f12 EST-MAN EST: Ortega puede ser ORTEGA, Ariel Arnaldo (1974) o ORTEGA, Jorge Alberto (1959)
+- Apertura 1991 f12 EST-MAN EST: Noremberg = NOREMBERG, Hugo Mario (1963), cerca de 1992 solo con FCO 1985, FCO 1986, CFE 1990, FCO 1993
+- Apertura 1991 f12 EST-MAN MAN: Rocco no está en los anuarios de 1985 a 1999; parecidos: ROCCO, Domingo Pedro (1918), BOCCO, Pablo Alberto (1974)
+- Apertura 1991 f12 EST-MAN MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Apertura 1991 f12 BOC-ROS BOC: Mohamed = MOHAMED, Antonio Ricardo (1970), cerca de 1992 solo con HUR 1991, IND 1993
+- Apertura 1991 f12 BOC-ROS BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Apertura 1991 f12 BOC-ROS BOC: Palavecino = PALAVECINO, Rubén Osvaldo (1970), cerca de 1992 solo con HUR 1993, HUR 1994
+- Apertura 1991 f12 BOC-ROS ROS: Onaindia = ONAINDIA, Gustavo Alberto (1969), cerca de 1992 solo con TAL 1990, TAL 1991, SMT 1993, GYT 1994
+- Apertura 1991 f12 QUI-GIM QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Apertura 1991 f12 QUI-GIM QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Apertura 1991 f12 QUI-GIM QUI: Escalante no está en los anuarios de 1985 a 1999; parecidos: ESCALANTE, Héctor Eduardo (1942), ESCALANTE, Oscar Hugo (1949)
+- Apertura 1991 f12 QUI-GIM QUI: Ingrao = INGRAO, Osvaldo Rubén (1965), cerca de 1992 solo con GIM 1985, GIM 1986, IND 1987, IND 1988, UNI 1991
+- Apertura 1991 f12 QUI-GIM QUI: Jorge Alberto Merlo = MERLO, Jorge Alberto (1968), cerca de 1992 solo con GIM 1988, GIM 1989, GIM 1990, GIM 1991
+- Apertura 1991 f12 QUI-GIM QUI: Vanemerak = VANEMERAK, Mario Alberto (1962), cerca de 1992 solo con VEL 1985, VEL 1986, VEL 1987, RAC 1990
+- Apertura 1991 f12 QUI-GIM QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 QUI-GIM QUI: Commisso = COMMISSO, Emilio Nicolás (1956), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, TAL 1989, EST 1991
+- Apertura 1991 f12 QUI-GIM QUI: Marcelo Alfredo Benítez = BENITEZ, Marcelo Alfredo (1968), cerca de 1992 solo con BAN 1988, BEL 1995, BEL 1996
+- Apertura 1991 f12 QUI-GIM QUI: Delfino = DELFINO, Daniel Alejandro (1970), cerca de 1992 solo con BAN 1994, BAN 1995, ROS 1995, BAN 1996
+- Apertura 1991 f12 QUI-GIM QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
+- Apertura 1991 f12 QUI-GIM QUI: Mir = MIR, Claudio Andrés (1966), cerca de 1992 solo con UNI 1986
+- Apertura 1991 f12 QUI-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f12 PLA-BEL PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Apertura 1991 f12 PLA-BEL PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 PLA-BEL BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Apertura 1991 f12 PLA-BEL BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Apertura 1991 f12 PLA-BEL BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Apertura 1991 f12 PLA-BEL BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 PLA-BEL BEL: Olalla = OLALLA, Pedro Manuel (1967), cerca de 1992 solo con CDE 1987
+- Apertura 1991 f12 PLA-BEL BEL: Armando Roberto Gómez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 TAL-CDE TAL: Zeoli = ZEOLI, Adolfo Javier (1962), cerca de 1992 solo con MAN 1991, RIV 1993
+- Apertura 1991 f12 TAL-CDE TAL: Osvaldo Jorge Pereyra = PEREYRA, Osvaldo Jorge (1964), cerca de 1992 solo con CHA 1985, CHA 1986, PLA 1988, PLA 1989, PLA 1990, PLA 1991
+- Apertura 1991 f12 TAL-CDE TAL: Coloccini = COLOCCINI, Osvaldo Inre (1958), cerca de 1992 solo con VEL 1985, VEL 1986, SLO 1989, VEL 1990, ARG 1991
+- Apertura 1991 f12 TAL-CDE TAL: Ludueña = LUDUEÑA, Miguel Angel (1961), cerca de 1992 solo con BEL 1985, TAL 1986, TAL 1987, RAC 1988, IND 1989, IND 1990, IND 1991, PLA 1993
+- Apertura 1991 f12 TAL-CDE TAL: Dalto no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 TAL-CDE TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Apertura 1991 f12 TAL-CDE CDE: Galoppo = GALOPPO, Marcelino René (1970), cerca de 1992 solo con CAR 1990, PLA 1993
+- Apertura 1991 f12 NOB-RIV RIV: Spontón = SPONTON, Claudio Ariel (1969), cerca de 1992 solo con PLA 1989, PLA 1990, PLA 1991, SMT 1993, PLA 1994, LAN 1996, CDE 1997
+- Apertura 1991 f12 UNI-RAC UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Apertura 1991 f12 UNI-RAC UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Apertura 1991 f12 UNI-RAC UNI: Fabián Oscar Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Apertura 1991 f12 UNI-RAC UNI: Sergio Hugo Mauri no está en los anuarios de 1985 a 1999
+- Apertura 1991 f12 UNI-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Apertura 1991 f12 SLO-FCO SLO: José Daniel Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Apertura 1991 f12 SLO-FCO FCO: Hugo Leonardo Pérez = PEREZ, Hugo Leonardo (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, RAC 1991, IND 1993, IND 1994, IND 1995
+- Apertura 1991 f12 SLO-FCO FCO: Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Apertura 1991 f12 SLO-FCO FCO: Fabián Leonardo Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f13 RIV-IND IND: Nannini = NANNINI, Alejandro Gabriel (1961), cerca de 1992 solo con PLA 1985, PLA 1986, EST 1987, PLA 1987, SLO 1988, TAL 1989, PLA 1991
+- Apertura 1991 f13 VEL-PLA VEL: Carlos Eduardo Vásquez = VASQUEZ, Carlos Eduardo (1967), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989
+- Apertura 1991 f13 VEL-PLA VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Apertura 1991 f13 VEL-PLA VEL: Ortega Sánchez = ORTEGA SANCHEZ, Norberto (1966), cerca de 1992 solo con SLO 1986, SLO 1987, SLO 1988, RAC 1989, SLO 1989, RAC 1991, TAL 1993, ARG 1994, SLO 1995, SLO 1996, PLA 1997
+- Apertura 1991 f13 VEL-PLA PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Apertura 1991 f13 VEL-PLA PLA: Alejandro Marcelo Russo = RUSSO, Alejandro Marcelo (1966), cerca de 1992 solo con EST 1986, EST 1987, EST 1988, EST 1989, EST 1990, ARG 1991
+- Apertura 1991 f13 HUR-EST HUR: Serrizuela = SERRIZUELA, José Tiburcio (1967), cerca de 1992 solo con CAR 1987, CAR 1988, RIV 1989, RIV 1990, RIV 1991, IND 1994, IND 1995, IND 1996, RAC 1997
+- Apertura 1991 f13 HUR-EST HUR: Patricio José Hernández = HERNANDEZ, Patricio José (1954), cerca de 1992 solo con INS 1986, RIV 1987, ARG 1988, ARG 1991
+- Apertura 1991 f13 HUR-EST HUR: Guillermo Domingo Alonso = ALONSO, Guillermo Domingo (1965), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, LAN 1991
+- Apertura 1991 f13 HUR-EST EST: Ortega puede ser ORTEGA, Ariel Arnaldo (1974) o ORTEGA, Jorge Alberto (1959)
+- Apertura 1991 f13 HUR-EST EST: Noremberg = NOREMBERG, Hugo Mario (1963), cerca de 1992 solo con FCO 1985, FCO 1986, CFE 1990, FCO 1993
+- Apertura 1991 f13 FCO-ARG FCO: Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Apertura 1991 f13 FCO-ARG FCO: Hugo Leonardo Pérez = PEREZ, Hugo Leonardo (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, RAC 1991, IND 1993, IND 1994, IND 1995
+- Apertura 1991 f13 FCO-ARG FCO: Fabián Leonardo Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f13 FCO-ARG ARG: Enrique Omar Sánchez = SANCHEZ, Enrique Omar (1961), cerca de 1992 solo con IND 1986, INS 1987
+- Apertura 1991 f13 FCO-ARG ARG: Zermattén puede ser ZERMATTEN, Cristian Gastón (1974) o ZERMATTEN, Walter Fabián (1971)
+- Apertura 1991 f13 CDE-SLO CDE: Galoppo = GALOPPO, Marcelino René (1970), cerca de 1992 solo con CAR 1990, PLA 1993
+- Apertura 1991 f13 CDE-SLO SLO: Zacarías = ZACARIAS, Claudio Hugo (1966), cerca de 1992 solo con BOC 1986, BOC 1987, SLO 1988, SLO 1989
+- Apertura 1991 f13 CDE-SLO SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Apertura 1991 f13 CDE-SLO SLO: Miguel Angel Barrios = BARRIOS, Miguel Angel (1966), cerca de 1992 solo con CAR 1986, CAR 1987, CAR 1988, CAR 1989, CAR 1990
+- Apertura 1991 f13 NOB-BOC NOB: Calcaterra = CALCATERRA, Fernando Daniel (1972), cerca de 1992 solo con NOB 1994, NOB 1995, PLA 1996
+- Apertura 1991 f13 NOB-BOC BOC: Rentera = RENTERA, Ricardo Nicolás (1965), cerca de 1992 solo con INS 1985, INS 1986, INS 1987, INS 1988, INS 1989, ARG 1990, INS 1990, ARG 1991, VEL 1993, VEL 1994, BEL 1995, VEL 1996
+- Apertura 1991 f13 NOB-BOC BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Apertura 1991 f13 NOB-BOC BOC: Palavecino = PALAVECINO, Rubén Osvaldo (1970), cerca de 1992 solo con HUR 1993, HUR 1994
+- Apertura 1991 f13 GIM-UNI GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f13 GIM-UNI UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Apertura 1991 f13 GIM-UNI UNI: Mayor = MAYOR, Carlos Alberto (1965), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, ARG 1989, ARG 1990, GIM 1991
+- Apertura 1991 f13 GIM-UNI UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Apertura 1991 f13 GIM-UNI UNI: Néstor Osvaldo González = GONZALEZ, Néstor Osvaldo (1967), cerca de 1992 solo con EST 1987, EST 1988, EST 1989, EST 1991, LAN 1993, LAN 1994, LAN 1995, LAN 1996
+- Apertura 1991 f13 GIM-UNI UNI: Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Apertura 1991 f13 GIM-UNI UNI: Cornaglia = CORNAGLIA, Adelqui Mario (1961), cerca de 1992 solo con PLA 1986, ROS 1987, ROS 1988, ROS 1989, ROS 1990, ROS 1991
+- Apertura 1991 f13 RAC-ROS RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Apertura 1991 f13 RAC-ROS RAC: Abaurre no está en los anuarios de 1985 a 1999; parecidos: LABARRE, César Orlando (1968)
+- Apertura 1991 f13 RAC-ROS ROS: Onaindia = ONAINDIA, Gustavo Alberto (1969), cerca de 1992 solo con TAL 1990, TAL 1991, SMT 1993, GYT 1994
+- Apertura 1991 f13 RAC-ROS ROS: Santoro puede ser SANTORO, Ariel Francisco (1969) o SANTORO, Claudio Vicente Luján (1968)
+- Apertura 1991 f13 MAN-TAL MAN: Rocco no está en los anuarios de 1985 a 1999; parecidos: ROCCO, Domingo Pedro (1918), BOCCO, Pablo Alberto (1974)
+- Apertura 1991 f13 MAN-TAL MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Apertura 1991 f13 MAN-TAL MAN: Yanzón no está en los anuarios de 1985 a 1999
+- Apertura 1991 f13 MAN-TAL MAN: Juan Carlos Juárez = JUAREZ, Juan Carlos (1969), cerca de 1992 solo con SMT 1989, SLO 1993, MAN 1994, MAN 1995
+- Apertura 1991 f13 MAN-TAL TAL: Osvaldo Jorge Pereyra = PEREYRA, Osvaldo Jorge (1964), cerca de 1992 solo con CHA 1985, CHA 1986, PLA 1988, PLA 1989, PLA 1990, PLA 1991
+- Apertura 1991 f13 MAN-TAL TAL: Coloccini = COLOCCINI, Osvaldo Inre (1958), cerca de 1992 solo con VEL 1985, VEL 1986, SLO 1989, VEL 1990, ARG 1991
+- Apertura 1991 f13 MAN-TAL TAL: Ludueña = LUDUEÑA, Miguel Angel (1961), cerca de 1992 solo con BEL 1985, TAL 1986, TAL 1987, RAC 1988, IND 1989, IND 1990, IND 1991, PLA 1993
+- Apertura 1991 f13 MAN-TAL TAL: Catinot = CATINOT, Ariel Edgardo (1967), cerca de 1992 solo con UNI 1987, UNI 1988, INS 1990
+- Apertura 1991 f13 MAN-TAL TAL: Dalto no está en los anuarios de 1985 a 1999
+- Apertura 1991 f13 MAN-TAL TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Apertura 1991 f13 BEL-QUI BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Apertura 1991 f13 BEL-QUI BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Apertura 1991 f13 BEL-QUI BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Apertura 1991 f13 BEL-QUI BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Apertura 1991 f13 BEL-QUI BEL: Olalla = OLALLA, Pedro Manuel (1967), cerca de 1992 solo con CDE 1987
+- Apertura 1991 f13 BEL-QUI BEL: Armando Roberto Gómez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f13 BEL-QUI QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Apertura 1991 f13 BEL-QUI QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Apertura 1991 f13 BEL-QUI QUI: Tavares = TAVARES, Richard Edunio (1966), cerca de 1992 solo con CAR 1986, ITA 1987, BOC 1988, BOC 1989, CFE 1991
+- Apertura 1991 f13 BEL-QUI QUI: Ingrao = INGRAO, Osvaldo Rubén (1965), cerca de 1992 solo con GIM 1985, GIM 1986, IND 1987, IND 1988, UNI 1991
+- Apertura 1991 f13 BEL-QUI QUI: Jorge Alberto Merlo = MERLO, Jorge Alberto (1968), cerca de 1992 solo con GIM 1988, GIM 1989, GIM 1990, GIM 1991
+- Apertura 1991 f13 BEL-QUI QUI: José Luis Acosta no está en los anuarios de 1985 a 1999; parecidos: COSTAS, Gustavo Adolfo (1962)
+- Apertura 1991 f13 BEL-QUI QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f13 BEL-QUI QUI: Marcelo Alfredo Benítez = BENITEZ, Marcelo Alfredo (1968), cerca de 1992 solo con BAN 1988, BEL 1995, BEL 1996
+- Apertura 1991 f13 BEL-QUI QUI: Commisso = COMMISSO, Emilio Nicolás (1956), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, TAL 1989, EST 1991
+- Apertura 1991 f13 BEL-QUI QUI: Delfino = DELFINO, Daniel Alejandro (1970), cerca de 1992 solo con BAN 1994, BAN 1995, ROS 1995, BAN 1996
+- Apertura 1991 f13 BEL-QUI QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
+- Apertura 1991 f13 BEL-QUI QUI: Vanemerak = VANEMERAK, Mario Alberto (1962), cerca de 1992 solo con VEL 1985, VEL 1986, VEL 1987, RAC 1990
+- Apertura 1991 f13 BEL-QUI QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Apertura 1991 f14 ARG-CDE ARG: Zermattén puede ser ZERMATTEN, Cristian Gastón (1974) o ZERMATTEN, Walter Fabián (1971)
+- Apertura 1991 f14 ARG-CDE ARG: Enrique Omar Sánchez = SANCHEZ, Enrique Omar (1961), cerca de 1992 solo con IND 1986, INS 1987
+- Apertura 1991 f14 ARG-CDE ARG: Ramallo = RAMALLO, Roberto Fabián (1966), cerca de 1992 solo con HUR 1986
+- Apertura 1991 f14 ARG-CDE CDE: Cariaga = CARIAGA, Mario Enrique (1957), cerca de 1992 solo con ERC 1985, UNI 1986, CDE 1987, CDE 1988, CDE 1989, EST 1990, CFE 1991
+- Apertura 1991 f14 QUI-VEL QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Apertura 1991 f14 QUI-VEL QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Apertura 1991 f14 QUI-VEL QUI: Tavares = TAVARES, Richard Edunio (1966), cerca de 1992 solo con CAR 1986, ITA 1987, BOC 1988, BOC 1989, CFE 1991
+- Apertura 1991 f14 QUI-VEL QUI: Ingrao = INGRAO, Osvaldo Rubén (1965), cerca de 1992 solo con GIM 1985, GIM 1986, IND 1987, IND 1988, UNI 1991
+- Apertura 1991 f14 QUI-VEL QUI: Jorge Alberto Merlo = MERLO, Jorge Alberto (1968), cerca de 1992 solo con GIM 1988, GIM 1989, GIM 1990, GIM 1991
+- Apertura 1991 f14 QUI-VEL QUI: José Luis Acosta no está en los anuarios de 1985 a 1999; parecidos: COSTAS, Gustavo Adolfo (1962)
+- Apertura 1991 f14 QUI-VEL QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f14 QUI-VEL QUI: Commisso = COMMISSO, Emilio Nicolás (1956), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, TAL 1989, EST 1991
+- Apertura 1991 f14 QUI-VEL QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Apertura 1991 f14 QUI-VEL QUI: Delfino = DELFINO, Daniel Alejandro (1970), cerca de 1992 solo con BAN 1994, BAN 1995, ROS 1995, BAN 1996
+- Apertura 1991 f14 QUI-VEL QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
+- Apertura 1991 f14 QUI-VEL QUI: Vanemerak = VANEMERAK, Mario Alberto (1962), cerca de 1992 solo con VEL 1985, VEL 1986, VEL 1987, RAC 1990
+- Apertura 1991 f14 QUI-VEL VEL: Carlos Eduardo Vásquez = VASQUEZ, Carlos Eduardo (1967), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989
+- Apertura 1991 f14 QUI-VEL VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Apertura 1991 f14 QUI-VEL VEL: Ortega Sánchez = ORTEGA SANCHEZ, Norberto (1966), cerca de 1992 solo con SLO 1986, SLO 1987, SLO 1988, RAC 1989, SLO 1989, RAC 1991, TAL 1993, ARG 1994, SLO 1995, SLO 1996, PLA 1997
+- Apertura 1991 f14 QUI-VEL VEL: Campagnucci = COMPAGNUCCI, Carlos Horacio (1969) (otra grafía o nombre de pila; en 1990-1993: VEL 1993)
+- Apertura 1991 f14 IND-NOB IND: Nannini = NANNINI, Alejandro Gabriel (1961), cerca de 1992 solo con PLA 1985, PLA 1986, EST 1987, PLA 1987, SLO 1988, TAL 1989, PLA 1991
+- Apertura 1991 f14 IND-NOB IND: Grondona = GRONDONA, Gustavo Héctor (1968), cerca de 1992 solo con HUR 1993, CDE 1996, CDE 1997
+- Apertura 1991 f14 IND-NOB IND: Zabala = ZABALA, César Fabián (1970), cerca de 1992 solo con CAR 1990
+- Apertura 1991 f14 IND-NOB NOB: Gustavo Rubén Villagra no está en los anuarios de 1985 a 1999; parecidos: VILLAGRAN, Gilmar Gilberto (1961)
+- Apertura 1991 f14 IND-NOB NOB: Roldán puede ser ROLDAN, Cristian Darío (1971) o ROLDAN, Juan Carlos (1969)
+- Apertura 1991 f14 ROS-GIM ROS: Onaindia = ONAINDIA, Gustavo Alberto (1969), cerca de 1992 solo con TAL 1990, TAL 1991, SMT 1993, GYT 1994
+- Apertura 1991 f14 ROS-GIM ROS: Ramiro Castillo = CASTILLO, Ramiro (1968), cerca de 1992 solo con INS 1988, ARG 1989, ARG 1990, RIV 1991, PLA 1994, PLA 1995
+- Apertura 1991 f14 ROS-GIM ROS: Santoro puede ser SANTORO, Ariel Francisco (1969) o SANTORO, Claudio Vicente Luján (1968)
+- Apertura 1991 f14 ROS-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f14 UNI-BEL UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Apertura 1991 f14 UNI-BEL UNI: Mayor = MAYOR, Carlos Alberto (1965), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, ARG 1989, ARG 1990, GIM 1991
+- Apertura 1991 f14 UNI-BEL UNI: Giusti = GIUSTI, Ricardo Omar (1954), cerca de 1992 solo con IND 1985, IND 1986, IND 1987, IND 1988, IND 1989, IND 1990, IND 1991
+- Apertura 1991 f14 UNI-BEL UNI: Cornaglia = CORNAGLIA, Adelqui Mario (1961), cerca de 1992 solo con PLA 1986, ROS 1987, ROS 1988, ROS 1989, ROS 1990, ROS 1991
+- Apertura 1991 f14 UNI-BEL UNI: Néstor Osvaldo González = GONZALEZ, Néstor Osvaldo (1967), cerca de 1992 solo con EST 1987, EST 1988, EST 1989, EST 1991, LAN 1993, LAN 1994, LAN 1995, LAN 1996
+- Apertura 1991 f14 UNI-BEL UNI: Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Apertura 1991 f14 UNI-BEL BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Apertura 1991 f14 UNI-BEL BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Apertura 1991 f14 UNI-BEL BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Apertura 1991 f14 UNI-BEL BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Apertura 1991 f14 UNI-BEL BEL: Olalla = OLALLA, Pedro Manuel (1967), cerca de 1992 solo con CDE 1987
+- Apertura 1991 f14 UNI-BEL BEL: Armando Roberto Gómez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f14 SLO-MAN SLO: Zacarías = ZACARIAS, Claudio Hugo (1966), cerca de 1992 solo con BOC 1986, BOC 1987, SLO 1988, SLO 1989
+- Apertura 1991 f14 SLO-MAN SLO: Miguel Angel Barrios = BARRIOS, Miguel Angel (1966), cerca de 1992 solo con CAR 1986, CAR 1987, CAR 1988, CAR 1989, CAR 1990
+- Apertura 1991 f14 SLO-MAN SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Apertura 1991 f14 SLO-MAN SLO: Leani = LEANI, Daniel Oscar (1964), cerca de 1992 solo con PLA 1985, PLA 1986, MAN 1989, MAN 1990, EST 1991
+- Apertura 1991 f14 SLO-MAN MAN: Rocco no está en los anuarios de 1985 a 1999; parecidos: ROCCO, Domingo Pedro (1918), BOCCO, Pablo Alberto (1974)
+- Apertura 1991 f14 SLO-MAN MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Apertura 1991 f14 SLO-MAN MAN: Yanzón no está en los anuarios de 1985 a 1999
+- Apertura 1991 f14 SLO-MAN MAN: Juan Carlos Juárez = JUAREZ, Juan Carlos (1969), cerca de 1992 solo con SMT 1989, SLO 1993, MAN 1994, MAN 1995
+- Apertura 1991 f14 TAL-HUR TAL: Coloccini = COLOCCINI, Osvaldo Inre (1958), cerca de 1992 solo con VEL 1985, VEL 1986, SLO 1989, VEL 1990, ARG 1991
+- Apertura 1991 f14 TAL-HUR TAL: Ludueña = LUDUEÑA, Miguel Angel (1961), cerca de 1992 solo con BEL 1985, TAL 1986, TAL 1987, RAC 1988, IND 1989, IND 1990, IND 1991, PLA 1993
+- Apertura 1991 f14 TAL-HUR TAL: Fornero puede ser FORNERO, Adrián (1969) o FORNERO, Adrián Javier (1968) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f14 TAL-HUR TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Apertura 1991 f14 TAL-HUR TAL: Dalto no está en los anuarios de 1985 a 1999
+- Apertura 1991 f14 TAL-HUR HUR: Serrizuela = SERRIZUELA, José Tiburcio (1967), cerca de 1992 solo con CAR 1987, CAR 1988, RIV 1989, RIV 1990, RIV 1991, IND 1994, IND 1995, IND 1996, RAC 1997
+- Apertura 1991 f14 TAL-HUR HUR: Patricio José Hernández = HERNANDEZ, Patricio José (1954), cerca de 1992 solo con INS 1986, RIV 1987, ARG 1988, ARG 1991
+- Apertura 1991 f14 TAL-HUR HUR: Guillermo Domingo Alonso = ALONSO, Guillermo Domingo (1965), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, LAN 1991
+- Apertura 1991 f14 PLA-FCO PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Apertura 1991 f14 PLA-FCO PLA: Alejandro Marcelo Russo = RUSSO, Alejandro Marcelo (1966), cerca de 1992 solo con EST 1986, EST 1987, EST 1988, EST 1989, EST 1990, ARG 1991
+- Apertura 1991 f14 PLA-FCO FCO: Hugo Leonardo Pérez = PEREZ, Hugo Leonardo (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, RAC 1991, IND 1993, IND 1994, IND 1995
+- Apertura 1991 f14 PLA-FCO FCO: Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Apertura 1991 f14 PLA-FCO FCO: Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f14 BOC-RAC BOC: Rentera = RENTERA, Ricardo Nicolás (1965), cerca de 1992 solo con INS 1985, INS 1986, INS 1987, INS 1988, INS 1989, ARG 1990, INS 1990, ARG 1991, VEL 1993, VEL 1994, BEL 1995, VEL 1996
+- Apertura 1991 f14 BOC-RAC BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Apertura 1991 f14 BOC-RAC BOC: Palavecino = PALAVECINO, Rubén Osvaldo (1970), cerca de 1992 solo con HUR 1993, HUR 1994
+- Apertura 1991 f14 BOC-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Apertura 1991 f14 BOC-RAC RAC: Abaurre no está en los anuarios de 1985 a 1999; parecidos: LABARRE, César Orlando (1968)
+- Apertura 1991 f15 HUR-SLO HUR: Serrizuela = SERRIZUELA, José Tiburcio (1967), cerca de 1992 solo con CAR 1987, CAR 1988, RIV 1989, RIV 1990, RIV 1991, IND 1994, IND 1995, IND 1996, RAC 1997
+- Apertura 1991 f15 HUR-SLO HUR: Patricio José Hernández = HERNANDEZ, Patricio José (1954), cerca de 1992 solo con INS 1986, RIV 1987, ARG 1988, ARG 1991
+- Apertura 1991 f15 HUR-SLO SLO: Zacarías = ZACARIAS, Claudio Hugo (1966), cerca de 1992 solo con BOC 1986, BOC 1987, SLO 1988, SLO 1989
+- Apertura 1991 f15 HUR-SLO SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
+- Apertura 1991 f15 RIV-TAL RIV: Spontón = SPONTON, Claudio Ariel (1969), cerca de 1992 solo con PLA 1989, PLA 1990, PLA 1991, SMT 1993, PLA 1994, LAN 1996, CDE 1997
+- Apertura 1991 f15 RIV-TAL TAL: Coloccini = COLOCCINI, Osvaldo Inre (1958), cerca de 1992 solo con VEL 1985, VEL 1986, SLO 1989, VEL 1990, ARG 1991
+- Apertura 1991 f15 RIV-TAL TAL: Ludueña = LUDUEÑA, Miguel Angel (1961), cerca de 1992 solo con BEL 1985, TAL 1986, TAL 1987, RAC 1988, IND 1989, IND 1990, IND 1991, PLA 1993
+- Apertura 1991 f15 RIV-TAL TAL: Fornero puede ser FORNERO, Adrián (1969) o FORNERO, Adrián Javier (1968) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f15 RIV-TAL TAL: Horacio García = GARCIA, Horacio (1968), cerca de 1992 solo con BAN 1988
+- Apertura 1991 f15 NOB-EST NOB: Gustavo Rubén Villagra no está en los anuarios de 1985 a 1999; parecidos: VILLAGRAN, Gilmar Gilberto (1961)
+- Apertura 1991 f15 NOB-EST EST: Jorge Alberto Ortega = ORTEGA, Jorge Alberto (1959), cerca de 1992 solo con CDE 1986, CDE 1987, CDE 1988, CDE 1989, ARG 1990, ARG 1991
+- Apertura 1991 f15 NOB-EST EST: Almirón = ALMIRON, Favio Alberto (1969), cerca de 1992 solo con CFE 1991
+- Apertura 1991 f15 IND-BOC IND: Nannini = NANNINI, Alejandro Gabriel (1961), cerca de 1992 solo con PLA 1985, PLA 1986, EST 1987, PLA 1987, SLO 1988, TAL 1989, PLA 1991
+- Apertura 1991 f15 IND-BOC IND: César Fabián Zabala = ZABALA, César Fabián (1970), cerca de 1992 solo con CAR 1990
+- Apertura 1991 f15 IND-BOC BOC: Rentera = RENTERA, Ricardo Nicolás (1965), cerca de 1992 solo con INS 1985, INS 1986, INS 1987, INS 1988, INS 1989, ARG 1990, INS 1990, ARG 1991, VEL 1993, VEL 1994, BEL 1995, VEL 1996
+- Apertura 1991 f15 IND-BOC BOC: Palavecino = PALAVECINO, Rubén Osvaldo (1970), cerca de 1992 solo con HUR 1993, HUR 1994
+- Apertura 1991 f15 IND-BOC BOC: Amato puede ser AMATO, Gabriel Omar (1970) o AMATO, Mauro Javier (1973)
+- Apertura 1991 f15 VEL-UNI VEL: Carlos Eduardo Vásquez = VASQUEZ, Carlos Eduardo (1967), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989
+- Apertura 1991 f15 VEL-UNI VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
+- Apertura 1991 f15 VEL-UNI VEL: Ortega Sánchez = ORTEGA SANCHEZ, Norberto (1966), cerca de 1992 solo con SLO 1986, SLO 1987, SLO 1988, RAC 1989, SLO 1989, RAC 1991, TAL 1993, ARG 1994, SLO 1995, SLO 1996, PLA 1997
+- Apertura 1991 f15 VEL-UNI UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
+- Apertura 1991 f15 VEL-UNI UNI: Mayor = MAYOR, Carlos Alberto (1965), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, ARG 1989, ARG 1990, GIM 1991
+- Apertura 1991 f15 VEL-UNI UNI: Italo Enrique Ortiz = ORTIZ, Italo Enrique (1967), cerca de 1992 solo con RAC 1987, RAC 1988, ARM 1989
+- Apertura 1991 f15 VEL-UNI UNI: Cornaglia = CORNAGLIA, Adelqui Mario (1961), cerca de 1992 solo con PLA 1986, ROS 1987, ROS 1988, ROS 1989, ROS 1990, ROS 1991
+- Apertura 1991 f15 VEL-UNI UNI: Centurión = CENTURION, Ramón Miguel (1961), cerca de 1992 solo con UNI 1985, BOC 1986, RIV 1986, RIV 1987, RIV 1988, RIV 1989, RIV 1990, EST 1991
+- Apertura 1991 f15 VEL-UNI UNI: Fabián Oscar Luna = LUNA, Fabián Oscar (1970), cerca de 1992 solo con INS 1990, EST 1991
+- Apertura 1991 f15 GIM-RAC GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f15 GIM-RAC GIM: Piro no está en los anuarios de 1985 a 1999
+- Apertura 1991 f15 GIM-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
+- Apertura 1991 f15 GIM-RAC RAC: Abaurre no está en los anuarios de 1985 a 1999; parecidos: LABARRE, César Orlando (1968)
+- Apertura 1991 f15 GIM-RAC RAC: Jorge Manuel Díaz = DIAZ, Jorge Manuel (1968), cerca de 1992 solo con ROS 1988, ROS 1989
+- Apertura 1991 f15 MAN-ARG MAN: Rocco no está en los anuarios de 1985 a 1999; parecidos: ROCCO, Domingo Pedro (1918), BOCCO, Pablo Alberto (1974)
+- Apertura 1991 f15 MAN-ARG MAN: Váttimos = VATTIMOS, Antonio Humberto (1969), cerca de 1992 solo con TAL 1989, TAL 1990, VEL 1991, HUR 1993, HUR 1994, HUR 1995, HUR 1996, PLA 1997
+- Apertura 1991 f15 MAN-ARG MAN: Jorge Alberto Carlos Domínguez no está en los anuarios de 1985 a 1999; parecidos: MIGUEZ, Sergio Fernando (1967), MIGUEZ, Martín Alejandro (1971)
+- Apertura 1991 f15 MAN-ARG ARG: Zermattén puede ser ZERMATTEN, Cristian Gastón (1974) o ZERMATTEN, Walter Fabián (1971)
+- Apertura 1991 f15 MAN-ARG ARG: Enrique Omar Sánchez = SANCHEZ, Enrique Omar (1961), cerca de 1992 solo con IND 1986, INS 1987
+- Apertura 1991 f15 BEL-ROS BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
+- Apertura 1991 f15 BEL-ROS BEL: Del Pino = DEL PINO, Germán Gabriel (1970), cerca de 1992 solo con TAL 1993
+- Apertura 1991 f15 BEL-ROS BEL: Víctor Hugo Heredia = HEREDIA, Victor Hugo (1960), cerca de 1992 solo con TAL 1986, TAL 1987, TAL 1988, TAL 1989, GIM 1990
+- Apertura 1991 f15 BEL-ROS BEL: Blas Agustín Romero no está en los anuarios de 1985 a 1999
+- Apertura 1991 f15 BEL-ROS BEL: Olalla = OLALLA, Pedro Manuel (1967), cerca de 1992 solo con CDE 1987
+- Apertura 1991 f15 BEL-ROS BEL: Armando Roberto Gómez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f15 BEL-ROS ROS: Onaindia = ONAINDIA, Gustavo Alberto (1969), cerca de 1992 solo con TAL 1990, TAL 1991, SMT 1993, GYT 1994
+- Apertura 1991 f15 BEL-ROS ROS: Ramiro Castillo = CASTILLO, Ramiro (1968), cerca de 1992 solo con INS 1988, ARG 1989, ARG 1990, RIV 1991, PLA 1994, PLA 1995
+- Apertura 1991 f15 CDE-PLA CDE: Galoppo = GALOPPO, Marcelino René (1970), cerca de 1992 solo con CAR 1990, PLA 1993
+- Apertura 1991 f15 CDE-PLA PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
+- Apertura 1991 f15 CDE-PLA PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
+- Apertura 1991 f15 CDE-PLA PLA: Alejandro Marcelo Russo = RUSSO, Alejandro Marcelo (1966), cerca de 1992 solo con EST 1986, EST 1987, EST 1988, EST 1989, EST 1990, ARG 1991
+- Apertura 1991 f15 FCO-QUI FCO: Acuña = ACUÑA, Jorge Osmar (1963), cerca de 1992 solo con RAC 1987, RAC 1988, RAC 1989, RAC 1990, VEL 1991, BEL 1993, BEL 1994, MAN 1994, PLA 1995
+- Apertura 1991 f15 FCO-QUI FCO: Hugo Leonardo Pérez = PEREZ, Hugo Leonardo (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, RAC 1991, IND 1993, IND 1994, IND 1995
+- Apertura 1991 f15 FCO-QUI FCO: Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
+- Apertura 1991 f15 FCO-QUI QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
+- Apertura 1991 f15 FCO-QUI QUI: Escalante no está en los anuarios de 1985 a 1999; parecidos: ESCALANTE, Héctor Eduardo (1942), ESCALANTE, Oscar Hugo (1949)
+- Apertura 1991 f15 FCO-QUI QUI: Vivas = VIVAS, Nelson David (1969), cerca de 1992 solo con BOC 1995, BOC 1996, BOC 1997
+- Apertura 1991 f15 FCO-QUI QUI: Tavares = TAVARES, Richard Edunio (1966), cerca de 1992 solo con CAR 1986, ITA 1987, BOC 1988, BOC 1989, CFE 1991
+- Apertura 1991 f15 FCO-QUI QUI: Ingrao = INGRAO, Osvaldo Rubén (1965), cerca de 1992 solo con GIM 1985, GIM 1986, IND 1987, IND 1988, UNI 1991
+- Apertura 1991 f15 FCO-QUI QUI: Vanemerak = VANEMERAK, Mario Alberto (1962), cerca de 1992 solo con VEL 1985, VEL 1986, VEL 1987, RAC 1990
+- Apertura 1991 f15 FCO-QUI QUI: Alberto Cristian Rodríguez no está en los anuarios de 1985 a 1999
+- Apertura 1991 f15 FCO-QUI QUI: Commisso = COMMISSO, Emilio Nicolás (1956), cerca de 1992 solo con ARG 1985, ARG 1986, ARG 1987, ARG 1988, TAL 1989, EST 1991
+- Apertura 1991 f15 FCO-QUI QUI: Jorge Alberto Merlo = MERLO, Jorge Alberto (1968), cerca de 1992 solo con GIM 1988, GIM 1989, GIM 1990, GIM 1991
+- Apertura 1991 f15 FCO-QUI QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
+- Apertura 1991 f15 FCO-QUI QUI: Mir = MIR, Claudio Andrés (1966), cerca de 1992 solo con UNI 1986
+- Apertura 1991 f15 FCO-QUI QUI: Colombo = COLOMBO, Leonardo Javier (1970), cerca de 1992 solo con PLA 1993
+- Apertura 1991 f15 FCO-QUI QUI: Delfino = DELFINO, Daniel Alejandro (1970), cerca de 1992 solo con BAN 1994, BAN 1995, ROS 1995, BAN 1996

@@ -1358,6 +1358,24 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**18/12/2026 (sigue): 1991-92, fechas 10 a 15 del Apertura 1991 (sin
+River-Estudiantes de la 14ª).** Séptima tanda de capturas (16 imágenes en un
+mensaje): las fechas 10, 11, 12, 13 y 15 enteras, 9 de los 10 partidos de
+la 14ª, los equipos de las fechas 11, 12, 13 y 15 y los rankings después
+de la 11ª, 12ª, 13ª y 15ª (el de la 14ª no vino; el equipo de la 10ª pasó a
+su archivo). Siguen faltando Mandiyú-River (9ª) y River-Estudiantes (14ª).
+Cuatro notas de cambio sin su marca en la formación (Obulgen, TAL, 11ª;
+Cariaga, CDE, 12ª; Pobersnik, FCO, 13ª; Di Diego, QUI, 14ª) van al
+"detalle": no se sabe a quién reemplazaron y quedan sin minutos. Dos marcas
+(x) repetidas en la misma formación (ARG 13ª, NOB 14ª): la segunda es (xx),
+con "#". Talleres-Vélez (10ª), suspendido a los 88' con 1-0. Control: 148
+partidos, 0 problemas. Rankings: 113 de 132 iguales; lo demás, apellidos
+repetidos en un club (los Díaz de River y de Talleres, los Molina de
+Ferro), cantidades de partidos mal impresas (Saturno, Bisconti, Ibáñez,
+Carranza) y de la revista: Gancedo, Heredia (BEL, 2 puntos menos desde la
+10ª), Primo (un 6 menos), Mac Allister después de la 12ª. Sin cruza ni
+armado.
+
 **18/12/2026 (sigue): 1991-92, fecha 9 del Apertura 1991 (sin
 Mandiyú-River).** Sexta tanda de capturas: 9 de los 10 partidos de la 9ª,
 los equipos de las fechas 8, 9 y 10 y los rankings después de la 8ª, la 9ª

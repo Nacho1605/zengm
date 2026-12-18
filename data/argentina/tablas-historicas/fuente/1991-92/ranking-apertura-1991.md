@@ -152,12 +152,8 @@ Díaz de River se mezclan por apellido).
 
 (Docabo "S. Lorenzo" y Boggio "Platense", así en la revista.)
 
-Equipo de la 10ª fecha (llegó antes que los partidos; pasa a
-`apertura-1991-fecha-10.txt` cuando estén): Zeoli (8) TAL; Boggio (7) ROS,
-S. F. Vázquez (7) FCO, Ruggeri (7) VEL, G. D. Ríos (7) IND; N. F. Villarreal
-(7) IND, Cascini (7) PLA, B. A. Romero (7) BEL, Alvarenga (8) MAN; R. A. Díaz
-(8) RIV, Silvani (7) RIV. Árbitro: Francisco Lamolina (7), por su actuación
-en el encuentro Independiente-Español.
+El equipo de la 10ª fecha (que llegó antes que los partidos) pasó a
+`apertura-1991-fecha-10.txt`.
 
 Control contra lo transcripto (después de la 8ª y la 9ª): 26 de 31 y 15 de
 20 iguales. Explicadas: Kenig, Carranza y Talarico jugaron de suplentes con
@@ -166,3 +162,86 @@ apellido. De la revista: Gancedo (la misma diferencia de antes), Ludueña
 6,25 (6) después de la 8ª (no sale de 6 puntajes enteros; lo transcripto da
 6,20 en 5) y R. García (San Lorenzo) 5,86 (7) después de la 9ª (lo
 transcripto da 5,71: un punto menos).
+
+## Después de la 11ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,67 (9) | ISLAS (Independ.) 6,60 (10) | SILVA (Quilmes) 6,43 (7) |
+| Defensor | J. A. BATISTA (Español) 6,10 (10) | CRAVIOTTO (Indep.) 5,91 (11) | GORDILLO (River) 5,88 (8) |
+| Defensor | GAMBOA (Newell's) 6,43 (7) | C. RIVAROLA (Talleres) 6,30 (10) | HIGUAIN (River) 6,22 (9) |
+| Defensor | S. F. VAZQUEZ (Ferro) 6,40 (10) | RUGGERI (Vélez) 6,27 (11) | COLOCCINI (Talleres) 6,00 (7) |
+| Defensor | MAC ALLISTER (Arg.) 6,09 (11) | C. A. ENRIQUE (River) 6,00 (7) | E. VAZQUEZ (Talleres) 5,91 (11) |
+| Volante | ANDRADE (R. Cent.) 6,13 (8) | RIVADERO (Talleres) 6,00 (11) | PERALTA (Español) 5,88 (8) |
+| Volante | QUIROZ (Huracán) 6,25 (8) | GIUNTA (Boca) 6,20 (10) | GANCEDO (Argentinos) 6,18 (11) |
+| Volante | BORRELLI (River) 6,20 (10) | ODRIOZOLA (Gimnasia) 5,91 (11) | CAPRIA (Estudiantes) 5,80 (10) |
+| Volante | CARRANZA (Racing) 6,18 (11) | BISCONTI (R. Central) 5,82 (11) | LATORRE (Boca) 5,75 (8) |
+| Delantero | MANNARINO (Gimn.) 6,20 (10) | J. O. FLORES (Vélez) 6,13 (8) | RUIZ DIAZ (Talleres) 5,91 (11) |
+| Delantero | R. A. DIAZ (River) 6,50 (10) | KENIG (Español) 6,00 (10) | BEVILACQUA (Talleres) 5,88 (8) |
+
+## Después de la 12ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | ISLAS (Independ.) 6,64 (11) | COMIZZO (River) 6,60 (10) | SILVA (Quilmes) 6,38 (8) |
+| Defensor | J. A. BATISTA (Español) 6,09 (11) | CRAVIOTTO (Indep.) 6,00 (12) | O. J. PEREYRA (Talleres) 5,83 (12) |
+| Defensor | C. RIVAROLA (Talleres) 6,36 (11) | GAMBOA (Newell's) 6,25 (8) | HIGUAIN (River) 6,22 (9) |
+| Defensor | S. F. VAZQUEZ (Ferro) 6,45 (11) | RUGGERI (Vélez) 6,25 (12) | COLOCCINI (Talleres) 6,00 (8) |
+| Defensor | MAC ALLISTER (Arg.) 6,00 (12) | UBEDA (R. Central) 5,92 (12) | E. VAZQUEZ (Talleres) 5,92 (12) |
+| Volante | GIUNTA (Boca) 6,27 (11) | ANDRADE (R. Central) 6,22 (9) | ASTRADA (River) 6,09 (11) |
+| Volante | RIVADERO (Talleres) 5,92 (12) | PERALTA (Español) 5,89 (9) | HEREDIA (Belgrano) 5,83 (12) |
+| Volante | CARRANZA (Racing) 6,25 (12) | BORRELLI (River) 6,20 (10) | BISCONTI (R. Central) 5,83 (12) |
+| Volante | ODRIOZOLA (Gimnasia) 5,83 (12) | CAPRIA (Estudiantes) 5,80 (10) | ORTEGA SANCHEZ (Vélez) 5,75 (8) |
+| Delantero | MANNARINO (Gimn.) 6,09 (11) | J. O. FLORES (Vélez) 6,00 (9) | SATURNO (Huracán) 5,83 (9) |
+| Delantero | R. A. DIAZ (River) 6,36 (8) | E. F. GONZALEZ (Vélez) 5,83 (12) | J. L. RODRIGUEZ (Español) 5,82 (11) |
+
+(R. A. Díaz 6,36 (8), así en la revista: después de la 11ª tenía 10 partidos.)
+
+## Después de la 13ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,64 (11) | ISLAS (Independ.) 6,50 (12) | SILVA (Quilmes) 6,33 (9) |
+| Defensor | J. A. BATISTA (Español) 6,00 (12) | GORDILLO (River) 5,89 (9) | BOGGIO (R. Central) 5,77 (13) |
+| Defensor | S. F. VAZQUEZ (Ferro) 6,42 (12) | HIGUAIN (River) 6,40 (10) | C. RIVAROLA (Talleres) 6,36 (11) |
+| Defensor | RUGGERI (Vélez) 6,23 (13) | COLOCCINI (Talleres) 5,89 (9) | FABBRI (Racing) 5,78 (9) |
+| Defensor | MAC ALLISTER (Arg.) 6,08 (13) | C. A. ENRIQUE (River) 6,00 (8) | E. VAZQUEZ (Talleres) 5,92 (13) |
+| Volante | RIVADERO (Talleres) 5,92 (13) | HEREDIA (Belgrano) 5,77 (13) | R. A. MOLINA (Ferro) 5,97 (9) |
+| Volante | GIUNTA (Boca) 6,25 (12) | ANDRADE (R. Central) 6,22 (9) | GANCEDO (Argentinos) 6,08 (13) |
+| Volante | BORRELLI (River) 6,09 (11) | ODRIOZOLA (Gimnasia) 5,85 (13) | BISCONTI (R. Central) 5,85 (13) |
+| Volante | CARRANZA (Racing) 5,85 (13) | CAPRIA (Estudiantes) 5,80 (10) | O. SANCHEZ (Vélez) 5,78 (9) |
+| Delantero | MANNARINO (Gimn.) 6,00 (12) | E. F. GONZALEZ (Vélez) 5,92 (13) | SATURNO (Huracán) 5,85 (13) |
+| Delantero | IBAÑEZ (Independiente) 6,38 (8) | R. A. DIAZ (River) 6,33 (12) | GUERRA (Gimnasia) 5,92 (12) |
+
+(R. A. Molina 5,97 (9), tercero detrás de 5,77, y Carranza 5,85 (13), así en la revista; leídos ampliados.)
+
+Después de la 14ª fecha: el equipo y el ranking no están en las capturas.
+
+## Después de la 15ª fecha
+
+| Puesto | Titular | Suplente | Suplente |
+|---|---|---|---|
+| Arquero | COMIZZO (River) 6,67 (12) | ISLAS (Independ.) 6,43 (14) | PUMPIDO (Unión) 6,33 (15) |
+| Defensor | CRAVIOTTO (Indep.) 6,00 (15) | GORDILLO (River) 5,89 (9) | BOGGIO (R. Central) 5,87 (15) |
+| Defensor | S. F. VAZQUEZ (Ferro) 6,43 (14) | HIGUAIN (River) 6,27 (11) | F. G. CACERES (Arg.) 6,14 (14) |
+| Defensor | RUGGERI (Vélez) 6,33 (15) | COLOCCINI (Talleres) 5,82 (11) | NIETO (Belgrano) 5,73 (15) |
+| Defensor | MAC ALLISTER (Arg.) 6,07 (15) | ENRIQUE (River) 5,89 (9) | E. VAZQUEZ (Talleres) 5,87 (15) |
+| Volante | RIVADERO (Talleres) 5,93 (15) | HEREDIA (Belgrano) 5,87 (15) | MOLINA (Ferro) 5,67 (9) |
+| Volante | PRIMO (Belgrano) 6,44 (9) | ANDRADE (R. Central) 6,22 (9) | GIUNTA (Boca) 6,14 (14) |
+| Volante | BORRELLI (River) 6,09 (11) | ODRIOZOLA (Gimnasia) 5,87 (15) | ROMERO (Belgrano) 5,75 (12) |
+| Volante | CARRANZA (Racing) 6,20 (15) | BISCONTI (R. Central) 5,80 (10) | CAPRIA (Estudiantes) 5,73 (11) |
+| Delantero | E. F. GONZALEZ (Vélez) 6,07 (15) | SATURNO (Huracán) 6,00 (15) | MANNARINO (Gimn.) 5,93 (14) |
+| Delantero | R. A. DIAZ (River) 6,54 (13) | IBAÑEZ (Independiente) 6,20 (13) | GUERRA (Gimnasia) 5,86 (14) |
+
+Control contra lo transcripto (después de la 11ª, 12ª, 13ª y 15ª): 30 de
+33, 28 de 33, 28 de 33 y 27 de 33 iguales. Explicadas: apellidos repetidos
+en un club (R. A. Díaz con Hernán Díaz en River, Ruiz Díaz con Carlos
+Ceferino Díaz en Talleres, los dos Molina de Ferro); O. J. Pereyra, por el
+"Ferreyra" de la 2ª; cantidades de partidos mal impresas con el promedio
+igual (Saturno (9) después de la 12ª, Bisconti (10) e Ibáñez (13) después
+de la 15ª); Carranza 5,85 (13) después de la 13ª (después de la 15ª, 6,20
+(15), igual a lo transcripto). De la revista: Gancedo (la misma diferencia
+de antes); Mac Allister 6,00 (12) después de la 12ª (después de la 11ª y
+de la 13ª coincide); Heredia (Belgrano), 2 puntos menos desde la 10ª (sus
+puntajes de la 10ª, 11ª y 12ª, 7, 6 y 6, leídos ampliados); Primo 6,44 (9)
+después de la 15ª (lo transcripto da 6,40 en 10: un 6 de más o de menos).

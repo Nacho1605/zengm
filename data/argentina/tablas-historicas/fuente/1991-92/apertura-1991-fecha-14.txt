@@ -1,0 +1,143 @@
+# El Gráfico: Torneo Apertura 1991, 14ª fecha (27 y 28-11-1991). Capturas del
+# usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas ampliadas).
+# Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py. Falta un
+# partido (River-Estudiantes, o al revés: la segunda página llega hasta la
+# tercera columna) y el equipo de la fecha. Las páginas vienen cortadas
+# abajo: en algunos partidos falta la calificación.
+
+torneo: Apertura 1991
+fecha: 14
+
+## ARG 5 - 2 CDE
+jugado: 28/11/1991 | cancha: Huracán (local Argentinos) | total: ₳ 34.125.000
+goles ARG: Trapasso 15', Trapasso 53', Trapasso 75', Cagna 26', Zermattén 55'
+goles CDE: Caviglia 69', Peralta 73'
+ARG: Goyén (5); Fernando Ariel Batista (6), Fernando Gabriel Cáceres (6), Osvaldo Gregorio Rodríguez (6), Carlos Javier Mac Allister (7); Netto (6), Gancedo (7), Zermattén (6), Cagna (7); Enrique Omar Sánchez (5) (x), Trapasso (9).
+ARG suplentes: Chabala, Cejas, Juan Andrés Gómez, Mogrovejo.
+ARG DT: José Yudica.
+ARG (x) Reemplazado por Ramallo (-) a los 77'.
+CDE: Catalano (4); Ergo (5), Carlos Julio Bustos (6), Luongo (5), Zanetti (5); Peralta (6), Cariaga (4) (x), Albornoz (5); Parodi (4) (xx), Kenig (5), José Luis Rodríguez (5).
+CDE suplentes: Pontiroli, Galoppo, Luis Alberto Correa.
+CDE DT: Oscar Armando Cavallero.
+CDE (x) Reemplazado por Barrella (4) a los 45'.
+CDE (xx) Reemplazado por Caviglia (5) a los 45'.
+calificación: Bueno
+
+## QUI 1 - 2 VEL
+jugado: 28/11/1991 | cancha: Quilmes | total: ₳ 136.000.000
+goles QUI: J. A. Merlo 20'
+goles VEL: E. F. González 54', E. F. González 65'
+QUI: Carlos Ernesto Silva (6); Vivas (6), Tavares (6), Ingrao (5), Jorge Alberto Merlo (7); José Luis Acosta (5) (x), Alberto Cristian Rodríguez (5), Commisso (5), Colombo (6); Delfino (6), Decoud (4).
+QUI suplentes: Mulet, Escalante, Mir.
+QUI DT: José Manuel Ramos Delgado.
+QUI (x) Reemplazado por Vanemerak (5) a los 70'.
+detalle: QUI (xx) Lesionado, reemplazado por Di Diego (4) a los 53'. La formación de Quilmes no lleva la marca (xx): no se sabe a quién reemplazó (Di Diego queda sin minutos).
+VEL: Docabo (5); Carlos Eduardo Vásquez (6), Lucca (5), Ruggeri (7), Raúl Ernesto Cardozo (5); Ivanovic (5), Mancuso (6), Bassedas (4) (x), Ortega Sánchez (6); Gareca (6) (xx), Esteban Fernando González (8).
+VEL suplentes: Cousillas, Almandoz, Pellegrino.
+VEL DT: Héctor Mario Bentrón.
+VEL (x) Reemplazado por José Oscar Flores (6) a los 45'.
+VEL (xx) Reemplazado por Campagnucci (5) a los 70'.
+
+## IND 0 - 3 NOB
+jugado: 28/11/1991 | cancha: Independiente | total: ₳ 135.957.200
+goles NOB: Domizi 6', Lunari 65', Zamora 71'
+IND: Islas (5); Craviotto (6), Monzón (5), Piva (5), Altamirano (3) (x); Néstor Fernando Villarreal (5), Desio (4) (xx), Nannini (4) (xxx), Garnero (6); Ubaldi (5), Ibáñez (5).
+IND suplentes: Irusta, Lenguita, Marcelo Fabián Morales.
+IND DT: Ricardo Enrique Bochini - Carlos Guillermo Fren.
+IND (x) Expulsado a los 54' por juego brusco.
+IND (xx) Reemplazado por Grondona (5) a los 61'.
+IND (xxx) Reemplazado por Zabala (4) a los 45'.
+# En la revista, Lunari y Zamora llevan los dos (x); la segunda marca es
+# (xx) (Roldán).
+NOB: Scoponi (7); Raggio (6), D'Agostino (6), Berizzo (7), Saldaña (6); Garfagnoli (6), Llop (7), Lunari (6) (x), Zamora (7) (xx); Domizi (7), Marcelo Alejandro Escudero (5).
+NOB suplentes: Romero, Fullana, Stachiotti.
+NOB DT: Marcelo Alberto Bielsa.
+NOB (x) Reemplazado por Gustavo Rubén Villagra (-) a los 88'.
+NOB (xx) Reemplazado por Roldán (-) a los 79'.
+calificación: Intenso
+
+## ROS 0 - 0 GIM
+jugado: 27/11/1991 | cancha: Rosario Central | total: ₳ 576.000.000
+# Suplente de Central: "Bonano" en la revista.
+ROS: Protti (6); Boggio (6), Cuffaro Russo (6), Trivisonno (6), Ubeda (6); Forletta (6) (x), Onaindia (6), Madelón (7), Ramiro Castillo (5); Marcelo Alejandro Delgado (5), Bisconti (5).
+ROS suplentes: Bonanno, Adrián Fernando Daniele, Cristian Ricardo Daniele, Galloni.
+ROS DT: Angel Tulio Zof.
+ROS (x) Reemplazado por Santoro (-) a los 83'.
+GIM: Noce (6); Sanguinetti (6), Morant (6), Darío Hernán Ortiz (5), Dopazo (5); Pablo César Fernández (6), Bianco (6), Miranda (6), Odriozola (6); Mannarino (6) (x), Guerra (5).
+GIM suplentes: Cristante, Saraiba, Piro, Piaggio.
+GIM DT: Gregorio Elso Pérez.
+GIM (x) Reemplazado por Fabián Oscar Fernández (-) a los 89'.
+calificación: Intenso
+
+## UNI 1 - 2 BEL
+jugado: 27/11/1991 | cancha: Unión, Santa Fe | total: ₳ 157.460.000
+goles UNI: D. A. Fernández 58' (cabeza)
+goles BEL: L. E. Sosa 83', Spallina 88' (cabeza)
+# Giusti, sin puntaje en la revista (salió a los 3').
+UNI: Pumpido (6); Magnín (5), Lígori (4), Mayor (6), Gustavo Ariel Brandt (4); Giusti (-) (x), Cornaglia (4), Armando (5), Talarico (4) (xx), Cabrol (4); Dante Alberto Fernández (5).
+UNI suplentes: Varisco, Tomé, Llane.
+UNI DT: Carlos Alberto Trullet.
+UNI (x) Lesionado, reemplazado por Néstor Osvaldo González (4) a los 3'.
+UNI (xx) Reemplazado por Luna (5) a los 45'.
+BEL: Sodero (6); Rosané (5), Bonetto (6), Nieto (5), Del Pino (4); Víctor Hugo Heredia (7), Primo (8), Blas Agustín Romero (6) (x), Norberto Antonio Fernández (6); Spallina (6), Olalla (5) (xx).
+BEL suplentes: Rey, Loza, Monserrat.
+BEL DT: Carlos Angel Biasutto.
+BEL (x) Reemplazado por Luis Ernesto Sosa (6) a los 67'.
+BEL (xx) Reemplazado por Armando Roberto Gómez (6) a los 67'.
+
+## SLO 2 - 2 MAN
+jugado: 28/11/1991 | cancha: Ferro (local San Lorenzo) | total: ₳ 221.325.000
+goles SLO: Czornomaz 49', Vega 63' (en contra)
+goles MAN: Restelli 78' (cabeza), Orta 81'
+SLO: Rubén Martín Ruiz Díaz (5); Alejandro Alfredo Montenegro (5), Zacarías (4), Ballarino (4), Aguilar (6); Matosas (5), Carrizo (6), Miguel Angel Barrios (4) (x), Ponce (5); Rubén Darío Rossi (6), Czornomaz (5) (xx).
+SLO suplentes: Labarre, Zandoná, Monarriz.
+SLO DT: Fernando José Areán.
+SLO (x) Reemplazado por Tempone (4) a los 34'.
+SLO (xx) Reemplazado por Leani (-) a los 78'.
+MAN: Rocco (6); Pedro Daniel Barrios (6), Váttimos (5), Restelli (6), César Javier Vega (5), Míguez (5); Elio Rodríguez (5) (x), Pablo Sixto Suárez (5), Yanzón (5) (xx); Alvarenga (6), Félix Ricardo Torres (5).
+MAN suplentes: Medrán, Lugo, Luis Alberto Ramos.
+MAN DT: Oscar López.
+MAN (x) Reemplazado por Juan Carlos Juárez (5) a los 65'.
+MAN (xx) Reemplazado por Orta (6) a los 55'.
+calificación: Discreto
+
+## TAL 1 - 1 HUR
+jugado: 28/11/1991 | cancha: Talleres, Córdoba | total: ₳ 576.240.000
+goles TAL: J. C. Ruiz Díaz 35'
+goles HUR: Saturno 44'
+TAL: Eduardo Esteban Domínguez (5); Olivera (4), Catalino Rivarola (5), Coloccini (5), Elvio Vázquez (6); Rivadero (7), Ludueña (5), Fornero (4) (x), Horacio García (4) (xx); Juan Carlos Ruiz Díaz (5), Bevilacqua (5).
+TAL suplentes: Bove, Kesmann, Catinot.
+TAL DT: Eduardo Luján Manera.
+TAL (x) Reemplazado por Ricardo Montenegro (5) a los 54'.
+TAL (xx) Reemplazado por Dalto (-) a los 73'.
+HUR: Puentedura (6); Brítez (5), Cúper (6), Serrizuela (6), Unali (5); Javier Oscar López (5), De Felippe (6), Patricio José Hernández (5) (x), Herrero (7); Saturno (6), Hugo Alberto Morales (4) (xx).
+HUR suplentes: Wirtz, Szulz, Maciel.
+HUR DT: Alberto Luis Fanesi.
+HUR (x) Reemplazado por Guillermo Domingo Alonso (-) a los 79'.
+HUR (xx) Reemplazado por Balsa (-) a los 75'.
+
+## PLA 0 - 0 FCO
+jugado: 28/11/1991 | cancha: Platense, Vicente López | total: ₳ 115.656.839
+PLA: Serrano (6); Bellini (6), Baena (6), Orellano (6), Broggi (4); Romagnoli (5), Cascini (5), Dalla Líbera (5) (x), Cravero (5); Scotto (5) (xx), Diego Gustavo Díaz (5).
+PLA suplentes: Golinowski, Mayo, Loyola.
+PLA DT: Jorge Pedro Marchetta.
+PLA (x) Reemplazado por Lavezzi (-) a los 79'.
+PLA (xx) Lesionado, reemplazado por Alejandro Marcelo Russo (5) a los 58'.
+FCO: Cancelarich (6); Víctor Gustavo Molina (5), Sergio Fabián Vázquez (7), Turdó (6), Garré (4); Cristofanelli (5), Hugo Leonardo Pérez (6), Acuña (5) (x), Alegre (4); Biazotti (4), Taffarel (4).
+FCO suplentes: Burgos, Daniel Osvaldo Fernández, Mandrini, Pobersnik.
+FCO DT: Carlos Timoteo Griguol.
+FCO (x) Reemplazado por Forte (-) a los 72'.
+calificación: Malo
+
+## BOC 0 - 0 RAC
+jugado: 27/11/1991 | cancha: Boca Juniors | total: ₳ 642.650.000
+BOC: Navarro Montoya (6); Soñora (5), Simón (7), Giuntini (5), Carlos Daniel Moya (6); Pico (5), Giunta (5), Rentera (5) (x), Latorre (5); Amato (4) (xx), Cabañas (4).
+BOC suplentes: Pogany, Abramovich, Farías.
+BOC DT: Oscar Washington Tabárez.
+BOC (x) Reemplazado por Palavecino (4) a los 60'.
+BOC (xx) Reemplazado por Julio Daniel Morales (4) a los 64'.
+RAC: Roa (5); Jorge Federico Reinoso (5), Borelli (5), Fabbri (5), Kohary (5); Guendulain (5), José Horacio Basualdo (6), Rubén Walter Paz (5), Carranza (7); Claudio Omar García (5), Abaurre (4) (x).
+RAC suplentes: Bartero, Zaccanti, Marini, Jorge Manuel Díaz.
+RAC DT: Osvaldo Alberto Sosa.
+RAC (x) Reemplazado por Fleita (4) a los 60'.
+calificación: Malo
