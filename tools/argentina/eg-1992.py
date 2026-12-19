@@ -52,6 +52,57 @@ def norm(s):
     return re.sub(r"[^a-z ]", " ", s.replace("'", "")).split()
 
 
+# Puesto de cada lugar de la formación (desde el 19/12/2026; el usuario: "en
+# los anuarios, estas están separadas por 'punto y coma' (;), por ejemplo, en
+# una 4-3-1-2, Arquero; Lateral, Central, Central, Lateral; Volante, Volante
+# (Pivote), Volante; Enganche; Delantero Centro, Delantero Centro"). Por los
+# grupos que separa el ";": el arquero; la defensa (el primer grupo; si es de 1
+# o 2, líbero o stoppers, también el siguiente); el ataque (el último); el
+# medio (los de entre los dos: un grupo de 1 pegado al ataque es el enganche y
+# uno pegado a la defensa, el pivote). "X": interior o enganche (en la 4-4-2
+# la revista los pone en cualquier orden: lo decide el jugador, en
+# historicos-ovr-temporada.py). None: la revista no separa las líneas (1-4-6,
+# 1-8-2...).
+def puestos_formacion(tam):
+    if sum(tam) != 11 or tam[0] != 1 or len(tam) < 4:
+        return None
+    resto = list(tam[1:])
+    d, resto = ([resto[0]], resto[1:]) if resto[0] >= 3 else (resto[:2], resto[2:])
+    if len(resto) < 2 or resto[-1] > 3:
+        return None
+    ata, medio = resto[-1], resto[:-1]
+    if len(d) == 2 and d[0] == 1:
+        defensa = ["FC"] + {4: ["GF", "FC", "PF", "GF"], 3: ["GF", "PF", "GF"], 2: ["FC", "PF"]}.get(d[1], [None] * d[1])
+    elif d == [2, 2]:
+        defensa = ["FC", "PF", "GF", "GF"]
+    else:
+        defensa = {4: ["GF", "FC", "PF", "GF"], 3: ["FC", "FC", "PF"], 5: ["GF", "FC", "FC", "PF", "GF"]}.get(sum(d))
+    if defensa is None or None in defensa:
+        return None
+    eng = len(medio) >= 2 and medio[-1] == 1
+    piv = len(medio) >= 2 and medio[0] == 1
+    m = sum(medio) - eng - piv
+    if medio == [2, 2]:
+        centro = ["G", "G", "X", "X"]
+    elif m == 1:
+        centro = ["X"] if piv else ["G"]
+    elif m == 2:
+        centro = ["SG", "X"] if piv else ["G", "SG"] if eng else ["G", "X"]
+    elif m == 3:
+        centro = ["SG", "X", "SG"] if piv else ["SG", "G", "SG"]
+    elif m == 4:
+        centro = ["SG", "SG", "X", "SG"] if piv else ["SG", "G", "SG", "SG"] if eng else ["SG", "G", "X", "X"]
+    elif m == 5:
+        centro = ["GF", "SG", "G", "X", "GF"] if len(defensa) <= 3 else ["SG", "SG", "G", "X", "SG"]
+    elif m == 0:
+        centro = []
+    else:
+        return None
+    centro = (["G"] if piv else []) + centro + (["PG"] if eng else [])
+    ataque = {1: ["F"], 2: ["F", "F"], 3: ["SF", "F", "SF"]}[ata]
+    return ["C"] + defensa + centro + ataque
+
+
 def leer_fecha(ruta):
     torneo = fecha = None
     partidos, equipo_fecha = [], None
@@ -113,6 +164,7 @@ def leer_fecha(ruta):
             continue
         m = re.fullmatch(r"(\w+): (.+)\.", linea)
         if m and m[1] in p["equipos"]:
+            pf = puestos_formacion([len(grupo.split(",")) for grupo in m[2].split(";")])
             for g, grupo in enumerate(m[2].split(";")):
                 for j in grupo.split(","):
                     mm = RE_JUG.fullmatch(j)
@@ -120,6 +172,8 @@ def leer_fecha(ruta):
                         raise SystemExit(f"{ruta.name}: no se lee el jugador «{j}»")
                     p["equipos"][m[1]]["titulares"].append(
                         {"jugador": mm[1].strip(), "puntaje": None if mm[2] == "-" else int(mm[2]), "marca": mm[3].strip(" ()") or None, "linea": g})
+            for i, t in enumerate(p["equipos"][m[1]]["titulares"][-11:] if pf else []):
+                t["puesto"] = pf[i]
             continue
         raise SystemExit(f"{ruta.name}: no se lee la línea «{linea}»")
     return {"archivo": ruta.name, "torneo": torneo, "fecha": fecha, "partidos": partidos, "equipoDeLaFecha": equipo_fecha}
@@ -158,7 +212,7 @@ def jugaron(p, club, problemas, donde):
             sale["hasta"] = minuto
             sale["sale"] = "lesionado" if m[1].startswith("Lesionado") else "cambio"
             lista.append({"jugador": m[2].strip(), "puntaje": None if m[3] == "-" else int(m[3]), "titular": False,
-                          "desde": minuto, "hasta": fin, "entraPor": sale["jugador"], "linea": sale["linea"]})
+                          "desde": minuto, "hasta": fin, "entraPor": sale["jugador"], "linea": sale["linea"], "puesto": sale.get("puesto")})
             if m[4]:  # el que entró también salió (D'Ascanio, Central, fecha 3)
                 marcas[m[4]] = lista[-1]
             continue
@@ -346,7 +400,7 @@ def main():
                     clave = (club, j.get("historico") or j["jugador"])
                     jugadores[clave]["partidos"].append({"torneo": fe["torneo"], "fecha": fe["fecha"], "rival": p["visitante"] if i == 0 else p["local"],
                                                          "titular": j["titular"], "minutos": j["minutos"], **({"continuacion": True} if "continuacion" in p else {}), "puntaje": j["puntaje"],
-                                                         "goles": len(j.get("goles", [])), "golesEnContra": len(j.get("golesEnContra", [])), "linea": j["linea"]})
+                                                         "goles": len(j.get("goles", [])), "golesEnContra": len(j.get("golesEnContra", [])), "linea": j["linea"], "puesto": j.get("puesto")})
                 p["equipos"][club]["jugaron"] = lista
     n_p = sum(1 for fe in fechas for p in fe["partidos"] if "continuacion" not in p)  # la continuación de un suspendido no es otro partido
     lineas_md.append(f"# 1991-92 desde El Gráfico: control de las fechas transcriptas\n")

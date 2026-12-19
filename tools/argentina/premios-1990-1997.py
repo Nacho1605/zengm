@@ -64,9 +64,16 @@ por_club = {(r["s"], c, r["anuario"]): k for k, r in filas.items() for c in r["c
 
 
 def de_eg(s, abrev, nombre):
-    for a in (nombre, ENL.get(nombre, {}).get("anuario")):
-        if a and (s, abrev, a) in por_club:
-            return por_club[(s, abrev, a)]
+    # (desde el 19/12/2026, con todas las formas del nombre: leer() sin los
+    # nombres de 1967-1989 elige otra forma que eg-enlaces.json, y a los que la
+    # planilla escribe de dos maneras, "BENITEZ, Ramón Arsenio" y "BENITEZ,
+    # Arsenio Ramón", no les llegaba el promedio; el usuario: "Te olvidaste
+    # completamente, por momentos, de los puntajes de El Gráfico")
+    formas = [nombre] + sorted(personas_eg.get(nombre, {}).get("formas", set()) - {nombre})
+    for n in formas:
+        for a in (n, ENL.get(n, {}).get("anuario")):
+            if a and (s, abrev, a) in por_club:
+                return por_club[(s, abrev, a)]
     return None
 
 
@@ -160,7 +167,26 @@ for p in liga["players"]:
             if k[0] == st["season"]:
                 AST[k] = AST.get(k, 0) + st.get("ast", 0)
 
-# 6. El puntaje de cada candidato
+# 6. El puntaje de cada candidato. Desde el 19/12/2026 (el usuario: "Te
+# olvidaste completamente, por momentos, de los puntajes de El Gráfico"), el
+# promedio de El Gráfico suma aparte, además de lo que ya pesa en el OVR:
+# K_EG puntos por cada desvío sobre los de su línea ese año (10 partidos
+# calificados o más; con menos, se acerca a la media). 1996-97 no tiene
+# promedios.
+K_EG = 2.0
+K_CAL = 5
+por_linea = defaultdict(list)
+for r in filas.values():
+    if r.get("calif", 0) >= 10:
+        por_linea[(r["s"], r["linea"])].append(r["prom"])
+for r in filas.values():
+    xs = por_linea.get((r["s"], r["linea"]), [])
+    if "prom" in r and len(xs) >= 5:
+        mu = sum(xs) / len(xs)
+        sd = (sum((x - mu) ** 2 for x in xs) / len(xs)) ** 0.5 or 1
+        peso = r["calif"] / (r["calif"] + K_CAL)
+        r["zEG"] = (r["prom"] - mu) / sd * peso
+        r["bEG"] = K_EG * r["zEG"]
 for k, r in filas.items():
     if r["s"] not in TABLA:
         continue
@@ -175,7 +201,7 @@ for k, r in filas.items():
     eg = sorted(RANK.get(k, []), key=lambda x: -x[1])
     b_eg = min(sum(b for _, b in eg), 2.5)
     r["extra"] = extra + ([(", ".join(t for t, _ in eg), b_eg)] if eg else [])
-    r["puntaje"] = r["ovr"] + sum(b for _, b in extra) + b_eg
+    r["puntaje"] = r["ovr"] + sum(b for _, b in extra) + b_eg + r.get("bEG", 0.0)
     r["defensa"] = TABLA[r["s"]].get(r["club"], {}).get("defensa", 0.0)
     r["ast"] = AST.get(k)
 
@@ -185,7 +211,7 @@ def ficha(r, mas=""):
     if r["goles"]:
         t += f", {r['goles']} goles"
     if "prom" in r:
-        t += f", promedio EG {r['prom']:.2f} ({r['calif']})"
+        t += f", promedio EG {r['prom']:.2f} ({r['calif']})" + (f" [{r['bEG']:+.1f}]" if "bEG" in r else "")
     if mas:
         t += f", {mas}"
     if r.get("extra"):
@@ -202,7 +228,7 @@ def ranking(cands, clave, n=5, margen=MENCION, mas=lambda r: ""):
     men = [r for r in cands[n:] if clave(r) >= corte][:MAX_MENCIONES]
     L = [f"{i + 1}. {ficha(r, mas(r))}" for i, r in enumerate(base)]
     if men:
-        L.append("   - Menciones: " + "; ".join(f"{r['nombre']} ({r['club']}, {clave(r):.1f})" for r in men))
+        L.append("   - Menciones: " + "; ".join(f"{r['nombre']} ({r['club']}, {clave(r):.1f}" + (f", EG {r['prom']:.2f}" if "prom" in r else "") + ")" for r in men))
     return L
 
 
@@ -249,7 +275,8 @@ L = ["# Posibles premiados 1990-1997 (propuesta, 19/12/2026)", "",
      "   - **De puesto:** STR (F), WNG (SF), N10 (PG), MID (G y SG), FB (GF), CB (FC y PF), por el puntaje.",
      "   - **TOTS-A, TOTS-M, TOTS-D y All-Rookie:** dos quintetos (titular y suplente), como mucho 2 del mismo club en cada uno.",
      "   - **ROY y All-Rookie:** solo debutantes estrictos (su primera temporada en la liga).",
-     "   - **SUB:** en 1991-92, los que entraron desde el banco más veces de las que fueron titulares (10 partidos o más: las fichas dan los cambios). Los otros años el anuario no da titulares (son estimados), así que va el «jugador de rotación»: de 10 a 24 partidos. Es la parte más floja de la propuesta.",
+     "   - **SUB:** en 1991-92, los que entraron desde el banco más veces de las que fueron titulares (10 partidos o más: las fichas dan los cambios). Los otros años, por los partidos sin calificación de El Gráfico (en 1991-92, 96 de cada 100 fueron entrando desde el banco y 43 de cada 100 entradas no tuvieron calificación): los que entraron en la mitad de sus partidos o más, de un solo club y solo en los clubes con puntajes en el 85 % de sus partidos o más (hay páginas sin promedios). 1996-97 no tiene calificaciones: sin SUB.",
+     f"   - **Puntajes de El Gráfico:** además de lo que pesan en el OVR, suman aparte {K_EG:g} puntos por cada desvío sobre los de su línea ese año (entre corchetes en cada ficha).",
      "   - **MIP:** lo que subió el OVR contra el año anterior (15 partidos o más en los dos).", ""]
 
 for s in ANIOS:
@@ -276,9 +303,28 @@ for s in ANIOS:
     if s == 1992:
         sub = [r for r in R if r["pj"] >= 10 and r["titular"] * 2 < r["pj"]]
         L += ["### SUB (entraron desde el banco más veces de las que fueron titulares)", ""] + ranking(sub, P, mas=lambda r: f"{r['pj'] - r['titular']} veces desde el banco") + [""]
+    elif any("calif" in r for r in R):
+        # (desde el 19/12/2026; el usuario: "no hiciste el análisis... de
+        # cuántas veces 'X' jugador entró al campo de juego") los partidos sin
+        # calificación de El Gráfico: en 1991-92, 96 de cada 100 fueron
+        # entrando desde el banco, y 43 de cada 100 entradas no tuvieron
+        # calificación. Entradas estimadas = sin calificación / 0,43; entra el
+        # que entró desde el banco en la mitad de sus partidos o más.
+        # (solo los clubes con puntajes en casi todos sus partidos: hay
+        # páginas del anuario sin promedios, y ahí "sin calificación" no
+        # quiere decir que entró desde el banco)
+        cob = defaultdict(lambda: [0, 0])
+        for r in R:
+            cob[r["club"]][0] += r.get("calif", 0)
+            cob[r["club"]][1] += r["pj"]
+        for r in R:
+            r["sinCalif"] = r["pj"] - r.get("calif", 0)
+        sub = [r for r in R if r["pj"] >= 10 and r.get("calif", 0) >= 1 and len(r["clubes"]) == 1 and cob[r["club"]][0] >= 0.85 * cob[r["club"]][1]
+               and r["sinCalif"] / 0.43 >= r["pj"] / 2]
+        L += ["### SUB (entraron desde el banco en la mitad de sus partidos o más, por los partidos sin calificación)", ""] + ranking(
+            sub, P, mas=lambda r: f"{r['sinCalif']} partidos sin calificación (unas {min(r['pj'], round(r['sinCalif'] / 0.43))} entradas)") + [""]
     else:
-        sub = [r for r in R if 10 <= r["pj"] <= 24]
-        L += ["### SUB (jugadores de rotación: 10 a 24 partidos)", ""] + ranking(sub, P) + [""]
+        L += ["### SUB", "", "- 1996-97 no trae los puntajes de El Gráfico: no hay forma de saber quién entró desde el banco.", ""]
     mip = []
     for r in E:
         a = filas.get((s - 1, r["clave"]))

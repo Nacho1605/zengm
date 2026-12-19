@@ -243,6 +243,9 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True):
             nombre = canon.get(x["jugador"], x["jugador"])
             f = {"temporada": 1992, "club": x["club"], "abrev": x["abrev"], "jugador": nombre, "linea": x["linea"], "pj": x["pj"],
                  "titular": x["titular"], "entro": x["entro"], "goles": x["goles"], "pagina": None}
+            for k in ("puestos", "puestosEntro"):
+                if k in x:
+                    f[k] = x[k]
             if "prom" in x:
                 f["prom"] = x["prom"]
                 f["calif"] = x["calif"]

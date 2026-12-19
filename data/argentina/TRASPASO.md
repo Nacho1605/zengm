@@ -1209,7 +1209,7 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     446). También: el ×43/34 de los
     partidos está pensado para temporadas de 34; las de dos torneos
     (19 + 19) llegan al tope de 43.
-19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12). **Desde el
+19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12). **Desde el 19/12 (2):** premios 1990-1996 del usuario cargados (lista 40, sujeta a revisión; 12 caen en otro puesto con los puestos nuevos); falta 1997: decidir si vuelven los 10 en pausa que están en El Gráfico (Ibarra, Salas, Riquelme...) y rehacer su propuesta. **Desde el
     19/12, 1991-92 cruzada con las tandas y en el borrador v.3.8.0.2** (falta
     la versión, con "armá"); los premios de 1990-1997 esperan la elección
     del usuario sobre `premios/propuesta-1990-1997-2026-12-19.md`; quedan
@@ -1364,6 +1364,64 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**19/12/2026 (2): lista de premios 1990-1996 del usuario, puestos de 1990-1997 con las formaciones (borrador v.3.8.0.3, sin versión nueva).**
+El usuario, sobre la propuesta: "1. Hay muchos jugadores que tienen mal
+cargadas sus posiciones (ej., Trotta en 1993). Noto una falta de delanteros
+centro, malinterpretando en muchas ocasiones las formaciones... en los
+anuarios, estas están separadas por 'punto y coma' (;)... 2. No cargué los
+premios de 1997 porque... faltaban Hugo Benjamín Ibarra o José Marcelo Salas.
+3. Los premios SUB se los estás otorgando a jugadores con muchos más partidos
+que los que tiene normalmente un suplente... 4. Te olvidaste completamente,
+por momentos, de los puntajes de El Gráfico." Y su lista 1990-1996 ("sujeto a
+revisión"; "Por el momento, los premios fueron otorgados según tu criterio de
+posición").
+- Lista tal cual: `premios/listas/2026-12-19-40-premios-1990-1996.txt`
+  (premios-lista.ts: 132 cambios; control-previo: todos los nombres cuadran).
+  Copia de a-mano.json de antes: en el scratchpad.
+- Puestos (punto 1): `eg-1992.py` lee cada formación de 1991-92 por sus
+  grupos (`puestos_formacion`: 590 de 760 son 1-4-4-2, 87 1-4-3-3; las que no
+  separan las líneas, sin puesto) y `eg-1992-filas.py` guarda el lugar de cada
+  uno ("puestos", "puestosEntro"; las 603 filas, iguales salvo eso: ver el
+  OJO de su encabezado). `historicos-ovr-temporada.py`: en 1992, el de la
+  formación; los otros años, el ranking de El Gráfico de ese año, el de la
+  formación de 1991-92, otro ranking, la carrera (sin el puntero de
+  1986-1989, que la planilla no separa por líneas) y la línea; "Delantero
+  derecho/izquierdo" de "Mejores por puesto" y "Grupo 6" = centrodelantero
+  (F; antes, puntero); el delantero sin otro dato, F. Los grupos del ranking
+  de 1989-90 y 1990-91, comprobados contra las formaciones de 1991-92 (Grupo
+  2 laterales 17 de 18, Grupo 3 centrales 19 de 19, Grupo 4 volantes, Grupo 5
+  pivotes, Grupo 6 delanteros 10 de 11). Resultado en 1990-1997: 1.310
+  temporadas cambian de puesto (773 de puntero a centrodelantero:
+  centrodelanteros 259 → 1.036; laterales 438 → 495; pivotes 191 → 250);
+  OVR: 1.915 temporadas, casi todas 1 o 2 puntos (como mucho 7). Trotta:
+  central 1990-1997 (en 1992, 21 de central y 12 de lateral). 1986-1989
+  sigue como estaba (sin los ";" en la planilla).
+- Con los puestos nuevos, 12 premios de la lista caen en otro puesto y el
+  premio manda ese año ("Puesto por premio" en el armado): WNG 1991-1996
+  (E. F. González, S. Martínez y J. O. Flores, ahora centrodelanteros), MID
+  de Paz 1991 y 1992 y de Gorosito 1993 (enganches), FB de Trotta 1993, N10
+  de Borghi 1991 y de Palma 1995. Para que el usuario los revise.
+- Punto 2: Ibarra y Salas son de los 10 retirados en pausa (en-pausa.json)
+  que están en El Gráfico 1990-1997 (eg-enlaces.json, "enPausa"): Julio
+  Cruz, Rubén Da Silva, Desábato, Ibarra, Palermo, Riquelme, Salas, Samuel,
+  Schiavi y Juan Sebastián Verón. Pregunta al usuario: ¿volver a cargarlos?
+- Puntos 3 y 4, en `premios-1990-1997.py` (para la propuesta de 1997): SUB
+  por los partidos sin calificación de El Gráfico (en 1991-92, 96 de cada 100
+  fueron entrando y 43 de cada 100 entradas no tuvieron calificación; entra
+  el que entró en la mitad de sus partidos o más; 1996-97 no tiene
+  calificaciones; solo clubes con puntajes en el 85 % de sus partidos y con
+  al menos un partido calificado); el promedio de El Gráfico suma aparte 2
+  puntos por desvío sobre su línea (y sale en las menciones), y llega a los
+  que la planilla escribe de dos maneras ("BENITEZ, Ramón Arsenio" y
+  "BENITEZ, Arsenio Ramón"; Vattimos): antes, 3.830 temporadas con promedio;
+  ahora 3.858. En el OVR ya entraba bien (va por el nombre de El Gráfico).
+- `fichas-premiados.py`, hasta 2025 (era hasta 1989): 16 premiados nuevos de
+  1990-1996 sin foto ni dorsal (`premios/fichas-premiados-2026-12-19.md`).
+- Borrador v.3.8.0.3 (scratchpad): validación 0 errores; auditoría, las 5
+  alertas de siempre; Estrellas también 1990-1996 (por los premios). Páginas
+  de retirados, escalera y premios actualizadas en los mismos links,
+  rotuladas "borrador, sin versión nueva".
 
 **19/12/2026: 1991-92 cruzada con los históricos, OVR 1990-1997 con 1992 y
 candidatos a los premios de 1990-1997 (borrador v.3.8.0.2, sin versión

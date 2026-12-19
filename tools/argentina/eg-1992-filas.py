@@ -23,6 +23,17 @@
 #    los anuarios de El Gráfico o de las tandas con el mismo apellido que jugó
 #    en ese club en 1990, 1991 o 1993; si no, A_MANO; si no, un jugador nuevo
 #    con el nombre de la revista.
+# OJO (19/12/2026): eg-1992.py y este script tienen que correr con las tandas y
+# eg-enlaces.json de antes de la cruza (commit e28591eb), no con las de ahora
+# (que ya traen 1992 y los 76 nuevos de la tanda 6): con las de ahora cambia
+# a quién se lleva cada nombre. Para rehacerlo: copiar esas tandas y ese
+# eg-enlaces.json, correr los dos y volver a poner los de ahora (así se
+# agregaron los puestos el 19/12: las 603 filas dieron iguales).
+#
+# Desde el 19/12/2026 cada fila lleva también "puestos" y "puestosEntro": el
+# lugar en la formación de la revista (eg-1992.py, puestos_formacion; el
+# suplente, el del que salió), que historicos-ovr-temporada.py usa para el
+# puesto de 1990-1997.
 # Las grafías del mismo jugador en la revista (Zermatten y Zermattén) quedan
 # juntas porque llegan al mismo nombre. Un partido suspendido y continuado
 # (Quilmes - Ferro) cuenta una vez.
@@ -247,7 +258,7 @@ for j in leido["jugadores"]:
     res[(club, rev)] = (nombre, "nuevo (solo la revista)", {"nacimiento": None})
 
 # Las filas
-filas = defaultdict(lambda: {"pj": 0, "titular": 0, "entro": 0, "goles": 0, "minutos": 0, "puntos": 0, "calif": 0, "lineas": Counter(), "revista": set(), "como": set(), "extra": {}, "apertura": 0, "clausura": 0})
+filas = defaultdict(lambda: {"pj": 0, "titular": 0, "entro": 0, "goles": 0, "minutos": 0, "puntos": 0, "calif": 0, "lineas": Counter(), "puestos": Counter(), "puestosEntro": Counter(), "revista": set(), "como": set(), "extra": {}, "apertura": 0, "clausura": 0})
 for j in leido["jugadores"]:
     club, rev = j["club"], j["jugador"]
     n, como, extra = res[(club, rev)]
@@ -269,6 +280,8 @@ for j in leido["jugadores"]:
         vistos.add(clave)
         f["pj"] += 1
         f["titular" if p["titular"] else "entro"] += 1
+        if p.get("puesto"):  # el lugar en la formación (eg-1992.py; el suplente, el del que salió)
+            f["puestos" if p["titular"] else "puestosEntro"][p["puesto"]] += 1
         f["apertura" if p["torneo"].startswith("Apertura") else "clausura"] += 1
 
 # El mismo jugador en dos filas del mismo club (dos grafías que llegan a nombres
@@ -285,6 +298,9 @@ for (n, club), f in sorted(filas.items()):
     linea = f["extra"].get("lineaPlantel") or f["lineas"].most_common(1)[0][0]
     fila = {"club": CLUB_NOMBRE[club], "abrev": club, "jugador": n, "linea": linea, "pj": f["pj"], "titular": f["titular"], "entro": f["entro"],
             "goles": f["goles"], "minutos": f["minutos"], "apertura": f["apertura"], "clausura": f["clausura"], "revista": sorted(f["revista"]), "como": sorted(f["como"])}
+    for k in ("puestos", "puestosEntro"):
+        if f[k]:
+            fila[k] = dict(f[k].most_common())
     if f["calif"]:
         fila["prom"] = round(f["puntos"] / f["calif"], 4)
         fila["calif"] = f["calif"]
@@ -292,7 +308,7 @@ for (n, club), f in sorted(filas.items()):
         if k in f["extra"]:
             fila[k] = f["extra"][k]
     salida.append(fila)
-json.dump({"_nota": "Temporada 1991-92 (Apertura 1991 y Clausura 1992) desde las fichas de partido de El Gráfico, una fila por jugador y club como las de los anuarios (titular y entró reales; promedio y calificados de los puntajes). La escribe tools/argentina/eg-1992-filas.py y la lee anuario_eg.py. 'como': de dónde sale el nombre; 'revista': cómo lo escribe la revista.",
+json.dump({"_nota": "Temporada 1991-92 (Apertura 1991 y Clausura 1992) desde las fichas de partido de El Gráfico, una fila por jugador y club como las de los anuarios (titular y entró reales; promedio y calificados de los puntajes). La escribe tools/argentina/eg-1992-filas.py y la lee anuario_eg.py. 'como': de dónde sale el nombre; 'revista': cómo lo escribe la revista; 'puestos' y 'puestosEntro' (desde el 19/12/2026): el lugar en la formación de la revista, de titular y entrando (el del que salió; X = interior o enganche).",
            "filas": salida}, open(SALIDA, "w"), ensure_ascii=False, indent=1)
 
 como = Counter()

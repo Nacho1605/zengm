@@ -656,7 +656,13 @@ if opcion("--anuarios") and opcion("--formaciones"):
 #   1995-96 y 1996-97 y los grupos del ranking de 1989-90 y 1990-91); y si no,
 #   uno por la línea: defensor central, volante mixto (enganche con un gol cada
 #   4 partidos o más) y delantero (centrodelantero con un gol cada 3 partidos
-#   o más; si no, puntero), con sus goles de las temporadas de El Gráfico;
+#   o más; si no, puntero), con sus goles de las temporadas de El Gráfico.
+#   Desde el 19/12/2026 (el usuario: "Noto una falta de delanteros centro,
+#   malinterpretando en muchas ocasiones las formaciones"), primero el lugar en
+#   las formaciones de 1991-92 (los grupos que separa el ";"), después los
+#   rankings, la carrera (sin el puntero de 1986-1989) y la línea; los dos
+#   delanteros de "Mejores por puesto" y el delantero sin otro dato,
+#   centrodelanteros;
 # - las temporadas van por el nombre de El Gráfico (historicos-tanda.py las
 #   lleva al histórico que siguen, historicos/eg-enlaces.json);
 # - el promedio de puntajes de El Gráfico (desde el 18/12/2026, después de la
@@ -693,16 +699,21 @@ if opcion("--1990"):
     # al histórico ("ANUARIO#N" si es el segundo de un homónimo que jugó a la vez)
     carrera_pos = defaultdict(Counter)
     for (s_, n_), d_ in det67.items():
-        if d_.get("pos"):
+        # (desde el 19/12/2026, sin el puntero de 1986-1989: esos años la
+        # planilla no separa las líneas y en la 4-4-2 el 9 y el 11 del orden no
+        # son punteros)
+        if d_.get("pos") and not (s_ >= 1986 and d_["pos"] == "SF"):
             carrera_pos[n_][d_["pos"]] += d_["pj"]
     for (s_, n_), d_ in arq.items():
         carrera_pos[n_]["C"] += d_["pj"]
     for (s_, n_), d_ in detalle.items():
         carrera_pos[n_][d_["pos"]] += d_["pj"]
     # Rankings de El Gráfico con el puesto
-    RANK = {"Grupo 2": "GF", "Grupo 3": "FC", "Grupo 4": "SG", "Grupo 5": "G", "Lateral derecho": "GF", "Lateral izquierdo": "GF",
+    RANK = {"Grupo 2": "GF", "Grupo 3": "FC", "Grupo 4": "SG", "Grupo 5": "G", "Grupo 6 (delanteros)": "F", "Lateral derecho": "GF", "Lateral izquierdo": "GF",
             "Central derecho": "FC", "Central izquierdo": "PF", "Volante central": "G", "Volante derecho": "SG", "Volante izquierdo": "SG",
-            "Volante de enganche": "PG", "Delantero derecho": "SF", "Delantero izquierdo": "SF"}
+            "Volante de enganche": "PG", "Delantero derecho": "F", "Delantero izquierdo": "F"}
+    # (desde el 19/12/2026, los dos delanteros de "Mejores por puesto" son
+    # centrodelanteros: es una 4-3-1-2; hasta entonces, punteros)
     weg = openpyxl.load_workbook(opcion("--1990"), read_only=True, data_only=True)
     rank_pos = {}
     for r in weg["Rankings"].iter_rows(min_row=2, values_only=True):
@@ -741,6 +752,37 @@ if opcion("--1990"):
         t["goles"] += f["goles"]
         t["clubes"][f["abrev"]] += f["pj"]
         t["lineas"][f["linea"]] += f["pj"] or 1
+    # Puesto de 1991-92 por el lugar en la formación de la revista (desde el
+    # 19/12/2026; el usuario: "Noto una falta de delanteros centro,
+    # malinterpretando en muchas ocasiones las formaciones... Normalmente, en
+    # los anuarios, estas están separadas por 'punto y coma' (;)"): eg-1992.py
+    # lee cada formación por sus grupos; de titular cuenta 1 y entrando (el
+    # lugar del que salió) 0,5. Se elige la función (central, lateral,
+    # pivote, volante, enganche, puntero, centrodelantero) y, en los
+    # centrales, el lado. "X" (interior o enganche de la 4-4-2): enganche si
+    # lo es en los rankings o en su carrera, o con un gol cada 7 partidos o
+    # más en 1990-1997; si no, volante.
+    FUNCION = {"C": "C", "FC": "CEN", "PF": "CEN", "GF": "LAT", "G": "PIV", "SG": "VOL", "PG": "ENG", "SF": "EXT", "F": "DEL"}
+    slots92 = defaultdict(Counter)
+    for f in EG_FILAS:
+        if f["temporada"] == 1992:
+            for k, v in f.get("puestos", {}).items():
+                slots92[f["jugador"]][k] += v
+            for k, v in f.get("puestosEntro", {}).items():
+                slots92[f["jugador"]][k] += 0.5 * v
+
+    def puesto92(n_, enganche):
+        c = Counter(slots92.get(n_, {}))
+        if "X" in c:
+            c["PG" if enganche else "SG"] += c.pop("X")
+        if sum(c.values()) < 1:
+            return None
+        fn = Counter()
+        for k, v in c.items():
+            fn[FUNCION[k]] += v
+        f_ = max(fn, key=lambda k: (fn[k], k))
+        return max((k for k in c if FUNCION[k] == f_), key=lambda k: (c[k], k == "FC"))
+
     # El puesto de cada uno (el de su carrera) y el de cada temporada
     for n_, p_ in EG_PERSONAS.items():
         lin = Counter()
@@ -754,33 +796,50 @@ if opcion("--1990"):
         previo = carrera_pos.get(calc_de(enl)) if enl else None
 
         def por_linea(li, pj_, gol_):
+            # (desde el 19/12/2026, el delantero sin otro dato es
+            # centrodelantero: en las formaciones de 1991-92 lo son 9 de cada
+            # 10; hasta entonces, puntero si hacía menos de un gol cada 3)
             if li == "ARQ":
                 return "C"
             if li == "DEF":
                 return "FC"
             if li == "MED":
                 return "PG" if pj_ >= 5 and gol_ / pj_ >= 0.25 else "SG"
-            return "F" if pj_ < 5 or gol_ / pj_ >= 1 / 3 else "SF"
+            return "F"
 
         def compatible(pos_, li):
-            return pos_ in LINEA_POS[li] and (pos_ == "C") == (li == "ARQ")
+            return pos_ is not None and pos_ in LINEA_POS[li] and (pos_ == "C") == (li == "ARQ")
 
+        rks = Counter(rank_pos[(f["temporada"], n_)] for f in p_["filas"] if (f["temporada"], n_) in rank_pos)
+        enganche = rks["PG"] > 0 or bool(previo) and previo.most_common(1)[0][0] == "PG" or pj_t >= 5 and goles_t / pj_t >= 1 / 7
+        p92 = puesto92(n_, enganche)
+        # Orden (desde el 19/12/2026): la formación de 1991-92, los rankings de
+        # El Gráfico, la carrera de 1932-1989 y la línea. Hasta entonces: la
+        # carrera, los rankings y la línea.
         base = None
-        if previo:
+        if compatible(p92, linea):
+            base, como = p92, "formaciones 1991-92"
+        if base is None:
+            rk = [(k, v) for k, v in rks.most_common() if compatible(k, linea)]
+            if rk:
+                base, como = rk[0][0], "ranking"
+        if base is None and previo:
             de_linea = [(k, v) for k, v in previo.most_common() if compatible(k, linea)]
             if de_linea:
                 base, como = de_linea[0][0], "carrera"
         if base is None:
-            rk = Counter(rank_pos[(f["temporada"], n_)] for f in p_["filas"] if (f["temporada"], n_) in rank_pos)
-            rk = [(k, v) for k, v in rk.most_common() if compatible(k, linea)]
-            base, como = (rk[0][0], "ranking") if rk else (por_linea(linea, pj_t, goles_t), "linea")
+            base, como = por_linea(linea, pj_t, goles_t), "linea"
         pos90[n_] = {"carrera": base, "como": como, "temporadas": {}}
         for s_ in sorted({f["temporada"] for f in p_["filas"]}):
             t = tem90[(s_, n_)]
             li = t["lineas"].most_common(1)[0][0]
             rk = rank_pos.get((s_, n_))
-            if rk and compatible(rk, li):
+            if s_ == 1992 and p92:
+                pos_s = p92
+            elif rk and compatible(rk, li):
                 pos_s = rk
+            elif compatible(p92, li):
+                pos_s = p92
             elif compatible(base, li):
                 pos_s = base
             else:

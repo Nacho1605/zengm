@@ -1,4 +1,5 @@
-# Datos que faltan en la ficha de los premiados de 1931-1989 (10/12/2026; el
+# Datos que faltan en la ficha de los premiados de 1931 a 2025 (10/12/2026; hasta
+# el 19/12/2026, 1931-1989: desde entonces, todos los años con premios a mano; el
 # usuario: "Te pedí que me avises siempre si falta cargarles datos a los
 # jugadores"). Correrlo con cada lista y cada versión, y avisarle. Uso:
 #
@@ -23,6 +24,7 @@ import glob
 import json
 import sys
 
+HASTA = 2025  # (desde el 19/12/2026; antes, 1989) los premios a mano llegan hasta 2025
 ARCHIVO, SALIDA = sys.argv[1:3]
 # Los premios ya trabajados con el usuario (10/12: "Estoy hablando de los
 # premios que ya trabajamos en la sesión: BDO, FMVP, DPOY, etcétera"; los
@@ -80,7 +82,7 @@ def ficha(p, e):
 filas = []
 for p in B["players"]:
     # (desde el 12/12/2026, sin los lugares 2 a 5 de las votaciones: premios-lugares.ts)
-    aw = [a for a in p.get("awards", []) if a["season"] <= 1989 and (a.get("type") or a.get("name")) not in NO
+    aw = [a for a in p.get("awards", []) if a["season"] <= HASTA and (a.get("type") or a.get("name")) not in NO
           and (a.get("numTeams") is not None or (a.get("rank") or 1) == 1)
           and (TODOS or (a.get("type") or a.get("name")) in TRABAJADOS)]
     if p["tid"] != -3 or not aw:
@@ -114,12 +116,12 @@ if PUESTO or EQUIPOS:
     GRUPO = DE_PUESTO if PUESTO else DE_EQUIPO
     faltan = [x for x in filas if x["falta"]]
     if PUESTO:
-        L = [f"# Premios por puesto de 1931-1989: ganadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
+        L = [f"# Premios por puesto de 1931-{HASTA}: ganadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
              f"{len(filas)} retirados ganaron algún premio por puesto (STR, WNG, N10, MID, FB o CB); a {len(faltan)} les falta algo. "
              "Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó; "
              "\"también\" dice sus otros premios por puesto. El Guante de Oro (arqueros) va en la lista principal (sin --puesto).", ""]
     else:
-        L = [f"# Equipos ideales de 1931-1989: jugadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
+        L = [f"# Equipos ideales de 1931-{HASTA}: jugadores sin foto o sin dorsal ({ARCHIVO.split('/')[-1]})", "",
              f"{len(filas)} retirados estuvieron en algún equipo ideal (TOTS-A, TOTS-M o TOTS-D); a {len(faltan)} les falta algo. "
              "Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada equipo ideal en el que estuvo; "
              "\"también\" dice los otros.", ""]
@@ -135,8 +137,8 @@ if PUESTO or EQUIPOS:
     open(SALIDA, "w").write("\n".join(L))
     print(f"{len(filas)} premiados ({'por puesto' if PUESTO else 'en equipos ideales'}); les falta algo a {len(faltan)}: " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
     sys.exit()
-L = [f"# Datos que faltan en las fichas de los premiados de 1931-1989 ({ARCHIVO.split('/')[-1]})", ""]
-L.append(f"{len(filas)} retirados con algún premio de 1931-1989 " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
+L = [f"# Datos que faltan en las fichas de los premiados de 1931-{HASTA} ({ARCHIVO.split('/')[-1]})", ""]
+L.append(f"{len(filas)} retirados con algún premio de 1931-{HASTA} " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
          "Obligatorios: foto y dorsal (también en cada temporada).")
 L += ["", "| Dato | Premiados sin él |", "|---|---|"]
 for k in ["dorsal", "dorsal en alguna temporada", "foto"]:
