@@ -1,11 +1,15 @@
 {
- "_nota": "Revisión de Claude jugador por jugador (11/12/2026): puntos en todas sus temporadas, encima de lo que da tools/argentina/analisis-ovr.py (pases de gol y lista mundial), con el porqué. Clave: el nombre del anuario (o 'ANUARIO#N' para un homónimo que no es el primero). Lo que el usuario anote como jerarquía se suma encima. Desde el 19/12/2026 también 'temporadas' (puntos en temporadas sueltas) y 'sinFreno' (un reconocimiento de afuera, como la lista mundial: sin frenos de los premios); las tres primeras, con las notas del usuario de Chilavert, Gustavo López y Nelson Gutiérrez.",
+ "_nota": "Revisión de Claude jugador por jugador (11/12/2026): puntos en todas sus temporadas, encima de lo que da tools/argentina/analisis-ovr.py (pases de gol y lista mundial), con el porqué. Clave: el nombre del anuario (o 'ANUARIO#N' para un homónimo que no es el primero). Lo que el usuario anote como jerarquía se suma encima. Desde el 19/12/2026 también 'temporadas' (puntos en temporadas sueltas) y 'sinFreno' (un reconocimiento de afuera, como la lista mundial: sin frenos de los premios); las tres primeras, con las notas del usuario de Chilavert, Gustavo López y Nelson Gutiérrez. Desde el 19/12/2026 (3), 'objetivo': el OVR de la tanda al que tiene que llegar una temporada (la herramienta busca los puntos; solo suben), por los reconocimientos de afuera que mandó el usuario (premios/fuente/reconocimientos-2026-12-19.txt: Equipo Ideal de América, votaciones al mejor de Sudamérica, Olimpia y Konex).",
  "jugadores": {
   "MARADONA, Diego Armando": {
    "nombre": "Diego Maradona",
    "nacimiento": 1960,
    "ajuste": 3,
-   "por": "La lista mundial lo pone como el mejor del mundo en 1979 y 1980 (en las dos listas de cada temporada) y 2.º en 1981: lo más alto que tuvo un jugador de la liga. Sus números de Argentinos Juniors cargan los puntos de un equipo chico. Tiene que quedar arriba de todos."
+   "por": "La lista mundial lo pone como el mejor del mundo en 1979 y 1980 (en las dos listas de cada temporada) y 2.º en 1981: lo más alto que tuvo un jugador de la liga. Sus números de Argentinos Juniors cargan los puntos de un equipo chico. Tiene que quedar arriba de todos. Desde el 19/12/2026 (3): Equipo Ideal de América 1993 y 1995 y 2.º de Sudamérica (El País) en 1995: en 1995/96 (Boca), entre los tres mejores del año.",
+   "objetivo": {
+    "1996": 76
+   },
+   "sinFreno": true
   },
   "MORENO, José Manuel": {
    "nombre": "José Manuel Moreno",
@@ -75,7 +79,11 @@
     "1994": 10
    },
    "sinFreno": true,
-   "por": "Notas del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): sexto mejor arquero del siglo XX según la IFFHS y Premio Konex 2000 como uno de los cinco mejores futbolistas de la década en la Argentina (con Astrada, Francescoli, Gallardo y Ruggeri): +3 en toda la carrera, el mejor arquero de los 90. Y en 1994, segundo del Futbolista del Año de Sudamérica (nota de Gustavo López: 3.º \"detrás de Cafú y José Luis Félix Chilavert\"): +10 ese año (23 partidos: el suavizado se lleva una parte), para quedar entre los mejores de la liga, a un punto de Navarro Montoya (MVP, Guante y DPOY de 1994 en la lista del usuario: 74 y 75)."
+   "por": "Notas del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): sexto mejor arquero del siglo XX según la IFFHS y Premio Konex 2000 como uno de los cinco mejores futbolistas de la década en la Argentina (con Astrada, Francescoli, Gallardo y Ruggeri): +3 en toda la carrera, el mejor arquero de los 90. Y en 1994, segundo del Futbolista del Año de Sudamérica (nota de Gustavo López: 3.º \"detrás de Cafú y José Luis Félix Chilavert\"): +10 ese año (23 partidos: el suavizado se lleva una parte), para quedar entre los mejores de la liga, a un punto de Navarro Montoya (MVP, Guante y DPOY de 1994 en la lista del usuario: 74 y 75). Desde el 19/12/2026 (3): Rey de América 1996 (El País) y Olimpia de Plata 1996, Equipo Ideal de América 1994-1997, 2.º en 1994, 5.º en 1995 y 3.º en 1997 (El País): el mejor de 1996 y el mejor arquero de 1997.",
+   "objetivo": {
+    "1996": 78,
+    "1997": 73
+   }
   },
   "LOPEZ, Gustavo Adrián": {
    "nombre": "Gustavo López",
@@ -97,7 +105,482 @@
     "1988": 2
    },
    "sinFreno": true,
-   "por": "Nota del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): defensor del Equipo Ideal de América de 1987. En River quedaba 14.º entre los centrales de 1987 (62): +3 en toda la carrera y +4 en 1987 y +2 en 1988 (la otra mitad del año del premio), para quedar entre los cuatro mejores centrales de la liga esos años."
+   "por": "Nota del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): defensor del Equipo Ideal de América de 1987. En River quedaba 14.º entre los centrales de 1987 (62): +3 en toda la carrera y +4 en 1987 y +2 en 1988 (la otra mitad del año del premio), para quedar entre los cuatro mejores centrales de la liga esos años. Desde el 19/12/2026 (3): Equipo Ideal de América 1986 y 1987 y 7.º de Sudamérica (El País) en 1987.",
+   "objetivo": {
+    "1987": 71,
+    "1988": 70
+   }
+  },
+  "DELLACHA, Pedro Rodolfo": {
+   "nombre": "Pedro Dellacha",
+   "nacimiento": 1930,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 76
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Oro 1957 (el mejor deportista del país; también por el Sudamericano con la Selección): entre los cinco mejores del año, sin pasar a los que ya estaban arriba."
+  },
+  "PASTORIZA, José Omar": {
+   "nombre": "José Pastoriza",
+   "nacimiento": 1942,
+   "ajuste": 0,
+   "objetivo": {
+    "1971": 74
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1971 (el mejor jugador del fútbol local): cerca de los tres mejores del año."
+  },
+  "BARGAS, Angel Hugo": {
+   "nombre": "Ángel Hugo Bargas",
+   "nacimiento": 1945,
+   "ajuste": 0,
+   "objetivo": {
+    "1972": 74
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1972: cerca de los tres mejores del año (era el MVP y estaba 16.º)."
+  },
+  "RAIMONDO, Miguel Angel": {
+   "nombre": "Miguel Ángel Raimondo",
+   "nacimiento": 1945,
+   "ajuste": 0,
+   "objetivo": {
+    "1974": 76
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1974: cerca de los tres mejores del año (era el MVP y estaba 12.º)."
+  },
+  "SCOTTA, Héctor Horacio": {
+   "nombre": "Héctor Scotta",
+   "nacimiento": 1951,
+   "ajuste": 0,
+   "objetivo": {
+    "1975": 79
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1975: entre los tres mejores del año."
+  },
+  "MARCICO, Alberto José": {
+   "nombre": "Alberto Márcico",
+   "nacimiento": 1960,
+   "ajuste": 0,
+   "objetivo": {
+    "1984": 75,
+    "1992": 69
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1984 (cerca de los tres mejores del año) y Equipo Ideal de América 1992, 8.º de Sudamérica (El País) en 1992."
+  },
+  "ALFARO MORENO, Carlos Alejandro": {
+   "nombre": "Carlos Alfaro Moreno",
+   "nacimiento": 1963,
+   "ajuste": 0,
+   "objetivo": {
+    "1989": 76
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1989, Equipo Ideal de América 1989 y 10.º de Sudamérica (El País): entre los tres mejores del año."
+  },
+  "PUMPIDO, Nery Alberto": {
+   "nombre": "Nery Pumpido",
+   "nacimiento": 1956,
+   "ajuste": 0,
+   "objetivo": {
+    "1986": 74,
+    "1987": 71
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Arquero del Equipo Ideal de América 1986: entre los dos mejores arqueros del año (y la mitad de la temporada siguiente)."
+  },
+  "RUGGERI, Oscar Alfredo": {
+   "nombre": "Oscar Ruggeri",
+   "nacimiento": 1962,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 77
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Rey de América 1991 (El País), Olimpia de Oro y de Plata 1991, 5.º de Sudamérica (El Mundo) y Equipo Ideal de América 1986 y 1991: en 1991, a la par de los mejores del año (era el MVP y estaba 3.º)."
+  },
+  "CUCIUFFO, José Luis": {
+   "nombre": "José Luis Cuciuffo",
+   "nacimiento": 1960,
+   "ajuste": 0,
+   "objetivo": {
+    "1986": 69,
+    "1987": 69
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1986: entre los tres mejores defensores del año."
+  },
+  "ENRIQUE, Héctor Adolfo": {
+   "nombre": "Héctor Enrique",
+   "nacimiento": 1963,
+   "ajuste": 0,
+   "objetivo": {
+    "1986": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1986: cerca de los mejores mediocampistas del año."
+  },
+  "BATISTA, Sergio Daniel": {
+   "nombre": "Sergio Batista",
+   "nacimiento": 1963,
+   "ajuste": 0,
+   "objetivo": {
+    "1986": 74,
+    "1987": 72,
+    "1988": 74,
+    "1989": 73,
+    "1990": 69
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1986, 1988 y 1989, 7.º de Sudamérica (El Mundo) en 1988 y 1989 y 5.º (El País) en 1989: entre los tres mejores mediocampistas de cada año."
+  },
+  "ALZAMENDI, Antonio": {
+   "nombre": "Antonio Alzamendi",
+   "nacimiento": 1957,
+   "ajuste": 0,
+   "objetivo": {
+    "1987": 73,
+    "1988": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1986 y 1987, 3.º de Sudamérica (El Mundo) y 4.º (El País) en 1987: entre los mejores del año."
+  },
+  "GIUSTI, Ricardo Omar": {
+   "nombre": "Ricardo Giusti",
+   "nacimiento": 1954,
+   "ajuste": 0,
+   "objetivo": {
+    "1987": 70,
+    "1988": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1987 y 10.º de Sudamérica (El País): entre los mejores mediocampistas del año."
+  },
+  "PAZ, Rubén Walter": {
+   "nombre": "Rubén Paz",
+   "nacimiento": 1960,
+   "ajuste": 0,
+   "objetivo": {
+    "1988": 81,
+    "1989": 79
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Rey de América 1988 (El País), 1.º de Sudamérica (El Mundo), Olimpia de Plata 1988 y Equipo Ideal de América 1987 y 1988: el mejor del año."
+  },
+  "MARANGONI, Claudio Oscar": {
+   "nombre": "Claudio Marangoni",
+   "nacimiento": 1954,
+   "ajuste": 0,
+   "objetivo": {
+    "1987": 69,
+    "1988": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 6.º de Sudamérica (El Mundo) en 1987: entre los veinte mejores del año."
+  },
+  "FABBRI, Néstor Ariel": {
+   "nombre": "Néstor Fabbri",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1987": 73,
+    "1988": 72,
+    "1989": 70
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1987 y 5.º de Sudamérica (El Mundo) en 1988: entre los mejores defensores del año."
+  },
+  "SIMON, Juan Ernesto": {
+   "nombre": "Juan Simón",
+   "nacimiento": 1960,
+   "ajuste": 0,
+   "objetivo": {
+    "1989": 71,
+    "1990": 71
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1989 y 1990 y 8.º de Sudamérica (El País) en 1989: entre los dos mejores defensores del año (era el DPOY de 1989 y estaba 21.º)."
+  },
+  "BASUALDO, Fabián Armando": {
+   "nombre": "Fabián Basualdo",
+   "nacimiento": 1962,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 70,
+    "1991": 70
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1990, 5.º de Sudamérica (El País) en 1990 y 8.º en 1991."
+  },
+  "ENRIQUE, Carlos Alberto": {
+   "nombre": "Carlos Enrique",
+   "nacimiento": 1964,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 67,
+    "1991": 67
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1990: cerca de los mejores defensores del año."
+  },
+  "DA SILVA, Rubén Fernando": {
+   "nombre": "Rubén Da Silva",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 72,
+    "1991": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1990 y 2.º de Sudamérica (El País) en 1990: entre los mejores del año."
+  },
+  "LATORRE, Diego Fernando": {
+   "nombre": "Diego Latorre",
+   "nacimiento": 1968,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 69
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 10.º de Sudamérica (El Mundo) en 1990 (y Equipo Ideal de América 1991, 7.º y 10.º en 1991)."
+  },
+  "GOYCOCHEA, Sergio Javier": {
+   "nombre": "Sergio Goycochea",
+   "nacimiento": 1963,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1990 y 5.º de Sudamérica (El Mundo) en 1990 (sobre todo por la Selección): entre los mejores arqueros de 1990/91."
+  },
+  "ASTRADA, Leonardo Rubén": {
+   "nombre": "Leonardo Astrada",
+   "nacimiento": 1970,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 72,
+    "1992": 71,
+    "1993": 69,
+    "1994": 69,
+    "1995": 69,
+    "1996": 69,
+    "1997": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1991 y 1997, 4.º de Sudamérica (El País) en 1991 y 9.º en 1997, y Konex 2000 (uno de los cinco mejores del fútbol local de la década): entre los mejores mediocampistas en esos años y entre los veinte mejores en los demás."
+  },
+  "BORRELLI, Juan José": {
+   "nombre": "Juan José Borrelli",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 66,
+    "1991": 70,
+    "1992": 70
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1991 y 5.º de Sudamérica (El País) en 1991: entre los mejores del año (estaba 225.º); 1990, cerca, porque la carrera no puede tener un pico solo en un año (el suavizado)."
+  },
+  "BATISTUTA, Gabriel Omar": {
+   "nombre": "Gabriel Batistuta",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 71
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 1.º de Sudamérica (El Mundo) en 1991 (Boca y Fiorentina): entre los mejores delanteros de 1990/91."
+  },
+  "RODRIGUEZ, Leonardo Adrián": {
+   "nombre": "Leonardo Adrián Rodríguez",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 6.º de Sudamérica (El Mundo) en 1991 (San Lorenzo y Toulon)."
+  },
+  "GAMBOA, Fernando Andrés": {
+   "nombre": "Fernando Gamboa",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1992": 71,
+    "1993": 65
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1992 y 3.º de Sudamérica (El País) en 1992: entre los mejores defensores del año."
+  },
+  "SALDAÑA, Julio César": {
+   "nombre": "Julio César Saldaña",
+   "nacimiento": 1967,
+   "ajuste": 0,
+   "objetivo": {
+    "1992": 68,
+    "1993": 64
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1992: entre los mejores defensores del año."
+  },
+  "ACOSTA, Alberto Federico": {
+   "nombre": "Alberto Acosta",
+   "nacimiento": 1968,
+   "ajuste": 0,
+   "objetivo": {
+    "1992": 72,
+    "1993": 70
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1992 y 3.º de Sudamérica (El País) en 1992: entre los mejores del año."
+  },
+  "CABAÑAS, Roberto": {
+   "nombre": "Roberto Cabañas",
+   "nacimiento": 1961,
+   "ajuste": 0,
+   "objetivo": {
+    "1992": 69,
+    "1993": 66
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 8.º de Sudamérica (El Mundo) en 1992."
+  },
+  "ISLAS, Luis Alberto": {
+   "nombre": "Luis Islas",
+   "nacimiento": 1966,
+   "ajuste": 0,
+   "objetivo": {
+    "1992": 74,
+    "1993": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Olimpia de Plata 1992 y 10.º de Sudamérica (El País): el mejor arquero del año."
+  },
+  "KANAPKIS, Fernando Alberto": {
+   "nombre": "Fernando Alberto Kanapkis",
+   "nacimiento": 1966,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 65,
+    "1993": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 8.º de Sudamérica (El País) en 1993 con Mandiyú (y Equipo Ideal de América 1993, con Nacional de Montevideo): estaba en 46. 1991, cerca, así 1994 (un partido) no queda por encima de 1993 por la tendencia de la carrera."
+  },
+  "AYALA, Roberto Fabián": {
+   "nombre": "Roberto Ayala",
+   "nacimiento": 1973,
+   "ajuste": 0,
+   "objetivo": {
+    "1994": 71,
+    "1995": 70
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1994: entre los mejores defensores del año."
+  },
+  "ORTEGA, Ariel Arnaldo": {
+   "nombre": "Ariel Arnaldo Ortega",
+   "nacimiento": 1974,
+   "ajuste": 0,
+   "objetivo": {
+    "1994": 70,
+    "1995": 69,
+    "1996": 73,
+    "1997": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1994 y 1996 y 3.º de Sudamérica (El País) en 1996."
+  },
+  "USURIAGA, Albeiro": {
+   "nombre": "Albeiro Usuriaga",
+   "nacimiento": 1966,
+   "ajuste": 0,
+   "objetivo": {
+    "1994": 69,
+    "1995": 63
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1994: entre los mejores del año (estaba 221.º)."
+  },
+  "RAMBERT, Sebastián Pascual": {
+   "nombre": "Sebastián Pascual Rambert",
+   "nacimiento": 1974,
+   "ajuste": 0,
+   "objetivo": {
+    "1994": 70,
+    "1995": 66
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1994 y 4.º de Sudamérica (El País) en 1994."
+  },
+  "TROTTA, Roberto Luis": {
+   "nombre": "Roberto Trotta",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1995": 70,
+    "1996": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1995: entre los mejores defensores del año."
+  },
+  "AYALA, Celso Rafael": {
+   "nombre": "Celso Rafael Ayala",
+   "nacimiento": 1970,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 69,
+    "1997": 71
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1996 y 1997, 10.º de Sudamérica (El País) en 1996 y 4.º en 1997."
+  },
+  "SORIN, Juan Pablo": {
+   "nombre": "Juan Pablo Sorín",
+   "nacimiento": 1976,
+   "ajuste": 0,
+   "objetivo": {
+    "1997": 70
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1996 y 8.º de Sudamérica (El País) en 1996."
+  },
+  "ACUÑA, Roberto Miguel": {
+   "nombre": "Roberto Miguel Acuña",
+   "nacimiento": 1972,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 70,
+    "1997": 68
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1996 y 8.º de Sudamérica (El País) en 1996."
+  },
+  "SALAS, José Marcelo": {
+   "nombre": "Marcelo Salas",
+   "nacimiento": 1975,
+   "ajuste": 0,
+   "objetivo": {
+    "1997": 79
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Rey de América 1997 (El País, 87 puntos, más del doble que el 2.º), Olimpia de Plata 1997 y Equipo Ideal de América 1996 y 1997: el mejor del año."
+  },
+  "GALLARDO, Marcelo Daniel": {
+   "nombre": "Marcelo Gallardo",
+   "nacimiento": 1976,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 66,
+    "1997": 72
+   },
+   "sinFreno": true,
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1997, 5.º de Sudamérica (El País) en 1997 y Konex 2000 (uno de los cinco mejores del fútbol local de la década)."
   }
  }
 }

@@ -34,14 +34,14 @@
      "club": "TAL"
     },
     {
-     "pid": 9671,
-     "nombre": "Roberto Andrés Depietri",
-     "club": "GIM"
+     "pid": 2086,
+     "nombre": "Rubén Da Silva",
+     "club": "RIV"
     },
     {
-     "pid": 9272,
-     "nombre": "Enrique Ernesto Corti",
-     "club": "RIV"
+     "pid": 2084,
+     "nombre": "Juan Simón",
+     "club": "BOC"
     }
    ],
    "DPOY": [
@@ -66,14 +66,9 @@
      "club": "RIV"
     },
     {
-     "pid": 12385,
-     "nombre": "Claudio Marangoni",
-     "club": "BOC"
-    },
-    {
-     "pid": 2063,
-     "nombre": "Ubaldo Fillol",
-     "club": "VEL"
+     "pid": 7813,
+     "nombre": "Fabián Basualdo",
+     "club": "RIV"
     },
     {
      "pid": 2084,
@@ -81,9 +76,14 @@
      "club": "BOC"
     },
     {
-     "pid": 11153,
-     "nombre": "Jorge Manuel Gordillo",
+     "pid": 1495,
+     "nombre": "Carlos Enrique",
      "club": "RIV"
+    },
+    {
+     "pid": 12385,
+     "nombre": "Claudio Marangoni",
+     "club": "BOC"
     }
    ],
    "Golden Glove": [
@@ -224,14 +224,14 @@
      "club": "TAL"
     },
     {
-     "pid": 2092,
-     "nombre": "Ramón Ismael Medina Bello",
+     "pid": 2086,
+     "nombre": "Rubén Da Silva",
      "club": "RIV"
     },
     {
-     "pid": 9323,
-     "nombre": "Ariel Cozzoni",
-     "club": "NOB"
+     "pid": 2092,
+     "nombre": "Ramón Ismael Medina Bello",
+     "club": "RIV"
     },
     {
      "pid": 2090,
@@ -239,14 +239,14 @@
      "club": "SLO"
     },
     {
+     "pid": 9323,
+     "nombre": "Ariel Cozzoni",
+     "club": "NOB"
+    },
+    {
      "pid": 10722,
      "nombre": "Ricardo Gareca",
      "club": "VEL"
-    },
-    {
-     "pid": 2086,
-     "nombre": "Rubén Da Silva",
-     "club": "RIV"
     },
     {
      "pid": 11167,
@@ -308,6 +308,11 @@
      "club": "GIM"
     },
     {
+     "pid": 11808,
+     "nombre": "Diego Latorre",
+     "club": "BOC"
+    },
+    {
      "pid": 15729,
      "nombre": "Carlos Daniel Tapia",
      "club": "MAN"
@@ -316,11 +321,6 @@
      "pid": 8086,
      "nombre": "David Carlos Nazareno Bisconti",
      "club": "ROS"
-    },
-    {
-     "pid": 11808,
-     "nombre": "Diego Latorre",
-     "club": "BOC"
     },
     {
      "pid": 8877,
@@ -345,6 +345,11 @@
      "club": "RIV"
     },
     {
+     "pid": 2083,
+     "nombre": "Sergio Batista",
+     "club": "RIV"
+    },
+    {
      "pid": 12385,
      "nombre": "Claudio Marangoni",
      "club": "BOC"
@@ -358,11 +363,6 @@
      "pid": 8993,
      "nombre": "Héctor Chazarreta",
      "club": "TAL"
-    },
-    {
-     "pid": 2083,
-     "nombre": "Sergio Batista",
-     "club": "RIV"
     },
     {
      "pid": 10937,
@@ -382,24 +382,24 @@
    ],
    "FB": [
     {
-     "pid": 11153,
-     "nombre": "Jorge Manuel Gordillo",
+     "pid": 7813,
+     "nombre": "Fabián Basualdo",
      "club": "RIV"
     },
     {
-     "pid": 7813,
-     "nombre": "Fabián Basualdo",
+     "pid": 1495,
+     "nombre": "Carlos Enrique",
+     "club": "RIV"
+    },
+    {
+     "pid": 11153,
+     "nombre": "Jorge Manuel Gordillo",
      "club": "RIV"
     },
     {
      "pid": 16999,
      "nombre": "Alberto Osvaldo Boggio",
      "club": "ROS"
-    },
-    {
-     "pid": 1495,
-     "nombre": "Carlos Enrique",
-     "club": "RIV"
     },
     {
      "pid": 16120,
@@ -466,11 +466,6 @@
    ],
    "ROY": [
     {
-     "pid": 16999,
-     "nombre": "Alberto Osvaldo Boggio",
-     "club": "ROS"
-    },
-    {
      "pid": 2086,
      "nombre": "Rubén Da Silva",
      "club": "RIV"
@@ -479,6 +474,11 @@
      "pid": 16911,
      "nombre": "Leonardo Astrada",
      "club": "RIV"
+    },
+    {
+     "pid": 16999,
+     "nombre": "Alberto Osvaldo Boggio",
+     "club": "ROS"
     },
     {
      "pid": 17956,
@@ -560,6 +560,11 @@
      "club": "VEL"
     },
     {
+     "pid": 7824,
+     "nombre": "Gabriel Batistuta",
+     "club": "RIV"
+    },
+    {
      "pid": 16518,
      "nombre": "Sergio Fabián Zarate",
      "club": "VEL"
@@ -570,29 +575,29 @@
      "club": "NOB"
     },
     {
-     "pid": 7824,
-     "nombre": "Gabriel Batistuta",
-     "club": "RIV"
-    },
-    {
      "pid": 8094,
      "nombre": "José Orlando Blanchart",
      "club": "MAN"
     },
     {
+     "pid": 14696,
+     "nombre": "Leonardo Adrián Rodríguez",
+     "club": "ARG"
+    },
+    {
      "pid": 16493,
      "nombre": "Flavio Gabriel Zandona",
      "club": "SLO"
-    },
-    {
-     "pid": 13681,
-     "nombre": "Walter Adrián Parodi",
-     "club": "CDE"
     }
    ]
   },
   "1991": {
    "MVP": [
+    {
+     "pid": 2070,
+     "nombre": "Oscar Ruggeri",
+     "club": "VEL"
+    },
     {
      "pid": 8175,
      "nombre": "Claudio Borghi",
@@ -604,19 +609,9 @@
      "club": "BOC"
     },
     {
-     "pid": 2070,
-     "nombre": "Oscar Ruggeri",
-     "club": "VEL"
-    },
-    {
      "pid": 2089,
      "nombre": "Rubén Paz",
      "club": "RAC"
-    },
-    {
-     "pid": 2084,
-     "nombre": "Juan Simón",
-     "club": "BOC"
     },
     {
      "pid": 10618,
@@ -624,14 +619,19 @@
      "club": "NOB"
     },
     {
-     "pid": 11808,
-     "nombre": "Diego Latorre",
+     "pid": 2084,
+     "nombre": "Juan Simón",
      "club": "BOC"
     },
     {
-     "pid": 12324,
-     "nombre": "Alejandro Victor Mancuso",
-     "club": "VEL"
+     "pid": 7824,
+     "nombre": "Gabriel Batistuta",
+     "club": "BOC"
+    },
+    {
+     "pid": 11808,
+     "nombre": "Diego Latorre",
+     "club": "BOC"
     }
    ],
    "DPOY": [
@@ -661,19 +661,19 @@
      "club": "NOB"
     },
     {
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
+     "club": "RIV"
+    },
+    {
      "pid": 11407,
      "nombre": "Jorge Higuain",
      "club": "RIV"
     },
     {
-     "pid": 12324,
-     "nombre": "Alejandro Victor Mancuso",
-     "club": "VEL"
-    },
-    {
-     "pid": 17745,
-     "nombre": "Mauricio Roberto Pochettino",
-     "club": "NOB"
+     "pid": 7813,
+     "nombre": "Fabián Basualdo",
+     "club": "RIV"
     }
    ],
    "Golden Glove": [
@@ -688,19 +688,24 @@
      "club": "ROS"
     },
     {
+     "pid": 2091,
+     "nombre": "Luis Islas",
+     "club": "IND"
+    },
+    {
      "pid": 15356,
      "nombre": "Norberto Scoponi",
      "club": "NOB"
     },
     {
+     "pid": 2093,
+     "nombre": "Sergio Goycochea",
+     "club": "RAC"
+    },
+    {
      "pid": 16450,
      "nombre": "Arturo Marcelo Yorno",
      "club": "EST"
-    },
-    {
-     "pid": 2091,
-     "nombre": "Luis Islas",
-     "club": "IND"
     },
     {
      "pid": 2063,
@@ -711,11 +716,6 @@
      "pid": 14950,
      "nombre": "Rubén Martín Ruiz Díaz",
      "club": "SLO"
-    },
-    {
-     "pid": 10096,
-     "nombre": "Julio César Falcioni",
-     "club": "GIM"
     }
    ],
    "Golden Boot": [
@@ -804,6 +804,11 @@
    ],
    "STR": [
     {
+     "pid": 7824,
+     "nombre": "Gabriel Batistuta",
+     "club": "BOC"
+    },
+    {
      "pid": 10722,
      "nombre": "Ricardo Gareca",
      "club": "VEL"
@@ -812,11 +817,6 @@
      "pid": 2086,
      "nombre": "Rubén Da Silva",
      "club": "RIV"
-    },
-    {
-     "pid": 7824,
-     "nombre": "Gabriel Batistuta",
-     "club": "BOC"
     },
     {
      "pid": 2092,
@@ -945,6 +945,11 @@
      "club": "NOB"
     },
     {
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
+     "club": "RIV"
+    },
+    {
      "pid": 11945,
      "nombre": "Juan Manuel Llop",
      "club": "NOB"
@@ -963,11 +968,6 @@
      "pid": 8057,
      "nombre": "José María Bianco",
      "club": "IND"
-    },
-    {
-     "pid": 16911,
-     "nombre": "Leonardo Astrada",
-     "club": "RIV"
     }
    ],
    "FB": [
@@ -977,9 +977,9 @@
      "club": "RIV"
     },
     {
-     "pid": 9327,
-     "nombre": "Néstor Oscar Craviotto",
-     "club": "IND"
+     "pid": 1495,
+     "nombre": "Carlos Enrique",
+     "club": "RIV"
     },
     {
      "pid": 17854,
@@ -987,9 +987,9 @@
      "club": "NOB"
     },
     {
-     "pid": 1495,
-     "nombre": "Carlos Enrique",
-     "club": "RIV"
+     "pid": 9327,
+     "nombre": "Néstor Oscar Craviotto",
+     "club": "IND"
     },
     {
      "pid": 2433,
@@ -1019,14 +1019,14 @@
      "club": "VEL"
     },
     {
-     "pid": 2084,
-     "nombre": "Juan Simón",
-     "club": "BOC"
-    },
-    {
      "pid": 10618,
      "nombre": "Fernando Gamboa",
      "club": "NOB"
+    },
+    {
+     "pid": 2084,
+     "nombre": "Juan Simón",
+     "club": "BOC"
     },
     {
      "pid": 11407,
@@ -1061,6 +1061,11 @@
      "club": "NOB"
     },
     {
+     "pid": 17449,
+     "nombre": "Fernando Alberto Kanapkis",
+     "club": "MAN"
+    },
+    {
      "pid": 17179,
      "nombre": "Victor Hugo Delgado",
      "club": "HUR"
@@ -1089,11 +1094,6 @@
      "pid": 17599,
      "nombre": "Antonio Ricardo Mohamed",
      "club": "HUR"
-    },
-    {
-     "pid": 17798,
-     "nombre": "Claudio Alejandro Rivadero",
-     "club": "TAL"
     }
    ],
    "SUB": [
@@ -1140,14 +1140,19 @@
    ],
    "MIP": [
     {
+     "pid": 7824,
+     "nombre": "Gabriel Batistuta",
+     "club": "BOC"
+    },
+    {
      "pid": 10478,
      "nombre": "Darío Javier Franco",
      "club": "NOB"
     },
     {
-     "pid": 7824,
-     "nombre": "Gabriel Batistuta",
-     "club": "BOC"
+     "pid": 14696,
+     "nombre": "Leonardo Adrián Rodríguez",
+     "club": "SLO"
     },
     {
      "pid": 13834,
@@ -1173,11 +1178,6 @@
      "pid": 16493,
      "nombre": "Flavio Gabriel Zandona",
      "club": "SLO"
-    },
-    {
-     "pid": 11808,
-     "nombre": "Diego Latorre",
-     "club": "BOC"
     }
    ]
   },
@@ -1189,14 +1189,19 @@
      "club": "VEL"
     },
     {
+     "pid": 2091,
+     "nombre": "Luis Islas",
+     "club": "IND"
+    },
+    {
      "pid": 9789,
      "nombre": "Ramón Díaz",
      "club": "RIV"
     },
     {
-     "pid": 2091,
-     "nombre": "Luis Islas",
-     "club": "IND"
+     "pid": 10618,
+     "nombre": "Fernando Gamboa",
+     "club": "NOB"
     },
     {
      "pid": 13213,
@@ -1217,11 +1222,6 @@
      "pid": 14219,
      "nombre": "Nery Pumpido",
      "club": "UNI"
-    },
-    {
-     "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
-     "club": "PLA"
     }
    ],
    "DPOY": [
@@ -1231,14 +1231,19 @@
      "club": "VEL"
     },
     {
-     "pid": 13213,
-     "nombre": "Carlos Navarro Montoya",
-     "club": "BOC"
+     "pid": 10618,
+     "nombre": "Fernando Gamboa",
+     "club": "NOB"
     },
     {
      "pid": 2091,
      "nombre": "Luis Islas",
      "club": "IND"
+    },
+    {
+     "pid": 13213,
+     "nombre": "Carlos Navarro Montoya",
+     "club": "BOC"
     },
     {
      "pid": 9142,
@@ -1256,26 +1261,21 @@
      "club": "BOC"
     },
     {
-     "pid": 10618,
-     "nombre": "Fernando Gamboa",
-     "club": "NOB"
-    },
-    {
-     "pid": 14219,
-     "nombre": "Nery Pumpido",
-     "club": "UNI"
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
+     "club": "RIV"
     }
    ],
    "Golden Glove": [
     {
-     "pid": 13213,
-     "nombre": "Carlos Navarro Montoya",
-     "club": "BOC"
-    },
-    {
      "pid": 2091,
      "nombre": "Luis Islas",
      "club": "IND"
+    },
+    {
+     "pid": 13213,
+     "nombre": "Carlos Navarro Montoya",
+     "club": "BOC"
     },
     {
      "pid": 9142,
@@ -1399,6 +1399,11 @@
      "club": "RIV"
     },
     {
+     "pid": 2090,
+     "nombre": "Alberto Acosta",
+     "club": "SLO"
+    },
+    {
      "pid": 11077,
      "nombre": "Esteban Fernando González",
      "club": "VEL"
@@ -1414,6 +1419,11 @@
      "club": "PLA"
     },
     {
+     "pid": 17029,
+     "nombre": "Roberto Cabañas",
+     "club": "BOC"
+    },
+    {
      "pid": 2092,
      "nombre": "Ramón Ismael Medina Bello",
      "club": "RIV"
@@ -1422,16 +1432,6 @@
      "pid": 10722,
      "nombre": "Ricardo Gareca",
      "club": "VEL"
-    },
-    {
-     "pid": 2090,
-     "nombre": "Alberto Acosta",
-     "club": "SLO"
-    },
-    {
-     "pid": 14689,
-     "nombre": "José Luis Rodríguez",
-     "club": "CDE"
     }
    ],
    "WNG": [
@@ -1520,6 +1520,11 @@
    ],
    "MID": [
     {
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
+     "club": "RIV"
+    },
+    {
      "pid": 8057,
      "nombre": "José María Bianco",
      "club": "GIM"
@@ -1550,11 +1555,6 @@
      "club": "CDE"
     },
     {
-     "pid": 16911,
-     "nombre": "Leonardo Astrada",
-     "club": "RIV"
-    },
-    {
      "pid": 17064,
      "nombre": "Luis Alberto Carranza",
      "club": "RAC"
@@ -1570,6 +1570,11 @@
      "pid": 7813,
      "nombre": "Fabián Basualdo",
      "club": "RIV"
+    },
+    {
+     "pid": 17854,
+     "nombre": "Julio César Saldaña",
+     "club": "NOB"
     },
     {
      "pid": 9327,
@@ -1592,14 +1597,9 @@
      "club": "EST"
     },
     {
-     "pid": 2433,
-     "nombre": "Diego Soñora",
-     "club": "BOC"
-    },
-    {
-     "pid": 16126,
-     "nombre": "Elvio Vázquez",
-     "club": "TAL"
+     "pid": 1495,
+     "nombre": "Carlos Enrique",
+     "club": "RIV"
     }
    ],
    "CB": [
@@ -1609,6 +1609,11 @@
      "club": "VEL"
     },
     {
+     "pid": 10618,
+     "nombre": "Fernando Gamboa",
+     "club": "NOB"
+    },
+    {
      "pid": 2084,
      "nombre": "Juan Simón",
      "club": "BOC"
@@ -1616,11 +1621,6 @@
     {
      "pid": 11945,
      "nombre": "Juan Manuel Llop",
-     "club": "NOB"
-    },
-    {
-     "pid": 10618,
-     "nombre": "Fernando Gamboa",
      "club": "NOB"
     },
     {
@@ -1656,6 +1656,11 @@
      "club": "BEL"
     },
     {
+     "pid": 17029,
+     "nombre": "Roberto Cabañas",
+     "club": "BOC"
+    },
+    {
      "pid": 17801,
      "nombre": "Guillermo Daniel Rivarola",
      "club": "RIV"
@@ -1679,11 +1684,6 @@
      "pid": 17872,
      "nombre": "Guillermo Sanguinetti",
      "club": "GIM"
-    },
-    {
-     "pid": 17799,
-     "nombre": "Catalino Rivarola",
-     "club": "TAL"
     }
    ],
    "SUB": [
@@ -1750,6 +1750,11 @@
      "club": "PLA"
     },
     {
+     "pid": 2091,
+     "nombre": "Luis Islas",
+     "club": "IND"
+    },
+    {
      "pid": 13834,
      "nombre": "Raúl Alejandro Peralta",
      "club": "CDE"
@@ -1763,24 +1768,19 @@
      "pid": 17969,
      "nombre": "Claudio Úbeda",
      "club": "ROS"
-    },
-    {
-     "pid": 16333,
-     "nombre": "Néstor Fernando Villarreal",
-     "club": "IND"
     }
    ]
   },
   "1993": {
    "MVP": [
     {
-     "pid": 17559,
-     "nombre": "Manteca Martínez",
+     "pid": 12409,
+     "nombre": "Alberto Márcico",
      "club": "BOC"
     },
     {
-     "pid": 12409,
-     "nombre": "Alberto Márcico",
+     "pid": 17559,
+     "nombre": "Manteca Martínez",
      "club": "BOC"
     },
     {
@@ -1804,14 +1804,14 @@
      "club": "RIV"
     },
     {
+     "pid": 2090,
+     "nombre": "Alberto Acosta",
+     "club": "SLO"
+    },
+    {
      "pid": 2124,
      "nombre": "Roberto Trotta",
      "club": "VEL"
-    },
-    {
-     "pid": 2092,
-     "nombre": "Ramón Ismael Medina Bello",
-     "club": "RIV"
     }
    ],
    "DPOY": [
@@ -1841,6 +1841,11 @@
      "club": "RIV"
     },
     {
+     "pid": 2091,
+     "nombre": "Luis Islas",
+     "club": "IND"
+    },
+    {
      "pid": 17662,
      "nombre": "Marcelo Leonardo Ojeda",
      "club": "LAN"
@@ -1848,11 +1853,6 @@
     {
      "pid": 2433,
      "nombre": "Diego Soñora",
-     "club": "BOC"
-    },
-    {
-     "pid": 823,
-     "nombre": "Carlos Mac Allister",
      "club": "BOC"
     }
    ],
@@ -1868,14 +1868,14 @@
      "club": "VEL"
     },
     {
-     "pid": 17662,
-     "nombre": "Marcelo Leonardo Ojeda",
-     "club": "LAN"
-    },
-    {
      "pid": 2091,
      "nombre": "Luis Islas",
      "club": "IND"
+    },
+    {
+     "pid": 17662,
+     "nombre": "Marcelo Leonardo Ojeda",
+     "club": "LAN"
     },
     {
      "pid": 8848,
@@ -1977,9 +1977,9 @@
      "club": "LAN"
     },
     {
-     "pid": 17062,
-     "nombre": "Marcelo Carracedo",
-     "club": "EST"
+     "pid": 17029,
+     "nombre": "Roberto Cabañas",
+     "club": "BOC"
     }
    ],
    "STR": [
@@ -1989,14 +1989,14 @@
      "club": "BOC"
     },
     {
-     "pid": 2092,
-     "nombre": "Ramón Ismael Medina Bello",
-     "club": "RIV"
-    },
-    {
      "pid": 2090,
      "nombre": "Alberto Acosta",
      "club": "SLO"
+    },
+    {
+     "pid": 2092,
+     "nombre": "Ramón Ismael Medina Bello",
+     "club": "RIV"
     },
     {
      "pid": 10663,
@@ -2093,6 +2093,11 @@
      "club": "RIV"
     },
     {
+     "pid": 17029,
+     "nombre": "Roberto Cabañas",
+     "club": "BOC"
+    },
+    {
      "pid": 8587,
      "nombre": "Rubén Oscar Capria",
      "club": "EST"
@@ -2101,11 +2106,6 @@
      "pid": 2089,
      "nombre": "Rubén Paz",
      "club": "RAC"
-    },
-    {
-     "pid": 13450,
-     "nombre": "Norberto Ortega Sánchez",
-     "club": "TAL"
     }
    ],
    "MID": [
@@ -2209,14 +2209,14 @@
      "club": "MAN"
     },
     {
-     "pid": 2082,
-     "nombre": "Néstor Fabbri",
-     "club": "LAN"
-    },
-    {
      "pid": 16921,
      "nombre": "Roberto Ayala",
      "club": "FCO"
+    },
+    {
+     "pid": 2082,
+     "nombre": "Néstor Fabbri",
+     "club": "LAN"
     },
     {
      "pid": 8169,
@@ -2325,6 +2325,11 @@
      "club": "IND"
     },
     {
+     "pid": 16921,
+     "nombre": "Roberto Ayala",
+     "club": "FCO"
+    },
+    {
      "pid": 16943,
      "nombre": "Guillermo Barros Schelotto",
      "club": "GIM"
@@ -2343,11 +2348,6 @@
      "pid": 17621,
      "nombre": "Hugo Alberto Morales",
      "club": "HUR"
-    },
-    {
-     "pid": 16921,
-     "nombre": "Roberto Ayala",
-     "club": "FCO"
     },
     {
      "pid": 17911,
@@ -2374,14 +2374,14 @@
      "club": "LAN"
     },
     {
-     "pid": 17839,
-     "nombre": "Pablo Rotchen",
-     "club": "IND"
-    },
-    {
      "pid": 16921,
      "nombre": "Roberto Ayala",
      "club": "FCO"
+    },
+    {
+     "pid": 17839,
+     "nombre": "Pablo Rotchen",
+     "club": "IND"
     },
     {
      "pid": 17297,
@@ -2411,6 +2411,11 @@
      "club": "BOC"
     },
     {
+     "pid": 16921,
+     "nombre": "Roberto Ayala",
+     "club": "FCO"
+    },
+    {
      "pid": 17839,
      "nombre": "Pablo Rotchen",
      "club": "IND"
@@ -2419,11 +2424,6 @@
      "pid": 2082,
      "nombre": "Néstor Fabbri",
      "club": "LAN"
-    },
-    {
-     "pid": 16921,
-     "nombre": "Roberto Ayala",
-     "club": "FCO"
     },
     {
      "pid": 13600,
@@ -2468,14 +2468,14 @@
      "club": "VEL"
     },
     {
-     "pid": 8848,
-     "nombre": "Pedro Catalano",
-     "club": "CDE"
-    },
-    {
      "pid": 2091,
      "nombre": "Luis Islas",
      "club": "IND"
+    },
+    {
+     "pid": 8848,
+     "nombre": "Pedro Catalano",
+     "club": "CDE"
     },
     {
      "pid": 17662,
@@ -2574,6 +2574,11 @@
    ],
    "STR": [
     {
+     "pid": 17772,
+     "nombre": "Sebastián Pascual Rambert",
+     "club": "IND"
+    },
+    {
      "pid": 17559,
      "nombre": "Manteca Martínez",
      "club": "BOC"
@@ -2597,11 +2602,6 @@
      "pid": 16969,
      "nombre": "Eduardo Bennett",
      "club": "SLO"
-    },
-    {
-     "pid": 17772,
-     "nombre": "Sebastián Pascual Rambert",
-     "club": "IND"
     },
     {
      "pid": 17268,
@@ -2730,14 +2730,14 @@
      "club": "RIV"
     },
     {
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
+     "club": "RIV"
+    },
+    {
      "pid": 10026,
      "nombre": "Marcelo Fabián Espina",
      "club": "PLA"
-    },
-    {
-     "pid": 7814,
-     "nombre": "José Basualdo",
-     "club": "VEL"
     }
    ],
    "FB": [
@@ -2789,19 +2789,24 @@
      "club": "LAN"
     },
     {
-     "pid": 17839,
-     "nombre": "Pablo Rotchen",
-     "club": "IND"
-    },
-    {
      "pid": 16921,
      "nombre": "Roberto Ayala",
      "club": "FCO"
     },
     {
+     "pid": 17839,
+     "nombre": "Pablo Rotchen",
+     "club": "IND"
+    },
+    {
      "pid": 7782,
      "nombre": "Pedro Daniel Barrios",
      "club": "HUR"
+    },
+    {
+     "pid": 2124,
+     "nombre": "Roberto Trotta",
+     "club": "VEL"
     },
     {
      "pid": 17027,
@@ -2817,14 +2822,14 @@
      "pid": 15403,
      "nombre": "José Tiburcio Serrizuela",
      "club": "IND"
-    },
-    {
-     "pid": 9308,
-     "nombre": "Gustavo Costas",
-     "club": "RAC"
     }
    ],
    "ROY": [
+    {
+     "pid": 17973,
+     "nombre": "Albeiro Usuriaga",
+     "club": "IND"
+    },
     {
      "pid": 18020,
      "nombre": "Javier Zanetti",
@@ -2859,11 +2864,6 @@
      "pid": 17580,
      "nombre": "Claudio Marcelo Mele",
      "club": "GYT"
-    },
-    {
-     "pid": 17873,
-     "nombre": "Javier Esteban Sanguinetti",
-     "club": "RAC"
     }
    ],
    "SUB": [
@@ -2945,9 +2945,9 @@
      "club": "ROS"
     },
     {
-     "pid": 17326,
-     "nombre": "Daniel Oscar Garnero",
-     "club": "IND"
+     "pid": 17674,
+     "nombre": "Ariel Arnaldo Ortega",
+     "club": "RIV"
     }
    ]
   },
@@ -2979,19 +2979,19 @@
      "club": "ROS"
     },
     {
+     "pid": 16921,
+     "nombre": "Roberto Ayala",
+     "club": "RIV"
+    },
+    {
+     "pid": 17674,
+     "nombre": "Ariel Arnaldo Ortega",
+     "club": "RIV"
+    },
+    {
      "pid": 17297,
      "nombre": "Fernando Galetto",
      "club": "SLO"
-    },
-    {
-     "pid": 12409,
-     "nombre": "Alberto Márcico",
-     "club": "BOC"
-    },
-    {
-     "pid": 17268,
-     "nombre": "Turu Flores",
-     "club": "VEL"
     }
    ],
    "DPOY": [
@@ -3031,9 +3031,9 @@
      "club": "RIV"
     },
     {
-     "pid": 17458,
-     "nombre": "César Orlando Labarre",
-     "club": "BEL"
+     "pid": 2124,
+     "nombre": "Roberto Trotta",
+     "club": "VEL"
     }
    ],
    "Golden Glove": [
@@ -3305,6 +3305,11 @@
      "club": "GIM"
     },
     {
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
+     "club": "RIV"
+    },
+    {
      "pid": 18020,
      "nombre": "Javier Zanetti",
      "club": "BAN"
@@ -3323,11 +3328,6 @@
      "pid": 17617,
      "nombre": "Matute Morales",
      "club": "IND"
-    },
-    {
-     "pid": 17648,
-     "nombre": "Carlos Javier Netto",
-     "club": "SLO"
     }
    ],
    "FB": [
@@ -3399,6 +3399,11 @@
      "club": "BOC"
     },
     {
+     "pid": 2124,
+     "nombre": "Roberto Trotta",
+     "club": "VEL"
+    },
+    {
      "pid": 17360,
      "nombre": "Juan Andrés Gómez",
      "club": "ARG"
@@ -3407,11 +3412,6 @@
      "pid": 17893,
      "nombre": "Gabriel Francisco Schurrer",
      "club": "LAN"
-    },
-    {
-     "pid": 9308,
-     "nombre": "Gustavo Costas",
-     "club": "RAC"
     }
    ],
    "ROY": [
@@ -3544,14 +3544,14 @@
   "1996": {
    "MVP": [
     {
-     "pid": 2077,
-     "nombre": "Enzo Francescoli",
-     "club": "RIV"
-    },
-    {
      "pid": 2061,
      "nombre": "José Luis Félix Chilavert",
      "club": "VEL"
+    },
+    {
+     "pid": 2077,
+     "nombre": "Enzo Francescoli",
+     "club": "RIV"
     },
     {
      "pid": 17268,
@@ -3559,14 +3559,19 @@
      "club": "VEL"
     },
     {
-     "pid": 2070,
-     "nombre": "Oscar Ruggeri",
-     "club": "SLO"
-    },
-    {
      "pid": 824,
      "nombre": "Diego Maradona",
      "club": "BOC"
+    },
+    {
+     "pid": 17674,
+     "nombre": "Ariel Arnaldo Ortega",
+     "club": "RIV"
+    },
+    {
+     "pid": 2070,
+     "nombre": "Oscar Ruggeri",
+     "club": "SLO"
     },
     {
      "pid": 17432,
@@ -3577,11 +3582,6 @@
      "pid": 17621,
      "nombre": "Hugo Alberto Morales",
      "club": "LAN"
-    },
-    {
-     "pid": 8638,
-     "nombre": "Raúl Ernesto Cardozo",
-     "club": "VEL"
     }
    ],
    "DPOY": [
@@ -3596,13 +3596,13 @@
      "club": "VEL"
     },
     {
-     "pid": 17711,
-     "nombre": "Mauricio Pellegrino",
+     "pid": 2124,
+     "nombre": "Roberto Trotta",
      "club": "VEL"
     },
     {
-     "pid": 2124,
-     "nombre": "Roberto Trotta",
+     "pid": 17711,
+     "nombre": "Mauricio Pellegrino",
      "club": "VEL"
     },
     {
@@ -3732,14 +3732,14 @@
      "club": "GJU"
     },
     {
-     "pid": 17733,
-     "nombre": "Rubén Darío Piaggio",
-     "club": "GJU"
-    },
-    {
      "pid": 824,
      "nombre": "Diego Maradona",
      "club": "BOC"
+    },
+    {
+     "pid": 17733,
+     "nombre": "Rubén Darío Piaggio",
+     "club": "GJU"
     },
     {
      "pid": 7042,
@@ -3843,6 +3843,11 @@
      "club": "BOC"
     },
     {
+     "pid": 17674,
+     "nombre": "Ariel Arnaldo Ortega",
+     "club": "RIV"
+    },
+    {
      "pid": 17432,
      "nombre": "Ariel Miguel Santiago Ibagaza",
      "club": "LAN"
@@ -3863,11 +3868,6 @@
      "club": "RAC"
     },
     {
-     "pid": 17674,
-     "nombre": "Ariel Arnaldo Ortega",
-     "club": "RIV"
-    },
-    {
      "pid": 9464,
      "nombre": "Mariano David Dalla Libera",
      "club": "PLA"
@@ -3883,6 +3883,11 @@
      "pid": 17621,
      "nombre": "Hugo Alberto Morales",
      "club": "LAN"
+    },
+    {
+     "pid": 16832,
+     "nombre": "Roberto Miguel Acuña",
+     "club": "IND"
     },
     {
      "pid": 13600,
@@ -3913,11 +3918,6 @@
      "pid": 17147,
      "nombre": "Daniel Oscar Cravero",
      "club": "LAN"
-    },
-    {
-     "pid": 16944,
-     "nombre": "Gustavo Barros Schelotto",
-     "club": "GIM"
     }
    ],
    "FB": [
@@ -3969,13 +3969,13 @@
      "club": "SLO"
     },
     {
-     "pid": 17711,
-     "nombre": "Mauricio Pellegrino",
+     "pid": 2124,
+     "nombre": "Roberto Trotta",
      "club": "VEL"
     },
     {
-     "pid": 2124,
-     "nombre": "Roberto Trotta",
+     "pid": 17711,
+     "nombre": "Mauricio Pellegrino",
      "club": "VEL"
     },
     {
@@ -4100,6 +4100,11 @@
      "club": "LAN"
     },
     {
+     "pid": 16920,
+     "nombre": "Celso Rafael Ayala",
+     "club": "RIV"
+    },
+    {
      "pid": 17072,
      "nombre": "Alfredo Raúl Cascini",
      "club": "EST"
@@ -4113,11 +4118,6 @@
      "pid": 811,
      "nombre": "Julio Cruz",
      "club": "BAN"
-    },
-    {
-     "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
-     "club": "RIV"
     },
     {
      "pid": 16910,
@@ -4134,6 +4134,11 @@
   "1997": {
    "MVP": [
     {
+     "pid": 2125,
+     "nombre": "Marcelo Salas",
+     "club": "RIV"
+    },
+    {
      "pid": 2077,
      "nombre": "Enzo Francescoli",
      "club": "RIV"
@@ -4149,32 +4154,32 @@
      "club": "SLO"
     },
     {
+     "pid": 16920,
+     "nombre": "Celso Rafael Ayala",
+     "club": "RIV"
+    },
+    {
      "pid": 7973,
      "nombre": "Eduardo Berizzo",
      "club": "RIV"
     },
     {
-     "pid": 17606,
-     "nombre": "Faryd Camilo Mondragon",
-     "club": "IND"
-    },
-    {
-     "pid": 811,
-     "nombre": "Julio Cruz",
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
      "club": "RIV"
     },
     {
-     "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "pid": 17298,
+     "nombre": "Marcelo Gallardo",
      "club": "RIV"
-    },
-    {
-     "pid": 14595,
-     "nombre": "Carlos Roa",
-     "club": "LAN"
     }
    ],
    "DPOY": [
+    {
+     "pid": 16920,
+     "nombre": "Celso Rafael Ayala",
+     "club": "RIV"
+    },
     {
      "pid": 7973,
      "nombre": "Eduardo Berizzo",
@@ -4191,14 +4196,14 @@
      "club": "SLO"
     },
     {
-     "pid": 17606,
-     "nombre": "Faryd Camilo Mondragon",
-     "club": "IND"
-    },
-    {
      "pid": 16911,
      "nombre": "Leonardo Astrada",
      "club": "RIV"
+    },
+    {
+     "pid": 17606,
+     "nombre": "Faryd Camilo Mondragon",
+     "club": "IND"
     },
     {
      "pid": 17923,
@@ -4206,14 +4211,9 @@
      "club": "RIV"
     },
     {
-     "pid": 17147,
-     "nombre": "Daniel Oscar Cravero",
-     "club": "LAN"
-    },
-    {
-     "pid": 17072,
-     "nombre": "Alfredo Raúl Cascini",
-     "club": "IND"
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
     }
    ],
    "Golden Glove": [
@@ -4228,6 +4228,11 @@
      "club": "IND"
     },
     {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
+    },
+    {
      "pid": 17653,
      "nombre": "Enzo Leonardo Noce",
      "club": "GIM"
@@ -4236,11 +4241,6 @@
      "pid": 17190,
      "nombre": "Leonardo Nicolás Díaz",
      "club": "COL"
-    },
-    {
-     "pid": 2061,
-     "nombre": "José Luis Félix Chilavert",
-     "club": "VEL"
     },
     {
      "pid": 17003,
@@ -4344,6 +4344,11 @@
    ],
    "STR": [
     {
+     "pid": 2125,
+     "nombre": "Marcelo Salas",
+     "club": "RIV"
+    },
+    {
      "pid": 2077,
      "nombre": "Enzo Francescoli",
      "club": "RIV"
@@ -4362,11 +4367,6 @@
      "pid": 17497,
      "nombre": "Ariel López",
      "club": "LAN"
-    },
-    {
-     "pid": 2125,
-     "nombre": "Marcelo Salas",
-     "club": "RIV"
     },
     {
      "pid": 16943,
@@ -4413,6 +4413,11 @@
      "club": "IND"
     },
     {
+     "pid": 17298,
+     "nombre": "Marcelo Gallardo",
+     "club": "RIV"
+    },
+    {
      "pid": 17608,
      "nombre": "Roberto Carlos Monserrat",
      "club": "RIV"
@@ -4441,22 +4446,17 @@
      "pid": 11158,
      "nombre": "Néstor Gorosito",
      "club": "SLO"
-    },
-    {
-     "pid": 17925,
-     "nombre": "Luis Ernesto Sosa",
-     "club": "HCO"
     }
    ],
    "MID": [
     {
-     "pid": 8008,
-     "nombre": "Sergio Berti",
+     "pid": 16911,
+     "nombre": "Leonardo Astrada",
      "club": "RIV"
     },
     {
-     "pid": 16911,
-     "nombre": "Leonardo Astrada",
+     "pid": 8008,
+     "nombre": "Sergio Berti",
      "club": "RIV"
     },
     {
@@ -4465,14 +4465,14 @@
      "club": "IND"
     },
     {
-     "pid": 17147,
-     "nombre": "Daniel Oscar Cravero",
-     "club": "LAN"
-    },
-    {
      "pid": 16832,
      "nombre": "Roberto Miguel Acuña",
      "club": "IND"
+    },
+    {
+     "pid": 17147,
+     "nombre": "Daniel Oscar Cravero",
+     "club": "LAN"
     },
     {
      "pid": 17621,
@@ -4539,13 +4539,13 @@
      "club": "SLO"
     },
     {
-     "pid": 7973,
-     "nombre": "Eduardo Berizzo",
+     "pid": 16920,
+     "nombre": "Celso Rafael Ayala",
      "club": "RIV"
     },
     {
-     "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
+     "pid": 7973,
+     "nombre": "Eduardo Berizzo",
      "club": "RIV"
     },
     {
@@ -4623,11 +4623,6 @@
      "club": "RIV"
     },
     {
-     "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
-     "club": "RIV"
-    },
-    {
      "pid": 17220,
      "nombre": "Marcelo Alejandro Escudero",
      "club": "RIV"
@@ -4656,6 +4651,11 @@
      "pid": 17508,
      "nombre": "Victor Manuel López",
      "club": "FCO"
+    },
+    {
+     "pid": 15989,
+     "nombre": "Dante Rubén Unali",
+     "club": "COL"
     }
    ]
   }

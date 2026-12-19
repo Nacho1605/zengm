@@ -45,7 +45,12 @@
 #    de afuera (como la lista mundial). Ojo: el 19/12/2026 la herramienta
 #    entera movía a otros 47 (nombres y décimos de la lista mundial, por las
 #    tandas de después del 11/12): se sumaron solo las tres revisiones nuevas
-#    a historicos/analisis-ovr.json (lo demás, como el 11/12).
+#    a historicos/analisis-ovr.json (lo demás, como el 11/12). Desde el
+#    19/12/2026 (3), "objetivo": {"1997": 72}, el OVR de la tanda al que
+#    tiene que llegar esa temporada (la herramienta busca los puntos; solo
+#    suben): los reconocimientos de afuera que mandó el usuario
+#    (premios/fuente/reconocimientos-2026-12-19.txt); otra vez se sumaron
+#    solo esas entradas.
 # Lo que el usuario anote desde ahora como jerarquía (página de retirados) se
 # suma encima, un punto = un punto.
 import ast
@@ -268,6 +273,30 @@ for j in jugadores:
     # reconocimiento de un año, como el 3.º de Sudamérica de Gustavo López en
     # 1994), encima de lo de la lista mundial
     rev_t = np.array([float(rev.get("temporadas", {}).get(str(s), 0)) for s in anios])
+    # Metas de OVR por temporada (desde el 19/12/2026 (3): los reconocimientos
+    # de afuera que mandó el usuario, Equipo Ideal de América, votaciones al
+    # mejor de Sudamérica, Olimpia y Konex): los puntos que hacen falta para
+    # que la temporada llegue a la meta después del suavizado; solo suben
+    obj = {int(s): float(v) for s, v in rev.get("objetivo", {}).items()}
+    if obj:
+        idx = {s: i for i, s in enumerate(anios)}
+        malos = [s for s in obj if s not in idx]
+        if malos:
+            raise SystemExit(f"{key}: metas en temporadas que no jugó: {malos}")
+        # (el suavizado sigue la tendencia de la carrera: subir un año también
+        # sube el de al lado; por eso los puntos de una meta pueden volver a
+        # bajar, sin pasar de 0, si la temporada ya se pasa)
+        for _ in range(400):
+            actual = ovr(pases + constante + r + por_temp + rev_t)
+            cambio = False
+            for s, meta in obj.items():
+                i = idx[s]
+                gap = meta - actual[i]
+                if (gap > 0.05 and rev_t[i] < 40) or (gap < -0.3 and rev_t[i] > 0):
+                    rev_t[i] = min(40.0, max(0.0, rev_t[i] + 0.7 * gap))
+                    cambio = True
+            if not cambio:
+                break
     por_temp = por_temp + rev_t
     final = ovr(pases + constante + r + por_temp)
     entrada = {"nombre": j["nombre"], "nacimiento": j["x"].get("nacimiento")}
