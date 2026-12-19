@@ -86,7 +86,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "7.º de su línea",
-			"puntaje": 82.0,
+			"puntaje": 82,
 			"induccion": 1946
 		},
 		{
@@ -163,7 +163,7 @@
 			"linea": "ARQ",
 			"puerta": "línea",
 			"por": "7.º de su línea",
-			"puntaje": 61.0,
+			"puntaje": 61,
 			"induccion": 1949
 		},
 		{
@@ -196,7 +196,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "12.º de su línea",
-			"puntaje": 70.0,
+			"puntaje": 70,
 			"induccion": 1950
 		},
 		{
@@ -218,7 +218,7 @@
 			"linea": "MED-OF",
 			"puerta": "general",
 			"por": "105.º de la historia",
-			"puntaje": 50.0,
+			"puntaje": 50,
 			"induccion": 1950
 		},
 		{
@@ -306,7 +306,7 @@
 			"linea": "DEL",
 			"puerta": "general",
 			"por": "59.º de la historia",
-			"puntaje": 71.0,
+			"puntaje": 71,
 			"induccion": 1955
 		},
 		{
@@ -438,7 +438,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "4.º de su línea",
-			"puntaje": 110.0,
+			"puntaje": 110,
 			"induccion": 1960
 		},
 		{
@@ -482,7 +482,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "8.º de su línea",
-			"puntaje": 70.0,
+			"puntaje": 70,
 			"induccion": 1961
 		},
 		{
@@ -548,7 +548,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "16.º de su línea",
-			"puntaje": 58.0,
+			"puntaje": 58,
 			"induccion": 1963
 		},
 		{
@@ -614,7 +614,7 @@
 			"linea": "MED",
 			"puerta": "línea",
 			"por": "15.º de su línea",
-			"puntaje": 59.0,
+			"puntaje": 59,
 			"induccion": 1965
 		},
 		{
@@ -647,7 +647,7 @@
 			"linea": "MED-OF",
 			"puerta": "general",
 			"por": "122.º de la historia",
-			"puntaje": 45.0,
+			"puntaje": 45,
 			"induccion": 1967
 		},
 		{
@@ -966,7 +966,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "4.º de su línea",
-			"puntaje": 111.0,
+			"puntaje": 111,
 			"induccion": 1983
 		},
 		{
@@ -999,7 +999,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "9.º de su línea",
-			"puntaje": 67.0,
+			"puntaje": 67,
 			"induccion": 1986
 		},
 		{
@@ -1164,7 +1164,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "1.º de su línea",
-			"puntaje": 156.0,
+			"puntaje": 156,
 			"induccion": 1994
 		},
 		{
@@ -1208,7 +1208,7 @@
 			"linea": "EXT",
 			"puerta": "general",
 			"por": "117.º de la historia",
-			"puntaje": 46.0,
+			"puntaje": 46,
 			"induccion": 1995
 		},
 		{
@@ -1252,7 +1252,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "6.º de su línea",
-			"puntaje": 93.0,
+			"puntaje": 93,
 			"induccion": 1997
 		},
 		{
@@ -1329,7 +1329,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "4.º de su línea",
-			"puntaje": 172.0,
+			"puntaje": 172,
 			"induccion": 2002
 		},
 		{
@@ -1344,7 +1344,7 @@
 			"induccion": 2002
 		},
 		{
-			"nombre": "Carlos Fernando Navarro Montoya",
+			"nombre": "Carlos Navarro Montoya",
 			"nacimiento": 1964,
 			"pid": 13213,
 			"puesto": "C",
@@ -1373,7 +1373,7 @@
 			"linea": "MED",
 			"puerta": "línea",
 			"por": "13.º de su línea",
-			"puntaje": 63.0,
+			"puntaje": 63,
 			"induccion": 2002
 		},
 		{
@@ -1388,8 +1388,8 @@
 			"induccion": 2002
 		},
 		{
-			"nombre": "Fabián Armando Basualdo",
-			"nacimiento": 1962,
+			"nombre": "Fabián Basualdo",
+			"nacimiento": 1964,
 			"pid": 7813,
 			"puesto": "GF",
 			"linea": "LAT",
@@ -1400,7 +1400,7 @@
 		},
 		{
 			"nombre": "José Alberto Batista",
-			"nacimiento": 1966,
+			"nacimiento": 1962,
 			"pid": 7822,
 			"puesto": "GF",
 			"linea": "LAT",
@@ -1466,13 +1466,13 @@
 		},
 		{
 			"nombre": "José Luis Félix Chilavert",
-			"nacimiento": 1966,
+			"nacimiento": 1965,
 			"pid": 2061,
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "línea",
 			"por": "8.º de su línea",
-			"puntaje": 58.0,
+			"puntaje": 58,
 			"induccion": 2009
 		}
 	]

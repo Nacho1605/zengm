@@ -15,7 +15,7 @@
 // - Salón de la Fama (en pausa desde la v3.5.19): solo avisa.
 // Uso: node tools/argentina/control-previo.ts (lo corre armar-v2.sh primero;
 // si encuentra un problema, el armado no arranca).
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { carreraConUsuario, claveHistorico, nombreTanda } from "./historicos-usuario.ts";
 
 const dir = new URL("../../data/argentina/", import.meta.url);
@@ -174,6 +174,17 @@ if (analisisViejo > 0) {
 // Parientes: cada uno, un solo histórico por nombre y nacimiento
 for (const [k, o] of Object.entries(DJ)) {
 	for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {
+		// Un pariente en actividad (desde el 19/12/2026, "equipo"): en el
+		// plantel de su club
+		if (r.equipo) {
+			const ruta = new URL(`planteles/${r.equipo}.json`, dir);
+			const pl = existsSync(ruta) ? JSON.parse(readFileSync(ruta, "utf8")) : null;
+			const n = (pl?.jugadores ?? []).filter((j: any) => norm([j.nombre, j.apellido].filter(Boolean).join(" ")) === norm(r.nombre)).length;
+			if (n !== 1) {
+				errores.push(`Parientes de ${k}: ${r.nombre} (${r.equipo}): ${n} en el plantel`);
+			}
+			continue;
+		}
 		const es = (porNombre.get(norm(r.nombre)) ?? []).filter((e) => r.nacimiento === undefined || nacDe(e) === r.nacimiento);
 		if (es.length !== 1) {
 			errores.push(`Parientes de ${k}: ${r.nombre} (${r.nacimiento}): ${es.length === 0 ? "no está" : `hay ${es.length}`}`);

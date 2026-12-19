@@ -107,7 +107,8 @@ const aplicarDesdeJuego = (p: any, o: any, clave: string) => {
 		p.born.year = o.nacimiento;
 	}
 	if (o.pais !== undefined) {
-		p.born.loc = o.pais;
+		// (con el nombre del juego: desde el 19/12/2026, "Türkiye" → "Turkey")
+		p.born.loc = PAIS_JUEGO[o.pais] ?? o.pais;
 	}
 	if (o.muerte === null) {
 		delete p.diedYear;
@@ -267,6 +268,11 @@ const PAIS_JUEGO: Record<string, string> = {
 	Camerún: "Cameroon",
 	Sudáfrica: "South Africa",
 	Malaui: "Malawi",
+	// (19/12/2026; el usuario anotó "Türkiye" para Jacobo Danón: el juego la
+	// llama "Turkey" y, con el otro nombre, no muestra la bandera)
+	Türkiye: "Turkey",
+	Turquía: "Turkey",
+	Hungría: "Hungary",
 };
 // Nombre de Transfermarkt de cada puesto, para pasar el segundo puesto de una
 // temporada como posición secundaria (ratings-futbol.ts: "posicion")
@@ -1450,6 +1456,18 @@ const ordenarClubesDelAnio = (p: any) => {
 		const name = [b.firstName, b.lastName].filter(Boolean).join(" ");
 		a.relatives = (a.relatives ?? []).filter((r: any) => !(Number.isInteger(r.pid) && Number.isInteger(b.pid) ? r.pid === b.pid : r.name === name && (r._nac === undefined || r._nac === b.born.year)));
 	};
+	// Un pariente en actividad (desde el 19/12/2026, "equipo" con la
+	// abreviatura de su club hoy; el usuario: Guillermo Barros Schelotto,
+	// "Padre de Nicolás Barros Schelotto (GIM) en activo", y Miguel Ángel
+	// Russo, "Padre de Ignacio Russo (TIG) en actividad")
+	const activo = (nombre: string, equipo: string) => {
+		const tid = tidDe(equipo);
+		const ps = league.players.filter((x: any) => x.tid === tid && [x.firstName, x.lastName].filter(Boolean).join(" ") === nombre);
+		if (ps.length !== 1) {
+			throw new Error(`Parientes: ${nombre} (${equipo}): ${ps.length} jugadores con ese nombre en el club`);
+		}
+		return ps[0];
+	};
 	for (const [clave, o] of Object.entries(DESDE_JUEGO)) {
 		// La clave puede llevar el nacimiento de la tanda (homónimos)
 		const nombre = clave.replace(/ \(\d{4}\)$/, "");
@@ -1465,7 +1483,7 @@ const ordenarClubesDelAnio = (p: any) => {
 				throw new Error(`Parientes: ${nombre}: tipo "${r.tipo}" (el juego solo tiene brother, father y son)`);
 			}
 			const a = pDeClave.get(clave) ?? retirado(nombre, o.nacimiento);
-			const b = retirado(r.nombre, r.nacimiento);
+			const b = r.equipo ? activo(r.nombre, r.equipo) : retirado(r.nombre, r.nacimiento);
 			vincular(a, b, r.tipo);
 			vincular(b, a, RECIPROCO[r.tipo]);
 			console.log(`Parientes: ${nombre} y ${r.nombre} (${r.tipo})`);

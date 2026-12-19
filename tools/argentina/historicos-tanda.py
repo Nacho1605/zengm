@@ -1150,6 +1150,17 @@ if NUMERO == 6:
         }
         if hom:
             entrada["homonimo"] = hom
+        # El nombre que corrige el usuario en la página de retirados
+        # (historicos/nombres.json; desde el 19/12/2026: hasta entonces la tanda
+        # 6 no lo leía y 32 nombres de la lista del 19/12 quedaban como en El
+        # Gráfico): "ANUARIO#N" si es un homónimo, si no el nombre del
+        # anuario; el de antes queda como "semilla" (el azar no cambia)
+        c = NOMBRES_USUARIO.get(f"{n}#{hom}") if hom else NOMBRE_CORREGIDO.get(n)
+        if c:
+            no_c, ap_c = (c, apellido) if isinstance(c, str) else (c["nombre"], c["apellido"])
+            if (no_c, ap_c) != (nombre, apellido):
+                entrada["semilla"] = " ".join(x for x in (nombre, apellido) if x)
+                entrada["nombre"], entrada["apellido"] = no_c, ap_c
         if not p["nacimiento"]:
             entrada["nacimientoEstimado"] = True
         if pos90[n]["como"] == "linea":

@@ -46,6 +46,9 @@ for f in sorted((DATOS / "historicos").glob("tanda-*.json")):
     tandas += json.load(open(f))["jugadores"]
 dj = json.load(open(DATOS / "historicos/desde-juego.json"))["jugadores"]
 NOMBRES = json.load(open(DATOS / "historicos/nombres.json"))["jugadores"]
+# Los que se juntaron con otro (unir.json, "huecos": el id que tenían en la
+# página y con quién se juntaron; desde el 19/12/2026, Juan Carlos (h) Heredia)
+UNIDOS = json.load(open(DATOS / "historicos/unir.json")).get("huecos", [])
 
 
 def nombre_tanda(e):
@@ -82,6 +85,11 @@ for linea in open(LISTA, encoding="utf-8"):
             if norm(v.get("antes", "")) == norm(nombre):
                 an, _, h = k.partition("#")
                 cand += [e for e in tandas if e["anuario"] == an and (e.get("homonimo") or 1) == (int(h) if h else 1)]
+    if not cand:
+        for h in UNIDOS:
+            if norm(h.get("idPagina", "")) == norm(nombre) and h.get("unidoCon"):
+                an, _, hh = h["unidoCon"].partition("#")
+                cand += [e for e in tandas if e["anuario"] == an and (e.get("homonimo") or 1) == (int(hh) if hh else 1)]
     if len(cand) > 1 and len([e for e in cand if clave(e) in dj]) == 1:
         # El único de los homónimos con lo anotado (Juan José López, 10/12/2026:
         # al separarlo del de Banfield, su nacimiento estimado pasó a 1950)

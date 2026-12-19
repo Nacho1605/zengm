@@ -92,6 +92,14 @@ const SALON = leer(rutaSalon);
 const rutaLugares = new URL("premios/lugares-revision2.json", dir);
 const LUGARES = leer(rutaLugares);
 let lugaresRenombrados = 0;
+// Las votaciones de 1990-1997 (desde el 19/12/2026, premios-lugares-1990-1997.py;
+// el mismo formato y la misma búsqueda por pid y nombre)
+const rutaLugares90 = new URL("premios/lugares-1990-1997.json", dir);
+const LUGARES90 = leer(rutaLugares90);
+let lugares90Renombrados = 0;
+// Los renombrados de esta lista (desde el 19/12/2026): los parientes que otra
+// línea anota después con el nombre de antes (el de la página) pasan al nuevo
+const renombrados: { viejo: string; nuevo: string; nacs: number[] }[] = [];
 let nombresCambiados = false;
 let salonCambiado = false;
 let premiosRenombrados = 0;
@@ -231,6 +239,17 @@ const renombrar = (e: any, claveVieja: string, nac: number, no: string, ap: stri
 			}
 		}
 	}
+	for (const [s, porPremio] of Object.entries(LUGARES90.temporadas) as [string, any][]) {
+		for (const xs of Object.values(porPremio) as any[][]) {
+			for (const g of xs) {
+				if (norm(g.nombre) === norm(viejo) && (!g.club || suyas.has(`${s}|${g.club}`))) {
+					g.nombre = nuevo;
+					lugares90Renombrados += 1;
+				}
+			}
+		}
+	}
+	renombrados.push({ viejo, nuevo, nacs: [nac, e.nacimiento] });
 	return claveNueva;
 };
 
@@ -566,6 +585,24 @@ for (const f of readdirSync(new URL("retirados/listas/", dir)).sort()) {
 	}
 }
 
+// Parientes anotados con el nombre de antes por una línea que va después del
+// cambio de nombre (desde el 19/12/2026: Edgar Navarro Montoya anotaba a su
+// hermano como "Carlos Fernando Navarro Montoya", que dos líneas antes pasó a
+// "Carlos Navarro Montoya"); antes de los nacimientos, que también buscan el
+// nombre nuevo
+let parientesRenombrados = 0;
+for (const o of Object.values(DJ.jugadores) as any[]) {
+	for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {
+		const x = renombrados.find((y) => norm(y.viejo) === norm(r.nombre) && y.nacs.includes(r.nacimiento));
+		if (x && x.viejo !== x.nuevo) {
+			r.nombre = x.nuevo;
+			parientesRenombrados += 1;
+		}
+	}
+}
+if (parientesRenombrados) {
+	console.log(`Parientes anotados con el nombre de antes, pasados al nuevo: ${parientesRenombrados}`);
+}
 // Parientes anotados con un nacimiento que la misma lista cambió
 for (const o of Object.values(DJ.jugadores) as any[]) {
 	for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {
@@ -623,6 +660,11 @@ if (lugaresRenombrados) {
 	// con la sangría de un espacio y sin salto final, como lo escribe premios-revision2.py
 	writeFileSync(rutaLugares, JSON.stringify(LUGARES, null, 1));
 	console.log(`Lugares 2 a 5 de los premios pasados al nombre nuevo: ${lugaresRenombrados}`);
+}
+if (lugares90Renombrados) {
+	// como lo escribe premios-lugares-1990-1997.py
+	writeFileSync(rutaLugares90, JSON.stringify(LUGARES90, null, 1));
+	console.log(`Votaciones de 1990-1997 pasadas al nombre nuevo: ${lugares90Renombrados}`);
 }
 escribir(rutaRasgos, RASGOS);
 // puestos.json, solo si cambió (con claves como "1948", JavaScript cambia el

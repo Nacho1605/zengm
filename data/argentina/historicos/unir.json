@@ -1,5 +1,5 @@
 {
-	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json. Desde el 10/12/2026 también Vicente de la Mata II (el usuario: \"es la misma persona que Vicente de la Mata (1947)\"): la planilla de 1932-1966 lo escribe \"DE LA MATA, Vicente (h)\" y la de 1967-1989 como al padre; el corte entre los dos, en CORTES (historicos-tanda.py) y SEPARAR_CALCULO_DESDE (historicos-ovr-temporada.py).",
+	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json. Desde el 10/12/2026 también Vicente de la Mata II (el usuario: \"es la misma persona que Vicente de la Mata (1947)\"): la planilla de 1932-1966 lo escribe \"DE LA MATA, Vicente (h)\" y la de 1967-1989 como al padre; el corte entre los dos, en CORTES (historicos-tanda.py) y SEPARAR_CALCULO_DESDE (historicos-ovr-temporada.py). Desde el 19/12/2026 también Juan Carlos Heredia, el hijo: la planilla de 1967-1989 lo escribe \"HEREDIA, Juan Carlos (h)\" en 1980 y como al padre en 1971-1972 y 1981-1982.",
 	"unir": {
 		"DELEM Vladem Lázaro Ruiz Quevedo": "DELEM, Vladem Lázaro Ruiz Quevedo",
 		"ORLANDO, Pecanha de Carvalho": "ORLANDO Pecanha de Carvalho",
@@ -12,7 +12,8 @@
 		"BELISARIO DE OLIVEIRA, Edgard": "BELISARIO DE OLIVEIRA Edgard",
 		"CLAUDIO, Luiz": "CLAUDIO Luiz",
 		"CONCEICAO, Deraldo Dos Santos": "CONCEICAO Deraldo Dos Santos",
-		"DE LA MATA, Vicente (h)": "DE LA MATA, Vicente"
+		"DE LA MATA, Vicente (h)": "DE LA MATA, Vicente",
+		"HEREDIA, Juan Carlos (h)": "HEREDIA, Juan Carlos"
 	},
 	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo).",
 	"huecos": [
@@ -215,6 +216,18 @@
 			"sinPick": "su pick (IND 1960) es ahora el de Vicente de la Mata II, que está justo antes en la tanda",
 			"idPagina": "Vicente (h) de la Mata",
 			"unidoCon": "DE LA MATA, Vicente#2"
+		},
+		{
+			"anuario": "HEREDIA, Juan Carlos (h)",
+			"antesDe": "HEREDIA, Leopoldo Enrique",
+			"pid": true,
+			"draft": {
+				"club": null,
+				"anio": 1979
+			},
+			"idPagina": "Juan Carlos (h) Heredia",
+			"unidoCon": "HEREDIA, Juan Carlos#2",
+			"nota": "19/12/2026: el usuario le dio al de 1980 (River, procedencia Barcelona) el nombre Juan Carlos Heredia, nacido en 1952 y con draft en 1970, el año antes del debut de 1971 del otro Juan Carlos Heredia (1971-1972 y 1981-1982): es el mismo hijo, de vuelta del Barcelona; se juntan"
 		}
 	]
 }

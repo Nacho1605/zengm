@@ -1368,6 +1368,66 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**19/12/2026 (6): v3.8.1 — lista de retirados del 19/12 (165 jugadores) y premios de 1997 de Chilavert.**
+El usuario mandó la lista 43 (Guante y DPOY de 1997 a Chilavert) y 165 líneas
+RET; pidió "primero analizá que la información sea coherente con las reglas
+impuestas y con el código del juego, y luego, una vez hecha la carga, revisar
+que no se haya perdido ningún pedazo de información de esta lista, por más
+mínimo que sea. Una vez hecho esto, armá. (Nueva versión)".
+- Listas tal cual: `retirados/listas/2026-12-19.txt` y
+  `premios/listas/2026-12-19-43-premios-1997-chilavert.txt`.
+- Revisión de coherencia (antes de aplicar; edad al debut, al draft, muerte
+  contra la última temporada, países y clubes de draft del juego, rasgos por
+  puesto, parientes): sin aplicar, a la espera del usuario, la muerte de
+  Raimundo Orsi (1901, el mismo año que su nacimiento nuevo; jugó hasta 1938)
+  y el nacimiento de Pablo de las Mercedes Cárdenas (1964: debutaría a los 7);
+  aplicado tal cual pero avisado: debut a los 15-16 con el nacimiento nuevo
+  (Zapata 1971, Costas 1966, Hoyos 1963) y draft a los 15 (Nelson Gutiérrez
+  1981 con 1966); "Türkiye" → "Turkey" en el archivo (el juego la llama así y
+  si no, no muestra la bandera: `PAIS_JUEGO` de `historicos.ts`, que desde
+  ahora también pasa el país de `desde-juego.json`); Salas, "personalidad $ →
+  –": la regla del 07/12 le dio una al azar (L W). Vistos, sin tocar:
+  Riquelme nacido en 1982 en la base (debut a los 15), el apellido
+  "Schellotto" de Guillermo (el anuario; su hermano es "Schelotto").
+- Juan Carlos (h) Heredia (solo 1980, River, procedencia Barcelona) es el
+  mismo que el Juan Carlos Heredia de 1971-1972 y 1981-1982 (el usuario le
+  dio nacimiento 1952 y draft 1970, el año antes del debut del otro): juntados
+  (`unir.json`, con su hueco; `puestos-por-temporada.json` y
+  `fuera-de-tabla.json` con la fila de 1980; lo anotado, en
+  "Juan Carlos Heredia (1951)" de `desde-juego.json`).
+- Notas: Chilavert con "pelota parada+" y "potente" además de "lento+"
+  (`leyendas.json`; en un arquero, pelota parada sube solo los penales);
+  Guillermo Barros Schelotto padre de Nicolás (GIM) y Miguel Ángel Russo
+  padre de Ignacio (TIG): pariente en actividad, "equipo" en
+  `desde-juego.json` (`historicos.ts` y `control-previo.ts`, nuevo); sin
+  cargar (a decidir): Konex 2000 y el 6.º arquero del siglo de Chilavert, el
+  3.º de Sudamérica 1994 de Gustavo López y el Equipo Ideal de América 1987
+  de Nelson Gutiérrez.
+- Herramientas: `retirados-lista.ts` pasa los nombres nuevos también a
+  `premios/lugares-1990-1997.json` y a los parientes que otra línea anota
+  después con el nombre de antes (3: Navarro Montoya, Righi, Killer);
+  `historicos-tanda.py --tanda 6` lee ahora `nombres.json` (hasta hoy no: 32
+  nombres de la lista quedaban como en El Gráfico; con "semilla", el azar no
+  cambia; la tanda 6 da lo mismo fuera del nombre); `retirados-lista-control.py`
+  encuentra a los juntados (`unir.json`, "idPagina").
+- Tandas rehechas: solo cambian los nombres (304 de `nombres.json`, todos
+  aplicados) y el OVR de Heredia. Votaciones de 1990-1997 rehechas con el
+  archivo nuevo: cambian 6 del Playmaker (las asistencias se movieron con
+  los puestos nuevos de Bassedas y Claudio López); armado otra vez y la
+  votación vuelve a dar lo mismo.
+- Control: validación 0 errores; auditoría 61 controles, las 5 alertas de
+  siempre; `retirados-lista-control.py` (`retirados/aplicado-2026-12-19.md`):
+  1.140 cambios mirados, 3 "no" explicados (Salas al azar, el hijo Heredia
+  juntado, Turkey); recuento propio por campo contra la lista: fotos 154,
+  dorsales 150, alturas 95, pesos 88, nombres 93, apellidos 12, colleges 44,
+  drafts 33 y 16, países 8, puestos 3, parientes 19, rasgos 105 en 55
+  jugadores, nacimientos 80 de 81 y muertes 41 de 42 (los dos sin aplicar).
+  Las estadísticas inventadas de playoffs se reacomodan en todos los clubes
+  (los puestos nuevos cambian la cuenta de goles por puesto) y las de los
+  jugadores con altura, rasgos o premios nuevos.
+- Fichas: 460 premiados individuales, solo falta la foto de José Basualdo
+  (`premios/fichas-individuales-2026-12-19-2.md`).
+
 **19/12/2026 (5): premios 1990-1997 con las reglas de 1931-1989, votaciones, All-Stars y Salón de la Fama descongelado (borrador v.3.8.0.6, sin versión nueva).**
 El usuario: "No puede quedar ningún trofeo sin ganador; además, tienen que
 seguir las mismas reglas que establecimos para los premios 1931-1989, por
