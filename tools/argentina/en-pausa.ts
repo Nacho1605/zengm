@@ -13,7 +13,8 @@
 // - Saca los parientes que los nombraban (en los demás jugadores).
 // - Números retirados: el de la lista manda ("ahora": el pid que lo hereda;
 //   sin "ahora", queda retirado con el nombre en el texto y sin el jugador).
-//   Frena si un número retirado de ellos no está en la lista.
+//   Frena si un número retirado de ellos no está en la lista. Si el de antes
+//   volvió ("siVuelve": "los dos", desde el 19/12/2026), queda para los dos.
 // - Al final, frena si queda algún pid de ellos en el archivo.
 //
 // Uso (lo corre armar-v2.sh): node tools/argentina/en-pausa.ts ENTRADA.json SALIDA.json
@@ -90,6 +91,26 @@ for (const t of L.teams) {
 			r.text = c.texto;
 			numeros.push(`${t.abbrev} #${r.number}: sigue retirado, "${c.texto}" sin el jugador`);
 		}
+	}
+}
+
+// Los que volvieron ("volvieron" en la lista; desde el 19/12/2026): con
+// "siVuelve": "los dos", el número queda retirado también para el heredero,
+// en otra fila (EST #11: Juan Sebastián, la fila de la base, y Juan Ramón)
+for (const c of cfg.numerosRetirados) {
+	if (c.siVuelve !== "los dos" || fuera.has(c.antes)) {
+		continue;
+	}
+	const t = L.teams.find((x: any) => x.abbrev === c.equipo);
+	const filas = t?.retiredJerseyNumbers ?? [];
+	const base = filas.find((r: any) => r.number === c.numero && r.pid === c.antes);
+	if (!base || !porPid.has(c.ahora)) {
+		errores.push(`${c.equipo} #${c.numero}: falta la fila del pid ${c.antes} o el pid ${c.ahora}`);
+		continue;
+	}
+	if (!filas.some((r: any) => r.number === c.numero && r.pid === c.ahora)) {
+		filas.push({ number: c.numero, seasonRetired: base.seasonRetired, seasonTeamInfo: c.seasonTeamInfo ?? base.seasonTeamInfo, pid: c.ahora, text: "", score: 0 });
+		numeros.push(`${c.equipo} #${c.numero}: retirado para ${nombreDe(porPid.get(c.antes))} y ${nombreDe(porPid.get(c.ahora))}`);
 	}
 }
 

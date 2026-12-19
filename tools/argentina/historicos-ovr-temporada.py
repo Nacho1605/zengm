@@ -183,6 +183,7 @@ for f in (DATOS / "tablas-historicas").glob("[0-9]*.json"):
 CLUBES = json.load(open(DATOS / "clubes-anuarios.json"))["clubes"]
 camp = {x["temporada"]: x for x in json.load(open(DATOS / "campeones.json"))["temporadas"]}
 leyendas = {e["nombreAnuario"]: e for e in json.load(open(DATOS / "leyendas.json"))["jugadores"] if e.get("nombreAnuario")}
+LEY_PID = json.load(open(DATOS / "leyendas.json"))["jugadores"]
 JER = json.load(open(DATOS / "historicos/jerarquia.json"))["jugadores"]
 
 wb = openpyxl.load_workbook(sys.argv[2], read_only=True, data_only=True)
@@ -794,6 +795,11 @@ if opcion("--1990"):
         linea = lin.most_common(1)[0][0]
         enl = ENLACES["enlaces"].get(n_)
         previo = carrera_pos.get(calc_de(enl)) if enl else None
+        # Las leyendas de la base que volvieron de la pausa (desde el
+        # 19/12/2026; eg-enlaces.json, "leyendas"): su carrera es el puesto de
+        # la base (Riquelme enganche, Verón pivote, Samuel central zurdo)
+        if n_ in ENLACES.get("leyendas", {}):
+            previo = Counter({next(e["pos"] for e in LEY_PID if e["pid"] == ENLACES["leyendas"][n_]["pid"]): 1})
 
         def por_linea(li, pj_, gol_):
             # (desde el 19/12/2026, el delantero sin otro dato es

@@ -1,6 +1,7 @@
 # Quién es quién en los anuarios de El Gráfico 1989-90 a 1996-97 (desde la
 # v3.8.0): cada jugador de la planilla es un histórico que ya está en las
-# tandas (sigue su carrera), uno nuevo (la tanda 6) o uno de los retirados en
+# tandas (sigue su carrera), uno nuevo (la tanda 6), una leyenda de la base
+# que volvió de la pausa (al final de la tanda 6) o uno de los retirados en
 # pausa (retirados/en-pausa.json: quedan afuera, como hasta ahora). Solo lee;
 # escribe data/argentina/historicos/eg-enlaces.json, que lee
 # historicos-tanda.py --1990, y un informe. Uso:
@@ -25,9 +26,11 @@
 # - si no cuadra ninguno, es otro jugador con el mismo nombre (nuevo, tanda 6);
 # - las leyendas de la base que no tenían carrera en 1967-1989 y no están en
 #   pausa siguen en la tanda 4;
-# - los retirados en pausa (Riquelme, Verón, Palermo...; retirados/en-pausa.json):
-#   afuera, por el nombre completo y el nacimiento (±4: el de la base puede
-#   estar corrido, Riquelme 1982 y 1978 en El Gráfico).
+# - los retirados en pausa (retirados/en-pausa.json): afuera, por el nombre
+#   completo y el nacimiento (±4: el de la base puede estar corrido, Riquelme
+#   1982 y 1978 en El Gráfico); los que volvieron de la pausa (los 10 del
+#   19/12/2026: Riquelme, Verón, Palermo...; "volvieron" en en-pausa.json), igual,
+#   a "leyendas": la tanda 6 los carga al final, con su pid.
 import json
 import sys
 import unicodedata
@@ -108,8 +111,12 @@ def variantes(n, p):
                 out.append((a, c))
     return out
 PAUSA = json.load(open(DATOS / "retirados/en-pausa.json"))["jugadores"]
+# Los que volvieron de la pausa (desde el 19/12/2026; el usuario: "Volvé a
+# cargar a los 10 en pausa para poder armar 1997"): leyendas de la base con su
+# pid, al final de la tanda 6 ("leyendas")
+VOLVIERON = json.load(open(DATOS / "retirados/en-pausa.json")).get("volvieron", [])
 
-enlaces, nuevos, pausa = {}, {}, {}
+enlaces, nuevos, pausa, volvieron = {}, {}, {}, {}
 dudas = []
 grafias = []
 for n, p in sorted(personas.items()):
@@ -118,9 +125,12 @@ for n, p in sorted(personas.items()):
     primera_eg = min(f["temporada"] for f in p["filas"])
     # En pausa
     t = tokens(n)
-    en_pausa = [x for x in PAUSA if tokens(x["nombre"]) <= t and (B is None or abs(x["nacimiento"] - B) <= 4)]
-    if en_pausa:
-        pausa[n] = {"nombre": en_pausa[0]["nombre"], "nacimiento": en_pausa[0]["nacimiento"], "pid": en_pausa[0]["pid"]}
+    for lista, destino in ((PAUSA, pausa), (VOLVIERON, volvieron)):
+        en_pausa = [x for x in lista if tokens(x["nombre"]) <= t and (B is None or abs(x["nacimiento"] - B) <= 4)]
+        if en_pausa:
+            destino[n] = {"nombre": en_pausa[0]["nombre"], "nacimiento": en_pausa[0]["nacimiento"], "pid": en_pausa[0]["pid"]}
+            break
+    if n in pausa or n in volvieron:
         continue
     cands = CAND.get(n, [])
     if not cands and n in LEY:
@@ -168,9 +178,10 @@ if Path(SALIDA).exists():
     if salen:
         print(f"AVISO: {len(salen)} nuevos de la vez anterior ya no lo son (cambia el pid de los que siguen): {salen[:10]}")
 json.dump({
-    "_nota": "Quién es quién en los anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92), lo escribe tools/argentina/anuarios-eg-enlaces.py y lo lee historicos-tanda.py --1990 (desde la v3.8.0). 'enlaces': el nombre de El Gráfico → el histórico de las tandas que sigue (anuario, homonimo, tanda). 'nuevos': jugadores nuevos (tanda 6). 'enPausa': retirados en pausa (retirados/en-pausa.json), afuera. 'sinPartidos': nuevos que figuran sin ningún partido, afuera.",
+    "_nota": "Quién es quién en los anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92), lo escribe tools/argentina/anuarios-eg-enlaces.py y lo lee historicos-tanda.py --1990 (desde la v3.8.0). 'enlaces': el nombre de El Gráfico → el histórico de las tandas que sigue (anuario, homonimo, tanda). 'nuevos': jugadores nuevos (tanda 6). 'leyendas': leyendas de la base que volvieron de la pausa (retirados/en-pausa.json, 'volvieron'; desde el 19/12/2026): con su pid, al final de la tanda 6. 'enPausa': retirados en pausa (retirados/en-pausa.json), afuera. 'sinPartidos': nuevos que figuran sin ningún partido, afuera.",
     "enlaces": enlaces,
     "nuevos": nuevos,
+    "leyendas": volvieron,
     "enPausa": pausa,
     "sinPartidos": sin_partidos,
 }, open(SALIDA, "w"), ensure_ascii=False, indent="\t")
@@ -178,7 +189,8 @@ L = ["# Anuarios de El Gráfico 1989-90 a 1996-97: quién es quién", "",
      f"Lo arma `tools/argentina/anuarios-eg-enlaces.py` (v3.8.0). De {len(personas)} jugadores de la planilla (con las grafías juntadas):", "",
      f"- {len(enlaces)} siguen la carrera de un histórico que ya estaba;",
      f"- {len(nuevos)} son nuevos (tanda 6) y {len(sin_partidos)} figuran sin ningún partido (afuera);",
+     f"- {len(volvieron)} son leyendas de la base que volvieron de la pausa (al final de la tanda 6, con su pid): " + ", ".join(f"{v['nombre']}" for v in volvieron.values()) + ";",
      f"- {len(pausa)} son retirados en pausa y quedan afuera: " + ", ".join(f"{v['nombre']}" for v in pausa.values()) + ".", "",
      "## Grafías juntadas y avisos de la planilla", ""] + [f"- {a}" for a in avisos] + ["", "## El mismo jugador con otra grafía en 1967-1989 (nombres de pila en otro orden o incompletos)", ""] + grafias + ["", "## Casos para mirar (homónimos, huecos largos o enlace por el club)", ""] + dudas + [""]
 open(INFORME, "w").write("\n".join(L))
-print(f"{len(enlaces)} enlaces, {len(nuevos)} nuevos, {len(pausa)} en pausa; {len(dudas)} casos para mirar")
+print(f"{len(enlaces)} enlaces, {len(nuevos)} nuevos, {len(volvieron)} leyendas que volvieron de la pausa, {len(pausa)} en pausa; {len(dudas)} casos para mirar")

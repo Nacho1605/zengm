@@ -4,7 +4,7 @@
 # premios/a-mano.json; el usuario elige.
 #
 # Uso:
-#   python3 -I tools/argentina/premios-1990-1997.py ARCHIVO.json SALIDA.md
+#   python3 -I tools/argentina/premios-1990-1997.py ARCHIVO.json SALIDA.md [--anios 1997]
 #
 # ARCHIVO.json: un armado con 1990-1997 (de él salen solo las asistencias, que
 # son estimadas). Lo demás, de las tandas (historicos/tanda-*.json: OVR de cada
@@ -25,6 +25,10 @@ import anuario_eg  # noqa: E402
 RAIZ = Path(__file__).resolve().parents[2]
 D = RAIZ / "data/argentina"
 ARCHIVO, SALIDA = sys.argv[1], sys.argv[2]
+# --anios 1997 (o 1996,1997): solo esos años en el informe (desde el
+# 19/12/2026, la propuesta de 1997 con los 10 que volvieron de la pausa); las
+# cuentas son las mismas (cada año contra los suyos)
+SOLO = {int(x) for x in sys.argv[sys.argv.index("--anios") + 1].split(",")} if "--anios" in sys.argv else None
 PLANILLA = D / "tablas-historicas/fuente/anuarios_el_grafico_1989_1997.xlsx"
 ANIOS = range(1990, 1998)
 MIN_PJ = 15  # para entrar en un premio (la mitad larga de un torneo)
@@ -257,9 +261,9 @@ def quintetos(cands, clave, n=5):
 
 
 P = lambda r: r["puntaje"]
-L = ["# Posibles premiados 1990-1997 (propuesta, 19/12/2026)", "",
+L = [f"# Posibles premiados {'-'.join(str(x) for x in sorted(SOLO)) if SOLO else '1990-1997'} (propuesta, 19/12/2026)", "",
      "Pedido del usuario: \"Prepará un MD con posibles premiados para el período (cinco base para cada premio, más menciones honoríficas)\". "
-     "Lo arma `tools/argentina/premios-1990-1997.py` con el borrador v.3.8.0.2 (1991-92 ya cargada). No toca el archivo: elegís vos y, "
+     f"Lo arma `tools/argentina/premios-1990-1997.py` con el borrador {Path(ARCHIVO).name.replace('BBGM_Argentina_2026_', '').replace('_futbol.json', '')} (1991-92 ya cargada; desde el borrador v.3.8.0.4, también los 10 que volvieron de la pausa: Riquelme, Verón, Palermo, Salas, Ibarra...). No toca el archivo: elegís vos y, "
      "cuando quieras, se pasa como lista (`premios-lista.ts`).", "",
      "## El algoritmo", "",
      f"1. Cada temporada de cada jugador, de las tandas: el OVR del año (contra los de su línea ese año, con el promedio de El Gráfico adentro), el puesto del año, partidos, titulares y goles de los anuarios (1991-92, de las fichas de partido). Entran los de {MIN_PJ} partidos o más (en el SUB, 10).",
@@ -280,6 +284,8 @@ L = ["# Posibles premiados 1990-1997 (propuesta, 19/12/2026)", "",
      "   - **MIP:** lo que subió el OVR contra el año anterior (15 partidos o más en los dos).", ""]
 
 for s in ANIOS:
+    if SOLO and s not in SOLO:
+        continue
     R = [r for r in filas.values() if r["s"] == s and "puntaje" in r]
     E = [r for r in R if r["pj"] >= MIN_PJ]
     c = CAMP[s]

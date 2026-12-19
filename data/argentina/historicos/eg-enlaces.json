@@ -1,5 +1,5 @@
 {
-	"_nota": "Quién es quién en los anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92), lo escribe tools/argentina/anuarios-eg-enlaces.py y lo lee historicos-tanda.py --1990 (desde la v3.8.0). 'enlaces': el nombre de El Gráfico → el histórico de las tandas que sigue (anuario, homonimo, tanda). 'nuevos': jugadores nuevos (tanda 6). 'enPausa': retirados en pausa (retirados/en-pausa.json), afuera. 'sinPartidos': nuevos que figuran sin ningún partido, afuera.",
+	"_nota": "Quién es quién en los anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92), lo escribe tools/argentina/anuarios-eg-enlaces.py y lo lee historicos-tanda.py --1990 (desde la v3.8.0). 'enlaces': el nombre de El Gráfico → el histórico de las tandas que sigue (anuario, homonimo, tanda). 'nuevos': jugadores nuevos (tanda 6). 'leyendas': leyendas de la base que volvieron de la pausa (retirados/en-pausa.json, 'volvieron'; desde el 19/12/2026): con su pid, al final de la tanda 6. 'enPausa': retirados en pausa (retirados/en-pausa.json), afuera. 'sinPartidos': nuevos que figuran sin ningún partido, afuera.",
 	"enlaces": {
 		"ABDENEVE, Luis Ramón": {
 			"anuario": "ABDENEVE, Luis Ramón",
@@ -7168,7 +7168,7 @@
 			"como": "no está en 1932-1989"
 		}
 	},
-	"enPausa": {
+	"leyendas": {
 		"CRUZ, Julio Ricardo": {
 			"nombre": "Julio Cruz",
 			"nacimiento": 1975,
@@ -7220,6 +7220,7 @@
 			"pid": 2088
 		}
 	},
+	"enPausa": {},
 	"sinPartidos": [
 		"BENEDETICH, Néstor Fabián",
 		"DEL OLMO, Rubén Aníbal",

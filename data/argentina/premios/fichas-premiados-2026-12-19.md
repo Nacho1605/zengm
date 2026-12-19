@@ -1,4 +1,4 @@
-# Datos que faltan en las fichas de los premiados de 1931-2025 (BBGM_Argentina_2026_v.3.8.0.3_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2025 (BBGM_Argentina_2026_v.3.8.0.4_futbol.json)
 
 215 retirados con algún premio de 1931-2025 (BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). Obligatorios: foto y dorsal (también en cada temporada).
 

@@ -1168,13 +1168,65 @@ if NUMERO == 6:
             entrada["collegeClub"] = primera["club"]
         entrada["lugarDeNacimiento"] = p["lugar"]
         tanda.append(entrada)
+    # Las leyendas de la base que volvieron de la pausa (desde el 19/12/2026;
+    # el usuario: "Volvé a cargar a los 10 en pausa para poder armar 1997";
+    # eg-enlaces.json, "leyendas"): al final, con su pid (no mueven el pid ni
+    # el pick de nadie), su carrera de El Gráfico y, como las de la tanda 4, su
+    # puesto, nacimiento y retiro de la base ("posAnuarios": el de El Gráfico,
+    # si es otro; "retiroBase", si jugaron después)
+    for n, x in ENLACES_EG.get("leyendas", {}).items():
+        ley = next(e for e in LEY if e["pid"] == x["pid"])
+        p = EG_PERSONAS[n]
+        filas_eg, temps = temporadas_eg([n])
+        if not filas_eg:
+            raise SystemExit(f"{n}: leyenda sin partidos en El Gráfico")
+        jer = JER.get(n, {}).get("jerarquia", 0)
+        for s, t in temps.items():
+            ana = round(analisis_de(n, s), 1)
+            t.update({"analisis": ana, "jerarquia": jer, "calculado": round(t["base"] + ana + jer, 1)})
+        orden = sorted(temps)
+        suave = suavizar([(s, temps[s]["calculado"], temps[s]["pj"]) for s in orden])
+        L = por_carrera(sum(f["pj"] for f in filas_eg), min(orden), max(orden))
+        for s, y in zip(orden, suave):
+            t = temps[s]
+            t["suavizado"] = round(y, 1)
+            t["carrera"] = round(L, 1)
+            v = y + L
+            if v < 20:
+                t["sinPiso"] = round(v, 1)
+            t["ovr"] = round(piso_suave(v))
+        cuenta = Counter()
+        for s in orden:
+            cuenta[temps[s]["posEG"]] += temps[s]["pj"]
+        pos_eg = cuenta.most_common(1)[0][0]
+        entrada = {
+            "anuario": n,
+            "nombre": ley["nombre"],
+            "apellido": ley["apellido"],
+            "pais": anuario_eg.pais(p["lugar"]),
+            "pos": ley["pos"],
+            "nacimiento": ley["nacimiento"],
+            "temporadas": [temps[s] for s in orden],
+            "carrera": filas_eg,
+            "retiro": max(ley["retiro"], max(orden)),
+            "soloElGrafico": True,
+            "pid": ley["pid"],
+            "volvioDePausa": "2026-12-19",
+        }
+        if pos_eg != ley["pos"]:
+            entrada["posAnuarios"] = pos_eg
+        if entrada["retiro"] != ley["retiro"]:
+            entrada["retiroBase"] = ley["retiro"]
+        tanda.append(entrada)
+        print(f"{ley['nombre']} {ley['apellido']} ({ley['pos']}{'; El Gráfico ' + pos_eg if pos_eg != ley['pos'] else ''}, {ley['nacimiento']}): " + ", ".join(f"{t['temporada']} {t['ovr']}" for t in entrada["temporadas"]))
     if sin_partidos:
         print(f"Tanda 6: {len(sin_partidos)} sin partidos en El Gráfico (afuera): {sin_partidos[:10]}")
     ovrs = [t["ovr"] for e in tanda for t in e["temporadas"]]
     mejores = [max(t["ovr"] for t in e["temporadas"]) for e in tanda]
     print(f"Tanda 6: {len(tanda)} jugadores ({sum(1 for e in tanda if e.get('homonimo'))} homónimos de uno de 1931-1989); {len(ovrs)} temporadas; OVR de {min(ovrs)} a {max(ovrs)}; "
           f"mejor OVR de cada uno: {min(mejores)} a {max(mejores)}; puesto por la línea: {sum(1 for e in tanda if e.get('puestoEstimado'))}; "
-          f"arqueros: {sum(1 for e in tanda if e['pos'] == 'C')}; del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}; nacimiento estimado: {sum(1 for e in tanda if e.get('nacimientoEstimado'))}")
+          f"arqueros: {sum(1 for e in tanda if e['pos'] == 'C')}; del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}; nacimiento estimado: {sum(1 for e in tanda if e.get('nacimientoEstimado'))}; "
+          f"leyendas de la base que volvieron de la pausa: {sum(1 for e in tanda if e.get('volvioDePausa'))}")
 if NUMERO in (3, 5):
     ovrs = [t["ovr"] for e in tanda for t in e["temporadas"]]
     mejores = [max(t["ovr"] for t in e["temporadas"]) for e in tanda]
@@ -1184,7 +1236,7 @@ if NUMERO in (3, 5):
           f"del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}")
 
 NOTA_TANDA = {
-    6: " Sexta tanda (desde la v3.8.0, 18/12/2026; el usuario: 'Hacé el armado del nuevo archivo con los nuevos anuarios'): los nuevos de los anuarios de El Gráfico de 1989-90 a 1996-97 (1991-92 desde el 19/12/2026, de las fichas de partido de la revista: historicos/eg-1992-filas.json; sus nuevos, al final), en el orden de historicos/eg-enlaces.json; nacimiento y lugar de nacimiento de la ficha ('lugarDeNacimiento'; 'nacimientoEstimado': la ficha no lo da o no cuadra con el debut); 'posEG': el puesto de cada temporada (rankings de El Gráfico o, con 'puestoEstimado', uno por la línea); 'soloElGrafico': sin puestos-por-temporada.json; 'homonimo': el que sigue al de las tandas 1 a 5 con el mismo nombre.",
+    6: " Sexta tanda (desde la v3.8.0, 18/12/2026; el usuario: 'Hacé el armado del nuevo archivo con los nuevos anuarios'): los nuevos de los anuarios de El Gráfico de 1989-90 a 1996-97 (1991-92 desde el 19/12/2026, de las fichas de partido de la revista: historicos/eg-1992-filas.json; sus nuevos, al final), en el orden de historicos/eg-enlaces.json; nacimiento y lugar de nacimiento de la ficha ('lugarDeNacimiento'; 'nacimientoEstimado': la ficha no lo da o no cuadra con el debut); 'posEG': el puesto de cada temporada (rankings de El Gráfico o, con 'puestoEstimado', uno por la línea); 'soloElGrafico': sin puestos-por-temporada.json; 'homonimo': el que sigue al de las tandas 1 a 5 con el mismo nombre. Al final, desde el 19/12/2026 (el usuario: 'Volvé a cargar a los 10 en pausa para poder armar 1997'), las leyendas de la base que volvieron de la pausa ('volvioDePausa', con su 'pid'; eg-enlaces.json, 'leyendas'): su carrera de El Gráfico y su puesto, nacimiento y retiro de la base ('posAnuarios': el de El Gráfico, si es otro).",
     5: " Quinta tanda (07/12/2026, el anuario de 1931 del usuario: 'Este es, oficialmente, el COMIENZO de la historia de la liga: la primera temporada'): los que solo jugaron en 1931 (o en 1931 y, después de un hueco de 10 años, otro con el mismo nombre: 'homonimo', el último), como la tercera tanda; draft 1931.",
     3: " Tercera tanda (04/12/2026, el usuario: 'quiero que carguemos en la v3.5.0 los 9.000+ jugadores'; 'para los históricos NO hay ni piso ni techo'): todos los de las planillas, menos los de las tandas 1 y 2 y las leyendas de la base que siguieron después de 1990. Nombre con las tildes más comunes; 'homonimo': el mismo nombre separado por un hueco de 10 años o más; 'procedencia': de dónde llegó a su primer club (College); 'paisEstimado': por la procedencia; 'puestoEstimado': sin formaciones.",
     4: " Cuarta tanda (07/12/2026, el usuario, con su lista de premios 1967-1989: 'hay jugadores que no están cargados en el archivo (cárgalos)'): las leyendas de la base que siguieron jugando después de 1990, con su carrera de las planillas (hasta 1989), su puesto del archivo ('posAnuarios': el de las planillas, si es otro) y el retiro de la base.",

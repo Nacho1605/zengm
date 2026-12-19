@@ -1183,7 +1183,10 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     Magán). El usuario vio dos (o más) tipos de imagen de
     Wikipedia/Wikimedia y "una de ellas puede ser perjudicial". Nicolás
     Moreno tiene una miniatura de Google (encrypted-tbn0.gstatic.com).
-18. **Los 42 en pausa** (desde la v3.6.10, `retirados/en-pausa.json`): las
+18. **Los 42 en pausa** (desde la v3.6.10, `retirados/en-pausa.json`; **32
+    desde el 19/12/2026**: volvieron los 10 de El Gráfico 1990-1997, Cruz,
+    Rubén Da Silva, Desábato, Ibarra, Palermo, Riquelme, Salas, Samuel,
+    Schiavi y Juan Sebastián Verón, ver la bitácora del 19/12 (3)): las
     30 leyendas de la base sin anuario (Riquelme, Juan Sebastián Verón,
     Tévez...) y los 12 retirados de la planilla de libres. Para volver a
     cargarlos: sacarlos de la lista de `en-pausa.json` (el armado los deja
@@ -1364,6 +1367,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**19/12/2026 (3): vuelven los 10 en pausa de El Gráfico y propuesta de premios de 1997 (borrador v.3.8.0.4, sin versión nueva).**
+El usuario: "Volvé a cargar a los 10 en pausa para poder armar 1997" (no
+había cargado los premios de 1997 porque faltaban Ibarra y Salas).
+- Quiénes: los 10 de la base en pausa que juegan en los anuarios de El
+  Gráfico (Julio Cruz, Rubén Da Silva, Leandro Desábato, Hugo Ibarra, Martín
+  Palermo, Juan Román Riquelme, Marcelo Salas, Walter Samuel, Rolando
+  Schiavi y Juan Sebastián Verón). En `retirados/en-pausa.json` pasan de
+  "jugadores" a "volvieron" (no se borra nada; quedan 32 en pausa); en
+  `historicos/eg-enlaces.json`, de "enPausa" a "leyendas"
+  (`anuarios-eg-enlaces.py` los escribe así si se vuelve a correr).
+- Cómo: al final de la tanda 6 (`historicos-tanda.py`), como leyendas de la
+  base con su pid (no se corre el pid ni el pick de nadie), su carrera de El
+  Gráfico (el mismo cálculo que los demás) y su puesto, nacimiento, retiro,
+  foto, dorsal, draft y parientes de la base. Las temporadas después de
+  1997 no están (como Bochini y los de la tanda 4 después de su último
+  anuario): su mejor OVR, por ahora, es el de hasta 1997 (Desábato 15, un
+  partido en 1997; Riquelme 53, 22 partidos; Schiavi 45).
+- Puesto: para ellos, la carrera de antes de 1990 es el puesto de la base
+  (`historicos-ovr-temporada.py`, como a los demás el de 1932-1989); manda el
+  ranking de El Gráfico si los nombra. Riquelme enganche en 1997 (con solo la
+  línea salía volante), Samuel central zurdo; Verón queda volante en 1996
+  por el ranking y pivote (G) de carrera. Por ese cambio, 20 temporadas de
+  1996-97 de otros se mueven un punto (la vara del año).
+- #11 de Estudiantes: retirado para los dos Verón (dos filas: Juan
+  Sebastián, la de la base, y Juan Ramón, la que había desde la pausa), con
+  "siVuelve": "los dos" en `en-pausa.json` (`en-pausa.ts`). Vuelven sus
+  parientes: Juan Ramón y Deian Verón, Juan Manuel Cruz y Jorge Da Silva.
+- Propuesta de 1997: `premios-1990-1997.py ARCHIVO SALIDA --anios 1997` →
+  `premios/propuesta-1997-2026-12-19.md` (Cruz en FMVP, Golden Boot y MIP;
+  Salas ROY; Ibarra FB y TOTS-D; sin SUB: 1996-97 no tiene calificaciones).
+- Comprobado: control previo sin problemas; armado de 1 minuto; validación
+  0 errores; auditoría 61 controles, las mismas 5 alertas; los 10 en el
+  archivo con su pid, parientes y el #11; fichas de los premiados igual (20
+  sin foto ni dorsal: ninguno de los 10 tiene premios todavía). Páginas de
+  retirados, escalera y premios actualizadas en los mismos links.
 
 **19/12/2026 (2): lista de premios 1990-1996 del usuario, puestos de 1990-1997 con las formaciones (borrador v.3.8.0.3, sin versión nueva).**
 El usuario, sobre la propuesta: "1. Hay muchos jugadores que tienen mal

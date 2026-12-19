@@ -39,12 +39,6 @@
 			"grupo": "leyenda de la base"
 		},
 		{
-			"pid": 2139,
-			"nombre": "Hugo Ibarra",
-			"nacimiento": 1975,
-			"grupo": "leyenda de la base"
-		},
-		{
 			"pid": 2144,
 			"nombre": "Ignacio Scocco",
 			"nacimiento": 1986,
@@ -66,42 +60,6 @@
 			"pid": 2143,
 			"nombre": "Juan Manuel Martínez",
 			"nacimiento": 1986,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2131,
-			"nombre": "Juan Román Riquelme",
-			"nacimiento": 1982,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2088,
-			"nombre": "Juan Sebastián Verón",
-			"nacimiento": 1975,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 811,
-			"nombre": "Julio Cruz",
-			"nacimiento": 1975,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2140,
-			"nombre": "Leandro Desábato",
-			"nacimiento": 1979,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2125,
-			"nombre": "Marcelo Salas",
-			"nacimiento": 1975,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2127,
-			"nombre": "Martín Palermo",
-			"nacimiento": 1974,
 			"grupo": "leyenda de la base"
 		},
 		{
@@ -141,18 +99,6 @@
 			"grupo": "leyenda de la base"
 		},
 		{
-			"pid": 2135,
-			"nombre": "Rolando Schiavi",
-			"nacimiento": 1973,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2086,
-			"nombre": "Rubén Da Silva",
-			"nacimiento": 1969,
-			"grupo": "leyenda de la base"
-		},
-		{
 			"pid": 1673,
 			"nombre": "Santiago García",
 			"nacimiento": 1990,
@@ -168,12 +114,6 @@
 			"pid": 2147,
 			"nombre": "Sebastián Torrico",
 			"nacimiento": 1980,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2128,
-			"nombre": "Walter Samuel",
-			"nacimiento": 1978,
 			"grupo": "leyenda de la base"
 		},
 		{
@@ -255,6 +195,79 @@
 			"grupo": "retirado de la planilla de libres"
 		}
 	],
+	"volvieron": [
+		{
+			"pid": 2139,
+			"nombre": "Hugo Ibarra",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2131,
+			"nombre": "Juan Román Riquelme",
+			"nacimiento": 1982,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2088,
+			"nombre": "Juan Sebastián Verón",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 811,
+			"nombre": "Julio Cruz",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2140,
+			"nombre": "Leandro Desábato",
+			"nacimiento": 1979,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2125,
+			"nombre": "Marcelo Salas",
+			"nacimiento": 1975,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2127,
+			"nombre": "Martín Palermo",
+			"nacimiento": 1974,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2135,
+			"nombre": "Rolando Schiavi",
+			"nacimiento": 1973,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2086,
+			"nombre": "Rubén Da Silva",
+			"nacimiento": 1969,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2128,
+			"nombre": "Walter Samuel",
+			"nacimiento": 1978,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-19"
+		}
+	],
+	"_notaVolvieron": "Los que volvieron al archivo (19/12/2026; el usuario: 'Volvé a cargar a los 10 en pausa para poder armar 1997'): los 10 de la base que juegan en los anuarios de El Gráfico 1989-90 a 1996-97. Vuelven como leyendas de la base con su pid, con su carrera de El Gráfico (tanda 6, al final: historicos/eg-enlaces.json, 'leyendas'). en-pausa.ts ya no los saca; anuarios-eg-enlaces.py los lee de aquí.",
 	"numerosRetirados": [
 		{
 			"equipo": "EST",
@@ -262,7 +275,9 @@
 			"antes": 2088,
 			"ahora": 828,
 			"seasonTeamInfo": 1975,
-			"por": "El usuario, 11/12/2026: 'Es importante que en EST mantengas retirado el #11 de J.R. Verón – Estudiantes retiró el #11 tradicional de la familia Verón, Juan Ramón y Juan Sebastián, pero sin J.S., queda solo Juan Ramón, que también tiene su número en los rafters de EST.' Sigue retirado desde 2012 (como en la base); el escudo, el de 1975, su mejor temporada (OVR 78)."
+			"por": "El usuario, 11/12/2026: 'Es importante que en EST mantengas retirado el #11 de J.R. Verón – Estudiantes retiró el #11 tradicional de la familia Verón, Juan Ramón y Juan Sebastián, pero sin J.S., queda solo Juan Ramón, que también tiene su número en los rafters de EST.' Sigue retirado desde 2012 (como en la base); el escudo, el de 1975, su mejor temporada (OVR 78).",
+			"siVuelve": "los dos",
+			"porSiVuelve": "Desde el 19/12/2026, con Juan Sebastián de vuelta: el #11 queda retirado para los dos (la fila de la base, de Juan Sebastián, y otra para Juan Ramón, con el escudo de 1975). El usuario, 11/12/2026: 'Estudiantes retiró el #11 tradicional de la familia Verón, Juan Ramón y Juan Sebastián'."
 		},
 		{
 			"equipo": "GOD",
