@@ -875,7 +875,12 @@ for item in TANDA:
     # Nacimiento estimado: debut a los 20, sin contar 1931 si siguió jugando
     # (los que ya estaban antes del anuario de 1931 conservan el suyo)
     deb_nac = min((s for s in anios_j if s != PRIMERA), default=deb)
-    nac = ley["nacimiento"] if ley else deb_nac - 20
+    # ...salvo que así hubiera jugado 1931 con menos de 18 (desde el
+    # 19/12/2026; el usuario: "hay jugadores drafteados a los 13 y 14 años de
+    # manera incorrecta": Vicente Pérez 1931 y 1938 quedaba nacido en 1918):
+    # entonces el debut a los 20 cuenta desde 1931 (siete jugadores)
+    deb_edad = deb if deb - (deb_nac - 20) < 18 else deb_nac
+    nac = ley["nacimiento"] if ley else deb_edad - 20
 
     # OVR por temporada
     temporadas = {}

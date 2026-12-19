@@ -1,0 +1,5 @@
+ESCUDOS
+# Boca: pedido del usuario del 19/12/2026 ("En los años en los cuales el 'escudo chico' son las estrellas con las iniciales del club vamos a hacer un cambio, y poner ese escudo como 'escudo oficial' solo por esas temporadas, y el escudo oficial como 'escudo chico'"). Las estrellas con "C A B J", según la cronología del 17/12 (cronologias/BOC-2026-12-17.txt): 1978, 1981-1983 (1981-1982 en la lista) y 2021-2022
+BOC 1978-1978: https://i.postimg.cc/bDFfDPb8/Boca-Juniors-%281978%29.png | chico: https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png
+BOC 1981-1982: https://i.postimg.cc/hz3RznxS/Boca-Juniors-%281981-1983%29.png | chico: https://i.postimg.cc/1nY1nS61/Boca-Juniors-%281932-1996%29.png
+BOC 2021-2022: https://i.postimg.cc/FdnXdvSD/Boca-Juniors-%282021-22%29.png | chico: https://i.postimg.cc/FdnXdvcF/Boca-Juniors-%281996-2025%29.png

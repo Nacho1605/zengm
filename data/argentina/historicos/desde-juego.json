@@ -6046,30 +6046,6 @@
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
-		"Guillermo Barros Schellotto": {
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/3414-1455289697.jpg?lm=4711",
-			"numero": "11",
-			"altura": 171,
-			"peso": 73,
-			"parientes": [
-				{
-					"tipo": "brother",
-					"nombre": "Gustavo Barros Schelotto",
-					"nacimiento": 1973,
-					"nota": "el usuario, 19/12/2026, en la página de retirados"
-				},
-				{
-					"tipo": "son",
-					"nombre": "Nicolás Barros Schelotto",
-					"equipo": "GIM",
-					"nota": "el usuario, 19/12/2026, nota en la página de retirados: \"Padre de Nicolás Barros Schelotto (GIM) en activo.\""
-				}
-			],
-			"personalidad": [
-				"L"
-			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
-		},
 		"José María Bianco": {
 			"foto": "https://i.imgur.com/UAyli4A.png",
 			"numero": "8",
@@ -6099,7 +6075,8 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1949
 		},
 		"Ariel Cozzoni": {
 			"foto": "https://i.imgur.com/HaAsPvc.png",
@@ -6234,7 +6211,8 @@
 			"personalidad": [
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/9a8aOVd.jpg"
 		},
 		"Emilio Commisso": {
 			"foto": "https://i.imgur.com/kUoAVeG.png",
@@ -6832,7 +6810,9 @@
 			"personalidad": [
 				"$"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1962,
+			"pais": "Uruguay"
 		},
 		"Diego Simeone": {
 			"foto": "https://i.imgur.com/ZguV56d.png",
@@ -7030,7 +7010,8 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"muerte": 1986
 		},
 		"Adolfo Martínez": {
 			"foto": "https://i.imgur.com/g8ezhT6.png",
@@ -7342,6 +7323,33 @@
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
 			"unido": "19/12/2026: es el mismo que \"Juan Carlos (h) Heredia\" de 1980 (unir.json); lo anotado para él en la página pasa acá"
+		},
+		"Juan Román Riquelme": {
+			"nacimiento": 1978
+		},
+		"Guillermo Barros Schelotto": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/3414-1455289697.jpg?lm=4711",
+			"numero": "11",
+			"altura": 171,
+			"peso": 73,
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Gustavo Barros Schelotto",
+					"nacimiento": 1973,
+					"nota": "el usuario, 19/12/2026, en la página de retirados"
+				},
+				{
+					"tipo": "son",
+					"nombre": "Nicolás Barros Schelotto",
+					"equipo": "GIM",
+					"nota": "el usuario, 19/12/2026, nota en la página de retirados: \"Padre de Nicolás Barros Schelotto (GIM) en activo.\""
+				}
+			],
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

@@ -1,5 +1,5 @@
 {
- "_nota": "Revisión de Claude jugador por jugador (11/12/2026): puntos en todas sus temporadas, encima de lo que da tools/argentina/analisis-ovr.py (pases de gol y lista mundial), con el porqué. Clave: el nombre del anuario (o 'ANUARIO#N' para un homónimo que no es el primero). Lo que el usuario anote como jerarquía se suma encima.",
+ "_nota": "Revisión de Claude jugador por jugador (11/12/2026): puntos en todas sus temporadas, encima de lo que da tools/argentina/analisis-ovr.py (pases de gol y lista mundial), con el porqué. Clave: el nombre del anuario (o 'ANUARIO#N' para un homónimo que no es el primero). Lo que el usuario anote como jerarquía se suma encima. Desde el 19/12/2026 también 'temporadas' (puntos en temporadas sueltas) y 'sinFreno' (un reconocimiento de afuera, como la lista mundial: sin frenos de los premios); las tres primeras, con las notas del usuario de Chilavert, Gustavo López y Nelson Gutiérrez.",
  "jugadores": {
   "MARADONA, Diego Armando": {
    "nombre": "Diego Maradona",
@@ -66,6 +66,38 @@
    "nacimiento": 1912,
    "ajuste": -2,
    "por": "Tres listas mundiales, sin podio ni Balón de Oro: con 82 quedaba encima de Pedernera y de Labruna."
+  },
+  "CHILAVERT, José Luis Félix": {
+   "nombre": "José Luis Félix Chilavert",
+   "nacimiento": 1966,
+   "ajuste": 3,
+   "temporadas": {
+    "1994": 10
+   },
+   "sinFreno": true,
+   "por": "Notas del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): sexto mejor arquero del siglo XX según la IFFHS y Premio Konex 2000 como uno de los cinco mejores futbolistas de la década en la Argentina (con Astrada, Francescoli, Gallardo y Ruggeri): +3 en toda la carrera, el mejor arquero de los 90. Y en 1994, segundo del Futbolista del Año de Sudamérica (nota de Gustavo López: 3.º \"detrás de Cafú y José Luis Félix Chilavert\"): +10 ese año (23 partidos: el suavizado se lleva una parte), para quedar entre los mejores de la liga, a un punto de Navarro Montoya (MVP, Guante y DPOY de 1994 en la lista del usuario: 74 y 75)."
+  },
+  "LOPEZ, Gustavo Adrián": {
+   "nombre": "Gustavo López",
+   "nacimiento": 1973,
+   "ajuste": 6,
+   "temporadas": {
+    "1994": 14,
+    "1995": 6
+   },
+   "sinFreno": true,
+   "por": "Nota del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): 3.º en el Futbolista del Año de Sudamérica 1994, detrás de Cafú y Chilavert. Sus temporadas de El Gráfico de 1994 a 1996 tienen pocos partidos (10, 7 y 9) y lo dejaban en 59 en 1994: +6 en toda la carrera y, en 1994 (Clausura) y 1995 (Apertura 1994, la otra mitad del año del premio), +14 y +6 (con tan pocos partidos, el suavizado se lleva casi la mitad), para que 1994 sea su mejor año y quede entre los mejores de la liga, sin pasar a los que tienen la temporada entera."
+  },
+  "GUTIERREZ, Nelson Daniel": {
+   "nombre": "Nelson Gutiérrez",
+   "nacimiento": 1966,
+   "ajuste": 3,
+   "temporadas": {
+    "1987": 4,
+    "1988": 2
+   },
+   "sinFreno": true,
+   "por": "Nota del usuario del 19/12/2026 (\"para que las utilices contextualmente para calcular el OVR\"): defensor del Equipo Ideal de América de 1987. En River quedaba 14.º entre los centrales de 1987 (62): +3 en toda la carrera y +4 en 1987 y +2 en 1988 (la otra mitad del año del premio), para quedar entre los cuatro mejores centrales de la liga esos años."
   }
  }
 }

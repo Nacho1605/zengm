@@ -814,10 +814,6 @@
 			"aereo+",
 			"recuperador+"
 		],
-		"Guillermo Barros Schellotto": [
-			"gambeta",
-			"habilidoso"
-		],
 		"Ludovico Bidoglio": [
 			"veloz",
 			"tactico+"
@@ -923,6 +919,10 @@
 		],
 		"Pablo Aimar": [
 			"gambeta+"
+		],
+		"Guillermo Barros Schelotto": [
+			"gambeta",
+			"habilidoso"
 		]
 	}
 }

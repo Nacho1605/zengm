@@ -1,0 +1,7 @@
+(Escrita por Claude con el mensaje del usuario del 19/12/2026, puntos 1 a 4 y 6: listas-tal-cual/2026-12-19-2-mensaje.txt. País de Gutiérrez: Colombia salía de la procedencia de la planilla, Atlético Nacional, que el usuario cambió por Peñarol; "debutó en 1981 (en Uruguay)".)
+RET Raimundo Orsi (1901): muerte – → 1986
+RET Pablo de las Mercedes Cárdenas (1951): nacimiento 1951 → 1949
+RET Juan Román Riquelme (1982): nacimiento 1982 → 1978
+RET Guillermo Barros Schellotto (1973): apellido Barros Schellotto → Barros Schelotto
+RET José Basualdo (1963): foto → https://i.imgur.com/9a8aOVd.jpg
+RET Nelson Gutiérrez (1966): nacimiento 1966 → 1962; país Colombia → Uruguay

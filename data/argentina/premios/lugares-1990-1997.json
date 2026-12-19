@@ -1831,6 +1831,11 @@
      "club": "CDE"
     },
     {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
+    },
+    {
      "pid": 8434,
      "nombre": "Fernando Gabriel Cáceres",
      "club": "RIV"
@@ -1849,11 +1854,6 @@
      "pid": 823,
      "nombre": "Carlos Mac Allister",
      "club": "BOC"
-    },
-    {
-     "pid": 8702,
-     "nombre": "Fabián Gustavo Carrizo",
-     "club": "SLO"
     }
    ],
    "Golden Glove": [
@@ -1861,6 +1861,11 @@
      "pid": 13213,
      "nombre": "Carlos Navarro Montoya",
      "club": "BOC"
+    },
+    {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
     },
     {
      "pid": 17662,
@@ -1881,11 +1886,6 @@
      "pid": 9142,
      "nombre": "Ángel Comizzo",
      "club": "RIV"
-    },
-    {
-     "pid": 2061,
-     "nombre": "José Luis Félix Chilavert",
-     "club": "VEL"
     },
     {
      "pid": 17022,
@@ -2115,6 +2115,11 @@
      "club": "RIV"
     },
     {
+     "pid": 17502,
+     "nombre": "Gustavo López",
+     "club": "IND"
+    },
+    {
      "pid": 14027,
      "nombre": "Walter Reinaldo Pico",
      "club": "VEL"
@@ -2143,11 +2148,6 @@
      "pid": 6994,
      "nombre": "Oscar Román Acosta",
      "club": "SMT"
-    },
-    {
-     "pid": 17766,
-     "nombre": "Fernando Héctor Quiroz",
-     "club": "HUR"
     }
    ],
    "FB": [
@@ -2320,8 +2320,13 @@
    ],
    "MIP": [
     {
+     "pid": 17502,
+     "nombre": "Gustavo López",
+     "club": "IND"
+    },
+    {
      "pid": 16943,
-     "nombre": "Guillermo Barros Schellotto",
+     "nombre": "Guillermo Barros Schelotto",
      "club": "GIM"
     },
     {
@@ -2353,11 +2358,6 @@
      "pid": 17959,
      "nombre": "Cristian Alberto Traverso",
      "club": "ARG"
-    },
-    {
-     "pid": 17502,
-     "nombre": "Gustavo López",
-     "club": "IND"
     }
    ]
   },
@@ -2399,9 +2399,9 @@
      "club": "ROS"
     },
     {
-     "pid": 17179,
-     "nombre": "Victor Hugo Delgado",
-     "club": "HUR"
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
     }
    ],
    "DPOY": [
@@ -2463,6 +2463,11 @@
      "club": "BAN"
     },
     {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
+    },
+    {
      "pid": 8848,
      "nombre": "Pedro Catalano",
      "club": "CDE"
@@ -2481,11 +2486,6 @@
      "pid": 17379,
      "nombre": "Ignacio Carlos González",
      "club": "RAC"
-    },
-    {
-     "pid": 2061,
-     "nombre": "José Luis Félix Chilavert",
-     "club": "VEL"
     }
    ],
    "Golden Boot": [
@@ -2590,7 +2590,7 @@
     },
     {
      "pid": 16943,
-     "nombre": "Guillermo Barros Schellotto",
+     "nombre": "Guillermo Barros Schelotto",
      "club": "GIM"
     },
     {
@@ -2964,6 +2964,11 @@
      "club": "SLO"
     },
     {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
+    },
+    {
      "pid": 13705,
      "nombre": "Oscar Passet",
      "club": "SLO"
@@ -2987,11 +2992,6 @@
      "pid": 17268,
      "nombre": "Turu Flores",
      "club": "VEL"
-    },
-    {
-     "pid": 17906,
-     "nombre": "Paulo Roberto Silas",
-     "club": "SLO"
     }
    ],
    "DPOY": [
@@ -2999,6 +2999,11 @@
      "pid": 2070,
      "nombre": "Oscar Ruggeri",
      "club": "SLO"
+    },
+    {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
     },
     {
      "pid": 13705,
@@ -3009,11 +3014,6 @@
      "pid": 17297,
      "nombre": "Fernando Galetto",
      "club": "SLO"
-    },
-    {
-     "pid": 2061,
-     "nombre": "José Luis Félix Chilavert",
-     "club": "VEL"
     },
     {
      "pid": 13600,
@@ -3038,14 +3038,14 @@
    ],
    "Golden Glove": [
     {
-     "pid": 13705,
-     "nombre": "Oscar Passet",
-     "club": "SLO"
-    },
-    {
      "pid": 2061,
      "nombre": "José Luis Félix Chilavert",
      "club": "VEL"
+    },
+    {
+     "pid": 13705,
+     "nombre": "Oscar Passet",
+     "club": "SLO"
     },
     {
      "pid": 17458,
@@ -3175,7 +3175,7 @@
     },
     {
      "pid": 16943,
-     "nombre": "Guillermo Barros Schellotto",
+     "nombre": "Guillermo Barros Schelotto",
      "club": "GIM"
     },
     {
@@ -3549,13 +3549,13 @@
      "club": "RIV"
     },
     {
-     "pid": 17268,
-     "nombre": "Turu Flores",
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
      "club": "VEL"
     },
     {
-     "pid": 2061,
-     "nombre": "José Luis Félix Chilavert",
+     "pid": 17268,
+     "nombre": "Turu Flores",
      "club": "VEL"
     },
     {
@@ -3780,7 +3780,7 @@
     },
     {
      "pid": 16943,
-     "nombre": "Guillermo Barros Schellotto",
+     "nombre": "Guillermo Barros Schelotto",
      "club": "GIM"
     },
     {
@@ -4238,6 +4238,11 @@
      "club": "COL"
     },
     {
+     "pid": 2061,
+     "nombre": "José Luis Félix Chilavert",
+     "club": "VEL"
+    },
+    {
      "pid": 17003,
      "nombre": "Carlos Gustavo Bossio",
      "club": "EST"
@@ -4251,11 +4256,6 @@
      "pid": 17379,
      "nombre": "Ignacio Carlos González",
      "club": "RAC"
-    },
-    {
-     "pid": 13705,
-     "nombre": "Oscar Passet",
-     "club": "SLO"
     }
    ],
    "Golden Boot": [
@@ -4370,7 +4370,7 @@
     },
     {
      "pid": 16943,
-     "nombre": "Guillermo Barros Schellotto",
+     "nombre": "Guillermo Barros Schelotto",
      "club": "GIM"
     },
     {

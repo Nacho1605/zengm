@@ -39,8 +39,13 @@
 #    la lista mide lo que era, no los partidos), pesadas por sus partidos.
 #    Sin freno de los premios (como las leyendas): los de la lista.
 # 3. La revisión de Claude jugador por jugador
-#    (historicos/analisis-ovr-revision.json): puntos en todas sus temporadas,
-#    con el porqué.
+#    (historicos/analisis-ovr-revision.json): puntos en todas sus temporadas
+#    ("ajuste"), con el porqué; desde el 19/12/2026 también en temporadas
+#    sueltas ("temporadas": {"1994": 5}) y "sinFreno" para un reconocimiento
+#    de afuera (como la lista mundial). Ojo: el 19/12/2026 la herramienta
+#    entera movía a otros 47 (nombres y décimos de la lista mundial, por las
+#    tandas de después del 11/12): se sumaron solo las tres revisiones nuevas
+#    a historicos/analisis-ovr.json (lo demás, como el 11/12).
 # Lo que el usuario anote desde ahora como jerarquía (página de retirados) se
 # suma encima, un punto = un punto.
 import ast
@@ -91,7 +96,7 @@ def confianza(n):
 
 
 jugadores = []
-for N in range(1, 6):
+for N in range(1, 7):  # con la tanda 6 (El Gráfico) desde el 19/12/2026
     for x in json.loads((H / f"tanda-{N}.json").read_text())["jugadores"]:
         hom = x.get("homonimo")
         key = f'{x["anuario"]}#{hom}' if hom and hom > 1 else x["anuario"]
@@ -259,6 +264,11 @@ for j in jugadores:
                 por_temp = lo * por_temp
         detalle = [f"{N}" + (f" ({p}.º)" if p else "") for N, _, p in sorted(listas[key])]
     r = float(rev.get("ajuste", 0))
+    # Puntos de la revisión en temporadas sueltas (desde el 19/12/2026: un
+    # reconocimiento de un año, como el 3.º de Sudamérica de Gustavo López en
+    # 1994), encima de lo de la lista mundial
+    rev_t = np.array([float(rev.get("temporadas", {}).get(str(s), 0)) for s in anios])
+    por_temp = por_temp + rev_t
     final = ovr(pases + constante + r + por_temp)
     entrada = {"nombre": j["nombre"], "nacimiento": j["x"].get("nacimiento")}
     if np.any(np.abs(pases) >= 0.05):
@@ -268,7 +278,13 @@ for j in jugadores:
         entrada["constante"] = round(constante, 1)
         entrada["temporadas"] = {str(s): round(float(v), 1) for s, v in zip(anios, por_temp) if abs(v) >= 0.05}
         entrada["sinFreno"] = True
-    if r:
+    if rev_t.any() and key not in listas:
+        entrada["temporadas"] = {str(s): round(float(v), 1) for s, v in zip(anios, por_temp) if abs(v) >= 0.05}
+    # Un reconocimiento de afuera (como la lista mundial) no tiene frenos de
+    # los premios: "sinFreno" en la revisión (desde el 19/12/2026)
+    if rev.get("sinFreno"):
+        entrada["sinFreno"] = True
+    if r or rev_t.any():
         entrada["revision"] = r
         entrada["por"] = rev.get("por", "")
     salida[key] = entrada
