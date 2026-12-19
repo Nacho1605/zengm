@@ -39,6 +39,15 @@ DE_PUESTO = [("STR", "Striker of the Year", "mejor delantero centro"), ("WNG", "
 EQUIPOS = "--equipos" in sys.argv
 DE_EQUIPO = [("TOTS-A", "All-Attack", "equipo ideal, ataque"), ("TOTS-M", "All-Midfield", "equipo ideal, mediocampo"),
              ("TOTS-D", "All-Defense", "equipo ideal, defensa")]
+# Con --individuales (19/12/2026; el usuario: "devolveme una lista con todas las
+# fichas de los ganadores de premios individuales mayores (MVP, DPOY, etc.) y
+# menores (SUB, MIP, etc.) –no All-League– sin foto ni dorsal"), todos los
+# premios individuales de la gala: los seis de siempre, ROY, SUB, MIP y los de
+# puesto (sin equipos ideales, All-Rookie, Estrellas, títulos ni los de líder)
+INDIVIDUALES = "--individuales" in sys.argv
+MENORES = {"Breakthrough of the Year", "Super Sub of the Year", "Most Improved Player"}
+if INDIVIDUALES:
+    TRABAJADOS = TRABAJADOS | MENORES | {t for _, t, _ in DE_PUESTO}
 if PUESTO:
     TRABAJADOS = {t for _, t, _ in DE_PUESTO}
 if EQUIPOS:
@@ -138,7 +147,7 @@ if PUESTO or EQUIPOS:
     print(f"{len(filas)} premiados ({'por puesto' if PUESTO else 'en equipos ideales'}); les falta algo a {len(faltan)}: " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
     sys.exit()
 L = [f"# Datos que faltan en las fichas de los premiados de 1931-{HASTA} ({ARCHIVO.split('/')[-1]})", ""]
-L.append(f"{len(filas)} retirados con algún premio de 1931-{HASTA} " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
+L.append(f"{len(filas)} retirados con algún premio de 1931-{HASTA} " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(los individuales: MVP, FMVP, DPOY, Golden Boot, Playmaker, Guante de Oro, ROY, SUB, MIP y los de puesto, STR, WNG, N10, MID, FB y CB; sin equipos ideales ni All-Rookie). " if INDIVIDUALES else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
          "Obligatorios: foto y dorsal (también en cada temporada).")
 L += ["", "| Dato | Premiados sin él |", "|---|---|"]
 for k in ["dorsal", "dorsal en alguna temporada", "foto"]:

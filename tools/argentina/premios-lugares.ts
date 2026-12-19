@@ -45,6 +45,12 @@
 // el ganador. Lo de abajo sobre el FMVP (y sus menciones en
 // premios/lugares-revision2.json, que quedan guardadas) vale hasta la v3.7.3.4.
 //
+// 1990-1997 desde el 19/12/2026 (el usuario: "recuerda colocar las votaciones
+// de cada uno de los premios"): premios/lugares-1990-1997.json, que escribe
+// premios-lugares-1990-1997.py con el puntaje de la propuesta de esos años
+// (OVR, promedio de El Gráfico, campeón y rankings), va primero, como la
+// segunda revisión en 1931-1989.
+//
 // Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -60,7 +66,7 @@ const dir = new URL("../../data/argentina/", import.meta.url);
 const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
 const GALA: any[] = ga.awards;
-const HASTA = 1989;
+const HASTA = 1997; // (hasta el 19/12/2026, 1989)
 const LUGARES = 5;
 
 const norm = (s: string) =>
@@ -73,6 +79,13 @@ const NOMBRE_REVISION2: Record<string, string> = { MVP: "BDO", Playmaker: "Playm
 const ACEPTADAS = new Map<string, { pid: number; nombre: string; club: string }[]>();
 for (const [anio, premios] of Object.entries<any>(
 	JSON.parse(readFileSync(new URL("premios/lugares-revision2.json", dir), "utf8")).temporadas,
+)) {
+	for (const [premio, lista] of Object.entries<any>(premios)) {
+		ACEPTADAS.set(`${anio}|${NOMBRE_REVISION2[premio] ?? premio}`, lista);
+	}
+}
+for (const [anio, premios] of Object.entries<any>(
+	JSON.parse(readFileSync(new URL("premios/lugares-1990-1997.json", dir), "utf8")).temporadas,
 )) {
 	for (const [premio, lista] of Object.entries<any>(premios)) {
 		ACEPTADAS.set(`${anio}|${NOMBRE_REVISION2[premio] ?? premio}`, lista);
@@ -350,7 +363,7 @@ if (faltan.length > 0 || revision2Problemas.length > 0) {
 	throw new Error(`Lugares de los premios:\n${[...faltan, ...revision2Problemas].join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));
-const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (${deRevision2} de la segunda revisión, premios/lugares-revision2.json; el resto, con la medida de siempre)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
+const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (${deRevision2} de la segunda revisión, premios/lugares-revision2.json, y de premios/lugares-1990-1997.json; el resto, con la medida de siempre)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
 console.log(resumen);
 // El informe (con un tercer argumento): cada premio, el ganador (el de la
 // lista del usuario) y los cuatro que le siguen

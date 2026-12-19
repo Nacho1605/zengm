@@ -37,7 +37,7 @@ creativa." Después de la v3.6.10 vuelve a quedar en pausa (no correr
 - **nivel**: 1,5 por cada punto por encima de 60 del promedio de sus 5
   mejores OVR.
 
-**Lugares:** 115.
+**Lugares:** 115 (131 desde el 19/12/2026, con 1990-1997: la misma proporción por temporada, 67 en lugar de 59; 134 miembros con los de las listas mundiales; el usuario: "descongela el HOF y actualizalo").
 1. **Por línea** (86): el 75 % de los lugares se reparte entre las 7 líneas
    según lo que jugó cada una en toda la historia (titularidades), así
    ninguna queda afuera: ARQ 8, CEN 16, LAT 16, MED 12, MED-OF 11, EXT 15,

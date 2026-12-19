@@ -24,7 +24,7 @@
 #   SUB y All-Rookie 0,5) + 1 por título + 4 por cada lista mundial (los 23
 #   mejores del mundo de ese año) y 2 más por cada podio + 1,5 por cada punto
 #   de nivel (promedio de sus 5 mejores OVR) por encima de 60.
-# - 115 lugares: el 75 % se reparte entre las 7 líneas según lo que jugó cada
+# - 115 lugares (131 desde el 19/12/2026, con 1990-1997): el 75 % se reparte entre las 7 líneas según lo que jugó cada
 #   una en toda la historia (titularidades), así ninguna queda afuera; el
 #   resto, a los mejores puntajes de cualquier línea.
 # - Además, los que estuvieron en dos listas mundiales o en un podio: lo que
@@ -47,7 +47,10 @@ DATOS = RAIZ / "data/argentina"
 SALIDA = DATOS / "salon-de-la-fama/miembros.json"
 CUADRO = DATOS / "salon-de-la-fama/miembros.md"
 
-LUGARES = 115
+# (desde el 19/12/2026, con 1990-1997: 131, la misma proporción por temporada
+# que los 115 de 1931-1989, 67 temporadas en lugar de 59; el usuario:
+# "descongela el HOF y actualizalo")
+LUGARES = 131
 PISO = 0.75
 ESPERA = 5
 ESTRELLA = 3

@@ -14072,8 +14072,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Esteban Fernando González",
-						"club": "VEL"
+						"nombre": "Carlos Alfaro Moreno",
+						"club": "IND"
 					}
 				]
 			},
@@ -14081,8 +14081,8 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Claudio Borghi",
-						"club": "UNI"
+						"nombre": "Rubén Paz",
+						"club": "RAC"
 					}
 				]
 			},
@@ -14090,8 +14090,8 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Rubén Paz",
-						"club": "RAC"
+						"nombre": "Claudio Borghi",
+						"club": "UNI"
 					}
 				]
 			},
@@ -14279,6 +14279,15 @@
 				]
 			},
 			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Gustavo Adrián López",
+						"club": "IND"
+					}
+				]
+			},
+			{
 				"premio": "MIP",
 				"ganadores": [
 					{
@@ -14300,8 +14309,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Esteban Fernando González",
-						"club": "VEL"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -14318,8 +14327,8 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Rubén Paz",
-						"club": "RAC"
+						"nombre": "José María Bianco",
+						"club": "GIM"
 					}
 				]
 			},
@@ -14420,9 +14429,8 @@
 						"club": "PLA"
 					},
 					{
-						"nombre": "José Luis Rodríguez",
-						"nac": 1965,
-						"club": "CDE"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -14538,8 +14546,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Sergio Daniel Martínez",
-						"club": "BOC"
+						"nombre": "Jorge Orlando López",
+						"club": "SMT"
 					}
 				]
 			},
@@ -14556,8 +14564,8 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Néstor Gorosito",
-						"club": "SLO"
+						"nombre": "Gustavo Miguel Zapata",
+						"club": "RIV"
 					}
 				]
 			},
@@ -14565,8 +14573,8 @@
 				"premio": "FB",
 				"ganadores": [
 					{
-						"nombre": "Roberto Trotta",
-						"club": "VEL"
+						"nombre": "José Alberto Batista",
+						"club": "CDE"
 					}
 				]
 			},
@@ -14574,8 +14582,8 @@
 				"premio": "CB",
 				"ganadores": [
 					{
-						"nombre": "Pedro Daniel Barrios",
-						"club": "MAN"
+						"nombre": "Roberto Trotta",
+						"club": "VEL"
 					}
 				]
 			},
@@ -14633,8 +14641,8 @@
 						"club": "BEL"
 					},
 					{
-						"nombre": "Mariano David Dalla Libera",
-						"club": "HUR"
+						"nombre": "Gustavo Miguel Zapata",
+						"club": "RIV"
 					}
 				]
 			},
@@ -14650,16 +14658,16 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Walter Adrián Parodi",
-						"club": "CDE"
-					},
-					{
 						"nombre": "Alberto Acosta",
 						"club": "SLO"
 					},
 					{
 						"nombre": "Esteban Fernando González",
 						"club": "VEL"
+					},
+					{
+						"nombre": "Jorge Orlando López",
+						"club": "SMT"
 					}
 				]
 			},
@@ -14766,8 +14774,8 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Hernán Jorge Crespo",
-						"club": "RIV"
+						"nombre": "Sergio Daniel Martínez",
+						"club": "BOC"
 					}
 				]
 			},
@@ -14775,8 +14783,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "Sergio Daniel Martínez",
-						"club": "BOC"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -14883,10 +14891,6 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Eduardo Bennett",
-						"club": "SLO"
-					},
-					{
 						"nombre": "Guillermo Barros Schellotto",
 						"club": "GIM"
 					},
@@ -14896,6 +14900,10 @@
 					},
 					{
 						"nombre": "Hernán Jorge Crespo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Ariel Arnaldo Ortega",
 						"club": "RIV"
 					}
 				]
@@ -15012,8 +15020,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "José Oscar Flores",
-						"club": "VEL"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15021,8 +15029,8 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Omar Arnaldo Palma",
-						"club": "ROS"
+						"nombre": "Alberto Márcico",
+						"club": "BOC"
 					}
 				]
 			},
@@ -15030,8 +15038,8 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Fernando Edgar Galetto",
-						"club": "SLO"
+						"nombre": "Omar Arnaldo Palma",
+						"club": "ROS"
 					}
 				]
 			},
@@ -15132,8 +15140,8 @@
 						"club": "GIM"
 					},
 					{
-						"nombre": "Sergio Daniel Martínez",
-						"club": "BOC"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15240,8 +15248,8 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Luis Fabián Artime",
-						"club": "BEL"
+						"nombre": "José Oscar Flores",
+						"club": "VEL"
 					}
 				]
 			},
@@ -15249,8 +15257,8 @@
 				"premio": "WNG",
 				"ganadores": [
 					{
-						"nombre": "José Oscar Flores",
-						"club": "VEL"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15369,8 +15377,8 @@
 						"club": "LAN"
 					},
 					{
-						"nombre": "Luis Fabián Artime",
-						"club": "BEL"
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15581,8 +15589,8 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Leonardo Rubén Astrada",
-						"club": "RIV"
+						"nombre": "Daniel Oscar Cravero",
+						"club": "LAN"
 					}
 				]
 			},

@@ -1368,6 +1368,55 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**19/12/2026 (5): premios 1990-1997 con las reglas de 1931-1989, votaciones, All-Stars y Salón de la Fama descongelado (borrador v.3.8.0.6, sin versión nueva).**
+El usuario: "No puede quedar ningún trofeo sin ganador; además, tienen que
+seguir las mismas reglas que establecimos para los premios 1931-1989, por
+ejemplo, que el MVP sea también el ganador de su premio posicional y aparezca
+en el All-League correspondiente. Corregí eso, con total libertad creativa,
+descongela el HOF y actualizalo, cargá los All-Stars del período 1990-1997...
+y recuerda colocar las votaciones de cada uno de los premios. Por último,
+devolveme una lista con todas las fichas de los ganadores de premios
+individuales mayores... y menores... sin foto ni dorsal".
+- `tools/argentina/premios-reglas-1990-1997.py` (reglas en su encabezado:
+  ningún premio vacío, puesto del año, MVP y DPOY con el premio de su puesto
+  y en su equipo ideal, FMVP = MVP del campeón, un premio de puesto por
+  jugador, tope de 2 por club por equipo, línea, ROY debutante en el
+  All-Rookie, Golden Boot el goleador, MIP que suba; el nuevo ganador de
+  puesto entra a su equipo ideal, como en la revisión combinada; el FMVP que
+  ya estaba no sale) sobre las listas 40 y 41 y la propuesta del 19/12, con
+  sus DECISIONES: STR 1993 queda con Medina Bello (es el MVP); STR 1996 a
+  Flores (Francescoli es el SUB de ese año, con 20 partidos); WNG 1992 y 1996
+  a Ortega (1992: el mejor puntero, con 14 partidos; 1996: puntero en todas
+  sus otras temporadas, El Gráfico lo pone de enganche ese año; el armado le
+  pone SF en 1996, "Puesto por premio"); SUB 1992 a Gustavo Adrián López (IND;
+  Ortega, el primero, ya es el WNG). Equipos ideales: entran Ortega (1992,
+  1994, 1995, 1996), Jorge Orlando López (1993) y Zapata (1993); en 1997 sale
+  Astrada (tercero de River con Monserrat, que jugó 33 en RIV) y entra
+  Cravero. Lista 42 (`premios/listas/2026-12-19-42-reglas-1990-1997.txt`, 24
+  cambios) e informe `premios/reglas-1990-1997-2026-12-19.md`; control: 0
+  problemas. Quedan como los puso el usuario: FB 1991 Basualdo y FB 1995
+  Sanguinetti fuera del TOTS-D, WNG 1997 Ortega fuera del TOTS-A.
+- Votaciones 1990-1997: `premios-lugares-1990-1997.py` →
+  `premios/lugares-1990-1997.json` (el puntaje de la propuesta; en el WNG,
+  detrás de los punteros, los delanteros que jugaban de puntero: 5 lugares o
+  más en las formaciones de 1991-92 o SF en otra temporada), que
+  `premios-lugares.ts` (ahora hasta 1997) pone primero; todas con 4 lugares
+  salvo el WNG de 1997 (3). Informe: `premios/lugares-1931-1997-2026-12-19.md`.
+- All-Stars 1990-1997: ya los daba `estrellas.ts` (todas las temporadas con
+  premios a mano): 36 por año, ningún premiado afuera, dos equipos por
+  capitanes. Controlado en el archivo armado.
+- Salón de la Fama descongelado solo por este mensaje: 131 lugares (115 ×
+  67/59 temporadas), 134 miembros (25 entraron, 8 salieron contra los 117 de
+  la v3.6.10; después de los equipos ideales nuevos, entró Ortega y salió
+  Musimessi); `salon-de-la-fama.py` da 0 cambios. Otra vez en pausa.
+- Fichas: `fichas-premiados.py --individuales` (todos los premios
+  individuales, sin equipos ideales): 461 premiados, a 76 les falta algo
+  (dorsal 70, foto 69): `premios/fichas-individuales-2026-12-19.md`. Los seis
+  de siempre: 24 (`premios/fichas-premiados-2026-12-19.md`).
+- Borrador v.3.8.0.6: armado bien; validación 0 errores; auditoría 61
+  controles, las mismas 5 alertas; 1931-1989 sin cambios en el control de
+  reglas. Páginas actualizadas en los mismos links.
+
 **19/12/2026 (4): lista de premios de 1997 del usuario y premios de puesto 1990-1996 con los puestos corregidos (borrador v.3.8.0.5, sin versión nueva).**
 - Lista 41 (`premios/listas/2026-12-19-41-premios-1997.txt`), tal cual, con
   `premios-lista.ts` (19 premios). Aviso: Faciutto (RAC), Monserrat (SLO) y
