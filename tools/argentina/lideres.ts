@@ -52,10 +52,10 @@ const valorEn = (v: any, s: number) => {
 };
 
 const DESDE = 1931;
-// (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; sin 1991-92,
-// que no está: en 1992 solo hay temporadas sueltas que dio el usuario)
+// (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; 1991-92 desde
+// el 19/12/2026, de las fichas de partido de la revista: hasta entonces, sin 1992)
 const HASTA = 1997;
-const SIN = new Set([1992]);
+const SIN = new Set<number>();
 const MINIMO = 58 / 82;
 const TITULOS = [
 	{ stat: "trb", nombre: "League Rebounding Leader", texto: "rebotes" },

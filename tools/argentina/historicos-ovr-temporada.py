@@ -643,7 +643,9 @@ if opcion("--anuarios") and opcion("--formaciones"):
     L.append("")
 
 # 1990-1997 (desde la v3.8.0): los anuarios de El Gráfico de 1989-90 a 1996-97
-# (sin 1991-92; --1990, con --anuarios y --formaciones). El mismo cálculo que
+# (1991-92 desde el 19/12/2026, de las fichas de partido de la revista, con
+# titulares y puntajes reales: anuario_eg.py; --1990, con --anuarios y
+# --formaciones). El mismo cálculo que
 # los de 1967-1989: cada temporada contra los de su línea ese año (15 partidos
 # o más), a la escala de hoy, sin la edad (todos con 27). Lo que cambia:
 # - titularidades estimadas (el anuario no las da; anuario_eg.py);
@@ -844,7 +846,7 @@ if opcion("--1990"):
             d["base"] = m26 + d["z"] * s26
             d["lugar"] = sum(1 for x in reg_z if x > d["z"]) + 1 if pj >= REGULAR else None
             d["de"] = len(reg_z)
-    L.append("## 1990-1997: los anuarios de El Gráfico (sin 1991-92)")
+    L.append("## 1990-1997: los anuarios de El Gráfico (1991-92, de las fichas de partido)")
     L.append("")
     L.append(f"Temporadas: {len(det90)}; puesto de la carrera: " + ", ".join(f"{k} {v}" for k, v in Counter(x['como'] for x in pos90.values()).items()) + ".")
     L.append("")

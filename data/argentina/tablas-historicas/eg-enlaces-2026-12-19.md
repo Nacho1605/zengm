@@ -1,0 +1,191 @@
+# Anuarios de El Gráfico 1989-90 a 1996-97: quién es quién
+
+Lo arma `tools/argentina/anuarios-eg-enlaces.py` (v3.8.0). De 1837 jugadores de la planilla (con las grafías juntadas):
+
+- 534 siguen la carrera de un histórico que ya estaba;
+- 1288 son nuevos (tanda 6) y 5 figuran sin ningún partido (afuera);
+- 10 son retirados en pausa y quedan afuera: Julio Cruz, Rubén Da Silva, Leandro Desábato, Hugo Ibarra, Martín Palermo, Juan Román Riquelme, Marcelo Salas, Walter Samuel, Rolando Schiavi, Juan Sebastián Verón.
+
+## Grafías juntadas y avisos de la planilla
+
+- mismo jugador escrito de 2 formas: NETTO, Carlos Javier / NETTO, Javier Carlos → NETTO, Carlos Javier
+- mismo jugador escrito de 2 formas: GRACIANI, Alfredo Oscar / GRACIANI, Oscar Alfredo → GRACIANI, Alfredo Oscar
+- mismo jugador escrito de 2 formas: CARRIZO, Fabián Gustavo / CARRIZO, Gustavo Fabián → CARRIZO, Fabián Gustavo
+- mismo jugador escrito de 2 formas: ITABEL, Fabián Leonardo / ITABEL, Leonardo Fabián → ITABEL, Leonardo Fabián
+- mismo jugador escrito de 2 formas: OJEDA, Sandro / OJEDA, Sandro Fabricio → OJEDA, Sandro Fabricio
+- mismo jugador escrito de 2 formas: DI CARLO, Fernando Clemente / DI CARLO, Fernando Daniel → DI CARLO, Fernando Clemente
+- mismo jugador escrito de 2 formas: BIAZOTTI, Fabián Héctor / BIAZOTTI, Humberto Fabián → BIAZOTTI, Humberto Fabián
+- mismo jugador escrito de 2 formas: NOCE, Enzo Leonardo / NOCE, Leonardo Enzo → NOCE, Enzo Leonardo
+- mismo jugador escrito de 2 formas: MANNARINO, Rolando F. / MANNARINO, Rolando Francisco → MANNARINO, Rolando Francisco
+- mismo jugador escrito de 2 formas: BARRERA, Marcelo / BARRERA, Marcelo Adrián → BARRERA, Marcelo Adrián
+- mismo jugador escrito de 2 formas: LEEB, Carlos / LEEB, Carlos Fabián → LEEB, Carlos Fabián
+- mismo jugador escrito de 2 formas: MORALES SANTOS, Carlos Leonardo / MORALES, Carlos Leonardo → MORALES SANTOS, Carlos Leonardo
+- mismo jugador escrito de 2 formas: CORONEL, Gustavo José / CORONEL, José Gustavo → CORONEL, Gustavo José
+- mismo jugador escrito de 2 formas: DOMENE, Darío Christian / DOMENE, Darío Cristian → DOMENE, Darío Cristian
+- mismo jugador escrito de 2 formas: CIANCAGLINI, Jorge Luis / CIANCANGLINI, Jorge Luis → CIANCAGLINI, Jorge Luis
+- mismo jugador escrito de 2 formas: CASCINI, Alfredo Raúl / CASCINI, Raúl Alfredo → CASCINI, Alfredo Raúl
+- mismo jugador escrito de 2 formas: BENITEZ, Arsenio Ramón / BENITEZ, Ramón Arsenio → BENITEZ, Arsenio Ramón
+- mismo jugador escrito de 2 formas: DECOUD, Darío Norberto / DECOUD, Norberto Darío → DECOUD, Darío Norberto
+- mismo jugador escrito de 2 formas: ZACCANTI, Cosme Julián / ZACCANTI, Cosme Julián Ubaldo → ZACCANTI, Cosme Julián Ubaldo
+- mismo jugador escrito de 2 formas: CORTI, Enrique Ernesto / CORTI, Ernesto Enrique → CORTI, Enrique Ernesto
+- mismo jugador escrito de 2 formas: VATTIMOS, Antonio Humberto / VATTIMOS, Humberto Antonio → VATTIMOS, Antonio Humberto
+- mismo jugador escrito de 2 formas: REINOSO, Gerardo Daniel / REINOSO, Gerardo Manuel → REINOSO, Gerardo Manuel
+- mismo jugador escrito de 2 formas: ZEOLI, Adolfo Javier / ZEOLI, Javier → ZEOLI, Adolfo Javier
+- mismo jugador escrito de 2 formas: KANAPKIS, Fernando / KANAPKIS, Fernando Alberto → KANAPKIS, Fernando Alberto
+- mismo jugador escrito de 2 formas: LUGO, Roberto / LUGO, Roberto Orlando → LUGO, Roberto Orlando
+- mismo jugador escrito de 2 formas: MACIEL, Gustavo Fabián / MACIEL, Gustavo Javier → MACIEL, Gustavo Javier
+- mismo jugador escrito de 2 formas: DE FELIPE, Walter Fabián / DE FELIPPE, Walter Fabián → DE FELIPPE, Walter Fabián
+- mismo jugador escrito de 2 formas: IRUSTA, Gustavo Orlando / IRUSTA, Gustavo Rolando → IRUSTA, Gustavo Rolando
+- mismo jugador escrito de 2 formas: ARZENO, Claudio / ARZENO, Claudio David → ARZENO, Claudio David
+- mismo jugador escrito de 2 formas: MEIJIDE, Gerardo / MEIJIDE, Gerardo Gabriel → MEIJIDE, Gerardo Gabriel
+- mismo jugador escrito de 2 formas: VILALLONGA, Diego Martín / VILALLONGA, Martín Raúl → VILALLONGA, Diego Martín
+- mismo jugador escrito de 2 formas: DESIO, Hermes / DESIO, Hermes Aldo → DESIO, Hermes Aldo
+- mismo jugador escrito de 2 formas: ERRERA, Luis Alcides / HERRERA, Alcides Luis → HERRERA, Alcides Luis
+- mismo jugador escrito de 2 formas: CACERES, Germán Marcelo / CACERES, Marcelo Germán → CACERES, Germán Marcelo
+- mismo jugador escrito de 2 formas: LEMMA, Walter / LEMMA, Walter Oscar → LEMMA, Walter Oscar
+- mismo jugador escrito de 2 formas: LAVEZZI, Fernando Daniel / LAVEZZI, Fernando David → LAVEZZI, Fernando Daniel
+- mismo jugador escrito de 4 formas: CLAUT, Arnaldo Javier / CLAUT, Javier Ornaldo / CLAUT, Orlando Javier / CLAUT, Ornaldo Javier → CLAUT, Ornaldo Javier
+- mismo jugador escrito de 2 formas: GALLLONI, Hugo Aníbal / GALLONI, Hugo Aníbal → GALLONI, Hugo Aníbal
+- mismo jugador escrito de 2 formas: DOMINGUEZ, Eduardo Esteban / DOMINGUEZ, Esteban Eduardo → DOMINGUEZ, Eduardo Esteban
+- mismo jugador escrito de 2 formas: FERNANDEZ, Fernando / FERNANDEZ, Fernando Fabián → FERNANDEZ, Fernando Fabián
+- mismo jugador escrito de 2 formas: BASSEDAS, Christian Gustavo / BASSEDAS, Cristian Gustavo → BASSEDAS, Christian Gustavo
+- mismo jugador escrito de 2 formas: DOLLBERG, Christian Juan / DOLLBERG, Cristian Juan → DOLLBERG, Christian Juan
+- mismo jugador escrito de 2 formas: PRIMO, Daniel Guillermo Enrique / PRIMO, Guillermo Daniel Enrique → PRIMO, Daniel Guillermo Enrique
+- mismo jugador escrito de 2 formas: MAYDANA, Daniel Alejandro / MAYDANA, Marcelo Alejandro → MAYDANA, Marcelo Alejandro
+- mismo jugador escrito de 2 formas: SOCA, Carlos Fabier / SOCA, Favier Carlos → SOCA, Carlos Fabier
+- mismo jugador escrito de 2 formas: BINETTI, Cristian / BINETTI, Cristian Ariel → BINETTI, Cristian Ariel
+- mismo jugador escrito de 2 formas: PAREDES, Aldo Gustavo / PAREDES, Gustavo Aldo → PAREDES, Aldo Gustavo
+- mismo jugador escrito de 2 formas: CORDOBA, Fernando Gastón / CORDOBA, Gastón Fernando → CORDOBA, Gastón Fernando
+- mismo jugador escrito de 2 formas: LAGORIO, Carlos Federico / LAGORIO, Federico Carlos → LAGORIO, Carlos Federico
+- mismo jugador escrito de 2 formas: DIAZ, Christian Fabián / DIAZ, Cristian Fabián → DIAZ, Christian Fabián
+- 1991 Boca Juniors NAVARRO MONTOYA, Carlos Fernando: 40 partidos y la tabla del club da 38: se restan 2
+- 1991 Newell's Old Boys SCOPONI, Norberto Hugo: 40 partidos y la tabla del club da 38: se restan 2
+- 1991 Newell's Old Boys BERIZZO, Eduardo: 39 partidos y la tabla del club da 38: se restan 1
+- 1991 Newell's Old Boys LLOP, Juan Manuel: 40 partidos y la tabla del club da 38: se restan 2
+- GRACIANI, Alfredo Oscar: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- CARRIZO, Fabián Gustavo: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- ITABEL, Leonardo Fabián: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- OJEDA, Sandro Fabricio: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- BIAZOTTI, Humberto Fabián: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- DOPAZO, Sergio Daniel: nacimiento 1968 y debut 1968: no cuadra; se estima el nacimiento con el debut
+- MANNARINO, Rolando Francisco: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- LEEB, Carlos Fabián: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- MORALES SANTOS, Carlos Leonardo: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- BENITEZ, Arsenio Ramón: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- DECOUD, Darío Norberto: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- ZACCANTI, Cosme Julián Ubaldo: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- CORTI, Enrique Ernesto: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- VATTIMOS, Antonio Humberto: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- REINOSO, Gerardo Manuel: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- IRUSTA, Gustavo Rolando: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- GALLONI, Hugo Aníbal: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- DOMINGUEZ, Eduardo Esteban: la planilla lo marca de las dos formas en 1967-1989; queda 'Sí'
+- RAMOS, Victor Rogelio: nacimiento 1968 y debut 1977: no cuadra; se estima el nacimiento con el debut
+- RETAMOZO, Pablo Andrés: nacimiento 1977 y debut 1977: no cuadra; se estima el nacimiento con el debut
+- SANTA CRUZ, Fabián Hernán: nacimiento 1980 y debut 1977: no cuadra; se estima el nacimiento con el debut
+
+## El mismo jugador con otra grafía en 1967-1989 (nombres de pila en otro orden o incompletos)
+
+- ASTEGIANO, Marcelo Fabián → **ASTEGGIANO, Marcelo Fabián** (1987-1989 RAC; El Gráfico: nacido en 1965, debut 1986 en Racing)
+- BAUZA, Edgardo Norberto → **BAUZA, Edgardo** (1977-1989 IND/ROS; El Gráfico: nacido en 1958, debut 1978 en Rosario Central)
+- CASAJOUS, Hugo Omar → **CAZAJOUS, Hugo Omar** (1988-1988 CDE; El Gráfico: nacido en 1968, debut 1988 en Español)
+- DELGADO, Rogelio Wilfrido → **DELGADO, Rogelio Wilfredo** (1988-1989 IND; El Gráfico: nacido en 1959, debut 1987 en Independiente)
+- DENIS, Alberto Oscar → **DENIS, Oscar Alberto** (1987-1987 VEL; El Gráfico: nacido en 1969, debut 1986 en Vélez)
+- ESPINDOLA, Silvano F. → **ESPINDOLA, Silvano Francisco** (1979-1989 ARG/ARM/SLO/UNI; El Gráfico: nacido en 1962, debut 1979 en Argentinos)
+- KRAUSEMAN, Roberto → **KRAUSEMANN, Roberto** (1981-1982 INS; El Gráfico: nacido en 1957, debut 1979 en Instituto)
+- KUYUMCHOGLU, Fernando → **KUYUMCHOGLU, Fernando Juan** (1988-1988 RIV; El Gráfico: nacido en 1969, debut 1988 en River)
+- LANARI, Alejandro → **LANARI, Alejandro Fabio** (1987-1989 ROS; El Gráfico: nacido en 1964, debut 1986 en Rosario Central)
+- LOPEZ BAEZ, Javier → **LOPEZ BAEZ, Javier Edgardo** (1988-1989 TAL; El Gráfico: nacido en 1962, debut 1987 en Talleres)
+- MACIEL, Gustavo Javier → **MACIEL, Gustavo Javier Fabián** (1987-1987 ITA; El Gráfico: nacido en 1966, debut 1986 en Italiano)
+- REDONDO, Carlos Fernando → **REDONDO, Fernando Carlos** (1986-1989 ARG; El Gráfico: nacido en 1969, debut 1985 en Arg. Jrs.)
+- RIGGIO, Víctor Alfredo → **RIGGIO, Alfredo Victor** (1977-1985 CNO/GJU/INS/JUV; El Gráfico: nacido en 1959, debut 1980 en Central Norte)
+- RODRIGUEZ, Osvaldo G. → **RODRIGUEZ, Osvaldo Gregorio** (1986-1989 ARG; El Gráfico: nacido en 1967, debut 1988 en Arg. Jrs.)
+- SALABERRY, Pedro Ignacio → **SALLABERRY, Pedro Ignacio** (1987-1988 RIV; El Gráfico: nacido en 1969, debut 1986 en River)
+- SANTORO, Claudio Vicente → **SANTORO, Claudio Vicente Luján** (1988-1989 ROS; El Gráfico: nacido en 1966, debut 1987 en Rosario Central)
+- SOSA, Daniel Osvaldo → **SOSA, Osvaldo Daniel** (1983-1989 CAR/GEM; El Gráfico: nacido en 1963, debut 1988 en Racing (Cba.))
+- VILLEGAS, Mario Raúl → **VILLEGA, Mario Raúl** (1987-1989 TAL; El Gráfico: nacido en 1968, debut 1989 en Talleres)
+
+## Casos para mirar (homónimos, huecos largos o enlace por el club)
+
+- **ABRIGO, Miguel Angel** (El Gráfico: nacido en 1974, debut 1995 en Newell's; ['NOB'] desde 1996): otro jugador. En las tandas: 1980-1980 NOB
+- **ALEGRE, Omar Alberto** (El Gráfico: nacido en 1962, debut 1981 en River; ['GYT'] desde 1994): el de las tandas 1981-1984 ERC/PLA/RIV
+- **ALMIRON, Sergio Omar** (El Gráfico: nacido en 1957, debut 1991 en None; ['EST'] desde 1992): el de las tandas 1977-1989 NOB; El Gráfico da el debut en 1991
+- **ALVAREZ, Adrián Fabio** (El Gráfico: nacido en 1968, debut 1987 en Italiano; ['GIM'] desde 1993): el de las tandas 1987-1987 ITA
+- **ALVAREZ, Daniel Osvaldo** (El Gráfico: nacido en None, debut 1991 en None; ['FCO'] desde 1992): el de las tandas 1981-1983 ERC/INS; El Gráfico da el debut en 1991
+- **AREDES, Raúl Heriberto** (El Gráfico: nacido en 1964, debut 1984 en Atlético Tucumán; ['EST', 'UNI'] desde 1990): el de las tandas 1984-1984 ATU
+- **ARGÜELLO, Juan Carlos** (El Gráfico: nacido en 1957, debut 1984 en Unión Pinedo (Chaco); ['CFE'] desde 1990): el de las tandas 1984-1985 ARF/UGP
+- **BALBIS, Jorge Raúl** (El Gráfico: nacido en 1961, debut 1983 en R. Central; ['RIV', 'ROS'] desde 1993): el de las tandas 1983-1988 PLA/ROS
+- **BARBAS, Juan Alberto** (El Gráfico: nacido en 1959, debut 1977 en Racing; ['HUR'] desde 1994): el de las tandas 1977-1981 RAC
+- **BASIGALUP, Eduardo Esteban** (El Gráfico: nacido en 1956, debut 1979 en Kimberley (Mar del Plata); ['HUR'] desde 1991): el de las tandas 1979-1986 FCO/KIM
+- **BENITEZ, Miguel Angel** (El Gráfico: nacido en 1974, debut 1995 en Mandiyú; ['MAN'] desde 1995): otro jugador. En las tandas: 1973-1973 ALL
+- **BONETTO, Marcelo Hugo** (El Gráfico: nacido en 1965, debut 1983 en Racing (Córdoba); ['BEL', 'TAL'] desde 1991): el de las tandas 1983-1983 CAR
+- **BURRUCHAGA, Jorge Luis** (El Gráfico: nacido en 1962, debut 1982 en Independiente; ['IND'] desde 1995): el de las tandas 1982-1985 IND
+- **CAMPAGNA, Darío José** (El Gráfico: nacido en 1962, debut 1982 en R. Central; ['TAL'] desde 1991): el de las tandas 1982-1984 ROS
+- **CANIGGIA, Claudio Paul** (El Gráfico: nacido en 1967, debut 1985 en River; ['BOC'] desde 1996): el de las tandas 1986-1988 RIV
+- **CARRERA, Marcelo Ariel** (El Gráfico: nacido en 1963, debut 1991 en None; ['TAL'] desde 1992): el de las tandas 1983-1986 IND; El Gráfico da el debut en 1991
+- **CATALDO, Juan Carlos** (El Gráfico: nacido en 1968, debut 1990 en Ferro; ['FCO'] desde 1991): el de las tandas 1988-1988 RIV; El Gráfico da el debut en 1990
+- **CELIZ, Sergio José** (El Gráfico: nacido en 1961, debut 1981 en R. Central; ['PLA', 'SLO'] desde 1991): el de las tandas 1981-1984 ROS
+- **CESAR, Raúl Andrés** (El Gráfico: nacido en 1965, debut 1983 en Platense; ['BOC'] desde 1990): el de las tandas 1983-1984 PLA/UGP/VEL
+- **CLAUSEN, Néstor Rolando** (El Gráfico: nacido en 1962, debut 1980 en Independiente; ['IND', 'RAC'] desde 1995): el de las tandas 1980-1989 IND
+- **COMAS, Juan Ramón** (El Gráfico: nacido en 1962, debut 1982 en Unión; ['ARG'] desde 1995): el de las tandas 1982-1989 CAR/UNI
+- **DEPIETRI, Roberto Andrés** (El Gráfico: nacido en 1965, debut 1984 en Olimpo; ['GIM', 'TAL', 'UNI'] desde 1990): el de las tandas 1984-1984 OLI
+- **DI LORENZO, Daniel Osvaldo** (El Gráfico: nacido en 1966, debut 1991 en None; ['FCO'] desde 1992): el de las tandas 1986-1986 SLO; El Gráfico da el debut en 1991
+- **DIAZ, Jorge Manuel** (El Gráfico: nacido en 1968, debut 1991 en None; ['RAC'] desde 1992): el de las tandas 1988-1989 ROS; El Gráfico da el debut en 1991
+- **DIAZ, Ramón Angel** (El Gráfico: nacido en 1959, debut 1978 en River; ['RIV'] desde 1992): el de las tandas 1978-1981 RIV
+- **ESQUIVEL, Mauricio** (El Gráfico: nacido en 1960, debut 1989 en For Ever; ['CFE'] desde 1990): el de las tandas 1980-1984 CFE/UGP; El Gráfico da el debut en 1989
+- **FALCIONI, Julio César** (El Gráfico: nacido en 1956, debut 1976 en Vélez; ['GIM', 'VEL'] desde 1991): el de las tandas 1976-1980 VEL
+- **FIORI, Walter Omar** (El Gráfico: nacido en 1961, debut 1980 en Tigre; ['INS'] desde 1990): el de las tandas 1980-1980 TIG
+- **FORTUNATO, Carlos Alberto** (El Gráfico: nacido en 1961, debut 1981 en Platense; ['TAL'] desde 1995): el de las tandas 1981-1989 PLA
+- **FRANCESCOLI, Enzo** (El Gráfico: nacido en 1961, debut 1983 en River; ['RIV'] desde 1995): el de las tandas 1983-1986 RIV
+- **GALVAN, Carlos Alberto** (El Gráfico: nacido en 1973, debut 1992 en Racing; ['RAC'] desde 1993): otro jugador. En las tandas: 1976-1976 QUI
+- **GARCIA, Carlos Alberto** (El Gráfico: nacido en 1965, debut 1987 en Gimnasia; ['GIM'] desde 1990): el de las tandas 1988-1989 GIM (homónimo 1); los otros: 1973-1981 AHZ/CNO/GJU/GYT
+- **GARCIA, Horacio** (El Gráfico: nacido en 1968, debut 1991 en None; ['TAL'] desde 1992): el de las tandas 1988-1988 BAN; El Gráfico da el debut en 1991
+- **GARCIA, Jorge Alberto** (El Gráfico: nacido en 1973, debut 1992 en San Martín; ['SMT'] desde 1993): otro jugador. En las tandas: 1975-1988 RIV/ROS/SLO/UNI
+- **GASPARINI, Roberto Daniel** (El Gráfico: nacido en 1958, debut 1978 en Racing Cba.; ['TAL'] desde 1995): el de las tandas 1978-1988 CAR/ROS
+- **GONZALEZ, Sergio Nelson** (El Gráfico: nacido en 1962, debut 1982 en Instituto; ['BAN'] desde 1995): el de las tandas 1982-1989 ARG/INS
+- **HERRERO, Héctor Manuel** (El Gráfico: nacido en 1962, debut 1984 en Newell's; ['HUR'] desde 1991): el de las tandas 1985-1986 HUR/NOB
+- **IBAÑEZ, Juan Carlos** (El Gráfico: nacido en 1969, debut 1991 en Independiente; ['IND'] desde 1991): otro jugador. En las tandas: 1966-1975 CCO/GEM/INR/NOB
+- **ISCHIA, Carlos Luis** (El Gráfico: nacido en 1956, debut 1976 en Chacarita; ['VEL'] desde 1990): el de las tandas 1975-1983 CHA/VEL
+- **LEYVA, José Luis** (El Gráfico: nacido en 1962, debut 1991 en None; ['BEL'] desde 1992): el de las tandas 1981-1985 BEL/SLO; El Gráfico da el debut en 1991
+- **LOPEZ, Juan Carlos** (El Gráfico: nacido en 1965, debut 1990 en Lanús; ['LAN'] desde 1991): otro jugador. En las tandas: 1969-1977 COL/GJU/HUR
+- **MACIEL, Sergio Silvano** (El Gráfico: nacido en 1965, debut 1987 en Armenio; ['EST', 'SLO'] desde 1996): el de las tandas 1988-1989 ARM
+- **MAMBRIN, Omar Ubaldo** (El Gráfico: nacido en 1962, debut 1990 en Mandiyú; ['MAN'] desde 1991): el de las tandas 1982-1982 GAF; El Gráfico da el debut en 1990
+- **MARADONA, Diego Armando** (El Gráfico: nacido en 1960, debut 1976 en Argentinos; ['BOC', 'NOB'] desde 1994): el de las tandas 1976-1981 ARG/BOC
+- **MARCICO, Alberto José** (El Gráfico: nacido en 1960, debut 1980 en Ferro; ['BOC', 'GIM'] desde 1992): el de las tandas 1980-1985 FCO
+- **MARTELLOTTO, Germán Ricardo** (El Gráfico: nacido en 1962, debut 1984 en R. Central; ['CDE'] desde 1997): el de las tandas 1984-1989 BEL/CDE/ROS
+- **MIR, Claudio Andrés** (El Gráfico: nacido en 1966, debut 1991 en None; ['QUI', 'UNI'] desde 1992): el de las tandas 1986-1986 UNI; El Gráfico da el debut en 1991
+- **MOLINA, Roberto Antonio** (El Gráfico: nacido en 1971, debut 1990 en Ferro; ['FCO', 'IND', 'ROS'] desde 1991): otro jugador. En las tandas: 1967-1967 SMM
+- **MONER, Fernando Daniel** (El Gráfico: nacido en 1967, debut 1987 en San Lorenzo; ['PLA'] desde 1997): el de las tandas 1988-1988 SLO
+- **NAVEDA, Alberto Dante** (El Gráfico: nacido en 1971, debut 1994 en Boca; ['BOC'] desde 1994): otro jugador. En las tandas: 1965-1970 NOB/SMJ
+- **NICOSIA, Guillermo Fabián** (El Gráfico: nacido en 1964, debut 1984 en River; ['VEL'] desde 1990): el de las tandas 1983-1984 RIV
+- **NUÑEZ, Daniel Omar** (El Gráfico: nacido en 1967, debut 1991 en None; ['RAC'] desde 1992): el de las tandas 1987-1987 UNI; El Gráfico da el debut en 1991
+- **OLALLA, Pedro Manuel** (El Gráfico: nacido en 1967, debut 1991 en None; ['BEL'] desde 1992): el de las tandas 1987-1987 CDE; El Gráfico da el debut en 1991
+- **ORTIZ, Italo Enrique** (El Gráfico: nacido en 1967, debut 1991 en None; ['UNI'] desde 1992): el de las tandas 1987-1989 ARM/RAC; El Gráfico da el debut en 1991
+- **OSORIO, Oscar Alfredo** (El Gráfico: nacido en 1967, debut 1988 en R. Central; ['TAL'] desde 1995): el de las tandas 1988-1989 ROS
+- **PASCULLI, Pedro Pablo** (El Gráfico: nacido en 1960, debut 1978 en Colón; ['NOB'] desde 1993): el de las tandas 1978-1985 ARG/COL
+- **PERCUDANI, José Alberto** (El Gráfico: nacido en 1965, debut 1982 en Independiente; ['EST'] desde 1993): el de las tandas 1982-1988 IND
+- **PEREZ, Juan Carlos** (El Gráfico: nacido en 1975, debut 1994 en Racing; ['RAC'] desde 1994): otro jugador. En las tandas: 1953-1953 LAN
+- **PRONO, Carlos Enrique** (El Gráfico: nacido en 1963, debut 1985 en Chacarita; ['TAL'] desde 1991): el de las tandas 1985-1986 CHA
+- **RAMALLO, Roberto Fabián** (El Gráfico: nacido en 1966, debut 1991 en None; ['ARG'] desde 1992): el de las tandas 1986-1986 HUR; El Gráfico da el debut en 1991
+- **RAMOS, Luis Alberto** (El Gráfico: nacido en 1965, debut 1988 en Mandiyú; ['ARG', 'MAN', 'PLA'] desde 1990): el de las tandas 1989-1989 MAN (homónimo 2); los otros: 1975-1977 ATL
+- **RODRIGUEZ, José Luis** (El Gráfico: nacido en 1963, debut 1985 en Español; ['CDE', 'RAC', 'ROS'] desde 1991): el de las tandas 1985-1989 CDE (homónimo 1); los otros: 1983-1983 ASR; 1931-1931 ARG
+- **ROLDAN, Juan Carlos** (El Gráfico: nacido en 1963, debut 1988 en Newell's; ['NOB'] desde 1991): el de las tandas 1989-1989 NOB (homónimo 2); los otros: 1971-1971 CCO
+- **ROLDAN, Raúl Alfredo** (El Gráfico: nacido en 1966, debut 1985 en San Martín; ['SMT'] desde 1993): el de las tandas 1985-1985 SMT
+- **ROSAS, Carlos Ramón** (El Gráfico: nacido en 1965, debut 1983 en Instituto; ['GJU'] desde 1995): el de las tandas 1983-1986 INS
+- **RUFINI, Marcelo Fabián** (El Gráfico: nacido en 1969, debut 1991 en None; ['PLA', 'QUI'] desde 1992): el de las tandas 1989-1989 VEL; El Gráfico da el debut en 1991
+- **SANCHEZ, Enrique Omar** (El Gráfico: nacido en 1961, debut 1991 en None; ['ARG'] desde 1992): el de las tandas 1981-1987 IND/INS; El Gráfico da el debut en 1991
+- **SAUCEDO, Sergio Antonio** (El Gráfico: nacido en 1959, debut 1989 en For Ever; ['CFE'] desde 1990): otro jugador. En las tandas: 1980-1980 QUI
+- **SCATOLARO, Luis Américo** (El Gráfico: nacido en 1963, debut 1984 en Belgrano (Córdoba); ['CFE'] desde 1990): el de las tandas 1984-1984 BEL
+- **TAVERNA, Jorge Alberto** (El Gráfico: nacido en 1963, debut 1983 en Rosario Central; ['TAL'] desde 1991): el de las tandas 1982-1984 ROS
+- **TOGNARELLI, Gustavo Daniel** (El Gráfico: nacido en 1960, debut 1983 en Newell's; ['UNI'] desde 1990): el de las tandas 1983-1983 NOB
+- **TOLEDO, Norberto Hugo** (El Gráfico: nacido en 1960, debut 1989 en For Ever; ['CFE'] desde 1990): el de las tandas 1978-1986 GIM; El Gráfico da el debut en 1989
+- **TROBBIANI, Marcelo Antonio** (El Gráfico: nacido en 1953, debut 1991 en None; ['TAL'] desde 1992): el de las tandas 1973-1988 BOC/EST; El Gráfico da el debut en 1991
+- **TROGLIO, Pedro Antonio** (El Gráfico: nacido en 1965, debut 1983 en River; ['GIM'] desde 1997): el de las tandas 1983-1988 RIV
+- **VALDEZ, Raúl Ricardo** (El Gráfico: nacido en 1968, debut 1989 en For Ever; ['CFE'] desde 1990): otro jugador. En las tandas: 1983-1983 CFE
+- **VARGAS, Miguel Angel** (El Gráfico: nacido en 1973, debut 1993 en Ferro; ['FCO'] desde 1994): otro jugador. En las tandas: 1965-1974 CFE/DOR/FCO/NOB
+- **VASQUEZ, Carlos Eduardo** (El Gráfico: nacido en 1967, debut 1991 en None; ['VEL'] desde 1992): el de las tandas 1987-1989 RAC; El Gráfico da el debut en 1991
+- **VAZQUEZ, Jorge Alberto** (El Gráfico: nacido en 1956, debut 1975 en Atlanta; ['VEL'] desde 1991): el de las tandas 1976-1986 ATL/BOC/CDE/HUR/KIM/LOM
+- **VERON, Juan Carlos** (El Gráfico: nacido en 1956, debut 1975 en Temperley; ['MAN'] desde 1990): el de las tandas 1974-1977 ATL/TEM
+- **VILLAGRA, Julio César** (El Gráfico: nacido en 1964, debut 1991 en None; ['BEL'] desde 1992): el de las tandas 1984-1985 BEL/ERC; El Gráfico da el debut en 1991
+- **WENSEL, Raúl Edmundo** (El Gráfico: nacido en 1962, debut 1987 en Armenio; ['BAN'] desde 1994): el de las tandas 1988-1989 ARM
+- **ZACARIAS, Claudio Hugo** (El Gráfico: nacido en 1966, debut 1991 en None; ['SLO'] desde 1992): el de las tandas 1986-1989 BOC/SLO; El Gráfico da el debut en 1991

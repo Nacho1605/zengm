@@ -1,5 +1,6 @@
-# Anuarios de El Gráfico 1989-90 a 1996-97 (sin 1991-92; planilla del usuario
-# del 18/12/2026: tablas-historicas/fuente/anuarios_el_grafico_1989_1997.xlsx).
+# Anuarios de El Gráfico 1989-90 a 1996-97 (planilla del usuario del
+# 18/12/2026; 1991-92, desde el 19/12, de las fichas de partido de la revista:
+# eg-1992-filas.py; tablas-historicas/fuente/anuarios_el_grafico_1989_1997.xlsx).
 # Lo usan historicos-ovr-temporada.py, historicos-tanda.py y
 # anuarios-eg-enlaces.py (--1990). Solo lee.
 #
@@ -102,14 +103,16 @@ def _parte_titular():
     return {k: tit / pj for k, (pj, tit) in acc.items()}
 
 
-def leer(planilla, nombres_1967_1989=()):
+def leer(planilla, nombres_1967_1989=(), con_1992=True):
     """Las fichas de la planilla: (filas, personas, avisos).
 
     filas: una por jugador, temporada y club: dict con temporada (int), club
     (como en clubes-anuarios.json), jugador (nombre unificado), linea (ARQ,
     DEF, MED, ATA), pj, titular, entro, goles.
     personas: por nombre unificado, lo que da la ficha (nacimiento, lugar,
-    debut, procedencia, "figura" en 1967-1989) y sus formas."""
+    debut, procedencia, "figura" en 1967-1989) y sus formas.
+    con_1992: suma las filas de 1991-92 (historicos/eg-1992-filas.json, de las
+    fichas de partido de la revista; eg-1992-filas.py), si están."""
     wb = openpyxl.load_workbook(planilla, read_only=True, data_only=True)
     F = [r for r in wb["Fichas"].iter_rows(min_row=2, values_only=True) if r and r[0]]
     avisos = []
@@ -227,6 +230,36 @@ def leer(planilla, nombres_1967_1989=()):
             p["procedencia"].append((s, r[14]))
         p["figura"].add(r[33])
         p["filas"].append(f)
+    # 1991-92 (desde el 19/12/2026): las fichas de partido de la revista, una
+    # fila por jugador y club (eg-1992-filas.py); titular y entró, reales
+    f92 = DATOS / "historicos/eg-1992-filas.json"
+    if con_1992 and f92.exists():
+        pj_club[1992] = Counter()
+        t = json.load(open(DATOS / "tablas-historicas/1992.json"))
+        for tor in t.get("torneos", [t]):
+            for x in tor["filas"]:
+                pj_club[1992][x["abbrev"]] += x["general"]["pj"]
+        for x in json.load(open(f92))["filas"]:
+            nombre = canon.get(x["jugador"], x["jugador"])
+            f = {"temporada": 1992, "club": x["club"], "abrev": x["abrev"], "jugador": nombre, "linea": x["linea"], "pj": x["pj"],
+                 "titular": x["titular"], "entro": x["entro"], "goles": x["goles"], "pagina": None}
+            if "prom" in x:
+                f["prom"] = x["prom"]
+                f["calif"] = x["calif"]
+            if f["pj"] > pj_club[1992][x["abrev"]]:
+                raise SystemExit(f"El Gráfico 1991-92: {nombre} ({x['abrev']}) con {f['pj']} partidos, más que su club")
+            filas.append(f)
+            p = personas.setdefault(nombre, {"formas": set(), "nacimientos": Counter(), "lugares": Counter(), "debut": Counter(), "procedencia": [], "figura": set(), "filas": [], "solo1992": True})
+            p["formas"].add(nombre)
+            if x.get("nacimiento") and not p["nacimientos"]:
+                p["nacimientos"][x["nacimiento"]] += 1
+            if x.get("lugar") and not p["lugares"]:
+                p["lugares"][x["lugar"]] += 1
+            if x.get("procedencia"):
+                p["procedencia"].append((1992, x["procedencia"]))
+            if not p["figura"]:
+                p["figura"].add(None)
+            p["filas"].append(f)
     faltan = set(CORRECCIONES) - usadas
     if faltan:
         raise SystemExit(f"El Gráfico: correcciones sin su fila: {sorted(faltan)}")
@@ -242,7 +275,8 @@ def leer(planilla, nombres_1967_1989=()):
         if p["nacimientos"]:
             orden = sorted(p["nacimientos"].items(), key=lambda kv: (-kv[1], not 16 <= deb - kv[0] <= 24, abs(deb - kv[0] - 20)))
             p["nacimiento"] = orden[0][0]
-            if not 14 <= deb - p["nacimiento"] <= 36:
+            # (los que solo están en 1991-92 no tienen debut: el estimado no sirve de control)
+            if not 14 <= deb - p["nacimiento"] <= 36 and not (p.get("solo1992") and not p["debut"]):
                 avisos.append(f"{n}: nacimiento {p['nacimiento']} y debut {deb}: no cuadra; se estima el nacimiento con el debut")
                 p["nacimiento"] = None
         else:

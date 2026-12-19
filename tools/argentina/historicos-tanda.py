@@ -10,7 +10,7 @@
 #
 # --1990 (desde la v3.8.0, 18/12/2026; el usuario: "¡Han aparecido nuevos
 # anuarios!" y "Hacé el armado del nuevo archivo con los nuevos anuarios"): los
-# anuarios de El Gráfico de 1989-90 a 1996-97 (sin 1991-92), con
+# anuarios de El Gráfico de 1989-90 a 1996-97 (1991-92 desde el 19/12/2026), con
 # tools/argentina/anuario_eg.py. A los históricos que siguen en esos años
 # (historicos/eg-enlaces.json, de anuarios-eg-enlaces.py) se les suman sus
 # temporadas, con el OVR de historicos-ovr-temporada.py (contra los de su
@@ -113,9 +113,10 @@ if NUMERO == 6 and not EG:
     raise SystemExit("--tanda 6 va con --1990")
 PRIMERA = 1931  # la primera temporada de la liga
 # Los bordes de las planillas (sin descuento por la carrera, por_carrera): el
-# último año con anuarios y los que quedan pegados al que falta (1991-92)
+# último año con anuarios (hasta el 19/12/2026 también los pegados a 1991-92,
+# que faltaba: FALTA = {1992}; desde entonces está, de las fichas de partido)
 ULTIMO = 1997 if EG else 1989
-FALTA = {1992} if EG else set()
+FALTA = set()
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
 # tabla de goleadores históricos del usuario cuando están; los demás, como los
@@ -1130,8 +1131,8 @@ if NUMERO == 6:
             cuenta[temps[s]["posEG"]] += temps[s]["pj"]
         pos = cuenta.most_common(1)[0][0]
         deb = min(orden)
-        if deb == 1993 and p["debutAnio"] in (1991, 1992):
-            deb = 1992
+        # (hasta el 19/12/2026, con 1991-92 sin cargar: debut 1993 y debut de
+        # la ficha en 1991 o 1992 → 1992)
         pais = anuario_eg.pais(p["lugar"])
         nombre, apellido = nombre_juego(n)
         primera = min(filas_eg, key=lambda f: (f["temporada"], -f["pj"]))
@@ -1183,7 +1184,7 @@ if NUMERO in (3, 5):
           f"del exterior: {sum(1 for e in tanda if e['pais'] != 'Argentina')}")
 
 NOTA_TANDA = {
-    6: " Sexta tanda (desde la v3.8.0, 18/12/2026; el usuario: 'Hacé el armado del nuevo archivo con los nuevos anuarios'): los nuevos de los anuarios de El Gráfico de 1989-90 a 1996-97 (sin 1991-92), en el orden de historicos/eg-enlaces.json; nacimiento y lugar de nacimiento de la ficha ('lugarDeNacimiento'; 'nacimientoEstimado': la ficha no lo da o no cuadra con el debut); 'posEG': el puesto de cada temporada (rankings de El Gráfico o, con 'puestoEstimado', uno por la línea); 'soloElGrafico': sin puestos-por-temporada.json; 'homonimo': el que sigue al de las tandas 1 a 5 con el mismo nombre.",
+    6: " Sexta tanda (desde la v3.8.0, 18/12/2026; el usuario: 'Hacé el armado del nuevo archivo con los nuevos anuarios'): los nuevos de los anuarios de El Gráfico de 1989-90 a 1996-97 (1991-92 desde el 19/12/2026, de las fichas de partido de la revista: historicos/eg-1992-filas.json; sus nuevos, al final), en el orden de historicos/eg-enlaces.json; nacimiento y lugar de nacimiento de la ficha ('lugarDeNacimiento'; 'nacimientoEstimado': la ficha no lo da o no cuadra con el debut); 'posEG': el puesto de cada temporada (rankings de El Gráfico o, con 'puestoEstimado', uno por la línea); 'soloElGrafico': sin puestos-por-temporada.json; 'homonimo': el que sigue al de las tandas 1 a 5 con el mismo nombre.",
     5: " Quinta tanda (07/12/2026, el anuario de 1931 del usuario: 'Este es, oficialmente, el COMIENZO de la historia de la liga: la primera temporada'): los que solo jugaron en 1931 (o en 1931 y, después de un hueco de 10 años, otro con el mismo nombre: 'homonimo', el último), como la tercera tanda; draft 1931.",
     3: " Tercera tanda (04/12/2026, el usuario: 'quiero que carguemos en la v3.5.0 los 9.000+ jugadores'; 'para los históricos NO hay ni piso ni techo'): todos los de las planillas, menos los de las tandas 1 y 2 y las leyendas de la base que siguieron después de 1990. Nombre con las tildes más comunes; 'homonimo': el mismo nombre separado por un hueco de 10 años o más; 'procedencia': de dónde llegó a su primer club (College); 'paisEstimado': por la procedencia; 'puestoEstimado': sin formaciones.",
     4: " Cuarta tanda (07/12/2026, el usuario, con su lista de premios 1967-1989: 'hay jugadores que no están cargados en el archivo (cárgalos)'): las leyendas de la base que siguieron jugando después de 1990, con su carrera de las planillas (hasta 1989), su puesto del archivo ('posAnuarios': el de las planillas, si es otro) y el retiro de la base.",

@@ -59,12 +59,11 @@
 		"PAZ, Rubén Walter|1960": {
 			"nombre": "Rubén Paz",
 			"retiro": 2000,
-			"temporadas": [
-				{ "temporada": 1992, "club": "RAC", "pj": 32, "titular": 30, "goles": 5, "ovr": 65, "nota": "1991/92 (más 4 partidos y 1 gol de copas)" }
-			],
+			"temporadas": [],
 			"reemplazadasPorElGrafico": {
-				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse",
+				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse (1992, desde el 19/12/2026: las fichas de partido de la revista, historicos/eg-1992-filas.json: 31 partidos y 5 goles)",
 				"temporadas": [
+					{ "temporada": 1992, "club": "RAC", "pj": 32, "titular": 30, "goles": 5, "ovr": 65, "nota": "1991/92 (más 4 partidos y 1 gol de copas)" },
 					{ "temporada": 1991, "club": "RAC", "pj": 27, "titular": 25, "goles": 6, "ovr": 66, "nota": "1990/91 (más 6 partidos y 1 gol de copas, que no cuentan); casi lo mismo que su 1988/89 (27 partidos, 7 goles; 67); titularidades estimadas con las de 1988 y 1989" },
 					{ "temporada": 1993, "club": "RAC", "pj": 15, "titular": 12, "goles": 1, "ovr": 61, "nota": "1992/93 (más 6 partidos de copas). El usuario: 'Se retira en 2000 pero no vuelve al fútbol argentino post RAC'" }
 				]

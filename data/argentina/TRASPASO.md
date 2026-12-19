@@ -1209,7 +1209,12 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     446). También: el ×43/34 de los
     partidos está pensado para temporadas de 34; las de dos torneos
     (19 + 19) llegan al tope de 43.
-19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12): falta 1991-92
+19. **El Gráfico 1989-1997** (v3.8.0, bitácora del 18/12). **Desde el
+    19/12, 1991-92 cruzada con las tandas y en el borrador v.3.8.0.2** (falta
+    la versión, con "armá"); los premios de 1990-1997 esperan la elección
+    del usuario sobre `premios/propuesta-1990-1997-2026-12-19.md`; quedan
+    las Estrellas de 1990-1997, los casos de `eg-enlaces-2026-12-19.md`, los
+    nacimientos y el retiro de abajo. Lo de antes, tal cual: falta 1991-92
     (a mano, con las imágenes del usuario: Apertura 1991 y Clausura 1992
     completos desde el 18/12, en `tablas-historicas/fuente/1991-92/`; falta
     cruzarlos con las tandas y armar; los 392 partidos ya están en
@@ -1359,6 +1364,55 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**19/12/2026: 1991-92 cruzada con los históricos, OVR 1990-1997 con 1992 y
+candidatos a los premios de 1990-1997 (borrador v.3.8.0.2, sin versión
+nueva).** El usuario: "Arrancá la cruza con los históricos y aplicá los OVR
+1990-1997 con los puntajes de El Gráfico. Prepará un MD con posibles
+premiados para el período (cinco base para cada premio, más menciones
+honoríficas)."
+- `tools/argentina/eg-1992-filas.py` (nuevo) pasa las 380 fichas de partido
+  (`eg-1992.py --json`) a una fila por jugador y club, como las del anuario:
+  partidos, titulares y cambios reales, goles, minutos, promedio y partidos
+  calificados → `historicos/eg-1992-filas.json` (603 filas) e informe
+  `tablas-historicas/fuente/1991-92/cruza.md`. Quién es cada uno: el
+  histórico que da `eg-1992.py`; si no, el "Nombre por nombre" del plantel
+  del Clausura (nombre y nacimiento); si no, el de El Gráfico o las tandas de
+  ese club en 1990-1993; si no, un nuevo con el nombre de la revista. 24
+  casos a mano (`A_MANO`, con el porqué): grafías (Pesoa/Pezoa, Avalos
+  Acosta, Decout/Decoud, Almirón Oscar/Omar...), el nacimiento mal del
+  plantel (Alegre 1956 → 1966) y cuatro apellidos solos que iban al
+  jugador equivocado (Miranda en GIM es Gerardo William, no Héctor Daniel;
+  Almirón en EST, Sergio Omar; Marcelo Benítez en QUI, Marcelo Alfredo;
+  Mauri en UNI, Sergio Hugo). Control nuevo: los partidos del Apertura que
+  da el plantel del Clausura ("apertura91") contra los nuestros: 15
+  diferencias de un partido y Cardozo (VEL), 5 en el plantel y 18 en las
+  fichas (titular todas las fechas: error probable del plantel); quedan así.
+- `anuario_eg.py`: `leer(..., con_1992=True)` suma esas filas como 1992.
+  Rubén Paz 1992 (temporadas-usuario.json, 32 PJ y OVR 65 del usuario) pasa
+  a "reemplazadasPorElGrafico", como sus 1991 y 1993 en la v3.8.0 (la
+  revista: 31 PJ y 5 goles).
+- Enlaces rehechos (`eg-enlaces-2026-12-19.md`): 534 (18 nuevos: Sergio
+  Omar Almirón, Trobbiani, Enrique Omar Sánchez, Rufini...), 1.288 nuevos
+  (los 1.212 de antes en el mismo orden y 76 al final: ningún pid se
+  corre). Sin 1991-92 en `FALTA`, `SIN_JUGADORES`, `SIN` (avanzadas y
+  líderes) ni en `auditar.ts`.
+- Tandas rehechas (las seis, D.json de la v3.3.4): 585 jugadores con 1992;
+  cambian 1.435 temporadas de 1990-1997 y 414 de antes (suavizado con sus
+  vecinas y la carrera, que ya no tiene el borde de 1992): 1,75 puntos en
+  promedio en la tanda 3 y 3,1 en la 6; las más grandes, temporadas de 1 a 8
+  partidos que ahora se suavizan con su 1992 real (Ibáñez 1991, 1 PJ: 27 →
+  58, su 1992 con 28 PJ da 56).
+- Borrador `v.3.8.0.2` (scratchpad, huella b3c9df2143f9954a): armado sin
+  problemas (55 s), validación 0 errores, auditoría 61 controles con las 5
+  alertas de siempre (la del borrador v.3.8.0.1 sobre los líderes de 1992,
+  que no tenían jugadores, ya no está), montaña rusa 0; fichas: 4 premiados
+  sin foto ni dorsal (Rotman, Rugilo, Righi, Moriconi), como antes.
+- `tools/argentina/premios-1990-1997.py` (nuevo) →
+  `premios/propuesta-1990-1997-2026-12-19.md`: cinco candidatos y menciones
+  por premio y año (FMVP, tres; equipos ideales y All-Rookie, dos quintetos
+  con 2 por club como mucho), por el OVR del año + campeón, lista mundial y
+  rankings de El Gráfico; algoritmo al principio del MD. No toca el archivo.
 
 **18/12/2026 (sigue): 1991-92, fechas 15 a 19 del Clausura 1992 (Clausura
 completo).** Undécima tanda de capturas (18 imágenes; el usuario: "Creo que
