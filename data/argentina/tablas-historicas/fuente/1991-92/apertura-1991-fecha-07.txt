@@ -4,6 +4,8 @@
 # Las páginas vienen cortadas abajo: en varios partidos faltan la
 # calificación o el juez; el de GIM-EST sale del equipo de la fecha
 # (Loustau 8).
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 7
@@ -79,7 +81,7 @@ calificación: Aceptable
 cancha: Gimnasia, La Plata | total: ₳ 860.000.000
 goles GIM: Guerra 23', Odriozola 39'
 GIM: Cristante (6); Sanguinetti (7), Galvagni (6), Darío Hernán Ortiz (6), Dopazo (5); Pablo César Fernández (6), Miranda (6) (x), Bianco (6), Odriozola (6); Mannarino (6) (xx), Hugo Romeo Guerra (7).
-GIM suplentes: Gregorutti, Piro, Barros Schelotto.
+GIM suplentes: Gregorutti, Piro, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Giustozzi (-) a los 80'.
 GIM (xx) Reemplazado por Fabián Oscar Fernández (-) a los 86'.

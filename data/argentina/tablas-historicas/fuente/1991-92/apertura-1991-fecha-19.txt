@@ -3,6 +3,8 @@
 # (leídas ampliadas). Formato como en la fecha 2. Lo lee
 # tools/argentina/eg-1992.py. Las páginas vienen cortadas abajo: en algunos
 # partidos falta la calificación.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 19
@@ -152,7 +154,7 @@ GIM: Noce (5); Sanguinetti (5), Galvagni (4), Darío Hernán Ortiz (4), Dopazo (
 GIM suplentes: Cristante, Saraiba, Piro.
 GIM DT: Gregorio Elso Pérez.
 # "Barros Schellotto" en la revista.
-GIM (x) Reemplazado por Barros Schelotto (-) a los 75'.
+GIM (x) Reemplazado por Guillermo Barros Schelotto (-) a los 75'.
 GIM (xx) Reemplazado por Fernando Eduardo Castro (6) a los 45'.
 
 ## CDE 0 - 1 RAC

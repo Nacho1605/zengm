@@ -2,6 +2,8 @@
 # usuario del 18/12/2026 (dos páginas), pasadas tal cual (leídas ampliadas).
 # Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py. Las páginas
 # vienen cortadas abajo: en varios partidos falta la calificación.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 11
@@ -143,7 +145,7 @@ calificación: Mediocre
 ## GIM 0 - 0 PLA
 cancha: Gimnasia y Esgrima, La Plata | total: ₳ 125.260.000
 GIM: Cristante (5); Sanguinetti (5), Morant (6), Darío Hernán Ortiz (5), Dopazo (5); Pablo César Fernández (5), Bianco (6), Miranda (5), Odriozola (5); Marcelo Rubén Ríos (5) (x), Hugo Romeo Guerra (5).
-GIM suplentes: Noce, Saraiba, Piro, Barros Schelotto.
+GIM suplentes: Noce, Saraiba, Piro, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Giustozzi (-) a los 72'.
 PLA: Serrano (5); Bellini (5), Baena (6), Orellano (5), Broggi (5); Cravero (5), Cascini (5), Romagnoli (6), Scotto (6); Carlos Ramón González (5), Diego Gustavo Díaz (4) (x).

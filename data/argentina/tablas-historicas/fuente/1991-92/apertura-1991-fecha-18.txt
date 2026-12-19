@@ -3,6 +3,8 @@
 # ampliadas). Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
 # Las páginas vienen cortadas abajo: en algunos partidos falta la
 # calificación.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 18
@@ -56,7 +58,7 @@ cancha: Gimnasia, La Plata | total: ₳ 382.910.000
 goles GIM: Guerra 55'
 GIM: Noce (6); Sanguinetti (6), Galvagni (6), Darío Hernán Ortiz (6), Dopazo (6); Miranda (5), Bianco (7), Odriozola (6); Mannarino (5) (x), Guerra (6), Fabián Oscar Fernández (5) (xx).
 # Suplente de Gimnasia: "Barros, Schellotto" en la revista.
-GIM suplentes: Cristante, Saraiba, Marcelo Rubén Ríos, Barros Schelotto.
+GIM suplentes: Cristante, Saraiba, Marcelo Rubén Ríos, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Expulsado a los 76' por agresión.
 GIM (xx) Reemplazado por Piro (6) a los 66'.

@@ -3,6 +3,8 @@
 # ampliadas). Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
 # Las páginas vienen cortadas abajo: en algunos partidos falta la
 # calificación. No vinieron el equipo ni el ranking de esta fecha.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 17
@@ -64,7 +66,7 @@ BEL (x) Reemplazado por Julio César Gaona (5) a los 62'.
 BEL (xx) Reemplazado por Olalla (4) a los 56'.
 GIM: Noce (5); Sanguinetti (5), Morant (6), Darío Hernán Ortiz (6), Dopazo (6); Bianco (5) (x), Miranda (6), Odriozola (7); Mannarino (6), Fabián Oscar Fernández (5) (xx), Hugo Romeo Guerra (5).
 # Suplente de Gimnasia: "Barros" en la revista.
-GIM suplentes: Cristante, Marcelo Rubén Ríos, Barros Schelotto.
+GIM suplentes: Cristante, Marcelo Rubén Ríos, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Saraiba (-) a los 78'.
 GIM (xx) Reemplazado por Piro (5) a los 64'.

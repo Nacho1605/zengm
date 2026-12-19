@@ -2,7 +2,7 @@
 
 Fechas: Apertura 1991 1, Apertura 1991 2, Apertura 1991 3, Apertura 1991 4, Apertura 1991 5, Apertura 1991 6, Apertura 1991 7, Apertura 1991 8, Apertura 1991 9, Apertura 1991 10, Apertura 1991 11, Apertura 1991 12, Apertura 1991 13, Apertura 1991 14, Apertura 1991 15, Apertura 1991 16, Apertura 1991 17, Apertura 1991 18, Apertura 1991 19, Clausura 1992 1, Clausura 1992 2, Clausura 1992 3, Clausura 1992 4, Clausura 1992 5, Clausura 1992 6, Clausura 1992 7, Clausura 1992 8, Clausura 1992 9, Clausura 1992 10, Clausura 1992 11, Clausura 1992 12, Clausura 1992 13, Clausura 1992 14, Clausura 1992 15, Clausura 1992 16, Clausura 1992 17, Clausura 1992 18, Clausura 1992 19. Partidos: 380 (de 380).
 
-Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de otro club (1985-1999): 1638; con otra grafía: 58; dudosos: 174; sin anuario: 568.
+Jugadores por partido unidos a un histórico de su club (1990-1993): 7251; de otro club (1985-1999): 1638; con otra grafía: 67; dudosos: 174; sin anuario: 568.
 
 ## Problemas
 
@@ -367,6 +367,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Apertura 1991 f6 IND-GIM IND: Diego Aguirre no está en los anuarios de 1985 a 1999; parecidos: AGUERRE, Raphael (1969)
 - Apertura 1991 f6 IND-GIM GIM: Piro no está en los anuarios de 1985 a 1999
 - Apertura 1991 f6 IND-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f6 IND-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Apertura 1991 f6 SLO-UNI SLO: Jorge Asad no está en los anuarios de 1985 a 1999
 - Apertura 1991 f6 SLO-UNI SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
 - Apertura 1991 f6 SLO-UNI SLO: Zampini no está en los anuarios de 1985 a 1999; parecidos: ZAMBRINI, José María (1968)
@@ -600,6 +601,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Apertura 1991 f9 BEL-TAL TAL: Trobbiani = TROBBIANI, Marcelo Antonio (1953), cerca de 1992 solo con EST 1985, EST 1988
 - Apertura 1991 f9 GIM-SLO GIM: Piro no está en los anuarios de 1985 a 1999
 - Apertura 1991 f9 GIM-SLO GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f9 GIM-SLO GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Apertura 1991 f9 GIM-SLO GIM: Fernando Eduardo Castro = CASTRO, Fernando Eduardo (1969), cerca de 1992 solo con RIV 1991, RAC 1994
 - Apertura 1991 f9 GIM-SLO SLO: Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
 - Apertura 1991 f9 UNI-QUI UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
@@ -779,6 +781,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Apertura 1991 f12 QUI-GIM QUI: Decoud = DECOUD, Darío Norberto (1968), cerca de 1992 solo con RAC 1988, RAC 1989, RAC 1990, CDE 1993, MAN 1994, ARG 1996
 - Apertura 1991 f12 QUI-GIM QUI: Mir = MIR, Claudio Andrés (1966), cerca de 1992 solo con UNI 1986
 - Apertura 1991 f12 QUI-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Apertura 1991 f12 QUI-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Apertura 1991 f12 PLA-BEL PLA: Dalla Líbera = DALLA LIBERA, Mariano David (1963), cerca de 1992 solo con RIV 1985, UNI 1986, TEM 1987, RIV 1988, EST 1989, HUR 1993, RAC 1994, PLA 1995, RAC 1995, PLA 1996, NOB 1997
 - Apertura 1991 f12 PLA-BEL PLA: Carlos Ramón González no está en los anuarios de 1985 a 1999
 - Apertura 1991 f12 PLA-BEL BEL: Sodero = SODERO, Osvaldo Javier (1964), cerca de 1992 solo con RIV 1993, RIV 1994, RIV 1995, RIV 1996
@@ -1256,6 +1259,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Apertura 1991 f19 FCO-GIM FCO: Fabián Leonardo Alegre puede ser ALEGRE, Fabián Leonardo (1966) o ALEGRE, Leonardo Fabián (1966) (¿el mismo jugador dos veces en las tandas?)
 - Apertura 1991 f19 FCO-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
 - Apertura 1991 f19 FCO-GIM GIM: Marcelo Rubén Ríos = RIOS, Marcelo (1971) (otra grafía o nombre de pila; en 1990-1993: GIM 1991)
+- Apertura 1991 f19 FCO-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Apertura 1991 f19 FCO-GIM GIM: Fernando Eduardo Castro = CASTRO, Fernando Eduardo (1969), cerca de 1992 solo con RIV 1991, RAC 1994
 - Apertura 1991 f19 CDE-RAC RAC: José Horacio Basualdo = BASUALDO, José Horacio (1969), cerca de 1992 solo con MAN 1989, VEL 1993, VEL 1994, VEL 1995, BOC 1996, VEL 1996, BOC 1997
 - Clausura 1992 f1 VEL-BOC VEL: Ivanovic = IVANOVIC, Amílcar Jorge (1968), cerca de 1992 solo con PLA 1988, PLA 1990, PLA 1991
@@ -1278,6 +1282,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Clausura 1992 f1 CDE-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
 - Clausura 1992 f1 CDE-GIM GIM: Fernando Eduardo Castro = CASTRO, Fernando Eduardo (1969), cerca de 1992 solo con RIV 1991, RAC 1994
 - Clausura 1992 f1 CDE-GIM GIM: Piro no está en los anuarios de 1985 a 1999
+- Clausura 1992 f1 CDE-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Clausura 1992 f1 NOB-QUI: la revista dice 22/02/1992; RSSSF, 23/02/1992 (queda el de la revista)
 - Clausura 1992 f1 NOB-QUI NOB: Tudor no está en los anuarios de 1985 a 1999; parecidos: TURDO, Alfredo Daniel (1969)
 - Clausura 1992 f1 NOB-QUI QUI: Carlos Ernesto Silva = SILVA, Carlos Ernesto (1964), cerca de 1992 solo con ARG 1993, BOC 1995
@@ -1497,6 +1502,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Clausura 1992 f4 VEL-MAN MAN: Jorge Domínguez no está en los anuarios de 1985 a 1999; parecidos: DOMINGUEZ, Jorge (1942), DOMINGUEZ, Jorge (1957), DOMINGUEZ, Jorge (1958)
 - Clausura 1992 f4 GIM-RIV GIM: Perdomo = PERDOMO, Ricardo Javier (1969), cerca de 1992 solo con MAN 1989, MAN 1990, MAN 1991
 - Clausura 1992 f4 GIM-RIV GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Clausura 1992 f4 GIM-RIV GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Clausura 1992 f4 GIM-RIV GIM: Fabio Damián Fernández no está en los anuarios de 1985 a 1999; parecidos: HERNANDEZ, Patricio José (1954), HERNANDEZ, Miguel Robinson (1964)
 - Clausura 1992 f4 GIM-RIV RIV: Enrique puede ser ENRIQUE, Carlos Alberto (1964) o ENRIQUE, Héctor Adolfo (1963)
 - Clausura 1992 f4 UNI-EST UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
@@ -1862,6 +1868,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Clausura 1992 f9 SLO-GIM SLO: José Daniel Ponce = PONCE, José Daniel (1960), cerca de 1992 solo con EST 1985, EST 1986, EST 1987, EST 1989, BOC 1990, GYT 1994
 - Clausura 1992 f9 SLO-GIM GIM: Perdomo = PERDOMO, Ricardo Javier (1969), cerca de 1992 solo con MAN 1989, MAN 1990, MAN 1991
 - Clausura 1992 f9 SLO-GIM GIM: Gerardo William Miranda no está en los anuarios de 1985 a 1999
+- Clausura 1992 f9 SLO-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Clausura 1992 f10 BOC-UNI: la revista dice 24/4/1992; RSSSF, 24/04/1992 (queda el de la revista)
 - Clausura 1992 f10 BOC-UNI BOC: Rentera = RENTERA, Ricardo Nicolás (1965), cerca de 1992 solo con INS 1985, INS 1986, INS 1987, INS 1988, INS 1989, ARG 1990, INS 1990, ARG 1991, VEL 1993, VEL 1994, BEL 1995, VEL 1996
 - Clausura 1992 f10 BOC-UNI UNI: Pumpido = PUMPIDO, Nery Alberto (1956), cerca de 1992 solo con RIV 1985, RIV 1986, RIV 1987, RIV 1988
@@ -1957,6 +1964,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Clausura 1992 f11 PLA-GIM PLA: Marcelo Fabián Rufini = RUFINI, Marcelo Fabián (1969), cerca de 1992 solo con VEL 1989
 - Clausura 1992 f11 PLA-GIM GIM: Perdomo = PERDOMO, Ricardo Javier (1969), cerca de 1992 solo con MAN 1989, MAN 1990, MAN 1991
 - Clausura 1992 f11 PLA-GIM GIM: Gerardo William Miranda no está en los anuarios de 1985 a 1999
+- Clausura 1992 f11 PLA-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Clausura 1992 f11 PLA-GIM GIM: Piro no está en los anuarios de 1985 a 1999
 - Clausura 1992 f11 EST-CDE EST: Félix Ricardo Torres = TORRES, Félix Ricardo (1964), cerca de 1992 solo con MAN 1990, MAN 1991, RAC 1993, PLA 1994
 - Clausura 1992 f11 EST-CDE EST: Mosquera no está en los anuarios de 1985 a 1999; parecidos: MOSQUERA, José (1916), MOSQUERA, Roberto Orlando (1961)
@@ -2083,6 +2091,7 @@ Jugadores por partido unidos a un histórico de su club (1990-1993): 7260; de ot
 - Clausura 1992 f13 UNI-GIM UNI: Centurión = CENTURION, Ramón Miguel (1961), cerca de 1992 solo con UNI 1985, BOC 1986, RIV 1986, RIV 1987, RIV 1988, RIV 1989, RIV 1990, EST 1991
 - Clausura 1992 f13 UNI-GIM GIM: Perdomo = PERDOMO, Ricardo Javier (1969), cerca de 1992 solo con MAN 1989, MAN 1990, MAN 1991
 - Clausura 1992 f13 UNI-GIM GIM: Miranda = MIRANDA, Héctor Daniel (1966), cerca de 1992 solo con FCO 1986, FCO 1987, FCO 1988, FCO 1989, FCO 1990, HUR 1991
+- Clausura 1992 f13 UNI-GIM GIM: Guillermo Barros Schelotto = BARROS SCHELLOTTO, Guillermo (1973) (otra grafía o nombre de pila; en 1990-1993: GIM 1993)
 - Clausura 1992 f13 UNI-GIM GIM: Morán = MORAN, Héctor Eduardo (1962), cerca de 1992 solo con MAN 1993, MAN 1994, MAN 1995
 - Clausura 1992 f13 EST-HUR EST: Pezoa no está en los anuarios de 1985 a 1999
 - Clausura 1992 f13 EST-HUR EST: Sergio Omar Almirón = ALMIRON, Sergio Omar (1957), cerca de 1992 solo con NOB 1985, NOB 1986, NOB 1987, NOB 1988, NOB 1989

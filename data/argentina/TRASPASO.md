@@ -1382,7 +1382,20 @@ es el (xx) de Néstor Osvaldo González; Gimnasia de la 18ª, "Barros
 Schelotto" es Guillermo; DT nuevos de San Lorenzo (Ricardo Calabria) y
 Mandiyú (Waldino Casco) desde la 18ª, como lo da la revista. Control
 (`eg-1992.py`): 380 de 380 partidos (la temporada 1991-92 entera), 0
-problemas. Sin cruza ni armado.
+problemas. Sin cruza ni armado. Después (19/12, pregunta del usuario por los
+mellizos): todo "Barros Schelotto" sin nombre de pila de 1991-92 es
+Guillermo (las fichas de El Gráfico 1992-93: Guillermo debutó el 6/10/1991
+ante Independiente, 2-3, que es la 6ª del Apertura; Gustavo, el 29/11/1992);
+`eg-1992.py` daba a Gustavo los que decían solo el apellido (14 partidos y el
+gol de la 4ª del Clausura). Ahora: Guillermo 4 partidos en el Apertura (como
+el plantel "Nombre por nombre") y 18 con 4 goles en el Clausura; Gustavo,
+solo suplente en la 17ª. La trayectoria de la ficha 1992-93 (61 PJ y 13 goles
+menos 36 y 8 de esa temporada) da 25 y 5 antes: 3 partidos y 1 gol más que
+las fechas (¿Liguilla o la revista?; sin dato). Aparte, en la hoja Rankings
+de la planilla de El Gráfico varias filas de Guillermo ("Gmo.") están a
+nombre de Gustavo (1993-94 y 1994-95, y el delantero derecho de 1995-96);
+`historicos-ovr-temporada.py` usa esa hoja solo para el puesto: el del
+1995-96 de Guillermo se pierde (queda el de su ficha). Sin corregir.
 
 **18/12/2026 (sigue): 1991-92, fechas 3 a 14 del Clausura 1992.** Décima
 tanda de capturas (40 imágenes): las fechas 3 a 14 del Clausura

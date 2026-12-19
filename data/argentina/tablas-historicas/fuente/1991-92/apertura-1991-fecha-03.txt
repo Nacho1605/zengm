@@ -3,6 +3,8 @@
 # foto del mejor de cada partido: el usuario los recortó para ganar
 # resolución), pasadas tal cual. Formato como en la fecha 2. Lo lee
 # tools/argentina/eg-1992.py.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 3
@@ -139,7 +141,7 @@ calificación: Mediocre | campo: regular | juez: Hay (6)
 ## GIM 0 - 0 HUR
 cancha: Gimnasia, La Plata | total: ₳ 401.550.000
 GIM: Noce (6); Sanguinetti (5), Darío Hernán Ortiz (5), Piro (6), Dopazo (5); Pablo César Fernández (5) (x), Bianco (6), Gerardo William Miranda (5), Odriozola (6); Mannarino (6), Guerra (6).
-GIM suplentes: Cristante, Saraiba, Piaggio, Barros Schelotto.
+GIM suplentes: Cristante, Saraiba, Piaggio, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Giustozzi (5) a los 62'.
 HUR: Puentedura (7); Maciel (5), Cúper (5), Serrizuela (5), Unali (5); De Felippe (5), Quiroz (6) (x), Patricio José Hernández (5) (xx), Borghi (6); Saturno (5), Hugo Alberto Morales (5).

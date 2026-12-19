@@ -13,6 +13,8 @@
 # Díaz a los 61'); no hay otra marca ni otra nota: se toma que Díaz
 # reemplazó a González. En Argentinos - Ferro, el gol en contra de Molina
 # (FCO) va con Argentinos.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Clausura 1992
 fecha: 13
@@ -85,7 +87,7 @@ UNI suplentes: Palet, Armando, Fabián Oscar Luna.
 UNI DT: Humberto Zuccarelli.
 UNI (x) Reemplazado por Saiz (-) a los 79'.
 UNI (xx) Reemplazado por Cometto (5) a los 64'.
-GIM: Cristante (6); Saraiba (5), San Esteban (6), Darío Hernán Ortiz (5) (x), Dopazo (6); Bianco (5), Perdomo (6), Mónaco (5) (xx), Miranda (5); Guerra (6), Barros Schelotto (5).
+GIM: Cristante (6); Saraiba (5), San Esteban (6), Darío Hernán Ortiz (5) (x), Dopazo (6); Bianco (5), Perdomo (6), Mónaco (5) (xx), Miranda (5); Guerra (6), Guillermo Barros Schelotto (5).
 GIM suplentes: Noce, Piro, Fabián Oscar Fernández.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Lesionado, reemplazado por Morán (5) a los 30'.

@@ -5,6 +5,8 @@
 # calificación o el juez; el de PLA-BOC sale del equipo de la fecha
 # (Castrilli 7) y el de IND-GIM, del comentario (Gnecco, sin puntaje). En
 # HUR-FCO faltan las notas (xxx) y (xxxx) de Ferro (Bianchi y Biazotti).
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 6
@@ -38,7 +40,7 @@ IND (xxx) Reemplazado por Juan Carlos Ibáñez (5) a los 69'.
 GIM: Noce (5); Sanguinetti (6), Galvagni (6), Piro (4), Dopazo (5); Pablo César Fernández (4) (x), Miranda (4) (xx), Bianco (6), Odriozola (7), Mannarino (7), Hugo Romeo Guerra (6).
 GIM suplentes: Cristante, Saraiba, Fabián Oscar Fernández.
 GIM DT: Gregorio Elso Pérez.
-GIM (x) Reemplazado por Barros Schelotto (4) a los 65'.
+GIM (x) Reemplazado por Guillermo Barros Schelotto (4) a los 65'.
 GIM (xx) Reemplazado por Giustozzi (6) a los 65'.
 calificación: Intenso | juez: Gnecco
 detalle: El comentario dice que Gnecco se equivocó al darle un penal inexistente a Gimnasia.

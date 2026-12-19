@@ -3,6 +3,8 @@
 # Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py.
 # Las páginas vienen cortadas abajo: en varios partidos faltan la
 # calificación o el juez.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 8
@@ -92,7 +94,7 @@ TAL (xxx) Reemplazado por Kesmann (6) a los 63'.
 TAL (xxxx) Expulsado a los 43' por agresión.
 # Gimnasia: "Hugo Romero Guerra" en la revista (es Hugo Romeo Guerra).
 GIM: Cristante (5); Sanguinetti (5), Galvagni (6) (x), Darío Hernán Ortiz (6), Dopazo (6) (xx); Pablo César Fernández (6), Bianco (5), Miranda (6), Odriozola (5); Mannarino (6), Hugo Romeo Guerra (5) (xxx).
-GIM suplentes: Gregorutti, Saraiba, Barros Schelotto.
+GIM suplentes: Gregorutti, Saraiba, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Lesionado, reemplazado por Giustozzi (5) a los 50'.
 GIM (xx) Reemplazado por Piaggio (5) a los 67'.

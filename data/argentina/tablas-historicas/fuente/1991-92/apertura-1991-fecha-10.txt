@@ -3,6 +3,8 @@
 # Formato como en la fecha 2. Lo lee tools/argentina/eg-1992.py. Las páginas
 # vienen cortadas abajo: en varios partidos faltan la calificación, el juez o
 # alguna nota.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 10
@@ -133,7 +135,7 @@ ARG (x) Reemplazado por Zermattén (6) a los 45'.
 ARG (xx) Reemplazado por Trapasso (5) a los 63'.
 # Suplente de Gimnasia: "Barros Schellotto" en la revista.
 GIM: Cristante (6); Sanguinetti (5), Darío Hernán Ortiz (6), Piro (5), Dopazo (5); Pablo César Fernández (6); Bianco (6), Miranda (7) (x), Odriozola (5); Mannarino (6) (xx), Guerra (5).
-GIM suplentes: Noce, Saraiba, Barros Schelotto.
+GIM suplentes: Noce, Saraiba, Guillermo Barros Schelotto.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Giustozzi (-) a los 81'.
 GIM (xx) Lesionado, reemplazado por Marcelo Rubén Ríos (-) a los 81'.

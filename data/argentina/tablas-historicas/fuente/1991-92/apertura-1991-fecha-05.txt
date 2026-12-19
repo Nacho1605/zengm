@@ -4,6 +4,8 @@
 # Las páginas vienen cortadas abajo: en varios partidos faltan la
 # calificación o el juez; el de ROS-EST sale del equipo de la fecha
 # (Biscay 9).
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Apertura 1991
 fecha: 5
@@ -110,7 +112,7 @@ detalle: (xxx) Fren, del cuerpo técnico de Independiente, expulsado a los 86' p
 cancha: Gimnasia y Esgrima, La Plata | total: ₳ 245.000.000
 goles GIM: Guerra 15' (cabeza)
 GIM: Noce (6); Sanguinetti (6), Galvagni (5), Darío Hernán Ortiz (6), Dopazo (5); Pablo César Fernández (6), Bianco (5), Odriozola (7), Gerardo William Miranda (5); Mannarino (5), Guerra (6).
-GIM suplentes: Cristante, Saraiba, Piro, Barros Schelotto, Fabián Oscar Fernández.
+GIM suplentes: Cristante, Saraiba, Piro, Guillermo Barros Schelotto, Fabián Oscar Fernández.
 GIM DT: Gregorio Elso Pérez.
 NOB: Scoponi (5); Garfagnoli (5) (x), Llop (5), Gamboa (6), Fullana (5); Berizzo (5), Martino (6), Saldaña (5), Marcelo Alejandro Escudero (5) (xx); Domizi (4), Cristian Darío Roldán (5).
 NOB suplentes: Luis Claudio Romero, Raggio, Stachioti.

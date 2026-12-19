@@ -8,6 +8,8 @@
 # (EST, GIM), Noce (GIM, impreso "Nocé"), "Jorge Alberto Carlos Domínguez"
 # → Jorge Domínguez (MAN), "Hermes Desio" → Desio (IND). Racing con DT
 # nuevo: Humberto Mario Grondona.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Clausura 1992
 fecha: 11
@@ -84,7 +86,7 @@ PLA suplentes: Leonardo Andrés Aguirre, Mayo, Martín Alejandro Míguez.
 PLA DT: Jorge Pedro Marchetta.
 PLA (x) Reemplazado por Romagnoli (-) a los 84'.
 PLA (xx) Reemplazado por Diego Gustavo Díaz (-) a los 84'.
-GIM: Cristante (6); Saraiba (5) (x), San Esteban (6), Darío Hernán Ortiz (5), Dopazo (6); Bianco (6), Perdomo (5), Mónaco (5), Gerardo William Miranda (5) (xx); Guerra (6), Barros Schelotto (5) (xxx).
+GIM: Cristante (6); Saraiba (5) (x), San Esteban (6), Darío Hernán Ortiz (5), Dopazo (6); Bianco (6), Perdomo (5), Mónaco (5), Gerardo William Miranda (5) (xx); Guerra (6), Guillermo Barros Schelotto (5) (xxx).
 GIM suplentes: Noce, Morant, Gamarra.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Piro (-) a los 76'.

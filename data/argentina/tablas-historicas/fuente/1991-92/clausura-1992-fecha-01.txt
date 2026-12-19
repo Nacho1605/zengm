@@ -3,6 +3,8 @@
 # ampliadas). Formato como en el Apertura (fecha 2). Lo lee
 # tools/argentina/eg-1992.py. Los totales ya en pesos ($). Las páginas
 # vienen cortadas abajo: en algunos partidos falta la calificación.
+# Barros Schelotto: la revista pone solo el apellido; es Guillermo (debutó el
+# 6/10/1991; Gustavo, el 29/11/1992, según las fichas de El Gráfico 1992-93).
 
 torneo: Clausura 1992
 fecha: 1
@@ -66,7 +68,7 @@ GIM: Cristante (5); Saraiba (5) (x), San Esteban (5), Darío Hernán Ortiz (6), 
 GIM suplentes: Noce, Sanguinetti, Mónaco.
 GIM DT: Gregorio Elso Pérez.
 GIM (x) Reemplazado por Piro (5) a los 61'.
-GIM (xx) Reemplazado por Barros Schelotto (6) a los 61'.
+GIM (xx) Reemplazado por Guillermo Barros Schelotto (6) a los 61'.
 
 ## NOB 2 - 0 QUI
 jugado: 22/02/1992 | cancha: Newell's, Rosario | total: $ 43.033
