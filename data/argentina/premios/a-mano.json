@@ -15399,6 +15399,243 @@
 					}
 				]
 			}
+		],
+		"1997": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "José Luis Calderón",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Damián Gonzalo Faciutto",
+						"club": "RAC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Carlos Ángel Roa",
+						"club": "LAN"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Eduardo Berizzo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Carlos Ramón Rosas",
+						"club": "GJU"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Julio Cruz",
+						"club": "BAN"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Ariel Arnaldo Ortega",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Jorge Burruchaga",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Sergio Ángel Berti",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Hugo Ibarra",
+						"club": "COL"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Eduardo Berizzo",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Oscar Ruggeri",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Eduardo Berizzo",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Juan Pablo Sorin",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Hugo Ibarra",
+						"club": "COL"
+					},
+					{
+						"nombre": "Jorge Daniel Martínez",
+						"club": "IND"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Jorge Burruchaga",
+						"club": "IND"
+					},
+					{
+						"nombre": "Roberto Carlos Monserrat",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Sergio Ángel Berti",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Alfredo Raúl Cascini",
+						"club": "IND"
+					},
+					{
+						"nombre": "Leonardo Rubén Astrada",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Enzo Francescoli",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					},
+					{
+						"nombre": "José Luis Calderón",
+						"club": "IND"
+					},
+					{
+						"nombre": "Guillermo Barros Schellotto",
+						"club": "GIM"
+					},
+					{
+						"nombre": "Ariel Maximiliano López",
+						"club": "LAN"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Josemir Lujambio",
+						"club": "HCO"
+					},
+					{
+						"nombre": "Carlos Martín Mazzoni",
+						"club": "UNI"
+					},
+					{
+						"nombre": "Washington Sebastián Abreu",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Ricardo Rocha",
+						"club": "NOB"
+					}
+				]
+			}
 		]
 	}
 }

@@ -1,12 +1,12 @@
-# Datos que faltan en las fichas de los premiados de 1931-2025 (BBGM_Argentina_2026_v.3.8.0.4_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2025 (BBGM_Argentina_2026_v.3.8.0.5_futbol.json)
 
-215 retirados con algún premio de 1931-2025 (BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). Obligatorios: foto y dorsal (también en cada temporada).
+220 retirados con algún premio de 1931-2025 (BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). Obligatorios: foto y dorsal (también en cada temporada).
 
 | Dato | Premiados sin él |
 |---|---|
-| dorsal | 20 |
+| dorsal | 24 |
 | dorsal en alguna temporada | 0 |
-| foto | 20 |
+| foto | 24 |
 
 ## Jugador por jugador (por el año de su primer premio)
 
@@ -30,5 +30,9 @@
 - Rodolfo Ramón García (1969): dorsal, foto. Premios: Playmaker 1995
 - Ariel Maximiliano López (1974): dorsal, foto. Premios: Golden Boot 1996
 - Eduardo Germán Coudet (1974): dorsal, foto. Premios: Playmaker 1996
+- Carlos Ángel Roa (1969): dorsal, foto. Premios: Guante 1997
+- Damián Gonzalo Faciutto (1972): dorsal, foto. Premios: Playmaker 1997
+- Eduardo Berizzo (1969): dorsal, foto. Premios: DPOY 1997
+- José Luis Calderón (1970): dorsal, foto. Premios: Golden Boot 1997
 
-Con la ficha completa: 195.
+Con la ficha completa: 196.

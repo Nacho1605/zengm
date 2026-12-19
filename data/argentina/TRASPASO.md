@@ -1368,6 +1368,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**19/12/2026 (4): lista de premios de 1997 del usuario y premios de puesto 1990-1996 con los puestos corregidos (borrador v.3.8.0.5, sin versión nueva).**
+- Lista 41 (`premios/listas/2026-12-19-41-premios-1997.txt`), tal cual, con
+  `premios-lista.ts` (19 premios). Aviso: Faciutto (RAC), Monserrat (SLO) y
+  Julio Cruz (BAN) van con el club donde jugaron menos en 1996-97 (3, 1 y 1
+  partidos; ROS 28, RIV 33 y RIV 30); se aplicó como lo escribió (el premio
+  queda con ese club). Monserrat con RIV serían 3 de River en el TOTS-M.
+- El usuario: "¿podrías darme los nuevos ganadores de los premios 1990-1997
+  en los cuales sus posiciones estaban mal anotadas, como el FB 1993 de
+  Trotta? Asimismo, analiza si los cambios de posición afectan también a
+  otros premios de forma indirecta". `tools/argentina/premios-puestos-1990-1997.py`
+  (números de la propuesta, puesto de cada temporada de las tandas) →
+  `premios/puestos-1990-1997-2026-12-19.md`: los 12 premios con el puesto mal
+  (los mismos 12 que el armado retocaba, "Puesto por premio"), 4 indirectos
+  (CB 1993 Trotta por Barrios, STR 1993 y 1994 Sergio Martínez por Medina
+  Bello y Crespo, MID 1995 Palma por Galetto, STR 1996 Francescoli por
+  Artime; en 1991 Borghi y Paz se cambian N10 y MID) y ningún choque con el
+  DPOY ni con los equipos ideales (no cambia la línea de nadie). WNG 1992 y
+  1996 sin ganador (no hubo punteros con 15 partidos, salvo Ruffini en 1996,
+  OVR 43). Lista lista para aplicar, sin aplicar:
+  `premios/listas/propuesta-2026-12-19-puestos-1990-1996.txt` (17 cambios;
+  probada sobre una copia: control previo sin problemas).
+- Borrador v.3.8.0.5: armado bien; validación 0 errores; auditoría 61
+  controles, las mismas 5 alertas. Fichas: faltan foto y dorsal de 24
+  premiados (los 20 de antes y Roa, Faciutto, Berizzo y Calderón, de 1997).
+  Páginas actualizadas en los mismos links.
+
 **19/12/2026 (3): vuelven los 10 en pausa de El Gráfico y propuesta de premios de 1997 (borrador v.3.8.0.4, sin versión nueva).**
 El usuario: "Volvé a cargar a los 10 en pausa para poder armar 1997" (no
 había cargado los premios de 1997 porque faltaban Ibarra y Salas).
