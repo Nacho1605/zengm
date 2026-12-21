@@ -163,11 +163,11 @@
 "10": 1
 },
 "ABELEDO, Ramón Gregorio|1962|Independiente": {
-"5": 10,
+"8": 10,
 "9": 2
 },
 "ABELEDO, Ramón Gregorio|1964|Boca Juniors": {
-"5": 2
+"8": 2
 },
 "ABELEN, Daniel Oscar|1977|Círculo Deportivo (N. Otamendi)": {
 "5": 1
@@ -372,20 +372,20 @@
 "ACEVEDO, David|1962|Independiente": {
 "2": 2,
 "4": 9,
-"8": 6
+"5": 6
 },
 "ACEVEDO, David|1964|Independiente": {
 "4": 4,
-"8": 20
+"5": 20
 },
 "ACEVEDO, David|1965|Independiente": {
 "4": 1,
-"8": 28
+"5": 28
 },
 "ACEVEDO, David|1966|Independiente": {
 "4": 6,
-"6": 9,
-"8": 14
+"5": 14,
+"6": 9
 },
 "ACEVEDO, David|1967|Independiente": {
 "6": 34
@@ -1404,17 +1404,17 @@
 },
 "AGUIRRE, Roberto Rodolfo|1962|Quilmes": {
 "2": 1,
-"6": 6,
-"8": 20
+"5": 20,
+"6": 6
 },
 "AGUIRRE, Roberto Rodolfo|1965|Newell's Old Boys": {
-"5": 5,
-"8": 29
+"5": 29,
+"8": 5
 },
 "AGUIRRE, Roberto Rodolfo|1966|Newell's Old Boys": {
-"5": 16,
+"5": 7,
 "6": 8,
-"8": 7
+"8": 16
 },
 "AGUIRRE, Roberto Rodolfo|1967|Newell's Old Boys": {
 "5": 13,
@@ -2009,7 +2009,7 @@
 "ALBARRACIN, Yamandú|1966|Quilmes": {
 "3": 2,
 "4": 1,
-"8": 3
+"5": 3
 },
 "ALBASETTI, Emilio Julio|1968|Lanús": {
 "11": 2
@@ -2271,12 +2271,12 @@
 "6": 28
 },
 "ALBRECHT, José Rafael|1963|San Lorenzo": {
-"6": 23,
-"8": 2
+"5": 2,
+"6": 23
 },
 "ALBRECHT, José Rafael|1964|San Lorenzo": {
-"5": 1,
 "6": 16,
+"8": 1,
 "10": 3
 },
 "ALBRECHT, José Rafael|1965|San Lorenzo": {
@@ -2284,8 +2284,8 @@
 "10": 1
 },
 "ALBRECHT, José Rafael|1966|San Lorenzo": {
+"5": 5,
 "6": 17,
-"8": 5,
 "9": 1
 },
 "ALBRECHT, José Rafael|1967|San Lorenzo": {
@@ -2485,10 +2485,10 @@
 "4": 2
 },
 "ALE, Santiago Félix|1963|San Lorenzo": {
-"8": 1
+"5": 1
 },
 "ALE, Santiago Félix|1964|Newell's Old Boys": {
-"8": 4,
+"5": 4,
 "9": 1
 },
 "ALE, Santiago Félix|1967|Tigre": {
@@ -2908,12 +2908,12 @@
 "11": 1
 },
 "ALMADA, Rodolfo José|1965|Chacarita Juniors": {
-"5": 3,
-"8": 1
+"5": 1,
+"8": 3
 },
 "ALMADA, Rodolfo José|1966|Chacarita Juniors": {
-"5": 9,
-"8": 1
+"5": 1,
+"8": 9
 },
 "ALMADA, Rodolfo José|1968|Nueva Chicago": {
 "5": 1
@@ -3045,7 +3045,7 @@
 "6": 5
 },
 "ALONSO, Ernesto Raúl|1966|Chacarita Juniors": {
-"8": 1
+"5": 1
 },
 "ALONSO, Ernesto Raúl|1967|Chacarita Juniors": {
 "5": 2,
@@ -4333,7 +4333,7 @@
 "3": 21
 },
 "ANDRADA FERNANDEZ, Walter|1962|Racing Club": {
-"5": 2
+"8": 2
 },
 "ANDRADA, Daniel Fabio|1986|Deportivo Español": {
 "9": 33
@@ -4819,21 +4819,21 @@
 "10": 13
 },
 "ANTONIO, Héctor Edelmiro|1962|Gimnasia y Esg. (LP)": {
-"5": 14,
 "7": 1,
+"8": 14,
 "10": 3
 },
 "ANTONIO, Héctor Edelmiro|1963|Gimnasia y Esg. (LP)": {
-"5": 16
+"8": 16
 },
 "ANTONIO, Héctor Edelmiro|1964|Gimnasia y Esg. (LP)": {
-"5": 4,
 "7": 3,
+"8": 4,
 "10": 6
 },
 "ANTONIO, Héctor Edelmiro|1965|Gimnasia y Esg. (LP)": {
-"5": 7,
-"7": 4
+"7": 4,
+"8": 7
 },
 "ANTONIUTTI, Daniel|1974|Atlanta": {
 "5": 1,
@@ -5241,8 +5241,8 @@
 },
 "ARANDA, Domingo Pausides|1966|Rosario Central": {
 "4": 3,
-"5": 3,
-"6": 1
+"6": 1,
+"8": 3
 },
 "ARANDA, Domingo Pausides|1967|Platense": {
 "4": 28
@@ -5603,7 +5603,7 @@
 "10": 3
 },
 "AREAN, Fernando José|1966|Banfield": {
-"5": 6,
+"8": 6,
 "9": 9,
 "10": 1
 },
@@ -7201,8 +7201,8 @@
 },
 "AVALOS, Horacio Vicente|1963|Vélez Sarsfield": {
 "4": 9,
-"6": 1,
-"8": 10
+"5": 10,
+"6": 1
 },
 "AVALOS, Horacio Vicente|1964|Vélez Sarsfield": {
 "4": 22
@@ -7212,7 +7212,7 @@
 },
 "AVALOS, Horacio Vicente|1966|Vélez Sarsfield": {
 "4": 2,
-"8": 3
+"5": 3
 },
 "AVALOS, Horacio Vicente|1968|Deportivo Morón": {
 "5": 8,
@@ -7560,7 +7560,7 @@
 },
 "AYRES MORAES Albuquerque|1964|Boca Juniors": {
 "3": 3,
-"8": 4
+"5": 4
 },
 "AYRES MORAES Albuquerque|1965|Boca Juniors": {
 "4": 4,
@@ -8112,8 +8112,8 @@
 "10": 1
 },
 "BALASSANIAN, Eduardo|1962|Atlanta": {
-"5": 6,
 "7": 2,
+"8": 6,
 "10": 3
 },
 "BALAY, Arnaldo|1952|Racing Club": {
@@ -8585,7 +8585,7 @@
 },
 "BARALE, Enry Juan|1963|Banfield": {
 "2": 1,
-"8": 13
+"5": 13
 },
 "BARALE, Enry Juan|1964|Boca Juniors": {
 "6": 2
@@ -9462,7 +9462,7 @@
 "1": 21
 },
 "BARRIONUEVO, Horacio Oscar|1962|Argentinos Juniors": {
-"5": 5,
+"8": 5,
 "9": 3,
 "10": 10
 },
@@ -9788,12 +9788,12 @@
 },
 "BASILE, Alfio|1965|Racing Club": {
 "2": 1,
-"6": 7,
-"8": 5
+"5": 5,
+"6": 7
 },
 "BASILE, Alfio|1966|Racing Club": {
-"6": 28,
-"8": 10
+"5": 10,
+"6": 28
 },
 "BASILE, Alfio|1967|Racing Club": {
 "5": 1,
@@ -9847,17 +9847,16 @@
 "9": 18
 },
 "BASILICO, Miguel Angel|1962|Vélez Sarsfield": {
-"5": 4,
-"8": 1,
+"8": 5,
 "9": 4
 },
 "BASILICO, Miguel Angel|1963|Racing Club": {
-"5": 3,
-"7": 1
+"7": 1,
+"8": 3
 },
 "BASILICO, Miguel Angel|1966|Quilmes": {
-"5": 26,
-"8": 3,
+"5": 3,
+"8": 26,
 "10": 5
 },
 "BASILICO, Miguel Angel|1967|Quilmes": {
@@ -10393,18 +10392,17 @@
 "5": 27
 },
 "BAYO, Carlos Daniel|1962|Gimnasia y Esg. (LP)": {
-"5": 2,
-"8": 21
+"5": 23
 },
 "BAYO, Carlos Daniel|1963|Gimnasia y Esg. (LP)": {
-"8": 8
+"5": 8
 },
 "BAYO, Carlos Daniel|1964|Racing Club": {
-"6": 4,
-"8": 4
+"5": 4,
+"6": 4
 },
 "BAYO, Carlos Daniel|1966|River Plate": {
-"8": 20
+"5": 20
 },
 "BAYO, Carlos Daniel|1967|River Plate": {
 "5": 10,
@@ -10441,7 +10439,7 @@
 "11": 1
 },
 "BAYO, Francisco Diego|1964|Banfield": {
-"5": 2,
+"8": 2,
 "10": 15,
 "11": 2
 },
@@ -10679,7 +10677,7 @@
 "10": 1
 },
 "BEDOGNI, Rubén Délfor|1965|Estudiantes (LP)": {
-"5": 1,
+"8": 1,
 "9": 3
 },
 "BEDOGNI, Rubén Délfor|1966|Estudiantes (LP)": {
@@ -11421,8 +11419,8 @@
 "8": 4
 },
 "BENEDETTO, Orlando Hugo|1962|Vélez Sarsfield": {
-"5": 6,
 "7": 3,
+"8": 6,
 "10": 1
 },
 "BENEDETTO, Orlando Hugo|1964|Ferro Carril Oeste": {
@@ -11864,8 +11862,8 @@
 },
 "BENITEZ, Victor|1962|Boca Juniors": {
 "4": 8,
-"5": 3,
-"6": 1
+"6": 1,
+"8": 3
 },
 "BENITO, Jorge Reynaldo|1975|All Boys": {
 "3": 2
@@ -12018,8 +12016,8 @@
 "10": 1
 },
 "BERG, Paulo Renato|1963|Independiente": {
-"5": 1,
-"8": 2
+"5": 2,
+"8": 1
 },
 "BERINGER, Ignacio|1935|Platense": {
 "10": 2
@@ -12276,18 +12274,18 @@
 "9": 2
 },
 "BERON, Héctor Rubén|1962|Estudiantes (LP)": {
-"5": 4,
+"8": 4,
 "10": 8
 },
 "BERON, Héctor Rubén|1964|Ferro Carril Oeste": {
-"5": 19,
+"8": 19,
 "10": 11
 },
 "BERON, Héctor Rubén|1965|Ferro Carril Oeste": {
-"5": 32
+"8": 32
 },
 "BERON, Héctor Rubén|1966|Ferro Carril Oeste": {
-"5": 32
+"8": 32
 },
 "BERON, Walter Fabián|1987|Racing Club": {
 "4": 1
@@ -12716,11 +12714,11 @@
 "BERTULESSI, Rubén Hugo|1962|Racing Club": {
 "3": 7,
 "4": 7,
-"8": 4
+"5": 4
 },
 "BERTULESSI, Rubén Hugo|1963|Racing Club": {
-"6": 4,
-"8": 2
+"5": 2,
+"6": 4
 },
 "BERTULESSI, Rubén Hugo|1964|Banfield": {
 "3": 7
@@ -12940,16 +12938,16 @@
 },
 "BIAGGIO, Osvaldo Lorenzo|1962|Ferro Carril Oeste": {
 "4": 8,
-"5": 3,
-"7": 3
+"7": 3,
+"8": 3
 },
 "BIAGGIO, Osvaldo Lorenzo|1964|Chacarita Juniors": {
-"5": 11,
-"7": 16
+"7": 16,
+"8": 11
 },
 "BIAGGIO, Osvaldo Lorenzo|1965|Chacarita Juniors": {
-"5": 9,
 "7": 1,
+"8": 9,
 "10": 6
 },
 "BIAGGIO, Osvaldo Lorenzo|1966|Vélez Sarsfield": {
@@ -13449,7 +13447,7 @@
 "11": 21
 },
 "BIELLI, Adolfo Alberto|1966|Rosario Central": {
-"5": 2,
+"8": 2,
 "10": 10,
 "11": 8
 },
@@ -13512,12 +13510,12 @@
 "9": 1
 },
 "BILARDO, Carlos Salvador|1965|Estudiantes (LP)": {
-"5": 1,
-"7": 33
+"7": 33,
+"8": 1
 },
 "BILARDO, Carlos Salvador|1966|Estudiantes (LP)": {
-"5": 8,
-"7": 29
+"7": 29,
+"8": 8
 },
 "BILARDO, Carlos Salvador|1967|Estudiantes (LP)": {
 "8": 36
@@ -13565,7 +13563,7 @@
 "6": 30
 },
 "BIONDI, Ernesto Eduardo|1965|San Lorenzo": {
-"5": 3
+"8": 3
 },
 "BIONDI, Mariano|1975|Temperley": {
 "8": 4,
@@ -13992,18 +13990,18 @@
 "7": 1
 },
 "BLAZQUEZ, Rodolfo Enrique|1964|Banfield": {
-"5": 1,
+"8": 1,
 "10": 1
 },
 "BLAZQUEZ, Rodolfo Enrique|1965|Banfield": {
-"5": 3,
 "7": 2,
+"8": 3,
 "10": 1
 },
 "BLAZQUEZ, Rodolfo Enrique|1966|Banfield": {
 "4": 1,
-"5": 5,
-"7": 2
+"7": 2,
+"8": 5
 },
 "BLAZQUEZ, Rodolfo Enrique|1967|Banfield": {
 "8": 5,
@@ -14904,17 +14902,17 @@
 "9": 1
 },
 "BORGOGNO, Néstor José|1964|Rosario Central": {
-"5": 16,
-"8": 2,
+"5": 2,
+"8": 16,
 "10": 4
 },
 "BORGOGNO, Néstor José|1965|Rosario Central": {
-"5": 8,
+"8": 8,
 "9": 6,
 "10": 4
 },
 "BORGOGNO, Néstor José|1966|Gimnasia y Esg. (LP)": {
-"5": 1,
+"8": 1,
 "9": 5,
 "10": 26
 },
@@ -16831,8 +16829,8 @@
 "9": 4
 },
 "BULLA, Carlos Alberto|1966|Rosario Central": {
-"5": 3,
 "7": 1,
+"8": 3,
 "10": 1
 },
 "BULLA, Carlos Alberto|1967|Platense": {
@@ -17822,11 +17820,11 @@
 "11": 29
 },
 "CABRERO, Ramón|1965|Lanús": {
-"5": 3,
+"8": 3,
 "10": 1
 },
 "CABRERO, Ramón|1966|Lanús": {
-"5": 2
+"8": 2
 },
 "CABRERO, Ramón|1967|Lanús": {
 "10": 1
@@ -18262,7 +18260,7 @@
 "CALICS, Oscar Osvaldo|1966|San Lorenzo": {
 "2": 6,
 "3": 20,
-"8": 4
+"5": 4
 },
 "CALICS, Oscar Osvaldo|1967|San Lorenzo": {
 "2": 7,
@@ -18343,7 +18341,7 @@
 "4": 3
 },
 "CALONGA, Lucio|1964|Huracán": {
-"8": 2
+"5": 2
 },
 "CALVANESE, Salvador Argentino|1955|Ferro Carril Oeste": {
 "9": 8
@@ -18467,9 +18465,9 @@
 "7": 5
 },
 "CAMACHO, Wilfredo Luis|1962|Ferro Carril Oeste": {
-"5": 2,
+"5": 15,
 "6": 2,
-"8": 15
+"8": 2
 },
 "CAMARA, Oscar Hugo|1982|Talleres (Córdoba)": {
 "3": 6,
@@ -18940,12 +18938,12 @@
 "10": 1
 },
 "CANEVARI, Néstor Juan|1964|Huracán": {
-"5": 5,
 "7": 2,
+"8": 5,
 "9": 4
 },
 "CANEVARI, Néstor Juan|1966|Colón": {
-"5": 2
+"8": 2
 },
 "CANEVARI, Néstor Juan|1966|Vélez Sarsfield": {
 "7": 3,
@@ -19095,19 +19093,19 @@
 "11": 4
 },
 "CANOSA, Roberto José|1963|Vélez Sarsfield": {
-"8": 4
+"5": 4
 },
 "CANOSA, Roberto José|1964|Vélez Sarsfield": {
 "2": 2,
 "6": 25
 },
 "CANOSA, Roberto José|1965|Vélez Sarsfield": {
-"6": 30,
-"8": 3
+"5": 3,
+"6": 30
 },
 "CANOSA, Roberto José|1966|Vélez Sarsfield": {
-"6": 16,
-"8": 9
+"5": 9,
+"6": 16
 },
 "CANOSA, Roberto José|1967|Vélez Sarsfield": {
 "2": 1,
@@ -19153,8 +19151,8 @@
 "9": 2
 },
 "CANSECO, Martín Roberto|1964|Argentinos Juniors": {
-"5": 3,
 "7": 2,
+"8": 3,
 "9": 1
 },
 "CANSECO, Martín Roberto|1965|Rosario Central": {
@@ -19367,20 +19365,20 @@
 "6": 15
 },
 "CAP, Vladislao|1962|River Plate": {
-"8": 28
+"5": 28
 },
 "CAP, Vladislao|1963|River Plate": {
-"8": 23
+"5": 23
 },
 "CAP, Vladislao|1964|River Plate": {
-"6": 7,
-"8": 3
+"5": 3,
+"6": 7
 },
 "CAP, Vladislao|1965|River Plate": {
-"8": 31
+"5": 31
 },
 "CAP, Vladislao|1966|Vélez Sarsfield": {
-"8": 14
+"5": 14
 },
 "CAPALBO, Roberto|1951|Platense": {
 "2": 22
@@ -19411,13 +19409,13 @@
 "11": 1
 },
 "CAPDEVILA, Elvio Martín|1962|San Lorenzo": {
-"5": 1,
 "6": 4,
+"8": 1,
 "11": 3
 },
 "CAPDEVILA, Elvio Martín|1964|San Lorenzo": {
-"5": 1,
-"6": 5
+"6": 5,
+"8": 1
 },
 "CAPDEVILA, Elvio Martín|1967|Tigre": {
 "3": 17
@@ -20687,7 +20685,7 @@
 "10": 4
 },
 "CAROTTI, Juan Carlos|1966|San Lorenzo": {
-"5": 2,
+"8": 2,
 "9": 4,
 "10": 1
 },
@@ -20697,8 +20695,8 @@
 },
 "CAROU, Avelino Miguel|1966|Colón": {
 "3": 12,
-"6": 6,
-"8": 1
+"5": 1,
+"6": 6
 },
 "CAROZZA, Hugo Fernando|1977|Estudiantes (BA)": {
 "8": 1
@@ -20825,17 +20823,17 @@
 "5": 19
 },
 "CARRASCO, Héctor Roberto|1962|Ferro Carril Oeste": {
+"5": 4,
 "6": 9,
-"8": 4,
 "10": 5
 },
 "CARRASCO, Héctor Roberto|1964|Ferro Carril Oeste": {
 "2": 1,
-"6": 1,
-"8": 17
+"5": 17,
+"6": 1
 },
 "CARRASCO, Héctor Roberto|1965|Ferro Carril Oeste": {
-"8": 2
+"5": 2
 },
 "CARRASCO, Héctor Roberto|1966|Ferro Carril Oeste": {
 "7": 1
@@ -21005,7 +21003,7 @@
 "4": 6
 },
 "CARREÑO, José Roberto|1962|Quilmes": {
-"5": 1,
+"8": 1,
 "10": 2
 },
 "CARREÑO, Juan Manuel|1971|Colón": {
@@ -21466,8 +21464,7 @@
 "9": 3
 },
 "CARRO, Hugo Mario|1962|Gimnasia y Esg. (LP)": {
-"5": 1,
-"8": 1,
+"8": 2,
 "10": 1
 },
 "CARRO, Hugo Mario|1967|Los Andes": {
@@ -21486,8 +21483,8 @@
 "6": 15
 },
 "CARRO, Lucas Amadeo|1965|Gimnasia y Esg. (LP)": {
-"6": 12,
-"8": 3
+"5": 3,
+"6": 12
 },
 "CARRO, Lucas Amadeo|1967|Los Andes": {
 "3": 1,
@@ -21569,7 +21566,7 @@
 "11": 24
 },
 "CASA, Victorio Francisco|1966|San Lorenzo": {
-"5": 6,
+"8": 6,
 "9": 1,
 "11": 1
 },
@@ -21640,8 +21637,8 @@
 },
 "CASAL, Francisco Roberto|1966|Quilmes": {
 "2": 10,
-"6": 3,
-"8": 2
+"5": 2,
+"6": 3
 },
 "CASAL, Francisco Roberto|1967|Quilmes": {
 "2": 1,
@@ -22352,7 +22349,7 @@
 "10": 3
 },
 "CASTRO, Alberto Segundo|1962|Ferro Carril Oeste": {
-"5": 2,
+"8": 2,
 "10": 3
 },
 "CASTRO, Alberto|1967|Chacarita Juniors": {
@@ -22758,8 +22755,8 @@
 "6": 1
 },
 "CATTANEO, Juan Carlos|1962|Racing Club": {
-"5": 1,
 "7": 3,
+"8": 1,
 "9": 2
 },
 "CATTANEO, Juan Carlos|1966|Ferro Carril Oeste": {
@@ -23828,8 +23825,8 @@
 "9": 1
 },
 "CHACON, Héctor Arturo|1964|Estudiantes (LP)": {
-"5": 2,
 "7": 1,
+"8": 2,
 "11": 1
 },
 "CHACON, Juan Manuel|1967|San Martín (Mendoza)": {
@@ -23886,8 +23883,8 @@
 "5": 1
 },
 "CHALDU, Mario Norberto|1963|Banfield": {
-"5": 8,
 "7": 2,
+"8": 8,
 "9": 7
 },
 "CHALDU, Mario Norberto|1964|Banfield": {
@@ -24765,18 +24762,18 @@
 "6": 27
 },
 "CIELINSKI, Ricardo Antonio|1962|Vélez Sarsfield": {
-"6": 21,
-"8": 7
+"5": 7,
+"6": 21
 },
 "CIELINSKI, Ricardo Antonio|1963|Vélez Sarsfield": {
-"6": 14,
-"8": 10
+"5": 10,
+"6": 14
 },
 "CIELINSKI, Ricardo Antonio|1964|Vélez Sarsfield": {
-"8": 18
+"5": 18
 },
 "CIELINSKI, Ricardo Antonio|1965|Vélez Sarsfield": {
-"8": 23
+"5": 23
 },
 "CIELINSKI, Ricardo Antonio|1967|Chacarita Juniors": {
 "2": 1,
@@ -25101,7 +25098,7 @@
 "11": 5
 },
 "CLAUDIO Luiz|1964|Racing Club": {
-"5": 1,
+"8": 1,
 "9": 2,
 "10": 1
 },
@@ -25401,7 +25398,7 @@
 "10": 2
 },
 "CODINA, Ricardo Francisco|1966|Chacarita Juniors": {
-"8": 1
+"5": 1
 },
 "CODINA, Ricardo Francisco|1967|Chacarita Juniors": {
 "2": 4,
@@ -25721,14 +25718,14 @@
 },
 "COLLADO, Eduardo|1964|Ferro Carril Oeste": {
 "4": 1,
-"8": 13
+"5": 13
 },
 "COLLADO, Eduardo|1965|Ferro Carril Oeste": {
-"8": 32
+"5": 32
 },
 "COLLADO, Eduardo|1966|Ferro Carril Oeste": {
-"6": 7,
-"8": 29
+"5": 29,
+"6": 7
 },
 "COLLADO, Eduardo|1967|Ferro Carril Oeste": {
 "5": 4,
@@ -25807,13 +25804,13 @@
 "3": 1
 },
 "COLLAZO, Sigifredo Pablo Ramón|1964|Atlanta": {
-"5": 26
+"8": 26
 },
 "COLLAZO, Sigifredo Pablo Ramón|1965|Atlanta": {
-"5": 10
+"8": 10
 },
 "COLLAZO, Sigifredo Pablo Ramón|1966|Atlanta": {
-"5": 2
+"8": 2
 },
 "COLLERE, Juan Bautista|1946|Tigre": {
 "9": 18,
@@ -25835,8 +25832,8 @@
 "8": 1
 },
 "COLMAN, Carlos Alberto|1966|Colón": {
-"5": 2,
 "7": 1,
+"8": 2,
 "11": 1
 },
 "COLMAN, Carlos Alberto|1967|Colón": {
@@ -26293,10 +26290,10 @@
 "10": 10
 },
 "COMINELLI, Marcos Ernesto|1965|Argentinos Juniors": {
-"8": 7
+"5": 7
 },
 "COMINELLI, Marcos Ernesto|1966|Argentinos Juniors": {
-"8": 30
+"5": 30
 },
 "COMINELLI, Marcos Ernesto|1967|Argentinos Juniors": {
 "5": 16,
@@ -26516,18 +26513,18 @@
 "8": 26
 },
 "CONDE, Norberto|1962|Atlanta": {
-"5": 12,
+"8": 12,
 "10": 6
 },
 "CONDE, Norberto|1963|Atlanta": {
-"5": 17,
-"8": 2
+"5": 2,
+"8": 17
 },
 "CONDE, Norberto|1964|Ferro Carril Oeste": {
-"5": 11
+"8": 11
 },
 "CONDE, Norberto|1965|Vélez Sarsfield": {
-"5": 17,
+"8": 17,
 "10": 3
 },
 "CONDOLEO, Fulvio|1943|Racing Club": {
@@ -26544,8 +26541,8 @@
 "10": 1
 },
 "CONFESOR, Pedro Rafael|1964|Chacarita Juniors": {
-"5": 3,
-"7": 9
+"7": 9,
+"8": 3
 },
 "CONFESOR, Pedro Rafael|1965|Chacarita Juniors": {
 "7": 7
@@ -26592,7 +26589,7 @@
 "9": 5
 },
 "CONIGLIARO, Marcos Norberto|1963|Independiente": {
-"5": 8,
+"8": 8,
 "9": 7,
 "10": 1
 },
@@ -27808,8 +27805,8 @@
 "8": 1
 },
 "CORTES, Julio César|1965|Rosario Central": {
-"5": 17,
 "7": 1,
+"8": 17,
 "10": 3
 },
 "CORTES, Osvaldo|1971|Atlanta": {
@@ -27966,7 +27963,7 @@
 "5": 18
 },
 "CORTEZ, Segundo Rufino|1962|Estudiantes (LP)": {
-"8": 2
+"5": 2
 },
 "CORTI, Enrique Ernesto|1983|Instituto (Córdoba)": {
 "4": 9
@@ -29277,14 +29274,14 @@
 },
 "CUBILLA, Pedro Ramón|1963|Huracán": {
 "4": 6,
-"5": 1,
-"8": 14
+"5": 14,
+"8": 1
 },
 "CUBILLA, Pedro Ramón|1964|Huracán": {
-"8": 22
+"5": 22
 },
 "CUBILLA, Pedro Ramón|1966|Quilmes": {
-"8": 5
+"5": 5
 },
 "CUBILLAS, Julio César|1967|Chaco For Ever": {
 "7": 6
@@ -29730,8 +29727,8 @@
 "10": 8
 },
 "CURIA, José Eduardo|1962|Racing Club": {
-"5": 5,
 "7": 9,
+"8": 5,
 "10": 5
 },
 "CURIA, José Eduardo|1963|Vélez Sarsfield": {
@@ -30079,11 +30076,11 @@
 },
 "D'AMBROSIO, Hugo|1965|Argentinos Juniors": {
 "3": 6,
-"6": 3,
-"8": 6
+"5": 6,
+"6": 3
 },
 "D'AMBROSIO, Hugo|1966|River Plate": {
-"5": 1
+"8": 1
 },
 "D'AMBROSIO, Hugo|1967|Unión": {
 "3": 3,
@@ -30266,7 +30263,7 @@
 "11": 2
 },
 "D'ERRICO, Alberto Lucas|1966|Quilmes": {
-"5": 2,
+"8": 2,
 "9": 26,
 "10": 1
 },
@@ -30360,10 +30357,10 @@
 "11": 10
 },
 "DA SILVA, Walter|1962|Boca Juniors": {
-"8": 1
+"5": 1
 },
 "DA SILVA, Walter|1963|Boca Juniors": {
-"8": 1
+"5": 1
 },
 "DABROWSKI, Ricardo Mariano|1983|Huracán": {
 "9": 6,
@@ -30840,7 +30837,7 @@
 },
 "DAVOINE, Walter|1963|Gimnasia y Esg. (LP)": {
 "4": 21,
-"8": 1
+"5": 1
 },
 "DAVOINE, Walter|1964|Gimnasia y Esg. (LP)": {
 "4": 25
@@ -31137,7 +31134,7 @@
 "DE GIOIA, Sergio|1962|Ferro Carril Oeste": {
 "2": 10,
 "4": 2,
-"8": 9
+"5": 9
 },
 "DE GIOIA, Sergio|1964|Ferro Carril Oeste": {
 "2": 21
@@ -31215,15 +31212,14 @@
 "4": 2
 },
 "DE LA IGLESIA, Carlos|1966|Atlanta": {
-"6": 1,
-"8": 7
+"5": 7,
+"6": 1
 },
 "DE LA IGLESIA, Carlos|1967|Atlanta": {
 "5": 1
 },
 "DE LA IGLESIA, Carlos|1968|Atlanta": {
-"5": 4,
-"8": 21,
+"8": 25,
 "10": 1
 },
 "DE LA IGLESIA, Carlos|1969|Atlanta": {
@@ -31345,20 +31341,20 @@
 "10": 1
 },
 "DE LA MATA, Vicente|1963|Independiente": {
-"5": 2
+"8": 2
 },
 "DE LA MATA, Vicente|1964|Independiente": {
-"5": 3,
+"5": 1,
 "7": 2,
-"8": 1
+"8": 3
 },
 "DE LA MATA, Vicente|1965|Independiente": {
-"5": 1,
+"8": 1,
 "9": 5,
 "10": 2
 },
 "DE LA MATA, Vicente|1966|Independiente": {
-"5": 1,
+"8": 1,
 "9": 4,
 "10": 1
 },
@@ -31542,12 +31538,12 @@
 "11": 2
 },
 "DE MARIO, Juan José|1965|Lanús": {
-"5": 1,
+"8": 1,
 "10": 6,
 "11": 22
 },
 "DE MARIO, Juan José|1966|Lanús": {
-"5": 6,
+"8": 6,
 "10": 9,
 "11": 9
 },
@@ -32003,8 +31999,8 @@
 "4": 1
 },
 "DEGL´INNOCENTI, Mario Emilio|1965|Lanús": {
-"6": 11,
-"8": 14
+"5": 14,
+"6": 11
 },
 "DEGL´INNOCENTI, Mario Emilio|1966|Lanús": {
 "2": 13
@@ -32261,12 +32257,12 @@
 "10": 22
 },
 "DELEM, Vladem Lázaro Ruiz Quevedo|1964|River Plate": {
-"5": 1,
+"8": 1,
 "9": 4,
 "10": 5
 },
 "DELEM, Vladem Lázaro Ruiz Quevedo|1965|River Plate": {
-"5": 1,
+"8": 1,
 "10": 16
 },
 "DELEM, Vladem Lázaro Ruiz Quevedo|1966|River Plate": {
@@ -32563,7 +32559,7 @@
 "1": 35
 },
 "DELMENICO, Rodolfo Osvaldo|1966|Quilmes": {
-"5": 2,
+"8": 2,
 "11": 1
 },
 "DELOGU, Antonio|1952|Atlanta": {
@@ -32655,11 +32651,11 @@
 "1": 7
 },
 "DELUCA, Alberto Antonio|1964|Argentinos Juniors": {
-"6": 1,
-"8": 2
+"5": 2,
+"6": 1
 },
 "DELUCA, Alberto Antonio|1966|Argentinos Juniors": {
-"8": 1
+"5": 1
 },
 "DELUCA, Alberto Antonio|1967|Argentinos Juniors": {
 "2": 4,
@@ -34027,7 +34023,7 @@
 "5": 25
 },
 "DIAZ, José Francisco|1962|Racing Club": {
-"5": 2
+"8": 2
 },
 "DIAZ, José Ramón|1942|Boca Juniors": {
 "4": 2
@@ -34419,11 +34415,11 @@
 "8": 23
 },
 "DIEGO, Alberto Antonio|1962|Chacarita Juniors": {
-"5": 16,
-"8": 3
+"5": 3,
+"8": 16
 },
 "DIEGO, Alberto Antonio|1963|Chacarita Juniors": {
-"5": 5,
+"8": 5,
 "9": 1
 },
 "DIEGUEZ, Omar José|1966|Argentinos Juniors": {
@@ -34526,7 +34522,7 @@
 "5": 1
 },
 "DIEZ, Ricardo Santiago|1964|Argentinos Juniors": {
-"5": 3
+"8": 3
 },
 "DIMARCO, Aldo Humberto|1978|Alvarado": {
 "3": 3
@@ -34846,7 +34842,7 @@
 "9": 22
 },
 "DOMINGUEZ, Eduardo Victor|1964|Estudiantes (LP)": {
-"5": 18,
+"8": 18,
 "9": 4
 },
 "DOMINGUEZ, Ernesto|1932|Lanús": {
@@ -34862,8 +34858,8 @@
 "11": 21
 },
 "DOMINGUEZ, Jorge|1965|Atlanta": {
-"5": 7,
 "7": 1,
+"8": 7,
 "11": 17
 },
 "DOMINGUEZ, Jorge|1966|Atlanta": {
@@ -35348,7 +35344,7 @@
 "6": 1
 },
 "DOS SANTOS, Nilton|1962|Quilmes": {
-"5": 13
+"8": 13
 },
 "DOSSETTI, Alfredo Mario Alejo|1971|Huracán": {
 "5": 2
@@ -35399,8 +35395,8 @@
 "10": 3
 },
 "DOVAL, Narciso|1966|San Lorenzo": {
-"5": 1,
 "7": 6,
+"8": 1,
 "9": 9
 },
 "DOVAL, Narciso|1967|San Lorenzo": {
@@ -35969,8 +35965,8 @@
 "6": 1
 },
 "ECHECOPAR, Juan Miguel|1966|Estudiantes (LP)": {
-"5": 1,
 "7": 8,
+"8": 1,
 "10": 19
 },
 "ECHECOPAR, Juan Miguel|1967|Estudiantes (LP)": {
@@ -36482,7 +36478,7 @@
 "5": 14
 },
 "EPELOA, Daniel Raúl|1962|Estudiantes (LP)": {
-"8": 1
+"5": 1
 },
 "EPIFANIO, Humberto Hugo|1971|Huracán": {
 "7": 1
@@ -36805,10 +36801,10 @@
 "10": 4
 },
 "ESCALANTE, Héctor Eduardo|1962|Quilmes": {
-"5": 2
+"8": 2
 },
 "ESCALANTE, Héctor Eduardo|1963|Gimnasia y Esg. (LP)": {
-"5": 1
+"8": 1
 },
 "ESCALANTE, Oscar Hugo|1969|Unión": {
 "5": 3,
@@ -36913,10 +36909,10 @@
 "10": 10
 },
 "ESCOS, Francisco|1964|Estudiantes (LP)": {
-"5": 4
+"8": 4
 },
 "ESCOS, Francisco|1965|Estudiantes (LP)": {
-"5": 1
+"8": 1
 },
 "ESCRIBANO, Urbano Antonio|1939|Argentino de Quilmes": {
 "3": 9
@@ -37113,13 +37109,13 @@
 "10": 6
 },
 "ESPINDOLA, Pedro Manuel|1964|Newell's Old Boys": {
-"6": 3,
-"8": 1
+"5": 1,
+"6": 3
 },
 "ESPINDOLA, Pedro Manuel|1966|Quilmes": {
 "3": 1,
-"6": 28,
-"8": 6
+"5": 6,
+"6": 28
 },
 "ESPINDOLA, Pedro Manuel|1967|Quilmes": {
 "5": 1,
@@ -37778,8 +37774,8 @@
 "7": 4
 },
 "FACIO, Juan Carlos Alberto|1966|San Lorenzo": {
-"5": 3,
 "7": 11,
+"8": 3,
 "10": 5
 },
 "FACIO, Juan Carlos Alberto|1967|Banfield": {
@@ -38517,7 +38513,7 @@
 "8": 1
 },
 "FEDORCZUK, Nicolás|1962|Chacarita Juniors": {
-"5": 1
+"8": 1
 },
 "FEITO, Miguel Angel|1974|Altos Hornos Zapla": {
 "8": 1
@@ -39002,15 +38998,15 @@
 "10": 28
 },
 "FERNANDEZ, Enrique Santiago|1963|Rosario Central": {
-"5": 2,
+"8": 2,
 "9": 12,
 "10": 10
 },
 "FERNANDEZ, Enrique Santiago|1964|River Plate": {
-"5": 18
+"8": 18
 },
 "FERNANDEZ, Enrique Santiago|1965|River Plate": {
-"5": 1
+"8": 1
 },
 "FERNANDEZ, Enrique Santiago|1969|River Plate": {
 "5": 3,
@@ -39045,7 +39041,7 @@
 "3": 20
 },
 "FERNANDEZ, Hugo|1963|Argentinos Juniors": {
-"5": 2
+"8": 2
 },
 "FERNANDEZ, Hugo|1964|Argentinos Juniors": {
 "10": 3
@@ -39312,11 +39308,11 @@
 "3": 25
 },
 "FERNANDEZ, Osvaldo Delfín|1964|Vélez Sarsfield": {
-"5": 12
+"8": 12
 },
 "FERNANDEZ, Osvaldo Delfín|1965|Vélez Sarsfield": {
-"5": 1,
-"7": 12
+"7": 12,
+"8": 1
 },
 "FERNANDEZ, Osvaldo Delfín|1966|Vélez Sarsfield": {
 "7": 1,
@@ -39443,7 +39439,7 @@
 "8": 5
 },
 "FERNANDEZ, Rubén Emilio|1962|Vélez Sarsfield": {
-"5": 7,
+"8": 7,
 "10": 13
 },
 "FERNANDEZ, Rubén Emilio|1964|Argentinos Juniors": {
@@ -39689,7 +39685,7 @@
 "1": 1
 },
 "FERRARO, Francisco|1966|Chacarita Juniors": {
-"5": 13,
+"8": 13,
 "9": 1
 },
 "FERRARO, Francisco|1967|Chacarita Juniors": {
@@ -39776,8 +39772,8 @@
 "11": 2
 },
 "FERREIRA, Benicio|1964|Boca Juniors": {
-"5": 2,
 "7": 12,
+"8": 2,
 "10": 2
 },
 "FERREIRA, Benicio|1965|Racing Club": {
@@ -40414,23 +40410,23 @@
 "5": 1
 },
 "FERRO, Carlos Alberto|1962|Chacarita Juniors": {
-"6": 4,
-"8": 16
+"5": 16,
+"6": 4
 },
 "FERRO, Carlos Alberto|1963|Chacarita Juniors": {
-"6": 2,
-"8": 23
+"5": 23,
+"6": 2
 },
 "FERRO, Carlos Alberto|1964|Chacarita Juniors": {
 "6": 24
 },
 "FERRO, Carlos Alberto|1965|Chacarita Juniors": {
-"6": 22,
-"8": 2
+"5": 2,
+"6": 22
 },
 "FERRO, Carlos Alberto|1966|Chacarita Juniors": {
-"6": 1,
-"8": 1
+"5": 1,
+"6": 1
 },
 "FERRO, Domingo Gabriel|1984|Atlanta": {
 "3": 3
@@ -44310,7 +44306,7 @@
 },
 "GARCIA FIERRO, Rafael José|1962|Quilmes": {
 "3": 16,
-"5": 1
+"8": 1
 },
 "GARCIA LORENZO, Fernando|1940|Vélez Sarsfield": {
 "5": 16,
@@ -45085,7 +45081,7 @@
 "9": 12
 },
 "GARCIA, Omar Higinio|1963|Chacarita Juniors": {
-"5": 1,
+"8": 1,
 "9": 2,
 "10": 1
 },
@@ -45225,18 +45221,18 @@
 "5": 6
 },
 "GARCIA, Sebastián Félix|1962|Rosario Central": {
-"8": 8
+"5": 8
 },
 "GARCIA, Sebastián Félix|1963|Rosario Central": {
-"8": 7
+"5": 7
 },
 "GARCIA, Sebastián Félix|1964|Rosario Central": {
-"5": 2,
-"8": 7
+"5": 7,
+"8": 2
 },
 "GARCIA, Sebastián Félix|1966|Colón": {
-"6": 13,
-"8": 2
+"5": 2,
+"6": 13
 },
 "GARCIA, Sebastián Félix|1967|Colón": {
 "4": 3,
@@ -45447,7 +45443,7 @@
 "10": 2
 },
 "GARMENDIA, Juan Carlos|1966|Chacarita Juniors": {
-"8": 7
+"5": 7
 },
 "GARMENDIA, Juan Carlos|1968|Lanús": {
 "2": 2,
@@ -46195,8 +46191,8 @@
 "10": 1
 },
 "GEIST, Helvio Jorge|1966|Gimnasia y Esg. (LP)": {
-"5": 1,
-"7": 1
+"7": 1,
+"8": 1
 },
 "GEIST, Jorge|1936|Gimnasia y Esg. (LP)": {
 "5": 8
@@ -46925,12 +46921,12 @@
 },
 "GIL, Alfredo Melchor|1965|Chacarita Juniors": {
 "4": 4,
-"5": 10,
-"8": 3
+"5": 3,
+"8": 10
 },
 "GIL, Alfredo Melchor|1966|Chacarita Juniors": {
-"5": 1,
-"8": 26
+"5": 26,
+"8": 1
 },
 "GIL, Alfredo Melchor|1967|Chacarita Juniors": {
 "5": 13,
@@ -48509,12 +48505,12 @@
 "11": 1
 },
 "GOMEZ, Carlos Daniel|1964|Newell's Old Boys": {
-"5": 4,
 "7": 1,
+"8": 4,
 "9": 1
 },
 "GOMEZ, Carlos Daniel|1965|Newell's Old Boys": {
-"8": 1
+"5": 1
 },
 "GOMEZ, Carlos Enrique|1978|Juventud Antoniana": {
 "7": 4,
@@ -49056,15 +49052,15 @@
 "6": 3
 },
 "GOMEZ, Tito Manuel|1963|San Lorenzo": {
-"5": 2
+"8": 2
 },
 "GOMEZ, Tito Manuel|1965|Huracán": {
-"5": 10,
 "7": 6,
+"8": 10,
 "10": 1
 },
 "GOMEZ, Tito Manuel|1966|Huracán": {
-"5": 30,
+"8": 30,
 "10": 6
 },
 "GOMEZ, Tito Manuel|1967|Huracán": {
@@ -49166,7 +49162,7 @@
 "11": 1
 },
 "GONZALEZ, Alberto Mario|1962|Boca Juniors": {
-"5": 2,
+"8": 2,
 "10": 5,
 "11": 21
 },
@@ -49174,7 +49170,7 @@
 "11": 22
 },
 "GONZALEZ, Alberto Mario|1964|Boca Juniors": {
-"5": 9,
+"8": 9,
 "11": 18
 },
 "GONZALEZ, Alberto Mario|1965|Boca Juniors": {
@@ -49182,7 +49178,7 @@
 "11": 28
 },
 "GONZALEZ, Alberto Mario|1966|Boca Juniors": {
-"5": 7,
+"8": 7,
 "10": 8,
 "11": 14
 },
@@ -49284,27 +49280,27 @@
 "10": 1
 },
 "GONZALEZ, Alfredo|1962|Ferro Carril Oeste": {
-"5": 9,
+"8": 9,
 "9": 5,
 "10": 5
 },
 "GONZALEZ, Alfredo|1963|Vélez Sarsfield": {
-"5": 4,
 "7": 16,
+"8": 4,
 "10": 4
 },
 "GONZALEZ, Alfredo|1964|Vélez Sarsfield": {
-"5": 13,
+"8": 13,
 "9": 1,
 "10": 2
 },
 "GONZALEZ, Alfredo|1965|Vélez Sarsfield": {
-"5": 1,
-"8": 5,
+"5": 5,
+"8": 1,
 "10": 12
 },
 "GONZALEZ, Alfredo|1966|Gimnasia y Esg. (LP)": {
-"5": 35,
+"8": 35,
 "10": 1
 },
 "GONZALEZ, Alfredo|1967|Gimnasia y Esg. (LP)": {
@@ -50152,8 +50148,8 @@
 "11": 1
 },
 "GONZALEZ, Rubén Adán|1964|Vélez Sarsfield": {
-"5": 3,
-"8": 12
+"5": 12,
+"8": 3
 },
 "GONZALEZ, Rubén Adán|1965|Boca Juniors": {
 "10": 1
@@ -50458,7 +50454,7 @@
 "5": 1
 },
 "GOTTARDI, Isidoro|1962|Estudiantes (LP)": {
-"8": 7
+"5": 7
 },
 "GOTTFRIT, Hugo Marcelino|1970|Gimnasia y Esg. (LP)": {
 "2": 1
@@ -50888,23 +50884,23 @@
 "5": 30
 },
 "GRIGUOL, Carlos Timoteo|1962|Atlanta": {
-"8": 23
+"5": 23
 },
 "GRIGUOL, Carlos Timoteo|1963|Atlanta": {
-"8": 24
+"5": 24
 },
 "GRIGUOL, Carlos Timoteo|1964|Atlanta": {
 "3": 4,
-"8": 26
+"5": 26
 },
 "GRIGUOL, Carlos Timoteo|1965|Atlanta": {
 "2": 1,
 "3": 6,
-"8": 25
+"5": 25
 },
 "GRIGUOL, Carlos Timoteo|1966|Rosario Central": {
-"5": 2,
-"8": 32
+"5": 32,
+"8": 2
 },
 "GRIGUOL, Carlos Timoteo|1967|Rosario Central": {
 "5": 36
@@ -51009,7 +51005,7 @@
 "10": 19
 },
 "GRILLO, Ernesto|1962|Boca Juniors": {
-"5": 8,
+"8": 8,
 "10": 8
 },
 "GRILLO, Ernesto|1963|Boca Juniors": {
@@ -51018,8 +51014,8 @@
 "10": 3
 },
 "GRILLO, Ernesto|1964|Boca Juniors": {
-"5": 1,
 "7": 10,
+"8": 1,
 "11": 2
 },
 "GRILLO, Ernesto|1965|Boca Juniors": {
@@ -51400,8 +51396,8 @@
 "11": 2
 },
 "GUARRACINO, Antonio|1963|Gimnasia y Esg. (LP)": {
-"5": 3,
-"7": 1
+"7": 1,
+"8": 3
 },
 "GUASTAVINO, Carlos Bernardo|1953|River Plate": {
 "3": 7
@@ -51777,14 +51773,14 @@
 "5": 24
 },
 "GUIDI, Juan Héctor|1962|Independiente": {
-"8": 12
+"5": 12
 },
 "GUIDI, Juan Héctor|1965|Lanús": {
-"8": 19
+"5": 19
 },
 "GUIDI, Juan Héctor|1966|Lanús": {
 "2": 8,
-"8": 10
+"5": 10
 },
 "GUIDOBONO, Pedro Héctor|1948|Banfield": {
 "4": 1
@@ -52459,7 +52455,7 @@
 "11": 7
 },
 "GUZMAN, Olindo Baudilio|1966|Platense": {
-"5": 11,
+"8": 11,
 "10": 19,
 "11": 3
 },
@@ -53241,11 +53237,11 @@
 "9": 1
 },
 "HERRERA, José Rubén|1963|Banfield": {
-"5": 1,
+"8": 1,
 "10": 6
 },
 "HERRERA, José Rubén|1964|Banfield": {
-"5": 3
+"8": 3
 },
 "HERRERA, Manuel Oscar|1985|Argentino (Firmat)": {
 "7": 1,
@@ -53429,12 +53425,12 @@
 "6": 1
 },
 "HIRIART, Roberto|1963|Huracán": {
-"8": 1
+"5": 1
 },
 "HIRIART, Roberto|1964|Huracán": {
 "2": 2,
 "4": 4,
-"8": 2
+"5": 2
 },
 "HIRSCHFELD, Alberto Aurelio|1979|Racing Club": {
 "2": 2,
@@ -53952,8 +53948,8 @@
 "1": 7
 },
 "IBAÑEZ, Juan Carlos|1966|Newell's Old Boys": {
-"5": 4,
 "7": 3,
+"8": 4,
 "10": 13
 },
 "IBAÑEZ, Juan Carlos|1967|Newell's Old Boys": {
@@ -55295,7 +55291,7 @@
 },
 "JAUREGUI, Ernesto José|1966|Huracán": {
 "4": 13,
-"5": 1
+"8": 1
 },
 "JAUREGUI, Ernesto José|1967|Colón": {
 "4": 5,
@@ -55478,13 +55474,13 @@
 "9": 6
 },
 "JIMENEZ, Walter Antonio|1962|Independiente": {
-"5": 3,
+"8": 3,
 "9": 4,
 "10": 1
 },
 "JOAO Rodrigo CARDOSO Esteves|1964|Newell's Old Boys": {
-"5": 7,
 "7": 10,
+"8": 7,
 "10": 6
 },
 "JOAO Rodrigo CARDOSO Esteves|1965|Newell's Old Boys": {
@@ -55751,13 +55747,13 @@
 "7": 5
 },
 "JUAREZ, Ernesto Humberto|1964|Rosario Central": {
-"5": 3,
 "7": 15,
+"8": 3,
 "10": 3
 },
 "JUAREZ, Ernesto Humberto|1965|Rosario Central": {
-"5": 1,
-"7": 20
+"7": 20,
+"8": 1
 },
 "JUAREZ, Ernesto Humberto|1966|Huracán": {
 "7": 17,
@@ -55853,8 +55849,8 @@
 "9": 16
 },
 "JUAREZ, Miguel Antonio|1962|Rosario Central": {
-"5": 3,
 "7": 1,
+"8": 3,
 "9": 13
 },
 "JUAREZ, Miguel Antonio|1963|Rosario Central": {
@@ -56482,8 +56478,8 @@
 "8": 5
 },
 "KOROCH, Rubén Carlos|1962|Estudiantes (LP)": {
-"5": 2,
 "7": 1,
+"8": 2,
 "9": 15
 },
 "KOROL, Miguel|1952|Vélez Sarsfield": {
@@ -56964,7 +56960,7 @@
 "6": 5
 },
 "LAGINESTRA, Antonio Oscar|1962|Chacarita Juniors": {
-"8": 5
+"5": 5
 },
 "LAGINESTRA, Antonio Oscar|1963|Chacarita Juniors": {
 "3": 11,
@@ -56981,8 +56977,8 @@
 },
 "LAGINESTRA, Antonio Oscar|1966|Chacarita Juniors": {
 "3": 26,
-"6": 2,
-"8": 1
+"5": 1,
+"6": 2
 },
 "LAGINESTRA, Antonio Oscar|1967|Quilmes": {
 "3": 24,
@@ -59654,16 +59650,16 @@
 },
 "LLANOS, Ezequiel Luis|1964|Banfield": {
 "2": 6,
-"8": 13
+"5": 13
 },
 "LLANOS, Ezequiel Luis|1965|Banfield": {
-"6": 2,
-"8": 20
+"5": 20,
+"6": 2
 },
 "LLANOS, Ezequiel Luis|1966|Banfield": {
 "2": 3,
-"6": 26,
-"8": 2
+"5": 2,
+"6": 26
 },
 "LLANOS, Ezequiel Luis|1967|Quilmes": {
 "6": 28
@@ -59819,15 +59815,15 @@
 "7": 1
 },
 "LOAYZA, Miguel Angel|1963|Boca Juniors": {
-"5": 1
+"8": 1
 },
 "LOAYZA, Miguel Angel|1964|Rosario Central": {
-"5": 1,
+"8": 1,
 "9": 15,
 "10": 3
 },
 "LOAYZA, Miguel Angel|1965|Huracán": {
-"5": 8,
+"8": 8,
 "9": 1,
 "10": 20
 },
@@ -60380,7 +60376,7 @@
 "8": 1
 },
 "LOPEZ, Antonio María|1962|Gimnasia y Esg. (LP)": {
-"5": 1,
+"8": 1,
 "9": 1,
 "10": 1
 },
@@ -60515,7 +60511,7 @@
 "1": 18
 },
 "LOPEZ, Carlos Lázaro|1966|Lanús": {
-"8": 1
+"5": 1
 },
 "LOPEZ, Carlos Zacarías|1977|Unión": {
 "3": 3,
@@ -61095,8 +61091,8 @@
 "9": 12
 },
 "LOPEZ, Manuel Francisco|1962|Ferro Carril Oeste": {
-"5": 11,
 "7": 3,
+"8": 11,
 "9": 7
 },
 "LOPEZ, Manuel|1931|Lanús": {
@@ -61160,11 +61156,11 @@
 "1": 1
 },
 "LOPEZ, Miguel Angel|1964|Estudiantes (LP)": {
-"8": 30
+"5": 30
 },
 "LOPEZ, Miguel Angel|1965|Estudiantes (LP)": {
 "2": 33,
-"8": 1
+"5": 1
 },
 "LOPEZ, Miguel Angel|1966|Estudiantes (LP)": {
 "2": 23
@@ -61212,7 +61208,7 @@
 },
 "LOPEZ, Nelson Juan|1964|Banfield": {
 "3": 10,
-"8": 2
+"5": 2
 },
 "LOPEZ, Nelson Juan|1965|Banfield": {
 "3": 34
@@ -61318,7 +61314,7 @@
 "9": 1
 },
 "LOPEZ, Oscar|1964|Banfield": {
-"5": 4
+"8": 4
 },
 "LOPEZ, Oscar|1966|Boca Juniors": {
 "7": 3
@@ -63096,7 +63092,7 @@
 "6": 3
 },
 "MADERO, Raúl Horacio|1962|Huracán": {
-"8": 15
+"5": 15
 },
 "MADERO, Raúl Horacio|1963|Estudiantes (LP)": {
 "6": 21
@@ -63105,11 +63101,11 @@
 "6": 28
 },
 "MADERO, Raúl Horacio|1965|Estudiantes (LP)": {
-"8": 32
+"5": 32
 },
 "MADERO, Raúl Horacio|1966|Estudiantes (LP)": {
-"6": 1,
-"8": 22
+"5": 22,
+"6": 1
 },
 "MADERO, Raúl Horacio|1967|Estudiantes (LP)": {
 "3": 3,
@@ -63145,8 +63141,8 @@
 "6": 9
 },
 "MADURGA, Norberto Rubén|1966|Boca Juniors": {
-"5": 4,
-"7": 1
+"7": 1,
+"8": 4
 },
 "MADURGA, Norberto Rubén|1967|Boca Juniors": {
 "7": 1,
@@ -63662,20 +63658,20 @@
 "4": 3
 },
 "MAIDANA, Luis|1963|Banfield": {
-"5": 14,
+"8": 14,
 "9": 4,
 "10": 1
 },
 "MAIDANA, Luis|1964|Racing Club": {
-"5": 11
+"8": 11
 },
 "MAIDANA, Luis|1965|Banfield": {
-"5": 28,
+"8": 28,
 "10": 2
 },
 "MAIDANA, Luis|1966|Banfield": {
-"5": 24,
-"7": 3
+"7": 3,
+"8": 24
 },
 "MAIDANA, Luis|1967|Banfield": {
 "8": 18,
@@ -64173,8 +64169,8 @@
 "9": 2
 },
 "MALLEO, José|1964|Rosario Central": {
-"5": 6,
 "7": 1,
+"8": 6,
 "9": 4
 },
 "MALLEO, José|1965|Argentinos Juniors": {
@@ -64214,10 +64210,10 @@
 "8": 1
 },
 "MALLO, Jorge Norberto|1962|Gimnasia y Esg. (LP)": {
-"8": 5
+"5": 5
 },
 "MALLO, Jorge Norberto|1963|Gimnasia y Esg. (LP)": {
-"8": 4
+"5": 4
 },
 "MALUENDEZ, Luján Adalberto|1951|Quilmes": {
 "3": 5
@@ -64337,8 +64333,8 @@
 "7": 1
 },
 "MAMMOLI, Roberto Aldo|1966|Quilmes": {
-"5": 2,
 "7": 2,
+"8": 2,
 "11": 2
 },
 "MANA, Elvio Esteban|1970|Quilmes": {
@@ -64514,20 +64510,20 @@
 "4": 7
 },
 "MANFREDI, Néstor|1963|Rosario Central": {
-"5": 1,
+"8": 1,
 "10": 15
 },
 "MANFREDI, Néstor|1964|Rosario Central": {
-"8": 1,
+"5": 1,
 "9": 1,
 "10": 13
 },
 "MANFREDI, Néstor|1965|Rosario Central": {
-"5": 8,
+"8": 8,
 "10": 12
 },
 "MANFREDI, Néstor|1966|Colón": {
-"5": 27,
+"8": 27,
 "9": 2,
 "10": 1
 },
@@ -64586,8 +64582,8 @@
 "3": 21
 },
 "MANILLO, Antonio|1964|Rosario Central": {
-"6": 10,
-"8": 12
+"5": 12,
+"6": 10
 },
 "MANILLO, Antonio|1965|Rosario Central": {
 "3": 4,
@@ -64627,8 +64623,8 @@
 },
 "MANRIQUE, Edil Delmar|1964|Gimnasia y Esg. (LP)": {
 "4": 4,
-"6": 1,
-"8": 18
+"5": 18,
+"6": 1
 },
 "MANRIQUE, Oscar Alberto|1967|Olimpo": {
 "11": 7
@@ -64742,7 +64738,7 @@
 },
 "MANSUETO, Leonardo Oscar|1965|Platense": {
 "2": 26,
-"8": 1
+"5": 1
 },
 "MANSUETO, Leonardo Oscar|1966|Platense": {
 "2": 37
@@ -65375,7 +65371,7 @@
 "5": 8
 },
 "MARCHESI, Adalberto Horacio|1962|Huracán": {
-"5": 1,
+"8": 1,
 "9": 1,
 "10": 11
 },
@@ -65449,18 +65445,18 @@
 "6": 27
 },
 "MARCHETTA, Jorge Pedro|1962|Racing Club": {
-"5": 12,
+"8": 12,
 "9": 1
 },
 "MARCHETTA, Jorge Pedro|1963|Racing Club": {
-"5": 19
+"8": 19
 },
 "MARCHETTA, Jorge Pedro|1964|Gimnasia y Esg. (LP)": {
-"5": 22,
+"8": 22,
 "10": 2
 },
 "MARCHETTA, Jorge Pedro|1965|Gimnasia y Esg. (LP)": {
-"5": 22
+"8": 22
 },
 "MARCHETTI, Alberto Marcelo|1953|Rosario Central": {
 "8": 4
@@ -66386,7 +66382,7 @@
 },
 "MARTIN, Andrés José|1965|Gimnasia y Esg. (LP)": {
 "3": 19,
-"8": 4
+"5": 4
 },
 "MARTIN, Andrés José|1966|Gimnasia y Esg. (LP)": {
 "4": 20
@@ -67310,8 +67306,8 @@
 "4": 7
 },
 "MARTINEZ, Roberto|1964|Vélez Sarsfield": {
-"5": 1,
 "7": 1,
+"8": 1,
 "10": 1
 },
 "MARTINEZ, Roberto|1965|Platense": {
@@ -68350,7 +68346,7 @@
 "5": 1
 },
 "MATOS, Julio|1963|Argentinos Juniors": {
-"8": 1
+"5": 1
 },
 "MATOS, Julio|1964|Argentinos Juniors": {
 "5": 2,
@@ -68377,8 +68373,8 @@
 },
 "MATOSAS, Roberto|1964|River Plate": {
 "3": 3,
-"6": 2,
-"8": 23
+"5": 23,
+"6": 2
 },
 "MATOSAS, Roberto|1965|River Plate": {
 "3": 12,
@@ -68387,8 +68383,8 @@
 },
 "MATOSAS, Roberto|1966|River Plate": {
 "2": 2,
-"6": 30,
-"8": 2
+"5": 2,
+"6": 30
 },
 "MATOSAS, Roberto|1967|River Plate": {
 "2": 10,
@@ -68837,7 +68833,7 @@
 "9": 3
 },
 "MEDINA, Carlos|1964|Chacarita Juniors": {
-"5": 2
+"8": 2
 },
 "MEDINA, Daniel Alberto|1982|Ferro Carril Oeste": {
 "7": 1
@@ -68887,8 +68883,8 @@
 },
 "MEDINA, Gisleno Julián|1966|Colón": {
 "3": 1,
-"6": 18,
-"8": 2
+"5": 2,
+"6": 18
 },
 "MEDINA, Horacio Esteban|1965|Platense": {
 "2": 2
@@ -68980,8 +68976,8 @@
 "11": 17
 },
 "MEDINA, Orlando José|1966|Colón": {
-"5": 5,
 "7": 26,
+"8": 5,
 "11": 2
 },
 "MEDINA, Orlando José|1967|Colón": {
@@ -69183,16 +69179,16 @@
 "10": 5
 },
 "MEITES, Osvaldo Agustín|1964|Banfield": {
-"8": 1
+"5": 1
 },
 "MEITES, Osvaldo Agustín|1965|Banfield": {
 "4": 2,
-"5": 1,
-"6": 2
+"6": 2,
+"8": 1
 },
 "MEITES, Osvaldo Agustín|1966|Banfield": {
 "4": 1,
-"8": 13
+"5": 13
 },
 "MEITES, Osvaldo Agustín|1967|Banfield": {
 "2": 3,
@@ -69877,25 +69873,25 @@
 "10": 7
 },
 "MENENDEZ, Norberto|1962|Boca Juniors": {
-"5": 11,
+"8": 11,
 "9": 2,
 "10": 8
 },
 "MENENDEZ, Norberto|1963|Boca Juniors": {
-"5": 7,
+"8": 7,
 "9": 8
 },
 "MENENDEZ, Norberto|1964|Boca Juniors": {
-"5": 10,
+"8": 10,
 "9": 2,
 "10": 9
 },
 "MENENDEZ, Norberto|1965|Boca Juniors": {
-"5": 1,
+"8": 1,
 "10": 13
 },
 "MENENDEZ, Norberto|1966|Boca Juniors": {
-"5": 2,
+"8": 2,
 "9": 2,
 "10": 14
 },
@@ -69942,25 +69938,25 @@
 "10": 1
 },
 "MENOTTI, César Luis|1962|Rosario Central": {
-"5": 23,
+"8": 23,
 "9": 1
 },
 "MENOTTI, César Luis|1963|Rosario Central": {
-"5": 22,
+"8": 22,
 "9": 1,
 "10": 1
 },
 "MENOTTI, César Luis|1964|Racing Club": {
-"5": 1,
+"8": 1,
 "9": 4,
 "10": 13
 },
 "MENOTTI, César Luis|1965|Boca Juniors": {
-"5": 3,
+"8": 3,
 "10": 3
 },
 "MENOTTI, César Luis|1966|Boca Juniors": {
-"5": 1,
+"8": 1,
 "9": 1,
 "10": 10
 },
@@ -70393,23 +70389,23 @@
 "6": 3
 },
 "MESIANO, José Agustín|1962|Argentinos Juniors": {
-"6": 16,
-"8": 1
+"5": 1,
+"6": 16
 },
 "MESIANO, José Agustín|1963|Argentinos Juniors": {
 "6": 24
 },
 "MESIANO, José Agustín|1964|Argentinos Juniors": {
-"6": 1,
-"8": 25
+"5": 25,
+"6": 1
 },
 "MESIANO, José Agustín|1965|Rosario Central": {
-"6": 2,
-"8": 28
+"5": 28,
+"6": 2
 },
 "MESIANO, José Agustín|1966|Rosario Central": {
-"5": 16,
-"8": 4
+"5": 4,
+"8": 16
 },
 "MESIANO, José Agustín|1967|Rosario Central": {
 "2": 15,
@@ -71565,7 +71561,7 @@
 "6": 23
 },
 "MOINA, Héctor Horacio|1964|Huracán": {
-"8": 3
+"5": 3
 },
 "MOINA, Héctor Horacio|1965|Huracán": {
 "6": 6
@@ -72116,7 +72112,7 @@
 "11": 1
 },
 "MONTAÑO, Elio Rubén|1962|Rosario Central": {
-"5": 1,
+"8": 1,
 "9": 11
 },
 "MONTEAGUDO, Vicente|1970|Almirante Brown": {
@@ -72844,7 +72840,7 @@
 "1": 6
 },
 "MORCILLO, Roberto Hugo|1966|River Plate": {
-"8": 1
+"5": 1
 },
 "MORCILLO, Roberto Hugo|1967|River Plate": {
 "4": 14
@@ -72860,8 +72856,8 @@
 "4": 23
 },
 "MOREIRA, Ramón Oscar|1966|Colón": {
-"5": 1,
-"8": 18
+"5": 18,
+"8": 1
 },
 "MOREIRA, Ramón Oscar|1968|Los Andes": {
 "7": 1,
@@ -73233,7 +73229,7 @@
 "6": 10
 },
 "MORENO, Roberto Miguel|1962|Chacarita Juniors": {
-"8": 4
+"5": 4
 },
 "MORENO, Rubén Eduardo|1970|Colón": {
 "3": 3,
@@ -73380,14 +73376,14 @@
 "7": 1
 },
 "MORI, Miguel Angel|1964|Independiente": {
-"8": 9
+"5": 9
 },
 "MORI, Miguel Angel|1965|Independiente": {
-"5": 2,
-"8": 3
+"5": 3,
+"8": 2
 },
 "MORI, Miguel Angel|1966|Racing Club": {
-"8": 27
+"5": 27
 },
 "MORI, Miguel Angel|1967|Racing Club": {
 "5": 26,
@@ -74012,16 +74008,15 @@
 "6": 28
 },
 "MUGIONE, Gualberto Vidal|1962|Rosario Central": {
-"5": 1,
-"8": 19
+"5": 20
 },
 "MUGIONE, Gualberto Vidal|1963|Rosario Central": {
-"8": 19
+"5": 19
 },
 "MUGIONE, Gualberto Vidal|1964|Rosario Central": {
-"5": 2,
+"5": 6,
 "7": 2,
-"8": 6
+"8": 2
 },
 "MUGIONE, Gualberto Vidal|1967|Platense": {
 "8": 29,
@@ -74153,21 +74148,21 @@
 "9": 10
 },
 "MURA, Osvaldo Luis|1962|Independiente": {
-"5": 2
+"8": 2
 },
 "MURA, Osvaldo Luis|1963|Independiente": {
-"5": 12
+"8": 12
 },
 "MURA, Osvaldo Luis|1964|Independiente": {
-"5": 19,
+"8": 19,
 "10": 3
 },
 "MURA, Osvaldo Luis|1965|Independiente": {
-"5": 26
+"8": 26
 },
 "MURA, Osvaldo Luis|1966|Independiente": {
-"5": 15,
 "7": 1,
+"8": 15,
 "10": 3
 },
 "MURA, Osvaldo Luis|1967|Independiente": {
@@ -74338,17 +74333,17 @@
 "9": 5
 },
 "MUSANTE, Daniel Ernesto|1964|Newell's Old Boys": {
-"8": 7
+"5": 7
 },
 "MUSANTE, Daniel Ernesto|1965|Newell's Old Boys": {
-"5": 4,
 "6": 4,
+"8": 4,
 "11": 4
 },
 "MUSANTE, Daniel Ernesto|1966|Newell's Old Boys": {
 "2": 18,
-"5": 1,
-"6": 7
+"6": 7,
+"8": 1
 },
 "MUSANTE, Daniel Ernesto|1967|Newell's Old Boys": {
 "2": 16,
@@ -75247,7 +75242,7 @@
 "6": 3
 },
 "NAVEDA, Alberto Dante|1965|Newell's Old Boys": {
-"5": 1
+"8": 1
 },
 "NAVEDA, Alberto Dante|1968|San Martín (San Juan)": {
 "5": 1,
@@ -75461,13 +75456,13 @@
 },
 "NEMIÑA, Osvaldo Rubens|1962|Quilmes": {
 "3": 1,
-"6": 19,
-"8": 4
+"5": 4,
+"6": 19
 },
 "NEMIÑA, Osvaldo Rubens|1964|Newell's Old Boys": {
-"5": 5,
+"5": 2,
 "6": 19,
-"8": 2
+"8": 5
 },
 "NEMIÑA, Osvaldo Rubens|1965|Newell's Old Boys": {
 "2": 1,
@@ -76067,7 +76062,7 @@
 "11": 2
 },
 "NOGUERA, Raúl Ricardo|1962|Racing Club": {
-"5": 1,
+"8": 1,
 "9": 4,
 "11": 1
 },
@@ -76144,8 +76139,8 @@
 "11": 1
 },
 "NONIS, Hernán Pedro|1962|Chacarita Juniors": {
-"5": 1,
 "7": 1,
+"8": 1,
 "10": 4
 },
 "NONIS, Hernán Pedro|1963|Chacarita Juniors": {
@@ -76311,7 +76306,7 @@
 },
 "NOVARINI, Julio Eduardo|1963|Boca Juniors": {
 "4": 1,
-"8": 2
+"5": 2
 },
 "NOVELLO, Nicolás|1966|Boca Juniors": {
 "9": 3,
@@ -77421,7 +77416,7 @@
 "6": 4
 },
 "OLMEDO, Jorge Héctor|1966|Chacarita Juniors": {
-"5": 10,
+"8": 10,
 "9": 22,
 "10": 5
 },
@@ -77958,10 +77953,10 @@
 "1": 30
 },
 "ORNAD, Pedro Roberto|1963|River Plate": {
-"5": 2
+"8": 2
 },
 "ORNAD, Pedro Roberto|1966|Argentinos Juniors": {
-"5": 1,
+"8": 1,
 "10": 1,
 "11": 21
 },
@@ -78897,7 +78892,7 @@
 },
 "OVEJERO, Iselín Santos|1965|Vélez Sarsfield": {
 "2": 16,
-"8": 2
+"5": 2
 },
 "OVEJERO, Iselín Santos|1966|Vélez Sarsfield": {
 "2": 19,
@@ -79279,12 +79274,12 @@
 "6": 3
 },
 "PACHAME, Carlos Oscar|1965|Estudiantes (LP)": {
-"6": 1,
-"8": 1
+"5": 1,
+"6": 1
 },
 "PACHAME, Carlos Oscar|1966|Estudiantes (LP)": {
-"6": 13,
-"8": 16
+"5": 16,
+"6": 13
 },
 "PACHAME, Carlos Oscar|1967|Estudiantes (LP)": {
 "5": 30,
@@ -79510,7 +79505,7 @@
 "PAEZ, Raúl Alberto|1963|San Lorenzo": {
 "2": 5,
 "4": 4,
-"8": 4
+"5": 4
 },
 "PAEZ, Raúl Alberto|1964|San Lorenzo": {
 "3": 9,
@@ -79523,7 +79518,7 @@
 "PAEZ, Raúl Alberto|1966|San Lorenzo": {
 "3": 3,
 "4": 5,
-"8": 1
+"5": 1
 },
 "PAEZ, Raúl Alberto|1967|San Lorenzo": {
 "3": 17,
@@ -79536,23 +79531,23 @@
 "5": 3
 },
 "PAFLIK, José Andrés|1962|Independiente": {
-"8": 2
+"5": 2
 },
 "PAFLIK, José Andrés|1963|Independiente": {
-"6": 5,
-"8": 8
+"5": 8,
+"6": 5
 },
 "PAFLIK, José Andrés|1964|Independiente": {
 "4": 1,
 "6": 7
 },
 "PAFLIK, José Andrés|1965|Independiente": {
-"6": 5,
-"8": 2
+"5": 2,
+"6": 5
 },
 "PAFLIK, José Andrés|1966|Gimnasia y Esg. (LP)": {
-"6": 1,
-"8": 2
+"5": 2,
+"6": 1
 },
 "PAFLIK, José Andrés|1967|Gimnasia y Esg. (LP)": {
 "5": 5,
@@ -79597,7 +79592,7 @@
 "9": 1
 },
 "PAGANI, Marcelo Ernesto|1966|Rosario Central": {
-"5": 6,
+"8": 6,
 "9": 26
 },
 "PAGANI, Marcelo Ernesto|1967|Rosario Central": {
@@ -80147,7 +80142,7 @@
 "10": 3
 },
 "PALMA, Ricardo Ramón|1966|Rosario Central": {
-"5": 5,
+"8": 5,
 "9": 1,
 "10": 12
 },
@@ -80371,19 +80366,19 @@
 "8": 30
 },
 "PANDO, Martín Esteban|1962|River Plate": {
-"5": 27
+"8": 27
 },
 "PANDO, Martín Esteban|1963|River Plate": {
-"5": 23
+"8": 23
 },
 "PANDO, Martín Esteban|1964|River Plate": {
-"5": 3
+"8": 3
 },
 "PANDO, Martín Esteban|1965|Lanús": {
-"5": 21
+"8": 21
 },
 "PANDO, Martín Esteban|1966|Lanús": {
-"5": 22
+"8": 22
 },
 "PANDO, Martín Esteban|1967|Lanús": {
 "8": 34
@@ -80773,7 +80768,7 @@
 "7": 1
 },
 "PARDO, Mario|1963|Gimnasia y Esg. (LP)": {
-"5": 2,
+"8": 2,
 "10": 4,
 "11": 2
 },
@@ -80851,8 +80846,8 @@
 "10": 1
 },
 "PARENTI, Fernando David|1965|Lanús": {
-"5": 8,
 "7": 11,
+"8": 8,
 "9": 6
 },
 "PARENTI, Fernando David|1966|Racing Club": {
@@ -81343,14 +81338,14 @@
 "8": 4
 },
 "PASTORIZA, José Omar|1964|Racing Club": {
-"8": 24
+"5": 24
 },
 "PASTORIZA, José Omar|1965|Racing Club": {
-"8": 29
+"5": 29
 },
 "PASTORIZA, José Omar|1966|Independiente": {
-"5": 1,
-"8": 23
+"5": 23,
+"8": 1
 },
 "PASTORIZA, José Omar|1967|Independiente": {
 "5": 25
@@ -81718,8 +81713,8 @@
 "7": 12
 },
 "PAZ, Angel Horacio|1966|Ferro Carril Oeste": {
-"5": 1,
 "7": 4,
+"8": 1,
 "9": 15
 },
 "PAZ, Angel Horacio|1967|Ferro Carril Oeste": {
@@ -81835,12 +81830,12 @@
 "10": 6
 },
 "PAZ, Roberto|1965|Lanús": {
-"5": 1,
-"6": 21
+"6": 21,
+"8": 1
 },
 "PAZ, Roberto|1966|Lanús": {
+"5": 5,
 "6": 18,
-"8": 5,
 "11": 1
 },
 "PAZ, Rogelio Daniel|1983|Juventud Antoniana": {
@@ -81881,24 +81876,24 @@
 "6": 1
 },
 "PEANO, Anacleto|1962|Racing Club": {
-"8": 15
+"5": 15
 },
 "PEANO, Anacleto|1963|Racing Club": {
-"8": 5
+"5": 5
 },
 "PEANO, Anacleto|1964|Banfield": {
 "4": 1,
-"5": 14,
-"8": 10
+"5": 10,
+"8": 14
 },
 "PEANO, Anacleto|1965|Banfield": {
-"5": 2,
-"8": 12,
+"5": 12,
+"8": 2,
 "10": 5
 },
 "PEANO, Anacleto|1966|Banfield": {
-"5": 1,
 "6": 1,
+"8": 1,
 "9": 2
 },
 "PECOLLO, Gustavo Adolfo|1981|Sarmiento (Junín)": {
@@ -82084,10 +82079,10 @@
 "5": 8
 },
 "PEDERZOLI, Héctor César|1962|Huracán": {
-"8": 13
+"5": 13
 },
 "PEDERZOLI, Héctor César|1963|Huracán": {
-"8": 6
+"5": 6
 },
 "PEDEVILA, Juan Carlos|1931|Ferro Carril Oeste": {
 "7": 4
@@ -82232,7 +82227,7 @@
 "11": 1
 },
 "PEDUTO, Héctor Walter|1963|Gimnasia y Esg. (LP)": {
-"5": 2
+"8": 2
 },
 "PEGNOTTI, Ricardo Sulen|1953|Chacarita Juniors": {
 "5": 4,
@@ -82747,12 +82742,12 @@
 "7": 4
 },
 "PENTRELLI, Luis|1964|Racing Club": {
-"5": 11,
-"7": 4
+"7": 4,
+"8": 11
 },
 "PENTRELLI, Luis|1965|Racing Club": {
-"5": 23,
-"7": 3
+"7": 3,
+"8": 23
 },
 "PENTRELLI, Luis|1967|Chacarita Juniors": {
 "7": 2,
@@ -83280,8 +83275,8 @@
 "10": 4
 },
 "PEREYRA, Luis Manuel|1966|Lanús": {
-"5": 7,
 "7": 8,
+"8": 7,
 "10": 3
 },
 "PEREYRA, Luis Manuel|1967|Los Andes": {
@@ -83413,7 +83408,7 @@
 "11": 1
 },
 "PEREZ DELLEDONE, Antonio Demetrio|1964|Chacarita Juniors": {
-"5": 2,
+"8": 2,
 "10": 1
 },
 "PEREZ DELLEDONE, Antonio Demetrio|1966|Colón": {
@@ -84837,7 +84832,7 @@
 "10": 6
 },
 "PEZZI, Miguel Hugo|1963|Banfield": {
-"5": 3,
+"8": 3,
 "9": 5,
 "10": 4
 },
@@ -85926,14 +85921,14 @@
 "8": 27
 },
 "PIZZUTI, Juan José|1962|Boca Juniors": {
-"5": 4,
-"7": 4
+"7": 4,
+"8": 4
 },
 "PIZZUTI, Juan José|1962|Racing Club": {
-"5": 2
+"8": 2
 },
 "PIZZUTI, Juan José|1963|Boca Juniors": {
-"5": 1
+"8": 1
 },
 "PIÑEIRO, Héctor|1945|San Lorenzo": {
 "6": 5
@@ -85971,7 +85966,7 @@
 "9": 1
 },
 "PLA, José Antonio|1966|Boca Juniors": {
-"8": 4
+"5": 4
 },
 "PLA, José Antonio|1968|Argentinos Juniors": {
 "5": 30,
@@ -86360,7 +86355,7 @@
 "1": 13
 },
 "PONCINI, Rogelio Alejandro|1966|Rosario Central": {
-"8": 2
+"5": 2
 },
 "PONCINI, Rogelio Alejandro|1969|Atlanta": {
 "2": 2,
@@ -86370,12 +86365,12 @@
 "2": 20
 },
 "PONCIO, Raúl Alberto|1965|Huracán": {
-"6": 3,
-"8": 21
+"5": 21,
+"6": 3
 },
 "PONCIO, Raúl Alberto|1966|Huracán": {
+"5": 12,
 "6": 6,
-"8": 12,
 "10": 12
 },
 "PONCIO, Raúl Alberto|1967|Huracán": {
@@ -86791,8 +86786,7 @@
 "8": 21
 },
 "PRADO, Eliseo|1962|Gimnasia y Esg. (LP)": {
-"5": 10,
-"8": 1,
+"8": 11,
 "10": 1
 },
 "PRADO, Juan Gregorio|1934|Huracán": {
@@ -87041,18 +87035,17 @@
 "8": 9
 },
 "PROSPITTI, Pedro|1962|Estudiantes (LP)": {
-"5": 1
+"8": 1
 },
 "PROSPITTI, Pedro|1962|San Lorenzo": {
-"5": 1,
+"8": 1,
 "9": 3
 },
 "PROSPITTI, Pedro|1963|Estudiantes (LP)": {
-"5": 24,
-"8": 1
+"8": 25
 },
 "PROSPITTI, Pedro|1964|Independiente": {
-"5": 5,
+"8": 5,
 "9": 3,
 "10": 6
 },
@@ -87336,23 +87329,23 @@
 "1": 25
 },
 "PUNTORERO, Juan Carlos|1962|Atlanta": {
-"5": 3,
+"8": 3,
 "10": 1
 },
 "PUNTORERO, Juan Carlos|1963|Atlanta": {
-"5": 9,
+"8": 9,
 "9": 5,
 "10": 3
 },
 "PUNTORERO, Juan Carlos|1964|Atlanta": {
-"5": 3,
+"8": 3,
 "10": 23
 },
 "PUNTORERO, Juan Carlos|1965|Atlanta": {
 "10": 29
 },
 "PUNTORERO, Juan Carlos|1966|Atlanta": {
-"5": 32,
+"8": 32,
 "10": 3
 },
 "PUNTORERO, Juan Carlos|1967|Atlanta": {
@@ -87411,23 +87404,22 @@
 "10": 10
 },
 "PUPPO, Roberto Jesús|1962|Argentinos Juniors": {
-"5": 20,
-"8": 1
+"8": 21
 },
 "PUPPO, Roberto Jesús|1963|Argentinos Juniors": {
-"5": 4,
 "7": 1,
+"8": 4,
 "10": 6
 },
 "PUPPO, Roberto Jesús|1964|Argentinos Juniors": {
-"5": 16,
+"8": 16,
 "9": 1
 },
 "PUPPO, Roberto Jesús|1965|Argentinos Juniors": {
-"5": 32
+"8": 32
 },
 "PUPPO, Roberto Jesús|1966|Argentinos Juniors": {
-"5": 34
+"8": 34
 },
 "PUPPO, Roberto Jesús|1967|Argentinos Juniors": {
 "5": 7,
@@ -88232,7 +88224,7 @@
 "10": 10
 },
 "RAFFO, Norberto Santiago|1964|Banfield": {
-"5": 4,
+"8": 4,
 "9": 10,
 "10": 9
 },
@@ -88241,8 +88233,8 @@
 "10": 9
 },
 "RAFFO, Norberto Santiago|1966|Banfield": {
-"5": 1,
 "7": 28,
+"8": 1,
 "9": 7
 },
 "RAFFO, Norberto Santiago|1967|Racing Club": {
@@ -88304,19 +88296,18 @@
 },
 "RAIMONDO, Miguel Angel|1965|Rosario Central": {
 "4": 11,
-"8": 5
+"5": 5
 },
 "RAIMONDO, Miguel Angel|1966|Atlanta": {
-"5": 4,
-"8": 31
+"5": 31,
+"8": 4
 },
 "RAIMONDO, Miguel Angel|1967|Atlanta": {
 "3": 1,
 "5": 37
 },
 "RAIMONDO, Miguel Angel|1968|Atlanta": {
-"5": 26,
-"8": 7,
+"5": 33,
 "10": 1
 },
 "RAIMONDO, Miguel Angel|1969|Independiente": {
@@ -88396,11 +88387,11 @@
 "5": 27
 },
 "RAMACCIOTTI, Ricardo José María|1962|Argentinos Juniors": {
-"5": 2,
-"8": 26
+"5": 27,
+"8": 1
 },
 "RAMACCIOTTI, Ricardo José María|1963|Argentinos Juniors": {
-"8": 24
+"5": 24
 },
 "RAMAJO, Casimiro|1950|Independiente": {
 "5": 1
@@ -88435,7 +88426,7 @@
 "11": 2
 },
 "RAMBERT, Néstor|1964|Chacarita Juniors": {
-"5": 9,
+"8": 9,
 "10": 7,
 "11": 11
 },
@@ -88533,7 +88524,7 @@
 },
 "RAMIREZ, Hernán Carlos|1966|Newell's Old Boys": {
 "4": 7,
-"8": 7
+"5": 7
 },
 "RAMIREZ, Hernán Carlos|1967|Newell's Old Boys": {
 "4": 30,
@@ -88556,8 +88547,8 @@
 "3": 3
 },
 "RAMIREZ, Jaime Caupolicán|1962|Racing Club": {
-"5": 3,
 "7": 2,
+"8": 3,
 "9": 1
 },
 "RAMIREZ, Jorge Alberto|1984|Unión San Vicente": {
@@ -88763,8 +88754,8 @@
 "3": 1
 },
 "RAMOS, Hugo José María|1962|Vélez Sarsfield": {
-"6": 7,
-"8": 1
+"5": 1,
+"6": 7
 },
 "RAMOS, José|1939|Lanús": {
 "4": 21,
@@ -88888,7 +88879,7 @@
 "6": 1
 },
 "RAMOS, Oscar Anselmo|1965|Argentinos Juniors": {
-"8": 21
+"5": 21
 },
 "RAMOS, Pedro Federico|1986|Talleres (Córdoba)": {
 "3": 4
@@ -89139,19 +89130,19 @@
 "6": 5
 },
 "RATTIN, Antonio Ubaldo|1962|Boca Juniors": {
-"8": 27
+"5": 27
 },
 "RATTIN, Antonio Ubaldo|1963|Boca Juniors": {
-"8": 22
+"5": 22
 },
 "RATTIN, Antonio Ubaldo|1964|Boca Juniors": {
-"8": 23
+"5": 23
 },
 "RATTIN, Antonio Ubaldo|1965|Boca Juniors": {
-"8": 33
+"5": 33
 },
 "RATTIN, Antonio Ubaldo|1966|Boca Juniors": {
-"8": 28
+"5": 28
 },
 "RATTIN, Antonio Ubaldo|1967|Boca Juniors": {
 "2": 3,
@@ -89461,8 +89452,8 @@
 "8": 2
 },
 "RECUPERO, Luis Leonardo|1965|Vélez Sarsfield": {
-"5": 15,
 "7": 3,
+"8": 15,
 "10": 4
 },
 "RECUPERO, Luis Leonardo|1966|Vélez Sarsfield": {
@@ -89902,20 +89893,20 @@
 "10": 1
 },
 "RENDO, Alberto|1962|Huracán": {
-"5": 27
+"8": 27
 },
 "RENDO, Alberto|1963|Huracán": {
-"5": 21
+"8": 21
 },
 "RENDO, Alberto|1964|Huracán": {
-"5": 23
+"8": 23
 },
 "RENDO, Alberto|1965|San Lorenzo": {
-"5": 22,
-"7": 1
+"7": 1,
+"8": 22
 },
 "RENDO, Alberto|1966|San Lorenzo": {
-"5": 11,
+"8": 11,
 "9": 1,
 "11": 12
 },
@@ -90392,10 +90383,10 @@
 "5": 29
 },
 "REYNOSO, Guilermo César|1962|San Lorenzo": {
-"8": 12
+"5": 12
 },
 "REYNOSO, Guilermo César|1963|Racing Club": {
-"8": 19
+"5": 19
 },
 "REYNOSO, Hugo Alberto|1969|San Lorenzo (MdP)": {
 "7": 4,
@@ -91257,7 +91248,7 @@
 "1": 11
 },
 "RIOS, Alberto|1966|Vélez Sarsfield": {
-"5": 38
+"8": 38
 },
 "RIOS, Alberto|1967|Vélez Sarsfield": {
 "8": 27,
@@ -91570,12 +91561,12 @@
 "9": 6
 },
 "RISSO, Juan Nazareno|1963|Gimnasia y Esg. (LP)": {
-"5": 2,
-"7": 1
+"7": 1,
+"8": 2
 },
 "RISSO, Juan Nazareno|1964|Gimnasia y Esg. (LP)": {
-"5": 2,
-"7": 2
+"7": 2,
+"8": 2
 },
 "RIUS, Angel Jacinto|1968|San Martín (San Juan)": {
 "2": 7,
@@ -92744,11 +92735,11 @@
 "1": 26
 },
 "RODRIGUEZ, Carlos Manuel|1965|Ferro Carril Oeste": {
-"5": 2
+"8": 2
 },
 "RODRIGUEZ, Carlos Manuel|1966|Ferro Carril Oeste": {
-"5": 4,
-"8": 9,
+"5": 9,
+"8": 4,
 "10": 10
 },
 "RODRIGUEZ, Carlos Manuel|1967|Ferro Carril Oeste": {
@@ -93177,7 +93168,7 @@
 },
 "RODRIGUEZ, José Dumas|1966|Colón": {
 "3": 3,
-"8": 1
+"5": 1
 },
 "RODRIGUEZ, José Emilio|1983|Huracán": {
 "1": 2
@@ -94028,8 +94019,8 @@
 "6": 2
 },
 "RODRIGUEZ, Victor Rodolfo|1962|Quilmes": {
-"5": 1,
-"8": 4
+"5": 4,
+"8": 1
 },
 "ROGANI, Dante|1950|Rosario Central": {
 "5": 1
@@ -94055,13 +94046,13 @@
 },
 "ROGEL, Roberto Domingo|1964|Gimnasia y Esg. (LP)": {
 "2": 1,
-"6": 14,
-"8": 1
+"5": 1,
+"6": 14
 },
 "ROGEL, Roberto Domingo|1965|Gimnasia y Esg. (LP)": {
 "2": 7,
-"6": 16,
-"8": 5
+"5": 5,
+"6": 16
 },
 "ROGEL, Roberto Domingo|1966|Gimnasia y Esg. (LP)": {
 "2": 38
@@ -94149,7 +94140,7 @@
 },
 "ROJAS, Alberto Venancio|1966|Platense": {
 "4": 18,
-"8": 1
+"5": 1
 },
 "ROJAS, Aldo Francisco Fernando|1972|Newell's Old Boys": {
 "11": 4
@@ -94198,21 +94189,21 @@
 "11": 1
 },
 "ROJAS, Angel Clemente|1963|Boca Juniors": {
-"5": 17,
+"8": 17,
 "9": 2,
 "10": 2
 },
 "ROJAS, Angel Clemente|1964|Boca Juniors": {
-"5": 4,
+"8": 4,
 "9": 3,
 "10": 3
 },
 "ROJAS, Angel Clemente|1965|Boca Juniors": {
-"5": 30,
-"7": 1
+"7": 1,
+"8": 30
 },
 "ROJAS, Angel Clemente|1966|Boca Juniors": {
-"5": 15,
+"8": 15,
 "9": 5
 },
 "ROJAS, Angel Clemente|1967|Boca Juniors": {
@@ -94284,12 +94275,12 @@
 "11": 10
 },
 "ROJAS, Eladio Alberto|1963|River Plate": {
-"5": 1,
+"5": 3,
 "6": 1,
-"8": 3
+"8": 1
 },
 "ROJAS, Eladio Alberto|1964|River Plate": {
-"8": 4
+"5": 4
 },
 "ROJAS, Ernesto David|1970|Gimnasia y Esg. (Jujuy)": {
 "11": 6
@@ -94477,15 +94468,15 @@
 },
 "ROLAN, Tomás|1963|Independiente": {
 "3": 7,
-"8": 16
+"5": 16
 },
 "ROLAN, Tomás|1964|Independiente": {
 "3": 12
 },
 "ROLAN, Tomás|1965|Independiente": {
 "3": 3,
-"6": 6,
-"8": 1
+"5": 1,
+"6": 6
 },
 "ROLAN, Tomás|1966|Independiente": {
 "3": 1,
@@ -94594,24 +94585,24 @@
 "10": 13
 },
 "ROLDAN, Jesús Enrique|1963|Chacarita Juniors": {
-"5": 18,
+"8": 18,
 "10": 3
 },
 "ROLDAN, Jesús Enrique|1963|Huracán": {
 "9": 1
 },
 "ROLDAN, Jesús Enrique|1964|Chacarita Juniors": {
-"5": 3,
+"8": 3,
 "9": 1,
 "10": 22
 },
 "ROLDAN, Jesús Enrique|1965|Chacarita Juniors": {
-"5": 11,
+"8": 11,
 "9": 1,
 "10": 18
 },
 "ROLDAN, Jesús Enrique|1966|Independiente": {
-"5": 19,
+"8": 19,
 "9": 1,
 "10": 3
 },
@@ -95398,10 +95389,10 @@
 },
 "ROMERO, Rodolfo Osvaldo|1963|Banfield": {
 "4": 1,
-"8": 13
+"5": 13
 },
 "ROMERO, Rodolfo Osvaldo|1964|Banfield": {
-"8": 2
+"5": 2
 },
 "ROMERO, Sergio|1968|Huracán (Corrientes)": {
 "5": 2,
@@ -95632,7 +95623,7 @@
 "10": 1
 },
 "ROSAS, Edgar Guido|1965|Atlanta": {
-"8": 2
+"5": 2
 },
 "ROSAS, Edgar Guido|1967|Juventud Alianza (San Juan)": {
 "5": 13
@@ -95825,16 +95816,16 @@
 },
 "ROSL, Antonio|1963|Gimnasia y Esg. (LP)": {
 "3": 2,
-"8": 6
+"5": 6
 },
 "ROSL, Antonio|1964|Gimnasia y Esg. (LP)": {
 "3": 16,
-"8": 9
+"5": 9
 },
 "ROSL, Antonio|1965|Gimnasia y Esg. (LP)": {
 "3": 15,
-"6": 1,
-"8": 16
+"5": 16,
+"6": 1
 },
 "ROSL, Antonio|1966|Gimnasia y Esg. (LP)": {
 "3": 25,
@@ -96059,14 +96050,14 @@
 "9": 18
 },
 "ROSSI, Oscar Pablo|1962|San Lorenzo": {
-"5": 26
+"8": 26
 },
 "ROSSI, Oscar Pablo|1963|San Lorenzo": {
-"5": 22,
+"8": 22,
 "9": 1
 },
 "ROSSI, Oscar Pablo|1964|San Lorenzo": {
-"5": 5
+"8": 5
 },
 "ROSSI, Oscar Pablo|1967|Almagro": {
 "8": 9
@@ -96831,7 +96822,7 @@
 "11": 3
 },
 "RUIZ, Miguel Angel|1962|Estudiantes (LP)": {
-"5": 13,
+"8": 13,
 "9": 3
 },
 "RUIZ, Orlando Luis|1977|Vélez Sarsfield": {
@@ -96945,7 +96936,7 @@
 },
 "RULLI, Juan Carlos|1962|Estudiantes (LP)": {
 "4": 1,
-"5": 8,
+"8": 8,
 "10": 14
 },
 "RULLI, Juan Carlos|1963|Boca Juniors": {
@@ -96953,16 +96944,16 @@
 "10": 1
 },
 "RULLI, Juan Carlos|1964|Boca Juniors": {
-"5": 1,
 "7": 2,
+"8": 1,
 "9": 2
 },
 "RULLI, Juan Carlos|1965|Racing Club": {
-"5": 11,
-"7": 13
+"7": 13,
+"8": 11
 },
 "RULLI, Juan Carlos|1966|Racing Club": {
-"5": 37
+"8": 37
 },
 "RULLI, Juan Carlos|1967|Racing Club": {
 "5": 3,
@@ -97413,11 +97404,11 @@
 "8": 1
 },
 "SABELLA, Melchor|1965|Lanús": {
-"8": 1
+"5": 1
 },
 "SABELLA, Melchor|1966|Lanús": {
-"6": 7,
-"8": 22
+"5": 22,
+"6": 7
 },
 "SABELLA, Melchor|1967|Lanús": {
 "3": 3,
@@ -97575,16 +97566,16 @@
 },
 "SACCHI, Federico|1964|Racing Club": {
 "2": 4,
-"6": 13,
-"8": 2
+"5": 2,
+"6": 13
 },
 "SACCHI, Federico|1965|Boca Juniors": {
-"6": 15,
-"8": 1
+"5": 1,
+"6": 15
 },
 "SACCHI, Federico|1966|Boca Juniors": {
 "2": 3,
-"8": 5
+"5": 5
 },
 "SACCO, Fioravanti|1933|Platense": {
 "1": 1
@@ -97950,8 +97941,8 @@
 },
 "SALDIVIA, Edison|1966|Chacarita Juniors": {
 "2": 10,
-"5": 5,
-"6": 1
+"6": 1,
+"8": 5
 },
 "SALERNO, Aníbal|1971|Huracán": {
 "5": 1
@@ -98264,8 +98255,8 @@
 "2": 29
 },
 "SALOMON, Juan Carlos|1964|Argentinos Juniors": {
-"5": 6,
 "7": 1,
+"8": 6,
 "10": 10
 },
 "SALOMON, Lorenzo Ricardo|1972|Independiente (Trelew)": {
@@ -98569,8 +98560,8 @@
 "4": 3
 },
 "SAN LORENZO, Julio Héctor|1963|Racing Club": {
-"5": 4,
 "7": 3,
+"8": 4,
 "9": 16
 },
 "SAN LORENZO, Julio Héctor|1964|Banfield": {
@@ -99666,7 +99657,7 @@
 "6": 11
 },
 "SANEZ, José Benigno|1963|Gimnasia y Esg. (LP)": {
-"8": 7
+"5": 7
 },
 "SANFILIPPO, José Francisco|1953|San Lorenzo": {
 "10": 2
@@ -99785,22 +99776,22 @@
 "6": 4
 },
 "SANGUINETTI, Néstor Aldo|1962|Racing Club": {
-"6": 1,
-"8": 9
+"5": 9,
+"6": 1
 },
 "SANGUINETTI, Néstor Aldo|1963|Chacarita Juniors": {
-"5": 2,
+"5": 3,
 "6": 11,
-"8": 3
+"8": 2
 },
 "SANGUINETTI, Néstor Aldo|1964|Chacarita Juniors": {
-"8": 30
+"5": 30
 },
 "SANGUINETTI, Néstor Aldo|1965|Chacarita Juniors": {
-"8": 28
+"5": 28
 },
 "SANGUINETTI, Néstor Aldo|1966|Argentinos Juniors": {
-"8": 7
+"5": 7
 },
 "SANGUINETTI, Néstor Aldo|1967|Banfield": {
 "5": 19
@@ -99943,21 +99934,21 @@
 "3": 4
 },
 "SANTAMARIA, Ignacio|1962|San Lorenzo": {
-"6": 4,
-"8": 14
+"5": 14,
+"6": 4
 },
 "SANTAMARIA, Ignacio|1963|San Lorenzo": {
 "4": 10
 },
 "SANTAMARIA, Ignacio|1964|San Lorenzo": {
-"8": 7
+"5": 7
 },
 "SANTAMARIA, Ignacio|1965|San Lorenzo": {
-"6": 1,
-"8": 12
+"5": 12,
+"6": 1
 },
 "SANTAMARIA, Ignacio|1966|San Lorenzo": {
-"8": 6
+"5": 6
 },
 "SANTAMARIA, Ignacio|1967|Unión": {
 "3": 1,
@@ -100150,16 +100141,16 @@
 "11": 2
 },
 "SANTIAGO, Roberto José|1962|Independiente": {
-"5": 1
+"8": 1
 },
 "SANTIAGO, Roberto José|1964|Independiente": {
-"5": 3
+"8": 3
 },
 "SANTIAGO, Roberto José|1965|Estudiantes (LP)": {
-"5": 31
+"8": 31
 },
 "SANTIAGO, Roberto José|1966|Estudiantes (LP)": {
-"5": 29
+"8": 29
 },
 "SANTIAGO, Roberto José|1967|Quilmes": {
 "8": 1,
@@ -100791,8 +100782,8 @@
 "1": 13
 },
 "SARMIENTO, Ernesto|1963|Huracán": {
-"5": 2,
-"7": 6
+"7": 6,
+"8": 2
 },
 "SARMIENTO, Ernesto|1969|San Martín (Mendoza)": {
 "11": 1
@@ -100829,25 +100820,25 @@
 "10": 4
 },
 "SARNARI, Juan Carlos|1962|River Plate": {
-"5": 1,
 "7": 12,
+"8": 1,
 "9": 1
 },
 "SARNARI, Juan Carlos|1963|Huracán": {
-"5": 2,
 "7": 12,
+"8": 2,
 "10": 4
 },
 "SARNARI, Juan Carlos|1964|River Plate": {
-"5": 7,
-"7": 1
+"7": 1,
+"8": 7
 },
 "SARNARI, Juan Carlos|1965|River Plate": {
-"5": 32
+"8": 32
 },
 "SARNARI, Juan Carlos|1966|River Plate": {
-"5": 26,
-"8": 3
+"5": 3,
+"8": 26
 },
 "SARNARI, Juan Carlos|1967|River Plate": {
 "8": 22,
@@ -100867,13 +100858,13 @@
 "1": 5
 },
 "SARRACHINI, Juan Fernando|1965|Newell's Old Boys": {
-"5": 4,
+"5": 1,
 "7": 6,
-"8": 1
+"8": 4
 },
 "SARRACHINI, Juan Fernando|1966|Newell's Old Boys": {
-"5": 2,
 "7": 28,
+"8": 2,
 "10": 3
 },
 "SARRACHINI, Juan Fernando|1967|Newell's Old Boys": {
@@ -101152,7 +101143,7 @@
 "11": 12
 },
 "SAVOY, Raúl Armando|1962|Chacarita Juniors": {
-"5": 10,
+"8": 10,
 "10": 7,
 "11": 5
 },
@@ -101164,7 +101155,7 @@
 "11": 25
 },
 "SAVOY, Raúl Armando|1965|Independiente": {
-"5": 1,
+"8": 1,
 "10": 2,
 "11": 24
 },
@@ -101515,10 +101506,10 @@
 "6": 1
 },
 "SCARDULLA, Héctor|1965|Platense": {
-"8": 30
+"5": 30
 },
 "SCARDULLA, Héctor|1966|Platense": {
-"8": 18
+"5": 18
 },
 "SCARONE, Roberto|1939|Gimnasia y Esg. (LP)": {
 "5": 11
@@ -101846,11 +101837,11 @@
 "7": 1
 },
 "SCIANDA, Ricardo|1964|Gimnasia y Esg. (LP)": {
-"5": 2,
+"8": 2,
 "10": 1
 },
 "SCIANDA, Ricardo|1965|Gimnasia y Esg. (LP)": {
-"5": 1
+"8": 1
 },
 "SCIARRA, Enrique Alberto|1965|Platense": {
 "9": 1
@@ -102086,8 +102077,8 @@
 },
 "SCOPPA, Salvador Erasmo|1964|Newell's Old Boys": {
 "3": 9,
-"6": 4,
-"8": 15
+"5": 15,
+"6": 4
 },
 "SCOPPA, Salvador Erasmo|1965|Newell's Old Boys": {
 "3": 29,
@@ -102095,7 +102086,7 @@
 },
 "SCOPPA, Salvador Erasmo|1966|Newell's Old Boys": {
 "3": 6,
-"8": 23
+"5": 23
 },
 "SCOPPA, Salvador Erasmo|1967|Newell's Old Boys": {
 "5": 7,
@@ -102647,9 +102638,9 @@
 "1": 8
 },
 "SERNIA, Miguel Angel|1966|Quilmes": {
-"5": 6,
+"5": 11,
 "6": 6,
-"8": 11
+"8": 6
 },
 "SERNIA, Miguel Angel|1967|Quilmes": {
 "5": 1,
@@ -102798,7 +102789,7 @@
 "SESANA, Otto Norberto|1965|Rosario Central": {
 "3": 26,
 "4": 3,
-"8": 1
+"5": 1
 },
 "SESANA, Otto Norberto|1966|Rosario Central": {
 "2": 4,
@@ -103298,15 +103289,15 @@
 "8": 1
 },
 "SILVEIRA, Alcides Vicente|1962|Independiente": {
-"8": 7
+"5": 7
 },
 "SILVEIRA, Alcides Vicente|1963|Boca Juniors": {
-"6": 14,
-"8": 1
+"5": 1,
+"6": 14
 },
 "SILVEIRA, Alcides Vicente|1964|Boca Juniors": {
+"5": 3,
 "6": 3,
-"8": 3,
 "10": 7
 },
 "SILVEIRA, Alcides Vicente|1965|Boca Juniors": {
@@ -103673,7 +103664,7 @@
 "4": 23
 },
 "SIVINA, Jorge Raúl|1964|Racing Club": {
-"5": 6,
+"8": 6,
 "10": 1
 },
 "SIVISKI, Darío Andrés|1983|Temperley": {
@@ -103907,7 +103898,7 @@
 "6": 3
 },
 "SOLANA, José María|1963|Vélez Sarsfield": {
-"8": 1
+"5": 1
 },
 "SOLANA, José María|1964|Vélez Sarsfield": {
 "4": 2
@@ -103992,12 +103983,12 @@
 "8": 2
 },
 "SOLARI, Jorge Raúl|1962|Vélez Sarsfield": {
-"5": 10,
+"8": 10,
 "10": 1,
 "11": 1
 },
 "SOLARI, Jorge Raúl|1963|Vélez Sarsfield": {
-"5": 22
+"8": 22
 },
 "SOLARI, Jorge Raúl|1964|River Plate": {
 "7": 3,
@@ -104009,8 +104000,8 @@
 "11": 1
 },
 "SOLARI, Jorge Raúl|1966|River Plate": {
-"5": 2,
-"8": 9,
+"5": 9,
+"8": 2,
 "10": 2
 },
 "SOLARI, Jorge Raúl|1967|River Plate": {
@@ -104150,7 +104141,7 @@
 "11": 5
 },
 "SOLORZANO, José Demetrio|1966|Vélez Sarsfield": {
-"8": 12,
+"5": 12,
 "11": 1
 },
 "SOLORZANO, José Demetrio|1967|Vélez Sarsfield": {
@@ -104386,11 +104377,11 @@
 "4": 1
 },
 "SOSA, Alfredo Angel|1965|Gimnasia y Esg. (LP)": {
-"5": 2,
-"8": 6
+"5": 6,
+"8": 2
 },
 "SOSA, Alfredo Angel|1966|Gimnasia y Esg. (LP)": {
-"8": 36
+"5": 36
 },
 "SOSA, Alfredo Angel|1967|Gimnasia y Esg. (LP)": {
 "5": 20,
@@ -104667,8 +104658,8 @@
 "7": 2
 },
 "SOSA, Osvaldo Alberto|1966|Argentinos Juniors": {
-"5": 2,
 "7": 3,
+"8": 2,
 "10": 23
 },
 "SOSA, Osvaldo Alberto|1967|Argentinos Juniors": {
@@ -105553,8 +105544,8 @@
 "2": 5
 },
 "STAROSTA, Néstor|1963|Argentinos Juniors": {
-"6": 1,
-"8": 1
+"5": 1,
+"6": 1
 },
 "STAROSTA, Néstor|1964|Argentinos Juniors": {
 "2": 1,
@@ -105710,8 +105701,8 @@
 "7": 2
 },
 "STORTI, Oscar Vicente|1963|Rosario Central": {
-"5": 1,
-"7": 16
+"7": 16,
+"8": 1
 },
 "STORTI, Oscar Vicente|1964|Rosario Central": {
 "7": 2,
@@ -105719,7 +105710,7 @@
 "11": 1
 },
 "STORTI, Oscar Vicente|1965|Argentinos Juniors": {
-"5": 2,
+"8": 2,
 "9": 1
 },
 "STORTI, Oscar Vicente|1967|Almagro": {
@@ -106184,7 +106175,7 @@
 "11": 2
 },
 "SUBIAT, Néstor Gilberto|1964|Vélez Sarsfield": {
-"5": 1,
+"8": 1,
 "10": 20
 },
 "SUBIAT, Néstor Gilberto|1965|Vélez Sarsfield": {
@@ -106656,12 +106647,12 @@
 "8": 1
 },
 "TAMBASCO, Héctor Horacio|1962|Argentinos Juniors": {
-"5": 1,
+"8": 1,
 "9": 4,
 "10": 1
 },
 "TAMBASCO, Héctor Horacio|1963|Argentinos Juniors": {
-"5": 14
+"8": 14
 },
 "TAMBORENEA, Juan Antonio Artemon|1941|Tigre": {
 "11": 4
@@ -106895,7 +106886,7 @@
 "2": 13
 },
 "TARDIVO, Alberto Pompeo|1966|Colón": {
-"8": 13
+"5": 13
 },
 "TARDIVO, Alberto Pompeo|1967|Colón": {
 "5": 20
@@ -107368,24 +107359,24 @@
 "10": 1
 },
 "TELCH, Roberto|1962|San Lorenzo": {
-"6": 1,
-"8": 2
+"5": 2,
+"6": 1
 },
 "TELCH, Roberto|1963|San Lorenzo": {
-"8": 19
+"5": 19
 },
 "TELCH, Roberto|1964|San Lorenzo": {
-"5": 7,
-"8": 22
+"5": 22,
+"8": 7
 },
 "TELCH, Roberto|1965|San Lorenzo": {
-"5": 7,
-"8": 22,
+"5": 22,
+"8": 7,
 "10": 3
 },
 "TELCH, Roberto|1966|San Lorenzo": {
-"5": 15,
-"8": 18,
+"5": 18,
+"8": 15,
 "10": 1
 },
 "TELCH, Roberto|1967|San Lorenzo": {
@@ -107613,7 +107604,7 @@
 "1": 1
 },
 "TERCILLA, Eleazar|1965|Independiente": {
-"5": 4
+"8": 4
 },
 "TERCILLA, Eleazar|1966|Independiente": {
 "11": 4
@@ -108057,12 +108048,12 @@
 "1": 1
 },
 "TOGNERI, Néstor|1965|Platense": {
-"5": 16,
-"8": 3,
+"5": 3,
+"8": 16,
 "10": 1
 },
 "TOGNERI, Néstor|1966|Platense": {
-"8": 18,
+"5": 18,
 "10": 4,
 "11": 12
 },
@@ -108128,7 +108119,7 @@
 "10": 24
 },
 "TOJO, Miguel Angel|1966|Ferro Carril Oeste": {
-"5": 1,
+"8": 1,
 "10": 7,
 "11": 25
 },
@@ -108180,7 +108171,7 @@
 "3": 1
 },
 "TOLEDO, Francisco Líder|1966|Quilmes": {
-"8": 7,
+"5": 7,
 "9": 2,
 "10": 2
 },
@@ -108700,7 +108691,7 @@
 "6": 1
 },
 "TORRES, Edelmiro Enrique|1966|Quilmes": {
-"8": 1
+"5": 1
 },
 "TORRES, Gustavo Alejandro|1984|Boca Juniors": {
 "9": 3,
@@ -109080,7 +109071,7 @@
 "10": 3
 },
 "TREBUCQ, Juan Carlos|1965|Gimnasia y Esg. (LP)": {
-"5": 2,
+"8": 2,
 "10": 13
 },
 "TREBUCQ, Juan Carlos|1966|Gimnasia y Esg. (LP)": {
@@ -110801,7 +110792,7 @@
 "10": 1
 },
 "VALENZUELA, Raúl Eduardo|1965|Vélez Sarsfield": {
-"8": 1
+"5": 1
 },
 "VALENZUELA, Ricardo|1960|Estudiantes (LP)": {
 "1": 6
@@ -111166,8 +111157,8 @@
 },
 "VARACKA, José|1966|San Lorenzo": {
 "2": 8,
-"6": 8,
-"8": 1
+"5": 1,
+"6": 8
 },
 "VARALDO, Ernesto Aldo|1946|Huracán": {
 "3": 2
@@ -111320,7 +111311,7 @@
 "10": 1
 },
 "VARGAS, Bernardo|1963|Argentinos Juniors": {
-"5": 5
+"8": 5
 },
 "VARGAS, Florentino|1931|Boca Juniors": {
 "9": 13
@@ -111688,12 +111679,12 @@
 "7": 8
 },
 "VAZQUEZ, Jorge Abel|1962|Independiente": {
-"5": 12,
-"7": 4
+"7": 4,
+"8": 12
 },
 "VAZQUEZ, Jorge Abel|1963|Independiente": {
-"5": 1,
 "7": 15,
+"8": 1,
 "9": 3
 },
 "VAZQUEZ, Jorge Alberto|1977|Atlanta": {
@@ -112765,19 +112756,19 @@
 "8": 3
 },
 "VIBERTI, Sebastián Humberto|1963|Huracán": {
-"8": 5
+"5": 5
 },
 "VIBERTI, Sebastián Humberto|1964|Huracán": {
-"5": 2,
-"8": 1
+"5": 1,
+"8": 2
 },
 "VIBERTI, Sebastián Humberto|1965|Huracán": {
-"5": 5,
-"8": 13
+"5": 13,
+"8": 5
 },
 "VIBERTI, Sebastián Humberto|1966|Huracán": {
-"5": 6,
-"8": 26,
+"5": 26,
+"8": 6,
 "11": 1
 },
 "VIBERTI, Sebastián Humberto|1967|Huracán": {
@@ -112830,7 +112821,7 @@
 "8": 4
 },
 "VICENTE, Rodolfo Gregorio|1966|Racing Club": {
-"5": 1,
+"8": 1,
 "10": 2,
 "11": 2
 },
@@ -112838,9 +112829,8 @@
 "8": 3
 },
 "VICENTE, Rodolfo Gregorio|1968|Atlanta": {
-"5": 3,
 "7": 9,
-"8": 6,
+"8": 9,
 "10": 4
 },
 "VICENTE, Rodolfo Gregorio|1969|Atlanta": {
@@ -113567,7 +113557,7 @@
 "11": 1
 },
 "VILANOVA, Rodolfo|1966|Racing Club": {
-"8": 1
+"5": 1
 },
 "VILANOVA, Rodolfo|1967|Racing Club": {
 "2": 3,
@@ -114082,7 +114072,7 @@
 "9": 8
 },
 "VILLAMOR, Antonio Roberto|1962|Quilmes": {
-"5": 8,
+"8": 8,
 "9": 1,
 "10": 4
 },
@@ -114117,16 +114107,16 @@
 "6": 26
 },
 "VILLANO, Oscar Roberto|1964|Banfield": {
-"6": 27,
-"8": 2
+"5": 2,
+"6": 27
 },
 "VILLANO, Oscar Roberto|1965|Banfield": {
-"6": 28,
-"8": 2
+"5": 2,
+"6": 28
 },
 "VILLANO, Oscar Roberto|1966|Banfield": {
-"6": 2,
-"8": 22
+"5": 22,
+"6": 2
 },
 "VILLANUEVA, Félix|1936|Atlanta": {
 "6": 1
@@ -114900,8 +114890,8 @@
 "6": 8
 },
 "VIVAS, Héctor Rubí|1964|Newell's Old Boys": {
-"6": 3,
-"8": 1
+"5": 1,
+"6": 3
 },
 "VIVAS, Héctor Rubí|1967|Tigre": {
 "5": 2,
@@ -115042,12 +115032,11 @@
 },
 "VOLKEN, Reinaldo Pedro|1962|Vélez Sarsfield": {
 "2": 3,
-"5": 1,
-"8": 19
+"5": 20
 },
 "VOLKEN, Reinaldo Pedro|1963|Vélez Sarsfield": {
-"6": 2,
-"8": 1
+"5": 1,
+"6": 2
 },
 "VOLPE, Cayetano Italo|1953|Newell's Old Boys": {
 "4": 21
@@ -115871,16 +115860,16 @@
 "11": 13
 },
 "YUDICA, José|1964|Estudiantes (LP)": {
-"5": 6,
+"8": 6,
 "10": 9,
 "11": 14
 },
 "YUDICA, José|1965|Platense": {
-"5": 18,
+"8": 18,
 "10": 3
 },
 "YUDICA, José|1966|Platense": {
-"5": 23,
+"8": 23,
 "10": 9,
 "11": 3
 },
@@ -116258,7 +116247,7 @@
 },
 "ZANOTTI, Mario Enrique|1966|Newell's Old Boys": {
 "3": 30,
-"5": 1
+"8": 1
 },
 "ZANOTTI, Mario Enrique|1967|Newell's Old Boys": {
 "3": 21
@@ -116302,11 +116291,10 @@
 "5": 27
 },
 "ZAPA, Héctor Enrique|1962|Estudiantes (LP)": {
-"8": 18
+"5": 18
 },
 "ZAPA, Héctor Enrique|1963|Estudiantes (LP)": {
-"5": 1,
-"8": 24
+"5": 25
 },
 "ZAPATA, Aldo Elio|1968|Ferro Carril Oeste": {
 "1": 1
@@ -116372,20 +116360,20 @@
 "10": 2
 },
 "ZARATE, Eladio|1963|San Lorenzo": {
-"5": 2,
+"8": 2,
 "9": 8,
 "10": 7
 },
 "ZARATE, Eladio|1964|San Lorenzo": {
-"5": 15
+"8": 15
 },
 "ZARATE, Eladio|1965|Huracán": {
-"5": 10,
+"8": 10,
 "9": 9,
 "10": 13
 },
 "ZARATE, Eladio|1966|Huracán": {
-"5": 1,
+"8": 1,
 "9": 5,
 "10": 1
 },
@@ -116506,8 +116494,8 @@
 "11": 3
 },
 "ZARATE, Rubén Aldo|1966|Argentinos Juniors": {
-"5": 1,
 "7": 1,
+"8": 1,
 "10": 1
 },
 "ZARATE, Rubén Aldo|1967|Los Andes": {
@@ -116539,18 +116527,18 @@
 "8": 4
 },
 "ZARICH, Hugo Marcos|1964|Atlanta": {
-"5": 1,
-"8": 4,
+"5": 4,
+"8": 1,
 "10": 2
 },
 "ZARICH, Hugo Marcos|1965|Atlanta": {
-"5": 17,
-"8": 7,
+"5": 7,
+"8": 17,
 "10": 4
 },
 "ZARICH, Hugo Marcos|1966|Boca Juniors": {
-"5": 9,
-"8": 1,
+"5": 1,
+"8": 9,
 "10": 1
 },
 "ZARICH, Hugo Marcos|1967|Boca Juniors": {
@@ -116832,7 +116820,7 @@
 "9": 1
 },
 "ZEOLA, Agostinho|1963|Independiente": {
-"5": 2
+"8": 2
 },
 "ZEPPA, Jorge Reynaldo|1968|Nueva Chicago": {
 "1": 6
@@ -116843,7 +116831,7 @@
 "ZERILLO, Héctor|1962|Independiente": {
 "2": 1,
 "3": 1,
-"8": 1
+"5": 1
 },
 "ZERILLO, Héctor|1963|Independiente": {
 "3": 5
@@ -117449,16 +117437,16 @@
 "9": 1
 },
 "ZUCCA Mario Da Silva|1964|Newell's Old Boys": {
-"5": 14,
+"8": 14,
 "10": 5
 },
 "ZUCCA Mario Da Silva|1965|Newell's Old Boys": {
-"5": 20,
+"8": 20,
 "10": 3,
 "11": 7
 },
 "ZUCCA Mario Da Silva|1966|Newell's Old Boys": {
-"5": 14,
+"8": 14,
 "10": 5,
 "11": 1
 },
@@ -117574,7 +117562,7 @@
 "10": 19
 },
 "ZURITA, José Victor|1963|Argentinos Juniors": {
-"5": 1,
+"8": 1,
 "9": 4,
 "10": 2
 },
@@ -117701,8 +117689,8 @@
 "4": 2
 },
 "ZYWICA, Roberto Jaime|1966|River Plate": {
-"5": 7,
-"8": 2
+"5": 2,
+"8": 7
 },
 "ZYWICA, Roberto Jaime|1967|River Plate": {
 "5": 20,

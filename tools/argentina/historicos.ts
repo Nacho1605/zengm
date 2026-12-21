@@ -1495,20 +1495,23 @@ const ordenarClubesDelAnio = (p: any) => {
 // Dorsales por temporada de los históricos (21/12/2026; el usuario: "los
 // números deben calcularse desde cero"): el lugar en las formaciones de los
 // anuarios con la numeración clásica, el banco desde 1959 y, sin formación, el
-// número de su puesto (dorsales-historicos.ts). Mandan sobre "numero" y
+// número de su puesto (dorsales-historicos.ts); desde el 21/12/2026 (2), cada
+// número de un solo jugador por club y temporada (1-11 los titulares, 12 el
+// segundo arquero, 13-16 los cuatro de más partidos fuera del once, los demás
+// sin dorsal). Mandan sobre "numero" y
 // "numeroTemporadas" de desde-juego.json, que quedan guardados sin usar
 // (Larrosa #7 1972-1979 incluido: "Hacé un override en Larrosa")
 const conDorsalCalculado = new Set<any>();
 {
 	const LUGARES = JSON.parse(readFileSync(new URL("historicos/lugares-por-temporada.json", dir), "utf8")).lugares;
 	const lista = [...paraPlayoffs].map(([e, x]) => ({ e, p: jugadorDe.get(e), posEn: x.posEn, semilla: x.semilla }));
-	const { origen, sinUsar } = dorsalesHistoricos(lista, LUGARES, tidDe);
+	const { origen, equipos, sinUsar } = dorsalesHistoricos(lista, LUGARES, tidDe);
 	for (const { p } of lista) {
 		conDorsalCalculado.add(p);
 	}
 	const sinUsarLugar = dorsales.filter(([p]) => conDorsalCalculado.has(p)).length;
 	console.log(
-		`Dorsales por temporada: ${lista.length} históricos; filas por la formación ${origen.formacion}, por el puesto ${origen.puesto}, del banco ${origen.banco}; ` +
+		`Dorsales por temporada: ${lista.length} históricos en ${equipos} planteles (club y temporada), sin números repetidos; del 1 al 11 por la formación ${origen.formacion} y por el puesto ${origen.puesto} (${origen.premio} con el puesto de un premio), el 12 ${origen.doce}, del 13 al 16 ${origen.banco}, sin dorsal ${origen.sinNumero}; ` +
 			`filas de la planilla de lugares sin jugador: ${sinUsar.length}; dorsales anotados que no se usan: ${sinUsarLugar} (y ${dorsalesTemporadas.filter(([p]) => conDorsalCalculado.has(p)).length} por temporadas)`,
 	);
 }

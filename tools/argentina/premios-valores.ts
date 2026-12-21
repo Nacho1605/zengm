@@ -173,6 +173,11 @@ export const puestosPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 				// El de antes queda como segundo puesto de ese año
 				h.e.posOtro ??= {};
 				h.e.posOtro[s] = antes;
+				// (desde el 21/12/2026 (2): el dorsal de ese año va con el puesto
+				// del premio, no con el lugar de la formación; el usuario: "darle
+				// la #5 a un jugador que ese mismo año ganó el premio al mejor N10")
+				h.e.posPorPremio ??= {};
+				h.e.posPorPremio[s] = sn;
 			}
 		}
 	}

@@ -1357,7 +1357,14 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   formaciones de los anuarios con la numeración clásica (1-11 en todos los años, también antes
   de 1949; 12 del arquero suplente desde 1959; 12-16 desde 1968), sin formación el de su
   puesto; `dorsales-lugares.py` y `dorsales-historicos.ts`; el dorsal anotado en la página de
-  retirados ya no cambia nada (TRASPASO, 21/12/2026 (3)).
+  retirados ya no cambia nada (TRASPASO, 21/12/2026 (3)). **Desde el 21/12/2026 (5)** (el
+  usuario: "Los dorsales NO se deben repetir en ningún jugador de ningún equipo"): un número
+  por jugador en cada club y temporada; 1-11 los titulares (con formación, el que más jugó en
+  cada lugar; en 1990-1997, el arquero, los 4 defensores y los 6 volantes y delanteros de más
+  partidos de titular, con el número por el puesto), 12 el segundo arquero desde 1959, 13-16
+  los 4 de campo de más partidos fuera del once desde 1968 (de la defensa al ataque), los
+  demás sin dorsal; en 1962-1966, 5 el volante derecho y 8 el izquierdo; un premio de puesto
+  manda sobre el lugar de ese año.
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
   juego le da uno al azar en cada carga. Los números que pone el juego NO se
   guardan (el usuario, 30/11). Solo se guardan los de las capturas o los que

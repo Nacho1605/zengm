@@ -825,14 +825,17 @@ if opcion("--1990"):
         base = None
         if compatible(p92, linea):
             base, como = p92, "formaciones 1991-92"
-        if base is None:
-            rk = [(k, v) for k, v in rks.most_common() if compatible(k, linea)]
-            if rk:
-                base, como = rk[0][0], "ranking"
-        if base is None and previo:
-            de_linea = [(k, v) for k, v in previo.most_common() if compatible(k, linea)]
-            if de_linea:
-                base, como = de_linea[0][0], "carrera"
+        # (21/12/2026 (5), propuesta sin aceptar: PUESTO_CARRERA_ANTES=si pone
+        # la carrera antes que los rankings de otras temporadas, por Palma)
+        for _ in range(2):
+            if base is None and (_ == 0) == (os.environ.get("PUESTO_CARRERA_ANTES") != "si"):
+                rk = [(k, v) for k, v in rks.most_common() if compatible(k, linea)]
+                if rk:
+                    base, como = rk[0][0], "ranking"
+            elif base is None and previo:
+                de_linea = [(k, v) for k, v in previo.most_common() if compatible(k, linea)]
+                if de_linea:
+                    base, como = de_linea[0][0], "carrera"
         if base is None:
             base, como = por_linea(linea, pj_t, goles_t), "linea"
         pos90[n_] = {"carrera": base, "como": como, "temporadas": {}}
@@ -851,6 +854,8 @@ if opcion("--1990"):
             else:
                 pos_s = por_linea(li, t["pj"], t["goles"])
             pos90[n_]["temporadas"][s_] = pos_s
+    if os.environ.get("POS90_JSON"):
+        json.dump(pos90, open(os.environ["POS90_JSON"], "w"), ensure_ascii=False)
     val90 = defaultdict(list)
     for (s_, n_), t in tem90.items():
         pos_s = pos90[n_]["temporadas"][s_]

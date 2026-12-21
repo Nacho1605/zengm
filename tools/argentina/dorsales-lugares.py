@@ -14,20 +14,22 @@
 #   1 arquero; 2 defensor derecho; 3 zaguero izquierdo (1931-1961) / lateral
 #   izquierdo (1962-1997); 4 medio derecho (1931-1961) / lateral derecho
 #   (1962-1997); 5 medio defensivo (1931-1961 y 1967-1997) / mediocampista
-#   izquierdo (1962-1966); 6 medio izquierdo (1931-1961) / defensor izquierdo
+#   derecho (1962-1966); 6 medio izquierdo (1931-1961) / defensor izquierdo
 #   (1962-1997); 7 extremo derecho; 8 inside derecho (1931-1961) /
-#   mediocampista derecho (1962-1966) / centrocampista (1967-1997); 9
+#   mediocampista izquierdo (1962-1966) / centrocampista (1967-1997); 9
 #   delantero centro; 10 inside izquierdo (1931-1961) / segundo delantero
 #   (1962-1966) / enganche (1967-1989); 11 extremo izquierdo.
 # Por esquema del anuario (cada línea, de derecha a izquierda):
 #   2-3-5 (1931-1961): 2 3 / 4 5 6 / 7 8 9 10 11
-#   4-2-4 (1962-1966): 4 2 6 3 / 8 5 / 7 9 10 11
+#   4-2-4 (1962-1966): 4 2 6 3 / 5 8 / 7 9 10 11 (desde el 21/12/2026 (2), el
+#     5 y el 8 dados vuelta; el usuario: "para prevenir el caso Rattín")
 #   4-3-3 (1967-1984): 4 2 6 3 / 8 5 10 / 7 9 11
 #   sin líneas (1985/86-1989): 4 2 6 3 8 5 10 7 9 11 (el orden de la 4-3-3)
 #   4-3-1-2 (1982-1984, 1.018 partidos; elección de Claude): 4 2 6 3 / 8 5 11 / 10 / 7 9
 #   4-4-2 (166 partidos; elección de Claude): 4 2 6 3 / 8 5 10 11 / 7 9
 #   los esquemas raros (2-8, 5-5, 2-3-1-4...; unos 300 partidos) no cuentan.
-# Los suplentes (12 a 16) y las temporadas sin formación los decide
+# Quién lleva cada número (un solo jugador por número en cada club y
+# temporada), los suplentes (12 a 16) y las temporadas sin formación los decide
 # historicos.ts (dorsales-historicos.ts), con la titularidad y el puesto.
 import json
 import re
@@ -44,7 +46,7 @@ from anuario_unir import filas as unir_filas  # noqa: E402 (los 11 brasileños, 
 DEF4 = {1: 4, 2: 2, 3: 6, 4: 3}
 NUMERO = {
     "2-3-5": {1: {1: 2, 2: 3}, 2: {1: 4, 2: 5, 3: 6}, 3: {1: 7, 2: 8, 3: 9, 4: 10, 5: 11}},
-    "4-2-4": {1: DEF4, 2: {1: 8, 2: 5}, 3: {1: 7, 2: 9, 3: 10, 4: 11}},
+    "4-2-4": {1: DEF4, 2: {1: 5, 2: 8}, 3: {1: 7, 2: 9, 3: 10, 4: 11}},
     "4-3-3": {1: DEF4, 2: {1: 8, 2: 5, 3: 10}, 3: {1: 7, 2: 9, 3: 11}},
     "4-3-1-2": {1: DEF4, 2: {1: 8, 2: 5, 3: 11}, 3: {1: 10}, 4: {1: 7, 2: 9}},
     "4-4-2": {1: DEF4, 2: {1: 8, 2: 5, 3: 10, 4: 11}, 3: {1: 7, 2: 9}},
