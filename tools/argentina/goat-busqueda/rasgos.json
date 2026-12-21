@@ -1,0 +1,222 @@
+[
+[
+"mvp",
+"awards.MVP^0.9",
+14
+],
+[
+"zpoy",
+"awards.ZPOY",
+4
+],
+[
+"gboot",
+"awards.GoldenBoot",
+2.5
+],
+[
+"gglove",
+"awards.GoldenGlove",
+8
+],
+[
+"playm",
+"awards.PlaymakerAward",
+6
+],
+[
+"fmvp",
+"awards.FMVP + awards.LMVP",
+14
+],
+[
+"asmvp",
+"allStarMvp",
+2
+],
+[
+"champfmvp",
+"champ*(awards.FMVP + awards.LMVP)",
+2.5
+],
+[
+"puestoD",
+"(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6",
+10
+],
+[
+"puestoA",
+"(awards.N10 + awards.STR + awards.WNG)^0.6",
+2
+],
+[
+"ideales",
+"(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6",
+2.5
+],
+[
+"allstar",
+"allStar^0.5",
+3
+],
+[
+"menores",
+"awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+1
+],
+[
+"titprot",
+"champ*(2 + min(max(vorp, 0), 40)/20)",
+2.5
+],
+[
+"vorp",
+"max(vorp, 0)",
+0.2
+],
+[
+"vorpPO",
+"max(vorpPlayoffs, 0)",
+0.2
+],
+[
+"nivel",
+"max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100",
+0.03
+],
+[
+"pico",
+"(0.35*max(min(perPeak, 40) - 15, 0) + 0.35*max(min(obpmPeak, 30) - 10, 0) + 0.15*max(min(ptsPeakPerGame, 65) - 25, 0))*min(gs, 150)/150",
+1
+],
+[
+"pts",
+"pts/1000",
+1.2
+],
+[
+"ast",
+"ast/1000",
+4
+],
+[
+"ptsPO",
+"ptsPlayoffs/1000",
+1
+],
+[
+"pm",
+"pm/500",
+1
+],
+[
+"pmPO",
+"pmPlayoffs/250",
+1
+],
+[
+"temp",
+"numSeasons",
+0.3
+],
+[
+"champ",
+"champ",
+0
+],
+[
+"gs",
+"min(gs, 700)/100",
+0
+],
+[
+"mvplin",
+"awards.MVP",
+0
+],
+[
+"ideales1",
+"awards.TOTSA + awards.TOTSM + awards.TOTSD",
+0
+],
+[
+"allstarlin",
+"allStar",
+0
+],
+[
+"dpoy",
+"awards.DPOY",
+0
+],
+[
+"nivelpleno",
+"max(${NIVEL} - 45, 0)^1.5",
+0
+],
+[
+"astPG",
+"astPerGame*min(gs, 300)/300",
+0
+],
+[
+"ptsPG",
+"max(ptsPerGame - 15, 0)*min(gs, 300)/300",
+0
+],
+[
+"mvpRate",
+"10*awards.MVP/max(numSeasons, 8)",
+0
+],
+[
+"premRate",
+"10*(awards.MVP + awards.PlaymakerAward + awards.GoldenBoot + awards.FMVP)/max(numSeasons, 8)",
+0
+],
+[
+"idealRate",
+"10*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
+0
+],
+[
+"perPeakG",
+"max(min(perPeak, 40) - 15, 0)",
+0
+],
+[
+"perCar",
+"max(per - 8, 0)*min(gs, 300)/300",
+0
+],
+[
+"fmvp1",
+"awards.FMVP",
+0
+],
+[
+"champ06",
+"champ^0.6",
+0
+],
+[
+"mvp2",
+"awards.MVP^2",
+0
+],
+[
+"pm100G",
+"max(pm100, 0)*min(gs, 200)/200",
+0
+],
+[
+"pmPG",
+"max(pmPerGame, 0)*min(gs, 200)/200",
+0
+],
+[
+"onoffG",
+"max(onOff100, 0)*min(gs, 200)/200",
+0
+]
+]

@@ -1,0 +1,19 @@
+[
+ {"nombre": "Balón de Oro (MVP)", "terms": ["awards.MVP"]},
+ {"nombre": "Dominio: MVP por temporada", "terms": ["awards.MVP / max(numSeasons, 8)"]},
+ {"nombre": "Equipos ideales por temporada", "terms": ["(awards.TOTSA + awards.TOTSM + awards.TOTSD) / max(numSeasons, 8)"]},
+ {"nombre": "Dominio combinado", "terms": ["awards.MVP / max(numSeasons, 8)", "(awards.TOTSA + awards.TOTSM + awards.TOTSD) / max(numSeasons, 8)"]},
+ {"nombre": "Premios de puesto", "terms": ["(awards.GoldenGlove + awards.CB + awards.FB + awards.MID + awards.DPOY)^0.6", "(awards.STR + awards.WNG + awards.N10 + awards.PlaymakerAward + awards.GoldenBoot)^0.6"]},
+ {"nombre": "Titularidades", "terms": ["min(gs, 700)"]},
+ {"nombre": "+/- de la carrera", "terms": ["pm"]},
+ {"nombre": "+/- en playoffs", "terms": ["pmPlayoffs"]},
+ {"nombre": "+/- carrera y playoffs", "terms": ["pm", "pmPlayoffs"]},
+ {"nombre": "VORP en playoffs", "terms": ["vorpPlayoffs"]},
+ {"nombre": "Títulos como protagonista", "terms": ["champ * (2 + min(max(vorp, 0), 40) / 20)"]},
+ {"nombre": "Guante de Oro", "terms": ["awards.GoldenGlove"]},
+ {"nombre": "Playmaker", "terms": ["awards.PlaymakerAward"]},
+ {"nombre": "Botín de Oro", "terms": ["awards.GoldenBoot"]},
+ {"nombre": "Premios grandes (Guante, Playmaker, Botín, FMVP)", "terms": ["awards.GoldenGlove", "awards.PlaymakerAward", "awards.GoldenBoot", "awards.FMVP"]},
+ {"nombre": "Premios de puesto defensivos", "terms": ["(awards.GoldenGlove + awards.CB + awards.FB + awards.MID + awards.DPOY)^0.6"]},
+ {"nombre": "Finales (+/- y VORP en playoffs)", "terms": ["pmPlayoffs", "vorpPlayoffs"]}
+]

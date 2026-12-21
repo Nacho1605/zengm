@@ -249,9 +249,32 @@ const GOAT = {
 		"pm/500 + pmPlayoffs/250",
 		"0.3*numSeasons",
 	].join(" + "),
+	// 21/12/2026 (el usuario, con el corte en 1997: "1. Labruna 2. Moreno/Bochini
+	// 3. Bochini/Moreno 4. Erico 5. Maradona 6. Pedernera/Sanfilippo. Del 7 al 12
+	// ... el Bloque River (Alonso/Francescoli/Passarella/Carrizo/Fillol) + José
+	// Sanfilippo"). Premios por temporada jugada (dominio), titularidades, +/- de
+	// la carrera y de las finales; sin goles, pases, nivel ni pico (subían a
+	// Méndez y a Ferreyra). Informe: premios/goat-2026-12-21.md (GOAT=v3.6.6
+	// arma con la anterior).
+	"v3.9.1": [
+		// MVP: un poco por cantidad y mucho por temporada jugada (dominio)
+		"3*awards.BDO^0.9 + 207*awards.BDO/max(numSeasons, 8) + 4*awards.ZPOY",
+		// Finales y premios grandes
+		"3*(awards.FMVP + awards.LMVP) + 2*allStarMvp + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PlaymakerAward",
+		"0.25*champ*(awards.FMVP + awards.LMVP)",
+		// Premios de puesto defensivos y equipos ideales por temporada jugada
+		"2.8*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6",
+		"29*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
+		"allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		// Títulos según el protagonismo
+		"2.1*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Titularidades, +/- de la carrera y de las finales
+		"0.098*min(gs, 700)",
+		"6.7*pm/500 + 2*pmPlayoffs/250 + 3.9*max(vorpPlayoffs, 0)",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.6.6") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.9.1") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}

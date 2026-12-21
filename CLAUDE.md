@@ -697,7 +697,13 @@ el borrador v.3.6.5.12, retocada** por las avanzadas del juego (Bochini
 caía al 5.º; el usuario: "Bochini debería estar arriba de Erico siempre"):
 Playmaker 6, asistencias 4 por mil, pico ×1, títulos ×2,5; Labruna,
 Bochini, Moreno, Erico; 9 de los 10 del usuario (Fillol 21.º),
-`premios/goat-2026-12-10-b.md`, `GOAT=v3.6.5.2` arma con la anterior; ranking como lo calcula el juego:
+`premios/goat-2026-12-10-b.md`, `GOAT=v3.6.5.2` arma con la anterior; **desde el 21/12, otra (`v3.9.1`)**
+con el top 12 del usuario (Labruna, Moreno/Bochini, Erico, Maradona, Sanfilippo
+6.º, bloque River + Pedernera; Pedernera 6.º no sale): MVP y equipos ideales
+por temporada jugada, titularidades, +/- y finales, sin goles ni pico;
+márgenes chicos; también los deslizadores del visualizador (playoffs desde 15
+partidos, como el juego); `premios/goat-2026-12-21.md`,
+`tools/argentina/goat-busqueda/`, `GOAT=v3.6.6` arma con la anterior; ranking como lo calcula el juego:
   `python3 tools/argentina/goat-ranking.py ARCHIVO.json [FORMULA.txt] [N]`). El
   lector de fórmulas del juego no lee nombres cortos con espacio o guion:
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,
