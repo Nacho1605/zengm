@@ -142,6 +142,7 @@ textarea { width: 100%; min-height: 8em; margin: 8px 0; }
 	<div class="botones">
 		<button class="btn sec chico" id="deshacer" type="button" hidden>Deshacer</button>
 		<button class="btn sec chico" id="ver" type="button">Ver lista</button>
+		<button class="btn sec chico" id="borrar" type="button">Borrar todo</button>
 		<button class="btn" id="copiar" type="button">Copiar lista</button>
 	</div>
 </div>
@@ -335,11 +336,27 @@ $("clubes").addEventListener("click", (e) => {
 });
 $("deshacer").addEventListener("click", () => {
 	if (!ultimoQuitado) return;
+	if (ultimoQuitado.todo) {
+		anot = ultimoQuitado.todo; ultimoQuitado = null; $("deshacer").hidden = true; guardar(); pintar(); totales();
+		return;
+	}
 	const { tid, i, p } = ultimoQuitado, lista = (anot[tid] ||= []);
 	lista.splice(Math.min(i, lista.length), 0, p);
 	ultimoQuitado = null; $("deshacer").hidden = true; guardar();
 	const det = document.querySelector(`.club[data-tid="${tid}"]`);
 	if (det?.open) abrirEditor(det); else { pintar(); totales(); }
+});
+// Borrar toda la lista (21/12/2026; el usuario: "no permite borrar las listas
+// de la misma forma que el resto de los artefactos"): como en las otras
+// páginas, con un segundo toque para confirmar; "Deshacer" la devuelve
+$("borrar").addEventListener("click", () => {
+	const b = $("borrar");
+	if (b.dataset.confirmar !== "1") { b.dataset.confirmar = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.confirmar = ""; b.textContent = "Borrar todo"; }, 3000); return; }
+	b.dataset.confirmar = ""; b.textContent = "Borrar todo";
+	if (!Object.keys(anot).length) return;
+	ultimoQuitado = { todo: anot }; anot = {}; guardar();
+	$("deshacer").hidden = false;
+	pintar(); totales();
 });
 $("buscar").addEventListener("input", pintar);
 $("filtro").addEventListener("change", pintar);

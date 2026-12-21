@@ -498,18 +498,82 @@
 	{
 		"abr": "IND",
 		"desde": 1931,
-		"hasta": 1982,
-		"link": "https://i.imgur.com/AhU9BVu.png",
+		"hasta": 1949,
+		"link": "https://i.postimg.cc/PpZK3kqK/Independiente-%281930-1950%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-21-IND"
 	},
 	{
 		"abr": "IND",
-		"desde": 1983,
-		"hasta": 1987,
-		"link": "https://i.imgur.com/wKn5MOP.png",
+		"desde": 1950,
+		"hasta": 1975,
+		"link": "https://i.postimg.cc/PpZK3kqS/Independiente-%281950-1976%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 1976,
+		"hasta": 1978,
+		"link": "https://i.postimg.cc/tZPDSHg5/Independiente-%281926-27%29.png",
+		"chico": null,
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 1979,
+		"hasta": 1981,
+		"link": "https://i.postimg.cc/grn7CrMy/Independiente-%281979-1982%29.png",
+		"chico": null,
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 1982,
+		"hasta": 1989,
+		"link": "https://i.postimg.cc/kRmsLhVW/Independiente-%281982-1990%29.png",
+		"chico": null,
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 1990,
+		"hasta": 1994,
+		"link": "https://i.postimg.cc/grn7CrMy/Independiente-%281979-1982%29.png",
+		"chico": null,
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 1995,
+		"hasta": 2004,
+		"link": "https://i.postimg.cc/bShg4FGQ/Independiente-%281995-2001%29.png",
+		"chico": null,
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 2005,
+		"hasta": 2016,
+		"link": "https://i.postimg.cc/m1sjK6cS/Independiente-%282005-%29.png",
+		"chico": "https://i.postimg.cc/zHr74PL7/Independiente-%282005-2017%29.png",
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 2017,
+		"hasta": 2019,
+		"link": "https://i.postimg.cc/m1sjK6cS/Independiente-%282005-%29.png",
+		"chico": "https://i.postimg.cc/T560BHyC/Independiente-%282017-2019%29.png",
+		"lista": "2026-12-21-IND"
+	},
+	{
+		"abr": "IND",
+		"desde": 2020,
+		"hasta": null,
+		"link": "https://i.postimg.cc/m1sjK6cS/Independiente-%282005-%29.png",
+		"chico": null,
+		"lista": "2026-12-21-IND"
 	},
 	{
 		"abr": "RAC",

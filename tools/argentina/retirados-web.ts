@@ -221,7 +221,10 @@ const premiosDe = (p: any) => {
 		if (a.numTeams === undefined && (a.rank ?? 1) > 1) {
 			continue;
 		}
-		const k = a.name && cortoDe.get(a.name);
+		// (desde el 21/12/2026, también el All-Star; el usuario: "agregues el
+		// premio All-Star para que eventualmente pueda cargar todas las fichas
+		// All-Stars y All-League (TOTS)")
+		const k = a.type === "All-Star" ? "All-Star" : a.name && cortoDe.get(a.name);
 		if (k) {
 			o[k] = [...(o[k] ?? []), a.season];
 		}
@@ -449,7 +452,10 @@ writeFileSync(
 				arquero: RASGOS_ARQUERO.includes(k) ? true : RASGOS_AMBOS.includes(k) ? undefined : false,
 				defecto: DEFECTOS.includes(k),
 			})),
-		premios: GALA.map((g) => ({ ...g, n: jugadores.filter((j) => j.prem?.[g.k]).length })).filter((g) => g.n > 0),
+		// (el All-Star, desde el 21/12/2026, antes de los equipos ideales)
+		premios: [...GALA.filter((g) => !g.k.startsWith("TOTS") && g.k !== "All-Rookie"), { k: "All-Star", nombre: "All-Star" }, ...GALA.filter((g) => g.k.startsWith("TOTS") || g.k === "All-Rookie")]
+			.map((g) => ({ ...g, n: jugadores.filter((j) => j.prem?.[g.k]).length }))
+			.filter((g) => g.n > 0),
 		aplicadas,
 		...(reasignados.length ? { reasignados } : {}),
 		jugadores,
