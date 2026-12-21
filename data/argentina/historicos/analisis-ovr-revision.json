@@ -69,7 +69,10 @@
    "nombre": "Carlos Peucelle",
    "nacimiento": 1912,
    "ajuste": -2,
-   "por": "Tres listas mundiales, sin podio ni Balón de Oro: con 82 quedaba encima de Pedernera y de Labruna."
+   "por": "Tres listas mundiales, sin podio ni Balón de Oro: con 82 quedaba encima de Pedernera y de Labruna. Desde el 21/12/2026: Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de la AFA de delantero (9/7/1941); estaba 29.º de los atacantes con 60, en 15 partidos: llega a la altura de los diez o quince mejores de su línea, sin pasarlos.",
+   "objetivo": {
+    "1941": 66
+   }
   },
   "CHILAVERT, José Luis Félix": {
    "nombre": "José Luis Félix Chilavert",
@@ -581,6 +584,161 @@
    },
    "sinFreno": true,
    "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1997, 5.º de Sudamérica (El País) en 1997 y Konex 2000 (uno de los cinco mejores del fútbol local de la década)."
+  },
+  "DA SILVA, Jorge Orosman": {
+   "nombre": "Jorge Da Silva",
+   "nacimiento": 1962,
+   "ajuste": 0,
+   "objetivo": {
+    "1988": 72,
+    "1989": 68
+   },
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt): Equipo Ideal de América 1988 y 9.º de Sudamérica (El Mundo) en 1988, que la fuente da como 'Ruben Da Silva' de River; en los anuarios el delantero de River en 1987/88 y 1988/89 es Jorge (Rubén llega en 1989/90), y el usuario lo dejó a criterio de Claude (21/12): entre los mejores delanteros de 1987/88, un poco menos en 1988/89. Estaba 68 y 62."
+  },
+  "BESUZZO, Juan Bautista": {
+   "nombre": "Juan Bautista Besuzzo",
+   "nacimiento": 1917,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 67
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de la AFA en el arco (9/7/1941); estaba 11.º de los arqueros con 64: llega a la altura de los diez o quince mejores de su línea, sin pasarlos."
+  },
+  "FABRINI, José Próspero": {
+   "nombre": "José Próspero Fabrini",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1940": 61
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de la AFA de delantero (San Lorenzo) (9/7/1941; en 1941 no jugó en Primera); estaba 56.º de los atacantes en 1940 con 54: llega a la altura de los diez o quince mejores de su línea, sin pasarlos."
+  },
+  "VALENTINO, Juan Carlos": {
+   "nombre": "Juan Carlos Valentino",
+   "nacimiento": 1939,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 62
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de la AFA en la defensa (18/11/1964); estaba 59.º de los defensores con 54: llega a la altura de los diez o quince mejores de su línea, sin pasarlos."
+  },
+  "WILLINGTON, Daniel Alberto": {
+   "nombre": "Daniel Willington",
+   "nacimiento": 1942,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 61
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de la AFA de delantero (dos goles) (18/11/1964); estaba 29.º de los atacantes con 59: sube hacia los veinte mejores de su línea (con 16 partidos y 49 en 1963, más arriba movería mucho su 1963)."
+  },
+  "BIELLI, Adolfo Alberto": {
+   "nombre": "Adolfo Alberto Bielli",
+   "nacimiento": 1941,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 64
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de la AFA de delantero (un gol) (18/11/1964); estaba 28.º de los atacantes con 60: llega a la altura de los diez o quince mejores de su línea, sin pasarlos."
+  },
+  "SALAZAR, Pedro Ladislao": {
+   "nombre": "Pedro Ladislao Salazar",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1940": 50
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros en la defensa (2/5/1940); estaba 7.º de 7 defensores extranjeros con 38: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "CILAURREN, Leonardo": {
+   "nombre": "Leonardo Cilaurren",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1939": 52,
+    "1940": 52
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros en la defensa (2/5/1940); estaba 7.º de 7 defensores extranjeros con 42 y 40: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "DALMAO, Julio César": {
+   "nombre": "Julio César Dalmao",
+   "nacimiento": 1941,
+   "ajuste": 0,
+   "objetivo": {
+    "1961": 55
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros en la defensa (25/5/1961); estaba 6.º de 7 defensores extranjeros con 45: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "DINO SANI": {
+   "nombre": "Dino Sani",
+   "nacimiento": 1941,
+   "ajuste": 0,
+   "objetivo": {
+    "1961": 56
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros en el medio (25/5/1961); estaba 14.º de 17 atacantes extranjeros con 38: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "PAULINHO Paulo de Almeida": {
+   "nombre": "Paulinho",
+   "nacimiento": 1940,
+   "ajuste": 0,
+   "objetivo": {
+    "1961": 54
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros de delantero (25/5/1961); estaba 13.º de 17 atacantes extranjeros con 39: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "PEPILLO José Antonio García Castro": {
+   "nombre": "Pepillo",
+   "nacimiento": 1941,
+   "ajuste": 0,
+   "objetivo": {
+    "1961": 56
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros de delantero (25/5/1961); estaba 11.º de 17 atacantes extranjeros con 44: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "MACHADO Rudymar Gómes": {
+   "nombre": "Rudymar Gomes Machado",
+   "nacimiento": 1940,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 54
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros de delantero (25/5/1961, por su 1960 en Huracán); estaba 10.º de 14 atacantes extranjeros con 46: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "FERNANDEZ, Roque Ceferino": {
+   "nombre": "Roque Ceferino Fernández",
+   "nacimiento": 1940,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 52
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros de delantero (25/5/1961, por su 1960); estaba 5.º de 6 defensores extranjeros con 42: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "SEIJO, Hernando Maroño": {
+   "nombre": "Hernando Maroño Seijo",
+   "nacimiento": 1943,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 55
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros en la defensa (uruguayo según el dato; en el archivo, argentino) (18/11/1964); estaba con 48, último de los defensores extranjeros: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "DORVAL RODRIGUES": {
+   "nombre": "Dorval Rodrigues",
+   "nacimiento": 1944,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 55
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros de delantero (18/11/1964); estaba 6.º de 12 atacantes extranjeros con 49: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "BAPTISTA, Benedicto": {
+   "nombre": "Benedicto Baptista",
+   "nacimiento": 1944,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 52
+   },
+   "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros de delantero (18/11/1964); estaba 8.º de 12 atacantes extranjeros con 40: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
   }
  }
 }

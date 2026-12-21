@@ -1516,29 +1516,29 @@
 					"temporada": 1988,
 					"pj": 32,
 					"base": 68.2,
-					"analisis": 0.0,
+					"analisis": 4.2,
 					"jerarquia": 0,
-					"calculado": 68.2,
+					"calculado": 72.4,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 2815,
 					"golesForma": 13,
-					"suavizado": 67.6,
+					"suavizado": 72.0,
 					"carrera": 0.0,
-					"ovr": 68
+					"ovr": 72
 				},
 				{
 					"temporada": 1989,
 					"pj": 24,
 					"base": 60.9,
-					"analisis": 0.0,
+					"analisis": 6.4,
 					"jerarquia": 0,
-					"calculado": 60.9,
+					"calculado": 67.3,
 					"como": "contra los de su línea ese año (puesto de la parte 3)",
 					"min": 2095,
 					"golesForma": 8,
-					"suavizado": 61.8,
+					"suavizado": 67.9,
 					"carrera": 0.0,
-					"ovr": 62
+					"ovr": 68
 				}
 			],
 			"carrera": [

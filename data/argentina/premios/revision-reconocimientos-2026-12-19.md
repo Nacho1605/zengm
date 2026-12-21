@@ -206,3 +206,43 @@ a ser All-Star de su año (decisión aparte).
 Maradona, Gatti, Alonso, Bochini): ya tienen el OVR de los mejores, sin
 cambios. 2000: Francescoli, Chilavert y Ruggeri ya estaban arriba; Astrada
 y Gallardo subieron (punto 4).
+
+## 7. Lo que decidiste el 21/12 (v3.9.0)
+
+- Premios: tu lista, tal cual en `premios/listas/2026-12-21-44-reconocimientos.txt`
+  (la propuesta con dos cambios tuyos: en 1991 sale Llop y queda Martino en el
+  TOTS-M; en 1997 entra Astrada al TOTS-M y al MID por Berti). En el archivo:
+  los 109 ganadores de la lista, ni uno de más ni de menos.
+- Nombres: los 2.313 ganadores de `a-mano.json` llevan al jugador que jugó esa
+  temporada en ese club (`tools/argentina/premios-nombres-control.py`). Tus
+  listas 40 a 43 escriben 89 veces un nombre como estaba antes (Carlos Fernando
+  Navarro Montoya, Sergio Daniel Martínez, Guillermo Barros Schellotto...):
+  en `a-mano.json` ya estaban con el nombre de hoy y llevan a la misma persona
+  (los mellizos Barros Schelotto, cada uno al suyo).
+- OVR: aceptaste todas las propuestas.
+- Da Silva 1988 (lo dejaste a mi criterio): el "Ruben Da Silva" de River del
+  Equipo Ideal de América 1988 y el 9.º de El Mundo 1988 es, en los anuarios,
+  Jorge Da Silva (River 1987/88 y 1988/89; Rubén llega en 1989/90). Meta: 1988
+  72 (estaba 68), 1989 68 (estaba 62). El de El País 1990 sí es Rubén.
+- Partidos de estrellas (tu regla: no dan la estrella de All-Star; sirven de
+  guía para ver quiénes se veían mejor cada año, y en los de locales contra
+  extranjeros, los extranjeros contra los extranjeros de su línea). Solo los
+  titulares que quedaban muy lejos, con una meta moderada:
+  - combinado de la AFA, hacia los diez o quince mejores de su línea:
+    Besuzzo 1941 64 → 67, Peucelle 1941 60 → 66, Fabrini 1940 54 → 63,
+    Valentino 1964 54 → 62, Willington 1964 59 → 62 (más arriba movía mucho su
+    1963, de 16 partidos), Bielli 1964 60 → 64;
+  - extranjeros, hacia los cuatro o cinco mejores extranjeros de su línea:
+    Salazar 1940 38 → 50, Cilaurren 1939 y 1940 42 y 40 → 52, Dalmao 1961
+    45 → 55, Dino Sani 1961 38 → 56, Paulinho 1961 39 → 54, Pepillo 1961
+    44 → 56, Rudymar 1960 46 → 54, Roque Fernández 1960 42 → 52, Seijo 1964
+    48 → 55, Dorval 1964 49 → 55, Baptista 1964 40 → 52;
+  - sin tocar: los que entraron en el segundo tiempo, Areso (un partido en
+    1940), José Pérez (en el archivo es delantero; el de la AFA jugó de
+    defensor) y los que ya estaban a la altura (Toledo, Maril, Vidal,
+    Guidi...). Seijo, Collado y Santamaría figuran en el dato como extranjeros
+    y en el archivo como argentinos: el país no lo cambié.
+- Efectos: Peloso (HUR) baja en 1957 de 68 a 62 al salir del TOTS-D (pierde el
+  empujón y le toca el freno de los titulares sin premio); los demás que
+  salieron de un equipo ideal bajan 2 a 4 (Zacarías, Fantaguzzi, Luquez,
+  Costas, J. M. Díaz) y los que entraron suben un poco.
