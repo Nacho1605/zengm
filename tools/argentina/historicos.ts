@@ -1511,7 +1511,7 @@ const conDorsalCalculado = new Set<any>();
 	}
 	const sinUsarLugar = dorsales.filter(([p]) => conDorsalCalculado.has(p)).length;
 	console.log(
-		`Dorsales por temporada: ${lista.length} históricos en ${equipos} planteles (club y temporada), sin números repetidos; del 1 al 11 por la formación ${origen.formacion} y por el puesto ${origen.puesto} (${origen.premio} con el puesto de un premio), el 12 ${origen.doce}, del 13 al 16 ${origen.banco}, sin dorsal ${origen.sinNumero}; ` +
+		`Dorsales por temporada: ${lista.length} históricos en ${equipos} planteles (club y temporada), sin números repetidos; del 1 al 11 por la formación ${origen.formacion} y por el puesto ${origen.puesto} (${origen.premio} con el puesto de un premio), el 12 ${origen.doce}, del 13 al 16 ${origen.banco}, sin dorsal ${origen.sinNumero}, intercambios del usuario ${origen.intercambios}; ` +
 			`filas de la planilla de lugares sin jugador: ${sinUsar.length}; dorsales anotados que no se usan: ${sinUsarLugar} (y ${dorsalesTemporadas.filter(([p]) => conDorsalCalculado.has(p)).length} por temporadas)`,
 	);
 }

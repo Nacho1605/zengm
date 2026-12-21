@@ -193,7 +193,7 @@ export const dorsalesHistoricos = (
 	lugares: Record<string, Record<string, number>>,
 	tidDe: (abbrev: string) => number,
 ) => {
-	const origen = { formacion: 0, puesto: 0, doce: 0, banco: 0, sinNumero: 0, premio: 0 };
+	const origen = { formacion: 0, puesto: 0, doce: 0, banco: 0, sinNumero: 0, premio: 0, intercambios: 0 };
 	const sinFila: string[] = [];
 	const usadas = new Set<string>();
 	const filasDe = new Map<any, Map<string, Fila>>();
@@ -321,6 +321,22 @@ export const dorsalesHistoricos = (
 			banco.forEach(({ f }, i) => {
 				f.numero = 13 + i;
 			});
+		}
+	}
+	// Cambios del usuario (21/12/2026 (6): "Flores y Bassedas intercambian
+	// dorsal en los años en que utilizan el #7 y el #11. Bassedas es #7 y
+	// Flores #11")
+	const INTERCAMBIOS: [string, string, number, number][] = [["Christian Bassedas", "Turu Flores", 7, 11]];
+	const nombreDe = (j: number) => `${jugadores[j]!.p.firstName} ${jugadores[j]!.p.lastName}`.trim();
+	for (const lista of porEquipo.values()) {
+		for (const [a, b, na, nb] of INTERCAMBIOS) {
+			const xa = lista.find(({ j }) => nombreDe(j) === a)?.f;
+			const xb = lista.find(({ j }) => nombreDe(j) === b)?.f;
+			if (xa && xb && xa.numero === nb && xb.numero === na) {
+				xa.numero = na;
+				xb.numero = nb;
+				origen.intercambios += 1;
+			}
 		}
 	}
 	// Las filas de estadísticas de cada uno (temporada regular y playoffs)
