@@ -187,6 +187,7 @@ python3 tools/argentina/premios-1967-1989.py D.json SALIDA.md [LISTA.txt] [--rev
 python3 tools/argentina/playmaker-candidatos.py  # (09/12) candidatos y menciones del Playmaker 1967-1989 de la propuesta → premios/playmaker-candidatos-1967-1989.json; historicos.ts les da los totales de asistencias más altos de su año, en orden, con el Playmaker a mano primero (asistencias estimadas: "no los uses como regla de oro", el usuario)
 node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json  # (08/12) All-Star de 1931-1989: los de los premios y el resto hasta 36 (desde la v3.6.10, por el OVR del año: los 12 mejores siempre y el resto por línea, 4 arqueros; ESTRELLAS=cuenta, con la cuenta del juego como antes; desde la v3.7.4, también los dos equipos de cada año por capitanes, la tienda allStars que lee la página All-Star del juego: los dos de más OVR eligen por turno, "Team Apellido", sin partido) (lo corre armar-v2.sh, antes de puesto-oficial.ts)
 python3 tools/argentina/estrellas-historicas.py PRE.json ARCHIVO.json SALIDA.json [INFORME.md]  # (08/12) Estrellas que el juego elegiría en 1931-1989 (2,5 × EWA + WS, los 36 mejores); PRE = colleges.json del armado (antes de puesto-oficial.ts)
+python3 -I tools/argentina/dorsales-lugares.py tablas-historicas/fuente/puestos_1932_1989.xlsx tablas-historicas/fuente/anuario_1931.xlsx data/argentina/historicos/lugares-por-temporada.json  # (21/12) veces que cada histórico fue titular con cada número, por temporada y club, del lugar en las formaciones (cada línea de derecha a izquierda; numeración del usuario en su encabezado); la lee historicos.ts con dorsales-historicos.ts (dorsal de cada temporada de los retirados, desde cero: lugar, banco 12-16 desde 1968 y el 12 del arquero desde 1959, sin formación el de su puesto; la ficha, el que más temporadas usó; "numero" y "numeroTemporadas" de desde-juego.json quedan sin usar)
 python3 tools/argentina/camisetas.py ARCHIVO.json  # pesos de los números de camiseta por puesto (data/argentina/camisetas.json; v3.5.17; cargar-plantel.ts los pone en jerseyNumbers)
 node tools/argentina/puesto-oficial.ts ENTRADA.json SALIDA.json  # puesto oficial de los retirados = el de su carrera (lo corre armar-v2.sh; v3.5.17)
 python3 tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md [--todos|--puesto|--equipos|--individuales]  # (10/12; --individuales desde el 19/12: todos los premios individuales, sin equipos ideales) foto y dorsal (también en cada temporada) de los ganadores de BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante: avisarle al usuario lo que falte; con --puesto, los de los premios por puesto (STR, WNG, N10, MID, FB, CB), agrupados por premio; con --equipos (11/12), los de los equipos ideales (TOTS-A, TOTS-M, TOTS-D)
@@ -1350,6 +1351,12 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   (nómina y números del torneo). Los 4 de los planteles (Escobar y Policella,
   VEL; Baroni, TAL; Alcaraz, ARG) tienen la nota en `"seleccion"` (solo
   informativa: no cambia el archivo).
+- **Dorsales de los retirados históricos, por temporada, desde el 21/12/2026** (el
+  usuario: "los números deben calcularse desde cero"): el número de su lugar en las
+  formaciones de los anuarios con la numeración clásica (1-11 en todos los años, también antes
+  de 1949; 12 del arquero suplente desde 1959; 12-16 desde 1968), sin formación el de su
+  puesto; `dorsales-lugares.py` y `dorsales-historicos.ts`; el dorsal anotado en la página de
+  retirados ya no cambia nada (TRASPASO, 21/12/2026 (3)).
 - Camisetas: sin número en Transfermarkt = `"n": null` en el plantel; el
   juego le da uno al azar en cada carga. Los números que pone el juego NO se
   guardan (el usuario, 30/11). Solo se guardan los de las capturas o los que

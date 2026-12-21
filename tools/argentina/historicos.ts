@@ -57,6 +57,7 @@ import { ajustarPorPremios, ganadoresDelPremio, puestosPorPremios, type Historic
 import { cambiosDeDireccion, MAX_CAMBIOS, sinMontanaRusa } from "./montana-rusa.ts";
 import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 import { claveHistorico, claveUsuario, filasUsuario, USUARIO, usuarioDe } from "./historicos-usuario.ts";
+import { dorsalesHistoricos } from "./dorsales-historicos.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -1491,10 +1492,33 @@ const ordenarClubesDelAnio = (p: any) => {
 	}
 }
 
+// Dorsales por temporada de los históricos (21/12/2026; el usuario: "los
+// números deben calcularse desde cero"): el lugar en las formaciones de los
+// anuarios con la numeración clásica, el banco desde 1959 y, sin formación, el
+// número de su puesto (dorsales-historicos.ts). Mandan sobre "numero" y
+// "numeroTemporadas" de desde-juego.json, que quedan guardados sin usar
+// (Larrosa #7 1972-1979 incluido: "Hacé un override en Larrosa")
+const conDorsalCalculado = new Set<any>();
+{
+	const LUGARES = JSON.parse(readFileSync(new URL("historicos/lugares-por-temporada.json", dir), "utf8")).lugares;
+	const lista = [...paraPlayoffs].map(([e, x]) => ({ e, p: jugadorDe.get(e), posEn: x.posEn, semilla: x.semilla }));
+	const { origen, sinUsar } = dorsalesHistoricos(lista, LUGARES, tidDe);
+	for (const { p } of lista) {
+		conDorsalCalculado.add(p);
+	}
+	const sinUsarLugar = dorsales.filter(([p]) => conDorsalCalculado.has(p)).length;
+	console.log(
+		`Dorsales por temporada: ${lista.length} históricos; filas por la formación ${origen.formacion}, por el puesto ${origen.puesto}, del banco ${origen.banco}; ` +
+			`filas de la planilla de lugares sin jugador: ${sinUsar.length}; dorsales anotados que no se usan: ${sinUsarLugar} (y ${dorsalesTemporadas.filter(([p]) => conDorsalCalculado.has(p)).length} por temporadas)`,
+	);
+}
 // Dorsales (desde la v3.5.19; el usuario, 07/12: "asignar a cada jugador un
 // número"): el del jugador (el que muestra el juego) y el de todas sus
 // temporadas (el que el juego mira para retirar una camiseta)
 for (const [p, n] of dorsales) {
+	if (conDorsalCalculado.has(p)) {
+		continue;
+	}
 	if (n === null) {
 		delete p.jerseyNumber;
 	} else {
@@ -1519,7 +1543,7 @@ if (dorsales.length) {
 {
 	let n = 0;
 	for (const p of league.players) {
-		if (p.tid !== -3 || p.jerseyNumber == null || p.jerseyNumber === "") {
+		if (p.tid !== -3 || p.jerseyNumber == null || p.jerseyNumber === "" || conDorsalCalculado.has(p)) {
 			continue;
 		}
 		let puso = false;
@@ -1536,6 +1560,9 @@ if (dorsales.length) {
 	}
 }
 for (const [p, tramos] of dorsalesTemporadas) {
+	if (conDorsalCalculado.has(p)) {
+		continue;
+	}
 	for (const { desde, hasta, numero } of tramos) {
 		const filas = (p.stats ?? []).filter((s: any) => s.season >= desde && s.season <= hasta);
 		if (!filas.length) {
