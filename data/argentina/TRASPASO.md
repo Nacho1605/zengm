@@ -1368,6 +1368,23 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (3): paso a 2027, primeras decisiones y planteles de GOD y MAD (sin cargar).**
+El usuario: "Cargaremos solo los planteles de GOD y MAD, que son los siguientes. Decime qué
+información, además de estas imágenes, tengo que darte para poder hacer la carga correcta. Todos
+los jugadores de ALD y ERC pasan a Agencia Libre. Tendríamos, además, que agregar la historia de
+2026 como hicimos con el resto de temporadas."
+- 10 capturas de Transfermarkt (GOD: 2 de plantel y 3 de rendimiento; MAD, igual), transcritas en
+  `planteles/preparacion/GOD.json` (31 jugadores) y `MAD.json` (32), sin OVR ni números (las
+  capturas no los traen); "icono": lo que se ve junto al nombre (cedido, vuelta de cesión,
+  lesionado; los clubes de "antes", lectura de Claude de los escudos); "salidasRendimiento": los
+  del rendimiento que no están en el plantel (GOD 15, MAD 7), para salidas-2026.json al cargar.
+- Ya en el archivo (para "reemplaza" o cruces): Lucas Arce, Gerometta, Juan Andrada, Axel
+  Rodríguez, Diarte, Corvalán (libres, UNI), Meli, Gudiño, Servetto (libres), Oviedo (libres,
+  ROS), Bersano (salidas ERC), Rodrigo Fernández (salidas ARG): revisar uno por uno al cargar.
+- Falta pedirle: debut e inferiores, Sofascore, capitán, rasgos, secundarias, contexto, altura de
+  Rodrigo Fernández, lesiones, dónde jugaron en 2026 los que no estuvieron en el plantel, los
+  cedidos en 2027 y los datos de Juan Bautista Cascini (no está en las capturas).
+
 **24/12/2026 (2): correcciones del usuario y anuncio del paso a 2027 (borrador v.3.9.2.2, sin versión nueva).**
 El usuario, tal cual: "1. Chividini nació en 1906 y falleció en 1961. 2. Tenés razón, es un homónimo.
 Ese Jorge Alberto Comas era defensor, nació en 1960 y falleció en 2005. Según la página oficial de
