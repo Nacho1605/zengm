@@ -1,6 +1,6 @@
 {
 	"equipo": "MAD",
-	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Deportivo Madryn (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null).",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Deportivo Madryn (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null). Debut, inferiores, Sofascore, rasgos, capitán, lesiones (sin fecha de vuelta), contexto y altura y peso de Rodrigo Fernández: datos del usuario (24/12/2026, planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt). Posiciones secundarias: secundarias/tanda-5.txt.",
 	"jugadores": [
 		{
 			"n": null,
@@ -24,7 +24,15 @@
 			"entro": 0,
 			"salio": 0,
 			"ppp": 1.68,
-			"min": 3951
+			"min": 3951,
+			"debut": {
+				"club": "GIM",
+				"anio": 2015
+			},
+			"college": "Asociación Atlética Jorge Griffa (Rosario)",
+			"sofascore": 7.2,
+			"capitan": true,
+			"ovrPropuesto": 50
 		},
 		{
 			"n": null,
@@ -39,7 +47,13 @@
 			"contrato": "31/12/2026",
 			"valor": null,
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "RAC",
+				"anio": 2023
+			},
+			"college": "Sacachispas Fútbol Club",
+			"ovrPropuesto": 27
 		},
 		{
 			"n": null,
@@ -54,7 +68,13 @@
 			"contrato": "31/12/2026",
 			"valor": null,
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "MAD",
+				"anio": 2019
+			},
+			"college": "Club Atlético Aldosivi",
+			"ovrPropuesto": 25
 		},
 		{
 			"n": null,
@@ -69,7 +89,12 @@
 			"contrato": "31/12/2026",
 			"valor": null,
 			"convocado": 44,
-			"nota": "No ha sido alineado esta temporada"
+			"nota": "No ha sido alineado esta temporada",
+			"debut": {
+				"club": "CHA",
+				"anio": 2018
+			},
+			"ovrPropuesto": 29
 		},
 		{
 			"n": null,
@@ -84,7 +109,13 @@
 			"contrato": "31/12/2026",
 			"valor": null,
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "MAD",
+				"anio": 2025
+			},
+			"college": "Asociación Atlética Argentinos Juniors",
+			"ovrPropuesto": 25
 		},
 		{
 			"n": null,
@@ -108,7 +139,16 @@
 			"entro": 2,
 			"salio": 10,
 			"ppp": 1.79,
-			"min": 3125
+			"min": 3125,
+			"debut": {
+				"club": "TIG",
+				"anio": 2020
+			},
+			"sofascore": 7.11,
+			"rasgos": [
+				"faltero"
+			],
+			"ovrPropuesto": 54
 		},
 		{
 			"n": null,
@@ -132,7 +172,13 @@
 			"entro": 4,
 			"salio": 5,
 			"ppp": 1.6,
-			"min": 1852
+			"min": 1852,
+			"debut": {
+				"club": "GIM",
+				"anio": 2016
+			},
+			"sofascore": 6.91,
+			"ovrPropuesto": 49
 		},
 		{
 			"n": null,
@@ -156,7 +202,14 @@
 			"entro": 14,
 			"salio": 0,
 			"ppp": 2.09,
-			"min": 901
+			"min": 901,
+			"debut": {
+				"club": "BZT",
+				"anio": 2016
+			},
+			"college": "Quilmes Atlético Club",
+			"sofascore": 6.74,
+			"ovrPropuesto": 44
 		},
 		{
 			"n": null,
@@ -172,7 +225,17 @@
 			"valor": 25000,
 			"icono": "lesionado (cruz roja); cedido (ícono gris; antes: Unión, lectura de Claude)",
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "UNI",
+				"anio": 2018
+			},
+			"lesion": {
+				"tipo": "Fractura de tibia y peroné",
+				"partidos": null,
+				"vuelta": "desconocida (el usuario)"
+			},
+			"ovrPropuesto": 32
 		},
 		{
 			"n": null,
@@ -187,7 +250,12 @@
 			"contrato": "31/12/2026",
 			"valor": 10000,
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "RIV",
+				"anio": 2015
+			},
+			"ovrPropuesto": 32
 		},
 		{
 			"n": null,
@@ -211,7 +279,13 @@
 			"entro": 0,
 			"salio": 0,
 			"ppp": 0.0,
-			"min": 90
+			"min": 90,
+			"debut": {
+				"club": "MAD",
+				"anio": 2025
+			},
+			"college": "Club Atlético Colón",
+			"ovrPropuesto": 28
 		},
 		{
 			"n": null,
@@ -226,7 +300,12 @@
 			"contrato": "31/12/2026",
 			"valor": null,
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "MAD",
+				"anio": 2024
+			},
+			"ovrPropuesto": 26
 		},
 		{
 			"n": null,
@@ -251,7 +330,13 @@
 			"entro": 1,
 			"salio": 7,
 			"ppp": 1.87,
-			"min": 1872
+			"min": 1872,
+			"debut": {
+				"club": "EST",
+				"anio": 2013
+			},
+			"sofascore": 6.93,
+			"ovrPropuesto": 50
 		},
 		{
 			"n": null,
@@ -276,7 +361,12 @@
 			"entro": 12,
 			"salio": 4,
 			"ppp": 1.75,
-			"min": 455
+			"min": 455,
+			"debut": {
+				"club": "TAL",
+				"anio": 2019
+			},
+			"ovrPropuesto": 39
 		},
 		{
 			"n": null,
@@ -301,7 +391,13 @@
 			"entro": 0,
 			"salio": 0,
 			"ppp": 1.87,
-			"min": 2061
+			"min": 2061,
+			"debut": {
+				"club": "QUI",
+				"anio": 2009
+			},
+			"sofascore": 7.4,
+			"ovrPropuesto": 53
 		},
 		{
 			"n": null,
@@ -325,7 +421,14 @@
 			"entro": 17,
 			"salio": 2,
 			"ppp": 1.46,
-			"min": 1019
+			"min": 1019,
+			"debut": {
+				"club": "SAR",
+				"anio": 2013
+			},
+			"college": "Club Atlético River Plate",
+			"sofascore": 6.7,
+			"ovrPropuesto": 44
 		},
 		{
 			"n": null,
@@ -350,7 +453,13 @@
 			"entro": 2,
 			"salio": 7,
 			"ppp": 1.62,
-			"min": 2375
+			"min": 2375,
+			"debut": {
+				"club": "TEM",
+				"anio": 2018
+			},
+			"sofascore": 6.7,
+			"ovrPropuesto": 48
 		},
 		{
 			"n": null,
@@ -375,7 +484,13 @@
 			"entro": 15,
 			"salio": 2,
 			"ppp": 1.72,
-			"min": 564
+			"min": 564,
+			"debut": {
+				"club": "FCO",
+				"anio": 2018
+			},
+			"college": "Club Social y Deportivo Defensa y Justicia",
+			"ovrPropuesto": 38
 		},
 		{
 			"n": null,
@@ -399,7 +514,16 @@
 			"entro": 6,
 			"salio": 6,
 			"ppp": 1.74,
-			"min": 2975
+			"min": 2975,
+			"debut": {
+				"club": "VDA",
+				"anio": 2016
+			},
+			"sofascore": 6.95,
+			"rasgos": [
+				"tactico"
+			],
+			"ovrPropuesto": 51
 		},
 		{
 			"n": null,
@@ -423,7 +547,13 @@
 			"entro": 6,
 			"salio": 2,
 			"ppp": 1.75,
-			"min": 277
+			"min": 277,
+			"debut": {
+				"club": null,
+				"anio": 2014
+			},
+			"college": "Defensor Sporting Club",
+			"ovrPropuesto": 36
 		},
 		{
 			"n": null,
@@ -447,7 +577,17 @@
 			"entro": 1,
 			"salio": 12,
 			"ppp": 1.84,
-			"min": 2564
+			"min": 2564,
+			"debut": {
+				"club": "COL",
+				"anio": 2012
+			},
+			"sofascore": 6.96,
+			"rasgos": [
+				"pulmon",
+				"faltero"
+			],
+			"ovrPropuesto": 52
 		},
 		{
 			"n": null,
@@ -471,7 +611,13 @@
 			"entro": 15,
 			"salio": 17,
 			"ppp": 1.94,
-			"min": 1437
+			"min": 1437,
+			"debut": {
+				"club": "NCH",
+				"anio": 2018
+			},
+			"sofascore": 6.62,
+			"ovrPropuesto": 45
 		},
 		{
 			"n": null,
@@ -495,7 +641,17 @@
 			"entro": 0,
 			"salio": 21,
 			"ppp": 1.66,
-			"min": 3320
+			"min": 3320,
+			"debut": {
+				"club": "VDA",
+				"anio": 2014
+			},
+			"sofascore": 7.3,
+			"rasgos": [
+				"gambeta",
+				"sin aire"
+			],
+			"ovrPropuesto": 56
 		},
 		{
 			"n": null,
@@ -519,7 +675,14 @@
 			"entro": 17,
 			"salio": 11,
 			"ppp": 1.69,
-			"min": 1177
+			"min": 1177,
+			"debut": {
+				"club": "SMJ",
+				"anio": 2016
+			},
+			"college": "Club Atlético San Lorenzo de Almagro",
+			"sofascore": 6.7,
+			"ovrPropuesto": 44
 		},
 		{
 			"n": null,
@@ -543,7 +706,13 @@
 			"entro": 10,
 			"salio": 0,
 			"ppp": 2.1,
-			"min": 180
+			"min": 180,
+			"debut": {
+				"club": "MAD",
+				"anio": 2022
+			},
+			"college": "Club de Gimnasia y Esgrima La Plata",
+			"ovrPropuesto": 33
 		},
 		{
 			"n": null,
@@ -568,7 +737,18 @@
 			"entro": 1,
 			"salio": 20,
 			"ppp": 1.84,
-			"min": 1703
+			"min": 1703,
+			"debut": {
+				"club": "VMI",
+				"anio": 2013
+			},
+			"college": "Club Estudiantes de La Plata",
+			"sofascore": 6.86,
+			"rasgos": [
+				"sin aire",
+				"erratico"
+			],
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -593,7 +773,14 @@
 			"entro": 13,
 			"salio": 12,
 			"ppp": 1.35,
-			"min": 1188
+			"min": 1188,
+			"debut": {
+				"club": "AQU",
+				"anio": 2020
+			},
+			"college": "Quilmes Atlético Club",
+			"sofascore": 6.84,
+			"ovrPropuesto": 45
 		},
 		{
 			"n": null,
@@ -617,7 +804,13 @@
 			"entro": 3,
 			"salio": 3,
 			"ppp": 1.5,
-			"min": 290
+			"min": 290,
+			"debut": {
+				"club": null,
+				"anio": 2014
+			},
+			"college": "Club Tiro Federal y Deportivo Morteros",
+			"ovrPropuesto": 35
 		},
 		{
 			"n": null,
@@ -632,7 +825,13 @@
 			"contrato": "31/12/2026",
 			"valor": 25000,
 			"convocado": 3,
-			"nota": "No ha sido alineado esta temporada"
+			"nota": "No ha sido alineado esta temporada",
+			"debut": {
+				"club": "AND",
+				"anio": 2023
+			},
+			"college": "Racing Club",
+			"ovrPropuesto": 27
 		},
 		{
 			"n": null,
@@ -656,7 +855,13 @@
 			"entro": 16,
 			"salio": 8,
 			"ppp": 1.77,
-			"min": 1068
+			"min": 1068,
+			"debut": {
+				"club": "ARS",
+				"anio": 2023
+			},
+			"sofascore": 6.88,
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -680,7 +885,16 @@
 			"entro": 19,
 			"salio": 16,
 			"ppp": 1.69,
-			"min": 2057
+			"min": 2057,
+			"debut": {
+				"club": "VEL",
+				"anio": 2016
+			},
+			"sofascore": 6.64,
+			"rasgos": [
+				"erratico"
+			],
+			"ovrPropuesto": 49
 		},
 		{
 			"n": null,
@@ -704,7 +918,18 @@
 			"entro": 4,
 			"salio": 21,
 			"ppp": 1.68,
-			"min": 3077
+			"min": 3077,
+			"debut": {
+				"club": "CNO",
+				"anio": 2011
+			},
+			"college": "Club Atlético Belgrano",
+			"sofascore": 6.94,
+			"rasgos": [
+				"potente",
+				"goleador"
+			],
+			"ovrPropuesto": 55
 		}
 	],
 	"salidasRendimiento": [
@@ -820,5 +1045,6 @@
 			"ppp": 1.29,
 			"min": 733
 		}
-	]
+	],
+	"contexto": "Deportivo Madryn concretó un ascenso inédito a la máxima categoría al conquistar el Reducido y cobrarse revancha tras frustraciones recientes. Eliminado enseguida en Copa Argentina y frenado por un bache que derivó en cambio de mando, despegó al sumar refuerzos con rodaje en el receso. Fuerte en el Abel Sastre —donde ganó cada cruce eliminatorio—, suplió cierta irregularidad afuera con aplomo en las llaves definitivas. Incisivo en el área rival y punzante por las bandas, toleró desajustes atrás con oficio y eficacia. Luis Silba fue un goleador implacable, escolta artillero del país; Nazareno Solís desniveló en instancias límite y Yair Bonnín sostuvo el arco con liderazgo. Claudio Corvalán y Facundo Giacopuzzi afirmaron el fondo, Marcelo Meli y Federico Recalde equilibraron el medio, y Juan Peinipil aportó filo y gol en el cierre."
 }

@@ -126,6 +126,22 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 #lista { margin: 0; font-family: var(--body); white-space: pre-wrap; color: var(--fg); font-size: 0.92rem; max-height: 220px; overflow: auto; }
 .nota { color: var(--muted); font-size: 0.85rem; max-width: 80ch; }
 .leyenda { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: 0.85rem; }
+#listaF { margin: 0; font-family: var(--body); white-space: pre-wrap; overflow-wrap: anywhere; color: var(--fg); font-size: 0.92rem; max-height: 220px; overflow: auto; }
+.enlace { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline dotted var(--muted); text-underline-offset: 3px; }
+.fondo { position: fixed; inset: 0; z-index: 10; background: rgb(0 0 0 / 0.4); display: grid; place-items: center; padding: 16px; }
+.fondo[hidden] { display: none; }
+.hoja { background: var(--surface); color: var(--fg); width: min(820px, 100%); max-height: 90vh; overflow: auto; border-radius: 12px; border: 1px solid var(--line); padding: 16px 18px 20px; display: grid; gap: 12px; }
+.hoja-cab { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; justify-content: space-between; }
+.hoja h2 { font-family: var(--display); font-weight: 700; font-size: 1.5rem; margin: 0; }
+.ficha-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 10px 14px; }
+.campo { display: grid; gap: 3px; }
+.campo > span { font-size: 0.8rem; color: var(--muted); }
+.campo > span b { color: var(--accent); font-weight: 600; }
+.campo.ancho { grid-column: 1 / -1; }
+.campo input, .campo select, .campo textarea { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 5px 7px; min-width: 0; }
+.campo .cambiado { border-color: var(--accent); background: var(--accent-soft); }
+.fotos { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 0.85rem; }
+a { color: var(--accent); }
 @media (max-width: 640px) {
 	h1 { font-size: 1.8rem; }
 	td, th { padding: 5px 6px; }
@@ -137,7 +153,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">v2.23.2</span></div>
 		<h1>Escalera por puesto</h1>
-		<p class="sub">Los <span id="n-jug">615</span> jugadores de los <span id="n-eq">21</span> planteles cargados y los <span id="n-lib">0</span> libres ya valorados (equipo LIB, con su club de hoy), con la escala abierta (17 a 81, desde la v2.34.0) y sus números de 2026 (los que jugaron en dos clubes cargados, con el año completo). Anotá tu OVR y tus rasgos y copiá las listas para mandármelas. También los <span id="n-ret">0</span> retirados (equipo RET), para anotarles arquetipos y defectos: tocá RET arriba para verlos solos.</p>
+		<p class="sub">Los <span id="n-jug">615</span> jugadores de los <span id="n-eq">21</span> planteles cargados y los <span id="n-lib">0</span> libres ya valorados (equipo LIB, con su club de hoy), con la escala abierta (17 a 81, desde la v2.34.0) y sus números de 2026 (los que jugaron en dos clubes cargados, con el año completo). Anotá tu OVR y tus rasgos, y tocá el nombre de un jugador para editar su ficha (foto, camiseta, nacimiento, país, altura, peso, pie, College, debut y una nota); después copiá las listas y mandámelas. Los retirados están en su página, "Retirados e históricos".</p>
 	</header>
 
 	<section aria-label="Once de cada equipo">
@@ -151,7 +167,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 		<input type="search" id="buscar" placeholder="Buscar jugador" aria-label="Buscar jugador">
 		<select id="equipo" aria-label="Equipo"><option value="">Todos los equipos</option></select>
 		<label class="chk"><input type="checkbox" id="prospectos" checked> Prospectos</label>
-		<label class="chk"><input type="checkbox" id="retirados" checked> Retirados</label>
+		<label class="chk"><input type="checkbox" id="sinFoto"> Solo sin foto</label>
 		<label class="chk"><input type="checkbox" id="solo"> Solo los que anoté</label>
 	</div>
 
@@ -165,7 +181,7 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 		<span><span class="marca cap">C</span> capitán</span>
 		<span><span class="marca">ª</span> ratings tuyos</span>
 		<span><span class="marca cap">HOF</span> Salón de la Fama</span>
-		<span><b>RET</b> retirados: OVR del mejor año de su carrera en el archivo (las leyendas, el de tu liga de 2023), edad al retirarse, PJ, G y A de toda la carrera cargada; solo rasgos, el OVR se ve con su carrera</span>
+		<span><span class="marca les">sin foto</span> todavía no tiene foto · <span class="marca cap">F</span> ficha con cambios tuyos · las fotos no se ven en esta página (no abre imágenes de afuera): va el link</span>
 		<span>Tit. = partidos de titular · % = de los minutos de su equipo actual</span>
 		<span>Rasgos: tocá el nombre para alternar la versión fuerte (+), la × para quitarlo y el menú para agregar · <span style="color:var(--down)">en rojo, los defectos</span></span>
 	</div>
@@ -194,9 +210,18 @@ input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px s
 			</div>
 		</div>
 		<pre id="listaR">Todavía no cambiaste ningún rasgo.</pre>
+		<div class="panel-cab">
+			<h2>Cambios de fichas <span id="cuantosF" class="label"></span></h2>
+			<div class="botones">
+				<button class="btn" id="copiarF" type="button" data-lista="listaF">Copiar la lista</button>
+				<button class="btn sec" id="borrarF" type="button">Borrar todo</button>
+			</div>
+		</div>
+		<pre id="listaF">Todavía no cambiaste ninguna ficha.</pre>
 		<p class="nota" id="aviso">Lo que anotás queda guardado en este navegador mientras no lo borres.</p>
 	</section>
 </div>
+<div class="fondo" id="fondo" hidden><div class="hoja" id="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-titulo"></div></div>
 
 <script>
 const GRUPOS = [
@@ -222,7 +247,72 @@ const COLS = [
 	{ k: "tuyo", t: "Tu OVR", d: -1 },
 ];
 let DATOS = null;
-let estado = { grupo: "ARQ", orden: "ovr", dir: -1, buscar: "", equipo: "", prospectos: true, retirados: true, solo: false };
+let estado = { grupo: "ARQ", orden: "ovr", dir: -1, buscar: "", equipo: "", prospectos: true, sinFoto: false, solo: false };
+// Fichas (desde el 24/12/2026, pedido del usuario: editar a los jugadores
+// desde la página, sobre todo las fotos): id -> { campo: valor nuevo }
+let anotFichas = {};
+const CLAVE_F = "escalera-fichas-v1";
+try { anotFichas = JSON.parse(localStorage.getItem(CLAVE_F) || "{}") || {}; } catch { anotFichas = {}; }
+const guardarF = () => { try { localStorage.setItem(CLAVE_F, JSON.stringify(anotFichas)); } catch {} };
+// [clave, etiqueta en la ficha, nombre en la lista, tipo]
+const CAMPOS = [
+	["foto", "Foto (link)", "foto", "url"],
+	["num", "Camiseta (1 a 99; vacío = sin número)", "camiseta", "num"],
+	["nac", "Nacimiento (dd/mm/aaaa)", "nacimiento", "texto"],
+	["pais", "País", "país", "texto"],
+	["cm", "Altura (cm)", "altura", "num"],
+	["kg", "Peso (kg)", "peso", "num"],
+	["pie", "Pie", "pie", "pie"],
+	["col", "College (inferiores)", "college", "texto"],
+	["dEq", "Debut: club (draft)", "debut club", "club"],
+	["dAnio", "Debut: año", "debut año", "num"],
+	["nota", "Nota", "nota", "nota"],
+];
+const actualF = (j, k) => (k === "nota" ? "" : j[k] ?? "");
+const valorF = (j, k) => { const a = anotFichas[id(j)]; return a && k in a ? a[k] : actualF(j, k); };
+const fichaCambiada = (j) => !!anotFichas[id(j)];
+const esLink = (s) => /^https?:\/\//.test(String(s || ""));
+function setFicha(rid, k, v) {
+	const j = DATOS.jugadores.find((x) => id(x) === rid);
+	const a = anotFichas[rid] || {};
+	v = String(v ?? "").trim();
+	if (v === String(actualF(j, k))) delete a[k]; else a[k] = v;
+	if (Object.keys(a).length) anotFichas[rid] = a; else delete anotFichas[rid];
+	guardarF();
+}
+function fotosHtml(j) {
+	const vieja = j.foto, nueva = valorF(j, "foto");
+	const a = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+	if (nueva === vieja) return esLink(vieja) ? a(vieja, "Ver la foto actual") : "Sin foto";
+	return `${esLink(vieja) ? a(vieja, "Ver la foto que se reemplaza") : "Antes no tenía foto"} · ${esLink(nueva) ? a(nueva, "Ver la foto nueva") : nueva ? "el link nuevo no empieza con http" : "sin foto nueva (se borra)"}`;
+}
+function ficha(j) {
+	const rid = esc(id(j));
+	const campo = ([k, etq, , tipo]) => {
+		const v = valorF(j, k);
+		const cl = anotFichas[id(j)] && k in anotFichas[id(j)] ? ' class="cambiado"' : "";
+		const at = `data-campo="${k}" data-rid="${rid}"${cl}`;
+		let input;
+		if (tipo === "pie") input = `<select ${at}>${["", "Derecho", "Izquierdo", "Ambidiestro"].map((x) => `<option value="${x}"${v === x ? " selected" : ""}>${x || "Sin dato"}</option>`).join("")}</select>`;
+		else if (tipo === "club") input = `<select ${at}><option value="">Afuera o sin club del archivo (sin draft)</option>${(DATOS.clubes || []).map((c) => `<option value="${esc(c.eq)}"${v === c.eq ? " selected" : ""}>${esc(c.eq)} · ${esc(c.nombre)}</option>`).join("")}</select>`;
+		else if (tipo === "nota") input = `<textarea rows="2" ${at} placeholder="Lo que no entra en los otros campos">${esc(v)}</textarea>`;
+		else input = `<input type="${tipo === "url" ? "url" : tipo === "num" ? "number" : "text"}"${tipo === "num" ? ' inputmode="numeric"' : ""} ${at} value="${esc(v)}">`;
+		const ahora = k === "nota" ? "" : ` <b>hoy: ${esc(actualF(j, k) === "" ? "–" : actualF(j, k))}${k === "kg" && j.kgEst ? " (estimado)" : ""}</b>`;
+		return `<label class="campo${tipo === "url" || tipo === "nota" ? " ancho" : ""}"><span>${etq}${ahora}</span>${input}</label>`;
+	};
+	return `<div class="hoja-cab"><h2 id="hoja-titulo">${esc(nombreCorto(j))} <span class="label">${esc(j.eq)} · ${esc(j.pos)}</span></h2><button class="btn sec" type="button" data-cerrar="1">Cerrar</button></div>
+		<div class="fotos"><span class="label">Fotos</span><span id="fotos-hoja">${fotosHtml(j)}</span></div>
+		<div class="ficha-grid">${CAMPOS.map(campo).join("")}</div>
+		<p class="nota">Cada cambio queda en la lista "Cambios de fichas", abajo de todo.</p>`;
+}
+let abierto = null;
+function abrir(rid) {
+	abierto = rid;
+	document.getElementById("hoja").innerHTML = ficha(DATOS.jugadores.find((x) => id(x) === rid));
+	document.getElementById("fondo").hidden = false;
+	document.querySelector("#hoja [data-campo]")?.focus({ preventScroll: true });
+}
+function cerrar() { abierto = null; document.getElementById("fondo").hidden = true; render(); }
 let anotados = {};
 const CLAVE = "escalera-anotados-v1";
 try { anotados = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anotados = {}; }
@@ -312,8 +402,8 @@ function filas() {
 	if (estado.grupo !== "TODOS") xs = xs.filter((j) => j.g === estado.grupo);
 	if (estado.equipo) xs = xs.filter((j) => j.eq === estado.equipo);
 	if (!estado.prospectos) xs = xs.filter((j) => !j.pros);
-	if (!estado.retirados) xs = xs.filter((j) => !j.ret);
-	if (estado.solo) xs = xs.filter((j) => anotados[id(j)] != null || anotRasgos[id(j)]);
+	if (estado.sinFoto) xs = xs.filter((j) => !esLink(valorF(j, "foto")));
+	if (estado.solo) xs = xs.filter((j) => anotados[id(j)] != null || anotRasgos[id(j)] || fichaCambiada(j));
 	if (estado.buscar) {
 		const q = estado.buscar.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 		xs = xs.filter((j) => nombreCorto(j).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().includes(q));
@@ -374,12 +464,14 @@ function render() {
 			j.cap ? `<span class="marca cap" title="Capitán">C</span>` : "",
 			j.mano ? `<span class="marca" title="Ratings ajustados por vos en el juego">ª</span>` : "",
 			j.hof ? `<span class="marca cap" title="Salón de la Fama">HOF</span>` : "",
+			!esLink(valorF(j, "foto")) ? `<span class="marca les" title="Todavía no tiene foto">sin foto</span>` : "",
+			fichaCambiada(j) ? `<span class="marca cap" title="Ficha con cambios tuyos">F</span>` : "",
 		].join("");
 		const ga90 = j.min >= 90 && j.g !== "ARQ" ? num(((j.gol + (j.as ?? 0)) / j.min) * 90, 2) : "–";
 		const tuyo = anotados[id(j)];
 		html += `<tr>
 			<td class="ovr">${j.ovr}${delta}</td>
-			<td class="izq"><span class="nombre">${esc(nombreCorto(j))}</span>${marcas}<br><span class="pos">${esc(j.pos)}${j.pie && j.g === "CEN" ? " · " + esc(j.pie.toLowerCase()) : ""}${j.sec && j.sec.length ? " · también " + esc(j.sec.map((x) => ABREV[x] || x).join(", ")) : ""}</span></td>
+			<td class="izq"><button class="nombre enlace" type="button" data-ficha="${esc(id(j))}" title="Editar la ficha">${esc(nombreCorto(j))}</button>${marcas}<br><span class="pos">${esc(j.pos)}${j.pie && j.g === "CEN" ? " · " + esc(j.pie.toLowerCase()) : ""}${j.sec && j.sec.length ? " · también " + esc(j.sec.map((x) => ABREV[x] || x).join(", ")) : ""}</span></td>
 			<td class="izq"><span class="equipo">${escudo(e)}${j.eq}<span class="pos">${j.club ? esc(j.club) : `${e.pos}.º`}</span></span></td>
 			<td>${j.edad}</td>
 			<td>${j.pj ?? "–"}${j.otros.length ? `<br><span class="pos">${j.pjClub} + ${j.otros.map((o) => o.pj).join(" + ")}</span>` : ""}</td>
@@ -419,9 +511,23 @@ function renderLista() {
 			return `${j.eq} ${nombreCorto(j)}: ${[...mas, ...menos].join(", ")}`;
 		}).join("\n")
 		: "Todavía no cambiaste ningún rasgo.";
+	const cf = DATOS.jugadores.filter((j) => anotFichas[id(j)]).sort((a, b) => a.eq.localeCompare(b.eq) || b.ovr - a.ovr);
+	document.getElementById("cuantosF").textContent = cf.length ? `· ${cf.length}` : "";
+	const txt = (v) => (v === "" || v == null ? "–" : String(v).replace(/;/g, ","));
+	document.getElementById("listaF").textContent = cf.length
+		? cf.map((j) => {
+			const a = anotFichas[id(j)];
+			const partes = CAMPOS.filter(([k]) => k in a && k !== "nota").map(([k, , n, tipo]) => tipo === "url" ? `foto → ${a[k] || "–"}` : `${n} ${txt(actualF(j, k))} → ${txt(a[k])}`);
+			if (a.nota) partes.push(`nota: ${a.nota.replace(/\s+/g, " ")}`);
+			return `${j.eq} ${nombreCorto(j)}: ${partes.join("; ")}`;
+		}).join("\n")
+		: "Todavía no cambiaste ninguna ficha.";
 }
 
 document.addEventListener("click", (ev) => {
+	const fi = ev.target.closest("[data-ficha]");
+	if (fi) { abrir(fi.dataset.ficha); return; }
+	if (ev.target.closest("[data-cerrar]") || ev.target.id === "fondo") { cerrar(); return; }
 	const tab = ev.target.closest(".tab");
 	if (tab) { estado.grupo = tab.dataset.g; render(); return; }
 	const once = ev.target.closest(".once");
@@ -466,10 +572,21 @@ document.getElementById("cuerpo").addEventListener("change", (ev) => {
 	guardar();
 	renderLista();
 });
+const hoja = document.getElementById("hoja");
+hoja.addEventListener("change", (ev) => {
+	const c = ev.target.closest("[data-campo]");
+	if (!c) return;
+	setFicha(c.dataset.rid, c.dataset.campo, c.value);
+	const j = DATOS.jugadores.find((x) => id(x) === c.dataset.rid);
+	c.classList.toggle("cambiado", !!(anotFichas[id(j)] && c.dataset.campo in anotFichas[id(j)]));
+	document.getElementById("fotos-hoja").innerHTML = fotosHtml(j);
+	renderLista();
+});
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && abierto) cerrar(); });
 document.getElementById("buscar").addEventListener("input", (ev) => { estado.buscar = ev.target.value; render(); });
 document.getElementById("equipo").addEventListener("change", (ev) => { estado.equipo = ev.target.value; render(); });
 document.getElementById("prospectos").addEventListener("change", (ev) => { estado.prospectos = ev.target.checked; render(); });
-document.getElementById("retirados").addEventListener("change", (ev) => { estado.retirados = ev.target.checked; render(); });
+document.getElementById("sinFoto").addEventListener("change", (ev) => { estado.sinFoto = ev.target.checked; render(); });
 document.getElementById("solo").addEventListener("change", (ev) => { estado.solo = ev.target.checked; render(); });
 document.getElementById("borrar").addEventListener("click", () => {
 	const b = document.getElementById("borrar");
@@ -481,7 +598,12 @@ document.getElementById("borrarR").addEventListener("click", () => {
 	if (b.dataset.confirmar !== "1") { b.dataset.confirmar = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.confirmar = ""; b.textContent = "Borrar todo"; }, 3000); return; }
 	anotRasgos = {}; guardarR(); b.dataset.confirmar = ""; b.textContent = "Borrar todo"; render();
 });
-for (const boton of ["copiar", "copiarR"]) document.getElementById(boton).addEventListener("click", (ev) => {
+document.getElementById("borrarF").addEventListener("click", () => {
+	const b = document.getElementById("borrarF");
+	if (b.dataset.confirmar !== "1") { b.dataset.confirmar = "1"; b.textContent = "¿Seguro? Tocá de nuevo"; setTimeout(() => { b.dataset.confirmar = ""; b.textContent = "Borrar todo"; }, 3000); return; }
+	anotFichas = {}; guardarF(); b.dataset.confirmar = ""; b.textContent = "Borrar todo"; render();
+});
+for (const boton of ["copiar", "copiarR", "copiarF"]) document.getElementById(boton).addEventListener("click", (ev) => {
 	const lista = document.getElementById(ev.currentTarget.dataset.lista);
 	const texto = lista.textContent;
 	const aviso = document.getElementById("aviso");
@@ -503,13 +625,18 @@ fetch("escalera.json").then((r) => r.json()).then((d) => {
 		const k = id(j);
 		if (anotados[k] === j.ovr) delete anotados[k];
 		if (anotRasgos[k] && orden(anotRasgos[k]) === orden(j.r)) delete anotRasgos[k];
+		const a = anotFichas[k];
+		if (a) {
+			for (const c of Object.keys(a)) if (c !== "nota" && String(a[c]) === String(actualF(j, c))) delete a[c];
+			if (!Object.keys(a).length) delete anotFichas[k];
+		}
 	}
+	guardarF();
 	guardar();
 	guardarR();
 	document.getElementById("version").textContent = `${d.version} · ${d.fecha}`;
 	document.getElementById("n-jug").textContent = d.jugadores.filter((j) => j.eq !== "LIB" && j.eq !== "RET").length;
 	document.getElementById("n-eq").textContent = d.equipos.filter((e) => e.eq !== "LIB" && e.eq !== "RET").length;
-	document.getElementById("n-ret").textContent = d.jugadores.filter((j) => j.eq === "RET").length;
 	document.getElementById("n-lib").textContent = d.jugadores.filter((j) => j.eq === "LIB").length;
 	document.getElementById("base").textContent = d.versionBase || "la versión anterior";
 	const sel = document.getElementById("equipo");

@@ -1,0 +1,101 @@
+(Mensaje del usuario del 24/12/2026, tal cual, con las capturas de posiciones secundarias de GOD y MAD
+y la de Juan Bautista Cascini: 2025, Prim. Nacional - Reducido, 1 partido, 17'; Primera Nacional, 13
+partidos, 227'; Copa Argentina, 1 partido, 28'; club: escudo de Deportivo Madryn; sin goles ni
+asistencias ni tarjetas.)
+
+Solicito, además, que se actualice el artefacto de la "escalera por puesto". Se eliminarán los retirados, porque estos ya tienen su propio artefacto, "retirados e históricos", y se permitirá editar a los jugadores actuales directamente desde el artefacto. Principalmente, para facilitar la carga de las imágenes. 
+
+Sobre "los que no estuvieron en el plantel en 2026" y la posibilidad de que los cedidos vuelvan a sus respectivos clubes: cargaremos únicamente los jugadores que voy a mencionar abajo en cada uno de los equipos.
+
+Se aclara que en la Primera Nacional no hay numeraciones fijas como en la Liga Profesional – los números del uno al once rotan entre los titulares de cada partido, y del doce al diecinueve entre los suplentes.
+
+Disclaimer: Sofascore puede no tener datos completos de la Primera Nacional por ser una segunda división. 
+
+GODOY CRUZ: Godoy Cruz logró un regreso inmediato a la máxima categoría al coronarse campeón del ascenso, revirtiendo un arranque muy flojo. Eliminado enseguida en Copa Argentina y relegado en su zona, el cambio de ciclo y un mercado invernal certero transformaron al equipo: hizo del Feliciano Gambarte un reducto casi imbatible, remontó una brecha enorme para ganar el grupo por diferencia de gol y resolvió la final con autoridad. Ambicioso y contundente en el área rival —muy fuerte por arriba y en la pelota parada—, sufrió por momentos afuera y con desajustes atrás. Martín Pino lideró el fútbol argentino en goles locales y asistió seguido, escoltado por Axel Rodríguez; Vicente Poggi sostuvo despliegue y llegada todo el año, Diego Viera ordenó el fondo, Benjamín Schamine y Felipe Cairus elevaron el medio y Juan Strumia se adueñó del arco tras el receso.
+
+Juan Strumia debutó en Belgrano en 2021.
+Roberto Ramírez debutó en Godoy Cruz en 2016.
+Nicolás Cláa debutó en Lanús en 2024.
+Nahuel Brunet debutó en Godoy Cruz en 2023.
+Tomás Rossi debutó en Sportivo Belgrano en 2020.
+Diego Viera (Paraguay) debutó en Cerro Porteño (Paraguay) en 2011. Es leyenda de GOD (2015-2019, 2026-presente). 
+Esteban Burgos debutó en Gimnasia y Tiro en 2011. 
+Leandro Quiroz debutó en Almirante Brown en 2024. Hizo inferiores en Colón.
+Camilo Alessandria debutó en Sportivo Belgrano en 2021.
+Juan Morán debutó en Godoy Cruz en 2024.
+Federico Milo debutó en Arsenal en 2013.
+Lucas Arce debutó en San Telmo en 2018.
+Francisco Gerometta debutó en Unión en 2020.
+Bejmaín Schamine debutó en Defensa y Justicia en 2023.
+Gastón Gil Romero debutó en Estudiantes en 2012.
+Juan Andrada debutó en Godoy Cruz en 2016.
+Gonzalo Quinteros debutó en Godoy Cruz en 2026.
+Vicente Poggi (Uruguay) debutó en Defensor Sporting (Uruguay) en 2020.
+Felipe Cairus (Uruguay) debutó en Albion Football Club (Uruguay) en 2019.
+Exequiel Tejada debutó en Godoy Cruz en 2026.
+Agustín Valverde debutó en Godoy Cruz en 2023.
+Bautista Cejas debutó en Estudiantes en 2017.
+Santiago Martínez debutó en Dock Sud en 2023.
+Rodrigo Fernández debutó en Godoy Cruz en 2026. Hizo inferiores en Argentinos. 
+Antonio Guerrero debutó en Godoy Cruz en 2026.
+Misael Sosa debutó en Juventud Unida de San Luis en 2021.
+Martín Pino debutó en Instituto en 2018.
+Axel Rodríguez debutó en Olimpo en 2018.
+Fabricio Ovieda debutó en Rosario en 2023.
+Nahuel Ulariaga debutó en Godoy Cruz en 2023. Hizo inferiores en Club Atlético Juventud Unida Universitario.
+Willian Riquelme (Paraguay) debutó en Atyrá Fútbol Club (Paraguay) en 2023.
+
+LESIONES: Leandro Quiroz – Operación de rodilla, vuelta desconocida. Camilo Alessandria – Rotura del ligamento cruzado, vuelta desconocida.
+
+DETALLES: Rodrigo Fernández mide 165 cm y pesa 65 kg. 
+
+SOFASCORE: Vicente Poggi (7,26), Martín Pino (7,24), Nahuel Brunet (6,99), Esteban Burgos (6,99), Axel Rodríguez (6,97), Santiago Martínez (6,85), Francisco Gerometta (6,84), Gastón Gill Romero (6,74) – estos son los únicos jugadores de GOD evaluados en Sofascore.
+
+ARQUETIPOS: Diego Viera (Táctico, Aéreo, CAPITÁN), Lucas Arce (Centrador), Gastón Gil Romero (Recuperador, Faltero, Sin Aire), Vicente Poggi (Pulmón, Llegada), Martín Pino (Goleador+), Esteban Burgos (Aéreo), Juan Morán (Flojo de arriba), Misael Sosa (Errático). 
+
+-------------------------
+
+DEPORTIVO MADRYN: Deportivo Madryn concretó un ascenso inédito a la máxima categoría al conquistar el Reducido y cobrarse revancha tras frustraciones recientes. Eliminado enseguida en Copa Argentina y frenado por un bache que derivó en cambio de mando, despegó al sumar refuerzos con rodaje en el receso. Fuerte en el Abel Sastre —donde ganó cada cruce eliminatorio—, suplió cierta irregularidad afuera con aplomo en las llaves definitivas. Incisivo en el área rival y punzante por las bandas, toleró desajustes atrás con oficio y eficacia. Luis Silba fue un goleador implacable, escolta artillero del país; Nazareno Solís desniveló en instancias límite y Yair Bonnín sostuvo el arco con liderazgo. Claudio Corvalán y Facundo Giacopuzzi afirmaron el fondo, Marcelo Meli y Federico Recalde equilibraron el medio, y Juan Peinipil aportó filo y gol en el cierre.
+
+Yair Bonnín debutó en Gimnasia en 2015. Hizo inferiores en Asociación Atlética Jorge Griffa (Rosario). 
+Roberto León debutó en Racing en 2023. Hizo inferiores en Sacachispas.
+Mauricio Nievas debutó en Madryn en 2019. Hizo inferiores en Aldosivi.
+Matías Monero debutó en Chacarita en 2018.
+Lucas Toffoletti debutó en Madryn en 2025. Hizo inferiores en Argentinos.
+Facundo Giacopuzzi debutó en Tigre en 2020.
+Nicolás Ortiz debutó en Gimnasia en 2016.
+Alejandro Gutiérrez (Colombia) debutó en Berazategui en 2016. Hizo inferiores en Quilmes.
+Franco Godoy debutó en Unión en 2018.
+Víctor Cabrera debutó en River Plate en 2015.
+Thiago Yossen debutó en Madryn en 2025. Hizo inferiores en Colón.
+Joaquín Obdrzalek debutó en Madryn en 2024.
+Lucas Diarte debutó en Estudiantes en 2013.
+Fernando Bersano debutó en Talleres en 2019.
+Claudio Corvalán debutó en Quilmes en 2009.
+Diego Martínez debutó en Sarmiento en 2013. Hizo inferiores en River Plate.
+Agustín Sosa debutó en Temperley en 2018.
+Álvaro Dionisio debutó en Ferro en 2018. Hizo inferiores en Defensa y Justicia.
+Federico Recalde debutó en Villa Dálmine en 2016.
+Facundo Ospitaleche (Uruguay) debutó en Defensor Sporting (Uruguay) en 2014.
+Marcelo Meli debutó en Colón en 2012.
+Julián Cosi debutó en Nueva Chicago en 2018. 
+Nazareno Solís debutó en Villa Dálmine en 2014.
+Ezequiel Montagna debutó en San Martín de San Juan en 2016. Hizo inferiores en San Lorenzo.
+Estanislao Jara debutó en Madryn en 2022. Hizo inferiores en Gimnasia.
+Leonardo Marinucci debutó en Villa Mitre en 2013. Hizo inferiores en Estudiantes.
+Camilo Machado (Colombia) debutó en Argentino de Quilmes en 2020. Hizo inferiores en Quilmes.
+Gabriel Gudiño debutó en Tiro Federal de Morteros en 2014.
+Yamil García debutó en Los Andes en 2023. Hizo inferiores en Racing.
+Juan Peinipil debutó en Arsenal en 2023.
+Nicolás Servetto debutó en Vélez en 2016.
+Luis Silba debutó en Central Norte en 2011. Hizo inferiores en Belgrano.
+
+LESIONES: Franco Godoy – fractura de tibia y peroné, vuelta desconocida.
+
+DETALLES: Cometí un error con Juan Bautista Cascini – no es jugador actual de MAD, sino que abandonó el club el 01/01/2026; sin embargo, adjunto sus estadísticas en la tercera imagen para que pueda ser cargado al juego como hijo de Raúl Cascini. 
+
+SOFASCORE: Claudio Corvalán (7,40), Nazareno Solís (7,30), Yair Bonnín (7,20), Facundo Giacopuzzi (7,11), Marcelo Meli (6,96), Federico Recalde (6,95), Luis Silba (6,94), Lucas Diarte (6,93), Nicolás Ortiz (6,91), Juan Peinipil (6,88), Leonardo Marinucci (6,86), Camilo Machado (6,84), Alejandro Gutiérrez (6,74), Diego Martínez (6,70), Agustín Sosa (6,70), Ezequiel Montagna (6,70), Nicolás Servetto (6,64), Julián Cosi (6,62). 
+
+ARQUETIPOS: Yair Bonnín (CAPITÁN), Federico Recalde (Táctico), Marcelo Meli (Pulmón, Faltero), Nicolás Servetto (Errático), Luis Silba (Potente, Goleador), Nazareno Solís (Gambeteador, Sin Aire), Facundo Giacopuzzi (Faltero), Leonardo Marinucci (Sin Aire, Errático). 
+
+FAMILIARES: Nicolás Ortiz es el hijo de Darío Hernán Ortiz (1990-1997).

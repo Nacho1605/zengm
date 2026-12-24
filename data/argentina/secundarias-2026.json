@@ -482,6 +482,471 @@
 				"principal": "Delantero centro",
 				"secundarias": []
 			}
+		],
+		"GOD": [
+			{
+				"n": null,
+				"jugador": "Juan Strumia",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Roberto Ramírez",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Nicolás Cláa",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Nahuel Brunet",
+				"principal": "Defensa central",
+				"secundarias": [
+					"Lateral izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Tomás Rossi",
+				"principal": "Defensa central",
+				"secundarias": [
+					"Líbero"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Diego Viera",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Esteban Burgos",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Leandro Quiroz",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Camilo Alessandria",
+				"principal": "Defensa central",
+				"secundarias": [
+					"Lateral izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Juan Morán",
+				"principal": "Lateral izquierdo",
+				"secundarias": [
+					"Defensa central"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Federico Milo",
+				"principal": "Lateral izquierdo",
+				"secundarias": [
+					"Interior izquierdo",
+					"Extremo izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Lucas Arce",
+				"principal": "Lateral derecho",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Francisco Gerometta",
+				"principal": "Lateral derecho",
+				"secundarias": [
+					"Interior derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Benjamín Schamine",
+				"principal": "Pivote",
+				"secundarias": [
+					"Mediocentro"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Gastón Gil Romero",
+				"principal": "Pivote",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Juan Andrada",
+				"principal": "Pivote",
+				"secundarias": [
+					"Mediocentro"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Gonzalo Quinteros",
+				"principal": "Pivote",
+				"secundarias": [
+					"Defensa central"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Vicente Poggi",
+				"principal": "Mediocentro",
+				"secundarias": [
+					"Pivote",
+					"Mediocentro ofensivo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Felipe Cairus",
+				"principal": "Mediocentro",
+				"secundarias": [
+					"Pivote",
+					"Mediocentro ofensivo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Exequiel Tejada",
+				"principal": "Mediocentro",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Agustín Valverde",
+				"principal": "Interior derecho",
+				"secundarias": [
+					"Lateral derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Bautista Cejas",
+				"principal": "Mediocentro ofensivo",
+				"secundarias": [
+					"Mediocentro",
+					"Interior izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Santiago Martínez",
+				"principal": "Mediocentro ofensivo",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Rodrigo Fernández",
+				"principal": "Extremo izquierdo",
+				"secundarias": [
+					"Delantero centro"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Antonio Guerrero",
+				"principal": "Extremo izquierdo",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Misael Sosa",
+				"principal": "Mediapunta",
+				"secundarias": [
+					"Extremo derecho",
+					"Delantero centro"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Martín Pino",
+				"principal": "Delantero centro",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Axel Rodríguez",
+				"principal": "Delantero centro",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Fabricio Oviedo",
+				"principal": "Delantero centro",
+				"secundarias": [
+					"Interior derecho",
+					"Extremo derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Nahuel Ulariaga",
+				"principal": "Delantero centro",
+				"secundarias": [
+					"Extremo derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Willian Riquelme",
+				"principal": "Delantero centro",
+				"secundarias": [
+					"Extremo izquierdo",
+					"Extremo derecho"
+				]
+			}
+		],
+		"MAD": [
+			{
+				"n": null,
+				"jugador": "Yair Bonnín",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Roberto León",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Mauricio Nievas",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Matías Montero",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Lucas Toffoletti",
+				"principal": "Portero",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Facundo Giacopuzzi",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Nicolás Ortiz",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Alejandro Gutiérrez",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Franco Godoy",
+				"principal": "Defensa central",
+				"secundarias": [
+					"Lateral izquierdo",
+					"Interior izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Víctor Cabrera",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Thiago Yossen",
+				"principal": "Defensa central",
+				"secundarias": [
+					"Lateral derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Joaquín Obdrzalek",
+				"principal": "Defensa central",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Lucas Diarte",
+				"principal": "Lateral izquierdo",
+				"secundarias": [
+					"Interior izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Fernando Bersano",
+				"principal": "Lateral izquierdo",
+				"secundarias": [
+					"Interior izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Claudio Corvalán",
+				"principal": "Lateral izquierdo",
+				"secundarias": [
+					"Defensa central"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Diego Martínez",
+				"principal": "Lateral izquierdo",
+				"secundarias": [
+					"Interior izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Agustín Sosa",
+				"principal": "Lateral derecho",
+				"secundarias": [
+					"Lateral izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Álvaro Dionisio",
+				"principal": "Lateral derecho",
+				"secundarias": [
+					"Pivote",
+					"Mediocentro"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Federico Recalde",
+				"principal": "Pivote",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Facundo Ospitaleche",
+				"principal": "Mediocentro",
+				"secundarias": [
+					"Pivote"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Marcelo Meli",
+				"principal": "Mediocentro",
+				"secundarias": [
+					"Pivote",
+					"Interior derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Julián Cosi",
+				"principal": "Mediocentro",
+				"secundarias": [
+					"Lateral derecho",
+					"Interior derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Nazareno Solís",
+				"principal": "Extremo izquierdo",
+				"secundarias": [
+					"Interior izquierdo",
+					"Extremo derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Ezequiel Montagna",
+				"principal": "Extremo izquierdo",
+				"secundarias": [
+					"Mediocentro ofensivo",
+					"Extremo derecho"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Estanislao Jara",
+				"principal": "Extremo izquierdo",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Leonardo Marinucci",
+				"principal": "Extremo derecho",
+				"secundarias": [
+					"Delantero centro"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Camilo Machado",
+				"principal": "Extremo derecho",
+				"secundarias": [
+					"Extremo izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Gabriel Gudiño",
+				"principal": "Extremo derecho",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Yamil García",
+				"principal": "Extremo derecho",
+				"secundarias": [
+					"Extremo izquierdo"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Juan Peinipil",
+				"principal": "Delantero centro",
+				"secundarias": []
+			},
+			{
+				"n": null,
+				"jugador": "Nicolás Servetto",
+				"principal": "Delantero centro",
+				"secundarias": [
+					"Mediapunta"
+				]
+			},
+			{
+				"n": null,
+				"jugador": "Luis Silba",
+				"principal": "Delantero centro",
+				"secundarias": []
+			}
 		]
 	}
 }

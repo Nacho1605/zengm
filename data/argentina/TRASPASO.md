@@ -1368,6 +1368,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (4): datos de GOD y MAD, propuesta de OVR y escalera con fichas.**
+El usuario mandó las capturas de posiciones secundarias, la de Juan Bautista Cascini y los datos de
+los dos planteles (tal cual en `planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt`). Pidió
+también: "que se actualice el artefacto de la 'escalera por puesto'. Se eliminarán los retirados,
+porque estos ya tienen su propio artefacto, 'retirados e históricos', y se permitirá editar a los
+jugadores actuales directamente desde el artefacto. Principalmente, para facilitar la carga de las
+imágenes." Y: "cargaremos únicamente los jugadores que voy a mencionar abajo" (los 63 de las
+capturas); en la Primera Nacional los números rotan (sin camiseta).
+- Secundarias: `secundarias/tanda-5.txt` → secundarias-2026.json (totales OK, 18 y 17 con
+  secundarias).
+- Planteles en preparación: debut (club del archivo o null con College si fue afuera; Gimnasia =
+  GIM y Estudiantes = EST, la regla del club más importante), inferiores, Sofascore (GOD solo 8
+  evaluados, el usuario: Sofascore puede no tener la Primera Nacional completa), rasgos, capitanes
+  (Viera y Bonnín), lesiones sin fecha (Quiroz, Alessandria, Godoy: estimar al cargar y avisar),
+  Rodrigo Fernández 165 cm y 65 kg, contexto, nota de Viera (leyenda de GOD). Familiares: Nicolás
+  Ortiz, hijo de Darío Hernán Ortiz (tanda 6); Juan Bautista Cascini, hijo de Raúl Cascini (tanda 6,
+  1971): cargarlo como libre, faltan nacimiento, altura y puesto (sus partidos de 2025 son de la
+  Primera Nacional: no se cargan).
+- Propuesta de OVR (sin aplicar; "ovrPropuesto" en los planteles):
+  `planteles/preparacion/GOD-MAD-ovr-propuesta-2026-12-24.md`. Criterio: los de la Primera Nacional
+  ya valorados con la planilla (Servetto 49, Hauche 54, Acosta 49...) quedaron unos 10 puntos debajo
+  de los de Primera con el mismo Sofascore; once GOD 50,6 y MAD 51,5, entre ERC (49,6) y ALD (53,7).
+  Servetto queda en 49 (el de la planilla); Corvalán 33 → 53 y Oviedo 37 → 35. Servetto: el usuario
+  ahora dice debut en Vélez 2016 (en libres-2026.json, draft BRO 2017).
+- Escalera: sin RET (`RET=si` en escalera-web.ts los vuelve a poner) y con ficha editable al tocar
+  el nombre (foto, camiseta, nacimiento, país, altura, peso, pie, College, debut y nota), filtro
+  "Solo sin foto" (hoy, los 41 juveniles reales) y una tercera lista, "Cambios de fichas", que
+  aplica `aplicar-listas.ts` (planteles: imgURL, n, nac, pais, altura, peso, pie, college, debut;
+  libres-2026.json: foto, numero, nuevoNacimiento, pais, altura, peso, pie, college, draft; la nota
+  va a "notasUsuario"); `libres.ts` toma también "peso". Probado con una lista de ejemplo (y vuelto
+  atrás) y en un navegador sin pantalla.
+
 **24/12/2026 (3): paso a 2027, primeras decisiones y planteles de GOD y MAD (sin cargar).**
 El usuario: "Cargaremos solo los planteles de GOD y MAD, que son los siguientes. Decime qué
 información, además de estas imágenes, tengo que darte para poder hacer la carga correcta. Todos

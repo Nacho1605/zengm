@@ -791,7 +791,12 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   guardan tal cual en `escalera/listas/FECHA.txt` y se aplican con
   `aplicar-listas.ts` (a los de ratings a mano les suma el corrimiento del
   rasgo, como a los demás); la página borra sola de sus listas lo que ya está
-  aplicado. Desde la v2.34.2 (pedido del usuario) también están los libres
+  aplicado. **Desde el 24/12/2026, sin RET** (el usuario: "Se eliminarán los
+  retirados, porque estos ya tienen su propio artefacto") **y con la ficha de
+  cada jugador editable** (tocar el nombre: foto, camiseta, nacimiento, país,
+  altura, peso, pie, College, debut y nota; "Solo sin foto"; lista "Cambios de
+  fichas", "EQUIPO Jugador: foto → LINK; altura 175 → 177", que también aplica
+  `aplicar-listas.ts`). Desde la v2.34.2 (pedido del usuario) también están los libres
   valorados, como un equipo más ("LIB", con su club de hoy y "½" si su liga
   es bianual), para anotarles OVR y rasgos: `aplicar-listas.ts` pasa esas
   líneas a `libres-2026.json` ("ovr" con "ovrUsuario", y "rasgos", que

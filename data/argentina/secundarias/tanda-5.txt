@@ -1,0 +1,71 @@
+Capturas del usuario del 24/12/2026 ("Composición de la plantilla según
+posiciones" de Transfermarkt): GOD y MAD, para el paso a 2027. Sin números
+(en la Primera Nacional rotan, el usuario).
+
+# GOD
+TOTAL POR 3/0 LIB 0/1 CEN 6/2 LI 2/2 LD 2/1 PIV 4/2 MC 3/3 ID 1/2 II 0/2 MCO 2/2 EI 2/2 ED 0/4 MP 1/0 DEL 5/2
+-|Juan Strumia|POR|
+-|Roberto Ramírez|POR|
+-|Nicolás Cláa|POR|
+-|Nahuel Brunet|CEN|LI
+-|Tomás Rossi|CEN|LIB
+-|Diego Viera|CEN|
+-|Esteban Burgos|CEN|
+-|Leandro Quiroz|CEN|
+-|Camilo Alessandria|CEN|LI
+-|Juan Morán|LI|CEN
+-|Federico Milo|LI|II EI
+-|Lucas Arce|LD|
+-|Francisco Gerometta|LD|ID
+-|Benjamín Schamine|PIV|MC
+-|Gastón Gil Romero|PIV|
+-|Juan Andrada|PIV|MC
+-|Gonzalo Quinteros|PIV|CEN
+-|Vicente Poggi|MC|PIV MCO
+-|Felipe Cairus|MC|PIV MCO
+-|Exequiel Tejada|MC|
+-|Agustín Valverde|ID|LD
+-|Bautista Cejas|MCO|MC II
+-|Santiago Martínez|MCO|
+-|Rodrigo Fernández|EI|DEL
+-|Antonio Guerrero|EI|
+-|Misael Sosa|MP|ED DEL
+-|Martín Pino|DEL|
+-|Axel Rodríguez|DEL|
+-|Fabricio Oviedo|DEL|ID ED
+-|Nahuel Ulariaga|DEL|ED
+-|Willian Riquelme|DEL|EI ED
+# MAD
+TOTAL POR 5/0 LIB 0/0 CEN 7/1 LI 4/2 LD 2/2 PIV 1/3 MC 3/1 ID 0/2 II 0/5 MCO 0/1 EI 3/2 ED 4/2 MP 0/1 DEL 3/1
+-|Yair Bonnín|POR|
+-|Roberto León|POR|
+-|Mauricio Nievas|POR|
+-|Matías Montero|POR|
+-|Lucas Toffoletti|POR|
+-|Facundo Giacopuzzi|CEN|
+-|Nicolás Ortiz|CEN|
+-|Alejandro Gutiérrez|CEN|
+-|Franco Godoy|CEN|LI II
+-|Víctor Cabrera|CEN|
+-|Thiago Yossen|CEN|LD
+-|Joaquín Obdrzalek|CEN|
+-|Lucas Diarte|LI|II
+-|Fernando Bersano|LI|II
+-|Claudio Corvalán|LI|CEN
+-|Diego Martínez|LI|II
+-|Agustín Sosa|LD|LI
+-|Álvaro Dionisio|LD|PIV MC
+-|Federico Recalde|PIV|
+-|Facundo Ospitaleche|MC|PIV
+-|Marcelo Meli|MC|PIV ID
+-|Julián Cosi|MC|LD ID
+-|Nazareno Solís|EI|II ED
+-|Ezequiel Montagna|EI|MCO ED
+-|Estanislao Jara|EI|
+-|Leonardo Marinucci|ED|DEL
+-|Camilo Machado|ED|EI
+-|Gabriel Gudiño|ED|
+-|Yamil García|ED|EI
+-|Juan Peinipil|DEL|
+-|Nicolás Servetto|DEL|MP
+-|Luis Silba|DEL|

@@ -11,6 +11,14 @@
 // equipo "LIB"; desde el 02/12/2026, los retirados (equipo "RET"), para
 // anotarles rasgos.
 //
+// Desde el 24/12/2026 (el usuario: "Se eliminarán los retirados, porque estos
+// ya tienen su propio artefacto, 'retirados e históricos', y se permitirá
+// editar a los jugadores actuales directamente desde el artefacto.
+// Principalmente, para facilitar la carga de las imágenes"): sin RET (RET=si
+// los vuelve a poner) y con la ficha de cada jugador (foto, camiseta,
+// nacimiento, país, altura, peso, pie, College y debut), que la página deja
+// editar; la lista la aplica aplicar-listas.ts.
+//
 // Los que jugaron en dos clubes en 2026: si el club anterior está en
 // salidas-2026.json (mismo nombre y edad ±1, otro club), se suman sus números
 // y se guarda el detalle ("otros").
@@ -59,6 +67,22 @@ for (const p of base?.players ?? []) {
 	}
 }
 
+// Jugadores del archivo (activos y prospectos), por nombre y año: la ficha
+// muestra lo que tiene el archivo (foto, College, peso)
+const delArchivo = new Map<string, any[]>();
+for (const p of L.players) {
+	if (p.tid >= -2) {
+		const k = `${norm(`${p.firstName} ${p.lastName}`)}|${p.born.year}`;
+		delArchivo.set(k, [...(delArchivo.get(k) ?? []), p]);
+	}
+}
+const abrevTid = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
+const archivoDe = (nombre: string, anio: number, tids: number[]) => {
+	const ps = (delArchivo.get(`${norm(nombre)}|${anio}`) ?? []).filter((p) => tids.includes(p.tid));
+	return ps.length === 1 ? ps[0] : null;
+};
+const kg = (p: any) => (p ? Math.round(p.weight / 2.2046) : null);
+
 const jugadores: any[] = [];
 const equipos: any[] = [];
 const plantelDir = new URL("planteles/", dir);
@@ -87,8 +111,20 @@ for (const f of readdirSync(plantelDir).filter((f) => f.endsWith(".json")).sort(
 		const min = j.min ?? 0;
 		const gol = j.goles ?? 0;
 		const as = tieneAsist ? (j.asist ?? 0) : null;
+		const pa = archivoDe(`${j.nombre} ${j.apellido}`, y, [t.tid, -2]);
 		jugadores.push({
 			eq,
+			// Ficha (la página la deja editar)
+			foto: j.imgURL ?? pa?.imgURL ?? "",
+			num: j.n ?? "",
+			nac: j.nac,
+			pais: j.pais ?? "",
+			cm: Math.round(j.altura * 100),
+			kg: j.peso ?? kg(pa),
+			kgEst: j.peso == null,
+			col: j.college ?? pa?.college ?? "",
+			dEq: j.debut?.club ?? "",
+			dAnio: j.debut?.anio ?? "",
 			g: G[j.pos],
 			pos: j.pos,
 			n: j.nombre,
@@ -182,6 +218,16 @@ for (const e of libres) {
 	const entro = pl ? pl.entro : s?.entro;
 	lib.push({
 		eq: "LIB",
+		foto: e.foto ?? p.imgURL ?? "",
+		num: e.numero ?? "",
+		nac: String(nac),
+		pais: e.pais ?? p.born.loc ?? "",
+		cm: e.altura ?? Math.round(p.hgt * 2.54),
+		kg: kg(p),
+		kgEst: true,
+		col: p.college ?? "",
+		dEq: p.draft?.tid >= 0 ? (abrevTid.get(p.draft.tid) ?? "") : "",
+		dAnio: p.draft?.tid >= 0 ? p.draft.year : (e.draft?.anio ?? ""),
 		g,
 		pos: puesto ?? CODIGO[e.pos]![1],
 		n: e.nombre,
@@ -352,9 +398,11 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-[124]\.json$/.test(f)
 if (new Set(ret.map((j) => `${j.n}|${j.a}`)).size !== ret.length) {
 	throw new Error("Dos retirados con el mismo nombre: la escalera no los distingue");
 }
-jugadores.push(...ret);
+const conRet = process.env.RET === "si";
+if (!conRet) ret.length = 0;
+else jugadores.push(...ret);
 const onceRet = ret.map((j) => j.ovr).sort((a, b) => b - a).slice(0, 11);
-equipos.push({
+if (conRet) equipos.push({
 	eq: "RET",
 	nombre: "Retirados",
 	colores: ["#78716c", "#e7e5e4"],
@@ -375,6 +423,10 @@ writeFileSync(
 		fecha: `${hoy.getDate()}/${hoy.getMonth() + 1}/${hoy.getFullYear()}`,
 		equipos,
 		jugadores,
+		// Todos los clubes del archivo, para el debut de la ficha
+		clubes: L.teams
+			.map((t: any) => ({ eq: t.abbrev, nombre: `${t.region} ${t.name}` }))
+			.sort((a: any, b: any) => a.eq.localeCompare(b.eq)),
 		// Rasgos que se pueden elegir en la página (los de la forma vigente).
 		// arquero: true solo arqueros, false solo jugadores de campo, sin dato
 		// los dos; defecto: va en el grupo "Defectos"
@@ -389,6 +441,6 @@ writeFileSync(
 );
 const dos = jugadores.filter((j) => j.otros.length);
 console.log(
-	`${jugadores.length - lib.length - ret.length} jugadores de ${equipos.length - 2} equipos, ${lib.length} libres valorados (LIB) y ${ret.length} retirados (RET); con números en dos clubes: ${dos.length}`,
+	`${jugadores.length - lib.length - ret.length} jugadores de ${equipos.length - (conRet ? 2 : 1)} equipos, ${lib.length} libres valorados (LIB) y ${ret.length} retirados (RET); con números en dos clubes: ${dos.length}`,
 );
 console.log(dos.map((j) => `${j.a} (${j.eq} + ${j.otros.map((o: any) => o.club).join(", ")})`).join(", "));

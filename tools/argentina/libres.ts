@@ -228,6 +228,10 @@ for (const e of jugadores) {
 	if (e.foto) {
 		p.imgURL = e.foto;
 	}
+	// Peso en kg (desde el 24/12/2026: la ficha de la escalera lo deja anotar)
+	if (e.peso) {
+		p.weight = Math.round(e.peso * 2.2046);
+	}
 
 	// Números para la forma: los de la planilla, los de su carrera (retirados) o
 	// los de salidas-2026.json

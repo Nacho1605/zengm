@@ -1,6 +1,6 @@
 {
 	"equipo": "GOD",
-	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Godoy Cruz (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null).",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Godoy Cruz (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null). Debut, inferiores, Sofascore, rasgos, capitán, lesiones (sin fecha de vuelta), contexto y altura y peso de Rodrigo Fernández: datos del usuario (24/12/2026, planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt). Posiciones secundarias: secundarias/tanda-5.txt.",
 	"jugadores": [
 		{
 			"n": null,
@@ -26,7 +26,12 @@
 			"entro": 0,
 			"salio": 0,
 			"ppp": 2.44,
-			"min": 1620
+			"min": 1620,
+			"debut": {
+				"club": "BEL",
+				"anio": 2021
+			},
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -50,7 +55,12 @@
 			"entro": 0,
 			"salio": 0,
 			"ppp": 1.25,
-			"min": 1800
+			"min": 1800,
+			"debut": {
+				"club": "GOD",
+				"anio": 2016
+			},
+			"ovrPropuesto": 40
 		},
 		{
 			"n": null,
@@ -66,7 +76,12 @@
 			"valor": 25000,
 			"icono": "cedido (ícono gris; antes: Lanús, lectura de Claude)",
 			"convocado": 5,
-			"nota": "No ha sido alineado esta temporada"
+			"nota": "No ha sido alineado esta temporada",
+			"debut": {
+				"club": "LAN",
+				"anio": 2024
+			},
+			"ovrPropuesto": 26
 		},
 		{
 			"n": null,
@@ -90,7 +105,13 @@
 			"entro": 0,
 			"salio": 7,
 			"ppp": 1.92,
-			"min": 2179
+			"min": 2179,
+			"debut": {
+				"club": "GOD",
+				"anio": 2023
+			},
+			"sofascore": 6.99,
+			"ovrPropuesto": 51
 		},
 		{
 			"n": null,
@@ -114,7 +135,12 @@
 			"entro": 1,
 			"salio": 3,
 			"ppp": 2.0,
-			"min": 1681
+			"min": 1681,
+			"debut": {
+				"club": "SBE",
+				"anio": 2020
+			},
+			"ovrPropuesto": 46
 		},
 		{
 			"n": null,
@@ -139,7 +165,19 @@
 			"entro": 0,
 			"salio": 0,
 			"ppp": 2.44,
-			"min": 1620
+			"min": 1620,
+			"debut": {
+				"club": null,
+				"anio": 2011
+			},
+			"college": "Club Cerro Porteño",
+			"rasgos": [
+				"tactico",
+				"aereo"
+			],
+			"capitan": true,
+			"nota": "Es leyenda de GOD (2015-2019, 2026-presente) (el usuario).",
+			"ovrPropuesto": 52
 		},
 		{
 			"n": null,
@@ -164,7 +202,16 @@
 			"entro": 7,
 			"salio": 0,
 			"ppp": 1.68,
-			"min": 1569
+			"min": 1569,
+			"debut": {
+				"club": "GYT",
+				"anio": 2011
+			},
+			"sofascore": 6.99,
+			"rasgos": [
+				"aereo"
+			],
+			"ovrPropuesto": 48
 		},
 		{
 			"n": null,
@@ -180,7 +227,18 @@
 			"valor": 75000,
 			"icono": "lesionado (cruz roja)",
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "ALT",
+				"anio": 2024
+			},
+			"college": "Club Atlético Colón",
+			"lesion": {
+				"tipo": "Operación de rodilla",
+				"partidos": null,
+				"vuelta": "desconocida (el usuario)"
+			},
+			"ovrPropuesto": 31
 		},
 		{
 			"n": null,
@@ -205,7 +263,17 @@
 			"entro": 0,
 			"salio": 1,
 			"ppp": 1.5,
-			"min": 291
+			"min": 291,
+			"debut": {
+				"club": "SBE",
+				"anio": 2021
+			},
+			"lesion": {
+				"tipo": "Rotura del ligamento cruzado",
+				"partidos": null,
+				"vuelta": "desconocida (el usuario)"
+			},
+			"ovrPropuesto": 32
 		},
 		{
 			"n": null,
@@ -230,7 +298,15 @@
 			"entro": 4,
 			"salio": 8,
 			"ppp": 1.7,
-			"min": 1379
+			"min": 1379,
+			"debut": {
+				"club": "GOD",
+				"anio": 2024
+			},
+			"rasgos": [
+				"flojo de arriba"
+			],
+			"ovrPropuesto": 41
 		},
 		{
 			"n": null,
@@ -254,7 +330,12 @@
 			"entro": 16,
 			"salio": 3,
 			"ppp": 2.0,
-			"min": 601
+			"min": 601,
+			"debut": {
+				"club": "ARS",
+				"anio": 2013
+			},
+			"ovrPropuesto": 38
 		},
 		{
 			"n": null,
@@ -278,7 +359,15 @@
 			"entro": 5,
 			"salio": 6,
 			"ppp": 1.45,
-			"min": 1311
+			"min": 1311,
+			"debut": {
+				"club": "STE",
+				"anio": 2018
+			},
+			"rasgos": [
+				"centrador"
+			],
+			"ovrPropuesto": 45
 		},
 		{
 			"n": null,
@@ -302,7 +391,13 @@
 			"entro": 4,
 			"salio": 5,
 			"ppp": 2.12,
-			"min": 1958
+			"min": 1958,
+			"debut": {
+				"club": "UNI",
+				"anio": 2020
+			},
+			"sofascore": 6.84,
+			"ovrPropuesto": 49
 		},
 		{
 			"n": null,
@@ -326,7 +421,12 @@
 			"entro": 2,
 			"salio": 11,
 			"ppp": 2.44,
-			"min": 1243
+			"min": 1243,
+			"debut": {
+				"club": "DYJ",
+				"anio": 2023
+			},
+			"ovrPropuesto": 48
 		},
 		{
 			"n": null,
@@ -350,7 +450,18 @@
 			"entro": 3,
 			"salio": 9,
 			"ppp": 1.97,
-			"min": 2189
+			"min": 2189,
+			"debut": {
+				"club": "EST",
+				"anio": 2012
+			},
+			"sofascore": 6.74,
+			"rasgos": [
+				"recuperador",
+				"faltero",
+				"sin aire"
+			],
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -375,7 +486,12 @@
 			"entro": 7,
 			"salio": 5,
 			"ppp": 2.17,
-			"min": 518
+			"min": 518,
+			"debut": {
+				"club": "GOD",
+				"anio": 2016
+			},
+			"ovrPropuesto": 37
 		},
 		{
 			"n": null,
@@ -390,7 +506,12 @@
 			"contrato": "31/12/2028",
 			"valor": null,
 			"convocado": 2,
-			"nota": "No ha sido alineado esta temporada"
+			"nota": "No ha sido alineado esta temporada",
+			"debut": {
+				"club": "GOD",
+				"anio": 2026
+			},
+			"ovrPropuesto": 27
 		},
 		{
 			"n": null,
@@ -415,7 +536,18 @@
 			"entro": 0,
 			"salio": 12,
 			"ppp": 1.92,
-			"min": 3141
+			"min": 3141,
+			"debut": {
+				"club": null,
+				"anio": 2020
+			},
+			"college": "Defensor Sporting Club",
+			"sofascore": 7.26,
+			"rasgos": [
+				"pulmon",
+				"llegada"
+			],
+			"ovrPropuesto": 56
 		},
 		{
 			"n": null,
@@ -441,7 +573,13 @@
 			"entro": 6,
 			"salio": 0,
 			"ppp": 2.44,
-			"min": 1223
+			"min": 1223,
+			"debut": {
+				"club": null,
+				"anio": 2019
+			},
+			"college": "Albion Football Club",
+			"ovrPropuesto": 51
 		},
 		{
 			"n": null,
@@ -464,7 +602,12 @@
 			"entro": 3,
 			"salio": 0,
 			"ppp": 1.33,
-			"min": 46
+			"min": 46,
+			"debut": {
+				"club": "GOD",
+				"anio": 2026
+			},
+			"ovrPropuesto": 28
 		},
 		{
 			"n": null,
@@ -489,7 +632,12 @@
 			"entro": 10,
 			"salio": 1,
 			"ppp": 1.64,
-			"min": 309
+			"min": 309,
+			"debut": {
+				"club": "GOD",
+				"anio": 2023
+			},
+			"ovrPropuesto": 33
 		},
 		{
 			"n": null,
@@ -505,7 +653,12 @@
 			"contrato": "31/12/2026",
 			"valor": 100000,
 			"convocado": 0,
-			"nota": "No ha estado en la plantilla esta temporada"
+			"nota": "No ha estado en la plantilla esta temporada",
+			"debut": {
+				"club": "EST",
+				"anio": 2017
+			},
+			"ovrPropuesto": 34
 		},
 		{
 			"n": null,
@@ -529,7 +682,13 @@
 			"entro": 13,
 			"salio": 8,
 			"ppp": 1.59,
-			"min": 920
+			"min": 920,
+			"debut": {
+				"club": "DOC",
+				"anio": 2023
+			},
+			"sofascore": 6.85,
+			"ovrPropuesto": 44
 		},
 		{
 			"n": null,
@@ -538,7 +697,7 @@
 			"pos": "Extremo izquierdo",
 			"nac": "24/01/2007",
 			"pais": "Argentina",
-			"altura": null,
+			"altura": 1.65,
 			"fichado": "08/07/2026",
 			"contrato": "31/12/2026",
 			"valor": 150000,
@@ -553,7 +712,14 @@
 			"entro": 9,
 			"salio": 7,
 			"ppp": 2.38,
-			"min": 710
+			"min": 710,
+			"debut": {
+				"club": "GOD",
+				"anio": 2026
+			},
+			"college": "Asociación Atlética Argentinos Juniors",
+			"peso": 65,
+			"ovrPropuesto": 34
 		},
 		{
 			"n": null,
@@ -578,7 +744,12 @@
 			"entro": 8,
 			"salio": 5,
 			"ppp": 1.69,
-			"min": 600
+			"min": 600,
+			"debut": {
+				"club": "GOD",
+				"anio": 2026
+			},
+			"ovrPropuesto": 31
 		},
 		{
 			"n": null,
@@ -602,7 +773,15 @@
 			"entro": 7,
 			"salio": 5,
 			"ppp": 1.25,
-			"min": 484
+			"min": 484,
+			"debut": {
+				"club": "JUU",
+				"anio": 2021
+			},
+			"rasgos": [
+				"erratico"
+			],
+			"ovrPropuesto": 36
 		},
 		{
 			"n": null,
@@ -626,7 +805,16 @@
 			"entro": 1,
 			"salio": 13,
 			"ppp": 1.76,
-			"min": 2887
+			"min": 2887,
+			"debut": {
+				"club": "INS",
+				"anio": 2018
+			},
+			"sofascore": 7.24,
+			"rasgos": [
+				"goleador+"
+			],
+			"ovrPropuesto": 58
 		},
 		{
 			"n": null,
@@ -651,7 +839,13 @@
 			"entro": 14,
 			"salio": 13,
 			"ppp": 1.83,
-			"min": 1282
+			"min": 1282,
+			"debut": {
+				"club": "OLI",
+				"anio": 2018
+			},
+			"sofascore": 6.97,
+			"ovrPropuesto": 50
 		},
 		{
 			"n": null,
@@ -676,7 +870,12 @@
 			"entro": 8,
 			"salio": 0,
 			"ppp": 2.5,
-			"min": 108
+			"min": 108,
+			"debut": {
+				"club": "ROS",
+				"anio": 2023
+			},
+			"ovrPropuesto": 35
 		},
 		{
 			"n": null,
@@ -700,7 +899,13 @@
 			"entro": 9,
 			"salio": 10,
 			"ppp": 1.62,
-			"min": 1039
+			"min": 1039,
+			"debut": {
+				"club": "GOD",
+				"anio": 2023
+			},
+			"college": "Club Atlético Juventud Unida Universitario",
+			"ovrPropuesto": 42
 		},
 		{
 			"n": null,
@@ -724,7 +929,13 @@
 			"entro": 4,
 			"salio": 2,
 			"ppp": 1.67,
-			"min": 215
+			"min": 215,
+			"debut": {
+				"club": null,
+				"anio": 2023
+			},
+			"college": "Atyrá Fútbol Club",
+			"ovrPropuesto": 30
 		}
 	],
 	"salidasRendimiento": [
@@ -932,5 +1143,6 @@
 			"convocado": 1,
 			"nota": "No ha sido alineado esta temporada"
 		}
-	]
+	],
+	"contexto": "Godoy Cruz logró un regreso inmediato a la máxima categoría al coronarse campeón del ascenso, revirtiendo un arranque muy flojo. Eliminado enseguida en Copa Argentina y relegado en su zona, el cambio de ciclo y un mercado invernal certero transformaron al equipo: hizo del Feliciano Gambarte un reducto casi imbatible, remontó una brecha enorme para ganar el grupo por diferencia de gol y resolvió la final con autoridad. Ambicioso y contundente en el área rival —muy fuerte por arriba y en la pelota parada—, sufrió por momentos afuera y con desajustes atrás. Martín Pino lideró el fútbol argentino en goles locales y asistió seguido, escoltado por Axel Rodríguez; Vicente Poggi sostuvo despliegue y llegada todo el año, Diego Viera ordenó el fondo, Benjamín Schamine y Felipe Cairus elevaron el medio y Juan Strumia se adueñó del arco tras el receso."
 }
