@@ -1368,6 +1368,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026: lista RET del 24/12 (187 líneas) y escudos de RAC (16 períodos), sin versión nueva.**
+Guardadas tal cual (`retirados/listas/2026-12-24.txt`, `escudos/listas/2026-12-24-RAC.txt`) y
+aplicadas con `retirados-lista.ts` y `escudos-lista.ts`; 87 nombres nuevos, tandas rehechas (solo
+cambian nombre, apellido, semilla y "mismoNombre": Raúl Cardozo 1967/1946 y Jorge Maldonado
+1928/1948), borrador v.3.9.2.1 en el scratchpad (validación 0 errores, auditoría con las 5 alertas
+de siempre, fichas 219 completas) y las cuatro páginas en los mismos links. Contra la v3.9.2: los
+puestos nuevos (Barros Schelotto SF, Castagno Suárez G, Garnero PG) mueven 5 OVR de 1994-1997 por
+los premios (Barros Schelotto, Calderón, Delgado, A. López, Monserrat: −1 o −2) y 15 dorsales; los
+nacimientos nuevos mueven quites y tapones (gemelos por edad) y con ellos las avanzadas.
+A mano: Rodrigo Insúa (BAR), hijo de Rubén Darío Insúa ("parientes" con "equipo"; Robertino Insúa
+no está en el archivo). Sin aplicar, para preguntar: la muerte de Chividini (1906, el año de su
+nacimiento: queda en "muerteDudosa"), Luis Villa ("homónimo mal recortado, el correcto es
+1940-1950": hoy es uno solo, LAN/TRE/RAC 1931-1938 y EST 1940-1950) y Comas (1958) (el usuario:
+"homónimo incorrecto que no existe"; es la fila de GIM 1978, 1 partido, separada el 08/12 por su
+pedido). El dorsal de Sorín ya no cambia nada (dorsales calculados). Cascini y Solari: solo notas.
+
 **21/12/2026 (6): v3.9.2 (dorsales del borrador v.3.9.1.1 y Bassedas 7 / Flores 11).**
 El usuario: "Hacé el nuevo armado. Único cambio: Flores y Bassedas intercambian dorsal en los años en que utilizan el #7 y el #11. Bassedas es #7 y Flores #11" (`INTERCAMBIOS` en `dorsales-historicos.ts`: Vélez 1992 y 1993). La regla de puestos de 1990-1997 (Palma) no se aplicó: queda como propuesta. v3.9.2, huella `2fb09e70206e3dbf62e81717f4aa18cd676a0132b090e6ad10561883fa85d9bf`; contra el borrador v.3.9.1.1, solo Bassedas y Flores; validación 0 errores; auditoría, las 5 alertas de siempre; fichas de los premiados, 219 completas. Sale de la carpeta la v3.8.1. Página de retirados actualizada (las otras no cambian).
 

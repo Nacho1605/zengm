@@ -579,57 +579,129 @@
 		"abr": "RAC",
 		"desde": 1931,
 		"hasta": 1933,
-		"link": "https://i.imgur.com/dFvP9nI.png",
-		"chico": "https://i.imgur.com/j0YlGP1.png",
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/cgSm4Hz9/Racing-Club-%281929-1934%29.png",
+		"chico": "https://i.postimg.cc/G8CQh2fJ/Racing-Club-%281920-1929%29.png",
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "RAC",
 		"desde": 1934,
 		"hasta": 1936,
-		"link": "https://i.imgur.com/9pxG1o8.png",
-		"chico": "https://i.imgur.com/j0YlGP1.png",
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/62X053PS/Racing-Club-%281934-1936%29.png",
+		"chico": "https://i.postimg.cc/G8CQh2fJ/Racing-Club-%281920-1929%29.png",
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "RAC",
 		"desde": 1937,
-		"hasta": 1941,
-		"link": "https://i.imgur.com/Upd6OBO.png",
+		"hasta": 1940,
+		"link": "https://i.postimg.cc/XGb87JPz/Racing-Club-%281936-1941%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "RAC",
-		"desde": 1942,
-		"hasta": 1966,
-		"link": "https://i.imgur.com/Z0R3joL.png",
+		"desde": 1941,
+		"hasta": 1949,
+		"link": "https://i.postimg.cc/mzySc4x8/Racing-Club-%281941-1950%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 1950,
+		"hasta": 1966,
+		"link": "https://i.postimg.cc/FdVxfvtW/Racing-Club-%281950-1967%29.png",
+		"chico": null,
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "RAC",
 		"desde": 1967,
-		"hasta": 1974,
-		"link": "https://i.imgur.com/bHfULpm.png",
+		"hasta": 1973,
+		"link": "https://i.postimg.cc/7GnNC4vW/Racing-Club-%281967-1974%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "RAC",
-		"desde": 1975,
-		"hasta": 1990,
-		"link": "https://i.imgur.com/VCXGmbx.png",
+		"desde": 1974,
+		"hasta": 1989,
+		"link": "https://i.postimg.cc/mzySc4xn/Racing-Club-%281974-1990%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "RAC",
-		"desde": 1991,
+		"desde": 1990,
+		"hasta": 1993,
+		"link": "https://i.postimg.cc/G8xjBR0V/Racing-Club-%281990-1995%29.png",
+		"chico": null,
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 1994,
+		"hasta": 1995,
+		"link": "https://i.postimg.cc/G8xjBR0V/Racing-Club-%281990-1995%29.png",
+		"chico": "https://i.postimg.cc/TLJcyxM8/Racing-Club-%281994-95%29.png",
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 1996,
+		"hasta": 1997,
+		"link": "https://i.postimg.cc/jw4hWTVp/Racing-Club-%281995-1998%29.png",
+		"chico": null,
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 1998,
+		"hasta": 2000,
+		"link": "https://i.postimg.cc/MMmYcw2J/Racing-Club-%281998-2001%29.png",
+		"chico": null,
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 2001,
+		"hasta": 2002,
+		"link": "https://i.postimg.cc/k6vyVC3q/Racing-Club-%282001-2003%29.png",
+		"chico": null,
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 2003,
+		"hasta": 2005,
+		"link": "https://i.postimg.cc/62fh7KJB/Racing-Club-%282003-2006%29.png",
+		"chico": "https://i.postimg.cc/k6vyVC3q/Racing-Club-%282001-2003%29.png",
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 2006,
+		"hasta": 2008,
+		"link": "https://i.postimg.cc/7GnNC48x/Racing-Club-%282006-07%29.png",
+		"chico": null,
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 2009,
 		"hasta": 2013,
-		"link": "https://i.imgur.com/8x4bz2C.png",
+		"link": "https://i.postimg.cc/bD9RGPcJ/Racing-Club-%282009-2014%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-24-RAC"
+	},
+	{
+		"abr": "RAC",
+		"desde": 2014,
+		"hasta": null,
+		"link": "https://i.postimg.cc/vgtv1yFT/Racing-Club-%282014-%29.png",
+		"chico": "https://i.postimg.cc/hz10JnWt/Racing-Club-%282014-alt%29.png",
+		"lista": "2026-12-24-RAC"
 	},
 	{
 		"abr": "BAN",

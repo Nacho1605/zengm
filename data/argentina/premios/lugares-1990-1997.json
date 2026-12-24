@@ -30,7 +30,7 @@
     },
     {
      "pid": 8032,
-     "nombre": "Mario Eduardo Bevilacqua",
+     "nombre": "Mario Bevilacqua",
      "club": "TAL"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
      "pid": 9272,
-     "nombre": "Enrique Ernesto Corti",
+     "nombre": "Ernesto Corti",
      "club": "RIV"
     },
     {
@@ -146,7 +146,7 @@
     },
     {
      "pid": 8032,
-     "nombre": "Mario Eduardo Bevilacqua",
+     "nombre": "Mario Bevilacqua",
      "club": "TAL"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
      "pid": 8032,
-     "nombre": "Mario Eduardo Bevilacqua",
+     "nombre": "Mario Bevilacqua",
      "club": "TAL"
     },
     {
@@ -250,7 +250,7 @@
     },
     {
      "pid": 11167,
-     "nombre": "Alfredo Oscar Graciani",
+     "nombre": "Alfredo Graciani",
      "club": "BOC"
     }
    ],
@@ -304,7 +304,7 @@
     },
     {
      "pid": 9671,
-     "nombre": "Roberto Andrés Depietri",
+     "nombre": "Roberto Depietri",
      "club": "GIM"
     },
     {
@@ -314,7 +314,7 @@
     },
     {
      "pid": 15729,
-     "nombre": "Carlos Daniel Tapia",
+     "nombre": "Carlos Tapia",
      "club": "MAN"
     },
     {
@@ -341,7 +341,7 @@
    "MID": [
     {
      "pid": 9272,
-     "nombre": "Enrique Ernesto Corti",
+     "nombre": "Ernesto Corti",
      "club": "RIV"
     },
     {
@@ -455,7 +455,7 @@
     },
     {
      "pid": 8434,
-     "nombre": "Fernando Gabriel Cáceres",
+     "nombre": "Fernando Cáceres",
      "club": "ARG"
     },
     {
@@ -529,7 +529,7 @@
     },
     {
      "pid": 17072,
-     "nombre": "Alfredo Raúl Cascini",
+     "nombre": "Raúl Cascini",
      "club": "PLA"
     },
     {
@@ -556,7 +556,7 @@
     },
     {
      "pid": 12324,
-     "nombre": "Alejandro Victor Mancuso",
+     "nombre": "Alejandro Mancuso",
      "club": "VEL"
     },
     {
@@ -914,7 +914,7 @@
     },
     {
      "pid": 15729,
-     "nombre": "Carlos Daniel Tapia",
+     "nombre": "Carlos Tapia",
      "club": "BOC"
     },
     {
@@ -936,7 +936,7 @@
     },
     {
      "pid": 12324,
-     "nombre": "Alejandro Victor Mancuso",
+     "nombre": "Alejandro Mancuso",
      "club": "VEL"
     },
     {
@@ -1045,7 +1045,7 @@
     },
     {
      "pid": 8434,
-     "nombre": "Fernando Gabriel Cáceres",
+     "nombre": "Fernando Cáceres",
      "club": "ARG"
     },
     {
@@ -1067,7 +1067,7 @@
     },
     {
      "pid": 17179,
-     "nombre": "Victor Hugo Delgado",
+     "nombre": "Víctor Hugo Delgado",
      "club": "HUR"
     },
     {
@@ -1099,7 +1099,7 @@
    "SUB": [
     {
      "pid": 17072,
-     "nombre": "Alfredo Raúl Cascini",
+     "nombre": "Raúl Cascini",
      "club": "PLA"
     },
     {
@@ -1331,7 +1331,7 @@
     },
     {
      "pid": 15358,
-     "nombre": "Darío Oscar Scotto",
+     "nombre": "Darío Scotto",
      "club": "PLA"
     },
     {
@@ -1388,7 +1388,7 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "BEL"
     }
    ],
@@ -1415,7 +1415,7 @@
     },
     {
      "pid": 15358,
-     "nombre": "Darío Oscar Scotto",
+     "nombre": "Darío Scotto",
      "club": "PLA"
     },
     {
@@ -1484,7 +1484,7 @@
     },
     {
      "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
+     "nombre": "Mariano Dalla Libera",
      "club": "PLA"
     },
     {
@@ -1509,7 +1509,7 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "BEL"
     },
     {
@@ -1536,7 +1536,7 @@
     },
     {
      "pid": 12324,
-     "nombre": "Alejandro Victor Mancuso",
+     "nombre": "Alejandro Mancuso",
      "club": "VEL"
     },
     {
@@ -1625,7 +1625,7 @@
     },
     {
      "pid": 8169,
-     "nombre": "Jorge Horacio Borelli",
+     "nombre": "Jorge Borelli",
      "club": "RAC"
     },
     {
@@ -1667,7 +1667,7 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "BEL"
     },
     {
@@ -1736,7 +1736,7 @@
     },
     {
      "pid": 15358,
-     "nombre": "Darío Oscar Scotto",
+     "nombre": "Darío Scotto",
      "club": "PLA"
     },
     {
@@ -1837,7 +1837,7 @@
     },
     {
      "pid": 8434,
-     "nombre": "Fernando Gabriel Cáceres",
+     "nombre": "Fernando Cáceres",
      "club": "RIV"
     },
     {
@@ -2079,12 +2079,12 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "BEL"
     },
     {
      "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
+     "nombre": "Mariano Dalla Libera",
      "club": "HUR"
     },
     {
@@ -2200,12 +2200,12 @@
     },
     {
      "pid": 8434,
-     "nombre": "Fernando Gabriel Cáceres",
+     "nombre": "Fernando Cáceres",
      "club": "RIV"
     },
     {
      "pid": 7782,
-     "nombre": "Pedro Daniel Barrios",
+     "nombre": "Pedro Barrios",
      "club": "MAN"
     },
     {
@@ -2220,7 +2220,7 @@
     },
     {
      "pid": 8169,
-     "nombre": "Jorge Horacio Borelli",
+     "nombre": "Jorge Borelli",
      "club": "RAC"
     },
     {
@@ -2390,7 +2390,7 @@
     },
     {
      "pid": 7782,
-     "nombre": "Pedro Daniel Barrios",
+     "nombre": "Pedro Barrios",
      "club": "HUR"
     },
     {
@@ -2437,7 +2437,7 @@
     },
     {
      "pid": 7782,
-     "nombre": "Pedro Daniel Barrios",
+     "nombre": "Pedro Barrios",
      "club": "HUR"
     },
     {
@@ -2575,7 +2575,7 @@
    "STR": [
     {
      "pid": 17772,
-     "nombre": "Sebastián Pascual Rambert",
+     "nombre": "Sebastián Rambert",
      "club": "IND"
     },
     {
@@ -2590,7 +2590,7 @@
     },
     {
      "pid": 17178,
-     "nombre": "Marcelo Alejandro Delgado",
+     "nombre": "Marcelo Delgado",
      "club": "ROS"
     },
     {
@@ -2679,7 +2679,7 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "SLO"
     },
     {
@@ -2689,7 +2689,7 @@
     },
     {
      "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
+     "nombre": "Mariano Dalla Libera",
      "club": "RAC"
     },
     {
@@ -2711,7 +2711,7 @@
     },
     {
      "pid": 17179,
-     "nombre": "Victor Hugo Delgado",
+     "nombre": "Víctor Hugo Delgado",
      "club": "HUR"
     },
     {
@@ -2800,7 +2800,7 @@
     },
     {
      "pid": 7782,
-     "nombre": "Pedro Daniel Barrios",
+     "nombre": "Pedro Barrios",
      "club": "HUR"
     },
     {
@@ -2879,7 +2879,7 @@
     },
     {
      "pid": 17072,
-     "nombre": "Alfredo Raúl Cascini",
+     "nombre": "Raúl Cascini",
      "club": "IND"
     },
     {
@@ -2931,7 +2931,7 @@
     },
     {
      "pid": 17625,
-     "nombre": "Pablo Javier Morant",
+     "nombre": "Pablo Morant",
      "club": "GIM"
     },
     {
@@ -3022,7 +3022,7 @@
     },
     {
      "pid": 17625,
-     "nombre": "Pablo Javier Morant",
+     "nombre": "Pablo Morant",
      "club": "GIM"
     },
     {
@@ -3096,12 +3096,12 @@
     },
     {
      "pid": 16980,
-     "nombre": "Claudio Darío Biaggio",
+     "nombre": "Claudio Biaggio",
      "club": "SLO"
     },
     {
      "pid": 15358,
-     "nombre": "Darío Oscar Scotto",
+     "nombre": "Darío Scotto",
      "club": "ROS"
     },
     {
@@ -3153,7 +3153,7 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "SLO"
     },
     {
@@ -3180,7 +3180,7 @@
     },
     {
      "pid": 15358,
-     "nombre": "Darío Oscar Scotto",
+     "nombre": "Darío Scotto",
      "club": "ROS"
     },
     {
@@ -3190,7 +3190,7 @@
     },
     {
      "pid": 16980,
-     "nombre": "Claudio Darío Biaggio",
+     "nombre": "Claudio Biaggio",
      "club": "SLO"
     },
     {
@@ -3254,7 +3254,7 @@
     },
     {
      "pid": 17906,
-     "nombre": "Paulo Roberto Silas",
+     "nombre": "Paulo Silas",
      "club": "SLO"
     },
     {
@@ -3269,7 +3269,7 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "SLO"
     },
     {
@@ -3279,7 +3279,7 @@
     },
     {
      "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
+     "nombre": "Mariano Dalla Libera",
      "club": "PLA"
     },
     {
@@ -3358,7 +3358,7 @@
     },
     {
      "pid": 8638,
-     "nombre": "Raúl Ernesto Cardozo",
+     "nombre": "Raúl Cardozo",
      "club": "VEL"
     },
     {
@@ -3385,12 +3385,12 @@
     },
     {
      "pid": 7782,
-     "nombre": "Pedro Daniel Barrios",
+     "nombre": "Pedro Barrios",
      "club": "HUR"
     },
     {
      "pid": 17625,
-     "nombre": "Pablo Javier Morant",
+     "nombre": "Pablo Morant",
      "club": "GIM"
     },
     {
@@ -3575,7 +3575,7 @@
     },
     {
      "pid": 17432,
-     "nombre": "Ariel Miguel Santiago Ibagaza",
+     "nombre": "Ariel Ibagaza",
      "club": "LAN"
     },
     {
@@ -3592,7 +3592,7 @@
     },
     {
      "pid": 8638,
-     "nombre": "Raúl Ernesto Cardozo",
+     "nombre": "Raúl Cardozo",
      "club": "VEL"
     },
     {
@@ -3849,7 +3849,7 @@
     },
     {
      "pid": 17432,
-     "nombre": "Ariel Miguel Santiago Ibagaza",
+     "nombre": "Ariel Ibagaza",
      "club": "LAN"
     },
     {
@@ -3869,7 +3869,7 @@
     },
     {
      "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
+     "nombre": "Mariano Dalla Libera",
      "club": "PLA"
     },
     {
@@ -3886,7 +3886,7 @@
     },
     {
      "pid": 16832,
-     "nombre": "Roberto Miguel Acuña",
+     "nombre": "Roberto Acuña",
      "club": "IND"
     },
     {
@@ -3916,14 +3916,14 @@
     },
     {
      "pid": 17147,
-     "nombre": "Daniel Oscar Cravero",
+     "nombre": "Daniel Cravero",
      "club": "LAN"
     }
    ],
    "FB": [
     {
      "pid": 8638,
-     "nombre": "Raúl Ernesto Cardozo",
+     "nombre": "Raúl Cardozo",
      "club": "VEL"
     },
     {
@@ -3980,12 +3980,12 @@
     },
     {
      "pid": 7782,
-     "nombre": "Pedro Daniel Barrios",
+     "nombre": "Pedro Barrios",
      "club": "HUR"
     },
     {
      "pid": 17625,
-     "nombre": "Pablo Javier Morant",
+     "nombre": "Pablo Morant",
      "club": "GIM"
     },
     {
@@ -4049,7 +4049,7 @@
    "SUB": [
     {
      "pid": 17625,
-     "nombre": "Pablo Javier Morant",
+     "nombre": "Pablo Morant",
      "club": "GIM"
     },
     {
@@ -4101,12 +4101,12 @@
     },
     {
      "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
+     "nombre": "Celso Ayala",
      "club": "RIV"
     },
     {
      "pid": 17072,
-     "nombre": "Alfredo Raúl Cascini",
+     "nombre": "Raúl Cascini",
      "club": "EST"
     },
     {
@@ -4155,7 +4155,7 @@
     },
     {
      "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
+     "nombre": "Celso Ayala",
      "club": "RIV"
     },
     {
@@ -4177,7 +4177,7 @@
    "DPOY": [
     {
      "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
+     "nombre": "Celso Ayala",
      "club": "RIV"
     },
     {
@@ -4419,12 +4419,12 @@
     },
     {
      "pid": 17608,
-     "nombre": "Roberto Carlos Monserrat",
+     "nombre": "Roberto Monserrat",
      "club": "RIV"
     },
     {
      "pid": 17432,
-     "nombre": "Ariel Miguel Santiago Ibagaza",
+     "nombre": "Ariel Ibagaza",
      "club": "LAN"
     },
     {
@@ -4439,7 +4439,7 @@
     },
     {
      "pid": 9464,
-     "nombre": "Mariano David Dalla Libera",
+     "nombre": "Mariano Dalla Libera",
      "club": "NOB"
     },
     {
@@ -4461,17 +4461,17 @@
     },
     {
      "pid": 17072,
-     "nombre": "Alfredo Raúl Cascini",
+     "nombre": "Raúl Cascini",
      "club": "IND"
     },
     {
      "pid": 16832,
-     "nombre": "Roberto Miguel Acuña",
+     "nombre": "Roberto Acuña",
      "club": "IND"
     },
     {
      "pid": 17147,
-     "nombre": "Daniel Oscar Cravero",
+     "nombre": "Daniel Cravero",
      "club": "LAN"
     },
     {
@@ -4513,7 +4513,7 @@
     },
     {
      "pid": 8638,
-     "nombre": "Raúl Ernesto Cardozo",
+     "nombre": "Raúl Cardozo",
      "club": "VEL"
     },
     {
@@ -4540,7 +4540,7 @@
     },
     {
      "pid": 16920,
-     "nombre": "Celso Rafael Ayala",
+     "nombre": "Celso Ayala",
      "club": "RIV"
     },
     {
