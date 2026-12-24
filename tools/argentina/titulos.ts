@@ -787,7 +787,9 @@ console.log(
 // v3.7.3.10 (el juego lo usa para el mínimo de partidos de los líderes de
 // cada año y las herramientas para los títulos de líder: así la historia no
 // cambia)
-conHistoria("numGames", [{ start: null, value: 43 }], 32);
+// (desde la v3.10.1, con la temporada en 2027: 2026, con sus 32, va en la
+// historia)
+conHistoria("numGames", [{ start: null, value: 43 }, ...(season > 2026 ? [{ start: 2026, value: 32 }] : [])], 32);
 conHistoria("pointsFormula", [
 	{ start: null, value: "2*W+T" },
 	{ start: 1989, value: "3*W+T" },

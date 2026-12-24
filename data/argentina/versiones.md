@@ -8,7 +8,7 @@ bitácora de `TRASPASO.md` (§9).
 
 **Quedan en la carpeta:**
 - `BBGM_Argentina_2026_v.2.0_futbol.json`: la base de la fase 2 (`armar-v2.sh` arma todo desde ella).
-- Las tres últimas versiones (hoy v3.9.1, v3.9.2 y v3.10.0): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
+- Las tres últimas versiones (hoy v3.9.2, v3.10.0 y v3.10.1): para comparar con la anterior y por si el usuario juega sobre una de ellas (`desde-juego.ts` necesita esa base).
 
 **Cómo recuperar una versión borrada** (sin armarla de nuevo):
 
@@ -254,3 +254,4 @@ formato (versión, fecha, huella, commit, qué cambió).
 | v3.9.1 | 2026-12-21 | `4d6340d43c002a825e798ee38f50a0934284d2e6d77905b8d2da74e0ef02e1cb` | `16db7c5e` | fórmula del GOAT con el top 12 del usuario (`v3.9.1`, `premios/goat-2026-12-21.md`); dorsal de cada temporada de los retirados con el lugar en las formaciones de los anuarios y la numeración clásica del usuario, desde cero (`dorsales-lugares.py`, `dorsales-historicos.ts`); escudos de IND por época (lista del 21/12) | sí |
 | v3.9.2 | 2026-12-21 | `2fb09e70206e3dbf62e81717f4aa18cd676a0132b090e6ad10561883fa85d9bf` | `b5703c75` | dorsales sin repetir por club y temporada: 1-11 los titulares, 12 el segundo arquero desde 1959, 13-16 los 4 de más partidos fuera del once desde 1968, los demás sin dorsal; 5 y 8 dados vuelta en 1962-1966; Bassedas 7 y Flores 11 (Vélez 1992 y 1993) | sí |
 | v3.10.0 | 2026-12-24 | `d54f01f7ee75d4de837e8840b2f858d66a14d25b481d14a76ec6fc3c952d0589` | `3af86bec` | suben GOD y MAD (planteles de 2026 con los OVR aprobados por el usuario, sin pid hasta el final: no se corre ningún pid), bajan ALD y ERC (sus 63 jugadores, libres; sus selecciones de draft, a GOD y MAD; `ascensos.ts`) y sin ascensos ni descensos programados; Juan Bautista Cascini, libre, hijo de Raúl Cascini, y Nicolás Ortiz, hijo de Darío Hernán Ortiz; listas de retirados del 24/12 (187 líneas y las correcciones: Chividini, Comas, Claudio Varacka, Luis Villa); escalera sin RET y con la ficha editable | sí |
+| v3.10.1 | 2026-12-24 | `f1fe58058aff1ea11de836b8d92a16eabcdd96eb3da94217224e3881b7e0a7b3` | (este commit) | pretemporada 2027 con 2026 en la historia (`paso-2027.ts`): partidos y tablas de 2026 de RSSSF (`rsssf-2026.py`, 511 partidos; las 4 zonas y la anual iguales a las de la página y a las capturas del usuario), River campeón y Belgrano subcampeón (el usuario), llave de 8 de 2026 con la final real (Trofeo de Campeones, River 4-0 Belgrano), cara a cara hasta 2026; ratings de 2027 iguales a los de 2026, 352 contratos de fin de 2026 renovados un año, lesiones al 24/01/2027, juveniles reales a la camada 2027, selecciones de draft 2027-2031, anillo de 2026 a 34 jugadores de River | sí |

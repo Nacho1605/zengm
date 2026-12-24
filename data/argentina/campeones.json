@@ -761,6 +761,15 @@
 			],
 			"torneo": "Apertura 2025 y Clausura 2025",
 			"origen": "recuento con las tablas del usuario"
+		},
+		{
+			"temporada": 2026,
+			"campeon": "RIV",
+			"subcampeon": [
+				"BEL"
+			],
+			"torneo": "Apertura 2026 y Clausura 2026",
+			"origen": "el usuario, 24/12/2026: \"Sí, River campeón y subcampeón Belgrano\" (River, campeón del Clausura y del Trofeo de Campeones; Belgrano, campeón del Apertura; la tabla anual la ganó Boca, como Rosario Central en 2025)"
 		}
 	],
 	"pendientes": []

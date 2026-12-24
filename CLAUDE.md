@@ -268,7 +268,15 @@ v3.10.0 (24/12/2026)**, después de `cargar-plantel.ts` va `ascensos.ts`:
 suben GOD y MAD (sus planteles, con "pidAlFinal": el pid después de todos,
 así no se corre ninguno), bajan ALD y ERC (sus planteles, con
 "agenciaLibre", se cargan en el mismo lugar del orden y sus jugadores quedan
-libres; sus selecciones de draft pasan a GOD y MAD). Armar la versión
+libres; sus selecciones de draft pasan a GOD y MAD). **Desde la v3.10.1 (24/12/2026), pretemporada
+2027 con 2026 en la historia:** después de `historicos.ts` va
+`paso-2027.ts` (temporada 2027; ratings de 2027 iguales a los de 2026,
+contratos de fin de 2026 un año más, lesiones al 24/01/2027, juveniles a la
+camada 2027, selecciones de draft 2027-2031, anillo de River 2026); 2026 es
+un año más para `titulos.ts` y el cara a cara (tabla y partidos de
+`rsssf-2026.py`, de la página de RSSSF; River campeón y Belgrano subcampeón;
+llave de 8 con la final real). Las herramientas de antes del paso
+(`cargar-plantel.ts`, `libres.ts`, `historicos.ts`) siguen en 2026. Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
 

@@ -102,9 +102,12 @@ console.log(`\nLIGA (${L.meta?.name ?? "-"}, versión ${L.version})`);
 control(
 	"Temporada y fase",
 	[
-		...(SEASON !== 2026 ? [`temporada ${SEASON}`] : []),
+		// Desde la v3.10.1 (24/12/2026), pretemporada 2027 con 2026 en la
+		// historia; startingSeason sigue en 2026 (el juego muestra desde ahí
+		// los líderes y otras páginas por año)
+		...(SEASON !== 2027 ? [`temporada ${SEASON}`] : []),
 		...(ga.phase !== 0 ? [`fase ${ga.phase}`] : []),
-		...(ga.startingSeason !== SEASON ? ["startingSeason distinta"] : []),
+		...(ga.startingSeason !== 2026 ? [`startingSeason ${ga.startingSeason}`] : []),
 	],
 	`${SEASON}, pretemporada`,
 );

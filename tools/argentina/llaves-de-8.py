@@ -72,7 +72,7 @@ from itertools import product
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2] / "data" / "argentina"
-ANIOS = list(range(1931, 2026))
+ANIOS = list(range(1931, 2027))  # desde el 24/12/2026, con 2026 (rsssf-2026.py)
 # Torneos de eliminación que no definen el título del año (semifinales.py)
 NO_TITULO = re.compile(r"Liguilla|Octogonal|Clasificaci|Promoci|Libertadores|descenso", re.I)
 # 1967-1985: solo las eliminaciones del Metropolitano y del Nacional (no los

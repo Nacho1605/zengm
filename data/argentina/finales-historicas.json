@@ -937,6 +937,19 @@
 				"PLA": 0
 			},
 			"inventado": true
+		},
+		{
+			"temporada": 2026,
+			"local": "RIV",
+			"visitante": "BEL",
+			"campeon": "RIV",
+			"subcampeon": "BEL",
+			"goles": {
+				"RIV": 4,
+				"BEL": 0
+			},
+			"inventado": false,
+			"nota": "Trofeo de Campeones 2026: River 4-0 Belgrano (19/12/2026, Córdoba; RSSSF, tablas-historicas/fuente/rsssf/arg2026.html), el partido real."
 		}
 	]
 }

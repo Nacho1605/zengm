@@ -29569,6 +29569,328 @@
 					}
 				]
 			]
+		},
+		{
+			"temporada": 2026,
+			"final": [
+				"RIV",
+				"BEL"
+			],
+			"equipos": [
+				{
+					"abbrev": "BOC",
+					"semilla": 1,
+					"lugarEnLaTabla": 1,
+					"puntosEnElAnio": 63
+				},
+				{
+					"abbrev": "ROS",
+					"semilla": 2,
+					"lugarEnLaTabla": 2,
+					"puntosEnElAnio": 62
+				},
+				{
+					"abbrev": "RIV",
+					"semilla": 3,
+					"lugarEnLaTabla": 7,
+					"puntosEnElAnio": 55,
+					"campeonDeTorneo": true,
+					"siempre": "final"
+				},
+				{
+					"abbrev": "BEL",
+					"semilla": 4,
+					"lugarEnLaTabla": 10,
+					"puntosEnElAnio": 49,
+					"campeonDeTorneo": true,
+					"siempre": "final"
+				},
+				{
+					"abbrev": "ARG",
+					"semilla": 5,
+					"lugarEnLaTabla": 3,
+					"puntosEnElAnio": 60
+				},
+				{
+					"abbrev": "INR",
+					"semilla": 6,
+					"lugarEnLaTabla": 4,
+					"puntosEnElAnio": 57
+				},
+				{
+					"abbrev": "GIM",
+					"semilla": 7,
+					"lugarEnLaTabla": 5,
+					"puntosEnElAnio": 57
+				},
+				{
+					"abbrev": "VEL",
+					"semilla": 8,
+					"lugarEnLaTabla": 6,
+					"puntosEnElAnio": 56
+				}
+			],
+			"rondas": [
+				[
+					{
+						"local": "BOC",
+						"visitante": "VEL",
+						"ganador": "VEL",
+						"victorias": {
+							"VEL": 2,
+							"BOC": 1
+						},
+						"juegos": [
+							{
+								"local": "BOC",
+								"visitante": "VEL",
+								"goles": [
+									2,
+									1
+								],
+								"ganador": "BOC"
+							},
+							{
+								"local": "VEL",
+								"visitante": "BOC",
+								"goles": [
+									2,
+									1
+								],
+								"ganador": "VEL"
+							},
+							{
+								"local": "BOC",
+								"visitante": "VEL",
+								"goles": [
+									1,
+									3
+								],
+								"ganador": "VEL"
+							}
+						],
+						"inventado": true
+					},
+					{
+						"local": "BEL",
+						"visitante": "ARG",
+						"ganador": "BEL",
+						"victorias": {
+							"BEL": 2,
+							"ARG": 0
+						},
+						"juegos": [
+							{
+								"local": "ARG",
+								"visitante": "BEL",
+								"goles": [
+									1,
+									1
+								],
+								"penales": "3-4",
+								"torneo": "Apertura 2026",
+								"fase": "Semifinal",
+								"dia": "17/05/2026",
+								"real": true,
+								"ganador": "BEL"
+							},
+							{
+								"local": "BEL",
+								"visitante": "ARG",
+								"goles": [
+									1,
+									0
+								],
+								"ganador": "BEL"
+							}
+						],
+						"inventado": false,
+						"nota": "Partidos reales: Apertura 2026, Semifinal"
+					},
+					{
+						"local": "RIV",
+						"visitante": "INR",
+						"ganador": "RIV",
+						"victorias": {
+							"RIV": 2,
+							"INR": 0
+						},
+						"juegos": [
+							{
+								"local": "RIV",
+								"visitante": "INR",
+								"goles": [
+									3,
+									1
+								],
+								"ganador": "RIV"
+							},
+							{
+								"local": "INR",
+								"visitante": "RIV",
+								"goles": [
+									1,
+									2
+								],
+								"ganador": "RIV"
+							}
+						],
+						"inventado": true
+					},
+					{
+						"local": "ROS",
+						"visitante": "GIM",
+						"ganador": "GIM",
+						"victorias": {
+							"GIM": 2,
+							"ROS": 1
+						},
+						"juegos": [
+							{
+								"local": "ROS",
+								"visitante": "GIM",
+								"goles": [
+									0,
+									1
+								],
+								"ganador": "GIM"
+							},
+							{
+								"local": "GIM",
+								"visitante": "ROS",
+								"goles": [
+									0,
+									3
+								],
+								"ganador": "ROS"
+							},
+							{
+								"local": "ROS",
+								"visitante": "GIM",
+								"goles": [
+									1,
+									2
+								],
+								"ganador": "GIM"
+							}
+						],
+						"inventado": true
+					}
+				],
+				[
+					{
+						"local": "BEL",
+						"visitante": "VEL",
+						"ganador": "BEL",
+						"victorias": {
+							"BEL": 2,
+							"VEL": 0
+						},
+						"juegos": [
+							{
+								"local": "BEL",
+								"visitante": "VEL",
+								"goles": [
+									3,
+									2
+								],
+								"ganador": "BEL"
+							},
+							{
+								"local": "VEL",
+								"visitante": "BEL",
+								"goles": [
+									2,
+									4
+								],
+								"ganador": "BEL"
+							}
+						],
+						"inventado": true
+					},
+					{
+						"local": "RIV",
+						"visitante": "GIM",
+						"ganador": "RIV",
+						"victorias": {
+							"RIV": 2,
+							"GIM": 0
+						},
+						"juegos": [
+							{
+								"local": "RIV",
+								"visitante": "GIM",
+								"goles": [
+									2,
+									0
+								],
+								"torneo": "Apertura 2026",
+								"fase": "Cuartos de final",
+								"dia": "13/05/2026",
+								"real": true,
+								"ganador": "RIV"
+							},
+							{
+								"local": "GIM",
+								"visitante": "RIV",
+								"goles": [
+									0,
+									1
+								],
+								"ganador": "RIV"
+							}
+						],
+						"inventado": false,
+						"nota": "Partidos reales: Apertura 2026, Cuartos de final"
+					}
+				],
+				[
+					{
+						"local": "RIV",
+						"visitante": "BEL",
+						"ganador": "RIV",
+						"victorias": {
+							"RIV": 2,
+							"BEL": 1
+						},
+						"juegos": [
+							{
+								"local": "RIV",
+								"visitante": "BEL",
+								"goles": [
+									4,
+									0
+								],
+								"torneo": "Trofeo de Campeones 2026",
+								"fase": "Final",
+								"dia": "19/12/2026",
+								"real": true,
+								"ganador": "RIV"
+							},
+							{
+								"local": "BEL",
+								"visitante": "RIV",
+								"goles": [
+									2,
+									1
+								],
+								"ganador": "BEL"
+							},
+							{
+								"local": "RIV",
+								"visitante": "BEL",
+								"goles": [
+									2,
+									1
+								],
+								"ganador": "RIV"
+							}
+						],
+						"inventado": false,
+						"nota": "Partidos reales: Trofeo de Campeones 2026, Final"
+					}
+				]
+			]
 		}
 	]
 }

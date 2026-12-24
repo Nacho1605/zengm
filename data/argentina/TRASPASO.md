@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 24/12/2026. Última versión: **v3.10.0** (`data/argentina/BBGM_Argentina_2026_v.3.10.0_futbol.json`, sha256 `d54f01f7ee75d4de837e8840b2f858d66a14d25b481d14a76ec6fc3c952d0589`; GOD y MAD en Primera, ALD y ERC fuera: bitácora del 24/12/2026 (6)). Antes decía: "Estado al 18/12/2026. Última versión: **v3.8.0**"
+Estado al 24/12/2026. Última versión: **v3.10.1** (`data/argentina/BBGM_Argentina_2026_v.3.10.1_futbol.json`, sha256 `f1fe58058aff1ea11de836b8d92a16eabcdd96eb3da94217224e3881b7e0a7b3`; pretemporada 2027 con 2026 en la historia: bitácora del 24/12/2026 (8)). Antes: v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: bitácora del 24/12/2026 (6)). Antes decía: "Estado al 18/12/2026. Última versión: **v3.8.0**"
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**24/12/2026 (8): v3.10.1 (pretemporada 2027; 2026, en la historia).**
+El usuario: "Sí, River campeón y subcampeón Belgrano, con todos los partidos
+cargados. Armá la 3.10.1". Para que 2026 sea historia (y el juego no la
+vuelva a jugar encima), la temporada pasa a 2027, con el plan de §7.9
+(propuesto el 28/11): contratos de fin de 2026 renovados un año, lesiones al
+24/01/2027, juveniles de reserva a la camada 2027.
+- `rsssf-2026.py` (de la copia de la página): `partidos-historicos/2026.json`
+  (480 de las zonas, 30 de las eliminatorias del Apertura y el Clausura y el
+  Trofeo de Campeones; sin la Copa Argentina, como los otros años) y
+  `tablas-historicas/2026.json` (fase de zonas de cada torneo, general, local
+  y visitante; "campeonesDeTorneo" BEL y RIV). Controles: las 4 tablas de
+  zona y la anual iguales a las de la página; la anual, igual a
+  `tablas-2026.json` (capturas del usuario), 30 de 30.
+- `campeones.json`: 2026 RIV, subcampeón BEL (el usuario). `finales-historicas.json`:
+  la final de 2026, real (River 4-0 Belgrano, el Trofeo de Campeones).
+- `llaves-de-8.py` con 2026 (ANIOS hasta 2026; las de 1931-2025, iguales:
+  comparadas una por una): BOC 1, ROS 2, RIV 3, BEL 4, ARG 5, INR 6, GIM 7,
+  VEL 8 (River y Belgrano, campeones de torneo, subidos a los 4 primeros);
+  reales: la semifinal del Apertura BEL-ARG (penales), los cuartos del
+  Apertura RIV 2-0 GIM y la final; lo demás inventado como siempre.
+- `paso-2027.ts` (paso nuevo de `armar-v2.sh`, entre los históricos y los
+  títulos; así titulos.ts, el cara a cara y los demás ven a 2026 como un año
+  más): temporada 2027, fase 0; filas de 2027 de los 30 activos (la de 2026
+  que tenían, con la temporada cambiada) y las de 2026 las escribe titulos.ts
+  con la tabla (ALD y ERC con la suya; GOD y MAD sin 2026: jugaron en el
+  ascenso); ratings de 2027 iguales a los de 2026 (sin la evolución del
+  juego: el OVR es el de la escalera; como una "temporada repetida" del
+  juego) para los 1.369 en clubes o libres; 352 contratos de fin de 2026, un
+  año más con el mismo sueldo; lesiones al 24/01/2027 (semanas desde la fecha
+  de su plantel; los libres, desde el 01/12/2026): de 46, quedan 17 (Luján
+  51, Salas 24, Forneris 22, Vargas 17, Mac Allister 15, Barrios 12, Duarte
+  12, Cazares 9, Saavedra 8, De la Vega 4, Alessandria 4, Salcedo 3, Arias 2,
+  Seyral 1...); los 70 de la camada 2026 (44 juveniles reales) pasan a la de
+  2027 y quedan 70 (salen 70 inventados, OVR 18 a 32; nunca un real); sin las
+  selecciones de draft de 2026 y con las de 2031; anillo de 2026 a los 34 que
+  jugaron en River (25 del plantel con partidos y 9 de las salidas que están
+  en el archivo; 10 de las salidas no están).
+- `titulos.ts`: con la temporada en 2027, "numGames" lleva 2026 con 32 en la
+  historia (si no, 2026 quedaba con 43). "numGamesPlayoffSeries": 2026 con 3
+  rondas (la llave de 8) y 4 desde 2027. `startingSeason` sigue en 2026 (el
+  juego muestra desde ahí los líderes y otras páginas por año); la
+  auditoría, ahora con 2027 y 2026.
+- Comparación con la v3.10.0 (por pid): ningún pid cambió de jugador ni se
+  corrió; los 11.222 retirados, idénticos; faltan solo los 70 inventados;
+  cambian ratings (1.369 + 57 de la camada), contratos (352), draft (57),
+  lesiones (46) y premios (los 34 anillos). Validación 0 errores; auditoría
+  con las 6 alertas de la v3.10.0 (Edades: 4, con Muslera y Ruben en 41).
+- Sin cargar todavía: los premios de 2026 (la temporada tiene su página, con
+  el campeón y el mejor récord, Boca, pero sin premiados) y las estadísticas
+  de 2026 de los jugadores en actividad (ningún año los tiene: los de hoy no
+  tienen carrera cargada).
 
 **24/12/2026 (7): historia de 2026, primer paso: la página de RSSSF (sin cargar).**
 El usuario mandó https://www.rsssf.org/tablesa/arg2026.html (respuesta a

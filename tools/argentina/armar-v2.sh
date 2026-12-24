@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles ascensos recortar libres historicos titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
+PASOS=(base camadas planteles ascensos recortar libres historicos paso2027 titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -76,7 +76,11 @@ corre historicos && node "$dir/tools/argentina/historicos.ts" "$tmp/libres.json"
 
 # Títulos históricos (campeones y subcampeones de la lista del usuario) y
 # anillos de los que tienen carrera cargada (desde la v2.34.3)
-corre titulos && node "$dir/tools/argentina/titulos.ts" "$tmp/historicos.json" "$tmp/titulos.json"
+# Pretemporada 2027 (desde la v3.10.1, 24/12/2026): 2026 pasa a la historia
+# (tabla, partidos, llave y campeón, como 2025, en los pasos que siguen)
+corre paso2027 && node "$dir/tools/argentina/paso-2027.ts" "$tmp/historicos.json" "$tmp/paso2027.json"
+
+corre titulos && node "$dir/tools/argentina/titulos.ts" "$tmp/paso2027.json" "$tmp/titulos.json"
 
 # Cara a cara histórico: los partidos de los anuarios 1932-1966 y las finales
 # (desde la v2.34.12)
