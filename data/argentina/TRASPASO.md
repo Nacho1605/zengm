@@ -1368,6 +1368,26 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (9): el usuario acepta las 6 decisiones del paso a 2027** ("Acepto
+las 6 decisiones"; ratings de 2027 iguales, contratos un año más, lesiones al
+24/01/2027, camada 2027, anillos de River y llave de 2026). Mandó la pantalla
+"Season Preview" de 2027 (después, 2027 se juega normal). Vacías, y por qué
+(leído en `src/worker/views/seasonPreview.ts`):
+- Improving y Declining Players: comparan el OVR de 2027 con el de 2026
+  (iguales, decisión 1).
+- Top Rookies: los del draft de 2026 (no hubo: los que debutaron en 2026
+  tienen draft 2025 y los de reserva pasaron a la camada 2027).
+- Improving y Declining Teams: usan el OVR del club al terminar 2026
+  ("ovrEnd"), que las filas de la historia no traen (con los mismos
+  jugadores y el mismo OVR daría 0 igual, salvo los que cambiaron de club).
+- Top Players on New Teams: el club de cada jugador en 2026 sale de sus
+  estadísticas de 2026, y los de hoy no las tienen. Es lo único que falta de
+  verdad: cargar las estadísticas de 2026 de los jugadores en actividad (de
+  las capturas de Rendimiento). Propuesto al usuario, sin respuesta. Cargar
+  solo 2026 no les cierra el Salón de la Fama (fase3-historia, §2): el
+  relleno del juego cuenta desde min(primera temporada, startingSeason), y
+  las dos son 2026 (`madeHof.basketball.ts`).
+
 **24/12/2026 (8): v3.10.1 (pretemporada 2027; 2026, en la historia).**
 El usuario: "Sí, River campeón y subcampeón Belgrano, con todos los partidos
 cargados. Armá la 3.10.1". Para que 2026 sea historia (y el juego no la
