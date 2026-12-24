@@ -31,7 +31,8 @@
 				"club": "BEL",
 				"anio": 2021
 			},
-			"ovrPropuesto": 47
+			"ovrPropuestoPrimeraVuelta": 47,
+			"ovrPropuesto": 53
 		},
 		{
 			"n": null,
@@ -60,7 +61,8 @@
 				"club": "GOD",
 				"anio": 2016
 			},
-			"ovrPropuesto": 40
+			"ovrPropuestoPrimeraVuelta": 40,
+			"ovrPropuesto": 45
 		},
 		{
 			"n": null,
@@ -81,7 +83,8 @@
 				"club": "LAN",
 				"anio": 2024
 			},
-			"ovrPropuesto": 26
+			"ovrPropuestoPrimeraVuelta": 26,
+			"ovrPropuesto": 29
 		},
 		{
 			"n": null,
@@ -111,7 +114,8 @@
 				"anio": 2023
 			},
 			"sofascore": 6.99,
-			"ovrPropuesto": 51
+			"ovrPropuestoPrimeraVuelta": 51,
+			"ovrPropuesto": 56
 		},
 		{
 			"n": null,
@@ -140,7 +144,8 @@
 				"club": "SBE",
 				"anio": 2020
 			},
-			"ovrPropuesto": 46
+			"ovrPropuestoPrimeraVuelta": 46,
+			"ovrPropuesto": 51
 		},
 		{
 			"n": null,
@@ -177,7 +182,9 @@
 			],
 			"capitan": true,
 			"nota": "Es leyenda de GOD (2015-2019, 2026-presente) (el usuario).",
-			"ovrPropuesto": 52
+			"ovrPropuestoPrimeraVuelta": 52,
+			"ovrPropuesto": 58,
+			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
 		},
 		{
 			"n": null,
@@ -211,7 +218,8 @@
 			"rasgos": [
 				"aereo"
 			],
-			"ovrPropuesto": 48
+			"ovrPropuestoPrimeraVuelta": 48,
+			"ovrPropuesto": 53
 		},
 		{
 			"n": null,
@@ -238,7 +246,8 @@
 				"partidos": null,
 				"vuelta": "desconocida (el usuario)"
 			},
-			"ovrPropuesto": 31
+			"ovrPropuestoPrimeraVuelta": 31,
+			"ovrPropuesto": 35
 		},
 		{
 			"n": null,
@@ -273,7 +282,8 @@
 				"partidos": null,
 				"vuelta": "desconocida (el usuario)"
 			},
-			"ovrPropuesto": 32
+			"ovrPropuestoPrimeraVuelta": 32,
+			"ovrPropuesto": 37
 		},
 		{
 			"n": null,
@@ -306,7 +316,8 @@
 			"rasgos": [
 				"flojo de arriba"
 			],
-			"ovrPropuesto": 41
+			"ovrPropuestoPrimeraVuelta": 41,
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -335,7 +346,8 @@
 				"club": "ARS",
 				"anio": 2013
 			},
-			"ovrPropuesto": 38
+			"ovrPropuestoPrimeraVuelta": 38,
+			"ovrPropuesto": 43
 		},
 		{
 			"n": null,
@@ -367,7 +379,8 @@
 			"rasgos": [
 				"centrador"
 			],
-			"ovrPropuesto": 45
+			"ovrPropuestoPrimeraVuelta": 45,
+			"ovrPropuesto": 50
 		},
 		{
 			"n": null,
@@ -397,7 +410,8 @@
 				"anio": 2020
 			},
 			"sofascore": 6.84,
-			"ovrPropuesto": 49
+			"ovrPropuestoPrimeraVuelta": 49,
+			"ovrPropuesto": 54
 		},
 		{
 			"n": null,
@@ -426,7 +440,8 @@
 				"club": "DYJ",
 				"anio": 2023
 			},
-			"ovrPropuesto": 48
+			"ovrPropuestoPrimeraVuelta": 48,
+			"ovrPropuesto": 54
 		},
 		{
 			"n": null,
@@ -461,7 +476,8 @@
 				"faltero",
 				"sin aire"
 			],
-			"ovrPropuesto": 47
+			"ovrPropuestoPrimeraVuelta": 47,
+			"ovrPropuesto": 53
 		},
 		{
 			"n": null,
@@ -491,7 +507,8 @@
 				"club": "GOD",
 				"anio": 2016
 			},
-			"ovrPropuesto": 37
+			"ovrPropuestoPrimeraVuelta": 37,
+			"ovrPropuesto": 42
 		},
 		{
 			"n": null,
@@ -511,7 +528,8 @@
 				"club": "GOD",
 				"anio": 2026
 			},
-			"ovrPropuesto": 27
+			"ovrPropuestoPrimeraVuelta": 27,
+			"ovrPropuesto": 30
 		},
 		{
 			"n": null,
@@ -547,7 +565,9 @@
 				"pulmon",
 				"llegada"
 			],
-			"ovrPropuesto": 56
+			"ovrPropuestoPrimeraVuelta": 56,
+			"ovrPropuesto": 61,
+			"reconocimiento": "Equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
 		},
 		{
 			"n": null,
@@ -579,7 +599,9 @@
 				"anio": 2019
 			},
 			"college": "Albion Football Club",
-			"ovrPropuesto": 51
+			"ovrPropuestoPrimeraVuelta": 51,
+			"ovrPropuesto": 57,
+			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
 		},
 		{
 			"n": null,
@@ -607,7 +629,8 @@
 				"club": "GOD",
 				"anio": 2026
 			},
-			"ovrPropuesto": 28
+			"ovrPropuestoPrimeraVuelta": 28,
+			"ovrPropuesto": 32
 		},
 		{
 			"n": null,
@@ -637,7 +660,8 @@
 				"club": "GOD",
 				"anio": 2023
 			},
-			"ovrPropuesto": 33
+			"ovrPropuestoPrimeraVuelta": 33,
+			"ovrPropuesto": 38
 		},
 		{
 			"n": null,
@@ -658,7 +682,8 @@
 				"club": "EST",
 				"anio": 2017
 			},
-			"ovrPropuesto": 34
+			"ovrPropuestoPrimeraVuelta": 34,
+			"ovrPropuesto": 37
 		},
 		{
 			"n": null,
@@ -688,7 +713,8 @@
 				"anio": 2023
 			},
 			"sofascore": 6.85,
-			"ovrPropuesto": 44
+			"ovrPropuestoPrimeraVuelta": 44,
+			"ovrPropuesto": 49
 		},
 		{
 			"n": null,
@@ -719,7 +745,8 @@
 			},
 			"college": "Asociación Atlética Argentinos Juniors",
 			"peso": 65,
-			"ovrPropuesto": 34
+			"ovrPropuestoPrimeraVuelta": 34,
+			"ovrPropuesto": 39
 		},
 		{
 			"n": null,
@@ -749,7 +776,8 @@
 				"club": "GOD",
 				"anio": 2026
 			},
-			"ovrPropuesto": 31
+			"ovrPropuestoPrimeraVuelta": 31,
+			"ovrPropuesto": 34
 		},
 		{
 			"n": null,
@@ -781,7 +809,8 @@
 			"rasgos": [
 				"erratico"
 			],
-			"ovrPropuesto": 36
+			"ovrPropuestoPrimeraVuelta": 36,
+			"ovrPropuesto": 41
 		},
 		{
 			"n": null,
@@ -814,7 +843,9 @@
 			"rasgos": [
 				"goleador+"
 			],
-			"ovrPropuesto": 58
+			"ovrPropuestoPrimeraVuelta": 58,
+			"ovrPropuesto": 63,
+			"reconocimiento": "Equipo ideal de la Primera Nacional 2026 y uno de los 5 mejores de la categoría (el usuario, 24/12/2026)"
 		},
 		{
 			"n": null,
@@ -845,7 +876,8 @@
 				"anio": 2018
 			},
 			"sofascore": 6.97,
-			"ovrPropuesto": 50
+			"ovrPropuestoPrimeraVuelta": 50,
+			"ovrPropuesto": 55
 		},
 		{
 			"n": null,
@@ -875,7 +907,8 @@
 				"club": "ROS",
 				"anio": 2023
 			},
-			"ovrPropuesto": 35
+			"ovrPropuestoPrimeraVuelta": 35,
+			"ovrPropuesto": 37
 		},
 		{
 			"n": null,
@@ -905,7 +938,8 @@
 				"anio": 2023
 			},
 			"college": "Club Atlético Juventud Unida Universitario",
-			"ovrPropuesto": 42
+			"ovrPropuestoPrimeraVuelta": 42,
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -935,7 +969,8 @@
 				"anio": 2023
 			},
 			"college": "Atyrá Fútbol Club",
-			"ovrPropuesto": 30
+			"ovrPropuestoPrimeraVuelta": 30,
+			"ovrPropuesto": 35
 		}
 	],
 	"salidasRendimiento": [

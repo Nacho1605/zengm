@@ -1368,6 +1368,19 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (5): segunda vuelta de los OVR de GOD y MAD (sin aplicar) y Cascini.**
+Objeciones del usuario (tal cual en `planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt`):
+GOD "jugó en Primera División en 2024 con prácticamente los mismos jugadores"; "Godoy Cruz es
+bastante mejor que Deportivo Madryn – quizás un poco menos que la distancia entre Aldosivi y
+Estudiantes de Río Cuarto"; ERC (49,6) "entra, estadísticamente, en el Top 5 de los peores equipos
+del siglo". Y el equipo ideal de la Primera Nacional 2026: Poggi y Pino; Silba y Pino entre los 5
+mejores; reservas Viera, Cairus y Solís ("reconocimiento" en el plantel).
+- Segunda vuelta: GOD al nivel de RIE, BAN y CCO (once 56,1), MAD un poco debajo de ALD (53,1); "ovrPropuesto" (la primera vuelta queda en "ovrPropuestoPrimeraVuelta"); propuesta en
+  `GOD-MAD-ovr-propuesta-2026-12-24.md`. Servetto sigue en 49 y Oviedo en 37 (los de la planilla).
+- Juan Bautista Cascini: mediocentro, 04/06/1997, 171 cm, debut e inferiores en Estudiantes (2016);
+  libre, OVR propuesto 34: `planteles/preparacion/libre-cascini.json`.
+- La tabla del grupo A de la Primera Nacional (GOD 1.º con 66, MAD 4.º con 60), en el mismo archivo.
+
 **24/12/2026 (4): datos de GOD y MAD, propuesta de OVR y escalera con fichas.**
 El usuario mandó las capturas de posiciones secundarias, la de Juan Bautista Cascini y los datos de
 los dos planteles (tal cual en `planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt`). Pidió

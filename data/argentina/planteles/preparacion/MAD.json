@@ -32,7 +32,8 @@
 			"college": "Asociación Atlética Jorge Griffa (Rosario)",
 			"sofascore": 7.2,
 			"capitan": true,
-			"ovrPropuesto": 50
+			"ovrPropuestoPrimeraVuelta": 50,
+			"ovrPropuesto": 53
 		},
 		{
 			"n": null,
@@ -53,7 +54,8 @@
 				"anio": 2023
 			},
 			"college": "Sacachispas Fútbol Club",
-			"ovrPropuesto": 27
+			"ovrPropuestoPrimeraVuelta": 27,
+			"ovrPropuesto": 30
 		},
 		{
 			"n": null,
@@ -74,7 +76,8 @@
 				"anio": 2019
 			},
 			"college": "Club Atlético Aldosivi",
-			"ovrPropuesto": 25
+			"ovrPropuestoPrimeraVuelta": 25,
+			"ovrPropuesto": 28
 		},
 		{
 			"n": null,
@@ -94,7 +97,8 @@
 				"club": "CHA",
 				"anio": 2018
 			},
-			"ovrPropuesto": 29
+			"ovrPropuestoPrimeraVuelta": 29,
+			"ovrPropuesto": 32
 		},
 		{
 			"n": null,
@@ -115,7 +119,8 @@
 				"anio": 2025
 			},
 			"college": "Asociación Atlética Argentinos Juniors",
-			"ovrPropuesto": 25
+			"ovrPropuestoPrimeraVuelta": 25,
+			"ovrPropuesto": 28
 		},
 		{
 			"n": null,
@@ -148,7 +153,8 @@
 			"rasgos": [
 				"faltero"
 			],
-			"ovrPropuesto": 54
+			"ovrPropuestoPrimeraVuelta": 54,
+			"ovrPropuesto": 55
 		},
 		{
 			"n": null,
@@ -178,7 +184,8 @@
 				"anio": 2016
 			},
 			"sofascore": 6.91,
-			"ovrPropuesto": 49
+			"ovrPropuestoPrimeraVuelta": 49,
+			"ovrPropuesto": 51
 		},
 		{
 			"n": null,
@@ -209,7 +216,8 @@
 			},
 			"college": "Quilmes Atlético Club",
 			"sofascore": 6.74,
-			"ovrPropuesto": 44
+			"ovrPropuestoPrimeraVuelta": 44,
+			"ovrPropuesto": 46
 		},
 		{
 			"n": null,
@@ -235,7 +243,8 @@
 				"partidos": null,
 				"vuelta": "desconocida (el usuario)"
 			},
-			"ovrPropuesto": 32
+			"ovrPropuestoPrimeraVuelta": 32,
+			"ovrPropuesto": 35
 		},
 		{
 			"n": null,
@@ -255,7 +264,8 @@
 				"club": "RIV",
 				"anio": 2015
 			},
-			"ovrPropuesto": 32
+			"ovrPropuestoPrimeraVuelta": 32,
+			"ovrPropuesto": 35
 		},
 		{
 			"n": null,
@@ -285,7 +295,8 @@
 				"anio": 2025
 			},
 			"college": "Club Atlético Colón",
-			"ovrPropuesto": 28
+			"ovrPropuestoPrimeraVuelta": 28,
+			"ovrPropuesto": 31
 		},
 		{
 			"n": null,
@@ -305,7 +316,8 @@
 				"club": "MAD",
 				"anio": 2024
 			},
-			"ovrPropuesto": 26
+			"ovrPropuestoPrimeraVuelta": 26,
+			"ovrPropuesto": 29
 		},
 		{
 			"n": null,
@@ -336,7 +348,8 @@
 				"anio": 2013
 			},
 			"sofascore": 6.93,
-			"ovrPropuesto": 50
+			"ovrPropuestoPrimeraVuelta": 50,
+			"ovrPropuesto": 52
 		},
 		{
 			"n": null,
@@ -366,7 +379,8 @@
 				"club": "TAL",
 				"anio": 2019
 			},
-			"ovrPropuesto": 39
+			"ovrPropuestoPrimeraVuelta": 39,
+			"ovrPropuesto": 42
 		},
 		{
 			"n": null,
@@ -397,7 +411,8 @@
 				"anio": 2009
 			},
 			"sofascore": 7.4,
-			"ovrPropuesto": 53
+			"ovrPropuestoPrimeraVuelta": 53,
+			"ovrPropuesto": 55
 		},
 		{
 			"n": null,
@@ -428,7 +443,8 @@
 			},
 			"college": "Club Atlético River Plate",
 			"sofascore": 6.7,
-			"ovrPropuesto": 44
+			"ovrPropuestoPrimeraVuelta": 44,
+			"ovrPropuesto": 46
 		},
 		{
 			"n": null,
@@ -459,7 +475,8 @@
 				"anio": 2018
 			},
 			"sofascore": 6.7,
-			"ovrPropuesto": 48
+			"ovrPropuestoPrimeraVuelta": 48,
+			"ovrPropuesto": 50
 		},
 		{
 			"n": null,
@@ -490,7 +507,8 @@
 				"anio": 2018
 			},
 			"college": "Club Social y Deportivo Defensa y Justicia",
-			"ovrPropuesto": 38
+			"ovrPropuestoPrimeraVuelta": 38,
+			"ovrPropuesto": 41
 		},
 		{
 			"n": null,
@@ -523,7 +541,8 @@
 			"rasgos": [
 				"tactico"
 			],
-			"ovrPropuesto": 51
+			"ovrPropuestoPrimeraVuelta": 51,
+			"ovrPropuesto": 52
 		},
 		{
 			"n": null,
@@ -553,7 +572,8 @@
 				"anio": 2014
 			},
 			"college": "Defensor Sporting Club",
-			"ovrPropuesto": 36
+			"ovrPropuestoPrimeraVuelta": 36,
+			"ovrPropuesto": 39
 		},
 		{
 			"n": null,
@@ -587,7 +607,8 @@
 				"pulmon",
 				"faltero"
 			],
-			"ovrPropuesto": 52
+			"ovrPropuestoPrimeraVuelta": 52,
+			"ovrPropuesto": 53
 		},
 		{
 			"n": null,
@@ -617,7 +638,8 @@
 				"anio": 2018
 			},
 			"sofascore": 6.62,
-			"ovrPropuesto": 45
+			"ovrPropuestoPrimeraVuelta": 45,
+			"ovrPropuesto": 47
 		},
 		{
 			"n": null,
@@ -651,7 +673,9 @@
 				"gambeta",
 				"sin aire"
 			],
-			"ovrPropuesto": 56
+			"ovrPropuestoPrimeraVuelta": 56,
+			"ovrPropuesto": 56,
+			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
 		},
 		{
 			"n": null,
@@ -682,7 +706,8 @@
 			},
 			"college": "Club Atlético San Lorenzo de Almagro",
 			"sofascore": 6.7,
-			"ovrPropuesto": 44
+			"ovrPropuestoPrimeraVuelta": 44,
+			"ovrPropuesto": 46
 		},
 		{
 			"n": null,
@@ -712,7 +737,8 @@
 				"anio": 2022
 			},
 			"college": "Club de Gimnasia y Esgrima La Plata",
-			"ovrPropuesto": 33
+			"ovrPropuestoPrimeraVuelta": 33,
+			"ovrPropuesto": 36
 		},
 		{
 			"n": null,
@@ -748,7 +774,8 @@
 				"sin aire",
 				"erratico"
 			],
-			"ovrPropuesto": 47
+			"ovrPropuestoPrimeraVuelta": 47,
+			"ovrPropuesto": 50
 		},
 		{
 			"n": null,
@@ -780,7 +807,8 @@
 			},
 			"college": "Quilmes Atlético Club",
 			"sofascore": 6.84,
-			"ovrPropuesto": 45
+			"ovrPropuestoPrimeraVuelta": 45,
+			"ovrPropuesto": 48
 		},
 		{
 			"n": null,
@@ -810,7 +838,8 @@
 				"anio": 2014
 			},
 			"college": "Club Tiro Federal y Deportivo Morteros",
-			"ovrPropuesto": 35
+			"ovrPropuestoPrimeraVuelta": 35,
+			"ovrPropuesto": 38
 		},
 		{
 			"n": null,
@@ -831,7 +860,8 @@
 				"anio": 2023
 			},
 			"college": "Racing Club",
-			"ovrPropuesto": 27
+			"ovrPropuestoPrimeraVuelta": 27,
+			"ovrPropuesto": 30
 		},
 		{
 			"n": null,
@@ -861,7 +891,8 @@
 				"anio": 2023
 			},
 			"sofascore": 6.88,
-			"ovrPropuesto": 47
+			"ovrPropuestoPrimeraVuelta": 47,
+			"ovrPropuesto": 49
 		},
 		{
 			"n": null,
@@ -894,6 +925,7 @@
 			"rasgos": [
 				"erratico"
 			],
+			"ovrPropuestoPrimeraVuelta": 49,
 			"ovrPropuesto": 49
 		},
 		{
@@ -929,7 +961,9 @@
 				"potente",
 				"goleador"
 			],
-			"ovrPropuesto": 55
+			"ovrPropuestoPrimeraVuelta": 55,
+			"ovrPropuesto": 57,
+			"reconocimiento": "Uno de los 5 mejores de la Primera Nacional 2026; no entró al equipo ideal \"por una cuestión posicional\" (el usuario, 24/12/2026)"
 		}
 	],
 	"salidasRendimiento": [

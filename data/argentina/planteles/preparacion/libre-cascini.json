@@ -1,0 +1,36 @@
+{
+	"_nota": "Juan Bautista Cascini, para cargarlo como libre (el usuario, 24/12/2026: 'adjunto sus estadísticas en la tercera imagen para que pueda ser cargado al juego como hijo de Raúl Cascini'; datos en GOD-MAD-datos-usuario-2026-12-24.txt). Sus partidos de 2025 son de la Primera Nacional: no se cargan (segunda división). OVR: propuesta de Claude, sin aprobar.",
+	"nombre": "Juan Bautista",
+	"apellido": "Cascini",
+	"nac": "04/06/1997",
+	"pos": "Mediocentro",
+	"altura": 171,
+	"debut": {
+		"club": "EST",
+		"anio": 2016
+	},
+	"college": "Club Estudiantes de La Plata",
+	"salida": "MAD (01/01/2026)",
+	"carrera2025": [
+		{
+			"competicion": "Prim. Nacional - Reducido",
+			"club": "MAD",
+			"pj": 1,
+			"min": 17
+		},
+		{
+			"competicion": "Primera Nacional",
+			"club": "MAD",
+			"pj": 13,
+			"min": 227
+		},
+		{
+			"competicion": "Copa Argentina",
+			"club": "MAD",
+			"pj": 1,
+			"min": 28
+		}
+	],
+	"ovrPropuesto": 34,
+	"padre": "Raúl Cascini (tanda 6, 1971)"
+}
