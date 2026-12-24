@@ -1368,6 +1368,25 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (10): estadísticas de 2026 de los jugadores de hoy, frenado.**
+El usuario: "Sí, cargá las estadísticas de 2026 de los jugadores de hoy, pero
+con mucho cuidado de que las mismas sean, efectivamente, solo de Liga
+argentina". Las capturas de Rendimiento de los planteles NO sirven tal cual:
+- suman todas las competencias (Liga, Copa Argentina, Libertadores,
+  Sudamericana); minutos del club / 990 contra los partidos de Liga hasta la
+  fecha de la captura (RSSSF): Boca unos 20 de copa, Estudiantes 17, Platense
+  15, Lanús 12, Independiente Rivadavia 12, Tigre 12, Rosario Central 11...;
+  ninguno en cero (Central Córdoba, Estudiantes RC, Gimnasia de Mendoza y
+  Newell's, cerca de 1);
+- son del 21 al 30/11: faltan 24 partidos de Liga de después (eliminatorias
+  del Clausura desde el 20/11 y el Trofeo de Campeones, 19/12): River 4,
+  Boca 3, Rosario Central 3...;
+- GOD y MAD jugaron 2026 en la Primera Nacional: sin fila de 2026 (regla del
+  10/12: el ascenso no se carga), salvo los que jugaron la Liga en otro club.
+Propuesto al usuario: capturas de Rendimiento filtradas por la Liga de los 30
+clubes de 2026 (exacto) o restar las copas en proporción (estimado). Sin
+respuesta.
+
 **24/12/2026 (9): el usuario acepta las 6 decisiones del paso a 2027** ("Acepto
 las 6 decisiones"; ratings de 2027 iguales, contratos un año más, lesiones al
 24/01/2027, camada 2027, anillos de River y llave de 2026). Mandó la pantalla
