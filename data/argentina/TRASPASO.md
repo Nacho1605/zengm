@@ -1368,6 +1368,22 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (7): historia de 2026, primer paso: la página de RSSSF (sin cargar).**
+El usuario mandó https://www.rsssf.org/tablesa/arg2026.html (respuesta a
+"¿Empezamos la historia de 2026 con el campeón y el subcampeón?"). Copia tal
+cual en `tablas-historicas/fuente/rsssf/arg2026.html`. Trae el Apertura
+(campeón Belgrano, final 3-2 a River), el Clausura (campeón River, final 0-0
+y penales a Rosario Central), la tabla anual (Boca 63, "Annual champion";
+descensos ERC por promedio y ALD por la anual), el Trofeo de Campeones
+(River 4-0 Belgrano) y la Copa Argentina (Boca 3-0 Platense), con todos los
+partidos (local, visitante, fecha y estadio). Control: la tabla anual es
+igual a la de `tablas-2026.json` (las capturas del usuario), 30 de 30 clubes
+en todas las columnas. Propuesta al usuario (sin aplicar): campeón River y
+subcampeón Belgrano, como 2025 (Estudiantes, el del Trofeo de Campeones, con
+Platense subcampeón; el de la tabla anual, Rosario Central, no) y como la
+regla de 1992-2012 (de los dos campeones del año, el de más puntos: River 55,
+Belgrano 49).
+
 **24/12/2026 (6): v3.10.0 (suben GOD y MAD, bajan ALD y ERC; sus jugadores, libres).**
 El usuario: "Aprobado. Hacé el armado de la nueva versión." (los OVR de la
 segunda vuelta de GOD y MAD y el 34 de Cascini). La temporada sigue en 2026
