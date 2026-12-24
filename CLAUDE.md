@@ -276,7 +276,13 @@ camada 2027, selecciones de draft 2027-2031, anillo de River 2026); 2026 es
 un año más para `titulos.ts` y el cara a cara (tabla y partidos de
 `rsssf-2026.py`, de la página de RSSSF; River campeón y Belgrano subcampeón;
 llave de 8 con la final real). Las herramientas de antes del paso
-(`cargar-plantel.ts`, `libres.ts`, `historicos.ts`) siguen en 2026. Armar la versión
+(`cargar-plantel.ts`, `libres.ts`, `historicos.ts`) siguen en 2026. **Desde la v3.10.2**, después del cara a cara va
+`actuales-2026.ts`: la Liga 2026 de los jugadores de hoy, estimada sin las
+copas (el usuario: "Estimalo restando copas"; el Rendimiento de las capturas
+suma Liga y copas): por club, × 32 / partidos en las capturas, goles anclados
+a los de la fase de zonas de RSSSF menos un 3 % en contra; la llave de 8 con
+`playoffsDeClub(..., moderno)`; avanzadas de 2026 (`avanzadas.ts`, TAMBIEN);
+detalle en `rendimiento/liga-2026-estimada.md` (`ACTUALES_INFORME`). Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
 

@@ -47,7 +47,7 @@
 import { readFileSync } from "node:fs";
 // (desde el 12/12/2026, los minutos de un titular de los históricos: los
 // defensores y volantes de marca, un 5 % más; carrera.ts)
-import { completarTemporada, MIN_TITULAR_HISTORICO as MIN_TITULAR, SUPLENTE } from "./carrera.ts";
+import { completarTemporada, MIN_TITULAR as MIN_TITULAR_MOTOR, MIN_TITULAR_HISTORICO, SUPLENTE } from "./carrera.ts";
 // (PUNTOS_POR_GOL y techoPPG: gol ×0,85 y techo desde 45 desde el 13/12/2026; GOL y TECHO_PPG)
 import { PUNTOS_POR_GOL, techoPPG } from "./escala.ts";
 import { juegosEnPuntos, llavesHistoricas } from "./series.ts";
@@ -187,7 +187,12 @@ export const golesNormales = (js: Jugador[]) => {
 	return new Map([...g].map(([pos, v]) => [pos, v / Math.max(n.get(pos)!, 1)]));
 };
 
-export const playoffsDeClub = (temporada: number, club: string, partidos: Partido[], jugadores: Jugador[], normales: Map<string, number>) => {
+// (desde la v3.10.2, 24/12/2026: con "moderno", los jugadores de hoy en la
+// llave de 2026, actuales-2026.ts: minutos de titular del motor y sin los
+// retoques de los históricos, como su temporada regular; sin "moderno", igual
+// que antes)
+export const playoffsDeClub = (temporada: number, club: string, partidos: Partido[], jugadores: Jugador[], normales: Map<string, number>, moderno = false) => {
+	const MIN_TITULAR = moderno ? MIN_TITULAR_MOTOR : MIN_TITULAR_HISTORICO;
 	const r = azar(`playoffs|${temporada}|${club}`);
 	const js = jugadores.filter((j) => j.pj > 0 && j.fila.gp > 0 && j.fila.min > 0);
 	const pjEquipo = Math.max(js.reduce((a, j) => a + j.titular, 0) / 11, 1);
@@ -311,7 +316,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 			playoffs: true,
 			season: temporada,
 			tid: j.fila.tid,
-			...completarTemporada(j.pos, { gp: s.gp, gs: s.gs, min, pts, ast: s.ast }, j.ratings, `${j.semilla}|${temporada}|${club}|playoffs`, { historico: { aereo: j.aereo } }),
+			...completarTemporada(j.pos, { gp: s.gp, gs: s.gs, min, pts, ast: s.ast }, j.ratings, `${j.semilla}|${temporada}|${club}|playoffs`, moderno ? {} : { historico: { aereo: j.aereo } }),
 		};
 		fila.pm = Math.round(s.pm);
 		if (j.fila.jerseyNumber !== undefined) {

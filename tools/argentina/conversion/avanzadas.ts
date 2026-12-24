@@ -58,6 +58,10 @@ const DESDE = 1931;
 // el 19/12/2026, de las fichas de partido de la revista: hasta entonces, sin 1992)
 const HASTA = 1997;
 const SIN = new Set<number>();
+// (desde la v3.10.2, 24/12/2026: también 2026, la Liga de los jugadores de hoy
+// de actuales-2026.ts; el juego usa el PER del año anterior para valorar a los
+// jugadores, como en cualquier liga que sigue)
+const TAMBIEN = new Set<number>([2026]);
 
 const league = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = league.gameAttributes;
@@ -133,7 +137,7 @@ const puestoDe = (p: any, season: number) => {
 const grupos = new Map<string, Fila[]>();
 for (const p of league.players) {
 	for (const s of p.stats ?? []) {
-		if (s.season < DESDE || s.season > HASTA || SIN.has(s.season)) {
+		if ((s.season < DESDE || s.season > HASTA || SIN.has(s.season)) && !TAMBIEN.has(s.season)) {
 			continue;
 		}
 		const clave = `${s.season}|${s.playoffs ? 1 : 0}`;
@@ -408,7 +412,7 @@ for (const [clave, filas] of [...grupos].sort()) {
 	}
 }
 
-console.log(`Avanzadas como el juego: ${filasHechas} filas de ${DESDE}-${HASTA} (temporada y playoffs)`);
+console.log(`Avanzadas como el juego: ${filasHechas} filas de ${DESDE}-${HASTA} y ${[...TAMBIEN].join(", ")} (temporada y playoffs)`);
 for (const r of resumen) {
 	console.log(`  ${r}`);
 }

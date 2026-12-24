@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles ascensos recortar libres historicos paso2027 titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
+PASOS=(base camadas planteles ascensos recortar libres historicos paso2027 titulos caracara actuales colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -88,7 +88,11 @@ corre caracara && node "$dir/tools/argentina/cara-a-cara.ts" "$tmp/titulos.json"
 
 # College con los nombres de equipos.csv, para todos (colleges.json; desde la
 # v3.5.3)
-corre colleges && node "$dir/tools/argentina/colleges.ts" "$tmp/caracara.json" "$tmp/colleges.json"
+# Liga 2026 de los jugadores de hoy, sin las copas (desde la v3.10.2,
+# 24/12/2026): ACTUALES_INFORME=ARCHIVO.md escribe el detalle por club
+corre actuales && node "$dir/tools/argentina/actuales-2026.ts" "$tmp/caracara.json" "$tmp/actuales.json" ${ACTUALES_INFORME:+"$ACTUALES_INFORME"}
+
+corre colleges && node "$dir/tools/argentina/colleges.ts" "$tmp/actuales.json" "$tmp/colleges.json"
 
 # Ascensos y descensos programados (eventos del juego; desde la v2.30.10)
 corre eventos && node "$dir/tools/argentina/eventos-programados.ts" "$tmp/colleges.json" "$tmp/eventos.json"

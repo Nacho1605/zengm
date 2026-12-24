@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 24/12/2026. Última versión: **v3.10.1** (`data/argentina/BBGM_Argentina_2026_v.3.10.1_futbol.json`, sha256 `f1fe58058aff1ea11de836b8d92a16eabcdd96eb3da94217224e3881b7e0a7b3`; pretemporada 2027 con 2026 en la historia: bitácora del 24/12/2026 (8)). Antes: v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: bitácora del 24/12/2026 (6)). Antes decía: "Estado al 18/12/2026. Última versión: **v3.8.0**"
+Estado al 24/12/2026. Última versión: **v3.10.2** (`data/argentina/BBGM_Argentina_2026_v.3.10.2_futbol.json`, sha256 `04fe300137f7ead283f74dd9db41556d2c971a29f7009d295a656ce740a2addc`; la Liga 2026 de los jugadores de hoy, estimada sin las copas: bitácora del 24/12/2026 (11)). Antes: v3.10.1 (pretemporada 2027 con 2026 en la historia: bitácora (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**24/12/2026 (11): v3.10.2, la Liga 2026 de los jugadores de hoy (estimada).**
+El usuario, con las dos opciones de (10) a la vista: "Estimalo restando copas".
+`actuales-2026.ts` (paso nuevo de `armar-v2.sh`, después del cara a cara;
+`ACTUALES_INFORME=ARCHIVO.md` escribe el detalle: `rendimiento/liga-2026-estimada.md`):
+- por club (los 30 de la Liga 2026; GOD y MAD, Primera Nacional, sin filas):
+  partidos en las capturas = minutos / 990; cada número de cada jugador
+  (partidos, titularidades, minutos, asistencias) × 32 / esos partidos (la
+  fase de zonas, la temporada regular del juego), al mayor resto con el total
+  del club y con sus minutos y titularidades por partido; nadie con más que
+  en las capturas;
+- goles: los de la fase de zonas del club (RSSSF) menos un 3 % en contra,
+  repartidos en proporción a los suyos (sin pasar los suyos); los goleadores
+  de 10 o más de la tabla del usuario (23/11), fijos con los suyos de Liga en
+  esa proporción. Control previo: la cuenta en proporción, sin anclar, daba
+  1.100 goles de Liga contra 1.104 reales hasta las capturas;
+- a la escala del motor como las carreras de los retirados de la planilla
+  (libres.ts), sin los goles efectivos; las avanzadas, con avanzadas.ts (que
+  ahora suma 2026: el juego usa el PER del año anterior para valorar, 20 %);
+- la llave de 8 de 2026: filas de playoffs con `playoffsDeClub(..., moderno)`
+  (minutos del motor, sin los retoques de los históricos; los años de antes,
+  iguales: retirados idénticos), con los que estaban en el club en noviembre;
+- los que se fueron, buscados por nombre y edad ±1; con otro nombre en el
+  archivo: Ramón Ábila = Wanchope Ábila (ALIAS) y Juan Nardoni = Juan Ignacio
+  Nardoni (palabras del nombre); 165 que se fueron no están en el archivo
+  (sus goles quedan en el total del club, sin jugador); "Pocho" Román (2005)
+  no se unió con Lucas Román (ATU, 1 PJ) sin confirmación; 15 juveniles de la
+  camada 2027 con minutos quedan sin fila (prospectos);
+- 29 libres de la base tenían una fila vacía de 2026 (club de 2023, 0
+  partidos, todo en cero): reemplazada por la de verdad; las otras 245, igual.
+Resultado: 862 jugadores, 936 filas de temporada regular y 161 de playoffs;
+1.015 goles de Liga (zona 1.045). Contra la v3.10.1 (por pid): solo cambian
+"stats" (1.077) y "statsTids" (849); retirados, clubes, configuración, llaves,
+premios y cara a cara, idénticos. Validación 0 errores; auditoría, las mismas
+6 alertas. En la pantalla del juego "Top Players on New Teams": 9 (los que
+jugaron 2026 en otro club, como Sanguinetti BAN → VEL o Corvalán UNI → MAD).
 
 **24/12/2026 (10): estadísticas de 2026 de los jugadores de hoy, frenado.**
 El usuario: "Sí, cargá las estadísticas de 2026 de los jugadores de hoy, pero
