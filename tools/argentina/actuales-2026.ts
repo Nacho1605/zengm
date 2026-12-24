@@ -262,6 +262,9 @@ for (const p of vivos) {
 const ALIAS: Record<string, string> = {
 	// Ramón Ábila, el "Wanchope" (ERC 2026, 37 años; en el archivo, 1990)
 	"ramon abila": "wanchope abila",
+	// Lucas Román, el "Pocho" (ATU 2026, 22 años; en el archivo, 2005; el
+	// usuario, 24/12/2026: "Sí, Pocho Román es Lucas Román")
+	"lucas roman": "pocho roman",
 };
 const vivosLibres = vivos.filter((p: any) => p.tid >= -1);
 const noEstan: string[] = [];
