@@ -79,6 +79,8 @@ SEPARAR_CALCULO = {
     # Domínguez jugaron a la vez que su homónimo; García no, pero así cada uno
     # tiene su carrera y su suavizado, sin los años del otro)
     "VIDAL, Carlos Alberto": ({"Rosario Central", "Atlético Tucumán", "Gimnasia y Esg. (LP)", "Instituto (Córdoba)", "Argentinos Juniors"}, 2),
+    # 24/12/2026: el Luis Villa de LAN, TRE y RAC 1931-1938, aparte del de EST
+    "VILLA, Luis": ({"Lanús", "Talleres (R.E.)-Lanús", "Racing Club"}, 2),
     "DOMINGUEZ, Rodolfo": ({"Atlanta", "San Martín (Mendoza)", "Central Norte (Salta)"}, 2),
     "GARCIA, Carlos Alberto": ({"Gimnasia y Esg. (Jujuy)", "Altos Hornos Zapla", "Central Norte (Salta)", "Gimnasia y Tiro (Salta)"}, 2),
 }

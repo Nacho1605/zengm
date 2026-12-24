@@ -346,7 +346,11 @@ const PUESTOS_TEMPORADAS: Record<string, Record<string, string>> = Object.fromEn
 {
 	const usados = new Set<string>();
 	for (const h of historicos) {
-		const k = `${h.nombre} (${h.nac})`;
+		// por nombre y nacimiento de hoy; si dos quedan iguales (Jorge Alberto
+		// Comas, 24/12/2026: el de 1958 nació en 1960, como el otro), con la
+		// clave de la tanda
+		const kt = claveHistorico(h.e);
+		const k = kt.endsWith(")") && PUESTOS_USUARIO[kt] !== undefined ? kt : `${h.nombre} (${h.nac})`;
 		const pos = PUESTOS_USUARIO[k];
 		if (pos) {
 			if (usados.has(k)) {
@@ -943,8 +947,11 @@ let anillos = 0;
 const numeroTanda = (archivo: string) => Number(archivo.match(/\d+/)![0]);
 const enOrden = [
 	...cargadas.filter(({ archivo }) => numeroTanda(archivo) <= 5).map(({ jugadores }) => ({ jugadores: jugadores.filter((e) => !e.alFinal) })),
-	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinal)) },
-	...cargadas.filter(({ archivo }) => numeroTanda(archivo) > 5).map(({ jugadores }) => ({ jugadores })),
+	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinal && !e.alFinalTotal)) },
+	...cargadas.filter(({ archivo }) => numeroTanda(archivo) > 5).map(({ jugadores }) => ({ jugadores: jugadores.filter((e) => !e.alFinalTotal) })),
+	// (los que se separaron después de la tanda 6, "alFinalTotal": desde el
+	// 24/12/2026, Luis Villa, al final de todo)
+	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinalTotal)) },
 ];
 // Los que se juntan (historicos/unir.json, desde el 10/12/2026: los 11
 // brasileños): la forma que se va deja un hueco en su lugar de la tanda 3 (su
@@ -1444,12 +1451,18 @@ const ordenarClubesDelAnio = (p: any) => {
 	// Los históricos todavía no tienen pid (lo reciben al final del armado,
 	// camadas-futuras.ts pid, que completa el del pariente por el nombre y
 	// "_nac")
+	let marcasPariente = 0;
 	const vincular = (a: any, b: any, tipo: string) => {
 		a.relatives ??= [];
 		const name = [b.firstName, b.lastName].filter(Boolean).join(" ");
 		if (!a.relatives.some((r: any) => r.name === name && (r._nac === undefined || r._nac === b.born.year))) {
 			// (el pid de los históricos es NaN hasta entonces: va como null)
-			a.relatives.push(Number.isInteger(b.pid) ? { type: tipo, pid: b.pid, name } : { type: tipo, pid: null, name, _nac: b.born.year });
+			// (con una marca en el pariente, "_idPariente", por si dos quedan con
+			// el mismo nombre y nacimiento: Jorge Alberto Comas, 24/12/2026)
+			if (!Number.isInteger(b.pid)) {
+				b._idPariente ??= `h${++marcasPariente}`;
+			}
+			a.relatives.push(Number.isInteger(b.pid) ? { type: tipo, pid: b.pid, name } : { type: tipo, pid: null, name, _nac: b.born.year, _id: b._idPariente });
 		}
 	};
 	// Sacar un pariente (desde la v3.5.19, "parientesQuitar"), de los dos lados

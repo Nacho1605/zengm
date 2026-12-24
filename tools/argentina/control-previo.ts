@@ -124,7 +124,7 @@ for (const k of Object.keys(RASGOS)) {
 	}
 }
 // (puestos.json va por nombre y nacimiento de hoy, como en historicos.ts)
-const nombreYNac = new Set(tandas.map((e) => `${nombreTanda(e)} (${nacDe(e)})`));
+const nombreYNac = new Set([...tandas.map((e) => `${nombreTanda(e)} (${nacDe(e)})`), ...tandas.map((e) => claveHistorico(e))]);
 for (const k of Object.keys(PUESTOS)) {
 	if (!nombreYNac.has(k)) {
 		errores.push(`puestos.json: "${k}" no es ningún histórico de las tandas (¿cambió el nombre o el nacimiento?)`);

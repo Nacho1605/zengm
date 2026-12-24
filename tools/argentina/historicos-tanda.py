@@ -510,11 +510,19 @@ SEPARAR = {
     "VIDAL, Carlos Alberto": [{"FCO", "CIP"}, {"ROS", "ATU", "GIM", "INS", "ARG"}],
     "DOMINGUEZ, Rodolfo": [{"RAC", "FCO", "SMT"}, {"ATL", "CNO", "SMM"}],
     "GARCIA, Carlos Alberto": [{"GIM"}, {"GYT", "CNO", "AHZ", "GJU"}],
+    # Desde el 24/12/2026 (el usuario: "Homónimo mal recortado. El correcto es
+    # 1940-1950" y "Luis Villa debe ser separado en dos jugadores"): el de
+    # Estudiantes 1940-1950 (el de la nota y de los premios de 1944-1949)
+    # conserva el pid y lo anotado; el de LAN, TRE y RAC 1931-1938, aparte
+    "VILLA, Luis": [{"EST"}, {"LAN", "TRE", "RAC"}],
 }
 # Los que se separan después de la tanda 5 (v3.6.0) van al final de todas las
 # tandas ("alFinal" en la tanda: historicos.ts los crea después de la tanda 5),
 # así tampoco cambia el pid ni el pick de los de la tanda 5
-SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique", "LOPEZ, Juan José", "VIDAL, Carlos Alberto", "DOMINGUEZ, Rodolfo", "GARCIA, Carlos Alberto"}
+SEPARAR_DESPUES_DE_1931 = {"COMAS, Jorge Alberto", "RODRIGUEZ, José Luis", "PEREZ, José", "GARCIA, José", "GONZALEZ, José María", "OTERO, Héctor Raúl", "GARCIA, Enrique", "LOPEZ, Juan José", "VIDAL, Carlos Alberto", "DOMINGUEZ, Rodolfo", "GARCIA, Carlos Alberto", "VILLA, Luis"}
+# Y los que se separan después de la tanda 6 (desde el 24/12/2026: Luis
+# Villa), después de todo ("alFinalTotal"), así no cambia el pid de nadie
+SEPARAR_DESPUES_DE_EG = {"VILLA, Luis"}
 
 
 # Piso suave de los históricos (v3.5.1): igual de 20 para arriba; abajo, se
@@ -1037,6 +1045,8 @@ for item in TANDA:
         entrada["semilla"] = extra["semilla"]
     if extra.get("alFinal"):
         entrada["alFinal"] = True
+        if anuario in SEPARAR_DESPUES_DE_EG:
+            entrada["alFinalTotal"] = True
     if pos_estimado:
         entrada["puestoEstimado"] = True
     if arquero_eg:

@@ -1368,6 +1368,42 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**24/12/2026 (2): correcciones del usuario y anuncio del paso a 2027 (borrador v.3.9.2.2, sin versión nueva).**
+El usuario, tal cual: "1. Chividini nació en 1906 y falleció en 1961. 2. Tenés razón, es un homónimo.
+Ese Jorge Alberto Comas era defensor, nació en 1960 y falleció en 2005. Según la página oficial de
+Gimnasia: 'Jugó 54 partidos entre 1978 y 1983. Debutó en la última fecha del Metropolitano y entró
+en lugar de Claudio Varacka, hijo del entonces entrenador del equipo. Fue a Defensores de
+Cambaceres para jugar la temporada 1986-1987.' 3. Habiendo leído la página oficial de Gimnasia,
+concluímos que tal Claudio Varacka es el hijo del HOF José Varacka, por lo que debemos agregarlo al
+parche. 4. Luis Villa debe ser separado en dos jugadores, el de Lanús y el de Gimnasia. 5. El dorsal
+de Sorín fue cambiado a mano porque hubo un error en el cálculo, por algún motivo: Hernán Díaz era
+el lateral derecho (4) y Juan Pablo Sorín el lateral izquierdo (3)." Y: "mencioné a Juan Bautista
+Cascini que 'cargaremos en el próximo parche'. Muy a mi pesar, como hincha de COL, se confirmó el
+ascenso de MAD, por lo que actualizaremos el archivo al año 2027, sin ALD/ERC y con GOD/MAD en
+Primera División. Tenemos que cargar los planteles."
+- 1-3: lista `retirados/listas/2026-12-24-2.txt` (escrita por Claude con el mensaje; puesto de
+  Comas, central FC: el usuario dijo "defensor"). Chividini muere en 1961 (sale "muerteDudosa");
+  José Varacka, padre de Claudio José Varacka (GIM 1978).
+- Dos Jorge Alberto Comas con el mismo nombre y nacimiento (1960): `puestos.json` acepta la clave
+  de la tanda ("Jorge Alberto Comas (1958)"; historicos.ts y control-previo.ts); los parientes van
+  por una marca propia ("_idPariente", historicos.ts y camadas-futuras.ts, que la borra); la página
+  de retirados lo muestra como "Jorge Alberto Comas (1958)" (retirados-web.ts: el que no coincide
+  con su clave va con ella; búsqueda con la primera temporada).
+- 4: Luis Villa en dos (`SEPARAR` y `SEPARAR_CALCULO`): el de Estudiantes 1940-1950 (el de la nota y
+  de los premios de 1944-1949; el usuario escribió "Gimnasia": en la carrera es Estudiantes) conserva
+  el pid 16283 y lo anotado ("Luis Villa (1920)" en desde-juego.json); el de LAN, TRE y RAC
+  1931-1938, nuevo, pid 18111, al final de todo ("alFinalTotal", `SEPARAR_DESPUES_DE_EG`: así no se
+  mueve el pid de la tanda 6, que guardan las votaciones de 1990-1997). Su OVR de Estudiantes cambia
+  sin la carrera de Lanús (1944: 61 → 65). Puestos por temporada y pases de gol, rehechos.
+- 5: `LADOS` en dorsales-historicos.ts (Hernán Díaz derecho, Sorín izquierdo; pesa el doble que el
+  lado de la carrera o el azar): Díaz 4 en RIV 1994-1997, Sorín 3 en ARG 1995 y RIV 1997 (Rivarola,
+  3 en 1996).
+- Contra la v3.9.2: 6 OVR (Villa y los 5 de los puestos de la lista anterior), dorsales en 39 filas
+  de 15 jugadores, un retirado más (11.222). Validación 0 errores, auditoría con las 5 alertas,
+  fichas 219 completas.
+- Pendiente: el paso a 2027 (sin ALD y ERC, con GOD y MAD; Juan Bautista Cascini, MAD, hijo de Raúl
+  Cascini). COL ya no asciende: `eventos-programados.ts` todavía tiene COL (a decidir con el plan).
+
 **24/12/2026: lista RET del 24/12 (187 líneas) y escudos de RAC (16 períodos), sin versión nueva.**
 Guardadas tal cual (`retirados/listas/2026-12-24.txt`, `escudos/listas/2026-12-24-RAC.txt`) y
 aplicadas con `retirados-lista.ts` y `escudos-lista.ts`; 87 nombres nuevos, tandas rehechas (solo

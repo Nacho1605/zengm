@@ -74,17 +74,23 @@ if (modo === "agregar") {
 	for (const p of league.players) {
 		for (const r of p.relatives ?? []) {
 			if (typeof r.pid !== "number") {
-				const ps = league.players.filter(
-					(x: any) => x.tid === -3 && [x.firstName, x.lastName].filter(Boolean).join(" ") === r.name && (r._nac === undefined || x.born.year === r._nac),
-				);
+				const ps = r._id
+					? league.players.filter((x: any) => x._idPariente === r._id)
+					: league.players.filter(
+							(x: any) => x.tid === -3 && [x.firstName, x.lastName].filter(Boolean).join(" ") === r.name && (r._nac === undefined || x.born.year === r._nac),
+						);
 				if (ps.length !== 1) {
 					throw new Error(`Pariente de ${p.firstName} ${p.lastName}: ${r.name} (${r._nac}): ${ps.length} retirados con ese nombre`);
 				}
 				r.pid = ps[0].pid;
 				delete r._nac;
+				delete r._id;
 				console.log(`Pariente con pid: ${p.firstName} ${p.lastName} → ${r.name} (pid ${r.pid})`);
 			}
 		}
+	}
+	for (const p of league.players) {
+		delete p._idPariente;
 	}
 	writeFileSync(salida, JSON.stringify(league));
 } else {

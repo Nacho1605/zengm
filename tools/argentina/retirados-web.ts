@@ -55,8 +55,13 @@ for (const p of L.players) {
 		indice.set(k, [...(indice.get(k) ?? []), p]);
 	}
 }
-const buscar = (n: string, a: string, nac: number) => {
-	const ps = indice.get(`${norm(`${n} ${a}`)}|${nac}`) ?? [];
+const buscar = (n: string, a: string, nac: number, primera?: number) => {
+	let ps = indice.get(`${norm(`${n} ${a}`)}|${nac}`) ?? [];
+	// (dos con el mismo nombre y nacimiento, desde el 24/12/2026: Jorge Alberto
+	// Comas; los separa la primera temporada de la carrera)
+	if (ps.length > 1 && primera !== undefined) {
+		ps = ps.filter((x: any) => Math.min(...x.stats.map((r: any) => r.season)) === primera);
+	}
 	if (ps.length !== 1) {
 		throw new Error(`${n} ${a} (${nac}): ${ps.length} retirados en el archivo`);
 	}
@@ -113,7 +118,7 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		// Con las temporadas que agregó el usuario (desde la v3.5.18)
 		const tot = carreraConUsuario(e).reduce((a: any, x: any) => ({ pj: a.pj + x.pj, gol: a.gol + x.goles }), { pj: 0, gol: 0 });
 		const o = desdeJuegoHist[claveHistorico(e)] ?? {};
-		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, o.nacimiento ?? e.nacimiento);
+		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, o.nacimiento ?? e.nacimiento, Math.min(...e.carrera.map((f: any) => f.temporada)));
 		const antes = origen.get(p.pid);
 		origen.set(p.pid, { o: antes ? `${antes.o}+anuarios` : "anuarios", pj: tot.pj, gol: e.pos === "C" ? null : tot.gol, cm: o.altura ?? e.altura ?? null });
 		tandaDe.set(p.pid, Number(f.match(/\d+/)![0]));
@@ -157,7 +162,7 @@ for (const e of leyendasVigentes()) {
 }
 for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).sort()) {
 	for (const e of leer(new URL(f, dirHist)).jugadores) {
-		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[claveHistorico(e)]?.nacimiento ?? e.nacimiento);
+		const p = e.pid !== undefined ? L.players.find((x: any) => x.pid === e.pid) : buscar(e.nombre, e.apellido, desdeJuegoHist[claveHistorico(e)]?.nacimiento ?? e.nacimiento, Math.min(...e.carrera.map((f: any) => f.temporada)));
 		anuarioDe.set(p.pid, e.anuario);
 	}
 }
@@ -251,6 +256,23 @@ for (const p of retirados) {
 const idDe = new Map<number, string>();
 for (const p of retirados) {
 	idDe.set(p.pid, veces.get(norm(nombre(p)))! > 1 && tandaDe.get(p.pid) === 3 ? `${nombre(p)} (${p.born.year})` : nombre(p));
+}
+// (dos con el mismo nombre y nacimiento, desde el 24/12/2026: Jorge Alberto
+// Comas; el que no coincide con su clave de la tanda va con ella, "Jorge
+// Alberto Comas (1958)", así el otro conserva su id y lo anotado)
+{
+	const usados = new Map<string, number[]>();
+	for (const [pid, id] of idDe) {
+		usados.set(norm(id), [...(usados.get(norm(id)) ?? []), pid]);
+	}
+	for (const pids of usados.values()) {
+		for (const pid of pids.length > 1 ? pids : []) {
+			const clave = claveDe.get(pid);
+			if (clave && norm(clave) !== norm(idDe.get(pid)!)) {
+				idDe.set(pid, clave);
+			}
+		}
+	}
 }
 // Parientes (desde la v3.5.19; el usuario, 07/12: "un apartado para
 // seleccionar parientes"): el juego solo tiene padre, hijo y hermano. Con el id

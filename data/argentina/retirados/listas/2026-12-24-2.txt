@@ -1,0 +1,4 @@
+(Escrita por Claude con el mensaje del usuario del 24/12/2026: "Chividini nació en 1906 y falleció en 1961"; "Ese Jorge Alberto Comas era defensor, nació en 1960 y falleció en 2005"; "Claudio Varacka es el hijo del HOF José Varacka". El puesto de Comas, central: el usuario dijo "defensor".)
+RET Alberto Chividini (1906): muerte – → 1961
+RET Jorge Alberto Comas (1958): nacimiento 1958 → 1960; muerte – → 2005; puesto SF → FC
+RET José Varacka (1932): parientes: + hijo Claudio José Varacka (1958)

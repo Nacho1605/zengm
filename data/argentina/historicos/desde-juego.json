@@ -3157,6 +3157,12 @@
 					"nombre": "Emilio Varacka",
 					"nacimiento": 1933,
 					"nota": "el usuario, 10/12/2026, en la página de retirados"
+				},
+				{
+					"tipo": "son",
+					"nombre": "Claudio José Varacka",
+					"nacimiento": 1958,
+					"nota": "el usuario, 24/12/2026, en la página de retirados"
 				}
 			],
 			"personalidad": [
@@ -8208,7 +8214,7 @@
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
-		"Luis Villa": {
+		"Luis Villa (1920)": {
 			"foto": "https://i.imgur.com/pumfJr6.png",
 			"nacimiento": 1921,
 			"muerte": 1972,
@@ -9040,10 +9046,7 @@
 				"W"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
-			"muerteDudosa": {
-				"valor": 1906,
-				"nota": "el usuario, lista del 24/12/2026: muerte – → 1906, el mismo año que el nacimiento; sin aplicar hasta que lo confirme"
-			}
+			"muerte": 1961
 		},
 		"Héctor Ferrari": {
 			"foto": "https://i.imgur.com/AeJEOvj.png",
@@ -9176,6 +9179,10 @@
 				"W"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Jorge Alberto Comas (1958)": {
+			"nacimiento": 1960,
+			"muerte": 2005
 		}
 	}
 }

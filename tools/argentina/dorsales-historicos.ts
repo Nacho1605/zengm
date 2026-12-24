@@ -193,6 +193,10 @@ export const dorsalesHistoricos = (
 	lugares: Record<string, Record<string, number>>,
 	tidDe: (abbrev: string) => number,
 ) => {
+	// Lados que da el usuario (24/12/2026: "Hernán Díaz era el lateral derecho
+	// (4) y Juan Pablo Sorín el lateral izquierdo (3)"); mandan sobre los de la
+	// carrera y el azar
+	const LADOS: Record<string, Partial<Lados>> = { "Hernán Díaz": { ancho: "D" }, "Juan Pablo Sorín": { ancho: "I" } };
 	const origen = { formacion: 0, puesto: 0, doce: 0, banco: 0, sinNumero: 0, premio: 0, intercambios: 0 };
 	const sinFila: string[] = [];
 	const usadas = new Set<string>();
@@ -218,7 +222,7 @@ export const dorsalesHistoricos = (
 		}
 		const azar = createHash("md5").update(`dorsal ${semilla}`).digest();
 		const elegir = (x: number[], b: number): Lado => (x[0] !== x[1] ? (x[0]! > x[1]! ? "D" : "I") : b % 2 ? "D" : "I");
-		const lado: Lados = { ancho: elegir(lados.ancho, azar[0]!), punta: elegir(lados.punta, azar[1]!), inside: elegir(lados.inside, azar[2]!) };
+		const lado: Lados = { ancho: elegir(lados.ancho, azar[0]!), punta: elegir(lados.punta, azar[1]!), inside: elegir(lados.inside, azar[2]!), ...LADOS[`${jugadores[j]!.p.firstName} ${jugadores[j]!.p.lastName}`.trim()] };
 		// Partidos de cada temporada y club, y los de titular en cada lugar
 		const filas = new Map<string, Fila>();
 		filasDe.set(e, filas);
@@ -249,7 +253,14 @@ export const dorsalesHistoricos = (
 		// que las formaciones no cubren, con la afinidad de su puesto. Con un
 		// premio de puesto, los lugares que no son de ese puesto pasan a él
 		for (const x of filas.values()) {
-			const af = afinidad(x.pos, x.t, lado);
+			let af = afinidad(x.pos, x.t, lado);
+			// (el lado que da el usuario pesa el doble que el de la carrera o el
+			// azar de los otros: Hernán Díaz, el 4 de River también en 1996)
+			const ancho = LADOS[`${jugadores[j]!.p.firstName} ${jugadores[j]!.p.lastName}`.trim()]?.ancho;
+			if (ancho) {
+				const n = epoca(x.t) === 1 ? (ancho === "D" ? 4 : 6) : ancho === "D" ? 4 : 3;
+				af = af.map(([m, w]) => [m, m === n ? w * 2 : w]);
+			}
 			x.af = new Map(af);
 			const premio = e.posPorPremio?.[x.t] !== undefined;
 			const delPuesto = new Set(af.filter(([, w]) => w >= 0.7).map(([n]) => n));
