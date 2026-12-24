@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 18/12/2026. Última versión: **v3.8.0**
+Estado al 24/12/2026. Última versión: **v3.10.0** (`data/argentina/BBGM_Argentina_2026_v.3.10.0_futbol.json`, sha256 `d54f01f7ee75d4de837e8840b2f858d66a14d25b481d14a76ec6fc3c952d0589`; GOD y MAD en Primera, ALD y ERC fuera: bitácora del 24/12/2026 (6)). Antes decía: "Estado al 18/12/2026. Última versión: **v3.8.0**"
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,61 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**24/12/2026 (6): v3.10.0 (suben GOD y MAD, bajan ALD y ERC; sus jugadores, libres).**
+El usuario: "Aprobado. Hacé el armado de la nueva versión." (los OVR de la
+segunda vuelta de GOD y MAD y el 34 de Cascini). La temporada sigue en 2026
+(fase 0): el paso a 2027 va con la historia de 2026 (campeón, tablas,
+premios), todavía por cargar.
+- Planteles `GOD.json` y `MAD.json` (de `preparacion/`) con "ovr" = la
+  segunda vuelta; lesiones sin vuelta estimadas por Claude (Alessandria 8
+  partidos, Quiroz 4, Godoy 4); los que no jugaron, con 0 en partidos y
+  minutos (sin eso el generador de ratings no llegaba al OVR: Cláa); los 10
+  que ya estaban en el archivo, en "reemplaza" con su foto (Servetto, con
+  su nacimiento del archivo de base, 1997); Juan Bautista Cascini en el de
+  MAD con "agenciaLibre" (va libre); las 22 salidas de su Rendimiento, a
+  `salidas-2026.json`; secundarias otra vez con `secundarias.ts tanda-5`.
+- `cargar-plantel.ts`: "agenciaLibre" en el plantel (ALD y ERC: se siguen
+  cargando en el mismo lugar del orden, así no cambia ningún pick) o en un
+  jugador (Cascini) = tid -1; "pidAlFinal" (GOD y MAD): sin pid, y
+  `camadas-futuras.ts pid` se lo da después de todos (pid 18112 a 18175):
+  así ningún pid se corre (sin eso se corrían unos 65 los de las camadas
+  futuras y los históricos). Los "creados" van por jugador, no por pid (con
+  pid sin dar, los 1.470 prospectos de 2056-2076 quedaban sin la escala ni
+  la suba del draft: se vio en la comparación y se arregló). Los parientes
+  con "equipo" de un plantel libre buscan en la agencia libre (los Antonini
+  se separaban).
+- `ascensos.ts` (paso nuevo de `armar-v2.sh`, después de los planteles):
+  ALD y ERC inactivos, sin su fila de 2026; GOD y MAD activos con una fila de
+  2026 copiada de ellas (mismo rid), con sus datos, hype 0,32 (GOD, el de
+  RIE, BAN y CCO) y 0,18 (MAD, el de ALD) y estrategia de reconstrucción;
+  las 5 selecciones de draft de ALD pasan a GOD y las de ERC a MAD (mismo
+  dpid). Quedan 15 y 15 por conferencia (los cuatro son de la Federal).
+  `eventos-programados.ts`: sin ascensos ni descensos programados (antes,
+  al terminar 2026, bajaban ERC y ALD y subían GOD y COL).
+- Corvalán, Servetto y Oviedo estaban en `libres-2026.json`: "firmo" (los
+  saltean `libres.ts`, `escalera-web.ts` y `aplicar-listas.ts`).
+- Parientes ("parientes" en `historicos/desde-juego.json`): Darío Hernán
+  Ortiz, padre de Nicolás Ortiz (MAD); Raúl Cascini, padre de Juan Bautista
+  Cascini ("equipo": "libre", nuevo en `historicos.ts` y `control-previo.ts`).
+- Comparación con el borrador v.3.9.2.2 (el de las correcciones del 24/12,
+  por pid): faltan solo los 10 reemplazados, ningún pid pasó a otro jugador,
+  64 nuevos al final; cambian solo el club de los 63 de ALD y ERC (libres),
+  los 2 parientes y el pick de Merolla (draft 2016: R1 P29 → R2 P7, por los
+  nuevos de ese draft). Validación 0 errores; auditoría con las 5 alertas
+  de siempre (altura 269, eran 275) y una nueva: 53 jugadores de GOD y MAD
+  sin foto (se cargan en la escalera). Fichas de los premiados: 219 de 219
+  completas. Control de las dos listas de retirados del 24/12: 2 "NO"
+  explicados (la muerte 1906 de Chividini, corregida por la segunda lista;
+  el College de Alberto Ríos con "(San Nicolás)" por `colleges.ts`).
+- `retirados-lista-control.py` y `retirados-web.ts`: dos Jorge Alberto Comas
+  de 1960 (el de GIM y el de 1980-1989): el control los separa por sus
+  temporadas y el id de la página, y el OVR de antes va por pid (el de GIM
+  mostraba el 73 del otro).
+- Escalera: GOD y MAD "ascendió"; ALD y ERC "descendió", con sus jugadores
+  como "libre" (se pueden seguir editando: la lista va a su plantel).
+- Pendiente: la historia de 2026 y el paso a 2027 (preguntarle al usuario,
+  de a una decisión).
 
 **24/12/2026 (5): segunda vuelta de los OVR de GOD y MAD (sin aplicar) y Cascini.**
 Objeciones del usuario (tal cual en `planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt`):

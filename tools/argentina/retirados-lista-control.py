@@ -113,6 +113,11 @@ for linea in open(LISTA, encoding="utf-8"):
         p = por_pid[e["pid"]]
     else:
         ps = retirados.get((norm(nombre_tanda(e)), nac_nuevo), [])
+        if len(ps) > 1:
+            # Dos con el mismo nombre y nacimiento (desde el 24/12/2026: Jorge
+            # Alberto Comas, el de GIM y el de 1980-1989): el de sus temporadas
+            anios = {t["temporada"] for t in e.get("temporadas", [])}
+            ps = [x for x in ps if {st["season"] for st in x.get("stats", []) if not st.get("playoffs")} == anios]
         assert len(ps) == 1, (nombre, nombre_tanda(e), nac_nuevo, len(ps))
         p = ps[0]
     nombre_hoy = f"{p['firstName']} {p['lastName']}".strip()
@@ -121,6 +126,10 @@ for linea in open(LISTA, encoding="utf-8"):
         # La página que vio el usuario, con el nombre y el nacimiento de antes
         # (la misma lista los cambia: Catalano 1966 → 1951, 14/12/2026)
         j = [x for x in pag["jugadores"] if norm(x.get("nom", x["id"])) in (norm(nombre_hoy), norm(nombre)) and x["nac"] == nac]
+    if len(j) != 1:
+        # Dos con el mismo nombre y nacimiento (Jorge Alberto Comas): el id de
+        # la página, con el año que escribió la lista
+        j = [x for x in pag["jugadores"] if x["id"] == f"{nombre} ({nac})"]
     assert len(j) == 1, (nombre_hoy, len(j))
     j = j[0]
 

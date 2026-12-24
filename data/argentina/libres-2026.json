@@ -103,7 +103,11 @@
 				"ovr": 45,
 				"pos": "GF"
 			},
-			"ovrEscalaAnterior": 36
+			"ovrEscalaAnterior": 36,
+			"firmo": {
+				"equipo": "MAD",
+				"nota": "En el plantel de 2026 de MAD (capturas del usuario, 24/12/2026); el plantel lo crea de nuevo (\"reemplaza\")."
+			}
 		},
 		{
 			"nombre": "Mauro",
@@ -398,7 +402,11 @@
 				"ovr": 22,
 				"pos": "F"
 			},
-			"ovrEscalaAnterior": 40
+			"ovrEscalaAnterior": 40,
+			"firmo": {
+				"equipo": "GOD",
+				"nota": "En el plantel de 2026 de GOD (capturas del usuario, 24/12/2026); el plantel lo crea de nuevo (\"reemplaza\")."
+			}
 		},
 		{
 			"nombre": "Cristian",
@@ -1589,7 +1597,11 @@
 				"ovr": 46,
 				"pos": "F"
 			},
-			"foto": "https://img.a.transfermarkt.technology/portrait/big/440688-1745526445.jpg?lm=4711"
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/440688-1745526445.jpg?lm=4711",
+			"firmo": {
+				"equipo": "MAD",
+				"nota": "En el plantel de 2026 de MAD (capturas del usuario, 24/12/2026); el plantel lo crea de nuevo (\"reemplaza\")."
+			}
 		},
 		{
 			"nombre": "Pablo",

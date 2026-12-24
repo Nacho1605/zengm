@@ -116,7 +116,7 @@ const libres = JSON.parse(readFileSync(rutaLibres, "utf8"));
 let libresCambiados = false;
 const buscarLibre = (nombre: string) => {
 	const es = libres.jugadores.filter(
-		(e: any) => !e.fuera && !e.retirado && norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre),
+		(e: any) => !e.fuera && !e.retirado && !e.firmo && norm(`${e.nombre} ${e.apellido}`.trim()) === norm(nombre),
 	);
 	if (es.length !== 1) {
 		throw new Error(`LIB ${nombre}: ${es.length} coincidencias en libres-2026.json`);

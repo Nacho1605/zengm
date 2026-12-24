@@ -1,6 +1,6 @@
 {
 	"equipo": "MAD",
-	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Deportivo Madryn (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null). Debut, inferiores, Sofascore, rasgos, capitán, lesiones (sin fecha de vuelta), contexto y altura y peso de Rodrigo Fernández: datos del usuario (24/12/2026, planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt). Posiciones secundarias: secundarias/tanda-5.txt.",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Deportivo Madryn (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null). Debut, inferiores, Sofascore, rasgos, capitán, lesiones (sin fecha de vuelta), contexto y altura y peso de Rodrigo Fernández: datos del usuario (24/12/2026, planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt). Posiciones secundarias: secundarias/tanda-5.txt. OVR: Claude, segunda vuelta aprobada por el usuario (24/12/2026: \"Aprobado\"; la primera, en \"ovrPropuestoPrimeraVuelta\"). Lesiones sin fecha de vuelta: partidos estimados por Claude.",
 	"jugadores": [
 		{
 			"n": null,
@@ -33,7 +33,8 @@
 			"sofascore": 7.2,
 			"capitan": true,
 			"ovrPropuestoPrimeraVuelta": 50,
-			"ovrPropuesto": 53
+			"ovr": 53,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -55,7 +56,18 @@
 			},
 			"college": "Sacachispas Fútbol Club",
 			"ovrPropuestoPrimeraVuelta": 27,
-			"ovrPropuesto": 30
+			"ovr": 30,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -77,7 +89,18 @@
 			},
 			"college": "Club Atlético Aldosivi",
 			"ovrPropuestoPrimeraVuelta": 25,
-			"ovrPropuesto": 28
+			"ovr": 28,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -98,7 +121,18 @@
 				"anio": 2018
 			},
 			"ovrPropuestoPrimeraVuelta": 29,
-			"ovrPropuesto": 32
+			"ovr": 32,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -120,7 +154,18 @@
 			},
 			"college": "Asociación Atlética Argentinos Juniors",
 			"ovrPropuestoPrimeraVuelta": 25,
-			"ovrPropuesto": 28
+			"ovr": 28,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -154,7 +199,8 @@
 				"faltero"
 			],
 			"ovrPropuestoPrimeraVuelta": 54,
-			"ovrPropuesto": 55
+			"ovr": 55,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -185,7 +231,8 @@
 			},
 			"sofascore": 6.91,
 			"ovrPropuestoPrimeraVuelta": 49,
-			"ovrPropuesto": 51
+			"ovr": 51,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -217,7 +264,8 @@
 			"college": "Quilmes Atlético Club",
 			"sofascore": 6.74,
 			"ovrPropuestoPrimeraVuelta": 44,
-			"ovrPropuesto": 46
+			"ovr": 46,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -240,11 +288,26 @@
 			},
 			"lesion": {
 				"tipo": "Fractura de tibia y peroné",
-				"partidos": null,
-				"vuelta": "desconocida (el usuario)"
+				"partidos": 4,
+				"vuelta": "desconocida (el usuario)",
+				"estimada": "partidos estimados por Claude (vuelta desconocida)"
 			},
 			"ovrPropuestoPrimeraVuelta": 32,
-			"ovrPropuesto": 35
+			"ovr": 35,
+			"secundarias": [
+				"Lateral izquierdo",
+				"Interior izquierdo"
+			],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -265,7 +328,18 @@
 				"anio": 2015
 			},
 			"ovrPropuestoPrimeraVuelta": 32,
-			"ovrPropuesto": 35
+			"ovr": 35,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -288,7 +362,7 @@
 			"rojas": 0,
 			"entro": 0,
 			"salio": 0,
-			"ppp": 0.0,
+			"ppp": 0,
 			"min": 90,
 			"debut": {
 				"club": "MAD",
@@ -296,7 +370,10 @@
 			},
 			"college": "Club Atlético Colón",
 			"ovrPropuestoPrimeraVuelta": 28,
-			"ovrPropuesto": 31
+			"ovr": 31,
+			"secundarias": [
+				"Lateral derecho"
+			]
 		},
 		{
 			"n": null,
@@ -317,7 +394,18 @@
 				"anio": 2024
 			},
 			"ovrPropuestoPrimeraVuelta": 26,
-			"ovrPropuesto": 29
+			"ovr": 29,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -349,7 +437,11 @@
 			},
 			"sofascore": 6.93,
 			"ovrPropuestoPrimeraVuelta": 50,
-			"ovrPropuesto": 52
+			"ovr": 52,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/283386-1675102349.JPG?lm=1",
+			"secundarias": [
+				"Interior izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -380,7 +472,10 @@
 				"anio": 2019
 			},
 			"ovrPropuestoPrimeraVuelta": 39,
-			"ovrPropuesto": 42
+			"ovr": 42,
+			"secundarias": [
+				"Interior izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -412,7 +507,11 @@
 			},
 			"sofascore": 7.4,
 			"ovrPropuestoPrimeraVuelta": 53,
-			"ovrPropuesto": 55
+			"ovr": 55,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/125108-1637935879.JPG?lm=1",
+			"secundarias": [
+				"Defensa central"
+			]
 		},
 		{
 			"n": null,
@@ -444,7 +543,10 @@
 			"college": "Club Atlético River Plate",
 			"sofascore": 6.7,
 			"ovrPropuestoPrimeraVuelta": 44,
-			"ovrPropuesto": 46
+			"ovr": 46,
+			"secundarias": [
+				"Interior izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -476,7 +578,10 @@
 			},
 			"sofascore": 6.7,
 			"ovrPropuestoPrimeraVuelta": 48,
-			"ovrPropuesto": 50
+			"ovr": 50,
+			"secundarias": [
+				"Lateral izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -508,7 +613,11 @@
 			},
 			"college": "Club Social y Deportivo Defensa y Justicia",
 			"ovrPropuestoPrimeraVuelta": 38,
-			"ovrPropuesto": 41
+			"ovr": 41,
+			"secundarias": [
+				"Pivote",
+				"Mediocentro"
+			]
 		},
 		{
 			"n": null,
@@ -542,7 +651,8 @@
 				"tactico"
 			],
 			"ovrPropuestoPrimeraVuelta": 51,
-			"ovrPropuesto": 52
+			"ovr": 52,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -573,7 +683,10 @@
 			},
 			"college": "Defensor Sporting Club",
 			"ovrPropuestoPrimeraVuelta": 36,
-			"ovrPropuesto": 39
+			"ovr": 39,
+			"secundarias": [
+				"Pivote"
+			]
 		},
 		{
 			"n": null,
@@ -608,7 +721,12 @@
 				"faltero"
 			],
 			"ovrPropuestoPrimeraVuelta": 52,
-			"ovrPropuesto": 53
+			"ovr": 53,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/263557-1652278241.JPG?lm=1",
+			"secundarias": [
+				"Pivote",
+				"Interior derecho"
+			]
 		},
 		{
 			"n": null,
@@ -639,7 +757,11 @@
 			},
 			"sofascore": 6.62,
 			"ovrPropuestoPrimeraVuelta": 45,
-			"ovrPropuesto": 47
+			"ovr": 47,
+			"secundarias": [
+				"Lateral derecho",
+				"Interior derecho"
+			]
 		},
 		{
 			"n": null,
@@ -674,8 +796,12 @@
 				"sin aire"
 			],
 			"ovrPropuestoPrimeraVuelta": 56,
-			"ovrPropuesto": 56,
-			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
+			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)",
+			"ovr": 56,
+			"secundarias": [
+				"Interior izquierdo",
+				"Extremo derecho"
+			]
 		},
 		{
 			"n": null,
@@ -707,7 +833,11 @@
 			"college": "Club Atlético San Lorenzo de Almagro",
 			"sofascore": 6.7,
 			"ovrPropuestoPrimeraVuelta": 44,
-			"ovrPropuesto": 46
+			"ovr": 46,
+			"secundarias": [
+				"Mediocentro ofensivo",
+				"Extremo derecho"
+			]
 		},
 		{
 			"n": null,
@@ -738,7 +868,8 @@
 			},
 			"college": "Club de Gimnasia y Esgrima La Plata",
 			"ovrPropuestoPrimeraVuelta": 33,
-			"ovrPropuesto": 36
+			"ovr": 36,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -775,7 +906,10 @@
 				"erratico"
 			],
 			"ovrPropuestoPrimeraVuelta": 47,
-			"ovrPropuesto": 50
+			"ovr": 50,
+			"secundarias": [
+				"Delantero centro"
+			]
 		},
 		{
 			"n": null,
@@ -808,7 +942,10 @@
 			"college": "Quilmes Atlético Club",
 			"sofascore": 6.84,
 			"ovrPropuestoPrimeraVuelta": 45,
-			"ovrPropuesto": 48
+			"ovr": 48,
+			"secundarias": [
+				"Extremo izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -839,7 +976,9 @@
 			},
 			"college": "Club Tiro Federal y Deportivo Morteros",
 			"ovrPropuestoPrimeraVuelta": 35,
-			"ovrPropuesto": 38
+			"ovr": 38,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/458169-1636335292.JPG?lm=1",
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -861,7 +1000,20 @@
 			},
 			"college": "Racing Club",
 			"ovrPropuestoPrimeraVuelta": 27,
-			"ovrPropuesto": 30
+			"ovr": 30,
+			"secundarias": [
+				"Extremo izquierdo"
+			],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -892,7 +1044,8 @@
 			},
 			"sofascore": 6.88,
 			"ovrPropuestoPrimeraVuelta": 47,
-			"ovrPropuesto": 49
+			"ovr": 49,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -926,7 +1079,11 @@
 				"erratico"
 			],
 			"ovrPropuestoPrimeraVuelta": 49,
-			"ovrPropuesto": 49
+			"ovr": 49,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/440688-1745526445.jpg?lm=4711",
+			"secundarias": [
+				"Mediapunta"
+			]
 		},
 		{
 			"n": null,
@@ -962,123 +1119,57 @@
 				"goleador"
 			],
 			"ovrPropuestoPrimeraVuelta": 55,
-			"ovrPropuesto": 57,
-			"reconocimiento": "Uno de los 5 mejores de la Primera Nacional 2026; no entró al equipo ideal \"por una cuestión posicional\" (el usuario, 24/12/2026)"
+			"reconocimiento": "Uno de los 5 mejores de la Primera Nacional 2026; no entró al equipo ideal \"por una cuestión posicional\" (el usuario, 24/12/2026)",
+			"ovr": 57,
+			"secundarias": []
+		},
+		{
+			"n": null,
+			"nombre": "Juan Bautista",
+			"apellido": "Cascini",
+			"pos": "Mediocentro",
+			"nac": "04/06/1997",
+			"pais": "Argentina",
+			"altura": 1.71,
+			"contrato": null,
+			"valor": null,
+			"ovr": 34,
+			"debut": {
+				"club": "EST",
+				"anio": 2016
+			},
+			"agenciaLibre": true,
+			"nota": "No es del plantel: dejó MAD el 01/01/2026 y va como libre, hijo de Raúl Cascini (el usuario, 24/12/2026). En 2025, 15 partidos y 272' en la Primera Nacional (no se cargan: segunda división).",
+			"pj": 0,
+			"min": 0,
+			"goles": 0,
+			"asist": 0
 		}
 	],
-	"salidasRendimiento": [
+	"contexto": "Deportivo Madryn concretó un ascenso inédito a la máxima categoría al conquistar el Reducido y cobrarse revancha tras frustraciones recientes. Eliminado enseguida en Copa Argentina y frenado por un bache que derivó en cambio de mando, despegó al sumar refuerzos con rodaje en el receso. Fuerte en el Abel Sastre —donde ganó cada cruce eliminatorio—, suplió cierta irregularidad afuera con aplomo en las llaves definitivas. Incisivo en el área rival y punzante por las bandas, toleró desajustes atrás con oficio y eficacia. Luis Silba fue un goleador implacable, escolta artillero del país; Nazareno Solís desniveló en instancias límite y Yair Bonnín sostuvo el arco con liderazgo. Claudio Corvalán y Facundo Giacopuzzi afirmaron el fondo, Marcelo Meli y Federico Recalde equilibraron el medio, y Juan Peinipil aportó filo y gol en el cierre.",
+	"pidAlFinal": true,
+	"_pidAlFinal": "Sin pid hasta el final del armado (camadas-futuras.ts pid): así no se corre el pid de las camadas futuras ni de los históricos.",
+	"reemplaza": [
 		{
-			"nombre": "Rodrigo",
-			"apellido": "Ayala",
-			"pos": "Lateral izquierdo",
-			"convocado": 17,
-			"pj": 14,
-			"goles": 0,
-			"asist": 2,
-			"amarillas": 2,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 1,
-			"salio": 7,
-			"ppp": 1.57,
-			"min": 1100
+			"nombre": "Lucas Diarte",
+			"nacimiento": 1994
 		},
 		{
-			"nombre": "Yvo",
-			"apellido": "Calleros",
-			"pos": "Pivote",
-			"convocado": 21,
-			"pj": 19,
-			"goles": 2,
-			"asist": 0,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 6,
-			"salio": 6,
-			"ppp": 1.42,
-			"min": 1161
+			"nombre": "Marcelo Meli",
+			"nacimiento": 1993
 		},
 		{
-			"nombre": "Nicolás",
-			"apellido": "Barrientos",
-			"pos": "Mediocentro ofensivo",
-			"convocado": 17,
-			"pj": 14,
-			"goles": 1,
-			"asist": 1,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 9,
-			"salio": 5,
-			"ppp": 1.43,
-			"min": 512
+			"nombre": "Gabriel Gudiño",
+			"nacimiento": 1992
 		},
 		{
-			"nombre": "Adriano",
-			"apellido": "Martínez",
-			"pos": "Centrocampista",
-			"convocado": 7,
-			"pj": 2,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 0,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 2,
-			"salio": 0,
-			"ppp": 1.5,
-			"min": 53
+			"nombre": "Claudio Corvalán",
+			"nacimiento": 1990
 		},
 		{
-			"nombre": "Thiago",
-			"apellido": "Gonzalez",
-			"pos": "Pivote",
-			"convocado": 2,
-			"pj": 1,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 0,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 1,
-			"salio": 0,
-			"ppp": 3.0,
-			"min": 19
-		},
-		{
-			"nombre": "Pio",
-			"apellido": "Bonacci",
-			"pos": "Delantero centro",
-			"convocado": 16,
-			"pj": 11,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 10,
-			"salio": 0,
-			"ppp": 1.18,
-			"min": 281
-		},
-		{
-			"nombre": "Mauricio",
-			"apellido": "Cuero",
-			"pos": "Extremo derecho",
-			"convocado": 17,
-			"pj": 14,
-			"goles": 1,
-			"asist": 1,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 5,
-			"salio": 8,
-			"ppp": 1.29,
-			"min": 733
+			"nombre": "Nicolás Servetto",
+			"nacimiento": 1997,
+			"nota": "1997 en el archivo de base; 1996 es el nacimiento corregido (libres-2026.json, \"nuevoNacimiento\")"
 		}
-	],
-	"contexto": "Deportivo Madryn concretó un ascenso inédito a la máxima categoría al conquistar el Reducido y cobrarse revancha tras frustraciones recientes. Eliminado enseguida en Copa Argentina y frenado por un bache que derivó en cambio de mando, despegó al sumar refuerzos con rodaje en el receso. Fuerte en el Abel Sastre —donde ganó cada cruce eliminatorio—, suplió cierta irregularidad afuera con aplomo en las llaves definitivas. Incisivo en el área rival y punzante por las bandas, toleró desajustes atrás con oficio y eficacia. Luis Silba fue un goleador implacable, escolta artillero del país; Nazareno Solís desniveló en instancias límite y Yair Bonnín sostuvo el arco con liderazgo. Claudio Corvalán y Facundo Giacopuzzi afirmaron el fondo, Marcelo Meli y Federico Recalde equilibraron el medio, y Juan Peinipil aportó filo y gol en el cierre."
+	]
 }

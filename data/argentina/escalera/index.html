@@ -434,7 +434,7 @@ function render() {
 	}).join("");
 	// Onces
 	document.getElementById("onces").innerHTML = DATOS.equipos.map((e) =>
-		`<button class="once" type="button" aria-pressed="${estado.equipo === e.eq}" data-eq="${e.eq}" title="${e.pos != null ? `${esc(e.nombre)} · ${e.pos}.º en la anual (${e.pts} pts)` : `${esc(e.nombre)}: promedio de los 11 mejores`}">${escudo(e)}<span>${e.eq}</span><b>${num(e.once, 1)}</b><small>${e.pos != null ? `${e.pos}.º` : e.eq === "RET" ? "retirados" : "libres"}</small></button>`
+		`<button class="once" type="button" aria-pressed="${estado.equipo === e.eq}" data-eq="${e.eq}" title="${e.etiqueta ? `${esc(e.nombre)}: ${e.etiqueta} en 2026${e.pos != null ? ` (${e.pos}.º en la anual, ${e.pts} pts); sus jugadores están libres` : ""}` : e.pos != null ? `${esc(e.nombre)} · ${e.pos}.º en la anual (${e.pts} pts)` : `${esc(e.nombre)}: promedio de los 11 mejores`}">${escudo(e)}<span>${e.eq}</span><b>${num(e.once, 1)}</b><small>${e.etiqueta ? e.etiqueta : e.pos != null ? `${e.pos}.º` : e.eq === "RET" ? "retirados" : "libres"}</small></button>`
 	).join("");
 	// Cabecera
 	document.getElementById("cab").innerHTML = COLS.map((c) =>
@@ -472,7 +472,7 @@ function render() {
 		html += `<tr>
 			<td class="ovr">${j.ovr}${delta}</td>
 			<td class="izq"><button class="nombre enlace" type="button" data-ficha="${esc(id(j))}" title="Editar la ficha">${esc(nombreCorto(j))}</button>${marcas}<br><span class="pos">${esc(j.pos)}${j.pie && j.g === "CEN" ? " · " + esc(j.pie.toLowerCase()) : ""}${j.sec && j.sec.length ? " · también " + esc(j.sec.map((x) => ABREV[x] || x).join(", ")) : ""}</span></td>
-			<td class="izq"><span class="equipo">${escudo(e)}${j.eq}<span class="pos">${j.club ? esc(j.club) : `${e.pos}.º`}</span></span></td>
+			<td class="izq"><span class="equipo">${escudo(e)}${j.eq}<span class="pos">${j.club ? esc(j.club) : e.etiqueta ? esc(e.etiqueta) : `${e.pos}.º`}</span></span></td>
 			<td>${j.edad}</td>
 			<td>${j.pj ?? "–"}${j.otros.length ? `<br><span class="pos">${j.pjClub} + ${j.otros.map((o) => o.pj).join(" + ")}</span>` : ""}</td>
 			<td>${j.tit ?? "–"}</td>
@@ -642,7 +642,7 @@ fetch("escalera.json").then((r) => r.json()).then((d) => {
 	const sel = document.getElementById("equipo");
 	for (const e of d.equipos.slice().sort((a, b) => (a.pos ?? 99) - (b.pos ?? 99))) {
 		const o = document.createElement("option");
-		o.value = e.eq; o.textContent = e.pos != null ? `${e.eq} · ${e.nombre} (${e.pos}.º)` : `${e.eq} · ${e.nombre}`;
+		o.value = e.eq; o.textContent = e.etiqueta ? `${e.eq} · ${e.nombre} (${e.etiqueta})` : e.pos != null ? `${e.eq} · ${e.nombre} (${e.pos}.º)` : `${e.eq} · ${e.nombre}`;
 		sel.appendChild(o);
 	}
 	render();

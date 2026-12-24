@@ -7754,7 +7754,15 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"parientes": [
+				{
+					"tipo": "son",
+					"nombre": "Juan Bautista Cascini",
+					"equipo": "libre",
+					"nota": "el usuario, 24/12/2026: \"para que pueda ser cargado al juego como hijo de Raúl Cascini\""
+				}
+			]
 		},
 		"Oscar Clariá": {
 			"foto": "https://i.imgur.com/Pvvw34v.png",
@@ -9183,6 +9191,16 @@
 		"Jorge Alberto Comas (1958)": {
 			"nacimiento": 1960,
 			"muerte": 2005
+		},
+		"Darío Hernán Ortiz": {
+			"parientes": [
+				{
+					"tipo": "son",
+					"nombre": "Nicolás Ortiz",
+					"equipo": "MAD",
+					"nota": "el usuario, 24/12/2026: \"Nicolás Ortiz es el hijo de Darío Hernán Ortiz (1990-1997).\""
+				}
+			]
 		}
 	}
 }

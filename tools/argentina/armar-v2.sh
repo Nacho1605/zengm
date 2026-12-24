@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles recortar libres historicos titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
+PASOS=(base camadas planteles ascensos recortar libres historicos titulos caracara colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -55,14 +55,17 @@ corre camadas && node "$dir/tools/argentina/camadas-futuras.ts" agregar "$tmp/ba
 	"$dir/data/argentina/prospectos-2056-2076.json" "$tmp/base2.json"
 
 archivos=()
-for p in RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB ERC UNI BAR PLA DYJ BAN TIG SAR ALD ATU CCO GEM; do
+for p in RIE BOC RIV RAC SLO IND ROS EST ARG VEL INR GIM LAN HUR TAL BEL INS NOB ERC UNI BAR PLA DYJ BAN TIG SAR ALD ATU CCO GEM GOD MAD; do
 	archivos+=("$dir/data/argentina/planteles/$p.json")
 done
 corre planteles && node "$dir/tools/argentina/cargar-plantel.ts" "$tmp/base2.json" "$tmp/planteles.json" "${archivos[@]}"
 
 # Camadas del draft al mínimo del juego (70; desde la v2.32.7): a la de 2026
 # le salen los inventados más flojos, nunca los juveniles reales
-corre recortar && node "$dir/tools/argentina/recortar-camadas.ts" "$tmp/planteles.json" "$tmp/camadas.json"
+# Suben GOD y MAD, bajan ALD y ERC (desde el 24/12/2026; sus jugadores, libres)
+corre ascensos && node "$dir/tools/argentina/ascensos.ts" "$tmp/planteles.json" "$tmp/ascensos.json"
+
+corre recortar && node "$dir/tools/argentina/recortar-camadas.ts" "$tmp/ascensos.json" "$tmp/camadas.json"
 
 # Libres con números de 2026: OVR, puesto y forma (desde la v2.32.6)
 corre libres && node "$dir/tools/argentina/libres.ts" "$tmp/camadas.json" "$tmp/libres.json"

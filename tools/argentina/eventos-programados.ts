@@ -35,16 +35,16 @@ if (!entrada || !salida) {
 const SORTEO_DEL_DRAFT = 4;
 
 // Temporada que termina -> equipos (abreviaturas)
-const DESCENSOS: Record<number, string[]> = {
-	2026: ["ERC", "ALD"],
-};
+// Hasta el 24/12/2026: al terminar 2026 bajaban ERC y ALD y subían GOD y COL
+// (provisorio). Desde entonces (el usuario: "se confirmó el ascenso de MAD,
+// por lo que actualizaremos el archivo al año 2027, sin ALD/ERC y con GOD/MAD
+// en Primera División"), el cambio va en el archivo (ascensos.ts) y no hay
+// eventos programados.
+const DESCENSOS: Record<number, string[]> = {};
 const ASCENSOS: Record<number, string[]> = {
-	// El segundo ascenso de 2026 no está confirmado (el usuario, 30/11): MAD,
-	// COL, TSU o ATL. Mientras tanto, Colón, el club del usuario, como
-	// provisorio (pedido del usuario, 30/11). MAD y COL son de la zona Federal
-	// (quedan 15 y 15); TSU y ATL, de la Metropolitano (quedarían 16 y 14: ver
-	// con el usuario)
-	2026: ["GOD", "COL"],
+	// Hasta el 24/12/2026: 2026: ["GOD", "COL"] (COL, provisorio: "El segundo
+	// ascenso de 2026 no está confirmado (el usuario, 30/11): MAD, COL, TSU o
+	// ATL. Mientras tanto, Colón, el club del usuario, como provisorio")
 };
 
 const league = JSON.parse(readFileSync(entrada, "utf8"));

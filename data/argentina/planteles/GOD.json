@@ -1,6 +1,6 @@
 {
 	"equipo": "GOD",
-	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Godoy Cruz (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null). Debut, inferiores, Sofascore, rasgos, capitán, lesiones (sin fecha de vuelta), contexto y altura y peso de Rodrigo Fernández: datos del usuario (24/12/2026, planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt). Posiciones secundarias: secundarias/tanda-5.txt.",
+	"fuente": "Transfermarkt, plantel y rendimiento 2026 de Godoy Cruz (Primera Nacional 2026; capturas del usuario, 24/12/2026: 2 del plantel y 3 del rendimiento). Sin OVR. Transcripción de Claude; 'icono': lo que muestra la captura junto al nombre (los clubes de 'antes', lectura de Claude de los escudos). Sin número de camiseta en las capturas (n: null). Debut, inferiores, Sofascore, rasgos, capitán, lesiones (sin fecha de vuelta), contexto y altura y peso de Rodrigo Fernández: datos del usuario (24/12/2026, planteles/preparacion/GOD-MAD-datos-usuario-2026-12-24.txt). Posiciones secundarias: secundarias/tanda-5.txt. OVR: Claude, segunda vuelta aprobada por el usuario (24/12/2026: \"Aprobado\"; la primera, en \"ovrPropuestoPrimeraVuelta\"). Lesiones sin fecha de vuelta: partidos estimados por Claude.",
 	"jugadores": [
 		{
 			"n": null,
@@ -32,7 +32,8 @@
 				"anio": 2021
 			},
 			"ovrPropuestoPrimeraVuelta": 47,
-			"ovrPropuesto": 53
+			"ovr": 53,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -62,7 +63,8 @@
 				"anio": 2016
 			},
 			"ovrPropuestoPrimeraVuelta": 40,
-			"ovrPropuesto": 45
+			"ovr": 45,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -84,7 +86,18 @@
 				"anio": 2024
 			},
 			"ovrPropuestoPrimeraVuelta": 26,
-			"ovrPropuesto": 29
+			"ovr": 29,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -115,7 +128,10 @@
 			},
 			"sofascore": 6.99,
 			"ovrPropuestoPrimeraVuelta": 51,
-			"ovrPropuesto": 56
+			"ovr": 56,
+			"secundarias": [
+				"Lateral izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -138,14 +154,17 @@
 			"rojas": 0,
 			"entro": 1,
 			"salio": 3,
-			"ppp": 2.0,
+			"ppp": 2,
 			"min": 1681,
 			"debut": {
 				"club": "SBE",
 				"anio": 2020
 			},
 			"ovrPropuestoPrimeraVuelta": 46,
-			"ovrPropuesto": 51
+			"ovr": 51,
+			"secundarias": [
+				"Líbero"
+			]
 		},
 		{
 			"n": null,
@@ -183,8 +202,9 @@
 			"capitan": true,
 			"nota": "Es leyenda de GOD (2015-2019, 2026-presente) (el usuario).",
 			"ovrPropuestoPrimeraVuelta": 52,
-			"ovrPropuesto": 58,
-			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
+			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)",
+			"ovr": 58,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -219,7 +239,8 @@
 				"aereo"
 			],
 			"ovrPropuestoPrimeraVuelta": 48,
-			"ovrPropuesto": 53
+			"ovr": 53,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -243,11 +264,23 @@
 			"college": "Club Atlético Colón",
 			"lesion": {
 				"tipo": "Operación de rodilla",
-				"partidos": null,
-				"vuelta": "desconocida (el usuario)"
+				"partidos": 4,
+				"vuelta": "desconocida (el usuario)",
+				"estimada": "partidos estimados por Claude (vuelta desconocida)"
 			},
 			"ovrPropuestoPrimeraVuelta": 31,
-			"ovrPropuesto": 35
+			"ovr": 35,
+			"secundarias": [],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -279,11 +312,15 @@
 			},
 			"lesion": {
 				"tipo": "Rotura del ligamento cruzado",
-				"partidos": null,
-				"vuelta": "desconocida (el usuario)"
+				"partidos": 8,
+				"vuelta": "desconocida (el usuario)",
+				"estimada": "partidos estimados por Claude (vuelta desconocida)"
 			},
 			"ovrPropuestoPrimeraVuelta": 32,
-			"ovrPropuesto": 37
+			"ovr": 37,
+			"secundarias": [
+				"Lateral izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -317,7 +354,10 @@
 				"flojo de arriba"
 			],
 			"ovrPropuestoPrimeraVuelta": 41,
-			"ovrPropuesto": 47
+			"ovr": 47,
+			"secundarias": [
+				"Defensa central"
+			]
 		},
 		{
 			"n": null,
@@ -340,14 +380,18 @@
 			"rojas": 0,
 			"entro": 16,
 			"salio": 3,
-			"ppp": 2.0,
+			"ppp": 2,
 			"min": 601,
 			"debut": {
 				"club": "ARS",
 				"anio": 2013
 			},
 			"ovrPropuestoPrimeraVuelta": 38,
-			"ovrPropuesto": 43
+			"ovr": 43,
+			"secundarias": [
+				"Interior izquierdo",
+				"Extremo izquierdo"
+			]
 		},
 		{
 			"n": null,
@@ -380,7 +424,9 @@
 				"centrador"
 			],
 			"ovrPropuestoPrimeraVuelta": 45,
-			"ovrPropuesto": 50
+			"ovr": 50,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/754470-1639164381.JPG?lm=1",
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -411,7 +457,11 @@
 			},
 			"sofascore": 6.84,
 			"ovrPropuestoPrimeraVuelta": 49,
-			"ovrPropuesto": 54
+			"ovr": 54,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/745789-1637447638.JPG?lm=1",
+			"secundarias": [
+				"Interior derecho"
+			]
 		},
 		{
 			"n": null,
@@ -441,7 +491,10 @@
 				"anio": 2023
 			},
 			"ovrPropuestoPrimeraVuelta": 48,
-			"ovrPropuesto": 54
+			"ovr": 54,
+			"secundarias": [
+				"Mediocentro"
+			]
 		},
 		{
 			"n": null,
@@ -477,7 +530,8 @@
 				"sin aire"
 			],
 			"ovrPropuestoPrimeraVuelta": 47,
-			"ovrPropuesto": 53
+			"ovr": 53,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -508,7 +562,11 @@
 				"anio": 2016
 			},
 			"ovrPropuestoPrimeraVuelta": 37,
-			"ovrPropuesto": 42
+			"ovr": 42,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/457212-1636412427.JPG?lm=1",
+			"secundarias": [
+				"Mediocentro"
+			]
 		},
 		{
 			"n": null,
@@ -529,7 +587,20 @@
 				"anio": 2026
 			},
 			"ovrPropuestoPrimeraVuelta": 27,
-			"ovrPropuesto": 30
+			"ovr": 30,
+			"secundarias": [
+				"Defensa central"
+			],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -566,8 +637,12 @@
 				"llegada"
 			],
 			"ovrPropuestoPrimeraVuelta": 56,
-			"ovrPropuesto": 61,
-			"reconocimiento": "Equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
+			"reconocimiento": "Equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)",
+			"ovr": 61,
+			"secundarias": [
+				"Pivote",
+				"Mediocentro ofensivo"
+			]
 		},
 		{
 			"n": null,
@@ -600,8 +675,12 @@
 			},
 			"college": "Albion Football Club",
 			"ovrPropuestoPrimeraVuelta": 51,
-			"ovrPropuesto": 57,
-			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)"
+			"reconocimiento": "Reserva del equipo ideal de la Primera Nacional 2026 (el usuario, 24/12/2026)",
+			"ovr": 57,
+			"secundarias": [
+				"Pivote",
+				"Mediocentro ofensivo"
+			]
 		},
 		{
 			"n": null,
@@ -630,7 +709,8 @@
 				"anio": 2026
 			},
 			"ovrPropuestoPrimeraVuelta": 28,
-			"ovrPropuesto": 32
+			"ovr": 32,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -661,7 +741,10 @@
 				"anio": 2023
 			},
 			"ovrPropuestoPrimeraVuelta": 33,
-			"ovrPropuesto": 38
+			"ovr": 38,
+			"secundarias": [
+				"Lateral derecho"
+			]
 		},
 		{
 			"n": null,
@@ -683,7 +766,21 @@
 				"anio": 2017
 			},
 			"ovrPropuestoPrimeraVuelta": 34,
-			"ovrPropuesto": 37
+			"ovr": 37,
+			"secundarias": [
+				"Mediocentro",
+				"Interior izquierdo"
+			],
+			"pj": 0,
+			"goles": 0,
+			"min": 0,
+			"asist": 0,
+			"amarillas": 0,
+			"dobleAmarilla": 0,
+			"rojas": 0,
+			"entro": 0,
+			"salio": 0,
+			"ppp": 0
 		},
 		{
 			"n": null,
@@ -714,7 +811,8 @@
 			},
 			"sofascore": 6.85,
 			"ovrPropuestoPrimeraVuelta": 44,
-			"ovrPropuesto": 49
+			"ovr": 49,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -746,7 +844,10 @@
 			"college": "Asociación Atlética Argentinos Juniors",
 			"peso": 65,
 			"ovrPropuestoPrimeraVuelta": 34,
-			"ovrPropuesto": 39
+			"ovr": 39,
+			"secundarias": [
+				"Delantero centro"
+			]
 		},
 		{
 			"n": null,
@@ -777,7 +878,8 @@
 				"anio": 2026
 			},
 			"ovrPropuestoPrimeraVuelta": 31,
-			"ovrPropuesto": 34
+			"ovr": 34,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -810,7 +912,11 @@
 				"erratico"
 			],
 			"ovrPropuestoPrimeraVuelta": 36,
-			"ovrPropuesto": 41
+			"ovr": 41,
+			"secundarias": [
+				"Extremo derecho",
+				"Delantero centro"
+			]
 		},
 		{
 			"n": null,
@@ -844,8 +950,9 @@
 				"goleador+"
 			],
 			"ovrPropuestoPrimeraVuelta": 58,
-			"ovrPropuesto": 63,
-			"reconocimiento": "Equipo ideal de la Primera Nacional 2026 y uno de los 5 mejores de la categoría (el usuario, 24/12/2026)"
+			"reconocimiento": "Equipo ideal de la Primera Nacional 2026 y uno de los 5 mejores de la categoría (el usuario, 24/12/2026)",
+			"ovr": 63,
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -877,7 +984,9 @@
 			},
 			"sofascore": 6.97,
 			"ovrPropuestoPrimeraVuelta": 50,
-			"ovrPropuesto": 55
+			"ovr": 55,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/397218-1650231602.JPG?lm=1",
+			"secundarias": []
 		},
 		{
 			"n": null,
@@ -908,7 +1017,12 @@
 				"anio": 2023
 			},
 			"ovrPropuestoPrimeraVuelta": 35,
-			"ovrPropuesto": 37
+			"ovr": 37,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1022385-1675697362.JPG?lm=1",
+			"secundarias": [
+				"Interior derecho",
+				"Extremo derecho"
+			]
 		},
 		{
 			"n": null,
@@ -939,7 +1053,10 @@
 			},
 			"college": "Club Atlético Juventud Unida Universitario",
 			"ovrPropuestoPrimeraVuelta": 42,
-			"ovrPropuesto": 47
+			"ovr": 47,
+			"secundarias": [
+				"Extremo derecho"
+			]
 		},
 		{
 			"n": null,
@@ -970,214 +1087,36 @@
 			},
 			"college": "Atyrá Fútbol Club",
 			"ovrPropuestoPrimeraVuelta": 30,
-			"ovrPropuesto": 35
+			"ovr": 35,
+			"secundarias": [
+				"Extremo izquierdo",
+				"Extremo derecho"
+			]
 		}
 	],
-	"salidasRendimiento": [
+	"contexto": "Godoy Cruz logró un regreso inmediato a la máxima categoría al coronarse campeón del ascenso, revirtiendo un arranque muy flojo. Eliminado enseguida en Copa Argentina y relegado en su zona, el cambio de ciclo y un mercado invernal certero transformaron al equipo: hizo del Feliciano Gambarte un reducto casi imbatible, remontó una brecha enorme para ganar el grupo por diferencia de gol y resolvió la final con autoridad. Ambicioso y contundente en el área rival —muy fuerte por arriba y en la pelota parada—, sufrió por momentos afuera y con desajustes atrás. Martín Pino lideró el fútbol argentino en goles locales y asistió seguido, escoltado por Axel Rodríguez; Vicente Poggi sostuvo despliegue y llegada todo el año, Diego Viera ordenó el fondo, Benjamín Schamine y Felipe Cairus elevaron el medio y Juan Strumia se adueñó del arco tras el receso.",
+	"pidAlFinal": true,
+	"_pidAlFinal": "Sin pid hasta el final del armado (camadas-futuras.ts pid): así no se corre el pid de las camadas futuras ni de los históricos.",
+	"reemplaza": [
 		{
-			"nombre": "Mateo",
-			"apellido": "Mendoza",
-			"pos": "Defensa central",
-			"convocado": 21,
-			"pj": 17,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 6,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 3,
-			"salio": 3,
-			"ppp": 1.47,
-			"min": 1255
+			"nombre": "Lucas Arce",
+			"nacimiento": 1998
 		},
 		{
-			"nombre": "Matias",
-			"apellido": "Funes",
-			"pos": "Defensa central",
-			"convocado": 8,
-			"pj": 1,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 0,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 1,
-			"salio": 0,
-			"ppp": 1.0,
-			"min": 2
+			"nombre": "Francisco Gerometta",
+			"nacimiento": 2000
 		},
 		{
-			"nombre": "Gerónimo",
-			"apellido": "Montivero",
-			"pos": "Defensa central",
-			"convocado": 1,
-			"nota": "No ha sido alineado esta temporada"
+			"nombre": "Juan Andrada",
+			"nacimiento": 1995
 		},
 		{
-			"nombre": "Nicolás",
-			"apellido": "Fernández",
-			"pos": "Mediocentro",
-			"convocado": 1,
-			"pj": 1,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 0,
-			"salio": 1,
-			"ppp": 1.0,
-			"min": 80
+			"nombre": "Axel Rodríguez",
+			"nacimiento": 1998
 		},
 		{
-			"nombre": "Valentín",
-			"apellido": "Burgoa",
-			"pos": "Mediocentro ofensivo",
-			"convocado": 2,
-			"pj": 2,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 0,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 0,
-			"salio": 2,
-			"ppp": 3.0,
-			"min": 113
-		},
-		{
-			"nombre": "Tomás",
-			"apellido": "Pozzo",
-			"pos": "Mediocentro ofensivo",
-			"convocado": 19,
-			"pj": 19,
-			"goles": 1,
-			"asist": 1,
-			"amarillas": 2,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 0,
-			"salio": 14,
-			"ppp": 1.32,
-			"min": 1461
-		},
-		{
-			"nombre": "Brian",
-			"apellido": "Orosco",
-			"pos": "Mediocentro ofensivo",
-			"convocado": 22,
-			"pj": 16,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 7,
-			"salio": 7,
-			"ppp": 1.31,
-			"min": 779
-		},
-		{
-			"nombre": "Mariano",
-			"apellido": "Santiago",
-			"pos": "Mediocentro",
-			"convocado": 9,
-			"pj": 6,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 2,
-			"salio": 3,
-			"ppp": 1.33,
-			"min": 294
-		},
-		{
-			"nombre": "Luciano",
-			"apellido": "Pascual",
-			"pos": "Mediocentro ofensivo",
-			"convocado": 4,
-			"pj": 4,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 1,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 4,
-			"salio": 0,
-			"ppp": 0.75,
-			"min": 97
-		},
-		{
-			"nombre": "Julián",
-			"apellido": "Alberti",
-			"pos": "Mediocentro",
-			"convocado": 3,
-			"pj": 2,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 0,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 2,
-			"salio": 0,
-			"ppp": 0.0,
-			"min": 21
-		},
-		{
-			"nombre": "Benjamín",
-			"apellido": "Rojas",
-			"pos": "Pivote",
-			"convocado": 1,
-			"nota": "No ha sido alineado esta temporada"
-		},
-		{
-			"nombre": "Matías",
-			"apellido": "Ramírez",
-			"pos": "Extremo izquierdo",
-			"convocado": 15,
-			"pj": 14,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 3,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 8,
-			"salio": 6,
-			"ppp": 1.29,
-			"min": 507
-		},
-		{
-			"nombre": "Bruno",
-			"apellido": "Barrionuevo",
-			"pos": "Delantero centro",
-			"convocado": 2,
-			"nota": "No ha sido alineado esta temporada"
-		},
-		{
-			"nombre": "Kevin",
-			"apellido": "Valdez",
-			"pos": "Delantero centro",
-			"convocado": 5,
-			"pj": 2,
-			"goles": 0,
-			"asist": 0,
-			"amarillas": 0,
-			"dobleAmarilla": 0,
-			"rojas": 0,
-			"entro": 2,
-			"salio": 0,
-			"ppp": 0.5,
-			"min": 57
-		},
-		{
-			"nombre": "Oscar",
-			"apellido": "González",
-			"pos": "Delantero centro",
-			"convocado": 1,
-			"nota": "No ha sido alineado esta temporada"
+			"nombre": "Fabricio Oviedo",
+			"nacimiento": 2004
 		}
-	],
-	"contexto": "Godoy Cruz logró un regreso inmediato a la máxima categoría al coronarse campeón del ascenso, revirtiendo un arranque muy flojo. Eliminado enseguida en Copa Argentina y relegado en su zona, el cambio de ciclo y un mercado invernal certero transformaron al equipo: hizo del Feliciano Gambarte un reducto casi imbatible, remontó una brecha enorme para ganar el grupo por diferencia de gol y resolvió la final con autoridad. Ambicioso y contundente en el área rival —muy fuerte por arriba y en la pelota parada—, sufrió por momentos afuera y con desajustes atrás. Martín Pino lideró el fútbol argentino en goles locales y asistió seguido, escoltado por Axel Rodríguez; Vicente Poggi sostuvo despliegue y llegada todo el año, Diego Viera ordenó el fondo, Benjamín Schamine y Felipe Cairus elevaron el medio y Juan Strumia se adueñó del arco tras el receso."
+	]
 }

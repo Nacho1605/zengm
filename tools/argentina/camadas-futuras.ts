@@ -61,12 +61,24 @@ if (modo === "agregar") {
 			saltados += p._saltarPid;
 			delete p._saltarPid;
 		}
-		if (typeof p.pid !== "number") {
+		if (typeof p.pid !== "number" && !p._pidAlFinal) {
 			p.pid = pid;
 			pid += 1;
 			n += 1;
 		}
 	}
+	// Los de los planteles con "pidAlFinal" (desde el 24/12/2026: GOD y MAD),
+	// después de todos
+	let alFinal = 0;
+	for (const p of league.players) {
+		if (p._pidAlFinal) {
+			p.pid = pid;
+			pid += 1;
+			alFinal += 1;
+			delete p._pidAlFinal;
+		}
+	}
+	if (alFinal) console.log(`pid al final: ${alFinal} jugadores de los planteles con "pidAlFinal"`);
 	console.log(`pid asignado a ${n} prospectos de las camadas futuras (y a los históricos); ${saltados} pid salteados (huecos de los que se juntaron)`);
 	// Parientes entre históricos (desde la v3.5.18): historicos.ts los vincula
 	// antes de que tengan pid; acá se completa, por el nombre y el nacimiento

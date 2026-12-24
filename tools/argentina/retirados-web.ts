@@ -199,12 +199,17 @@ for (const p of base?.players ?? []) {
 // (desde la v3.6.3, si no aparece por el nombre, el de la versión anterior
 // con el mismo pid, que no cambia: así el renombrado no figura como "nuevo")
 const ovrAntesPid = new Map<number, number>();
+const nombreAntesPid = new Map<number, string>();
 for (const p of base?.players ?? []) {
 	if (p.tid === -3) {
 		ovrAntesPid.set(p.pid, p.ratings.reduce((m: number, r: any) => Math.max(m, r.ovr), -Infinity));
+		nombreAntesPid.set(p.pid, norm(nombre(p)));
 	}
 }
+// (desde el 24/12/2026, primero el mismo pid con el mismo nombre: dos Jorge
+// Alberto Comas de 1960, el de GIM con el OVR del otro)
 const antesDe = (p: any) =>
+	(nombreAntesPid.get(p.pid) === norm(nombre(p)) ? ovrAntesPid.get(p.pid) : undefined) ??
 	ovrAntes.get(`${norm(nombre(p))}|${p.born.year}`) ?? (nombresAntes.get(norm(nombre(p))) === 1 && veces.get(norm(nombre(p))) === 1 ? ovrAntes.get(norm(nombre(p))) : undefined) ?? ovrAntesPid.get(p.pid) ?? null;
 
 // Premios de la gala de cada uno, con los años (desde la v3.5.17, para el

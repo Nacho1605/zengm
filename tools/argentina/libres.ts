@@ -195,6 +195,12 @@ for (const e of jugadores) {
 	// "apellidoArchivo" (desde la v3.3.4): lo mismo con el apellido (Kaku,
 	// "Kaku Romero Gamarra" en el archivo: un solo nombre, como Rick)
 	const nombreArchivo = `${e.nombreArchivo ?? e.nombre} ${e.apellidoArchivo ?? e.apellido}`;
+	// "firmo" (desde el 24/12/2026): ya está en un plantel (Corvalán,
+	// Servetto y Oviedo, en MAD y GOD), que lo crea de nuevo ("reemplaza")
+	if (e.firmo) {
+		console.log(`En un plantel: ${nombre} (${e.firmo.equipo})`);
+		continue;
+	}
 	const ps = league.players.filter(
 		(p: any) => p.tid === -1 && norm(`${p.firstName} ${p.lastName}`) === norm(nombreArchivo) && p.born.year === e.nacimiento,
 	);

@@ -232,7 +232,7 @@ puesto oficial no las cuenta),
 `titulos.ts` (títulos históricos de `campeones.json` y anillos; desde la
 v2.34.3), `cara-a-cara.ts` (desde la v2.34.12), `colleges.ts` (College con
 los nombres de `equipos.csv`; desde la v3.5.3), y al final
-`eventos-programados.ts` (ascensos y descensos), `camadas-futuras.ts pid`
+`eventos-programados.ts` (ascensos y descensos; desde la v3.10.0, ninguno), `camadas-futuras.ts pid`
 (el pid de las camadas futuras y de los históricos, después de todos),
 `premios-a-mano.ts` (borra los premios de la base y carga los de
 `premios/a-mano.json`; desde la v3.5.2; al final desde la v3.5.4, porque la
@@ -263,7 +263,12 @@ escudo de cada temporada guardada de los clubes, de `escudos/escudos.json`;
 un período sin "hasta" cambia también el escudo de hoy) y `trayectoria.ts`
 (desde la v3.7.3.6, último paso: la trayectoria real de los retirados como
 eventos del juego y transacciones). Al cargar un equipo nuevo:
-agregar su abreviatura al final de la lista en `armar-v2.sh`. Armar la versión
+agregar su abreviatura al final de la lista en `armar-v2.sh`. **Desde la
+v3.10.0 (24/12/2026)**, después de `cargar-plantel.ts` va `ascensos.ts`:
+suben GOD y MAD (sus planteles, con "pidAlFinal": el pid después de todos,
+así no se corre ninguno), bajan ALD y ERC (sus planteles, con
+"agenciaLibre", se cargan en el mismo lugar del orden y sus jugadores quedan
+libres; sus selecciones de draft pasan a GOD y MAD). Armar la versión
 anterior desde cero tiene que dar el mismo archivo (misma huella): sirve para
 comprobar que la base está sana.
 
@@ -1217,6 +1222,12 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   Expansion Draft, que los ofrece) o con eventos programados en el archivo
   (`scheduledEvents`, temporada fija). Equipo del usuario: el archivo no
   puede sortearlo; en "Pick your team" está el botón "Random".
+- **Desde la v3.10.0 (24/12/2026), GOD y MAD en Primera y ALD y ERC fuera, ya
+  en el archivo** (el usuario: "se confirmó el ascenso de MAD, por lo que
+  actualizaremos el archivo al año 2027, sin ALD/ERC y con GOD/MAD en Primera
+  División" y "Todos los jugadores de ALD y ERC pasan a Agencia Libre"):
+  `ascensos.ts`, sin eventos programados. La temporada sigue en 2026 hasta
+  cargar su historia. Lo que sigue es como era antes.
 - Ascensos y descensos (desde la v2.30.10, aceptado por el usuario):
   eventos programados en `eventos-programados.ts`, al terminar cada
   temporada (fase del sorteo del draft, 4: el juego solo procesa los eventos

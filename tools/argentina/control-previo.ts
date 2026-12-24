@@ -176,10 +176,12 @@ for (const [k, o] of Object.entries(DJ)) {
 	for (const r of [...(o.parientes ?? []), ...(o.parientesQuitar ?? [])]) {
 		// Un pariente en actividad (desde el 19/12/2026, "equipo"): en el
 		// plantel de su club
+		// ("libre", desde el 24/12/2026: un jugador con "agenciaLibre" en
+		// cualquier plantel, como Juan Bautista Cascini)
 		if (r.equipo) {
-			const ruta = new URL(`planteles/${r.equipo}.json`, dir);
-			const pl = existsSync(ruta) ? JSON.parse(readFileSync(ruta, "utf8")) : null;
-			const n = (pl?.jugadores ?? []).filter((j: any) => norm([j.nombre, j.apellido].filter(Boolean).join(" ")) === norm(r.nombre)).length;
+			const rutas = r.equipo === "libre" ? readdirSync(new URL("planteles/", dir)).filter((f: string) => f.endsWith(".json")).map((f: string) => new URL(`planteles/${f}`, dir)) : [new URL(`planteles/${r.equipo}.json`, dir)];
+			const jugadores = rutas.flatMap((ruta) => (existsSync(ruta) ? JSON.parse(readFileSync(ruta, "utf8")).jugadores ?? [] : []).filter((j: any) => r.equipo !== "libre" || j.agenciaLibre));
+			const n = jugadores.filter((j: any) => norm([j.nombre, j.apellido].filter(Boolean).join(" ")) === norm(r.nombre)).length;
 			if (n !== 1) {
 				errores.push(`Parientes de ${k}: ${r.nombre} (${r.equipo}): ${n} en el plantel`);
 			}

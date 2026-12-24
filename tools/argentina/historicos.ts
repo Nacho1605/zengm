@@ -1474,8 +1474,9 @@ const ordenarClubesDelAnio = (p: any) => {
 	// abreviatura de su club hoy; el usuario: Guillermo Barros Schelotto,
 	// "Padre de Nicolás Barros Schelotto (GIM) en activo", y Miguel Ángel
 	// Russo, "Padre de Ignacio Russo (TIG) en actividad")
+	// "libre" (desde el 24/12/2026): un libre (Juan Bautista Cascini)
 	const activo = (nombre: string, equipo: string) => {
-		const tid = tidDe(equipo);
+		const tid = equipo === "libre" ? -1 : tidDe(equipo);
 		const ps = league.players.filter((x: any) => x.tid === tid && [x.firstName, x.lastName].filter(Boolean).join(" ") === nombre);
 		if (ps.length !== 1) {
 			throw new Error(`Parientes: ${nombre} (${equipo}): ${ps.length} jugadores con ese nombre en el club`);

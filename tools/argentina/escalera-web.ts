@@ -90,7 +90,11 @@ for (const f of readdirSync(plantelDir).filter((f) => f.endsWith(".json")).sort(
 	const p = leer(new URL(f, plantelDir));
 	const eq = p.equipo;
 	const t = L.teams.find((x: any) => x.abbrev === eq);
-	const r = rank[eq];
+	// Sin fila en la tabla de 2026: los que subieron (GOD y MAD, desde el
+	// 24/12/2026). Los que bajaron ("agenciaLibre": ALD y ERC) siguen con su
+	// plantel, con sus jugadores libres
+	const r = rank[eq] ?? null;
+	const etiqueta = p.agenciaLibre ? "descendió" : r ? undefined : "ascendió";
 	const maxMin = Math.max(...p.jugadores.map((j: any) => j.min ?? 0));
 	const tieneEntro = p.jugadores.some((j: any) => j.entro !== undefined);
 	const tieneAsist = p.jugadores.some((j: any) => j.asist !== undefined);
@@ -111,9 +115,11 @@ for (const f of readdirSync(plantelDir).filter((f) => f.endsWith(".json")).sort(
 		const min = j.min ?? 0;
 		const gol = j.goles ?? 0;
 		const as = tieneAsist ? (j.asist ?? 0) : null;
-		const pa = archivoDe(`${j.nombre} ${j.apellido}`, y, [t.tid, -2]);
+		const libre = !!(p.agenciaLibre || j.agenciaLibre);
+		const pa = archivoDe(`${j.nombre} ${j.apellido}`, y, libre ? [-1] : [t.tid, -2]);
 		jugadores.push({
 			eq,
+			...(libre ? { club: "libre" } : {}),
 			// Ficha (la página la deja editar)
 			foto: j.imgURL ?? pa?.imgURL ?? "",
 			num: j.n ?? "",
@@ -157,7 +163,7 @@ for (const f of readdirSync(plantelDir).filter((f) => f.endsWith(".json")).sort(
 		});
 	}
 	const once = p.jugadores
-		.filter((j: any) => !j.prospecto)
+		.filter((j: any) => !j.prospecto && !j.agenciaLibre)
 		.map((j: any) => j.ovr)
 		.sort((a: number, b: number) => b - a)
 		.slice(0, 11);
@@ -165,10 +171,11 @@ for (const f of readdirSync(plantelDir).filter((f) => f.endsWith(".json")).sort(
 		eq,
 		nombre: `${t.region} ${t.name}`,
 		colores: t.colors,
-		pos: r.pos,
-		pts: r.pts,
-		gf: r.gf,
-		gc: r.gc,
+		pos: r?.pos ?? null,
+		pts: r?.pts ?? null,
+		gf: r?.gf ?? null,
+		gc: r?.gc ?? null,
+		...(etiqueta ? { etiqueta } : {}),
 		once: Number((once.reduce((a: number, b: number) => a + b) / 11).toFixed(1)),
 	});
 }
@@ -196,7 +203,7 @@ for (const p of base?.players ?? []) {
 const libres = leer(new URL("libres-2026.json", dir)).jugadores;
 const lib: any[] = [];
 for (const e of libres) {
-	if (e.fuera || e.retirado) {
+	if (e.fuera || e.retirado || e.firmo) {
 		continue;
 	}
 	const nac = e.nuevoNacimiento ?? e.nacimiento;

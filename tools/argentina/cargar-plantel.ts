@@ -537,7 +537,9 @@ const sueldo = (valor: number | null, ovr: number) => {
 const reemplazados = new Map<number, { nombre: string; nacimiento: number }>();
 
 // Jugadores creados desde los planteles (el resto viene de la base)
-const creados = new Set<number>();
+// (por jugador, no por pid, desde el 24/12/2026: los de "pidAlFinal" no
+// tienen pid, como los prospectos de las camadas futuras)
+const creados = new Set<any>();
 
 // Picks por año de debut: cuántos se asignaron hasta ahora
 const picksPorAnio = new Map<number, number>();
@@ -664,7 +666,10 @@ const cargar = (plantel: any) => {
 
 		const p: any = {
 			pid,
-			tid: j.prospecto ? -2 : team.tid,
+			// Agencia libre (desde el 24/12/2026): todo el plantel ("agenciaLibre"
+			// en el plantel: ALD y ERC; el usuario: "Todos los jugadores de ALD y
+			// ERC pasan a Agencia Libre") o un jugador (Juan Bautista Cascini)
+			tid: j.prospecto ? -2 : plantel.agenciaLibre || j.agenciaLibre ? -1 : team.tid,
 			firstName: j.nombre,
 			lastName: j.apellido,
 			pos,
@@ -734,7 +739,15 @@ const cargar = (plantel: any) => {
 			exp,
 			clubDebut: j.prospecto ? undefined : clubDebut,
 		});
-		pid += 1;
+		// "pidAlFinal" (desde el 24/12/2026, GOD y MAD): sin pid hasta el
+		// final (camadas-futuras.ts pid se lo da después de todos), así el pid
+		// de las camadas futuras y de los históricos no se corre
+		if (plantel.pidAlFinal) {
+			delete p.pid;
+			p._pidAlFinal = true;
+		} else {
+			pid += 1;
+		}
 	}
 	// Rasgos de personalidad (F fama, L lealtad, $ plata, W ganar). Leal: el
 	// que debutó en 2021 o antes y juega en el club que lo drafteó o en el de su
@@ -784,7 +797,7 @@ const cargar = (plantel: any) => {
 			p.draft.round = Math.ceil(n / PICKS_POR_RONDA);
 			p.draft.pick = ((n - 1) % PICKS_POR_RONDA) + 1;
 		}
-		creados.add(p.pid);
+		creados.add(p);
 		league.players.push(p);
 	}
 
@@ -950,6 +963,12 @@ for (const file of plantelFiles) {
 			(p: any) =>
 				p.tid !== -3 && norm(`${p.firstName} ${p.lastName}`) === norm(nombre),
 		);
+	// Los de un plantel con "agenciaLibre" (desde el 24/12/2026: ALD y ERC)
+	// están libres: su "equipo" es la agencia libre (tid -1)
+	const libresPorPlantel = new Set(
+		plantelFiles.map((f: string) => JSON.parse(readFileSync(f, "utf8"))).filter((pl: any) => pl.agenciaLibre).map((pl: any) => pl.equipo),
+	);
+	const tidDeEquipo = (ab: string) => (libresPorPlantel.has(ab) ? -1 : league.teams.find((t: any) => t.abbrev === ab)?.tid);
 	for (const file of plantelFiles) {
 		const plantel = JSON.parse(readFileSync(file, "utf8"));
 		for (const j of plantel.jugadores) {
@@ -958,14 +977,12 @@ for (const file of plantelFiles) {
 			for (const { tipo, nombre, equipo } of j.parientes ?? []) {
 				// Con homónimos, el del propio equipo (o el prospecto de su club)
 				const propios = buscar(`${j.nombre} ${j.apellido}`);
-				const tidEquipo = league.teams.find((t: any) => t.abbrev === plantel.equipo)?.tid;
+				const tidEquipo = j.agenciaLibre ? -1 : tidDeEquipo(plantel.equipo);
 				const p =
 					propios.length === 1
 						? propios[0]
 						: propios.find((x: any) => x.tid === (j.prospecto ? -2 : tidEquipo));
-				const tidPariente = equipo
-					? league.teams.find((t: any) => t.abbrev === equipo)?.tid
-					: undefined;
+				const tidPariente = equipo ? tidDeEquipo(equipo) : undefined;
 				const otros = buscar(nombre).filter(
 					(x: any) => !equipo || x.tid === tidPariente,
 				);
@@ -1003,7 +1020,7 @@ if (ESCALA_TODO) {
 	let antes = 0;
 	let despues = 0;
 	for (const p of league.players) {
-		if (creados.has(p.pid) || p.tid < -1) {
+		if (creados.has(p) || p.tid < -1) {
 			continue;
 		}
 		const viejo = p.ratings.at(-1).ovr;
@@ -1026,7 +1043,7 @@ if (ESCALA_TODO) {
 	let antes3 = 0;
 	let despues3 = 0;
 	for (const p of league.players) {
-		if (creados.has(p.pid) || p.tid !== -1) {
+		if (creados.has(p) || p.tid !== -1) {
 			continue;
 		}
 		const r = p.ratings.at(-1);
@@ -1094,7 +1111,7 @@ console.log(
 	let sinForma = 0;
 	let suma = 0;
 	for (const p of league.players) {
-		if (p.tid !== -2 || creados.has(p.pid)) {
+		if (p.tid !== -2 || creados.has(p)) {
 			continue;
 		}
 		const r0 = p.ratings.at(-1);
@@ -1162,7 +1179,7 @@ if (ESCALA_TODO) {
 	let despues = 0;
 	let max = 0;
 	for (const p of league.players) {
-		if (p.tid !== -2 || creados.has(p.pid)) {
+		if (p.tid !== -2 || creados.has(p)) {
 			continue;
 		}
 		const viejo = p.ratings.at(-1).ovr;
@@ -1191,7 +1208,7 @@ if (SUBA_DRAFT > 0) {
 	let despues = 0;
 	let max = 0;
 	for (const p of league.players) {
-		if (p.tid !== -2 || creados.has(p.pid)) {
+		if (p.tid !== -2 || creados.has(p)) {
 			continue;
 		}
 		const r = p.ratings.at(-1);
@@ -1236,7 +1253,7 @@ if (SUBA_DRAFT > 0) {
 	const TECHO = FORMA_2.techo!;
 	let n = 0;
 	for (const p of league.players) {
-		if (creados.has(p.pid) || p.tid === -3 || p.tid === -2) {
+		if (creados.has(p) || p.tid === -3 || p.tid === -2) {
 			continue;
 		}
 		const r = p.ratings.at(-1);
