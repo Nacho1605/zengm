@@ -7924,6 +7924,16 @@
 		}
 	},
 	"leyendas": {
+		"BERMUDEZ, Jorge": {
+			"nombre": "Jorge Bermúdez",
+			"nacimiento": 1972,
+			"pid": 2126
+		},
+		"CORDOBA, Oscar Eduardo": {
+			"nombre": "Óscar Córdoba",
+			"nacimiento": 1970,
+			"pid": 2129
+		},
 		"CRUZ, Julio Ricardo": {
 			"nombre": "Julio Cruz",
 			"nacimiento": 1975,
@@ -7943,6 +7953,11 @@
 			"nombre": "Hugo Ibarra",
 			"nacimiento": 1975,
 			"pid": 2139
+		},
+		"MILITO, Gabriel": {
+			"nombre": "Gabriel Milito",
+			"nacimiento": 1981,
+			"pid": 2133
 		},
 		"PALERMO, Martín": {
 			"nombre": "Martín Palermo",
@@ -7975,23 +7990,7 @@
 			"pid": 2088
 		}
 	},
-	"enPausa": {
-		"BERMUDEZ, Jorge": {
-			"nombre": "Jorge Bermúdez",
-			"nacimiento": 1972,
-			"pid": 2126
-		},
-		"CORDOBA, Oscar Eduardo": {
-			"nombre": "Óscar Córdoba",
-			"nacimiento": 1970,
-			"pid": 2129
-		},
-		"MILITO, Gabriel": {
-			"nombre": "Gabriel Milito",
-			"nacimiento": 1981,
-			"pid": 2133
-		}
-	},
+	"enPausa": {},
 	"sinPartidos": [
 		"BENEDETICH, Néstor Fabián",
 		"DEL OLMO, Rubén Aníbal",

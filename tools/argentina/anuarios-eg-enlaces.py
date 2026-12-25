@@ -162,6 +162,35 @@ for n, p in sorted(personas.items()):
     enlaces[n] = {"anuario": n, "homonimo": c["homonimo"], "tanda": c["tanda"], "como": como}
     if len(cands) > 1 or D > c["ultima"] + 1 or primera_eg - c["ultima"] >= 5:
         dudas.append(f"- **{n}** (El Gráfico: nacido en {B}, debut {D} en {p['debutClub']}; {sorted(clubes_eg)} desde {primera_eg}): el de las tandas {c['primera']}-{c['ultima']} {'/'.join(c['clubes'])}" + (f" (homónimo {c['homonimo']})" if c["homonimo"] else "") + f"" + (f"; El Gráfico da el debut en {D}" if D > c["ultima"] + 1 else "") + (f"; los otros: " + "; ".join(f"{x['primera']}-{x['ultima']} {'/'.join(x['clubes'])}" for x in cands if x is not c) if len(cands) > 1 else ""))
+# Descongelados solos (desde el 25/12/2026; el usuario: "cuando aparezca la
+# primera ficha de un congelado, como en el caso de 1998 de Bermúdez, Córdoba
+# y Milito, se descongelará automáticamente"): la leyenda de la base en pausa
+# que tiene una fila de El Gráfico con partidos pasa a "volvieron" de
+# retirados/en-pausa.json (se escribe acá, con "volvio" y "automatico") y a
+# "leyendas" (al final de la tanda 6, con su pid). Los retirados de la planilla
+# de libres en pausa no: esos esperan su arreglo (TRASPASO §7, 18) y quedan en
+# "enPausa", con un aviso
+EN_PAUSA = DATOS / "retirados/en-pausa.json"
+descongelados = []
+for n, v in list(pausa.items()):
+    x = next(x for x in PAUSA if x["pid"] == v["pid"])
+    filas = sorted((f for f in personas[n]["filas"] if f["pj"] > 0), key=lambda f: f["temporada"])
+    if not filas:
+        continue
+    if x.get("grupo") != "leyenda de la base":
+        print(f"AVISO: {v['nombre']} (en pausa, {x.get('grupo')}) tiene fichas de El Gráfico y sigue en pausa")
+        continue
+    descongelados.append((n, x, f"primera ficha de El Gráfico: {filas[0]['temporada']} {filas[0]['abrev']}"))
+if descongelados:
+    raw = EN_PAUSA.read_text()
+    cfg = json.loads(raw)
+    for n, x, como in descongelados:
+        cfg["jugadores"] = [y for y in cfg["jugadores"] if y["pid"] != x["pid"]]
+        cfg["volvieron"].append(dict(x, volvio=__import__("datetime").date.today().isoformat(), automatico=como))
+        volvieron[n] = pausa.pop(n)
+        print(f"Descongelado: {x['nombre']} ({como})")
+    EN_PAUSA.write_text(json.dumps(cfg, ensure_ascii=False, indent="\t") + ("\n" if raw.endswith("\n") else ""))
+    volvieron = dict(sorted(volvieron.items()))
 # Los que figuran sin ningún partido (5): afuera de la tanda 6; si después
 # juegan (1991-92), entran al final como cualquier nuevo
 sin_partidos = sorted(n for n in nuevos if not any(f["pj"] > 0 for f in personas[n]["filas"]))

@@ -66,37 +66,32 @@ const dir = new URL("../../data/argentina/", import.meta.url);
 const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
 const GALA: any[] = ga.awards;
-const HASTA = 1997; // (hasta el 19/12/2026, 1989)
+const HASTA = 1998; // (hasta el 19/12/2026, 1989; hasta el 25/12/2026, 1997)
 const LUGARES = 5;
 
 const norm = (s: string) =>
 	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
 const tidDe = new Map<string, number>(L.teams.map((t: any) => [t.abbrev, t.tid]));
-// Las menciones aceptadas (premios-revision2.py), por temporada y premio, con
-// el nombre interno del premio
-const NOMBRE_REVISION2: Record<string, string> = { MVP: "BDO", Playmaker: "Playmaker Award" };
-const ACEPTADAS = new Map<string, { pid: number; nombre: string; club: string }[]>();
-for (const [anio, premios] of Object.entries<any>(
-	JSON.parse(readFileSync(new URL("premios/lugares-revision2.json", dir), "utf8")).temporadas,
-)) {
-	for (const [premio, lista] of Object.entries<any>(premios)) {
-		ACEPTADAS.set(`${anio}|${NOMBRE_REVISION2[premio] ?? premio}`, lista);
-	}
-}
-for (const [anio, premios] of Object.entries<any>(
-	JSON.parse(readFileSync(new URL("premios/lugares-1990-1997.json", dir), "utf8")).temporadas,
-)) {
-	for (const [premio, lista] of Object.entries<any>(premios)) {
-		ACEPTADAS.set(`${anio}|${NOMBRE_REVISION2[premio] ?? premio}`, lista);
+// Las menciones de la segunda revisión (premios/lugares-revision2.json) y las
+// de 1990-1997 (premios/lugares-1990-1997.json) ya no se usan desde el
+// 25/12/2026 (revisión de coherencia; quedan guardadas): las votaciones salen
+// del orden de cada temporada (abajo, "Un solo orden por temporada")
+// Partidos de cada club en cada temporada (para las titularidades)
+const GCLUB = new Map<string, number>();
+for (const t of L.teams) {
+	for (const ts of t.seasons ?? []) {
+		const g = (ts.won ?? 0) + (ts.lost ?? 0) + (ts.tied ?? 0) + (ts.otl ?? 0);
+		if (g > 0) {
+			GCLUB.set(`${ts.season}|${t.tid}`, g);
+		}
 	}
 }
 const porPid = new Map<number, any>(L.players.map((p: any) => [p.pid, p]));
-let deRevision2 = 0;
-const revision2Problemas: string[] = [];
+const contradicciones: string[] = [];
 
 // Lo de cada jugador en cada temporada (temporada regular)
-type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number> };
+type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number>; porTid: Map<number, number> };
 const porTemporada = new Map<number, Map<any, Anio>>();
 const primera = new Map<any, number>();
 for (const p of L.players) {
@@ -111,7 +106,8 @@ for (const p of L.players) {
 		const m = porTemporada.get(r.season) ?? new Map<any, Anio>();
 		porTemporada.set(r.season, m);
 		const rat = (p.ratings ?? []).find((x: any) => x.season === r.season);
-		const a = m.get(p) ?? { p, gp: 0, gs: 0, min: 0, ast: 0, ovr: rat?.ovr ?? 0, pos: rat?.pos ?? p.pos, tid: r.tid, tids: new Set<number>() };
+		const a = m.get(p) ?? { p, gp: 0, gs: 0, min: 0, ast: 0, ovr: rat?.ovr ?? 0, pos: rat?.pos ?? p.pos, tid: r.tid, tids: new Set<number>(), porTid: new Map<number, number>() };
+		a.porTid.set(r.tid, (a.porTid.get(r.tid) ?? 0) + r.gp);
 		a.gp += r.gp;
 		a.gs += r.gs ?? 0;
 		a.min += r.min ?? 0;
@@ -180,15 +176,14 @@ const SIN_TOPE = new Set(["Golden Boot", "Playmaker Award"]);
 const abbrev = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 // Para el informe: cómo se mide cada premio
 const MEDIDA: Record<string, string> = {
-	BDO: "OVR del año, todos los puestos",
+	BDO: "el orden de la temporada, entre los de los equipos ideales y los arqueros",
 	"Golden Boot": "goles reales del año (anuarios)",
 	"Playmaker Award": "asistencias del año",
-	"Golden Glove": "OVR del año, arqueros",
-	DPOY: "OVR del año, centrales, laterales y volantes centrales",
-	ROY: "OVR del año, debutantes",
-	SUB: "OVR del año, jugadores de rotación",
+	"Golden Glove": "el orden de la temporada, arqueros",
+	DPOY: "el orden de la temporada, arqueros, centrales, laterales y volantes centrales (de campo, de los equipos ideales)",
+	ROY: "el orden de la temporada, debutantes (los del All-Rookie, arriba)",
+	SUB: "el orden de la temporada, jugadores de rotación fuera de los equipos ideales",
 	MIP: "suba de OVR contra su temporada anterior",
-	FMVP: "la cuenta del FMVP de la gala en esos playoffs, los dos finalistas",
 };
 type Lugar = Anio & { dato?: string };
 // El nombre del premio en el informe (el BDO, con el del juego)
@@ -212,6 +207,129 @@ for (const e of L.awards ?? []) {
 	const todos = [...deAnio.values()];
 	const maxGp = Math.max(...todos.map((a) => a.gp));
 	const con = (fraccion: number) => (a: Anio) => a.gp >= Math.ceil(maxGp * fraccion);
+	// Un solo orden por temporada (desde el 25/12/2026; el usuario: "Tiene que
+	// haber consistencia y coherencia a lo largo de todo el archivo"): el OVR
+	// del año más las titularidades (4 × (la parte de los partidos de su club
+	// que jugó de titular − 0,8)), y arriba de eso, lo justo para que cada
+	// ganador quede primero entre los de su premio y cada integrante de un
+	// equipo ideal quede arriba de los de su línea que no entraron (con la
+	// mitad de los partidos; los que quedaron afuera por el tope de 2 del club,
+	// no). Todas las votaciones salen de ese orden: el que va arriba de otro en
+	// una, va arriba en todas. La línea de cada época, como premios-coherencia.py
+	const principal = (a: Anio) => [...a.porTid].sort((x, y) => y[1] - x[1])[0][0];
+	const share = new Map<Anio, number>(todos.map((a) => [a, Math.min(1, a.gs / (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp))]));
+	const S = new Map<Anio, number>(todos.map((a) => [a, a.ovr + 4 * (share.get(a)! - 0.8)]));
+	const lineasDe = (pos: string): string =>
+		(s <= 1961
+			? { FC: "D", PF: "D", GF: "M", G: "M", SG: "M", PG: "A", SF: "A", F: "A" }
+			: s <= 1966
+				? { FC: "D", PF: "D", GF: "D", G: "M", SG: "M", PG: "MA", SF: "A", F: "A" }
+				: { FC: "D", PF: "D", GF: "D", G: "M", SG: "M", PG: "M", SF: "A", F: "A" })[pos] ?? "";
+	const DEFENSIVOS = new Set(["C", "FC", "PF", "GF", "G"]);
+	const debuta = (a: Anio) => primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21);
+	const deRotacion = (a: Anio) =>
+		s < 1967 ? a.gp >= maxGp / 6 && a.gp <= 0.6 * (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp) : share.get(a)! < 0.6 && a.gp >= maxGp / 6;
+	const porP = new Map<any, Anio>(todos.map((a) => [a.p, a]));
+	const ganadores = new Map<string, Anio>();
+	const equipos = new Map<string, Anio[]>();
+	for (const x of e.awards ?? []) {
+		const sn = cortoInterno(x.shortName);
+		if (x.numTeams !== undefined) {
+			equipos.set(sn, ((x.winner?.[0] ?? []) as any[]).map((w) => porP.get(porPid.get(w.pid))).filter(Boolean) as Anio[]);
+		} else if (Array.isArray(x.winner) && x.winner.length === 1) {
+			const a = porP.get(porPid.get(x.winner[0].pid));
+			if (a) {
+				ganadores.set(sn, a);
+			}
+		}
+	}
+	const LINEA_EQUIPO: Record<string, string> = { "TOTS-D": "D", "TOTS-M": "M", "TOTS-A": "A" };
+	const enEquipo = new Set<Anio>(["TOTS-D", "TOTS-M", "TOTS-A"].flatMap((k) => equipos.get(k) ?? []));
+	const destacados = new Set<Anio>([...enEquipo, ...(equipos.get("All-Rookie") ?? []), ...ganadores.values()]);
+	const conjunto = (sn: string): ((a: Anio) => boolean) | undefined => {
+		if (sn === "BDO") return () => true;
+		if (sn === "DPOY") return (a) => DEFENSIVOS.has(a.pos);
+		if (sn === "ROY") return debuta;
+		if (sn === "SUB") return (a) => deRotacion(a) && !enEquipo.has(a);
+		const ps = PUESTOS(sn, s);
+		return ps ? (a) => ps.pos.includes(a.pos) : undefined;
+	};
+	const arriba: [Anio, Anio, string][] = [];
+	for (const [sn, w] of ganadores) {
+		const en = conjunto(sn);
+		if (!en || ["MIP", "FMVP", "Golden Boot", "Playmaker Award"].includes(sn)) {
+			continue;
+		}
+		for (const a of todos) {
+			if (a !== w && en(a)) {
+				arriba.push([w, a, sn]);
+			}
+		}
+	}
+	for (const [sn, miembros] of equipos) {
+		const li = LINEA_EQUIPO[sn];
+		const club = new Map<number, number>();
+		for (const m of miembros) {
+			club.set(principal(m), (club.get(principal(m)) ?? 0) + 1);
+		}
+		for (const a of todos) {
+			if (miembros.includes(a)) {
+				continue;
+			}
+			const cabe = li ? a.pos !== "C" && lineasDe(a.pos).includes(li) && !enEquipo.has(a) && con(1 / 2)(a) : sn === "All-Rookie" && debuta(a) && con(1 / 3)(a);
+			if (cabe) {
+				// (si su club ya tiene 2 en el equipo, arriba de él quedan esos dos)
+				const lleno = (club.get(principal(a)) ?? 0) >= 2;
+				for (const m of miembros.filter((m) => !lleno || principal(m) === principal(a))) {
+					arriba.push([m, a, sn]);
+				}
+			}
+		}
+	}
+	let vueltas = 0;
+	for (let cambio = true; cambio && vueltas < 200; vueltas++) {
+		cambio = false;
+		for (const [a, b] of arriba) {
+			if (S.get(a)! <= S.get(b)!) {
+				S.set(a, S.get(b)! + 0.01);
+				cambio = true;
+			}
+		}
+	}
+	if (vueltas >= 200) {
+		// El ciclo: cada uno tiene que ir arriba del siguiente, y el último arriba del primero
+		const de = new Map<Anio, [Anio, string][]>();
+		for (const [a, b, r] of arriba) {
+			de.set(a, [...(de.get(a) ?? []), [b, r]]);
+		}
+		let ciclo: string[] = [];
+		const buscar = (inicio: Anio) => {
+			const camino: [Anio, string][] = [];
+			const visto = new Set<Anio>();
+			const ir = (x: Anio): boolean => {
+				for (const [y, r] of de.get(x) ?? []) {
+					if (y === inicio) {
+						camino.push([y, r]);
+						return true;
+					}
+					if (!visto.has(y)) {
+						visto.add(y);
+						camino.push([y, r]);
+						if (ir(y)) return true;
+						camino.pop();
+					}
+				}
+				return false;
+			};
+			return ir(inicio) ? [nombreDe(inicio.p), ...camino.map(([y, r]) => `(${r}) ${nombreDe(y.p)}`)] : undefined;
+		};
+		for (const [a] of arriba.filter(([a, b]) => S.get(a)! <= S.get(b)!)) {
+			const c = buscar(a);
+			if (c && (ciclo.length === 0 || c.length < ciclo.length)) ciclo = c;
+		}
+		contradicciones.push(`${s}: ${ciclo.join(" > ")}`);
+	}
+	const porOrden = (a: Anio, b: Anio) => S.get(b)! - S.get(a)! || b.gs - a.gs || b.gp - a.gp || a.p.pid - b.p.pid;
 	let alguno = false;
 	const lineas: string[] = [];
 	for (const x of e.awards ?? []) {
@@ -227,10 +345,26 @@ for (const e of L.awards ?? []) {
 		let orden: Lugar[] = [];
 		let candidatos: Anio[];
 		let datoDe: (a: Anio) => string | undefined = () => undefined;
-		const ordenar = (cs: Anio[], minimo: (a: Anio) => boolean, cmp = porOvr) => [...cs.filter(minimo).sort(cmp), ...cs.filter((a) => !minimo(a)).sort(cmp)];
+		// (los ganadores y los de los equipos ideales y el All-Rookie cuentan
+		// siempre, aunque no lleguen a los partidos mínimos: así el orden de la
+		// temporada se respeta en todas las votaciones)
+		// (en el ROY, los del All-Rookie: el SUB de pocos partidos no se cuela)
+		const suyos = sn === "ROY" ? new Set<Anio>([...(equipos.get("All-Rookie") ?? []), ...(ganadores.has("ROY") ? [ganadores.get("ROY")!] : [])]) : destacados;
+		const ordenar = (cs: Anio[], minimo0: (a: Anio) => boolean, cmp = porOvr) => {
+			const minimo = (a: Anio) => minimo0(a) || suyos.has(a);
+			return [...cs.filter(minimo).sort(cmp), ...cs.filter((a) => !minimo(a)).sort(cmp)];
+		};
 		switch (sn) {
 			case "BDO":
-				orden = ordenar(todos, con(1 / 3));
+				// (las menciones, de los equipos ideales y los arqueros: el que no
+				// entró a ningún equipo no queda entre los cinco del año)
+				orden = ordenar(todos.filter((a) => enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a))), con(1 / 2), porOrden);
+				break;
+			case "DPOY":
+				orden = ordenar(todos.filter((a) => DEFENSIVOS.has(a.pos) && (enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a)))), con(1 / 2), porOrden);
+				break;
+			case "Golden Glove":
+				orden = ordenar(todos.filter((a) => a.pos === "C"), con(1 / 2), porOrden);
 				break;
 			case "Golden Boot": {
 				const gs = goles.get(s) ?? new Map();
@@ -243,12 +377,12 @@ for (const e of L.awards ?? []) {
 				datoDe = (a) => `${a.ast} asist.`;
 				break;
 			case "ROY":
-				candidatos = todos.filter((a) => primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21));
-				orden = ordenar(candidatos, con(1 / 4));
+				candidatos = todos.filter(debuta);
+				orden = ordenar(candidatos, con(1 / 3), porOrden);
 				break;
 			case "SUB":
-				candidatos = todos.filter((a) => a.gs < 0.6 * maxGp);
-				orden = ordenar(candidatos, con(1 / 6));
+				candidatos = todos.filter((a) => deRotacion(a) && !enEquipo.has(a));
+				orden = ordenar(candidatos, con(1 / 6), porOrden);
 				datoDe = (a) => `${a.gs} de titular en ${a.gp} PJ`;
 				break;
 			case "MIP": {
@@ -288,22 +422,11 @@ for (const e of L.awards ?? []) {
 				}
 				orden = ordenar(
 					todos.filter((a) => ps.pos.includes(a.pos)),
-					con(1 / 3),
+					con(1 / 2),
+					porOrden,
 				);
 			}
 		}
-		// Primero, las menciones aceptadas de la segunda revisión (en su orden);
-		// después, la medida de siempre
-		const aceptadas = (ACEPTADAS.get(`${s}|${sn}`) ?? []).flatMap((m) => {
-			const p = porPid.get(m.pid);
-			const tid = tidDe.get(m.club);
-			if (!p || tid === undefined || norm(nombreDe(p)) !== norm(m.nombre)) {
-				revision2Problemas.push(`${s} ${sn}: ${m.nombre} (${m.club}, pid ${m.pid}) no está así en el archivo`);
-				return [];
-			}
-			return [{ ...(deAnio.get(p) ?? { p, ovr: (p.ratings ?? []).find((q: any) => q.season === s)?.ovr ?? 0 }), tid, revision2: true } as any];
-		});
-		orden = [...aceptadas, ...orden.filter((a) => !aceptadas.some((b: any) => b.p === a.p))];
 		// Los cuatro que siguen, con la variedad de clubes
 		const tope = SIN_TOPE.has(sn) ? Infinity : TOPE_CLUB(sn);
 		const porClub = new Map<number, number>([[x.winner[0].tid, 1]]);
@@ -323,7 +446,6 @@ for (const e of L.awards ?? []) {
 			}
 			porClub.set(a.tid, n + 1);
 			lugares.push(a);
-			deRevision2 += (a as any).revision2 ? 1 : 0;
 		}
 		afueraPorClub += afuera.length;
 		premiosConCambio += afuera.length > 0 ? 1 : 0;
@@ -359,11 +481,11 @@ for (const p of L.players) {
 	// (por temporada, sin mover los de antes: los lugares quedan al final de su año)
 	p.awards?.sort((a: any, b: any) => a.season - b.season);
 }
-if (faltan.length > 0 || revision2Problemas.length > 0) {
-	throw new Error(`Lugares de los premios:\n${[...faltan, ...revision2Problemas].join("\n")}`);
+if (faltan.length > 0 || contradicciones.length > 0) {
+	throw new Error(`Lugares de los premios:\n${[...faltan, ...contradicciones.map((c) => `orden imposible (dos premios se contradicen) ${c}`)].join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));
-const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (${deRevision2} de la segunda revisión, premios/lugares-revision2.json, y de premios/lugares-1990-1997.json; el resto, con la medida de siempre)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
+const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (un solo orden por temporada desde el 25/12/2026)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
 console.log(resumen);
 // El informe (con un tercer argumento): cada premio, el ganador (el de la
 // lista del usuario) y los cuatro que le siguen
@@ -371,13 +493,14 @@ if (informeArchivo) {
 	const md = [
 		`# Premios individuales 1931-${HASTA}: ganadores y menciones (lugares 2 a 5)`,
 		"",
-		`Archivo: ${entrada.split("/").at(-1)}. El primero de cada renglón es el ganador, el de tu lista (premios/a-mano.json); después, del 2.º al 5.º, las menciones que puse yo: desde el 13/12/2026, las de la segunda revisión (premios/lugares-revision2.json: los números de los partidos, la lista mundial y mis listas anteriores; ${deRevision2} de ${agregados}) y, donde no alcanzan, la medida de abajo. Entre paréntesis: club, OVR del año y, en algunos premios, el dato con el que se ordena.`,
+		`Archivo: ${entrada.split("/").at(-1)}. El primero de cada renglón es el ganador, el de tu lista (premios/a-mano.json); después, del 2.º al 5.º, las menciones que puse yo: desde el 25/12/2026, del orden de la temporada (OVR del año y titularidades, con cada ganador primero en su premio y los de los equipos ideales arriba de los que no entraron), así el que va arriba de otro en una votación va arriba en todas. Entre paréntesis: club, OVR del año y, en algunos premios, el dato con el que se ordena.`,
 		"",
 		"Cómo se ordenan las menciones:",
 		"",
 		...Object.entries(MEDIDA).map(([k, v]) => `- ${etiqueta(k)}: ${v}.`),
-		"- STR, WNG, N10, MID, FB y CB: OVR del año, los de ese puesto.",
-		"- Con un tercio de los partidos del año como mínimo (ROY, un cuarto; SUB, un sexto); si no alcanzan, siguen los demás.",
+		"- STR, WNG, N10, MID, FB y CB: el orden de la temporada, los de ese puesto.",
+		"- El orden de la temporada: OVR del año y titularidades, con cada ganador primero en su premio y los de cada equipo ideal arriba de los de su línea que no entraron; el que va arriba de otro en una votación va arriba en todas.",
+		"- Con la mitad de los partidos del año como mínimo (ROY y MIP, un tercio, como el All-Rookie; SUB, un sexto); si no alcanzan, siguen los demás.",
 		"",
 		`Variedad de clubes: entre los cinco de cada premio, como mucho 2 del mismo club (FMVP: 3, porque salen de los dos finalistas). Golden Boot y Playmaker, sin tope: van por goles y asistencias. "Afuera por club": los que entraban por la medida y dejaron el lugar al siguiente de otro club. En total, ${afueraPorClub} afuera en ${premiosConCambio} premios.`,
 		"",

@@ -198,6 +198,8 @@ python3 -I tools/argentina/anuarios-eg-verificar.py data/argentina/tablas-histor
 python3 -I tools/argentina/eg-1992.py [CARPETA] [--informe SALIDA.md] [--json SALIDA.json]  # (18/12) 1991-92 desde las páginas de El Gráfico de cada fecha (el usuario las manda; Claude las pasa tal cual a tablas-historicas/fuente/1991-92/TORNEO-fecha-NN.txt): controla resultados contra 1992.json, goles, titulares y cambios, y une cada jugador a un histórico de las tandas (informe: control.md en esa carpeta); no toca el archivo
 python3 -I tools/argentina/eg-1992-filas.py LEIDO.json  # (19/12; con eg-1992.py, correrlos con las tandas y eg-enlaces.json de antes de la cruza: ver su encabezado; desde el 19/12 (2), también el puesto de cada lugar de la formación, que usa historicos-ovr-temporada.py en 1990-1997) 1991-92 como un anuario más: de lo que escribe eg-1992.py --json, una fila por jugador y club (titulares y cambios reales, promedio de las fichas) → historicos/eg-1992-filas.json (lo suma anuario_eg.py) e informe tablas-historicas/fuente/1991-92/cruza.md; casos a mano en A_MANO; después, anuarios-eg-enlaces.py y las seis tandas
 python3 -I tools/argentina/eg-1998-filas.py  # (25/12) 1997-98 desde las hojas "Sem." de la planilla de El Gráfico (Apertura 1997 y Clausura 1998): una fila por jugador y club → historicos/eg-1998-filas.json (lo suma anuario_eg.py, con_1998) e informe tablas-historicas/fuente/1997-98/cruza.md; casos a mano en A_MANO y CORREGIR; después, anuarios-eg-enlaces.py y las seis tandas (último año: 1998; los nuevos de la tanda 6 desde el lugar 1288 llevan el pid después de todos, historicos.ts)
+python3 -I tools/argentina/premios-coherencia.py ARCHIVO.json INFORME.md LISTA.txt  # (25/12) revisión de coherencia de los premios 1931-1998 (reglas en su encabezado: MVP defensivo = DPOY, premiados en su equipo ideal, ROY sin otro debutante arriba...); la lista, para premios-lista.ts; como los premios mueven el OVR, aplicar, armar y repetir hasta 0 cambios (premios/revision-coherencia-2026-12-25.md)
+python3 -I tools/argentina/primera-mitad.py  # (25/12) primera mitad de cada temporada 1931-1998 para el All-Star (corte, clubes y jugadores) → historicos/primera-mitad.json, que lee estrellas.ts; rehacerlo si cambian las tandas
 python3 tools/argentina/premios-nombres-control.py ARCHIVO.json data/argentina/premios/a-mano.json  # (21/12) cada ganador de los premios a mano lleva al jugador que jugó esa temporada en ese club (el armado no frena si un nombre viejo cae en un pariente que no jugó): correrlo con cada lista de premios
 python3 -I tools/argentina/premios-puestos-1990-1997.py ARCHIVO.json SALIDA.md  # (19/12) premios de puesto 1990-1997 con el puesto de cada temporada: los ganadores con el puesto mal, los efectos en el premio de su puesto real y los que cambiaron de puesto y superan al ganador (premios/puestos-1990-1997-2026-12-19.md); no toca el archivo
 python3 -I tools/argentina/premios-1990-1997.py ARCHIVO.json SALIDA.md [--anios 1997]  # (19/12; --anios: solo esos años, premios/propuesta-1997-2026-12-19.md) candidatos a los premios de 1990-1997 (cinco y menciones; FMVP tres; equipos ideales, dos quintetos) por el OVR del año, campeón, lista mundial y rankings de El Gráfico (desde el 19/12 (2), el promedio de El Gráfico suma aparte y el SUB sale de los partidos sin calificación); no toca el archivo (premios/propuesta-1990-1997-2026-12-19.md)
@@ -257,6 +259,11 @@ iba después de `colleges.ts` y desde el 08/12 va después de las Estrellas,
 que usan el EWA sin ese retoque; el archivo, sin las Estrellas, dio igual;
 desde el 12/12/2026, antes va `premios-lugares.ts`: lugares 2 a 5 de cada
 premio individual de 1931-1989) y
+(desde el 25/12/2026, el All-Star es de mitad de temporada: sin Estrella
+automática por los premios, OVR + ajuste de la primera mitad de
+`historicos/primera-mitad.json`, líneas de cada época y 4 arqueros;
+`ESTRELLAS=fin` arma como antes; y las votaciones de 1931-1998 salen de un
+solo orden por temporada, `premios-lugares.ts`) y
 `salon-de-la-fama.ts` (desde la v3.5.17:
 borra el Salón de la Fama de la base y pone el propio,
 `salon-de-la-fama/miembros.json`), `escudos.ts` (desde la v3.6.5: el
@@ -324,7 +331,9 @@ pero coherentes, con "gemelos" de las ligas simuladas):
 los 10 de El Gráfico 1990-1997, Riquelme, J. S. Verón, Palermo, Salas,
 Ibarra..., al final de la tanda 6 con su pid; "volvieron" en
 `en-pausa.json`, "leyendas" en `eg-enlaces.json`; el #11 de EST, para los dos
-Verón) (el usuario, 11/12: "No los pases
+Verón; desde el 25/12/2026, 29: el usuario, "cuando aparezca la primera ficha
+de un congelado... se descongelará automáticamente", lo hace
+`anuarios-eg-enlaces.py`: Bermúdez, Córdoba y Milito, por 1998) (el usuario, 11/12: "No los pases
 a la misma escala; es más, borralos. (Guardándolos en alguna parte del
 repositorio para luego volver sobre ellos)"): las 30 leyendas de la base sin
 anuario (Riquelme, Juan Sebastián Verón, Tévez...) y los 12 retirados de la

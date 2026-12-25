@@ -1368,6 +1368,80 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**25/12/2026 (3): revisión de coherencia de los premios 1931-1998, All-Star
+a mitad de temporada y descongelados automáticos (borrador, sin versión
+nueva).** El usuario: "A partir de ahora, cuando aparezca la primera ficha de
+un congelado, como en el caso de 1998 de Bermúdez, Córdoba y Milito, se
+descongelará automáticamente. Ahora quiero que hagas una revisión extensiva
+de premios, nuevamente, desde 1931 hasta 1998... como que Pedro Dellacha
+(defensor) es MVP en 1957 pero no es el DPOY. Tiene que haber consistencia y
+coherencia a lo largo de todo el archivo... Se revisarán, además, por
+supuesto, los #2, #3, #4 y #5 de cada uno de los premios... Para el All-Star,
+cambiamos el criterio. En la NBA, el All-Star se decide a mitad de la
+temporada regular, mientras que el All-NBA evalúa toda la campaña completa" y
+el escudo chico de SLO 1972. Lo hecho:
+- **Descongelados solos**: `anuarios-eg-enlaces.py` pasa a "volvieron" (con
+  la fecha y "automatico") a toda leyenda en pausa que tenga una ficha de El
+  Gráfico con partidos; Bermúdez (BOC), Córdoba (BOC) y Milito (IND), por
+  1998. Otros grupos en pausa con ficha: un AVISO y siguen en pausa.
+  `en-pausa.json`: 29 jugadores y 13 volvieron; tandas rehechas (la 6, 1550).
+- Escudo: `escudos/listas/2026-12-25-SLO-1972.txt` (tal cual en
+  `listas-tal-cual/`).
+- **Premios**: `tools/argentina/premios-coherencia.py` (nuevo; reglas en su
+  encabezado: el MVP con su premio de puesto y, si es defensivo, el DPOY; el
+  DPOY con el suyo; premios de puesto con jugadores del puesto; el FMVP es el
+  MVP si es del campeón, salvo 1936; los premiados en su equipo ideal; los
+  equipos ideales, con las líneas de cada época y el que supera por 4 o más al
+  más bajo sin premio; ROY y All-Rookie, debutantes, y el ROY sin otro
+  debutante arriba en el orden del año; SUB de rotación; MIP que subió contra
+  la última temporada jugada; 1998, propuesta completa). Tres vueltas hasta
+  quedar estable (`premios/listas/propuesta-2026-12-25-coherencia.txt`, `-2`
+  y `-3`, aplicadas en el borrador con `premios-lista.ts`): 147 premios
+  cambian (sobre todo equipos ideales: 42 TOTS-M, 32 TOTS-A, 21 TOTS-D, 28
+  All-Rookie); ROY 1941 Pontoni, 1966 Ríos, 1988 Rubén Paz (MVP y
+  debutante), 1990 Rubén Da Silva; SUB 1945 Peñalva, 1954 Sivori, 1956
+  Rattín, 1961 Delém (estaban en el All-Rookie y eran mejores); DPOY 1957
+  Dellacha. 112 dudas (ganadores 6 o más de OVR debajo del mejor de su
+  premio; 55 del SUB, elegidos con los números de los partidos): sin tocar.
+  Informe: `premios/revision-coherencia-2026-12-25.md`.
+- **Votaciones** (`premios-lugares.ts`, 1931-1998): un solo orden por
+  temporada (OVR del año + 4 × (titularidades del club − 0,8), con cada
+  ganador primero en su premio y los de cada equipo ideal arriba de los de su
+  línea que no entraron; si el club ya tiene 2, arriba de los de su club); MVP
+  y DPOY de entre los equipos ideales y los arqueros; ROY con los del
+  All-Rookie primero. Si dos premios se contradicen, el armado frena y dice el
+  ciclo. Ya no usa `lugares-revision2.json` ni `lugares-1990-1997.json`
+  (quedan guardados). Control con las líneas de cada época, v3.11.0 → ahora:
+  MVP #2-5 fuera de los equipos ideales 37 → 0, DPOY 58 → 0, dos votaciones
+  con el orden al revés 57 → 0, premio de puesto fuera de su equipo 13 → 0,
+  ROY #2-5 fuera del All-Rookie 99 → 0, puestos equivocados 15 → 0, MVP
+  defensivo sin DPOY 1 → 0. Informe: `premios/lugares-1931-1998-2026-12-25.md`.
+- **All-Star a mitad de temporada**: `tools/argentina/primera-mitad.py`
+  (nuevo) → `historicos/primera-mitad.json`: el corte (1931-1989, la fecha del
+  partido del medio; 1992-1998, el Apertura), los clubes y cada jugador en la
+  primera mitad (formaciones y goles de los anuarios; El Gráfico: Puntajes,
+  filas de 1992 y 1998). 1990 (un solo torneo), 1991 y 1997 (la planilla no
+  separa los torneos de los jugadores: 1990-91 viene en un renglón; de
+  1996-97 falta el Apertura y del Clausura hay dos fechas): solo el corte de
+  los clubes. `estrellas.ts`: sin Estrella automática por los premios; puntaje
+  = OVR + ajuste de la primera mitad (titular ±3, forma ±3: goles, arqueros
+  los goles en contra del club, promedio de El Gráfico; club ±2; total ±6),
+  con un tercio de los partidos de la primera mitad; líneas de cada época y
+  como mucho 4 arqueros (en 1978 entraban 8). `ESTRELLAS=fin` arma como
+  antes. 60 de los equipos ideales o MVP sin Estrella (Vairo 1955: 3 de 15
+  partidos en la primera mitad). Informe: `premios/estrellas-mitad-2026-12-25.md`.
+  Auditoría: el control de las Estrellas pide 36 y 4 arqueros por año (los
+  premiados, solo con `ESTRELLAS=fin`).
+- GOAT (`goat-ranking.py`): top 7 igual; en el 8-12 entran Sastre (8.º) y
+  Loustau (12.º) y salen Francescoli (13.º) y Fillol (15.º), por los equipos
+  ideales corregidos (1 a 3 puntos): pregunta al usuario.
+
+Comprobado sobre el borrador (huella ee30a4a5...): validación 0 errores,
+auditoría 61 controles con las 5 alertas de siempre, `premios-coherencia.py`
+0 cambios, `premios-nombres-control.py` 0 avisos, 219 de 222 premiados
+completos (faltan las fotos de Camps, Sosa y Zermatten, de 1998). Páginas
+actualizadas en los mismos links con el borrador.
+
 **25/12/2026 (2): v3.11.0, 1998 y las listas del 25/12.** El usuario mandó
 la planilla de El Gráfico con las hojas "Sem." (Apertura 1997 y Clausura
 1998: partidos, formaciones, goles, jugadores por torneo...), las listas de

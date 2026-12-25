@@ -1014,6 +1014,7 @@ control(
 	const LIMITE = 2 * ga.allStarNum;
 	const DAN = new Set(["MVP", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward"]);
 	const porTemp = new Map<number, number>();
+	const arqueros = new Map<number, number>();
 	let estrellas = 0;
 	for (const p of P) {
 		const suyas = (p.awards ?? []).filter((a: any) => a.type === "All-Star" && a.season < SEASON).map((a: any) => a.season);
@@ -1027,17 +1028,27 @@ control(
 				pe.push(`${nombre(p)}: Estrella ${s} sin partidos ese año`);
 			}
 		}
-		for (const a of p.awards ?? []) {
+		// (desde el 25/12/2026 el All-Star es de mitad de temporada: los
+		// premiados de fin de año pueden no ser Estrellas; ESTRELLAS=fin arma
+		// como antes y este control vuelve a pedirlo)
+		for (const a of process.env.ESTRELLAS === "fin" ? (p.awards ?? []) : []) {
 			if (a.season < SEASON && DAN.has(a.shortName) && (a.numTeams !== undefined || (a.rank ?? 1) === 1)) {
 				if (!suyas.includes(a.season)) {
 					pe.push(`${nombre(p)}: ${a.shortName} ${a.season} sin Estrella`);
 				}
 			}
 		}
+		const arq = suyas.filter((s: number) => (p.ratings ?? []).find((r: any) => r.season === s)?.pos === "C");
+		for (const s of arq) {
+			arqueros.set(s, (arqueros.get(s) ?? 0) + 1);
+		}
 	}
 	for (const s of esperado.keys()) {
 		if ((porTemp.get(s) ?? 0) !== LIMITE) {
 			pe.push(`${s}: ${porTemp.get(s) ?? 0} Estrellas (tienen que ser ${LIMITE})`);
+		}
+		if (process.env.ESTRELLAS !== "fin" && process.env.ESTRELLAS !== "cuenta" && (arqueros.get(s) ?? 0) !== 4) {
+			pe.push(`${s}: ${arqueros.get(s) ?? 0} arqueros Estrellas (tienen que ser 4)`);
 		}
 	}
 	for (const s of porTemp.keys()) {
@@ -1045,7 +1056,7 @@ control(
 			pe.push(`${s}: Estrellas en una temporada sin premios a mano`);
 		}
 	}
-	control("Estrellas antes de la temporada: 2 × allStarNum por año, con los ganadores de los premios", pe, `${estrellas} en ${porTemp.size} temporadas`);
+	control("Estrellas antes de la temporada: 2 × allStarNum por año, 4 arqueros (a mitad de temporada desde el 25/12/2026)", pe, `${estrellas} en ${porTemp.size} temporadas`);
 }
 
 // College con los nombres de equipos.csv (desde la v3.5.3, colleges.ts):

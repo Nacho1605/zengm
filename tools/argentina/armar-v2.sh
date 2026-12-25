@@ -131,7 +131,7 @@ corre lideres && node "$dir/tools/argentina/lideres.ts" "$tmp/pausa.json" "$tmp/
 # las Estrellas, que usan el EWA y las WS
 corre avanzadas && node "$dir/tools/argentina/conversion/avanzadas.ts" "$tmp/lideres.json" "$tmp/avanzadas.json"
 
-corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/avanzadas.json" "$tmp/estrellas.json"
+corre estrellas && node "$dir/tools/argentina/estrellas.ts" "$tmp/avanzadas.json" "$tmp/estrellas.json" ${ESTRELLAS_INFORME:+"$ESTRELLAS_INFORME"}
 
 # Lugares 2 a 5 de cada premio individual de 1931-1989 (desde el 12/12/2026,
 # propuesta #1 aceptada por el usuario: "MVP-3", "DPOY-2"...). Después de las

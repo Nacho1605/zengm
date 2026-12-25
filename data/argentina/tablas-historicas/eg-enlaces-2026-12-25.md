@@ -4,8 +4,8 @@ Lo arma `tools/argentina/anuarios-eg-enlaces.py` (v3.8.0). De 2089 jugadores de 
 
 - 534 siguen la carrera de un histórico que ya estaba;
 - 1537 son nuevos (tanda 6) y 5 figuran sin ningún partido (afuera);
-- 10 son leyendas de la base que volvieron de la pausa (al final de la tanda 6, con su pid): Julio Cruz, Rubén Da Silva, Leandro Desábato, Hugo Ibarra, Martín Palermo, Juan Román Riquelme, Marcelo Salas, Walter Samuel, Rolando Schiavi, Juan Sebastián Verón;
-- 3 son retirados en pausa y quedan afuera: Jorge Bermúdez, Óscar Córdoba, Gabriel Milito.
+- 13 son leyendas de la base que volvieron de la pausa (al final de la tanda 6, con su pid): Jorge Bermúdez, Óscar Córdoba, Julio Cruz, Rubén Da Silva, Leandro Desábato, Hugo Ibarra, Gabriel Milito, Martín Palermo, Juan Román Riquelme, Marcelo Salas, Walter Samuel, Rolando Schiavi, Juan Sebastián Verón;
+- 0 son retirados en pausa y quedan afuera: .
 
 ## Grafías juntadas y avisos de la planilla
 

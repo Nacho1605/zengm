@@ -33,12 +33,6 @@
 			"grupo": "leyenda de la base"
 		},
 		{
-			"pid": 2133,
-			"nombre": "Gabriel Milito",
-			"nacimiento": 1981,
-			"grupo": "leyenda de la base"
-		},
-		{
 			"pid": 2144,
 			"nombre": "Ignacio Scocco",
 			"nacimiento": 1986,
@@ -48,12 +42,6 @@
 			"pid": 2130,
 			"nombre": "Javier Saviola",
 			"nacimiento": 1982,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2126,
-			"nombre": "Jorge Bermúdez",
-			"nacimiento": 1972,
 			"grupo": "leyenda de la base"
 		},
 		{
@@ -114,12 +102,6 @@
 			"pid": 2147,
 			"nombre": "Sebastián Torrico",
 			"nacimiento": 1980,
-			"grupo": "leyenda de la base"
-		},
-		{
-			"pid": 2129,
-			"nombre": "Óscar Córdoba",
-			"nacimiento": 1970,
 			"grupo": "leyenda de la base"
 		},
 		{
@@ -265,9 +247,33 @@
 			"nacimiento": 1978,
 			"grupo": "leyenda de la base",
 			"volvio": "2026-12-19"
+		},
+		{
+			"pid": 2126,
+			"nombre": "Jorge Bermúdez",
+			"nacimiento": 1972,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-25",
+			"automatico": "primera ficha de El Gráfico: 1998 BOC"
+		},
+		{
+			"pid": 2129,
+			"nombre": "Óscar Córdoba",
+			"nacimiento": 1970,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-25",
+			"automatico": "primera ficha de El Gráfico: 1998 BOC"
+		},
+		{
+			"pid": 2133,
+			"nombre": "Gabriel Milito",
+			"nacimiento": 1981,
+			"grupo": "leyenda de la base",
+			"volvio": "2026-12-25",
+			"automatico": "primera ficha de El Gráfico: 1998 IND"
 		}
 	],
-	"_notaVolvieron": "Los que volvieron al archivo (19/12/2026; el usuario: 'Volvé a cargar a los 10 en pausa para poder armar 1997'): los 10 de la base que juegan en los anuarios de El Gráfico 1989-90 a 1996-97. Vuelven como leyendas de la base con su pid, con su carrera de El Gráfico (tanda 6, al final: historicos/eg-enlaces.json, 'leyendas'). en-pausa.ts ya no los saca; anuarios-eg-enlaces.py los lee de aquí.",
+	"_notaVolvieron": "Los que volvieron al archivo (19/12/2026; el usuario: 'Volvé a cargar a los 10 en pausa para poder armar 1997'): los 10 de la base que juegan en los anuarios de El Gráfico 1989-90 a 1996-97. Vuelven como leyendas de la base con su pid, con su carrera de El Gráfico (tanda 6, al final: historicos/eg-enlaces.json, 'leyendas'). en-pausa.ts ya no los saca; anuarios-eg-enlaces.py los lee de aquí. Desde el 25/12/2026 (el usuario: 'cuando aparezca la primera ficha de un congelado, como en el caso de 1998 de Bermúdez, Córdoba y Milito, se descongelará automáticamente'), anuarios-eg-enlaces.py pasa solo acá a la leyenda de la base en pausa que aparece con partidos en El Gráfico ('automatico': su primera ficha).",
 	"numerosRetirados": [
 		{
 			"equipo": "EST",
