@@ -486,7 +486,7 @@ if (CONFIG_PARTIDOS.reales) {
 	for (const archivo of readdirSync(new URL("tablas-historicas/", dir)).filter((x) => /^\d{4}\.json$/.test(x))) {
 		const t = JSON.parse(readFileSync(new URL(`tablas-historicas/${archivo}`, dir), "utf8"));
 		// (desde la v3.8.0, también los anuarios de El Gráfico, hasta 1997)
-		if (t.temporada > 1997) {
+		if (t.temporada > 1998) { // (1997 hasta el 25/12/2026)
 			continue;
 		}
 		for (const torneo of t.torneos ?? [{ filas: t.filas }]) {
@@ -953,6 +953,17 @@ const enOrden = [
 	// 24/12/2026, Luis Villa, al final de todo)
 	{ jugadores: cargadas.flatMap(({ jugadores }) => jugadores.filter((e) => e.alFinalTotal)) },
 ];
+// Los nuevos de El Gráfico que se sumaron a la tanda 6 desde el 25/12/2026
+// (1998, de las hojas "Sem."; y los que vengan, que eg-enlaces.json agrega al
+// final): pid después de todos, también de los planteles con "pidAlFinal" (GOD
+// y MAD), así no se corre el pid de nadie (camadas-futuras.ts pid, segunda
+// vuelta, en el orden del archivo). Los 1288 de antes conservan el suyo
+const NUEVOS_TANDA_6_ANTES = 1288;
+const pidAlFinalHistorico = new Set(
+	cargadas
+		.filter(({ archivo }) => numeroTanda(archivo) === 6)
+		.flatMap(({ jugadores }) => jugadores.slice(NUEVOS_TANDA_6_ANTES).filter((e) => e.pid === undefined && !e.alFinalTotal)),
+);
 // Los que se juntan (historicos/unir.json, desde el 10/12/2026: los 11
 // brasileños): la forma que se va deja un hueco en su lugar de la tanda 3 (su
 // pid y su pick del draft), y la que queda, si su draft cambió, el pick que
@@ -1041,6 +1052,7 @@ for (const { jugadores } of enOrden) {
 				contracts: [],
 				pos: e.pos,
 				...(saltarPid ? { _saltarPid: saltarPid } : {}),
+				...(pidAlFinalHistorico.has(e) ? { _pidAlFinal: true } : {}),
 			};
 			saltarPid = 0;
 			if (clubDraft !== null) {

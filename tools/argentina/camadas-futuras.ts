@@ -68,7 +68,8 @@ if (modo === "agregar") {
 		}
 	}
 	// Los de los planteles con "pidAlFinal" (desde el 24/12/2026: GOD y MAD),
-	// después de todos
+	// después de todos; y después de ellos (están más abajo en el archivo), los
+	// nuevos de El Gráfico desde el 25/12/2026 (historicos.ts, 1998)
 	let alFinal = 0;
 	for (const p of league.players) {
 		if (p._pidAlFinal) {

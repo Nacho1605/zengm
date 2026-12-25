@@ -922,7 +922,8 @@
 			"college": "Club Atlético Lanús",
 			"secundarias": [
 				"Pivote"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1197918-1778273770.jpeg?lm=4711"
 		},
 		{
 			"n": null,
@@ -951,7 +952,8 @@
 			"prospecto": true,
 			"college": "Club Atlético Lanús",
 			"secundarias": [],
-			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026); club por el escudo de la captura (Lanús), a confirmar"
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026); club por el escudo de la captura (Lanús), a confirmar",
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1528764-1795615672.jpg?lm=4711"
 		}
 	]
 }

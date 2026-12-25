@@ -22,7 +22,7 @@ if (!rutaLista) {
 const dir = new URL("../../data/argentina/", import.meta.url);
 const rutaEscudos = new URL("escudos/escudos.json", dir);
 const DESDE = 1931;
-const HASTA = 2026;
+const HASTA = 2027; // 2027 desde la v3.10.1 (la temporada de hoy)
 const lista = basename(rutaLista, ".txt");
 
 type Periodo = {

@@ -72,7 +72,7 @@ export const TOPE_PARTIDO = 61;
 // (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; 1991-92 desde
 // el 19/12/2026, de las fichas de partido de la revista: hasta entonces,
 // SIN_JUGADORES = 1992)
-export const ULTIMA_TEMPORADA = 1997;
+export const ULTIMA_TEMPORADA = 1998; // (1997 hasta el 25/12/2026)
 export const SIN_JUGADORES = new Set<number>();
 export const conJugadores = (s: number) => s <= ULTIMA_TEMPORADA && !SIN_JUGADORES.has(s);
 

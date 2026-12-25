@@ -766,16 +766,22 @@ if opcion("--1990"):
     # lo es en los rankings o en su carrera, o con un gol cada 7 partidos o
     # más en 1990-1997; si no, volante.
     FUNCION = {"C": "C", "FC": "CEN", "PF": "CEN", "GF": "LAT", "G": "PIV", "SG": "VOL", "PG": "ENG", "SF": "EXT", "F": "DEL"}
+    # (desde el 25/12/2026, también 1997-98: eg-1998-filas.py parte cada
+    # formación en líneas con la línea del anuario de los que tienen ficha)
+    FORMACIONES_EG = (1992, 1998)
     slots92 = defaultdict(Counter)
+    slots_s = defaultdict(Counter)
     for f in EG_FILAS:
-        if f["temporada"] == 1992:
+        if f["temporada"] in FORMACIONES_EG:
             for k, v in f.get("puestos", {}).items():
                 slots92[f["jugador"]][k] += v
+                slots_s[(f["temporada"], f["jugador"])][k] += v
             for k, v in f.get("puestosEntro", {}).items():
                 slots92[f["jugador"]][k] += 0.5 * v
+                slots_s[(f["temporada"], f["jugador"])][k] += 0.5 * v
 
-    def puesto92(n_, enganche):
-        c = Counter(slots92.get(n_, {}))
+    def puesto92(n_, enganche, slots=None):
+        c = Counter(slots if slots is not None else slots92.get(n_, {}))
         if "X" in c:
             c["PG" if enganche else "SG"] += c.pop("X")
         if sum(c.values()) < 1:
@@ -826,7 +832,7 @@ if opcion("--1990"):
         # carrera, los rankings y la línea.
         base = None
         if compatible(p92, linea):
-            base, como = p92, "formaciones 1991-92"
+            base, como = p92, "formaciones 1991-92 y 1997-98"
         # (21/12/2026 (5), propuesta sin aceptar: PUESTO_CARRERA_ANTES=si pone
         # la carrera antes que los rankings de otras temporadas, por Palma)
         for _ in range(2):
@@ -845,8 +851,9 @@ if opcion("--1990"):
             t = tem90[(s_, n_)]
             li = t["lineas"].most_common(1)[0][0]
             rk = rank_pos.get((s_, n_))
-            if s_ == 1992 and p92:
-                pos_s = p92
+            p_s = puesto92(n_, enganche, slots_s.get((s_, n_), {})) if s_ in FORMACIONES_EG else None
+            if p_s:
+                pos_s = p_s
             elif rk and compatible(rk, li):
                 pos_s = rk
             elif compatible(p92, li):

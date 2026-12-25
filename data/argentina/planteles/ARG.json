@@ -967,7 +967,8 @@
 			"college": "Asociación Atlética Argentinos Juniors",
 			"secundarias": [
 				"Lateral izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1310739-1756743176.jpg?lm=4711"
 		},
 		{
 			"n": "5",
@@ -994,7 +995,8 @@
 			"ovr": 39,
 			"prospecto": true,
 			"college": "Asociación Atlética Argentinos Juniors",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://i.imgur.com/vj4VZ2g.png"
 		},
 		{
 			"n": "36",
@@ -1024,7 +1026,8 @@
 			"secundarias": [
 				"Interior izquierdo",
 				"Delantero centro"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1352891-1762504581.jpg?lm=4711"
 		},
 		{
 			"n": "35",
@@ -1054,7 +1057,8 @@
 			"college": "Asociación Atlética Argentinos Juniors",
 			"secundarias": [
 				"Mediocentro ofensivo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1309716-1787673359.png?lm=4711"
 		},
 		{
 			"n": "45",
@@ -1083,7 +1087,8 @@
 			"college": "Asociación Atlética Argentinos Juniors",
 			"secundarias": [
 				"Extremo derecho"
-			]
+			],
+			"imgURL": "https://i.imgur.com/eozyrFO.jpeg"
 		},
 		{
 			"n": "13",
@@ -1112,7 +1117,8 @@
 			"college": "Asociación Atlética Argentinos Juniors",
 			"secundarias": [
 				"Lateral izquierdo"
-			]
+			],
+			"imgURL": "https://i.imgur.com/hcEloBx.png"
 		},
 		{
 			"n": null,
@@ -1141,7 +1147,8 @@
 			"prospecto": true,
 			"college": "Asociación Atlética Argentinos Juniors",
 			"secundarias": [],
-			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)",
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1427323-1795615444.jpg?lm=4711"
 		}
 	]
 }

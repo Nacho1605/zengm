@@ -115,7 +115,7 @@ PRIMERA = 1931  # la primera temporada de la liga
 # Los bordes de las planillas (sin descuento por la carrera, por_carrera): el
 # último año con anuarios (hasta el 19/12/2026 también los pegados a 1991-92,
 # que faltaba: FALTA = {1992}; desde entonces está, de las fichas de partido)
-ULTIMO = 1997 if EG else 1989
+ULTIMO = 1998 if EG else 1989  # (1997 hasta el 25/12/2026: desde entonces, 1997-98 de las hojas "Sem.")
 FALTA = set()
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
@@ -368,7 +368,9 @@ def por_carrera(pj_total, primera, ultima):
     L = 1.5 * np.log2(max(pj_total, 1) / 150)
     # (con El Gráfico, desde la v3.8.0: 1997, los años pegados al que falta y,
     # como antes, 1989: el que no sigue en 1989-90 pudo irse afuera)
-    if primera <= 1932 or ultima >= ULTIMO or ultima == 1989 or ultima + 1 in FALTA or primera - 1 in FALTA:
+    # (desde el 25/12/2026, con 1997-98: 1997 también sigue siendo borde, como
+    # 1989: 1997-98 sale de otra fuente, las ediciones semanales)
+    if primera <= 1932 or ultima >= ULTIMO or ultima in (1989, 1997 if EG else 1989) or ultima + 1 in FALTA or primera - 1 in FALTA:
         L = max(L, 0.0)
     return float(min(max(L, -4.0), 2.0))
 LEY = json.load(open(DATOS / "leyendas.json"))["jugadores"]

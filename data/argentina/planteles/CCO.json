@@ -599,7 +599,8 @@
 			],
 			"prospecto": true,
 			"college": "Club Atlético Central Córdoba (Santiago del Estero)",
-			"ovr": 36
+			"ovr": 36,
+			"imgURL": "https://i.imgur.com/PCFI5fk.jpeg"
 		},
 		{
 			"n": "18",
@@ -920,7 +921,8 @@
 			],
 			"prospecto": true,
 			"college": "Club Atlético Central Córdoba (Santiago del Estero)",
-			"ovr": 29
+			"ovr": 29,
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1432609-1772458031.jpeg?lm=4711"
 		},
 		{
 			"n": "19",

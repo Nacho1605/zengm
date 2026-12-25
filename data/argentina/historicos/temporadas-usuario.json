@@ -44,15 +44,13 @@
 			"ovr": {
 				"1985": { "ovr": 68, "nota": "el usuario: 'Sus estadísticas de 1985 se completan (además de los 3 goles en 10 partidos) con 10 goles en 43 partidos en la Liga Francesa en la temporada 1985-86'. Con 10 partidos la tanda le daba 58; con el año completo, entre su 1983 (72) y su 1984 (66), subiendo (Nantes y el Mundial 86)" }
 			},
-			"temporadas": [
-				{ "temporada": 1998, "club": "IND", "pj": 20, "titular": 16, "goles": 3, "ovr": 62, "nota": "1997/98, su última; titularidades estimadas" }
-			],
 			"reemplazadasPorElGrafico": {
-				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse",
+				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse (1998, desde el 25/12/2026: las hojas 'Sem.' de la planilla de El Gráfico, 1997-98, le dan 20 PJ, 18 de titular y 3 goles)",
 				"temporadas": [
 					{ "temporada": 1995, "club": "IND", "pj": 11, "titular": 9, "goles": 1, "ovr": 62, "nota": "Clausura 1995, la vuelta después de la suspensión (1993-1995); titularidades estimadas" },
 					{ "temporada": 1996, "club": "IND", "pj": 27, "titular": 27, "goles": 6, "ovr": 65, "nota": "1995/96" },
-					{ "temporada": 1997, "club": "IND", "pj": 31, "titular": 31, "goles": 9, "ovr": 66, "nota": "1996/97: casi lo mismo que su 1984 (29 partidos, 10 goles; 66), a los 35" }
+					{ "temporada": 1997, "club": "IND", "pj": 31, "titular": 31, "goles": 9, "ovr": 66, "nota": "1996/97: casi lo mismo que su 1984 (29 partidos, 10 goles; 66), a los 35" },
+					{ "temporada": 1998, "club": "IND", "pj": 20, "titular": 16, "goles": 3, "ovr": 62, "nota": "1997/98, su última; titularidades estimadas" }
 				]
 			}
 		},

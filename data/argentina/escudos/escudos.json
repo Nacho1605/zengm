@@ -402,98 +402,418 @@
 	{
 		"abr": "SLO",
 		"desde": 1931,
-		"hasta": 1940,
-		"link": "https://i.imgur.com/FPfh7EU.png",
+		"hasta": 1933,
+		"link": "https://i.postimg.cc/21VrFSXw/San-Lorenzo-%281930-1933%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "SLO",
-		"desde": 1941,
-		"hasta": 1953,
-		"link": "https://i.imgur.com/6wsO94r.png",
+		"desde": 1934,
+		"hasta": 1947,
+		"link": "https://i.postimg.cc/pmpRYL1S/San-Lorenzo-%281933-1947%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "SLO",
-		"desde": 1954,
+		"desde": 1948,
+		"hasta": 1952,
+		"link": "https://i.postimg.cc/18fsc3Y2/San-Lorenzo-%281947-1957%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1953,
+		"hasta": 1957,
+		"link": "https://i.postimg.cc/18fsc3Y2/San-Lorenzo-%281947-1957%29.png",
+		"chico": "https://i.imgur.com/LA8Cbt2.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1958,
+		"hasta": 1971,
+		"link": "https://i.postimg.cc/DSHFC3tH/San-Lorenzo-%281960-1994%29.png",
+		"chico": "https://i.imgur.com/LA8Cbt2.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1972,
+		"hasta": 1972,
+		"link": "https://i.postimg.cc/DSHFC3tH/San-Lorenzo-%281960-1994%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1973,
+		"hasta": 1973,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.imgur.com/LA8Cbt2.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1974,
+		"hasta": 1977,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.postimg.cc/sMqynCkx/San-Lorenzo-%281974-1977%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1978,
+		"hasta": 1982,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.postimg.cc/t16bwmbV/San-Lorenzo-%281978-1982%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1983,
+		"hasta": 1983,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1984,
+		"hasta": 1984,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.postimg.cc/sMqynCkx/San-Lorenzo-%281974-1977%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1985,
+		"hasta": 1986,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.postimg.cc/w1ZHWYC3/San-Lorenzo-%281985-86-alt%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1987,
+		"hasta": 1988,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.imgur.com/UfadIqB.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1989,
+		"hasta": 1989,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.imgur.com/OPCoDjK.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1990,
+		"hasta": 1992,
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.imgur.com/L4rlZI1.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1993,
 		"hasta": 1994,
-		"link": "https://i.imgur.com/mp5cPru.png",
-		"chico": null,
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/cv2ZDGp4/San-Lorenzo-%281972-1994%29.png",
+		"chico": "https://i.imgur.com/R3BG5RT.png",
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "SLO",
 		"desde": 1995,
-		"hasta": 2007,
-		"link": "https://i.imgur.com/N1tBtMo.png",
+		"hasta": 1996,
+		"link": "https://i.postimg.cc/cgNWSM4y/San-Lorenzo-%281994-1996%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1997,
+		"hasta": 1998,
+		"link": "https://i.postimg.cc/5YMJVqNM/San-Lorenzo-%281996-2008%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 1999,
+		"hasta": 2000,
+		"link": "https://i.postimg.cc/5YMJVqNM/San-Lorenzo-%281996-2008%29.png",
+		"chico": "https://i.postimg.cc/F7PhLLGR/San-Lorenzo-%281999-2000%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2001,
+		"hasta": 2002,
+		"link": "https://i.postimg.cc/5YMJVqNM/San-Lorenzo-%281996-2008%29.png",
+		"chico": "https://i.postimg.cc/RNPvHHGh/San-Lorenzo-%282000-2002%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2003,
+		"hasta": 2007,
+		"link": "https://i.postimg.cc/5YMJVqNM/San-Lorenzo-%281996-2008%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2008,
+		"hasta": 2008,
+		"link": "https://i.postimg.cc/5YMJVqNM/San-Lorenzo-%281996-2008%29.png",
+		"chico": "https://i.postimg.cc/D8C7XX5J/San-Lorenzo-%282008-2015-alt%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2009,
+		"hasta": 2011,
+		"link": "https://i.postimg.cc/9rxc771T/San-Lorenzo-%282008-2015%29.png",
+		"chico": "https://i.postimg.cc/D8C7XX5J/San-Lorenzo-%282008-2015-alt%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2012,
+		"hasta": 2014,
+		"link": "https://i.postimg.cc/9rxc771T/San-Lorenzo-%282008-2015%29.png",
+		"chico": "https://i.postimg.cc/BXhJKKNt/San-Lorenzo-%282012-2014%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2015,
+		"hasta": 2015,
+		"link": "https://i.postimg.cc/9rxc771T/San-Lorenzo-%282008-2015%29.png",
+		"chico": "https://i.postimg.cc/D8C7XX5J/San-Lorenzo-%282008-2015-alt%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2016,
+		"hasta": 2017,
+		"link": "https://i.postimg.cc/Wh9skkSJ/San-Lorenzo-%282015-2026%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2018,
+		"hasta": 2020,
+		"link": "https://i.postimg.cc/Wh9skkSJ/San-Lorenzo-%282015-2026%29.png",
+		"chico": "https://i.postimg.cc/N5NQHHb2/San-Lorenzo-%282018-2020%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2021,
+		"hasta": 2022,
+		"link": "https://i.postimg.cc/Wh9skkSJ/San-Lorenzo-%282015-2026%29.png",
+		"chico": "https://i.postimg.cc/7fBq22X0/San-Lorenzo-%282020-2022%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2023,
+		"hasta": 2024,
+		"link": "https://i.postimg.cc/Wh9skkSJ/San-Lorenzo-%282015-2026%29.png",
+		"chico": "https://i.postimg.cc/KR9mMMQt/San-Lorenzo-%282021-2024%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "SLO",
+		"desde": 2025,
+		"hasta": null,
+		"link": "https://i.postimg.cc/Wh9skkSJ/San-Lorenzo-%282015-2026%29.png",
+		"chico": "https://i.postimg.cc/4m8X99wv/San-Lorenzo-%282026-27%29.png",
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
 		"desde": 1931,
-		"hasta": 1934,
-		"link": "https://i.imgur.com/KhZSInx.png",
+		"hasta": 1933,
+		"link": "https://i.postimg.cc/B8RD3QVf/Velez-Sarsfield-%281927-1933%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 1934,
+		"hasta": 1934,
+		"link": "https://i.postimg.cc/KKCLbvHm/Velez-Sarsfield-%281933-34%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
 		"desde": 1935,
-		"hasta": 1942,
-		"link": "https://i.imgur.com/qTBaB4U.png",
+		"hasta": 1941,
+		"link": "https://i.postimg.cc/jWBNTdFK/Velez-Sarsfield-%281934-1941%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
-		"desde": 1943,
-		"hasta": 1961,
-		"link": "https://i.imgur.com/I1hHorZ.png",
+		"desde": 1942,
+		"hasta": 1943,
+		"link": "https://i.postimg.cc/LqGfS6b2/Velez-Sarsfield-%281941-1943%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
-		"desde": 1962,
+		"desde": 1944,
+		"hasta": 1960,
+		"link": "https://i.postimg.cc/Y4Tg7qsq/Velez-Sarsfield-%281943-1960%29.png",
+		"chico": "https://i.postimg.cc/GB6YRh5c/Velez-Sarsfield-%281943-1960-alt%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 1961,
 		"hasta": 1984,
-		"link": "https://i.imgur.com/daobXQ9.png",
+		"link": "https://i.postimg.cc/67FRK5m6/Velez-Sarsfield-%281960-1984%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
 		"desde": 1985,
-		"hasta": 1991,
-		"link": "https://i.imgur.com/ks87k67.png",
+		"hasta": 1986,
+		"link": "https://i.postimg.cc/Y4Tg7qsS/Velez-Sarsfield-%281984-1986%29.png",
 		"chico": null,
-		"lista": "2026-12-10-3"
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
-		"desde": 1992,
+		"desde": 1987,
+		"hasta": 1992,
+		"link": "https://i.postimg.cc/7Cj74YWZ/Velez-Sarsfield-%281986-1992-alt%29.png",
+		"chico": "https://i.postimg.cc/hJNxnP5j/Velez-Sarsfield-%281986-1992%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 1993,
 		"hasta": 1994,
-		"link": "https://i.imgur.com/BYo3pJJ.png",
-		"chico": "https://i.imgur.com/UxWDfce.png",
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/2qgvY8K1/Velez-Sarsfield-%281992-1994%29.png",
+		"chico": "https://i.postimg.cc/PL0ZHrRN/Velez-Sarsfield-%281992-1994-alt%29.png",
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
 		"desde": 1995,
+		"hasta": 1997,
+		"link": "https://i.postimg.cc/yJ29KYbk/Velez-Sarsfield-%281994-1997%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 1998,
 		"hasta": 2000,
-		"link": "https://i.imgur.com/uhF5xfv.png",
-		"chico": "https://i.imgur.com/UxWDfce.png",
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/t18PbCM1/Velez-Sarsfield-%281997-2000%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "VEL",
 		"desde": 2001,
+		"hasta": 2002,
+		"link": "https://i.postimg.cc/mcKM425H/Velez-Sarsfield-%282000-2004%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2003,
 		"hasta": 2004,
-		"link": "https://i.imgur.com/hWhWlKc.png",
-		"chico": "https://i.imgur.com/UxWDfce.png",
-		"lista": "2026-12-10-3"
+		"link": "https://i.postimg.cc/mcKM425H/Velez-Sarsfield-%282000-2004%29.png",
+		"chico": "https://i.postimg.cc/VS2MwLV0/Velez-Sarsfield-%282003-04%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2005,
+		"hasta": 2006,
+		"link": "https://i.postimg.cc/d7gdFtxT/Velez-Sarsfield-%282004-2006%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2007,
+		"hasta": 2008,
+		"link": "https://i.postimg.cc/GB6YRh5Y/Velez-Sarsfield-%282006-2008%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2009,
+		"hasta": 2010,
+		"link": "https://i.postimg.cc/p938vX6K/Velez-Sarsfield-%282008-2010%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2011,
+		"hasta": 2015,
+		"link": "https://i.postimg.cc/NyZTtfzm/Velez-Sarsfield-%282010-2015%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2016,
+		"hasta": 2017,
+		"link": "https://i.postimg.cc/0MmSyRTQ/Velez-Sarsfield-%282015-%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2018,
+		"hasta": 2023,
+		"link": "https://i.postimg.cc/0MmSyRTQ/Velez-Sarsfield-%282015-%29.png",
+		"chico": "https://i.postimg.cc/cgY3Lyp6/Velez-Sarsfield-%282018-2023%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2024,
+		"hasta": 2024,
+		"link": "https://i.postimg.cc/0MmSyRTQ/Velez-Sarsfield-%282015-%29.png",
+		"chico": "https://i.postimg.cc/62RZpJk4/Velez-Sarsfield-%282023-24%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2025,
+		"hasta": 2026,
+		"link": "https://i.postimg.cc/0MmSyRTQ/Velez-Sarsfield-%282015-%29.png",
+		"chico": "https://i.postimg.cc/xJHm1DwJ/Velez-Sarsfield-%282025-26%29.png",
+		"lista": "2026-12-25-SLO-VEL"
+	},
+	{
+		"abr": "VEL",
+		"desde": 2027,
+		"hasta": null,
+		"link": "https://i.postimg.cc/0MmSyRTQ/Velez-Sarsfield-%282015-%29.png",
+		"chico": null,
+		"lista": "2026-12-25-SLO-VEL"
 	},
 	{
 		"abr": "IND",

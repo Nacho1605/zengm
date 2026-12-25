@@ -246,7 +246,8 @@
 			"college": "Club Atlético Talleres (Córdoba)",
 			"prospecto": true,
 			"peso": 75,
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://i.imgur.com/wecmPWP.png"
 		},
 		{
 			"n": "35",
@@ -266,7 +267,8 @@
 			"ovr": 25,
 			"college": "Club Atlético Talleres (Córdoba)",
 			"prospecto": true,
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://i.imgur.com/daBsBEG.jpeg"
 		},
 		{
 			"n": "3",
@@ -569,7 +571,8 @@
 			"secundarias": [
 				"Interior derecho",
 				"Interior izquierdo"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1296310-1790807647.png?lm=4711"
 		},
 		{
 			"n": "26",
@@ -740,7 +743,8 @@
 			"ovr": 35,
 			"college": "Club Atlético Talleres (Córdoba)",
 			"prospecto": true,
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1241455-1771862847.jpg?lm=4711"
 		},
 		{
 			"n": "37",
@@ -873,7 +877,8 @@
 			"ovr": 25,
 			"college": "Club Atlético Talleres (Córdoba)",
 			"prospecto": true,
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1378149-1771862651.jpg?lm=4711"
 		},
 		{
 			"n": "36",

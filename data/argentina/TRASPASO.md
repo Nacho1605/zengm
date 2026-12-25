@@ -1368,6 +1368,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**25/12/2026 (2): v3.11.0, 1998 y las listas del 25/12.** El usuario mandó
+la planilla de El Gráfico con las hojas "Sem." (Apertura 1997 y Clausura
+1998: partidos, formaciones, goles, jugadores por torneo...), las listas de
+escudos de SLO y VEL sobre la plantilla, 95 fotos de 2027 y "Con esto,
+armá". Lo hecho:
+- planilla en `tablas-historicas/fuente/anuarios_el_grafico_1989_1997.xlsx`
+  (las 11 hojas de antes, iguales; cambia Resumen y se suman las "Sem.");
+- `tools/argentina/eg-1998-filas.py` (nuevo): una fila por jugador y club de
+  1998 (titulares y cambios, goles, promedio, puesto de cada lugar de la
+  formación) → `historicos/eg-1998-filas.json`; quién es quién (con ficha, sin
+  ficha que son uno del anuario, nuevos; a mano: Bermúdez, Milito y Córdoba,
+  en pausa; los Barros Schelotto; Ricardo Rocha; Rambert; Galván y Gaitán de
+  Racing, dobles imposibles de la planilla) en
+  `tablas-historicas/fuente/1997-98/cruza.md` (11 casos para mirar:
+  Alonso, Banegas y D. Figueroa quedaron nuevos; ocho con dos clubes en el
+  mismo torneo, aceptados como pases);
+- `anuario_eg.py` suma 1998 como 1992 (`con_1998`); `historicos-ovr-temporada.py`
+  da el puesto de 1998 por las formaciones (`FORMACIONES_EG`); el último año
+  de las tandas es 1998; `playoffs.ts`, `avanzadas.ts`, `lideres.ts`,
+  `historicos.ts` y la auditoría llegan a 1998 (premios, votaciones y
+  Estrellas de 1998: no hay todavía);
+- `eg-enlaces.json` rehecho (los 1288 nuevos de antes en el mismo orden; 249
+  más al final) y las seis tandas; 457 retirados que ya estaban suman su 1998 y
+  249 son nuevos (132 solo con el apellido, como los da la revista; nacimiento
+  estimado). **Pid de los nuevos después de todos** (`historicos.ts`, los
+  nuevos de la tanda 6 desde el lugar 1288, con "_pidAlFinal"; el primer
+  armado los ponía antes de Luis Villa y de GOD y MAD y les corría el pid a
+  70: se arregló antes de entregar). Contra la v3.10.3, ningún pid cambia de
+  jugador (5 nombres ganan la tilde: Morán y Solís) y ningún draft cambia;
+- Burruchaga 1998 (temporada del usuario) pasa a "reemplazadasPorElGrafico"
+  (la trae El Gráfico), como sus 1995-1997 desde la v3.8.0;
+- OVR: las temporadas cortas de 1995-1997 de los que juegan 1998 se suavizan
+  con su 1998 real (Spontón 1995, 1 PJ, 18 → 56; Aimar 1996, 29 → 56); por
+  los puestos de carrera, 306 jugadores sin 1998 movieron ±1 alguna temporada
+  de 1980-1997. Goycochea 1998 (NOB, 13 PJ) da 49, y su 1999 (fila de
+  retiro) también. Votaciones de 1990-1997 rehechas
+  (`premios-lugares-1990-1997.py`, 68 de 111 cambian el orden; estable al
+  volver a correrlo) y All-Star de 1990-1997 con 16 cambios de jugador por los OVR (1990, 1992 y 1994-1997);
+- escudos: la lista del usuario en `escudos/listas-tal-cual/2026-12-25-SLO-VEL.txt`
+  y, con los períodos oficiales partidos en los años de cada chico,
+  `escudos/listas/2026-12-25-SLO-VEL.txt` (SLO 30 períodos, VEL 22; SLO 1972
+  sin chico: no traía link); `escudos-lista.ts` llega a 2027;
+- fotos: `escalera/listas/2026-12-25-fotos.txt` (95 fichas, 0 avisos); la
+  nota de Yamil García pasó a "parientes" de Claudio García en
+  `historicos/desde-juego.json` (hijo, MAD);
+- `fichas-premiados.py`: 1998 también sin dorsal a propósito (como 1931-1997).
+
+Comprobado: validación 0 errores, auditoría 61 controles con 5 alertas (la
+de fotos ya no), 219 premiados completos, `premios-nombres-control.py` 0
+avisos, Yamil y Claudio vinculados en el archivo; comparación con la v3.10.3
+por pid (arriba).
+
 **25/12/2026: escudos de San Lorenzo y Vélez, propuesta (sin aplicar).** El
 usuario mandó las cronologías de un foro (SLO, 22/12; VEL, 24/12): "¿Podrías
 repetir el proceso que hicimos para River y Boca? Mientras tanto, preparo el

@@ -842,7 +842,8 @@
 			"ovr": 30,
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1291030-1758286284.jpg?lm=4711"
 		},
 		{
 			"n": "33",
@@ -869,7 +870,8 @@
 			"ovr": 25,
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1197895-1720644838.jpg?lm=4711"
 		},
 		{
 			"n": "42",
@@ -896,7 +898,8 @@
 			"ovr": 23,
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://i.imgur.com/nOSiLUD.jpeg"
 		},
 		{
 			"n": "19",
@@ -923,7 +926,8 @@
 			"ovr": 33,
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1307323-1762855473.jpg?lm=4711"
 		},
 		{
 			"n": "27",
@@ -950,7 +954,8 @@
 			"ovr": 27,
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://i.imgur.com/ixO0LzY.png"
 		},
 		{
 			"n": null,
@@ -979,7 +984,8 @@
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
 			"secundarias": [],
-			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)",
+			"imgURL": "https://i.imgur.com/0Hi8kOj.jpeg"
 		},
 		{
 			"n": null,
@@ -1008,7 +1014,8 @@
 			"prospecto": true,
 			"college": "Club Atlético Vélez Sarsfield",
 			"secundarias": [],
-			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)"
+			"origen": "Mundial Sub-17 2026: no figura en la captura del plantel; lo sumó el usuario como juvenil real del draft (30/11/2026)",
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1446661-1795615750.jpg?lm=4711"
 		}
 	]
 }

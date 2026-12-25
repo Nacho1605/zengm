@@ -5776,6 +5776,14 @@
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/486311-1712339789.jpg?lm=4711",
 			"numero": "7",
 			"nacimiento": 1963,
+			"parientes": [
+				{
+					"tipo": "son",
+					"nombre": "Yamil García",
+					"equipo": "MAD",
+					"nota": "el usuario, 25/12/2026, en la ficha de la escalera: \"Hijo de Claudio Omar García (RET).\""
+				}
+			],
 			"personalidad": [
 				"F"
 			],

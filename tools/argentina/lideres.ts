@@ -54,7 +54,7 @@ const valorEn = (v: any, s: number) => {
 const DESDE = 1931;
 // (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; 1991-92 desde
 // el 19/12/2026, de las fichas de partido de la revista: hasta entonces, sin 1992)
-const HASTA = 1997;
+const HASTA = 1998; // (1997 hasta el 25/12/2026)
 const SIN = new Set<number>();
 const MINIMO = 58 / 82;
 const TITULOS = [

@@ -500,7 +500,8 @@
 			"ovr": 27,
 			"prospecto": true,
 			"college": "Instituto Atlético Central Córdoba",
-			"secundarias": []
+			"secundarias": [],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1322189-1771007695.png?lm=4711"
 		},
 		{
 			"n": "14",
@@ -764,7 +765,8 @@
 			},
 			"secundarias": [
 				"Extremo derecho"
-			]
+			],
+			"imgURL": "https://img.a.transfermarkt.technology/portrait/big/1295877-1771008068.png?lm=4711"
 		},
 		{
 			"n": "20",
