@@ -1368,6 +1368,25 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**25/12/2026: escudos de San Lorenzo y Vélez, propuesta (sin aplicar).** El
+usuario mandó las cronologías de un foro (SLO, 22/12; VEL, 24/12): "¿Podrías
+repetir el proceso que hicimos para River y Boca? Mientras tanto, preparo el
+anuario de 1998". Transcriptas en `escudos/cronologias/SLO-2026-12-22.txt` y
+`VEL-2026-12-24.txt`. Propuesta con las reglas de River y Boca (18/12: nada
+antes de 1931; oficial = la línea larga sin huecos ni choques; las variantes,
+escudo chico; en un año compartido se queda el anterior y el nuevo arranca al
+siguiente; entre chicos, el más corto gana sus años): SLO, oficial 1931-1933,
+1934-1947, 1948-1957, 1958-1972, 1973-1994, 1995-1996, 1997-2008, 2009-2015
+y 2016 en adelante (el escudo 2015-2026 como el de hoy), 19 chicos; VEL,
+oficial 1931-1933, 1934, 1935-1941, 1942-1943, 1944-1960, 1961-1984,
+1985-1986, 1987-1992, 1993-1994, 1995-1997, 1998-2000, 2001-2004, 2005-2006,
+2007-2008, 2009-2010, 2011-2015 y 2016 en adelante, chicos en 1944-1960,
+1987-1992 y 1993-1994 (la segunda versión de esos años), 2003-2004,
+2018-2023, 2024 y 2025-2026. Dos versiones el mismo año en SLO (1972 y
+1985-1986): la de colores como chico. Se le mandó la plantilla para que
+complete los links; con su lista, `escudos-lista.ts` (reemplaza lo que
+tienen los dos clubes: SLO 4 períodos y VEL 8, de la lista del 10/12).
+
 **24/12/2026 (12): v3.10.3, Pocho Román.** El usuario: "Sí, Pocho Román es
 Lucas Román. Con esto, armá la nueva versión. Mientras tanto, estoy
 preparando más anuarios". ALIAS "lucas roman" → "pocho roman" en
