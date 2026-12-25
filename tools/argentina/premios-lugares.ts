@@ -11,7 +11,9 @@
 //   y con un tercio de los partidos del año, como las Estrellas; desempate por
 //   titularidades. ROY: debutantes (primera temporada en la liga; en 1931, la
 //   primera de la liga, los de 21 años o menos) con un cuarto de los partidos.
-//   SUB: los de rotación (titulares en menos del 60 % de los partidos del año)
+//   SUB: los de rotación (desde el 25/12/2026 (2), desde 1967 la regla del
+//   juego, titulares en menos de la mitad de sus partidos; antes, entre un sexto
+//   y el 60 % de los partidos de su club, sin el titular que se perdió partidos)
 //   con un sexto de los partidos.
 // - MIP: lo que subió el OVR contra su temporada anterior.
 // - Golden Boot: los goles reales del año (los de las tandas, de los anuarios).
@@ -53,7 +55,7 @@
 //
 // Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]
 
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno } from "./premios-cortos.ts";
 import { PUESTOS } from "./premios-valores.ts";
 import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
@@ -89,6 +91,10 @@ for (const t of L.teams) {
 }
 const porPid = new Map<number, any>(L.players.map((p: any) => [p.pid, p]));
 const contradicciones: string[] = [];
+const ARCHIVO_MEDIDA = new URL("../../data/argentina/premios/medida-1931-1998.json", import.meta.url);
+const ORDEN_MEDIDA: Record<string, Record<string, number>> | undefined = process.env.MEDIDA === "no" || !existsSync(ARCHIVO_MEDIDA)
+	? undefined
+	: JSON.parse(readFileSync(ARCHIVO_MEDIDA, "utf8")).temporadas;
 
 // Lo de cada jugador en cada temporada (temporada regular)
 type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number>; porTid: Map<number, number> };
@@ -218,7 +224,14 @@ for (const e of L.awards ?? []) {
 	// una, va arriba en todas. La línea de cada época, como premios-coherencia.py
 	const principal = (a: Anio) => [...a.porTid].sort((x, y) => y[1] - x[1])[0][0];
 	const share = new Map<Anio, number>(todos.map((a) => [a, Math.min(1, a.gs / (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp))]));
-	const S = new Map<Anio, number>(todos.map((a) => [a, a.ovr + 4 * (share.get(a)! - 0.8)]));
+	// (desde el 25/12/2026 (2), la medida del 17/12 de premios-coherencia.py:
+	// fórmula del juego + lectura de los partidos, en desvíos; premios/
+	// medida-1931-1998.json. Sin medida para el año o el jugador, como antes:
+	// OVR y titularidades)
+	const med = ORDEN_MEDIDA?.[String(s)];
+	const S = new Map<Anio, number>(
+		todos.map((a) => [a, med ? (med[String(a.p.pid)] ?? -9) : a.ovr + 4 * (share.get(a)! - 0.8)]),
+	);
 	const lineasDe = (pos: string): string =>
 		(s <= 1961
 			? { FC: "D", PF: "D", GF: "M", G: "M", SG: "M", PG: "A", SF: "A", F: "A" }
@@ -227,8 +240,31 @@ for (const e of L.awards ?? []) {
 				: { FC: "D", PF: "D", GF: "D", G: "M", SG: "M", PG: "M", SF: "A", F: "A" })[pos] ?? "";
 	const DEFENSIVOS = new Set(["C", "FC", "PF", "GF", "G"]);
 	const debuta = (a: Anio) => primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21);
+	// (desde el 25/12/2026 (2), como premios-coherencia.py: desde 1967, la regla
+	// del juego, titular en menos de la mitad de sus partidos; antes, sin el
+	// titular que se perdió partidos, el 60 % o más el año anterior y el
+	// siguiente, o sin año siguiente)
+	const cuota = (t: number) => {
+		const b = porTemporada.get(t);
+		return (a: Anio) => {
+			const x = b?.get(a.p);
+			if (!x) return undefined;
+			const tp = [...x.porTid].sort((u, v) => v[1] - u[1])[0][0];
+			return x.gp / Math.max(1, GCLUB.get(`${t}|${tp}`) ?? x.gp);
+		};
+	};
+	const antes = cuota(s - 1);
+	const despues = cuota(s + 1);
+	const falto = (a: Anio) => {
+		const u = antes(a);
+		const v = despues(a);
+		return u !== undefined && u >= 0.6 && (v === undefined || v >= 0.6);
+	};
+	// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
 	const deRotacion = (a: Anio) =>
-		s < 1967 ? a.gp >= maxGp / 6 && a.gp <= 0.6 * (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp) : share.get(a)! < 0.6 && a.gp >= maxGp / 6;
+		!((s >= 1970 && s <= 1989) || s === 1992 || s === 1998)
+			? a.gp >= maxGp / 6 && a.gp <= 0.6 * (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp) && !falto(a)
+			: (a.gs === 0 || a.gp > 2 * a.gs) && a.gp >= maxGp / 6;
 	const porP = new Map<any, Anio>(todos.map((a) => [a.p, a]));
 	const ganadores = new Map<string, Anio>();
 	const equipos = new Map<string, Anio[]>();
@@ -481,7 +517,12 @@ for (const p of L.players) {
 	// (por temporada, sin mover los de antes: los lugares quedan al final de su año)
 	p.awards?.sort((a: any, b: any) => a.season - b.season);
 }
-if (faltan.length > 0 || contradicciones.length > 0) {
+// (25/12/2026) LUGARES_TOLERANTE=si: avisa en lugar de frenar (para medir los
+// premios de antes de la revisión de coherencia; el orden de esos años queda
+// con el último ascenso)
+if (process.env.LUGARES_TOLERANTE === "si" && faltan.length + contradicciones.length > 0) {
+	console.log(`AVISO, lugares de los premios:\n${[...faltan, ...contradicciones.map((c) => `orden imposible ${c}`)].join("\n")}`);
+} else if (faltan.length > 0 || contradicciones.length > 0) {
 	throw new Error(`Lugares de los premios:\n${[...faltan, ...contradicciones.map((c) => `orden imposible (dos premios se contradicen) ${c}`)].join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));

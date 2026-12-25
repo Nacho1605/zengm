@@ -42,7 +42,8 @@ if (!archivo || !informe) {
 }
 const L = JSON.parse(readFileSync(archivo, "utf8"));
 const DESDE = 1931;
-const HASTA = 1989;
+// (25/12/2026: hasta 1998; HASTA=1989 en el entorno, como el 17/12)
+const HASTA = Number(process.env.HASTA ?? 1998);
 const SIN_CUENTA = new Set(["ZPOY", "LMVP", "FMVP"]);
 const CAMBIOS_DESDE = 1967; // antes, sin cambios: SUB = el que no fue titular habitual
 const LARGO = Math.sqrt(90 / 48); // quarterLengthFactor: 2 tiempos de 45'
@@ -101,6 +102,7 @@ const fila = (rs: any[]) => {
 
 type Jug = { p: any; pos: string; v: Record<string, number>; tid: number; filas: Map<number, Record<string, number>>; primera: number; clubPj: number };
 const porAnio = new Map<number, Jug[]>();
+const CLUB_PJ = new Map<string, number>();
 for (const p of L.players) {
 	const porTemp = new Map<number, any[]>();
 	for (const r of p.stats ?? []) {
@@ -116,6 +118,9 @@ for (const p of L.players) {
 		filas.set(s, fila(rs).v);
 	}
 	const primera = Math.min(...(p.stats ?? []).filter((r: any) => r.gp > 0).map((r: any) => r.season));
+	for (const [s, rs] of porTemp) {
+		CLUB_PJ.set(`${p.pid}|${s}`, Math.max(1, ...rs.map((r: any) => temporadaClub.get(`${r.tid}|${s}`)?.gp ?? 0)));
+	}
 	for (const [s, rs] of porTemp) {
 		if (s < DESDE || s > HASTA) {
 			continue;
@@ -182,8 +187,21 @@ for (const s of anios) {
 			continue;
 		}
 		let elegibles = jugadores;
-		if (premio.bench && s < CAMBIOS_DESDE) {
-			elegibles = elegibles.filter((j) => j.pos !== "C" && j.v.gp / j.clubPj >= 1 / 6 && j.v.gp / j.clubPj <= 0.6);
+		// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
+		if (premio.bench && !(s >= 1970 && s <= 1989) && s !== 1992 && s !== 1998) {
+			// (desde el 25/12/2026 (2), sin el titular que se perdió partidos: el 60 %
+			// o más de los partidos de su club el año anterior y el siguiente, o sin
+			// año siguiente; como premios-coherencia.py)
+			const cuota = (j: Jug, t: number) => {
+				const f = j.filas.get(t);
+				return f ? f.gp / Math.max(1, CLUB_PJ.get(`${j.p.pid}|${t}`) ?? f.gp) : undefined;
+			};
+			const falto = (j: Jug) => {
+				const a = cuota(j, s - 1);
+				const b = cuota(j, s + 1);
+				return a !== undefined && a >= 0.6 && (b === undefined || b >= 0.6);
+			};
+			elegibles = elegibles.filter((j) => j.pos !== "C" && j.v.gp / j.clubPj >= 1 / 6 && j.v.gp / j.clubPj <= 0.6 && !falto(j));
 		} else if (premio.bench && hayTitulares) {
 			elegibles = elegibles.filter((j) => j.v.gs === 0 || j.v.gp / j.v.gs > 2);
 		}

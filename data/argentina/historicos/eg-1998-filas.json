@@ -19,15 +19,16 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 5,
-				"X": 2
+				"F": 1,
+				"X": 2,
+				"Y": 4
 			},
 			"puestosEntro": {
 				"F": 6,
 				"G": 4,
-				"SF": 1,
 				"SG": 2,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.059,
 			"calif": 17
@@ -50,7 +51,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 1
@@ -76,10 +77,10 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 1
+				"Y": 1
 			},
 			"puestosEntro": {
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 2
@@ -128,8 +129,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 3,
-				"SF": 4
+				"F": 7
 			},
 			"prom": 5.143,
 			"calif": 7
@@ -152,12 +152,12 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 9,
-				"SF": 2
+				"F": 11
 			},
 			"puestosEntro": {
-				"F": 2,
-				"G": 1
+				"F": 1,
+				"G": 1,
+				"Y": 1
 			},
 			"prom": 5.64,
 			"calif": 14
@@ -181,13 +181,13 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SF": 10,
-				"X": 4
+				"X": 4,
+				"Y": 10
 			},
 			"puestosEntro": {
 				"G": 1,
-				"SF": 4,
-				"SG": 1
+				"SG": 1,
+				"Y": 4
 			},
 			"prom": 4.943,
 			"calif": 18
@@ -284,10 +284,12 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 7
+				"F": 4,
+				"Y": 3
 			},
 			"puestosEntro": {
-				"F": 4
+				"F": 2,
+				"Y": 2
 			},
 			"prom": 5.45,
 			"calif": 11
@@ -318,9 +320,9 @@
 			},
 			"puestosEntro": {
 				"GF": 1,
-				"SF": 1,
 				"SG": 4,
-				"X": 3
+				"X": 3,
+				"Y": 1
 			},
 			"prom": 4.907,
 			"calif": 21
@@ -347,8 +349,8 @@
 				"X": 3
 			},
 			"puestosEntro": {
-				"SF": 1,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 3
@@ -374,8 +376,8 @@
 			"puestos": {
 				"G": 15,
 				"GF": 1,
-				"SG": 5,
-				"X": 5
+				"SG": 3,
+				"X": 7
 			},
 			"prom": 5.443,
 			"calif": 27
@@ -440,7 +442,7 @@
 			],
 			"puestos": {
 				"G": 9,
-				"SG": 2
+				"X": 2
 			},
 			"puestosEntro": {
 				"G": 1,
@@ -492,12 +494,12 @@
 				"El Gráfico (otro club: HUR 1997)"
 			],
 			"puestos": {
-				"F": 3
+				"F": 1,
+				"Y": 2
 			},
 			"puestosEntro": {
-				"F": 1,
+				"F": 2,
 				"GF": 1,
-				"SF": 1,
 				"SG": 1
 			},
 			"prom": 4.5,
@@ -571,12 +573,11 @@
 				"GF": 3
 			},
 			"puestosEntro": {
+				"F": 1,
 				"FC": 1,
 				"GF": 1,
 				"PF": 1,
-				"SF": 1,
-				"SG": 1,
-				"X": 3
+				"X": 4
 			},
 			"prom": 5.11,
 			"calif": 9
@@ -653,8 +654,8 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 7,
-				"SF": 7
+				"F": 6,
+				"Y": 8
 			},
 			"puestosEntro": {
 				"GF": 1
@@ -684,9 +685,10 @@
 				"X": 4
 			},
 			"puestosEntro": {
-				"SF": 3,
+				"F": 1,
 				"SG": 1,
-				"X": 3
+				"X": 3,
+				"Y": 2
 			},
 			"prom": 5.123,
 			"calif": 8
@@ -709,8 +711,8 @@
 				"El Gráfico (otro club: RAC 1997)"
 			],
 			"puestos": {
-				"F": 4,
-				"SF": 6
+				"F": 8,
+				"Y": 2
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -763,8 +765,8 @@
 				"El Gráfico (otro club: ROS 1997)"
 			],
 			"puestos": {
-				"F": 15,
-				"SF": 3
+				"F": 17,
+				"Y": 1
 			},
 			"prom": 5.12,
 			"calif": 17
@@ -787,9 +789,8 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"F": 3,
 				"GF": 1,
-				"SF": 1
+				"Y": 4
 			},
 			"prom": 4.5,
 			"calif": 2
@@ -812,7 +813,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 1
@@ -836,8 +837,8 @@
 			],
 			"puestos": {
 				"G": 5,
-				"SG": 22,
-				"X": 2
+				"SG": 17,
+				"X": 7
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -865,11 +866,11 @@
 			],
 			"puestos": {
 				"G": 3,
-				"SG": 7,
-				"X": 18
+				"SG": 1,
+				"X": 24
 			},
 			"puestosEntro": {
-				"F": 1
+				"Y": 1
 			},
 			"prom": 5.826,
 			"calif": 29
@@ -937,7 +938,7 @@
 			"puestos": {
 				"GF": 23,
 				"PF": 4,
-				"SG": 1
+				"X": 1
 			},
 			"prom": 5.469,
 			"calif": 34
@@ -963,13 +964,14 @@
 				"a mano: Guillermo Barros Schelotto (el anuario lo escribe con doble ele)"
 			],
 			"puestos": {
-				"F": 18
+				"F": 3,
+				"Y": 15
 			},
 			"puestosEntro": {
 				"F": 4,
 				"GF": 1,
-				"SF": 1,
-				"SG": 1
+				"SG": 1,
+				"Y": 1
 			},
 			"prom": 5.55,
 			"calif": 31
@@ -992,8 +994,9 @@
 				"El Gráfico"
 			],
 			"puestosEntro": {
-				"SF": 1,
-				"SG": 4
+				"SG": 2,
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.25,
 			"calif": 4
@@ -1016,7 +1019,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"SG": 1
+				"X": 1
 			}
 		},
 		{
@@ -1107,8 +1110,8 @@
 			],
 			"puestos": {
 				"G": 7,
-				"SG": 13,
-				"X": 5
+				"SG": 3,
+				"X": 15
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -1135,7 +1138,8 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SG": 3
+				"SG": 1,
+				"X": 2
 			},
 			"puestosEntro": {
 				"GF": 3
@@ -1161,13 +1165,12 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 8,
-				"SF": 4
+				"F": 7,
+				"Y": 5
 			},
 			"puestosEntro": {
-				"F": 1,
 				"GF": 1,
-				"SF": 1
+				"Y": 2
 			},
 			"prom": 5.905,
 			"calif": 21
@@ -1191,7 +1194,7 @@
 			],
 			"puestos": {
 				"G": 3,
-				"SF": 2
+				"Y": 2
 			},
 			"prom": 4.36,
 			"calif": 11
@@ -1332,9 +1335,9 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"F": 2,
-				"SF": 4,
-				"SG": 1
+				"F": 1,
+				"SG": 1,
+				"Y": 5
 			},
 			"prom": 5.002,
 			"calif": 4
@@ -1361,8 +1364,8 @@
 			},
 			"puestosEntro": {
 				"G": 3,
-				"SF": 2,
-				"SG": 2
+				"X": 2,
+				"Y": 2
 			},
 			"prom": 5.143,
 			"calif": 7
@@ -1386,7 +1389,7 @@
 			],
 			"puestos": {
 				"F": 3,
-				"SF": 17
+				"Y": 17
 			},
 			"puestosEntro": {
 				"GF": 1,
@@ -1436,7 +1439,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SF": 1
+				"F": 1
 			},
 			"prom": 5.0,
 			"calif": 1
@@ -1509,8 +1512,8 @@
 				"GF": 4
 			},
 			"puestosEntro": {
-				"SF": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.8,
 			"calif": 5
@@ -1556,11 +1559,10 @@
 				"El Gráfico (otro club: EST 1997)"
 			],
 			"puestos": {
-				"F": 10,
-				"SF": 16
+				"F": 26
 			},
 			"puestosEntro": {
-				"F": 1
+				"Y": 1
 			},
 			"prom": 5.471,
 			"calif": 32
@@ -1632,14 +1634,14 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SG": 10,
-				"X": 2
+				"SG": 2,
+				"X": 10
 			},
 			"puestosEntro": {
+				"F": 1,
 				"GF": 2,
-				"SF": 1,
-				"SG": 2,
-				"X": 1
+				"SG": 1,
+				"X": 2
 			},
 			"prom": 5.526,
 			"calif": 19
@@ -1666,7 +1668,7 @@
 				"SG": 3
 			},
 			"puestosEntro": {
-				"SG": 1
+				"X": 1
 			},
 			"prom": 5.6,
 			"calif": 5
@@ -1692,12 +1694,12 @@
 				"El Gráfico (otro club: BOC 1997)"
 			],
 			"puestos": {
-				"F": 1
+				"Y": 1
 			},
 			"puestosEntro": {
-				"F": 3,
 				"G": 1,
-				"GF": 1
+				"GF": 1,
+				"Y": 3
 			},
 			"prom": 4.5,
 			"calif": 2
@@ -1803,9 +1805,9 @@
 			"puestosEntro": {
 				"G": 1,
 				"GF": 2,
-				"SF": 1,
 				"SG": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.19,
 			"calif": 16
@@ -1835,8 +1837,9 @@
 				"F": 1,
 				"G": 1,
 				"PF": 1,
-				"SF": 1,
-				"SG": 2
+				"SG": 1,
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 4.778,
 			"calif": 9
@@ -1859,7 +1862,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"F": 1
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 1
@@ -3712,8 +3715,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SG": 1,
-				"X": 2
+				"X": 3
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -4193,8 +4195,8 @@
 			"puestos": {
 				"G": 4,
 				"GF": 5,
-				"SG": 4,
-				"X": 7
+				"SG": 3,
+				"X": 8
 			},
 			"prom": 4.828,
 			"calif": 23
@@ -4225,7 +4227,7 @@
 				"F": 1,
 				"FC": 1,
 				"PF": 2,
-				"SG": 1
+				"X": 1
 			},
 			"prom": 5.222,
 			"calif": 9
@@ -4324,7 +4326,7 @@
 			],
 			"puestos": {
 				"F": 2,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 2,
@@ -4875,7 +4877,7 @@
 				"F": 4
 			},
 			"puestosEntro": {
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.2,
 			"calif": 5
@@ -4922,7 +4924,7 @@
 			],
 			"puestos": {
 				"F": 6,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 4
@@ -4953,8 +4955,8 @@
 			"puestos": {
 				"G": 3,
 				"GF": 4,
-				"SG": 6,
-				"X": 2
+				"SG": 5,
+				"X": 3
 			},
 			"prom": 5.503,
 			"calif": 16
@@ -4978,8 +4980,7 @@
 			],
 			"puestos": {
 				"G": 4,
-				"SG": 1,
-				"X": 7
+				"X": 8
 			},
 			"puestosEntro": {
 				"F": 4,
@@ -5156,8 +5157,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 30,
-				"SF": 2
+				"F": 32
 			},
 			"prom": 5.558,
 			"calif": 32
@@ -5212,9 +5212,9 @@
 				"F": 5,
 				"G": 1,
 				"GF": 1,
-				"SF": 1,
 				"SG": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.348,
 			"calif": 20
@@ -5267,8 +5267,8 @@
 			"puestosEntro": {
 				"F": 1,
 				"G": 1,
-				"SF": 1,
-				"SG": 1
+				"SG": 1,
+				"Y": 1
 			},
 			"prom": 4.896,
 			"calif": 10
@@ -5345,8 +5345,8 @@
 			],
 			"puestos": {
 				"G": 4,
-				"SG": 3,
-				"X": 12
+				"SG": 1,
+				"X": 14
 			},
 			"puestosEntro": {
 				"F": 3,
@@ -5455,10 +5455,9 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 1,
-				"SF": 1,
 				"SG": 12,
-				"X": 21
+				"X": 21,
+				"Y": 2
 			},
 			"prom": 6.261,
 			"calif": 35
@@ -5484,9 +5483,8 @@
 				"F": 3
 			},
 			"puestosEntro": {
-				"F": 5,
+				"F": 6,
 				"G": 1,
-				"SF": 1,
 				"SG": 2,
 				"X": 1
 			},
@@ -5564,10 +5562,11 @@
 				"G": 2
 			},
 			"puestosEntro": {
-				"F": 7,
+				"F": 6,
 				"G": 1,
 				"SG": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 4
@@ -5595,8 +5594,7 @@
 				"X": 1
 			},
 			"puestosEntro": {
-				"F": 3,
-				"SF": 1,
+				"F": 4,
 				"SG": 2,
 				"X": 1
 			},
@@ -5850,9 +5848,9 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 19,
-				"SF": 1,
-				"X": 1
+				"F": 18,
+				"X": 1,
+				"Y": 2
 			},
 			"puestosEntro": {
 				"F": 5,
@@ -5880,8 +5878,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SG": 1,
-				"X": 2
+				"X": 3
 			},
 			"prom": 5.67,
 			"calif": 3
@@ -5906,8 +5903,7 @@
 			"puestos": {
 				"F": 1,
 				"G": 4,
-				"SG": 3,
-				"X": 12
+				"X": 15
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -5943,9 +5939,9 @@
 			"puestosEntro": {
 				"FC": 1,
 				"G": 3,
-				"SF": 1,
-				"SG": 4,
-				"X": 1
+				"SG": 3,
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.275,
 			"calif": 22
@@ -5975,9 +5971,9 @@
 				"F": 5,
 				"GF": 1,
 				"PF": 2,
-				"SF": 1,
 				"SG": 2,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.404,
 			"calif": 15
@@ -6001,15 +5997,14 @@
 			],
 			"puestos": {
 				"G": 1,
-				"SG": 2,
-				"X": 3
+				"X": 5
 			},
 			"puestosEntro": {
 				"F": 1,
 				"G": 2,
 				"GF": 1,
-				"SG": 2,
-				"X": 6
+				"SG": 1,
+				"X": 7
 			},
 			"prom": 4.732,
 			"calif": 15
@@ -6033,14 +6028,15 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 3
+				"F": 1,
+				"Y": 2
 			},
 			"puestosEntro": {
 				"F": 6,
 				"G": 2,
-				"SF": 3,
 				"SG": 2,
-				"X": 2
+				"X": 2,
+				"Y": 3
 			},
 			"prom": 5.202,
 			"calif": 10
@@ -6064,9 +6060,9 @@
 			],
 			"puestos": {
 				"GF": 18,
-				"SF": 3,
 				"SG": 8,
-				"X": 3
+				"X": 3,
+				"Y": 3
 			},
 			"prom": 6.105,
 			"calif": 38
@@ -6120,8 +6116,9 @@
 				"PF": 3
 			},
 			"puestosEntro": {
-				"F": 2,
-				"GF": 1
+				"F": 1,
+				"GF": 1,
+				"Y": 1
 			},
 			"prom": 4.86,
 			"calif": 7
@@ -6145,11 +6142,12 @@
 			],
 			"puestos": {
 				"F": 4,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
-				"F": 6,
-				"GF": 1
+				"F": 4,
+				"GF": 1,
+				"Y": 2
 			},
 			"prom": 4.9,
 			"calif": 10
@@ -6226,10 +6224,10 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 9,
+				"F": 7,
 				"GF": 1,
-				"SF": 1,
-				"X": 7
+				"X": 7,
+				"Y": 3
 			},
 			"puestosEntro": {
 				"X": 1
@@ -6354,7 +6352,7 @@
 			],
 			"puestos": {
 				"F": 5,
-				"SF": 5
+				"Y": 5
 			},
 			"puestosEntro": {
 				"F": 3,
@@ -6456,11 +6454,12 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 4,
+				"F": 2,
 				"G": 4,
 				"GF": 2,
 				"SG": 4,
-				"X": 13
+				"X": 13,
+				"Y": 2
 			},
 			"prom": 5.036,
 			"calif": 31
@@ -6484,8 +6483,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 26,
-				"SF": 6
+				"F": 32
 			},
 			"prom": 5.87,
 			"calif": 38
@@ -6569,7 +6567,7 @@
 				"PF": 15
 			},
 			"puestosEntro": {
-				"F": 1
+				"Y": 1
 			},
 			"prom": 5.15,
 			"calif": 27
@@ -6593,12 +6591,13 @@
 			],
 			"puestos": {
 				"G": 7,
-				"SG": 3
+				"SG": 2,
+				"X": 1
 			},
 			"puestosEntro": {
 				"F": 1,
 				"G": 2,
-				"SG": 1
+				"X": 1
 			},
 			"prom": 4.786,
 			"calif": 14
@@ -6647,12 +6646,12 @@
 			],
 			"puestos": {
 				"G": 19,
-				"SG": 5,
-				"X": 1
+				"SG": 3,
+				"X": 3
 			},
 			"puestosEntro": {
-				"SG": 2,
-				"X": 1
+				"SG": 1,
+				"X": 2
 			},
 			"prom": 5.927,
 			"calif": 29
@@ -6709,8 +6708,7 @@
 				"El Gráfico (otro club: IND 1997)"
 			],
 			"puestos": {
-				"F": 31,
-				"SF": 2
+				"F": 33
 			},
 			"prom": 5.244,
 			"calif": 37
@@ -6787,12 +6785,10 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"SG": 2,
-				"X": 18
+				"X": 20
 			},
 			"puestosEntro": {
-				"SG": 1,
-				"X": 3
+				"X": 4
 			},
 			"prom": 5.39,
 			"calif": 23
@@ -6862,8 +6858,8 @@
 			],
 			"puestos": {
 				"G": 1,
-				"SF": 1,
-				"SG": 3
+				"SG": 3,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -6891,8 +6887,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"SG": 1,
-				"X": 1
+				"X": 2
 			},
 			"prom": 4.5,
 			"calif": 2
@@ -6942,16 +6937,15 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 4,
-				"SF": 1
+				"F": 3,
+				"Y": 2
 			},
 			"puestosEntro": {
 				"F": 9,
 				"G": 1,
 				"GF": 2,
-				"SF": 1,
-				"SG": 1,
-				"X": 1
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.334,
 			"calif": 9
@@ -6977,10 +6971,10 @@
 				"F": 3
 			},
 			"puestosEntro": {
-				"F": 4,
-				"SF": 2,
+				"F": 5,
 				"SG": 1,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 4.25,
 			"calif": 8
@@ -7057,9 +7051,9 @@
 				"El Gráfico (otro club: GJU 1997)"
 			],
 			"puestos": {
-				"SF": 6,
 				"SG": 10,
-				"X": 3
+				"X": 3,
+				"Y": 6
 			},
 			"puestosEntro": {
 				"G": 1,
@@ -7120,12 +7114,11 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 18,
-				"SF": 4
+				"F": 19,
+				"Y": 3
 			},
 			"puestosEntro": {
-				"F": 1,
-				"SF": 1,
+				"F": 2,
 				"X": 1
 			},
 			"prom": 5.319,
@@ -7155,8 +7148,8 @@
 			"puestosEntro": {
 				"G": 1,
 				"GF": 2,
-				"SF": 1,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 4.596,
 			"calif": 10
@@ -7181,9 +7174,9 @@
 				"El Gráfico (otro club: GJU 1997)"
 			],
 			"puestos": {
-				"F": 2,
-				"SG": 5,
-				"X": 19
+				"SG": 3,
+				"X": 21,
+				"Y": 2
 			},
 			"puestosEntro": {
 				"X": 1
@@ -7385,8 +7378,7 @@
 			],
 			"puestos": {
 				"G": 2,
-				"SG": 1,
-				"X": 22
+				"X": 23
 			},
 			"prom": 5.0,
 			"calif": 24
@@ -7409,8 +7401,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"SG": 1,
-				"X": 1
+				"X": 2
 			},
 			"prom": 4.0,
 			"calif": 2
@@ -7543,8 +7534,8 @@
 			},
 			"puestosEntro": {
 				"F": 4,
-				"SF": 1,
-				"SG": 3
+				"SG": 3,
+				"Y": 1
 			},
 			"prom": 5.143,
 			"calif": 14
@@ -7969,8 +7960,8 @@
 			"puestos": {
 				"G": 1,
 				"GF": 1,
-				"SG": 7,
-				"X": 26
+				"SG": 6,
+				"X": 27
 			},
 			"puestosEntro": {
 				"X": 2
@@ -8111,7 +8102,7 @@
 			],
 			"puestos": {
 				"F": 13,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"X": 1
@@ -8344,14 +8335,14 @@
 			],
 			"puestos": {
 				"F": 13,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 7,
 				"GF": 4,
 				"PF": 2,
-				"SG": 4,
-				"X": 1
+				"SG": 3,
+				"X": 2
 			},
 			"prom": 5.361,
 			"calif": 25
@@ -8632,7 +8623,7 @@
 			],
 			"puestos": {
 				"F": 16,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 2,
@@ -8717,8 +8708,8 @@
 			"puestos": {
 				"F": 1,
 				"G": 1,
-				"SF": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 4,
@@ -8825,8 +8816,8 @@
 			],
 			"puestos": {
 				"G": 1,
-				"SF": 1,
-				"X": 3
+				"X": 3,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -9127,7 +9118,7 @@
 			],
 			"puestos": {
 				"F": 16,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 1
@@ -9454,8 +9445,8 @@
 			],
 			"puestos": {
 				"F": 1,
-				"SG": 7,
-				"X": 24
+				"SG": 4,
+				"X": 27
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -9596,8 +9587,8 @@
 			],
 			"puestos": {
 				"G": 2,
-				"SG": 7,
-				"X": 13
+				"SG": 6,
+				"X": 14
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -9631,8 +9622,8 @@
 				"F": 2,
 				"FC": 1,
 				"GF": 1,
-				"SF": 1,
-				"SG": 2
+				"SG": 2,
+				"Y": 1
 			},
 			"prom": 4.0,
 			"calif": 5
@@ -9661,9 +9652,9 @@
 				"F": 6,
 				"G": 4,
 				"GF": 1,
-				"SF": 1,
 				"SG": 1,
-				"X": 4
+				"X": 4,
+				"Y": 1
 			},
 			"prom": 4.545,
 			"calif": 11
@@ -9742,9 +9733,8 @@
 			"puestosEntro": {
 				"F": 1,
 				"G": 1,
-				"SF": 1,
-				"SG": 2,
-				"X": 1
+				"X": 3,
+				"Y": 1
 			},
 			"prom": 5.8,
 			"calif": 5
@@ -9792,8 +9782,7 @@
 			],
 			"puestos": {
 				"G": 1,
-				"SG": 1,
-				"X": 16
+				"X": 17
 			},
 			"puestosEntro": {
 				"SG": 1,
@@ -10038,8 +10027,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SG": 5,
-				"X": 18
+				"X": 23
 			},
 			"puestosEntro": {
 				"X": 6
@@ -10067,8 +10055,7 @@
 			"puestos": {
 				"F": 3,
 				"G": 1,
-				"SG": 1,
-				"X": 4
+				"X": 5
 			},
 			"puestosEntro": {
 				"SG": 1
@@ -10127,8 +10114,8 @@
 			},
 			"puestosEntro": {
 				"F": 3,
-				"SG": 2,
-				"X": 8
+				"SG": 1,
+				"X": 9
 			},
 			"prom": 4.889,
 			"calif": 9
@@ -10153,7 +10140,7 @@
 			],
 			"puestos": {
 				"F": 20,
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.044,
 			"calif": 21
@@ -10408,9 +10395,9 @@
 				"GF": 22
 			},
 			"puestosEntro": {
-				"SF": 1,
 				"SG": 2,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 4.96,
 			"calif": 26
@@ -10434,13 +10421,13 @@
 			],
 			"puestos": {
 				"F": 15,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 8,
 				"GF": 1,
-				"SG": 3,
-				"X": 1
+				"SG": 1,
+				"X": 3
 			},
 			"prom": 4.289,
 			"calif": 24
@@ -10697,8 +10684,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 5,
-				"SF": 4
+				"F": 9
 			},
 			"puestosEntro": {
 				"FC": 1
@@ -10727,8 +10713,8 @@
 				"F": 2
 			},
 			"puestosEntro": {
-				"F": 2,
-				"SF": 4
+				"F": 5,
+				"Y": 1
 			},
 			"prom": 5.46,
 			"calif": 13
@@ -10879,8 +10865,7 @@
 				"F": 1,
 				"G": 1,
 				"GF": 3,
-				"SG": 4,
-				"X": 2
+				"X": 6
 			},
 			"prom": 5.0,
 			"calif": 13
@@ -11117,7 +11102,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"SF": 1
+				"Y": 1
 			}
 		},
 		{
@@ -11162,8 +11147,8 @@
 			},
 			"puestosEntro": {
 				"F": 3,
-				"SG": 2,
-				"X": 2
+				"SG": 1,
+				"X": 3
 			},
 			"prom": 4.902,
 			"calif": 10
@@ -11208,8 +11193,7 @@
 			],
 			"puestos": {
 				"GF": 2,
-				"SG": 2,
-				"X": 14
+				"X": 16
 			},
 			"puestosEntro": {
 				"F": 1
@@ -11256,8 +11240,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"SG": 5,
-				"X": 11
+				"X": 16
 			},
 			"prom": 5.706,
 			"calif": 24
@@ -11308,9 +11291,9 @@
 			],
 			"puestos": {
 				"F": 1,
-				"SF": 5,
 				"SG": 3,
-				"X": 1
+				"X": 1,
+				"Y": 5
 			},
 			"puestosEntro": {
 				"F": 2,
@@ -11394,8 +11377,8 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 9,
-				"SF": 1
+				"F": 5,
+				"Y": 5
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -12247,7 +12230,7 @@
 			],
 			"puestos": {
 				"F": 18,
-				"SF": 2
+				"Y": 2
 			},
 			"puestosEntro": {
 				"F": 5,
@@ -12338,12 +12321,13 @@
 				"El Gráfico (otro club: COL 1997)"
 			],
 			"puestos": {
-				"F": 16
+				"F": 15,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 3,
 				"G": 1,
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.198,
 			"calif": 20
@@ -12447,8 +12431,9 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 14,
-				"G": 1
+				"F": 13,
+				"G": 1,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 2,
@@ -12557,8 +12542,8 @@
 			"puestos": {
 				"FC": 1,
 				"GF": 8,
-				"SG": 11,
-				"X": 1
+				"SG": 10,
+				"X": 2
 			},
 			"puestosEntro": {
 				"X": 2
@@ -12712,8 +12697,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 10,
-				"SF": 2,
+				"F": 12,
 				"X": 3
 			},
 			"puestosEntro": {
@@ -12743,9 +12727,9 @@
 				"El Gráfico (otro club: BAN 1996)"
 			],
 			"puestos": {
-				"SF": 1,
 				"SG": 1,
-				"X": 5
+				"X": 5,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"G": 1,
@@ -12882,9 +12866,9 @@
 			],
 			"puestos": {
 				"G": 1,
-				"SF": 1,
 				"SG": 2,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 3,
@@ -12988,8 +12972,8 @@
 			"puestosEntro": {
 				"G": 1,
 				"GF": 1,
-				"SF": 1,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 4.889,
 			"calif": 9
@@ -13012,7 +12996,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestosEntro": {
-				"F": 1
+				"Y": 1
 			}
 		},
 		{
@@ -13034,9 +13018,9 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 22,
+				"F": 26,
 				"G": 1,
-				"SF": 5
+				"Y": 1
 			},
 			"prom": 5.286,
 			"calif": 28
@@ -13060,13 +13044,12 @@
 			],
 			"puestos": {
 				"GF": 2,
-				"SG": 1,
-				"X": 22
+				"X": 23
 			},
 			"puestosEntro": {
 				"F": 1,
-				"SF": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.838,
 			"calif": 25
@@ -13112,8 +13095,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"F": 6,
-				"SF": 1
+				"F": 7
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -13143,10 +13125,10 @@
 				"F": 3
 			},
 			"puestosEntro": {
-				"F": 5,
+				"F": 4,
 				"G": 2,
-				"SF": 2,
-				"X": 5
+				"X": 5,
+				"Y": 3
 			},
 			"prom": 4.897,
 			"calif": 10
@@ -13171,8 +13153,8 @@
 			"puestos": {
 				"G": 2,
 				"GF": 1,
-				"SG": 11,
-				"X": 17
+				"SG": 6,
+				"X": 22
 			},
 			"prom": 5.637,
 			"calif": 30
@@ -13354,10 +13336,11 @@
 				"X": 8
 			},
 			"puestosEntro": {
-				"F": 3,
+				"F": 2,
 				"G": 2,
 				"SG": 1,
-				"X": 3
+				"X": 3,
+				"Y": 1
 			},
 			"prom": 4.504,
 			"calif": 12
@@ -13426,7 +13409,7 @@
 				"nuevo (solo la revista)"
 			],
 			"puestos": {
-				"SF": 2
+				"Y": 2
 			},
 			"puestosEntro": {
 				"F": 2,
@@ -13476,7 +13459,7 @@
 				"El Gráfico (otro club: PLA 1997)"
 			],
 			"puestos": {
-				"F": 2
+				"Y": 2
 			},
 			"puestosEntro": {
 				"GF": 1
@@ -13532,7 +13515,7 @@
 				"SG": 15
 			},
 			"puestosEntro": {
-				"SG": 1
+				"X": 1
 			},
 			"prom": 5.4,
 			"calif": 15
@@ -13555,13 +13538,12 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 20,
-				"SF": 2
+				"F": 17,
+				"Y": 5
 			},
 			"puestosEntro": {
-				"F": 9,
+				"F": 10,
 				"GF": 1,
-				"SF": 1,
 				"X": 1
 			},
 			"prom": 5.208,
@@ -13686,7 +13668,7 @@
 			],
 			"puestosEntro": {
 				"G": 1,
-				"SG": 1
+				"X": 1
 			},
 			"prom": 4.0,
 			"calif": 1
@@ -13908,8 +13890,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"SG": 1,
-				"X": 13
+				"X": 14
 			},
 			"puestosEntro": {
 				"X": 6
@@ -16606,8 +16587,7 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 17,
-				"SF": 1
+				"F": 18
 			},
 			"prom": 5.37,
 			"calif": 19
@@ -16705,7 +16685,8 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 33
+				"F": 32,
+				"Y": 1
 			},
 			"prom": 5.22,
 			"calif": 32
@@ -16837,9 +16818,8 @@
 				"SG": 1
 			},
 			"puestosEntro": {
-				"F": 2,
+				"F": 3,
 				"GF": 1,
-				"SF": 1,
 				"SG": 1,
 				"X": 4
 			},
@@ -16921,7 +16901,7 @@
 			],
 			"puestos": {
 				"F": 1,
-				"SF": 1
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 4,
@@ -17287,9 +17267,9 @@
 				"X": 3
 			},
 			"puestosEntro": {
-				"SF": 1,
 				"SG": 1,
-				"X": 7
+				"X": 7,
+				"Y": 1
 			},
 			"prom": 5.44,
 			"calif": 9
@@ -17659,8 +17639,8 @@
 			],
 			"puestos": {
 				"GF": 1,
-				"SG": 4,
-				"X": 32
+				"SG": 2,
+				"X": 34
 			},
 			"prom": 5.655,
 			"calif": 38
@@ -18544,11 +18524,12 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 1
+				"Y": 1
 			},
 			"puestosEntro": {
-				"F": 4,
-				"GF": 1
+				"F": 2,
+				"GF": 1,
+				"Y": 2
 			},
 			"prom": 4.5,
 			"calif": 2
@@ -18571,8 +18552,8 @@
 				"El Gráfico"
 			],
 			"puestosEntro": {
-				"F": 1,
-				"SG": 1
+				"SG": 1,
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 1
@@ -18646,8 +18627,8 @@
 			"puestosEntro": {
 				"F": 2,
 				"G": 2,
-				"SF": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.33,
 			"calif": 3
@@ -18673,8 +18654,8 @@
 				"GF": 1
 			},
 			"puestosEntro": {
-				"SF": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 3
@@ -18700,8 +18681,8 @@
 				"F": 6,
 				"G": 2,
 				"GF": 5,
-				"SG": 3,
-				"X": 16
+				"SG": 2,
+				"X": 17
 			},
 			"prom": 5.703,
 			"calif": 37
@@ -18728,8 +18709,8 @@
 				"G": 4,
 				"GF": 10,
 				"PF": 1,
-				"SG": 2,
-				"X": 9
+				"SG": 1,
+				"X": 10
 			},
 			"prom": 5.466,
 			"calif": 30
@@ -18758,7 +18739,7 @@
 			},
 			"puestosEntro": {
 				"F": 2,
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.455,
 			"calif": 11
@@ -18836,8 +18817,8 @@
 				"FC": 3,
 				"G": 3,
 				"PF": 1,
-				"SF": 1,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"prom": 5.73,
 			"calif": 26
@@ -18860,16 +18841,16 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 12,
-				"SF": 9
+				"F": 11,
+				"Y": 10
 			},
 			"puestosEntro": {
 				"F": 1,
 				"FC": 1,
 				"G": 1,
 				"GF": 1,
-				"SF": 1,
-				"SG": 1
+				"SG": 1,
+				"Y": 1
 			},
 			"prom": 5.743,
 			"calif": 31
@@ -18892,8 +18873,8 @@
 				"El Gráfico"
 			],
 			"puestosEntro": {
-				"F": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.5,
 			"calif": 2
@@ -18923,11 +18904,11 @@
 				"X": 3
 			},
 			"puestosEntro": {
-				"F": 1,
+				"F": 2,
 				"G": 1,
 				"GF": 4,
-				"SF": 2,
-				"X": 5
+				"X": 5,
+				"Y": 1
 			},
 			"prom": 5.252,
 			"calif": 12
@@ -18950,7 +18931,7 @@
 				"El Gráfico"
 			],
 			"puestosEntro": {
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 1
@@ -19072,8 +19053,8 @@
 				"El Gráfico (otro club: VEL 1997)"
 			],
 			"puestos": {
-				"F": 11,
-				"SF": 4
+				"F": 9,
+				"Y": 6
 			},
 			"puestosEntro": {
 				"F": 3,
@@ -19130,8 +19111,8 @@
 			},
 			"puestosEntro": {
 				"GF": 1,
-				"SF": 1,
-				"X": 1
+				"X": 1,
+				"Y": 1
 			},
 			"prom": 5.75,
 			"calif": 28
@@ -19155,13 +19136,13 @@
 			],
 			"puestos": {
 				"G": 1,
-				"SF": 1,
-				"X": 2
+				"X": 2,
+				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 1,
 				"GF": 1,
-				"SF": 3
+				"Y": 3
 			},
 			"prom": 5.58,
 			"calif": 12
@@ -19209,8 +19190,8 @@
 				"El Gráfico"
 			],
 			"puestos": {
-				"F": 20,
-				"SF": 10
+				"F": 24,
+				"Y": 6
 			},
 			"prom": 6.23,
 			"calif": 35
@@ -19311,7 +19292,7 @@
 			],
 			"puestosEntro": {
 				"F": 2,
-				"SF": 1
+				"Y": 1
 			},
 			"prom": 5.5,
 			"calif": 2

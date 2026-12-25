@@ -25,36 +25,64 @@
 #     y el PG en medios o ataque; desde 1967, defensa FC, PF y GF, medios G,
 #     SG y PG, ataque SF y F), como mucho 2 del mismo club, cada jugador en un
 #     solo equipo; "el All-NBA evalúa toda la campaña completa" (el usuario):
-#     entra el que, con la mitad de los partidos del año o más, supera por 4
-#     puntos o más (OVR del año y titularidades) al más bajo del equipo que no
-#     tiene premio (el mismo umbral que la revisión objetiva del 06/12);
+#     entra el que, con la mitad de los partidos del año o más, le gana en las
+#     dos miradas (abajo) al más bajo del equipo que no tiene premio; el
+#     suplente (regla del SUB del juego, en los años con titularidades reales)
+#     no va;
 #  6. All-Rookie: cinco debutantes (primera temporada en la liga; en 1931, los
 #     de 21 años o menos), con el ROY, como mucho 2 del mismo club, con un
-#     cuarto de los partidos y el mismo umbral de 4;
-#  7. SUB: de rotación (titular en menos del 60 % de los partidos de su club,
-#     con un sexto de los partidos) y fuera de los equipos ideales; MIP: subió
-#     su OVR contra la temporada anterior;
+#     cuarto de los partidos y la misma medida;
+#  7. SUB (desde el 25/12/2026 (2)): en los años con titularidades reales
+#     (1970-1989, 1992 y 1998), la regla del juego: titular en menos de la
+#     mitad de sus partidos; en los demás, el que no fue titular habitual
+#     (entre un sexto y el 60 % de los partidos de su club) y no es un titular
+#     que se perdió partidos (60 % o más el año anterior y el siguiente, o sin
+#     siguiente); fuera de los equipos ideales; MIP: subió su OVR contra la
+#     temporada anterior;
 #  8. 1998 (sin premios todavía): todos, con las mismas reglas y el mismo
 #     orden (propuesta; el usuario decide).
 #
-# Los ganadores que el usuario eligió se quedan salvo que una regla los mueva;
-# las diferencias grandes de OVR entre un ganador y los que le siguen van al
-# informe como dudas, sin cambiar nada.
+# La medida del 17/12 (desde el 25/12/2026 (2); el usuario: "Rehacelos con la
+# medida del 17/12" y "Los premios individuales están SIEMPRE abiertos a
+# modificaciones"): dos miradas en desvíos dentro de los candidatos de cada
+# premio y año, la fórmula del juego (premios-formula.ts) y la lectura de los
+# partidos (premios-revision2.py, con El Gráfico desde 1990); contra los de su
+# puesto en el MVP, DPOY, ROY, SUB, MIP, FMVP y los equipos ideales. Un
+# ganador cambia si otro le gana en las dos (la lectura por medio desvío o más
+# y la suma por UMBRAL o más); si gana en una sola, duda en el informe, sin
+# cambiar nada. El MVP del Olimpia de Plata (1967-1989) queda salvo que lo
+# superen así; Golden Boot, de los goles; Playmaker hasta 1966, de los pases.
+# Como los premios mueven el OVR, aplicar, armar y repetir hasta 0 cambios.
 #
 # No toca premios/a-mano.json: escribe el informe y la lista para
-# premios-lista.ts. Uso:
+# premios-lista.ts; con MEDIDA, el orden de cada temporada para las
+# votaciones (premios/medida-1931-1998.json, lo lee premios-lugares.ts). Uso:
 #
-#   python3 -I tools/argentina/premios-coherencia.py ARCHIVO.json INFORME.md LISTA.txt
+#   python3 -I tools/argentina/premios-revision2.py ARCHIVO D.json R.md R.json LECTURAS.json
+#   node tools/argentina/premios-formula.ts ARCHIVO F.md FORMULA.json
+#   python3 -I tools/argentina/premios-coherencia.py ARCHIVO.json INFORME.md LISTA.txt FORMULA.json LECTURAS.json [MEDIDA.json]
 import json
 import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ARCHIVO, INFORME, LISTA = sys.argv[1:4]
+ARCHIVO, INFORME, LISTA, FORMULA, LECTURAS = sys.argv[1:6]
+# (con un sexto argumento, el orden de cada temporada para premios-lugares.ts:
+# premios/medida-1931-1998.json)
+MEDIDA = sys.argv[6] if len(sys.argv) > 6 else None
 D = Path(__file__).resolve().parents[2] / "data/argentina"
 DESDE, HASTA, NUEVO = 1931, 1998, 1998
-UMBRAL = 4
+# (desde el 25/12/2026 (2), la medida del 17/12: un cambio necesita que el otro
+# gane en las dos miradas y que la suma de los dos desvíos lo deje al menos
+# UMBRAL adelante; hasta entonces, 4 puntos de OVR y titularidades)
+UMBRAL = 1.0
+# (y la lectura de los partidos, por medio desvío o más: la fórmula del juego
+# mide los puntos, que en fútbol son los goles, y a los defensores del archivo
+# los mide con números de la conversión, no con cómo defendieron; sin esto,
+# Dellacha quedaba debajo del promedio de los centrales y un MVP cambiaba por
+# una décima de lectura)
+LECTURA_MIN = UMBRAL / 2
 L = json.load(open(ARCHIVO))
 AMANO = json.load(open(D / "premios/a-mano.json"))["temporadas"]
 CAMP = {x["temporada"]: x["campeon"] for x in json.load(open(D / "campeones.json"))["temporadas"]}
@@ -103,8 +131,29 @@ for s, d in T.items():
         gc = GCLUB[s].get(x["club"], G)
         x["G"] = G
         x["share"] = min(1, x["gs"] / gc) if gc else 0
-        x["S"] = x["ovr"] + 4 * (x["share"] - 0.8)
         x["deb"] = primera[x["pid"]] == s and (s > 1931 or s - P[x["pid"]]["born"]["year"] <= 21)
+
+# SUB (25/12/2026 (2); el usuario: "me hacen MUCHO ruido los galardones del
+# SUB"): desde 1967, la regla del juego (processAwards.ts: titular en menos de
+# la mitad de sus partidos, gs = 0 o gp / gs > 2); antes de 1967, sin cambios,
+# el que no fue titular habitual (entre un sexto y el 60 % de los partidos de
+# su club, el usuario, 17/12) y no es un titular que se perdió partidos: el 60 %
+# o más la temporada anterior y la siguiente (o sin temporada siguiente en la
+# liga: se fue o se retiró). Labruna 1947 (27 y 22 de 30 alrededor) o Ricagni
+# 1953 (se fue a Italia) no son suplentes.
+# (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
+TITULARES_REALES = set(range(1970, 1990)) | {1992, 1998}
+
+
+def cuota_pj(pid, t):
+    x = T.get(t, {}).get(pid)
+    return x["gp"] / max(GCLUB[t].get(x["club"], x["G"]), 1) if x else None
+
+
+def titular_que_falto(pid, s):
+    a, b = cuota_pj(pid, s - 1), cuota_pj(pid, s + 1)
+    return a is not None and a >= 0.6 and (b is None or b >= 0.6)
+
 
 DEFENSIVOS = {"C", "FC", "PF", "GF", "G"}
 # FMVP que el usuario dejó aparte (06/12/2026: "1936 Bernabé Ferreyra")
@@ -137,6 +186,83 @@ EQUIPO = {"D": "TOTS-D", "M": "TOTS-M", "A": "TOTS-A"}
 INDIVIDUALES = ["BDO", "FMVP", "DPOY", "Golden Boot", "Playmaker Award", "Golden Glove", "ROY", "SUB", "MIP", "STR", "WNG", "N10", "MID", "FB", "CB"]
 EQUIPOS = ["TOTS-D", "TOTS-M", "TOTS-A", "All-Rookie"]
 nombre_premio = {"BDO": "MVP"}
+# ---------------------------------------------------------------------------
+# La medida del 17/12 (25/12/2026 (2); el usuario: "Noto que hiciste los
+# cambios basándote únicamente en el OVR de los jugadores y no en su
+# rendimiento a lo largo de la temporada" y "Rehacelos con la medida del
+# 17/12"): las dos miradas de premios-combinada.py, de 1931 a 1998:
+# - la fórmula de cada premio en el juego, con los partidos del año
+#   (premios-formula.ts, FORMULA.json);
+# - la lectura de los partidos (premios-revision2.py, LECTURAS.json): goles,
+#   pases de gol (hasta 1966), valla, puntos de su club con él, minutos,
+#   club, OVR del año, lista mundial y, en 1990-1998, el promedio de puntajes
+#   y los rankings de El Gráfico.
+# Cada una en desvíos dentro de los candidatos del premio (la fórmula del DPOY
+# y de los equipos ideales, contra los de su puesto); la medida es la suma.
+F_ = json.load(open(FORMULA))
+LEC = {int(k): v for k, v in json.load(open(LECTURAS)).items()}
+FQ = {"MVP": "BDO", "Playmaker": "Playmaker Award", "DPOY*": "DPOY"}
+FS = {(r["anio"], r["premio"]): {pid: sc for pid, sc in r["puntos"]} for r in F_["resultados"]}
+
+
+def zs(vals):
+    v = [x for x in vals if x is not None]
+    if len(v) < 2:
+        return [0.0 if x is not None else None for x in vals]
+    mu = sum(v) / len(v)
+    sd = (sum((x - mu) ** 2 for x in v) / len(v)) ** 0.5 or 1.0
+    return [(x - mu) / sd if x is not None else None for x in vals]
+
+
+def medir(s, q):
+    rows = LEC.get(s, {}).get("premios", {}).get(q, [])
+    fs = FS.get((s, FQ.get(q, q)), {})
+    zl = zs([x["l"] for x in rows])
+    # (contra los de su puesto: las fórmulas del juego pesan los puntos, que en
+    # fútbol son los goles; sin esto, ningún defensor le gana a un goleador
+    # en el MVP, el ROY, el SUB o el MIP. Así el 17/12 con el DPOY y los
+    # equipos ideales; desde el 25/12/2026 (2), también estos)
+    if q in ("DPOY*", "TOTS-D", "TOTS-M", "TOTS-A", "All-Rookie", "MVP", "ROY", "SUB", "MIP", "FMVP"):
+        zf = [None] * len(rows)
+        for pos in {x["pos"] for x in rows}:
+            idx = [i for i, x in enumerate(rows) if x["pos"] == pos]
+            for i, z in zip(idx, zs([fs.get(rows[i]["pid"]) for i in idx])):
+                zf[i] = z
+    else:
+        zf = zs([fs.get(x["pid"]) for x in rows])
+    fin = [z for z in zf if z is not None]
+    piso = (min(fin) - 0.5) if fin else 0.0
+    out = {}
+    for i, x in enumerate(rows):
+        f = zf[i] if zf[i] is not None else piso
+        out[x["pid"]] = dict(zl=zl[i], zf=f, m=zl[i] + f, fuera=x.get("fuera", False))
+    return out
+
+
+MED = {s: {q: medir(s, q) for q in v.get("premios", {})} for s, v in LEC.items()}
+# El orden de cada temporada (el de las votaciones, premios-lugares.ts): la
+# medida de su equipo ideal (los titulares de su línea), la del Guante (los
+# arqueros) o, si no es titular, la del ROY o la del SUB; sin ninguna, su OVR
+# contra los del año, abajo de todos
+for s, d in T.items():
+    med = MED.get(s, {})
+    vs = [x["ovr"] for x in d.values()]
+    mu = sum(vs) / len(vs)
+    sd = (sum((v - mu) ** 2 for v in vs) / len(vs)) ** 0.5 or 1.0
+    for q, x in d.items():
+        src = None
+        fuentes = [EQ for EQ in ("TOTS-M", "TOTS-A", "TOTS-D") if {"TOTS-D": "D", "TOTS-M": "M", "TOTS-A": "A"}[EQ] in lineas(x["pos"], s)]
+        fuentes += ["Golden Glove"] if x["pos"] == "C" else []
+        for k in fuentes + ["ROY", "SUB"]:
+            if q in med.get(k, {}):
+                src = (k, med[k][q])
+                break
+        if src:
+            x["S"], x["zl"], x["zf"], x["fuente"] = src[1]["m"], src[1]["zl"], src[1]["zf"], src[0]
+        else:
+            x["S"] = (x["ovr"] - mu) / sd - 3
+            x["zl"] = x["zf"] = x["S"] / 2
+            x["fuente"] = "OVR"
 
 
 def resolver(s, g):
@@ -201,9 +327,64 @@ for s in range(DESDE, HASTA + 1):
                 return q
         return None
 
-    # --- 1998: los ganadores desde cero, con el mismo orden
+    # La medida de cada premio (las dos miradas)
+    KQ = {"BDO": "MVP", "DPOY": "DPOY*", "Playmaker Award": "Playmaker"}
+    m_de = lambda k: MED.get(s, {}).get(KQ.get(k, k), {})
+
+    def mejor_m(k, cond=lambda x: True, excluir=()):
+        m = m_de(k)
+        c = [q for q in m if q in d and not m[q]["fuera"] and q not in excluir and cond(d[q])]
+        return max(c, key=lambda q: (m[q]["m"], -q)) if c else None
+
+    def retador(k, w, cond=lambda x: True):
+        """El candidato que le gana al ganador en las dos miradas, con la suma
+        al menos UMBRAL adelante (el de más medida, si hay varios)."""
+        m = m_de(k)
+        if w is None or w not in m:
+            return None
+        a = m[w]
+        c = [q for q, b in m.items() if q != w and q in d and not b["fuera"] and cond(d[q]) and b["zl"] - a["zl"] >= LECTURA_MIN and b["zf"] > a["zf"] and b["m"] - a["m"] >= UMBRAL]
+        return max(c, key=lambda q: (m[q]["m"], -q)) if c else None
+
+    def por_que_sin(q, k="SUB"):
+        b = m_de(k)[q]
+        return f"el de más medida: fórmula del juego {b['zf']:+.1f}, lectura de los partidos {b['zl']:+.1f}"
+
+    def por_que(k, w, q):
+        a, b = m_de(k)[w], m_de(k)[q]
+        return (f"le gana en las dos miradas: fórmula del juego {b['zf']:+.1f} contra {a['zf']:+.1f}, lectura de los partidos "
+                f"{b['zl']:+.1f} contra {a['zl']:+.1f} (desvíos dentro de los candidatos; suma {b['m'] - a['m']:+.1f})")
+
+    # Los ganadores, con la medida (todos abiertos: el usuario, 25/12/2026, "Los
+    # premios individuales están SIEMPRE abiertos a modificaciones... siempre y
+    # cuando estén pertinentemente justificados"). El MVP que viene del
+    # Olimpia de Plata (1967-1989, el premio real de ese año) queda; el Golden
+    # Boot es de los goles (lo dio el usuario con la tabla de goleadores); el
+    # Playmaker hasta 1966, del que dio más pases de gol.
+    olimpia = set(LEC.get(s, {}).get("olimpia", []))
+    if not nuevo:
+        conds = {"BDO": lambda x: True, "DPOY": lambda x: x["pos"] in DEFENSIVOS, "Golden Glove": lambda x: x["pos"] == "C"}
+        for k in POSICIONALES:
+            if puestos(k, s) and k != "Golden Glove":
+                conds[k] = lambda x, k=k: x["pos"] in puestos(k, s)
+        if s >= 1967:
+            conds["Playmaker Award"] = lambda x: True
+        for k, cond in conds.items():
+            if k == "BDO" and W.get("BDO") in olimpia:
+                continue
+            q = retador(k, W.get(k), cond)
+            if q is not None:
+                cambiar(k, q, por_que(k, W[k], q))
+        pm = W.get("Playmaker Award")
+        rows = LEC.get(s, {}).get("premios", {}).get("Playmaker", []) if s <= 1966 else []
+        pases = {x["pid"]: x["l"] for x in rows}
+        if pm is not None and pases and max(pases.values()) > pases.get(pm, 0):
+            q = max((q for q in pases if q in d), key=lambda q: (pases[q], d[q]["S"]))
+            cambiar("Playmaker Award", q, f"dio más pases de gol ({pases[q]:g} contra {pases.get(pm, 0):g})")
+
+    # --- 1998: los ganadores desde cero, con la misma medida
     if nuevo:
-        W["BDO"] = mejor(lambda x: True)
+        W["BDO"] = mejor_m("BDO") or mejor(lambda x: True)
     mvp = W["BDO"]
     pos_mvp = d[mvp]["pos"]
     # 1. MVP: su premio de puesto y, si es defensivo, el DPOY
@@ -213,7 +394,7 @@ for s in range(DESDE, HASTA + 1):
     if pos_mvp in DEFENSIVOS:
         cambiar("DPOY", mvp, "el MVP es de un puesto defensivo: es también el DPOY")
     elif nuevo or "DPOY" not in W:
-        W["DPOY"] = mejor(lambda x: x["pos"] in DEFENSIVOS)
+        W["DPOY"] = mejor_m("DPOY", lambda x: x["pos"] in DEFENSIVOS) or mejor(lambda x: x["pos"] in DEFENSIVOS)
     # 2. DPOY: su premio de puesto (si ese premio es del MVP, el DPOY pasa al
     # mejor defensivo de otro puesto)
     dp = W["DPOY"]
@@ -233,7 +414,7 @@ for s in range(DESDE, HASTA + 1):
         g = W.get(k)
         otros = {W[j] for j in POSICIONALES if j != k and j in W}
         if g is None or d[g]["pos"] not in puestos(k, s) or (g in otros and g not in fijos):
-            q = mejor(lambda x, k=k: x["pos"] in puestos(k, s), excluir=otros)
+            q = mejor_m(k, lambda x, k=k: x["pos"] in puestos(k, s), excluir=otros) or mejor(lambda x, k=k: x["pos"] in puestos(k, s), excluir=otros)
             cambiar(k, q, "nuevo (1998)" if nuevo else ("ganador de otro puesto ese año" if g is not None and d[g]["pos"] not in puestos(k, s) else "ya tenía otro premio de puesto"))
     # 4. FMVP
     camp = CAMP.get(s)
@@ -255,13 +436,18 @@ for s in range(DESDE, HASTA + 1):
     if nuevo:
         equipos = {li: [] for li in "DMA"}
     usados = set()
+    # (25/12/2026 (2): el suplente, por la regla del juego del SUB, no va a un
+    # equipo ideal: Márcico 1981, 9 de titular en 40, o Rubén Ríos 1976, 9 en
+    # 27, entraban y salían de una vuelta a la otra. Solo en los años con
+    # titularidades reales)
+    suplente = lambda q: s in TITULARES_REALES and (d[q]["gs"] == 0 or d[q]["gp"] > 2 * d[q]["gs"])
     for li in "DMA":
         e = equipos[li]
-        # fuera de su línea o repetido en otro equipo
+        # fuera de su línea, repetido en otro equipo o suplente
         for q in list(e):
-            if li not in lineas(d[q]["pos"], s) or q in usados or (q in forzados and forzados[q] != li):
+            if li not in lineas(d[q]["pos"], s) or q in usados or (q in forzados and forzados[q] != li) or (suplente(q) and q not in forzados):
                 e.remove(q)
-                cambios[s].append((EQUIPO[li], q, None, f"jugó de {d[q]['pos']} ese año: no es de esta línea" if li not in lineas(d[q]["pos"], s) else "va a otro equipo ideal"))
+                cambios[s].append((EQUIPO[li], q, None, f"jugó de {d[q]['pos']} ese año: no es de esta línea" if li not in lineas(d[q]["pos"], s) else f"fue suplente: titular en {d[q]['gs']} de sus {d[q]['gp']} partidos" if suplente(q) and q not in forzados else "va a otro equipo ideal"))
         usados |= set(e)
     for li in "DMA":
         e = equipos[li]
@@ -285,7 +471,7 @@ for s in range(DESDE, HASTA + 1):
         # completar (1998 o si faltan) y cambiar por el que supera por 4 o más
         todos = set().union(*equipos.values())
         while len(e) < 5:
-            q = next((q for q in orden if li in lineas(d[q]["pos"], s) and q not in todos and elig(q, 0.5) and club[d[q]["club"]] < 2), None)
+            q = next((q for q in orden if li in lineas(d[q]["pos"], s) and q not in todos and elig(q, 0.5) and club[d[q]["club"]] < 2 and not suplente(q)), None)
             if q is None:
                 break
             e.append(q)
@@ -296,13 +482,13 @@ for s in range(DESDE, HASTA + 1):
         while not nuevo:
             mejora = None
             for c in orden:
-                if c in todos or li not in lineas(d[c]["pos"], s) or not elig(c, 0.5):
+                if c in todos or li not in lineas(d[c]["pos"], s) or not elig(c, 0.5) or suplente(c):
                     continue
                 cand = [m for m in e if m not in forzados and (club[d[c]["club"]] < 2 or d[m]["club"] == d[c]["club"])]
                 if not cand:
                     continue
                 m = min(cand, key=lambda m: d[m]["S"])
-                if d[c]["S"] >= d[m]["S"] + UMBRAL:
+                if d[c]["zl"] - d[m]["zl"] >= LECTURA_MIN and d[c]["zf"] > d[m]["zf"] and d[c]["S"] >= d[m]["S"] + UMBRAL:
                     mejora = (c, m)
                     break
             if not mejora:
@@ -314,7 +500,7 @@ for s in range(DESDE, HASTA + 1):
             club[d[c]["club"]] += 1
             todos.discard(m)
             todos.add(c)
-            cambios[s].append((EQUIPO[li], m, c, f"supera por {d[c]['S'] - d[m]['S']:.1f} al más bajo sin premio (OVR {d[c]['ovr']} contra {d[m]['ovr']})"))
+            cambios[s].append((EQUIPO[li], m, c, f"le gana en las dos miradas al más bajo sin premio: fórmula del juego {d[c]['zf']:+.1f} contra {d[m]['zf']:+.1f}, lectura de los partidos {d[c]['zl']:+.1f} contra {d[m]['zl']:+.1f} (suma {d[c]['S'] - d[m]['S']:+.1f})"))
         for cl, n in club.items():
             if n > 2:
                 dudas[s].append(f"{EQUIPO[li]}: {n} de {ABR[cl]} (los que tienen premio)")
@@ -323,16 +509,28 @@ for s in range(DESDE, HASTA + 1):
     # 7. SUB y MIP
     # (antes de 1967 no había cambios: "entre un sexto y el 60 % de los
     # partidos", como en premios-formula.ts; después, titular en menos del 60 %)
-    if s < 1967:
-        rot = lambda x: G / 6 <= x["gp"] <= 0.6 * GCLUB[s].get(x["club"], G) and x["pid"] not in en_equipo
+    if s not in TITULARES_REALES:
+        rot_base = lambda x: G / 6 <= x["gp"] <= 0.6 * GCLUB[s].get(x["club"], G) and not titular_que_falto(x["pid"], s)
     else:
-        rot = lambda x: x["share"] < 0.6 and x["gp"] >= G / 6 and x["pid"] not in en_equipo
+        rot_base = lambda x: (x["gs"] == 0 or x["gp"] > 2 * x["gs"]) and x["gp"] >= G / 6
+    rot = lambda x: rot_base(x) and x["pid"] not in en_equipo
     sub = W.get("SUB")
-    de_rotacion = lambda x: rot(x) or x["pid"] in en_equipo and rot(dict(x, pid=None))
+    de_rotacion = rot_base
     if sub is None or not de_rotacion(d[sub]):
-        q = next((q for q in orden if rot(d[q])), None)
-        porque = "nuevo (1998)" if nuevo else ("está en un equipo ideal" if sub in en_equipo else "no era de rotación (titular en el 60 % o más de los partidos de su club)")
+        q = mejor_m("SUB", rot) or next((q for q in orden if rot(d[q])), None)
+        porque = "nuevo (1998)" if nuevo else (("no era suplente (titular en la mitad de sus partidos o más, la regla del juego)" if s in TITULARES_REALES else "no era de rotación (titular habitual: más del 60 % de los partidos de su club, o el 60 % el año anterior y el siguiente)"))
         cambiar("SUB", q, porque)
+    elif not nuevo and m_de("SUB") and sub not in m_de("SUB"):
+        # (sin medida: no está entre los candidatos de una de las dos miradas;
+        # Jorge Chaves 1968, 9 partidos, el único suplente de ese año por la
+        # regla del juego)
+        q = mejor_m("SUB", rot)
+        if q is not None:
+            cambiar("SUB", q, "no está entre los candidatos de las dos miradas (" + por_que_sin(q) + ")")
+    elif not nuevo:
+        q = retador("SUB", sub, rot)
+        if q is not None:
+            cambiar("SUB", q, por_que("SUB", sub, q))
     # El orden de la temporada (el de premios-lugares.ts): cada ganador arriba de
     # los de su premio y cada integrante de un equipo ideal arriba de los de su
     # línea que no entraron (con la mitad de los partidos; los que quedaron
@@ -378,15 +576,21 @@ for s in range(DESDE, HASTA + 1):
             return vistos
         return {q: debajo(q) for q in d if d[q]["deb"] or q in arriba}, conj
     bajo, conj = grafo()
-    debs = [q for q in orden if d[q]["deb"]]
+    MR = m_de("ROY")
+    debs = sorted((q for q in orden if d[q]["deb"]), key=lambda q: (-MR[q]["m"] if q in MR else 99, orden.index(q)))
     # 6. ROY y All-Rookie
     deb = lambda x: x["deb"]
     roy = W.get("ROY")
     if roy is None or not d[roy]["deb"]:
-        q = mejor(deb, 0.25)
+        q = mejor_m("ROY", deb) or mejor(deb, 0.25)
         if q is not None:
             cambiar("ROY", q, "nuevo (1998)" if nuevo else "el ROY tiene que ser debutante")
         roy = q
+    if roy is not None and not nuevo:
+        q = retador("ROY", roy, deb)
+        if q is not None:
+            cambiar("ROY", q, por_que("ROY", roy, q))
+            roy = q
     if roy is not None:
         arriba_del_roy = [q for q in debs if q != roy and roy in bajo.get(q, ())]
         if arriba_del_roy:
@@ -396,6 +600,8 @@ for s in range(DESDE, HASTA + 1):
                 porque = f"{nombre(P[arriba_del_roy[0]])} es debutante y queda arriba del ROY ({', '.join(sorted({kk for kk in conj if W.get(kk) == arriba_del_roy[0]} | {EQUIPO[li] for li in 'DMA' if arriba_del_roy[0] in W[EQUIPO[li]]}) or ['por otro premio'])})"
                 cambiar("ROY", q, porque)
                 roy = q
+    MA = m_de("All-Rookie")
+    sa = lambda q: MA[q]["m"] if q in MA else d[q]["S"] - 3
     ar = [q for q in W.get("All-Rookie", []) if q in d and d[q]["deb"]] if not nuevo else []
     for q in W.get("All-Rookie", []):
         if q not in ar and not nuevo:
@@ -403,7 +609,7 @@ for s in range(DESDE, HASTA + 1):
     club = Counter(d[q]["club"] for q in ar)
     if roy is not None and roy not in ar:
         if len(ar) >= 5:
-            m = min([m for m in ar if club[d[roy]["club"]] < 2 or d[m]["club"] == d[roy]["club"]] or ar, key=lambda m: d[m]["S"])
+            m = min([m for m in ar if club[d[roy]["club"]] < 2 or d[m]["club"] == d[roy]["club"]] or ar, key=sa)
             ar.remove(m)
             club[d[m]["club"]] -= 1
             cambios[s].append(("All-Rookie", m, roy, "entra el ROY"))
@@ -412,7 +618,7 @@ for s in range(DESDE, HASTA + 1):
         ar.append(roy)
         club[d[roy]["club"]] += 1
     while len(ar) < 5:
-        q = next((q for q in orden if d[q]["deb"] and q not in ar and elig(q, 0.25) and club[d[q]["club"]] < 2), None)
+        q = next((q for q in sorted(orden, key=lambda q: -sa(q)) if d[q]["deb"] and q not in ar and elig(q, 0.25) and club[d[q]["club"]] < 2), None)
         if q is None:
             break
         ar.append(q)
@@ -425,10 +631,10 @@ for s in range(DESDE, HASTA + 1):
             if c in ar or not d[c]["deb"] or not elig(c, 1 / 3):
                 continue
             cand = [m for m in ar if m != roy and (club[d[c]["club"]] < 2 or d[m]["club"] == d[c]["club"])]
-            if not cand:
+            if not cand or c not in MA:
                 continue
-            m = min(cand, key=lambda m: d[m]["S"])
-            if d[c]["S"] >= d[m]["S"] + UMBRAL:
+            m = min(cand, key=sa)
+            if m in MA and MA[c]["zl"] - MA[m]["zl"] >= LECTURA_MIN and MA[c]["zf"] > MA[m]["zf"] and MA[c]["m"] >= MA[m]["m"] + UMBRAL:
                 mejora = (c, m)
                 break
         if not mejora:
@@ -438,7 +644,7 @@ for s in range(DESDE, HASTA + 1):
         ar.append(c)
         club[d[m]["club"]] -= 1
         club[d[c]["club"]] += 1
-        cambios[s].append(("All-Rookie", m, c, f"supera por {d[c]['S'] - d[m]['S']:.1f} al más bajo (OVR {d[c]['ovr']} contra {d[m]['ovr']})"))
+        cambios[s].append(("All-Rookie", m, c, f"le gana en las dos miradas al más bajo: fórmula del juego {MA[c]['zf']:+.1f} contra {MA[m]['zf']:+.1f}, lectura de los partidos {MA[c]['zl']:+.1f} contra {MA[m]['zl']:+.1f} (suma {MA[c]['m'] - MA[m]['m']:+.1f})"))
     for _ in range(50):
         club = Counter(d[q]["club"] for q in ar)
         par = None
@@ -448,15 +654,16 @@ for s in range(DESDE, HASTA + 1):
             # (si su club ya tiene 2, solo en lugar de uno de su club)
             m = [m for m in ar if m != roy and m in bajo.get(c, ()) and (club[d[c]["club"]] < 2 or d[m]["club"] == d[c]["club"])]
             if m:
-                par = (c, min(m, key=lambda m: d[m]["S"]))
+                par = (c, min(m, key=sa))
                 break
         if not par:
             break
         c, m = par
         # (si el que queda arriba es el SUB y el del All-Rookie es mejor, el que
         # cambia es el SUB: Sivori 1954, no Beraza al All-Rookie)
-        if W.get("SUB") == c and rot(d[m]) and d[m]["S"] > d[c]["S"]:
-            cambiar("SUB", m, f"{nombre(P[m])} está en el All-Rookie, es de rotación y es mejor que {nombre(P[c])} (OVR {d[m]['ovr']} contra {d[c]['ovr']})")
+        MS = m_de("SUB")
+        if W.get("SUB") == c and rot(d[m]) and (MS[m]["m"] if m in MS else d[m]["S"]) > (MS[c]["m"] if c in MS else d[c]["S"]):
+            cambiar("SUB", m, f"{nombre(P[m])} está en el All-Rookie, es de rotación y tiene más medida en el SUB que {nombre(P[c])}")
             bajo, conj = grafo()
             continue
         ar.remove(m)
@@ -472,24 +679,38 @@ for s in range(DESDE, HASTA + 1):
         prev = [y for y in r if y < s and q in T.get(y, {})]
         return d[q]["ovr"] - r[max(prev)] if prev else None
     mip = W.get("MIP")
+    MM = m_de("MIP")
+    subio = lambda x: suba(x["pid"]) is not None and suba(x["pid"]) > 0 and x["pid"] != mvp
     if nuevo or (mip is not None and (suba(mip) is None or suba(mip) <= 0)):
-        cand = sorted((q for q in d if suba(q) is not None and suba(q) > 0 and elig(q, 1 / 3) and q != mvp), key=lambda q: (-suba(q), -d[q]["S"]))
+        cand = sorted((q for q in d if subio(d[q]) and elig(q, 1 / 3)), key=lambda q: (-(MM[q]["m"] if q in MM and not MM[q]["fuera"] else -99), -suba(q), -d[q]["S"]))
         if cand:
             cambiar("MIP", cand[0], "nuevo (1998)" if nuevo else f"no subió su OVR ({suba(mip) if mip is not None else '—'})")
+    elif mip is not None:
+        q = retador("MIP", mip, subio)
+        if q is not None:
+            cambiar("MIP", q, por_que("MIP", mip, q))
     # 1998: Guante, Golden Boot y Playmaker por el orden y los números
     if nuevo:
         W["Golden Glove"] = W.get("Golden Glove") or mejor(lambda x: x["pos"] == "C")
         # (goles y asistencias del año: Golden Boot y Playmaker los completa
         # premios-coherencia-1998.json más abajo, con los números de las tandas)
-    # Dudas: ganadores con 6 o más de OVR debajo del mejor de su premio
-    for k in ["BDO", "DPOY"] + POSICIONALES + ["ROY", "SUB"]:
+    # Dudas: el ganador que otro supera en la suma de las dos miradas por 1,5 o
+    # más sin ganarle en las dos (no cambia: las miradas no coinciden), y el
+    # MVP del Olimpia que la medida cambiaría
+    for k in ["BDO", "DPOY", "Golden Glove"] + POSICIONALES[:-1] + ["ROY", "SUB", "MIP"]:
         q = W.get(k)
-        if q is None or nuevo or (k in POSICIONALES and not puestos(k, s)):
+        m = m_de(k)
+        if q is None or nuevo or q not in m or (k in POSICIONALES and not puestos(k, s)):
             continue
-        cond = (lambda x: True) if k == "BDO" else (lambda x: x["pos"] in DEFENSIVOS) if k == "DPOY" else deb if k == "ROY" else rot if k == "SUB" else (lambda x, k=k: x["pos"] in puestos(k, s))
-        top = mejor(cond, 1 / 3) if k in ("ROY", "SUB") else mejor(cond)
-        if top is not None and d[top]["ovr"] - d[q]["ovr"] >= 6:
-            dudas[s].append(f"{nombre_premio.get(k, k)}: {info(q, s)}; el de más OVR del premio es {info(top, s)}")
+        cond = (lambda x: True) if k == "BDO" else (lambda x: x["pos"] in DEFENSIVOS) if k == "DPOY" else deb if k == "ROY" else rot if k == "SUB" else subio if k == "MIP" else (lambda x: x["pos"] == "C") if k == "Golden Glove" else (lambda x, k=k: x["pos"] in puestos(k, s))
+        top = mejor_m(k, cond)
+        if top is None or top == q:
+            continue
+        a, b = m[q], m[top]
+        olim = k == "BDO" and q in olimpia and b["zl"] - a["zl"] >= LECTURA_MIN and b["zf"] > a["zf"] and b["m"] - a["m"] >= UMBRAL
+        if b["m"] - a["m"] >= 1.5 or olim:
+            dudas[s].append(f"{nombre_premio.get(k, k)}: {info(q, s)}" + (" (Olimpia de Plata)" if q in olimpia else "") +
+                            f"; {info(top, s)} suma {b['m'] - a['m']:+.1f} (fórmula {b['zf']:+.1f} contra {a['zf']:+.1f}, lectura {b['zl']:+.1f} contra {a['zl']:+.1f})")
     # líneas de la lista: los premios que cambian (en 1998, todos)
     for k in INDIVIDUALES + EQUIPOS:
         v = W.get(k)
@@ -533,6 +754,11 @@ if NUEVO in T:
             cambios[NUEVO].append(("Playmaker Award", ya.get("Playmaker Award"), q, f"el de más asistencias ({ast[q]})"))
             resumen["Playmaker Award"] += 1
 
+# El orden de cada temporada, para premios-lugares.ts
+if MEDIDA:
+    Path(MEDIDA).write_text(json.dumps({"_nota": "Orden de cada temporada para las votaciones (lugares 2 a 5): la medida del 17/12 (fórmula del juego + lectura de los partidos, en desvíos), de premios-coherencia.py (25/12/2026). La lee premios-lugares.ts.",
+                                        "temporadas": {str(s): {str(q): round(x["S"], 3) for q, x in sorted(d.items())} for s, d in sorted(T.items())}}, separators=(",", ":")) + "\n")
+
 # Lista para premios-lista.ts
 out = []
 for s in sorted(lista):
@@ -564,7 +790,7 @@ for s in sorted(cambios):
         else:
             R.append(f"- {nombre_premio.get(k, k)}: {nom(a, s)} → {nom(b, s)} — {porque}")
     R.append("")
-R += ["## Dudas (no cambian nada)", "", "Ganadores con 6 o más de OVR debajo del mejor de su premio (el usuario los eligió; las votaciones los ponen primeros igual):", ""]
+R += ["## Dudas (no cambian nada)", "", "Ganadores a los que otro supera por 1,5 o más en la suma de las dos miradas, sin ganarles en las dos (las miradas no coinciden), y los MVP del Olimpia de Plata que la medida cambiaría:", ""]
 for s in sorted(dudas):
     for x in dudas[s]:
         R.append(f"- {s} {x}")

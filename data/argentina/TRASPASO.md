@@ -1368,6 +1368,81 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**25/12/2026 (4): premios 1931-1998 rehechos con la medida del 17/12, el SUB
+con la regla del juego y los puestos de 1998 (borrador, sin versión nueva).**
+El usuario, después del (3): "Noto que hiciste los cambios basándote
+únicamente en el OVR... ¿Cuánto de realidad hay en este argumento?" (unos 120
+de los cambios del (3) salían solo del OVR), "Rehacelos con la medida del
+17/12", "amplialo hasta 1998 con la lectura de El Gráfico" (con 10 planillas:
+9 iguales a las del repositorio por la huella; `anuarios_1967_1989.xlsx`, la
+parte 2 con las hojas Goles y Formaciones, guardada en
+`tablas-historicas/fuente/`), "noto errores graves como Martín Palermo marcado
+como extremo", "Boca en 1998 jugaba mucho con 4-3-1-2, con Riquelme... como
+enganche" y "Los premios individuales están SIEMPRE abiertos a
+modificaciones... me hacen MUCHO ruido los galardones del SUB, pero TODO está
+abierto a cambios siempre y cuando estén pertinentemente justificados". Lo
+hecho:
+- **Puestos de 1998** (la suposición del usuario era la causa: el 4-3-1-2 se
+  leía como 4-3-3): `eg-1998-filas.py`, con 3 adelante el centrodelantero es
+  el de más goles por partido y los otros dos "Y" (enganche, PG, si lo es en
+  los rankings o en su carrera; si no, SF); con 3 en el medio sin pivote, el
+  último SG es "X" (enganche). `historicos-ovr-temporada.py` filtra los
+  lugares de 1998 por la línea de El Gráfico, salvo el arquero (Burella, LAN,
+  quedaba F). Tandas rehechas: puestos de 1993-1998 en 62 temporadas y el de
+  la carrera de 27 jugadores (ningún arquero); Palermo F en 1994, 1997 y
+  1998; Manteca Martínez F; Riquelme PG en 1997 y 1998.
+- **La medida, hasta 1998**: `premios-revision2-datos.py` suma 1990-1998 (de
+  las tandas; ganados, empatados y goles del club en proporción a los
+  partidos; promedio, calificados y rankings de El Gráfico);
+  `premios-revision2.py` (HASTA 1998; en la lectura, el promedio de El Gráfico
+  y los rankings; el Playmaker desde 1990 por las asistencias del archivo);
+  `premios-formula.ts` (HASTA 1998, con la variable HASTA).
+- **`premios-coherencia.py` con la medida** (reglas en su encabezado): cada
+  ganador cambia solo si otro le gana en las dos miradas (fórmula del juego y
+  lectura de los partidos, en desvíos; la lectura por medio desvío o más; la
+  suma por 1 o más); contra los de su puesto en el MVP, DPOY, ROY, SUB, MIP,
+  FMVP y los equipos ideales (la fórmula del juego pesa los goles: sin esto,
+  ningún defensor le ganaba a un goleador). Si gana en una sola, duda.
+- **SUB**: la regla del juego (`processAwards.ts`: titular en menos de la
+  mitad de sus partidos) en los años con titularidades reales, 1970-1989,
+  1992 y 1998; en 1931-1969 (en 1967-1969 los anuarios casi no registran
+  entradas: 0, 1 y 0 suplentes por la regla) y en 1990-1991 y 1993-1997
+  (titularidades estimadas en `anuario_eg.py`, iguales para todos los que
+  jugaron los mismos partidos), el que no fue titular habitual (entre un
+  sexto y el 60 % de los partidos de su club) y no es un titular que se perdió
+  partidos (60 % o más el año anterior y el siguiente, o sin siguiente). Así
+  salen Labruna 1947, Minella 1937, Ricagni 1953, Bochini 1991, Francescoli
+  1996, Bianchi 1969 y Compagnucci 1998. La misma regla en
+  `premios-revision2.py`, `premios-formula.ts` y `premios-lugares.ts`.
+- **Equipos ideales**: el suplente por esa regla no va (en los años con
+  titularidades reales): Márcico 1981 y Rubén Ríos 1976 entraban y salían de
+  una vuelta a la otra (el premio mueve el OVR y el OVR, los números);
+  salieron también Sanfilippo 1972, Letanú 1974 y Ramón Díaz 1979.
+- **Vueltas**: `premios/a-mano.json` volvió a la v3.11.0 (las listas
+  `propuesta-2026-12-25-coherencia*.txt` del (3) quedan guardadas, sin
+  aplicar) y se aplicaron `propuesta-2026-12-25-medida-1.txt` a `-5.txt`
+  (138, 26, 4, 4 y 2 cambios; la sexta vuelta, 0). Contra la v3.11.0, 125
+  premios-año de 1931-1997 cambian (SUB 25, TOTS-A 16, MIP 16, TOTS-M 12,
+  All-Rookie 9, ROY 9, MVP 8...) y 1998 completo; 113 dudas sin tocar.
+  MVP: 1933 Diego García, 1957 Zárate (por Dellacha, el caso del usuario),
+  1963 Onega, 1983 Víctor Ramos, 1988 Roque Alfaro, 1990 Corti (también DPOY
+  y FMVP), 1991 Navarro Montoya (también DPOY), 1997 Francescoli (también
+  FMVP); DPOY 1940 Arico Suárez y 1997 Cravero; Guante 1992 Navarro Montoya
+  y 1997 Roa. Informe con el motivo de cada vuelta:
+  `premios/revision-medida-2026-12-25.md`.
+- **Votaciones**: `premios-lugares.ts` ordena cada temporada por la medida
+  (`premios/medida-1931-1998.json`; `MEDIDA=no`, como el (3));
+  `LUGARES_TOLERANTE=si` avisa en lugar de frenar. 3680 lugares en 68
+  temporadas, sin contradicciones.
+
+Comprobado sobre el borrador final (huella f269a7e5...): validación 0 errores;
+auditoría 61 controles con las 5 alertas de siempre (la v3.11.0 tenía 7: las
+de premios y Estrellas ya no salen); `control-previo.ts` sin problemas;
+`premios-coherencia.py` 0 cambios; `premios-nombres-control.py` 2348
+ganadores, 0 avisos; 218 de 222 premiados completos (faltan las fotos de
+Rivadero, Guglielminpietro, Camps y Sosa). Páginas actualizadas en los mismos
+links con el borrador.
+
 **25/12/2026 (3): revisión de coherencia de los premios 1931-1998, All-Star
 a mitad de temporada y descongelados automáticos (borrador, sin versión
 nueva).** El usuario: "A partir de ahora, cuando aparezca la primera ficha de

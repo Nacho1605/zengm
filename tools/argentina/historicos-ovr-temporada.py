@@ -780,10 +780,22 @@ if opcion("--1990"):
                 slots92[f["jugador"]][k] += 0.5 * v
                 slots_s[(f["temporada"], f["jugador"])][k] += 0.5 * v
 
-    def puesto92(n_, enganche, slots=None):
+    def puesto92(n_, enganche, slots=None, eng_fuerte=False, linea_s=None):
         c = Counter(slots if slots is not None else slots92.get(n_, {}))
         if "X" in c:
             c["PG" if enganche else "SG"] += c.pop("X")
+        # (25/12/2026) "Y": los dos de un ataque de tres de 1997-98 que no son
+        # el 9 (eg-1998-filas.py): enganche si lo es en los rankings o en su
+        # carrera; si no, extremo
+        if "Y" in c:
+            c["PG" if eng_fuerte else "SF"] += c.pop("Y")
+        # (25/12/2026) 1997-98 no separa las líneas: el lugar vale si es de la
+        # línea que le da El Gráfico (Guglielminpietro, delantero, salía
+        # lateral)
+        # (el arco no: el primero de la formación es el arquero, aunque la
+        # línea venga de otro con su nombre, como Burella, de Lanús)
+        if linea_s and max(c, key=c.get, default=None) != "C":
+            c = Counter({k: v for k, v in c.items() if k in LINEA_POS[linea_s] and (k == "C") == (linea_s == "ARQ")})
         if sum(c.values()) < 1:
             return None
         fn = Counter()
@@ -825,8 +837,9 @@ if opcion("--1990"):
             return pos_ is not None and pos_ in LINEA_POS[li] and (pos_ == "C") == (li == "ARQ")
 
         rks = Counter(rank_pos[(f["temporada"], n_)] for f in p_["filas"] if (f["temporada"], n_) in rank_pos)
-        enganche = rks["PG"] > 0 or bool(previo) and previo.most_common(1)[0][0] == "PG" or pj_t >= 5 and goles_t / pj_t >= 1 / 7
-        p92 = puesto92(n_, enganche)
+        eng_fuerte = rks["PG"] > 0 or bool(previo) and previo.most_common(1)[0][0] == "PG"
+        enganche = eng_fuerte or pj_t >= 5 and goles_t / pj_t >= 1 / 7
+        p92 = puesto92(n_, enganche, eng_fuerte=eng_fuerte)
         # Orden (desde el 19/12/2026): la formación de 1991-92, los rankings de
         # El Gráfico, la carrera de 1932-1989 y la línea. Hasta entonces: la
         # carrera, los rankings y la línea.
@@ -851,7 +864,7 @@ if opcion("--1990"):
             t = tem90[(s_, n_)]
             li = t["lineas"].most_common(1)[0][0]
             rk = rank_pos.get((s_, n_))
-            p_s = puesto92(n_, enganche, slots_s.get((s_, n_), {})) if s_ in FORMACIONES_EG else None
+            p_s = puesto92(n_, enganche, slots_s.get((s_, n_), {}), eng_fuerte, li if s_ == 1998 else None) if s_ in FORMACIONES_EG else None
             if p_s:
                 pos_s = p_s
             elif rk and compatible(rk, li):

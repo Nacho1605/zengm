@@ -35,7 +35,9 @@ X = json.load(open(DATOS))
 norm = lambda s: " ".join(unicodedata.normalize("NFD", str(s)).encode("ascii", "ignore").decode().lower().replace("'", " ").replace("-", " ").split())
 f1 = lambda x: f"{x:.1f}".replace(".", ",")
 f2 = lambda x: f"{x:.2f}".replace(".", ",")
-HASTA = 1989
+# (25/12/2026: hasta 1998, con 1990-1998 de premios-revision2-datos.py; el
+# usuario: "amplialo hasta 1998 con la lectura de El Gráfico")
+HASTA = 1998
 
 # ---------------------------------------------------------------------------
 # 1. El archivo: jugadores, OVR y puesto de cada temporada, premios
@@ -47,6 +49,11 @@ for p in L["players"]:
     for r in p.get("ratings", []):
         if r["season"] <= HASTA:
             RAT[(p["pid"], r["season"])] = (r["ovr"], r["pos"])
+AST = Counter()  # (pid, s) -> asistencias del archivo, temporada regular
+for p in L["players"]:
+    for r in p.get("stats", []):
+        if not r.get("playoffs") and r["season"] >= 1990:
+            AST[(p["pid"], r["season"])] += r.get("ast", 0)
 CORTO = {"BDO": "MVP", "Ballon d'Or": "MVP", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "GoldenGlove": "Golden Glove",
          "TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A", "AllRookie": "All-Rookie"}
 GANA = defaultdict(lambda: defaultdict(list))  # s -> premio -> [(rank, pid)]
@@ -110,6 +117,11 @@ for s, xs in POR_S.items():
             m[x["pid"]] = x
     POR_S[s] = list(m.values())
 FILA = {(x["pid"], x["s"]): x for xs in POR_S.values() for x in xs}
+
+
+def titular_que_falto(pid, s):
+    a, b = FILA.get((pid, s - 1)), FILA.get((pid, s + 1))
+    return a is not None and a["pj"] / a["club_pj"] >= 0.6 and (b is None or b["pj"] / b["club_pj"] >= 0.6)
 DEBUT = {}
 for x in J:
     DEBUT[x["pid"]] = min(DEBUT.get(x["pid"], 9999), x["s"])
@@ -273,16 +285,23 @@ def zs(xs, f):
 def lectura(xs, prod, q=None, pesos=None, zovr=None):
     """La lectura de un grupo: OVR, producción de su puesto, puntos con él,
     minutos, club, lista mundial y mi propuesta anterior (1967-1989)."""
-    w = dict(ovr=1.0, prod=1.0, pts=0.5, min=0.5, club=0.75, lista=1.0, prop=0.5)
+    w = dict(ovr=1.0, prod=1.0, pts=0.5, min=0.5, club=0.75, lista=1.0, prop=0.5, eg=1.0, rk=0.4)
     w.update(pesos or {})
     zo, zp, zt, zm = zs(xs, lambda x: x["ovr"]), zs(xs, prod), zs(xs, puntos_con), zs(xs, lambda x: min(x["cuota"], 1.0))
     if zovr:
         zo = {id(x): zovr(x) for x in xs}
+    # (25/12/2026) 1990-1998: el promedio de puntajes de El Gráfico contra los
+    # del grupo (con 5 partidos calificados o más; con pocos, se acerca a la
+    # media: calificados / (calificados + 5)) y sus rankings (top ten, equipo
+    # ideal, mejores por puesto, mejor de su club: hasta 2,5)
+    cal = [x["prom"] for x in xs if x.get("calif", 0) >= 5]
+    mu_eg, sd_eg = (statistics.mean(cal), statistics.pstdev(cal) or 1.0) if len(cal) >= 3 else (None, None)
     for x in xs:
         lp = lugar_prop(x, q) if q else None
+        zeg = (x["prom"] - mu_eg) / sd_eg * x["calif"] / (x["calif"] + 5) if mu_eg is not None and x.get("calif") else 0.0
         parte = dict(ovr=w["ovr"] * zo[id(x)], prod=w["prod"] * zp[id(x)], pts=w["pts"] * zt[id(x)], min=w["min"] * zm[id(x)],
                      club=w["club"] * club_val(x), lista=w["lista"] * (x["lista_w"] + x["podio"]),
-                     prop=w["prop"] * ((6 - lp) / 5 if lp else 0.0))
+                     prop=w["prop"] * ((6 - lp) / 5 if lp else 0.0), eg=w["eg"] * zeg, rk=w["rk"] * x.get("egRank", 0.0))
         x["_l"] = sum(parte.values())
         x["_parte"] = parte
     return sorted(xs, key=lambda x: -x["_l"])
@@ -389,6 +408,9 @@ def ranking(s, q, ganador=None):
     if q == "Playmaker":
         if s <= 1966:
             return sorted([x for x in xs if (x["pases"] or 0) > 0], key=lambda x: (-x["pases"], x["pj"]))
+        # (25/12/2026) 1990-1998: las asistencias del archivo (estimadas)
+        if s >= 1990:
+            return sorted([x for x in xs if AST.get((x["pid"], s), 0) > 0], key=lambda x: (-AST[(x["pid"], s)], x["pj"]))
         # 1967-1989: los candidatos y menciones del 09/12 (pases estimados)
         orden = []
         for an, cl in PM67.get(s, []):
@@ -429,8 +451,12 @@ def ranking(s, q, ganador=None):
         # el club pesa poco: el debutante no elige dónde juega
         return lectura(g, prod_mixta(g), q, dict(club=0.25, lista=0.5))
     if q == "SUB":
-        if s >= 1967:
-            g = [x for x in POR_S[s] if x["entro"] >= 3 and x["entro"] >= x["tit"] / 2 and x["cuota"] < 0.75]
+        # (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
+        if s in set(range(1970, 1990)) | {1992, 1998}:
+            # (desde el 25/12/2026 (2), la regla del juego: titular en menos de
+            # la mitad de sus partidos; antes, entrar desde el banco la mitad de
+            # las veces que fue titular, y entraban Batista 1990 o Francescoli 1996)
+            g = [x for x in POR_S[s] if x["entro"] >= 3 and 2 * x["tit"] < x["pj"] and x["pj"] >= x["club_pj"] / 6]
             pesos = dict(min=0.25, club=0.5)
             g = con_ganador(g, s, ganador)
             ze = zs(g, lambda x: x["entro"])
@@ -444,7 +470,9 @@ def ranking(s, q, ganador=None):
             # Menotti 1964, 18 de 30, SUB del usuario), sin los arqueros suplentes que no
             # entraron desde el banco. Pesa lo que hizo en sus partidos, no el
             # nombre: la estrella que se perdió partidos no es un suplente
-            g = [x for x in POR_S[s] if 1 / 6 <= x["pj"] / x["club_pj"] <= 0.6 and (x["pos"] != "C" or x["entro"] > 0)]
+            # (desde el 25/12/2026 (2), sin el titular que se perdió partidos: el
+            # 60 % o más el año anterior y el siguiente, o sin año siguiente)
+            g = [x for x in POR_S[s] if 1 / 6 <= x["pj"] / x["club_pj"] <= 0.6 and (x["pos"] != "C" or x["entro"] > 0) and not titular_que_falto(x["pid"], s)]
             pesos = dict(ovr=0.5, prod=1.5, min=0.25, club=0.5, lista=0.0)
         g = con_ganador(g, s, ganador)
         return lectura(g, prod_mixta(g), q, pesos)
@@ -867,7 +895,7 @@ if LECTURAS:
         if q == "Golden Boot":
             return x["goles"]
         if q == "Playmaker":
-            return (x["pases"] or 0) if x["s"] <= 1966 else -i
+            return (x["pases"] or 0) if x["s"] <= 1966 else AST.get((x["pid"], x["s"]), 0) if x["s"] >= 1990 else -i
         if q == "MIP":
             return x["_mip"]
         return x["_l"]

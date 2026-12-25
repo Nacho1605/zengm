@@ -303,7 +303,25 @@ for k, s in sin_ficha.items():
     nuevos.append((nuevo, nombre, sorted({c for _, c in s["torneos"]}), s["pj"], lin))
     if len(cands) > 1:
         dudas.append(f"- **{nombre}** ({', '.join(sorted({c for _, c in s['torneos']}))}; {s['pj']} PJ): puede ser " + " o ".join(f"{n} ({info[n]['clubes'][info[n]['ultima']]} {info[n]['ultima']})" for n in cands) + "; queda como jugador nuevo")
-# 4. Puesto de cada lugar, con todos ya identificados
+# 4. Puesto de cada lugar, con todos ya identificados.
+# (25/12/2026; el usuario: "noto errores graves como Martín Palermo marcado
+# como extremo" y "Boca en 1998 jugaba mucho con 4-3-1-2, con Riquelme en el
+# medio, como enganche... se afectaría a muchos equipos") La revista de 1998
+# no separa las líneas (1991-92 sí, con el ";"): el orden dentro de una línea
+# no dice quién es el 9 ni el enganche. Por eso, con tres de ataque, el
+# centrodelantero es el de más goles por partido en la temporada (empate, el
+# del medio) y los otros dos, "Y" (extremo o enganche: lo decide
+# historicos-ovr-temporada.py con su carrera); y en un medio de tres sin
+# pivote, el último (el más cerca del ataque), "X" (interior o enganche, como
+# en 1991-92). Hasta entonces: extremo, 9, extremo y volante, pivote, volante
+# por el orden (Palermo, último de la lista, salía extremo en 16 partidos).
+gol_pj = defaultdict(lambda: [0, 0])
+for r in JT:
+    k = clave(r[1], r[2], r[4], r[0])
+    if k in quien and r[6]:
+        gol_pj[quien[k]][0] += r[10] or 0
+        gol_pj[quien[k]][1] += r[6]
+tasa = lambda n: gol_pj[n][0] / gol_pj[n][1] if n in gol_pj and gol_pj[n][1] else 0.0
 for (pid, club), rs in partidos.items():
     tit, lin, _ = lineas_formacion(rs)
     if not lin:
@@ -312,6 +330,14 @@ for (pid, club), rs in partidos.items():
     ps = puestos_formacion(tam)
     if not ps:
         continue
+    ps = list(ps)
+    if tam[-1] == 3:
+        ata = list(range(8, 11))
+        nueve = max(ata, key=lambda i: (tasa(quien.get(clave(tit[i][3], tit[i][8], tit[i][10], tit[i][1]))), i == 9))
+        for i in ata:
+            ps[i] = "F" if i == nueve else "Y"
+    if len(tam) == 4 and tam[2] == 3 and ps[-tam[-1] - 1] == "SG":
+        ps[-tam[-1] - 1] = "X"
     for x, p in zip(tit, ps):
         puesto_lugar[(pid, club, x[8])] = p
 # 5. Las filas

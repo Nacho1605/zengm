@@ -244,6 +244,152 @@ for (s, c), x in C.items():
     ab = CLUBES.get(c)
     salida["clubes"].append(dict(s=s, club=c, ab=ab, lugar=lugar[(s, c)][0], de=lugar[(s, c)][1],
                                  campeon=cp.get("campeon") == ab, sub=ab in (cp.get("subcampeon") or []), **x))
+
+# ---------------------------------------------------------------------------
+# 1990-1998 (25/12/2026; el usuario: "amplialo hasta 1998 con la lectura de El
+# Gráfico"). No hay planilla partido por partido: cada jugador sale de las
+# tandas (partidos, titular, entró, goles y minutos estimados de los anuarios
+# de El Gráfico y, en 1991-92 y 1997-98, de las fichas de la revista); lo que
+# solo da el partido (resultados con él en cancha, goles con él en cancha,
+# vallas invictas) se reparte con los de su club en proporción a sus partidos
+# y minutos. Más el promedio de puntajes de El Gráfico ("prom", "calif") y sus
+# rankings ("egRank": top ten, equipo ideal, mejores por puesto y mejor de su
+# club, como premios-1990-1997.py).
+sys.path.insert(0, str(RAIZ / "tools/argentina"))
+import anuario_eg  # noqa: E402
+
+EG = range(1990, 1999)
+TAB = {}
+for s in EG:
+    t = json.load(open(D / f"tablas-historicas/{s}.json"))
+    acc = defaultdict(Counter)
+    for tor in t.get("torneos", [t]):
+        for x in tor["filas"]:
+            g = x["general"]
+            acc[x["abbrev"]].update({"pj": g["pj"], "W": g["g"], "E": g["e"], "P": g["p"], "gf": g["gf"], "gc": g["gc"]})
+    inv = Counter()
+    for m in json.load(open(D / f"partidos-historicos/{s}.json"))["partidos"]:
+        if None in m["goles"]:
+            continue
+        if m["goles"][1] == 0:
+            inv[m["local"]] += 1
+        if m["goles"][0] == 0:
+            inv[m["visitante"]] += 1
+    orden = sorted(acc, key=lambda c: (-(3 * acc[c]["W"] + acc[c]["E"]) / acc[c]["pj"], -(acc[c]["gf"] - acc[c]["gc"])))
+    TAB[s] = {c: dict(acc[c], inv=inv[c], lugar=orden.index(c) + 1, de=len(orden)) for c in acc}
+filas_eg, personas_eg, _ = anuario_eg.leer(F / "anuarios_el_grafico_1989_1997.xlsx")
+ENL = json.load(open(D / "historicos/eg-enlaces.json"))["enlaces"]
+EGJ = {}  # (s, anuario) -> fila
+por_club = {}
+for f in sorted((D / "historicos").glob("tanda-*.json")):
+    for e in json.load(open(f))["jugadores"]:
+        temp = {t["temporada"]: t for t in e["temporadas"]}
+        car = defaultdict(list)
+        for c in e.get("carrera", []):
+            if c["temporada"] in EG:
+                car[c["temporada"]].append(c)
+        for s, cs in car.items():
+            if s not in temp:
+                continue
+            k = (s, e["anuario"])
+            if k in EGJ:
+                continue
+            pj = sum(c["pj"] for c in cs)
+            if not pj:
+                continue
+            mins = temp[s].get("min") or sum(85 * c.get("titular", 0) + 25 * c.get("entro", 0) for c in cs)
+            x = dict(s=s, n=e["anuario"], clubes={c["clubAnuario"]: c["pj"] for c in cs}, pases=None, pj=pj,
+                     tit=sum(c.get("titular", 0) for c in cs), entro=sum(c.get("entro", 0) for c in cs), min=mins,
+                     goles=sum(c.get("goles", 0) for c in cs), pen=0, ec=0, exp=0, elim=0, elim_goles=0, elim_tit=0, elim_min=0,
+                     elim_gc=0, final=0, final_goles=0, arq=0, arq_min=0, arq_gc=0, invictas=0)
+            arquero = (temp[s].get("posEG") or e["pos"]) == "C"
+            for k2 in ("W", "E", "P", "gf", "gc", "gfc", "gcc"):
+                x[k2] = 0.0
+            for c in cs:
+                t = TAB[s].get(c["club"])
+                if not t:
+                    continue
+                parte = c["pj"] / t["pj"]
+                mpart = mins * c["pj"] / pj / (t["pj"] * 90)
+                for k2 in ("W", "E", "P", "gf", "gc"):
+                    x[k2] += t[k2] * parte
+                x["gfc"] += t["gf"] * mpart
+                x["gcc"] += t["gc"] * mpart
+                if arquero:
+                    x["arq"] += c["pj"]
+                    x["arq_min"] += mins * c["pj"] / pj
+                    x["arq_gc"] += t["gc"] * mpart
+                    x["invictas"] += t["inv"] * mpart
+            x["club"] = max(cs, key=lambda c: c["pj"])["clubAnuario"]
+            x["ab"] = max(cs, key=lambda c: c["pj"])["club"]
+            EGJ[k] = x
+            for c in cs:
+                por_club[(s, c["club"], e["anuario"])] = k
+
+
+def de_eg(s, abrev, nombre):
+    # como premios-1990-1997.py: todas las formas del nombre y su enlace
+    formas = [nombre] + sorted(personas_eg.get(nombre, {}).get("formas", set()) - {nombre})
+    for n in formas:
+        for a in (n, ENL.get(n, {}).get("anuario")):
+            if a and (s, abrev, a) in por_club:
+                return por_club[(s, abrev, a)]
+    return None
+
+
+prom = defaultdict(lambda: [0.0, 0])
+for f in filas_eg:
+    k = de_eg(f["temporada"], f["abrev"], f["jugador"])
+    if k and f.get("prom") is not None and f.get("calif"):
+        prom[k][0] += f["prom"] * f["calif"]
+        prom[k][1] += f["calif"]
+for k, (sm, n) in prom.items():
+    EGJ[k]["prom"] = round(sm / n, 3)
+    EGJ[k]["calif"] = n
+wb = openpyxl.load_workbook(F / "anuarios_el_grafico_1989_1997.xlsx", read_only=True, data_only=True)
+lugar_rk = Counter()
+RK = defaultdict(float)
+for r in wb["Rankings"].iter_rows(min_row=2, values_only=True):
+    if not r[0]:
+        continue
+    s = anuario_eg.temporada(r[0])
+    lista = r[2]
+    grupo = (r[0], r[1], lista) if lista in ("Top ten", "Mejor de cada club") else (r[0], r[1], lista, r[3], r[4])
+    lugar_rk[grupo] += 1
+    orden = r[4] if lista.startswith(("Ranking por puesto", "Mejores por puesto")) and isinstance(r[4], int) else lugar_rk[grupo]
+    nombre = next(iter(n for n, p in personas_eg.items() if r[5] in p["formas"]), r[5])
+    k = de_eg(s, CLUBES.get(r[7]), nombre)
+    if not k:
+        continue
+    if lista == "Top ten":
+        RK[k] += 1.5 if orden <= 3 else 1.0
+    elif lista.startswith("Equipo ideal") and orden == 1:
+        RK[k] += 1.0
+    elif lista.startswith(("Ranking por puesto", "Mejores por puesto")) and orden <= 2:
+        RK[k] += 1.0 if orden == 1 else 0.5
+    elif lista == "Mejor de cada club":
+        RK[k] += 0.5
+# 1991-92: el top ten por el promedio de las fichas (no hay hoja de rankings)
+cal92 = [x for x in EGJ.values() if x["s"] == 1992 and x.get("calif", 0) >= 20]
+for i, x in enumerate(sorted(cal92, key=lambda x: -x["prom"])[:10]):
+    RK[(1992, x["n"])] += 1.5 if i < 3 else 1.0
+for k, x in EGJ.items():
+    x["egRank"] = min(RK.get(k, 0.0), 2.5)
+    salida["jugadores"].append({kk: (round(v, 2) if isinstance(v, float) else v) for kk, v in x.items()})
+AB_EG = {}
+for f in sorted((D / "historicos").glob("tanda-*.json")):
+    for e in json.load(open(f))["jugadores"]:
+        for c in e.get("carrera", []):
+            if c["temporada"] in EG:
+                AB_EG[(c["temporada"], c["clubAnuario"])] = c["club"]
+for (s, cl), ab in sorted(AB_EG.items()):
+    t = TAB[s].get(ab)
+    if not t:
+        continue
+    cp = CAMPEONES.get(s, {})
+    salida["clubes"].append(dict(s=s, club=cl, ab=ab, lugar=t["lugar"], de=t["de"], campeon=cp.get("campeon") == ab,
+                                 sub=ab in (cp.get("subcampeon") or []), pj=t["pj"], W=t["W"], E=t["E"], P=t["P"], gf=t["gf"], gc=t["gc"]))
+
 # Control: goles de los clubes contra los de los jugadores
 json.dump(salida, open(SALIDA, "w"), ensure_ascii=False)
 temps = sorted({j["s"] for j in salida["jugadores"]})
