@@ -1368,6 +1368,47 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026 (3): Guaita y Ortega fuera del TOTS-A, WNG desde 1990, tres
+centrales y dos laterales, Chilavert DPOY 1997 (borrador, sin versión
+nueva).** El usuario, sobre la segunda vuelta: "En 1931, Guaita debe salir del
+quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios";
+"revisar pertinentemente los casos de WNG en TOTS-A a partir de 1990, cuando
+las formaciones argentinas dejaron de utilizar extremos. Solo mantener al WNG
+en caso de que verdaderamente se lo merezca"; "darme opciones: tres jugadores
+de tres clubes diferentes para poder elegir (y los dos más bajos en puntos de
+cada uno de los equipos que se repiten 2/2...)"; "a partir de la implementación
+de los laterales en el fútbol argentino, todos los TOTS-D deben tener tres
+centrales (independientemente del lado) y dos laterales"; "si bien quiero que,
+en esta revisión, mantengas mis cinco 'decisiones', cuando pido revisión o
+análisis es porque todo se abre a discusión, no hay nada pétreo"; "De lo
+demás, acepto los cambios, salvo en 1997, que mantenemos a Chilavert como GK y
+DPOY".
+- `decisiones-usuario.json`: "fuera" (1931 Guaita y 1997 Ortega, TOTS-A: no
+  van aunque tengan premio) y DPOY 1997 Chilavert.
+- `premios-coherencia.py`, paso 5 reescrito (`elegir` y `vt`): las reglas del
+  quinteto por separado (tope de 2, cuatro clubes en D y M, desde 1962 tres
+  centrales FC/PF y dos laterales GF en el TOTS-D); desde 1990 el WNG no va
+  solo al TOTS-A (si otro extremo merece lugar, el lugar es del WNG); al
+  arreglar una regla entran primero los titulares de la mitad de los partidos
+  (Monzón 1985, 3 de titular en 5, entraba por la medida inflada).
+  `premios-lugares.ts` y el `grafo` de la revisión, con el 3+2.
+- Opciones de los cuatro clubes: con `REFERENCIA=premios/a-mano-antes-cuatro-clubes-2026-12-26.json`
+  (los equipos ideales de antes de la regla), la revisión escribe
+  `MEDIDA-opciones.json`: el quinteto sin la regla, el más bajo sin premio de
+  cada club con dos y tres para elegir de tres clubes que no están.
+- "Lo fijo, abierto a discusión" (sección nueva del informe de la revisión):
+  MVP, decisiones y reconocimientos que la revisión cambiaría si no fueran
+  fijos, y los del Equipo Ideal de América fuera de los cinco mejores de su
+  línea.
+- Vueltas: 34, 1, 0 y 0. 30 premios-año cambian contra la segunda vuelta
+  (TOTS-D 23, TOTS-A 5, All-Rookie 1, DPOY 1). Informe: el mismo
+  `premios/revision-reglas-2026-12-26-2.md` (la segunda vuelta, en el commit
+  259c23c0).
+- Borrador huella 1a624181: validar 0 errores, auditoría 61 controles (las
+  mismas 5 alertas), control previo sin problemas, nombres de premios 0
+  avisos. Fichas: `premios/fichas-premiados-todos-2026-12-26.md` (975; faltan
+  333 fotos y 6 dorsales). Páginas actualizadas en los mismos links.
+
 **26/12/2026 (2): premios 1931-1998 con tus decisiones, cuatro clubes y El
 Gráfico (borrador, sin versión nueva).** El usuario: "Acepto todos los cambios
 entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981

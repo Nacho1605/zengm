@@ -1,4 +1,4 @@
-# Datos que faltan en las fichas de los premiados de 1931-2025 (borrador del 26/12/2026, huella d176be92)
+# Datos que faltan en las fichas de los premiados de 1931-2025 (borrador del 26/12/2026, tercera vuelta, huella 1a624181)
 
 975 retirados con algún premio de 1931-2025 (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). Obligatorios: foto y dorsal (también en cada temporada).
 
@@ -6,7 +6,7 @@
 |---|---|
 | dorsal | 6 |
 | dorsal en alguna temporada | 0 |
-| foto | 327 |
+| foto | 333 |
 
 ## Jugador por jugador (por el año de su primer premio)
 
@@ -160,12 +160,12 @@
 - Néstor José Borgogno (1944): foto. Premios: AllRookie 1964
 - Alfio Basile (1944): foto. Premios: SUB 1965
 - Enrique José Topini (1945): foto. Premios: AllRookie 1965
+- Juan Carlos Schneider (1938): foto. Premios: TOTSD 1965
 - Rolando Irusta (1945): foto. Premios: AllRookie 1965
 - Héctor Enrique Notaris (1946): foto. Premios: AllRookie 1966
 - Idalino Monges (1946): foto. Premios: AllRookie 1966
 - Juan Miguel Echecopar (1946): foto. Premios: AllRookie 1966
 - Luis Gregorio Gallo (1945): foto. Premios: League Steals Leader 1966
-- Armando Luis Mareque (1938): foto. Premios: League Steals Leader 1967; TOTSD 1968
 - Carlos Adolfo Buttice (1945): foto. Premios: League Blocks Leader 1967
 - Jorge Osvaldo Pérez (1947): foto. Premios: AllRookie 1967
 - Ramón Alberto Villanueva (1947): foto. Premios: League Rebounding Leader 1967
@@ -174,6 +174,7 @@
 - Enzo Ricardo Acosta (1948): foto. Premios: League Blocks Leader 1968
 - Jorge Alberto Antonio Marotta (1948): foto. Premios: League Rebounding Leader 1968
 - Juan Vicente Lezcano (1948): foto. Premios: AllRookie 1968
+- Leonardo Oscar Mansueto (1945): foto. Premios: TOTSD 1968
 - Antonio Gaspar Mellit (1947): foto. Premios: League Steals Leader 1969
 - Eduardo Andrés Maglioni (1949): foto. Premios: AllRookie 1969
 - Juan Pablo Garzon (1949): foto. Premios: AllRookie 1969; League Rebounding Leader 1969; League Blocks Leader 1969
@@ -184,8 +185,8 @@
 - Luciano Frattura (1950): foto. Premios: AllRookie 1970
 - Victor Hugo Nicolini (1949): foto. Premios: League Rebounding Leader 1970
 - Ciro Luis Rodolfo Barbosa (1948): foto. Premios: League Rebounding Leader 1971
-- Hugo Osvaldo Peña (1951): foto. Premios: AllRookie 1971
-- Héctor Carlos Pelaez (1951): foto. Premios: ROY 1971; TOTSD 1971; AllRookie 1971
+- Hugo Osvaldo Peña (1951): foto. Premios: TOTSD 1971; AllRookie 1971
+- Héctor Carlos Pelaez (1951): foto. Premios: ROY 1971; AllRookie 1971
 - Héctor Hugo Eugui (1951): foto. Premios: AllRookie 1971
 - José Arturo Ferreyra (1951): foto. Premios: League Steals Leader 1971
 - Marcelo Jorge Moreno (1951): foto. Premios: AllRookie 1971
@@ -198,15 +199,15 @@
 - Carlos Alberto Pinasco (1953): foto. Premios: AllRookie 1973
 - José Félix Bulacio (1953): foto. Premios: League Steals Leader 1973, 1978
 - Juan Antonio Ramón Burgos (1953): foto. Premios: AllRookie 1973
-- Domingo Iellamo (1954): foto. Premios: AllRookie 1974
+- Domingo Iellamo (1954): foto. Premios: AllRookie 1974; TOTSD 1975
 - José Manuel Allier (1950): foto. Premios: League Steals Leader 1974
+- Juan Carlos Piris (1948): foto. Premios: TOTSD 1974
 - Luis Domingo Raimondi (1949): foto. Premios: League Blocks Leader 1974
 - Miguel Ángel Puppo (1954): foto. Premios: AllRookie 1974
 - Oscar Fachetti (1954): foto. Premios: AllRookie 1974
 - Oscar Pezzano (1950): foto. Premios: League Rebounding Leader 1974; League Blocks Leader 1978
 - Oscar Rogelio Quiroga (1954): foto. Premios: AllRookie 1974
 - Anastasio Malaquin (1955): foto. Premios: AllRookie 1975
-- Horacio Miguel de Filippo (1947): foto. Premios: TOTSD 1975
 - Hugo Luis Cabezas (1955): foto. Premios: AllRookie 1975
 - José Rubén Scalise (1951): foto. Premios: MIP 1975
 - Mariano Biondi (1955): foto. Premios: AllRookie 1975
@@ -222,7 +223,7 @@
 - Enrique Mario Belloni (1957): foto. Premios: AllRookie 1977
 - Francisco Antonio Rago (1957): foto. Premios: League Blocks Leader 1977
 - Héctor Oscar Artico (1950): foto. Premios: SUB 1977
-- Lorenzo Ovidio Ojeda (1957): foto. Premios: AllRookie 1977
+- Lorenzo Ovidio Ojeda (1957): foto. Premios: AllRookie 1977; TOTSD 1987
 - Oscar Antonio Coullery (1953): foto. Premios: MIP 1977
 - Roberto Rigante (1957): foto. Premios: AllRookie 1977
 - Daniel José Valencia (1958): foto. Premios: AllRookie 1978
@@ -247,6 +248,7 @@
 - José Rodolfo Álvarez (1961): foto. Premios: League Steals Leader 1981
 - Roberto Krausemann (1961): foto. Premios: AllRookie 1981
 - Carlos Alberto Acuña (1962): foto. Premios: AllRookie 1982
+- Carlos Alberto Macat (1958): foto. Premios: TOTSD 1982
 - Carlos Alfredo Pérez (1962): foto. Premios: League Blocks Leader 1982
 - Juan Carlos Ferrari (1962): foto. Premios: League Steals Leader 1982
 - Marcos Alberto Capocetti (1962): foto. Premios: AllRookie 1982
@@ -260,18 +262,19 @@
 - Jorge Roberto Rinaldi (1960): foto. Premios: MIP 1984
 - José Carlos Fantaguzzi (1962): foto. Premios: SUB 1984
 - Juan José Tenaglia (1960): foto. Premios: League Steals Leader 1984
-- Lucio Román del Mul (1960): foto. Premios: TOTSD 1984
+- Lucio Román del Mul (1960): foto. Premios: TOTSD 1984; League Steals Leader 1986
 - Luis Darío Erramuspe (1964): foto. Premios: AllRookie 1984
 - Manuel Esteban Serrano (1964): foto. Premios: AllRookie 1984
 - Miguel Carlos Rojas (1959): foto. Premios: League Blocks Leader 1984
+- Oscar Alfredo Moris (1951): foto. Premios: TOTSD 1984
+- Abel Rolando Moralejo (1957): foto. Premios: TOTSD 1985
 - Alfredo Santiago Juárez (1965): foto. Premios: AllRookie 1985
 - Claudio Javier Nigretti (1965): foto. Premios: AllRookie 1985
+- Luis Rogelio Luquez (1962): foto. Premios: League Steals Leader 1985; TOTSD 1986
 - Mario Rubén Moyano (1965): foto. Premios: AllRookie 1985
 - Néstor José Armendariz (1955): foto. Premios: League Rebounding Leader 1985; League Blocks Leader 1985
-- Omar Ángel Marchese (1951): foto. Premios: League Steals Leader 1985
 - Daniel Fabio Andrada (1966): foto. Premios: AllRookie 1986
 - Gustavo Daniel Fernández (1966): foto. Premios: AllRookie 1986
-- Luis Rogelio Luquez (1962): foto. Premios: League Steals Leader 1986
 - Richard Edunio Tavares (1966): foto. Premios: AllRookie 1986
 - Franco Enrique Navarro (1967): foto. Premios: AllRookie 1987
 - Rafael Alberto Luongo (1967): foto. Premios: AllRookie 1987
@@ -285,17 +288,18 @@
 - Rubén Martín Ruiz Díaz (1969): foto. Premios: AllRookie 1989
 - Alberto Osvaldo Boggio (1969): foto. Premios: AllRookie 1990
 - Darío Andrés Siviski (1963): foto. Premios: TOTSM 1990
-- Juan Amador Sánchez (1961): foto. Premios: TOTSD 1990
+- Horacio Aldo Humoller (1966): foto. Premios: TOTSD 1990
 - Juan Gilberto Funes (1963): foto. Premios: TOTSA 1990
 - Sergio Daniel Dopazo (1968): foto. Premios: League Steals Leader 1990, 1993
+- Sergio Fabián Zarate (1968): foto. Premios: TOTSA 1990
 - Antonio Ricardo Mohamed (1970): foto. Premios: AllRookie 1991
 - Claudio Martín Cabrera (1962): foto. Premios: TOTSM 1991
 - Darío Javier Franco (1969): foto. Premios: MID 1991; TOTSM 1991
 - Gabriel Omar Amato (1970): foto. Premios: AllRookie 1991
 - Gilmar Gilberto Villagran (1961): foto. Premios: AllRookie 1991
 - Horacio Javier Bidevich (1964): foto. Premios: AllRookie 1991
+- Néstor Oscar Craviotto (1963): foto. Premios: TOTSD 1991
 - Rolando Francisco Mannarino (1968): foto. Premios: TOTSA 1991
-- Alejandro Victor Giuntini (1969): foto. Premios: TOTSD 1992
 - Daniel Guillermo Enrique Primo (1969): foto. Premios: TOTSM 1992; AllRookie 1992
 - Guillermo Daniel Rivarola (1968): foto. Premios: AllRookie 1992
 - Luis Alberto Carranza (1972): foto. Premios: TOTSM 1992; TOTSA 1994
@@ -311,12 +315,14 @@
 - Eduardo Bennett (1968): foto. Premios: AllRookie 1994
 - Jorge Rubén Jiménez (1970): foto. Premios: TOTSM 1994; AllRookie 1994
 - José Miguel (1967): foto. Premios: League Blocks Leader 1994
+- Juan Ramón Jara (1970): foto. Premios: TOTSD 1994
 - Néstor Gabriel Cedrés (1970): foto. Premios: AllRookie 1994
 - Gustavo Jorge Campagnuolo (1973): foto. Premios: AllRookie 1995
 - Hugo Norberto Castillo (1971): foto. Premios: TOTSM 1995
 - Juan Andrés Gómez (1971): foto. Premios: TOTSD 1995
 - Luis Marcelo Lobo (1968): foto. Premios: AllRookie 1995; League Steals Leader 1995
 - Marcelo Saralegui (1971): foto. Premios: AllRookie 1995
+- Ricardo Daniel Altamirano (1967): foto. Premios: TOTSD 1995
 - Silvio René Carrario (1971): foto. Premios: TOTSA 1995; AllRookie 1995; SUB 1996
 - César Leonardo Monasterio (1971): foto. Premios: AllRookie 1996
 - Leonardo Nicolás Díaz (1972): foto. Premios: AllRookie 1996
@@ -326,6 +332,7 @@
 - Fernando Héctor Quiroz (1968): foto. Premios: TOTSM 1997
 - Guillermo Morigi (1974): foto. Premios: TOTSM 1997
 - Josemir Lujambio (1971): foto. Premios: AllRookie 1997
+- Martín Andrés Posse (1975): foto. Premios: TOTSA 1997, 1998
 - Washington Sebastián Abreu (1976): foto. Premios: AllRookie 1997
 - Andrés Guglielminpietro (1974): foto. Premios: Playmaker 1998; WNG 1998; TOTSA 1998
 - Federico Guillermo Lussenhoff (1974): foto. Premios: TOTSD 1998
@@ -333,11 +340,10 @@
 - Gustavo Bartelt (1978): foto. Premios: ROY 1998; AllRookie 1998
 - Kmet (1978): foto. Premios: AllRookie 1998
 - Liber Ernesto Vespa (1971): foto. Premios: MIP 1998
-- Martín Andrés Posse (1975): foto. Premios: TOTSA 1998
 - Martín Mauricio Astudillo (1978): foto. Premios: AllRookie 1998
 - Nolberto Solano (1978): foto. Premios: AllRookie 1998
 - Patricio Alejandro Camps (1972): foto. Premios: N10 1998; FMVP 1998; TOTSM 1998
 - Roberto Carlos Sosa (1975): foto. Premios: Golden Boot 1998; TOTSA 1998
 - Victor Manuel López (1971): foto. Premios: TOTSM 1998
 
-Con la ficha completa: 646.
+Con la ficha completa: 640.

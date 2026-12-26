@@ -175,10 +175,6 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Enrique Guaita",
-						"club": "EST"
-					},
-					{
 						"nombre": "Francisco Varallo",
 						"club": "BOC"
 					},
@@ -193,6 +189,10 @@
 					{
 						"nombre": "Alejandro Scopelli",
 						"club": "EST"
+					},
+					{
+						"nombre": "Carlos Peucelle",
+						"club": "RIV"
 					}
 				]
 			},
@@ -7967,16 +7967,16 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Roberto Matosas",
-						"club": "RIV"
-					},
-					{
 						"nombre": "José Ramos Delgado",
 						"club": "RIV"
 					},
 					{
 						"nombre": "José Rafael Albrecht",
 						"club": "SLO"
+					},
+					{
+						"nombre": "Juan Carlos Schneider",
+						"club": "PLA"
 					}
 				]
 			},
@@ -8449,8 +8449,8 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Roberto Perfumo",
-						"club": "RAC"
+						"nombre": "José Bernabé Leonardi",
+						"club": "FCO"
 					}
 				]
 			},
@@ -8686,8 +8686,8 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Armando Luis Mareque",
-						"club": "COL"
+						"nombre": "Leonardo Oscar Mansueto",
+						"club": "HUR"
 					}
 				]
 			},
@@ -9399,8 +9399,8 @@
 						"club": "CHA"
 					},
 					{
-						"nombre": "Héctor Carlos Pelaez",
-						"club": "FCO"
+						"nombre": "Hugo Osvaldo Peña",
+						"club": "ARG"
 					}
 				]
 			},
@@ -9620,10 +9620,6 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Ramón Heredia",
-						"club": "SLO"
-					},
-					{
 						"nombre": "Ricardo Rezza",
 						"club": "SLO"
 					},
@@ -9638,6 +9634,10 @@
 					{
 						"nombre": "Ángel Hugo Bargas",
 						"club": "CHA"
+					},
+					{
+						"nombre": "Antonio Rosl",
+						"club": "SLO"
 					}
 				]
 			},
@@ -10094,16 +10094,8 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "José Jorge González",
-						"club": "ROS"
-					},
-					{
 						"nombre": "Jorge Olguín",
 						"club": "SLO"
-					},
-					{
-						"nombre": "Vicente Pernía",
-						"club": "BOC"
 					},
 					{
 						"nombre": "Juan Domingo Rocchia",
@@ -10112,6 +10104,14 @@
 					{
 						"nombre": "Ricardo Pavoni",
 						"club": "IND"
+					},
+					{
+						"nombre": "Daniel José Tagliani",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Juan Carlos Piris",
+						"club": "SLO"
 					}
 				]
 			},
@@ -10347,7 +10347,7 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Horacio Miguel de Filippo",
+						"nombre": "Domingo Iellamo",
 						"club": "FCO"
 					}
 				]
@@ -10574,10 +10574,6 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Francisco Sá",
-						"club": "BOC"
-					},
-					{
 						"nombre": "Jorge Carrascosa",
 						"club": "HUR"
 					},
@@ -10588,6 +10584,10 @@
 					{
 						"nombre": "Horacio Antonio Milozzi",
 						"club": "QUI"
+					},
+					{
+						"nombre": "Víctor Bottaniz",
+						"club": "UNI"
 					}
 				]
 			},
@@ -12003,16 +12003,16 @@
 						"club": "EST"
 					},
 					{
-						"nombre": "Enzo Trossero",
-						"club": "IND"
-					},
-					{
 						"nombre": "Héctor Cúper",
 						"club": "FCO"
 					},
 					{
 						"nombre": "Omar Roberto Jorge",
 						"club": "VEL"
+					},
+					{
+						"nombre": "Carlos Alberto Macat",
+						"club": "NOB"
 					}
 				]
 			},
@@ -12244,13 +12244,12 @@
 						"club": "FCO"
 					},
 					{
-						"nombre": "Jorge Alberto García",
-						"nac": 1955,
-						"club": "RIV"
-					},
-					{
 						"nombre": "Pablo de las Mercedes Cárdenas",
 						"club": "UNI"
+					},
+					{
+						"nombre": "Ángel Landucci",
+						"club": "ARG"
 					}
 				]
 			},
@@ -12478,16 +12477,16 @@
 						"club": "FCO"
 					},
 					{
-						"nombre": "Abel Herrera",
-						"club": "EST"
-					},
-					{
 						"nombre": "Jorge Olguín",
 						"club": "ARG"
 					},
 					{
 						"nombre": "Lucio Román del Mul",
 						"club": "CAR"
+					},
+					{
+						"nombre": "Oscar Alfredo Moris",
+						"club": "TEM"
 					}
 				]
 			},
@@ -12712,10 +12711,6 @@
 						"club": "FCO"
 					},
 					{
-						"nombre": "Jorge Olguín",
-						"club": "ARG"
-					},
-					{
 						"nombre": "Alejandro Montenegro",
 						"club": "RIV"
 					},
@@ -12726,6 +12721,10 @@
 					{
 						"nombre": "Oscar Ruggeri",
 						"club": "RIV"
+					},
+					{
+						"nombre": "Abel Rolando Moralejo",
+						"club": "INS"
 					}
 				]
 			},
@@ -12950,10 +12949,6 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Norberto D'Angelo",
-						"club": "CDE"
-					},
-					{
 						"nombre": "Alejandro Montenegro",
 						"club": "RIV"
 					},
@@ -12964,6 +12959,10 @@
 					{
 						"nombre": "José Luis Cuciuffo",
 						"club": "VEL"
+					},
+					{
+						"nombre": "Luis Rogelio Luquez",
+						"club": "GIM"
 					}
 				]
 			},
@@ -13184,10 +13183,6 @@
 				"premio": "TOTS-D",
 				"ganadores": [
 					{
-						"nombre": "Jorge Theiler",
-						"club": "NOB"
-					},
-					{
 						"nombre": "Edgardo Bauza",
 						"club": "ROS"
 					},
@@ -13202,6 +13197,10 @@
 					{
 						"nombre": "Nelson Gutiérrez",
 						"club": "RIV"
+					},
+					{
+						"nombre": "Lorenzo Ovidio Ojeda",
+						"club": "CDE"
 					}
 				]
 			},
@@ -13430,15 +13429,15 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Jorge Theiler",
-						"club": "NOB"
-					},
-					{
 						"nombre": "Nelson Gutiérrez",
 						"club": "RIV"
 					},
 					{
 						"nombre": "Oscar Agonil",
+						"club": "FCO"
+					},
+					{
+						"nombre": "Oscar Garré",
 						"club": "FCO"
 					}
 				]
@@ -13912,8 +13911,8 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Juan Amador Sánchez",
-						"club": "PLA"
+						"nombre": "Horacio Aldo Humoller",
+						"club": "UNI"
 					}
 				]
 			},
@@ -13950,10 +13949,6 @@
 						"club": "ROS"
 					},
 					{
-						"nombre": "Carlos Alfaro Moreno",
-						"club": "IND"
-					},
-					{
 						"nombre": "Rubén Da Silva",
 						"club": "RIV"
 					},
@@ -13963,6 +13958,10 @@
 					},
 					{
 						"nombre": "Juan Gilberto Funes",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Sergio Fabián Zarate",
 						"club": "VEL"
 					}
 				]
@@ -14149,8 +14148,8 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Héctor Cúper",
-						"club": "HUR"
+						"nombre": "Néstor Oscar Craviotto",
+						"club": "IND"
 					}
 				]
 			},
@@ -14386,8 +14385,8 @@
 						"club": "ARG"
 					},
 					{
-						"nombre": "Alejandro Victor Giuntini",
-						"club": "BOC"
+						"nombre": "Carlos Mac Allister",
+						"club": "ARG"
 					}
 				]
 			},
@@ -14424,10 +14423,6 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Ariel Arnaldo Ortega",
-						"club": "RIV"
-					},
-					{
 						"nombre": "Alberto Acosta",
 						"club": "SLO"
 					},
@@ -14439,6 +14434,10 @@
 						"nombre": "José Luis Rodríguez",
 						"nac": 1965,
 						"club": "CDE"
+					},
+					{
+						"nombre": "Hugo Romeo Guerra",
+						"club": "GIM"
 					}
 				]
 			},
@@ -14462,8 +14461,8 @@
 						"club": "BEL"
 					},
 					{
-						"nombre": "Ariel Arnaldo Ortega",
-						"club": "RIV"
+						"nombre": "Gustavo López",
+						"club": "IND"
 					}
 				]
 			}
@@ -14624,8 +14623,8 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Sergio Zanetti",
-						"club": "CDE"
+						"nombre": "Roberto Ayala",
+						"club": "FCO"
 					}
 				]
 			},
@@ -14662,10 +14661,6 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Jorge Orlando López",
-						"club": "SMT"
-					},
-					{
 						"nombre": "Alberto Acosta",
 						"club": "SLO"
 					},
@@ -14677,6 +14672,10 @@
 						"nombre": "José Luis Rodríguez",
 						"nac": 1965,
 						"club": "ROS"
+					},
+					{
+						"nombre": "Manteca Martínez",
+						"club": "BOC"
 					}
 				]
 			},
@@ -14850,20 +14849,20 @@
 						"club": "CDE"
 					},
 					{
-						"nombre": "Néstor Fabbri",
-						"club": "LAN"
+						"nombre": "Pablo Rotchen",
+						"club": "IND"
 					},
 					{
 						"nombre": "Roberto Ayala",
 						"club": "FCO"
 					},
 					{
-						"nombre": "Pablo Rotchen",
-						"club": "IND"
+						"nombre": "Néstor Fabbri",
+						"club": "LAN"
 					},
 					{
-						"nombre": "Jorge Borelli",
-						"club": "RAC"
+						"nombre": "Juan Ramón Jara",
+						"club": "ROS"
 					}
 				]
 			},
@@ -15099,8 +15098,8 @@
 						"club": "ARG"
 					},
 					{
-						"nombre": "Pablo Morant",
-						"club": "GIM"
+						"nombre": "Ricardo Daniel Altamirano",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15338,8 +15337,8 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Horacio Ameli",
-						"club": "COL"
+						"nombre": "Carlos Mac Allister",
+						"club": "BOC"
 					}
 				]
 			},
@@ -15460,8 +15459,8 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Leonardo Astrada",
-						"club": "RIV"
+						"nombre": "José Luis Félix Chilavert",
+						"club": "VEL"
 					}
 				]
 			},
@@ -15575,8 +15574,8 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Ricardo Rocha",
-						"club": "NOB"
+						"nombre": "Jorge Daniel Martínez",
+						"club": "IND"
 					}
 				]
 			},
@@ -15613,10 +15612,6 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Ariel Arnaldo Ortega",
-						"club": "RIV"
-					},
-					{
 						"nombre": "Enzo Francescoli",
 						"club": "RIV"
 					},
@@ -15627,6 +15622,10 @@
 					{
 						"nombre": "José Luis Calderón",
 						"club": "IND"
+					},
+					{
+						"nombre": "Martín Andrés Posse",
+						"club": "VEL"
 					}
 				]
 			},

@@ -343,13 +343,24 @@ for (const e of L.awards ?? []) {
 					const vs = [...c.values()].filter((n) => n > 0);
 					return [vs.reduce((t, n) => t + Math.max(0, n - 2), 0), li === "D" || li === "M" ? Math.max(0, vs.filter((n) => n >= 2).length - 1) : 0];
 				};
+				// (desde el 26/12/2026 (3), también tres centrales y dos
+				// laterales en el TOTS-D desde 1962, el usuario: "todos los
+				// TOTS-D deben tener tres centrales (independientemente del
+				// lado) y dos laterales")
+				const comp = (ms: Anio[]) => {
+					if (li !== "D" || s < 1962) return 0;
+					const nc = ms.filter((x) => x.pos === "FC" || x.pos === "PF").length;
+					const nl = ms.filter((x) => x.pos === "GF").length;
+					return Math.max(0, nc - 3) + Math.max(0, nl - 2);
+				};
 				const base = viol(club);
+				const baseComp = comp(miembros);
 				for (const m of miembros) {
 					const c = new Map(club);
 					c.set(principal(m), (c.get(principal(m)) ?? 0) - 1);
 					c.set(principal(a), (c.get(principal(a)) ?? 0) + 1);
 					const v = viol(c);
-					if (v[0] <= base[0] && v[1] <= base[1]) {
+					if (v[0] <= base[0] && v[1] <= base[1] && comp([...miembros.filter((x) => x !== m), a]) <= baseComp) {
 						arriba.push([m, a, sn]);
 					}
 				}

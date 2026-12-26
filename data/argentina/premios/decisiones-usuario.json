@@ -1,5 +1,5 @@
 {
- "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco).",
+ "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro).",
  "temporadas": {
   "1931": {
    "ROY": [
@@ -27,7 +27,15 @@
      "Antonio Sastre",
      "IND"
     ]
-   ]
+   ],
+   "fuera": {
+    "TOTS-A": [
+     [
+      "Enrique Guaita",
+      "EST"
+     ]
+    ]
+   }
   },
   "1981": {
    "STR": [
@@ -52,6 +60,20 @@
     "Ricardo Bochini",
     "IND"
    ]
+  },
+  "1997": {
+   "DPOY": [
+    "José Luis Félix Chilavert",
+    "VEL"
+   ],
+   "fuera": {
+    "TOTS-A": [
+     [
+      "Ariel Arnaldo Ortega",
+      "RIV"
+     ]
+    ]
+   }
   }
  }
 }

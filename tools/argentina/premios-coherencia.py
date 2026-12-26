@@ -84,6 +84,16 @@ ARCHIVO, INFORME, LISTA, FORMULA, LECTURAS = sys.argv[1:6]
 # (con un sexto argumento, el orden de cada temporada para premios-lugares.ts:
 # premios/medida-1931-1998.json)
 MEDIDA = sys.argv[6] if len(sys.argv) > 6 else None
+# (26/12/2026 (3)) REFERENCIA: un a-mano.json con los equipos ideales de antes de
+# la regla de los cuatro clubes, para las opciones de esa regla (se escriben en
+# MEDIDA, con "-opciones" en el nombre)
+REF_EQ = None
+if os.environ.get("REFERENCIA"):
+    REF_EQ = {t: {x["premio"]: x["ganadores"] for x in xs if x["premio"] in ("TOTS-D", "TOTS-M")} for t, xs in json.load(open(os.environ["REFERENCIA"]))["temporadas"].items()}
+# desde 1962 hay laterales (4-2-4): el TOTS-D, con tres centrales y dos laterales
+LATERALES = 1962
+# desde 1990 el WNG no va solo al TOTS-A (las formaciones sin extremos)
+WNG_LIBRE = 1990
 D = Path(__file__).resolve().parents[2] / "data/argentina"
 DESDE, HASTA, NUEVO = 1931, 1998, 1998
 # (desde el 25/12/2026 (2), la medida del 17/12: un cambio necesita que el otro
@@ -125,7 +135,7 @@ FIJOS = defaultdict(dict)
 for _s, _v in RECONOCIDOS.items():
     FIJOS[_s].update({k: x for k, x in _v.items() if k != "equipo"})
 for _s, _v in DECISIONES.items():
-    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k != "All-Rookie"})
+    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera")})
 CAMP = {x["temporada"]: x["campeon"] for x in json.load(open(D / "campeones.json"))["temporadas"]}
 
 
@@ -374,6 +384,8 @@ def info(pid, s):
 
 
 cambios = defaultdict(list)  # s -> [(premio, antes, después, porqué)]
+OPCIONES = defaultdict(list)  # s -> opciones de la regla de los cuatro clubes
+ABIERTOS = defaultdict(list)  # s -> lo fijo que la revisión cambiaría
 dudas = defaultdict(list)
 lista = defaultdict(dict)  # s -> premio -> línea
 resumen = Counter()
@@ -538,15 +550,36 @@ for s in range(DESDE, HASTA + 1):
     elif nuevo or "FMVP" not in W:
         W["FMVP"] = mejor(lambda x: x["club"] == TID.get(camp))
     # 5. equipos ideales
+    # ("fuera": los que el usuario saca de un equipo ideal sin tocar su premio;
+    # 26/12/2026 (3): "En 1931, Guaita debe salir del quinteto, y en 1997,
+    # Ortega. Ambos casos, sin modificar los premios")
+    FUERA = {}
+    for _k, _gs in DECISIONES.get(s, {}).get("fuera", {}).items():
+        FUERA[_k] = set()
+        for nom, cl in _gs:
+            q = resolver(s, {"nombre": nom, "club": cl})
+            if q is None:
+                raise SystemExit(f"{s} {_k}: no encuentro a {nom} ({cl}) (\"fuera\" de premios/decisiones-usuario.json)")
+            FUERA[_k].add(q)
     forzados = {}  # pid -> línea
+    por_reconocimiento = set()
     for k in ["BDO", "DPOY"] + POSICIONALES:
         q = W.get(k)
         if q is None or d[q]["pos"] == "C":
             continue
+        # (desde 1990, el WNG no va solo al TOTS-A: el usuario, 26/12/2026 (3),
+        # "revisar pertinentemente los casos de WNG en TOTS-A a partir de 1990,
+        # cuando las formaciones argentinas dejaron de utilizar extremos. Solo
+        # mantener al WNG en caso de que verdaderamente se lo merezca")
+        if k == "WNG" and s >= WNG_LIBRE:
+            continue
         ls = lineas(d[q]["pos"], s)
         if len(ls) > 1:  # PG en 1962-1966: el equipo en el que ya está
             ls = {li for li in ls if q in W.get(EQUIPO[li], [])} or {"M"}
-        forzados[q] = next(iter(ls))
+        li = next(iter(ls))
+        if q in FUERA.get(EQUIPO[li], ()):
+            continue
+        forzados.setdefault(q, li)
     # los del Equipo Ideal de América de ese año que mandó el usuario (con la
     # mitad de los partidos)
     for nom, cl in RECONOCIDOS.get(s, {}).get("equipo", []):
@@ -556,43 +589,62 @@ for s in range(DESDE, HASTA + 1):
             continue
         if q not in forzados and d[q]["pos"] != "C":
             ls = lineas(d[q]["pos"], s)
-            forzados[q] = next(iter(ls)) if len(ls) == 1 else ("M" if "M" in ls else next(iter(ls)))
+            li = next(iter(ls)) if len(ls) == 1 else ("M" if "M" in ls else next(iter(ls)))
+            if q not in FUERA.get(EQUIPO[li], ()):
+                forzados[q] = li
+                por_reconocimiento.add(q)
     equipos = {li: [q for q in W.get(EQUIPO[li], []) if q in d] for li in "DMA"}
     if nuevo:
         equipos = {li: [] for li in "DMA"}
-    usados = set()
     # (25/12/2026 (2): el suplente, por la regla del juego del SUB, no va a un
     # equipo ideal: Márcico 1981, 9 de titular en 40, o Rubén Ríos 1976, 9 en
     # 27, entraban y salían de una vuelta a la otra. Solo en los años con
     # titularidades reales)
     suplente = lambda q: s in TITULARES_REALES and (d[q]["gs"] == 0 or d[q]["gp"] > 2 * d[q]["gs"])
-    for li in "DMA":
-        e = equipos[li]
-        # fuera de su línea, repetido en otro equipo o suplente
+    linea_de = lambda q, li: li in lineas(d[q]["pos"], s) and d[q]["pos"] != "C"
+
+    def limpiar(li, e, usados, registrar=True):
+        # fuera de su línea, repetido en otro equipo, suplente o sacado por el usuario
+        e = list(e)
         for q in list(e):
-            if li not in lineas(d[q]["pos"], s) or q in usados or (q in forzados and forzados[q] != li) or (suplente(q) and q not in forzados):
+            if li not in lineas(d[q]["pos"], s) or q in usados or (q in forzados and forzados[q] != li) or (suplente(q) and q not in forzados) or q in FUERA.get(EQUIPO[li], ()):
                 e.remove(q)
-                cambios[s].append((EQUIPO[li], q, None, f"jugó de {d[q]['pos']} ese año: no es de esta línea" if li not in lineas(d[q]["pos"], s) else f"fue suplente: titular en {d[q]['gs']} de sus {d[q]['gp']} partidos" if suplente(q) and q not in forzados else "va a otro equipo ideal"))
-        usados |= set(e)
-    def viol(cnt, li):
-        # el tope de 2 del mismo club y, en el TOTS-D y el TOTS-M, un solo club
-        # con dos (el usuario, 26/12/2026 (2): "deben haber jugadores de cuatro
-        # equipos diferentes en el quinteto... un equipo no puede tener más de
-        # dos jugadores en un quinteto, pero tampoco puede haber dos equipos con
-        # dos jugadores")
-        return sum(viol2(cnt, li))
+                if registrar:
+                    cambios[s].append((EQUIPO[li], q, None, "tu decisión: sale del quinteto, sin tocar su premio (premios/decisiones-usuario.json)" if q in FUERA.get(EQUIPO[li], ()) else f"jugó de {d[q]['pos']} ese año: no es de esta línea" if li not in lineas(d[q]["pos"], s) else f"fue suplente: titular en {d[q]['gs']} de sus {d[q]['gp']} partidos" if suplente(q) and q not in forzados else "va a otro equipo ideal"))
+        return e
+    usados = set()
+    for li in "DMA":
+        equipos[li] = limpiar(li, equipos[li], usados)
+        usados |= set(equipos[li])
 
-    def viol2(cnt, li):
-        # (las dos partes por separado: pasados del tope y clubes con dos de más)
-        return (sum(max(0, n - 2) for n in cnt.values()), max(0, sum(1 for n in cnt.values() if n >= 2) - 1) if li in "DM" else 0)
+    def grupo(q):
+        p = d[q]["pos"]
+        return "C" if p in ("FC", "PF") else "L" if p == "GF" else "O"
 
-    def con_cambio(cnt, sale, entra):
-        c = Counter(cnt)
-        if sale is not None:
-            c[d[sale]["club"]] -= 1
-        if entra is not None:
-            c[d[entra]["club"]] += 1
-        return +c
+    def vt(team, li, pares=True):
+        # las reglas del quinteto, cada una por separado (un cambio no puede
+        # empeorar ninguna):
+        # - el tope de 2 del mismo club;
+        # - en el TOTS-D y el TOTS-M, un solo club con dos (el usuario,
+        #   26/12/2026 (2): "deben haber jugadores de cuatro equipos diferentes
+        #   en el quinteto... un equipo no puede tener más de dos jugadores en
+        #   un quinteto, pero tampoco puede haber dos equipos con dos
+        #   jugadores");
+        # - en el TOTS-D, desde que hay laterales (1962), tres centrales y dos
+        #   laterales (el usuario, 26/12/2026 (3): "todos los TOTS-D deben
+        #   tener tres centrales (independientemente del lado) y dos
+        #   laterales"); con menos de cinco, como topes.
+        cnt = Counter(d[q]["club"] for q in team)
+        cap = sum(max(0, n - 2) for n in cnt.values())
+        par = max(0, sum(1 for n in cnt.values() if n >= 2) - 1) if pares and li in "DM" else 0
+        comp = 0
+        if li == "D" and s >= LATERALES:
+            nc = sum(1 for q in team if grupo(q) == "C")
+            nl = sum(1 for q in team if grupo(q) == "L")
+            comp = max(0, nc - 3) + max(0, nl - 2)
+        return (cap, par, comp)
+    no_peor = lambda a, b: all(x <= y for x, y in zip(a, b))
+    sin = lambda e, m: [y for y in e if y != m]
     # 1990-1998 (el usuario, 26/12/2026 (2): "una revisión un poco más ardua
     # del tema de los Equipos Ideales de El Gráfico según sus puntajes
     # promedio"): el promedio de El Gráfico de la temporada, con puntaje en el
@@ -606,31 +658,67 @@ for s in range(DESDE, HASTA + 1):
         if x is None or x.get("prom") is None:
             return False
         return x["fuente"] == "lista" or x["calif"] >= 0.6 * x["club_pj"]
-    linea_de = lambda q, li: li in lineas(d[q]["pos"], s) and d[q]["pos"] != "C"
+
+    def eg_rank(li, cabe):
+        return sorted((q for q in d if cabe(q) and eg_ok(q)), key=lambda q: (-EGS[str(q)]["prom"], -EGS[str(q)]["calif"], orden.index(q)))
 
     def eg_txt(q, li, rk):
         x = EGS.get(str(q)) if EGS else None
         if x is None or x.get("prom") is None:
             return "no está entre los 5 mejores de su puesto de El Gráfico (en 1996-97 las fichas no traen promedio)" if s == 1997 else "sin promedio de El Gráfico"
-        lugar = f", {rk.index(q) + 1}.º de la línea" if q in rk else ", sin puntaje en el 60 % de los partidos de su club"
+        if q in rk and li == "D" and s >= LATERALES:
+            g = [x for x in rk if grupo(x) == grupo(q)]
+            lugar = f", {g.index(q) + 1}.º de los {'centrales' if grupo(q) == 'C' else 'laterales'}"
+        else:
+            lugar = f", {rk.index(q) + 1}.º de la línea" if q in rk else ", sin puntaje en el 60 % de los partidos de su club"
         return f"promedio de El Gráfico {x['prom']:.2f} en {x['calif']} partidos calificados{lugar}"
-    for li in "DMA":
-        e = equipos[li]
-        club = Counter(d[q]["club"] for q in e)
+
+    def motivo(v, e, li):
+        cl = ", ".join(f"{n} de {ABR[c]}" for c, n in Counter(d[q]["club"] for q in e).items() if n >= 2)
+        nc = sum(1 for q in e if grupo(q) == "C")
+        nl = sum(1 for q in e if grupo(q) == "L")
+        partes = []
+        if v[2]:
+            partes.append(f"tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía {nc} centrales y {nl} laterales")
+        if v[1]:
+            partes.append(f"cuatro clubes distintos en el quinteto (tu regla del 26/12): tenía {cl}")
+        elif v[0]:
+            partes.append(f"como mucho 2 del mismo club: tenía {cl}")
+        return "; ".join(partes) + "; sale el que menos se pierde"
+
+    regular = lambda q: d[q]["gs"] >= 0.5 * G
+    ORDEN_REG = [q for q in orden if regular(q)] + [q for q in orden if not regular(q)]
+
+    def elegir(li, e0, otros, pares=True, registrar=True):
+        """El quinteto de la línea li, desde e0 (los que estaban), con las
+        reglas de vt; otros: los de los otros equipos ideales y los que tienen
+        premio en otra línea. Devuelve el quinteto y los cambios."""
+        V = lambda t: vt(t, li, pares)
+        ch = []
+        forz = [q for q, lf in forzados.items() if lf == li]
+        cabe = lambda q: linea_de(q, li) and elig(q, 0.5) and not suplente(q) and q not in otros and q not in FUERA.get(EQUIPO[li], ()) and (q not in forzados or forzados[q] == li)
+        e = list(e0)
         if EGS and not nuevo:
             viejo = list(e)
-            rk = sorted((q for q in d if linea_de(q, li) and eg_ok(q) and elig(q, 0.5) and not suplente(q)),
-                        key=lambda q: (-EGS[str(q)]["prom"], -EGS[str(q)]["calif"], orden.index(q)))
-            otros = set().union(*(equipos[l] for l in "DMA" if l != li))
-            e = [q for q, lf in forzados.items() if lf == li]
-            club = Counter(d[q]["club"] for q in e)
-            for q in rk + [q for q in orden if q not in rk and linea_de(q, li) and elig(q, 0.5) and not suplente(q)]:
+            rk = eg_rank(li, cabe)
+            e = list(forz)
+            for q in rk + [q for q in orden if q not in rk and cabe(q)]:
                 if len(e) >= 5:
                     break
-                if q in e or q in otros or q in forzados or viol(con_cambio(club, None, q), li) > viol(club, li):
+                if q in e or not no_peor(V(e + [q]), V(e)):
                     continue
                 e.append(q)
-                club = con_cambio(club, None, q)
+            # el WNG, si un extremo merece lugar: el lugar es suyo (es el mejor
+            # extremo del año, por su premio)
+            w = W.get("WNG")
+            nota_wng = {}
+            if li == "A" and s >= WNG_LIBRE and w is not None and w in d and w not in e and cabe(w):
+                xs = [x for x in e if x not in forz and d[x]["pos"] == "SF" and no_peor(V(sin(e, x) + [w]), V(e))]
+                if xs:
+                    x = min(xs, key=lambda x: (EGS[str(x)]["prom"] if eg_ok(x) else -9, -orden.index(x)))
+                    e = sin(e, x) + [w]
+                    nota_wng[w] = f"es el WNG (el mejor extremo del año) y un extremo, {nombre(P[x])}, merecía lugar: el lugar es suyo"
+                    nota_wng[x] = f"el lugar del extremo es del WNG, {nombre(P[w])}"
             sale = [q for q in viejo if q not in e]
             entra = [q for q in e if q not in viejo]
             for k in range(max(len(sale), len(entra))):
@@ -638,72 +726,61 @@ for s in range(DESDE, HASTA + 1):
                 c = entra[k] if k < len(entra) else None
                 por = []
                 if c is not None:
-                    por.append(f"entra {nombre(P[c])}: " + ("tiene premio (o es de un reconocimiento de afuera) y va a su equipo ideal" if c in forzados else eg_txt(c, li, rk)))
+                    por.append(f"entra {nombre(P[c])}: " + (nota_wng[c] if c in nota_wng else "tiene premio (o es de un reconocimiento de afuera) y va a su equipo ideal" if c in forzados else eg_txt(c, li, rk)))
                 if m is not None:
-                    por.append(f"sale {nombre(P[m])}: {eg_txt(m, li, rk)}")
-                cambios[s].append((EQUIPO[li], m, c, "; ".join(por)))
-            equipos[li] = e
-            if viol(club, li):
-                dudas[s].append(f"{EQUIPO[li]}: no se cumple el tope por club ({', '.join(f'{n} de {ABR[cl]}' for cl, n in club.items() if n >= 2)}): los que tienen premio")
-            W[EQUIPO[li]] = e
-            continue
-        for q, lf in forzados.items():
-            if lf != li or q in e:
+                    por.append(f"sale {nombre(P[m])}: " + (nota_wng[m] if m in nota_wng else ("es el WNG, pero desde 1990 va al TOTS-A solo si lo merece por su promedio: " if m == w and s >= WNG_LIBRE else "") + eg_txt(m, li, rk)))
+                ch.append((m, c, "; ".join(por)))
+            return e, ch
+        for q in forz:
+            if q in e:
                 continue
-            # sale el más bajo sin premio que deja el quinteto dentro del tope
-            # por club (si puede)
+            # sale el más bajo sin premio que deja el quinteto dentro de las
+            # reglas (si puede)
             if len(e) >= 5:
-                cand = [m for m in e if m not in forzados]
+                cand = [m for m in e if m not in forz]
                 if cand:
-                    m = min(cand, key=lambda m: (viol(con_cambio(club, m, q), li), d[m]["S"]))
-                    e.remove(m)
-                    club = con_cambio(club, m, None)
-                    cambios[s].append((EQUIPO[li], m, q, f"entra {nombre(P[q])}: tiene premio (o es del Equipo Ideal de América de ese año) y va a su equipo ideal"))
+                    m = min(cand, key=lambda m: (sum(V(sin(e, m) + [q])), d[m]["S"]))
+                    e = sin(e, m)
+                    ch.append((m, q, f"entra {nombre(P[q])}: tiene premio (o es del Equipo Ideal de América de ese año) y va a su equipo ideal"))
             elif not nuevo:
-                cambios[s].append((EQUIPO[li], None, q, "tiene premio (o es del Equipo Ideal de América de ese año) y va a su equipo ideal"))
+                ch.append((None, q, "tiene premio (o es del Equipo Ideal de América de ese año) y va a su equipo ideal"))
             e.append(q)
-            club = con_cambio(club, None, q)
-        todos = set().union(*equipos.values())
-        # el tope por club: sale el que menos se pierde (el más bajo de un club
-        # repetido, por el mejor de la línea de otro club)
-        while viol(club, li) > 0:
+        # las reglas: sale el que menos se pierde (el más bajo que la rompe,
+        # por el mejor de la línea que la cumple; primero los titulares de la
+        # mitad de los partidos del año: con pocos partidos la medida se
+        # infla, Monzón 1985, 3 de titular en 5)
+        while sum(V(e)) > 0:
             mejor_c = None
             for m in e:
-                if m in forzados:
+                if m in forz:
                     continue
-                for c in orden:
-                    if c in todos or not linea_de(c, li) or not elig(c, 0.5) or suplente(c):
+                for c in ORDEN_REG:
+                    if c in e or not cabe(c):
                         continue
-                    if viol(con_cambio(club, m, c), li) < viol(club, li):
+                    v2 = V(sin(e, m) + [c])
+                    if sum(v2) < sum(V(e)) and no_peor(v2, V(e)):
                         if mejor_c is None or d[m]["S"] - d[c]["S"] < mejor_c[0]:
                             mejor_c = (d[m]["S"] - d[c]["S"], m, c)
                         break
             if mejor_c is None:
                 break
             _, m, c = mejor_c
-            antes_cl = ", ".join(f"{n} de {ABR[cl]}" for cl, n in club.items() if n >= 2)
-            e.remove(m)
-            e.append(c)
-            club = con_cambio(club, m, c)
-            todos.discard(m)
-            todos.add(c)
-            cambios[s].append((EQUIPO[li], m, c, ("cuatro clubes distintos en el quinteto (tu regla del 26/12)" if li in "DM" else "como mucho 2 del mismo club") + f": tenía {antes_cl}; sale el que menos se pierde"))
-        # completar (1998 o si faltan) y cambiar por el que supera por 4 o más
+            ch.append((m, c, motivo(V(e), e, li)))
+            e = sin(e, m) + [c]
+        # completar (1998 o si faltan) y cambiar por el que le gana en las dos miradas
         while len(e) < 5:
-            q = next((q for q in orden if linea_de(q, li) and q not in todos and elig(q, 0.5) and viol(con_cambio(club, None, q), li) <= viol(club, li) and not suplente(q)), None)
+            q = next((q for q in orden if q not in e and cabe(q) and no_peor(V(e + [q]), V(e))), None)
             if q is None:
                 break
             e.append(q)
-            todos.add(q)
-            club = con_cambio(club, None, q)
             if not nuevo:
-                cambios[s].append((EQUIPO[li], None, q, "faltaba uno"))
+                ch.append((None, q, "faltaba uno"))
         while not nuevo:
             mejora = None
             for c in orden:
-                if c in todos or li not in lineas(d[c]["pos"], s) or not elig(c, 0.5) or suplente(c):
+                if c in e or not cabe(c):
                     continue
-                cand = [m for m in e if m not in forzados and viol(con_cambio(club, m, c), li) <= viol(club, li)]
+                cand = [m for m in e if m not in forz and no_peor(V(sin(e, m) + [c]), V(e))]
                 if not cand:
                     continue
                 m = min(cand, key=lambda m: d[m]["S"])
@@ -713,16 +790,66 @@ for s in range(DESDE, HASTA + 1):
             if not mejora:
                 break
             c, m = mejora
-            e.remove(m)
-            e.append(c)
-            club = con_cambio(club, m, c)
-            todos.discard(m)
-            todos.add(c)
-            cambios[s].append((EQUIPO[li], m, c, f"le gana en las dos miradas al más bajo sin premio: fórmula del juego {d[c]['zf']:+.1f} contra {d[m]['zf']:+.1f}, lectura de los partidos {d[c]['zl']:+.1f} contra {d[m]['zl']:+.1f} (suma {d[c]['S'] - d[m]['S']:+.1f})"))
-        if viol(club, li):
-            dudas[s].append(f"{EQUIPO[li]}: no se cumple el tope por club ({', '.join(f'{n} de {ABR[cl]}' for cl, n in club.items() if n >= 2)}): los que tienen premio")
+            e = sin(e, m) + [c]
+            ch.append((m, c, f"le gana en las dos miradas al más bajo sin premio: fórmula del juego {d[c]['zf']:+.1f} contra {d[m]['zf']:+.1f}, lectura de los partidos {d[c]['zl']:+.1f} contra {d[m]['zl']:+.1f} (suma {d[c]['S'] - d[m]['S']:+.1f})"))
+        return e, ch
+
+    def otros_de(li):
+        return set().union(*(equipos[l] for l in "DMA" if l != li)) | {q for q, lf in forzados.items() if lf != li}
+    for li in "DMA":
+        e, ch = elegir(li, equipos[li], otros_de(li))
+        for m, c, por in ch:
+            cambios[s].append((EQUIPO[li], m, c, por))
+        v = vt(e, li)
+        if sum(v):
+            dudas[s].append(f"{EQUIPO[li]}: no se cumplen las reglas del quinteto ({motivo(v, e, li).rsplit(';', 1)[0]}): los que tienen premio")
         equipos[li] = e
         W[EQUIPO[li]] = e
+    # Las opciones de los cuatro clubes (el usuario, 26/12/2026 (3): "darme
+    # opciones: tres jugadores de tres clubes diferentes para poder elegir (y
+    # los dos más bajos en puntos de cada uno de los equipos que se repiten
+    # 2/2, para definir a qué equipo dejar con dos jugadores"): el quinteto sin
+    # esa regla, desde los de REFERENCIA (los equipos ideales de antes de la
+    # regla); si tiene dos clubes con dos, el más bajo sin premio de cada uno
+    # y, por cada uno que pueda salir, los tres mejores de tres clubes que no
+    # están (del mismo grupo, en el TOTS-D desde 1962)
+    if REF_EQ is not None and not nuevo:
+        for li in "DM":
+            e_ref = []
+            for g in REF_EQ.get(str(s), {}).get(EQUIPO[li], []):
+                q = resolver(s, g)
+                if q is not None:
+                    e_ref.append(q)
+            otros = otros_de(li)
+            e_ref = limpiar(li, e_ref, otros, registrar=False)
+            e_off, _ = elegir(li, e_ref, otros, pares=False, registrar=False)
+            cnt = Counter(d[q]["club"] for q in e_off)
+            pares_cl = [c for c, n in cnt.items() if n >= 2]
+            if len(pares_cl) < 2:
+                continue
+            forz = {q for q, lf in forzados.items() if lf == li}
+            pts = (lambda q: EGS[str(q)]["prom"] if eg_ok(q) else -9) if EGS else (lambda q: d[q]["S"])
+            cabe = lambda q: linea_de(q, li) and elig(q, 0.5) and not suplente(q) and q not in otros and q not in FUERA.get(EQUIPO[li], ()) and (q not in forzados or forzados[q] == li)
+            rk = (eg_rank(li, cabe) + [q for q in ORDEN_REG if cabe(q) and not eg_ok(q)]) if EGS else [q for q in ORDEN_REG if cabe(q)]
+            op = {"equipo": EQUIPO[li], "sinRegla": e_off, "final": equipos[li], "clubes": []}
+            for c in pares_cl:
+                ms = sorted((q for q in e_off if d[q]["club"] == c), key=lambda q: (-pts(q), orden.index(q)))
+                bajo = next((q for q in reversed(ms) if q not in forz), None)
+                ent = []
+                if bajo is not None:
+                    resto = sin(e_off, bajo)
+                    ya = {d[q]["club"] for q in resto}
+                    for q in rk:
+                        if q in e_off or d[q]["club"] in ya or (li == "D" and s >= LATERALES and grupo(q) != grupo(bajo)):
+                            continue
+                        if not no_peor(vt(resto + [q], li), (0, 0, 0)) and sum(vt(resto + [q], li)) >= sum(vt(e_off, li)):
+                            continue
+                        ent.append(q)
+                        ya.add(d[q]["club"])
+                        if len(ent) == 3:
+                            break
+                op["clubes"].append({"club": ABR[c], "miembros": ms, "bajo": bajo, "entran": ent})
+            OPCIONES[s].append(op)
     en_equipo = set(W["TOTS-D"]) | set(W["TOTS-M"]) | set(W["TOTS-A"])
     # 7. SUB y MIP
     # (26/12/2026, la regla del usuario: titular en menos de 2/5 de los
@@ -769,7 +896,6 @@ for s in range(DESDE, HASTA + 1):
                     arriba[w].add(q)
         for li in "DMA":
             e = W[EQUIPO[li]]
-            cl = Counter(d[m]["club"] for m in e)
             for q in d:
                 x = d[q]
                 if q in e or x["pos"] == "C" or li not in lineas(x["pos"], s) or q in en_equipo or not elig(q, 0.5):
@@ -778,9 +904,11 @@ for s in range(DESDE, HASTA + 1):
                 # por club: si su club ya tiene 2, esos dos; en el TOTS-D y el
                 # TOTS-M, si otro club ya tiene 2 y el suyo 1, los de esos dos
                 # clubes)
-                base = viol2(cl, li)
+                # (y, desde el 26/12/2026 (3), tres centrales y dos laterales
+                # en el TOTS-D: vt)
+                base = vt(e, li)
                 for m in e:
-                    if all(x <= y for x, y in zip(viol2(con_cambio(cl, m, q), li), base)):
+                    if no_peor(vt(sin(e, m) + [q], li), base):
                         arriba[m].add(q)
 
         def debajo(q, vistos=None):
@@ -924,6 +1052,37 @@ for s in range(DESDE, HASTA + 1):
         W["Golden Glove"] = W.get("Golden Glove") or mejor(lambda x: x["pos"] == "C")
         # (goles y asistencias del año: Golden Boot y Playmaker los completa
         # premios-coherencia-1998.json más abajo, con los números de las tandas)
+    # Lo fijo, abierto a discusión (el usuario, 26/12/2026 (3): "cuando pido
+    # revisión o análisis es porque todo se abre a discusión, no hay nada
+    # pétreo"): los premios fijos (el MVP, tus decisiones y los
+    # reconocimientos de afuera) que la revisión cambiaría si no lo fueran (otro
+    # le gana en las dos miradas), y los del Equipo Ideal de América que van a
+    # su equipo ideal sin estar entre los cinco mejores de su línea
+    if not nuevo:
+        cond_k = {"BDO": lambda x: True, "DPOY": lambda x: x["pos"] in DEFENSIVOS, "Golden Glove": lambda x: x["pos"] == "C", "ROY": deb, "SUB": rot, "MIP": subio}
+        for k in ["BDO"] + [k for k in fijo_pid if k not in ("BDO", "All-Rookie")]:
+            q = W.get(k)
+            cond = cond_k.get(k) or ((lambda x, k=k: x["pos"] in puestos(k, s)) if k in POSICIONALES else None)
+            if q is None or cond is None or q not in m_de(k):
+                continue
+            r = retador(k, q, cond)
+            if r is None:
+                continue
+            origen = ("el MVP: no cambia (Olimpia de Plata y Rey de América)" if k == "BDO" and s not in MVP_FIJO else "el MVP que diste" if k == "BDO"
+                      else "tu decisión" if k in DECISIONES.get(s, {}) else "reconocimiento de afuera")
+            ABIERTOS[s].append(f"{nombre_premio.get(k, k)}: {info(q, s)}, {origen}; la revisión elegiría a {info(r, s)}: {por_que(k, q, r)}")
+        for li in "DMA":
+            cand = [q for q in orden if linea_de(q, li) and elig(q, 0.5) and not suplente(q)]
+            if EGS:
+                cand = sorted(cand, key=lambda q: (-(EGS[str(q)]["prom"] if eg_ok(q) else -9), orden.index(q)))
+            for q in W[EQUIPO[li]]:
+                if q in por_reconocimiento and (q not in cand or cand.index(q) >= 5):
+                    lugar = f"{cand.index(q) + 1}.º de su línea" if q in cand else "sin la mitad de los partidos o suplente"
+                    if EGS and q in cand and not eg_ok(q):
+                        lugar = "sin puntaje de El Gráfico en el 60 % de los partidos de su club" if s != 1997 else "fuera de los 5 mejores de su puesto de El Gráfico"
+                    elif q in cand:
+                        lugar = ("por el promedio de El Gráfico es el " if EGS else "por la medida es el ") + lugar
+                    ABIERTOS[s].append(f"{EQUIPO[li]}: {info(q, s)} va por el Equipo Ideal de América; {lugar}" + f" (entre los cinco: {', '.join(nombre(P[x]) + ' (' + ABR[d[x]['club']] + ')' for x in cand[:5] if x not in W[EQUIPO[li]]) or 'todos están'})")
     # Dudas: el ganador que otro supera en la suma de las dos miradas por 1,5 o
     # más sin ganarle en las dos (no cambia: las miradas no coinciden), y el
     # MVP del Olimpia que la medida cambiaría
@@ -989,6 +1148,17 @@ if MEDIDA:
     Path(MEDIDA).write_text(json.dumps({"_nota": "Orden de cada temporada para las votaciones (lugares 2 a 5): la medida del 17/12 (fórmula del juego + lectura de los partidos, en desvíos), de premios-coherencia.py (25/12/2026). La lee premios-lugares.ts.",
                                         "temporadas": {str(s): {str(q): round(x["S"], 3) for q, x in sorted(d.items())} for s, d in sorted(T.items())}}, separators=(",", ":")) + "\n")
 
+if MEDIDA and REF_EQ is not None:
+    def _n(q):
+        x = LEC.get(s, {}).get("eg", {}).get(str(q)) if s >= 1990 else None
+        return [nombre(P[q]), ABR[T[s][q]["club"]], round(T[s][q]["S"], 2)] + ([x["prom"], x.get("calif")] if x and x.get("prom") is not None else [])
+    sal = {}
+    for s, ops in sorted(OPCIONES.items()):
+        sal[str(s)] = [{"equipo": o["equipo"], "sinRegla": [_n(q) for q in o["sinRegla"]], "final": [_n(q) for q in o["final"]],
+                        "clubes": [{"club": c["club"], "miembros": [_n(q) for q in c["miembros"]], "bajo": _n(c["bajo"]) if c["bajo"] is not None else None,
+                                    "entran": [_n(q) for q in c["entran"]]} for c in o["clubes"]]} for o in ops]
+    Path(MEDIDA[:-5] + "-opciones.json").write_text(json.dumps({"_nota": "Opciones de la regla de los cuatro clubes (premios-coherencia.py, 26/12/2026 (3)): el quinteto sin la regla, los dos clubes con dos y, por cada uno, el más bajo sin premio y los tres mejores de tres clubes que no están. [nombre, club, puntos de la medida]", "temporadas": sal}, ensure_ascii=False, indent=1) + "\n")
+
 # Lista para premios-lista.ts
 out = []
 for s in sorted(lista):
@@ -1020,6 +1190,11 @@ for s in sorted(cambios):
         else:
             R.append(f"- {nombre_premio.get(k, k)}: {nom(a, s)} → {nom(b, s)} — {porque}")
     R.append("")
+R += ["## Lo fijo, abierto a discusión", "", "Los premios fijos (el MVP, tus decisiones y los reconocimientos de afuera) que la revisión cambiaría si no lo fueran, y los del Equipo Ideal de América que van a su equipo ideal sin estar entre los cinco mejores de su línea. No cambian nada: son para que decidas.", ""]
+for s in sorted(ABIERTOS):
+    for x in ABIERTOS[s]:
+        R.append(f"- {s} {x}")
+R.append("")
 R += ["## Dudas (no cambian nada)", "", "Ganadores a los que otro supera por 1,5 o más en la suma de las dos miradas, sin ganarles en las dos (las miradas no coinciden), y los MVP del Olimpia de Plata que la medida cambiaría:", ""]
 for s in sorted(dudas):
     for x in dudas[s]:
