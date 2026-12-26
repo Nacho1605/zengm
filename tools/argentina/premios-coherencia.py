@@ -88,6 +88,9 @@ MEDIDA = sys.argv[6] if len(sys.argv) > 6 else None
 # la regla de los cuatro clubes, para las opciones de esa regla (se escriben en
 # MEDIDA, con "-opciones" en el nombre)
 REF_EQ = None
+REF_LAT = None
+if os.environ.get("REFERENCIA_LATERALES"):
+    REF_LAT = {t: {x["premio"]: x["ganadores"] for x in xs if x["premio"] == "TOTS-D"} for t, xs in json.load(open(os.environ["REFERENCIA_LATERALES"]))["temporadas"].items()}
 if os.environ.get("REFERENCIA"):
     REF_EQ = {t: {x["premio"]: x["ganadores"] for x in xs if x["premio"] in ("TOTS-D", "TOTS-M")} for t, xs in json.load(open(os.environ["REFERENCIA"]))["temporadas"].items()}
 # desde 1962 hay laterales (4-2-4): el TOTS-D, con tres centrales y dos laterales
@@ -385,6 +388,7 @@ def info(pid, s):
 
 cambios = defaultdict(list)  # s -> [(premio, antes, después, porqué)]
 OPCIONES = defaultdict(list)  # s -> opciones de la regla de los cuatro clubes
+OPC_LAT = defaultdict(list)  # s -> opciones de tres centrales y dos laterales
 ABIERTOS = defaultdict(list)  # s -> lo fijo que la revisión cambiaría
 dudas = defaultdict(list)
 lista = defaultdict(dict)  # s -> premio -> línea
@@ -621,7 +625,7 @@ for s in range(DESDE, HASTA + 1):
         p = d[q]["pos"]
         return "C" if p in ("FC", "PF") else "L" if p == "GF" else "O"
 
-    def vt(team, li, pares=True):
+    def vt(team, li, pares=True, comp3=True):
         # las reglas del quinteto, cada una por separado (un cambio no puede
         # empeorar ninguna):
         # - el tope de 2 del mismo club;
@@ -638,7 +642,7 @@ for s in range(DESDE, HASTA + 1):
         cap = sum(max(0, n - 2) for n in cnt.values())
         par = max(0, sum(1 for n in cnt.values() if n >= 2) - 1) if pares and li in "DM" else 0
         comp = 0
-        if li == "D" and s >= LATERALES:
+        if comp3 and li == "D" and s >= LATERALES:
             nc = sum(1 for q in team if grupo(q) == "C")
             nl = sum(1 for q in team if grupo(q) == "L")
             comp = max(0, nc - 3) + max(0, nl - 2)
@@ -679,7 +683,7 @@ for s in range(DESDE, HASTA + 1):
         nl = sum(1 for q in e if grupo(q) == "L")
         partes = []
         if v[2]:
-            partes.append(f"tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía {nc} centrales y {nl} laterales")
+            partes.append(f"tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía {nc} {'central' if nc == 1 else 'centrales'} y {nl} {'lateral' if nl == 1 else 'laterales'}")
         if v[1]:
             partes.append(f"cuatro clubes distintos en el quinteto (tu regla del 26/12): tenía {cl}")
         elif v[0]:
@@ -689,11 +693,11 @@ for s in range(DESDE, HASTA + 1):
     regular = lambda q: d[q]["gs"] >= 0.5 * G
     ORDEN_REG = [q for q in orden if regular(q)] + [q for q in orden if not regular(q)]
 
-    def elegir(li, e0, otros, pares=True, registrar=True):
+    def elegir(li, e0, otros, pares=True, registrar=True, comp3=True):
         """El quinteto de la línea li, desde e0 (los que estaban), con las
         reglas de vt; otros: los de los otros equipos ideales y los que tienen
         premio en otra línea. Devuelve el quinteto y los cambios."""
-        V = lambda t: vt(t, li, pares)
+        V = lambda t: vt(t, li, pares, comp3)
         ch = []
         forz = [q for q, lf in forzados.items() if lf == li]
         cabe = lambda q: linea_de(q, li) and elig(q, 0.5) and not suplente(q) and q not in otros and q not in FUERA.get(EQUIPO[li], ()) and (q not in forzados or forzados[q] == li)
@@ -850,6 +854,42 @@ for s in range(DESDE, HASTA + 1):
                             break
                 op["clubes"].append({"club": ABR[c], "miembros": ms, "bajo": bajo, "entran": ent})
             OPCIONES[s].append(op)
+    # Las opciones de tres centrales y dos laterales (el usuario, 26/12/2026
+    # (4): "decime cuáles son los defensores a cambiar, porque hay nombres que
+    # me hacen ruido (como sacar a Roberto Perfumo en 1967...)"): el TOTS-D sin
+    # esa regla, desde REFERENCIA_LATERALES (los de antes de la regla); si
+    # sobran centrales o laterales, los que pueden salir (sin premio, de menos a
+    # más puntos) y, por cada uno, los tres mejores del grupo que falta, de
+    # clubes que cumplan las otras reglas
+    if REF_LAT is not None and not nuevo and s >= LATERALES:
+        li = "D"
+        e_ref = [q for q in (resolver(s, g) for g in REF_LAT.get(str(s), {}).get("TOTS-D", [])) if q is not None]
+        otros = otros_de(li)
+        e_ref = limpiar(li, e_ref, otros, registrar=False)
+        e_off, _ = elegir(li, e_ref, otros, comp3=False)
+        nc = sum(1 for q in e_off if grupo(q) == "C")
+        if len(e_off) == 5 and nc != 3:
+            sobra, falta = ("C", "L") if nc > 3 else ("L", "C")
+            forz = {q for q, lf in forzados.items() if lf == li}
+            pts = (lambda q: EGS[str(q)]["prom"] if eg_ok(q) else -9) if EGS else (lambda q: d[q]["S"])
+            cabe = lambda q: linea_de(q, li) and elig(q, 0.5) and not suplente(q) and q not in otros and (q not in forzados or forzados[q] == li)
+            rk = (eg_rank(li, cabe) + [q for q in ORDEN_REG if cabe(q) and not eg_ok(q)]) if EGS else [q for q in ORDEN_REG if cabe(q)]
+            salen = []
+            for x in sorted((q for q in e_off if grupo(q) == sobra and q not in forz), key=lambda q: (pts(q), -orden.index(q))):
+                resto = sin(e_off, x)
+                ent, ya = [], set()
+                for q in rk:
+                    if q in e_off or grupo(q) != falta or d[q]["club"] in ya:
+                        continue
+                    v2 = vt(resto + [q], li)
+                    if not (no_peor(v2, vt(e_off, li)) and sum(v2) < sum(vt(e_off, li))):
+                        continue
+                    ent.append(q)
+                    ya.add(d[q]["club"])
+                    if len(ent) == 3:
+                        break
+                salen.append({"sale": x, "entran": ent})
+            OPC_LAT[s].append({"sinRegla": e_off, "final": equipos["D"], "sobra": sobra, "forzados": [q for q in e_off if q in forz], "salen": salen})
     en_equipo = set(W["TOTS-D"]) | set(W["TOTS-M"]) | set(W["TOTS-A"])
     # 7. SUB y MIP
     # (26/12/2026, la regla del usuario: titular en menos de 2/5 de los
@@ -1158,6 +1198,18 @@ if MEDIDA and REF_EQ is not None:
                         "clubes": [{"club": c["club"], "miembros": [_n(q) for q in c["miembros"]], "bajo": _n(c["bajo"]) if c["bajo"] is not None else None,
                                     "entran": [_n(q) for q in c["entran"]]} for c in o["clubes"]]} for o in ops]
     Path(MEDIDA[:-5] + "-opciones.json").write_text(json.dumps({"_nota": "Opciones de la regla de los cuatro clubes (premios-coherencia.py, 26/12/2026 (3)): el quinteto sin la regla, los dos clubes con dos y, por cada uno, el más bajo sin premio y los tres mejores de tres clubes que no están. [nombre, club, puntos de la medida]", "temporadas": sal}, ensure_ascii=False, indent=1) + "\n")
+
+if MEDIDA and REF_LAT is not None:
+    def _m(q):
+        x = T[s][q]
+        eg = LEC.get(s, {}).get("eg", {}).get(str(q)) if s >= 1990 else None
+        return {"nombre": nombre(P[q]), "club": ABR[x["club"]], "pos": x["pos"], "puntos": round(x["S"], 2), "gs": x["gs"], "gp": x["gp"],
+                "eg": eg["prom"] if eg and eg.get("prom") is not None else None, "calif": eg.get("calif") if eg else None}
+    sal = {}
+    for s, ops in sorted(OPC_LAT.items()):
+        sal[str(s)] = [{"sinRegla": [_m(q) for q in o["sinRegla"]], "final": [_m(q) for q in o["final"]], "sobra": o["sobra"],
+                        "forzados": [_m(q) for q in o["forzados"]], "salen": [{"sale": _m(c["sale"]), "entran": [_m(q) for q in c["entran"]]} for c in o["salen"]]} for o in ops]
+    Path(MEDIDA[:-5] + "-laterales.json").write_text(json.dumps({"_nota": "Opciones de tres centrales y dos laterales en el TOTS-D desde 1962 (premios-coherencia.py, 26/12/2026 (4)): el TOTS-D sin esa regla, los que pueden salir del grupo que sobra (sin premio, de menos a más puntos) y, por cada uno, los tres mejores del grupo que falta.", "temporadas": sal}, ensure_ascii=False, indent=1) + "\n")
 
 # Lista para premios-lista.ts
 out = []

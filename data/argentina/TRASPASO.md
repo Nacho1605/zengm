@@ -1368,6 +1368,25 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026 (4): opciones del 3+2 y fichas por premio (sin cambios en el
+archivo).** El usuario: "en la parte de 'cambiar un lateral por un defensor',
+decime cuáles son los defensores a cambiar, porque hay nombres que me hacen
+ruido (como sacar a Roberto Perfumo en 1967, año en el que sale campeón del
+mundo)" y, de las fichas, "separar por premios, no por año; porque los
+All-Rookie son demasiados y contaminan la lista".
+- `premios-coherencia.py`: con `REFERENCIA_LATERALES=premios/a-mano-antes-tres-centrales-2026-12-26.json`
+  (los TOTS-D de la segunda vuelta, antes de la regla), escribe
+  `MEDIDA-laterales.json`: el TOTS-D sin el 3+2, los que pueden salir del grupo
+  que sobra (sin premio, de menos a más puntos) y tres para elegir por cada
+  uno. El informe (`premios/revision-reglas-2026-12-26-2.md`) tiene la sección
+  "Tres centrales y dos laterales: quién puede salir", con titularidades,
+  lista mundial y campeón. Perfumo 1967: el de menos puntos de los cuatro
+  centrales (+3.02; Matosas +3.72, Pascuttini +4.07), titular en 26 partidos
+  (los demás, 36 y 37), en la lista mundial de 1967; la medida no ve las copas.
+- `fichas-premiados.py --todos --por-premio`: una sección por premio, de los
+  mayores a los menores, el All-Rookie al final (170 de los 335 a los que les
+  falta algo solo tienen el All-Rookie). `premios/fichas-premiados-todos-2026-12-26.md`.
+
 **26/12/2026 (3): Guaita y Ortega fuera del TOTS-A, WNG desde 1990, tres
 centrales y dos laterales, Chilavert DPOY 1997 (borrador, sin versión
 nueva).** El usuario, sobre la segunda vuelta: "En 1931, Guaita debe salir del

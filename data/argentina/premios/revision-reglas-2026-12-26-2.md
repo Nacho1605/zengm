@@ -24,12 +24,12 @@ TOTS-D 23, TOTS-A 5, All-Rookie 1, DPOY 1
 ### 1965
 
 - **TOTS-D**: sale Roberto Matosas (RIV); entra Juan Carlos Schneider (PLA)
-  - sale Roberto Matosas, entra Juan Carlos Schneider (PLA, GF, OVR 64, 34 de titular en 34 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Roberto Matosas, entra Juan Carlos Schneider (PLA, GF, OVR 64, 34 de titular en 34 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1967
 
 - **TOTS-D**: sale Roberto Perfumo (RAC); entra José Bernabé Leonardi (FCO)
-  - sale Roberto Perfumo, entra José Bernabé Leonardi (FCO, GF, OVR 64, 35 de titular en 35 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Roberto Perfumo, entra José Bernabé Leonardi (FCO, GF, OVR 64, 35 de titular en 35 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1968
 
@@ -44,12 +44,12 @@ TOTS-D 23, TOTS-A 5, All-Rookie 1, DPOY 1
 ### 1972
 
 - **TOTS-D**: sale Ramón Heredia (SLO); entra Antonio Rosl (SLO)
-  - sale Ramón Heredia, entra Antonio Rosl (SLO, GF, OVR 65, 44 de titular en 44 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Ramón Heredia, entra Antonio Rosl (SLO, GF, OVR 65, 44 de titular en 44 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1974
 
 - **TOTS-D**: sale José Jorge González (ROS), Vicente Pernía (BOC); entra Daniel José Tagliani (VEL), Juan Carlos Piris (SLO)
-  - sale Vicente Pernía, entra Daniel José Tagliani (VEL, PF, OVR 67, 41 de titular en 41 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 1 centrales y 4 laterales; sale el que menos se pierde
+  - sale Vicente Pernía, entra Daniel José Tagliani (VEL, PF, OVR 67, 41 de titular en 41 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 1 central y 4 laterales; sale el que menos se pierde
   - sale José Jorge González, entra Juan Carlos Piris (SLO, PF, OVR 66, 40 de titular en 40 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 2 centrales y 3 laterales; sale el que menos se pierde
 
 ### 1975
@@ -60,12 +60,12 @@ TOTS-D 23, TOTS-A 5, All-Rookie 1, DPOY 1
 ### 1976
 
 - **TOTS-D**: sale Francisco Sá (BOC); entra Víctor Bottaniz (UNI)
-  - sale Francisco Sá, entra Víctor Bottaniz (UNI, GF, OVR 66, 46 de titular en 46 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Francisco Sá, entra Víctor Bottaniz (UNI, GF, OVR 66, 46 de titular en 46 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1982
 
 - **TOTS-D**: sale Enzo Trossero (IND); entra Carlos Alberto Macat (NOB)
-  - sale Enzo Trossero, entra Oscar Paulino López Turitich (PLA, GF, OVR 62, 45 de titular en 46 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Enzo Trossero, entra Oscar Paulino López Turitich (PLA, GF, OVR 62, 45 de titular en 46 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
   - sale Oscar Paulino López Turitich, entra Carlos Alberto Macat (NOB, GF, OVR 63, 48 de titular en 48 PJ) — le gana en las dos miradas al más bajo sin premio: fórmula del juego +1.3 contra +1.0, lectura de los partidos +1.3 contra +0.5 (suma +1.0)
 
 ### 1983
@@ -81,22 +81,22 @@ TOTS-D 23, TOTS-A 5, All-Rookie 1, DPOY 1
 ### 1985
 
 - **TOTS-D**: sale Jorge Olguín (ARG); entra Abel Rolando Moralejo (INS)
-  - sale Jorge Olguín, entra Abel Rolando Moralejo (INS, GF, OVR 62, 10 de titular en 10 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Jorge Olguín, entra Abel Rolando Moralejo (INS, GF, OVR 62, 10 de titular en 10 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1986
 
 - **TOTS-D**: sale Norberto D'Angelo (CDE); entra Luis Rogelio Luquez (GIM)
-  - sale Norberto D'Angelo, entra Luis Rogelio Luquez (GIM, GF, OVR 60, 35 de titular en 35 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Norberto D'Angelo, entra Luis Rogelio Luquez (GIM, GF, OVR 60, 35 de titular en 35 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1987
 
 - **TOTS-D**: sale Jorge Theiler (NOB); entra Lorenzo Ovidio Ojeda (CDE)
-  - sale Jorge Theiler, entra Lorenzo Ovidio Ojeda (CDE, GF, OVR 64, 36 de titular en 36 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Jorge Theiler, entra Lorenzo Ovidio Ojeda (CDE, GF, OVR 64, 36 de titular en 36 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1988
 
 - **TOTS-D**: sale Jorge Theiler (NOB); entra Oscar Garré (FCO)
-  - sale Jorge Theiler, entra Oscar Garré (FCO, GF, OVR 62, 37 de titular en 37 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 laterales; sale el que menos se pierde
+  - sale Jorge Theiler, entra Oscar Garré (FCO, GF, OVR 62, 37 de titular en 37 PJ) — tres centrales y dos laterales en el TOTS-D desde 1962 (tu regla del 26/12): tenía 4 centrales y 1 lateral; sale el que menos se pierde
 
 ### 1990
 
@@ -409,6 +409,184 @@ Puntos: la medida de la revisión (fórmula del juego + lectura de los partidos,
 - RIV (Eduardo Berizzo 6.35 en 34 [+2.21]; Celso Ayala 5.62 en 32 [+3.52]): los dos tienen premio, no puede salir ninguno.
 - VEL: Mauricio Pellegrino 6.11 en 27 [+1.04]; Raúl Cardozo 5.88 en 25 [-0.02]. Si sale **Raúl Cardozo** (5.88 en 25 [-0.02]), queda RIV con dos. Entran, a elegir: Jorge Daniel Martínez (IND, 5.75 en 33 [+2.60]); Guillermo Sanguinetti (GIM, 5.53 en 28 [+0.53]); Carlos Mac Allister (RAC, 5.47 en 19 [-1.27]).
 - **Hoy**: sale Raúl Cardozo; entra Jorge Daniel Martínez (IND).
+
+## Tres centrales y dos laterales: quién puede salir (TOTS-D desde 1962)
+
+Cada caso: el TOTS-D que había antes de la regla (con lo demás igual); los que pueden salir del grupo que sobra, sin premio ni reconocimiento, de menos a más puntos; y, por cada uno, tres para elegir del grupo que falta, de clubes que cumplen el tope y los cuatro clubes. ★ = tiene premio o es del Equipo Ideal de América (no sale). "Hoy" es lo que quedó: sale siempre el de menos puntos (los tres para elegir son uno por club: si el que entró no está en la lista, es porque otro de su club tiene hoy más puntos). Junto a cada uno: titularidades, la lista mundial de ese año y si su club fue el campeón. Los puntos son los de la medida (desde 1990, el promedio de El Gráfico), que solo mira el torneo local: no ve las copas (Perfumo 1967, campeón del mundo con Racing, tu dato).
+
+### 1965
+
+- Antes: Roberto Perfumo (RAC, central), Silvio Marzolini (BOC, lateral) ★, Roberto Matosas (RIV, central), José Ramos Delgado (RIV, central), José Rafael Albrecht (SLO, central) ★: 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Roberto Matosas (RIV, +2.19, titular en 31 de 31, lista mundial 1965); José Ramos Delgado (RIV, +2.32, titular en 29 de 29, lista mundial 1965); Roberto Perfumo (RAC, +2.48, titular en 34 de 34, lista mundial 1966).
+- Si sale Roberto Matosas o José Ramos Delgado, entran a elegir (laterales): Alberto Sainz (RIV, +2.27, titular en 32 de 32); Juan Carlos Schneider (PLA, +2.26, titular en 34 de 34); Roberto Ferreiro (IND, +2.08, titular en 29 de 29).
+- Si sale Roberto Perfumo, entran a elegir (laterales): Juan Carlos Schneider (PLA, +2.26, titular en 34 de 34); Roberto Ferreiro (IND, +2.08, titular en 29 de 29); José Bernabé Leonardi (FCO, +2.04, titular en 31 de 31).
+- **Hoy**: sale Roberto Matosas; entra Juan Carlos Schneider (PLA, +2.26, titular en 34 de 34).
+
+### 1967
+
+- Antes: Ramón Aguirre Suárez (EST, central) ★, Oscar Malbernat (EST, lateral) ★, Aurelio José Pascuttini (ROS, central), Roberto Matosas (RIV, central), Roberto Perfumo (RAC, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Roberto Perfumo (RAC, +3.02, titular en 26 de 26, lista mundial 1967); Roberto Matosas (RIV, +3.72, titular en 37 de 37); Aurelio José Pascuttini (ROS, +4.07, titular en 36 de 36).
+- Si sale Roberto Perfumo o Roberto Matosas, entran a elegir (laterales): José Bernabé Leonardi (FCO, +4.15, titular en 35 de 35); Luis Gregorio Gallo (VEL, +2.78, titular en 37 de 37); Silvio Marzolini (BOC, +2.68, titular en 30 de 30).
+- Si sale Aurelio José Pascuttini, entran a elegir (laterales): José Bernabé Leonardi (FCO, +4.15, titular en 35 de 35); José Jorge González (ROS, +2.95, titular en 34 de 34); Luis Gregorio Gallo (VEL, +2.78, titular en 37 de 37).
+- **Hoy**: sale Roberto Perfumo; entra José Bernabé Leonardi (FCO, +4.15, titular en 35 de 35).
+
+### 1968
+
+- Antes: José Rafael Albrecht (SLO, central) ★, Aurelio José Pascuttini (ROS, central), Antonio Rosl (SLO, lateral) ★, Rubén Suñé (BOC, lateral), Armando Luis Mareque (COL, lateral): 2 centrales y 3 laterales.
+- Pueden salir (laterales, de menos a más puntos): Armando Luis Mareque (COL, +3.26, titular en 37 de 37); Rubén Suñé (BOC, +4.48, titular en 32 de 32).
+- Si sale Armando Luis Mareque, entran a elegir (centrales): Edgardo Luis Cantu (HUR, +2.53, titular en 35 de 35); Roberto Perfumo (RAC, +2.44, titular en 38 de 38); Melchor Sabella (LAN, +2.42, titular en 34 de 34).
+- Si sale Rubén Suñé, entran a elegir (centrales): Julio Meléndez (BOC, +3.83, titular en 33 de 33); Edgardo Luis Cantu (HUR, +2.53, titular en 35 de 35); Roberto Perfumo (RAC, +2.44, titular en 38 de 38).
+- **Hoy**: sale Armando Luis Mareque; entra Leonardo Oscar Mansueto (HUR, +2.48, titular en 37 de 37).
+
+### 1971
+
+- Antes: Miguel Ángel López (IND, central) ★, Ricardo Pavoni (IND, lateral) ★, Quique Wolff (RAC, lateral), Jorge Alberto Buzzo (CHA, central), Héctor Carlos Pelaez (FCO, lateral): 2 centrales y 3 laterales.
+- Pueden salir (laterales, de menos a más puntos): Héctor Carlos Pelaez (FCO, +2.94, titular en 47 de 47); Quique Wolff (RAC, +3.39, titular en 46 de 46).
+- Si sale Héctor Carlos Pelaez o Quique Wolff, entran a elegir (centrales): Néstor Togneri (EST, +2.45, titular en 43 de 43); Victor Hugo Jara (NOB, +2.22, titular en 47 de 47); Daniel José Tagliani (BAN, +2.18, titular en 47 de 47).
+- **Hoy**: sale Héctor Carlos Pelaez; entra Hugo Osvaldo Peña (ARG, +2.09, titular en 42 de 42).
+
+### 1972
+
+- Antes: Ramón Heredia (SLO, central), Ricardo Rezza (SLO, central), Humberto Zuccarelli (COL, central), Quique Wolff (RAC, lateral) ★, Ángel Hugo Bargas (CHA, central) ★: 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Ramón Heredia (SLO, +1.83, titular en 32 de 32, campeón); Ricardo Rezza (SLO, +3.54, titular en 46 de 46, campeón); Humberto Zuccarelli (COL, +4.51, titular en 45 de 45).
+- Si sale Ramón Heredia o Ricardo Rezza, entran a elegir (laterales): Rubén Glaría (SLO, +2.54, titular en 41 de 41, campeón); Franco Frassoldatti (CHA, +2.30, titular en 44 de 44); Silvio Marzolini (BOC, +2.30, titular en 41 de 41).
+- Si sale Humberto Zuccarelli, entran a elegir (laterales): Silvio Marzolini (BOC, +2.30, titular en 41 de 41); Horacio Miguel de Filippo (FCO, +2.08, titular en 46 de 46); Edgar Fernández (COL, +1.99, titular en 42 de 42).
+- **Hoy**: sale Ramón Heredia; entra Antonio Rosl (SLO, +2.44, titular en 44 de 44, campeón).
+
+### 1974
+
+- Antes: José Jorge González (ROS, lateral), Jorge Olguín (SLO, lateral), Vicente Pernía (BOC, lateral), Juan Domingo Rocchia (FCO, central) ★, Ricardo Pavoni (IND, lateral) ★: 1 central y 4 laterales.
+- Pueden salir (laterales, de menos a más puntos): José Jorge González (ROS, +1.74, titular en 38 de 38); Vicente Pernía (BOC, +2.66, titular en 35 de 35); Jorge Olguín (SLO, +2.80, titular en 34 de 35).
+- Si sale José Jorge González o Vicente Pernía o Jorge Olguín, entran a elegir (centrales): Daniel José Tagliani (VEL, +3.44, titular en 41 de 41); Roberto Rogel (BOC, +3.15, titular en 45 de 45); Jorge Paolino (RAC, +3.13, titular en 34 de 34).
+- **Hoy**: sale José Jorge González, Vicente Pernía; entra Daniel José Tagliani (VEL, +3.44, titular en 41 de 41), Juan Carlos Piris (SLO, +1.83, titular en 40 de 40).
+
+### 1975
+
+- Antes: Roberto Perfumo (RIV, central) ★, Pablo Agustín Comelles (RIV, lateral) ★, Franco Frassoldatti (EST, lateral), Daniel José Tagliani (VEL, central), Horacio Miguel de Filippo (FCO, lateral): 2 centrales y 3 laterales.
+- Pueden salir (laterales, de menos a más puntos): Horacio Miguel de Filippo (FCO, +3.31, titular en 51 de 51); Franco Frassoldatti (EST, +3.91, titular en 56 de 56).
+- Si sale Horacio Miguel de Filippo, entran a elegir (centrales): Domingo Iellamo (FCO, +2.99, titular en 54 de 54); Jorge Olguín (SLO, +2.21, titular en 58 de 59); Carlos Raúl Panizo (TEM, +2.20, titular en 57 de 57).
+- Si sale Franco Frassoldatti, entran a elegir (centrales): Horacio Enrique Rodríguez (EST, +3.40, titular en 47 de 50); Jorge Olguín (SLO, +2.21, titular en 58 de 59); Carlos Raúl Panizo (TEM, +2.20, titular en 57 de 57).
+- **Hoy**: sale Horacio Miguel de Filippo; entra Domingo Iellamo (FCO, +2.99, titular en 54 de 54).
+
+### 1976
+
+- Antes: Daniel Alberto Passarella (RIV, central) ★, Francisco Sá (BOC, central), Jorge Carrascosa (HUR, lateral) ★, Roberto Mouzo (BOC, central), Horacio Antonio Milozzi (QUI, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Francisco Sá (BOC, +2.04, titular en 31 de 31, campeón); Roberto Mouzo (BOC, +2.87, titular en 36 de 36, campeón); Horacio Antonio Milozzi (QUI, +3.67, titular en 49 de 49).
+- Si sale Francisco Sá o Roberto Mouzo o Horacio Antonio Milozzi, entran a elegir (laterales): Víctor Bottaniz (UNI, +3.49, titular en 46 de 46); Andrés Orlando Rebottaro (NOB, +3.41, titular en 48 de 48); Franco Frassoldatti (EST, +3.03, titular en 45 de 45).
+- **Hoy**: sale Francisco Sá; entra Víctor Bottaniz (UNI, +3.49, titular en 46 de 46).
+
+### 1982
+
+- Antes: José Luis Brown (EST, central) ★, Abel Herrera (EST, lateral) ★, Enzo Trossero (IND, central), Héctor Cúper (FCO, central), Omar Roberto Jorge (VEL, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Enzo Trossero (IND, +2.41, titular en 34 de 34); Omar Roberto Jorge (VEL, +2.73, titular en 46 de 47); Héctor Cúper (FCO, +3.38, titular en 49 de 49).
+- Si sale Enzo Trossero o Omar Roberto Jorge, entran a elegir (laterales): Carlos Alberto Macat (NOB, +3.09, titular en 48 de 48); Oscar Paulino López Turitich (PLA, +2.50, titular en 45 de 46); Alfredo Killer (ROS, +2.47, titular en 49 de 50).
+- Si sale Héctor Cúper, entran a elegir (laterales): Oscar Garré (FCO, +3.28, titular en 51 de 51); Carlos Alberto Macat (NOB, +3.09, titular en 48 de 48); Oscar Paulino López Turitich (PLA, +2.50, titular en 45 de 46).
+- **Hoy**: sale Enzo Trossero; entra Carlos Alberto Macat (NOB, +3.09, titular en 48 de 48).
+
+### 1983
+
+- Antes: Oscar Agonil (FCO, lateral), Néstor Clausen (IND, lateral) ★, Héctor Cúper (FCO, central) ★, Jorge Alberto García (RIV, lateral), Pablo de las Mercedes Cárdenas (UNI, central): 2 centrales y 3 laterales.
+- Pueden salir (laterales, de menos a más puntos): Jorge Alberto García (RIV, +3.05, titular en 37 de 37); Oscar Agonil (FCO, +3.76, titular en 44 de 45).
+- Si sale Jorge Alberto García, entran a elegir (centrales): Ángel Landucci (ARG, +2.59, titular en 45 de 45); Omar José Beccerica (TAL, +2.53, titular en 42 de 42); Luis Alberto Sánchez Sotelo (PLA, +1.94, titular en 39 de 39).
+- Si sale Oscar Agonil, entran a elegir (centrales): Mario Eduardo Alberto (UNI, +2.61, titular en 39 de 40); Ángel Landucci (ARG, +2.59, titular en 45 de 45); Omar José Beccerica (TAL, +2.53, titular en 42 de 42).
+- **Hoy**: sale Jorge Alberto García; entra Ángel Landucci (ARG, +2.59, titular en 45 de 45).
+
+### 1984
+
+- Antes: Héctor Cúper (FCO, central) ★, Oscar Garré (FCO, lateral) ★, Abel Herrera (EST, lateral), Jorge Olguín (ARG, central), Lucio Román del Mul (CAR, lateral): 2 centrales y 3 laterales.
+- Pueden salir (laterales, de menos a más puntos): Abel Herrera (EST, +1.55, titular en 33 de 33); Lucio Román del Mul (CAR, +3.55, titular en 42 de 42).
+- Si sale Abel Herrera o Lucio Román del Mul, entran a elegir (centrales): Oscar Alfredo Moris (TEM, +3.24, titular en 40 de 40); Osvaldo Rubén Scigliano (PLA, +2.94, titular en 40 de 40); Jorge Pautasso (NOB, +2.75, titular en 42 de 42).
+- **Hoy**: sale Abel Herrera; entra Oscar Alfredo Moris (TEM, +3.24, titular en 40 de 40).
+
+### 1985
+
+- Antes: Héctor Cúper (FCO, central) ★, Jorge Olguín (ARG, central), Alejandro Montenegro (RIV, lateral) ★, Jorge Theiler (NOB, central), Oscar Ruggeri (RIV, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Jorge Olguín (ARG, +0.56, titular en 6 de 6, campeón); Oscar Ruggeri (RIV, +2.21, titular en 9 de 9); Jorge Theiler (NOB, +3.31, titular en 10 de 10).
+- Si sale Jorge Olguín, entran a elegir (laterales): Abel Rolando Moralejo (INS, +3.60, titular en 10 de 10); Luis Rogelio Luquez (GIM, +2.58, titular en 9 de 9); Adrián Domenech (ARG, +1.82, titular en 6 de 6, campeón).
+- Si sale Oscar Ruggeri o Jorge Theiler, entran a elegir (laterales): Abel Rolando Moralejo (INS, +3.60, titular en 10 de 10); Fabián Basualdo (NOB, +3.03, titular en 10 de 10); Luis Rogelio Luquez (GIM, +2.58, titular en 9 de 9).
+- **Hoy**: sale Jorge Olguín; entra Abel Rolando Moralejo (INS, +3.60, titular en 10 de 10).
+
+### 1986
+
+- Antes: Oscar Ruggeri (RIV, central) ★, Norberto D'Angelo (CDE, central), Alejandro Montenegro (RIV, lateral) ★, Jorge Theiler (NOB, central), José Luis Cuciuffo (VEL, central) ★: 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Norberto D'Angelo (CDE, +2.84, titular en 34 de 34); Jorge Theiler (NOB, +3.51, titular en 34 de 34).
+- Si sale Norberto D'Angelo, entran a elegir (laterales): Luis Rogelio Luquez (GIM, +2.66, titular en 35 de 35); José Alberto Batista (CDE, +2.04, titular en 28 de 28); Jorge Alberto García (SLO, +1.98, titular en 27 de 27).
+- Si sale Jorge Theiler, entran a elegir (laterales): Fabián Basualdo (NOB, +2.92, titular en 33 de 33); Luis Rogelio Luquez (GIM, +2.66, titular en 35 de 35); Jorge Alberto García (SLO, +1.98, titular en 27 de 27).
+- **Hoy**: sale Norberto D'Angelo; entra Luis Rogelio Luquez (GIM, +2.66, titular en 35 de 35).
+
+### 1987
+
+- Antes: Jorge Theiler (NOB, central), Edgardo Bauza (ROS, central), Oscar Agonil (FCO, lateral) ★, Héctor Cúper (FCO, central) ★, Nelson Gutiérrez (RIV, central) ★: 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Jorge Theiler (NOB, +2.35, titular en 33 de 33); Edgardo Bauza (ROS, +2.94, titular en 37 de 37, campeón).
+- Si sale Jorge Theiler o Edgardo Bauza, entran a elegir (laterales): Lorenzo Ovidio Ojeda (CDE, +3.41, titular en 36 de 36); Mario Bruno Lucca (VEL, +3.19, titular en 38 de 38); Luis Enrique Malvarez (SLO, +2.53, titular en 30 de 32).
+- **Hoy**: sale Jorge Theiler; entra Lorenzo Ovidio Ojeda (CDE, +3.41, titular en 36 de 36).
+
+### 1988
+
+- Antes: Néstor Fabbri (RAC, central) ★, Jorge Pautasso (NOB, central) ★, Jorge Theiler (NOB, central), Nelson Gutiérrez (RIV, central) ★, Oscar Agonil (FCO, lateral) ★: 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Jorge Theiler (NOB, +2.12, titular en 38 de 38, campeón).
+- Si sale Jorge Theiler, entran a elegir (laterales): Oscar Garré (FCO, +2.24, titular en 37 de 37); Roberto Sensini (NOB, +2.13, titular en 38 de 38, campeón); Luis Enrique Malvarez (SLO, +2.04, titular en 34 de 34).
+- **Hoy**: sale Jorge Theiler; entra Oscar Garré (FCO, +2.24, titular en 37 de 37).
+
+### 1990
+
+- Antes: Fabián Basualdo (RIV, lateral) ★, Jorge Higuain (RIV, central) ★, Juan Simón (BOC, central) ★, Néstor Fabbri (RAC, central), Juan Amador Sánchez (PLA, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Juan Amador Sánchez (PLA, 6.03 en 33 [+1.12], titular en 31 de 33); Néstor Fabbri (RAC, 6.25 en 31 [+2.93], titular en 28 de 31).
+- Si sale Juan Amador Sánchez o Néstor Fabbri, entran a elegir (laterales): Horacio Aldo Humoller (UNI, 5.97 en 35 [+0.75], titular en 33 de 35); Alberto Osvaldo Boggio (ROS, 5.96 en 31 [+1.77], titular en 28 de 31); Antonio Humberto Vattimos (TAL, 5.90 en 33 [+1.07], titular en 31 de 33).
+- **Hoy**: sale Juan Amador Sánchez; entra Horacio Aldo Humoller (UNI, 5.97 en 35 [+0.75], titular en 33 de 35).
+
+### 1991
+
+- Antes: Oscar Ruggeri (VEL, central) ★, Fabián Basualdo (RIV, lateral) ★, Fernando Gamboa (NOB, central), Jorge Higuain (RIV, central), Héctor Cúper (HUR, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Héctor Cúper (HUR, 6.19 en 37 [+2.95], titular en 37 de 38); Jorge Higuain (RIV, 6.21 en 28 [+1.30], titular en 26 de 29); Fernando Gamboa (NOB, 6.28 en 36 [+3.41], titular en 36 de 37, campeón).
+- Si sale Héctor Cúper o Fernando Gamboa, entran a elegir (laterales): Néstor Oscar Craviotto (IND, 6.03 en 31 [+2.95], titular en 23 de 31); Alberto Osvaldo Boggio (ROS, 5.87 en 32 [+1.11], titular en 30 de 32); Dante Rubén Unali (MAN, 5.84 en 25 [+0.13], titular en 21 de 25).
+- Si sale Jorge Higuain, entran a elegir (laterales): Néstor Oscar Craviotto (IND, 6.03 en 31 [+2.95], titular en 23 de 31); Carlos Enrique (RIV, 5.93 en 30 [+0.78], titular en 27 de 30); Alberto Osvaldo Boggio (ROS, 5.87 en 32 [+1.11], titular en 30 de 32).
+- **Hoy**: sale Héctor Cúper; entra Néstor Oscar Craviotto (IND, 6.03 en 31 [+2.95], titular en 23 de 31).
+
+### 1992
+
+- Antes: Oscar Ruggeri (VEL, central) ★, Fabián Basualdo (RIV, lateral) ★, Fernando Gamboa (NOB, central) ★, Fernando Cáceres (ARG, central) ★, Alejandro Victor Giuntini (BOC, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Alejandro Victor Giuntini (BOC, 6.29 en 28 [+2.32], titular en 27 de 29).
+- Si sale Alejandro Victor Giuntini, entran a elegir (laterales): Carlos Mac Allister (ARG, 6.04 en 25 [+0.09], titular en 25 de 25); José Alberto Batista (CDE, 5.97 en 32 [+2.12], titular en 33 de 33); Néstor Oscar Craviotto (IND, 5.83 en 35 [+2.18], titular en 35 de 35).
+- **Hoy**: sale Alejandro Victor Giuntini; entra Carlos Mac Allister (ARG, 6.04 en 25 [+0.09], titular en 25 de 25).
+
+### 1993
+
+- Antes: José Alberto Batista (CDE, lateral) ★, Roberto Trotta (VEL, central) ★, Fernando Cáceres (RIV, central), Carlos Mac Allister (BOC, lateral), Sergio Zanetti (CDE, lateral): 2 centrales y 3 laterales.
+- Pueden salir (laterales, de menos a más puntos): Sergio Zanetti (CDE, 5.79 en 37 [+1.95], titular en 36 de 37); Carlos Mac Allister (BOC, 5.80 en 36 [+2.54], titular en 35 de 36).
+- Si sale Sergio Zanetti o Carlos Mac Allister, entran a elegir (centrales): Roberto Ayala (FCO, 5.77 en 36 [+4.08], titular en 35 de 36); Pedro Barrios (MAN, 5.76 en 38 [+3.02], titular en 37 de 38); Javier Adrián Baena (PLA, 5.72 en 36 [+1.20], titular en 36 de 37).
+- **Hoy**: sale Sergio Zanetti; entra Roberto Ayala (FCO, 5.77 en 36 [+4.08], titular en 35 de 36).
+
+### 1994
+
+- Antes: José Alberto Batista (CDE, lateral) ★, Pablo Rotchen (IND, central) ★, Roberto Ayala (FCO, central) ★, Néstor Fabbri (LAN, central), Jorge Borelli (RAC, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Jorge Borelli (RAC, 5.82 en 23 [+0.16], titular en 19 de 23); Néstor Fabbri (LAN, 6.40 en 30 [+2.60], titular en 27 de 30).
+- Si sale Jorge Borelli o Néstor Fabbri, entran a elegir (laterales): Juan Ramón Jara (ROS, 5.72 en 29 [+1.72], titular en 26 de 29); Mario Rolando Escudero (SLO, 5.67 en 34 [+1.89], titular en 32 de 34); Jorge Federico Reinoso (RAC, 5.67 en 34 [+1.57], titular en 32 de 34).
+- **Hoy**: sale Jorge Borelli; entra Juan Ramón Jara (ROS, 5.72 en 29 [+1.72], titular en 26 de 29).
+
+### 1995
+
+- Antes: Guillermo Sanguinetti (GIM, lateral) ★, Oscar Ruggeri (SLO, central) ★, Roberto Ayala (RIV, central), Juan Andrés Gómez (ARG, central), Pablo Morant (GIM, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Juan Andrés Gómez (ARG, 6.03 en 34 [+2.32], titular en 33 de 35); Pablo Morant (GIM, 6.03 en 32 [+3.81], titular en 30 de 32); Roberto Ayala (RIV, 6.15 en 23 [+1.32], titular en 20 de 24).
+- Si sale Juan Andrés Gómez, entran a elegir (laterales): Carlos Mac Allister (BOC, 5.82 en 23 [+0.06], titular en 19 de 23); Sergio Zanetti (CDE, 5.71 en 31 [+1.45], titular en 28 de 31); Raúl Cardozo (VEL, 5.71 en 27 [+1.03], titular en 23 de 27).
+- Si sale Pablo Morant o Roberto Ayala, entran a elegir (laterales): Ricardo Daniel Altamirano (RIV, 5.93 en 29 [+0.87], titular en 26 de 29); Carlos Mac Allister (BOC, 5.82 en 23 [+0.06], titular en 19 de 23); Sergio Zanetti (CDE, 5.71 en 31 [+1.45], titular en 28 de 31).
+- **Hoy**: sale Pablo Morant; entra Ricardo Daniel Altamirano (RIV, 5.93 en 29 [+0.87], titular en 26 de 29).
+
+### 1996
+
+- Antes: Raúl Cardozo (VEL, lateral) ★, Pedro Barrios (HUR, central) ★, Celso Ayala (RIV, central) ★, Roberto Trotta (VEL, central), Horacio Ameli (COL, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Horacio Ameli (COL, 5.93 en 31 [+1.72], titular en 28 de 31); Roberto Trotta (VEL, 5.96 en 25 [+3.48], titular en 21 de 25, campeón).
+- Si sale Horacio Ameli, entran a elegir (laterales): Carlos Mac Allister (BOC, 5.88 en 34 [+1.43], titular en 32 de 34); Mauro Esteban Navas (BAN, 5.85 en 34 [+0.74], titular en 26 de 34); Jorge Daniel Martínez (IND, 5.69 en 23 [+0.28], titular en 20 de 24).
+- Si sale Roberto Trotta, entran a elegir (laterales): Carlos Mac Allister (BOC, 5.88 en 34 [+1.43], titular en 32 de 34); Mauro Esteban Navas (BAN, 5.85 en 34 [+0.74], titular en 26 de 34); Mauricio Héctor Pineda (HUR, 5.69 en 29 [+1.45], titular en 26 de 29).
+- **Hoy**: sale Horacio Ameli; entra Carlos Mac Allister (BOC, 5.88 en 34 [+1.43], titular en 32 de 34).
+
+### 1997
+
+- Antes: Hugo Ibarra (COL, lateral) ★, Eduardo Berizzo (RIV, central) ★, Celso Ayala (RIV, central) ★, Mauricio Pellegrino (VEL, central), Ricardo Rocha (NOB, central): 4 centrales y 1 lateral.
+- Pueden salir (centrales, de menos a más puntos): Ricardo Rocha (NOB, 6.04 en 25 [-0.08], titular en 21 de 25); Mauricio Pellegrino (VEL, 6.11 en 27 [+1.04], titular en 25 de 28).
+- Si sale Ricardo Rocha, entran a elegir (laterales): Jorge Daniel Martínez (IND, 5.75 en 33 [+2.60], titular en 32 de 34); Guillermo Sanguinetti (GIM, 5.53 en 28 [+0.53], titular en 25 de 28); Carlos Mac Allister (RAC, 5.47 en 19 [-1.27], titular en 14 de 19).
+- Si sale Mauricio Pellegrino, entran a elegir (laterales): Raúl Cardozo (VEL, 5.88 en 25 [-0.02], titular en 22 de 26); Jorge Daniel Martínez (IND, 5.75 en 33 [+2.60], titular en 32 de 34); Guillermo Sanguinetti (GIM, 5.53 en 28 [+0.53], titular en 25 de 28).
+- **Hoy**: sale Ricardo Rocha; entra Jorge Daniel Martínez (IND, 5.75 en 33 [+2.60], titular en 32 de 34).
 
 ## Lo fijo, abierto a discusión
 
