@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 26/12/2026. Última versión: **v3.11.1** (`data/argentina/BBGM_Argentina_2026_v.3.11.1_futbol.json`, sha256 `b63eda609c5dc9415eecb95dc727c43d3983190bf02078c24ab566d60bed1e01`; premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario: bitácora del 26/12/2026 (6)). Antes: v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 26/12/2026. Última versión: **v3.11.2** (`data/argentina/BBGM_Argentina_2026_v.3.11.2_futbol.json`, sha256 `83891111891195146fc16be3b3c1e44a4ad8b8a73e363d6589f7974dfe4962f3`; la GOAT `v3.11.2`: bitácora del 26/12/2026 (7) y (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md`. Antes: v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**26/12/2026 (8): v3.11.2.** El usuario: "Armá la nueva versión con el nuevo
+GOAT, decime cuál es el siguiente paso, y armá un mensaje de traspaso de
+sesión".
+
+- **Armado:** 1 minuto; huella 83891111.
+- **Controles:**
+  - validación: 0 errores;
+  - auditoría: 61 controles, con las 5 alertas de siempre;
+  - nombres de los premios: 0 avisos (2348);
+  - listas de retirados del 24/12: las 3 sin aplicar ya explicadas (Ríos,
+    Sorín y Chividini).
+- **Comparación con la v3.11.1:** el mismo archivo salvo `goatFormula`
+  (16.343 jugadores, todas las demás partes iguales).
+- **Ranking** (`goat-ranking.py`): el de la (7).
+- **Fichas:** iguales a las de la v3.11.1 (967 premiados; a 327 les falta
+  algo: foto 325, dorsal 6).
+- **Carpeta:** la v3.10.3 sale (`versiones.md`).
+- **Páginas:** actualizadas en los mismos links, solo con sus datos (el
+  `index.html` de cada una no se tocó).
+- **Mensaje de traspaso:** `data/argentina/traspaso-sesion-2026-12-26.md`
+  (también en §10).
+- **Siguiente paso propuesto:** los 4 quintetos con menos de la mitad de los
+  partidos del año (Mastrángelo 1977, Alonso y Reinaldi 1978, Francescoli
+  1985; `premios/reglas-equipos-2026-12-26.md`). Que se queden o que salgan:
+  decide el usuario.
 
 **26/12/2026 (7): GOAT `v3.11.2`, menos apretada (sin versión nueva).** El
 usuario: "¿Ríos, Sorín y Chividini? ¿Qué casos? Ahora devolveme una
@@ -10371,6 +10397,10 @@ ningún OVR.
   E. Gómez 66 y Devecchi 60 (entraron en la v2.15.3).
 
 ## 10. Cómo empezar la próxima sesión
+
+**Desde el 26/12/2026:** el mensaje de traspaso es
+`data/argentina/traspaso-sesion-2026-12-26.md` (lo pidió el usuario con la
+v3.11.2). Lo de abajo, el del 12/12, queda como historia.
 
 Mensaje de traspaso del 12/12 (lo pidió el usuario: "redacta el mensaje de
 traspaso de sesión porque esta ya está contaminada"): en
