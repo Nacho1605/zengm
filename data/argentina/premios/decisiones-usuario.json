@@ -1,0 +1,57 @@
+{
+ "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco).",
+ "temporadas": {
+  "1931": {
+   "ROY": [
+    "Herminio Masantonio",
+    "HUR"
+   ],
+   "All-Rookie": [
+    [
+     "Alberto Fassora",
+     "RAC"
+    ],
+    [
+     "Herminio Masantonio",
+     "HUR"
+    ],
+    [
+     "Oscar José Sciarra",
+     "FCO"
+    ],
+    [
+     "Félix Pacheco",
+     "SLO"
+    ],
+    [
+     "Antonio Sastre",
+     "IND"
+    ]
+   ]
+  },
+  "1981": {
+   "STR": [
+    "Carlos Bianchi",
+    "VEL"
+   ]
+  },
+  "1984": {
+   "MID": [
+    "Sergio Batista",
+    "ARG"
+   ]
+  },
+  "1986": {
+   "SUB": [
+    "Néstor Gorosito",
+    "RIV"
+   ]
+  },
+  "1989": {
+   "N10": [
+    "Ricardo Bochini",
+    "IND"
+   ]
+  }
+ }
+}

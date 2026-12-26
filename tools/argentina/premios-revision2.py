@@ -960,5 +960,21 @@ if LECTURAS:
             OUT[s]["premios"][q] = [fila_out(x, q, x["_l"]) for x in r]
             for x in g:
                 x.pop("_fuera_grupo", None)
+        # (26/12/2026) el promedio de El Gráfico de cada uno en la temporada
+        # (1990-1998; en 1996-97 las fichas no lo traen: el de "Mejores por
+        # puesto (temporada)", los 5 mejores de cada puesto), para los equipos
+        # ideales de premios-coherencia.py
+        if s >= 1990:
+            eg = {}
+            for x in POR_S[s]:
+                pr, ca, fu = x.get("prom"), x.get("calif"), "puntajes"
+                if not ca:
+                    tl = [y for y in x.get("egListas", []) if y["lista"].startswith("Mejores por puesto") and y.get("prom") is not None and y.get("calif")]
+                    if tl:
+                        pr, ca, fu = tl[0]["prom"], tl[0]["calif"], "lista"
+                if ca:
+                    eg[x["pid"]] = dict(prom=pr, calif=ca, pj=x["pj"], club_pj=x["club_pj"], ab=x["ab"], fuente=fu,
+                                        listas=[f"{y['torneo']}: {y['lista']}" + (f", {y['puesto']}" if y.get("puesto") else "") + f" ({y['orden']}.º)" for y in x.get("egListas", [])])
+            OUT[s]["eg"] = eg
     json.dump(OUT, open(LECTURAS, "w"), ensure_ascii=False)
     print(f"lecturas: {sum(len(v['premios']) for v in OUT.values())} premios-año en {LECTURAS}")

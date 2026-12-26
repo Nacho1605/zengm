@@ -332,10 +332,26 @@ for (const e of L.awards ?? []) {
 			}
 			const cabe = li ? a.pos !== "C" && lineasDe(a.pos).includes(li) && !enEquipo.has(a) && con(1 / 2)(a) : sn === "All-Rookie" && debuta(a) && con(1 / 3)(a);
 			if (cabe) {
-				// (si su club ya tiene 2 en el equipo, arriba de él quedan esos dos)
-				const lleno = (club.get(principal(a)) ?? 0) >= 2;
-				for (const m of miembros.filter((m) => !lleno || principal(m) === principal(a))) {
-					arriba.push([m, a, sn]);
+				// (arriba de él, los que podría reemplazar sin pasar el tope por
+				// club, como premios-coherencia.py: si su club ya tiene 2, esos
+				// dos; desde el 26/12/2026 (2), en el TOTS-D y el TOTS-M, un solo
+				// club con dos, el usuario: "deben haber jugadores de cuatro
+				// equipos diferentes en el quinteto")
+				// (las dos partes por separado: pasados del tope y clubes con dos
+				// de más; el cambio no puede empeorar ninguna)
+				const viol = (c: Map<number, number>) => {
+					const vs = [...c.values()].filter((n) => n > 0);
+					return [vs.reduce((t, n) => t + Math.max(0, n - 2), 0), li === "D" || li === "M" ? Math.max(0, vs.filter((n) => n >= 2).length - 1) : 0];
+				};
+				const base = viol(club);
+				for (const m of miembros) {
+					const c = new Map(club);
+					c.set(principal(m), (c.get(principal(m)) ?? 0) - 1);
+					c.set(principal(a), (c.get(principal(a)) ?? 0) + 1);
+					const v = viol(c);
+					if (v[0] <= base[0] && v[1] <= base[1]) {
+						arriba.push([m, a, sn]);
+					}
 				}
 			}
 		}

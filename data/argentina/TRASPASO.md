@@ -1368,6 +1368,53 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026 (2): premios 1931-1998 con tus decisiones, cuatro clubes y El
+Gráfico (borrador, sin versión nueva).** El usuario: "Acepto todos los cambios
+entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981
+2. MID 1984 3. SUB 1986 4. N10 1989"; "En 1931 es imposible establecer con
+claridad la cuestión de los rookies, así que lo vamos a mantener como está en la
+última versión cargada"; "El guante de 1992 de Luis Islas es producto del
+Olimpia de plata, así que se mantiene"; "para el TOTS-D y TOTS-M agrego otra
+regla: deben haber jugadores de cuatro equipos diferentes en el quinteto. Es
+decir, un equipo no puede tener más de dos jugadores en un quinteto, pero
+tampoco puede haber dos equipos con dos jugadores"; para 1990 en adelante, "una
+revisión un poco más ardua del tema de los Equipos Ideales de El Gráfico según
+sus puntajes promedio"; Bartelt y Solano, "un solo nombre 'alla brasileña' por
+un error del anuario".
+- `premios/decisiones-usuario.json` (nuevo): premios fijos por decisión del
+  usuario (STR 1981 Bianchi, MID 1984 Batista, SUB 1986 Gorosito, N10 1989
+  Bochini, ROY y All-Rookie de 1931 como en la v3.11.0). Lo leen
+  `premios-coherencia.py` (no los cambia: si la revisión pedía otro, va a las
+  dudas) y `premios-elegibles.py` (los suma a los candidatos; en 1931, los
+  candidatos a ROY son los cinco del All-Rookie). Lista aplicada:
+  `listas/2026-12-26-45-decisiones.txt`. Guante 1992 de Islas en
+  `reconocidos.json` (y Batistuta en el equipo de 1991, que faltaba).
+- Cuatro clubes en el TOTS-D y el TOTS-M, todos los años
+  (`premios-coherencia.py`, paso 5; `premios-lugares.ts`, el mismo control en
+  las votaciones): como mucho 2 de un club y un solo club con 2; sale el que
+  menos se pierde, nunca uno con premio.
+- Equipos ideales de 1990-1998 por el promedio de El Gráfico: primero los de
+  premio o reconocimiento; después los mejores promedios de la línea con puntaje
+  en el 60 % de los partidos de su club y la mitad de los del año; 1997, con la
+  lista "Mejores por puesto (temporada)" de la revista (las fichas no traen
+  promedio). `premios-revision2-datos.py` guarda las listas de la hoja Rankings
+  ("egListas") y `premios-revision2.py` escribe "eg" en las lecturas de cada año
+  desde 1990.
+- MID 1997 de Astrada (reconocimiento): el DPOY lo pisaba; ahora, si el premio
+  de puesto del DPOY es fijo y de otro defensivo, el DPOY pasa a ese (Astrada).
+- Nombres: Gustavo Bartelt y Nolberto Solano (`historicos/nombres.json`, con
+  la semilla vieja; tanda 6 rehecha: solo cambian esos dos); los otros 219 de
+  un solo nombre (166 desde 1990), en `historicos/un-solo-nombre-2026-12-26.md`
+  para el usuario.
+- Vueltas: 81, 3, 0 y 0 cambios (la cuarta, misma medida y candidatos). 76
+  premios-año cambian contra la revisión del 26/12 (TOTS-D 33, TOTS-M 20,
+  TOTS-A 9...). Informe: `premios/revision-reglas-2026-12-26-2.md`. Dudas: 1931
+  y 1997 TOTS-A con 3 del mismo club (todos con premio).
+- Borrador huella d176be92: validar 0 errores, auditoría 61 controles (las
+  mismas 5 alertas de siempre), control de nombres de premios 0 avisos. Fichas
+  de todos los premiados: `premios/fichas-premiados-todos-2026-12-26.md` (975;
+  faltan 327 fotos y 6 dorsales). Páginas actualizadas en los mismos links.
+
 **26/12/2026: premios 1931-1998 con las correcciones del usuario (borrador,
 sin versión nueva; huella del borrador `5f9100bf`).** El usuario, sobre el
 25/12 (4): "En 1931 cometes errores metodológicos con respecto a los

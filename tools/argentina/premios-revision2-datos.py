@@ -349,6 +349,11 @@ for k, (sm, n) in prom.items():
 wb = openpyxl.load_workbook(F / "anuarios_el_grafico_1989_1997.xlsx", read_only=True, data_only=True)
 lugar_rk = Counter()
 RK = defaultdict(float)
+# (26/12/2026) cada lista de El Gráfico en la que aparece, con su promedio y
+# sus partidos calificados ("egListas"; los usa premios-coherencia.py para los
+# equipos ideales de 1990-1998: en 1996-97 las fichas no traen promedio y el
+# de la temporada sale de "Mejores por puesto (temporada)")
+LISTAS = defaultdict(list)
 for r in wb["Rankings"].iter_rows(min_row=2, values_only=True):
     if not r[0]:
         continue
@@ -361,6 +366,7 @@ for r in wb["Rankings"].iter_rows(min_row=2, values_only=True):
     k = de_eg(s, CLUBES.get(r[7]), nombre)
     if not k:
         continue
+    LISTAS[k].append({"torneo": r[1], "lista": lista, "puesto": r[3], "orden": orden, "prom": r[9], "calif": r[10]})
     if lista == "Top ten":
         RK[k] += 1.5 if orden <= 3 else 1.0
     elif lista.startswith("Equipo ideal") and orden == 1:
@@ -375,6 +381,8 @@ for i, x in enumerate(sorted(cal92, key=lambda x: -x["prom"])[:10]):
     RK[(1992, x["n"])] += 1.5 if i < 3 else 1.0
 for k, x in EGJ.items():
     x["egRank"] = min(RK.get(k, 0.0), 2.5)
+    if LISTAS.get(k):
+        x["egListas"] = LISTAS[k]
     salida["jugadores"].append({kk: (round(v, 2) if isinstance(v, float) else v) for kk, v in x.items()})
 AB_EG = {}
 for f in sorted((D / "historicos").glob("tanda-*.json")):

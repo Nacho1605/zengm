@@ -2352,6 +2352,18 @@
 			"apellido": "Mura",
 			"antes": "Osvaldo Luis Mura",
 			"por": "el usuario, 24/12/2026, en la página de retirados"
+		},
+		"BARTELT": {
+			"nombre": "Gustavo",
+			"apellido": "Bartelt",
+			"antes": "Bartelt",
+			"por": "el usuario, 26/12/2026: 'hay jugadores (como Gustavo Bartelt o Nolberto Solano) que tienen un solo nombre \"alla brasileña\" por un error del anuario'"
+		},
+		"SOLANO": {
+			"nombre": "Nolberto",
+			"apellido": "Solano",
+			"antes": "Solano",
+			"por": "el usuario, 26/12/2026: 'hay jugadores (como Gustavo Bartelt o Nolberto Solano) que tienen un solo nombre \"alla brasileña\" por un error del anuario'"
 		}
 	}
 }

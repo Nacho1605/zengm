@@ -157,6 +157,33 @@ for s in range(DESDE, HASTA + 1):
             mip.append(q)
     salida[str(s)] = {"ROY": deb, "SUB": sorted(sub), "MIP": sorted(mip)}
 
+# Tus decisiones (premios/decisiones-usuario.json, 26/12/2026 (2)): en 1931 los
+# candidatos del ROY son los cinco del All-Rookie de la v3.11.0 ("En 1931 es
+# imposible establecer con claridad la cuestión de los rookies"), y el ROY, el
+# SUB o el MIP que fijaste es candidato (Gorosito, SUB 1986)
+DECISIONES = json.load(open(D / "premios/decisiones-usuario.json"))["temporadas"]
+TID = {v: k for k, v in ABR.items()}
+
+
+def resolver(s, nom, cl):
+    c = [q for q in T.get(s, {}) if norm(nombre(P[q])) == norm(nom) and TID.get(cl) in T[s][q]["tids"]]
+    if len(c) != 1:
+        raise SystemExit(f"{s}: no encuentro a {nom} ({cl}) de decisiones-usuario.json")
+    return c[0]
+
+
+for st, v in DECISIONES.items():
+    if st not in salida:
+        continue
+    s = int(st)
+    if v.get("All-Rookie"):
+        salida[st]["ROY"] = sorted({resolver(s, n, c) for n, c in v["All-Rookie"]})
+    for k in ("ROY", "SUB", "MIP"):
+        if k in v and not isinstance(v[k][0], list):
+            q = resolver(s, *v[k])
+            if q not in salida[st][k]:
+                salida[st][k] = sorted(salida[st][k] + [q])
+
 sin_usar = sum(len(v) for s, cs in EST.items() for ab, v in cs.items()) - len(usadas)
 json.dump({"_nota": "Quiénes pueden ganar el ROY (y el All-Rookie), el SUB y el MIP en cada temporada (pid del archivo): reglas en el encabezado de "
            "tools/argentina/premios-elegibles.py (26/12/2026). La leen premios-formula.ts, premios-revision2.py, premios-coherencia.py y premios-lugares.ts.",
