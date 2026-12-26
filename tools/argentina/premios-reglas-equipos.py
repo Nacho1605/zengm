@@ -15,8 +15,10 @@ quinteto (TOTS-D, TOTS-M, TOTS-A), mira:
   - TOTS-D desde 1962 con tres centrales (FC o PF) y dos laterales (GF);
   - cada uno de la línea del quinteto (por su puesto de ese año), sin arqueros
     y en un solo equipo ideal;
-  - la mitad de los partidos del año y, en los años con titularidades reales
-    (1970-1989, 1992 y 1998), titular en la mitad de sus partidos;
+  - la mitad de los partidos del año, salvo "sinMitad" (1985, temporada de
+    lockout: "Francescoli se queda porque 1985 es una lockout season", el
+    usuario), y, en los años con titularidades reales (1970-1989, 1992 y
+    1998), titular en la mitad de sus partidos;
   - los premiados en su quinteto: MVP (si no es arquero), DPOY (los
     mediocampistas en el TOTS-M) y los premios de puesto (STR, WNG, N10, MID,
     FB, CB), salvo los que el usuario saca ("fuera") y el WNG desde 1990;
@@ -93,6 +95,7 @@ for s in range(1931, 1999):
     sin4 = set(DEC.get(str(s), {}).get("sinCuatroClubes", []))
     sintope = set(DEC.get(str(s), {}).get("sinTope", []))
     sinpuesto = set(DEC.get(str(s), {}).get("sinPuesto", []))
+    sinmitad = set(DEC.get(str(s), {}).get("sinMitad", []))  # 1985, temporada de lockout (el usuario, 26/12/2026 (9))
     en_eq = {}
     for k in ("TOTS-D", "TOTS-M", "TOTS-A"):
         for q in gan[s].get(k, []):
@@ -125,7 +128,7 @@ for s in range(1931, 1999):
                 problemas[s].append(f"{k}: {nom(q)} es arquero")
             elif LI[k] not in lineas(x["pos"], s):
                 problemas[s].append(f"{k}: {nom(q)} no es de la línea")
-            if x["gp"] < 0.5 * G:
+            if x["gp"] < 0.5 * G and k not in sinmitad:
                 problemas[s].append(f"{k}: {nom(q)} jugó {x['gp']} de {G}")
             if s in TITULARES_REALES and (x["gs"] == 0 or x["gp"] > 2 * x["gs"]):
                 problemas[s].append(f"{k}: {nom(q)} fue suplente ({x['gs']} de titular en {x['gp']})")

@@ -138,7 +138,7 @@ FIJOS = defaultdict(dict)
 for _s, _v in RECONOCIDOS.items():
     FIJOS[_s].update({k: x for k, x in _v.items() if k != "equipo"})
 for _s, _v in DECISIONES.items():
-    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera", "equipos", "sinCuatroClubes", "sinTope", "sinPuesto")})
+    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera", "equipos", "sinCuatroClubes", "sinTope", "sinPuesto", "sinMitad")})
 CAMP = {x["temporada"]: x["campeon"] for x in json.load(open(D / "campeones.json"))["temporadas"]}
 
 

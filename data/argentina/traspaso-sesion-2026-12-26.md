@@ -1,7 +1,8 @@
 # Mensaje de traspaso de sesión (26/12/2026)
 
 El usuario lo pidió al cerrar la sesión del 24 al 26/12, junto con la v3.11.2:
-"armá un mensaje de traspaso de sesión". Se pega tal cual en la sesión nueva.
+"armá un mensaje de traspaso de sesión". Se puso al día con la v3.11.3, el
+mismo día. Se pega tal cual en la sesión nueva.
 El del 12/12 queda en `traspaso-sesion-2026-12-12.md`, como historia.
 
 ---
@@ -14,9 +15,9 @@ básquet, sin tocar el motor.
    `git merge --ff-only`): tu copia puede estar atrasada.
 2. Leé `CLAUDE.md` y `data/argentina/TRASPASO.md`: el encabezado y la
    bitácora del 24 al 26/12, que está arriba de todo en §9.
-3. La última versión es la **v3.11.2**
-   (`data/argentina/BBGM_Argentina_2026_v.3.11.2_futbol.json`, huella
-   `83891111891195146fc16be3b3c1e44a4ad8b8a73e363d6589f7974dfe4962f3`).
+3. La última versión es la **v3.11.3**
+   (`data/argentina/BBGM_Argentina_2026_v.3.11.3_futbol.json`, huella
+   `861f0103b4e17bb83534bf5c0635c1d5c7d64645a64e7b116e4ab653bed313bc`).
    - Estamos en **modo lote**: al empezar, no armes, no valides ni audites.
      Confirmame la última versión en dos líneas y esperá mis listas o
      pedidos.
@@ -51,17 +52,25 @@ básquet, sin tocar el motor.
   - el informe y los dos links del visualizador están en
     `premios/goat-2026-12-26.md`;
   - contra la v3.11.1 solo cambia la fórmula.
+- **v3.11.3:**
+  - salieron de sus equipos ideales Mastrángelo (1977) y Alonso y Reinaldi
+    (1978), por jugar menos de la mitad de los partidos del año;
+  - entraron Arico (COL, 1977), Berta (NOB, 1978) y Baru (RAC, 1978);
+  - Francescoli queda en 1985, porque 1985 es una temporada de lockout
+    ("sinMitad" en `premios/decisiones-usuario.json`);
+  - el Salón de la Fama, recalculado con 1998: 133 lugares y 136 miembros
+    (entraron 10 y salieron 8). Otra vez en pausa.
 
 ## Para tener presente
 
-- **Siguiente paso propuesto:** los 4 quintetos con menos de la mitad de los
-  partidos del año: Mastrángelo 1977, Alonso y Reinaldi 1978, Francescoli
-  1985 (`premios/reglas-equipos-2026-12-26.md`). Decido yo si se quedan o
-  salen.
-- **Fichas:** a 327 premiados les falta algo (325 fotos y 6 dorsales).
+- **Premios de 1931 a 1998:** cerrados. Los 204 quintetos cumplen las
+  reglas, con mis excepciones de `premios/decisiones-usuario.json`.
+- **Siguiente paso propuesto: las fichas.** A 329 premiados les falta algo
+  (327 fotos y 6 dorsales).
   - La lista por premio está en
-    `premios/fichas-premiados-todos-2026-12-26.md`; 172 de los 327 solo
-    ganaron el All-Rookie.
+    `premios/fichas-premiados-todos-2026-12-26.md`; 172 de los 329 solo
+    ganaron el All-Rookie. Arico y Baru, los que entraron con la v3.11.3,
+    no tienen foto.
   - Avisame con cada lista y cada versión (`fichas-premiados.py ARCHIVO SALIDA
     --todos --por-premio`).
   - Después de las fotos: la auditoría de fotos (TRASPASO §7, 17).
@@ -79,6 +88,6 @@ básquet, sin tocar el motor.
   no es igual al de la carpeta: no lo pises sin mirarlo.
 - **En pausa:**
   - el Salón de la Fama: no corras `salon-de-la-fama.py` sin que lo pida; el
-    último rearmado fue el 19/12, con 1990-1997;
+    último recálculo fue el 26/12, con 1998 (v3.11.3);
   - los 29 retirados fuera del archivo (`retirados/en-pausa.json`);
   - los libres (mi planilla).

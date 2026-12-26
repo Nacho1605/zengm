@@ -24,7 +24,7 @@
 #   SUB y All-Rookie 0,5) + 1 por título + 4 por cada lista mundial (los 23
 #   mejores del mundo de ese año) y 2 más por cada podio + 1,5 por cada punto
 #   de nivel (promedio de sus 5 mejores OVR) por encima de 60.
-# - 115 lugares (131 desde el 19/12/2026, con 1990-1997): el 75 % se reparte entre las 7 líneas según lo que jugó cada
+# - 115 lugares (131 desde el 19/12/2026, con 1990-1997; 133 desde el 26/12/2026, con 1998): el 75 % se reparte entre las 7 líneas según lo que jugó cada
 #   una en toda la historia (titularidades), así ninguna queda afuera; el
 #   resto, a los mejores puntajes de cualquier línea.
 # - Además, los que estuvieron en dos listas mundiales o en un podio: lo que
@@ -50,7 +50,10 @@ CUADRO = DATOS / "salon-de-la-fama/miembros.md"
 # (desde el 19/12/2026, con 1990-1997: 131, la misma proporción por temporada
 # que los 115 de 1931-1989, 67 temporadas en lugar de 59; el usuario:
 # "descongela el HOF y actualizalo")
-LUGARES = 131
+# (desde el 26/12/2026, con 1998: 133, la misma proporción, 68 temporadas: 115 × 68 / 59
+# = 132,5; el usuario: "descongela el Salón de la Fama. Harás el recálculo, ahora que
+# actualizamos All-Leagues y All-Stars")
+LUGARES = 133
 PISO = 0.75
 ESPERA = 5
 ESTRELLA = 3
@@ -192,7 +195,9 @@ for o in ret:
 lista = []
 for o, via, por in miembros.values():
     if claves[(o["nombre"], o["nacimiento"])] > 1:
-        raise SystemExit(f"{o['nombre']} ({o['nacimiento']}): hay dos retirados con ese nombre y ese año")
+        # (desde el 26/12/2026: el armado lo busca por su pid, salon-de-la-fama.ts;
+        # antes frenaba. Jorge Alberto Comas, 1960: el de 1980-1989 y el de 1978)
+        print(f"Aviso: {o['nombre']} ({o['nacimiento']}) tiene el mismo nombre y año que otro retirado: va por su pid ({o['pid']})")
     lista.append(
         {
             "nombre": o["nombre"],

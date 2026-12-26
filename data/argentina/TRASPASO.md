@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 26/12/2026. Última versión: **v3.11.2** (`data/argentina/BBGM_Argentina_2026_v.3.11.2_futbol.json`, sha256 `83891111891195146fc16be3b3c1e44a4ad8b8a73e363d6589f7974dfe4962f3`; la GOAT `v3.11.2`: bitácora del 26/12/2026 (7) y (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md`. Antes: v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 26/12/2026. Última versión: **v3.11.3** (`data/argentina/BBGM_Argentina_2026_v.3.11.3_futbol.json`, sha256 `861f0103b4e17bb83534bf5c0635c1d5c7d64645a64e7b116e4ab653bed313bc`; los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado: bitácora del 26/12/2026 (9)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md`. Antes: v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,58 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**26/12/2026 (9): v3.11.3.** El usuario, sobre los cuatro quintetos con menos
+de la mitad de los partidos: "Que salgan Mastrángelo, Alonso y Reinaldi –
+Francescoli se queda porque 1985 es una lockout season". Después: "Además de
+arreglar los equipos ideales de 1977 y 1978, descongela el Salón de la Fama.
+Harás el recálculo, ahora que actualizamos All-Leagues y All-Stars – y hacé
+un armado nuevo".
+
+- **`premios/decisiones-usuario.json`:**
+  - "fuera": 1977 TOTS-A, Mastrángelo; 1978 TOTS-M, Alonso, y TOTS-A,
+    Reinaldi;
+  - "sinMitad" en 1985: excepción a la regla de la mitad de los partidos.
+    La lee `premios-reglas-equipos.py`; `premios-coherencia.py` la deja
+    afuera de los premios fijos.
+- **Vueltas** (`premios-coherencia.py`):
+  - W0, sobre la v3.11.2: 6 cambios. Entran Arico (COL, 1977 TOTS-A),
+    Oscar Agonil (ROS, 1978 TOTS-M; OVR 54, 19 de titular en 35) y Baru
+    (RAC, 1978 TOTS-A);
+  - W1: sale Agonil y entra José Orlando Berta (NOB, 65, titular en los 51);
+  - W2 y W3: 0 cambios. En la W3, los candidatos de ROY, SUB y MIP y la
+    medida quedaron iguales a los del armado.
+  - Listas: `premios/listas/propuesta-2026-12-26-reglas-W0.txt` y `-W1.txt`.
+- **Reglas de los quintetos:** 204 y 0 problemas.
+- **Salón de la Fama descongelado** (`salon-de-la-fama.py`, sobre el
+  borrador W3): 133 lugares, la misma proporción por temporada con 1998
+  (115 × 68 / 59).
+  - 136 miembros: 34 generales, 99 por línea y 3 por la lista mundial.
+  - Entran: Alfredo Pérez, Alzamendi, Rosl, Latorre, Musimessi, Astrada,
+    Fabbri, Larrosa, Marchetti y Comizzo.
+  - Salen: Daniel Onega, Eliseo Prado, Evaristo Barrera, Frassoldatti,
+    Simes, Amuchástegui, Conde y Almirón.
+  - El control de nombre repetido ya no frena: Jorge Alberto Comas (1960)
+    tiene un homónimo del mismo año, y el armado lo busca por su pid.
+  - Otra vez en pausa.
+- **v3.11.3**, huella 861f0103:
+  - armado de 1 minuto; validación, 0 errores; auditoría, 61 controles con
+    las 5 alertas de siempre;
+  - Salón de la Fama: 0 cambios contra la lista guardada;
+  - nombres de los premios: 0 avisos (2348);
+  - listas de retirados del 24/12: las 3 ya explicadas;
+  - GOAT: el orden del usuario se mantiene (Alonso, 12.º, con 143,1;
+    Ferreyra, 13.º, con 140,6).
+- **Contra la v3.11.2:**
+  - premios ganados: solo los tres lugares (seis cambios);
+  - votaciones de 1976 a 1979: 42 lugares;
+  - Estrellas de 1977 y 1978: 13 jugadores;
+  - OVR de 17 jugadores en 1976-1979 (los premios lo mueven; Baru 1978,
+    de 61 a 70).
+- **Fichas:** 969 premiados; a 329 les falta algo (foto 327, dorsal 6).
+  Arico y Baru, sin foto.
+- **Carpeta:** la v3.11.0 sale (`versiones.md`). Páginas actualizadas en los
+  mismos links.
 
 **26/12/2026 (8): v3.11.2.** El usuario: "Armá la nueva versión con el nuevo
 GOAT, decime cuál es el siguiente paso, y armá un mensaje de traspaso de

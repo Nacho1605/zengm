@@ -1,6 +1,6 @@
-# Datos que faltan en las fichas de los premiados de 1931-2025, por premio (BBGM_Argentina_2026_v.3.11.1_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2025, por premio (BBGM_Argentina_2026_v.3.11.3_futbol.json)
 
-967 retirados con algún premio de 1931-2025 (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 327 les falta algo (foto 325, dorsal 6). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final (172 de los 327 solo tienen el All-Rookie).
+969 retirados con algún premio de 1931-2025 (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 329 les falta algo (foto 327, dorsal 6). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final (172 de los 329 solo tienen el All-Rookie).
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
@@ -20,8 +20,8 @@
 | SUB | 23 | 67 |
 | MIP | 9 | 66 |
 | TOTS-D | 18 | 168 |
-| TOTS-M | 15 | 176 |
-| TOTS-A | 7 | 177 |
+| TOTS-M | 15 | 177 |
+| TOTS-A | 9 | 178 |
 | Líder de rebotes | 26 | 50 |
 | Líder de quites | 35 | 55 |
 | Líder de tapones | 29 | 52 |
@@ -144,7 +144,7 @@ Todos con la ficha completa.
 - Ricardo Daniel Altamirano (1967): 1995 RIV. Falta: foto.
 - Federico Guillermo Lussenhoff (1974): 1998 SLO. Falta: foto.
 
-## TOTS-M: a 15 de 176 les falta algo
+## TOTS-M: a 15 de 177 les falta algo
 
 - Cataldo Spitale (1912): 1934 PLA. Falta: foto.
 - Antonio José del Felice (1916): 1938 ATL. Falta: foto.
@@ -162,8 +162,10 @@ Todos con la ficha completa.
 - Patricio Alejandro Camps (1972): 1998 VEL. Falta: foto.
 - Victor Manuel López (1971): 1998 FCO. Falta: foto.
 
-## TOTS-A: a 7 de 177 les falta algo
+## TOTS-A: a 9 de 178 les falta algo
 
+- Daniel Vicente Arico (1951): 1977 COL. Falta: foto.
+- Néstor Aníbal Baru (1951): 1978 RAC. Falta: foto.
 - Juan Gilberto Funes (1963): 1990 VEL. Falta: foto.
 - Rolando Francisco Mannarino (1968): 1991 GIM. Falta: foto.
 - Luis Alberto Carranza (1972): 1994 BOC. Falta: foto.
