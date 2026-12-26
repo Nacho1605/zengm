@@ -1,5 +1,5 @@
 {
- "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro). El usuario, 26/12/2026 (5), sobre las opciones de la revisión: los quintetos de \"equipos\" (TOTS-D y TOTS-M de la regla de los cuatro clubes y del 3+2, y el TOTS-A de 1990: 'Carlos Alfaro Moreno se queda en TOTS-A') quedan fijos tal cual; \"sinCuatroClubes\": 'No sale nadie – excepción a la regla' (1935 y 1943 TOTS-M, 1946 TOTS-M, 1951 TOTS-D); 'Sobre tus dudas y discusiones: mantengo TODOS los casos que figuran ahí'. 1931 TOTS-A (el usuario: 'si el que entra en el TOTS-A al sacar a Guaita es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un delantero centro para reemplazar a Guaita en el TOTS-A. Lo dejo a tu criterio'): el WNG queda de Guaita (la medida lo pone arriba de Peucelle) y entra Herminio Masantonio (HUR), el mejor delantero centro que cabe (Estudiantes y Boca ya tienen dos).",
+ "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro). El usuario, 26/12/2026 (5), sobre las opciones de la revisión: los quintetos de \"equipos\" (TOTS-D y TOTS-M de la regla de los cuatro clubes y del 3+2, y el TOTS-A de 1990: 'Carlos Alfaro Moreno se queda en TOTS-A') quedan fijos tal cual; \"sinCuatroClubes\": 'No sale nadie – excepción a la regla' (1935 y 1943 TOTS-M, 1946 TOTS-M, 1951 TOTS-D); 'Sobre tus dudas y discusiones: mantengo TODOS los casos que figuran ahí'. 1931 TOTS-A (el usuario: 'si el que entra en el TOTS-A al sacar a Guaita es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un delantero centro para reemplazar a Guaita en el TOTS-A. Lo dejo a tu criterio'): el WNG queda de Guaita (la medida lo pone arriba de Peucelle) y entra Herminio Masantonio (HUR), el mejor delantero centro que cabe (Estudiantes y Boca ya tienen dos). Después (26/12/2026 (6)), 1931 TOTS-A: 'Cambiá a Alberino por Guaita' (Guaita vuelve y Alberino sale: tres de Estudiantes, Zozaya, Scopelli y Guaita, el STR, el N10 y el WNG; \"sinTope\": excepción al tope de 2 por club); 1997 TOTS-A: 'mantené a Barros Schelotto (su posición es bastante ambigua – lo marqué como SF para que cuente en las votaciones para el WNG)' (\"sinPuesto\": excepción a la coherencia del puesto).",
  "temporadas": {
   "1931": {
    "ROY": [
@@ -28,14 +28,6 @@
      "IND"
     ]
    ],
-   "fuera": {
-    "TOTS-A": [
-     [
-      "Enrique Guaita",
-      "EST"
-     ]
-    ]
-   },
    "equipos": {
     "TOTS-D": [
      [
@@ -91,19 +83,22 @@
       "EST"
      ],
      [
-      "Antonio Alberino",
-      "BOC"
-     ],
-     [
       "Alejandro Scopelli",
       "EST"
      ],
      [
       "Herminio Masantonio",
       "HUR"
+     ],
+     [
+      "Enrique Guaita",
+      "EST"
      ]
     ]
-   }
+   },
+   "sinTope": [
+    "TOTS-A"
+   ]
   },
   "1935": {
    "equipos": {
@@ -1375,7 +1370,10 @@
       "IND"
      ]
     ]
-   }
+   },
+   "sinPuesto": [
+    "TOTS-A"
+   ]
   }
  }
 }

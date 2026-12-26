@@ -1,6 +1,6 @@
-# Datos que faltan en las fichas de los premiados de 1931-2025, por premio (borrador-V3.json)
+# Datos que faltan en las fichas de los premiados de 1931-2025, por premio (BBGM_Argentina_2026_v.3.11.1_futbol.json)
 
-968 retirados con algún premio de 1931-2025 (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 327 les falta algo (foto 325, dorsal 6). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final (172 de los 327 solo tienen el All-Rookie).
+967 retirados con algún premio de 1931-2025 (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 327 les falta algo (foto 325, dorsal 6). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final (172 de los 327 solo tienen el All-Rookie).
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
@@ -21,7 +21,7 @@
 | MIP | 9 | 66 |
 | TOTS-D | 18 | 168 |
 | TOTS-M | 15 | 176 |
-| TOTS-A | 7 | 178 |
+| TOTS-A | 7 | 177 |
 | Líder de rebotes | 26 | 50 |
 | Líder de quites | 35 | 55 |
 | Líder de tapones | 29 | 52 |
@@ -162,7 +162,7 @@ Todos con la ficha completa.
 - Patricio Alejandro Camps (1972): 1998 VEL. Falta: foto.
 - Victor Manuel López (1971): 1998 FCO. Falta: foto.
 
-## TOTS-A: a 7 de 178 les falta algo
+## TOTS-A: a 7 de 177 les falta algo
 
 - Juan Gilberto Funes (1963): 1990 VEL. Falta: foto.
 - Rolando Francisco Mannarino (1968): 1991 GIM. Falta: foto.

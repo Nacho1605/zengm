@@ -7,7 +7,8 @@ cumpliendo todas las reglas").
 
 Lee los premios del archivo (los de rank 1 de cada temporada) y, por año y
 quinteto (TOTS-D, TOTS-M, TOTS-A), mira:
-  - tope de 2 del mismo club;
+  - tope de 2 del mismo club, salvo "sinTope" (1931 TOTS-A: Zozaya, Scopelli
+    y Guaita, el usuario: "Cambiá a Alberino por Guaita");
   - TOTS-D y TOTS-M con cuatro clubes distintos (como mucho un club con 2),
     salvo las excepciones del usuario ("sinCuatroClubes" de
     premios/decisiones-usuario.json);
@@ -23,7 +24,8 @@ quinteto (TOTS-D, TOTS-M, TOTS-A), mira:
     ningún equipo ideal, ningún otro de ese puesto está en el quinteto de su
     línea (el usuario, 1931: "si el que entra en el TOTS-A al sacar a Guaita
     es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un
-    delantero centro para reemplazar a Guaita").
+    delantero centro para reemplazar a Guaita"), salvo "sinPuesto" (1997
+    TOTS-A, Barros Schelotto: "su posición es bastante ambigua").
 No toca el archivo.
 """
 import json
@@ -89,6 +91,8 @@ for s in range(1931, 1999):
         x["club"] = ABR[x["tids"].most_common(1)[0][0]]
     fuera = {(n, c) for v in DEC.get(str(s), {}).get("fuera", {}).values() for n, c in v}
     sin4 = set(DEC.get(str(s), {}).get("sinCuatroClubes", []))
+    sintope = set(DEC.get(str(s), {}).get("sinTope", []))
+    sinpuesto = set(DEC.get(str(s), {}).get("sinPuesto", []))
     en_eq = {}
     for k in ("TOTS-D", "TOTS-M", "TOTS-A"):
         for q in gan[s].get(k, []):
@@ -104,7 +108,7 @@ for s in range(1931, 1999):
         if len(e) != 5:
             problemas[s].append(f"{k}: {len(e)} jugadores")
         cnt = Counter(d[s][q]["club"] for q in e)
-        if max(cnt.values()) > 2:
+        if max(cnt.values()) > 2 and k not in sintope:
             problemas[s].append(f"{k}: más de 2 de {', '.join(c for c, n in cnt.items() if n > 2)}")
         if k != "TOTS-A" and sum(1 for n in cnt.values() if n >= 2) > 1:
             if k in sin4:
@@ -145,7 +149,7 @@ for s in range(1931, 1999):
             if w not in d[s] or w in en_eq:
                 continue
             for q, eq in en_eq.items():
-                if d[s][q]["pos"] in puestos(k, s):
+                if d[s][q]["pos"] in puestos(k, s) and eq not in sinpuesto:
                     problemas[s].append(f"{eq}: {nom(q)} es del puesto del {k} y el ganador, {d[s][w]['nombre']} ({d[s][w]['club']}), no está en ningún equipo ideal")
 
 with open(INFORME, "w") as f:

@@ -138,7 +138,7 @@ FIJOS = defaultdict(dict)
 for _s, _v in RECONOCIDOS.items():
     FIJOS[_s].update({k: x for k, x in _v.items() if k != "equipo"})
 for _s, _v in DECISIONES.items():
-    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera", "equipos", "sinCuatroClubes")})
+    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera", "equipos", "sinCuatroClubes", "sinTope", "sinPuesto")})
 CAMP = {x["temporada"]: x["campeon"] for x in json.load(open(D / "campeones.json"))["temporadas"]}
 
 
@@ -626,6 +626,7 @@ for s in range(DESDE, HASTA + 1):
             raise SystemExit(f"{s} {_k}: no encuentro a {[g for g, q in zip(_gs, _qs) if q is None]} (\"equipos\" de premios/decisiones-usuario.json)")
         EQ_FIJO[_k] = _qs
     SIN4 = set(DECISIONES.get(s, {}).get("sinCuatroClubes", []))
+    SINTOPE = set(DECISIONES.get(s, {}).get("sinTope", []))
     usados = set().union(*EQ_FIJO.values()) if EQ_FIJO else set()
     for li in "DMA":
         if EQUIPO[li] in EQ_FIJO:
@@ -651,7 +652,7 @@ for s in range(DESDE, HASTA + 1):
         #   tener tres centrales (independientemente del lado) y dos
         #   laterales"); con menos de cinco, como topes.
         cnt = Counter(d[q]["club"] for q in team)
-        cap = sum(max(0, n - 2) for n in cnt.values())
+        cap = sum(max(0, n - 2) for n in cnt.values()) if EQUIPO[li] not in SINTOPE else 0
         par = max(0, sum(1 for n in cnt.values() if n >= 2) - 1) if pares and li in "DM" and EQUIPO[li] not in SIN4 else 0
         comp = 0
         if comp3 and li == "D" and s >= LATERALES:
