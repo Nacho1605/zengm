@@ -1,0 +1,26 @@
+{
+	"_nota": "Jugadores que las filas de El Gráfico de 1991-92 (eg-1992-filas.json) y 1997-98 (eg-1998-filas.json) escriben de dos formas: la de la izquierda se lee como la de la derecha (tools/argentina/anuario_eg.py, que junta sus filas del mismo club y año, y premios-estadia.py y primera-mitad.py). Con \"linea\" (y \"puestos\" o \"puestosEntro\"), la de esa fila, si la revista la da mal. Desde el 26/12/2026, con la lista del usuario de los jugadores de un solo nombre (historicos/un-solo-nombre-usuario-2026-12-26.txt). En cada caso, las dos formas nunca están en el mismo partido (hojas 'Sem. Formaciones' y fichas de 1991-92). La forma de la izquierda deja un hueco en la tanda 6 (historicos/unir.json), así no cambia el pid de nadie. Después de cambiar este archivo: anuarios-eg-enlaces.py, las seis tandas, primera-mitad.py y premios-estadia.py.",
+	"1992": {
+		"GAUTO": {"es": "MARI GAUTO, Walter César", "por": "el usuario: 'Walter Mari Gauto (1970). Mari Gauto es el apellido; medía 192 cm' (el arquero de Mandiyú; Banfield 1996-97)"},
+		"JANSÓN": {"es": "YANZON, Juan Alberto", "por": "el usuario: 'Juan Alberto Yanzón (1967)' (Mandiyú, Apertura 1991, fecha 1; Yanzón no juega esa fecha)"},
+		"TAVÁREZ": {"es": "TAVARES, Richard Edunio", "por": "el usuario: 'Richard Tavares (1964)' (Quilmes, Apertura 1991, fecha 4, la que no juega Tavares)"},
+		"ERRAMUSPE": {"es": "ERRAMUSPE, Luis Darío", "por": "el usuario: 'Luis Darío Erramuspe (1962). Jugó en Atlanta en 1984'"},
+		"ASCENSIO": {"es": "ASENCIO, Leonardo Daniel", "por": "el usuario: 'Leonardo Asencio (1972)' (Argentinos, Clausura 1992: fechas 1 a 3 como Ascensio, desde la 4 como Asencio)"},
+		"AVILA": {"es": "AVILA, Roque Rubén", "por": "el usuario: 'Roque Ávila (1973)' (Vélez, Clausura 1992, fecha 19; Vélez 1993-94)"},
+		"BURELLA": {"es": "BURELA, Rodrigo Luis Tomás", "linea": "ARQ", "puestosEntro": {"C": 1}, "por": "el usuario: 'Rodrigo Burela (1971)' (River, Clausura 1992; el arquero de Lanús de 1997-98; en las fechas 13 y 14 la revista lo pone en el banco como 'Rodrigo Luis Burella'). Arquero: en la fecha 12 entró a los 42' por Ramón Díaz cuando expulsaron a Comizzo (la revista le daba el lugar del que salió, delantero)"}
+	},
+	"1998": {
+		"BURELLA": {"es": "BURELA, Rodrigo Luis Tomás", "por": "el usuario: 'Rodrigo Burela (1971)' (Lanús: Burella y Burela nunca en el mismo partido, el arquero)"},
+		"ACEBAL": {"es": "ACEVAL", "por": "el usuario: 'Aceval y Acebal en la lista son la misma persona'"},
+		"ARCAMORE": {"es": "ARCAMONE", "por": "el usuario: 'Arcamone y Arcamore son la misma persona'"},
+		"BARRETTO": {"es": "BARRETO", "por": "el usuario: 'Miguel Barreto (1978). Es la misma persona que Barretto UNI 1998'"},
+		"BARTALAY": {"es": "BARLATAY", "por": "Claude, 26/12/2026: el usuario los nombra 'Marcos Barlatay' y 'Marcos Bartalay'; Gimnasia y Tiro, mediocampista: Bartalay juega las fechas 3 y 13 del Clausura, las dos que falta Barlatay"},
+		"BOUDIER": {"es": "BOURDIER", "por": "Claude, 26/12/2026: el usuario da 'Harles Bourdier (1972)'; Unión, 1 partido, nunca en el mismo partido que Bourdier"},
+		"ARRAUBARRENA": {"es": "ARRUABARRENA, Rodolfo Martín", "por": "el usuario: 'Rodolfo Arruabarrena (1975). Ya debería tener cargada la carrera en BOC'"},
+		"BANEGAS": {"es": "BANEGAS, Héctor Gabriel", "por": "el usuario: 'Héctor Gabriel Banegas (1975). Debería tener cargara carrera en Vélez'"},
+		"BIZARRI": {"es": "BIZZARRI, Albano", "por": "el usuario: 'Albano Bizzarri (1977)' (el arquero de Racing; nunca en el mismo partido)"},
+		"BENNET": {"es": "BENNETT, Eduardo", "por": "el usuario: 'Eduardo Bennett (1968)' (Argentinos; nunca en el mismo partido)"},
+		"AURELLIO": {"es": "AURELIO, Carlos Darío", "por": "el usuario: 'Carlos Aurelio (1976)' (Gimnasia: Aurelio las fechas 1 a 3 del Apertura, Aurellio desde la 4)"},
+		"BOCHIO": {"es": "BOCCHIO, Víctor Matías", "por": "el usuario: 'Matías Bocchio (1977)' (Platense; nunca en el mismo partido)"}
+	}
+}

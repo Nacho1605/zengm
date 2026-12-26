@@ -210,8 +210,11 @@ for anio, archivo in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json")
     t = T.get(anio)
     if t is None or t["corte"] is None:
         continue
+    # (las dos formas del mismo jugador, historicos/eg-mismo-jugador.json,
+    # desde el 26/12/2026: una sola)
+    mismo = json.load(open(D / "historicos/eg-mismo-jugador.json")).get(str(anio), {})
     for x in json.load(open(D / "historicos" / archivo))["filas"]:
-        y = t["jug"][(x["jugador"], x["abrev"])]
+        y = t["jug"][(mismo.get(x["jugador"], {}).get("es", x["jugador"]), x["abrev"])]
         y["pj"] += x["pj"]
         y["pj1"] += x.get("apertura", 0)
         y["tit"] += x.get("titular", 0)

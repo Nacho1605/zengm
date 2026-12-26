@@ -1368,6 +1368,77 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026 (10): borrador v.3.11.3.1, jugadores de un solo nombre de
+1990-1998 (sin versión nueva).** El usuario mandó "JUGADORES DE UN SOLO NOMBRE
+CORREGIDOS", 65 casos, hasta la letra B de 1998 ("en otro momento seguimos.
+Mientras, revisá y corregí"): tal cual en
+`historicos/un-solo-nombre-usuario-2026-12-26.txt`.
+
+- **Lista RET** (`retirados/listas/2026-12-26-un-solo-nombre.txt`, 62 líneas
+  armadas con los valores viejos de la página; `retirados-lista.ts`): nombres
+  (`nombres.json`, 56), fichas (`desde-juego.json`, 62), rasgos (Ademir Kaefer,
+  Eduardo Bennett), padre de José Pablo Burtovoy (José Luis, 1946). Los
+  brasileños, con nombre y apellido ("Roberto Gaúcho"). En `premios/a-mano.json`,
+  Richard Edunio Tavares → Richard Tavares (All-Rookie 1986).
+- **18 jugadores que El Gráfico escribe de dos formas, juntados**
+  (`historicos/eg-mismo-jugador.json`, nuevo: año, forma de la revista y a quién
+  va; lo leen `anuario_eg.py`, que junta sus filas del mismo club y año,
+  `premios-estadia.py` y `primera-mitad.py`). Las tres que dio el usuario
+  (Aceval = Acebal, Arcamone = Arcamore, Barreto = Barretto) y las que se
+  deducen de su lista (Mari Gauto = Gauto, Yanzón = Jansón, Tavares = Tavárez,
+  Erramuspe, Asencio = Ascensio, Ávila, Burela = Burella en 1992 y 1998,
+  Arruabarrena = Arraubarrena, Banegas, Bizzarri = Bizarri, Bennett = Bennet,
+  Aurelio = Aurellio, Bocchio = Bochio, y dos de Claude: Barlatay = Bartalay y
+  Bourdier = Boudier). En cada caso, las dos formas nunca están en el mismo
+  partido (hojas "Sem. Formaciones" y fichas de 1991-92; Barlatay falta en las
+  fechas 3 y 13 del Clausura, las dos de Bartalay). Burella de River 1992:
+  arquero ("linea" y "puestosEntro" en el archivo nuevo), entró a los 42' de la
+  fecha 12 por Ramón Díaz cuando expulsaron a Comizzo.
+- **pid:** cada forma que se va deja un hueco en la tanda 6 (`unir.json`, 18
+  más, "tanda": 6 y "lugar"). Los nuevos de 1998 siguen con el pid al final
+  desde el lugar 1288 de antes (`NUEVOS_TANDA_6_ANTES` en `historicos.ts`
+  descuenta los huecos de antes; `camadas-futuras.ts` saltea el pid también
+  en los de "pidAlFinal"). Contra la v3.11.3: los 16.325 conservan su pid;
+  faltan solo los 18.
+- **La vara de cada año, sin juntar** (como con los brasileños de 1932-1966):
+  `historicos-ovr-temporada.py` arma la referencia de 1990-1998 con las dos
+  formas por separado (`anuario_eg.PARTES`); el jugador se mide con sus
+  números juntos. Sin esto se movían 61 temporadas de otros 253 jugadores
+  (arqueros de 1998, hasta 3 puntos); con esto, 0 en las tandas.
+- **Regulés:** 1994 con Independiente (campeón), 0 partidos
+  (`temporadas-usuario.json`, "REGULES|1972", retiro 1994; el usuario: "Dos
+  partidos en el banco sin entrar en el año del campeonato"): suma el anillo.
+- **Battaglia** no estaba en pausa: era el "Battaglia" de 1998 (Boca) y ahora
+  es Sebastián Battaglia (1980). **Burtovoy:** de la familia, solo el padre,
+  José Luis (1946), está en el archivo; Leandro y Nicolás no.
+- **Borrador** (`armar-v2.sh`, 1,5 minutos): validación, 0 errores; auditoría,
+  las 5 alertas de siempre (solo cambia la cuenta de retirados: 11.456);
+  control de la lista, 317 cambios, 0 sin aplicar; nombres de los premios, 0
+  avisos (2348). Candidatos de ROY, SUB y MIP rehechos sobre el borrador:
+  todos los premiados siguen; rearmado con ellos, el mismo archivo.
+- **Contra la v3.11.3:**
+  - OVR de 13 jugadores: los 12 juntados o con temporada nueva (Bizzarri
+    1998 de 48 a 59, Aurelio de 41 a 62, Aceval de 49 a 54, Burela 1998 de 64
+    a 69) y Gustavo López 1992 (62 → 63: su All-Rookie lo mide con los
+    debutantes de 1992 y Burela, 66, ahora es uno);
+  - premios: Arruabarrena pierde la Estrella de 1998 y la gana Solano;
+    anillos nuevos de Regulés (1994) y Burela (1992);
+  - estadísticas: las de los juntados, las de los renombrados (el azar va con
+    el nombre), los playoffs de 1998 de Boca, Gimnasia, Argentinos y Lanús y
+    los de Vélez 1992 (los partidos del club se reparten entre sus jugadores) y
+    las avanzadas de sus clubes y rivales (décimas).
+- **Fichas:** las mismas que en la v3.11.3 (969 premiados; a 329 les falta
+  algo, foto 327 y dorsal 6).
+- **Páginas:** retirados y premios actualizadas en los mismos links ("v3.11.3
+  + tu lista de un solo nombre (borrador, sin versión nueva)"); la escalera y
+  los escudos no cambian.
+- **Dudas para el usuario:** la bandera de Bonnet ("nacionalizado peruano":
+  quedó Argentina); "Aciar" (Gimnasia y Tiro, Clausura 1998, fecha 19, entró
+  a los 45' por Leone; "Asiar" en el banco de la fecha 18; ninguno de los que
+  propuso estaba en ese partido); Horacio Martín Arruabarrena (BOC 1993, 1975)
+  puede ser Rodolfo Martín; las dos uniones de Claude (Barlatay y Bourdier).
+  Falta el resto de la lista (desde la C de 1998).
+
 **26/12/2026 (9): v3.11.3.** El usuario, sobre los cuatro quintetos con menos
 de la mitad de los partidos: "Que salgan Mastrángelo, Alonso y Reinaldi –
 Francescoli se queda porque 1985 es una lockout season". Después: "Además de

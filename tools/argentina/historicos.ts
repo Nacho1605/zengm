@@ -958,7 +958,10 @@ const enOrden = [
 // final): pid después de todos, también de los planteles con "pidAlFinal" (GOD
 // y MAD), así no se corre el pid de nadie (camadas-futuras.ts pid, segunda
 // vuelta, en el orden del archivo). Los 1288 de antes conservan el suyo
-const NUEVOS_TANDA_6_ANTES = 1288;
+// (desde el 26/12/2026, menos los de antes de ese lugar que se juntaron con
+// otro: historicos/unir.json, "tanda" 6 y "lugar")
+const NUEVOS_TANDA_6_ANTES =
+	1288 - (JSON.parse(readFileSync(new URL("historicos/unir.json", dir), "utf8")).huecos ?? []).filter((h: any) => h.tanda === 6 && h.lugar < 1288).length;
 const pidAlFinalHistorico = new Set(
 	cargadas
 		.filter(({ archivo }) => numeroTanda(archivo) === 6)

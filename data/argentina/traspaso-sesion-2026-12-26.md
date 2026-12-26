@@ -65,6 +65,14 @@ básquet, sin tocar el motor.
 
 - **Premios de 1931 a 1998:** cerrados. Los 204 quintetos cumplen las
   reglas, con mis excepciones de `premios/decisiones-usuario.json`.
+- **Jugadores de un solo nombre de 1990-1998 (en curso):** mi lista del 26/12
+  llega hasta la letra B de 1998 (`historicos/un-solo-nombre-usuario-2026-12-26.txt`).
+  Ya está aplicada en el borrador v.3.11.3.1 (sin versión nueva; TRASPASO,
+  bitácora del 26/12/2026 (10)). Sigo desde la C de 1998. Quedan 4 dudas:
+  - la bandera de Bonnet;
+  - quién es "Aciar";
+  - Horacio Martín Arruabarrena;
+  - las uniones Barlatay/Bartalay y Bourdier/Boudier.
 - **Siguiente paso propuesto: las fichas.** A 329 premiados les falta algo
   (327 fotos y 6 dorsales).
   - La lista por premio está en

@@ -55,6 +55,25 @@ CORRECCIONES = {
 # Mismo nacimiento y apellido con un nombre en común que NO son el mismo
 # jugador (se revisan a mano con cada planilla nueva)
 NO_UNIR = set()
+# Las filas de 1991-92 y 1997-98 que escriben de dos formas al mismo jugador
+# (desde el 26/12/2026, la lista del usuario de los de un solo nombre):
+# historicos/eg-mismo-jugador.json, año → forma → {"es": la que queda}. La
+# usan también premios-estadia.py y primera-mitad.py (mismo())
+MISMO_JUGADOR = {int(k): v for k, v in json.load(open(DATOS / "historicos/eg-mismo-jugador.json")).items() if not k.startswith("_")}
+
+
+# Las partes de cada fila junta (año, club, jugador) → [cada forma con sus
+# números], que lee historicos-ovr-temporada.py: la vara de cada año se arma
+# con las dos formas por separado, como con unir.json (así no se mueve nadie
+# más); la llena leer()
+PARTES = {}
+
+
+def mismo(anio, jugador):
+    """El nombre con que quedan las filas de 1991-92 y 1997-98 de un jugador
+    escrito de dos formas (historicos/eg-mismo-jugador.json)."""
+    return MISMO_JUGADOR.get(anio, {}).get(jugador, {}).get("es", jugador)
+
 
 
 def temporada(s):
@@ -115,6 +134,7 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
     fichas de partido de la revista; eg-1992-filas.py), si están.
     con_1998 (desde el 25/12/2026): lo mismo con 1997-98 (historicos/
     eg-1998-filas.json, de las hojas "Sem." de la planilla; eg-1998-filas.py)."""
+    PARTES.clear()
     wb = openpyxl.load_workbook(planilla, read_only=True, data_only=True)
     F = [r for r in wb["Fichas"].iter_rows(min_row=2, values_only=True) if r and r[0]]
     avisos = []
@@ -249,19 +269,57 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
         for tor in t.get("torneos", [t]):
             for x in tor["filas"]:
                 pj_club[anio][x["abbrev"]] += x["general"]["pj"]
+        juntas = {}  # (club, jugador) → su fila, para las dos formas del mismo (eg-mismo-jugador.json)
+        formas_usadas = set()
         for x in json.load(open(f92))["filas"]:
-            nombre = canon.get(x["jugador"], x["jugador"])
+            nombre = mismo(anio, x["jugador"])
+            if nombre != x["jugador"]:
+                formas_usadas.add(x["jugador"])
+            nombre = canon.get(nombre, nombre)
             f = {"temporada": anio, "club": x["club"], "abrev": x["abrev"], "jugador": nombre, "linea": x["linea"], "pj": x["pj"],
                  "titular": x["titular"], "entro": x["entro"], "goles": x["goles"], "pagina": None}
             for k in ("puestos", "puestosEntro"):
                 if k in x:
-                    f[k] = x[k]
+                    f[k] = dict(x[k])
+            # (la línea y el lugar de esa fila, si la revista los da mal: Burella,
+            # River 1992, que entró de arquero por un delantero)
+            arreglo = MISMO_JUGADOR.get(anio, {}).get(x["jugador"], {})
+            for k in ("linea", "puestos", "puestosEntro"):
+                if k in arreglo:
+                    f[k] = arreglo[k] if k == "linea" else dict(arreglo[k])
             if "prom" in x:
                 f["prom"] = x["prom"]
                 f["calif"] = x["calif"]
-            if f["pj"] > pj_club[anio][x["abrev"]]:
-                raise SystemExit(f"El Gráfico {anio}: {nombre} ({x['abrev']}) con {f['pj']} partidos, más que su club")
-            filas.append(f)
+            g = juntas.get((x["abrev"], nombre))
+            if g is not None:
+                parte = lambda y, forma: {"forma": forma, **{k: y.get(k) for k in ("linea", "pj", "titular", "entro", "goles", "prom", "calif")}}  # noqa: E731
+                pk = (anio, x["abrev"], nombre)
+                if pk not in PARTES:
+                    PARTES[pk] = [parte(g, g["_forma"])]
+                PARTES[pk].append(parte(f, x["jugador"]))
+                # La otra forma del mismo jugador en el mismo club: una sola fila
+                # (la línea, la de más partidos; el promedio, por los calificados)
+                if f["pj"] > g["pj"]:
+                    g["linea"] = f["linea"]
+                for k in ("pj", "titular", "entro", "goles"):
+                    g[k] += f[k]
+                for k in ("puestos", "puestosEntro"):
+                    if k in f:
+                        d = g.setdefault(k, {})
+                        for pu, v in f[k].items():
+                            d[pu] = d.get(pu, 0) + v
+                if "prom" in f:
+                    c0 = g.get("calif", 0)
+                    g["prom"] = (g.get("prom", 0) * c0 + f["prom"] * f["calif"]) / (c0 + f["calif"])
+                    g["calif"] = c0 + f["calif"]
+                if g["pj"] > pj_club[anio][x["abrev"]]:
+                    raise SystemExit(f"El Gráfico {anio}: {nombre} ({x['abrev']}) con {g['pj']} partidos, más que su club")
+            else:
+                if f["pj"] > pj_club[anio][x["abrev"]]:
+                    raise SystemExit(f"El Gráfico {anio}: {nombre} ({x['abrev']}) con {f['pj']} partidos, más que su club")
+                juntas[(x["abrev"], nombre)] = f
+                f["_forma"] = x["jugador"]
+                filas.append(f)
             p = personas.setdefault(nombre, {"formas": set(), "nacimientos": Counter(), "lugares": Counter(), "debut": Counter(), "procedencia": [], "figura": set(), "filas": [], f"solo{anio}": True})
             p["formas"].add(nombre)
             if x.get("nacimiento") and not p["nacimientos"]:
@@ -272,7 +330,13 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
                 p["procedencia"].append((anio, x["procedencia"]))
             if not p["figura"]:
                 p["figura"].add(None)
-            p["filas"].append(f)
+            if g is None:
+                p["filas"].append(f)
+        for g in juntas.values():
+            del g["_forma"]
+        sin_fila = set(MISMO_JUGADOR.get(anio, {})) - formas_usadas
+        if sin_fila:
+            raise SystemExit(f"eg-mismo-jugador.json: {anio}, sin su fila: {sorted(sin_fila)}")
     faltan = set(CORRECCIONES) - usadas
     if faltan:
         raise SystemExit(f"El Gráfico: correcciones sin su fila: {sorted(faltan)}")

@@ -56,7 +56,9 @@ if (modo === "agregar") {
 	for (const p of league.players) {
 		// Huecos de los históricos que se juntaron (historicos.ts, desde el
 		// 10/12/2026): así el pid de los demás no cambia
-		if (p._saltarPid) {
+		// (los de "pid al final" saltean el suyo en la segunda vuelta: desde el
+		// 26/12/2026, los de 1998 de la tanda 6 que se juntaron con otro)
+		if (p._saltarPid && !p._pidAlFinal) {
 			pid += p._saltarPid;
 			saltados += p._saltarPid;
 			delete p._saltarPid;
@@ -73,6 +75,11 @@ if (modo === "agregar") {
 	let alFinal = 0;
 	for (const p of league.players) {
 		if (p._pidAlFinal) {
+			if (p._saltarPid) {
+				pid += p._saltarPid;
+				saltados += p._saltarPid;
+				delete p._saltarPid;
+			}
 			p.pid = pid;
 			pid += 1;
 			alFinal += 1;

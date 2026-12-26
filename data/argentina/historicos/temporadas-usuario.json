@@ -104,6 +104,13 @@
 		"VIDALLE, Enrique Bernardo|1952": {
 			"nombre": "Enrique Vidallé",
 			"tope": { "ovr": 71, "nota": "el usuario en el chat (10/12/2026): 'me gustaría mantener a Vidallé en 71 OVR'. Con el Guante 1985 (de Guillén a Vidallé, el mismo día) los premios lo empujaban de 70 a 74 en 1985" }
+		},
+		"REGULES|1972": {
+			"nombre": "Fernando Regulés",
+			"retiro": 1994,
+			"temporadas": [
+				{ "temporada": 1994, "club": "IND", "pj": 0, "titular": 0, "goles": 0, "nota": "el usuario, 26/12/2026: 'En 1993 recaló en Independiente como tercer o cuarto arquero. Dos partidos en el banco sin entrar en el año del campeonato' (Apertura 1993 y Clausura 1994: la temporada 1994, con Independiente campeón)" }
+			]
 		}
 	}
 }

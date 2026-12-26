@@ -1,0 +1,62 @@
+RET Gaucho (1964): nombre Gaucho → Gaúcho; muerte – → 2016; college Flamengo (Brasil) → Grêmio Foot-Ball Porto Alegrense; draft (año) 1990 → 1983
+RET Tilico (1963): college Bella Vista (Uruguay) → Esporte Clube Juventude; draft (año) 1990 → 1987
+RET Alessi (1972): nombre Alessi → Leonardo; apellido – → Alessi; nacimiento 1972 → 1973
+RET Alfonso (1972): nombre Alfonso → Jorge Alfonso; apellido – → Ávalos; nacimiento 1972 → 1971
+RET Arce (1972): nombre Arce → Horacio; apellido – → Arce; nacimiento 1972 → 1970
+RET Leonardo Daniel Asencio (1972): nombre Leonardo Daniel → Leonardo
+RET Barroso (1972): nombre Barroso → Gastón; apellido – → Barroso; nacimiento 1972 → 1971
+RET Rodrigo Luis Tomás Burela (1978): nombre Rodrigo Luis Tomás → Rodrigo; nacimiento 1978 → 1971
+RET Cocimano (1972): nombre Cocimano → Fernando; apellido – → Coccimano; nacimiento 1972 → 1971
+RET D'Abundo (1972): nombre D'Abundo → Antonio; apellido – → D'Abundo; nacimiento 1972 → 1973
+RET Elord (1972): nombre Elord → Alejandro; apellido – → Elorz; nacimiento 1972 → 1970
+RET Luis Darío Erramuspe (1964): nacimiento 1964 → 1962; draft (año) 1983 → 1980
+RET Galiano (1972): nombre Galiano → Jorge; apellido – → Galeano; nacimiento 1972 → 1970
+RET Walter César Mari Gauto (1970): nombre Walter César → Walter; altura 185 → 192
+RET Juan Alberto Yanzon (1967): apellido Yanzon → Yanzón; college San Martín San Juan → Club Sportivo Peñarol; draft (club) MAN → SMJ; draft (año) 1991 → 1988
+RET Lenci (1972): nombre Lenci → Pablo; apellido – → Lenci
+RET Mosquera (1972): nombre Mosquera → Fernando; apellido – → Mosquera; país Argentina → Uruguay; draft (club) EST → –
+RET Ovelar (1972): nombre Ovelar → Hugo; apellido – → Ovelar; país Argentina → Paraguay; nacimiento 1972 → 1971; altura 181 → 178; college Club Atlético San Lorenzo de Almagro → Club River Plate (Paraguay); draft (club) SLO → –; draft (año) 1991 → 1987
+RET Pellejero (1972): nombre Pellejero → Diego; apellido – → Pellejero
+RET Pezoa (1972): nombre Pezoa → José; apellido – → Pezoa
+RET Pidal (1972): nombre Pidal → Jorge; apellido – → Pidal
+RET Regules (1972): nombre Regules → Fernando; apellido – → Regulés; nacimiento 1972 → 1973
+RET Richard Edunio Tavares (1966): nombre Richard Edunio → Richard; país Argentina → Uruguay; nacimiento 1966 → 1964; altura 179 → 184; college Club Atlético All Boys → Montevideo Wanderers Fútbol Club; draft (club) CAR → ALL; draft (año) 1985 → 1981
+RET Tisocco (1972): nombre Tisocco → Fabián; apellido – → Tisocco; nacimiento 1972 → 1970
+RET Tocaymasa (1972): nombre Tocaymasa → Claudio; apellido – → Tocaymasa
+RET Vargas (1972): nombre Vargas → Cristian; apellido – → Vargas; nacimiento 1972 → 1970
+RET Wabeke (1972): nombre Wabeke → Juan Francisco; apellido – → Wabeke; nacimiento 1972 → 1973
+RET Zampini (1972): nombre Zampini → Marcelo; apellido – → Zampini
+RET Roque Rubén Ávila (1973): nombre Roque Rubén → Roque
+RET Ademir (1960): apellido – → Kaefer; altura 175 → 180; peso 70 → 74; college Racing Club → Toledo Esporte Clube; draft (año) 1992 → 1976; + recuperador; + patadura
+RET Charles (1968): apellido – → Fabian; college Club Atlético Boca Juniors → Esporte Clube Bahia; draft (año) 1992 → 1985
+RET Andrei (1972): apellido – → Frascarelli; nacimiento 1972 → 1973; altura 183 → 184; college Club Atlético Rosario Central → Esporte Clube XV de Novembro (Jaú); draft (año) 1993 → 1988
+RET Christiano (1977): altura 181 → 178; draft (club) – → ROS
+RET Duda (1972): college Club Atlético Newell's Old Boys → Corinthians (Sao Paulo)
+RET Roberto Gaucho (1968): nombre Roberto Gaucho → Roberto; apellido – → Gaúcho; college Club Atlético Huracán → Joinville Esporte Clube; draft (año) 1994 → 1985
+RET Luiz Fernando (1969): nombre Luiz Fernando → Luíz; apellido – → Fernando; altura 181 → 187; college Club Atlético San Lorenzo de Almagro → Grêmio Foot-Ball Porto Alegrense; draft (año) 1996 → 1987
+RET Aceval (1978): nombre Aceval → Danilo; apellido – → Aceval; país Argentina → Paraguay; nacimiento 1978 → 1975; college Club Atlético Unión → Club Cerro Porteño; draft (club) UNI → –; draft (año) 1997 → 1993
+RET Acevedo (1978): nombre Acevedo → Ricardo; apellido – → Acevedo; nacimiento 1978 → 1979
+RET Alonso (1978): nombre Alonso → Cristian; apellido – → Alonso
+RET Andreoli (1978): nombre Andreoli → Ezequiel; apellido – → Andreoli
+RET Andrizzi (1978): nombre Andrizzi → Martín; apellido – → Andrizzi; nacimiento 1978 → 1976; college Club Atlético Unión → Club Atlético All Boys; draft (club) UNI → BOC; draft (año) 1997 → 1996
+RET Arcamone (1978): nombre Arcamone → Luis Federico; apellido – → Arcamone; nacimiento 1978 → 1979
+RET Rodolfo Martín Arruabarrena (1975): nombre Rodolfo Martín → Rodolfo
+RET Carlos Darío Aurelio (1976): nombre Carlos Darío → Carlos
+RET Azoge (1978): nombre Azoge → Silvio; apellido – → Azogue; nacimiento 1978 → 1977
+RET Bardaro (1978): nombre Bardaro → Cristian; apellido – → Bardaro; nacimiento 1978 → 1977
+RET Barlatay (1978): nombre Barlatay → Marcos; apellido – → Barlatay; nacimiento 1978 → 1974; college Club de Gimnasia y Tiro → Club Atlético Independiente; draft (club) GYT → ARS; draft (año) 1997 → 1994
+RET Barraza (1978): nombre Barraza → Leonardo; apellido – → Barraza
+RET Barreto (1978): nombre Barreto → Miguel; apellido – → Barreto
+RET Battaglia (1978): nombre Battaglia → Sebastián; apellido – → Battaglia; nacimiento 1978 → 1980
+RET Becerra (1978): nombre Becerra → Sergio; apellido – → Becerra; nacimiento 1978 → 1980
+RET Benito (1978): nombre Benito → Félix; apellido – → Benito
+RET Eduardo Bennett (1968): altura 175 → 179; college Club Atlético San Lorenzo de Almagro → Club Curação; draft (año) 1993 → 1985; + potente+
+RET Beutler (1978): nombre Beutler → Luciano; apellido – → Beutler; nacimiento 1978 → 1979
+RET Albano Bizzarri (1977): college Racing Club → Sportivo Talleres (Etruria)
+RET Victor Matías Bocchio (1977): nombre Victor Matías → Matías
+RET Bonfigli (1978): nombre Bonfigli → Sergio; apellido – → Bonfigli; nacimiento 1978 → 1973; college Club Deportivo Español → Instituto Atlético Central Córdoba; draft (club) CDE → INS; draft (año) 1997 → 1991
+RET Bonnet (1978): nombre Bonnet → Luis Alberto; apellido – → Bonnet; nacimiento 1978 → 1971; college Club de Gimnasia y Tiro → Club Atlético Atlanta; draft (club) GYT → ATL; draft (año) 1997 → 1990
+RET Bourdier (1978): nombre Bourdier → Harles; apellido – → Bourdier; país Argentina → Paraguay; nacimiento 1978 → 1972; college Club Atlético Unión → Club Olimpia; draft (club) UNI → –; draft (año) 1997 → 1990
+RET Bracamonte (1978): nombre Bracamonte → Héctor; apellido – → Bracamonte; college Club Atlético Boca Juniors → Asociación Atlética Estudiantes (Río Cuarto)
+RET Brizuela (1978): nombre Brizuela → Hugo; apellido – → Brizuela; país Argentina → Paraguay; nacimiento 1978 → 1969; college Asociación Atlética Argentinos Juniors → Club Sol de América; draft (club) ARG → –; draft (año) 1997 → 1986
+RET Burtovoy (1978): nombre Burtovoy → José Pablo; apellido – → Burtovoy; nacimiento 1978 → 1976; parientes: + padre José Luis Burtovoy (1946)

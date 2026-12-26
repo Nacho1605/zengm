@@ -15,7 +15,7 @@
 		"DE LA MATA, Vicente (h)": "DE LA MATA, Vicente",
 		"HEREDIA, Juan Carlos (h)": "HEREDIA, Juan Carlos"
 	},
-	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo).",
+	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo). Desde el 26/12/2026 también los de la tanda 6 que eran la misma persona escrita de dos formas en 1991-92 o 1997-98 (historicos/eg-mismo-jugador.json): 'tanda' 6 y 'lugar', su lugar en la tanda de antes (historicos.ts corre el límite de los nuevos de 1998, 1288, por los que estaban antes de él; camadas-futuras.ts saltea el pid de los de 1998 entre los del final).",
 	"huecos": [
 		{
 			"anuario": "ALFEU Martha de Freita",
@@ -228,6 +228,258 @@
 			"idPagina": "Juan Carlos (h) Heredia",
 			"unidoCon": "HEREDIA, Juan Carlos#2",
 			"nota": "19/12/2026: el usuario le dio al de 1980 (River, procedencia Barcelona) el nombre Juan Carlos Heredia, nacido en 1952 y con draft en 1970, el año antes del debut de 1971 del otro Juan Carlos Heredia (1971-1972 y 1981-1982): es el mismo hijo, de vuelta del Barcelona; se juntan"
+		},
+		{
+			"anuario": "ASCENSIO",
+			"antesDe": "AVALOS, Marcelo Gustavo",
+			"pid": true,
+			"draft": {
+				"club": "ARG",
+				"anio": 1991
+			},
+			"idPagina": "Ascensio",
+			"unidoCon": "ASENCIO, Leonardo Daniel",
+			"tanda": 6,
+			"lugar": 1221,
+			"nota": "26/12/2026: la misma persona que ASENCIO, Leonardo Daniel (historicos/eg-mismo-jugador.json); deja su lugar 1221 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "AVILA",
+			"antesDe": "BARROSO",
+			"pid": true,
+			"draft": {
+				"club": "VEL",
+				"anio": 1991
+			},
+			"idPagina": "Ávila",
+			"unidoCon": "AVILA, Roque Rubén",
+			"tanda": 6,
+			"lugar": 1224,
+			"nota": "26/12/2026: la misma persona que AVILA, Roque Rubén (historicos/eg-mismo-jugador.json); deja su lugar 1224 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BURELLA",
+			"antesDe": "CASTRO, Fabián Alberto",
+			"pid": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1991
+			},
+			"idPagina": "Burella",
+			"unidoCon": "BURELA, Rodrigo Luis Tomás",
+			"tanda": 6,
+			"lugar": 1227,
+			"nota": "26/12/2026: la misma persona que BURELA, Rodrigo Luis Tomás (historicos/eg-mismo-jugador.json); deja su lugar 1227 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ERRAMUSPE",
+			"antesDe": "ESCALANTE, Guillermo Fabián",
+			"pid": true,
+			"draft": {
+				"club": "TAL",
+				"anio": 1991
+			},
+			"idPagina": "Erramuspe",
+			"unidoCon": "ERRAMUSPE, Luis Darío",
+			"tanda": 6,
+			"lugar": 1235,
+			"nota": "26/12/2026: la misma persona que ERRAMUSPE, Luis Darío (historicos/eg-mismo-jugador.json); deja su lugar 1235 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GAUTO",
+			"antesDe": "GONZALEZ, Carlos Ramón",
+			"pid": true,
+			"draft": {
+				"club": "MAN",
+				"anio": 1991
+			},
+			"idPagina": "Gauto",
+			"unidoCon": "MARI GAUTO, Walter César",
+			"tanda": 6,
+			"lugar": 1239,
+			"nota": "26/12/2026: la misma persona que MARI GAUTO, Walter César (historicos/eg-mismo-jugador.json); deja su lugar 1239 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "JANSÓN",
+			"antesDe": "KALUJEROVICH, Emilio Angel",
+			"pid": true,
+			"draft": {
+				"club": "MAN",
+				"anio": 1991
+			},
+			"idPagina": "Janson",
+			"unidoCon": "YANZON, Juan Alberto",
+			"tanda": 6,
+			"lugar": 1246,
+			"nota": "26/12/2026: la misma persona que YANZON, Juan Alberto (historicos/eg-mismo-jugador.json); deja su lugar 1246 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "TAVÁREZ",
+			"antesDe": "TISOCCO",
+			"pid": true,
+			"draft": {
+				"club": "QUI",
+				"anio": 1991
+			},
+			"idPagina": "Tavárez",
+			"unidoCon": "TAVARES, Richard Edunio",
+			"tanda": 6,
+			"lugar": 1277,
+			"nota": "26/12/2026: la misma persona que TAVARES, Richard Edunio (historicos/eg-mismo-jugador.json); deja su lugar 1277 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ACEBAL",
+			"antesDe": "ACEVAL",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Acebal",
+			"unidoCon": "ACEVAL",
+			"tanda": 6,
+			"lugar": 1288,
+			"nota": "26/12/2026: la misma persona que ACEVAL (historicos/eg-mismo-jugador.json); deja su lugar 1288 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ARCAMORE",
+			"antesDe": "ASTUDILLO, Martín Mauricio",
+			"pid": true,
+			"draft": {
+				"club": "ARG",
+				"anio": 1997
+			},
+			"idPagina": "Arcamore",
+			"unidoCon": "ARCAMONE",
+			"tanda": 6,
+			"lugar": 1299,
+			"nota": "26/12/2026: la misma persona que ARCAMONE (historicos/eg-mismo-jugador.json); deja su lugar 1299 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ARRAUBARRENA",
+			"antesDe": "ASTUDILLO, Martín Mauricio",
+			"pid": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1997
+			},
+			"idPagina": "Arraubarrena",
+			"unidoCon": "ARRUABARRENA, Rodolfo Martín",
+			"tanda": 6,
+			"lugar": 1300,
+			"nota": "26/12/2026: la misma persona que ARRUABARRENA, Rodolfo Martín (historicos/eg-mismo-jugador.json); deja su lugar 1300 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "AURELLIO",
+			"antesDe": "AZOGE",
+			"pid": true,
+			"draft": {
+				"club": "GIM",
+				"anio": 1997
+			},
+			"idPagina": "Aurellio",
+			"unidoCon": "AURELIO, Carlos Darío",
+			"tanda": 6,
+			"lugar": 1302,
+			"nota": "26/12/2026: la misma persona que AURELIO, Carlos Darío (historicos/eg-mismo-jugador.json); deja su lugar 1302 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BANEGAS",
+			"antesDe": "BARDARO",
+			"pid": true,
+			"draft": {
+				"club": "CDE",
+				"anio": 1997
+			},
+			"idPagina": "Banegas",
+			"unidoCon": "BANEGAS, Héctor Gabriel",
+			"tanda": 6,
+			"lugar": 1305,
+			"nota": "26/12/2026: la misma persona que BANEGAS, Héctor Gabriel (historicos/eg-mismo-jugador.json); deja su lugar 1305 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BARRETTO",
+			"antesDe": "BARTELT",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Barretto",
+			"unidoCon": "BARRETO",
+			"tanda": 6,
+			"lugar": 1310,
+			"nota": "26/12/2026: la misma persona que BARRETO (historicos/eg-mismo-jugador.json); deja su lugar 1310 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BARTALAY",
+			"antesDe": "BARTELT",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Bartalay",
+			"unidoCon": "BARLATAY",
+			"tanda": 6,
+			"lugar": 1311,
+			"nota": "26/12/2026: la misma persona que BARLATAY (historicos/eg-mismo-jugador.json); deja su lugar 1311 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BENNET",
+			"antesDe": "BEUTLER",
+			"pid": true,
+			"draft": {
+				"club": "ARG",
+				"anio": 1997
+			},
+			"idPagina": "Bennet",
+			"unidoCon": "BENNETT, Eduardo",
+			"tanda": 6,
+			"lugar": 1318,
+			"nota": "26/12/2026: la misma persona que BENNETT, Eduardo (historicos/eg-mismo-jugador.json); deja su lugar 1318 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BIZARRI",
+			"antesDe": "BONFIGLI",
+			"pid": true,
+			"draft": {
+				"club": "RAC",
+				"anio": 1997
+			},
+			"idPagina": "Bizarri",
+			"unidoCon": "BIZZARRI, Albano",
+			"tanda": 6,
+			"lugar": 1320,
+			"nota": "26/12/2026: la misma persona que BIZZARRI, Albano (historicos/eg-mismo-jugador.json); deja su lugar 1320 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BOCHIO",
+			"antesDe": "BONFIGLI",
+			"pid": true,
+			"draft": {
+				"club": "PLA",
+				"anio": 1997
+			},
+			"idPagina": "Bochio",
+			"unidoCon": "BOCCHIO, Víctor Matías",
+			"tanda": 6,
+			"lugar": 1321,
+			"nota": "26/12/2026: la misma persona que BOCCHIO, Víctor Matías (historicos/eg-mismo-jugador.json); deja su lugar 1321 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "BOUDIER",
+			"antesDe": "BOURDIER",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Boudier",
+			"unidoCon": "BOURDIER",
+			"tanda": 6,
+			"lugar": 1324,
+			"nota": "26/12/2026: la misma persona que BOURDIER (historicos/eg-mismo-jugador.json); deja su lugar 1324 de la tanda 6, su pid y su pick"
 		}
 	]
 }

@@ -131,7 +131,9 @@ for r in we["Fichas"].iter_rows(min_row=2, values_only=True):
             SIN_TORNEO[s] += 1
 for anio, arch in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json")):
     for x in json.load(open(D / "historicos" / arch))["filas"]:
-        k = (anio, x["abrev"], canon.get(x["jugador"], x["jugador"]))
+        # (las dos formas del mismo jugador, historicos/eg-mismo-jugador.json, desde el 26/12/2026)
+        j = anuario_eg.mismo(anio, x["jugador"])
+        k = (anio, x["abrev"], canon.get(j, j))
         if x.get("apertura"):
             PT_EG[k][clave_torneo(anio, "Apertura")] += x["apertura"]
         if x.get("clausura"):

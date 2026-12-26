@@ -755,6 +755,38 @@ if opcion("--1990"):
         t["goles"] += f["goles"]
         t["clubes"][f["abrev"]] += f["pj"]
         t["lineas"][f["linea"]] += f["pj"] or 1
+    # Las dos formas del mismo jugador en 1991-92 y 1997-98 (desde el
+    # 26/12/2026, historicos/eg-mismo-jugador.json): él se mide con sus números
+    # juntos, pero la vara de su año se arma con las dos formas por separado,
+    # como con unir.json (así no se mueve nadie más)
+    partes90 = {}
+    for f in EG_FILAS:
+        ps = anuario_eg.PARTES.get((f["temporada"], f["abrev"], f["jugador"]))
+        if ps:
+            d_ = partes90.setdefault((f["temporada"], f["jugador"]), {})
+            for x in ps:
+                y = d_.setdefault(x["forma"], {"pj": 0, "tit": 0, "entro": 0, "goles": 0, "clubes": Counter(), "promSuma": 0.0, "calif": 0})
+                y["pj"] += x["pj"]
+                y["tit"] += x["titular"]
+                y["entro"] += x["entro"]
+                y["goles"] += x["goles"]
+                y["clubes"][f["abrev"]] += x["pj"]
+                if x.get("calif"):
+                    y["promSuma"] += x["prom"] * x["calif"]
+                    y["calif"] += x["calif"]
+    for f in EG_FILAS:
+        k_ = (f["temporada"], f["jugador"])
+        if k_ in partes90 and not anuario_eg.PARTES.get((f["temporada"], f["abrev"], f["jugador"])):
+            d_ = partes90[k_]
+            y = d_.get(f["jugador"]) or next(iter(d_.values()))
+            y["pj"] += f["pj"]
+            y["tit"] += f["titular"]
+            y["entro"] += f["entro"]
+            y["goles"] += f["goles"]
+            y["clubes"][f["abrev"]] += f["pj"]
+            if f.get("calif"):
+                y["promSuma"] += f["prom"] * f["calif"]
+                y["calif"] += f["calif"]
     # Puesto de 1991-92 por el lugar en la formación de la revista (desde el
     # 19/12/2026; el usuario: "Noto una falta de delanteros centro,
     # malinterpretando en muchas ocasiones las formaciones... Normalmente, en
@@ -879,9 +911,8 @@ if opcion("--1990"):
     if os.environ.get("POS90_JSON"):
         json.dump(pos90, open(os.environ["POS90_JSON"], "w"), ensure_ascii=False)
     val90 = defaultdict(list)
-    for (s_, n_), t in tem90.items():
-        pos_s = pos90[n_]["temporadas"][s_]
-        g_ = "ARQ" if pos_s == "C" else G[pos_s]
+
+    def valor90(s_, g_, t):
         club = t["clubes"].most_common(1)[0][0]
         tit = min(t["tit"], 34)
         entro = min(t["entro"], max(34 - tit, 0))
@@ -890,12 +921,24 @@ if opcion("--1990"):
         c = camp.get(s_, {})
         copa = 0.8 if c.get("campeon") == club else 0.2 if club in c.get("subcampeon", []) else 0.0
         x = dict(g=g_, edad=27, pj=tit + entro, min=tit * 90 + entro * 25, entro=entro, goles=goles, medio=False, ppg=ppg90.get((s_, club), 1.38), copa=copa)
-        v = modelo(x)
+        return modelo(x), club, copa
+
+    for (s_, n_), t in tem90.items():
+        pos_s = pos90[n_]["temporadas"][s_]
+        g_ = "ARQ" if pos_s == "C" else G[pos_s]
+        v, club, copa = valor90(s_, g_, t)
         gr = "ARQ" if g_ == "ARQ" else GRUPO67[g_]
         val90[(s_, gr)].append((v, n_, t["pj"]))
         det90[(s_, n_)] = dict(pos=pos_s, gr=gr, club=club, pj=t["pj"], goles=t["goles"], v=v, campeon=copa == 0.8)
         if t["calif"] and USAR_PROM:
             det90[(s_, n_)].update(prom=t["promSuma"] / t["calif"], calif=t["calif"])
+        if (s_, n_) in partes90:
+            det90[(s_, n_)]["partes"] = []
+            for y in partes90[(s_, n_)].values():
+                q = dict(v=valor90(s_, g_, y)[0], pj=y["pj"])
+                if y["calif"] and USAR_PROM:
+                    q.update(prom=y["promSuma"] / y["calif"], calif=y["calif"])
+                det90[(s_, n_)]["partes"].append(q)
     # Peso del promedio en cada línea: el del Sofascore en los OVR de 2026
     PESO_PROM = {}
     for gr in LINEA:
@@ -908,32 +951,36 @@ if opcion("--1990"):
         PESO_PROM[gr] = float(co[2] / (co[1] + co[2]))
     rho90 = {}
     for (s_, gr), xs in val90.items():
-        reg = [v for v, _, pj in xs if pj >= REGULAR]
-        mu, sd = np.mean(reg), np.std(reg) or 1
         m26, s26, _, _ = REF67[gr]
         ds = [(det90[(s_, n_)], pj) for _, n_, pj in xs]
-        for d, _ in ds:
+        # La vara: los de su línea ese año, con las dos formas del mismo
+        # jugador por separado (partes90); a todos se les calcula igual
+        ref = [(q, q["pj"]) for d, _ in ds for q in d.get("partes", [])] + [(d, pj) for d, pj in ds if "partes" not in d]
+        todos = ds + [(q, q["pj"]) for d, _ in ds for q in d.get("partes", [])]
+        reg = [d["v"] for d, pj in ref if pj >= REGULAR]
+        mu, sd = np.mean(reg), np.std(reg) or 1
+        for d, _ in todos:
             d["zNum"] = (d["v"] - mu) / sd
             d["z"] = d["zNum"]
-        reg_p = [d for d, pj in ds if pj >= REGULAR and d.get("calif")]
+        reg_p = [d for d, pj in ref if pj >= REGULAR and d.get("calif")]
         if len(reg_p) >= 5:
             mp = np.mean([d["prom"] for d in reg_p])
-            for d, _ in ds:
+            for d, _ in todos:
                 if d.get("calif"):
                     d["promAj"] = (d["calif"] * d["prom"] + K_PROM * mp) / (d["calif"] + K_PROM)
             a = np.array([d["promAj"] for d in reg_p])
-            for d, _ in ds:
+            for d, _ in todos:
                 if d.get("calif"):
                     d["zProm"] = (d["promAj"] - a.mean()) / (a.std() or 1)
             rho = float(np.corrcoef([d["zNum"] for d in reg_p], [d["zProm"] for d in reg_p])[0, 1])
             rho90[(s_, gr)] = rho
             w = PESO_PROM[gr]
-            for d, _ in ds:
+            for d, _ in todos:
                 d["mezcla"] = (1 - w) * d["zNum"] + w * d.get("zProm", rho * d["zNum"])
-            c = np.array([d["mezcla"] for d, pj in ds if pj >= REGULAR])
-            for d, _ in ds:
+            c = np.array([d["mezcla"] for d, pj in ref if pj >= REGULAR])
+            for d, _ in todos:
                 d["z"] = (d["mezcla"] - c.mean()) / (c.std() or 1)
-        reg_z = [d["z"] for d, pj in ds if pj >= REGULAR]
+        reg_z = [d["z"] for d, pj in ref if pj >= REGULAR]
         for d, pj in ds:
             d["base"] = m26 + d["z"] * s26
             d["lugar"] = sum(1 for x in reg_z if x > d["z"]) + 1 if pj >= REGULAR else None

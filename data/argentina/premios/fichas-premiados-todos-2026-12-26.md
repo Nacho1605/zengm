@@ -1,4 +1,4 @@
-# Datos que faltan en las fichas de los premiados de 1931-2025, por premio (BBGM_Argentina_2026_v.3.11.3_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2025, por premio (BBGM_Argentina_2026_v.3.11.3.1_futbol.json)
 
 969 retirados con algún premio de 1931-2025 (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 329 les falta algo (foto 327, dorsal 6). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final (172 de los 329 solo tienen el All-Rookie).
 
@@ -421,14 +421,14 @@ Todos con la ficha completa.
 - Hugo Mario Noremberg (1963): 1983 FCO. Falta: foto.
 - Marcelo Alberto Aldape (1963): 1983 TEM. Falta: foto.
 - Osvaldo René Biain (1963): 1983 SLO. Falta: foto.
-- Luis Darío Erramuspe (1964): 1984 ATL. Falta: foto.
+- Luis Darío Erramuspe (1962): 1984 ATL. Falta: foto.
 - Manuel Esteban Serrano (1964): 1984 CAR. Falta: foto.
 - Alfredo Santiago Juárez (1965): 1985 SMT. Falta: foto.
 - Claudio Javier Nigretti (1965): 1985 CDE. Falta: foto.
 - Mario Rubén Moyano (1965): 1985 HLH. Falta: foto.
 - Daniel Fabio Andrada (1966): 1986 CDE. Falta: foto.
 - Gustavo Daniel Fernández (1966): 1986 GIM. Falta: foto.
-- Richard Edunio Tavares (1966): 1986 CAR. Falta: foto.
+- Richard Tavares (1964): 1986 CAR. Falta: foto.
 - Franco Enrique Navarro (1967): 1987 IND. Falta: foto.
 - Rafael Alberto Luongo (1967): 1987 SLO. Falta: foto.
 - Carlos Alberto Argüeso (1968): 1988 ARM. Falta: foto.
