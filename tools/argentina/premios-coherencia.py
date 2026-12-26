@@ -138,7 +138,7 @@ FIJOS = defaultdict(dict)
 for _s, _v in RECONOCIDOS.items():
     FIJOS[_s].update({k: x for k, x in _v.items() if k != "equipo"})
 for _s, _v in DECISIONES.items():
-    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera")})
+    FIJOS[_s].update({k: tuple(x) for k, x in _v.items() if k not in ("All-Rookie", "fuera", "equipos", "sinCuatroClubes")})
 CAMP = {x["temporada"]: x["campeon"] for x in json.load(open(D / "campeones.json"))["temporadas"]}
 
 
@@ -616,8 +616,20 @@ for s in range(DESDE, HASTA + 1):
                 if registrar:
                     cambios[s].append((EQUIPO[li], q, None, "tu decisión: sale del quinteto, sin tocar su premio (premios/decisiones-usuario.json)" if q in FUERA.get(EQUIPO[li], ()) else f"jugó de {d[q]['pos']} ese año: no es de esta línea" if li not in lineas(d[q]["pos"], s) else f"fue suplente: titular en {d[q]['gs']} de sus {d[q]['gp']} partidos" if suplente(q) and q not in forzados else "va a otro equipo ideal"))
         return e
-    usados = set()
+    # los quintetos que fijó el usuario (26/12/2026 (5): sus elecciones de las
+    # opciones de los cuatro clubes y del 3+2) y sus excepciones a los cuatro
+    # clubes ("No sale nadie – excepción a la regla")
+    EQ_FIJO = {}
+    for _k, _gs in DECISIONES.get(s, {}).get("equipos", {}).items():
+        _qs = [resolver(s, {"nombre": n, "club": c}) for n, c in _gs]
+        if None in _qs:
+            raise SystemExit(f"{s} {_k}: no encuentro a {[g for g, q in zip(_gs, _qs) if q is None]} (\"equipos\" de premios/decisiones-usuario.json)")
+        EQ_FIJO[_k] = _qs
+    SIN4 = set(DECISIONES.get(s, {}).get("sinCuatroClubes", []))
+    usados = set().union(*EQ_FIJO.values()) if EQ_FIJO else set()
     for li in "DMA":
+        if EQUIPO[li] in EQ_FIJO:
+            continue
         equipos[li] = limpiar(li, equipos[li], usados)
         usados |= set(equipos[li])
 
@@ -640,7 +652,7 @@ for s in range(DESDE, HASTA + 1):
         #   laterales"); con menos de cinco, como topes.
         cnt = Counter(d[q]["club"] for q in team)
         cap = sum(max(0, n - 2) for n in cnt.values())
-        par = max(0, sum(1 for n in cnt.values() if n >= 2) - 1) if pares and li in "DM" else 0
+        par = max(0, sum(1 for n in cnt.values() if n >= 2) - 1) if pares and li in "DM" and EQUIPO[li] not in SIN4 else 0
         comp = 0
         if comp3 and li == "D" and s >= LATERALES:
             nc = sum(1 for q in team if grupo(q) == "C")
@@ -801,12 +813,44 @@ for s in range(DESDE, HASTA + 1):
     def otros_de(li):
         return set().union(*(equipos[l] for l in "DMA" if l != li)) | {q for q, lf in forzados.items() if lf != li}
     for li in "DMA":
+        if EQUIPO[li] in EQ_FIJO:
+            # (el quinteto que fijó el usuario: no cambia; si rompe una regla,
+            # va a las dudas)
+            e = EQ_FIJO[EQUIPO[li]]
+            viejo = [q for q in W.get(EQUIPO[li], []) if q in d]
+            sale = [q for q in viejo if q not in e]
+            entra = [q for q in e if q not in viejo]
+            for k in range(max(len(sale), len(entra))):
+                cambios[s].append((EQUIPO[li], sale[k] if k < len(sale) else None, entra[k] if k < len(entra) else None, "tu elección (premios/decisiones-usuario.json)"))
+            otros = otros_de(li)
+            prob = []
+            v = vt(e, li)
+            if sum(v):
+                prob.append(motivo(v, e, li).rsplit(";", 1)[0])
+            for q, lf in forzados.items():
+                if lf == li and q not in e:
+                    prob.append(f"{nombre(P[q])} tiene premio (o es del Equipo Ideal de América) y no está")
+            for q in e:
+                if not linea_de(q, li):
+                    prob.append(f"{nombre(P[q])} jugó de {d[q]['pos']} ese año")
+                elif not elig(q, 0.5):
+                    prob.append(f"{nombre(P[q])} jugó {d[q]['gp']} partidos, menos de la mitad")
+                elif suplente(q):
+                    prob.append(f"{nombre(P[q])} fue suplente ({d[q]['gs']} de titular en {d[q]['gp']})")
+                if q in otros:
+                    prob.append(f"{nombre(P[q])} está en otro equipo ideal")
+            if prob:
+                dudas[s].append(f"{EQUIPO[li]} (tu elección): no se cumple " + "; ".join(prob))
+            equipos[li] = e
+            W[EQUIPO[li]] = e
+            continue
         e, ch = elegir(li, equipos[li], otros_de(li))
         for m, c, por in ch:
             cambios[s].append((EQUIPO[li], m, c, por))
         v = vt(e, li)
         if sum(v):
             dudas[s].append(f"{EQUIPO[li]}: no se cumplen las reglas del quinteto ({motivo(v, e, li).rsplit(';', 1)[0]}): los que tienen premio")
+
         equipos[li] = e
         W[EQUIPO[li]] = e
     # Las opciones de los cuatro clubes (el usuario, 26/12/2026 (3): "darme

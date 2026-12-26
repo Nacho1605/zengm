@@ -1368,6 +1368,48 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026 (5): equipos ideales con las elecciones del usuario (borrador,
+sin versión nueva).** El usuario eligió, de las opciones de la tercera vuelta,
+quién sale y quién entra en cada caso de los cuatro clubes y del 3+2 (las dos
+listas, tal cual, en su mensaje), con cuatro excepciones a los cuatro clubes
+("No sale nadie – excepción a la regla": 1935, 1943 y 1946 TOTS-M, 1951
+TOTS-D), 1990 ("Aceptado el cambio Sánchez–Humoller. Carlos Alfaro Moreno se
+queda en TOTS-A"), 1931 TOTS-A ("si el que entra en el TOTS-A al sacar a Guaita
+es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un delantero
+centro para reemplazar a Guaita en el TOTS-A. Lo dejo a tu criterio") y "Sobre
+tus dudas y discusiones: mantengo TODOS los casos que figuran ahí"; "Revisar si
+con estos cambios se siguen cumpliendo todas las reglas".
+- `premios/decisiones-usuario.json`: "equipos" (los 50 quintetos que fijó,
+  tal cual: la revisión no los cambia y, si rompen una regla, lo dice en las
+  dudas) y "sinCuatroClubes". 1931 TOTS-A: el WNG queda de Guaita (la medida lo
+  pone arriba de Peucelle) y entra Herminio Masantonio (HUR), el mejor
+  delantero que cabe. En 1971 y 1983 las dos listas daban quintetos
+  distintos (partían de otros): quedó el de los cuatro clubes (los dos cumplen
+  las reglas); en 1968, 1975 y 1997 coinciden; 1986, el de los cuatro clubes
+  (nota del usuario).
+- `premios-coherencia.py`: lee "equipos" y "sinCuatroClubes". Vueltas V1 (30
+  cambios, todos de sus elecciones), V2 (1: MIP 1986 Theiler por Pighín, que
+  salió solo: al dejar el TOTS-D de 1985, 1987 y 1988 bajó su OVR esos años) y
+  V3 (0). Borrador `borrador-V3.json`, huella 6cde5dd3: validación 0 errores,
+  auditoría con las 5 alertas de siempre, control previo sin problemas,
+  `premios-nombres-control.py` 0 avisos (2348).
+- `premios-reglas-equipos.py` (nueva): control de las reglas de los 204
+  quintetos de 1931-1998 en el archivo armado (tope, cuatro clubes, 3+2,
+  línea, arqueros, un solo equipo, mitad de los partidos, suplentes,
+  premiados en su quinteto y coherencia del puesto: si el ganador de un
+  premio de puesto no está en ningún equipo ideal, ningún otro de su puesto).
+  6 casos (`premios/reglas-equipos-2026-12-26.md`): Alberino 1931 y Barros
+  Schelotto 1997 (extremos con el WNG afuera; propuesta Ravaschino IND y
+  Claudio García HUR, sin aplicar: pregunta al usuario) y cuatro con menos de
+  la mitad de los partidos del año, de sus listas de antes de la v3.11.0
+  (Mastrángelo 1977, Alonso y Reinaldi 1978, Francescoli 1985; la revisión no
+  saca por eso a los que ya están).
+- Informe: `premios/revision-reglas-2026-12-26-3.md`. Fichas
+  (`fichas-premiados-todos-2026-12-26.md`): 968 premiados, a 327 les falta
+  algo (foto 325, dorsal 6; 172 solo con el All-Rookie); de los que entraron,
+  sin foto Laraignee (1970), Togneri (1971) y Squeo (1983). Páginas en los
+  mismos links, rotuladas como borrador.
+
 **26/12/2026 (4): opciones del 3+2 y fichas por premio (sin cambios en el
 archivo).** El usuario: "en la parte de 'cambiar un lateral por un defensor',
 decime cuáles son los defensores a cambiar, porque hay nombres que me hacen

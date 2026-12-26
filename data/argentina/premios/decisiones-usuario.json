@@ -1,5 +1,5 @@
 {
- "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro).",
+ "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro). El usuario, 26/12/2026 (5), sobre las opciones de la revisión: los quintetos de \"equipos\" (TOTS-D y TOTS-M de la regla de los cuatro clubes y del 3+2, y el TOTS-A de 1990: 'Carlos Alfaro Moreno se queda en TOTS-A') quedan fijos tal cual; \"sinCuatroClubes\": 'No sale nadie – excepción a la regla' (1935 y 1943 TOTS-M, 1946 TOTS-M, 1951 TOTS-D); 'Sobre tus dudas y discusiones: mantengo TODOS los casos que figuran ahí'. 1931 TOTS-A (el usuario: 'si el que entra en el TOTS-A al sacar a Guaita es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un delantero centro para reemplazar a Guaita en el TOTS-A. Lo dejo a tu criterio'): el WNG queda de Guaita (la medida lo pone arriba de Peucelle) y entra Herminio Masantonio (HUR), el mejor delantero centro que cabe (Estudiantes y Boca ya tienen dos).",
  "temporadas": {
   "1931": {
    "ROY": [
@@ -35,6 +35,902 @@
       "EST"
      ]
     ]
+   },
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Hipólito Fossa",
+      "SLO"
+     ],
+     [
+      "Juan Carlos Iribarren",
+      "RIV"
+     ],
+     [
+      "Ramón Muttis",
+      "BOC"
+     ],
+     [
+      "Ludovico Bidoglio",
+      "BOC"
+     ],
+     [
+      "Ernesto Cichino",
+      "CHA"
+     ]
+    ],
+    "TOTS-M": [
+     [
+      "Esteban Malazzo",
+      "RIV"
+     ],
+     [
+      "Manuel Dañil",
+      "RIV"
+     ],
+     [
+      "Ernesto Closas",
+      "SLO"
+     ],
+     [
+      "Máximo Federici",
+      "HUR"
+     ],
+     [
+      "José María Minella",
+      "GIM"
+     ]
+    ],
+    "TOTS-A": [
+     [
+      "Francisco Varallo",
+      "BOC"
+     ],
+     [
+      "Alberto Zozaya",
+      "EST"
+     ],
+     [
+      "Antonio Alberino",
+      "BOC"
+     ],
+     [
+      "Alejandro Scopelli",
+      "EST"
+     ],
+     [
+      "Herminio Masantonio",
+      "HUR"
+     ]
+    ]
+   }
+  },
+  "1935": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Domingos Da Guia",
+      "BOC"
+     ],
+     [
+      "Víctor Valussi",
+      "BOC"
+     ],
+     [
+      "Luis Manuel Fazio",
+      "IND"
+     ],
+     [
+      "Genaro Mastrángelo",
+      "HUR"
+     ],
+     [
+      "Arturo Scarcella",
+      "RAC"
+     ]
+    ],
+    "TOTS-M": [
+     [
+      "Ernesto Lazzatti",
+      "BOC"
+     ],
+     [
+      "Juan Carlos Corazzo",
+      "IND"
+     ],
+     [
+      "José María Minella",
+      "RIV"
+     ],
+     [
+      "Antonio Sastre",
+      "IND"
+     ],
+     [
+      "Pedro Arico Suárez",
+      "BOC"
+     ]
+    ]
+   },
+   "sinCuatroClubes": [
+    "TOTS-M"
+   ]
+  },
+  "1936": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "José María Minella",
+      "RIV"
+     ],
+     [
+      "Mario Rosario Scavone",
+      "SLO"
+     ],
+     [
+      "Aarón Wergifker",
+      "RIV"
+     ],
+     [
+      "Ernesto Lazzatti",
+      "BOC"
+     ],
+     [
+      "Victorio Spinetto",
+      "VEL"
+     ]
+    ]
+   }
+  },
+  "1937": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Luis Vasini",
+      "RIV"
+     ],
+     [
+      "Sabino Coletta",
+      "IND"
+     ],
+     [
+      "Fermín Díaz de Lecea",
+      "IND"
+     ],
+     [
+      "Carlos Wilson",
+      "BOC"
+     ],
+     [
+      "Lorenzo Gilli",
+      "SLO"
+     ]
+    ]
+   }
+  },
+  "1938": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Sabino Coletta",
+      "IND"
+     ],
+     [
+      "Fermín Díaz de Lecea",
+      "IND"
+     ],
+     [
+      "Ricardo Vaghi",
+      "RIV"
+     ],
+     [
+      "Víctor Valussi",
+      "BOC"
+     ],
+     [
+      "Eusebio Oscar Montañes",
+      "GIM"
+     ]
+    ],
+    "TOTS-M": [
+     [
+      "Antonio Sastre",
+      "IND"
+     ],
+     [
+      "Celestino Martínez",
+      "IND"
+     ],
+     [
+      "Mario Rosario Scavone",
+      "SLO"
+     ],
+     [
+      "Aarón Wergifker",
+      "RIV"
+     ],
+     [
+      "Antonio José del Felice",
+      "ATL"
+     ]
+    ]
+   }
+  },
+  "1939": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "Manuel Giúdice",
+      "HUR"
+     ],
+     [
+      "Raúl Leguizamón",
+      "IND"
+     ],
+     [
+      "Antonio Sastre",
+      "IND"
+     ],
+     [
+      "Ángel Perucca",
+      "NOB"
+     ],
+     [
+      "Victorio Spinetto",
+      "VEL"
+     ]
+    ]
+   }
+  },
+  "1940": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "Ernesto Lazzatti",
+      "BOC"
+     ],
+     [
+      "Pedro Arico Suárez",
+      "BOC"
+     ],
+     [
+      "José María Minella",
+      "RIV"
+     ],
+     [
+      "Antonio Sastre",
+      "IND"
+     ],
+     [
+      "Ángel Perucca",
+      "NOB"
+     ]
+    ]
+   }
+  },
+  "1943": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Marante",
+      "BOC"
+     ],
+     [
+      "Ricardo Vaghi",
+      "RIV"
+     ],
+     [
+      "Víctor Valussi",
+      "BOC"
+     ],
+     [
+      "Jorge Alberti",
+      "HUR"
+     ],
+     [
+      "José Salomón",
+      "RAC"
+     ]
+    ],
+    "TOTS-M": [
+     [
+      "Ernesto Lazzatti",
+      "BOC"
+     ],
+     [
+      "Bruno Rodolfi",
+      "RIV"
+     ],
+     [
+      "Carlos Sosa",
+      "BOC"
+     ],
+     [
+      "Norberto Yácono",
+      "RIV"
+     ],
+     [
+      "Ángel Zubieta",
+      "SLO"
+     ]
+    ]
+   },
+   "sinCuatroClubes": [
+    "TOTS-M"
+   ]
+  },
+  "1946": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Oscar Basso",
+      "SLO"
+     ],
+     [
+      "Rodolfo De Zorzi",
+      "BOC"
+     ],
+     [
+      "Ricardo Vaghi",
+      "RIV"
+     ],
+     [
+      "José Marante",
+      "BOC"
+     ],
+     [
+      "Juan Carlos Sobrero",
+      "NOB"
+     ]
+    ],
+    "TOTS-M": [
+     [
+      "Carlos Sosa",
+      "BOC"
+     ],
+     [
+      "Natalio Pescia",
+      "BOC"
+     ],
+     [
+      "Norberto Yácono",
+      "RIV"
+     ],
+     [
+      "Ángel Zubieta",
+      "SLO"
+     ],
+     [
+      "Néstor Rossi",
+      "RIV"
+     ]
+    ]
+   },
+   "sinCuatroClubes": [
+    "TOTS-M"
+   ]
+  },
+  "1948": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "Ernesto Gutiérrez",
+      "RAC"
+     ],
+     [
+      "Saúl Ongaro",
+      "RAC"
+     ],
+     [
+      "Luis Villa",
+      "EST"
+     ],
+     [
+      "Ángel Perucca",
+      "SLO"
+     ],
+     [
+      "Carlos Sosa",
+      "BOC"
+     ]
+    ]
+   }
+  },
+  "1950": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Higinio Florentino García",
+      "RAC"
+     ],
+     [
+      "Juan Carlos Colman",
+      "BOC"
+     ],
+     [
+      "José García Pérez",
+      "RAC"
+     ],
+     [
+      "Luis Ángel Bagnato",
+      "BAN"
+     ],
+     [
+      "Juan Manuel Filgueiras",
+      "HUR"
+     ]
+    ]
+   }
+  },
+  "1951": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Higinio Florentino García",
+      "RAC"
+     ],
+     [
+      "Osvaldo Ferretti",
+      "BAN"
+     ],
+     [
+      "Luis Ángel Bagnato",
+      "BAN"
+     ],
+     [
+      "José García Pérez",
+      "RAC"
+     ],
+     [
+      "Juan Carlos Colman",
+      "BOC"
+     ]
+    ]
+   },
+   "sinCuatroClubes": [
+    "TOTS-D"
+   ]
+  },
+  "1953": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "Julio Venini",
+      "RIV"
+     ],
+     [
+      "Jorge Ismael Ruiz",
+      "VEL"
+     ],
+     [
+      "Arnaldo Balay",
+      "RAC"
+     ],
+     [
+      "Pascasio Sola",
+      "RIV"
+     ],
+     [
+      "José Miguel Minni",
+      "ROS"
+     ]
+    ]
+   }
+  },
+  "1954": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Juan Carlos Colman",
+      "BOC"
+     ],
+     [
+      "Juan Pío Barraza",
+      "IND"
+     ],
+     [
+      "Juan Carlos Violini",
+      "IND"
+     ],
+     [
+      "Alfredo Pérez",
+      "RIV"
+     ],
+     [
+      "Pedro Dellacha",
+      "RAC"
+     ]
+    ]
+   }
+  },
+  "1956": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "Juan Héctor Guidi",
+      "LAN"
+     ],
+     [
+      "Néstor Rossi",
+      "RIV"
+     ],
+     [
+      "Vladislao Cap",
+      "RAC"
+     ],
+     [
+      "Nicolás Daponte",
+      "LAN"
+     ],
+     [
+      "José Varacka",
+      "IND"
+     ]
+    ]
+   }
+  },
+  "1958": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Marcelo Echegaray",
+      "ATL"
+     ],
+     [
+      "Juan Carlos Murúa",
+      "RAC"
+     ],
+     [
+      "Pedro Dellacha",
+      "RAC"
+     ],
+     [
+      "Néstor Cardoso",
+      "ROS"
+     ],
+     [
+      "David Carmelo Iñigo",
+      "SLO"
+     ]
+    ]
+   }
+  },
+  "1960": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Ramos Delgado",
+      "RIV"
+     ],
+     [
+      "Rubén Marino Navarro",
+      "IND"
+     ],
+     [
+      "Silvio Marzolini",
+      "BOC"
+     ],
+     [
+      "Tomás Rolan",
+      "IND"
+     ],
+     [
+      "Ángel Allegri",
+      "VEL"
+     ]
+    ]
+   }
+  },
+  "1962": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Orlando Peçanha",
+      "BOC"
+     ],
+     [
+      "Silvio Marzolini",
+      "BOC"
+     ],
+     [
+      "Tomás Rolan",
+      "IND"
+     ],
+     [
+      "Pedro Galeano",
+      "GIM"
+     ],
+     [
+      "Oscar Clariá",
+      "ATL"
+     ]
+    ]
+   }
+  },
+  "1963": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Ramos Delgado",
+      "RIV"
+     ],
+     [
+      "Rubén Marino Navarro",
+      "IND"
+     ],
+     [
+      "Roberto Ferreiro",
+      "IND"
+     ],
+     [
+      "Oscar Martín",
+      "RAC"
+     ],
+     [
+      "Orlando Peçanha",
+      "BOC"
+     ]
+    ]
+   }
+  },
+  "1965": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Roberto Perfumo",
+      "RAC"
+     ],
+     [
+      "Silvio Marzolini",
+      "BOC"
+     ],
+     [
+      "José Ramos Delgado",
+      "RIV"
+     ],
+     [
+      "José Rafael Albrecht",
+      "SLO"
+     ],
+     [
+      "Roberto Ferreiro",
+      "IND"
+     ]
+    ]
+   }
+  },
+  "1967": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Ramón Aguirre Suárez",
+      "EST"
+     ],
+     [
+      "Oscar Malbernat",
+      "EST"
+     ],
+     [
+      "Roberto Matosas",
+      "RIV"
+     ],
+     [
+      "Roberto Perfumo",
+      "RAC"
+     ],
+     [
+      "José Bernabé Leonardi",
+      "FCO"
+     ]
+    ]
+   }
+  },
+  "1968": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Rafael Albrecht",
+      "SLO"
+     ],
+     [
+      "Aurelio José Pascuttini",
+      "ROS"
+     ],
+     [
+      "Antonio Rosl",
+      "SLO"
+     ],
+     [
+      "Rubén Suñé",
+      "BOC"
+     ],
+     [
+      "Roberto Perfumo",
+      "RAC"
+     ]
+    ]
+   }
+  },
+  "1970": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Ángel Hugo Bargas",
+      "CHA"
+     ],
+     [
+      "Franco Frassoldatti",
+      "CHA"
+     ],
+     [
+      "José Rafael Albrecht",
+      "SLO"
+     ],
+     [
+      "Rubén Suñé",
+      "BOC"
+     ],
+     [
+      "César Augusto Laraignee",
+      "RIV"
+     ]
+    ]
+   }
+  },
+  "1971": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Miguel Ángel López",
+      "IND"
+     ],
+     [
+      "Ricardo Pavoni",
+      "IND"
+     ],
+     [
+      "Quique Wolff",
+      "RAC"
+     ],
+     [
+      "Ángel Hugo Bargas",
+      "CHA"
+     ],
+     [
+      "Néstor Togneri",
+      "EST"
+     ]
+    ]
+   }
+  },
+  "1972": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Ricardo Rezza",
+      "SLO"
+     ],
+     [
+      "Humberto Zuccarelli",
+      "COL"
+     ],
+     [
+      "Quique Wolff",
+      "RAC"
+     ],
+     [
+      "Ángel Hugo Bargas",
+      "CHA"
+     ],
+     [
+      "Antonio Rosl",
+      "SLO"
+     ]
+    ]
+   }
+  },
+  "1974": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Jorge Olguín",
+      "SLO"
+     ],
+     [
+      "Juan Domingo Rocchia",
+      "FCO"
+     ],
+     [
+      "Ricardo Pavoni",
+      "IND"
+     ],
+     [
+      "Daniel José Tagliani",
+      "VEL"
+     ],
+     [
+      "Juan Carlos Piris",
+      "SLO"
+     ]
+    ]
+   }
+  },
+  "1975": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Roberto Perfumo",
+      "RIV"
+     ],
+     [
+      "Pablo Agustín Comelles",
+      "RIV"
+     ],
+     [
+      "Franco Frassoldatti",
+      "EST"
+     ],
+     [
+      "Daniel José Tagliani",
+      "VEL"
+     ],
+     [
+      "Jorge Olguín",
+      "SLO"
+     ]
+    ]
+   }
+  },
+  "1976": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Daniel Alberto Passarella",
+      "RIV"
+     ],
+     [
+      "Jorge Carrascosa",
+      "HUR"
+     ],
+     [
+      "Roberto Mouzo",
+      "BOC"
+     ],
+     [
+      "Horacio Antonio Milozzi",
+      "QUI"
+     ],
+     [
+      "Víctor Bottaniz",
+      "UNI"
+     ]
+    ]
+   }
+  },
+  "1979": {
+   "equipos": {
+    "TOTS-M": [
+     [
+      "Juan José López",
+      "RIV"
+     ],
+     [
+      "Pedro Larraquy",
+      "VEL"
+     ],
+     [
+      "Norberto Alonso",
+      "RIV"
+     ],
+     [
+      "Diego Maradona",
+      "ARG"
+     ],
+     [
+      "Carlos Babington",
+      "HUR"
+     ]
+    ]
    }
   },
   "1981": {
@@ -43,23 +939,405 @@
     "VEL"
    ]
   },
+  "1982": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Luis Brown",
+      "EST"
+     ],
+     [
+      "Abel Herrera",
+      "EST"
+     ],
+     [
+      "Enzo Trossero",
+      "IND"
+     ],
+     [
+      "Héctor Cúper",
+      "FCO"
+     ],
+     [
+      "Alfredo Killer",
+      "ROS"
+     ]
+    ]
+   }
+  },
+  "1983": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Néstor Clausen",
+      "IND"
+     ],
+     [
+      "Héctor Cúper",
+      "FCO"
+     ],
+     [
+      "Hugo Villaverde",
+      "IND"
+     ],
+     [
+      "Pablo de las Mercedes Cárdenas",
+      "UNI"
+     ],
+     [
+      "Carlos Vicente Squeo",
+      "INS"
+     ]
+    ]
+   }
+  },
   "1984": {
    "MID": [
     "Sergio Batista",
     "ARG"
-   ]
+   ],
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Héctor Cúper",
+      "FCO"
+     ],
+     [
+      "Oscar Garré",
+      "FCO"
+     ],
+     [
+      "Jorge Olguín",
+      "ARG"
+     ],
+     [
+      "Lucio Román del Mul",
+      "CAR"
+     ],
+     [
+      "Jorge Pautasso",
+      "NOB"
+     ]
+    ]
+   }
+  },
+  "1985": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Héctor Cúper",
+      "FCO"
+     ],
+     [
+      "Jorge Olguín",
+      "ARG"
+     ],
+     [
+      "Alejandro Montenegro",
+      "RIV"
+     ],
+     [
+      "Oscar Ruggeri",
+      "RIV"
+     ],
+     [
+      "Fabián Basualdo",
+      "NOB"
+     ]
+    ]
+   }
   },
   "1986": {
    "SUB": [
     "Néstor Gorosito",
     "RIV"
-   ]
+   ],
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Oscar Ruggeri",
+      "RIV"
+     ],
+     [
+      "Alejandro Montenegro",
+      "RIV"
+     ],
+     [
+      "Jorge Theiler",
+      "NOB"
+     ],
+     [
+      "José Luis Cuciuffo",
+      "VEL"
+     ],
+     [
+      "José Alberto Batista",
+      "CDE"
+     ]
+    ]
+   }
+  },
+  "1987": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Edgardo Bauza",
+      "ROS"
+     ],
+     [
+      "Oscar Agonil",
+      "FCO"
+     ],
+     [
+      "Héctor Cúper",
+      "FCO"
+     ],
+     [
+      "Nelson Gutiérrez",
+      "RIV"
+     ],
+     [
+      "Lorenzo Ovidio Ojeda",
+      "CDE"
+     ]
+    ]
+   }
+  },
+  "1988": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Néstor Fabbri",
+      "RAC"
+     ],
+     [
+      "Jorge Pautasso",
+      "NOB"
+     ],
+     [
+      "Nelson Gutiérrez",
+      "RIV"
+     ],
+     [
+      "Oscar Agonil",
+      "FCO"
+     ],
+     [
+      "Oscar Garré",
+      "FCO"
+     ]
+    ]
+   }
   },
   "1989": {
    "N10": [
     "Ricardo Bochini",
     "IND"
    ]
+  },
+  "1990": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Fabián Basualdo",
+      "RIV"
+     ],
+     [
+      "Jorge Higuain",
+      "RIV"
+     ],
+     [
+      "Juan Simón",
+      "BOC"
+     ],
+     [
+      "Néstor Fabbri",
+      "RAC"
+     ],
+     [
+      "Horacio Aldo Humoller",
+      "UNI"
+     ]
+    ],
+    "TOTS-A": [
+     [
+      "Juan Antonio Pizzi",
+      "ROS"
+     ],
+     [
+      "Rubén Da Silva",
+      "RIV"
+     ],
+     [
+      "Mario Bevilacqua",
+      "TAL"
+     ],
+     [
+      "Juan Gilberto Funes",
+      "VEL"
+     ],
+     [
+      "Carlos Alfaro Moreno",
+      "IND"
+     ]
+    ]
+   }
+  },
+  "1991": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Oscar Ruggeri",
+      "VEL"
+     ],
+     [
+      "Fabián Basualdo",
+      "RIV"
+     ],
+     [
+      "Fernando Gamboa",
+      "NOB"
+     ],
+     [
+      "Jorge Higuain",
+      "RIV"
+     ],
+     [
+      "Néstor Oscar Craviotto",
+      "IND"
+     ]
+    ]
+   }
+  },
+  "1992": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Oscar Ruggeri",
+      "VEL"
+     ],
+     [
+      "Fabián Basualdo",
+      "RIV"
+     ],
+     [
+      "Fernando Gamboa",
+      "NOB"
+     ],
+     [
+      "Fernando Cáceres",
+      "ARG"
+     ],
+     [
+      "Carlos Mac Allister",
+      "ARG"
+     ]
+    ]
+   }
+  },
+  "1993": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Alberto Batista",
+      "CDE"
+     ],
+     [
+      "Roberto Trotta",
+      "VEL"
+     ],
+     [
+      "Fernando Cáceres",
+      "RIV"
+     ],
+     [
+      "Carlos Mac Allister",
+      "BOC"
+     ],
+     [
+      "Roberto Ayala",
+      "FCO"
+     ]
+    ]
+   }
+  },
+  "1994": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "José Alberto Batista",
+      "CDE"
+     ],
+     [
+      "Pablo Rotchen",
+      "IND"
+     ],
+     [
+      "Roberto Ayala",
+      "FCO"
+     ],
+     [
+      "Néstor Fabbri",
+      "LAN"
+     ],
+     [
+      "Juan Ramón Jara",
+      "ROS"
+     ]
+    ]
+   }
+  },
+  "1995": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Guillermo Sanguinetti",
+      "GIM"
+     ],
+     [
+      "Oscar Ruggeri",
+      "SLO"
+     ],
+     [
+      "Roberto Ayala",
+      "RIV"
+     ],
+     [
+      "Juan Andrés Gómez",
+      "ARG"
+     ],
+     [
+      "Ricardo Daniel Altamirano",
+      "RIV"
+     ]
+    ]
+   }
+  },
+  "1996": {
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Raúl Cardozo",
+      "VEL"
+     ],
+     [
+      "Pedro Barrios",
+      "HUR"
+     ],
+     [
+      "Celso Ayala",
+      "RIV"
+     ],
+     [
+      "Roberto Trotta",
+      "VEL"
+     ],
+     [
+      "Carlos Mac Allister",
+      "BOC"
+     ]
+    ]
+   }
   },
   "1997": {
    "DPOY": [
@@ -71,6 +1349,30 @@
      [
       "Ariel Arnaldo Ortega",
       "RIV"
+     ]
+    ]
+   },
+   "equipos": {
+    "TOTS-D": [
+     [
+      "Hugo Ibarra",
+      "COL"
+     ],
+     [
+      "Eduardo Berizzo",
+      "RIV"
+     ],
+     [
+      "Celso Ayala",
+      "RIV"
+     ],
+     [
+      "Mauricio Pellegrino",
+      "VEL"
+     ],
+     [
+      "Jorge Daniel Martínez",
+      "IND"
      ]
     ]
    }
