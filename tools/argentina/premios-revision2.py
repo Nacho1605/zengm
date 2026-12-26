@@ -17,6 +17,7 @@
 # La lectura de cada premio está explicada en el MD (sección "Cómo leí cada
 # premio"), en el mismo orden que el código.
 import json
+import os
 import re
 import statistics
 import sys
@@ -122,6 +123,11 @@ FILA = {(x["pid"], x["s"]): x for xs in POR_S.values() for x in xs}
 def titular_que_falto(pid, s):
     a, b = FILA.get((pid, s - 1)), FILA.get((pid, s + 1))
     return a is not None and a["pj"] / a["club_pj"] >= 0.6 and (b is None or b["pj"] / b["club_pj"] >= 0.6)
+# Candidatos del ROY, el SUB y el MIP (26/12/2026): los de
+# premios/elegibles-1931-1998.json (premios-elegibles.py, las reglas del
+# usuario; ELEGIBLES=ARCHIVO en el entorno para otro)
+_EL = Path(os.environ.get("ELEGIBLES", D / "premios/elegibles-1931-1998.json"))
+ELEG = {int(t): {k: set(v) for k, v in x.items()} for t, x in json.load(open(_EL))["temporadas"].items()} if _EL.exists() else {}
 DEBUT = {}
 for x in J:
     DEBUT[x["pid"]] = min(DEBUT.get(x["pid"], 9999), x["s"])
@@ -446,13 +452,24 @@ def ranking(s, q, ganador=None):
         prod = prod_mixta(g) if q == "MID" else prod_linea
         return lectura(g, prod, q)
     if q == "ROY":
-        g = [x for x in POR_S[s] if DEBUT[x["pid"]] == s and x["cuota"] >= 0.25]
+        g = [x for x in POR_S[s] if DEBUT[x["pid"]] == s and x["cuota"] >= 0.25 and (s not in ELEG or x["pid"] in ELEG[s]["ROY"])]
         g = con_ganador(g, s, ganador)
         # el club pesa poco: el debutante no elige dónde juega
         return lectura(g, prod_mixta(g), q, dict(club=0.25, lista=0.5))
     if q == "SUB":
         # (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
-        if s in set(range(1970, 1990)) | {1992, 1998}:
+        if s in ELEG:
+            # (26/12/2026, la regla del usuario: titular en menos de 2/5 de los
+            # partidos de su club durante su estadía, o la mitad o más desde el
+            # banco; premios-elegibles.py)
+            g = con_ganador([x for x in POR_S[s] if x["pid"] in ELEG[s]["SUB"]], s, ganador)
+            r = lectura(g, prod_mixta(g), q, dict(min=0.25, club=0.5))
+            if any(x["entro"] for x in g):
+                ze = zs(g, lambda x: x["entro"])
+                for x in r:  # el que más veces entró desde el banco
+                    x["_l"] += 0.5 * ze[id(x)]
+            return sorted(r, key=lambda x: -x["_l"])
+        elif s in set(range(1970, 1990)) | {1992, 1998}:
             # (desde el 25/12/2026 (2), la regla del juego: titular en menos de
             # la mitad de sus partidos; antes, entrar desde el banco la mitad de
             # las veces que fue titular, y entraban Batista 1990 o Francescoli 1996)
@@ -483,24 +500,35 @@ def ranking(s, q, ganador=None):
             FILA[(ganador, s)]["_fuera_grupo"] = True
             base = base + [FILA[(ganador, s)]]
         for x in base:
+            # (26/12/2026: un jugador en ascenso, no un regreso; premios-elegibles.py)
+            if s in ELEG and x["pid"] not in ELEG[s]["MIP"] and x["pid"] != ganador:
+                continue
             antes = [FILA[(x["pid"], t)] for t in range(s - 1, 1930, -1) if (x["pid"], t) in FILA and FILA[(x["pid"], t)]["pj"] >= 5]
             if not antes and x["pid"] == ganador:
                 antes = [FILA[(x["pid"], t)] for t in range(s - 1, 1930, -1) if (x["pid"], t) in FILA]
             if not antes:
                 continue
             x["_antes"] = antes[0]
+            x["_antes3"] = antes[:3]
             g.append(x)
         # lo que mejoró: su producción (contra los de su puesto de cada año),
         # el OVR (5 puntos = 1) y, menos, los minutos; más su nivel de ese año
         # (el MIP es el que pegó el salto, no el suplente que pasó a jugar)
         zn = zs(g, lambda y: y["ovr"])
         for x in g:
-            a = x["_antes"]
-            ga = [y for y in POR_S[a["s"]] if y["pos"] == a["pos"] and y["pj"] >= 5 and y is not a] + [a]
+            # (desde el 26/12/2026, contra el promedio de sus últimas temporadas,
+            # hasta 3; el usuario: "el Most Improved evalúa 'las últimas
+            # temporadas' y no solo 'la última'")
             gb = [y for y in POR_S[x["s"]] if y["pos"] == x["pos"] and y["pj"] >= 5 and y is not x] + [x]
-            za, zb = zs(ga, prod_linea), zs(gb, prod_linea)
-            zma, zmb = zs(ga, lambda y: min(y["cuota"], 1)), zs(gb, lambda y: min(y["cuota"], 1))
-            x["_mip"] = (zb[id(x)] - za[id(a)]) + 0.25 * (zmb[id(x)] - zma[id(a)]) + (x["ovr"] - a["ovr"]) / 5 + 0.5 * zn[id(x)]
+            zb = zs(gb, prod_linea)
+            zmb = zs(gb, lambda y: min(y["cuota"], 1))
+            sumas = []
+            for a in x["_antes3"]:
+                ga = [y for y in POR_S[a["s"]] if y["pos"] == a["pos"] and y["pj"] >= 5 and y is not a] + [a]
+                za = zs(ga, prod_linea)
+                zma = zs(ga, lambda y: min(y["cuota"], 1))
+                sumas.append((zb[id(x)] - za[id(a)]) + 0.25 * (zmb[id(x)] - zma[id(a)]) + (x["ovr"] - a["ovr"]) / 5)
+            x["_mip"] = sum(sumas) / len(sumas) + 0.5 * zn[id(x)]
             lp = lugar_prop(x, q)  # mi propuesta del 07/12 (1967-1989)
             x["_mip"] += 0.5 * ((6 - lp) / 5 if lp else 0.0)
         return sorted(g, key=lambda x: -x["_mip"])

@@ -42,6 +42,18 @@
 #  8. 1998 (sin premios todavía): todos, con las mismas reglas y el mismo
 #     orden (propuesta; el usuario decide).
 #
+# Desde el 26/12/2026 (el usuario, con sus correcciones): el MVP no cambia
+# ("los MVP los mantendremos, pues están basados tanto en el Olimpia de Plata
+# como en el Rey de América"; 1998, Martín Palermo); los candidatos del ROY y
+# el All-Rookie, el SUB y el MIP son los de premios/elegibles-1931-1998.json
+# (premios-elegibles.py: debutantes de 1931 con lo que dijo el usuario, SUB
+# con menos de 2/5 de titular en los partidos de su club durante su estadía o
+# la mitad o más desde el banco, MIP un jugador en ascenso y no un regreso,
+# contra sus últimas temporadas), y lo de arriba sobre el SUB y el MIP queda
+# como historia; en 1998, los del Equipo Ideal de América con la mitad de los
+# partidos van a su equipo ideal y Chilavert al Guante
+# (premios/fuente/reconocimientos-1998-2026-12-26.txt).
+#
 # La medida del 17/12 (desde el 25/12/2026 (2); el usuario: "Rehacelos con la
 # medida del 17/12" y "Los premios individuales están SIEMPRE abiertos a
 # modificaciones"): dos miradas en desvíos dentro de los candidatos de cada
@@ -62,6 +74,7 @@
 #   node tools/argentina/premios-formula.ts ARCHIVO F.md FORMULA.json
 #   python3 -I tools/argentina/premios-coherencia.py ARCHIVO.json INFORME.md LISTA.txt FORMULA.json LECTURAS.json [MEDIDA.json]
 import json
+import os
 import sys
 import unicodedata
 from collections import Counter, defaultdict
@@ -85,6 +98,22 @@ UMBRAL = 1.0
 LECTURA_MIN = UMBRAL / 2
 L = json.load(open(ARCHIVO))
 AMANO = json.load(open(D / "premios/a-mano.json"))["temporadas"]
+# Candidatos del ROY (y el All-Rookie), el SUB y el MIP (26/12/2026): los de
+# premios/elegibles-1931-1998.json (premios-elegibles.py, las reglas del
+# usuario; ELEGIBLES=ARCHIVO en el entorno para otro)
+ELEG = {int(t): {k: set(v) for k, v in x.items()} for t, x in json.load(open(os.environ.get("ELEGIBLES", D / "premios/elegibles-1931-1998.json")))["temporadas"].items()}
+# El MVP no cambia (el usuario, 26/12/2026: "los MVP los mantendremos, pues
+# están basados tanto en el Olimpia de Plata como en el Rey de América. Con
+# este criterio, en 1998, el MVP iría al delantero centro de Boca, Martín
+# Palermo")
+MVP_FIJO = {1998: ("Martín Palermo", "BOC")}
+# Los reconocimientos de afuera (premios/reconocidos.json, 26/12/2026): los del
+# Equipo Ideal de América que el usuario puso o dejó en su equipo ideal
+# (1986-1997, lista del 21/12; 1998, su mensaje del 26/12) van a su equipo
+# ideal y sus premios ("premios": el Guante de Pumpido 1986 y Chilavert
+# 1995-1998, el MID de Astrada 1997) no cambian
+RECONOCIDOS = {int(t): {"equipo": [tuple(x) for x in v["equipo"]], **{k: tuple(x) for k, x in v["premios"].items()}}
+               for t, v in json.load(open(D / "premios/reconocidos.json"))["temporadas"].items()}
 CAMP = {x["temporada"]: x["campeon"] for x in json.load(open(D / "campeones.json"))["temporadas"]}
 
 
@@ -111,8 +140,12 @@ for t in L["teams"]:
 # Lo de cada jugador en cada temporada (temporada regular)
 T = defaultdict(dict)
 primera = {}
+OVR_T = {}
+OVR_DE = lambda pid, t: OVR_T[(pid, t)]
 for p in L["players"]:
     rat = {r["season"]: r for r in p.get("ratings", [])}
+    for t, r in rat.items():
+        OVR_T[(p["pid"], t)] = r["ovr"]
     for r in p.get("stats", []):
         if r["playoffs"] or not r.get("gp"):
             continue
@@ -131,7 +164,7 @@ for s, d in T.items():
         gc = GCLUB[s].get(x["club"], G)
         x["G"] = G
         x["share"] = min(1, x["gs"] / gc) if gc else 0
-        x["deb"] = primera[x["pid"]] == s and (s > 1931 or s - P[x["pid"]]["born"]["year"] <= 21)
+        x["deb"] = x["pid"] in ELEG[s]["ROY"]
 
 # SUB (25/12/2026 (2); el usuario: "me hacen MUCHO ruido los galardones del
 # SUB"): desde 1967, la regla del juego (processAwards.ts: titular en menos de
@@ -153,6 +186,48 @@ def cuota_pj(pid, t):
 def titular_que_falto(pid, s):
     a, b = cuota_pj(pid, s - 1), cuota_pj(pid, s + 1)
     return a is not None and a >= 0.6 and (b is None or b >= 0.6)
+
+
+EST = json.load(open(D / "premios/estadia-1931-1998.json"))["temporadas"]
+
+
+def estadia(pid, s):
+    """Partidos de su club (o sus clubes) mientras estuvo (premios-estadia.py)."""
+    x = T[s][pid]
+    tot = 0
+    for tid, gp in x["tids"].items():
+        e = EST.get(str(s), {}).get(ABR[tid], {}).get(norm(nombre(P[pid])))
+        tot += e["estadia"] if e and not e.get("ambiguo") else GCLUB[s].get(tid, gp)
+    return tot
+
+
+def por_que_no_sub(pid, s):
+    x = T[s][pid]
+    e = estadia(pid, s)
+    parte = "" if e >= sum(GCLUB[s].get(t, 0) for t in x["tids"]) else " mientras estuvo (llegó o se fue en el año)"
+    if x["gs"] < 0.4 * e or x["gp"] - x["gs"] >= 0.5 * x["gp"]:
+        a, b = cuota_pj(pid, s - 1), cuota_pj(pid, s + 1)
+        if a is None:
+            return f"llegó a mitad de año de afuera de la liga: titular en {x['gs']} de {x['gp']} y titular habitual el año siguiente ({b:.0%} de los partidos)"
+        return (f"era titular habitual y se perdió partidos: titular en {x['gs']} de {x['gp']}, con el {a:.0%} de los partidos de su club el año anterior y "
+                + (f"el {b:.0%} el siguiente" if b is not None else "sin año siguiente en la liga (se fue o se retiró)"))
+    return (f"no era suplente: titular en {x['gs']} de los {e} partidos de su club{parte} (2/5 son {0.4 * e:g}) y "
+            f"{x['gp'] - x['gs']} de sus {x['gp']} desde el banco (la regla del usuario, 26/12/2026)")
+
+
+def por_que_no_mip(pid, s):
+    o = OVR_DE(pid, s)
+    prev = sorted(t for t in range(DESDE, s) if pid in T.get(t, {}))
+    if not prev:
+        return "no jugó antes en la liga"
+    mejor = max(OVR_DE(pid, t) for t in prev)
+    rec = [t for t in prev if T[t][pid]["gp"] >= 5][-3:] or prev[-3:]
+    prom = sum(OVR_DE(pid, t) for t in rec) / len(rec)
+    if primera[pid] == 1931 and len(prev) < 3 and pid not in ELEG[1931]["ROY"]:
+        return f"ya jugaba en Primera antes de 1931: sus años de antes no están para medir la mejora (OVR {o}, el mejor desde 1931 {mejor})"
+    if o <= mejor:
+        return f"no es un jugador en ascenso: OVR {o}, ya había tenido {mejor} (es un regreso)"
+    return f"no mejoró lo suficiente contra sus últimas temporadas: OVR {o}, promedio de {', '.join(map(str, rec))}: {prom:.1f}"
 
 
 DEFENSIVOS = {"C", "FC", "PF", "GF", "G"}
@@ -370,7 +445,7 @@ for s in range(DESDE, HASTA + 1):
         if s >= 1967:
             conds["Playmaker Award"] = lambda x: True
         for k, cond in conds.items():
-            if k == "BDO" and W.get("BDO") in olimpia:
+            if k == "BDO" or k in RECONOCIDOS.get(s, {}):  # (el MVP no cambia: el usuario, 26/12/2026; ni los de premios/reconocidos.json)
                 continue
             q = retador(k, W.get(k), cond)
             if q is not None:
@@ -382,8 +457,20 @@ for s in range(DESDE, HASTA + 1):
             q = max((q for q in pases if q in d), key=lambda q: (pases[q], d[q]["S"]))
             cambiar("Playmaker Award", q, f"dio más pases de gol ({pases[q]:g} contra {pases.get(pm, 0):g})")
 
+    # los premios de los reconocimientos de afuera (premios/reconocidos.json)
+    for k, (nom, cl) in ((k, v) for k, v in RECONOCIDOS.get(s, {}).items() if k != "equipo"):
+        q = resolver(s, {"nombre": nom, "club": cl})
+        if q is None:
+            dudas[s].append(f"{k} de los reconocimientos: no encuentro a {nom} ({cl}) en el archivo")
+        else:
+            cambiar(k, q, "reconocimiento de afuera (premios/reconocidos.json)")
     # --- 1998: los ganadores desde cero, con la misma medida
-    if nuevo:
+    if s in MVP_FIJO:
+        q = resolver(s, {"nombre": MVP_FIJO[s][0], "club": MVP_FIJO[s][1]})
+        if q is None:
+            raise SystemExit(f"{s}: no encuentro al MVP {MVP_FIJO[s]}")
+        cambiar("BDO", q, "el MVP que dio el usuario (Olimpia de Plata y Rey de América)")
+    elif nuevo:
         W["BDO"] = mejor_m("BDO") or mejor(lambda x: True)
     mvp = W["BDO"]
     pos_mvp = d[mvp]["pos"]
@@ -432,6 +519,16 @@ for s in range(DESDE, HASTA + 1):
         if len(ls) > 1:  # PG en 1962-1966: el equipo en el que ya está
             ls = {li for li in ls if q in W.get(EQUIPO[li], [])} or {"M"}
         forzados[q] = next(iter(ls))
+    # los del Equipo Ideal de América de ese año que mandó el usuario (con la
+    # mitad de los partidos)
+    for nom, cl in RECONOCIDOS.get(s, {}).get("equipo", []):
+        q = resolver(s, {"nombre": nom, "club": cl})
+        if q is None or not elig(q, 0.5):
+            dudas[s].append(f"{nom} ({cl}), de los reconocimientos: " + ("no lo encuentro en el archivo" if q is None else f"{d[q]['gp']} partidos, menos de la mitad: no va a su equipo ideal"))
+            continue
+        if q not in forzados and d[q]["pos"] != "C":
+            ls = lineas(d[q]["pos"], s)
+            forzados[q] = next(iter(ls)) if len(ls) == 1 else ("M" if "M" in ls else next(iter(ls)))
     equipos = {li: [q for q in W.get(EQUIPO[li], []) if q in d] for li in "DMA"}
     if nuevo:
         equipos = {li: [] for li in "DMA"}
@@ -463,9 +560,9 @@ for s in range(DESDE, HASTA + 1):
                 m = min(cand, key=lambda m: d[m]["S"])
                 e.remove(m)
                 club[d[m]["club"]] -= 1
-                cambios[s].append((EQUIPO[li], m, q, f"entra {nombre(P[q])}: tiene premio y va a su equipo ideal"))
+                cambios[s].append((EQUIPO[li], m, q, f"entra {nombre(P[q])}: tiene premio (o es del Equipo Ideal de América de ese año) y va a su equipo ideal"))
             elif not nuevo:
-                cambios[s].append((EQUIPO[li], None, q, "tiene premio y va a su equipo ideal"))
+                cambios[s].append((EQUIPO[li], None, q, "tiene premio (o es del Equipo Ideal de América de ese año) y va a su equipo ideal"))
             e.append(q)
             club[d[q]["club"]] += 1
         # completar (1998 o si faltan) y cambiar por el que supera por 4 o más
@@ -507,18 +604,16 @@ for s in range(DESDE, HASTA + 1):
         W[EQUIPO[li]] = e
     en_equipo = set(W["TOTS-D"]) | set(W["TOTS-M"]) | set(W["TOTS-A"])
     # 7. SUB y MIP
-    # (antes de 1967 no había cambios: "entre un sexto y el 60 % de los
-    # partidos", como en premios-formula.ts; después, titular en menos del 60 %)
-    if s not in TITULARES_REALES:
-        rot_base = lambda x: G / 6 <= x["gp"] <= 0.6 * GCLUB[s].get(x["club"], G) and not titular_que_falto(x["pid"], s)
-    else:
-        rot_base = lambda x: (x["gs"] == 0 or x["gp"] > 2 * x["gs"]) and x["gp"] >= G / 6
+    # (26/12/2026, la regla del usuario: titular en menos de 2/5 de los
+    # partidos de su club durante su estadía, o la mitad o más de sus partidos
+    # desde el banco; premios-elegibles.py)
+    rot_base = lambda x: x["pid"] in ELEG[s]["SUB"]
     rot = lambda x: rot_base(x) and x["pid"] not in en_equipo
     sub = W.get("SUB")
     de_rotacion = rot_base
     if sub is None or not de_rotacion(d[sub]):
         q = mejor_m("SUB", rot) or next((q for q in orden if rot(d[q])), None)
-        porque = "nuevo (1998)" if nuevo else (("no era suplente (titular en la mitad de sus partidos o más, la regla del juego)" if s in TITULARES_REALES else "no era de rotación (titular habitual: más del 60 % de los partidos de su club, o el 60 % el año anterior y el siguiente)"))
+        porque = "nuevo (1998)" if nuevo else por_que_no_sub(sub, s)
         cambiar("SUB", q, porque)
     elif not nuevo and m_de("SUB") and sub not in m_de("SUB"):
         # (sin medida: no está entre los candidatos de una de las dos miradas;
@@ -680,11 +775,15 @@ for s in range(DESDE, HASTA + 1):
         return d[q]["ovr"] - r[max(prev)] if prev else None
     mip = W.get("MIP")
     MM = m_de("MIP")
-    subio = lambda x: suba(x["pid"]) is not None and suba(x["pid"]) > 0 and x["pid"] != mvp
-    if nuevo or (mip is not None and (suba(mip) is None or suba(mip) <= 0)):
-        cand = sorted((q for q in d if subio(d[q]) and elig(q, 1 / 3)), key=lambda q: (-(MM[q]["m"] if q in MM and not MM[q]["fuera"] else -99), -suba(q), -d[q]["S"]))
+    # (26/12/2026: un jugador en ascenso, no un regreso, contra sus últimas
+    # temporadas; premios-elegibles.py)
+    # (el MIP que también es MVP queda si cumple: Di Stéfano 1947; uno nuevo no
+    # es el MVP)
+    subio = lambda x: x["pid"] in ELEG[s]["MIP"] and x["pid"] != mvp
+    if nuevo or mip not in d or mip not in ELEG[s]["MIP"]:
+        cand = sorted((q for q in d if subio(d[q]) and elig(q, 1 / 3)), key=lambda q: (-(MM[q]["m"] if q in MM and not MM[q]["fuera"] else -99), -(suba(q) or 0), -d[q]["S"]))
         if cand:
-            cambiar("MIP", cand[0], "nuevo (1998)" if nuevo else f"no subió su OVR ({suba(mip) if mip is not None else '—'})")
+            cambiar("MIP", cand[0], "nuevo (1998)" if nuevo else (por_que_no_mip(mip, s) if mip in d else "faltaba"))
     elif mip is not None:
         q = retador("MIP", mip, subio)
         if q is not None:
@@ -697,7 +796,7 @@ for s in range(DESDE, HASTA + 1):
     # Dudas: el ganador que otro supera en la suma de las dos miradas por 1,5 o
     # más sin ganarle en las dos (no cambia: las miradas no coinciden), y el
     # MVP del Olimpia que la medida cambiaría
-    for k in ["BDO", "DPOY", "Golden Glove"] + POSICIONALES[:-1] + ["ROY", "SUB", "MIP"]:
+    for k in ["DPOY", "Golden Glove"] + POSICIONALES[:-1] + ["ROY", "SUB", "MIP"]:  # (el MVP no cambia: sin dudas)
         q = W.get(k)
         m = m_de(k)
         if q is None or nuevo or q not in m or (k in POSICIONALES and not puestos(k, s)):

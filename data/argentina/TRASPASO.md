@@ -1368,6 +1368,65 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026: premios 1931-1998 con las correcciones del usuario (borrador,
+sin versión nueva; huella del borrador `5f9100bf`).** El usuario, sobre el
+25/12 (4): "En 1931 cometes errores metodológicos con respecto a los
+debutantes... Félix Pacheco... debutó con San Lorenzo el 28 de junio de 1931...
+su pasado en Instituto es 100% amateur... Guaita y Varallo, NO son
+debutantes" (Varallo GIM 10/06/1928, Guaita EST 1929); el MIP es para "un
+jugador en ascenso... y no a alguien que hubiera protagonizado un regreso...
+anularía premios como el de Manuel Seoane en 1932... el Most Improved evalúa
+'las últimas temporadas' y no solo 'la última'"; "los MVP los mantendremos,
+pues están basados tanto en el Olimpia de Plata como en el Rey de América...
+en 1998, el MVP iría al delantero centro de Boca, Martín Palermo" (y
+Chilavert Top 3 del continente; Serna, Gallardo, Bermúdez y Cagna Equipo
+Ideal; Astrada nominado: "Debería aparecer en el repositorio"); y el SUB: "a
+partir de ahora, será necesario tener, como titular, menos de 2/5 de los
+partidos totales del equipo para catalogar como SUB, o una cantidad sin
+límite de partidos siempre y cuando el 50% de los mismos haya entrado desde
+el banco" (con su ejemplo de 30 partidos: A, D y E sí; B 13 de titular no; C
+11 de titular "pero llegó a mitad de año", no). Lo hecho:
+- **`premios-estadia.py`** (nuevo) → `premios/estadia-1931-1998.json`: los
+  partidos de su club mientras estuvo, para los que no estuvieron todo el año
+  (tablas por torneo, la planilla 1932-1966 en 1936, la parte 2 por torneo en
+  1967-1989, Apertura y Clausura de El Gráfico, 1992 y 1998; 1991 sin PJ por
+  torneo: todo el año).
+- **`premios-elegibles.py`** (nuevo) → `premios/elegibles-1931-1998.json`:
+  los candidatos de ROY, SUB y MIP de cada año (reglas en su encabezado), que
+  leen `premios-formula.ts`, `premios-revision2.py`, `premios-coherencia.py`
+  y `premios-lugares.ts` (`ELEGIBLES=no`, sin él). Debutantes: los de
+  `premios/fuente/debutantes-1931.json` (Pacheco sí; Varallo y Guaita no) y
+  los de draft de antes de 1930 no debutan hasta 1935. SUB: la regla del
+  usuario (titular en menos de 2/5 de los partidos de su club mientras
+  estuvo, o la mitad de sus partidos desde el banco), más un filtro de Claude
+  (para preguntarle): el titular habitual que se perdió partidos (lesión,
+  Selección: Moreno 1944, Di Stéfano 1949, Passarella 1978) y el que llegó de
+  afuera de la liga a mitad de año con 23 años o más no son suplentes. MIP:
+  un tercio de los partidos, el mejor OVR de su carrera hasta ahí y 2 puntos
+  o más sobre el promedio de sus últimas tres temporadas (no un regreso).
+- **MVP fijos**: la revisión ya no cambia ningún MVP (1931-1997, como en la
+  v3.11.0); 1998, Palermo (`MVP_FIJO`).
+- **Reconocimientos de afuera fijos, `premios/reconocidos.json`** (nuevo):
+  el Equipo Ideal de América que el usuario puso o dejó en su equipo ideal
+  (lista 44 del 21/12 y los que ya estaban; sin Sorín 1997), el Guante de
+  Pumpido 1986 y de Chilavert 1995-1998, el MID de Astrada 1997 y lo de 1998
+  (Bermúdez, Cagna, Gallardo; Serna no: 9 de 38 partidos, queda como duda);
+  la fuente de 1998, `premios/fuente/reconocimientos-1998-2026-12-26.txt`.
+  Sin esto la revisión sacaba, por ejemplo, a Celso Ayala del TOTS-D 1996.
+- Vueltas desde los premios de la v3.11.0: 135 cambios, 1, 0 y 0 (la medida y
+  los candidatos iguales); listas `premios/listas/propuesta-2026-12-26-reglas-S1.txt`
+  y `-S2.txt`. Las del 25/12 (`propuesta-2026-12-25-medida-1` a `-5` y
+  `coherencia-1` a `-3`) quedan en la carpeta como historia pero **ya no están
+  en `a-mano.json`** (se volvió a la v3.11.0). Informe:
+  `premios/revision-reglas-2026-12-26.md` (117 premios-año cambian contra la
+  v3.11.0 en 1931-1997 y 1998 completo; 104 dudas); reemplaza a
+  `revision-medida-2026-12-25.md`.
+- Controles del borrador: validación 0 errores; auditoría 61 controles, las 5
+  alertas de siempre; control-previo sin problemas; nombres de los premios
+  2348, 0 avisos; fichas de los premiados: 4 sin foto (Rivadero, Playmaker
+  1994; Guglielminpietro, Playmaker 1998; Camps, FMVP 1998; Roberto Carlos
+  Sosa, Golden Boot 1998).
+
 **25/12/2026 (4): premios 1931-1998 rehechos con la medida del 17/12, el SUB
 con la regla del juego y los puestos de 1998 (borrador, sin versión nueva).**
 El usuario, después del (3): "Noto que hiciste los cambios basándote

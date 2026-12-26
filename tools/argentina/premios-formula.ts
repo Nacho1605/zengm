@@ -22,6 +22,9 @@
 //   el SUB lo debe ganar un jugador que no sea titular habitual, no
 //   necesariamente un suplente de 'entrar y salir'"); MIP: 2 × hoy − el año anterior − su mejor año,
 //   con los filtros de minutos del juego (20' por partido × 1,37 de largo);
+//   desde el 26/12/2026, los candidatos del ROY, el SUB y el MIP son los de
+//   premios/elegibles-1931-1998.json (premios-elegibles.py, las reglas del
+//   usuario; ELEGIBLES=ARCHIVO para otro), lo de arriba queda sin usar;
 // - premios individuales: el primero; equipos ideales: los cinco primeros.
 // Sin FMVP (el juego lo da con los partidos de la final, que el archivo no
 // guarda por separado: queda el mejor del campeón), ni el de cada zona ni el
@@ -32,7 +35,7 @@
 // el puntaje de la fórmula de cada candidato (para premios-combinada.py).
 //
 // Uso: node tools/argentina/premios-formula.ts ARCHIVO.json INFORME.md [SALIDA.json]
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { premiosConPartidos } from "./premios.ts";
 import { cortoInterno } from "./premios-cortos.ts";
 
@@ -45,9 +48,17 @@ const DESDE = 1931;
 // (25/12/2026: hasta 1998; HASTA=1989 en el entorno, como el 17/12)
 const HASTA = Number(process.env.HASTA ?? 1998);
 const SIN_CUENTA = new Set(["ZPOY", "LMVP", "FMVP"]);
-const CAMBIOS_DESDE = 1967; // antes, sin cambios: SUB = el que no fue titular habitual
 const LARGO = Math.sqrt(90 / 48); // quarterLengthFactor: 2 tiempos de 45'
 const MPG_MIP = 20;
+const ARCHIVO_ELEGIBLES = process.env.ELEGIBLES ?? new URL("../../data/argentina/premios/elegibles-1931-1998.json", import.meta.url).pathname;
+const ELEGIBLES: Record<string, Record<string, Set<number>>> | undefined = existsSync(ARCHIVO_ELEGIBLES)
+	? Object.fromEntries(
+			Object.entries(JSON.parse(readFileSync(ARCHIVO_ELEGIBLES, "utf8")).temporadas as Record<string, Record<string, number[]>>).map(([t, v]) => [
+				t,
+				Object.fromEntries(Object.entries(v).map(([k, xs]) => [k, new Set(xs)])),
+			]),
+		)
+	: undefined;
 
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
 const abbrev = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
@@ -176,7 +187,6 @@ for (const s of anios) {
 	const n = partidosDelAnio.get(s)!;
 	const gala = premiosConPartidos(n);
 	const jugadores = porAnio.get(s)!;
-	const hayTitulares = jugadores.some((j) => j.v.gs > 0);
 	for (const premio of gala as any[]) {
 		const corto = premio.shortName as string;
 		if (SIN_CUENTA.has(corto)) {
@@ -188,25 +198,21 @@ for (const s of anios) {
 		}
 		let elegibles = jugadores;
 		// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
-		if (premio.bench && !(s >= 1970 && s <= 1989) && s !== 1992 && s !== 1998) {
-			// (desde el 25/12/2026 (2), sin el titular que se perdió partidos: el 60 %
-			// o más de los partidos de su club el año anterior y el siguiente, o sin
-			// año siguiente; como premios-coherencia.py)
-			const cuota = (j: Jug, t: number) => {
-				const f = j.filas.get(t);
-				return f ? f.gp / Math.max(1, CLUB_PJ.get(`${j.p.pid}|${t}`) ?? f.gp) : undefined;
-			};
-			const falto = (j: Jug) => {
-				const a = cuota(j, s - 1);
-				const b = cuota(j, s + 1);
-				return a !== undefined && a >= 0.6 && (b === undefined || b >= 0.6);
-			};
-			elegibles = elegibles.filter((j) => j.pos !== "C" && j.v.gp / j.clubPj >= 1 / 6 && j.v.gp / j.clubPj <= 0.6 && !falto(j));
-		} else if (premio.bench && hayTitulares) {
-			elegibles = elegibles.filter((j) => j.v.gs === 0 || j.v.gp / j.v.gs > 2);
+		// (26/12/2026: ROY, SUB y MIP con los candidatos de
+		// premios/elegibles-1931-1998.json, de premios-elegibles.py: las reglas
+		// del usuario, iguales en las cuatro herramientas; SUB, titular en menos
+		// de 2/5 de los partidos de su club durante su estadía o la mitad o más
+		// desde el banco; MIP, un jugador en ascenso, no un regreso; los
+		// debutantes de 1931 que dio el usuario)
+		const eleg = ELEGIBLES?.[String(s)];
+		if (premio.bench) {
+			elegibles = eleg ? elegibles.filter((j) => eleg.SUB.has(j.p.pid)) : elegibles.filter((j) => j.v.gs === 0 || j.v.gp / j.v.gs > 2);
 		}
 		if (premio.rookie) {
-			elegibles = elegibles.filter((j) => j.primera === s);
+			elegibles = elegibles.filter((j) => j.primera === s && (!eleg || eleg.ROY.has(j.p.pid)));
+		}
+		if (premio.mip && eleg) {
+			elegibles = elegibles.filter((j) => eleg.MIP.has(j.p.pid));
 		}
 		const formulaDe = (j: Jug) => premio.formulaByPos?.[j.pos] ?? premio.formula;
 		let puntos: { j: Jug; score: number }[];

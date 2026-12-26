@@ -1,0 +1,10 @@
+{
+	"_nota": "Debutantes de 1931, la primera temporada de la liga, que mandó el usuario el 26/12/2026 (tal cual): \"En 1931 cometes errores metodológicos con respecto a los debutantes, aunque no es necesariamente tu culpa; simplemente te falta información. Por ejemplo, mencionas que Félix Pacheco no es debutante, cuando debutó con San Lorenzo el 28 de junio de 1931 en la victoria 5-1 frente a Racing Club (5.ª fecha) – su pasado en Instituto es 100% amateur, en la Liga Cordobesa. En cambio, Guaita y Varallo, NO son debutantes: Francisco Varallo debutó en la Primera División con Gimnasia y Esgrima La Plata el 10 de junio de 1928, mientras que Enrique Guaita debutó en la Primera División con Estudiantes en 1929.\" Lo lee tools/argentina/premios-elegibles.py: la Primera amateur (antes de 1931) cuenta como Primera; una liga del interior, no. Los demás de 1931, por la regla de antes (21 años o menos) y los drafts de antes de 1931 que cargó el usuario (draftAnioAntes en historicos/desde-juego.json).",
+	"debutantes": [
+		{"nombre": "Félix Pacheco", "club": "SLO", "debut": "28/06/1931, San Lorenzo 5-1 Racing Club (5.ª fecha)", "antes": "Instituto, Liga Cordobesa (amateur)"}
+	],
+	"noDebutantes": [
+		{"nombre": "Francisco Varallo", "debut": "10/06/1928, Gimnasia y Esgrima La Plata (Primera División)"},
+		{"nombre": "Enrique Guaita", "debut": "1929, Estudiantes (Primera División)"}
+	]
+}

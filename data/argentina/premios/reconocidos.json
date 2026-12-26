@@ -1,0 +1,283 @@
+{
+ "_nota": "Premios que vienen de los reconocimientos de afuera que mandó el usuario (premios/fuente/reconocimientos-2026-12-19.txt y reconocimientos-1998-2026-12-26.txt) y que la revisión de coherencia (premios-coherencia.py) no cambia: 'equipo' = va a su equipo ideal de ese año (Equipo Ideal de América; los que entraron con la lista del 21/12, premios/listas/2026-12-21-44-reconocimientos.txt, y los que ya estaban, revision-reconocimientos-2026-12-19.md §2, sin Sorín 1997, que el usuario sacó); 'premios' = el premio queda (el Guante de Pumpido 1986 y Chilavert 1995-1998, el MID de Astrada 1997). El usuario, 26/12/2026: 'le damos importancia a esta clase de premios extraoficiales para definir algunos premios... Debería aparecer en el repositorio.' Los MVP no cambian nunca (MVP_FIJO y la regla en premios-coherencia.py). Serna 1998 (Equipo Ideal de América) no va: 9 de 38 partidos.",
+ "temporadas": {
+  "1986": {
+   "equipo": [
+    [
+     "José Luis Cuciuffo",
+     "VEL"
+    ],
+    [
+     "Sergio Batista",
+     "ARG"
+    ],
+    [
+     "Oscar Ruggeri",
+     "RIV"
+    ]
+   ],
+   "premios": {
+    "Golden Glove": [
+     "Nery Pumpido",
+     "RIV"
+    ]
+   }
+  },
+  "1987": {
+   "equipo": [
+    [
+     "Nelson Gutiérrez",
+     "RIV"
+    ],
+    [
+     "Ricardo Giusti",
+     "IND"
+    ],
+    [
+     "Antonio Alzamendi",
+     "RIV"
+    ]
+   ],
+   "premios": {}
+  },
+  "1988": {
+   "equipo": [
+    [
+     "Néstor Fabbri",
+     "RAC"
+    ],
+    [
+     "Nelson Gutiérrez",
+     "RIV"
+    ],
+    [
+     "Sergio Batista",
+     "ARG"
+    ],
+    [
+     "Rubén Paz",
+     "RAC"
+    ]
+   ],
+   "premios": {}
+  },
+  "1989": {
+   "equipo": [
+    [
+     "Sergio Batista",
+     "RIV"
+    ],
+    [
+     "Rubén Paz",
+     "RAC"
+    ],
+    [
+     "Juan Simón",
+     null
+    ],
+    [
+     "Ricardo Bochini",
+     "IND"
+    ],
+    [
+     "Carlos Alfaro Moreno",
+     "IND"
+    ]
+   ],
+   "premios": {}
+  },
+  "1990": {
+   "equipo": [
+    [
+     "Rubén Da Silva",
+     "RIV"
+    ],
+    [
+     "Juan Simón",
+     null
+    ],
+    [
+     "Fabián Basualdo",
+     "RIV"
+    ]
+   ],
+   "premios": {}
+  },
+  "1991": {
+   "equipo": [
+    [
+     "Fabián Basualdo",
+     "RIV"
+    ],
+    [
+     "Leonardo Astrada",
+     "RIV"
+    ],
+    [
+     "Rubén Da Silva",
+     "RIV"
+    ],
+    [
+     "Oscar Ruggeri",
+     "VEL"
+    ],
+    [
+     "Diego Latorre",
+     "BOC"
+    ]
+   ],
+   "premios": {}
+  },
+  "1992": {
+   "equipo": [
+    [
+     "Fernando Gamboa",
+     "NOB"
+    ],
+    [
+     "Alberto Acosta",
+     "SLO"
+    ],
+    [
+     "Ramón Díaz",
+     "RIV"
+    ],
+    [
+     "Fernando Cáceres",
+     "ARG"
+    ]
+   ],
+   "premios": {}
+  },
+  "1994": {
+   "equipo": [
+    [
+     "Sebastián Rambert",
+     "IND"
+    ],
+    [
+     "Roberto Ayala",
+     null
+    ],
+    [
+     "Ariel Arnaldo Ortega",
+     "RIV"
+    ]
+   ],
+   "premios": {}
+  },
+  "1996": {
+   "equipo": [
+    [
+     "Celso Ayala",
+     "RIV"
+    ],
+    [
+     "Roberto Acuña",
+     "IND"
+    ],
+    [
+     "Ariel Arnaldo Ortega",
+     "RIV"
+    ],
+    [
+     "Enzo Francescoli",
+     "RIV"
+    ],
+    [
+     "Diego Maradona",
+     "BOC"
+    ]
+   ],
+   "premios": {
+    "Golden Glove": [
+     "José Luis Félix Chilavert",
+     "VEL"
+    ]
+   }
+  },
+  "1997": {
+   "equipo": [
+    [
+     "Celso Ayala",
+     "RIV"
+    ],
+    [
+     "Marcelo Gallardo",
+     "RIV"
+    ],
+    [
+     "Leonardo Astrada",
+     "RIV"
+    ],
+    [
+     "Enzo Francescoli",
+     "RIV"
+    ],
+    [
+     "Marcelo Salas",
+     "RIV"
+    ]
+   ],
+   "premios": {
+    "Golden Glove": [
+     "José Luis Félix Chilavert",
+     "VEL"
+    ],
+    "MID": [
+     "Leonardo Astrada",
+     "RIV"
+    ]
+   }
+  },
+  "1993": {
+   "equipo": [
+    [
+     "Alberto Márcico",
+     null
+    ],
+    [
+     "Alberto Acosta",
+     null
+    ]
+   ],
+   "premios": {}
+  },
+  "1995": {
+   "equipo": [
+    [
+     "Enzo Francescoli",
+     "RIV"
+    ]
+   ],
+   "premios": {
+    "Golden Glove": [
+     "José Luis Félix Chilavert",
+     "VEL"
+    ]
+   }
+  },
+  "1998": {
+   "equipo": [
+    [
+     "Jorge Bermúdez",
+     "BOC"
+    ],
+    [
+     "Diego Cagna",
+     "BOC"
+    ],
+    [
+     "Marcelo Gallardo",
+     "RIV"
+    ]
+   ],
+   "premios": {
+    "Golden Glove": [
+     "José Luis Félix Chilavert",
+     "VEL"
+    ]
+   }
+  }
+ }
+}

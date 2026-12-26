@@ -14,8 +14,11 @@
 //   SUB: los de rotación (desde el 25/12/2026 (2), desde 1967 la regla del
 //   juego, titulares en menos de la mitad de sus partidos; antes, entre un sexto
 //   y el 60 % de los partidos de su club, sin el titular que se perdió partidos)
-//   con un sexto de los partidos.
-// - MIP: lo que subió el OVR contra su temporada anterior.
+//   con un sexto de los partidos. Desde el 26/12/2026, los candidatos del ROY y
+//   el SUB son los de premios-elegibles.py (reglas del usuario: debutantes de
+//   1931 y SUB con menos de 2/5 de titular o la mitad desde el banco).
+// - MIP: lo que subió el OVR contra su temporada anterior (desde el 26/12/2026, contra el
+//   promedio de sus últimas temporadas; candidatos de premios-elegibles.py).
 // - Golden Boot: los goles reales del año (los de las tandas, de los anuarios).
 // - Playmaker: las asistencias del año (las de los pases de gol reales hasta
 //   1966; después, las estimadas).
@@ -95,6 +98,20 @@ const ARCHIVO_MEDIDA = new URL("../../data/argentina/premios/medida-1931-1998.js
 const ORDEN_MEDIDA: Record<string, Record<string, number>> | undefined = process.env.MEDIDA === "no" || !existsSync(ARCHIVO_MEDIDA)
 	? undefined
 	: JSON.parse(readFileSync(ARCHIVO_MEDIDA, "utf8")).temporadas;
+// (26/12/2026) Candidatos del ROY, el SUB y el MIP con las reglas del usuario,
+// los mismos de las revisiones: premios/elegibles-1931-1998.json, que escribe
+// premios-elegibles.py con el archivo de la vuelta anterior (los pid de los
+// históricos no cambian si no cambian las tandas). ELEGIBLES=no, como antes.
+const ARCHIVO_ELEGIBLES = new URL("../../data/argentina/premios/elegibles-1931-1998.json", import.meta.url);
+const ELEGIBLES: Record<string, Record<string, Set<number>>> | undefined =
+	process.env.ELEGIBLES === "no" || !existsSync(ARCHIVO_ELEGIBLES)
+		? undefined
+		: Object.fromEntries(
+				Object.entries(JSON.parse(readFileSync(ARCHIVO_ELEGIBLES, "utf8")).temporadas as Record<string, Record<string, number[]>>).map(([t, v]) => [
+					t,
+					Object.fromEntries(Object.entries(v).map(([k, xs]) => [k, new Set(xs)])),
+				]),
+			);
 
 // Lo de cada jugador en cada temporada (temporada regular)
 type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number>; porTid: Map<number, number> };
@@ -189,7 +206,7 @@ const MEDIDA: Record<string, string> = {
 	DPOY: "el orden de la temporada, arqueros, centrales, laterales y volantes centrales (de campo, de los equipos ideales)",
 	ROY: "el orden de la temporada, debutantes (los del All-Rookie, arriba)",
 	SUB: "el orden de la temporada, jugadores de rotación fuera de los equipos ideales",
-	MIP: "suba de OVR contra su temporada anterior",
+	MIP: "suba de OVR contra el promedio de sus últimas temporadas (hasta 3), un jugador en ascenso",
 };
 type Lugar = Anio & { dato?: string };
 // El nombre del premio en el informe (el BDO, con el del juego)
@@ -239,7 +256,8 @@ for (const e of L.awards ?? []) {
 				? { FC: "D", PF: "D", GF: "D", G: "M", SG: "M", PG: "MA", SF: "A", F: "A" }
 				: { FC: "D", PF: "D", GF: "D", G: "M", SG: "M", PG: "M", SF: "A", F: "A" })[pos] ?? "";
 	const DEFENSIVOS = new Set(["C", "FC", "PF", "GF", "G"]);
-	const debuta = (a: Anio) => primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21);
+	const eleg = ELEGIBLES?.[String(s)];
+	const debuta = (a: Anio) => (eleg ? eleg.ROY.has(a.p.pid) : primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21));
 	// (desde el 25/12/2026 (2), como premios-coherencia.py: desde 1967, la regla
 	// del juego, titular en menos de la mitad de sus partidos; antes, sin el
 	// titular que se perdió partidos, el 60 % o más el año anterior y el
@@ -262,7 +280,7 @@ for (const e of L.awards ?? []) {
 	};
 	// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
 	const deRotacion = (a: Anio) =>
-		!((s >= 1970 && s <= 1989) || s === 1992 || s === 1998)
+		eleg ? eleg.SUB.has(a.p.pid) : !((s >= 1970 && s <= 1989) || s === 1992 || s === 1998)
 			? a.gp >= maxGp / 6 && a.gp <= 0.6 * (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp) && !falto(a)
 			: (a.gs === 0 || a.gp > 2 * a.gs) && a.gp >= maxGp / 6;
 	const porP = new Map<any, Anio>(todos.map((a) => [a.p, a]));
@@ -422,11 +440,14 @@ for (const e of L.awards ?? []) {
 				datoDe = (a) => `${a.gs} de titular en ${a.gp} PJ`;
 				break;
 			case "MIP": {
+				// (desde el 26/12/2026, contra el promedio de sus últimas temporadas,
+				// hasta 3; el usuario: "el Most Improved evalúa 'las últimas
+				// temporadas' y no solo 'la última'")
 				const antes = (a: Anio) => {
-					const prev = (a.p.ratings ?? []).filter((r: any) => r.season < s && porTemporada.get(r.season)?.has(a.p)).at(-1);
-					return prev ? a.ovr - prev.ovr : undefined;
+					const prev = (a.p.ratings ?? []).filter((r: any) => r.season < s && porTemporada.get(r.season)?.has(a.p)).slice(-3);
+					return prev.length ? Math.round(10 * (a.ovr - prev.reduce((t: number, r: any) => t + r.ovr, 0) / prev.length)) / 10 : undefined;
 				};
-				candidatos = todos.filter((a) => con(1 / 3)(a) && (antes(a) ?? 0) > 0);
+				candidatos = todos.filter((a) => con(1 / 3)(a) && (antes(a) ?? 0) > 0 && (!eleg || eleg.MIP.has(a.p.pid)));
 				orden = candidatos.sort((a, b) => antes(b)! - antes(a)! || porOvr(a, b));
 				datoDe = (a) => (antes(a) !== undefined ? `${antes(a)! > 0 ? "+" : ""}${antes(a)}` : undefined);
 				break;
