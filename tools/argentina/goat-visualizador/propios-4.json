@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Dominio: MVP, Guante, premios de puesto defensivos y equipos ideales por temporada jugada",
+  "terms": [
+   "1.2*awards.MVP^0.9 + 182*awards.MVP/max(numSeasons, 8) + 98*awards.GoldenGlove/max(numSeasons, 8) + 20*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8) + 49*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)"
+  ]
+ },
+ {
+  "nombre": "Premios: FMVP, Botín, Guante, Playmaker, Estrellas, ROY, SUB, MIP y All-Rookie",
+  "terms": [
+   "1.2*awards.FMVP + 2.3*champ*awards.FMVP + 3.1*awards.GoldenBoot + 2.8*awards.GoldenGlove^0.6 + 5*awards.PlaymakerAward^0.6 + 0.6*allStar^0.5 + 0.6*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)"
+  ]
+ },
+ {
+  "nombre": "Títulos como protagonista",
+  "terms": [
+   "champ * (2 + min(max(vorp, 0), 40) / 20)"
+  ]
+ },
+ {
+  "nombre": "Titularidades y pases",
+  "terms": [
+   "0.105*min(gs, 700) + 1.85*ast/1000"
+  ]
+ },
+ {
+  "nombre": "+/- de la carrera",
+  "terms": [
+   "pm"
+  ]
+ },
+ {
+  "nombre": "Finales (+/- y VORP en playoffs, desde 15 partidos de playoffs como el juego)",
+  "terms": [
+   "(15.7*pmPlayoffs/250 + 3.1*max(vorpPlayoffs, 0)) * min(1, max(gpPlayoffs - 14, 0))"
+  ]
+ },
+ {
+  "nombre": "Fórmula del juego entera",
+  "terms": [
+   "1.2*awards.MVP^0.9 + 182*awards.MVP/max(numSeasons, 8) + 98*awards.GoldenGlove/max(numSeasons, 8) + 20*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8) + 49*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8) + 1.2*awards.FMVP + 2.3*champ*awards.FMVP + 3.1*awards.GoldenBoot + 2.8*awards.GoldenGlove^0.6 + 5*awards.PlaymakerAward^0.6 + 0.6*allStar^0.5 + 0.6*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie) + 0.56*champ*(2 + min(max(vorp, 0), 40)/20) + 0.105*min(gs, 700) + 1.85*ast/1000 + 4.3*pm/500 + (15.7*pmPlayoffs/250 + 3.1*max(vorpPlayoffs, 0)) * min(1, max(gpPlayoffs - 14, 0))"
+  ]
+ }
+]

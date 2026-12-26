@@ -2,7 +2,7 @@
 import json, sys, numpy as np, itertools
 sys.path.insert(0, '/tmp/claude-0/s/100142947184/scratchpad/py')
 from scipy.optimize import linprog
-d = json.load(open('volcado-390-g.json')); R = d['rows']; ids = [c['id'] for c in d['comps']]
+cfg = json.loads(sys.argv[1]); d = json.load(open(cfg.get('volcado', 'volcado-390-g.json'))); R = d['rows']; ids = [c['id'] for c in d['comps']]
 cfg = json.loads(sys.argv[1])
 usar = cfg['usar']; cols = [ids.index(u) for u in usar]
 X = np.array([[r['v'][c] for c in cols] for r in R]); nom = [r['n'] for r in R]; pid = np.array([r['pid'] for r in R])

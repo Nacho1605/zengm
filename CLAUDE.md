@@ -742,7 +742,7 @@ con el top 12 del usuario (Labruna, Moreno/Bochini, Erico, Maradona, Sanfilippo
 por temporada jugada, titularidades, +/- y finales, sin goles ni pico;
 márgenes chicos; también los deslizadores del visualizador (playoffs desde 15
 partidos, como el juego); `premios/goat-2026-12-21.md`,
-`tools/argentina/goat-busqueda/`, `GOAT=v3.6.6` arma con la anterior; ranking como lo calcula el juego:
+`tools/argentina/goat-busqueda/`, `GOAT=v3.6.6` arma con la anterior; **desde el 26/12, otra (`v3.11.2`)**, el mismo top con los premios de la v3.11.1 y el doble de margen (3 puntos entre escalones; el usuario: "que no estuviera tan apretada"): Guante y premios de puesto defensivos por temporada jugada, pases; `premios/goat-2026-12-26.md`, visualizador con `goat-visualizador/propios-4.json`, `GOAT=v3.9.1` arma con la anterior; ranking como lo calcula el juego:
   `python3 tools/argentina/goat-ranking.py ARCHIVO.json [FORMULA.txt] [N]`). El
   lector de fórmulas del juego no lee nombres cortos con espacio o guion:
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,

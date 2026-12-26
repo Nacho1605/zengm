@@ -272,9 +272,32 @@ const GOAT = {
 		"0.098*min(gs, 700)",
 		"6.7*pm/500 + 2*pmPlayoffs/250 + 3.9*max(vorpPlayoffs, 0)",
 	].join(" + "),
+	// 26/12/2026 (el usuario, con los premios de la v3.11.1: "actualices la GOAT
+	// Formula de BBGM y del visualizador (que me gustaría que no estuviera tan
+	// apretada)"): el mismo top 12 del 21/12 con el mayor margen entre sus
+	// escalones (Labruna; Bochini y Moreno; Erico; Maradona; Sanfilippo; el
+	// bloque River con Pedernera) y lo más parecida a la v3.9.1; el Guante y
+	// los premios de puesto defensivos también por temporada jugada; un poco
+	// de pases. Informe: premios/goat-2026-12-26.md (GOAT=v3.9.1 arma con la
+	// anterior).
+	"v3.11.2": [
+		// Dominio: MVP, Guante, premios de puesto defensivos y equipos ideales por temporada jugada
+		"1.2*awards.BDO^0.9 + 182*awards.BDO/max(numSeasons, 8) + 4*awards.ZPOY",
+		"98*awards.GoldenGlove/max(numSeasons, 8) + 20*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8)",
+		"49*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
+		// Finales y premios grandes
+		"1.2*(awards.FMVP + awards.LMVP) + 2.3*champ*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"3.1*awards.GoldenBoot + 2.8*awards.GoldenGlove^0.6 + 5*awards.PlaymakerAward^0.6",
+		"0.6*allStar^0.5 + 0.6*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		// Títulos según el protagonismo
+		"0.56*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Titularidades, pases, +/- de la carrera y de las finales
+		"0.105*min(gs, 700) + 1.85*ast/1000",
+		"4.3*pm/500 + 15.7*pmPlayoffs/250 + 3.1*max(vorpPlayoffs, 0)",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.9.1") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.2") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}

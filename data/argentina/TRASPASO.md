@@ -1368,6 +1368,43 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**26/12/2026 (7): GOAT `v3.11.2`, menos apretada (sin versión nueva).** El
+usuario: "¿Ríos, Sorín y Chividini? ¿Qué casos? Ahora devolveme una
+actualización de la lista de fichas faltantes divididas por premio. También
+quiero que actualices la GOAT Formula de BBGM y del visualizador (que me
+gustaría que no estuviera tan apretada)".
+
+- **Los tres de `retirados-lista-control.py`, explicados de nuevo:**
+  - Ríos: `colleges.ts` le agrega la localidad, "(San Nicolás)".
+  - Sorín: el dorsal anotado ya no cambia nada; los dorsales salen de las
+    formaciones desde el 21/12.
+  - Chividini: el 1906 de la primera lista era un error, que corrigió la
+    segunda.
+- **Fichas por premio:** `premios/fichas-premiados-todos-2026-12-26.md`, con
+  la v3.11.1.
+- **GOAT:** con los premios de la v3.11.1, la `v3.9.1` ya no daba el orden:
+  - Maradona 192,3 quedaba arriba de Erico (192,2);
+  - Méndez quedaba a 0,3 de Fillol;
+  - el link del visualizador del 21/12 tampoco lo daba.
+- **Fórmula nueva `v3.11.2`** en `cargar-plantel.ts`, la del armado desde
+  ahora (`GOAT=v3.9.1` arma con la anterior):
+  - el Guante y los premios de puesto defensivos, también por temporada
+    jugada;
+  - los equipos ideales, el Botín, el Playmaker, el FMVP del campeón y el
+    +/- de las finales, más;
+  - el MVP, los títulos y el +/- de la carrera, menos;
+  - un poco de pases.
+- **Resultado con la v3.11.1** (`goat-ranking.py`): Labruna, Bochini, Moreno,
+  Erico, Maradona, Sanfilippo, Carrizo, Passarella, Alonso, Francescoli,
+  Pedernera, Fillol; las menciones, del 13.º al 18.º (Brindisi, 24.º).
+- **Márgenes:** 3 puntos entre escalones (eran 1,3 a 1,5) y 0,7 como mínimo
+  dentro de un escalón.
+- **Visualizador:** seis deslizadores, 29, 21, 5, 20, 11 y 14
+  (`goat-visualizador/propios-4.json`); se abrió con la v3.11.1 en el
+  navegador sin pantalla.
+- Informe: `premios/goat-2026-12-26.md`. Búsqueda: `goat-busqueda/` (LEEME,
+  sección del 26/12).
+
 **26/12/2026 (6): v3.11.1.** El usuario: "Cambiá a Alberino por Guaita y
 mantené a Barros Schelotto (su posición es bastante ambigua – lo marqué como SF
 para que cuente en las votaciones para el WNG). Con estos cambios, armá la

@@ -24,3 +24,22 @@ y cambiar la línea `sys.path.insert(...)` de cada una a esa CARPETA.
 
 Los `.js` de `goat-visualizador/` (11/12) ya no corren desde la carpeta del
 proyecto (el proyecto es "module"): usar los `.cjs`.
+
+## 26/12/2026: la fórmula `v3.11.2`, menos apretada
+
+Informe: `data/argentina/premios/goat-2026-12-26.md`.
+
+1. `python3 matriz.py ARCHIVO.json rasgos2.json M.pkl` (rasgos2.json: los de
+   rasgos.json y 20 más: premios por temporada jugada, premios con
+   rendimiento decreciente, playoffs desde 15 partidos...).
+2. `python3 lp4.py '{"pkl": "M.pkl", "usar": [...], "orden": [los 12 en orden], "intra": 0.25, "frac": 0.95, "vieja": {pesos de la anterior}, "min": {...}, "salida": "W.json"}'`:
+   primero el mayor margen entre los escalones del usuario (dentro de un
+   escalón, como Bochini y Moreno o el bloque del 7 al 12, con `intra` del
+   margen); después, con el 95 % de ese margen, los pesos más parecidos a la
+   fórmula anterior.
+3. `python3 redondo2.py '{"pkl": "M.pkl", "w": "W.json", "orden": [...], "cifras": 3, "salida": "W3.json"}'`
+   (cada peso redondeado para arriba o para abajo, con el mayor margen) y
+   `python3 simplificar.py '{"pkl": "M.pkl", "w": "W3.json", "orden": [...], "piso": 2.8, "salida": "W2.json"}'`
+   (números más cortos mientras el margen no baje del piso).
+4. Visualizador: `volcar.cjs` con `../goat-visualizador/propios-4.json` y
+   `visualizador-porcentajes.py '{"volcado": "V.json", "usar": ["c0","c1","c2","c3","c4","c5"]}'`.
