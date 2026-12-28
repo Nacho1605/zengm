@@ -812,6 +812,21 @@ if opcion("--1990"):
                 slots92[f["jugador"]][k] += 0.5 * v
                 slots_s[(f["temporada"], f["jugador"])][k] += 0.5 * v
 
+    # El puesto de la carrera sin las formas que se juntan (desde el
+    # 28/12/2026, anuario_eg.ORIGEN): la forma que se junta da el puesto de su
+    # temporada, pero no cambia el de las otras (ni la vara de esos años)
+    slots92_sin = defaultdict(Counter, {k: Counter(v) for k, v in slots92.items()})
+    origen_de = defaultdict(list)
+    for (anio_, n_), rows in anuario_eg.ORIGEN.items():
+        origen_de[n_] += rows
+        for r in rows:
+            for k, v in r["puestos"].items():
+                slots92_sin[n_][k] -= v
+            for k, v in r["puestosEntro"].items():
+                slots92_sin[n_][k] -= 0.5 * v
+    for n_ in origen_de:
+        slots92_sin[n_] = Counter({k: v for k, v in slots92_sin[n_].items() if v > 1e-9})
+
     def puesto92(n_, enganche, slots=None, eng_fuerte=False, linea_s=None):
         c = Counter(slots if slots is not None else slots92.get(n_, {}))
         if "X" in c:
@@ -838,13 +853,12 @@ if opcion("--1990"):
 
     # El puesto de cada uno (el de su carrera) y el de cada temporada
     for n_, p_ in EG_PERSONAS.items():
-        lin = Counter()
-        pj_t = goles_t = 0
+        lin_todo = Counter()
+        pj_todo = goles_todo = 0
         for f in p_["filas"]:
-            lin[f["linea"]] += f["pj"] or 1
-            pj_t += f["pj"]
-            goles_t += f["goles"]
-        linea = lin.most_common(1)[0][0]
+            lin_todo[f["linea"]] += f["pj"] or 1
+            pj_todo += f["pj"]
+            goles_todo += f["goles"]
         enl = ENLACES["enlaces"].get(n_)
         previo = carrera_pos.get(calc_de(enl)) if enl else None
         # Las leyendas de la base que volvieron de la pausa (desde el
@@ -869,28 +883,53 @@ if opcion("--1990"):
             return pos_ is not None and pos_ in LINEA_POS[li] and (pos_ == "C") == (li == "ARQ")
 
         rks = Counter(rank_pos[(f["temporada"], n_)] for f in p_["filas"] if (f["temporada"], n_) in rank_pos)
-        eng_fuerte = rks["PG"] > 0 or bool(previo) and previo.most_common(1)[0][0] == "PG"
-        enganche = eng_fuerte or pj_t >= 5 and goles_t / pj_t >= 1 / 7
-        p92 = puesto92(n_, enganche, eng_fuerte=eng_fuerte)
-        # Orden (desde el 19/12/2026): la formación de 1991-92, los rankings de
-        # El Gráfico, la carrera de 1932-1989 y la línea. Hasta entonces: la
-        # carrera, los rankings y la línea.
-        base = None
-        if compatible(p92, linea):
-            base, como = p92, "formaciones 1991-92 y 1997-98"
-        # (21/12/2026 (5), propuesta sin aceptar: PUESTO_CARRERA_ANTES=si pone
-        # la carrera antes que los rankings de otras temporadas, por Palma)
-        for _ in range(2):
-            if base is None and (_ == 0) == (os.environ.get("PUESTO_CARRERA_ANTES") != "si"):
-                rk = [(k, v) for k, v in rks.most_common() if compatible(k, linea)]
-                if rk:
-                    base, como = rk[0][0], "ranking"
-            elif base is None and previo:
-                de_linea = [(k, v) for k, v in previo.most_common() if compatible(k, linea)]
-                if de_linea:
-                    base, como = de_linea[0][0], "carrera"
-        if base is None:
-            base, como = por_linea(linea, pj_t, goles_t), "linea"
+
+        def puesto_carrera(lin, pj_t, goles_t, slots):
+            linea = lin.most_common(1)[0][0]
+            eng_fuerte = rks["PG"] > 0 or bool(previo) and previo.most_common(1)[0][0] == "PG"
+            enganche = eng_fuerte or pj_t >= 5 and goles_t / pj_t >= 1 / 7
+            p92 = puesto92(n_, enganche, slots, eng_fuerte=eng_fuerte)
+            # Orden (desde el 19/12/2026): la formación de 1991-92, los
+            # rankings de El Gráfico, la carrera de 1932-1989 y la línea.
+            # Hasta entonces: la carrera, los rankings y la línea.
+            base = None
+            if compatible(p92, linea):
+                base, como = p92, "formaciones 1991-92 y 1997-98"
+            # (21/12/2026 (5), propuesta sin aceptar: PUESTO_CARRERA_ANTES=si
+            # pone la carrera antes que los rankings de otras temporadas, por
+            # Palma)
+            for _ in range(2):
+                if base is None and (_ == 0) == (os.environ.get("PUESTO_CARRERA_ANTES") != "si"):
+                    rk = [(k, v) for k, v in rks.most_common() if compatible(k, linea)]
+                    if rk:
+                        base, como = rk[0][0], "ranking"
+                elif base is None and previo:
+                    de_linea = [(k, v) for k, v in previo.most_common() if compatible(k, linea)]
+                    if de_linea:
+                        base, como = de_linea[0][0], "carrera"
+            if base is None:
+                base, como = por_linea(linea, pj_t, goles_t), "linea"
+            return base, como, p92, enganche, eng_fuerte
+
+        base, como, p92, enganche, eng_fuerte = puesto_carrera(lin_todo, pj_todo, goles_todo, None)
+        # (desde el 28/12/2026) Las formas que se juntan (anuario_eg.ORIGEN)
+        # no dan el puesto de la carrera, que es el de sus otras temporadas
+        # (así la forma que se junta no cambia la vara de esos años: Garfagnoli,
+        # volante en 1990-1995, salía lateral por las formaciones de 1997-98
+        # de "GARFAGNOLI"), salvo que sin ellas quede estimado por la línea
+        # (Mariano Ciglic, lateral de Ferro en 1997-98)
+        if n_ in origen_de:
+            lin_sin = Counter(lin_todo)
+            pj_sin, goles_sin = pj_todo, goles_todo
+            for r in origen_de[n_]:
+                lin_sin[r["linea"]] -= r["pj"] or 1
+                pj_sin -= r["pj"]
+                goles_sin -= r["goles"]
+            lin_sin = Counter({k: v for k, v in lin_sin.items() if v > 0})
+            if lin_sin:
+                sin = puesto_carrera(lin_sin, max(pj_sin, 0), max(goles_sin, 0), slots92_sin[n_])
+                if sin[1] != "linea":
+                    base, como, p92, enganche, eng_fuerte = sin
         pos90[n_] = {"carrera": base, "como": como, "temporadas": {}}
         for s_ in sorted({f["temporada"] for f in p_["filas"]}):
             t = tem90[(s_, n_)]

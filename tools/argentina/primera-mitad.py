@@ -221,11 +221,15 @@ for anio, archivo in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json")
         y["goles"] += x.get("goles", 0)
 if 1998 in T:
     t = T[1998]
+    _m98 = json.load(open(D / "historicos/eg-mismo-jugador.json")).get("1998", {})
+    es98 = lambda n: _m98.get(n, {}).get("es", n)  # noqa: E731
     for x in SEM:
         if x["Torneo"] != "Apertura 1997":
             continue
         club = CLUB.get(x["Club"], x["Club"])
-        y = t["jug"].get((x["Jugador"], club)) or t["jug"].get((POR_ID.get(x["ID jugador"]), club))
+        # (con el nombre que queda de las dos formas, eg-mismo-jugador.json:
+        # desde el 28/12/2026, el Ciglic de Lanús es otro, Dante)
+        y = t["jug"].get((es98(x["Jugador"]), club)) or t["jug"].get((es98(POR_ID.get(x["ID jugador"])), club))
         if y is None:
             continue
         y["tit1"] += x["Titular"] or 0

@@ -1846,7 +1846,12 @@
 		},
 		"Zezinho": {
 			"pais": "Brazil",
-			"paisNota": "el usuario, 10/12/2026: 'Te doy permiso de juntar a los brasileños' (la procedencia de la planilla no lo decía)"
+			"paisNota": "el usuario, 10/12/2026: 'Te doy permiso de juntar a los brasileños' (la procedencia de la planilla no lo decía)",
+			"nacimiento": 1943,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
 		"Ivo Diogo": {
 			"pais": "Brazil",
@@ -4571,19 +4576,6 @@
 			"personalidad": [
 				"$",
 				"L"
-			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
-		},
-		"Moacir": {
-			"foto": "https://i.imgur.com/Cfl1Ei1.png",
-			"numero": "10",
-			"nacimiento": 1936,
-			"altura": 175,
-			"peso": 68,
-			"college": "Clube de Regatas do Flamengo",
-			"draftAnio": 1956,
-			"personalidad": [
-				"$"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		},
@@ -9710,6 +9702,1176 @@
 				}
 			],
 			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Osvaldo Jesús Asiar": {
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Osvaldo Canobbio": {
+			"college": "Club Atlético River Plate (Montevideo)",
+			"draftAnio": 1988,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Julio Carlos Capella": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Javier Cappelletti": {
+			"altura": 182,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Castilla": {
+			"nacimiento": 1979,
+			"altura": 184,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Lucas Castromán": {
+			"nacimiento": 1980,
+			"altura": 175,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Jorge Cervera": {
+			"nacimiento": 1975,
+			"altura": 178,
+			"college": "Club Sportivo Balloffet",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Mauricio Chaneton": {
+			"nacimiento": 1979,
+			"altura": 168,
+			"peso": 65,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Dante Ciglic": {
+			"altura": 170,
+			"peso": 70,
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Mariano Ciglic",
+					"nacimiento": 1976,
+					"nota": "el usuario, 28/12/2026, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mariano Ciglic": {
+			"altura": 177,
+			"peso": 75,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Claudinho": {
+			"pais": "Brazil",
+			"nacimiento": 1975,
+			"college": "Club Atlético Argentino (Rosario)",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Martín Comminges": {
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Diego Crosa": {
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Fernando Crosa": {
+			"nacimiento": 1979,
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Diego Crosa",
+					"nacimiento": 1976,
+					"nota": "el usuario, 28/12/2026, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alfredo Cotera": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Cuadrado": {
+			"nacimiento": 1972,
+			"draftAnio": 1993,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gustavo Dalsasso": {
+			"nacimiento": 1975,
+			"college": "Club Atlético Boca Juniors",
+			"draftClub": "BOC",
+			"draftAnio": 1993,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cristian De La Corte": {
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Espínola Oviedo": {
+			"pais": "Paraguay",
+			"nacimiento": 1975,
+			"altura": 181,
+			"college": "Club Cerro Porteño",
+			"draftClub": null,
+			"draftAnio": 1995,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Damián Facciuto": {
+			"altura": 171,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Daniel Fagiani": {
+			"altura": 176,
+			"draftAnio": 1993,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Carlos Falcón": {
+			"nacimiento": 1979,
+			"altura": 170,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rodolfo Falero": {
+			"pais": "Uruguay",
+			"nacimiento": 1974,
+			"altura": 177,
+			"college": "Bella Vista (Montevideo)",
+			"draftClub": null,
+			"draftAnio": 1991,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ernesto Farías": {
+			"nacimiento": 1980,
+			"altura": 176,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Hernán Florentín": {
+			"pais": "Paraguay",
+			"nacimiento": 1977,
+			"college": "Club Sport Colombia (Paraguay)",
+			"draftClub": null,
+			"draftAnio": 1995,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Adrián Fornero": {
+			"college": "Club Atlético Leones (Leones)",
+			"draftAnio": 1988,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Luciano Galletti": {
+			"nacimiento": 1980,
+			"altura": 179,
+			"parientes": [
+				{
+					"tipo": "father",
+					"nombre": "Rubén Galletti",
+					"nacimiento": 1952,
+					"nota": "el usuario, 28/12/2026, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alberto de Jesús Gallucci": {
+			"college": "Ateneo Pablo VI",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Germán Francisco Gamarra": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Fabián Garfagnoli": {
+			"altura": 176,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Lorenzo Garro": {
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ariel Alberto Giaccone": {
+			"nacimiento": 1975,
+			"altura": 170,
+			"peso": 67,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Matías Gigli": {
+			"nacimiento": 1976,
+			"altura": 175,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gustavo Orlando Giustozzi": {
+			"college": "Club Atlético Aldosivi",
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Marcelo Goux": {
+			"draftAnio": 1994,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Horacio Grecco": {
+			"nacimiento": 1970,
+			"college": "Club Atlético Nueva Chicago",
+			"draftClub": "NCH",
+			"draftAnio": 1992,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cristian Green": {
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gabriel Heinze": {
+			"altura": 178,
+			"peso": 72,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Claudio Huertas": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cristian Jeandet": {
+			"nacimiento": 1975,
+			"college": "Club Atlético Ferrocarril Urquiza (Concordia)",
+			"draftClub": "PAT",
+			"draftAnio": 1995,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Julián Kmet": {
+			"pais": "Paraguay",
+			"nacimiento": 1977,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Guillermo Larrosa": {
+			"college": "Club Renato Cesarini (Rosario)",
+			"draftAnio": 1991,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ramiro Leone": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Diego Luque": {
+			"nacimiento": 1976,
+			"altura": 189,
+			"college": "Club Atlético Newell's Old Boys",
+			"draftClub": "NOB",
+			"draftAnio": 1994,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Federico Lussenhoff": {
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Damián Maltagliatti": {
+			"college": "Instituto Atlético Central Córdoba",
+			"draftAnio": 1988,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Claudio Manchado": {
+			"nacimiento": 1971,
+			"altura": 184,
+			"peso": 85,
+			"college": "Club Deportivo Godoy Cruz Antonio Tomba",
+			"draftClub": "GOD",
+			"draftAnio": 1989,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Diego Markic": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Martín Mazzucco": {
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Diego Medina": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Andrés Mércuri": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mariano Messera": {
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Antonio Mohamed": {
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cristian Muñoz": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Nicola": {
+			"pais": "Uruguay",
+			"nacimiento": 1973,
+			"altura": 188,
+			"college": "Club Nacional de Football",
+			"draftClub": null,
+			"draftAnio": 1994,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alejandro Nicolás": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alejandro Olivera": {
+			"nacimiento": 1976,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Leonardo Orsi": {
+			"nacimiento": 1977,
+			"altura": 178,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Nicolás Pavlovich": {
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Guillermo Pereyra": {
+			"nacimiento": 1980,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mauricio Piersimone": {
+			"nacimiento": 1973,
+			"college": "Club Atlético Argentino (Rosario)",
+			"draftClub": null,
+			"draftAnio": 1992,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Fabio Pieters": {
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rolando Pintos": {
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pablo Piro": {
+			"nacimiento": 1970,
+			"college": "Club de Gimnasia y Esgrima La Plata",
+			"draftClub": "GIM",
+			"draftAnio": 1990,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Livio Prieto": {
+			"nacimiento": 1981,
+			"college": "Club Atlético Bella Vista (Córdoba)",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Daniel Ramasco": {
+			"altura": 174,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pablo Ricchetti": {
+			"nacimiento": 1977,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Renato Riggio": {
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Raúl Román": {
+			"pais": "Paraguay",
+			"nacimiento": 1977,
+			"college": "Club Nacional",
+			"draftClub": null,
+			"draftAnio": 1995,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ramón Rosales": {
+			"nacimiento": 1975,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ariel Segalla": {
+			"nacimiento": 1976,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Edgar Segerer": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gustavo Semino": {
+			"nacimiento": 1977,
+			"altura": 185,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mauricio Serna": {
+			"pais": "Colombia",
+			"nacimiento": 1968,
+			"college": "Deportivo Pereira",
+			"draftClub": null,
+			"draftAnio": 1989,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Fernando Soler": {
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Martín Tradito": {
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Esteban Trasancos": {
+			"nacimiento": 1980,
+			"altura": 183,
+			"peso": 78,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mario Turdó": {
+			"nacimiento": 1979,
+			"altura": 185,
+			"college": "Club Atlético Defensores (Armstrong)",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Antonio Humberto Váttimos": {
+			"nacimiento": 1965,
+			"draftClub": "LAN",
+			"draftAnio": 1982,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Hernán Vigna": {
+			"nacimiento": 1977,
+			"altura": 177,
+			"college": "Club Atlético San Telmo",
+			"draftClub": "STE",
+			"draftAnio": 1992,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pablo César Villar": {
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Nelson Vivas": {
+			"college": "Club Somisa (San Nicolás)",
+			"draftAnio": 1990,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Alberto Yaqué": {
+			"nacimiento": 1971,
+			"college": "Club Almagro",
+			"draftClub": "ALM",
+			"draftAnio": 1988,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Néstor Zanatta": {
+			"nacimiento": 1973,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Maximiliano Zanello": {
+			"nacimiento": 1977,
+			"altura": 172,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cristian Zurita": {
+			"nacimiento": 1979,
+			"altura": 187,
+			"college": "Club Atlético Chaco For Ever",
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Facundo Amaya": {
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pedro Alberto": {
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"V. Archienzo": {
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"P. Casasco": {
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Petronilho de Brito": {
+			"nacimiento": 1904,
+			"muerte": 1983,
+			"altura": 168,
+			"peso": 66,
+			"college": "Antártica Futebol Club",
+			"draftAnio": 1931,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Waldemar de Brito": {
+			"nacimiento": 1913,
+			"muerte": 1979,
+			"altura": 171,
+			"college": "Esporte Clube Syrio",
+			"draftAnio": 1931,
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Petronilho de Brito",
+					"nacimiento": 1904,
+					"nota": "el usuario, 28/12/2026, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Hugo Lammana": {
+			"nacimiento": 1913,
+			"muerte": 1991,
+			"altura": 179,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Rodríguez de Lara": {
+			"college": "Club Atlético Defensores (Armstrong)",
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Emilín": {
+			"nacimiento": 1912,
+			"muerte": 1989,
+			"college": "Arenas Club (Guecho)",
+			"draftAnio": 1931,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Og Moreira": {
+			"nacimiento": 1917,
+			"muerte": 1985,
+			"college": "America Football Club (Rio de Janeiro)",
+			"draftAnio": 1932,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Heleno de Freitas": {
+			"nacimiento": 1920,
+			"muerte": 1959,
+			"altura": 182,
+			"peso": 77,
+			"college": "Botafogo de Futebol e Regatas",
+			"draftAnio": 1938,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Édson dos Santos": {
+			"nacimiento": 1933,
+			"college": "America Football Club (Rio de Janeiro)",
+			"draftAnio": 1952,
+			"muerte": null,
+			"muerteSorteo": "el usuario, 28/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1963) y hasta 2025: sigue vivo",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Paulinho": {
+			"nacimiento": 1933,
+			"muerte": 2013,
+			"altura": 171,
+			"college": "Goytacaz Futebol Clube",
+			"draftAnio": 1949,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Adamastor Saggioro": {
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Décio Crespo": {
+			"nacimiento": 1937,
+			"muerte": 2019,
+			"college": "Clube de Regatas do Flamengo",
+			"draftAnio": 1956,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Dino Sani": {
+			"nacimiento": 1932,
+			"muerte": 2026,
+			"altura": 174,
+			"peso": 74,
+			"college": "Sociedade Esportiva Palmeiras",
+			"draftAnio": 1949,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Evaldo da Silva": {
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Lanzoninho": {
+			"nacimiento": 1930,
+			"muerte": 2014,
+			"college": "Coritiba Foot Ball Club",
+			"draftAnio": 1948,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mauro Raphael": {
+			"nacimiento": 1933,
+			"muerte": 1995,
+			"college": "Guarani Futebol Clube",
+			"draftAnio": 1950,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Moacyr": {
+			"foto": "https://i.imgur.com/Cfl1Ei1.png",
+			"numero": "10",
+			"nacimiento": 1936,
+			"altura": 175,
+			"peso": 68,
+			"college": "Clube de Regatas do Flamengo",
+			"draftAnio": 1956,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pepillo II": {
+			"nacimiento": 1934,
+			"muerte": 2003,
+			"college": "Sevilla Fútbol Club",
+			"draftAnio": 1952,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Frojuelo": {
+			"nacimiento": 1937,
+			"muerte": 2021,
+			"college": "São Paulo Futebol Clube",
+			"draftAnio": 1955,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Salvador": {
+			"pais": "Brazil",
+			"nacimiento": 1930,
+			"muerte": 1972,
+			"altura": 191,
+			"peso": 85,
+			"college": "Sport Club Internacional",
+			"draftAnio": 1949,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ararás": {
+			"pais": "Brazil",
+			"muerte": 2007,
+			"college": "Santos Futebol Clube",
+			"draftClub": null,
+			"draftAnio": 1958,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cará": {
+			"nacimiento": 1936,
+			"muerte": 2005,
+			"college": "Esporte Clube Encantado",
+			"draftAnio": 1953,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José Soares dos Santos": {
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Eduardo Pimentel do Barros": {
+			"pais": "Brazil",
+			"nacimiento": 1939,
+			"draftClub": "NOB",
+			"draftAnio": 1960,
+			"muerte": 2022,
+			"muerteSorteo": "el usuario, 28/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1968) y hasta 2025",
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carazinho": {
+			"nacimiento": 1937,
+			"college": "Esporte Clube Cruzeiro (Cachoeirinha)",
+			"draftAnio": 1960,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Nílton da Silva": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"João Mallmann": {
+			"nacimiento": 1939,
+			"college": "Grêmio Foot-Ball Porto Alegrense",
+			"draftAnio": 1958,
+			"muerte": null,
+			"muerteSorteo": "el usuario, 28/12/2026: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1962) y hasta 2025: sigue vivo",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Adroaldo": {
+			"pais": "Brazil",
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Cacique": {
+			"pais": "Brazil",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Dorval Rodrigues": {
+			"nacimiento": 1935,
+			"muerte": 2021,
+			"altura": 177,
+			"peso": 70,
+			"college": "Grêmio Foot-Ball Porto Alegrense",
+			"draftAnio": 1953,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"João Cardoso": {
+			"pais": "Brazil",
+			"nacimiento": 1939,
+			"muerte": 2019,
+			"college": "Grêmio Foot-Ball Porto Alegrense",
+			"draftClub": null,
+			"draftAnio": 1958,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mário Zucca da Silva": {
+			"pais": "Brazil",
+			"draftAnio": 1960,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Adair Lopes Bicca": {
+			"nacimiento": 1946,
+			"muerte": 2017,
+			"college": "Grêmio Foot-Ball Porto Alegrense",
+			"draftAnio": 1964,
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Dalmiro Rafael Vidal": {
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Manoel Maria": {
+			"pais": "Brazil",
+			"nacimiento": 1948,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Oscar Paulín": {
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Cáceres": {
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Jair": {
+			"pais": "Brazil",
+			"nacimiento": 1949,
+			"college": "Fluminense Football Club",
+			"draftClub": null,
+			"draftAnio": 1968,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Júlio César Uri Geller": {
+			"nacimiento": 1956,
+			"altura": 178,
+			"college": "Clube de Regatas do Flamengo",
+			"draftAnio": 1974,
+			"personalidad": [
+				"L",
 				"W"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"

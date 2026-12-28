@@ -691,10 +691,6 @@
 		"Osvaldo Sosa": [
 			"habilidoso"
 		],
-		"Moacir": [
-			"habilidoso",
-			"liviano"
-		],
 		"José Percudani": [
 			"veloz"
 		],
@@ -1015,6 +1011,34 @@
 		],
 		"Eduardo Bennett": [
 			"potente+"
+		],
+		"Mauricio Serna": [
+			"recuperador+"
+		],
+		"Petronilho de Brito": [
+			"gambeta",
+			"liviano+"
+		],
+		"Waldemar de Brito": [
+			"larga distancia",
+			"liviano"
+		],
+		"Heleno de Freitas": [
+			"habilidoso",
+			"aereo+",
+			"goleador",
+			"sin aire"
+		],
+		"Dino Sani": [
+			"pase+",
+			"lento+"
+		],
+		"Moacyr": [
+			"habilidoso",
+			"liviano"
+		],
+		"Júlio César Uri Geller": [
+			"gambeta"
 		]
 	}
 }

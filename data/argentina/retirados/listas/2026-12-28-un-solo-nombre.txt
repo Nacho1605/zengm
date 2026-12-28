@@ -1,0 +1,129 @@
+RET Aciar (1978): nombre Aciar → Osvaldo Jesús; apellido – → Asiar
+RET Osvaldo Francisco Canobbio (1973): nombre Osvaldo Francisco → Osvaldo; college Club Atlético Newell's Old Boys → Club Atlético River Plate (Montevideo); draft (año) 1995 → 1988
+RET Capella (1978): nombre Capella → Julio Carlos; apellido – → Capella; nacimiento 1978 → 1977
+RET Javier Iván Cappelletti (1976): nombre Javier Iván → Javier; altura 175 → 182
+RET Carlos Federico Castilla (1978): nombre Carlos Federico → Carlos; nacimiento 1978 → 1979; altura 178 → 184
+RET Castroman (1978): nombre Castroman → Lucas; apellido – → Castromán; nacimiento 1978 → 1980; altura 184 → 175
+RET Cervera (1978): nombre Cervera → Jorge; apellido – → Cervera; nacimiento 1978 → 1975; altura 181 → 178; college Club de Gimnasia y Tiro → Club Sportivo Balloffet
+RET Chaneton (1978): nombre Chaneton → Carlos Mauricio; apellido – → Chaneton; nacimiento 1978 → 1979; altura 174 → 168; peso 70 → 65
+RET Ciclic (1978): nombre Ciclic → Dante; apellido – → Ciglic; altura 177 → 170; peso 72 → 70; parientes: + hermano Mariano Ciglic (1976)
+RET Mariano Ciglic (1976): altura 172 → 177; peso 68 → 75
+RET Claudinho (1978): país Argentina → Brazil; nacimiento 1978 → 1975; college Club Atlético Platense → Club Atlético Argentino (Rosario)
+RET Martín Adrián Comminges (1975): nombre Martín Adrián → Martín
+RET Diego Sebastián Crosa (1976): nombre Diego Sebastián → Diego
+RET Fernando Javier Crosa (1978): nombre Fernando Javier → Fernando; nacimiento 1978 → 1979; parientes: + hermano Diego Sebastián Crosa (1976)
+RET Cotera (1978): nombre Cotera → Alfredo; apellido – → Cotera; nacimiento 1978 → 1977
+RET Cuadrado (1978): nombre Cuadrado → Roberto; apellido – → Cuadrado; nacimiento 1978 → 1972; draft (año) 1997 → 1993
+RET Dalsasso (1978): nombre Dalsasso → Gustavo; apellido – → Dalsasso; nacimiento 1978 → 1975; college Club Deportivo Español → Club Atlético Boca Juniors; draft (club) CDE → BOC; draft (año) 1997 → 1993
+RET de la Corte (1978): nombre de la → Cristian; apellido Corte → De La Corte
+RET Carlos Alberto Espínola (1978): nombre Carlos Alberto → Carlos; apellido Espínola → Espínola Oviedo; país Argentina → Paraguay; nacimiento 1978 → 1975; altura 177 → 181; college Club Atlético Rosario Central → Club Cerro Porteño; draft (club) ROS → –; draft (año) 1997 → 1995
+RET Damián Gonzalo Facciuto (1972): nombre Damián Gonzalo → Damián; altura 177 → 171
+RET Daniel Fernando Faggiani (1974): nombre Daniel Fernando → Daniel; apellido Faggiani → Fagiani; altura 175 → 176; draft (año) 1994 → 1993
+RET Falcón (1978): nombre Falcón → Juan Carlos; apellido – → Falcón; nacimiento 1978 → 1979; altura 176 → 170
+RET Falero (1978): nombre Falero → Rodolfo; apellido – → Falero; país Argentina → Uruguay; nacimiento 1978 → 1974; altura 176 → 177; college Club Atlético Rosario Central → Bella Vista (Montevideo); draft (club) ROS → –; draft (año) 1997 → 1991
+RET Farías (1978): nombre Farías → Ernesto; apellido – → Farías; nacimiento 1978 → 1980; altura 175 → 176
+RET Florentín (1978): nombre Florentín → Hernán; apellido – → Florentín; país Argentina → Paraguay; nacimiento 1978 → 1977; college Club Atlético Boca Juniors → Club Sport Colombia (Paraguay); draft (club) BOC → –; draft (año) 1997 → 1995
+RET Adrián Javier Fornero (1968): nombre Adrián Javier → Adrián; college A. Leones (Córdoba) → Club Atlético Leones (Leones); draft (año) 1990 → 1988
+RET Galletti (1978): nombre Galletti → Luciano; apellido – → Galletti; nacimiento 1978 → 1980; altura 178 → 179; parientes: + padre Rubén Galletti (1952)
+RET Alberto Jesús Gallucci (1969): nombre Alberto Jesús → Alberto de Jesús; college Club Atlético Newell's Old Boys → Ateneo Pablo VI
+RET Gamarra (1978): nombre Gamarra → Germán Francisco; apellido – → Gamarra; nacimiento 1978 → 1977
+RET Fabián Alberto Garfagnoli (1970): nombre Fabián Alberto → Fabián; altura 177 → 176
+RET Garro (1978): nombre Garro → Lorenzo; apellido – → Garro
+RET Giaccone (1978): nombre Giaccone → Ariel Alberto; apellido – → Giaccone; nacimiento 1978 → 1975; altura 178 → 170; peso 73 → 67
+RET Gigli (1978): nombre Gigli → Matías; apellido – → Gigli; nacimiento 1978 → 1976; altura 179 → 175
+RET Gustavo Orlando Giustozzi (1970): college Gimnasia → Club Atlético Aldosivi
+RET Marcelo Jesús Goux (1975): nombre Marcelo Jesús → Marcelo; draft (año) 1995 → 1994
+RET Horacio Héctor Grecco (1978): nombre Horacio Héctor → Horacio; nacimiento 1978 → 1970; college Club Atlético Huracán → Club Atlético Nueva Chicago; draft (club) HUR → NCH; draft (año) 1997 → 1992
+RET Green (1978): nombre Green → Cristian; apellido – → Green
+RET Heinze (1978): nombre Heinze → Gabriel; apellido – → Heinze; altura 175 → 178; peso 70 → 72
+RET Huertas (1978): nombre Huertas → Claudio; apellido – → Huertas; nacimiento 1978 → 1977
+RET Jeandet (1978): nombre Jeandet → Cristian; apellido – → Jeandet; nacimiento 1978 → 1975; college Club Atlético Lanús → Club Atlético Ferrocarril Urquiza (Concordia); draft (club) LAN → PAT; draft (año) 1997 → 1995
+RET Kmet (1978): nombre Kmet → Julián; apellido – → Kmet; país Argentina → Paraguay; nacimiento 1978 → 1977
+RET Guillermo Carlos Larrosa (1975): nombre Guillermo Carlos → Guillermo; college Club de Gimnasia y Esgrima La Plata → Club Renato Cesarini (Rosario); draft (año) 1993 → 1991
+RET Leone (1978): nombre Leone → Ramiro; apellido – → Leone; nacimiento 1978 → 1977
+RET Diego Esio Ramón Luque (1978): nombre Diego Esio Ramón → Diego; nacimiento 1978 → 1976; altura 187 → 189; college Club Atlético Unión → Club Atlético Newell's Old Boys; draft (club) UNI → NOB; draft (año) 1997 → 1994
+RET Federico Guillermo Lussenhoff (1974): nombre Federico Guillermo → Federico
+RET Damián Alejandro Maltagliatti (1969): nombre Damián Alejandro → Damián; college Instituto → Instituto Atlético Central Córdoba; draft (año) 1989 → 1988
+RET Manchado (1978): nombre Manchado → Claudio; apellido – → Manchado; nacimiento 1978 → 1971; altura 186 → 184; peso 79 → 85; college Club de Gimnasia y Tiro → Club Deportivo Godoy Cruz Antonio Tomba; draft (club) GYT → GOD; draft (año) 1997 → 1989
+RET Markic (1978): nombre Markic → Diego; apellido – → Markic; nacimiento 1978 → 1977
+RET Guillermo Martín Mazzuco (1974): nombre Guillermo Martín → Martín; apellido Mazzuco → Mazzucco
+RET Medina (1978): nombre Medina → Diego; apellido – → Medina; nacimiento 1978 → 1977
+RET Mercuri (1978): nombre Mercuri → Andrés; apellido – → Mércuri; nacimiento 1978 → 1977
+RET Messera (1978): nombre Messera → Mariano; apellido – → Messera
+RET Antonio Ricardo Mohamed (1970): nombre Antonio Ricardo → Antonio
+RET Muñoz (1978): nombre Muñoz → Cristian; apellido – → Muñoz; nacimiento 1978 → 1977
+RET Nicola (1978): nombre Nicola → Carlos; apellido – → Nicola; país Argentina → Uruguay; nacimiento 1978 → 1973; altura 183 → 188; college Club Atlético San Lorenzo de Almagro → Club Nacional de Football; draft (club) SLO → –; draft (año) 1997 → 1994
+RET Nicolás (1978): nombre Nicolás → Alejandro; apellido – → Nicolás; nacimiento 1978 → 1977
+RET Olivera (1978): nombre Olivera → Alejandro; apellido – → Olivera; nacimiento 1978 → 1976
+RET Orsi (1978): nombre Orsi → Leonardo; apellido – → Orsi; nacimiento 1978 → 1977; altura 181 → 178
+RET Pavlovich (1978): nombre Pavlovich → Nicolás; apellido – → Pavlovich
+RET Pereyra (1978): nombre Pereyra → Guillermo; apellido – → Pereyra; nacimiento 1978 → 1980
+RET Piersimone (1978): nombre Piersimone → Mauricio; apellido – → Piersimone; nacimiento 1978 → 1973; college Club Estudiantes de La Plata → Club Atlético Argentino (Rosario); draft (club) EST → –; draft (año) 1997 → 1992
+RET Pieters (1978): nombre Pieters → Fabio; apellido – → Pieters
+RET Pintos (1978): nombre Pintos → Rolando; apellido – → Pintos
+RET Piro (1978): nombre Piro → Pablo; apellido – → Piro; nacimiento 1978 → 1970; college Club Atlético Gimnasia y Esgrima (Jujuy) → Club de Gimnasia y Esgrima La Plata; draft (club) GJU → GIM; draft (año) 1997 → 1990
+RET Prieto (1978): nombre Prieto → Livio; apellido – → Prieto; nacimiento 1978 → 1981; college Club Deportivo Español → Club Atlético Bella Vista (Córdoba)
+RET Ramasco (1978): nombre Ramasco → Daniel; apellido – → Ramasco; altura 176 → 174
+RET Richetti (1978): nombre Richetti → Pablo; apellido – → Ricchetti; nacimiento 1978 → 1977
+RET Riggio (1978): nombre Riggio → Renato; apellido – → Riggio
+RET Raúl Basilio Román (1978): nombre Raúl Basilio → Raúl; país Argentina → Paraguay; nacimiento 1978 → 1977; college Club Estudiantes de La Plata → Club Nacional; draft (club) EST → –; draft (año) 1997 → 1995
+RET Rosales (1978): nombre Rosales → Ramón; apellido – → Rosales; nacimiento 1978 → 1975
+RET Segalla (1978): nombre Segalla → Ariel; apellido – → Segalla; nacimiento 1978 → 1976
+RET Seguerer (1978): nombre Seguerer → Edgar; apellido – → Segerer
+RET Semino (1978): nombre Semino → Gustavo; apellido – → Semino; nacimiento 1978 → 1977; altura 181 → 185
+RET Serna (1978): nombre Serna → Mauricio; apellido – → Serna; país Argentina → Colombia; nacimiento 1978 → 1968; college Club Atlético Boca Juniors → Deportivo Pereira; draft (club) BOC → –; draft (año) 1997 → 1989; + recuperador+
+RET Soler (1978): nombre Soler → Fernando; apellido – → Soler
+RET Tradito (1978): nombre Tradito → Martín; apellido – → Tradito
+RET Trasancos (1978): nombre Trasancos → Esteban; apellido – → Trasancos; nacimiento 1978 → 1980; altura 171 → 183; peso 67 → 78
+RET Turdo (1978): nombre Turdo → Mario; apellido – → Turdó; nacimiento 1978 → 1979; altura 176 → 185; college Club Atlético Independiente → Club Atlético Defensores (Armstrong)
+RET Antonio Humberto Vattimos (1969): apellido Vattimos → Váttimos; nacimiento 1969 → 1965; draft (club) TAL → LAN; draft (año) 1988 → 1982
+RET Vigna (1978): nombre Vigna → Hernán; apellido – → Vigna; nacimiento 1978 → 1977; altura 180 → 177; college Club Atlético Boca Juniors → Club Atlético San Telmo; draft (club) BOC → STE; draft (año) 1997 → 1992
+RET Villar (1978): nombre Villar → Pablo César; apellido – → Villar
+RET Nelson David Vivas (1969): nombre Nelson David → Nelson; college Quilmes Atlético Club → Club Somisa (San Nicolás); draft (año) 1991 → 1990
+RET Yaque (1978): nombre Yaque → Carlos Alberto; apellido – → Yaqué; nacimiento 1978 → 1971; college Club Ferro Carril Oeste → Club Almagro; draft (club) FCO → ALM; draft (año) 1997 → 1988
+RET Zanatta (1978): nombre Zanatta → Néstor; apellido – → Zanatta; nacimiento 1978 → 1973
+RET Zanello (1978): nombre Zanello → Maximiliano; apellido – → Zanello; nacimiento 1978 → 1977; altura 176 → 172
+RET Zurita (1978): nombre Zurita → Cristian; apellido – → Zurita; nacimiento 1978 → 1979; altura 176 → 187; college Club de Gimnasia y Tiro → Club Atlético Chaco For Ever
+RET Amaya (1912): nombre Amaya → Facundo; apellido – → Amaya
+RET Alberto (1913): nombre Alberto → Pedro; apellido – → Alberto
+RET Archienzo (1913): nombre Archienzo → V.; apellido – → Archienzo
+RET Casasco (1913): nombre Casasco → P.; apellido – → Casasco
+RET Petronilho Brito (1913): nombre Petronilho Brito → Petronilho; apellido – → de Brito; nacimiento 1913 → 1904; muerte – → 1983; altura 175 → 168; peso 70 → 66; college Club Syrio (Sao Paulo) → Antártica Futebol Club; draft (año) 1932 → 1931; + gambeta; + liviano+
+RET Waldemar Brito (1915): nombre Waldemar Brito → Waldemar; apellido – → de Brito; nacimiento 1915 → 1913; muerte – → 1979; altura 167 → 171; college Sao Paulo → Esporte Clube Syrio; draft (año) 1934 → 1931; + larga distancia; + liviano; parientes: + hermano Petronilho Brito (1913)
+RET Lamanna (1917): nombre Lamanna → Hugo; apellido – → Lammana; nacimiento 1917 → 1913; muerte – → 1991; altura 174 → 179
+RET Rodríguez de Lara (1919): nombre Rodríguez de Lara → Carlos; apellido – → Rodríguez de Lara; college Club Atlético Chacarita Juniors → Club Atlético Defensores (Armstrong)
+RET Emilin (1920): nombre Emilin → Emilín; nacimiento 1920 → 1912; muerte – → 1989; college Real Madrid → Arenas Club (Guecho); draft (año) 1939 → 1931
+RET Og Moreira (1920): nombre Og Moreira → Og; apellido – → Moreira; nacimiento 1920 → 1917; muerte – → 1985; college América (Río de Janeiro) → America Football Club (Rio de Janeiro); draft (año) 1939 → 1932
+RET Heleno de Freitas (1928): nombre Heleno de Freitas → Heleno; apellido – → de Freitas; nacimiento 1928 → 1920; muerte – → 1959; altura 177 → 182; peso 72 → 77; college Botafogo (Río de Janeiro) → Botafogo de Futebol e Regatas; draft (año) 1947 → 1938; + habilidoso; + aereo+; + goleador; + sin aire
+RET Edson Dos Santos (1940): nombre Edson Dos Santos → Édson; apellido – → dos Santos; nacimiento 1940 → 1933; muerte – → ?; college Palmeiras (Brasil) → America Football Club (Rio de Janeiro); draft (año) 1959 → 1952
+RET Paulinho (1940): nacimiento 1940 → 1933; muerte – → 2013; altura 168 → 171; college Flamengo (Río de Janeiro) → Goytacaz Futebol Clube; draft (año) 1959 → 1949
+RET Adamastor Saggioro (1941): nombre Adamastor Saggioro → Adamastor; apellido – → Saggioro
+RET Decio (1941): nombre Decio → Décio; apellido – → Crespo; nacimiento 1941 → 1937; muerte – → 2019; college Sao Paulo → Clube de Regatas do Flamengo; draft (año) 1960 → 1956
+RET Dino Sani (1941): nombre Dino Sani → Dino; apellido – → Sani; nacimiento 1941 → 1932; muerte – → 2026; altura 173 → 174; peso 69 → 74; college Sao Paulo → Sociedade Esportiva Palmeiras; draft (año) 1960 → 1949; + pase+; + lento+
+RET Evaldo Da Silva (1941): nombre Evaldo Da Silva → Evaldo; apellido – → da Silva
+RET Lanzone (1941): nombre Lanzone → Lanzoninho; nacimiento 1941 → 1930; muerte – → 2014; college Corinthians (Sao Paulo) → Coritiba Foot Ball Club; draft (año) 1960 → 1948
+RET Maurinho (1941): nombre Maurinho → Mauro; apellido – → Raphael; nacimiento 1941 → 1933; muerte – → 1995; college Fluminense (Río de Janeiro) → Guarani Futebol Clube; draft (año) 1960 → 1950
+RET Moacir (1936): nombre Moacir → Moacyr
+RET Pepillo (1941): nombre Pepillo → Pepillo II; nacimiento 1941 → 1934; muerte – → 2003; college Real Madrid → Sevilla Fútbol Club; draft (año) 1960 → 1952
+RET Roberto (1941): apellido – → Frojuelo; nacimiento 1941 → 1937; muerte – → 2021; college Sao Paulo → São Paulo Futebol Clube; draft (año) 1960 → 1955
+RET Salvador (1941): país Uruguay → Brazil; nacimiento 1941 → 1930; muerte – → 1972; altura 172 → 191; peso 68 → 85; college Club Atlético Peñarol → Sport Club Internacional; draft (año) 1960 → 1949
+RET Araras (1942): nombre Araras → Ararás; país Argentina → Brazil; muerte – → 2007; college Santos (Brasil) → Santos Futebol Clube; draft (club) FCO → –; draft (año) 1961 → 1958
+RET Closs (1942): nombre Closs → Cará; nacimiento 1942 → 1936; muerte – → 2005; college Cruzeiro (Brasil) → Esporte Clube Encantado; draft (año) 1961 → 1953
+RET Dos Santos (1942): nombre Dos Santos → José; apellido – → Soares dos Santos
+RET Eduardo (1942): apellido – → Pimentel do Barros; país Argentina → Brazil; nacimiento 1942 → 1939; muerte – → ?; draft (club) VEL → NOB; draft (año) 1961 → 1960
+RET Guarniel (1942): nombre Guarniel → Carazinho; nacimiento 1942 → 1937; college Brasil → Esporte Clube Cruzeiro (Cachoeirinha); draft (año) 1961 → 1960
+RET Nilton Da Silva (1942): nombre Nilton Da Silva → Nílton; apellido – → da Silva
+RET Parobé (1942): nombre Parobé → João; apellido – → Mallmann; nacimiento 1942 → 1939; muerte – → ?; college Brasil → Grêmio Foot-Ball Porto Alegrense; draft (año) 1961 → 1958
+RET Adroaldo (1944): país Argentina → Brazil
+RET Cacique (1944): país Argentina → Brazil
+RET Dorval Rodrigues (1944): nombre Dorval Rodrigues → Dorval; apellido – → Rodrigues; nacimiento 1944 → 1935; muerte – → 2021; altura 168 → 177; peso 65 → 70; college Santos (Brasil) → Grêmio Foot-Ball Porto Alegrense; draft (año) 1963 → 1953
+RET Joao Cardoso (1944): nombre Joao Cardoso → João; apellido – → Cardoso; país Argentina → Brazil; nacimiento 1944 → 1939; muerte – → 2019; college Club Atlético Newell's Old Boys → Grêmio Foot-Ball Porto Alegrense; draft (club) NOB → –; draft (año) 1963 → 1958
+RET Zucca (1944): nombre Zucca → Mário; apellido – → Zucca da Silva; país Argentina → Brazil; draft (año) 1963 → 1960
+RET Adair Lopes Bicca (1948): nombre Adair Lopes Bicca → Adair; apellido – → Lopes Bicca; nacimiento 1948 → 1946; muerte – → 2017; college Gremio (Porto Alegre) → Grêmio Foot-Ball Porto Alegrense; draft (año) 1967 → 1964
+RET Vidal (1949): nombre Vidal → Dalmiro Rafael; apellido – → Vidal
+RET Zezinho (1952): nacimiento 1952 → 1943
+RET Manuel María (1953): nombre Manuel María → Manoel; apellido – → Maria; país Argentina → Brazil; nacimiento 1953 → 1948
+RET Pablino (1953): nombre Pablino → Oscar; apellido – → Paulín
+RET Cáceres (1956): nombre Cáceres → Juan; apellido – → Cáceres
+RET Jair (1957): país Argentina → Brazil; nacimiento 1957 → 1949; college Universidad de Guadalajara → Fluminense Football Club; draft (club) ROS → –; draft (año) 1976 → 1968
+RET Julio César (1961): nombre Julio César → Júlio César; apellido – → Uri Geller; nacimiento 1961 → 1956; altura 170 → 178; college Flamengo (Río de Janeiro) → Clube de Regatas do Flamengo; draft (año) 1980 → 1974; + gambeta

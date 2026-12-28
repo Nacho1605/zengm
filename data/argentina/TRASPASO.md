@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 26/12/2026. Última versión: **v3.11.3** (`data/argentina/BBGM_Argentina_2026_v.3.11.3_futbol.json`, sha256 `861f0103b4e17bb83534bf5c0635c1d5c7d64645a64e7b116e4ab653bed313bc`; los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado: bitácora del 26/12/2026 (9)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md`. Antes: v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 28/12/2026. Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,82 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**28/12/2026: v3.11.4, el resto de la lista de un solo nombre (la C de 1998
+y los anteriores a 1990) y 49 formas juntadas.** El usuario mandó la lista
+desde la C de 1998 (87 casos) y "PREVIO A 1990" (53), con las respuestas a
+las dudas del 26/12, "Una vez finalizado, armar, a menos que tengas dudas":
+tal cual en `historicos/un-solo-nombre-usuario-2026-12-28.txt`. Bonnet sigue
+con Argentina; Aciar = Osvaldo Jesús Asiar (1978/79); Horacio Martín
+Arruabarrena (BOC 1993) es un error del anuario: es Rodolfo; acepta Barlatay y
+Bourdier ("el nombre que utilizaremos es el que dejé anotado en mi lista").
+
+- **Lista RET** (`retirados/listas/2026-12-28-un-solo-nombre.txt`, 129 líneas
+  con los valores viejos de la página; `retirados-lista.ts`, aplicada con las
+  tandas de antes para que los premios pasen al nombre nuevo: 5, Moacyr ×2,
+  Mohamed, Lussenhoff y Julián Kmet en `a-mano.json`; Waldemar de Brito y
+  Eduardo Pimentel do Barros en `lugares-revision2.json`): nombres, nacimiento,
+  muerte (las "?" sorteadas), país, draft, College, altura, peso, rasgos y
+  parientes (Dante y Mariano Ciglic, Fernando y Diego Crosa, Luciano y Rubén
+  Galletti, Waldemar y Petronilho de Brito). Decisiones de Claude: draft de
+  Canobbio 1988 (con 1987 tenía 14 años) y Vigna STE 1992; Cuadrado GYT 1993;
+  Mallmann 1958 ("década de 1950"); "Moacyr". Sin resolver: Spadini, Ibarra,
+  Ruggero, Chagras, Micheli y Rivadeneira (no se encontraron); Martim, Moisés
+  y Delém ya estaban. Zanatta y Rolando Pintos no tienen otra forma en el
+  archivo (quedan como estaban, con el nombre nuevo); Luca Kmet, el hijo, no
+  está en los planteles.
+- **49 formas juntadas** (`historicos/eg-mismo-jugador.json`): 47 de 1997-98
+  y, nuevo, **"fichas"**: dos fichas de El Gráfico de la misma persona que
+  `anuario_eg.py` no junta solo (Horacio Martín → Rodolfo Martín Arruabarrena;
+  Adrián → Adrián Javier Fornero), con la que queda fija. Las de 1998, con las
+  hojas "Sem. Formaciones" (dos formas nunca en el mismo partido): Castilla en
+  dos (Carlos Federico y Miguel Alfredo juegan juntos las fechas 5 a 7 del
+  Clausura; "Miguel Carlos" y "C. M." llenan los huecos de Carlos), Crosa en
+  dos (F. D. y F. P. juegan con Diego: son Fernando), Ciglic (el de Lanús de
+  1997-98 es Dante: en la fecha 10 del Apertura el de Lanús es titular y el de
+  Ferro está en el banco), La Rosa y Larosa = Larrosa, Corosa = Diego Crosa,
+  Muñoz de Racing arquero ("linea": "ARQ"). Y siete que Claude encontró al
+  rehacer las tandas, que no estaban en la lista: Perlot = Pertot, Santori =
+  Sartori, Cappeletti = Cappelletti, Commingues = Comminges, Fagiani =
+  Faggiani, Mazzucco = Mazzuco y Vitale = Vitali (para confirmar).
+- **pid y pick:** cada forma que se va deja su hueco (`unir.json`, 49). Las dos
+  de "fichas" están justo antes del que queda, cuyo draft cambió: el de
+  Arruabarrena no usa pick (Rodolfo toma el suyo, BOC 1992) y queda un hueco sin
+  pid para el pick viejo de Rodolfo (BOC 1993); Fornero pasa a 1988 por la lista:
+  su forma deja el pick de 1989 y hay un hueco sin pid para el de 1990. Contra
+  el borrador v.3.11.3.1, todos conservan su pid (faltan los 49); los picks que
+  se corren son los de los años de draft que cambió la lista (1960, 1961,
+  1963, 1976, 1982, 1988-1995 y 1997: los 16 que la lista sacó de 1997).
+- **El puesto de la carrera, sin la forma juntada** (`anuario_eg.ORIGEN` y
+  `historicos-ovr-temporada.py`): la primera vuelta de las tandas movía 637
+  jugadores de 1990-1995 un punto, porque Garfagnoli (de volante a lateral) y
+  Facciuto cambiaban de puesto por las formaciones de 1997-98 de la forma
+  juntada y eso corría la vara de esos años. Ahora la forma juntada da el
+  puesto de su temporada, pero el de la carrera sale de sus otras temporadas,
+  salvo que sin ella quede estimado por la línea (Mariano Ciglic, lateral de
+  Ferro; Facciuto pivote; Goux central; y Banegas y Mari Gauto, del 26/12,
+  quedan como estaban). Con eso, en las tandas cambian solo los 44 tocados.
+- **Armado:** `control-previo.ts` (frenó una vez: la clave "Adrián Fornero
+  (1968)" de `desde-juego.json` llevaba el año porque al aplicar había dos;
+  ahora es una sola), `armar-v2.sh` (1 minuto), validación 0 errores,
+  auditoría con las 5 alertas de siempre, control de la lista (750 cambios, 0
+  sin aplicar), nombres de los premios (2348, 0 avisos). Candidatos de ROY,
+  SUB y MIP rehechos (cambian por las formas que se fueron); rearmado con
+  ellos: el mismo archivo.
+- **Contra el borrador v.3.11.3.1:** OVR de 30 jugadores (los juntados;
+  Mariano Ciglic 1998 de 40 a 54, Goux 1996-1997 de 17 a 40 y 41 por el
+  suavizado con su 1998, Garfagnoli 1998 nuevo, 62), 114 nombres, el líder de
+  quites de 1998 (Rodolfo Arruabarrena por Sanguinetti) y, en las Estrellas,
+  solo nombres (Váttimos y Lussenhoff). Sin cambios en los premios de la gala.
+- **Fichas:** 970 premiados, a 330 les falta algo (foto 328, dorsal 6):
+  `premios/fichas-premiados-todos-2026-12-28.md`; nuevo, Rodolfo Arruabarrena
+  (líder de quites 1998), sin foto.
+- **Para el usuario:** las siete uniones que no estaban en su lista, Ciglic
+  (Dante en Lanús, Mariano en Ferro) y el reparto de Castilla; otros posibles
+  dobles de 1998 que no tocó su lista (Ferreira/Ferreyra de Huracán, Gómez de
+  Independiente, González de Unión, Guerrero de Deportivo Español, Jiménez de Platense,
+  Castillo de Unión, Fernández de Lanús, Díaz de Independiente...); el
+  "Equipo Ideal de América 1998" de Serna, si va a los reconocimientos.
 
 **26/12/2026 (10): borrador v.3.11.3.1, jugadores de un solo nombre de
 1990-1998 (sin versión nueva).** El usuario mandó "JUGADORES DE UN SOLO NOMBRE

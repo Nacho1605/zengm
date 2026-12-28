@@ -15,7 +15,7 @@
 		"DE LA MATA, Vicente (h)": "DE LA MATA, Vicente",
 		"HEREDIA, Juan Carlos (h)": "HEREDIA, Juan Carlos"
 	},
-	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo). Desde el 26/12/2026 también los de la tanda 6 que eran la misma persona escrita de dos formas en 1991-92 o 1997-98 (historicos/eg-mismo-jugador.json): 'tanda' 6 y 'lugar', su lugar en la tanda de antes (historicos.ts corre el límite de los nuevos de 1998, 1288, por los que estaban antes de él; camadas-futuras.ts saltea el pid de los de 1998 entre los del final).",
+	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo). Desde el 26/12/2026 también los de la tanda 6 que eran la misma persona escrita de dos formas en 1991-92 o 1997-98 (historicos/eg-mismo-jugador.json): 'tanda' 6 y 'lugar', su lugar en la tanda de antes (historicos.ts corre el límite de los nuevos de 1998, 1288, por los que estaban antes de él; camadas-futuras.ts saltea el pid de los de 1998 entre los del final). Desde el 28/12/2026 también las dos formas de las fichas que el usuario junta (eg-mismo-jugador.json, \"fichas\": Horacio Martín Arruabarrena y Adrián Fornero, antes del lugar 1288).",
 	"huecos": [
 		{
 			"anuario": "ALFEU Martha de Freita",
@@ -480,6 +480,715 @@
 			"tanda": 6,
 			"lugar": 1324,
 			"nota": "26/12/2026: la misma persona que BOURDIER (historicos/eg-mismo-jugador.json); deja su lugar 1324 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ARRUABARRENA, Horacio Martín",
+			"antesDe": "ARRUABARRENA, Rodolfo Martín",
+			"pid": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1992
+			},
+			"idPagina": "Horacio Martín Arruabarrena",
+			"unidoCon": "ARRUABARRENA, Rodolfo Martín",
+			"tanda": 6,
+			"lugar": 81,
+			"nota": "28/12/2026: la misma persona que ARRUABARRENA, Rodolfo Martín (historicos/eg-mismo-jugador.json); deja su lugar 81 de la tanda 6, su pid y su pick",
+			"sinPick": "su pick (BOC 1992) es ahora el de Rodolfo Martín Arruabarrena, que está justo después en la tanda (su draft pasó a BOC 1992)"
+		},
+		{
+			"anuario": "ARRUABARRENA, Rodolfo Martín",
+			"antesDe": "ARRUABARRENA, Rodolfo Martín",
+			"pid": false,
+			"draft": {
+				"club": "BOC",
+				"anio": 1993
+			},
+			"tanda": 6,
+			"nota": "28/12/2026: el pick que tenía Rodolfo Martín Arruabarrena (BOC 1993) antes de juntarse con Horacio Martín; su draft pasó a BOC 1992"
+		},
+		{
+			"anuario": "FORNERO, Adrián",
+			"antesDe": "FORNERO, Adrián Javier",
+			"pid": true,
+			"draft": {
+				"club": "TAL",
+				"anio": 1989
+			},
+			"idPagina": "Adrián Fornero",
+			"unidoCon": "FORNERO, Adrián Javier",
+			"tanda": 6,
+			"lugar": 450,
+			"nota": "28/12/2026: la misma persona que FORNERO, Adrián Javier (historicos/eg-mismo-jugador.json); deja su lugar 450 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FORNERO, Adrián Javier",
+			"antesDe": "FORNERO, Adrián Javier",
+			"pid": false,
+			"draft": {
+				"club": "TAL",
+				"anio": 1990
+			},
+			"tanda": 6,
+			"nota": "28/12/2026: el pick que tenía Adrián Javier Fornero (TAL 1990) antes de juntarse con Adrián; su draft pasó a 1988 (la lista del usuario)"
+		},
+		{
+			"anuario": "CANNOBIO",
+			"antesDe": "CANTERO, Pablo",
+			"pid": true,
+			"draft": {
+				"club": "CDE",
+				"anio": 1997
+			},
+			"idPagina": "Cannobio",
+			"unidoCon": "CANOBBIO, Osvaldo Francisco",
+			"tanda": 6,
+			"lugar": 1333,
+			"nota": "28/12/2026: la misma persona que CANOBBIO, Osvaldo Francisco (historicos/eg-mismo-jugador.json); deja su lugar 1333 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CAPPELETTI",
+			"antesDe": "CARDENAS, Juan Pablo",
+			"pid": true,
+			"draft": {
+				"club": "ROS",
+				"anio": 1997
+			},
+			"idPagina": "Cappeletti",
+			"unidoCon": "CAPPELLETTI, Javier Iván",
+			"tanda": 6,
+			"lugar": 1336,
+			"nota": "28/12/2026: la misma persona que CAPPELLETTI, Javier Iván (historicos/eg-mismo-jugador.json); deja su lugar 1336 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CASTILLA",
+			"antesDe": "CASTILLA, Carlos Federico",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Castilla",
+			"unidoCon": "CASTILLA, Carlos Federico",
+			"tanda": 6,
+			"lugar": 1340,
+			"nota": "28/12/2026: la misma persona que CASTILLA, Carlos Federico (historicos/eg-mismo-jugador.json); deja su lugar 1340 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CASTILLA, C. M.",
+			"antesDe": "CASTILLA, Carlos Federico",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "C. M. Castilla",
+			"unidoCon": "CASTILLA, Carlos Federico",
+			"tanda": 6,
+			"lugar": 1341,
+			"nota": "28/12/2026: la misma persona que CASTILLA, Carlos Federico (historicos/eg-mismo-jugador.json); deja su lugar 1341 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CASTILLA, Miguel",
+			"antesDe": "CASTILLA, Miguel Alfredo",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Miguel Castilla",
+			"unidoCon": "CASTILLA, Miguel Alfredo",
+			"tanda": 6,
+			"lugar": 1343,
+			"nota": "28/12/2026: la misma persona que CASTILLA, Miguel Alfredo (historicos/eg-mismo-jugador.json); deja su lugar 1343 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CASTILLA, Miguel Carlos",
+			"antesDe": "CASTILLO, G.",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Miguel Carlos Castilla",
+			"unidoCon": "CASTILLA, Carlos Federico",
+			"tanda": 6,
+			"lugar": 1345,
+			"nota": "28/12/2026: la misma persona que CASTILLA, Carlos Federico (historicos/eg-mismo-jugador.json); deja su lugar 1345 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CIGLIC, Mariano Gabriel",
+			"antesDe": "CISNEROS, Juan Carlos",
+			"pid": true,
+			"draft": {
+				"club": "FCO",
+				"anio": 1997
+			},
+			"idPagina": "Mariano Gabriel Ciglic",
+			"unidoCon": "CIGLIC, Mariano",
+			"tanda": 6,
+			"lugar": 1360,
+			"nota": "28/12/2026: la misma persona que CIGLIC, Mariano (historicos/eg-mismo-jugador.json); deja su lugar 1360 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CLAUDIHO",
+			"antesDe": "CLAUDINHO",
+			"pid": true,
+			"draft": {
+				"club": "PLA",
+				"anio": 1997
+			},
+			"idPagina": "Claudiho",
+			"unidoCon": "CLAUDINHO",
+			"tanda": 6,
+			"lugar": 1362,
+			"nota": "28/12/2026: la misma persona que CLAUDINHO (historicos/eg-mismo-jugador.json); deja su lugar 1362 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "COMMINGUES",
+			"antesDe": "CORDOBA, Iván Ramiro",
+			"pid": true,
+			"draft": {
+				"club": "GJU",
+				"anio": 1997
+			},
+			"idPagina": "Commingues",
+			"unidoCon": "COMMINGES, Martín Adrián",
+			"tanda": 6,
+			"lugar": 1364,
+			"nota": "28/12/2026: la misma persona que COMMINGES, Martín Adrián (historicos/eg-mismo-jugador.json); deja su lugar 1364 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "COROSA",
+			"antesDe": "CORTE, De la",
+			"pid": true,
+			"draft": {
+				"club": "NOB",
+				"anio": 1997
+			},
+			"idPagina": "Corosa",
+			"unidoCon": "CROSA, Diego Sebastián",
+			"tanda": 6,
+			"lugar": 1367,
+			"nota": "28/12/2026: la misma persona que CROSA, Diego Sebastián (historicos/eg-mismo-jugador.json); deja su lugar 1367 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "COTTERA",
+			"antesDe": "CROSA, Fernando Javier",
+			"pid": true,
+			"draft": {
+				"club": "HUR",
+				"anio": 1997
+			},
+			"idPagina": "Cottera",
+			"unidoCon": "COTERA",
+			"tanda": 6,
+			"lugar": 1370,
+			"nota": "28/12/2026: la misma persona que COTERA (historicos/eg-mismo-jugador.json); deja su lugar 1370 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CROSA, F. D.",
+			"antesDe": "CROSA, Fernando Javier",
+			"pid": true,
+			"draft": {
+				"club": "NOB",
+				"anio": 1997
+			},
+			"idPagina": "F. D. Crosa",
+			"unidoCon": "CROSA, Fernando Javier",
+			"tanda": 6,
+			"lugar": 1371,
+			"nota": "28/12/2026: la misma persona que CROSA, Fernando Javier (historicos/eg-mismo-jugador.json); deja su lugar 1371 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CROSA, F. P.",
+			"antesDe": "CROSA, Fernando Javier",
+			"pid": true,
+			"draft": {
+				"club": "NOB",
+				"anio": 1997
+			},
+			"idPagina": "F. P. Crosa",
+			"unidoCon": "CROSA, Fernando Javier",
+			"tanda": 6,
+			"lugar": 1372,
+			"nota": "28/12/2026: la misma persona que CROSA, Fernando Javier (historicos/eg-mismo-jugador.json); deja su lugar 1372 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "DELACORTE",
+			"antesDe": "DIAZ, Cristian Lionel",
+			"pid": true,
+			"draft": {
+				"club": "LAN",
+				"anio": 1997
+			},
+			"idPagina": "Delacorte",
+			"unidoCon": "CORTE, De la",
+			"tanda": 6,
+			"lugar": 1377,
+			"nota": "28/12/2026: la misma persona que CORTE, De la (historicos/eg-mismo-jugador.json); deja su lugar 1377 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ESPINOLA",
+			"antesDe": "ESPINOLA, Carlos Alberto",
+			"pid": true,
+			"draft": {
+				"club": "ROS",
+				"anio": 1997
+			},
+			"idPagina": "Espínola",
+			"unidoCon": "ESPINOLA, Carlos Alberto",
+			"tanda": 6,
+			"lugar": 1379,
+			"nota": "28/12/2026: la misma persona que ESPINOLA, Carlos Alberto (historicos/eg-mismo-jugador.json); deja su lugar 1379 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FACCIUTO",
+			"antesDe": "FALCON",
+			"pid": true,
+			"draft": {
+				"club": "RAC",
+				"anio": 1997
+			},
+			"idPagina": "Facciuto",
+			"unidoCon": "FACCIUTO, Damián Gonzalo",
+			"tanda": 6,
+			"lugar": 1382,
+			"nota": "28/12/2026: la misma persona que FACCIUTO, Damián Gonzalo (historicos/eg-mismo-jugador.json); deja su lugar 1382 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FACCIUTTO",
+			"antesDe": "FALCON",
+			"pid": true,
+			"draft": {
+				"club": "RAC",
+				"anio": 1997
+			},
+			"idPagina": "Facciutto",
+			"unidoCon": "FACCIUTO, Damián Gonzalo",
+			"tanda": 6,
+			"lugar": 1383,
+			"nota": "28/12/2026: la misma persona que FACCIUTO, Damián Gonzalo (historicos/eg-mismo-jugador.json); deja su lugar 1383 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FAGIANI",
+			"antesDe": "FALCON",
+			"pid": true,
+			"draft": {
+				"club": "NOB",
+				"anio": 1997
+			},
+			"idPagina": "Fagiani",
+			"unidoCon": "FAGGIANI, Daniel Fernando",
+			"tanda": 6,
+			"lugar": 1384,
+			"nota": "28/12/2026: la misma persona que FAGGIANI, Daniel Fernando (historicos/eg-mismo-jugador.json); deja su lugar 1384 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FORNERO",
+			"antesDe": "FUENTE, Ariel De la",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Fornero",
+			"unidoCon": "FORNERO, Adrián Javier",
+			"tanda": 6,
+			"lugar": 1401,
+			"nota": "28/12/2026: la misma persona que FORNERO, Adrián Javier (historicos/eg-mismo-jugador.json); deja su lugar 1401 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GALETTI",
+			"antesDe": "GALLETTI",
+			"pid": true,
+			"draft": {
+				"club": "EST",
+				"anio": 1997
+			},
+			"idPagina": "Galetti",
+			"unidoCon": "GALLETTI",
+			"tanda": 6,
+			"lugar": 1403,
+			"nota": "28/12/2026: la misma persona que GALLETTI (historicos/eg-mismo-jugador.json); deja su lugar 1403 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GALUCCI",
+			"antesDe": "GAMARRA",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Galucci",
+			"unidoCon": "GALLUCCI, Alberto Jesús",
+			"tanda": 6,
+			"lugar": 1405,
+			"nota": "28/12/2026: la misma persona que GALLUCCI, Alberto Jesús (historicos/eg-mismo-jugador.json); deja su lugar 1405 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GARFAGNOLI",
+			"antesDe": "GARRO",
+			"pid": true,
+			"draft": {
+				"club": "ARG",
+				"anio": 1997
+			},
+			"idPagina": "Garfagnoli",
+			"unidoCon": "GARFAGNOLI, Fabián Alberto",
+			"tanda": 6,
+			"lugar": 1407,
+			"nota": "28/12/2026: la misma persona que GARFAGNOLI, Fabián Alberto (historicos/eg-mismo-jugador.json); deja su lugar 1407 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GIGLIC",
+			"antesDe": "GIMENEZ, Walter Adrián",
+			"pid": true,
+			"draft": {
+				"club": "NOB",
+				"anio": 1997
+			},
+			"idPagina": "Giglic",
+			"unidoCon": "GIGLI",
+			"tanda": 6,
+			"lugar": 1411,
+			"nota": "28/12/2026: la misma persona que GIGLI (historicos/eg-mismo-jugador.json); deja su lugar 1411 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GIUSTIZZI",
+			"antesDe": "GODOY, Sebastián Angel",
+			"pid": true,
+			"draft": {
+				"club": "LAN",
+				"anio": 1997
+			},
+			"idPagina": "Giustizzi",
+			"unidoCon": "GIUSTOZZI, Gustavo Orlando",
+			"tanda": 6,
+			"lugar": 1413,
+			"nota": "28/12/2026: la misma persona que GIUSTOZZI, Gustavo Orlando (historicos/eg-mismo-jugador.json); deja su lugar 1413 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GOUX",
+			"antesDe": "GRECCO, Horacio Héctor",
+			"pid": true,
+			"draft": {
+				"club": "COL",
+				"anio": 1997
+			},
+			"idPagina": "Goux",
+			"unidoCon": "GOUX, Marcelo Jesús",
+			"tanda": 6,
+			"lugar": 1429,
+			"nota": "28/12/2026: la misma persona que GOUX, Marcelo Jesús (historicos/eg-mismo-jugador.json); deja su lugar 1429 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GRECO",
+			"antesDe": "GREEN",
+			"pid": true,
+			"draft": {
+				"club": "HUR",
+				"anio": 1997
+			},
+			"idPagina": "Greco",
+			"unidoCon": "GRECCO, Horacio Héctor",
+			"tanda": 6,
+			"lugar": 1431,
+			"nota": "28/12/2026: la misma persona que GRECCO, Horacio Héctor (historicos/eg-mismo-jugador.json); deja su lugar 1431 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "LAROSA",
+			"antesDe": "LEDESMA, Cristian",
+			"pid": true,
+			"draft": {
+				"club": "GIM",
+				"anio": 1997
+			},
+			"idPagina": "Larosa",
+			"unidoCon": "LARROSA, Guillermo Carlos",
+			"tanda": 6,
+			"lugar": 1446,
+			"nota": "28/12/2026: la misma persona que LARROSA, Guillermo Carlos (historicos/eg-mismo-jugador.json); deja su lugar 1446 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "LUQUE",
+			"antesDe": "LUQUE, Diego Esio Ramón",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Luque",
+			"unidoCon": "LUQUE, Diego Esio Ramón",
+			"tanda": 6,
+			"lugar": 1450,
+			"nota": "28/12/2026: la misma persona que LUQUE, Diego Esio Ramón (historicos/eg-mismo-jugador.json); deja su lugar 1450 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "LUQUE, Diego Esio",
+			"antesDe": "LUQUE, Diego Esio Ramón",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Diego Esio Luque",
+			"unidoCon": "LUQUE, Diego Esio Ramón",
+			"tanda": 6,
+			"lugar": 1451,
+			"nota": "28/12/2026: la misma persona que LUQUE, Diego Esio Ramón (historicos/eg-mismo-jugador.json); deja su lugar 1451 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "LUQUE, Diego Ezio Ramón",
+			"antesDe": "LUQUE, Sergio Gustavo",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Diego Ezio Ramón Luque",
+			"unidoCon": "LUQUE, Diego Esio Ramón",
+			"tanda": 6,
+			"lugar": 1453,
+			"nota": "28/12/2026: la misma persona que LUQUE, Diego Esio Ramón (historicos/eg-mismo-jugador.json); deja su lugar 1453 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "LUSSHENOFF",
+			"antesDe": "MANCHADO",
+			"pid": true,
+			"draft": {
+				"club": "SLO",
+				"anio": 1997
+			},
+			"idPagina": "Lusshenoff",
+			"unidoCon": "LUSSENHOFF, Federico Guillermo",
+			"tanda": 6,
+			"lugar": 1455,
+			"nota": "28/12/2026: la misma persona que LUSSENHOFF, Federico Guillermo (historicos/eg-mismo-jugador.json); deja su lugar 1455 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "MALTAGLIATI",
+			"antesDe": "MANCHADO",
+			"pid": true,
+			"draft": {
+				"club": "HUR",
+				"anio": 1997
+			},
+			"idPagina": "Maltagliati",
+			"unidoCon": "MALTAGLIATTI, Damián Alejandro",
+			"tanda": 6,
+			"lugar": 1456,
+			"nota": "28/12/2026: la misma persona que MALTAGLIATTI, Damián Alejandro (historicos/eg-mismo-jugador.json); deja su lugar 1456 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "MANCUSO",
+			"antesDe": "MARKIC",
+			"pid": true,
+			"draft": {
+				"club": "IND",
+				"anio": 1997
+			},
+			"idPagina": "Mancuso",
+			"unidoCon": "MANCUSO, Alejandro Victor",
+			"tanda": 6,
+			"lugar": 1458,
+			"nota": "28/12/2026: la misma persona que MANCUSO, Alejandro Victor (historicos/eg-mismo-jugador.json); deja su lugar 1458 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "MAZZUCCO",
+			"antesDe": "MEDINA",
+			"pid": true,
+			"draft": {
+				"club": "EST",
+				"anio": 1997
+			},
+			"idPagina": "Mazzucco",
+			"unidoCon": "MAZZUCO, Guillermo Martín",
+			"tanda": 6,
+			"lugar": 1460,
+			"nota": "28/12/2026: la misma persona que MAZZUCO, Guillermo Martín (historicos/eg-mismo-jugador.json); deja su lugar 1460 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "MHAMED",
+			"antesDe": "MIRANDA, Paulo",
+			"pid": true,
+			"draft": {
+				"club": "HUR",
+				"anio": 1997
+			},
+			"idPagina": "Mhamed",
+			"unidoCon": "MOHAMED, Antonio Ricardo",
+			"tanda": 6,
+			"lugar": 1464,
+			"nota": "28/12/2026: la misma persona que MOHAMED, Antonio Ricardo (historicos/eg-mismo-jugador.json); deja su lugar 1464 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "PERLOT",
+			"antesDe": "PIERSIMONE",
+			"pid": true,
+			"draft": {
+				"club": "CDE",
+				"anio": 1997
+			},
+			"idPagina": "Perlot",
+			"unidoCon": "PERTOT, Arístides",
+			"tanda": 6,
+			"lugar": 1479,
+			"nota": "28/12/2026: la misma persona que PERTOT, Arístides (historicos/eg-mismo-jugador.json); deja su lugar 1479 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "RICCHETTI",
+			"antesDe": "RICHETTI",
+			"pid": true,
+			"draft": {
+				"club": "RIV",
+				"anio": 1997
+			},
+			"idPagina": "Ricchetti",
+			"unidoCon": "RICHETTI",
+			"tanda": 6,
+			"lugar": 1489,
+			"nota": "28/12/2026: la misma persona que RICHETTI (historicos/eg-mismo-jugador.json); deja su lugar 1489 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ROMAN",
+			"antesDe": "ROMAN, Raúl Basilio",
+			"pid": true,
+			"draft": {
+				"club": "EST",
+				"anio": 1997
+			},
+			"idPagina": "Román",
+			"unidoCon": "ROMAN, Raúl Basilio",
+			"tanda": 6,
+			"lugar": 1499,
+			"nota": "28/12/2026: la misma persona que ROMAN, Raúl Basilio (historicos/eg-mismo-jugador.json); deja su lugar 1499 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ROMAN, Raúl Garay",
+			"antesDe": "ROMANO, Andrés Sebastián",
+			"pid": true,
+			"draft": {
+				"club": "EST",
+				"anio": 1997
+			},
+			"idPagina": "Raúl Garay Román",
+			"unidoCon": "ROMAN, Raúl Basilio",
+			"tanda": 6,
+			"lugar": 1501,
+			"nota": "28/12/2026: la misma persona que ROMAN, Raúl Basilio (historicos/eg-mismo-jugador.json); deja su lugar 1501 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ROSA, La",
+			"antesDe": "ROSALES",
+			"pid": true,
+			"draft": {
+				"club": "GIM",
+				"anio": 1997
+			},
+			"idPagina": "la Rosa",
+			"unidoCon": "LARROSA, Guillermo Carlos",
+			"tanda": 6,
+			"lugar": 1503,
+			"nota": "28/12/2026: la misma persona que LARROSA, Guillermo Carlos (historicos/eg-mismo-jugador.json); deja su lugar 1503 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "SANTORI",
+			"antesDe": "SEGALLA",
+			"pid": true,
+			"draft": {
+				"club": "FCO",
+				"anio": 1997
+			},
+			"idPagina": "Santori",
+			"unidoCon": "SARTORI, Nicolás",
+			"tanda": 6,
+			"lugar": 1509,
+			"nota": "28/12/2026: la misma persona que SARTORI, Nicolás (historicos/eg-mismo-jugador.json); deja su lugar 1509 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "SCOPONI",
+			"antesDe": "SEGALLA",
+			"pid": true,
+			"draft": {
+				"club": "IND",
+				"anio": 1997
+			},
+			"idPagina": "Scoponi",
+			"unidoCon": "SCOPONI, Norberto Hugo",
+			"tanda": 6,
+			"lugar": 1510,
+			"nota": "28/12/2026: la misma persona que SCOPONI, Norberto Hugo (historicos/eg-mismo-jugador.json); deja su lugar 1510 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "SEGERER",
+			"antesDe": "SEGUERER",
+			"pid": true,
+			"draft": {
+				"club": "GYT",
+				"anio": 1997
+			},
+			"idPagina": "Segerer",
+			"unidoCon": "SEGUERER",
+			"tanda": 6,
+			"lugar": 1512,
+			"nota": "28/12/2026: la misma persona que SEGUERER (historicos/eg-mismo-jugador.json); deja su lugar 1512 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "TRADITTO",
+			"antesDe": "TRASANCOS",
+			"pid": true,
+			"draft": {
+				"club": "ARG",
+				"anio": 1997
+			},
+			"idPagina": "Traditto",
+			"unidoCon": "TRADITO",
+			"tanda": 6,
+			"lugar": 1522,
+			"nota": "28/12/2026: la misma persona que TRADITO (historicos/eg-mismo-jugador.json); deja su lugar 1522 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "VATIMOS",
+			"antesDe": "VERON, Cristian",
+			"pid": true,
+			"draft": {
+				"club": "PLA",
+				"anio": 1997
+			},
+			"idPagina": "Vatimos",
+			"unidoCon": "VATTIMOS, Antonio Humberto",
+			"tanda": 6,
+			"lugar": 1525,
+			"nota": "28/12/2026: la misma persona que VATTIMOS, Antonio Humberto (historicos/eg-mismo-jugador.json); deja su lugar 1525 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "VINAS",
+			"antesDe": "YAQUE",
+			"pid": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1997
+			},
+			"idPagina": "Vinas",
+			"unidoCon": "VIVAS, Nelson David",
+			"tanda": 6,
+			"lugar": 1530,
+			"nota": "28/12/2026: la misma persona que VIVAS, Nelson David (historicos/eg-mismo-jugador.json); deja su lugar 1530 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "VITALE",
+			"antesDe": "YAQUE",
+			"pid": true,
+			"draft": {
+				"club": "FCO",
+				"anio": 1997
+			},
+			"idPagina": "Vitale",
+			"unidoCon": "VITALI, Martín Ariel",
+			"tanda": 6,
+			"lugar": 1531,
+			"nota": "28/12/2026: la misma persona que VITALI, Martín Ariel (historicos/eg-mismo-jugador.json); deja su lugar 1531 de la tanda 6, su pid y su pick"
 		}
 	]
 }

@@ -59,7 +59,12 @@ NO_UNIR = set()
 # (desde el 26/12/2026, la lista del usuario de los de un solo nombre):
 # historicos/eg-mismo-jugador.json, año → forma → {"es": la que queda}. La
 # usan también premios-estadia.py y primera-mitad.py (mismo())
-MISMO_JUGADOR = {int(k): v for k, v in json.load(open(DATOS / "historicos/eg-mismo-jugador.json")).items() if not k.startswith("_")}
+_MISMO = json.load(open(DATOS / "historicos/eg-mismo-jugador.json"))
+MISMO_JUGADOR = {int(k): v for k, v in _MISMO.items() if k.isdigit()}
+# Dos formas de las fichas que son el mismo jugador aunque la ficha dé otro
+# nacimiento (desde el 28/12/2026; el usuario: Horacio Martín Arruabarrena,
+# "un error del anuario de 1993", y Adrián Fornero): forma → {"es": la que queda}
+FICHAS_MISMO = _MISMO.get("fichas", {})
 
 
 # Las partes de cada fila junta (año, club, jugador) → [cada forma con sus
@@ -67,6 +72,13 @@ MISMO_JUGADOR = {int(k): v for k, v in json.load(open(DATOS / "historicos/eg-mis
 # con las dos formas por separado, como con unir.json (así no se mueve nadie
 # más); la llena leer()
 PARTES = {}
+# Las filas de 1991-92 y 1997-98 que vienen de otra forma del mismo jugador
+# (desde el 28/12/2026): (año, jugador) → [línea, partidos, goles y lugares de
+# esa forma], que historicos-ovr-temporada.py deja afuera del puesto de la
+# carrera (así la forma que se junta no cambia el puesto de sus otras
+# temporadas ni la vara de esos años: Garfagnoli, volante en 1990-1995 y
+# lateral en las formaciones de 1997-98, como "GARFAGNOLI"); la llena leer()
+ORIGEN = {}
 
 
 def mismo(anio, jugador):
@@ -135,6 +147,7 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
     con_1998 (desde el 25/12/2026): lo mismo con 1997-98 (historicos/
     eg-1998-filas.json, de las hojas "Sem." de la planilla; eg-1998-filas.py)."""
     PARTES.clear()
+    ORIGEN.clear()
     wb = openpyxl.load_workbook(planilla, read_only=True, data_only=True)
     F = [r for r in wb["Fichas"].iter_rows(min_row=2, values_only=True) if r and r[0]]
     avisos = []
@@ -162,6 +175,14 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
                     ra, rb = raiz(a), raiz(b)
                     if ra != rb:
                         union[rb] = ra
+    # (las que junta el usuario: historicos/eg-mismo-jugador.json, "fichas")
+    for a, d in FICHAS_MISMO.items():
+        if a not in filas_de or d["es"] not in filas_de:
+            raise SystemExit(f"eg-mismo-jugador.json, fichas: {a} → {d['es']} sin su ficha")
+        ra, rb = raiz(a), raiz(d["es"])
+        if ra != rb:
+            union[ra] = rb
+    queda = {d["es"] for d in FICHAS_MISMO.values()}
     grupos = defaultdict(set)
     for n in filas_de:
         grupos[raiz(n)].add(n)
@@ -170,7 +191,8 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
         en67 = [n for n in ns if n in nombres_1967_1989]
         if len(en67) > 1:
             raise SystemExit(f"El Gráfico: {sorted(en67)} serían el mismo jugador y son dos en 1967-1989")
-        c = en67[0] if en67 else max(sorted(ns), key=lambda n: (filas_de[n], len(n)))
+        fijo = sorted(ns & queda)
+        c = en67[0] if en67 else fijo[0] if fijo else max(sorted(ns), key=lambda n: (filas_de[n], len(n)))
         for n in ns:
             canon[n] = c
         if len(ns) > 1:
@@ -273,7 +295,7 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
         formas_usadas = set()
         for x in json.load(open(f92))["filas"]:
             nombre = mismo(anio, x["jugador"])
-            if nombre != x["jugador"]:
+            if x["jugador"] in MISMO_JUGADOR.get(anio, {}):
                 formas_usadas.add(x["jugador"])
             nombre = canon.get(nombre, nombre)
             f = {"temporada": anio, "club": x["club"], "abrev": x["abrev"], "jugador": nombre, "linea": x["linea"], "pj": x["pj"],
@@ -290,6 +312,10 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True):
             if "prom" in x:
                 f["prom"] = x["prom"]
                 f["calif"] = x["calif"]
+            if x["jugador"] != nombre:
+                ORIGEN.setdefault((anio, nombre), []).append(
+                    {"forma": x["jugador"], "linea": f["linea"], "pj": f["pj"], "goles": f["goles"], "puestos": dict(f.get("puestos", {})), "puestosEntro": dict(f.get("puestosEntro", {}))}
+                )
             g = juntas.get((x["abrev"], nombre))
             if g is not None:
                 parte = lambda y, forma: {"forma": forma, **{k: y.get(k) for k in ("linea", "pj", "titular", "entro", "goles", "prom", "calif")}}  # noqa: E731
