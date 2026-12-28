@@ -55,6 +55,7 @@ import { golesPorDivision, techoPPG, temporadaEnMotor } from "./conversion/escal
 import { asistenciasEnMotor, completarTemporada } from "./conversion/carrera.ts";
 import { golesEfectivos, previasDeTandas } from "./conversion/goles-efectivos.ts";
 import { puntosBase } from "./conversion/puntos-base.ts";
+import { EN_INGLES } from "./lesiones.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -187,6 +188,7 @@ let cambiados = 0;
 let retirados = 0;
 let previas: ReturnType<typeof previasDeTandas> | undefined;
 const fuera = new Set<number>();
+const tocados = new Set<any>();
 for (const e of jugadores) {
 	const nombre = `${e.nombre} ${e.apellido}`;
 	// "nombreArchivo" (desde la v2.34.9): el nombre de pila que tiene en el
@@ -208,6 +210,7 @@ for (const e of jugadores) {
 		throw new Error(`${nombre} (${e.nacimiento}): ${ps.length} libres con ese nombre y año`);
 	}
 	const p = ps[0];
+	tocados.add(p);
 	if (e.fuera) {
 		fuera.add(p.pid);
 		console.log(`Sale del archivo: ${nombre} (${e.fuera})`);
@@ -340,7 +343,12 @@ for (const e of jugadores) {
 		p.moodTraits = rasgos.sort();
 	}
 	if (e.lesion) {
-		p.injury = { type: e.lesion.tipo, gamesRemaining: e.lesion.partidos };
+		// En inglés, como las demás lesiones del archivo (desde el 28/12/2026)
+		const tipo = EN_INGLES[e.lesion.tipo] ?? e.lesion.tipo;
+		if (!Object.values(EN_INGLES).includes(tipo) && /[áéíóúñ]|\b(de|del|en|la|el)\b/i.test(tipo)) {
+			throw new Error(`${nombre}: lesión sin traducir en lesiones.ts (${e.lesion.tipo})`);
+		}
+		p.injury = { type: tipo, gamesRemaining: e.lesion.partidos };
 		console.log(`Lesionado: ${nombre} (${e.lesion.tipo}, ${e.lesion.partidos} partidos)`);
 	}
 
@@ -461,6 +469,52 @@ if (fuera.size > 0) {
 			p.relatives = p.relatives.filter((r: any) => !fuera.has(r.pid));
 		}
 	}
+}
+
+// Libres de la base de 2023 que no están en libres-2026.json (desde el
+// 28/12/2026, revisión general): seguían con la forma de la base, con la altura
+// de otra cuenta (Ciro Rius, 170 cm: 45 en lugar de 32) y arqueros con tiro.
+// Pasan a la forma vigente, como los planteles y los demás libres: norma del
+// puesto, altura con la regla de tres de sus cm (los del juego: solo hay
+// pulgadas), sin números de 2026 (no jugaron); el OVR y el puesto no cambian
+{
+	const GENERICOS = ["C", "FC", "PF", "GF", "G", "SG", "PG", "SF", "F"];
+	let n = 0;
+	let sinForma = 0;
+	for (const p of league.players) {
+		if (p.tid !== -1 || tocados.has(p)) {
+			continue;
+		}
+		const r = p.ratings.at(-1);
+		const cm = p.hgt * 2.54;
+		const pos = r.pos ?? p.pos;
+		const conTiro = pos === "C" && ["ins", "dnk", "fg", "tp"].some((k) => r[k] > 0);
+		if (Math.abs(r.hgt - hgtRating(cm)) <= 3 && !conTiro) {
+			continue; // ya tiene la forma (los de los planteles que quedaron libres)
+		}
+		if (!GENERICOS.includes(pos)) {
+			throw new Error(`${p.firstName} ${p.lastName}: puesto ${pos}`);
+		}
+		const edad = r.season - p.born.year;
+		const j = { nombre: p.firstName, apellido: p.lastName, nac: `base ${p.born.year}`, altura: cm / 100, min: 0, goles: 0 };
+		let g: any;
+		try {
+			g = generarRatings(j, pos, edad, r.ovr, FORMA_VIGENTE);
+		} catch {
+			sinForma += 1;
+			continue;
+		}
+		if (ovrOficial(g) !== r.ovr) {
+			throw new Error(`${p.firstName} ${p.lastName}: la forma da OVR ${ovrOficial(g)}, no ${r.ovr}`);
+		}
+		for (const k of KEYS) {
+			r[k] = g[k];
+		}
+		delete r.pot;
+		delete r.skills;
+		n += 1;
+	}
+	console.log(`Libres de la base con la forma vigente: ${n} (OVR y puesto iguales)${sinForma ? `; ${sinForma} sin forma, por OVR muy bajo` : ""}`);
 }
 
 console.log(

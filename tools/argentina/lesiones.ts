@@ -151,4 +151,9 @@ export const EN_INGLES: Record<string, string> = {
 	"Operación de rodilla": "Knee Surgery",
 	"Artroscopia": "Arthroscopic Surgery",
 	"Molestias en el aductor": "Sore Groin",
+	// Lesiones de los libres (libres-2026.json; en inglés desde el 28/12/2026:
+	// hasta entonces quedaban en castellano, a diferencia de las demás)
+	"Desgarro de cuádriceps": "Quadriceps Strain",
+	"Lesión de ligamentos": "Ligament Injury",
+	"Molestia en los gemelos": "Sore Calf",
 };

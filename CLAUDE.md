@@ -281,8 +281,12 @@ borra el Salón de la Fama de la base y pone el propio,
 `salon-de-la-fama/miembros.json`), `escudos.ts` (desde la v3.6.5: el
 escudo de cada temporada guardada de los clubes, de `escudos/escudos.json`;
 un período sin "hasta" cambia también el escudo de hoy) y `trayectoria.ts`
-(desde la v3.7.3.6, último paso: la trayectoria real de los retirados como
-eventos del juego y transacciones). Al cargar un equipo nuevo:
+(desde la v3.7.3.6: la trayectoria real de los retirados como eventos del
+juego y transacciones) y, desde el 28/12/2026, `cierre.ts` (último paso:
+equipo del usuario sin historia falsa, año de muerte sorteado con
+`muertes.ts` a los retirados de 100 años o más sin año, fuera las filas
+vacías de 2026 de los libres; revisión general,
+`fase3/revision-general-2026-12-28.md`). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. **Desde la
 v3.10.0 (24/12/2026)**, después de `cargar-plantel.ts` va `ascensos.ts`:
 suben GOD y MAD (sus planteles, con "pidAlFinal": el pid después de todos,

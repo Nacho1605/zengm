@@ -123,7 +123,7 @@ a.btn { text-decoration: none; display: inline-flex; align-items: center; }
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Retirados e históricos</h1>
-		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: desde la v3.5.0, todos los jugadores de las planillas de 1932 a 1989. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir nombre y apellido (los de los anuarios), foto, puesto, dorsal, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía, parientes o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Los <span id="n-ret">…</span> retirados del archivo, de mayor a menor según el mejor OVR de su carrera: todos los jugadores de los anuarios de 1931 a 1989 y de El Gráfico de 1990 a 1998. Se ven de a 200; usá el buscador (también por el nombre del anuario, como "FERREYRA, Bernabé"), el club, la época o el premio para encontrar a uno (con un premio elegido se ven todos sus ganadores juntos, por año, para revisarlos de una vez). Tocá el nombre o <b>Editar</b> para corregir nombre y apellido (los de los anuarios), foto, puesto, dorsal, país, nacimiento, muerte, altura, peso, College, draft, personalidad, jerarquía, parientes o lo que quieras en la nota; los rasgos se cambian en su columna. Después copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="pills" id="origenes" aria-label="Origen"></div>
@@ -412,7 +412,7 @@ function render() {
 			${cols[2].k === "premio" ? `<td class="izq">${esc(anios(j).join(", "))}${anios(j).length > 1 ? ` <span class="marca">×${anios(j).length}</span>` : ""}</td>` : ""}
 			<td class="izq pos">${esc(origenTxt(j.o))}</td>
 			${cel(["nac"], esc(valorDe(j, "nac") ?? "–"))}
-			${cel(["muerte"], esc(valorDe(j, "muerte") || "–"))}
+			${cel(["muerte"], esc(valorDe(j, "muerte") || "–") + (j.muerteSorteo && j.muerte && valorDe(j, "muerte") === j.muerte ? ' <small title="Año sorteado con la cuenta de muertes del juego (no es un dato real)">sorteo</small>' : ""))}
 			${cel(["cm"], valorDe(j, "cm") ? esc(valorDe(j, "cm")) + " cm" : "–")}
 			${cel(["kg"], valorDe(j, "kg") ? esc(valorDe(j, "kg")) + " kg" : "–")}
 			${cel(["pais"], esc(valorDe(j, "pais") || "–"), true)}

@@ -24,7 +24,7 @@ node "$dir/tools/argentina/control-previo.ts"
 # Sirve solo si lo que se arregló no lo usa ningún paso anterior (si no, armar
 # desde el principio). Quedan los dos últimos intermedios (los demás se borran,
 # para no llenar el disco).
-PASOS=(base camadas planteles ascensos recortar libres historicos paso2027 titulos caracara actuales colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria)
+PASOS=(base camadas planteles ascensos recortar libres historicos paso2027 titulos caracara actuales colleges eventos pid premios pausa lideres avanzadas estrellas lugares puesto salon escudos trayectoria cierre)
 tmp="${ARMADO_CACHE:-/tmp/armado-argentina/$(basename "$salida" .json)}"
 mkdir -p "$tmp"
 desde="${DESDE:-}"
@@ -159,4 +159,11 @@ corre escudos && node "$dir/tools/argentina/escudos.ts" "$tmp/salon.json" "$tmp/
 # draft, pases como "firmó como libre", retiro y Salón de la Fama, como
 # eventos del juego y transacciones de cada jugador. Al final: lee el Salón
 # de la Fama y los pid definitivos
-corre trayectoria && node "$dir/tools/argentina/trayectoria.ts" "$tmp/escudos.json" "$salida"
+corre trayectoria && node "$dir/tools/argentina/trayectoria.ts" "$tmp/escudos.json" "$tmp/trayectoria.json"
+
+# Cierre (desde el 28/12/2026, revisión general): equipo del usuario sin
+# historia falsa (sin equipo hasta 2026), año de muerte sorteado a los
+# retirados de 100 años o más que no lo tienen (el juego los mataba a todos en
+# 2027) y fuera las filas vacías de 2026 que la base de 2023 les dejó a los
+# libres. CIERRE_INFORME=ARCHIVO.md escribe el resumen
+corre cierre && node "$dir/tools/argentina/cierre.ts" "$tmp/trayectoria.json" "$salida" ${CIERRE_INFORME:+"$CIERRE_INFORME"}

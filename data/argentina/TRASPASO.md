@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 28/12/2026. Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 28/12/2026. Revisión general del 28/12 en el borrador v.3.11.4.1 (sin versión nueva: bitácora del 28/12/2026 (2)). Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1367,6 +1367,51 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**28/12/2026 (2): revisión general del archivo (borrador v.3.11.4.1, sin
+versión nueva).** El usuario: "revises en su totalidad el archivo y corrijas
+todos los errores que encuentres: no solo de armado, sino también
+metodológicos... Todo lo que analices, que consideres que podría mejorarse".
+Informe: `fase3/revision-general-2026-12-28.md`. Arreglado en las
+herramientas:
+- `cierre.ts`, paso nuevo al final de `armar-v2.sh` (`cierre`, después de
+  `trayectoria`; `CIERRE_INFORME=ARCHIVO.md`). Hace tres cosas:
+  - userTid: sin equipo (-7) hasta 2026 y el de la base desde 2027. La base
+    decía que el usuario dirigió a Rosario Central desde siempre, y el juego
+    conserva esa historia al importar.
+  - Año de muerte sorteado a los 2.406 retirados nacidos hasta 1927 que no lo
+    tenían:
+    - el juego los habría matado casi a todos juntos en el draft de 2027;
+    - se usa la cuenta del juego (`muertes.ts`), entre el retiro y 2026, con
+      la condición de morir y semilla de nombre y nacimiento;
+    - lo anotado por el usuario manda, también "muerte": null = vivo;
+    - `retirados-web.ts` los marca "muerteSorteo" y la página escribe
+      "sorteo" al lado del año.
+  - Fuera las 248 filas de 2026 de 0 partidos que la base de 2023 les dejó a
+    245 libres en su club de entonces (Martegani, tres).
+- `libres.ts`:
+  - pasa a la forma vigente a los 271 libres de la base que no están en
+    `libres-2026.json` (seguían con la altura de otra cuenta y 21 arqueros
+    con tiro; el mismo OVR y puesto);
+  - las lesiones de los libres van en inglés, como las demás (tres en el
+    archivo; las traducciones, en `lesiones.ts`).
+- Página de retirados: el encabezado nombra 1931-1998.
+- La auditoría baja de 5 a 3 alertas (se van las de altura y arqueros con
+  tiro).
+
+Comprobado:
+- validación, 0 errores;
+- comparación por pid contra la v3.11.4: solo esos cambios, ningún OVR ni
+  puesto.
+
+Para el usuario:
+- la temporada inicial (2026: los menús y los líderes por año no muestran
+  1931-2025; con 1931, se pierde el crédito de carrera de los veteranos de
+  hoy para el Salón de la Fama del juego);
+- sortear la muerte de los otros 8.558 retirados sin año (unos 3.000
+  morirían).
+
+Página de retirados actualizada con el borrador.
 
 **28/12/2026: v3.11.4, el resto de la lista de un solo nombre (la C de 1998
 y los anteriores a 1990) y 49 formas juntadas.** El usuario mandó la lista

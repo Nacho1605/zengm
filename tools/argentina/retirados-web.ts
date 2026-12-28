@@ -18,6 +18,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
 import { carreraConUsuario, claveHistorico, usuarioDe } from "./historicos-usuario.ts";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
+import { nacidosHasta, sortearMuerte } from "./muertes.ts";
 
 const [archivo, baseArchivo] = process.argv.slice(2);
 if (!archivo) {
@@ -127,6 +128,11 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		// Muerte sorteada por un "?" del usuario (desde el 10/12/2026): la página
 		// deja de mostrar el "?" pendiente
 		if (o.muerteSorteo) {
+			muerteSorteoDe.add(p.pid);
+		}
+		// Muerte sorteada al armar (desde el 28/12/2026, cierre.ts: los de 100
+		// años o más sin año de muerte): la página la marca como sorteada
+		if (!("muerte" in o) && p.born.year <= nacidosHasta(L.gameAttributes.season) && p.diedYear === sortearMuerte(`${p.firstName} ${p.lastName}`.trim(), p.born.year, p.retiredYear, L.gameAttributes.season - 1)) {
 			muerteSorteoDe.add(p.pid);
 		}
 		if (e.semilla) {
