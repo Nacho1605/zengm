@@ -927,7 +927,9 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
     parejo y conserva su forma. Las revisiones los reconocen por las listas
     de la escalera y por `MANUAL` en `revision-datos.py`: sumar ahí los que
     fije en el juego o en una decisión. Revisión general de OVR de los 28
-    (29/11, v2.30.3): `revision-ovr-2026-11-29.md`. `ajustar-ovr.ts`
+    (29/11, v2.30.3): `revision-ovr-2026-11-29.md`; la de los 30 (29/12/2026,
+    borrador v.3.11.5.1, con GOD y MAD y los pares de `revision-pares.py`):
+    `revision-ovr-2026-12-29.md`. `ajustar-ovr.ts`
     reescribe el formato de los planteles con listas en una línea: en esos,
     cambiar solo la línea del `ovr` (revisar `git diff`).
   - Mostrarlos en cuadros (N.º, jugador, OVR, por qué), uno por sección:

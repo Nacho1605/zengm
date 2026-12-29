@@ -617,7 +617,7 @@
 			"ppp": 0.85,
 			"convocado": 17,
 			"fichado": "04/07/2026",
-			"ovr": 43,
+			"ovr": 45,
 			"debut": {
 				"club": "RIV",
 				"anio": 2025
@@ -829,7 +829,7 @@
 			"ppp": 1.31,
 			"convocado": 17,
 			"fichado": "06/07/2025",
-			"ovr": 44,
+			"ovr": 46,
 			"debut": {
 				"club": "UNI",
 				"anio": 2020
@@ -899,7 +899,7 @@
 			"ppp": 0.8,
 			"convocado": 24,
 			"fichado": "01/01/2026",
-			"ovr": 45,
+			"ovr": 47,
 			"debut": {
 				"club": null,
 				"anio": 2024

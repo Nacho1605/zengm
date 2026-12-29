@@ -128,7 +128,7 @@
 			"salio": 2,
 			"ppp": 1.2,
 			"convocado": 26,
-			"ovr": 60,
+			"ovr": 58,
 			"debut": {
 				"club": "ARG",
 				"anio": 2021
@@ -393,7 +393,7 @@
 			"ppp": 0.5,
 			"convocado": 8,
 			"fichado": "29/08/2026",
-			"ovr": 48,
+			"ovr": 50,
 			"debut": {
 				"club": "BEL",
 				"anio": 2019
@@ -527,7 +527,7 @@
 			"salio": 3,
 			"ppp": 1.88,
 			"convocado": 21,
-			"ovr": 40,
+			"ovr": 42,
 			"debut": {
 				"club": "COL",
 				"anio": 2024
@@ -925,7 +925,7 @@
 			"ppp": 1,
 			"convocado": 14,
 			"fichado": "21/07/2026",
-			"ovr": 49,
+			"ovr": 50,
 			"debut": {
 				"club": "EBA",
 				"anio": 2019

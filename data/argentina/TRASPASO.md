@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.5** (`data/argentina/BBGM_Argentina_2026_v.3.11.5_futbol.json`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.5** (`data/argentina/BBGM_Argentina_2026_v.3.11.5_futbol.json`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)). Después, el borrador v.3.11.5.1 (revisión general de OVR: 69 cambios y 19 propuestas sobre los valores del usuario, sin aplicar; informe `revision-ovr-2026-12-29.md`; bitácora del 29/12/2026 (4)), a la espera de "armá". Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1374,6 +1374,43 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (4): revisión general de OVR (borrador v.3.11.5.1).** El usuario:
+"Ahora hacé una revisión extensiva general de OVR. Te doy total libertad
+creativa para cambiar lo que consideres necesario." Informe:
+`revision-ovr-2026-12-29.md` (cambios por línea con un par cada uno,
+escalones, lo que quedó igual, propuestas, juveniles, libres e históricos).
+- Herramientas: `revision-datos.py` y `revision-datos2.py` leen también la
+  tabla de la Primera Nacional (GOD y MAD, "ascenso") y a los de ALD y ERC
+  como libres; GOD y MAD cuentan como valores del usuario (`FIJOS_EQUIPO`,
+  24/12). `revision-modelo.py` suma "ascenso" al modelo. Nuevo
+  `revision-pares.py` (los 10 más parecidos de su línea y la mediana de su
+  OVR).
+- 69 cambios en 27 equipos (`planteles/*.json`, solo la línea del `ovr`):
+  49 donde el modelo y los pares apuntan al mismo lado y el contexto no lo
+  explica (la mitad de la distancia, como mucho 3; dos de ellos, de ERC,
+  libres), 19 escalones de un punto (50, 51, 58 y 64 estaban casi vacíos
+  desde la escala abierta) y Devecchi 53 → 56: con 53 la máquina dejaba a
+  San Lorenzo sin arquero en el once (su valor aceptado en la v2.15.3 era
+  60, 59 hoy; propuesto en la revisión del 29/12 y sin respuesta). Antes de
+  cada cambio se buscó en TRASPASO si era una decisión del usuario: Salvio
+  (66, v2.15.2) quedó fuera por eso; Carrillo y Marcelino Moreno, igual.
+- 19 propuestas sobre valores del usuario, sin aplicar (Cetré 68 → 64,
+  Adrián Martínez y López Muñoz 70 → 67, Pussetto 59 → 55, Alario 55 → 51,
+  Beltrán 56 → 59...). GOD y MAD, la punta y los arqueros de su lista, sin
+  tocar.
+- Históricos, juveniles, prospectos y libres de la planilla: sin cambios
+  (épocas coherentes; duda: Borello, Balón de Oro 1954, 13.º del año con
+  71).
+- Borrador: `armar-v2.sh` (1 min 5 s), sha256 `c4a0a8ee…`. Validación: 0
+  errores. Auditoría: 61 controles, las 3 alertas de siempre. Contra la
+  v3.11.5 (mismos 16.276 jugadores): 69 OVR, 67 sueldos, orden de 98 en sus
+  planteles, número de pick de 4 y la Liga 2026 estimada (las columnas de
+  los 69 y décimas en las avanzadas de 856); nada más. El once de la
+  máquina: los 30 equipos con un arquero.
+- Escalera actualizada en el mismo link con el borrador ("v3.11.5 +
+  revisión de OVR (borrador, sin versión nueva)"); las otras tres páginas no
+  cambian (solo el orden interno de los jugadores en la de premios).
 
 **29/12/2026 (3): v3.11.5, las dos revisiones generales, menos Fama y año de
 inicio 1931.** El usuario: "Armá la versión nueva." Es lo de los borradores

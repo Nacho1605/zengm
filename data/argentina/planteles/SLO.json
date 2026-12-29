@@ -67,7 +67,7 @@
 			"salio": 0,
 			"ppp": 1.13,
 			"convocado": 39,
-			"ovr": 53,
+			"ovr": 56,
 			"debut": {
 				"club": "SLO",
 				"anio": 2018
@@ -225,7 +225,7 @@
 			"ppp": 1.23,
 			"convocado": 13,
 			"fichado": "31/07/2026",
-			"ovr": 60,
+			"ovr": 63,
 			"debut": {
 				"club": null,
 				"anio": 2017
@@ -325,7 +325,7 @@
 			"salio": 2,
 			"ppp": 1.2,
 			"convocado": 35,
-			"ovr": 52,
+			"ovr": 50,
 			"debut": {
 				"club": null,
 				"anio": 2017
@@ -357,7 +357,7 @@
 			"salio": 0,
 			"ppp": 0.86,
 			"convocado": 21,
-			"ovr": 41,
+			"ovr": 43,
 			"debut": {
 				"club": "SLO",
 				"anio": 2026
@@ -1031,7 +1031,7 @@
 			"salio": 11,
 			"ppp": 1.23,
 			"convocado": 31,
-			"ovr": 65,
+			"ovr": 64,
 			"debut": {
 				"club": null,
 				"anio": 2019

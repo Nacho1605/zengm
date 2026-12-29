@@ -15,7 +15,8 @@ def feats(x):
     sofa = (x["sofa"] - 6.9) if x["sofa"] else 0
     e = x["edad"] - 27
     g = x["g"]
-    f = [1, lv, ms, ms**0.5, st, sofa, 1 if x["sofa"] else 0, x["ppg"], x["copa"], e, e*e/10, 1 if x["capitan"] else 0, 1 if x["edad"] <= 20 else 0]
+    f = [1, lv, ms, ms**0.5, st, sofa, 1 if x["sofa"] else 0, x["ppg"], x["copa"], e, e*e/10, 1 if x["capitan"] else 0, 1 if x["edad"] <= 20 else 0,
+         1 if x.get("ascenso") else 0]  # desde el 29/12/2026: GOD y MAD, con los números de la Primera Nacional
     if g != "ARQ":
         f += [1 if g == k else 0 for k in ("LAT","MED","OFE","DEL")]
         f += [ga90 if g in ("OFE","DEL") else 0, ga90 if g == "MED" else 0, ga90 if g in ("CEN","LAT") else 0]

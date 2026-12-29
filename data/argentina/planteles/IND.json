@@ -382,7 +382,7 @@
 			"salio": 5,
 			"ppp": 1.43,
 			"convocado": 32,
-			"ovr": 60,
+			"ovr": 58,
 			"debut": {
 				"club": null,
 				"anio": 2009
@@ -477,7 +477,7 @@
 			"salio": 6,
 			"ppp": 1.56,
 			"convocado": 36,
-			"ovr": 63,
+			"ovr": 64,
 			"debut": {
 				"club": "ARS",
 				"anio": 2009
@@ -548,7 +548,7 @@
 			"salio": 11,
 			"ppp": 1.32,
 			"convocado": 35,
-			"ovr": 59,
+			"ovr": 57,
 			"debut": {
 				"club": "IND",
 				"anio": 2024
@@ -614,7 +614,7 @@
 			"salio": 5,
 			"ppp": 1.59,
 			"convocado": 34,
-			"ovr": 52,
+			"ovr": 50,
 			"debut": {
 				"club": "ARG",
 				"anio": 2014
