@@ -86,6 +86,11 @@ y San Lorenzo detrás, y los clubes chicos de cualquier ciudad, abajo. Si te
 parece, te armo una lista para que la corrijas. Es un dato tuyo y lo cambio
 solo si vos querés.
 
+**Lo que decidiste (29/12):** "No armes la lista de hinchas, pero bajá la
+proporción de 'F' (Fama)". La población queda como está y hay menos jugadores
+con F, el rasgo que más pesa el tamaño de mercado. Detalle al final, en "Lo que
+decidiste después".
+
 ### 2. San Lorenzo arranca 2027 sin arquero
 
 El juego oficial no sabe qué es un arquero (ver "Límites del juego" más
@@ -122,7 +127,10 @@ No lo cambié: es una cuestión de gusto. Si querés otro, decime cuál.
 ### 4. Lo que sigue pendiente de la primera revisión
 
 - **El año de inicio de la liga** ("startingSeason", hoy 2026; la otra opción
-  es 1931). Está explicado en `fase3/revision-general-2026-12-28.md`.
+  es 1931). Está explicado en la bitácora del 28/12/2026 (2) de `TRASPASO.md`
+  y en el mensaje de ese día. (Acá decía, por error, que estaba en
+  `fase3/revision-general-2026-12-28.md`.) **Decidiste 1931** (29/12): ver
+  "Lo que decidiste después".
 - **El año de muerte de los otros retirados.** Los 8.558 nacidos desde 1928
   siguen todos vivos. Con la cuenta del juego, unos 3.000 ya habrían muerto.
 
@@ -245,3 +253,180 @@ normales antes de cada partido.
 - Lo comparé con el v.3.11.4.1: los mismos 16.276 jugadores con los mismos
   pid y nada cambiado. En toda la liga cambian solo los tres ajustes.
 - Huella del borrador: `61559315f77a3792562e3300e936f6f80390b615f1d4a1894986fbe1267b1244`.
+
+## Lo que decidiste después (29/12)
+
+El usuario: "No armes la lista de hinchas, pero bajá la proporción de 'F'
+(Fama) en los arquetipos y pasá el año de inicio de liga a 1931. (Recordá que
+tenemos que arrancar en 2027)". Va en el borrador v.3.11.4.3, sin versión
+nueva.
+
+### Menos Fama
+
+Con F, el tamaño de mercado del club, el bombo y los minutos pesan 2,5 veces
+en el ánimo del jugador. Como la población quedó como está, un jugador con F
+quería ir a un club porteño antes que a Racing, a Independiente o a uno del
+interior.
+
+- **Regla:** cada jugador con F la conserva con probabilidad 1/2. El sorteo es
+  fijo por jugador, así da lo mismo en cada armado. Si F era su único rasgo,
+  le toca otro. Los demás rasgos no cambian (`personalidad.ts`).
+- **Activos:** la regla está en `cargar-plantel.ts`, con el azar de cada
+  jugador del plantel. El sorteo nuevo va después de los de antes, así sus
+  otros rasgos quedan iguales. Siguen los leales con L y los capitanes con W.
+- **Libres y juveniles:** la regla está en `cierre.ts`. Los 44 juveniles
+  reales y un libre (Abel Bustos) no tenían ningún rasgo: el juego les sorteaba
+  uno distinto en cada importación. Ahora llevan uno fijo, sorteado como lo
+  hace el juego y con la misma regla.
+- **Retirados:** sin cambios. Los rasgos no les hacen nada y muchos los
+  anotaste vos en la página de retirados.
+
+| Con F | Antes | Ahora |
+|---|---|---|
+| Activos | 437 de 870 (50 %) | 197 (23 %) |
+| Libres | 209 de 499 (42 %) | 91 (18 %) |
+| Juveniles | 1.315 de 3.500 (38 %) | 666 (19 %) |
+
+Para comparar: el juego, solo, sortea F al 38 % de sus jugadores.
+
+### El año de inicio, 1931
+
+Lo pone `cierre.ts` al final del armado. La temporada sigue en 2027, en la
+pretemporada, porque el juego la toma de otro dato, no del año de inicio. Lo
+comprobé en el código: al importar, el año de inicio solo cambia la temporada
+si el archivo no trae una.
+
+Qué cambia en el juego, según el código:
+
+- **Los menús de temporadas** de todas las páginas van de 2027 a 1931 (hoy,
+  2027 y 2026).
+- **Los líderes:** "todas las temporadas", por año y progresivos arrancan en
+  1931.
+- **League Stats** muestra una fila por año desde 1931. Las estadísticas de
+  equipo están vacías en todos los años, también en 2026, así que esas filas
+  salen en cero.
+- **El menú del draft** suma los 20 años anteriores al inicio, de 1911 a 1930,
+  y salen vacíos. Lo agrega el juego solo; el archivo no tiene nada antes de
+  1931.
+- **La lista de ligas** muestra 97 temporadas.
+- **Exhibition Game:** el menú de temporadas de esta liga también arranca en
+  1931 (`exhibitionGame.ts`). No probé partidos con equipos viejos.
+- **La negrita de la ficha de cada jugador.** En cada temporada, el juego marca
+  en negrita al que más promedió cada estadística por partido, con un mínimo de
+  58 de cada 82 partidos de su club. También marca el OVR más alto y el más
+  viejo. Antes no lo hacía en las temporadas anteriores al inicio
+  (`getSeasonLeaders.ts`: "Ignore any partial data from historical seasons
+  before this league existed"). Ahora lo hace desde 1931:
+  - **Rebotes, quites y tapones:** coincide con los títulos de líder, porque
+    `lideres.ts` ya los armó con esa misma regla.
+  - **Puntos y Bota de Oro:** en 25 de los 68 años con premio, la negrita es de
+    otro.
+    - En 2 de esos años, el ganador no llega al mínimo de partidos.
+    - En 7, la diferencia es de 1 punto por partido o menos: 1931, 1951, 1956,
+      1988, 1993, 1995 y 1998.
+    - En 16 es mayor, hasta 19 puntos (Reinaldi 1978, contra Outes).
+  - **Asistencias y Playmaker:** en 24 de los 68 años, la negrita es de otro.
+    - En 3 de esos años, el ganador no llega al mínimo de partidos.
+    - En 11, la diferencia es de media asistencia por partido o menos.
+    - En 10 es mayor.
+  - **El OVR más alto del año** no es del MVP en 32 de los 68 años. Es
+    esperable: el MVP sale entre los mejores, no siempre el primero.
+  - La razón: la negrita es el mejor promedio por partido, y los puntos del
+    archivo son los goles más una base por puesto. Los premios, en cambio, van
+    por el total de la temporada o por tu decisión. No lo toqué.
+  - Lista año por año, con los promedios por partido (negrita, premio):
+
+    Puntos por partido (negrita; Bota de Oro):
+
+    - 1931: Alejandro Scopelli 45,4; Alberto Zozaya 45,4
+    - 1933: Arturo Naón 49,4; Francisco Varallo 45,4
+    - 1934: Bernabé Ferreyra 46,2; Evaristo Barrera 44,5
+    - 1939: Isidro Lángara 53,5; Arsenio Erico 50,2
+    - 1940: Ángel Ricardo Laferrara 47,8; Delfín Benítez Cáceres 46,0
+    - 1942: Adolfo Pedernera 43,3; Rinaldo Martino 41,6
+    - 1948: Ángel Labruna 38,0; Benjamín Santos sin el mínimo de partidos
+    - 1949: Llamil Simes 42,0; Juan José Pizzuti 38,6
+    - 1951: Gustavo Albella 35,3; Santiago Vernazza 34,6
+    - 1956: Juan Alberto Castro 31,1; Ernesto Grillo 30,6
+    - 1967: Juan Carlos Carone 36,5; Bernardo Acosta 32,4
+    - 1972: Juan Felipe Barroso 38,8; Hugo Curioni 32,9
+    - 1973: Mario Alberto Kempes 39,8; Juan Antonio Gómez Voglino 32,5
+    - 1976: Luis Antonio Ludueña 32,1; Víctor Marchetti 30,7
+    - 1977: Humberto Rafael Bravo 30,2; Roque Avallay 26,1
+    - 1978: José Omar Reinaldi 51,7; Norberto Outes 32,5
+    - 1981: Luis Amuchástegui 43,6; Diego Maradona 36,8
+    - 1984: Enzo Francescoli 32,3; Pedro Pablo Pasculli 28,0
+    - 1985: Pedro Pablo Pasculli 38,0; Jorge Alberto Comas 23,3
+    - 1988: Oscar Dertycia 25,9; José Luis Rodríguez 24,9
+    - 1993: Rubén Da Silva 24,7; Manteca Martínez 24,3
+    - 1995: Enzo Francescoli 29,1; Turu Flores 28,7
+    - 1996: Martín Palermo 26,9; Ariel López 24,7
+    - 1997: Enzo Francescoli 28,3; José Luis Calderón sin el mínimo de partidos
+    - 1998: Patricio Alejandro Camps 34,1; Roberto Carlos Sosa 33,7
+
+    Asistencias por partido (negrita; Playmaker):
+
+    - 1931: Oscar José Sciarra 8,6; Antonio Campilongo sin el mínimo de partidos
+    - 1933: Ismael Morgada 7,1; Tomás Beristain 6,3
+    - 1937: Adolfo Pedernera 9,5; Enrique García 9,4
+    - 1943: Juan José Maril 7,2; Roberto Martino 7,1
+    - 1948: Manuel Pelegrina 6,9; Norberto Méndez 6,7
+    - 1954: José Borello 6,3; Eliseo Prado 6,1
+    - 1962: Eduardo Pimentel do Barros 7,5; Delém 6,9
+    - 1963: Jorge Hugo Fernández 8,9; Ermindo Onega 6,5
+    - 1964: Osvaldo Mura 10,8; Luis Alberto Cubilla 10,0
+    - 1966: Raúl Bernao 8,7; Jaime Martinoli 8,5
+    - 1967: Miguel Reznik 6,8; Raúl Bernao 6,5
+    - 1968: Luis Félix Leeb 6,8; José Luis Luna 6,1
+    - 1972: Norberto Alonso 8,8; Omar Larrosa 8,4
+    - 1974: Ricardo Bochini 8,0; Enzo Ferrero 7,0
+    - 1976: Jorge Evaristo Augier 7,5; Miguel Oswaldo González 5,8
+    - 1978: Hugo Alberto Olmos 8,0; Diego Maradona sin el mínimo de partidos
+    - 1981: Emilio Commisso 9,0; Diego Maradona 8,7
+    - 1982: Norberto Alonso 8,1; Luis Amuchástegui 7,5
+    - 1986: Ricardo Bochini 8,2; Luis Amuchástegui 7,7
+    - 1988: Ricardo Bochini 7,6; Sergio Almirón 7,5
+    - 1992: Darío Andrés Siviski 6,7; Hugo Alberto Morales 5,8
+    - 1993: Guillermo Pablo Guendulain 6,6; Gustavo Spallina 6,3
+    - 1996: Claudio López 7,3; Eduardo Coudet sin el mínimo de partidos
+    - 1998: Cristian Gastón Zermatten 7,0; Andrés Guglielminpietro 5,9
+
+Lo que hay que tener en cuenta:
+
+- **El Salón de la Fama del juego**, ya avisado el 28/12. Cuando un jugador se
+  retira, el juego le sumaba los años entre su draft y el inicio de la liga,
+  menos 5, contados como su mejor temporada (`madeHof.basketball.ts`).
+  - Con 2026, eso eran 464 de los 870 activos, de 1 a 19 años (la mitad, 5 o
+    más). Por ejemplo: Di María 15, Paredes 9 y Correa 8.
+  - Con 1931 no se suma nada. Los veteranos de hoy van a entrar solo por lo
+    que jueguen desde 2026, así que casi ninguno va a entrar solo.
+  - Remedio: con God Mode, Edit player tiene "Hall of Fame: Yes".
+  - Para los que debuten desde ahora no cambia nada.
+- **Tu visualizador** (bbgm-league-explorer) reconoce cada liga por su año de
+  inicio (`versions.js`: "startingSeason must agree"). La primera vez que
+  abras este archivo lo va a tomar como otra liga. Lo que tenías guardado de
+  la liga vieja (favoritos, colección, ajustes) queda en esa copia. Desde ahí,
+  las versiones nuevas con 1931 se reconocen entre sí.
+
+Herramientas:
+
+- `estrellas.ts`, `premios-a-mano.ts` y `premios-web.ts` tomaban 2026 del año
+  de inicio. Ahora lo tienen fijo, así no cambia nada.
+- La auditoría espera 1931.
+- `simulacion/sim-salon.mjs` cuenta solo los retirados desde 2027.
+
+### Cómo lo comprobé
+
+- Armé el borrador v.3.11.4.3 desde cero (1 minuto y 15 segundos).
+  - Validación contra el esquema oficial: 0 errores.
+  - Auditoría: 61 controles, 3 con las alertas de siempre. La de la temporada
+    dice ahora "2027, pretemporada, inicio 1931".
+- Lo comparé con el v.3.11.4.2: los mismos 16.276 jugadores con los mismos pid.
+  - Cambian solo los rasgos de personalidad de 1.053 jugadores.
+  - En la liga cambia solo el año de inicio.
+- Las cuatro páginas, rehechas con el borrador, dan los mismos datos. Solo
+  cambiaría la fecha y la versión, así que no las actualicé.
+- La negrita la calculé sobre el borrador, con la regla del juego que usa
+  `lideres.ts`: promedio por partido de la temporada regular, al menos 58 de
+  cada 82 partidos del club y sin contar los ceros.
+- Huella del borrador: `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`.

@@ -27,7 +27,10 @@ const version = (archivo.match(/v\.([\d.]+)_futbol/) ?? [])[1] ?? "";
 const ga = Array.isArray(L.gameAttributes)
 	? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value]))
 	: L.gameAttributes;
-const TEMPORADA: number = ga.startingSeason ?? ga.season;
+// Primera temporada sin premios ni Estrellas a mano: 2026. Hasta el
+// 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
+// desde entonces es 1931 (cierre.ts)
+const TEMPORADA: number = 2026;
 const norm = (s: string) =>
 	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");

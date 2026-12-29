@@ -20,7 +20,10 @@ export const puntaje = (p) => {
 };
 const escala = Math.sqrt((v(ga.numPeriods) * v(ga.quarterLength)) / 48) * v(ga.numGames) / 82;
 console.log(`umbral del juego = 120 × ${escala.toFixed(4)} × hofFactor (${v(ga.hofFactor)}) = ${(120 * escala * v(ga.hofFactor)).toFixed(1)}`);
-const ret = L.players.filter((p) => p.tid === -3 && p.retiredYear >= inicio + 1).map((p) => ({ n: `${p.firstName} ${p.lastName}`, s: puntaje(p), ret: p.retiredYear }));
+// Desde el 29/12/2026 el año de inicio es 1931 (cierre.ts): los retirados de la
+// historia (hasta 2026) no son de la simulación
+const desde = Math.max(inicio + 1, 2027);
+const ret = L.players.filter((p) => p.tid === -3 && p.retiredYear >= desde).map((p) => ({ n: `${p.firstName} ${p.lastName}`, s: puntaje(p), ret: p.retiredYear }));
 for (const n of ["Ángel Di María", "Leandro Paredes"]) { const x = ret.find((r) => r.n === n); console.log(`${n}: ${x ? x.s.toFixed(1) + " (se retiró en " + x.ret + ")" : "no está retirado"}`); }
 if (umbral != null) {
 	const pasan = ret.filter((r) => r.s > umbral).sort((a, b) => b.s - a.s);

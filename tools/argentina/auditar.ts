@@ -103,13 +103,15 @@ control(
 	"Temporada y fase",
 	[
 		// Desde la v3.10.1 (24/12/2026), pretemporada 2027 con 2026 en la
-		// historia; startingSeason sigue en 2026 (el juego muestra desde ahí
-		// los líderes y otras páginas por año)
+		// historia. El año de inicio (startingSeason) siguió en 2026 hasta el
+		// 29/12/2026; desde entonces, 1931 (cierre.ts; el usuario: "pasá el año
+		// de inicio de liga a 1931"), y el juego muestra desde ahí los menús de
+		// temporadas y los líderes
 		...(SEASON !== 2027 ? [`temporada ${SEASON}`] : []),
 		...(ga.phase !== 0 ? [`fase ${ga.phase}`] : []),
-		...(ga.startingSeason !== 2026 ? [`startingSeason ${ga.startingSeason}`] : []),
+		...(ga.startingSeason !== 1931 ? [`startingSeason ${ga.startingSeason}`] : []),
 	],
-	`${SEASON}, pretemporada`,
+	`${SEASON}, pretemporada, inicio ${ga.startingSeason}`,
 );
 const divs = valor(ga.divs) as any[];
 const confs = valor(ga.confs) as any[];

@@ -31,9 +31,31 @@
 //    Martegani, dos veces en San Lorenzo y una en Racing). Salen; los de los
 //    planteles que pasaron a la agencia libre (ALD y ERC) no tienen filas
 //    vacías y, por las dudas, no se tocan.
+//
+// Desde el 29/12/2026 (el usuario: "bajá la proporción de 'F' (Fama) en los
+// arquetipos y pasá el año de inicio de liga a 1931. (Recordá que tenemos que
+// arrancar en 2027)"):
+//
+// 4. Menos Fama en los libres y los juveniles que no vienen de un plantel (los
+//    de los planteles ya la tienen de cargar-plantel.ts, con su marca): la
+//    mitad de los que tenían F la pierden, y los que no tenían ningún rasgo
+//    reciben uno fijo (personalidad.ts). Los retirados no se tocan.
+//
+// 5. Año de inicio de la liga: 1931, la primera temporada de la historia (era
+//    2026, el de la base). Para el juego, la liga existe desde ahí: los menús
+//    de temporadas y los líderes de todas las temporadas, por año o
+//    progresivos van de 1931 a hoy. La temporada sigue en 2027, en la
+//    pretemporada (la toma de "season", no del año de inicio). Lo que cambia
+//    además (revisión en el código del juego, fase3/revision-general-2026-12-29.md):
+//    el Salón de la Fama del juego deja de sumarles a los jugadores de hoy los
+//    años antes de 2021 (madeHof.basketball.ts: Math.min(primera temporada,
+//    startingSeason) − año del draft − 5) y el visualizador del usuario toma
+//    el archivo como otra liga la primera vez (versions.js compara el año de
+//    inicio).
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { nacidosHasta, sortearMuerte } from "./muertes.ts";
+import { MARCA, personalidadLibreOJuvenil } from "./personalidad.ts";
 
 const [entrada, salida, informe] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -115,6 +137,60 @@ for (const p of league.players) {
 }
 console.log(`Filas vacías de ${TEMPORADA - 1} de los libres: ${filas} filas de ${jugadores} jugadores`);
 lineas.push(`- Filas vacías de ${TEMPORADA - 1} de los libres (de la base de 2023): ${filas}, de ${jugadores} jugadores.`);
+
+// 4. Menos Fama en los libres y los juveniles
+const cuenta = (ps: any[]) => {
+	const conF = ps.filter((p) => (p.moodTraits ?? []).includes("F")).length;
+	return `${conF} de ${ps.length} (${Math.round((100 * conF) / Math.max(ps.length, 1))} %)`;
+};
+const grupos: [string, (p: any) => boolean][] = [
+	["activos", (p) => p.tid >= 0],
+	["libres", (p) => p.tid === -1],
+	["juveniles", (p) => p.tid === -2],
+];
+const antesF = grupos.map(([n, f]) => `${n} ${cuenta(league.players.filter(f))}`).join(", ");
+let perdieron = 0;
+let nuevos = 0;
+for (const p of league.players) {
+	if (p[MARCA]) {
+		delete p[MARCA];
+		continue;
+	}
+	if (p.tid !== -1 && p.tid !== -2) {
+		continue;
+	}
+	const { antes, despues } = personalidadLibreOJuvenil(p);
+	if (antes.length === 0) {
+		nuevos += 1;
+	} else if (antes.includes("F") && !despues.includes("F")) {
+		perdieron += 1;
+	}
+	p.moodTraits = despues;
+}
+if (league.players.some((p: any) => MARCA in p)) {
+	throw new Error(`Quedó la marca ${MARCA} en algún jugador`);
+}
+const despuesF = grupos.map(([n, f]) => `${n} ${cuenta(league.players.filter(f))}`).join(", ");
+console.log(`Menos Fama: ${perdieron} libres y juveniles perdieron la F; ${nuevos} sin rasgos recibieron uno fijo. Con F: ${despuesF}`);
+lineas.push(`- Menos Fama (los activos, desde cargar-plantel.ts): ${perdieron} libres y juveniles perdieron la F y ${nuevos} sin rasgos recibieron uno fijo. Con F, antes de este paso: ${antesF}; después: ${despuesF}.`);
+
+// 5. Año de inicio de la liga
+const INICIO = 1931;
+const anteriores = [
+	...league.teams.flatMap((t: any) => (t.seasons ?? []).map((s: any) => s.season)),
+	...(league.awards ?? []).map((a: any) => a.season),
+	...(league.playoffSeries ?? []).map((s: any) => s.season),
+].filter((s: number) => s < INICIO);
+if (anteriores.length > 0) {
+	throw new Error(`Hay temporadas antes de ${INICIO}: ${[...new Set(anteriores)].join(", ")}`);
+}
+if (typeof ga.season !== "number" || ga.season <= INICIO) {
+	throw new Error(`Temporada ${ga.season}: tiene que ser posterior al año de inicio (${INICIO})`);
+}
+const antesInicio = ga.startingSeason;
+ga.startingSeason = INICIO;
+console.log(`Año de inicio de la liga: ${INICIO} (era ${antesInicio}); temporada ${ga.season}, pretemporada`);
+lineas.push(`- Año de inicio de la liga: ${INICIO} (era ${antesInicio}); la temporada sigue en ${ga.season}, en la pretemporada.`);
 
 if (informe) {
 	writeFileSync(informe, `# Cierre del armado\n\n${lineas.join("\n")}\n`);

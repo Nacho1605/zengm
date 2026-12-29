@@ -41,7 +41,10 @@ if (!entrada || !salida) {
 }
 const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
-const TEMPORADA: number = ga.startingSeason ?? ga.season;
+// Primera temporada sin premios ni Estrellas a mano: 2026. Hasta el
+// 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
+// desde entonces es 1931 (cierre.ts)
+const TEMPORADA: number = 2026;
 const LIMITE = 2 * ga.allStarNum;
 const PREMIOS = ["BDO", "FMVP", "TOTS-A", "TOTS-M", "TOTS-D", "Golden Boot", "Golden Glove", "Playmaker Award"];
 // Premios que no dan la Estrella: temporada y premio

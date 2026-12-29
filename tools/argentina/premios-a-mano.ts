@@ -41,7 +41,10 @@ const datos = JSON.parse(
 const ga = Array.isArray(L.gameAttributes)
 	? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value]))
 	: L.gameAttributes;
-const TEMPORADA = ga.startingSeason ?? ga.season;
+// Primera temporada sin premios ni Estrellas a mano: 2026. Hasta el
+// 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
+// desde entonces es 1931 (cierre.ts)
+const TEMPORADA: number = 2026;
 const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
 const sinPid = L.players.filter((p: any) => typeof p.pid !== "number" || Number.isNaN(p.pid));
 if (sinPid.length > 0) {

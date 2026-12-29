@@ -286,7 +286,15 @@ juego y transacciones) y, desde el 28/12/2026, `cierre.ts` (último paso:
 equipo del usuario sin historia falsa, año de muerte sorteado con
 `muertes.ts` a los retirados de 100 años o más sin año, fuera las filas
 vacías de 2026 de los libres; revisión general,
-`fase3/revision-general-2026-12-28.md`). Al cargar un equipo nuevo:
+`fase3/revision-general-2026-12-28.md`; desde el 29/12/2026, también la
+mitad de Fama en los libres y juveniles, con `personalidad.ts` (a los activos
+se la da `cargar-plantel.ts`), y el año de inicio de la liga en 1931. El
+usuario: "pasá el año de inicio de liga a 1931. (Recordá que tenemos que
+arrancar en 2027)". Con eso, los menús de temporadas y los líderes van desde
+1931 y la negrita de las fichas sale también en las temporadas viejas; el
+Salón de la Fama del juego ya no les suma a los de hoy los años antes de 2021,
+y el visualizador del usuario toma el archivo como otra liga la primera vez.
+Informe: `fase3/revision-general-2026-12-29.md`). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. **Desde la
 v3.10.0 (24/12/2026)**, después de `cargar-plantel.ts` va `ascensos.ts`:
 suben GOD y MAD (sus planteles, con "pidAlFinal": el pid después de todos,

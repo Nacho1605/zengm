@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Segunda revisión general del 29/12 en el borrador v.3.11.4.2 (sin versión nueva: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`), sobre la primera, del 28/12, en el v.3.11.4.1 (bitácora del 28/12/2026 (2)). Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Borrador v.3.11.4.3 (29/12, sin versión nueva): menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027 (bitácora del 29/12/2026 (2)). Antes, la segunda revisión general del 29/12, en el borrador v.3.11.4.2 (sin versión nueva: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`), sobre la primera, del 28/12, en el v.3.11.4.1 (bitácora del 28/12/2026 (2)). Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -958,6 +958,11 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 
 ## 5. Configuración vigente (la aplica `cargar-plantel.ts`)
 
+- Desde el 29/12/2026: año de inicio de la liga (`startingSeason`) 1931, lo
+  pone `cierre.ts`; temporada 2027, pretemporada (desde la v3.10.1); 32
+  fechas desde 2026 (v3.7.4). Personalidad con la mitad de Fama
+  (`personalidad.ts`: activos en `cargar-plantel.ts`, libres y juveniles en
+  `cierre.ts`). Lo que sigue es como era antes.
 - Temporada 2026, pretemporada. 43 fechas (28 de zona), playoffs de 16 (8 por
   zona), partidos únicos, final en cancha neutral, 2×45', empate, 3*W+T.
 - Planteles 22–36. Economía achicada: contratos $1M–$10M, tope blando $115M
@@ -1369,6 +1374,55 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (2): menos Fama y año de inicio 1931 (borrador v.3.11.4.3, sin
+versión nueva).** El usuario: "No armes la lista de hinchas, pero bajá la
+proporción de 'F' (Fama) en los arquetipos y pasá el año de inicio de liga a
+1931. (Recordá que tenemos que arrancar en 2027)". Detalle en
+`fase3/revision-general-2026-12-29.md`, sección "Lo que decidiste después".
+- La población de los clubes queda como está.
+- Menos Fama (`personalidad.ts`, nuevo):
+  - cada jugador con F la conserva con probabilidad 1/2, con un sorteo fijo
+    por jugador; si F era su único rasgo, le toca otro;
+  - activos: en `cargar-plantel.ts`, con el azar de su plantel; el sorteo nuevo
+    va después de los de antes, así sus otros rasgos no cambian (marca
+    `_personalidad`, que borra `cierre.ts`);
+  - libres y juveniles: en `cierre.ts`, sembrado por nombre, nacimiento y
+    draft; los 44 juveniles reales y Abel Bustos no tenían rasgos (el juego
+    les sorteaba uno en cada importación) y ahora llevan uno fijo;
+  - retirados: sin cambios;
+  - con F, antes y después: activos 437 de 870 (50 %) → 197 (23 %); libres
+    209 de 499 (42 %) → 91 (18 %); juveniles 1.315 de 3.500 (38 %) → 666
+    (19 %).
+- Año de inicio de la liga 1931 (`cierre.ts`; frena si hay alguna temporada
+  antes). La temporada sigue en 2027, en la pretemporada: al importar, el juego
+  toma la temporada del archivo (`createGameAttributes.ts`).
+  - Qué cambia en el juego: los menús de temporadas, los líderes (todas las
+    temporadas, por año y progresivos), League Stats (filas en cero: no hay
+    estadísticas de equipo), el menú del draft (suma 1911-1930, vacíos),
+    Exhibition Game y la negrita de las fichas en las temporadas viejas.
+  - La negrita de puntos no es del ganador de la Bota de Oro en 25 de los 68
+    años con premio, y la de asistencias no es del Playmaker en 24. La
+    negrita es el mejor promedio por partido, con un mínimo de partidos. No se
+    tocó (lista en el informe).
+  - El Salón de la Fama del juego ya no les suma a los jugadores de hoy los
+    años antes de 2021 (`madeHof.basketball.ts`). Con 2026 eran 464 de los
+    870, de 1 a 19 años: Di María 15, Paredes 9. Ya estaba avisado el 28/12.
+    Remedio: God Mode, Edit player, "Hall of Fame: Yes".
+  - El visualizador del usuario (`versions.js`) compara el año de inicio: la
+    primera vez toma el archivo como otra liga.
+  - Herramientas: `estrellas.ts`, `premios-a-mano.ts` y `premios-web.ts`, con
+    2026 fijo (lo tomaban del año de inicio); la auditoría espera 1931;
+    `simulacion/sim-salon.mjs` cuenta los retirados desde 2027.
+- Comprobado:
+  - borrador v.3.11.4.3 desde cero (1 min 15 s);
+  - validación: 0 errores;
+  - auditoría: 61 controles, 3 con las alertas de siempre ("2027,
+    pretemporada, inicio 1931");
+  - comparación por pid con el v.3.11.4.2: los mismos 16.276 jugadores; cambian
+    solo los rasgos de 1.053 y, en la liga, solo el año de inicio;
+  - páginas sin cambios en los datos (no se actualizaron);
+  - huella `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`.
 
 **29/12/2026: segunda revisión general (borrador v.3.11.4.2, sin versión
 nueva).** El usuario (28/12): "Hacé una segunda revisión, más profunda, de

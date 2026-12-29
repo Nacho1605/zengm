@@ -29,6 +29,7 @@ import { nombresCompletos } from "./equipos-csv.ts";
 import { aEscalaAbierta, deEscalaAbierta } from "./escala-abierta.ts";
 import { PREMIOS } from "./premios.ts";
 import { EN_INGLES } from "./lesiones.ts";
+import { MARCA, menosFama } from "./personalidad.ts";
 import { readFileSync, writeFileSync } from "node:fs";
 import {
 	azar,
@@ -787,7 +788,8 @@ const cargar = (plantel: any) => {
 	// que debutó en 2021 o antes y juega en el club que lo drafteó o en el de su
 	// College, o el que el usuario indique ("leal": true, ej.: ídolos que
 	// llegaron de afuera). El resto, sorteado como en el juego (uno, y la mitad
-	// de las veces un segundo), pero sin lealtad
+	// de las veces un segundo), pero sin lealtad y, desde el 29/12/2026, con la
+	// mitad de Fama
 	const conVeces = plantel.jugadores.filter((x: any) => x.capitanias);
 	const capitanPorVeces = plantel.jugadores.some((x: any) => x.capitan)
 		? undefined
@@ -804,10 +806,14 @@ const cargar = (plantel: any) => {
 		const rand = azar(`rasgos ${j.semilla ?? `${j.nombre} ${j.apellido}`} ${j.nac}`);
 		const otros = ["F", "$", "W"];
 		const elegir = (xs: string[]) => xs[Math.floor(rand() * xs.length)]!;
-		const rasgos = leal ? ["L"] : [elegir(otros)];
+		let rasgos = leal ? ["L"] : [elegir(otros)];
 		if (rand() < 0.5) {
 			rasgos.push(elegir(otros.filter((x) => !rasgos.includes(x))));
 		}
+		// Menos Fama (desde el 29/12/2026; el usuario: "bajá la proporción de
+		// 'F' (Fama)"): la mitad de los que tenían F la pierden (personalidad.ts).
+		// El sorteo va después de los de antes, así los otros rasgos no cambian
+		rasgos = menosFama(rasgos, rand, otros);
 		// Capitanes: siempre W (ganador; aceptado por el usuario, 24/11). En un
 		// plantel sin capitán fijo, el que más veces lo fue (EST: Carrillo). Si
 		// ya tenía dos rasgos, W reemplaza al que no es L
@@ -820,6 +826,8 @@ const cargar = (plantel: any) => {
 			}
 		}
 		p.moodTraits = rasgos.sort();
+		// Para que cierre.ts no los vuelva a sortear (los de ALD y ERC quedan libres)
+		p[MARCA] = true;
 	}
 
 	nuevos.sort((a, b) => b.p.ratings[0].ovr - a.p.ratings[0].ovr);
