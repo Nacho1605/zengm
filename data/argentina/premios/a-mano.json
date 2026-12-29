@@ -15977,8 +15977,8 @@
 				"premio": "N10",
 				"ganadores": [
 					{
-						"nombre": "Ángel Correa",
-						"club": "RIV"
+						"nombre": "Lucas Zelarayán",
+						"club": "BEL"
 					}
 				]
 			},
@@ -16052,10 +16052,6 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Ángel Correa",
-						"club": "RIV"
-					},
-					{
 						"nombre": "Lucas Zelarayán",
 						"club": "BEL"
 					},
@@ -16066,6 +16062,10 @@
 					{
 						"nombre": "Federico Fattori",
 						"club": "ARG"
+					},
+					{
+						"nombre": "Santiago Ascacíbar",
+						"club": "BOC"
 					}
 				]
 			},

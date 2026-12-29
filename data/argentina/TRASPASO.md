@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, el borrador v.3.11.6.1 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1257,11 +1257,14 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     historia de esos años: hoy el archivo no tiene esas temporadas de los
     jugadores. Los de 2026 están en el borrador v.3.11.6.1 (lista 46), con
     estos pendientes:
-    - la duda de Correa (TOTS-M con 12 partidos);
-    - el MIP, vacío;
-    - el dorsal de 2026 del primer club de seis premiados: Villa INR,
-      Montero VEL, Lozano ARG, Fattori ARG, Ronaldo Martínez TAL y Ávalos
-      IND.
+    - ~~la duda de Correa~~: resuelta el 29/12 (7), N10 Zelarayán y Correa
+      fuera del TOTS-M;
+    - el MIP, vacío ("Sin MIP aún", el usuario);
+    - el dorsal de 2026 en un club de siete premiados: Villa INR, Montero
+      VEL, Lozano ARG, Fattori ARG, Ronaldo Martínez TAL, Ávalos IND y
+      Ascacíbar EST;
+    - las asistencias de 2026, por puesto: propuesta de pasarlas a la cuenta
+      de los históricos (29/12 (7)), a la espera del usuario.
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1387,6 +1390,59 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (7): N10 de 2026 Zelarayán (borrador v.3.11.6.2, sin versión
+nueva).** El usuario: "Vamos con: CB Ávila / STR Tarragona / Playmaker Villa /
+DPOY Paredes / ROY Ovando / SUB Diego Valdés / N10 Zelarayán / Sin MIP aún."
+Pidió ver los equipos ideales y preguntó: "¿por qué decís que el juego cuenta
+las asistencias distinto según el puesto? Eso me parece negativo."
+- Lista 47 (`premios/listas/2026-12-29-47-n10-2026.txt`, con el mensaje tal
+  cual): N10 Zelarayán (BEL). Correa (12 de 32 partidos de Liga) sale del
+  TOTS-M, al que entraba solo por ser el N10, y entra Ascacíbar (BOC), titular
+  del equipo del Clausura del usuario con 29 partidos. Es el único
+  mediocampista con la mitad de los partidos que quedaba afuera; Boca queda
+  como el único club con dos. Correa sigue FMVP (del usuario).
+- Equipos ideales de 2026:
+  - TOTS-D: Lozano (ARG), Lautaro Blanco (BOC), Ávila (ROS), Lisandro López
+    (BEL) y Tomás Palacios (EST).
+  - TOTS-M: Paredes (BOC), Zelarayán (BEL), Matías Fernández (INR), Fattori
+    (ARG) y Ascacíbar (BOC).
+  - TOTS-A: Di María (ROS), Tarragona (UNI), Ávalos (IND), Ronaldo Martínez
+    (VEL) y Nicolás Fernández (BEL).
+  - De los equipos del usuario quedan afuera:
+    - Acuña: Blanco jugó 28 partidos contra 20 y dio 11 asistencias contra
+      1; Boca fue la mejor defensa (23 goles).
+    - Otamendi: 13 partidos.
+    - Correa: 12 partidos.
+- Borrador v.3.11.6.2:
+  - Armado: 1 min 15 s.
+  - Validación: 0 errores.
+  - Auditoría: 61 controles, 3 con las alertas de siempre.
+  - Contra el v.3.11.6.1: solo cambian los premios de Zelarayán, Correa y
+    Ascacíbar.
+  - Nombres: 2.382 ganadores, 0 avisos.
+  - Página de premios actualizada en el mismo link (1798569429-1ab4).
+- Las asistencias de 2026 (respuesta al usuario, sin cambiar nada):
+  - No las cuenta el juego. Las pasó Claude a la escala del motor con
+    `asistenciasEnMotor` (`conversion/carrera.ts`, en `actuales-2026.ts`):
+    cada jugador se compara solo con los de su puesto y recibe lo que el
+    motor da al que está en ese lugar dentro de ese puesto.
+  - En el motor los mediapuntas dan muchas más que los extremos, así que el
+    orden real se da vuelta entre puestos. Villa (SF) dio 11,1 en la Liga y
+    queda 5.º con 217. Delante quedan cuatro PG: Matías Fernández (7,8 → 311),
+    Julián Palacios (6,2 → 251), Nacho Fernández (6,1 → 249) y Valdés
+    (6,0 → 223).
+  - Los históricos de 1932-1966 usan otra cuenta (`asistencias-historicas.ts`):
+    cada uno contra el promedio de su año, sin mirar el puesto, y así el
+    orden real se respeta.
+  - Desde 2027 el motor reparte solo: el pasador de cada jugada es uno de los
+    que están en la cancha, con probabilidad según su pase (`passing`: drb
+    0,4, pss 1, oiq 0,5) a la décima potencia, sin mirar el puesto.
+  - Propuesta, a la espera del usuario: pasar 2026 a la cuenta de los
+    históricos.
+- Visto de paso, solo anotado: 5 arqueros entre los 10 con más asistencias
+  de su año (Bertero 2.º en 1990 con 205; Rugilo 1956, Cozzi 1957, Roma 1964 y
+  1970). Salen del motor (`carrera.ts`, gemelos de arqueros).
 
 **29/12/2026 (6): premios de 2026 (borrador v.3.11.6.1, sin versión nueva).**
 El usuario mandó los MVP (Olimpia de Plata) y los FMVP de 1999 a 2026, los
