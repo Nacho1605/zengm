@@ -335,6 +335,17 @@ Object.assign(ga, {
 	// Partido de las Estrellas sin concursos de volcadas ni de triples
 	allStarDunk: false,
 	allStarThree: false,
+	// Desde el 29/12/2026 (segunda revisión general), el All-Star de las
+	// temporadas que juegue el juego, como el de 1931-1998: a mitad de la
+	// temporada regular (el usuario, 25/12: "En la NBA, el All-Star se decide
+	// a mitad de la temporada regular"; antes 0,7, del archivo base) y por
+	// capitanes (el usuario, 17/12, sobre las de la historia: "hacerlo por
+	// capitanes"; antes Metropolitano contra Federal)
+	allStarGame: 0.5,
+	allStarType: "draft",
+	// Sin los jugadores "sorpresa" del básquet (LaVar Ball, 1 cada 100.000
+	// camadas): no tienen sentido en una liga de fútbol
+	easterEggPlayers: false,
 });
 
 // Equipo del usuario por defecto: Rosario Central, elegido por el usuario (al

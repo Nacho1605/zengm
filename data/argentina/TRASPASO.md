@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 28/12/2026. Revisión general del 28/12 en el borrador v.3.11.4.1 (sin versión nueva: bitácora del 28/12/2026 (2)). Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Segunda revisión general del 29/12 en el borrador v.3.11.4.2 (sin versión nueva: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`), sobre la primera, del 28/12, en el v.3.11.4.1 (bitácora del 28/12/2026 (2)). Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -965,8 +965,10 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
   (escala raíz: 15 M€ → máximo) y mitad fórmula de renovación del juego.
   Pasados del tope: Boca, River, Estudiantes, Central.
 - Lesiones de fútbol (`lesiones.ts`), ritmo 0,00003; muertes trágicas 0,0001;
-  local +2%; All-Star al 70% de la temporada, Metro vs Federal, 18 por equipo,
-  sin concursos.
+  local +2%; All-Star a mitad de temporada y por capitanes desde el
+  29/12/2026 (antes, al 70% de la temporada y Metro vs Federal), 18 por
+  equipo, sin concursos; sin jugadores "sorpresa" (easterEggPlayers) desde
+  el 29/12/2026.
 - Presupuestos en nivel 34 para todos; hype y estrategia según la tabla anual
   2026 (`TABLA_ANUAL_2026`, igual a `tablas-2026.json`); equipo del usuario
   por defecto: Central (ROS).
@@ -1367,6 +1369,52 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026: segunda revisión general (borrador v.3.11.4.2, sin versión
+nueva).** El usuario (28/12): "Hacé una segunda revisión, más profunda, de
+todas las cosas que todavía no revisaste... Quiero que uses un poco más la
+lógica y el sentido común en TODAS las aristas que pueden ser editadas en el
+juego actualmente." Leí el código del juego oficial (lo de la página, sin los
+cambios viejos de fútbol de esta rama) y hice las cuentas con sus fórmulas
+sobre el archivo, sin simular. Informe: `fase3/revision-general-2026-12-29.md`.
+- Arreglado (`cargar-plantel.ts`, ajustes de la liga): `allStarGame` 0,7 →
+  0,5 (el usuario, 25/12: "En la NBA, el All-Star se decide a mitad de la
+  temporada regular"; las Estrellas de 1931-1998 ya eran de la primera
+  mitad), `allStarType` "byConf" → "draft" (por capitanes, como las de la
+  historia; el usuario, 17/12, "hacerlo por capitanes"; hoy 21 de los 36
+  mejores son del Metropolitano) y `easterEggPlayers` apagado (LaVar Ball).
+- Para que decida el usuario (sin cambios):
+  1. **Tamaño de mercado** (`pop`, la población de la ciudad, de
+     `equipos.csv`): los 8 de la Ciudad empatan en 3,12 (puesto 4,5 de 30)
+     y Racing e Independiente tienen 0,37 (21,5). Con eso, el juego decide
+     el presupuesto de la máquina desde 2028 (entrenamiento = progreso de
+     los jugadores), el humor de los jugadores (mercado de −2 a +2, ×2,5 con
+     el rasgo F), el precio de la entrada (Barracas unos $127, Racing $25) y
+     los ingresos. Propuesta: por hinchas; Claude arma la lista si el
+     usuario quiere.
+  2. **San Lorenzo sin arquero en el once:** el juego ordena a la máquina
+     por valor antes de cada partido (`checkRosterSizes.ts`, sin mirar
+     `keepRosterSorted`); Devecchi (53) queda 12.º, con 56 entra. Vélez
+     puede arrancar con dos (Sanguinetti 60, cerca del 11.º).
+  3. **Muertes trágicas:** 0,0001 por fecha y unas 37 fechas por año = una
+     cada ~270 temporadas ("la mitad que en el juego", v2.8.4, sería ~115
+     con 0,00024; la historia cargada, Orte y Mouriño, ~34 con 0,0008).
+  4. Siguen pendientes de la primera: `startingSeason` y el año de muerte
+     de los 8.558 retirados nacidos desde 1928.
+- Límite del juego oficial: no sabe qué es un arquero; arma el once por
+  valor y cambia por cansancio. En las cuatro ligas simuladas del usuario,
+  0,81 arqueros titulares por partido y arquero en cancha 67 de 90 minutos.
+  En su equipo: "+" o "++" al titular y "0" a los suplentes.
+- Revisado y bien: los ajustes de la liga, la plata (25 de 30 ganan en
+  2027 sin playoffs; pierden EST, PLA, INR, TIG y GEM; con God Mode no
+  importa), peso, edades, dorsales (GOD y MAD sin números: los pone el
+  juego al importar), contratos (641 de 870 vencen en 2027), lesiones,
+  rasgos, ratings de 2027 y números retirados.
+Comprobado: armado desde cero (67 s); validación 0 errores; auditoría, 61
+controles, 3 con las alertas de siempre; contra el v.3.11.4.1, los mismos
+16.276 jugadores sin cambios y solo esos tres ajustes distintos. Huella del
+borrador: `61559315f77a3792562e3300e936f6f80390b615f1d4a1894986fbe1267b1244`.
+Las páginas no cambian (no hay datos nuevos de jugadores ni premios).
 
 **28/12/2026 (2): revisión general del archivo (borrador v.3.11.4.1, sin
 versión nueva).** El usuario: "revises en su totalidad el archivo y corrijas
