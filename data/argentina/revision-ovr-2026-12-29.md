@@ -3,8 +3,8 @@
 El usuario: "Ahora hacé una revisión extensiva general de OVR. Te doy total
 libertad creativa para cambiar lo que consideres necesario."
 
-Resultado: borrador v.3.11.5.1 (sin versión nueva; con "armá" pasa a ser la
-próxima). **69 cambios en 27 equipos**: 49 por los números, 19 escalones de
+Resultado: borrador v.3.11.5.1 y, con las propuestas aceptadas, la
+**v3.11.6** (88 OVR: estos 69 y las 19 propuestas de abajo). **69 cambios en 27 equipos**: 49 por los números, 19 escalones de
 un punto y Devecchi. De tus valores solo se tocó el de Devecchi, para que
 San Lorenzo tenga arquero en el once (si preferís 53, vuelve); los demás van
 aparte, como propuestas (19). Los históricos, los juveniles, los prospectos
@@ -193,7 +193,10 @@ pusieran de ese lado.
 - **La punta** (Paredes 79, Di María 77, Montiel 75, Almada 75, Correa 74):
   tuya. El modelo no mide la Selección ni un valor de 20 M€ como vos.
 
-## Propuestas sobre tus valores (sin aplicar)
+## Propuestas sobre tus valores (aplicadas en la v3.11.6)
+
+El usuario, después del borrador: "Aplicá las propuestas y armá la versión
+nueva." Las 19, tal cual esta tabla (TRASPASO, bitácora del 29/12/2026 (5)).
 
 Donde las dos miradas se apartan 3,5 puntos o más, sin capitanía ni
 Sofascore de 6,90 o más que lo explique. La mitad de la distancia, como en
