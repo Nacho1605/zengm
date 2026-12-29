@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, el borrador v.3.11.6.1 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1250,6 +1250,19 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     tokens; bajó el esfuerzo a Alto). Leer cada página ampliada (columnas al
     doble): leída de corrido salieron 21 errores en 26 partidos.
 
+20. **Premios de 1999 a 2025** (29/12/2026; datos del usuario en
+    `premios/fuente/olimpia-fmvp-reconocimientos-1999-2026-2026-12-29.txt`:
+    MVP Olimpia de Plata, FMVP, Rey de América, Equipo Ideal de América,
+    mejor de la liga local, Premio Fillol y Premio Alumni). Se cargan con la
+    historia de esos años: hoy el archivo no tiene esas temporadas de los
+    jugadores. Los de 2026 están en el borrador v.3.11.6.1 (lista 46), con
+    estos pendientes:
+    - la duda de Correa (TOTS-M con 12 partidos);
+    - el MIP, vacío;
+    - el dorsal de 2026 del primer club de seis premiados: Villa INR,
+      Montero VEL, Lozano ARG, Fattori ARG, Ronaldo Martínez TAL y Ávalos
+      IND.
+
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
 los 25 tienen comentario (`contexto`) y Sofascore; las copas de los 30 están en
@@ -1374,6 +1387,84 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (6): premios de 2026 (borrador v.3.11.6.1, sin versión nueva).**
+El usuario mandó los MVP (Olimpia de Plata) y los FMVP de 1999 a 2026, los
+reconocimientos de 1999-2025 (Rey de América, Equipo Ideal de América, mejor
+de la liga local, Premio Fillol, Premio Alumni) y, de 2026, el goleador y los
+equipos ideales del Apertura y el Clausura, con su lectura ("Golden Boot:
+Cristian Tarragona / Golden Glove: Álvaro Montero / FB: Leandro Lozano / CB:
+¿? / MID: Leandro Paredes / N10: Ángel Correa / WNG: Ángel Di María / STR: ¿?"
+y "El Playmaker yo lo desconozco: vos tenés los datos"). Copia tal cual:
+`premios/fuente/olimpia-fmvp-reconocimientos-1999-2026-2026-12-29.txt`.
+- 1999-2025: guardados, sin cargar. El archivo no tiene esas temporadas de
+  los jugadores (El Gráfico termina en 1998): van con la historia de esos
+  años. (El Lisandro López libre del archivo nació en 1984; el usuario
+  escribe "(1983)".)
+- 2026: lista 46 (`premios/listas/2026-12-29-46-premios-2026.txt`, con
+  `premios-lista.ts`; `a-mano.json` solo suma 2026). Lo del usuario, tal
+  cual. Lo que pidió:
+  - CB Gastón Ávila (ROS): el mejor Sofascore de los centrales (7,43) y el
+    OVR más alto (70); equipo ideal del Clausura.
+  - STR Tarragona (UNI): 17 goles en 31 partidos, todo el año. Ávalos y
+    Ronaldo Martínez brillaron medio año cada uno.
+  - Playmaker Sebastián Villa (BOC): 17 asistencias en el año, unas 11 de
+    Liga, el que más. En la tabla del juego aparece primero Matías
+    Fernández: las asistencias pasan al motor según el puesto.
+
+  El resto, propuesta de Claude con las reglas de siempre:
+  - DPOY Paredes: el MVP de un puesto defensivo (pivote) es el DPOY.
+  - ROY Ignacio Ovando (ROS).
+  - SUB Diego Valdés (VEL): 16 de sus 27 partidos desde el banco, 4 goles y 7
+    asistencias.
+  - Sin MIP: no hay 2025 en el archivo.
+  - Equipos ideales: los titulares de los dos equipos del usuario que jugaron
+    la mitad de la Liga, como el Equipo Ideal de América en 1998.
+    - TOTS-D: Lozano (ARG), Lautaro Blanco (BOC), Ávila, Lisandro López (BEL)
+      y Tomás Palacios (EST). Otamendi jugó 13 partidos; Acuña queda afuera
+      por Blanco (28 partidos contra 20).
+    - TOTS-M: Paredes (BOC), Correa (RIV), Zelarayán (BEL), Matías Fernández
+      (INR) y Fattori (ARG). Ascacíbar queda afuera por la variedad de
+      clubes.
+    - TOTS-A: Di María (ROS), Tarragona (UNI), Ávalos (IND), Ronaldo Martínez
+      (VEL) y Nicolás Fernández (BEL).
+  - All-Rookie: Ovando, Leonel Flores (BOC), Bolcato (INR), Aranda (BOC) y
+    Palazzo (HUR). Son los que debutaron en 2026 (el "debut" del plantel).
+  - Club de cada uno: el del equipo ideal de su torneo; si no, donde jugó más
+    partidos de Liga.
+
+  Duda planteada al usuario: Correa (N10 suyo) va al TOTS-M con 12 de los 32
+  partidos de Liga. Llegó en el segundo semestre.
+- Herramientas:
+  - `premios-a-mano.ts` y `premios-web.ts`: la primera temporada sin premios
+    a mano es 2027. El ZPOY de cada zona sigue sin cargarse a mano.
+  - `premios-valores.ts`: los premios de 2026 en adelante no mueven a los
+    históricos (`PRIMERA_DE_HOY`).
+  - `control-previo.ts`: los de 2026 los controla `premios-a-mano.ts` al
+    armar.
+  - `auditar.ts`: las Estrellas, hasta 2025 (`estrellas.ts` no carga el
+    All-Star de 2026).
+  - `fichas-premiados.py`: hasta 2026, también los de hoy.
+  - `premios-nombres-control.py`: también 2026.
+  - La página de premios muestra 2026: los partidos son la Liga estimada del
+    archivo; sin goles.
+- Borrador v.3.11.6.1, en el scratchpad:
+  - Armado: 1 min 12 s.
+  - Validación: 0 errores.
+  - Auditoría: 61 controles, 3 con las alertas de siempre.
+  - Contra la v3.11.6, por pid (los mismos 16.276): solo cambian los premios
+    de 23 jugadores y la página de premios de 2026.
+  - `premios-nombres-control.py`: 2.382 ganadores, 0 avisos.
+  - Fichas de los premiados: 228 (223 + 5 de 2026). Faltan las 4 fotos de
+    siempre y el dorsal de 2026 en el primer club del año de Villa (INR) y
+    Montero (VEL). Con `--todos`, también Lozano (ARG), Fattori (ARG),
+    Ronaldo Martínez (TAL) y Ávalos (IND). Esos números no están en
+    `salidas-2026.json`; con "n" en esas entradas, `actuales-2026.ts` los
+    pone.
+- Página de premios actualizada en el mismo link (versión 1798568698-b257),
+  con el rótulo "v3.11.6 + tu lista de premios de 2026 (borrador, sin
+  versión nueva)". La escalera y la de retirados no cambian: no muestran
+  premios de los de hoy.
 
 **29/12/2026 (5): v3.11.6, revisión general de OVR con las propuestas.** El
 usuario: "Aplicá las propuestas y armá la versión nueva." Es el borrador

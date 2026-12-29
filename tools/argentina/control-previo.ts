@@ -47,8 +47,12 @@ for (const e of tandas) {
 }
 const clubesEn = (e: any, s: number) => carreraConUsuario(e).filter((f: any) => f.temporada === s && f.pj > 0).map((f: any) => f.club);
 
-// Premios a mano
+// Premios a mano (desde el 29/12/2026 también 2026, de los jugadores de hoy:
+// no son de las tandas; esos los controla premios-a-mano.ts al armar)
 for (const [s, xs] of Object.entries(AMANO.temporadas) as [string, any[]][]) {
+	if (Number(s) >= 2026) {
+		continue;
+	}
 	for (const p of xs) {
 		for (const g of p.ganadores) {
 			let es = porNombre.get(norm(g.nombre)) ?? [];

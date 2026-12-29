@@ -27,10 +27,11 @@ const version = (archivo.match(/v\.([\d.]+)_futbol/) ?? [])[1] ?? "";
 const ga = Array.isArray(L.gameAttributes)
 	? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value]))
 	: L.gameAttributes;
-// Primera temporada sin premios ni Estrellas a mano: 2026. Hasta el
-// 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
-// desde entonces es 1931 (cierre.ts)
-const TEMPORADA: number = 2026;
+// Primera temporada sin premios a mano: 2027 (desde el 29/12/2026: 2026 ya
+// está en la historia y el usuario mandó sus premios). Hasta el 29/12/2026
+// salía del año de inicio de la liga (ga.startingSeason), que desde entonces
+// es 1931 (cierre.ts)
+const TEMPORADA: number = 2027;
 const norm = (s: string) =>
 	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
@@ -139,7 +140,10 @@ for (const p of jugs) {
 		// El puesto de esa temporada (desde la v3.5.8 los históricos tienen uno
 		// por temporada; la página lo muestra en lugar del de la carrera)
 		const posTemp = p.ratings.find((x: any) => x.season === r.season)?.pos ?? null;
-		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, re?.pj ?? null, re && !re.arq ? re.gol : null, re ? re.pas : null, posTemp]);
+		// (2026, los de hoy: sin carrera de las tandas; los partidos, los de
+		// la Liga estimada del archivo, actuales-2026.ts)
+		const pj = re?.pj ?? (r.season >= 2026 ? r.gp : null);
+		(cand[r.season] ??= []).push([idx.get(p.pid)!, eq, pj, re && !re.arq ? re.gol : null, re ? re.pas : null, posTemp]);
 	}
 }
 

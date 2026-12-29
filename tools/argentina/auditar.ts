@@ -1045,7 +1045,9 @@ control(
 			arqueros.set(s, (arqueros.get(s) ?? 0) + 1);
 		}
 	}
-	for (const s of esperado.keys()) {
+	// (2026 tiene premios a mano desde el 29/12/2026, sin All-Star: estrellas.ts
+	// llega hasta 2025)
+	for (const s of [...esperado.keys()].filter((s) => s < 2026)) {
 		if ((porTemp.get(s) ?? 0) !== LIMITE) {
 			pe.push(`${s}: ${porTemp.get(s) ?? 0} Estrellas (tienen que ser ${LIMITE})`);
 		}

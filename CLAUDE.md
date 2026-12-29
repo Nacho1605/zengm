@@ -68,7 +68,8 @@ oficial.
   tools/argentina/fichas-premiados.py ARCHIVO.json SALIDA.md` (ganadores de
   los premios ya trabajados: BDO, FMVP, DPOY, Golden Boot, Playmaker y
   Guante; el usuario: los ROY, SUB, MIP... "no tienen nada cargado. Es
-  lógico"; `--todos` para todos) y decírselo en el mensaje. **Obligatorios,
+  lógico"; `--todos` para todos; desde el 29/12/2026, hasta 2026 y también
+  los de hoy) y decírselo en el mensaje. **Obligatorios,
   solo foto y dorsal** (el usuario, 10/12: "Sobre la altura, nacimiento,
   peso, etcétera: vamos a dejar de contarlo como algo 'obligatorio' para
   remarcar... Si no cambié el estimado, no pasa nada"). El dorsal tiene que estar también
@@ -659,8 +660,11 @@ v2.14.1 → v2.14.2).
 - **Premios a mano** (desde la v3.5.2; el usuario, 04/12: "borra todos los
   Awards de los jugadores. Es momento de ponerlos a mano"): se borraron los
   1.180 de la base (copia en `premios/borrados-v3.5.1.json`); quedan los
-  anillos y el Salón de la Fama. Antes de 2026 se dan a mano, temporada por
-  temporada: los de la gala (BDO, Golden Boot, TOTS-A...; sin el de cada
+  anillos y el Salón de la Fama. Hasta 2026 se dan a mano, temporada por
+  temporada (2026 desde el 29/12/2026, lista 46: el juego arranca en 2027 y
+  no da los de 2026; los premios de 1999-2025 del usuario esperan esas
+  temporadas, `premios/fuente/olimpia-fmvp-reconocimientos-1999-2026-2026-12-29.txt`):
+  los de la gala (BDO, Golden Boot, TOTS-A...; sin el de cada
   zona, que existe desde 2026) o premios libres con cualquier nombre (solo en
   la ficha). Página para anotarlos:
   https://claude.ai/artifact/7AFFt69HJGe7FQUSk4Cf7g (slug `31e14fd2-d8d0-40e5-89b8-5c5401e4c863`; copia en `data/argentina/premios/`;

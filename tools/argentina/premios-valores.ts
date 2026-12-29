@@ -94,6 +94,15 @@ export type Historico = { e: any; nombre: string; nac: number; leyenda?: boolean
 // Puesto de una temporada (desde la v3.5.8: "posTemp", del archivo de puestos
 // del proyecto "Anuarios"; si no, el de la carrera)
 export const posDe = (h: Historico, s: number): string => h.e.posTemp?.[s] ?? h.e.pos;
+// Las temporadas de los históricos en premios/a-mano.json: desde el
+// 29/12/2026 también está 2026 (el usuario mandó sus premios), que es de los
+// jugadores de hoy: sus premios no mueven a nadie de las tandas
+export const PRIMERA_DE_HOY = 2026;
+const temporadasHistoricas = (aMano: any) =>
+	Object.keys(aMano.temporadas ?? {})
+		.map(Number)
+		.filter((s) => s < PRIMERA_DE_HOY)
+		.sort((a, b) => a - b);
 const filaDe = (h: Historico, s: number) => h.e.temporadas.find((t: any) => t.temporada === s);
 const clubesDe = (h: Historico, s: number) => new Set(h.e.carrera.filter((c: any) => c.temporada === s).map((c: any) => c.club));
 const indice = (hs: Historico[]) => {
@@ -126,7 +135,7 @@ export const ganadoresDelPremio = (hs: Historico[], aMano: any, gala: { name: st
 	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
 	const porNombre = indice(hs);
 	const res = new Map<number, Historico[]>();
-	for (const s of Object.keys(aMano.temporadas ?? {}).map(Number)) {
+	for (const s of temporadasHistoricas(aMano)) {
 		for (const { premio, ganadores } of aMano.temporadas[s]) {
 			if (corto(premio) !== sn) {
 				continue;
@@ -153,7 +162,7 @@ export const puestosPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 	const corto = (premio: string) => gala.find((a) => norm(a.shortName) === norm(premio) || norm(a.name) === norm(premio))?.shortName;
 	const porNombre = indice(hs);
 	const cambios: string[] = [];
-	for (const s of Object.keys(aMano.temporadas ?? {}).map(Number).sort((a, b) => a - b)) {
+	for (const s of temporadasHistoricas(aMano)) {
 		for (const { premio, ganadores } of aMano.temporadas[s]) {
 			const sn = corto(premio);
 			if (!sn || !PUESTO_DEL_PREMIO[sn]) {
@@ -207,7 +216,7 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 	// los equipos ideales por línea (y el Golden Glove)
 	const premiadosDe = new Map<number, Set<Historico>>();
 	const idealesDe = new Map<string, Historico[]>();
-	const temporadas = Object.keys(aMano.temporadas ?? {}).map(Number).sort((a, b) => a - b);
+	const temporadas = temporadasHistoricas(aMano);
 	for (const s of temporadas) {
 		const jugaron = hs.filter((h) => fila(h, s));
 		for (const { premio, ganadores } of aMano.temporadas[s]) {

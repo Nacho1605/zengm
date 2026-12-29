@@ -41,7 +41,8 @@ if (!entrada || !salida) {
 }
 const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
-// Primera temporada sin premios ni Estrellas a mano: 2026. Hasta el
+// Primera temporada sin Estrellas a mano: 2026 (los premios a mano llegan a
+// 2026 desde el 29/12/2026; el All-Star de 2026 no se carga). Hasta el
 // 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
 // desde entonces es 1931 (cierre.ts)
 const TEMPORADA: number = 2026;

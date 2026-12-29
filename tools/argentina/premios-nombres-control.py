@@ -26,7 +26,7 @@ def clubes(p, s):
 en = collections.defaultdict(list)
 for p in L['players']:
     for r in p.get('stats', []):
-        if not r.get('playoffs') and r.get('gp', 0) > 0 and r['season'] < 2026:
+        if not r.get('playoffs') and r.get('gp', 0) > 0 and r['season'] < 2027:  # (desde el 29/12/2026, también 2026)
             en[(r['season'], r['tid'])].append(p)
 A = json.load(open(amano))['temporadas']
 avisos = []

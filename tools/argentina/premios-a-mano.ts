@@ -41,10 +41,14 @@ const datos = JSON.parse(
 const ga = Array.isArray(L.gameAttributes)
 	? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value]))
 	: L.gameAttributes;
-// Primera temporada sin premios ni Estrellas a mano: 2026. Hasta el
-// 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
-// desde entonces es 1931 (cierre.ts)
-const TEMPORADA: number = 2026;
+// Primera temporada sin premios a mano: 2027. Hasta el 29/12/2026 salía del
+// año de inicio de la liga (ga.startingSeason), que desde entonces es 1931
+// (cierre.ts); ese día, 2026 (la temporada ya está en la historia: el juego
+// arranca en 2027 y no da los premios de 2026; el usuario mandó el MVP, el
+// FMVP y los equipos ideales del Apertura y el Clausura: premios/fuente/
+// olimpia-fmvp-reconocimientos-1999-2026-2026-12-29.txt). Las Estrellas a
+// mano siguen hasta 2025 (estrellas.ts)
+const TEMPORADA: number = 2027;
 const QUEDAN = new Set(["Won Championship", "Inducted into the Hall of Fame"]);
 const sinPid = L.players.filter((p: any) => typeof p.pid !== "number" || Number.isNaN(p.pid));
 if (sinPid.length > 0) {
@@ -185,7 +189,9 @@ for (const s of temporadas) {
 		vistos.add(norm(premio));
 		const gala = galaDe(premio);
 		if (gala?.group) {
-			errores.push(`${s}: ${premio} es por zona: existe desde ${TEMPORADA} (antes había una sola)`);
+			// (el de cada zona existe desde 2026: antes había una sola; el de
+			// 2026 no se carga a mano)
+			errores.push(`${s}: ${premio} es por zona: no se carga a mano (hasta 2025 había una sola zona)`);
 			continue;
 		}
 		const equipo = gala?.numTeams !== undefined;

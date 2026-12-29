@@ -15890,6 +15890,235 @@
 					}
 				]
 			}
+		],
+		"2026": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Leandro Paredes",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Cristian Tarragona",
+						"club": "UNI"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Sebastián Villa",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Álvaro Montero",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Leandro Paredes",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Ignacio Ovando",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Diego Valdés",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Cristian Tarragona",
+						"club": "UNI"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Ángel Di María",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Ángel Correa",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Leandro Paredes",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Leandro Lozano",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Gastón Ávila",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Ángel Correa",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Leandro Lozano",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Lautaro Blanco",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Gastón Ávila",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Lisandro López",
+						"nac": 1989,
+						"club": "BEL"
+					},
+					{
+						"nombre": "Tomás Palacios",
+						"club": "EST"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Leandro Paredes",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Ángel Correa",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Lucas Zelarayán",
+						"club": "BEL"
+					},
+					{
+						"nombre": "Matías Fernández",
+						"club": "INR"
+					},
+					{
+						"nombre": "Federico Fattori",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Ángel Di María",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Cristian Tarragona",
+						"club": "UNI"
+					},
+					{
+						"nombre": "Gabriel Ávalos",
+						"club": "IND"
+					},
+					{
+						"nombre": "Ronaldo Martínez",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Nicolás Fernández",
+						"club": "BEL"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Ignacio Ovando",
+						"club": "ROS"
+					},
+					{
+						"nombre": "Leonel Flores",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Nicolás Bolcato",
+						"club": "INR"
+					},
+					{
+						"nombre": "Tomás Aranda",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Máximo Palazzo",
+						"club": "HUR"
+					}
+				]
+			}
 		]
 	}
 }
