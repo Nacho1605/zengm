@@ -162,6 +162,7 @@ node tools/argentina/arqueros.ts ARCHIVO.json > data/argentina/arqueros/valores-
 node tools/argentina/ajustar-ovr.ts EQUIPO APELLIDO OVR  # cambia un OVR (y sus ratings a mano)
 node tools/argentina/desde-juego.ts LIGA_DEL_USUARIO.json VERSION_QUE_USÓ.json # importa fotos, OVR, parientes y equipos (a equipos.csv); las camisetas del juego no
 node tools/argentina/equipos-csv.ts ARCHIVO.json # regenera equipos.csv desde una versión (conserva "club" y "revisar")
+python3 -I tools/argentina/simulacion/sim-nivel.py LIGA_SIMULADA.json VERSION.json data/argentina/planteles  # (29/12/2026) liga simulada del usuario (solo se lee, no se importa): nivel por temporada; las otras sim-*.py (origen, picos, suba del draft, premios, Estrellas y Salón, GOAT por partes y con topes, +/-, puestos, PER, retiros, empates y lesiones) y las sim-*.mjs; informe de la liga 2027 → 2040: data/argentina/simulacion-2040-analisis.md
 node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de un plantel ya cargado (datos en data/argentina/rendimiento/)
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
 node tools/argentina/retirados-web.ts ARCHIVO.json ANTERIOR.json  # datos de la página de retirados e históricos

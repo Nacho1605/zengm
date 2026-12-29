@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.7** (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.7** (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Después, la liga simulada 2027 → 2040 del usuario (bitácora del 29/12/2026 (10), sin versión nueva; `simulacion-2040-analisis.md`). Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -642,12 +642,14 @@ hasta 1997 (bitácora del 18/12).
    - El draft generado queda en +12, elegido por el usuario después de dos
      simulaciones suyas: `simulacion-2042-analisis.md`.
    - Estimado para 2041: promedio de los 11 mejores de cada equipo, unos 54
-     (61 en 2026). Confirmarlo con otra simulación suya.
+     (61 en 2026). La liga simulada 2027 → 2040 (v3.11.7) da 53,3 en 2039 y
+     va camino a 52 en 2041: `simulacion-2040-analisis.md` §1.
 4. **Análisis aceptados para más adelante** (llevan tiempo):
    - Presupuesto de entrenamiento por club: hace crecer más o menos a sus
      jugadores. Hoy todos tienen el nivel 34.
    - Frecuencia de lesiones para el fútbol: calibrarla con una liga simulada
-     del usuario.
+     del usuario. La liga 2027 → 2040 da unas 165 por año, medio jugador
+     afuera por equipo y fecha; falta el objetivo del usuario.
    - Empates: el usuario duda de que se pueda hacer algo.
 5. **Fase 3 (historia):** §1, §7.6 y §7.10.
    - Los 32 del Salón de la Fama tienen una sola fila de ratings (2022). Hay
@@ -1029,6 +1031,9 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 **Documentos** (vigentes):
 - `premios.md`: la gala de premios.
 - `sistema-ratings.md`: cómo se pasan los ratings del básquet al fútbol.
+- `simulacion-2040-analisis.md`: la liga simulada del usuario 2027 → 2040
+  (v3.11.7: nivel, premios, Estrellas, Salón de la Fama, GOAT, PER y
+  estadísticas contra la historia; propuestas en §8).
 - `simulacion-2042-analisis.md`: las dos ligas simuladas del usuario (draft
   generado, juveniles, Salón de la Fama).
 - `revision-ratings-mano-y-juveniles.md`: el método de juveniles de punto
@@ -1061,7 +1066,9 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
 
 **Herramientas** (`tools/argentina/`): las de CLAUDE.md. Además,
 `simulacion/` (leen una liga simulada del usuario: `sim-escala`,
-`sim-equipos`, `sim-juveniles`, `sim-ganancia`, `sim-curva`, `sim-salon`) y
+`sim-equipos`, `sim-juveniles`, `sim-ganancia`, `sim-curva`, `sim-salon`;
+desde el 29/12/2026, también los `sim-*.py`: origen, nivel, picos, suba,
+premios, Estrellas, GOAT, +/-, puestos, PER, retiros, empates y lesiones) y
 `premios-calibracion/`.
 
 ## 7. Pendientes
@@ -1390,6 +1397,67 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (10): liga simulada 2027 → 2040 (sin versión nueva).** El
+usuario mandó `BBGM_Argentina_2040_preseason.json.gz` ("Nueva liga
+simulada"). Informe: `simulacion-2040-analisis.md`, con las salidas completas
+en `simulacion-2040/` y las herramientas `tools/argentina/simulacion/sim-*.py`
+(solo leen la liga).
+- La liga salió de la v3.11.7:
+  - los 16.276 jugadores con el mismo pid, nombre y nacimiento;
+  - los ratings de 2027 y los premios hasta 2026, idénticos;
+  - la historia, intacta (el juego solo agrega `yearsWithTeam`).
+  - 13 temporadas; el usuario jugó con INR.
+- **Nivel:** el promedio de los 11 mejores de cada equipo baja de 62,6 (2027)
+  a 53,3 (2039). El estimado para 2041 era 54; va camino a 52. Estimado con
+  más suba al draft generado: +18 → unos 58; +20 → unos 60.
+  - Flores llega a 93 y gana 9 MVP seguidos.
+  - El juego creó 905 jugadores de relleno (0,45 % de los minutos).
+- **GOAT:** Flores 718 y Labruna 299; Aranda, Delgado, Beltrán y Di Lollo
+  pasan a Bochini. Hay tres causas:
+  1. el LMVP se suma al FMVP (error mío: en la historia no hay LMVP y los
+     links del visualizador no lo tienen);
+  2. el +/- de los playoffs: el motor separa mucho más a los equipos, y hay
+     16 equipos en los playoffs desde 2027;
+  3. el juego repite ganadores.
+
+  Propuesta: sin el LMVP y con topes en el máximo de la historia (+/- 4.200,
+  +/- de los playoffs 570, VORP de los playoffs 8,5). En la historia no
+  cambia ningún puntaje; en la simulada, Flores 520 y Labruna 299.
+- **PER y EWA:** el juego oficial cambió su cuenta del PER. Ahora da 15 de
+  promedio, con los 11 en cancha; las ligas del 02/12 daban 6,8, como nuestra
+  historia (`avanzadas.ts`, `* 5 *`). El EWA pasó de negativo a positivo. El
+  resto del motor está igual. Propuesta: rehacer el PER y el EWA de 1931-2026
+  con la cuenta de hoy.
+- **Estadísticas:** la historia se aparta del motor, a propósito, en:
+  - el rebote ofensivo del arquero (0,1 contra 2,1);
+  - los robos de los laterales y del 5 (1,7 contra 0,7);
+  - el rebote defensivo del arquero (7,0 contra 4,7);
+  - las asistencias del enganche (2,6 contra 5,1).
+
+  Puntos, tapones y DWS coinciden.
+- **Premios del juego:**
+  - el DPOY sale siempre central o lateral, y en 3 años no es el CB;
+  - el SUB y el Playmaker van a veteranos de OVR bajo (Nacho Fernández, SUB
+    2034 con 44 años y 38 de OVR);
+  - el ROY de 2027 queda vacío.
+- **Estrellas:** el juego las elige por 2,5 × EWA + WS, sin puestos (14
+  arqueros en 2027). No se cambia desde el archivo.
+- **Salón de la Fama del juego:** entran Correa, Almada, Campaz y Lautaro
+  Agustín Godoy. Di María, Paredes, Montiel y Nacho Fernández no entran (solo
+  tienen 2026).
+- **Otros:**
+  - empates, 3,4 %;
+  - lesiones, unas 165 por año (medio jugador afuera por equipo y fecha);
+  - retiro a los 34 de mediana; los veteranos de hoy juegan hasta los 44;
+  - existe el ajuste "Force Retire Age".
+- **Para que decida el usuario** (informe, §8):
+  1. el GOAT;
+  2. el PER y el EWA;
+  3. la suba del draft;
+  4. estadísticas de la historia más cerca del motor o no;
+  5. recalibrar los premios con esta liga;
+  6. la edad de retiro.
 
 **29/12/2026 (9): v3.11.7, GOAT nuevo, Salón de la Fama y Estrellas.** El
 usuario: "Acepto todos los cambios. Rehacé la fórmula del GOAT para el
