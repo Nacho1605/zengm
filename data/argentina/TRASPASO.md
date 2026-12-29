@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1260,11 +1260,13 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
     - ~~la duda de Correa~~: resuelta el 29/12 (7), N10 Zelarayán y Correa
       fuera del TOTS-M;
     - el MIP, vacío ("Sin MIP aún", el usuario);
-    - el dorsal de 2026 en un club de siete premiados: Villa INR, Montero
-      VEL, Lozano ARG, Fattori ARG, Ronaldo Martínez TAL, Ávalos IND y
-      Ascacíbar EST;
-    - las asistencias de 2026, por puesto: propuesta de pasarlas a la cuenta
-      de los históricos (29/12 (7)), a la espera del usuario.
+    - ~~el dorsal de 2026 en un club de siete premiados~~: los dio el
+      usuario el 29/12 (8);
+    - ~~las asistencias de 2026, por puesto~~: con la cuenta de los
+      históricos desde el 29/12 (8);
+    - la fórmula del GOAT, a rehacer si el usuario quiere: con las
+      estadísticas del 29/12 (8) su orden se rompe (Maradona pasa a Erico;
+      Loustau y Méndez entran, Pedernera y Francescoli salen).
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1390,6 +1392,159 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (8): asistencias, rebotes, tapones, robos y DWS (borrador
+v.3.11.6.3, sin versión nueva).** El usuario: "Pasalas a la cuenta de los
+históricos. Las asistencias de 1931-1966 tienen que valer un poquito más, la
+mayoría de los jugadores quedan con promedios de asistencia muy bajos. Además,
+no se evalúa la evolución del fútbol: antes, las asistencias estaban
+concentradas en los extremos; hacia finales de los años 90, el noventa por
+ciento de los equipos jugaban sin extremos en sus formaciones." Pidió revisar,
+"con libertad de criterio", cómo se dan los tapones, los robos, los rebotes
+ofensivos y defensivos por separado y el DWS "y qué valor real se les da"; los
+tipos de arquero ("los arqueros ágiles, como Fillol... otros más sobrios, como
+Carrizo... el juego de pies de Hugo Gatti o la fuerza sobrenatural de
+Chilavert. ¿Esos valores no deberían verse reflejados en los REB, BLK y
+STL?"); Erico ("¿no es raro que jugadores como Arsenio Erico, que podían
+saltar al nivel de un atleta olímpico, tengan bajos rebotes...?"); los
+arqueros entre los 10 con más asistencias de su año, y siete dorsales.
+- Dorsales de 2026 (`salidas-2026.json`, "n"; `actuales-2026.ts` los pone en
+  la fila de 2026 de ese club): Villa INR 22, Montero VEL 12, Lozano ARG 22,
+  Fattori ARG 24, Ronaldo Martínez TAL 77, Ávalos IND 9 y Ascacíbar EST 5.
+- Asistencias (`conversion/asistencias-historicas.ts`, rehecha; reglas en su
+  encabezado):
+  - 2026, con la misma cuenta que los históricos (`actuales-2026.ts`):
+    `asistenciasEnMotor` comparaba a cada uno solo con los de su puesto y daba
+    vuelta el orden entre puestos. Más asistencias de 2026: Villa 279,
+    Matías Fernández 226, Lautaro Blanco, Juan Manuel Gutiérrez y Lencioni
+    197. Los arqueros de 2026, como antes.
+  - 1931-1966, un poco más: los anuarios anotan el pase de entre el 63 y el
+    76 % de los goles según la década, y en 2026 (Transfermarkt) tiene
+    asistencia el 70 %. La parte que los anuarios no anotan se reparte un 30 %
+    como los pases del jugador y un 70 % con lo que da en 2026 un jugador de
+    su puesto con sus goles (`MODERNO`, ajuste de los planteles).
+  - Época: los años de más goles por partido dan más asistencias,
+    (goles por partido del año / los de 1967-1998)^0,3, nunca menos de 1:
+    1930 ×1,13, 1940 ×1,12, 1950 ×1,07, 1960 ×1,02, 1970 ×1,04.
+  - Evolución: en los años sin pases anotados (1967-1998), el reparto por
+    puesto mezcla el de 1931-1966 (extremos arriba) y el de 2026 (sin
+    extremos: mediapuntas y laterales arriba), según cuántos extremos (SF)
+    juegan ese año contra 1931-1966. En el armado, el de 2026 pesa 0-1 % hasta
+    los 70, 9 % en los 80 y 89 % en los 90 (renglón "Asistencias por década"
+    del armado). Asistencias por partido con respecto al promedio:
+    - 1931-1966: SF 2,04, PG 1,38, F 1,36, SG 1,24, GF 0,51;
+    - 1990-1998: SF 2,38 → 1,79, PG 1,37 → 1,64, F 1,56 → 0,99, GF 0,48 →
+      1,12;
+    - 2026: PG 2,71 → 1,61, SF 1,19 → 1,52, GF 0,62 → 1,06.
+  - Arqueros: lo típico de un arquero titular del motor, por el rasgo "pies"
+    (×1,3; con "+", ×1,45) y con tope en el 90 % de los arqueros del motor
+    (1,05 por partido). Estaban entre los 10 con más asistencias de su año 5
+    veces (Rugilo 1956, Cozzi 1957, Roma 1964 y 1970, Bertero 1990); ahora,
+    ninguna.
+  - Defensores: el +20 % del 12/12, solo hasta 1998 (en 2026 Lautaro Blanco
+    pasaba a Matías Fernández).
+  - Playmaker: en 1990-1998, si el ganador no es el primero de su año, cambia
+    su total con el del primero (con "+1 sobre el primero", Spallina subía 56).
+    Cambian 1990 Morales, 1997 Spallina y 1998 Coudet. 1931-1966, como antes.
+    Los 69 Playmaker son los primeros de su año.
+  - Mediana de las asistencias por partido (de campo, 15 partidos o más):
+    1930 1,00 → 1,33; 1940 0,94 → 1,25; 1950 1,09 → 1,30; 1960 1,12 → 1,23;
+    1990 1,08 → 1,36; 2026 0,75 → 1,27. Con menos de 0,5 por partido: de 35-39 %
+    a 28-34 %.
+- Rebotes, tapones y robos por las cualidades (`conversion/carrera.ts`, solo
+  retirados). Antes: lo típico del motor para su puesto, con multiplicadores
+  fijos y el desvío de un "gemelo" que no miraba al jugador. Ahora:
+  - cada uno sale de los ratings del jugador ese año, contra la mediana de su
+    puesto en 1931-1998 (`MEDIANA_CUALIDADES`), al cuadrado, más un azar
+    chico (8 %):
+    - rebote ofensivo: salto 2, altura 1,5, fuerza 1, rebote 1, lectura
+      ofensiva 0,5;
+    - defensivo: altura 1,5, salto 1,5, rebote 1,5, fuerza 1, lectura
+      defensiva 1;
+    - tapones: lectura defensiva 2, altura 1, salto 1, fuerza 0,5;
+    - robos: lectura defensiva 2, velocidad 1, fuerza 0,5, resistencia 0,5.
+  - arqueros: tapones (atajadas) salto 2, lectura defensiva 1,5, altura 1,
+    velocidad 0,5; robos (salidas) velocidad 1,5, lectura defensiva 1,5,
+    rebote 0,5, fuerza 0,5.
+  - rasgos (`RASGOS_DEFENSA` y `RASGOS_DEFENSA_ARQUERO`; con "+", 1,5 veces el
+    efecto):
+    - arqueros: reflejos (tapones ×1,2), achique (robos ×1,3, rebote
+      defensivo ×1,1), pies (robos ×1,15, asistencias ×1,3), potente (rebote
+      defensivo ×1,1); en contra, estático (robos ×0,8, rebote defensivo
+      ×0,9) e inseguro (rebote defensivo ×0,85, tapones ×0,9);
+    - de campo: potente, recuperador, táctico, pulmón, llegada; en contra,
+      flojo de arriba, liviano, lento, desordenado, sin aire.
+  - reparto entre ofensivo y defensivo (`REPARTO_FUTBOL`): el arquero casi
+    sin rebote ofensivo (lo que pierde pasa al defensivo: pelotas que retiene,
+    así el total queda como el del motor); los de adelante, más ofensivo
+    (F ×2, PG y SF ×1,6, SG ×1,2) y menos defensivo.
+  - el "5" (G) recupera más: robos ×2,2 (era 1,8; los laterales se llevaban
+    64 de los 68 títulos de robos).
+  - Títulos de líder: rebotes C 62, FC 5, PF 1; robos GF 49 y G 19 (eran 66 y
+    2); tapones C 68 (eran C 57, FC 8, PF 2, F 1). Más títulos: Navarro
+    Montoya 11, Yustrich 10, Yácono, Carrizo y Fillol 9.
+  - Casos, por partido en la carrera:
+    - Erico: rebotes 3,60 → 5,40 (ofensivos 0,84 → 2,26), tapones 0,26 → 0,74;
+    - Fillol (reflejos+): rebotes 7,70 → 8,77, tapones 2,69 → 3,25;
+    - Carrizo (pies, estático): rebotes 8,11 → 8,06, robos 1,35 → 1,02;
+    - Gatti (pies+, reflejos, inseguro): rebotes 8,20 → 7,50, robos 1,29 →
+      1,27;
+    - Chilavert (lento+, pelota parada+, potente): rebotes 9,42 → 9,65, el
+      más alto de los cinco, tapones 3,69 → 2,34.
+    - Idea para el usuario, sin aplicar (decide él): Carrizo "achique" en
+      lugar de "estático" ("bien ubicado") y Chilavert "potente+".
+- DWS del fútbol (`conversion/avanzadas.ts`, 1931-1998; 2026 sigue con la
+  cuenta del juego): la cuenta del juego, con 11 en cancha, daba DWS negativo
+  a la mitad de los atacantes y a los arqueros de clubes buenos. Ahora:
+  - el DWS del club sale de su defensa real: los puntos que recibió en el cara
+    a cara contra el promedio de la liga ese año (`defensaReal`);
+  - se reparte entre los jugadores por el peso de su puesto (`PESO_DWS`, la
+    mediana de los titulares del motor: C 1,29, FC 0,84, PF 0,75, G 0,54, GF
+    0,45, SG 0,36, F 0,33, SF 0,22, PG 0,21), sus minutos y sus paradas
+    (rebotes defensivos, robos y tapones contra los de su puesto: entre ×0,6 y
+    ×1,6). El DRtg sale del DWS.
+  - Titulares 1931-1998, DWS cada 34 partidos (mediana): C 1,09 → 1,31, FC
+    0,75 → 0,87, PF 0,65 → 0,78, GF 0,75 → 0,48, G 0,64 → 0,57, SG 0,37, PG
+    0,05 → 0,22, SF 0,06 → 0,23, F 0,18 → 0,33. Negativos: de 8 a 47 % según
+    el puesto → ninguno.
+  - Arqueros, en la carrera: Fillol 0,72 → 1,50, Carrizo 0,34 → 1,66, Gatti
+    0,88 → 1,40, Chilavert 1,00 → 1,50.
+  - Valor real: el juego lo usa en su Salón de la Fama (para los que se
+    retiren desde 2027: la mitad de DWS + OWS + EWA de cada temporada), para
+    retirar camisetas y para decidir los retiros (WS del año). Nuestro GOAT,
+    los premios y nuestro Salón de la Fama no lo usan ("Nunca usar WS en una
+    fórmula").
+- Playoffs (`conversion/playoffs.ts`): las asistencias de cada partido, con
+  su propio azar. Compartían el azar con el sorteo de quién juega, y cambiar
+  las asistencias cambiaba quién jugaba los partidos siguientes. Esta vez se
+  movió una vez: filas de playoffs 9.080 → 9.106, 670 jugadores con alguna
+  menos y 686 con alguna más. Con eso cambió el dorsal de la ficha de 34
+  retirados (el que más temporadas usó; Avalle 6 → 4, Marcelo Caviglia 16 →
+  11, Ramiro Castillo 7 → 14, Carril 15 → 16). Desde ahora las asistencias ya
+  no mueven a nadie.
+- GOAT (`goat-ranking.py`): con las estadísticas nuevas (VORP, también el de
+  playoffs) queda Labruna, Bochini, Moreno, Maradona 186,0, Erico 183,7,
+  Sanfilippo, Carrizo, Passarella, Loustau, Alonso, Méndez y Fillol; Más
+  13.º, Bernabé Ferreyra 14.º, Pedernera 15.º y Francescoli 16.º. El orden del
+  usuario (`premios/goat-2026-12-26.md`) se rompe: Maradona pasa a Erico, y
+  Loustau y Méndez entran en lugar de Pedernera y Francescoli. Pregunta al
+  usuario: ¿rehacer la fórmula (`tools/argentina/goat-busqueda/LEEME.md`)?
+- Borrador v.3.11.6.3 (sha256
+  `cd989e017cc8e9232855585fda4d450f27bd1cb10d7012b675fb4e2b5e3e0de5`):
+  - armado 1 min 3 s; validación 0 errores; auditoría 61 controles, 3 con las
+    alertas de siempre;
+  - contra el v.3.11.6.2: los mismos 16.276 jugadores y pid; ajustes de la
+    liga iguales; ningún ganador de premio cambia; cambian las estadísticas
+    (11.600 jugadores), los lugares 2 a 5 del Playmaker (35 años), los
+    títulos de líder (robos 77, rebotes 67 y tapones 63 premios) y 34
+    dorsales de ficha;
+  - nombres de los premios: 2.382 ganadores, 0 avisos;
+  - fichas: de los 228 premiados de los premios trabajados faltan 4 fotos y
+    ningún dorsal; con `--todos`, de 942 faltan foto 275 y dorsal 6 (los seis
+    de antes de 1962: Provvidente, Di Leo, Martorelli, Felipe Di Stefano,
+    Aírton Diogo y Borges);
+  - página de retirados actualizada en el mismo link (1798573280-f65f);
+    premios, escalera y escudos, sin cambios.
 
 **29/12/2026 (7): N10 de 2026 Zelarayán (borrador v.3.11.6.2, sin versión
 nueva).** El usuario: "Vamos con: CB Ávila / STR Tarragona / Playmaker Villa /

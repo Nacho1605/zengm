@@ -40,6 +40,7 @@
 // juveniles de reserva (camada 2027: el juego los trata como prospectos).
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { asistenciasHistoricas, type FilaAst } from "./conversion/asistencias-historicas.ts";
 import { asistenciasEnMotor, completarTemporada } from "./conversion/carrera.ts";
 import { techoPPG, temporadaEnMotor } from "./conversion/escala.ts";
 import { golesNormales, playoffsDeClub, type Jugador as JugadorPlayoff, type Partido } from "./conversion/playoffs.ts";
@@ -84,7 +85,7 @@ type Tramo = {
 	nombre: string;
 	nac?: number;
 	edad?: number;
-	n?: string | null;
+	n?: string | number | null;
 	pj: number;
 	min: number;
 	goles: number;
@@ -129,6 +130,9 @@ for (const s of leer("salidas-2026.json").jugadores) {
 		origen: "salida",
 		nombre: [s.nombre, s.apellido].filter(Boolean).join(" "),
 		edad: s.edad,
+		// La camiseta en ese club (desde el 29/12/2026, los dorsales que dio
+		// el usuario para los premiados de 2026: "Villa – INR 22...")
+		n: s.n,
 		pj: s.pj ?? 0,
 		min: s.min ?? 0,
 		goles: s.goles ?? 0,
@@ -326,6 +330,32 @@ for (const [p, ts] of porJugador) {
 	}
 }
 
+// Asistencias (desde el 29/12/2026; el usuario: "Pasalas a la cuenta de los
+// históricos"): las de Liga por partido, relativas al promedio de los de campo
+// de 2026, por el promedio de campo del motor (conversion/asistencias-historicas.ts),
+// como los pases de gol de 1931-1966. Hasta entonces, por ranking dentro de
+// cada puesto (asistenciasEnMotor): el orden entre puestos se daba vuelta (el
+// mejor pasador de un puesto de pocas asistencias quedaba arriba del de uno de
+// muchas). Los arqueros, como antes
+const posDe = (p: any) => p.ratings.find((r: any) => r.season === S)?.pos;
+const asistencias26 = asistenciasHistoricas(
+	[...porJugador].flatMap(([p, ts]) =>
+		ts
+			.filter((t) => posDe(p) !== "C" && t.liga!.pj > 0)
+			.map(
+				(t): FilaAst => ({
+					clave: t,
+					temporada: S,
+					pos: posDe(p),
+					pj: t.liga!.pj,
+					goles: t.liga!.goles,
+					pases: t.liga!.asist,
+					semilla: `${nombreDe(p)}|${S}|${t.club}|asistencias`,
+				}),
+			),
+	),
+);
+
 // Temporada regular, a la escala del motor (como libres.ts)
 const filaDe = new Map<Tramo, any>();
 let filas = 0;
@@ -346,7 +376,8 @@ for (const [p, ts] of porJugador) {
 			deGoles.pts + puntosBase(pos, { gp: deGoles.gp, titularidad: l.gs / l.pj, ovr: r26.ovr }, nombreDe(p), semilla),
 			deGoles.gp,
 		);
-		const ast = Math.round(asistenciasEnMotor(pos, l.asist / l.pj) * deGoles.gp);
+		const a26 = asistencias26.apg.get(t);
+		const ast = Math.round((a26 ? a26.apg : asistenciasEnMotor(pos, l.asist / l.pj)) * deGoles.gp);
 		const fila: any = {
 			playoffs: false,
 			season: S,

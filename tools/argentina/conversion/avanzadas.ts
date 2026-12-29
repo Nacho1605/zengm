@@ -177,6 +177,31 @@ const enterosConSuma = (valores: number[], total: number, pesos?: number[]) => {
 const PENDIENTE_ONOFF_BPM = 1.14;
 let qAstFuera = 0;
 
+// DWS del fútbol (desde el 29/12/2026; el usuario: "Cómo se otorgan las DWS y
+// qué valor real se les da"). La fórmula del juego reparte la defensa del club
+// con el DRtg de cada jugador, que mezcla el del club (80 %) con sus propias
+// "paradas" (robos, tapones y rebotes defensivos) contra las posesiones del
+// club. Está hecha para 5 en cancha: con 11, las paradas de cada uno son una
+// parte chica de las del club, su DRtg sale mucho peor que el del club y las
+// DWS de casi todos quedaban bajas, y negativas en casi la mitad de los
+// delanteros, enganches y punteros (1931-1998, titulares: la mitad que en el
+// motor; en el motor, con sus suplentes, la parte de los minutos de cada uno es
+// otra). Ahora, en 1931-1998 (2026 y lo que juegue el juego, con la del juego):
+// - las DWS del club, con la fórmula del juego aplicada al club, con lo que
+//   le hicieron de verdad (en contra por partido en el cara a cara, los
+//   partidos reales convertidos, contra el promedio de la liga): un club de
+//   defensa promedio suma 0,25 por partido; negativas solo si le hicieron un
+//   8 % más que el promedio, o peor;
+// - se reparten por los minutos de cada uno, por lo que vale la defensa de su
+//   puesto (las DWS de los titulares del motor cada 34 partidos: arquero 1,29,
+//   central 0,84 y 0,75, pivote 0,54, lateral 0,45, mediocentro 0,36,
+//   delantero 0,33, puntero 0,22, enganche 0,21) y por sus paradas por minuto
+//   contra las de su puesto ese año (la raíz, entre 0,6 y 1,6);
+// - el DRtg de cada uno sale de sus DWS, con la misma fórmula del juego al
+//   revés (así los dos dicen lo mismo).
+const PESO_DWS: Record<string, number> = { C: 1.29, FC: 0.84, PF: 0.75, GF: 0.45, G: 0.54, SG: 0.36, PG: 0.21, SF: 0.22, F: 0.33 };
+let dwsFutbol = 0;
+
 const r1 = (v: number) => Math.round(v * 10) / 10;
 const r2 = (v: number) => Math.round(v * 100) / 100;
 
@@ -217,6 +242,7 @@ for (const [clave, filas] of [...grupos].sort()) {
 	const partidos = new Map<number, Map<number, number>>(); // tid → rival → partidos
 	const dif = new Map<number, number>(); // diferencia en el cara a cara
 	const ptsH = new Map<number, number>();
+	const contraH = new Map<number, number>(); // en contra en el cara a cara (29/12/2026)
 	const pjH = new Map<number, number>();
 	const suma = (m: Map<number, number>, k: number, v: number) => m.set(k, (m.get(k) ?? 0) + v);
 	for (const [a, rivales] of Object.entries<any>(h2h)) {
@@ -235,6 +261,8 @@ for (const [clave, filas] of [...grupos].sort()) {
 			suma(dif, tb, r.oppPts - r.pts);
 			suma(ptsH, ta, r.pts);
 			suma(ptsH, tb, r.oppPts);
+			suma(contraH, ta, r.oppPts);
+			suma(contraH, tb, r.pts);
 		}
 	}
 
@@ -270,6 +298,23 @@ for (const [clave, filas] of [...grupos].sort()) {
 	[...tm.values()].forEach((t, i) => {
 		t.stats.oppPts = t.stats.pts - movEnteros[i]!;
 	});
+
+	// La defensa real de cada club (29/12/2026, para las DWS del fútbol): lo
+	// que le hicieron por partido en el cara a cara (los partidos reales
+	// convertidos), contra el promedio de la liga; sin cara a cara, 1
+	{
+		let pts = 0;
+		let pj = 0;
+		for (const t of tm.values()) {
+			pts += ptsH.get(t.tid) ?? 0;
+			pj += pjH.get(t.tid) ?? 0;
+		}
+		const media = pj > 0 ? pts / pj : 0;
+		for (const t of tm.values()) {
+			const n = pjH.get(t.tid) ?? 0;
+			t.defensaReal = n > 0 && media > 0 ? (contraH.get(t.tid) ?? 0) / n / media : 1;
+		}
+	}
 
 	// Lo que hace cada rival por partido (en partidos de 990 minutos)
 	const OPP = ["fg", "fga", "tp", "tpa", "ft", "fta", "orb", "drb", "trb", "tov", "stl", "blk", "ast", "pf"] as const;
@@ -328,7 +373,7 @@ for (const [clave, filas] of [...grupos].sort()) {
 	const out: Record<string, number[]> = {
 		...calculatePER(players, teamsByTid, lg),
 		...calculatePercentages(players, teamsByTid),
-		...calculateRatings(players, teamsByTid, lg),
+		...calculateRatings(players, teamsByTid, lg, season <= HASTA),
 		...calculateBPM(players, teamsByTid, lg),
 	};
 
@@ -416,6 +461,7 @@ console.log(`Avanzadas como el juego: ${filasHechas} filas de ${DESDE}-${HASTA} 
 for (const r of resumen) {
 	console.log(`  ${r}`);
 }
+console.log(`  DWS del fútbol (1931-${HASTA}): ${dwsFutbol} filas, la defensa del club repartida por puesto, minutos y paradas (ver PESO_DWS)`);
 if (qAstFuera > 0) {
 	console.log(`  qAst (parte de sus goles asistidos) llevada a 0-1 en ${qAstFuera} filas`);
 }
@@ -656,7 +702,8 @@ function calculatePercentages(players: any[], teamsByTid: Record<number, any>) {
 	return { astp, blkp, drbp, orbp, stlp, trbp, usgp };
 }
 
-function calculateRatings(players: any[], teamsByTid: Record<number, any>, league: any) {
+
+function calculateRatings(players: any[], teamsByTid: Record<number, any>, league: any, futbol = false) {
 	const drtg: number[] = [];
 	const dws: number[] = [];
 	const ortg: number[] = [];
@@ -740,6 +787,56 @@ function calculateRatings(players: any[], teamsByTid: Record<number, any>, leagu
 		if (Number.isNaN(ows[i]) || ows[i] === Infinity || p.stats.min < 10) {
 			ows[i] = 0;
 		}
+	}
+	if (futbol) {
+		const paradas = players.map((p) => {
+			const t = teamsByTid[p.tid]!;
+			const dorPct = t.stats.oppOrb / (t.stats.oppOrb + t.stats.drb);
+			const dfgPct = t.stats.oppFg / t.stats.oppFga;
+			const fmwt = (dfgPct * (1 - dorPct)) / (dfgPct * (1 - dorPct) + (1 - dfgPct) * dorPct);
+			const v = p.stats.stl + p.stats.blk * fmwt * (1 - 1.07 * dorPct) + p.stats.drb * (1 - fmwt);
+			return Number.isFinite(v) ? v : 0;
+		});
+		const delPuesto = new Map<string, { paradas: number; min: number }>();
+		players.forEach((p, i) => {
+			const r = delPuesto.get(p.ratings.pos) ?? { paradas: 0, min: 0 };
+			r.paradas += paradas[i]!;
+			r.min += p.stats.min;
+			delPuesto.set(p.ratings.pos, r);
+		});
+		const peso = players.map((p, i) => {
+			if (p.stats.min < 10) {
+				return 0;
+			}
+			const r = delPuesto.get(p.ratings.pos)!;
+			const ref = r.min > 0 ? r.paradas / r.min : 0;
+			const mio = paradas[i]! / p.stats.min;
+			const f = ref > 0 ? Math.min(Math.max(Math.sqrt(mio / ref), 0.6), 1.6) : 1;
+			return (PESO_DWS[p.ratings.pos] ?? 0.5) * p.stats.min * f;
+		});
+		const pesoClub = new Map<number, number>();
+		players.forEach((p, i) => pesoClub.set(p.tid, (pesoClub.get(p.tid) ?? 0) + peso[i]!));
+		players.forEach((p, i) => {
+			const t = teamsByTid[p.tid]!;
+			const total = pesoClub.get(p.tid)!;
+			const marginalPtsPerWin = 0.32 * (league.pts / league.gp) * (t.stats.pace / league.pace);
+			// (con lo que le hicieron de verdad: el DRtg del club sale de sus
+			// puntos menos su diferencia, y sus puntos llevan los de base de sus
+			// jugadores, más altos en los clubes de más OVR; así los grandes
+			// parecían recibir más. Fillol, Carrizo y Chilavert quedaban con
+			// DWS negativas en su carrera)
+			const dwsClub = (t.stats.poss * (league.pts / league.poss) * (1.08 - (t.defensaReal ?? 1))) / marginalPtsPerWin;
+			if (!(total > 0) || !Number.isFinite(dwsClub) || peso[i] === 0) {
+				if (peso[i] === 0) {
+					dws[i] = 0;
+				}
+				return;
+			}
+			dws[i] = (dwsClub * peso[i]!) / total;
+			const parte = (p.stats.min / t.stats.min) * t.stats.poss;
+			drtg[i] = 100 * (1.08 * (league.pts / league.poss) - (dws[i]! * marginalPtsPerWin) / parte);
+			dwsFutbol += 1;
+		});
 	}
 	return { drtg, dws, ortg, ows };
 }

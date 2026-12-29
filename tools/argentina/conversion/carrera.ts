@@ -299,7 +299,10 @@ export const DEFENSA_HISTORICA: Record<string, { stl: number; drb: number }> = {
 	FC: { stl: 1.2, drb: 1.1 },
 	PF: { stl: 1.2, drb: 1.1 },
 	GF: { stl: 2.2, drb: 1.4 },
-	G: { stl: 1.8, drb: 1.25 },
+	// (el pivote, desde el 29/12/2026, con los robos del lateral: el "5" es el
+	// que más recupera; con 1,8, los laterales se llevaban 64 de los 68 títulos
+	// de quites)
+	G: { stl: 2.2, drb: 1.25 },
 	// (los mediocentros, desde el mismo día, con lo mismo que los pivotes; el
 	// usuario: "Dales el mismo empujón a los mediocentros (SG)")
 	SG: { stl: 1.8, drb: 1.25 },
@@ -328,7 +331,162 @@ const frenarAlRecord = (x: number, record: number) => {
 	const desde = 0.75 * record;
 	return x <= desde ? x : desde + (record - desde) * (1 - Math.exp(-(x - desde) / (record - desde)));
 };
-export type Opciones = { historico?: { aereo: number } };
+export type Opciones = { historico?: { aereo: number; rasgos?: string[] } };
+
+// Rebotes, tapones y robos de los históricos por sus cualidades (desde el
+// 29/12/2026; el usuario: "revises y reversiones, con libertad de criterio,
+// lo siguiente: Cómo se otorgan los tapones a cada jugador / Cómo se otorgan
+// los robos a cada jugador / Cómo se otorgan los rebotes a los jugadores
+// defensivos y ofensivos, por separado", con los tipos de arquero (Fillol,
+// Carrizo, Gatti, Chilavert) y Erico, "que podía saltar al nivel de un atleta
+// olímpico"). Antes salían de la regresión del motor más el desvío de un
+// "gemelo" elegido al azar: el salto casi no contaba (en el motor el rebote
+// es altura y el rating de rebote) y el gemelo daba saltos sin sentido (Erico:
+// sin tapones casi todos los años y 1,4 por partido en 1944). Ahora, por
+// minuto:
+//   lo típico de un titular del motor de su puesto (la mediana)
+//   × (sus cualidades para esa estadística / las de la mediana de su puesto
+//     en la historia)^2
+//   × sus rasgos × un poco de azar de cada temporada (±8 %, semilla fija)
+//   × el reparto del fútbol (abajo)
+// y el mismo freno al récord del motor. Las cualidades (los ratings de esa
+// temporada, con sus rasgos ya puestos):
+//   - rebote ofensivo (ganar la pelota en el área de enfrente: cabezazos,
+//     segundas pelotas): salto 2, altura 1,5, fuerza 1, rebote 1, lectura
+//     ofensiva 0,5;
+//   - rebote defensivo (despejes y pelotas divididas en su área): altura 1,5,
+//     salto 1,5, rebote 1,5, fuerza 1, marca 1;
+//   - tapón (remates bloqueados): marca 2, altura 1, salto 1, fuerza 0,5;
+//   - robo (quites y anticipos): marca 2, velocidad 1, fuerza 0,5, resistencia
+//     0,5.
+// Los arqueros: el tapón es la atajada (salto 2, marca 1,5, altura 1,
+// velocidad 0,5), el rebote defensivo la pelota que retiene (centros y
+// remates) y el robo la salida (velocidad 1,5, marca 1,5, rebote 0,5, fuerza
+// 0,5).
+// El reparto del fútbol: el arquero no gana pelotas en el área de enfrente
+// (rebote ofensivo ×0,05) y lo que deja pasa a sus pelotas retenidas (el
+// defensivo: suma los mismos rebotes que en el motor, ×1,43); los delanteros
+// ganan sus pelotas sobre todo arriba (rebote ofensivo ×2 y defensivo ×0,7;
+// enganches y punteros ×1,6 y ×0,8; mediocentros ×1,2 y ×0,9). Siguen los empujones de los defensores (DEFENSA_HISTORICA) y el 10 %
+// de los robos (ROBOS_HISTORICO). REB_HISTORICO y TAP_HISTORICO ya no se usan:
+// llevaban la regresión al nivel de los titulares del motor, que ahora es el
+// punto de partida.
+export const CUALIDADES: Record<"orb" | "drb" | "blk" | "stl", Record<string, number>> = {
+	orb: { jmp: 2, hgt: 1.5, stre: 1, reb: 1, oiq: 0.5 },
+	drb: { hgt: 1.5, jmp: 1.5, reb: 1.5, stre: 1, diq: 1 },
+	blk: { diq: 2, hgt: 1, jmp: 1, stre: 0.5 },
+	stl: { diq: 2, spd: 1, stre: 0.5, endu: 0.5 },
+};
+export const CUALIDADES_ARQUERO: Partial<Record<"orb" | "drb" | "blk" | "stl", Record<string, number>>> = {
+	blk: { jmp: 2, diq: 1.5, hgt: 1, spd: 0.5 },
+	stl: { spd: 1.5, diq: 1.5, reb: 0.5, stre: 0.5 },
+};
+// Las cualidades de la mediana de cada puesto: los históricos de 1931-1998 de
+// 10 partidos o más del borrador v.3.11.6.2 (los ratings no cambian con esto)
+export const MEDIANA_CUALIDADES: Record<string, Record<"orb" | "drb" | "blk" | "stl", number>> = {
+	C: { orb: 71.8, drb: 75.1, blk: 74.0, stl: 72.0 },
+	FC: { orb: 60.8, drb: 64.3, blk: 65.3, stl: 63.6 },
+	PF: { orb: 58.7, drb: 61.9, blk: 64.1, stl: 63.5 },
+	GF: { orb: 46.6, drb: 48.6, blk: 52.1, stl: 60.9 },
+	G: { orb: 49.1, drb: 52.0, blk: 56.8, stl: 61.6 },
+	SG: { orb: 47.2, drb: 47.7, blk: 48.8, stl: 53.4 },
+	PG: { orb: 44.8, drb: 40.5, blk: 39.7, stl: 42.8 },
+	SF: { orb: 44.8, drb: 40.6, blk: 39.6, stl: 46.2 },
+	F: { orb: 52.4, drb: 47.0, blk: 42.7, stl: 42.6 },
+};
+export const EXPONENTE_CUALIDADES = 2;
+export const AZAR_CUALIDADES = 0.08;
+// Rasgos: cuánto mueve cada uno cada estadística (con "+", una vez y media lo
+// que se aparta de 1). El aéreo, aparte: ×1,2 (×1,3 con "+") los rebotes y la
+// raíz de eso los tapones
+export const RASGOS_DEFENSA: Record<string, Partial<Record<"orb" | "drb" | "blk" | "stl", number>>> = {
+	potente: { orb: 1.08, drb: 1.08 },
+	recuperador: { stl: 1.15, drb: 1.05 },
+	tactico: { stl: 1.05, blk: 1.05 },
+	pulmon: { stl: 1.05 },
+	llegada: { orb: 1.08 },
+	"flojo de arriba": { orb: 0.85, drb: 0.85, blk: 0.9 },
+	liviano: { orb: 0.93, drb: 0.93 },
+	lento: { stl: 0.92 },
+	desordenado: { stl: 0.92, blk: 0.95 },
+	"sin aire": { stl: 0.95 },
+};
+// Los arqueros: reflejos = más atajadas; achique = más salidas y más pelotas
+// retenidas; pies = más salidas (el que juega lejos del arco) y más
+// asistencias; potente = retiene más; estático = sale menos; inseguro =
+// retiene menos y ataja un poco menos
+export const RASGOS_DEFENSA_ARQUERO: Record<string, Partial<Record<"orb" | "drb" | "blk" | "stl" | "ast", number>>> = {
+	reflejos: { blk: 1.2 },
+	achique: { stl: 1.3, drb: 1.1 },
+	pies: { stl: 1.15, ast: 1.3 },
+	potente: { drb: 1.1 },
+	estatico: { stl: 0.8, drb: 0.9 },
+	inseguro: { drb: 0.85, blk: 0.9 },
+	lento: { stl: 0.9 },
+	liviano: { drb: 0.93 },
+	"flojo de arriba": { drb: 0.85, blk: 0.9 },
+};
+export const rasgoDefensa = (pos: string, rasgos: string[], k: "orb" | "drb" | "blk" | "stl" | "ast") => {
+	const tabla: Record<string, Partial<Record<string, number>>> = pos === "C" ? RASGOS_DEFENSA_ARQUERO : RASGOS_DEFENSA;
+	let m = 1;
+	for (const r of rasgos) {
+		const mas = r.endsWith("+");
+		const v = tabla[mas ? r.slice(0, -1) : r]?.[k];
+		if (v !== undefined) {
+			m *= mas ? 1 + 1.5 * (v - 1) : v;
+		}
+	}
+	return m;
+};
+// (el arquero: lo que deja de rebote ofensivo pasa a pelotas retenidas, el
+// defensivo: sus rebotes suman lo mismo que en el motor; ver más abajo)
+export const REPARTO_FUTBOL: Record<string, { orb: number; drb: number }> = {
+	C: { orb: 0.05, drb: 1 },
+	FC: { orb: 1, drb: 1 },
+	PF: { orb: 1, drb: 1 },
+	GF: { orb: 1, drb: 1 },
+	G: { orb: 1, drb: 1 },
+	SG: { orb: 1.2, drb: 0.9 },
+	PG: { orb: 1.6, drb: 0.8 },
+	SF: { orb: 1.6, drb: 0.8 },
+	F: { orb: 2, drb: 0.7 },
+};
+// Lo típico de un titular del motor de cada puesto, por minuto (las
+// medianas de los de 20 partidos o más y 90 % de titularidades)
+const NIVEL_MOTOR = new Map<string, Record<string, number>>();
+for (const [pos, fs] of porPuesto) {
+	const tit = fs.filter((f) => f.gp! >= 20 && f.gs! / f.gp! >= 0.9);
+	const r: Record<string, number> = {};
+	for (const k of ["orb", "drb", "blk", "stl"]) {
+		const xs = tit.map((f) => f[k]! / f.min!).sort((a, b) => a - b);
+		r[k] = xs.length % 2 ? xs[xs.length >> 1]! : (xs[xs.length / 2 - 1]! + xs[xs.length / 2]!) / 2;
+	}
+	NIVEL_MOTOR.set(pos, r);
+}
+REPARTO_FUTBOL.C!.drb = 1 + ((1 - REPARTO_FUTBOL.C!.orb) * NIVEL_MOTOR.get("C")!.orb!) / NIVEL_MOTOR.get("C")!.drb!;
+const cualidad = (pos: string, k: "orb" | "drb" | "blk" | "stl", ratings: Record<string, number>) => {
+	const w = (pos === "C" ? CUALIDADES_ARQUERO[k] : undefined) ?? CUALIDADES[k];
+	let s = 0;
+	let t = 0;
+	for (const [r, p] of Object.entries(w)) {
+		s += (ratings[r] ?? 0) * p;
+		t += p;
+	}
+	return s / t;
+};
+// Asistencias de los arqueros históricos (desde el 29/12/2026; el usuario:
+// "Corregí también lo de los arqueros entre los 10 con más asistencias de su
+// año"): lo típico del motor para sus números, sin el desvío del gemelo (daba
+// 5,5 por partido a Bertero en 1990), por el rasgo "pies", y nunca más que el
+// 90 % de abajo de los arqueros del motor de 20 partidos o más
+const TOPE_ASIST_ARQUERO = (() => {
+	const xs = porPuesto
+		.get("C")!
+		.filter((f) => f.gp! >= 20)
+		.map((f) => f.apg!)
+		.sort((a, b) => a - b);
+	return xs[Math.floor(xs.length * 0.9)]!;
+})();
 
 // Peso de cada dato para buscar los gemelos (la producción manda; los
 // ratings desempatan)
@@ -461,7 +619,12 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 	if (yo.gsr === undefined) {
 		yo.gsr = estimar("gsr", [...base, "mpg", ...(yo.apg !== undefined ? ["apg"] : [])]);
 	}
-	if (yo.apg === undefined) {
+	if (yo.apg === undefined && hist && pos === "C") {
+		const o = OBJETIVOS.apg!;
+		const xs = [...base, "mpg", "gsr"];
+		const tipico = Math.max(predecir(modelo(pos, xs, "apg", o.valida, o.valor), vars(yo, xs)), 0);
+		yo.apg = Math.min(tipico * rasgoDefensa(pos, hist.rasgos ?? [], "ast"), TOPE_ASIST_ARQUERO);
+	} else if (yo.apg === undefined) {
 		yo.apg = estimar("apg", [...base, "mpg", "gsr"]);
 	}
 	const todo = [...base, "mpg", "gsr", "apg"];
@@ -476,26 +639,38 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 	// cada temporada está entre el 78 % y el 98 %
 	x.ftp = Math.min(x.ftp!, 0.78 + 0.2 * variar());
 	if (hist) {
-		const reb = REB_HISTORICO[pos]! * hist.aereo;
-		const tap = TAP_HISTORICO[pos]! * hist.aereo;
-		for (const k of ["orb", "drb", "orbp", "drbp", "trbp"]) {
-			x[k]! *= reb;
-		}
-		x.blk! *= tap;
-		x.blkp! *= tap;
-		x.stl! *= ROBOS_HISTORICO;
-		x.stlp! *= ROBOS_HISTORICO;
+		// (desde el 29/12/2026, por sus cualidades: ver CUALIDADES)
+		const nivel = NIVEL_MOTOR.get(pos)!;
+		const med = MEDIANA_CUALIDADES[pos]!;
+		const reparto = REPARTO_FUTBOL[pos]!;
 		const def = DEFENSA_HISTORICA[pos];
-		if (def) {
-			const reb = x.orb! + x.drb!;
-			x.stl! *= def.stl;
-			x.stlp! *= def.stl;
-			x.drb! *= def.drb;
-			x.drbp! *= def.drb;
-			if (reb > 0) {
-				x.trbp! *= (x.orb! + x.drb!) / reb;
+		const rasgos = hist.rasgos ?? [];
+		const ruido = azar(`${semilla}|cualidades`);
+		const normal = () => (ruido() + ruido() + ruido() + ruido() - 2) / Math.sqrt(4 / 12);
+		const antes = { orb: x.orb!, drb: x.drb!, blk: x.blk!, stl: x.stl! };
+		for (const k of ["orb", "drb", "blk", "stl"] as const) {
+			const q = Math.min(Math.max(cualidad(pos, k, ratings) / med[k], 0.3), 2) ** EXPONENTE_CUALIDADES;
+			let v = nivel[k]! * q * Math.exp(AZAR_CUALIDADES * normal()) * rasgoDefensa(pos, rasgos, k);
+			if (k === "orb" || k === "drb") {
+				v *= reparto[k] * hist.aereo;
+				if (k === "drb" && def) {
+					v *= def.drb;
+				}
+			} else if (k === "blk") {
+				v *= Math.sqrt(hist.aereo);
+			} else {
+				v *= ROBOS_HISTORICO * (def?.stl ?? 1);
 			}
+			x[k] = v;
 		}
+		// Los porcentajes, en la misma proporción (avanzadas.ts los rehace
+		// para 1931-1998)
+		const prop = (a: number, b: number) => (b > 0 ? a / b : 1);
+		x.orbp! *= prop(x.orb!, antes.orb);
+		x.drbp! *= prop(x.drb!, antes.drb);
+		x.trbp! *= prop(x.orb! + x.drb!, antes.orb + antes.drb);
+		x.blkp! *= prop(x.blk!, antes.blk);
+		x.stlp! *= prop(x.stl!, antes.stl);
 		// Freno al récord (por partido); los porcentajes, en la misma proporción
 		const rec = RECORD_PUESTO.get(pos)!;
 		const frenar = (ks: string[], record: number, pcts: string[]) => {
@@ -507,7 +682,10 @@ export const completarTemporada = (pos: string, e: Entrada, ratings: Record<stri
 				}
 			}
 		};
-		frenar(["orb", "drb"], rec.reb!, ["orbp", "drbp", "trbp"]);
+		// (desde el 29/12/2026, los rebotes de los de campo con el récord de
+		// los centrales, si es más alto: un delantero de mucho salto puede
+		// ganar tantas pelotas como un central)
+		frenar(["orb", "drb"], pos === "C" ? rec.reb! : Math.max(rec.reb!, RECORD_PUESTO.get("FC")!.reb!), ["orbp", "drbp", "trbp"]);
 		frenar(["stl"], rec.stl!, ["stlp"]);
 		frenar(["blk"], rec.blk!, ["blkp"]);
 		frenar(["tov"], rec.tov!, []);

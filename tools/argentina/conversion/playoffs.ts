@@ -165,6 +165,8 @@ export type Jugador = {
 	pos: string;
 	ratings: Record<string, number>;
 	aereo: number;
+	// (desde el 29/12/2026: rebotes, tapones y robos por sus rasgos, carrera.ts)
+	rasgos?: string[];
 	pj: number;
 	titular: number;
 	entro: number;
@@ -194,6 +196,11 @@ export const golesNormales = (js: Jugador[]) => {
 export const playoffsDeClub = (temporada: number, club: string, partidos: Partido[], jugadores: Jugador[], normales: Map<string, number>, moderno = false) => {
 	const MIN_TITULAR = moderno ? MIN_TITULAR_MOTOR : MIN_TITULAR_HISTORICO;
 	const r = azar(`playoffs|${temporada}|${club}`);
+	// (desde el 29/12/2026, las asistencias de cada partido con su propio azar:
+	// el sorteo de Poisson usa más o menos números según la media, y con el
+	// mismo azar que el resto, cambiar las asistencias de la temporada cambiaba
+	// quién jugaba los partidos siguientes)
+	const rAst = azar(`playoffs|${temporada}|${club}|asistencias`);
 	const js = jugadores.filter((j) => j.pj > 0 && j.fila.gp > 0 && j.fila.min > 0);
 	const pjEquipo = Math.max(js.reduce((a, j) => a + j.titular, 0) / 11, 1);
 	const cambios = js.reduce((a, j) => a + j.entro, 0) / pjEquipo;
@@ -247,7 +254,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 			// (con un techo por partido: con más azar salían 19 en un partido, más
 			// del doble de lo suyo)
 			const media = (j.fila.ast / j.fila.min) * m * ritmo;
-			s.ast += Math.min(poisson(r, media * Math.exp(0.15 * normal(r))), Math.floor(1.5 * media + 1.5));
+			s.ast += Math.min(poisson(rAst, media * Math.exp(0.15 * normal(r))), Math.floor(1.5 * media + 1.5));
 			s.goles += goles.get(j) ?? 0;
 			const esperados = (participacion(j) > 0 ? j.goles / participacion(j) : 0) * parte;
 			s.esperados += esperados;
@@ -316,7 +323,7 @@ export const playoffsDeClub = (temporada: number, club: string, partidos: Partid
 			playoffs: true,
 			season: temporada,
 			tid: j.fila.tid,
-			...completarTemporada(j.pos, { gp: s.gp, gs: s.gs, min, pts, ast: s.ast }, j.ratings, `${j.semilla}|${temporada}|${club}|playoffs`, moderno ? {} : { historico: { aereo: j.aereo } }),
+			...completarTemporada(j.pos, { gp: s.gp, gs: s.gs, min, pts, ast: s.ast }, j.ratings, `${j.semilla}|${temporada}|${club}|playoffs`, moderno ? {} : { historico: { aereo: j.aereo, rasgos: j.rasgos ?? [] } }),
 		};
 		fila.pm = Math.round(s.pm);
 		if (j.fila.jerseyNumber !== undefined) {

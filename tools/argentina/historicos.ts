@@ -55,7 +55,7 @@ import { calcularPrevias, golesEfectivos, K_TEMPORADA } from "./conversion/goles
 import { puntosBase } from "./conversion/puntos-base.ts";
 import { ajustarPorPremios, ganadoresDelPremio, puestosPorPremios, type Historico } from "./premios-valores.ts";
 import { cambiosDeDireccion, MAX_CAMBIOS, sinMontanaRusa } from "./montana-rusa.ts";
-import { asistenciasHistoricas, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
+import { asistenciasHistoricas, COBERTURA_MODERNA, factorEpoca, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 import { claveHistorico, claveUsuario, filasUsuario, USUARIO, usuarioDe } from "./historicos-usuario.ts";
 import { dorsalesHistoricos } from "./dorsales-historicos.ts";
 
@@ -565,8 +565,30 @@ const asistencias = asistenciasHistoricas(
 		`Asistencias: ${[...asistencias.apg.values()].filter((x) => x.real).length} temporadas de campo con los pases de gol reales (1931-${ULTIMO_REAL}) y ${[...asistencias.apg.values()].filter((x) => !x.real).length} estimadas; pases sin jugador en las tandas: ${sinJugador.length} (${sinJugador.reduce((a, [, v]) => a + v, 0)} pases); escala: ${asistencias.media.toFixed(2)} por partido (el promedio de campo del motor, +15 %), récord ${asistencias.record.toFixed(1)}`,
 	);
 	for (const [pos, aj] of asistencias.ajustes) {
-		console.log(`Asistencias, ajuste 1931-${ULTIMO_REAL} ${pos} (${aj.de}, ${aj.n} temporadas): ${aj.a.toFixed(2)} + ${aj.b.toFixed(2)} × goles, desvío ${aj.sd.toFixed(2)}`);
+		const m = asistencias.moderno.ajustes.get(pos)!;
+		console.log(
+			`Asistencias, ajuste 1931-${ULTIMO_REAL} ${pos} (${aj.de}, ${aj.n} temporadas): ${aj.a.toFixed(2)} + ${aj.b.toFixed(2)} × goles, desvío ${aj.sd.toFixed(2)}; 2026 (${m.de}, ${m.n}): ${m.a.toFixed(2)} + ${m.b.toFixed(2)} × goles`,
+		);
 	}
+	// (29/12/2026) lo anotado del anuario y el peso del reparto de 2026, por década
+	const decadas = new Map<number, { anotado: number[]; peso: number[]; epoca: number[] }>();
+	for (const [s, w] of asistencias.pesoModerno) {
+		const d = Math.floor(s / 10) * 10;
+		const x = decadas.get(d) ?? { anotado: [], peso: [], epoca: [] };
+		x.peso.push(w);
+		x.epoca.push(factorEpoca(s));
+		if (s <= ULTIMO_REAL) {
+			x.anotado.push(asistencias.anotado.get(s)!);
+		}
+		decadas.set(d, x);
+	}
+	const prom = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
+	console.log(
+		`Asistencias por década (29/12/2026; en 2026, ${(COBERTURA_MODERNA * 100).toFixed(0)} % de los goles con asistencia): ${[...decadas]
+			.sort((a, b) => a[0] - b[0])
+			.map(([d, x]) => `${d}: ${x.anotado.length ? `anotado ${(prom(x.anotado) * 100).toFixed(0)} %, ` : ""}reparto de 2026 ${(prom(x.peso) * 100).toFixed(0)} %, época ×${prom(x.epoca).toFixed(2)}`)
+			.join("; ")}`,
+	);
 }
 
 // Goles efectivos (desde la v3.5.14, conversion/goles-efectivos.ts; el
@@ -855,8 +877,11 @@ for (const h of historicos) {
 	// para que queden primeros en ese sentido"): con los pases llevados a la
 	// escala del motor, seis quedaban segundos o terceros. El ganador pasa a
 	// tener una asistencia más que el primero de los demás; nadie más cambia
+	// (desde el 29/12/2026, también 1990-1998: los años sin la lista de
+	// posibles Playmakers; con las asistencias nuevas, el ganador tiene que
+	// seguir primero)
 	for (const { h, temporada } of porPremios.playmaker) {
-		if (temporada > ULTIMO_REAL) {
+		if (CANDIDATOS[String(temporada)] || temporada > 1998) {
 			continue;
 		}
 		const unidades: Unidad[] = [];
@@ -877,6 +902,18 @@ for (const h of historicos) {
 			continue;
 		}
 		const primero = otros.find((u) => totalDe(u) === maxOtros)!;
+		if (temporada > ULTIMO_REAL) {
+			// (1990-1998, estimadas: como con los posibles Playmakers, no se
+			// inventan asistencias: el ganador y el primero cambian sus totales)
+			ponerTotal(W, maxOtros);
+			ponerTotal(primero, antes);
+			let objetivo = maxOtros;
+			while (totalDe(W) <= Math.max(0, ...otros.map(totalDe))) {
+				ponerTotal(W, ++objetivo);
+			}
+			console.log(`Playmaker ${temporada}: ${h.nombre} ${antes} → ${totalDe(W)} asistencias (cambia su total con el primero de los demás: ${primero.h.nombre}, ${maxOtros} → ${totalDe(primero)})`);
+			continue;
+		}
 		let objetivo = maxOtros + 1;
 		ponerTotal(W, objetivo);
 		// (con el redondeo por fila, si hiciera falta, una más)
@@ -935,7 +972,7 @@ const jugadorDe = new Map<any, any>();
 // aéreo y semilla de cada jugador
 // La fila de carrera de cada fila de temporada regular (13/12/2026)
 const carreraDeFila = new WeakMap<any, any>();
-const paraPlayoffs = new Map<any, { posEn: (s: number) => string; ratingsDe: (s: number) => any; aereo: number; semilla: string }>();
+const paraPlayoffs = new Map<any, { posEn: (s: number) => string; ratingsDe: (s: number) => any; aereo: number; rasgos: string[]; semilla: string }>();
 const creadosPids = new Set<number>();
 let creados = 0;
 let leyendas = 0;
@@ -1153,7 +1190,7 @@ for (const { jugadores } of enOrden) {
 		// Carrera en la escala del motor, con los ratings de cada temporada
 		const ratingsDe = (s: number) => p.ratings.reduce((a: any, x: any) => (Math.abs(x.season - s) < Math.abs(a.season - s) ? x : a), p.ratings[0]);
 		jugadorDe.set(e, p);
-		paraPlayoffs.set(e, { posEn, ratingsDe, aereo: rasgos.includes("aereo+") ? 1.3 : rasgos.includes("aereo") ? 1.2 : 1, semilla: `${semillaNombre} ${e.nacimiento}` });
+		paraPlayoffs.set(e, { posEn, ratingsDe, aereo: rasgos.includes("aereo+") ? 1.3 : rasgos.includes("aereo") ? 1.2 : 1, rasgos, semilla: `${semillaNombre} ${e.nacimiento}` });
 		p.stats = e.carrera.map((f: any) => {
 			if (f.pj === 0) {
 				return null; // se completa abajo, todo en cero
@@ -1188,7 +1225,7 @@ for (const { jugadores } of enOrden) {
 					// (desde el 08/12/2026: minutos, rebotes, tapones y robos de los
 					// históricos, conversion/carrera.ts; el rasgo aéreo, ×1,2, y ×1,3
 					// con "+")
-					{ historico: { aereo: rasgos.includes("aereo+") ? 1.3 : rasgos.includes("aereo") ? 1.2 : 1 } },
+					{ historico: { aereo: rasgos.includes("aereo+") ? 1.3 : rasgos.includes("aereo") ? 1.2 : 1, rasgos } },
 				),
 			};
 			return fila;
@@ -1369,6 +1406,7 @@ const ordenarClubesDelAnio = (p: any) => {
 				pos: x.posEn(f.temporada),
 				ratings: x.ratingsDe(f.temporada),
 				aereo: x.aereo,
+				rasgos: x.rasgos,
 				pj: a.pj,
 				titular: a.titular ?? a.pj,
 				entro: a.entro ?? 0,

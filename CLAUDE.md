@@ -171,7 +171,7 @@ node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos
 node tools/argentina/lideres.ts ENTRADA.json SALIDA.json  # (12/12) títulos de líder de rebotes, quites y tapones 1931-1989 (desde la v3.8.0, 1931-1997 sin 1992) con la regla del juego (la negrita); dos el mismo año sí, los tres no (el usuario, 12/12) (lo corre armar-v2.sh, entre en-pausa.ts y avanzadas.ts)
 node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1; desde la v3.7.3.5, el FMVP sin lugares: uno solo), como mucho 2 del mismo club entre los cinco (FMVP 3; Golden Boot y Playmaker sin tope); desde la v3.7.3.3, primero los de premios/lugares-revision2.json (la segunda revisión, aceptada; si cambia un ganador, rehacerlo con premios-revision2.py sobre el archivo armado); con un tercer argumento, el informe (en armar-v2.sh: LUGARES_INFORME=ARCHIVO.md; el del 12/12: premios/lugares-1931-1989-2026-12-12.md) (lo corre armar-v2.sh, después de estrellas.ts)
 python3 -I tools/argentina/premios-revision2-datos.py DATOS.json && python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json INFORME.md PROPUESTA.json  # (13/12) segunda revisión de los premiados 1931-1989 con los números de los partidos (no solo el OVR), la lista mundial y mis listas anteriores; no toca el archivo (premios/revision2-1931-1989-2026-12-13.md y lugares-propuesta-2026-12-13.json; aceptada en la v3.7.3.3: lista 35 y premios/lugares-revision2.json, que lee premios-lugares.ts)
-node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 (desde la v3.8.0, 1931-1997 sin 1992) como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
+node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 (desde la v3.8.0, 1931-1997 sin 1992) como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); desde el 29/12/2026 (8), el DWS de 1931-1998 es el del fútbol: la defensa real del club (puntos recibidos en el cara a cara contra la liga) repartida por el peso de cada puesto (`PESO_DWS`, la mediana de los titulares del motor), los minutos y las paradas, sin negativos (2026, con la cuenta del juego; el juego lo usa en su Salón de la Fama desde 2027, en los retiros y para retirar camisetas; nosotros, en nada); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/visualizador-tarjetas.cjs ARCHIVO.json.gz SALIDA.json  # (14/12) abre el visualizador del usuario (bbgm-league-explorer) en un navegador sin pantalla y lista con sus funciones las tarjetas de premios ("Photo finish", "Robbed"), las carreras y la lista "Most robbed"; informe del 14/12: premios/visualizador-tarjetas-2026-12-14.md
 python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA] [--retirados]  # (14/12; con --retirados, solo las fotos de los jugadores clásicos: fotos/imagenes-clasicos-por-origen-2026-12-14.xlsx) todas las imágenes del archivo (fotos, escudos de hoy y de cada temporada, banderas), una fila por link, ordenadas por origen, con una columna para el link nuevo de Imgur; la foto metida en el archivo (data:image) va a CARPETA; la del 14/12: data/argentina/fotos/imagenes-por-origen-2026-12-14.xlsx
@@ -577,7 +577,21 @@ partidos de 1967-1989, `playoffs-historicos.json` y los campeones de 1967-1985):
     campo del motor (1,35), con un freno sin pasar el récord (13,3); en
     1967-1989, estimadas por puesto y goles con lo que dicen 1932-1966, más
     azar de semilla fija (pedido del usuario). Los Playmaker 1932-1954 van al
-    que más pases dio (8 corregidos).
+    que más pases dio (8 corregidos). **Desde el 29/12/2026 (8)** (el
+    usuario: "Las asistencias de 1931-1966 tienen que valer un poquito
+    más... hacia finales de los años 90, el noventa por ciento de los equipos
+    jugaban sin extremos"; reglas en el encabezado de
+    `asistencias-historicas.ts`): la parte del pase que los anuarios no
+    anotan (anotan del 63 al 76 % de los goles, en 2026 el 70 %) se completa
+    con lo que da en 2026 un jugador de su puesto con sus goles; los años de
+    más goles dan más, (goles por partido / los de 1967-1998)^0,3; en
+    1967-1998 el reparto por puesto se mezcla con el de 2026 según los
+    extremos que juegan ese año (en los 90, casi el de 2026); arqueros con
+    lo típico del motor y el rasgo "pies", con tope (ninguno entre los 10 de
+    su año); 2026 con esta misma cuenta (`actuales-2026.ts`; antes, cada uno
+    contra su puesto); Playmaker de 1990-1998 que no es el primero: cambia
+    su total con el del primero; las asistencias de los playoffs, con su
+    propio azar (`playoffs.ts`: cambiarlas ya no cambia quién juega).
 
 **Versiones:** vX.Y.Z = Fase.Versión.Parche. Cada equipo nuevo es una versión
 (v2.13 → v2.14); las correcciones sin equipo nuevo son parches (v2.14 →
@@ -1221,7 +1235,7 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
       del motor (`asistencias-historicas.ts`); solo los retirados;
     - minutos como en el motor; asistencias por ranking desde la v3.0;
     - desde la v3.0, carrera completa de los retirados
-      (`conversion/carrera.ts`; desde el 08/12, en los históricos: minutos por titularidades como en el motor, rebotes y tapones al nivel del motor de cada puesto con el aéreo ×1,2, robos +10 %, asistencias +15 % y freno al récord del puesto): todas las columnas del juego menos los
+      (`conversion/carrera.ts`; desde el 08/12, en los históricos: minutos por titularidades como en el motor, rebotes y tapones al nivel del motor de cada puesto con el aéreo ×1,2, robos +10 %, asistencias +15 % y freno al récord del puesto; desde el 29/12/2026 (8), rebotes ofensivos y defensivos por separado, tapones y robos según las cualidades del jugador ese año (salto, altura, fuerza, rebote, lectura, velocidad: `CUALIDADES`, contra `MEDIANA_CUALIDADES` de su puesto) y sus rasgos (`RASGOS_DEFENSA`; arqueros: reflejos, achique, pies, estático, inseguro...), el arquero sin rebote ofensivo y el "5" con robos ×2,2): todas las columnas del juego menos los
       récords de un partido (el usuario, 02/12: sin Game Highs), con lo
       típico del motor más el desvío de un "gemelo" (base: las 37.007
       temporadas de las 4 ligas simuladas, `motor-temporadas.json.gz`, de
