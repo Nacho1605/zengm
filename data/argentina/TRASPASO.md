@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Borrador v.3.11.4.3 (29/12, sin versión nueva): menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027 (bitácora del 29/12/2026 (2)). Antes, la segunda revisión general del 29/12, en el borrador v.3.11.4.2 (sin versión nueva: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`), sobre la primera, del 28/12, en el v.3.11.4.1 (bitácora del 28/12/2026 (2)). Última versión: **v3.11.4** (`data/argentina/BBGM_Argentina_2026_v.3.11.4_futbol.json`, sha256 `a73394232f8df10fb3bd7454b098d759d154d5dce22f1b0708be65536a0dc569`; jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12: bitácora del 28/12/2026). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12). Antes: v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.5** (`data/argentina/BBGM_Argentina_2026_v.3.11.5_futbol.json`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1374,6 +1374,33 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (3): v3.11.5, las dos revisiones generales, menos Fama y año de
+inicio 1931.** El usuario: "Armá la versión nueva." Es lo de los borradores
+v.3.11.4.1 (28/12/2026 (2)), v.3.11.4.2 (29/12/2026) y v.3.11.4.3 (29/12/2026
+(2)), sin nada nuevo.
+- Armado: `armar-v2.sh` (1 min 7 s), con la misma huella que el borrador
+  v.3.11.4.3 (`37cb3a82…`).
+- Validación: 0 errores.
+- Auditoría: 61 controles, 3 con las alertas de siempre (Draft 1, Edades 4,
+  Mismo nombre 15); "2027, pretemporada, inicio 1931".
+- Control de la lista del 28/12: 750 cambios, 0 sin aplicar.
+- Nombres de los premios: 2.348, 0 avisos.
+- Contra la v3.11.4, por pid (los mismos 16.276 jugadores):
+  - año de muerte de 2.406 retirados;
+  - personalidad de 1.053;
+  - forma de 271 libres de la base;
+  - 248 filas vacías de 2026 de 245 libres;
+  - 3 lesiones, en inglés;
+  - en la liga: el año de inicio, el equipo del usuario hasta 2026, las
+    Estrellas (a mitad de temporada y por capitanes) y `easterEggPlayers`;
+  - ningún OVR, puesto, premio ni equipo.
+- Fichas: 223 premiados de los premios trabajados, 4 sin foto (Rivadero,
+  Guglielminpietro, Camps y Roberto Carlos Sosa). Con `--todos`, lo mismo que
+  el 28/12 (970 premiados, a 330 les falta algo).
+- Páginas: las cuatro, con los mismos datos; actualizadas en los mismos links
+  con el rótulo v3.11.5.
+- Sale de la carpeta la v3.11.2 (versiones.md).
 
 **29/12/2026 (2): menos Fama y año de inicio 1931 (borrador v.3.11.4.3, sin
 versión nueva).** El usuario: "No armes la lista de hinchas, pero bajá la
