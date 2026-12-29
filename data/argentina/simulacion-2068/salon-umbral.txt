@@ -1,0 +1,12 @@
+factor de largo de temporada 0.534; hofFactor del archivo 0.46; umbral con él 29.5
+retirados con temporadas simuladas: 3630; con Salón del juego: 54
+hofFactor 0.46 (umbral 29.5): entran 54 (1.32 por temporada); mejor OVR de su carrera: mediana 70.0, el más bajo 55; con 60 o menos: 9
+hofFactor 0.62 (umbral 39.8): entran 31 (0.76 por temporada); mejor OVR de su carrera: mediana 72, el más bajo 56; con 60 o menos: 3
+hofFactor 0.70 (umbral 44.9): entran 27 (0.66 por temporada); mejor OVR de su carrera: mediana 72, el más bajo 56; con 60 o menos: 3
+hofFactor 0.80 (umbral 51.3): entran 20 (0.49 por temporada); mejor OVR de su carrera: mediana 72.0, el más bajo 58; con 60 o menos: 2
+hofFactor 0.90 (umbral 57.7): entran 16 (0.39 por temporada); mejor OVR de su carrera: mediana 72.0, el más bajo 60; con 60 o menos: 1
+hofFactor 1.00 (umbral 64.1): entran 10 (0.24 por temporada); mejor OVR de su carrera: mediana 74.0, el más bajo 60; con 60 o menos: 1
+hofFactor 1.20 (umbral 76.9): entran 8 (0.20 por temporada); mejor OVR de su carrera: mediana 76.5, el más bajo 60; con 60 o menos: 1
+hofFactor 1.40 (umbral 89.8): entran 4 (0.10 por temporada); mejor OVR de su carrera: mediana 78.0, el más bajo 72; con 60 o menos: 0
+
+Los 40 puntajes más altos (puntaje, jugador, mejor OVR, temporadas, retiro, Salón del juego, Estrellas):

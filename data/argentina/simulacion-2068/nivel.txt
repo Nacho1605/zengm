@@ -1,0 +1,88 @@
+origen en la v3.11.7: Counter({'histórico': 11407, 'draft generado': 3456, 'real': 1369, 'juvenil real': 44})
+temporada | jugadores | 1.º | 10.º | 30.º | 100.º | 200.º | mediana | top100: reales, juveniles reales, draft generado, relleno | edad media top100 | % de minutos
+2026 | 863 | 79 | 71 | 68 | 65 | 61 | 52 | 100 | 0 | 0 | 0 | 29.1 | {'real': 100.0}
+2027 | 985 | 79 | 71 | 69 | 66 | 62 | 53 | 100 | 0 | 0 | 0 | 30.3 | {'real': 100.0}
+2028 | 885 | 77 | 70 | 68 | 63 | 60 | 52 | 100 | 0 | 0 | 0 | 29.6 | {'real': 96.8, 'draft generado': 2.2, 'juvenil real': 0.9}
+2029 | 892 | 76 | 73 | 68 | 62 | 59 | 51.0 | 99 | 0 | 1 | 0 | 28.6 | {'real': 94.3, 'draft generado': 4.4, 'juvenil real': 1.2}
+2030 | 878 | 76 | 72 | 68 | 62 | 57 | 49.0 | 97 | 1 | 2 | 0 | 28.5 | {'real': 89.8, 'draft generado': 8.2, 'juvenil real': 1.9, 'relleno del juego': 0.1}
+2031 | 859 | 78 | 74 | 68 | 61 | 56 | 47 | 88 | 3 | 9 | 0 | 28.0 | {'real': 83.9, 'draft generado': 13.3, 'juvenil real': 2.7, 'relleno del juego': 0.1}
+2032 | 874 | 78 | 73 | 67 | 60 | 55 | 45.0 | 81 | 4 | 15 | 0 | 27.9 | {'real': 74.6, 'draft generado': 21.1, 'juvenil real': 3.7, 'relleno del juego': 0.5}
+2033 | 855 | 80 | 73 | 66 | 59 | 54 | 44 | 73 | 4 | 23 | 0 | 27.9 | {'real': 65.8, 'draft generado': 29.6, 'juvenil real': 3.9, 'relleno del juego': 0.7}
+2034 | 869 | 80 | 72 | 66 | 58 | 53 | 42 | 64 | 6 | 30 | 0 | 28.0 | {'real': 56.8, 'draft generado': 38.3, 'juvenil real': 4.2, 'relleno del juego': 0.6}
+2035 | 864 | 79 | 71 | 65 | 58 | 52 | 40.0 | 55 | 7 | 38 | 0 | 28.1 | {'real': 47.0, 'draft generado': 48.1, 'juvenil real': 4.2, 'relleno del juego': 0.7}
+2036 | 859 | 77 | 70 | 65 | 57 | 52 | 40 | 43 | 6 | 51 | 0 | 28.1 | {'real': 37.7, 'draft generado': 57.3, 'juvenil real': 4.4, 'relleno del juego': 0.6}
+2037 | 863 | 78 | 69 | 65 | 57 | 52 | 39 | 30 | 6 | 64 | 0 | 27.9 | {'real': 28.8, 'draft generado': 66.6, 'juvenil real': 3.8, 'relleno del juego': 0.7}
+2038 | 874 | 74 | 69 | 64 | 57 | 51 | 39.0 | 22 | 5 | 73 | 0 | 27.6 | {'real': 23.0, 'draft generado': 72.5, 'juvenil real': 3.1, 'relleno del juego': 1.4}
+2039 | 849 | 73 | 68 | 63 | 57 | 50 | 39 | 17 | 3 | 80 | 0 | 27.4 | {'draft generado': 77.4, 'real': 17.8, 'juvenil real': 2.8, 'relleno del juego': 2.1}
+2040 | 874 | 75 | 67 | 62 | 56 | 50 | 38.0 | 14 | 3 | 83 | 0 | 27.6 | {'draft generado': 81.7, 'real': 13.4, 'juvenil real': 2.4, 'relleno del juego': 2.4}
+2041 | 870 | 77 | 67 | 62 | 56 | 50 | 38.0 | 9 | 2 | 89 | 0 | 27.7 | {'draft generado': 86.6, 'real': 8.9, 'juvenil real': 2.0, 'relleno del juego': 2.5}
+2042 | 868 | 78 | 67 | 62 | 56 | 50 | 37.0 | 7 | 0 | 93 | 0 | 27.4 | {'draft generado': 89.1, 'real': 6.3, 'juvenil real': 1.7, 'relleno del juego': 2.9}
+2043 | 864 | 79 | 67 | 62 | 56 | 49 | 37.0 | 3 | 0 | 97 | 0 | 27.5 | {'draft generado': 91.7, 'real': 4.0, 'juvenil real': 1.4, 'relleno del juego': 2.9}
+2044 | 865 | 81 | 68 | 62 | 56 | 49 | 37 | 2 | 0 | 98 | 0 | 27.4 | {'draft generado': 93.4, 'real': 2.6, 'juvenil real': 1.0, 'relleno del juego': 2.9}
+2045 | 870 | 87 | 67 | 62 | 56 | 49 | 37.0 | 1 | 0 | 99 | 0 | 26.9 | {'draft generado': 94.8, 'real': 1.5, 'juvenil real': 0.5, 'relleno del juego': 3.1}
+2046 | 875 | 86 | 67 | 63 | 56 | 49 | 37 | 0 | 0 | 100 | 0 | 27.0 | {'draft generado': 95.6, 'real': 1.1, 'relleno del juego': 3.2, 'juvenil real': 0.1}
+2047 | 887 | 89 | 67 | 62 | 56 | 49 | 37 | 0 | 0 | 100 | 0 | 26.7 | {'draft generado': 96.7, 'real': 0.5, 'relleno del juego': 2.8}
+2048 | 875 | 86 | 66 | 62 | 56 | 49 | 36 | 0 | 0 | 100 | 0 | 27.0 | {'draft generado': 96.7, 'relleno del juego': 3.1, 'real': 0.1}
+2049 | 907 | 86 | 67 | 63 | 56 | 49 | 36 | 0 | 0 | 100 | 0 | 26.9 | {'draft generado': 96.5, 'relleno del juego': 3.5}
+2050 | 901 | 83 | 67 | 63 | 56 | 49 | 36 | 0 | 0 | 100 | 0 | 27.1 | {'draft generado': 97.2, 'relleno del juego': 2.8}
+2051 | 928 | 84 | 66 | 63 | 56 | 49 | 35.0 | 0 | 0 | 100 | 0 | 27.2 | {'draft generado': 97.2, 'relleno del juego': 2.8}
+2052 | 929 | 84 | 66 | 63 | 56 | 49 | 36 | 0 | 0 | 100 | 0 | 27.5 | {'draft generado': 96.4, 'relleno del juego': 3.6}
+2053 | 922 | 80 | 67 | 63 | 57 | 49 | 36.0 | 0 | 0 | 100 | 0 | 27.7 | {'draft generado': 97.1, 'relleno del juego': 2.9}
+2054 | 894 | 77 | 67 | 63 | 56 | 49 | 36.0 | 0 | 0 | 100 | 0 | 27.8 | {'draft generado': 97.5, 'relleno del juego': 2.5}
+2055 | 902 | 72 | 65 | 62 | 56 | 49 | 36.0 | 0 | 0 | 100 | 0 | 27.3 | {'draft generado': 96.3, 'relleno del juego': 3.7}
+2056 | 900 | 70 | 67 | 63 | 57 | 49 | 36.0 | 0 | 0 | 100 | 0 | 27.5 | {'draft generado': 96.1, 'relleno del juego': 3.9}
+2057 | 918 | 73 | 67 | 62 | 56 | 49 | 36.0 | 0 | 0 | 100 | 0 | 27.5 | {'draft generado': 96.4, 'relleno del juego': 3.6}
+2058 | 905 | 75 | 68 | 63 | 55 | 49 | 37 | 0 | 0 | 100 | 0 | 27.1 | {'draft generado': 97.2, 'relleno del juego': 2.8}
+2059 | 924 | 76 | 68 | 62 | 55 | 48 | 36.0 | 0 | 0 | 100 | 0 | 27.4 | {'draft generado': 96.9, 'relleno del juego': 3.1}
+2060 | 918 | 78 | 68 | 62 | 56 | 48 | 36.0 | 0 | 0 | 100 | 0 | 27.1 | {'draft generado': 97.1, 'relleno del juego': 2.9}
+2061 | 922 | 78 | 68 | 63 | 56 | 48 | 36.0 | 0 | 0 | 100 | 0 | 27.0 | {'draft generado': 96.6, 'relleno del juego': 3.4}
+2062 | 911 | 80 | 67 | 62 | 56 | 48 | 36 | 0 | 0 | 100 | 0 | 27.2 | {'draft generado': 96.4, 'relleno del juego': 3.6}
+2063 | 934 | 79 | 67 | 62 | 56 | 49 | 36.0 | 0 | 0 | 100 | 0 | 26.9 | {'draft generado': 96.5, 'relleno del juego': 3.5}
+2064 | 903 | 78 | 67 | 62 | 56 | 48 | 36 | 0 | 0 | 100 | 0 | 27.2 | {'draft generado': 95.7, 'relleno del juego': 4.3}
+2065 | 894 | 80 | 67 | 62 | 56 | 49 | 36.0 | 0 | 0 | 100 | 0 | 27.3 | {'draft generado': 96.2, 'relleno del juego': 3.8}
+2066 | 919 | 78 | 67 | 61 | 56 | 49 | 35 | 0 | 0 | 100 | 0 | 27.4 | {'draft generado': 96.5, 'relleno del juego': 3.5}
+2067 | 907 | 78 | 66 | 62 | 56 | 48 | 36 | 0 | 0 | 100 | 0 | 27.3 | {'draft generado': 96.3, 'relleno del juego': 3.7}
+
+temporada | equipos | promedio de los 11 mejores | el más fuerte | el más flojo
+2026 | 30 | 61.5 | RIV 69.8 | ERC 49.8
+2027 | 30 | 62.6 | RIV 69.8 | MAD 55.7
+2028 | 30 | 60.9 | RIV 68.5 | RIE 51.4
+2029 | 30 | 60.3 | BOC 67.9 | RIE 52.4
+2030 | 30 | 59.6 | ROS 64.7 | ATU 54.9
+2031 | 30 | 58.6 | BOC 63.0 | UNI 53.0
+2032 | 30 | 57.4 | BOC 62.7 | UNI 49.6
+2033 | 30 | 56.3 | RIV 62.4 | UNI 50.7
+2034 | 30 | 55.6 | RIV 60.9 | SAR 48.5
+2035 | 30 | 54.5 | RIV 60.2 | RIE 48.1
+2036 | 30 | 54.0 | RIV 60.4 | PLA 44.0
+2037 | 30 | 53.5 | RIV 59.9 | SAR 44.8
+2038 | 30 | 53.2 | RIV 59.4 | SAR 40.0
+2039 | 30 | 52.7 | BAR 57.3 | RIE 44.4
+2040 | 30 | 52.3 | GEM 57.4 | CCO 43.1
+2041 | 30 | 52.1 | ATU 57.0 | ROS 41.9
+2042 | 30 | 52.1 | BAN 57.5 | ROS 42.5
+2043 | 30 | 51.7 | BAN 59.0 | ROS 43.5
+2044 | 30 | 51.6 | BAN 58.4 | PLA 42.1
+2045 | 30 | 51.4 | BAN 57.3 | PLA 39.8
+2046 | 30 | 51.8 | BAR 58.4 | INR 42.8
+2047 | 30 | 51.7 | BAR 57.8 | PLA 43.1
+2048 | 30 | 51.6 | BAN 57.8 | PLA 45.2
+2049 | 30 | 51.6 | BAN 57.5 | GOD 36.3
+2050 | 30 | 51.5 | LAN 58.2 | GOD 42.2
+2051 | 30 | 51.5 | LAN 57.5 | RIE 41.8
+2052 | 30 | 51.8 | LAN 57.8 | CCO 42.2
+2053 | 30 | 51.3 | GIM 56.9 | CCO 39.5
+2054 | 30 | 51.3 | GIM 58.2 | GOD 40.9
+2055 | 30 | 51.5 | INR 57.4 | RIV 41.5
+2056 | 30 | 51.4 | GIM 56.4 | RIV 39.7
+2057 | 30 | 51.3 | VEL 57.9 | GEM 39.7
+2058 | 30 | 51.4 | VEL 56.5 | GEM 41.6
+2059 | 30 | 51.0 | INS 58.3 | RAC 43.8
+2060 | 30 | 51.4 | SLO 57.4 | GEM 44.6
+2061 | 30 | 51.4 | SLO 58.7 | RAC 43.8
+2062 | 30 | 51.2 | SLO 58.6 | RAC 42.5
+2063 | 30 | 51.3 | SLO 60.5 | RAC 41.7
+2064 | 30 | 51.2 | SLO 60.2 | RAC 39.8
+2065 | 30 | 51.3 | SLO 59.7 | GEM 42.3
+2066 | 30 | 51.3 | SLO 58.9 | DYJ 41.7
+2067 | 30 | 51.0 | HUR 58.9 | GEM 41.9

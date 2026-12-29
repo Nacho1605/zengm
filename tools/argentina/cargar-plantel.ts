@@ -320,9 +320,34 @@ const GOAT = {
 		"0.13*min(gs, 700) + 5*ast/1000",
 		"1.86*pm/500 + 35.7*pmPlayoffs/250 + 1.6*max(vorpPlayoffs, 0)",
 	].join(" + "),
+	// 29/12/2026 (11), con las dos ligas simuladas del usuario (2027 → 2040 y
+	// 2027 → 2068; el usuario: "Libertad creativa para corregir cosas"): la
+	// v3.11.7 sin el LMVP (el MVP de la Liguilla: la historia no lo tiene y
+	// los de la simulación lo sumaban dos veces con el FMVP) y con topes en el
+	// máximo de la historia en lo que el motor infla (con 16 equipos en los
+	// playoffs y diferencias de gol más grandes): +/- de la carrera 4.200
+	// (Labruna 4.163), +/- de los playoffs 570 (Labruna 560) y VORP de los
+	// playoffs 8,5 (Labruna 8). Ningún puntaje de la historia cambia
+	// (tools/argentina/simulacion/sim-goat-topes.py); GOAT=v3.11.7 arma con la
+	// anterior. Informe: simulacion-2068-analisis.md
+	"v3.11.8": [
+		// Dominio: MVP, Guante, premios de puesto defensivos y equipos ideales por temporada jugada
+		"1.34*awards.BDO^0.9 + 155*awards.BDO/max(numSeasons, 8) + 4*awards.ZPOY",
+		"135*awards.GoldenGlove/max(numSeasons, 8) + 22*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8)",
+		"73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
+		// Finales y premios grandes (sin el LMVP)
+		"7.85*awards.FMVP + 0.44*champ*awards.FMVP + 2*allStarMvp",
+		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PlaymakerAward^0.6",
+		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		// Títulos según el protagonismo
+		"0.26*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Titularidades, pases, +/- de la carrera y de las finales, con los topes
+		"0.13*min(gs, 700) + 5*ast/1000",
+		"1.86*min(pm, 4200)/500 + 35.7*min(pmPlayoffs, 570)/250 + 1.6*min(max(vorpPlayoffs, 0), 8.5)",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.7") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.8") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}
@@ -335,6 +360,13 @@ if (process.env.GOAT !== "base") {
 // mitad de año, la IA intenta un traspaso por día de partido antes del cierre
 // y por día de agencia libre, muchos menos días que una liga normal del juego)
 ga.aiTradesFactor = 1.15;
+// Retiro obligatorio a los 42 (29/12/2026 (11); el usuario: "Libertad creativa
+// para corregir cosas"): en la liga simulada 2027 → 2068, Paredes jugó hasta
+// los 46, Di María hasta los 45 y Nacho Fernández hasta los 43 (31 retiros
+// con 42 o más en 41 temporadas). Con 42, el que cumple 42 en la temporada
+// se retira al terminarla: un arquero puede llegar a los 42 y casi ningún
+// jugador de campo pasa los 40. RETIRO=0 arma sin tope, como hasta la v3.11.7
+ga.forceRetireAge = Number(process.env.RETIRO ?? 42);
 // Expansión automática apagada (v2.30.9). El usuario la había puesto en el
 // juego (25%, tope 30) esperando que se sumaran de a poco los clubes inactivos,
 // pero el juego la arma con ciudades de su propia lista, no con los equipos
@@ -1265,9 +1297,25 @@ if (ESCALA_TODO) {
 // el juego hace crecer a todos los mismos puntos, y la liga se desinflaba).
 // SUBA_DRAFT puntos de OVR más a cada prospecto generado, parejo (menos la
 // altura; los arqueros sin tiro), con el mismo techo. SUBA_DRAFT=0 arma como
-// la v2.27.7; SUBA_DRAFT=8, como la v2.27.8
-const SUBA_DRAFT = Number(process.env.SUBA_DRAFT ?? 12); // +8 en la v2.27.8; +12 desde la v2.27.9 (el usuario, con su segunda simulación)
-if (SUBA_DRAFT > 0) {
+// la v2.27.7; SUBA_DRAFT=8, como la v2.27.8; SUBA_DRAFT=12, como la v3.11.7.
+// Escalonada desde el 29/12/2026 (11) (el usuario: "Libertad creativa para
+// corregir cosas", con sus ligas simuladas 2027 → 2040 y 2027 → 2068): con
+// +12, el promedio de los 11 mejores de cada equipo bajaba de 62,6 (2027) a
+// 51,4 y quedaba ahí desde 2043 (61,5 en 2026). El OVR no es lineal (un punto
+// de rating vale 2,1 de OVR entre 37 y 54 y 1,2 entre 54 y 76), así que la
+// suba del draft llega achicada a la mejor edad. Pareja, +22 daba 60,7, pero
+// con el mejor de cada año en 85 (hoy 79; la escala abierta llega a 81) y el
+// 200.º en 58,5 (hoy 61). Escalonada, más a los prospectos más flojos: 38 −
+// 0,75 × su OVR sin suba, entre +12 y +38 (los de 35 o más, +12 como antes;
+// uno de 20, +23; uno de 0, +38): 61,7, con el mejor en 83, el 10.º en 74, el
+// 30.º en 70, el 100.º en 64, el 200.º en 60 y la mediana en 52 (hoy 79, 71,
+// 68, 65, 61 y 52), y sin juveniles de 70 en el primer draft
+// (tools/argentina/simulacion/sim-suba-exacta.py ... --escalonada;
+// simulacion-2068-analisis.md). SUBA_DRAFT=N, pareja como antes.
+const SUBA_DRAFT = process.env.SUBA_DRAFT === undefined ? undefined : Number(process.env.SUBA_DRAFT); // +8 en la v2.27.8; +12 desde la v2.27.9 (el usuario, con su segunda simulación); escalonada desde el 29/12/2026 (11)
+const subaDraft = (ovrSinSuba: number) =>
+	SUBA_DRAFT ?? Math.max(12, Math.min(38, Math.floor(38 - 0.75 * ovrSinSuba + 0.5)));
+if (SUBA_DRAFT === undefined || SUBA_DRAFT > 0) {
 	const TECHO = FORMA_2.techo!;
 	let n = 0;
 	let antes = 0;
@@ -1279,7 +1327,11 @@ if (SUBA_DRAFT > 0) {
 		}
 		const r = p.ratings.at(-1);
 		const pos = r.pos ?? p.pos;
-		const meta = r.ovr + SUBA_DRAFT;
+		const meta = r.ovr + subaDraft(r.ovr);
+		// el OVR sin la suba, para recortar-camadas.ts (que lo borra): con la
+		// suba escalonada, dos de distinto OVR pueden quedar iguales, y el
+		// recorte tiene que sacar a los más flojos de antes de la suba
+		p.ovrSinSuba = r.ovr;
 		const ks = KEYS.filter((k) => k !== "hgt" && !(pos === "C" && SIN_TIRO.includes(k)));
 		antes += r.ovr;
 		for (let i = 0; i < 100 && ovrOficial(r) < meta; i++) {
@@ -1307,7 +1359,7 @@ if (SUBA_DRAFT > 0) {
 		max = Math.max(max, r.ovr);
 	}
 	console.log(
-		`Draft generado más fuerte: ${n} prospectos +${SUBA_DRAFT} (OVR medio ${(antes / n).toFixed(1)} -> ${(despues / n).toFixed(1)}, máximo ${max})`,
+		`Draft generado más fuerte: ${n} prospectos ${SUBA_DRAFT === undefined ? "escalonada (+12 a +38)" : `+${SUBA_DRAFT}`} (OVR medio ${(antes / n).toFixed(1)} -> ${(despues / n).toFixed(1)}, máximo ${max})`,
 	);
 }
 

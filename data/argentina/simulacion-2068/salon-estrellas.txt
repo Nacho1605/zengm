@@ -1,0 +1,105 @@
+Entraron al Salón de la Fama (eventos desde 2027): 54
+  2040: Leandro Paredes (nació 1994, se retiró 2040, mejor OVR 79)
+  2040: Tiago Palacios (nació 2001, se retiró 2040, mejor OVR 69)
+  2041: Thiago Almada (nació 2001, se retiró 2041, mejor OVR 77)
+  2041: Matías Arias (nació 2007, se retiró 2041, mejor OVR 66)
+  2041: Mateo Retegui (nació 1999, se retiró 2041, mejor OVR 77)
+  2041: Jáminton Campaz (nació 2000, se retiró 2041, mejor OVR 71)
+  2041: Matías Fernández (nació 2001, se retiró 2041, mejor OVR 72)
+  2041: Baltasar Rodríguez (nació 2003, se retiró 2041, mejor OVR 68)
+  2042: Tomás Palacios (nació 2003, se retiró 2042, mejor OVR 74)
+  2042: Facundo Guch (nació 2007, se retiró 2042, mejor OVR 74)
+  2042: Ernesto Valladares (nació 2005, se retiró 2042, mejor OVR 76)
+  2043: Mateo Pérez Curci (nació 2006, se retiró 2043, mejor OVR 69)
+  2043: Lucas Ayala (nació 2007, se retiró 2043, mejor OVR 79)
+  2043: Alex Luna (nació 2004, se retiró 2043, mejor OVR 76)
+  2044: Alan Alcaraz (nació 2009, se retiró 2044, mejor OVR 72)
+  2044: Teo Farabello (nació 2010, se retiró 2044, mejor OVR 55)
+  2044: Alejandro Tello (nació 2008, se retiró 2044, mejor OVR 70)
+  2045: Clever Ferreira (nació 2003, se retiró 2045, mejor OVR 80)
+  2045: Nicolás Barros Schelotto (nació 2006, se retiró 2045, mejor OVR 80)
+  2045: Lautaro Ortiz (nació 2008, se retiró 2045, mejor OVR 66)
+  2046: Felipe Anso (nació 2007, se retiró 2046, mejor OVR 70)
+  2046: Gabriel Aued (nació 2008, se retiró 2046, mejor OVR 76)
+  2046: Facundo Jainikoski (nació 2008, se retiró 2046, mejor OVR 71)
+  2046: Leonel Flores (nació 2007, se retiró 2046, mejor OVR 76)
+  2047: Jonatan Rodríguez (nació 2009, se retiró 2047, mejor OVR 58)
+  2048: Tomás Aranda (nació 2007, se retiró 2048, mejor OVR 72)
+  2048: Thaiel Peralta (nació 2008, se retiró 2048, mejor OVR 61)
+  2049: Heriberto Elías (nació 2013, se retiró 2049, mejor OVR 60)
+  2050: Aaron Cabezas (nació 2012, se retiró 2050, mejor OVR 77)
+  2051: Santiago Colitto (nació 2014, se retiró 2051, mejor OVR 62)
+  2055: Deian Van Lacke (nació 2020, se retiró 2055, mejor OVR 62)
+  2055: Germán Ruiz (nació 2016, se retiró 2055, mejor OVR 73)
+  2055: Sebastián Kämpfer (nació 2019, se retiró 2055, mejor OVR 61)
+  2056: Roberto Bonilla (nació 2022, se retiró 2056, mejor OVR 60)
+  2058: Gabriel Luciano (nació 2017, se retiró 2058, mejor OVR 68)
+  2059: Domenico Palavecino (nació 2020, se retiró 2059, mejor OVR 60)
+  2059: Sergio Alonso (nació 2020, se retiró 2059, mejor OVR 89)
+  2059: Juan Benedetto (nació 2017, se retiró 2059, mejor OVR 80)
+  2060: Carmelo Baldassarra (nació 2021, se retiró 2060, mejor OVR 68)
+  2060: Máximo Luciano (nació 2021, se retiró 2060, mejor OVR 73)
+  2060: Fernando Carabajal (nació 2022, se retiró 2060, mejor OVR 66)
+  2060: Pocho Morales (nació 2023, se retiró 2060, mejor OVR 72)
+  2061: Jose Apaza (nació 2022, se retiró 2061, mejor OVR 72)
+  2061: Pablo de la Fuente (nació 2019, se retiró 2061, mejor OVR 75)
+  2062: Leonel Abellán (nació 2024, se retiró 2062, mejor OVR 73)
+  2062: Julio Tévez (nació 2028, se retiró 2062, mejor OVR 57)
+  2062: Cristian Ruiz (nació 2024, se retiró 2062, mejor OVR 56)
+  2063: Esteban Lódico (nació 2027, se retiró 2063, mejor OVR 56)
+  2064: Humberto Collado (nació 2025, se retiró 2064, mejor OVR 63)
+  2064: Rodrigo Aguerre (nació 2028, se retiró 2064, mejor OVR 59)
+  2064: Gerónimo Insúa (nació 2028, se retiró 2064, mejor OVR 64)
+  2065: Teo Garcia (nació 2027, se retiró 2065, mejor OVR 63)
+  2066: José Morgantini (nació 2030, se retiró 2066, mejor OVR 69)
+  2066: Samuel Ríos Novo (nació 2028, se retiró 2066, mejor OVR 70)
+Retirados en la simulación: 5993 edad media de retiro 32.1
+  Ángel Di María: retirado en 2033 a los 45; Salón: no
+  Leandro Paredes: retirado en 2040 a los 46; Salón: sí
+  Gonzalo Montiel: retirado en 2035 a los 38; Salón: no
+  Ángel Correa: retirado en 2036 a los 41; Salón: no
+  Nacho Fernández: retirado en 2033 a los 43; Salón: no
+  Thiago Almada: retirado en 2041 a los 40; Salón: sí
+
+Estrellas desde 2027 (tienda allStars):
+  2027: 36 jugadores; capitanes Fernández, Zapiola; resultado [133, 121]; MVP Lucas Zelarayán; puestos {'C': 11, 'F': 5, 'G': 1, 'PG': 15, 'SF': 4}
+  2028: 36 jugadores; capitanes Zelarayán, Almada; resultado [130, 140]; MVP Ángel Correa; puestos {'C': 8, 'F': 7, 'G': 2, 'PF': 1, 'PG': 14, 'SF': 3, 'SG': 1}
+  2029: 36 jugadores; capitanes Luna, Almada; resultado [123, 123]; MVP Diego Barrera; puestos {'C': 7, 'F': 6, 'FC': 1, 'G': 3, 'PF': 1, 'PG': 13, 'SF': 4, 'SG': 1}
+  2030: 36 jugadores; capitanes Luna, Sosa; resultado [120, 113]; MVP Diego Barrera; puestos {'C': 6, 'F': 7, 'FC': 1, 'G': 3, 'PF': 1, 'PG': 13, 'SF': 4, 'SG': 1}
+  2031: 36 jugadores; capitanes Guch, Andrada; resultado [150, 147]; MVP Nicolás Barros Schelotto; puestos {'C': 2, 'F': 6, 'FC': 1, 'G': 3, 'GF': 1, 'PG': 18, 'SF': 3, 'SG': 2}
+  2032: 36 jugadores; capitanes Campaz, Retegui; resultado [105, 118]; MVP Ángel Correa; puestos {'C': 3, 'F': 8, 'FC': 1, 'G': 2, 'GF': 1, 'PG': 15, 'SF': 5, 'SG': 1}
+  2033: 36 jugadores; capitanes Luna, Alcaraz; resultado [127, 127]; MVP Tobías Andrada; puestos {'C': 1, 'F': 5, 'FC': 2, 'G': 3, 'GF': 1, 'PF': 1, 'PG': 15, 'SF': 7, 'SG': 1}
+  2034: 36 jugadores; capitanes Barros Schelotto, Almada; resultado [142, 124]; MVP Nicolás Barros Schelotto; puestos {'C': 1, 'F': 7, 'FC': 1, 'G': 4, 'GF': 3, 'PF': 1, 'PG': 12, 'SF': 7}
+  2035: 36 jugadores; capitanes Luna, Barros Schelotto; resultado [134, 139]; MVP Thiago Almada; puestos {'C': 4, 'F': 6, 'FC': 2, 'G': 2, 'GF': 1, 'PG': 13, 'SF': 7, 'SG': 1}
+  2036: 36 jugadores; capitanes Valladares, Flores; resultado [147, 135]; MVP Felipe Anso; puestos {'C': 2, 'F': 2, 'FC': 3, 'G': 3, 'GF': 2, 'PF': 1, 'PG': 13, 'SF': 8, 'SG': 2}
+  2037: 36 jugadores; capitanes Guch, Guerrero; resultado [138, 142]; MVP Lautaro Ortiz; puestos {'C': 6, 'F': 3, 'FC': 1, 'G': 1, 'GF': 1, 'PF': 1, 'PG': 12, 'SF': 10, 'SG': 1}
+  2038: 36 jugadores; capitanes Elías, Aranda; resultado [140, 148]; MVP Tomás Aranda; puestos {'C': 3, 'F': 4, 'FC': 1, 'G': 2, 'GF': 3, 'PG': 14, 'SF': 6, 'SG': 3}
+  2039: 36 jugadores; capitanes Ortiz, Aranda; resultado [131, 138]; MVP Leonel Flores; puestos {'C': 6, 'F': 6, 'FC': 1, 'G': 2, 'GF': 2, 'PF': 1, 'PG': 9, 'SF': 7, 'SG': 2}
+  2040: 36 jugadores; capitanes Ortiz, Barros Schelotto; resultado [146, 137]; MVP Tomás Aranda; puestos {'C': 5, 'F': 5, 'FC': 2, 'G': 3, 'GF': 1, 'PG': 12, 'SF': 6, 'SG': 2}
+  2041: 36 jugadores; capitanes Barros Schelotto, Cabezas; resultado [143, 128]; MVP Germán Ruiz; puestos {'C': 4, 'F': 4, 'FC': 1, 'G': 5, 'GF': 1, 'PF': 1, 'PG': 13, 'SF': 7}
+  2042: 36 jugadores; capitanes Esmoris, Enrique; resultado [114, 130]; MVP Maxi Enrique; puestos {'C': 5, 'F': 4, 'FC': 1, 'G': 2, 'PG': 14, 'SF': 8, 'SG': 2}
+  2043: 36 jugadores; capitanes Morales, Benedetto; resultado [140, 121]; MVP Facundo Jainikoski; puestos {'C': 6, 'F': 5, 'G': 3, 'GF': 1, 'PF': 1, 'PG': 12, 'SF': 5, 'SG': 3}
+  2044: 36 jugadores; capitanes Alonso, Benedetto; resultado [118, 143]; MVP Sergio Alonso; puestos {'C': 6, 'F': 5, 'G': 2, 'PG': 14, 'SF': 7, 'SG': 2}
+  2045: 36 jugadores; capitanes Alonso, Benedetto; resultado [123, 123]; MVP Sergio Alonso; puestos {'C': 8, 'F': 6, 'G': 3, 'GF': 1, 'PF': 1, 'PG': 9, 'SF': 5, 'SG': 3}
+  2046: 36 jugadores; capitanes Alonso, Bonilla; resultado [140, 128]; MVP Sergio Alonso; puestos {'C': 5, 'F': 2, 'FC': 2, 'G': 3, 'GF': 2, 'PF': 1, 'PG': 11, 'SF': 7, 'SG': 3}
+  2047: 36 jugadores; capitanes Alonso, Luciano; resultado [155, 130]; MVP Iván Marchi; puestos {'C': 5, 'F': 5, 'FC': 1, 'G': 3, 'GF': 4, 'PG': 9, 'SF': 5, 'SG': 4}
+  2048: 36 jugadores; capitanes Alonso, Baldassarra; resultado [135, 108]; MVP Sergio Alonso; puestos {'C': 6, 'F': 2, 'FC': 1, 'G': 4, 'GF': 2, 'PG': 10, 'SF': 7, 'SG': 4}
+  2049: 36 jugadores; capitanes Alonso, Apaza; resultado [128, 108]; MVP Sergio Alonso; puestos {'C': 5, 'F': 6, 'G': 4, 'GF': 2, 'PF': 2, 'PG': 10, 'SF': 4, 'SG': 3}
+  2050: 36 jugadores; capitanes Alonso, Guzmán; resultado [133, 131]; MVP Sergio Alonso; puestos {'C': 5, 'F': 3, 'G': 2, 'GF': 2, 'PF': 1, 'PG': 14, 'SF': 6, 'SG': 3}
+  2051: 36 jugadores; capitanes Alonso, Apaza; resultado [130, 115]; MVP Sergio Alonso; puestos {'C': 5, 'F': 5, 'G': 3, 'GF': 4, 'PF': 1, 'PG': 12, 'SF': 3, 'SG': 3}
+  2052: 36 jugadores; capitanes Alonso, Palavecino; resultado [122, 131]; MVP Jose Apaza; puestos {'C': 9, 'F': 3, 'FC': 1, 'GF': 2, 'PF': 1, 'PG': 12, 'SF': 4, 'SG': 4}
+  2053: 36 jugadores; capitanes Alonso, Apaza; resultado [114, 124]; MVP Sergio Alonso; puestos {'C': 7, 'F': 3, 'G': 2, 'GF': 2, 'PG': 12, 'SF': 6, 'SG': 4}
+  2054: 36 jugadores; capitanes Alonso, Morgantini; resultado [114, 103]; MVP Adrián Arregui; puestos {'C': 6, 'F': 5, 'FC': 2, 'G': 1, 'GF': 1, 'PG': 14, 'SF': 3, 'SG': 4}
+  2055: 36 jugadores; capitanes Alonso, Apaza; resultado [136, 138]; MVP Jose Apaza; puestos {'C': 8, 'F': 5, 'PG': 12, 'SF': 10, 'SG': 1}
+  2056: 36 jugadores; capitanes Alonso, Cacciabue; resultado [136, 129]; MVP Unai Baldassarra; puestos {'C': 9, 'F': 5, 'FC': 2, 'G': 1, 'GF': 1, 'PG': 10, 'SF': 7, 'SG': 1}
+  2057: 36 jugadores; capitanes Collado, Alonso; resultado [121, 121]; MVP Matías Cacciabue; puestos {'C': 11, 'F': 3, 'G': 1, 'PF': 1, 'PG': 13, 'SF': 6, 'SG': 1}
+  2058: 36 jugadores; capitanes Cacciabue, Rodríguez; resultado [131, 143]; MVP Humberto Collado; puestos {'C': 6, 'F': 4, 'FC': 2, 'G': 2, 'GF': 1, 'PG': 12, 'SF': 7, 'SG': 2}
+  2059: 36 jugadores; capitanes Cacciabue, Garcia; resultado [136, 132]; MVP Matías Cacciabue; puestos {'C': 8, 'F': 3, 'FC': 1, 'G': 1, 'GF': 1, 'PF': 1, 'PG': 13, 'SF': 6, 'SG': 2}
+  2060: 36 jugadores; capitanes Cacciabue, Agramonte; resultado [135, 151]; MVP Germán Ortíz; puestos {'C': 8, 'F': 2, 'FC': 1, 'G': 1, 'GF': 2, 'PF': 2, 'PG': 12, 'SF': 6, 'SG': 2}
+  2061: 36 jugadores; capitanes Cacciabue, Goñi; resultado [129, 136]; MVP Ramón Araujo; puestos {'C': 8, 'F': 5, 'GF': 1, 'PG': 12, 'SF': 7, 'SG': 3}
+  2062: 36 jugadores; capitanes Cacciabue, Cruz; resultado [110, 117]; MVP Ramón Araujo; puestos {'C': 7, 'F': 3, 'FC': 2, 'G': 1, 'GF': 2, 'PF': 1, 'PG': 10, 'SF': 8, 'SG': 2}
+  2063: 36 jugadores; capitanes Cacciabue, Dellucci; resultado [122, 115]; MVP Ramón Araujo; puestos {'C': 4, 'F': 4, 'FC': 2, 'G': 1, 'GF': 3, 'PG': 13, 'SF': 8, 'SG': 1}
+  2064: 36 jugadores; capitanes Cacciabue, Araujo; resultado [125, 132]; MVP Ramón Araujo; puestos {'C': 5, 'F': 6, 'FC': 1, 'G': 1, 'GF': 2, 'PG': 10, 'SF': 8, 'SG': 3}
+  2065: 36 jugadores; capitanes Cacciabue, Araujo; resultado [137, 132]; MVP Isaac Espiga; puestos {'C': 6, 'F': 7, 'G': 2, 'GF': 2, 'PG': 11, 'SF': 7, 'SG': 1}
+  2066: 36 jugadores; capitanes Cacciabue, Araujo; resultado [125, 120]; MVP Lucas Goñi; puestos {'C': 1, 'F': 7, 'FC': 1, 'G': 2, 'GF': 4, 'PF': 1, 'PG': 9, 'SF': 7, 'SG': 4}
+  2067: 36 jugadores; capitanes Romero, Cacciabue; resultado [127, 127]; MVP Axel Camacho; puestos {'C': 3, 'F': 6, 'FC': 1, 'G': 1, 'GF': 3, 'PG': 11, 'SF': 9, 'SG': 2}

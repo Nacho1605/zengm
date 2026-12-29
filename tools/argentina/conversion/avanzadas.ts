@@ -13,7 +13,9 @@
 // DWS, OBPM, DBPM, VORP, +/- cada 100 y On/Off) y de
 // src/worker/core/team/processStats.basketball.ts (posesiones, ritmo, ORtg y
 // DRtg del club), con sus mismas rarezas (el 5 de los jugadores en cancha del
-// básquet en el ritmo y en el PER, el 48 del BPM, los 82 partidos del VORP).
+// básquet en el ritmo, el 48 del BPM, los 82 partidos del VORP). El PER, desde
+// el 29/12/2026 (11), como el juego oficial de hoy (sin el 5: ver
+// calculatePER).
 // Los números de caja de cada fila no se tocan: solo se rehacen las avanzadas
 // y el +/-.
 //
@@ -25,7 +27,8 @@
 //   minutos de los históricos son los del motor por titularidad (unos 57 por
 //   partido de titular) y no hay suplentes como en el motor: un club suma el
 //   68 % de los minutos de sus partidos. Con los partidos así, el PER, el ritmo
-//   y las WS quedan en la escala del motor (PER medio 6,9 por minuto);
+//   y las WS quedan en la escala del motor (PER medio 15 por minuto desde el
+//   29/12/2026, como el juego oficial de hoy; antes, 6,9: ver calculatePER);
 // - los rivales: los clubes con los que jugó según el cara a cara guardado
 //   (headToHeads: cuántos partidos con cada uno), con lo que cada rival hace
 //   por partido;
@@ -80,6 +83,8 @@ const gameLength = numPeriods * quarterLength;
 const gameLengthFactor = gameLength / (4 * 12);
 const NUM_GAMES_DEFAULT = 82;
 const MIN_PARTIDO = numPlayersOnCourt * gameLength;
+// El PER como el juego viejo (dividido por los 5 en cancha del básquet): PER_VIEJO=si
+const PER_VIEJO = process.env.PER_VIEJO === "si";
 
 // helpers.ratio
 const ratio = (a: number, b: number) => (b > 0 ? a / b : 0);
@@ -489,6 +494,7 @@ function calculatePER(players: any[], teamsByTid: Record<number, any>, league: a
 	}
 	const aPER: number[] = [];
 	league.aPER = 0;
+	let minutos = 0;
 	const factor = 2 / 3 - (0.5 * (league.ast / league.fg)) / (2 * (league.fg / league.ft));
 	const vop = league.pts / (league.fga - league.orb + league.tov + 0.44 * league.fta);
 	const drbp = (league.trb - league.orb) / league.trb;
@@ -518,8 +524,18 @@ function calculatePER(players: any[], teamsByTid: Record<number, any>, league: a
 		}
 		aPER[i] = paceAdj[t.tid]! * uPER;
 		league.aPER += aPER[i]! * p.stats.min;
+		minutos += p.stats.min;
 	}
-	league.aPER /= league.gp * 5 * gameLength;
+	// Desde el 29/12/2026 (11), como el juego oficial de hoy (versión
+	// 2026.12.29): el aPER de la liga es el promedio por minuto de todos los que
+	// jugaron (también los de 10 minutos o menos, que suman 0), así el PER medio
+	// queda en 15 con cualquier cantidad de jugadores en cancha. Antes, como el
+	// juego viejo: league.aPER /= league.gp * 5 * gameLength, con el 5 del
+	// básquet; con los 11 del fútbol, el PER medio daba 15 × 5/11 = 6,8 y el
+	// EWA, casi siempre negativo. Las ligas simuladas del usuario (2027 → 2040 y
+	// 2027 → 2068) ya traen el PER nuevo (15 de promedio) desde 2027: la
+	// historia quedaba en otra escala (PER_VIEJO=si arma como antes).
+	league.aPER /= PER_VIEJO ? league.gp * 5 * gameLength : minutos;
 	const PER = aPER.map((num) => num * (15 / league.aPER));
 	const EWA: number[] = [];
 	for (const [i, p] of players.entries()) {

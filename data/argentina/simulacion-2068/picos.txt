@@ -1,0 +1,106 @@
+Los 30 picos más altos (2027-2067):
+  89 Sergio Alonso (generado, PG, BAR) en 2047 a los 27; en 2027: None a los 7; draft 2040 #10
+  80 Juan Benedetto (generado, G, DYJ) en 2044 a los 27; en 2027: None a los 10; draft 2036 #1
+  80 Santiago Cruz (generado, GF, SLO) en 2062 a los 29; en 2027: None a los -6; draft 2052 #6
+  80 Nicolás Barros Schelotto (real, G, RAC) en 2034 a los 28; en 2027: 65 a los 21; draft 2025 #24
+  80 Clever Ferreira (real, FC, BAR) en 2033 a los 30; en 2027: 63 a los 24; draft 2025 #0
+  80 Alberto Romero (generado, F, RIE) en 2065 a los 23; en 2027: None a los -15; draft 2061 #3
+  79 Leandro Paredes (real, G, BOC) en 2027 a los 33; en 2027: 79 a los 33; draft 2012 #2
+  79 Ignacio Ovando (real, FC, ROS) en 2033 a los 26; en 2027: 68 a los 20; draft 2025 #28
+  79 Lucas Ayala (real, GF, SAR) en 2033 a los 26; en 2027: 51 a los 20; draft 2025 #10
+  78 Matías Cacciabue (generado, PG, BEL) en 2060 a los 28; en 2027: None a los -5; draft 2051 #18
+  78 Tobias Medina (generado, GF, SLO) en 2067 a los 25; en 2027: None a los -15; draft 2061 #29
+  77 Mateo Retegui (real, F, TIG) en 2028 a los 29; en 2027: 75 a los 28; draft 2019 #1
+  77 Aaron Cabezas (generado, FC, GEM) en 2041 a los 29; en 2027: None a los 15; draft 2032 #6
+  77 Tobías Andrada (real, SG, RIV) en 2031 a los 24; en 2027: 65 a los 20; draft 2025 #7
+  77 Thiago Almada (real, PG, RIV) en 2028 a los 27; en 2027: 75 a los 26; draft 2018 #4
+  77 Ángel Di María (real, SF, ROS) en 2027 a los 39; en 2027: 77 a los 39; draft 2006 #1
+  76 Ernesto Valladares (generado, SF, SLO) en 2033 a los 28; en 2027: 58 a los 22; draft 2027 #3
+  76 Gabriel Aued (generado, F, BAN) en 2032 a los 24; en 2027: 50 a los 19; draft 2027 #4
+  76 Gabriel Agramonte (generado, C, INS) en 2059 a los 25; en 2027: None a los -7; draft 2054 #11
+  76 Kevin D'Onofrio (generado, F, TIG) en 2060 a los 26; en 2027: None a los -7; draft 2054 #1
+  76 Leonel Flores (real, SF, LAN) en 2036 a los 29; en 2027: 68 a los 20; draft 2025 #1
+  76 Alex Luna (real, PG, GOD) en 2030 a los 26; en 2027: 68 a los 23; draft 2021 #29
+  76 Luca Regiardo (real, G, NOB) en 2031 a los 25; en 2027: 60 a los 21; draft 2025 #29
+  75 José Manuel López (real, F, LAN) en 2031 a los 31; en 2027: 74 a los 27; draft 2021 #9
+  75 Pablo de la Fuente (generado, GF, INR) en 2047 a los 28; en 2027: None a los 8; draft 2040 #6
+  75 Ramón Araujo (generado, PG, BAR) en 2060 a los 26; en 2027: None a los -7; draft 2053 #26
+  75 Gonzalo Montiel (real, GF, RIV) en 2027 a los 30; en 2027: 75 a los 30; draft 2017 #4
+  75 Santiago Fernández (real, FC, CCO) en 2033 a los 28; en 2027: 57 a los 22; draft 2025 #12
+  74 Leandro Fernández (generado, GF, RAC) en 2051 a los 29; en 2027: None a los 5; draft 2041 #1
+  74 Lautaro Rivero (real, PF, RIV) en 2030 a los 27; en 2027: 66 a los 24; draft 2024 #4
+
+Juveniles reales (44): pico medio 44.0, suba media desde 2027 14.8; 80+: 0, 70-79: 1, 60-69: 5, <60: 38
+  Alan Alcaraz: 2027 32 (18 años) → pico 72 en 2033 (HUR)
+  Santino Gianini: 2027 31 (19 años) → pico 67 en 2035 (ARG)
+  Lautaro Ortiz: 2027 35 (19 años) → pico 66 en 2032 (EST)
+  Thiago Parga: 2027 23 (18 años) → pico 65 en 2034 (BAR)
+  Tiziano Ramírez: 2027 36 (19 años) → pico 65 en 2032 (TAL)
+  Leo Cristaldo: 2027 33 (18 años) → pico 60 en 2032 (GEM)
+  Simón Prima: 2027 27 (19 años) → pico 59 en 2035 (INR)
+  Ignacio Alastra: 2027 25 (20 años) → pico 59 en 2032 (INR)
+  Mateo Martínez: 2027 45 (19 años) → pico 57 en 2028 (TAL)
+  Matías Satas: 2027 37 (19 años) → pico 56 en 2029 (RIV)
+  Emiliano Barrionuevo: 2027 28 (18 años) → pico 53 en 2031 (INS)
+  Alex Cardozo: 2027 29 (18 años) → pico 53 en 2031 (SLO)
+
+Jóvenes reales de los planteles (21 o menos en 2027, 82): pico medio 56.1, suba media 13.7
+  Nicolás Barros Schelotto: 2027 65 (21 años) → pico 80 en 2034 (RAC)
+  Ignacio Ovando: 2027 68 (20 años) → pico 79 en 2033 (ROS)
+  Lucas Ayala: 2027 51 (20 años) → pico 79 en 2033 (SAR)
+  Tobías Andrada: 2027 65 (20 años) → pico 77 en 2031 (RIV)
+  Leonel Flores: 2027 68 (20 años) → pico 76 en 2036 (LAN)
+  Luca Regiardo: 2027 60 (21 años) → pico 76 en 2031 (NOB)
+  Facundo Guch: 2027 55 (20 años) → pico 74 en 2031 (NOB)
+  Tomás Aranda: 2027 63 (20 años) → pico 72 en 2035 (BOC)
+  Facundo Herrera: 2027 56 (21 años) → pico 71 en 2031 (BOC)
+  Facundo Jainikoski: 2027 43 (19 años) → pico 71 en 2033 (RAC)
+  Alejandro Tello: 2027 36 (19 años) → pico 70 en 2036 (ATU)
+  Felipe Anso: 2027 41 (20 años) → pico 70 en 2034 (ARG)
+
+Draft generado por camada: los 10 primeros elegidos (pico medio), el mejor pico de la camada y la media de los 30 mejores picos
+  2020: 8 con ratings; 10 primeros elegidos nan; el mejor 37 (Joaquín Maroni); 30 mejores 27.5
+  2021: 16 con ratings; 10 primeros elegidos nan; el mejor 34 (Jonathan Fernández); 30 mejores 25.1
+  2022: 34 con ratings; 10 primeros elegidos nan; el mejor 34 (Emmanuel Komar); 30 mejores 26.3
+  2023: 41 con ratings; 10 primeros elegidos nan; el mejor 37 (Miguel Ángel Díaz); 30 mejores 28.1
+  2024: 54 con ratings; 10 primeros elegidos nan; el mejor 37 (Cristiano Quispe); 30 mejores 29.1
+  2025: 69 con ratings; 10 primeros elegidos nan; el mejor 38 (Darío Burruchaga); 30 mejores 30.6
+  2026: 83 con ratings; 10 primeros elegidos nan; el mejor 42 (Luca Ludueña); 30 mejores 32.1
+  2027: 95 con ratings; 10 primeros elegidos 65.5; el mejor 76 (Ernesto Valladares); 30 mejores 54.5
+  2028: 159 con ratings; 10 primeros elegidos 59.1; el mejor 72 (Tadeo Camacho); 30 mejores 56.7
+  2029: 161 con ratings; 10 primeros elegidos 50.7; el mejor 73 (Gastón Kaprof); 30 mejores 54.3
+  2030: 160 con ratings; 10 primeros elegidos 58.0; el mejor 68 (Oscar Rodríguez); 30 mejores 56.9
+  2031: 157 con ratings; 10 primeros elegidos 58.7; el mejor 69 (Lucas Merolla); 30 mejores 57.3
+  2032: 149 con ratings; 10 primeros elegidos 60.7; el mejor 77 (Aaron Cabezas); 30 mejores 59.3
+  2033: 163 con ratings; 10 primeros elegidos 54.3; el mejor 64 (Matías Canales); 30 mejores 56.6
+  2034: 156 con ratings; 10 primeros elegidos 58.7; el mejor 71 (Oliver Milani); 30 mejores 58.5
+  2035: 168 con ratings; 10 primeros elegidos 54.2; el mejor 73 (Germán Ruiz); 30 mejores 55.0
+  2036: 154 con ratings; 10 primeros elegidos 62.5; el mejor 80 (Juan Benedetto); 30 mejores 59.6
+  2037: 147 con ratings; 10 primeros elegidos 55.6; el mejor 72 (Maxi Enrique); 30 mejores 58.5
+  2038: 160 con ratings; 10 primeros elegidos 53.7; el mejor 66 (Antonio Jose Chicco); 30 mejores 54.1
+  2039: 154 con ratings; 10 primeros elegidos 56.5; el mejor 73 (Abram Durso); 30 mejores 55.9
+  2040: 162 con ratings; 10 primeros elegidos 56.5; el mejor 89 (Sergio Alonso); 30 mejores 58.1
+  2041: 145 con ratings; 10 primeros elegidos 58.1; el mejor 74 (Leandro Fernández); 30 mejores 55.9
+  2042: 146 con ratings; 10 primeros elegidos 57.2; el mejor 72 (Pocho Morales); 30 mejores 58.2
+  2043: 140 con ratings; 10 primeros elegidos 54.9; el mejor 73 (Leonel Abellán); 30 mejores 57.5
+  2044: 135 con ratings; 10 primeros elegidos 58.6; el mejor 67 (Erik Laba); 30 mejores 60.0
+  2045: 131 con ratings; 10 primeros elegidos 60.4; el mejor 67 (Emilio Guzmán); 30 mejores 59.5
+  2046: 141 con ratings; 10 primeros elegidos 52.9; el mejor 71 (Brian Bernabéi); 30 mejores 54.4
+  2047: 133 con ratings; 10 primeros elegidos 57.0; el mejor 68 (Lisandro Blondel); 30 mejores 58.1
+  2048: 141 con ratings; 10 primeros elegidos 53.6; el mejor 70 (Samuel Ríos Novo); 30 mejores 57.0
+  2049: 126 con ratings; 10 primeros elegidos 55.8; el mejor 70 (Emilio Soñora); 30 mejores 56.9
+  2050: 129 con ratings; 10 primeros elegidos 55.5; el mejor 71 (Jorge Cazalla); 30 mejores 55.7
+  2051: 124 con ratings; 10 primeros elegidos 58.8; el mejor 78 (Matías Cacciabue); 30 mejores 57.4
+  2052: 131 con ratings; 10 primeros elegidos 58.4; el mejor 80 (Santiago Cruz); 30 mejores 57.4
+  2053: 126 con ratings; 10 primeros elegidos 58.6; el mejor 75 (Ramón Araujo); 30 mejores 56.3
+  2054: 138 con ratings; 10 primeros elegidos 61.5; el mejor 76 (Gabriel Agramonte); 30 mejores 58.0
+  2055: 127 con ratings; 10 primeros elegidos 55.7; el mejor 63 (Néstor Jurado); 30 mejores 55.1
+  2056: 133 con ratings; 10 primeros elegidos 58.9; el mejor 70 (Sergio Blondel); 30 mejores 57.9
+  2057: 137 con ratings; 10 primeros elegidos 58.6; el mejor 72 (Youssef Sanchez); 30 mejores 57.2
+  2058: 132 con ratings; 10 primeros elegidos 58.7; el mejor 67 (Hector Udinesi); 30 mejores 56.5
+  2059: 120 con ratings; 10 primeros elegidos 58.4; el mejor 70 (Josep Secada); 30 mejores 58.3
+  2060: 112 con ratings; 10 primeros elegidos 52.6; el mejor 65 (Néstor Rosas); 30 mejores 53.0
+  2061: 118 con ratings; 10 primeros elegidos 58.4; el mejor 80 (Alberto Romero); 30 mejores 60.3
+  2062: 95 con ratings; 10 primeros elegidos 58.2; el mejor 71 (Axel Camacho); 30 mejores 57.7
+  2063: 97 con ratings; 10 primeros elegidos 56.5; el mejor 67 (Gonzalo Mejia); 30 mejores 51.6
+  2064: 73 con ratings; 10 primeros elegidos 57.8; el mejor 70 (Imanol Acosta); 30 mejores 53.8

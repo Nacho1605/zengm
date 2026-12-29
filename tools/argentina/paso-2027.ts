@@ -162,9 +162,13 @@ const realesCamada = camada.filter(esReal).length;
 if (realesCamada !== reales.size) {
 	throw new Error(`Juveniles reales: ${reales.size} en los planteles, ${realesCamada} en la camada ${NUEVA}`);
 }
+// Del más flojo al mejor con el OVR de antes de la suba del draft (desde el
+// 29/12/2026 (11): ovrSinSuba, de cargar-plantel.ts; la suba escalonada deja
+// iguales a algunos que eran distintos)
+const ovrDe = (p: any) => p.ovrSinSuba ?? p.ratings.at(-1).ovr;
 const inventados = camada
 	.filter((p: any) => !esReal(p))
-	.sort((a: any, b: any) => a.ratings.at(-1).ovr - b.ratings.at(-1).ovr || (b.pid ?? 1e9) - (a.pid ?? 1e9));
+	.sort((a: any, b: any) => ovrDe(a) - ovrDe(b) || (b.pid ?? 1e9) - (a.pid ?? 1e9));
 const sobran = Math.max(0, camada.length - MINIMO);
 const fuera = new Set(inventados.slice(0, sobran));
 const pidsFuera = new Set([...fuera].map((p: any) => p.pid));
@@ -174,8 +178,12 @@ for (const p of league.players) {
 		p.relatives = p.relatives.filter((r: any) => !pidsFuera.has(r.pid));
 	}
 }
+// el OVR sin la suba no queda en el archivo
+for (const p of league.players) {
+	delete p.ovrSinSuba;
+}
 console.log(
-	`Camada ${NUEVA}: ${pasan} de la de ${VIEJA} (${realesCamada} juveniles reales) más los ${camada.length - pasan} inventados que tenía = ${camada.length}; salen ${fuera.size} inventados (OVR ${inventados[0]?.ratings.at(-1).ovr} a ${inventados[sobran - 1]?.ratings.at(-1).ovr}); quedan ${camada.length - fuera.size}`,
+	`Camada ${NUEVA}: ${pasan} de la de ${VIEJA} (${realesCamada} juveniles reales) más los ${camada.length - pasan} inventados que tenía = ${camada.length}; salen ${fuera.size} inventados (OVR sin la suba ${inventados[0] ? ovrDe(inventados[0]) : "-"} a ${inventados[sobran - 1] ? ovrDe(inventados[sobran - 1]) : "-"}); quedan ${camada.length - fuera.size}`,
 );
 
 // 7

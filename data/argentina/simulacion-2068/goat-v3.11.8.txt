@@ -1,0 +1,18 @@
+  1   413.9 Sergio Alonso (PG, 2020)
+  2   384.4 Matías Cacciabue (PG, 2032)
+  3   315.3 Santiago Cruz (GF, 2033)
+  4   299.3 Ángel Labruna (PG, 1918)
+  5   244.2 Ricardo Bochini (PG, 1954)
+  6   242.8 Juan Benedetto (G, 2017)
+  7   233.4 José Morgantini (F, 2030)
+  8   227.8 Lautaro Ortiz (PG, 2008)
+  9   224.5 Leandro Paredes (G, 1994)
+ 10   220.2 Thiago Almada (PG, 2001)
+ 11   220.0 Tomás Aranda (PG, 2007)
+ 12   219.6 Mateo Retegui (F, 1999)
+ 13   219.1 Tomás Palacios (PF, 2003)
+ 14   213.0 José Manuel Moreno (PG, 1916)
+ 15   210.8 Arsenio Erico (F, 1915)
+top 10: {'PG': 6, 'GF': 1, 'G': 2, 'F': 1}
+top 30: {'PG': 11, 'GF': 1, 'G': 3, 'F': 6, 'PF': 1, 'SF': 4, 'C': 2, 'SG': 2}
+top 100: {'PG': 24, 'GF': 10, 'G': 9, 'F': 17, 'PF': 4, 'SF': 17, 'C': 8, 'SG': 6, 'FC': 5}

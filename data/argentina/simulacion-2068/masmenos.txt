@@ -1,0 +1,20 @@
+época | equipos (cobertura media de minutos) |  | dif. por partido del mejor (p90) | del campeón (mediana) | desvío entre equipos | playoffs: dif. por partido p90
+1931-1966 | 600 | 8.9 | 10.2 | 7.1 | 8.8
+1967-1989 | 613 | 5.3 | 6.6 | 5.5 | 7.2
+1990-1998 | 180 | 4.4 | 5.3 | 3.0 | 6.5
+2026 | 30 | 3.3 | 4.6 | 2.9 | 16.6
+2027-2040 | 420 | 8.8 | 8.3 | 7.0 | 6.4
+2041-2054 | 420 | 8.6 | 8.8 | 6.8 | 7.3
+2055-2067 | 390 | 8.4 | 12.1 | 6.8 | 6.9
+1950 equipos en playoffs 8
+1980 equipos en playoffs 8
+1995 equipos en playoffs 8
+2026 equipos en playoffs 8
+2027 equipos en playoffs 16
+2033 equipos en playoffs 16
+2039 equipos en playoffs 16
+2045 equipos en playoffs 16
+2051 equipos en playoffs 16
+2057 equipos en playoffs 16
+2063 equipos en playoffs 16
+2067 equipos en playoffs 16

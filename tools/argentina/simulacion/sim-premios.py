@@ -1,5 +1,5 @@
 # Uso: python3 -I tools/argentina/simulacion/sim-premios.py LIGA.json  # ganadores de la gala del juego en las temporadas simuladas, con puesto, club, OVR y edad
-# Liga simulada exportada por el usuario: solo se lee (no se importa). Hecha el 29/12/2026 para la liga 2027 → 2040 (simulacion-2040-analisis.md).
+# Liga simulada exportada por el usuario: solo se lee (no se importa). Hecha el 29/12/2026 para la liga 2027 → 2040 (simulacion-2040-analisis.md); desde la liga 2027 → 2068, con la última temporada jugada de la liga (ULT), no 2039.
 # Ganadores de la gala del juego en 2027-2039, con puesto, club, OVR y edad
 import json, sys, collections
 sim = json.load(open(sys.argv[1]))
@@ -27,5 +27,5 @@ for a in sorted((a for a in sim['awards'] if a['season'] >= 2027), key=lambda a:
         else:
             print(f"  {x['shortName']}: {info(w[0]['pid'], w[0]['tid'], y)}" + (f"  | 2.º {info(w[1]['pid'], w[1]['tid'], y)}" if len(w) > 1 and x['shortName'] in ('MVP', 'DPOY') else ''))
             pos[x['shortName']][[r for r in P[w[0]['pid']]['ratings'] if r['season'] == y][-1]['pos']] += 1
-print('\nPuestos de los ganadores 2027-2039:')
+print(f'\nPuestos de los ganadores 2027-{max(camp)}:')
 for k, c in pos.items(): print(f"  {k}: {dict(c.most_common())}")

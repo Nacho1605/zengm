@@ -1,0 +1,19 @@
+Temporadas 2027-2067. Con las fórmulas del archivo, ganadores iguales a los del juego: 693 de 697 premios-año.
+Puestos de los ganadores: fórmula del archivo (per/15) → con per/33
+  MVP: G 1, PG 20, SF 4, F 16  →  G 3, PG 21, SF 4, F 13
+  GoldenBoot: SG 1, PG 25, SF 4, F 11  →  SG 1, PG 25, SF 4, F 11
+  PlaymakerAward: PG 40, SF 1  →  PG 40, SF 1
+  GoldenGlove: C 41  →  C 41
+  DPOY: FC 9, PF 8, GF 21, G 3  →  FC 9, PF 8, GF 21, G 3
+  SUB: PG 34, SF 5, F 2  →  PG 34, SF 5, F 2
+  STR: F 41  →  F 41
+  WNG: SF 41  →  SF 41
+  N10: PG 41  →  PG 41
+  MID: G 34, SG 7  →  G 35, SG 6
+  FB: GF 41  →  GF 41
+  CB: FC 27, PF 14  →  FC 27, PF 14
+  TOTSD: FC 27, PF 15, GF 163  →  FC 31, PF 18, GF 156
+  TOTSM: G 99, SG 64, PG 42  →  G 105, SG 70, PG 30
+  TOTSA: SF 76, F 129  →  SF 88, F 117
+  ROY: C 2, FC 5, PF 2, G 1, SG 1, PG 15, SF 1, F 13  →  C 2, FC 16, PF 4, G 2, SG 2, PG 8, F 6
+  AllRookie: C 6, FC 37, PF 27, GF 4, G 11, SG 9, PG 33, SF 18, F 55  →  C 10, FC 47, PF 36, GF 5, G 14, SG 8, PG 33, SF 12, F 35

@@ -1,0 +1,21 @@
+jugador | total | MVP | ZPOY | Guante/temp | Def/temp | Ideal/temp | FMVP+LMVP | ASMVP | Botín/Guante/Playm | Estrellas/menores | Títulos | Tit+pases | +/- | Finales
+Sergio Alonso | 454.0 (suma 454.0) | 101.3 | 44.0 | 0.0 | 0.0 | 50.3 | 39.2 | 16.0 | 72.5 | 3.0 | 0.0 | 105.2 | 11.2 | 11.3
+    premios {'MVP': 11, 'FMVP': 0, 'LMVP': 5, 'GoldenBoot': 12, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 13, 'TOTSD': 0}; temporadas 19; títulos 0; partidos de playoffs 73, +/- playoffs -22, +/- carrera 3003
+Matías Cacciabue | 446.2 (suma 446.2) | 96.9 | 36.0 | 0.0 | 0.0 | 55.1 | 62.8 | 4.0 | 60.4 | 3.2 | 0.0 | 72.7 | 9.6 | 45.4
+    premios {'MVP': 9, 'FMVP': 1, 'LMVP': 7, 'GoldenBoot': 10, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 12, 'TOTSD': 0}; temporadas 16; títulos 0; partidos de playoffs 80, +/- playoffs 175, +/- carrera 2586
+Santiago Cruz | 366.0 (suma 366.0) | 0.0 | 8.0 | 0.0 | 29.3 | 53.9 | 52.5 | 0.0 | 0.0 | 2.1 | 5.6 | 69.7 | 10.2 | 134.7
+    premios {'MVP': 0, 'FMVP': 4, 'LMVP': 1, 'GoldenBoot': 0, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 0, 'TOTSD': 11}; temporadas 15; títulos 6; partidos de playoffs 84, +/- playoffs 852, +/- carrera 2747
+Ángel Labruna | 299.3 (suma 299.3) | 34.2 | 0.0 | 0.0 | 0.0 | 21.0 | 35.4 | 0.0 | 12.1 | 3.0 | 9.4 | 76.5 | 15.5 | 92.2
+    premios {'MVP': 4, 'FMVP': 3, 'LMVP': 0, 'GoldenBoot': 2, 'GoldenGlove': 0, 'TOTSA': 6, 'TOTSM': 0, 'TOTSD': 0}; temporadas 21; títulos 9; partidos de playoffs 100, +/- playoffs 560, +/- carrera 4163
+Juan Benedetto | 251.5 (suma 251.5) | 8.1 | 8.0 | 0.0 | 12.4 | 41.5 | 26.2 | 0.0 | 0.0 | 2.3 | 2.1 | 113.6 | 7.8 | 29.6
+    premios {'MVP': 1, 'FMVP': 2, 'LMVP': 1, 'GoldenBoot': 0, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 13, 'TOTSD': 0}; temporadas 23; títulos 2; partidos de playoffs 70, +/- playoffs 143, +/- carrera 2084
+Thiago Almada | 246.4 (suma 246.4) | 0.0 | 8.0 | 0.0 | 0.0 | 13.8 | 34.9 | 2.0 | 14.2 | 2.6 | 2.1 | 77.5 | 9.4 | 81.9
+    premios {'MVP': 0, 'FMVP': 1, 'LMVP': 3, 'GoldenBoot': 0, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 3, 'TOTSD': 0}; temporadas 16; títulos 2; partidos de playoffs 92, +/- playoffs 478, +/- carrera 2535
+Ricardo Bochini | 244.2 (suma 244.2) | 18.0 | 0.0 | 0.0 | 0.0 | 29.4 | 19.2 | 0.0 | 14.2 | 2.9 | 4.1 | 99.6 | 7.9 | 48.9
+    premios {'MVP': 2, 'FMVP': 2, 'LMVP': 0, 'GoldenBoot': 0, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 8, 'TOTSD': 0}; temporadas 20; títulos 4; partidos de playoffs 58, +/- playoffs 299, +/- carrera 2130
+José Morgantini | 233.4 (suma 233.4) | 10.5 | 8.0 | 0.0 | 0.0 | 34.6 | 10.1 | 0.0 | 0.0 | 2.5 | 4.1 | 67.8 | 11.3 | 84.6
+    premios {'MVP': 1, 'FMVP': 1, 'LMVP': 0, 'GoldenBoot': 0, 'GoldenGlove': 0, 'TOTSA': 8, 'TOTSM': 0, 'TOTSD': 0}; temporadas 17; títulos 5; partidos de playoffs 93, +/- playoffs 554, +/- carrera 3041
+José Manuel Moreno | 213.0 (suma 213.0) | 23.2 | 0.0 | 0.0 | 0.0 | 24.5 | 20.1 | 0.0 | 0.0 | 3.6 | 4.3 | 52.8 | 12.9 | 71.6
+    premios {'MVP': 2, 'FMVP': 2, 'LMVP': 0, 'GoldenBoot': 0, 'GoldenGlove': 0, 'TOTSA': 5, 'TOTSM': 0, 'TOTSD': 0}; temporadas 15; títulos 5; partidos de playoffs 67, +/- playoffs 438, +/- carrera 3472
+Diego Maradona | 208.6 (suma 208.6) | 66.7 | 0.0 | 0.0 | 0.0 | 36.8 | 8.3 | 0.0 | 30.5 | 1.7 | 1.0 | 40.1 | 5.6 | 17.9
+    premios {'MVP': 4, 'FMVP': 1, 'LMVP': 0, 'GoldenBoot': 3, 'GoldenGlove': 0, 'TOTSA': 0, 'TOTSM': 5, 'TOTSD': 0}; temporadas 10; títulos 1; partidos de playoffs 16, +/- playoffs 89, +/- carrera 1518

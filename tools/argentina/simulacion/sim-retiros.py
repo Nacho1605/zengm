@@ -1,8 +1,10 @@
 # Uso: python3 -I tools/argentina/simulacion/sim-retiros.py LIGA.json  # edades de retiro y jugadores de 40 o más
-# Liga simulada exportada por el usuario: solo se lee (no se importa). Hecha el 29/12/2026 para la liga 2027 → 2040 (simulacion-2040-analisis.md).
+# Liga simulada exportada por el usuario: solo se lee (no se importa). Hecha el 29/12/2026 para la liga 2027 → 2040 (simulacion-2040-analisis.md); desde la liga 2027 → 2068, con la última temporada jugada de la liga (ULT), no 2039.
 # Edades de retiro y jugadores de 40 o más en cancha, en la simulación
 import json, sys, collections
 L = json.load(open(sys.argv[1]))
+ULT = max(s['season'] for t in L['teams'] for s in t.get('seasons', []) if s.get('won', 0) + s.get('lost', 0) + s.get('tied', 0) > 0)  # última temporada jugada
+MUESTRA = sorted(set(list(range(2027, ULT + 1, max(1, (ULT - 2027) // 6))) + [ULT]))
 ret = collections.Counter(); ret_pos = collections.defaultdict(list)
 for p in L['players']:
     if p['tid'] != -3 or (p.get('retiredYear') or 0) < 2027: continue
@@ -13,7 +15,7 @@ for p in L['players']:
 print('edad de retiro (los que jugaron en la simulación):', sorted(ret.items()))
 for k, v in ret_pos.items(): v.sort(); print(f'  {k}: {len(v)}, mediana {v[len(v)//2]}, 40 o más: {sum(x >= 40 for x in v)}, 42 o más: {sum(x >= 42 for x in v)}')
 print('jugadores de 40 o más con partidos, por temporada (de campo / arqueros) y sus minutos:')
-for y in range(2027, 2040):
+for y in range(2027, ULT + 1):
     c = [0, 0]; mins = 0; tot = 0
     for p in L['players']:
         st = [s for s in p.get('stats', []) if s['season'] == y and not s['playoffs'] and s['gp'] > 0]

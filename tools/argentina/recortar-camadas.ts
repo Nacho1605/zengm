@@ -55,15 +55,19 @@ for (const [anio, xs] of [...porCamada].sort((a, b) => a[0] - b[0])) {
 	if (xs.length <= MINIMO) {
 		continue;
 	}
-	// Los inventados, del más flojo al mejor (a igual OVR, el de pid más alto)
+	// Los inventados, del más flojo al mejor (a igual OVR, el de pid más alto).
+	// Desde el 29/12/2026 (11), con el OVR de antes de la suba del draft
+	// (ovrSinSuba, de cargar-plantel.ts; lo borra paso-2027.ts, que también
+	// recorta): la suba escalonada deja iguales a algunos que eran distintos
+	const ovrDe = (p: any) => p.ovrSinSuba ?? p.ratings.at(-1).ovr;
 	const inventados = xs
 		.filter((p) => !esReal(p))
-		.sort((a, b) => a.ratings.at(-1).ovr - b.ratings.at(-1).ovr || (b.pid ?? 1e9) - (a.pid ?? 1e9));
+		.sort((a, b) => ovrDe(a) - ovrDe(b) || (b.pid ?? 1e9) - (a.pid ?? 1e9));
 	const sobran = Math.min(xs.length - MINIMO, inventados.length);
 	for (const p of inventados.slice(0, sobran)) {
 		fuera.add(p);
 	}
-	console.log(`Camada ${anio}: ${xs.length} → ${xs.length - sobran} (${r} reales; salen ${sobran} inventados, OVR ${inventados[0]?.ratings.at(-1).ovr} a ${inventados[sobran - 1]?.ratings.at(-1).ovr})`);
+	console.log(`Camada ${anio}: ${xs.length} → ${xs.length - sobran} (${r} reales; salen ${sobran} inventados, OVR sin la suba ${inventados[0] ? ovrDe(inventados[0]) : "-"} a ${inventados[sobran - 1] ? ovrDe(inventados[sobran - 1]) : "-"})`);
 }
 if (realesVistos !== reales.size) {
 	throw new Error(`Juveniles reales: ${reales.size} en los planteles, ${realesVistos} en las camadas`);

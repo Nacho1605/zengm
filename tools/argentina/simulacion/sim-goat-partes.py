@@ -21,6 +21,7 @@ for p in L['players']:
     n = f"{p['firstName']} {p['lastName']}"
     if n not in quien: continue
     o = gr.objeto(p)
+    if not o: continue  # sin estadísticas (un homónimo)
     vs = {k: gr.evaluar(c, o) for k, c in cod.items()}
     t = gr.evaluar(total, o)
     a = o['awards']

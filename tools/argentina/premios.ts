@@ -65,6 +65,60 @@ export const PRESTIGIO: Record<string, number> = {
 const PUESTOS = Object.keys(PESOS);
 const FUERA = "-1000 + 0*gp";
 
+// Factores por puesto de los premios que mezclan puestos (los puestos que no
+// están, afuera). Hasta el 29/12/2026 (11), estos (PREMIOS_FACTORES=v3.11.7
+// arma con ellos): Balón de Oro con PRESTIGIO, ROY y All-Rookie con PRESTIGIO
+// y el arquero en 0,45, etc.
+export const FACTORES_V3_11_7: Record<string, Record<string, number>> = {
+	BDO: { ...PRESTIGIO },
+	ROY: { ...PRESTIGIO, C: 0.45 },
+	"All-Rookie": { ...PRESTIGIO, C: 0.45 },
+	// Pivote 0,75: con 0,85 Paredes igual ganó en 2026
+	DPOY: { FC: 1, PF: 1, GF: 1.12, G: 0.75 },
+	// El revulsivo es casi siempre de mitad de cancha para adelante; el
+	// arquero suplente, afuera
+	SUB: { F: 1, SF: 1, PG: 1, SG: 0.95, G: 0.95, GF: 0.9, FC: 0.85, PF: 0.85 },
+	MID: { G: 1.05, SG: 1 },
+	CB: { FC: 1, PF: 1 },
+	// Los laterales sacan entre 60% y 66% de lo que sacan los centrales (dos
+	// temporadas simuladas): con 1,5 salen en promedio dos o tres de cada uno
+	// (en un equipo de 5 no se pueden fijar puestos)
+	"TOTS-D": { FC: 1, PF: 1, GF: 1.5 },
+	// Los mediapuntas sacan ~1,75 veces lo de pivotes y volantes: con 0,55
+	// queda un medio mezclado (en promedio, dos enganches)
+	"TOTS-M": { G: 1, SG: 1.05, PG: 0.55 },
+	// Con +20%, dos nueves y tres extremos en las dos temporadas de la liga
+	// del usuario (con +10%, uno solo en 2026)
+	"TOTS-A": { SF: 1, F: 1.2 },
+};
+// Desde el 29/12/2026 (11) (el usuario: "Libertad creativa para corregir
+// cosas", con sus ligas simuladas 2027 → 2040 y 2027 → 2068): en las 54
+// temporadas simuladas, con los de arriba, el Balón de Oro iba casi todo a
+// enganches, extremos y nueves (ningún arquero ni defensor), el SUB a los
+// enganches (81 %), el DPOY y el TOTS-D a los laterales (35 % y 74 %), el
+// TOTS-M a los pivotes (48 %, 21 % de enganches) y el ROY a los centrales y
+// enganches. Con estos, cada premio se reparte por puesto como los que dio el
+// usuario en 1967-2026 (el TOTS-D, 3 centrales y 2 laterales, su regla desde
+// 1962): premios-calibracion/sim-calibrar-puestos.ts, con los tres primeros de
+// cada año en los premios de uno; los dos centrales con el mismo factor; el
+// promedio de cada premio, como antes (así el % de victorias pesa lo mismo).
+// El arquero sigue afuera del DPOY y del SUB (en la historia del usuario, uno
+// de cada cuatro DPOY es arquero: en las simulaciones, con el arquero adentro,
+// ganaba de 15 % a 62 % según la época). Informe: simulacion-2068-analisis.md.
+export const FACTORES: Record<string, Record<string, number>> = {
+	// arquero 0,92: ~1 de cada 10 Balones de Oro (en la historia, 1 de cada 8)
+	BDO: { C: 0.92, FC: 1.05, PF: 1.05, GF: 0.78, G: 0.92, SG: 0.99, PG: 0.71, SF: 0.77, F: 0.95 },
+	ROY: { C: 0.45, FC: 0.65, PF: 0.65, GF: 1.09, G: 0.91, SG: 1.1, PG: 0.75, SF: 1.36, F: 1.03 },
+	"All-Rookie": { C: 0.58, FC: 0.7, PF: 0.7, GF: 1.1, G: 0.86, SG: 1.11, PG: 0.72, SF: 1.22, F: 1.01 },
+	DPOY: { FC: 1.01, PF: 1.01, GF: 0.96, G: 0.9 },
+	SUB: { FC: 0.81, PF: 0.81, GF: 1.2, G: 1.14, SG: 1.1, PG: 0.59, SF: 0.87, F: 0.98 },
+	MID: { G: 0.97, SG: 1.08 },
+	CB: { FC: 1, PF: 1 },
+	"TOTS-D": { FC: 1.12, PF: 1.12, GF: 1.27 },
+	"TOTS-M": { G: 0.93, SG: 1, PG: 0.67 },
+	"TOTS-A": { SF: 1.04, F: 1.16 },
+};
+
 // Umbral de minutos calibrado con 43 partidos, llevado a la temporada de hoy
 // (redondeado a 5')
 const PARTIDOS_CALIBRACION = 43;
@@ -96,6 +150,8 @@ const solo = (pos: string[], factor = 1) => Object.fromEntries(pos.map((p) => [p
 // cada carrera como un empate ("Photo finish" por 0,0 %, "lost by <0.1%"; el
 // usuario, 13/12/2026). Con la del puesto principal, sus márgenes son los del
 // juego en los premios de un puesto y se acercan en los de varios.
+const factoresActuales = (): Record<string, Record<string, number>> =>
+	process.env.PREMIOS_FACTORES === "v3.11.7" ? FACTORES_V3_11_7 : FACTORES;
 const conPrincipal = (principal: string, formulaByPos: Record<string, string>) => ({
 	formula: formulaByPos[principal]!,
 	formulaByPos,
@@ -116,19 +172,19 @@ const premio = (
 	resto: Record<string, unknown>,
 ) => ({ shortName, name, showStats, ...resto });
 
-const armarPremios = () => [
+const armarPremios = (F: Record<string, Record<string, number>> = factoresActuales()) => [
 	// --- Los grandes
 	premio("BDO", "Ballon d'Or", "offense", {
 		actAs: "mvp",
-		formula: temporada("SG", PRESTIGIO.SG!),
-		formulaByPos: porPuesto(PRESTIGIO, temporada),
+		formula: temporada("SG", F.BDO!.SG ?? 1),
+		formulaByPos: porPuesto(F.BDO!, temporada),
 	}),
 	// Uno por zona: el juego antepone el nombre corto de la zona
 	// (Metropolitano / Federal, en cargar-plantel.ts)
 	premio("ZPOY", "Player of the Year", "offense", {
 		group: "conf",
-		formula: temporada("SG", PRESTIGIO.SG!),
-		formulaByPos: porPuesto(PRESTIGIO, temporada),
+		formula: temporada("SG", F.BDO!.SG ?? 1),
+		formulaByPos: porPuesto(F.BDO!, temporada),
 	}),
 	premio("Golden Boot", "Golden Boot", "offense", {
 		formula: "pts*gp*(0.85 + 0.3*tsp/100)",
@@ -148,8 +204,7 @@ const armarPremios = () => [
 		...conPrincipal(
 			"FC",
 			porPuesto(
-				// Pivote 0,75: con 0,85 Paredes igual ganó en 2026
-				{ FC: 1, PF: 1, GF: 1.12, G: 0.75 },
+				F.DPOY!,
 				(_pos, factor) =>
 					`${factor} * ${participacion(2700, 1.5)} * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp`,
 			),
@@ -158,17 +213,15 @@ const armarPremios = () => [
 	premio("ROY", "Breakthrough of the Year", "offense", {
 		actAs: "roy",
 		rookie: true,
-		formula: temporada("SG", PRESTIGIO.SG!, 1800),
-		formulaByPos: porPuesto({ ...PRESTIGIO, C: 0.45 }, (pos, f) => temporada(pos, f, 1800)),
+		formula: temporada("SG", F.ROY!.SG ?? 1, 1800),
+		formulaByPos: porPuesto(F.ROY!, (pos, f) => temporada(pos, f, 1800)),
 	}),
 	premio("SUB", "Super Sub of the Year", "offense", {
 		bench: true,
-		// El revulsivo es casi siempre de mitad de cancha para adelante; el
-		// arquero suplente, afuera
 		...conPrincipal(
 			"F",
 			porPuesto(
-				{ F: 1, SF: 1, PG: 1, SG: 0.95, G: 0.95, GF: 0.9, FC: 0.85, PF: 0.85 },
+				F.SUB!,
 				(_pos, f) =>
 					`${f} * min(1, gp/${Math.round((20 * partidosTemporada) / PARTIDOS_CALIBRACION)}) * ${participacion(900, 1.2)} * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)`,
 			),
@@ -192,13 +245,13 @@ const armarPremios = () => [
 		...conPrincipal("PG", porPuesto(solo(["PG"]), temporada)),
 	}),
 	premio("MID", "Midfielder of the Year", "offense", {
-		...conPrincipal("SG", porPuesto({ G: 1.05, SG: 1 }, temporada)),
+		...conPrincipal("SG", porPuesto(F.MID!, temporada)),
 	}),
 	premio("FB", "Full-Back of the Year", "defense", {
 		...conPrincipal("GF", porPuesto(solo(["GF"]), temporada)),
 	}),
 	premio("CB", "Center-Back of the Year", "defense", {
-		...conPrincipal("FC", porPuesto(solo(["FC", "PF"]), temporada)),
+		...conPrincipal("FC", porPuesto(F.CB!, temporada)),
 	}),
 	// --- Liguilla (playoffs)
 	premio("LMVP", "Liguilla MVP", "offense", {
@@ -218,39 +271,34 @@ const armarPremios = () => [
 	// Glove forman 16: arquero, defensa, medio y ataque
 	premio("TOTS-D", "All-Defense", "defense", {
 		numTeams: 1,
-		// Los laterales sacan entre 60% y 66% de lo que sacan los centrales
-		// (dos temporadas simuladas): con 1,5 salen en promedio dos o tres de
-		// cada uno (en un equipo de 5 no se pueden fijar puestos)
-		...conPrincipal("FC", porPuesto({ FC: 1, PF: 1, GF: 1.5 }, temporada)),
+		...conPrincipal("FC", porPuesto(F["TOTS-D"]!, temporada)),
 	}),
 	premio("TOTS-M", "All-Midfield", "offense", {
 		numTeams: 1,
-		// Los mediapuntas sacan ~1,75 veces lo de pivotes y volantes: con 0,55
-		// queda un medio mezclado (en promedio, dos enganches)
-		...conPrincipal("G", porPuesto({ G: 1, SG: 1.05, PG: 0.55 }, temporada)),
+		...conPrincipal("G", porPuesto(F["TOTS-M"]!, temporada)),
 	}),
 	premio("TOTS-A", "All-Attack", "offense", {
 		numTeams: 1,
-		// Con +20%, dos nueves y tres extremos en las dos temporadas de la liga
-		// del usuario (con +10%, uno solo en 2026)
-		...conPrincipal("SF", porPuesto({ SF: 1, F: 1.2 }, temporada)),
+		...conPrincipal("SF", porPuesto(F["TOTS-A"]!, temporada)),
 	}),
 	premio("All-Rookie", "All-Rookie", "offense", {
 		numTeams: 1,
 		rookie: true,
-		formula: temporada("SG", PRESTIGIO.SG!, 1800),
-		formulaByPos: porPuesto({ ...PRESTIGIO, C: 0.45 }, (pos, f) => temporada(pos, f, 1800)),
+		formula: temporada("SG", F["All-Rookie"]!.SG ?? 1, 1800),
+		formulaByPos: porPuesto(F["All-Rookie"]!, (pos, f) => temporada(pos, f, 1800)),
 	}),
 ];
-const conPartidos = (partidos: number) => {
+const conPartidos = (partidos: number, F?: Record<string, Record<string, number>>) => {
 	const antes = partidosTemporada;
 	partidosTemporada = partidos;
 	try {
-		return armarPremios();
+		return armarPremios(F);
 	} finally {
 		partidosTemporada = antes;
 	}
 };
+// La gala con otros factores por puesto (premios-calibracion/sim-calibrar-puestos.ts)
+export const premiosConFactores = (F: Record<string, Record<string, number>>, partidos = PARTIDOS_TEMPORADA) => conPartidos(partidos, F);
 // La gala del juego (2026 en adelante): umbrales para 32 partidos
 export const PREMIOS = conPartidos(PARTIDOS_TEMPORADA);
 // La copia de la gala que guarda la entrada de premios de cada temporada

@@ -1,0 +1,127 @@
+54 temporadas simuladas
+  ≠ PG Nacho Fernández (2027)  →  C Santiago Beltrán (2027)
+  ≠ PG Thiago Almada (2028)  →  G Leandro Paredes (2028)
+  ≠ F Mateo Retegui (2029)  →  C Santiago Beltrán (2029)
+    F José Manuel López (2030)  →  F José Manuel López (2030)
+    SF Leonel Flores (2031)  →  SF Leonel Flores (2031)
+    SF Leonel Flores (2032)  →  SF Leonel Flores (2032)
+    SF Leonel Flores (2033)  →  SF Leonel Flores (2033)
+    SF Leonel Flores (2034)  →  SF Leonel Flores (2034)
+    SF Leonel Flores (2035)  →  SF Leonel Flores (2035)
+    SF Leonel Flores (2036)  →  SF Leonel Flores (2036)
+    SF Leonel Flores (2037)  →  SF Leonel Flores (2037)
+    SF Leonel Flores (2038)  →  SF Leonel Flores (2038)
+  ≠ SF Leonel Flores (2039)  →  F Juan David Rolón (2039)
+  ≠ SF Ángel Di María (2027)  →  C Santiago Beltrán (2027)
+  ≠ F Agustín Módica (2028)  →  PF Tomás Palacios (2028)
+    F Mateo Retegui (2029)  →  F Mateo Retegui (2029)
+  ≠ F Mateo Retegui (2030)  →  F José Manuel López (2030)
+    F Mateo Retegui (2031)  →  F Mateo Retegui (2031)
+    F Mateo Retegui (2032)  →  F Mateo Retegui (2032)
+    F Alan Alcaraz (2033)  →  F Alan Alcaraz (2033)
+    F Mateo Retegui (2034)  →  F Mateo Retegui (2034)
+    SF Jáminton Campaz (2035)  →  SF Jáminton Campaz (2035)
+    F Alan Alcaraz (2036)  →  F Alan Alcaraz (2036)
+    SF Ernesto Valladares (2037)  →  SF Ernesto Valladares (2037)
+  ≠ SF Ernesto Valladares (2038)  →  G Nicolás Barros Schelotto (2038)
+    F Gabriel Aued (2039)  →  F Gabriel Aued (2039)
+  ≠ F Facundo Jainikoski (2040)  →  C Néstor Carabajal (2040)
+    G Juan Benedetto (2041)  →  G Juan Benedetto (2041)
+    F Maxi Enrique (2042)  →  F Maxi Enrique (2042)
+  ≠ F Facundo Jainikoski (2043)  →  G Juan Benedetto (2043)
+  ≠ F Franco Centurión (2044)  →  G Juan Benedetto (2044)
+  ≠ PG Sergio Alonso (2045)  →  G Juan Benedetto (2045)
+  ≠ PG Sergio Alonso (2046)  →  G Juan Benedetto (2046)
+    PG Sergio Alonso (2047)  →  PG Sergio Alonso (2047)
+  ≠ PG Sergio Alonso (2048)  →  G Juan Benedetto (2048)
+    PG Sergio Alonso (2049)  →  PG Sergio Alonso (2049)
+    PG Sergio Alonso (2050)  →  PG Sergio Alonso (2050)
+    PG Sergio Alonso (2051)  →  PG Sergio Alonso (2051)
+    PG Sergio Alonso (2052)  →  PG Sergio Alonso (2052)
+    PG Sergio Alonso (2053)  →  PG Sergio Alonso (2053)
+    F José Morgantini (2054)  →  F José Morgantini (2054)
+  ≠ PG Sergio Alonso (2055)  →  FC Emilio Soñora (2055)
+    PG Sergio Alonso (2056)  →  PG Sergio Alonso (2056)
+    PG Matías Cacciabue (2057)  →  PG Matías Cacciabue (2057)
+    PG Matías Cacciabue (2058)  →  PG Matías Cacciabue (2058)
+    PG Matías Cacciabue (2059)  →  PG Matías Cacciabue (2059)
+  ≠ PG Matías Cacciabue (2060)  →  C Gabriel Agramonte (2060)
+    PG Matías Cacciabue (2061)  →  PG Matías Cacciabue (2061)
+    PG Matías Cacciabue (2062)  →  PG Matías Cacciabue (2062)
+    PG Matías Cacciabue (2063)  →  PG Matías Cacciabue (2063)
+    PG Matías Cacciabue (2064)  →  PG Matías Cacciabue (2064)
+    F Alberto Romero (2065)  →  F Alberto Romero (2065)
+    PG Matías Cacciabue (2066)  →  PG Matías Cacciabue (2066)
+    F Alberto Romero (2067)  →  F Alberto Romero (2067)
+BDO (3 de arriba por año)
+  meta (premios del usuario 1967-2026): C 12, FC 1, PF 9, GF 1, G 9, SG 7, PG 20, SF 12, F 28
+  con los factores de la v3.11.7 {"F":1.2,"SF":1,"PG":0.88,"SG":0.96,"G":0.92,"GF":0.88,"FC":0.85,"PF":0.85,"C":0.6}: C 0, FC 0, PF 0, GF 1, G 3, SG 0, PG 25, SF 27, F 45 (error 0.73)
+  con los nuevos {"C":0.92,"FC":1.05,"PF":1.05,"GF":0.78,"G":0.92,"SG":0.99,"PG":0.71,"SF":0.77,"F":0.95}: C 12, FC 7, PF 3, GF 2, G 8, SG 6, PG 22, SF 12, F 27 (error 0.06)
+    2027-2039: v3.11.7 C 0, FC 0, PF 0, GF 0, G 0, SG 0, PG 12, SF 35, F 54 → nuevos C 14, FC 6, PF 5, GF 0, G 8, SG 3, PG 9, SF 21, F 35
+    2040 en adelante: v3.11.7 C 0, FC 0, PF 0, GF 1, G 6, SG 0, PG 37, SF 19, F 37 → nuevos C 10, FC 8, PF 1, GF 4, G 8, SG 10, PG 35, SF 5, F 20
+    ganadores 2027-2039: v3.11.7 C 0, FC 0, PF 0, GF 0, G 0, SG 0, PG 8, SF 50, F 42 → nuevos C 12, FC 0, PF 4, GF 0, G 8, SG 0, PG 0, SF 38, F 38
+    ganadores 2040 en adelante: v3.11.7 C 0, FC 0, PF 0, GF 0, G 4, SG 0, PG 71, SF 0, F 25 → nuevos C 7, FC 4, PF 0, GF 0, G 21, SG 0, PG 54, SF 0, F 14
+ROY (3 de arriba por año)
+  meta (premios del usuario 1967-2026): C 4, FC 7, PF 4, GF 12, G 7, SG 7, PG 12, SF 25, F 23
+  con los factores de la v3.11.7 {"F":1.2,"SF":1,"PG":0.88,"SG":0.96,"G":0.92,"GF":0.88,"FC":0.85,"PF":0.85,"C":0.45}: C 4, FC 21, PF 13, GF 3, G 3, SG 4, PG 17, SF 6, F 29 (error 0.70)
+  con los nuevos {"C":0.45,"FC":0.65,"PF":0.65,"GF":1.09,"G":0.91,"SG":1.1,"PG":0.75,"SF":1.36,"F":1.03}: C 4, FC 8, PF 4, GF 12, G 6, SG 6, PG 12, SF 25, F 22 (error 0.04)
+    2027-2039: v3.11.7 C 7, FC 25, PF 15, GF 6, G 3, SG 4, PG 6, SF 4, F 31 → nuevos C 7, FC 13, PF 6, GF 17, G 6, SG 6, PG 4, SF 17, F 26
+    2040 en adelante: v3.11.7 C 1, FC 18, PF 11, GF 0, G 4, SG 4, PG 27, SF 8, F 27 → nuevos C 1, FC 5, PF 4, GF 7, G 7, SG 7, PG 18, SF 32, F 19
+    ganadores 2027-2039: v3.11.7 C 8, FC 21, PF 8, GF 0, G 4, SG 0, PG 8, SF 4, F 46 → nuevos C 13, FC 8, PF 4, GF 8, G 4, SG 13, PG 4, SF 25, F 21
+    ganadores 2040 en adelante: v3.11.7 C 4, FC 14, PF 4, GF 0, G 4, SG 4, PG 46, SF 0, F 25 → nuevos C 0, FC 0, PF 0, GF 11, G 4, SG 7, PG 14, SF 46, F 18
+All-Rookie (5 de arriba por año)
+  meta (premios del usuario 1967-2026): C 12, FC 10, PF 10, GF 13, G 4, SG 8, PG 9, SF 14, F 19
+  con los factores de la v3.11.7 {"F":1.2,"SF":1,"PG":0.88,"SG":0.96,"G":0.92,"GF":0.88,"FC":0.85,"PF":0.85,"C":0.45}: C 3, FC 19, PF 13, GF 3, G 7, SG 4, PG 14, SF 8, F 27 (error 0.57)
+  con los nuevos {"C":0.58,"FC":0.7,"PF":0.7,"GF":1.1,"G":0.86,"SG":1.11,"PG":0.72,"SF":1.22,"F":1.01}: C 12, FC 13, PF 7, GF 13, G 5, SG 8, PG 10, SF 14, F 20 (error 0.03)
+    2027-2039: v3.11.7 C 5, FC 21, PF 13, GF 7, G 10, SG 4, PG 8, SF 6, F 27 → nuevos C 11, FC 15, PF 8, GF 17, G 7, SG 8, PG 4, SF 9, F 21
+    2040 en adelante: v3.11.7 C 2, FC 17, PF 14, GF 1, G 4, SG 4, PG 20, SF 10, F 28 → nuevos C 13, FC 11, PF 5, GF 9, G 4, SG 7, PG 14, SF 19, F 19
+DPOY (3 de arriba por año)
+  meta (premios del usuario 1967-2026): FC 33, PF 40, GF 13, G 13
+  con los factores de la v3.11.7 {"FC":1,"PF":1,"GF":1.12,"G":0.75}: FC 38, PF 22, GF 35, G 5 (error 0.43)
+  con los nuevos {"FC":1.01,"PF":1.01,"GF":0.96,"G":0.9}: FC 46, PF 27, GF 14, G 14 (error 0.02)
+    2027-2039: v3.11.7 FC 46, PF 36, GF 15, G 3 → nuevos FC 49, PF 37, GF 4, G 10
+    2040 en adelante: v3.11.7 FC 30, PF 10, GF 54, G 7 → nuevos FC 43, PF 17, GF 23, G 18
+    ganadores 2027-2039: v3.11.7 FC 35, PF 46, GF 19, G 0 → nuevos FC 35, PF 58, GF 0, G 8
+    ganadores 2040 en adelante: v3.11.7 FC 21, PF 7, GF 61, G 11 → nuevos FC 25, PF 11, GF 36, G 29
+SUB (3 de arriba por año)
+  meta (premios del usuario 1967-2026): FC 1, PF 4, GF 4, G 9, SG 12, PG 12, SF 26, F 31
+  con los factores de la v3.11.7 {"F":1,"SF":1,"PG":1,"SG":0.95,"G":0.95,"GF":0.9,"FC":0.85,"PF":0.85}: FC 1, PF 0, GF 0, G 0, SG 0, PG 81, SF 12, F 6 (error 1.37)
+  con los nuevos {"FC":0.81,"PF":0.81,"GF":1.2,"G":1.14,"SG":1.1,"PG":0.59,"SF":0.87,"F":0.98}: FC 4, PF 1, GF 5, G 9, SG 12, PG 13, SF 27, F 29 (error 0.07)
+    2027-2039: v3.11.7 FC 1, PF 0, GF 0, G 0, SG 0, PG 74, SF 15, F 9 → nuevos FC 5, PF 1, GF 5, G 5, SG 12, PG 9, SF 29, F 33
+    2040 en adelante: v3.11.7 FC 0, PF 0, GF 0, G 0, SG 0, PG 87, SF 10, F 4 → nuevos FC 4, PF 0, GF 5, G 12, SG 13, PG 17, SF 25, F 25
+    ganadores 2027-2039: v3.11.7 FC 0, PF 0, GF 0, G 0, SG 0, PG 81, SF 19, F 0 → nuevos FC 4, PF 0, GF 4, G 4, SG 8, PG 8, SF 42, F 31
+    ganadores 2040 en adelante: v3.11.7 FC 0, PF 0, GF 0, G 0, SG 0, PG 86, SF 7, F 7 → nuevos FC 4, PF 0, GF 4, G 11, SG 25, PG 14, SF 14, F 29
+MID (3 de arriba por año)
+  meta (premios del usuario 1967-2026): G 51, SG 49
+  con los factores de la v3.11.7 {"G":1.05,"SG":1}: G 69, SG 31 (error 0.34)
+  con los nuevos {"G":0.97,"SG":1.08}: G 53, SG 47 (error 0.03)
+    2027-2039: v3.11.7 G 76, SG 24 → nuevos G 60, SG 40
+    2040 en adelante: v3.11.7 G 62, SG 38 → nuevos G 46, SG 54
+    ganadores 2027-2039: v3.11.7 G 92, SG 8 → nuevos G 77, SG 23
+    ganadores 2040 en adelante: v3.11.7 G 75, SG 25 → nuevos G 29, SG 71
+CB (3 de arriba por año)
+  meta (premios del usuario 1967-2026): FC 49, PF 51
+  con los factores de la v3.11.7 {"FC":1,"PF":1}: FC 60, PF 40 (error 0.00)
+  con los nuevos {"FC":1,"PF":1}: FC 60, PF 40 (error 0.00)
+    2027-2039: v3.11.7 FC 58, PF 42 → nuevos FC 58, PF 42
+    2040 en adelante: v3.11.7 FC 63, PF 37 → nuevos FC 63, PF 37
+    ganadores 2027-2039: v3.11.7 FC 46, PF 54 → nuevos FC 46, PF 54
+    ganadores 2040 en adelante: v3.11.7 FC 71, PF 29 → nuevos FC 71, PF 29
+TOTS-D (5 de arriba por año)
+  meta (premios del usuario 1967-2026): FC 30, PF 30, GF 40
+  con los factores de la v3.11.7 {"FC":1,"PF":1,"GF":1.5}: FC 15, PF 11, GF 74 (error 0.67)
+  con los nuevos {"FC":1.12,"PF":1.12,"GF":1.27}: FC 37, PF 23, GF 40 (error 0.01)
+    2027-2039: v3.11.7 FC 21, PF 18, GF 61 → nuevos FC 47, PF 31, GF 22
+    2040 en adelante: v3.11.7 FC 10, PF 4, GF 86 → nuevos FC 29, PF 16, GF 56
+TOTS-M (5 de arriba por año)
+  meta (premios del usuario 1967-2026): G 29, SG 23, PG 48
+  con los factores de la v3.11.7 {"G":1,"SG":1.05,"PG":0.55}: G 48, SG 31, PG 21 (error 0.53)
+  con los nuevos {"G":0.93,"SG":1,"PG":0.67}: G 29, SG 23, PG 47 (error 0.01)
+    2027-2039: v3.11.7 G 55, SG 25, PG 19 → nuevos G 30, SG 16, PG 54
+    2040 en adelante: v3.11.7 G 41, SG 36, PG 24 → nuevos G 29, SG 30, PG 41
+TOTS-A (5 de arriba por año)
+  meta (premios del usuario 1967-2026): SF 48, F 52
+  con los factores de la v3.11.7 {"SF":1,"F":1.2}: SF 40, F 60 (error 0.17)
+  con los nuevos {"SF":1.04,"F":1.16}: SF 50, F 50 (error 0.03)
+    2027-2039: v3.11.7 SF 41, F 59 → nuevos SF 52, F 48
+    2040 en adelante: v3.11.7 SF 39, F 61 → nuevos SF 49, F 51

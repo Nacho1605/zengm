@@ -162,7 +162,7 @@ node tools/argentina/arqueros.ts ARCHIVO.json > data/argentina/arqueros/valores-
 node tools/argentina/ajustar-ovr.ts EQUIPO APELLIDO OVR  # cambia un OVR (y sus ratings a mano)
 node tools/argentina/desde-juego.ts LIGA_DEL_USUARIO.json VERSION_QUE_USÓ.json # importa fotos, OVR, parientes y equipos (a equipos.csv); las camisetas del juego no
 node tools/argentina/equipos-csv.ts ARCHIVO.json # regenera equipos.csv desde una versión (conserva "club" y "revisar")
-python3 -I tools/argentina/simulacion/sim-nivel.py LIGA_SIMULADA.json VERSION.json data/argentina/planteles  # (29/12/2026) liga simulada del usuario (solo se lee, no se importa): nivel por temporada; las otras sim-*.py (origen, picos, suba del draft, premios, Estrellas y Salón, GOAT por partes y con topes, +/-, puestos, PER, retiros, empates y lesiones) y las sim-*.mjs; informe de la liga 2027 → 2040: data/argentina/simulacion-2040-analisis.md
+python3 -I tools/argentina/simulacion/sim-nivel.py LIGA_SIMULADA.json VERSION.json data/argentina/planteles  # (29/12/2026) liga simulada del usuario (solo se lee, no se importa): nivel por temporada; las otras sim-*.py (origen, picos, suba del draft, premios, Estrellas y Salón, GOAT por partes y con topes, +/-, puestos, PER, retiros, empates y lesiones) y las sim-*.mjs; informe de la liga 2027 → 2040: data/argentina/simulacion-2040-analisis.md; de la 2027 → 2068, con las correcciones para la v3.11.8: data/argentina/simulacion-2068-analisis.md (también sim-suba-exacta.py LIGA VERSION planteles [--escalonada], el nivel con otra suba del draft con la cuenta del OVR del juego; sim-salon-umbral.py, el Salón de la Fama del juego; y premios-calibracion/sim-calibrar-puestos.ts, sim-gala.ts y sim-premios-reales.py, la gala recalculada y sus factores por puesto)
 node tools/argentina/completar-rendimiento.mjs EQUIPO  # Rendimiento completo de un plantel ya cargado (datos en data/argentina/rendimiento/)
 node tools/argentina/escalera-web.ts ARCHIVO.json ANTERIOR.json  # datos de la escalera del usuario
 node tools/argentina/retirados-web.ts ARCHIVO.json ANTERIOR.json  # datos de la página de retirados e históricos
@@ -174,7 +174,7 @@ node tools/argentina/eventos-programados.ts ENTRADA.json SALIDA.json  # ascensos
 node tools/argentina/lideres.ts ENTRADA.json SALIDA.json  # (12/12) títulos de líder de rebotes, quites y tapones 1931-1989 (desde la v3.8.0, 1931-1997 sin 1992) con la regla del juego (la negrita); dos el mismo año sí, los tres no (el usuario, 12/12) (lo corre armar-v2.sh, entre en-pausa.ts y avanzadas.ts)
 node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json  # (12/12) lugares 2 a 5 de cada premio individual 1931-1989 (rank 2-5; el juego cuenta solo el 1; desde la v3.7.3.5, el FMVP sin lugares: uno solo), como mucho 2 del mismo club entre los cinco (FMVP 3; Golden Boot y Playmaker sin tope); desde la v3.7.3.3, primero los de premios/lugares-revision2.json (la segunda revisión, aceptada; si cambia un ganador, rehacerlo con premios-revision2.py sobre el archivo armado); con un tercer argumento, el informe (en armar-v2.sh: LUGARES_INFORME=ARCHIVO.md; el del 12/12: premios/lugares-1931-1989-2026-12-12.md) (lo corre armar-v2.sh, después de estrellas.ts)
 python3 -I tools/argentina/premios-revision2-datos.py DATOS.json && python3 -I tools/argentina/premios-revision2.py ARCHIVO.json DATOS.json INFORME.md PROPUESTA.json  # (13/12) segunda revisión de los premiados 1931-1989 con los números de los partidos (no solo el OVR), la lista mundial y mis listas anteriores; no toca el archivo (premios/revision2-1931-1989-2026-12-13.md y lugares-propuesta-2026-12-13.json; aceptada en la v3.7.3.3: lista 35 y premios/lugares-revision2.json, que lee premios-lugares.ts)
-node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 (desde la v3.8.0, 1931-1997 sin 1992) como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); desde el 29/12/2026 (8), el DWS de 1931-1998 es el del fútbol: la defensa real del club (puntos recibidos en el cara a cara contra la liga) repartida por el peso de cada puesto (`PESO_DWS`, la mediana de los titulares del motor), los minutos y las paradas, sin negativos (2026, con la cuenta del juego; el juego lo usa en su Salón de la Fama desde 2027, en los retiros y para retirar camisetas; nosotros, en nada); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
+node tools/argentina/conversion/avanzadas.ts ENTRADA.json SALIDA.json  # (10/12) PER, EWA, WS, BPM, VORP, ORtg, DRtg, %, +/- y On/Off de 1931-1989 (desde la v3.8.0, 1931-1997 sin 1992) como los calcula el juego (lo corre armar-v2.sh antes de estrellas.ts); desde el 29/12/2026 (11), para la próxima versión, el PER con la cuenta de hoy del juego oficial (normalizado con los minutos de todos, media 15; antes 6,82 y EWA negativo; PER_VIEJO=si, la de antes); desde el 29/12/2026 (8), el DWS de 1931-1998 es el del fútbol: la defensa real del club (puntos recibidos en el cara a cara contra la liga) repartida por el peso de cada puesto (`PESO_DWS`, la mediana de los titulares del motor), los minutos y las paradas, sin negativos (2026, con la cuenta del juego; el juego lo usa en su Salón de la Fama desde 2027, en los retiros y para retirar camisetas; nosotros, en nada); diagnóstico contra el motor: python3 tools/argentina/conversion/avanzadas-diagnostico/diag.py ARCHIVO.json (y diag2, diag3, diag4)
 node tools/argentina/premios-lista.ts data/argentina/premios/listas/FECHA.txt  # pasa la lista de premios del usuario a premios/a-mano.json
 node tools/argentina/visualizador-tarjetas.cjs ARCHIVO.json.gz SALIDA.json  # (14/12) abre el visualizador del usuario (bbgm-league-explorer) en un navegador sin pantalla y lista con sus funciones las tarjetas de premios ("Photo finish", "Robbed"), las carreras y la lista "Most robbed"; informe del 14/12: premios/visualizador-tarjetas-2026-12-14.md
 python3 tools/argentina/imagenes-por-origen.py ARCHIVO.json SALIDA.xlsx [CARPETA] [--retirados]  # (14/12; con --retirados, solo las fotos de los jugadores clásicos: fotos/imagenes-clasicos-por-origen-2026-12-14.xlsx) todas las imágenes del archivo (fotos, escudos de hoy y de cada temporada, banderas), una fila por link, ordenadas por origen, con una columna para el link nuevo de Imgur; la foto metida en el archivo (data:image) va a CARPETA; la del 14/12: data/argentina/fotos/imagenes-por-origen-2026-12-14.xlsx
@@ -673,7 +673,15 @@ v2.14.1 → v2.14.2).
   parejo después de la escala nueva desde la v2.27.9 (+8 en la v2.27.8; el
   usuario, con sus dos ligas simuladas: no llegaban al nivel de la Primera y la
   liga se desinflaba; ver `simulacion-2042-analisis.md`). `SUBA_DRAFT=N` arma
-  con otra suba (0 = como la v2.27.7, 8 = como la v2.27.8).
+  con otra suba (0 = como la v2.27.7, 8 = como la v2.27.8). **Desde el
+  29/12/2026 (11), en las herramientas para la próxima versión, escalonada**
+  (liga simulada 2027 → 2068: con +12 la liga quedaba en 51 a 52, diez
+  puntos debajo de 2026): 38 − 0,75 × el OVR sin suba, entre +12 y +38 (los
+  mejores prospectos, +12 como antes); estimada en 61,7 con el mejor de cada
+  año en 83 (`simulacion-2068-analisis.md` §1); `SUBA_DRAFT=12` arma como la
+  v3.11.7. Los recortes de la camada 2027 ordenan por el OVR sin la suba.
+  Retiro obligatorio a los 42 (`forceRetireAge`, mismo día; `RETIRO=0` sin
+  él).
 - **Premios a mano** (desde la v3.5.2; el usuario, 04/12: "borra todos los
   Awards de los jugadores. Es momento de ponerlos a mano"): se borraron los
   1.180 de la base (copia en `premios/borrados-v3.5.1.json`); quedan los
@@ -778,7 +786,7 @@ con el top 12 del usuario (Labruna, Moreno/Bochini, Erico, Maradona, Sanfilippo
 por temporada jugada, titularidades, +/- y finales, sin goles ni pico;
 márgenes chicos; también los deslizadores del visualizador (playoffs desde 15
 partidos, como el juego); `premios/goat-2026-12-21.md`,
-`tools/argentina/goat-busqueda/`, `GOAT=v3.6.6` arma con la anterior; **desde el 26/12, otra (`v3.11.2`)**, el mismo top con los premios de la v3.11.1 y el doble de margen (3 puntos entre escalones; el usuario: "que no estuviera tan apretada"): Guante y premios de puesto defensivos por temporada jugada, pases; `premios/goat-2026-12-26.md`, visualizador con `goat-visualizador/propios-4.json`, `GOAT=v3.9.1` arma con la anterior; **desde el 29/12/2026 (9), otra (`v3.11.7`)**, el mismo top con las estadísticas nuevas (asistencias, rebotes, tapones, robos y DWS), con el orden libre dentro de cada escalón (Bochini y Moreno; el bloque del 7 al 12): 2,2 puntos entre escalones, lo más que da; pesan más las finales (FMVP y +/- de los playoffs), el Botín, los equipos ideales y los pases; `premios/goat-2026-12-29.md`, `goat-busqueda/lp6.py` y `redondo6.py`, visualizador con `goat-visualizador/propios-5.json` (29/15/4/24/5/23), `GOAT=v3.11.2` arma con la anterior; ranking como lo calcula el juego:
+`tools/argentina/goat-busqueda/`, `GOAT=v3.6.6` arma con la anterior; **desde el 26/12, otra (`v3.11.2`)**, el mismo top con los premios de la v3.11.1 y el doble de margen (3 puntos entre escalones; el usuario: "que no estuviera tan apretada"): Guante y premios de puesto defensivos por temporada jugada, pases; `premios/goat-2026-12-26.md`, visualizador con `goat-visualizador/propios-4.json`, `GOAT=v3.9.1` arma con la anterior; **desde el 29/12/2026 (9), otra (`v3.11.7`)**, el mismo top con las estadísticas nuevas (asistencias, rebotes, tapones, robos y DWS), con el orden libre dentro de cada escalón (Bochini y Moreno; el bloque del 7 al 12): 2,2 puntos entre escalones, lo más que da; pesan más las finales (FMVP y +/- de los playoffs), el Botín, los equipos ideales y los pases; `premios/goat-2026-12-29.md`, `goat-busqueda/lp6.py` y `redondo6.py`, visualizador con `goat-visualizador/propios-5.json` (29/15/4/24/5/23), `GOAT=v3.11.2` arma con la anterior; **desde el 29/12/2026 (11), en las herramientas para la próxima versión, `v3.11.8`**: la misma sin el LMVP (en la historia no hay) y con topes en los máximos de la historia (+/- 4.200, +/- de playoffs 570, VORP de playoffs 8,5), por la liga simulada 2027 → 2068 (Alonso 454 → 413,9); la historia no cambia (0 puntajes distintos); `GOAT=v3.11.7` arma con la anterior; ranking como lo calcula el juego:
   `python3 tools/argentina/goat-ranking.py ARCHIVO.json [FORMULA.txt] [N]`). El
   lector de fórmulas del juego no lee nombres cortos con espacio o guion:
   desde la v3.5.14 van GoldenBoot, PlaymakerAward, GoldenGlove, TOTSD,
@@ -1246,7 +1254,13 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   - Control: `control-escala.ts`.
   - Explicación: `conversion/escala-v2.35.md`.
 - Premios: gala propia desde la v2.24.3 (`tools/argentina/premios.ts`, en
-  inglés por ahora, explicada en `data/argentina/premios.md`). Nunca usar WS en una
+  inglés por ahora, explicada en `data/argentina/premios.md`). **Desde el
+  29/12/2026 (11), en las herramientas para la próxima versión, factores por
+  puesto nuevos** (`FACTORES` en `premios.ts`), calibrados con las dos ligas
+  simuladas del usuario para que cada premio se reparta por puesto como los
+  suyos de 1967-2026 (`premios-calibracion/sim-calibrar-puestos.ts`; el
+  arquero sigue fuera del DPOY); `PREMIOS_FACTORES=v3.11.7` arma con los de
+  antes; con la versión, rehacer `premios-para-importar.json`. Nunca usar WS en una
   fórmula (el motor las dispara con 11 en cancha). Calibrarlos con una
   liga exportada por el usuario con temporadas jugadas (no con simulaciones
   propias): `tools/argentina/premios-calibracion/` (extraer.mjs, comparar.ts,

@@ -1,0 +1,16 @@
+1935: PER medio por minuto 6.82; suma EWA -278; suma VORP 107; suma WS 166; minutos 393912
+1950: PER medio por minuto 6.82; suma EWA -248; suma VORP 108; suma WS 186; minutos 399728
+1965: PER medio por minuto 6.82; suma EWA -201; suma VORP 107; suma WS 188; minutos 395919
+1975: PER medio por minuto 6.82; suma EWA -511; suma VORP 259; suma WS 429; minutos 914932
+1985: PER medio por minuto 6.82; suma EWA -112; suma VORP 50; suma WS 88; minutos 185981
+1995: PER medio por minuto 6.82; suma EWA -329; suma VORP 143; suma WS 244; minutos 525741
+1998: PER medio por minuto 6.82; suma EWA -382; suma VORP 147; suma WS 242; minutos 541313
+2026: PER medio por minuto 6.82; suma EWA -481; suma VORP 155; suma WS 262; minutos 571836
+2027: PER medio por minuto 14.95; suma EWA 837; suma VORP 255; suma WS 451; minutos 950400
+2033: PER medio por minuto 14.97; suma EWA 843; suma VORP 256; suma WS 457; minutos 950400
+2039: PER medio por minuto 14.98; suma EWA 844; suma VORP 257; suma WS 455; minutos 950400
+2045: PER medio por minuto 14.97; suma EWA 839; suma VORP 256; suma WS 454; minutos 950400
+2051: PER medio por minuto 14.99; suma EWA 847; suma VORP 257; suma WS 453; minutos 950400
+2057: PER medio por minuto 14.98; suma EWA 842; suma VORP 257; suma WS 451; minutos 950400
+2063: PER medio por minuto 15.00; suma EWA 841; suma VORP 258; suma WS 460; minutos 950400
+2067: PER medio por minuto 14.99; suma EWA 842; suma VORP 257; suma WS 452; minutos 950400

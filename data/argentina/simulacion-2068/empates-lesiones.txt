@@ -1,0 +1,11 @@
+2027-2067: partidos 19680, empates 739 (3.8 %)
+lesiones por temporada (eventos): [(2027, 159), (2028, 164), (2029, 166), (2030, 162), (2031, 157), (2032, 151), (2033, 151), (2034, 179), (2035, 163), (2036, 148), (2037, 169), (2038, 163), (2039, 161), (2040, 167), (2041, 179), (2042, 159), (2043, 145), (2044, 172), (2045, 159), (2046, 165), (2047, 137), (2048, 166), (2049, 173), (2050, 171), (2051, 157), (2052, 137), (2053, 159), (2054, 166), (2055, 171), (2056, 155), (2057, 139), (2058, 194), (2059, 173), (2060, 160), (2061, 156), (2062, 167), (2063, 160), (2064, 142), (2065, 168), (2066, 155), (2067, 157)]
+las más comunes: [('?', 6602)]
+2027: 159 lesiones, partidos perdidos de media 3.6, mediana 2, total 572 (por equipo 19, por fecha y equipo 0.60 jugadores afuera)
+2033: 151 lesiones, partidos perdidos de media 2.6, mediana 2, total 400 (por equipo 13, por fecha y equipo 0.42 jugadores afuera)
+2039: 161 lesiones, partidos perdidos de media 4.4, mediana 2, total 706 (por equipo 24, por fecha y equipo 0.74 jugadores afuera)
+2045: 159 lesiones, partidos perdidos de media 3.1, mediana 2, total 499 (por equipo 17, por fecha y equipo 0.52 jugadores afuera)
+2051: 157 lesiones, partidos perdidos de media 3.2, mediana 2, total 496 (por equipo 17, por fecha y equipo 0.52 jugadores afuera)
+2057: 139 lesiones, partidos perdidos de media 3.1, mediana 2, total 426 (por equipo 14, por fecha y equipo 0.44 jugadores afuera)
+2063: 160 lesiones, partidos perdidos de media 3.5, mediana 2.0, total 568 (por equipo 19, por fecha y equipo 0.59 jugadores afuera)
+2067: 157 lesiones, partidos perdidos de media 3.1, mediana 2, total 493 (por equipo 16, por fecha y equipo 0.51 jugadores afuera)

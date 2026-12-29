@@ -1,0 +1,45 @@
+edad de retiro (los que jugaron en la simulación): [(26, 105), (27, 61), (28, 130), (29, 178), (30, 226), (31, 252), (32, 335), (33, 330), (34, 872), (35, 437), (36, 234), (37, 144), (38, 92), (39, 75), (40, 38), (41, 29), (42, 17), (43, 8), (44, 2), (45, 3), (46, 1)]
+  de campo: 3298, mediana 34, 40 o más: 87, 42 o más: 25
+  arquero: 271, mediana 34, 40 o más: 11, 42 o más: 6
+jugadores de 40 o más con partidos, por temporada (de campo / arqueros) y sus minutos:
+  2027: 7 de campo, 4 arqueros; 1.2 % de los minutos
+  2028: 9 de campo, 4 arqueros; 2.0 % de los minutos
+  2029: 12 de campo, 4 arqueros; 2.2 % de los minutos
+  2030: 15 de campo, 5 arqueros; 2.8 % de los minutos
+  2031: 17 de campo, 5 arqueros; 2.9 % de los minutos
+  2032: 15 de campo, 5 arqueros; 2.1 % de los minutos
+  2033: 11 de campo, 3 arqueros; 1.4 % de los minutos
+  2034: 9 de campo, 1 arqueros; 1.1 % de los minutos
+  2035: 5 de campo, 0 arqueros; 0.6 % de los minutos
+  2036: 9 de campo, 0 arqueros; 1.0 % de los minutos
+  2037: 6 de campo, 1 arqueros; 0.8 % de los minutos
+  2038: 1 de campo, 0 arqueros; 0.2 % de los minutos
+  2039: 2 de campo, 0 arqueros; 0.3 % de los minutos
+  2040: 5 de campo, 0 arqueros; 0.7 % de los minutos
+  2041: 8 de campo, 0 arqueros; 0.9 % de los minutos
+  2042: 1 de campo, 0 arqueros; 0.1 % de los minutos
+  2043: 1 de campo, 0 arqueros; 0.2 % de los minutos
+  2044: 1 de campo, 0 arqueros; 0.2 % de los minutos
+  2045: 1 de campo, 0 arqueros; 0.1 % de los minutos
+  2046: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2047: 2 de campo, 0 arqueros; 0.2 % de los minutos
+  2048: 2 de campo, 0 arqueros; 0.1 % de los minutos
+  2049: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2050: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2051: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2052: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2053: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2054: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2055: 1 de campo, 0 arqueros; 0.1 % de los minutos
+  2056: 2 de campo, 0 arqueros; 0.3 % de los minutos
+  2057: 5 de campo, 0 arqueros; 0.8 % de los minutos
+  2058: 4 de campo, 0 arqueros; 0.6 % de los minutos
+  2059: 3 de campo, 0 arqueros; 0.3 % de los minutos
+  2060: 3 de campo, 0 arqueros; 0.4 % de los minutos
+  2061: 2 de campo, 0 arqueros; 0.2 % de los minutos
+  2062: 1 de campo, 0 arqueros; 0.0 % de los minutos
+  2063: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2064: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2065: 1 de campo, 0 arqueros; 0.1 % de los minutos
+  2066: 0 de campo, 0 arqueros; 0.0 % de los minutos
+  2067: 0 de campo, 0 arqueros; 0.0 % de los minutos
