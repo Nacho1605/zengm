@@ -296,9 +296,33 @@ const GOAT = {
 		"0.105*min(gs, 700) + 1.85*ast/1000",
 		"4.3*pm/500 + 15.7*pmPlayoffs/250 + 3.1*max(vorpPlayoffs, 0)",
 	].join(" + "),
+	// 29/12/2026 (el usuario, con las asistencias, rebotes, tapones, robos y
+	// DWS nuevos: "Rehacé la fórmula del GOAT para el simulador y para el
+	// visualizador... Total libertad creativa"): el mismo top 12, con el orden
+	// libre dentro de cada escalón (Bochini y Moreno; el bloque del 7 al 12),
+	// el mayor margen que da y lo más parecida a la v3.11.2, sin perder los
+	// títulos. Pesan más las finales (FMVP y +/- de los playoffs), el Botín,
+	// los equipos ideales por temporada jugada y los pases; menos el +/- de la
+	// carrera y los títulos. Informe: premios/goat-2026-12-29.md (GOAT=v3.11.2
+	// arma con la anterior).
+	"v3.11.7": [
+		// Dominio: MVP, Guante, premios de puesto defensivos y equipos ideales por temporada jugada
+		"1.34*awards.BDO^0.9 + 155*awards.BDO/max(numSeasons, 8) + 4*awards.ZPOY",
+		"135*awards.GoldenGlove/max(numSeasons, 8) + 22*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8)",
+		"73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
+		// Finales y premios grandes
+		"7.85*(awards.FMVP + awards.LMVP) + 0.44*champ*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PlaymakerAward^0.6",
+		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		// Títulos según el protagonismo
+		"0.26*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Titularidades, pases, +/- de la carrera y de las finales
+		"0.13*min(gs, 700) + 5*ast/1000",
+		"1.86*pm/500 + 35.7*pmPlayoffs/250 + 1.6*max(vorpPlayoffs, 0)",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.2") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.7") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}

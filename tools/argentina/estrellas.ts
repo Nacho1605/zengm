@@ -108,7 +108,7 @@ const lineaDe = (pos: string | undefined, s: number) =>
 const ARQUEROS = 4; // dos por plantel de 18
 const FIGURAS = 12; // los de más OVR del año, siempre
 let porFigura = 0;
-type Fila = { p: any; gp: number; gs: number; ovr: number; pos: string; linea: string; porClub: Map<number, number>; puntaje?: number; ajuste?: number; minimo?: boolean; detalle?: string };
+type Fila = { p: any; gp: number; gs: number; ovr: number; pos: string; linea: string; porClub: Map<number, number>; puntaje?: number; ajuste?: number; minimo?: boolean; detalle?: string; club1?: number };
 const deTemporada = new Map<number, Fila[]>();
 for (const p of L.players) {
 	const porTemporada = new Map<number, Fila>();
@@ -203,6 +203,12 @@ for (const [s, filas] of deTemporada) {
 		if (t.jugadores && y) {
 			conMitad += 1;
 			c1 = principal(y.c1) ?? clubAnio;
+			// (el club de la primera mitad, para el partido de las Estrellas: desde
+			// el 29/12/2026, el que cambió de club a mitad de año juega con el que
+			// tenía en el corte, no con el de más partidos del año)
+			if ([...y.c1.values()].some((n) => n > 0)) {
+				x.club1 = tidDe.get(principal(y.c1)!);
+			}
 			const g1 = [...y.c1].filter(([, n]) => n > 0).reduce((a, [c]) => a + (clubes[c]?.pj1 ?? 0), 0);
 			const g = [...y.c].reduce((a, [c]) => a + (clubes[c]?.pj ?? 0), 0);
 			x.minimo = y.pj1 >= Math.ceil(maxPj1 / 3);
@@ -435,13 +441,22 @@ const ptsDe = (p: any, s: number) => {
 	return f ? puntajeDe(f) : ovrDe(p, s);
 };
 L.allStars = [];
+const conClubDeMitad: string[] = [];
 for (const s of temporadas) {
 	const orden = (estrellasDe.get(s) ?? []).sort((a, b) => {
 		const [gpA, gsA] = partidosDe(a, s);
 		const [gpB, gsB] = partidosDe(b, s);
 		return ptsDe(b, s) - ptsDe(a, s) || ovrDe(b, s) - ovrDe(a, s) || gsB - gsA || gpB - gpA || a.pid - b.pid;
 	});
-	const info = (p: any) => ({ pid: p.pid, tid: clubDe(p, s), name: nombreDe(p) });
+	const info = (p: any) => {
+		const anio = clubDe(p, s);
+		const mitad = (deTemporada.get(s) ?? []).find((f) => f.p === p)?.club1;
+		const tid = mitad !== undefined && (p.stats ?? []).some((r: any) => r.season === s && !r.playoffs && r.tid === mitad && r.gp > 0) ? mitad : anio;
+		if (tid !== anio) {
+			conClubDeMitad.push(`${s} ${nombreDe(p)} (${abrevDe.get(tid)}, no ${abrevDe.get(anio)})`);
+		}
+		return { pid: p.pid, tid, name: nombreDe(p) };
+	};
 	const [c1, c2, ...resto] = orden.map(info);
 	const teams: [any[], any[]] = [[c1], [c2]];
 	const r = azar(`allstars-${s}`);
@@ -500,6 +515,9 @@ if (informeArchivo || A_MITAD) {
 		}
 		md.push("");
 	}
+	if (conClubDeMitad.length > 0) {
+		md.push("## Partido de las Estrellas: el club de la primera mitad", "", `Los que cambiaron de club en el año juegan con el que tenían a mitad de temporada (${conClubDeMitad.length}): ${conClubDeMitad.join(" · ")}.`, "");
+	}
 	if (informeArchivo) {
 		writeFileSync(informeArchivo, md.join("\n"));
 	}
@@ -512,7 +530,7 @@ if (A_MITAD) {
 	console.log(`All-Star a mitad de temporada: ${conMitad} jugadores-temporada con la primera mitad (${conCorte.size} temporadas con corte); ${sinMitad} sin su fila de la primera mitad; ${idealesSin} de los equipos ideales o MVP sin Estrella y ${estrellasSinIdeal} Estrellas fuera de ellos${informeArchivo ? `; informe: ${informeArchivo}` : ""}`);
 }
 console.log(
-	`All-Star por capitanes: ${L.allStars.length} temporadas, dos equipos de ${LIMITE / 2} (${L.allStars.slice(0, 2).map((a: any) => `${a.season} ${a.teamNames.join(" vs. ")}`).join("; ")}...)`,
+	`All-Star por capitanes: ${L.allStars.length} temporadas, dos equipos de ${LIMITE / 2} (${L.allStars.slice(0, 2).map((a: any) => `${a.season} ${a.teamNames.join(" vs. ")}`).join("; ")}...); con el club de la primera mitad y no el del año: ${conClubDeMitad.length}${conClubDeMitad.length ? ` (${conClubDeMitad.slice(0, 4).join("; ")}...)` : ""}`,
 );
 for (const a of avisos) {
 	console.log(`  ${a}`);

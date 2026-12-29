@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.6** (`data/argentina/BBGM_Argentina_2026_v.3.11.6_futbol.json`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 29/12/2026. Última versión: **v3.11.7** (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1264,9 +1264,7 @@ se llegó; lo vigente está en CLAUDE.md y en este archivo):
       usuario el 29/12 (8);
     - ~~las asistencias de 2026, por puesto~~: con la cuenta de los
       históricos desde el 29/12 (8);
-    - la fórmula del GOAT, a rehacer si el usuario quiere: con las
-      estadísticas del 29/12 (8) su orden se rompe (Maradona pasa a Erico;
-      Loustau y Méndez entran, Pedernera y Francescoli salen).
+    - ~~la fórmula del GOAT~~: rehecha en la v3.11.7 (29/12 (9)).
 
 **Datos que faltaban (inventario del 23/11/2026): resuelto.** Los 13 primeros
 tienen el Rendimiento completo (`rendimiento/`, `completar-rendimiento.mjs`);
@@ -1392,6 +1390,66 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**29/12/2026 (9): v3.11.7, GOAT nuevo, Salón de la Fama y Estrellas.** El
+usuario: "Acepto todos los cambios. Rehacé la fórmula del GOAT para el
+simulador y para el visualizador, descongelá y rearmá momentáneamente el HOF
+y revisá las estrellas All-Star en casos en que se hayan movido. Total
+libertad creativa. Terminando eso, armá."
+- GOAT `v3.11.7` (`cargar-plantel.ts`; informe `premios/goat-2026-12-29.md`;
+  `GOAT=v3.11.2` arma con la anterior):
+  - el orden del usuario vuelve: Labruna; Bochini y Moreno; Erico; Maradona;
+    Sanfilippo; el bloque (Carrizo, Passarella, Pedernera, Fillol, Francescoli
+    y Alonso); después, Méndez, Más, Varallo, Ferreyra, Loustau y Sastre;
+  - búsqueda con el orden libre dentro de cada escalón (`lp6.py`;
+    herramientas en `goat-busqueda/`, LEEME del 29/12);
+  - margen: 2,2 puntos entre escalones (el 26/12, 3). Es lo más que da: con
+    las 64 partes posibles, 2,5;
+  - pesan más las finales (FMVP 7,85; +/- de los playoffs 35,7), el Botín
+    (6,04), los equipos ideales por temporada jugada (73,5), el Guante (135),
+    los pases (5 por mil) y las titularidades (0,13);
+  - pesan menos el +/- de la carrera (1,86), los títulos (0,26, con un piso
+    para que no salgan) y el VORP de los playoffs (1,6).
+- Visualizador (`goat-visualizador/propios-5.json`): seis deslizadores al 29,
+  15, 4, 24, 5 y 23 %, con margen 0,0036 (0,9 %). Alternativa: la fórmula
+  entera al 100 % (1,3 %), igual que el juego. Los dos links, en el informe,
+  abiertos en la página con el `.json.gz` de la v3.11.7: dan el orden.
+- Salón de la Fama, descongelado solo por este mensaje
+  (`salon-de-la-fama.py` sobre el borrador v.3.11.6.3 y sobre la v3.11.7):
+  - quedan los mismos 136: 0 entran y 0 salen; `--escribir` no cambia nada;
+  - sus reglas (Estrellas, premios, títulos, listas mundiales y nivel) no
+    usan las estadísticas que cambiaron;
+  - vuelve a la pausa.
+- Estrellas All-Star: ninguna se movió.
+  - Las 2.448 de las 68 temporadas son iguales en la v3.11.5, la v3.11.6 y
+    los borradores.
+  - Salen del OVR del año y de la primera mitad, no de estas estadísticas.
+  - Lo que sí se arregló (libertad creativa): en el partido de las Estrellas
+    (tienda `allStars`), el que cambió de club en el año jugaba con el club
+    de más partidos del año. Desde ahora juega con el de la primera mitad
+    (`estrellas.ts`, `club1`). Son 11: Juan Gil 1931 CHA (no RAC), Carlos
+    Wilson 1936 TRE, Ricardo Alarcón 1939 SLO, Morete 1982 TAL, Alzamendi
+    1982 IND, Marangoni 1982 HUR, Fillol 1983 RIV (no ARG), José Raúl
+    Iglesias 1983 ROS, Trotta 1992 EST, Cedrés 1994 ARG y Arbarello 1995 BEL.
+- Armado de la v3.11.7: 1 min 15 s, sha256 `5e8633a3…`.
+- Validación: 0 errores.
+- Auditoría: 61 controles, 3 con las alertas de siempre (Draft 1, Edades 4,
+  Mismo nombre 15).
+- Control de la lista del 28/12: 750 cambios, 0 sin aplicar (igual a
+  `retirados/aplicado-2026-12-28.md`).
+- Contra la v3.11.6 (los mismos 16.276 jugadores y pid):
+  - de la configuración cambia solo la fórmula del GOAT;
+  - los premios de 2026 (listas 46 y 47);
+  - las estadísticas de los borradores, con los lugares 2 a 5 del Playmaker
+    y los títulos de líder;
+  - 34 dorsales de ficha;
+  - los 11 del partido de las Estrellas.
+- Nombres de los premios: 2.382 ganadores, 0 avisos.
+- Fichas: de 228 premiados faltan 4 fotos (Rivadero, Guglielminpietro, Camps
+  y Roberto Carlos Sosa) y ningún dorsal. Con `--todos`, de 942 faltan foto
+  275 y dorsal 6.
+- La v3.11.4 sale de la carpeta (`versiones.md`). Las cuatro páginas, en los
+  mismos links con "v3.11.7".
 
 **29/12/2026 (8): asistencias, rebotes, tapones, robos y DWS (borrador
 v.3.11.6.3, sin versión nueva).** El usuario: "Pasalas a la cuenta de los
