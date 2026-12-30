@@ -3426,6 +3426,36 @@
 			"apellido": "Aricó",
 			"antes": "Daniel Vicente Arico",
 			"por": "el usuario, 30/12/2026, en el chat (El nombre de Aricó será modificado a Daniel Aricó), con retirados/listas/2026-12-30-arico.txt"
+		},
+		"ESTEVEZ, Maximiliano Raúl": {
+			"nombre": "Maximiliano",
+			"apellido": "Estévez",
+			"antes": "Maximiliano Raúl Estevez",
+			"por": "el usuario, 30/12/2026, en la página de retirados"
+		},
+		"PENA, Rodríguez": {
+			"nombre": "Héctor",
+			"apellido": "Rodríguez Peña",
+			"antes": "Rodríguez Peña",
+			"por": "el usuario, 30/12/2026, en la página de retirados"
+		},
+		"CORONEL, Flores": {
+			"nombre": "Sebastián",
+			"apellido": "Flores Coronel",
+			"antes": "Flores Coronel",
+			"por": "el usuario, 30/12/2026, en la página de retirados"
+		},
+		"PANGRAZIO, Di": {
+			"nombre": "Edgardo",
+			"apellido": "Di Pangrazio",
+			"antes": "Di Pangrazio",
+			"por": "el usuario, 30/12/2026, en la página de retirados"
+		},
+		"SANTIS, De": {
+			"nombre": "Pablo Luis",
+			"apellido": "de Santis",
+			"antes": "de Santis",
+			"por": "el usuario, 30/12/2026, en la página de retirados"
 		}
 	}
 }

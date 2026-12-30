@@ -1,0 +1,12 @@
+(Pedidos del usuario del 30/12/2026, en el chat, transcriptos como líneas de la página de retirados; tal cual en tablas-historicas/fuente/1998-99/notas-usuario-2026-12-30.txt y apertura-1998-fecha-01.txt: "Milito nació en 1980; el nombre lo recortaremos a Maximiliano Estévez"; "Los nombres a corregir son Sebastián Flores Coronel, Edgardo Di Pangrazio y Pablo Luis de Santis"; Héctor Rodríguez Peña, como lo escribió en el partido de la fecha 1. Altura, peso y nacimiento de "Los pibes del 2000" (El Gráfico, fecha 1 del Apertura 1998) donde el archivo los tenía estimados; la altura y el peso que puso el usuario no se tocan: Aimar 170 cm y 66 kg, Galletti 179 cm, Castromán 175 cm.)
+RET Gabriel Milito (1981): nacimiento 1981 → 1980; altura 180 → 178; peso 75 → 76
+RET Maximiliano Raúl Estevez (1978): nombre Maximiliano Raúl → Maximiliano; apellido Estevez → Estévez; nacimiento 1978 → 1977; altura 177 → 164; peso 72 → 63
+RET Rodríguez Peña (1978): nombre Rodríguez → Héctor; apellido Peña → Rodríguez Peña
+RET Flores Coronel (1978): nombre Flores → Sebastián; apellido Coronel → Flores Coronel
+RET Di Pangrazio (1972): nombre Di → Edgardo; apellido Pangrazio → Di Pangrazio
+RET de Santis (1972): nombre de → Pablo Luis; apellido Santis → de Santis
+RET Diego Markic (1977): altura 175 → 177; peso 70 → 73
+RET Juan Román Riquelme (1978): altura 173 → 174; peso 80 → 74
+RET Mariano Messera (1978): altura 173 → 172; peso 69 → 70
+RET Sixto Raimundo Peralta (1979): altura 174 → 178; peso 70 → 73
+RET Lucas Castromán (1980): peso 78 → 75

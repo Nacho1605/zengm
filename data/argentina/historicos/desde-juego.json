@@ -7342,7 +7342,9 @@
 			"unido": "19/12/2026: es el mismo que \"Juan Carlos (h) Heredia\" de 1980 (unir.json); lo anotado para él en la página pasa acá"
 		},
 		"Juan Román Riquelme": {
-			"nacimiento": 1978
+			"nacimiento": 1978,
+			"altura": 174,
+			"peso": 74
 		},
 		"Guillermo Barros Schelotto": {
 			"foto": "https://img.a.transfermarkt.technology/portrait/big/3414-1455289697.jpg?lm=4711",
@@ -9752,7 +9754,8 @@
 				"F",
 				"L"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"peso": 75
 		},
 		"Jorge Cervera": {
 			"nacimiento": 1975,
@@ -10137,7 +10140,9 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 177,
+			"peso": 73
 		},
 		"Martín Mazzucco": {
 			"personalidad": [
@@ -10165,7 +10170,9 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 172,
+			"peso": 70
 		},
 		"Antonio Mohamed": {
 			"personalidad": [
@@ -10879,6 +10886,55 @@
 		"Daniel Aricó": {
 			"personalidad": [
 				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gabriel Milito": {
+			"nacimiento": 1980,
+			"altura": 178,
+			"peso": 76
+		},
+		"Maximiliano Estévez": {
+			"nacimiento": 1977,
+			"altura": 164,
+			"peso": 63,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Héctor Rodríguez Peña": {
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Sebastián Flores Coronel": {
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Edgardo Di Pangrazio": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pablo Luis de Santis": {
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Sixto Raimundo Peralta": {
+			"altura": 178,
+			"peso": 73,
+			"personalidad": [
+				"$"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}

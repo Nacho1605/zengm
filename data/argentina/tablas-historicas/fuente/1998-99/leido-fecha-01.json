@@ -1,0 +1,8033 @@
+{
+ "_nota": "Lo escribe tools/argentina/eg-1999.py; no lo lee el armado todavía.",
+ "notas": [
+  {
+   "puesto": "SG",
+   "segundo": null,
+   "nombre": "Diego Fernando Markic",
+   "nacimiento": 1977,
+   "cm": 177,
+   "kg": 73,
+   "pid": 18347,
+   "enArchivo": "Diego Markic (1977)"
+  },
+  {
+   "puesto": "PG",
+   "segundo": null,
+   "nombre": "Juan Román Riquelme",
+   "nacimiento": 1978,
+   "cm": 174,
+   "kg": 74,
+   "pid": 2131,
+   "enArchivo": "Juan Román Riquelme (1978)"
+  },
+  {
+   "puesto": "PG",
+   "segundo": null,
+   "nombre": "Pablo César Aimar",
+   "nacimiento": 1979,
+   "cm": 169,
+   "kg": 61,
+   "pid": 16842,
+   "enArchivo": "Pablo Aimar (1979)"
+  },
+  {
+   "puesto": "SG",
+   "segundo": null,
+   "nombre": "Mariano Messera",
+   "nacimiento": 1978,
+   "cm": 172,
+   "kg": 70,
+   "pid": 18351,
+   "enArchivo": "Mariano Messera (1978)"
+  },
+  {
+   "puesto": "F",
+   "segundo": null,
+   "nombre": "Luciano Martín Galletti",
+   "nacimiento": 1980,
+   "cm": 176,
+   "kg": 73,
+   "pid": 18292,
+   "enArchivo": "Luciano Galletti (1980)"
+  },
+  {
+   "puesto": "PF",
+   "segundo": null,
+   "nombre": "Gabriel Alejandro Milito",
+   "nacimiento": 1980,
+   "cm": 178,
+   "kg": 76,
+   "pid": 2133,
+   "enArchivo": "Gabriel Milito (1980)"
+  },
+  {
+   "puesto": "F",
+   "segundo": null,
+   "nombre": "Maximiliano Carlos Estévez",
+   "nacimiento": 1977,
+   "cm": 164,
+   "kg": 63,
+   "pid": 18269,
+   "enArchivo": "Maximiliano Estévez (1977)"
+  },
+  {
+   "puesto": "SF",
+   "segundo": "SG",
+   "nombre": "Lucas Martín Castromán",
+   "nacimiento": 1980,
+   "cm": 172,
+   "kg": 75,
+   "pid": 18238,
+   "enArchivo": "Lucas Castromán (1980)"
+  },
+  {
+   "puesto": "G",
+   "segundo": null,
+   "nombre": "Sixto Raimundo Peralta",
+   "nacimiento": 1979,
+   "cm": 178,
+   "kg": 73,
+   "pid": 17717,
+   "enArchivo": "Sixto Raimundo Peralta (1979)"
+  }
+ ],
+ "partidos": [
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Estudiantes",
+   "visitante": "Colón",
+   "goles": [
+    2,
+    0
+   ],
+   "golesTexto": [
+    [
+     null,
+     "Piersimone",
+     null,
+     []
+    ],
+    [
+     null,
+     "Piersimone",
+     null,
+     []
+    ]
+   ],
+   "rsssf": "09/08/1998",
+   "equipos": [
+    {
+     "club": "EST",
+     "formacion": "4-4-2",
+     "jugadores": [
+      {
+       "escrito": "Carlos Bossio",
+       "nombre": "Carlos Bossio",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17003
+      },
+      {
+       "escrito": "Leandro Guido Testa",
+       "nombre": "Leandro Guido Testa",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 73,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil FC, 1998)",
+       "duda": "su perfil es FC",
+       "minutos": 73,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17946
+      },
+      {
+       "escrito": "Pablo Quatrocchi",
+       "nombre": "Pablo Quatrocchi",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17760
+      },
+      {
+       "escrito": "Juan Manuel Azconzábal",
+       "nombre": "Juan Manuel Azconzábal",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 16923
+      },
+      {
+       "escrito": "Ricardo Ismael Rojas",
+       "nombre": "Ricardo Ismael Rojas",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        "GF",
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil PF, 1998)",
+       "duda": "su perfil es PF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17824
+      },
+      {
+       "escrito": "Ernesto Farías",
+       "nombre": "Ernesto Farías",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 55,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SG",
+       "porQue": "punta del medio (perfil SG, 1996-1998)",
+       "duda": null,
+       "minutos": 55,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18275
+      },
+      {
+       "escrito": "Ariel Hernán Zapata",
+       "nombre": "Ariel Hernán Zapata",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 18021
+      },
+      {
+       "escrito": "Jorge Rubén Jiménez",
+       "nombre": "Jorge Rubén Jiménez",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 67,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1997"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1997)",
+       "duda": null,
+       "minutos": 67,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17443
+      },
+      {
+       "escrito": "Leonardo Oscar Mas",
+       "nombre": "Leonardo Oscar Mas",
+       "puntaje": 9,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "punta del medio (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17561
+      },
+      {
+       "escrito": "Mauricio Piersimone",
+       "nombre": "Mauricio Piersimone",
+       "puntaje": 8,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         73,
+         []
+        ],
+        [
+         90,
+         []
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 18368
+      },
+      {
+       "escrito": "Luciano Galleti",
+       "nombre": "Luciano Galletti",
+       "puntaje": 8,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "nota de la revista"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, nota de la revista)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 18292
+      },
+      {
+       "escrito": "Juan Manuel Fernández",
+       "nombre": "José Manuel Fernández",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 73,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Leandro Guido Testa",
+       "enlace": "otro club",
+       "perfil": [
+        "PF",
+        null,
+        "1996"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil PF, 1996)",
+       "duda": "su perfil es PF",
+       "minutos": 17,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17245
+      },
+      {
+       "escrito": "Rodolfo Esteban Cardoso",
+       "nombre": "Rodolfo Esteban Cardoso",
+       "puntaje": 6,
+       "pais": null,
+       "titular": false,
+       "entro": 55,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Ernesto Farías",
+       "enlace": "otro club",
+       "perfil": [
+        "SF",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "punta del medio (perfil SF, 1998)",
+       "duda": null,
+       "minutos": 35,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 8630
+      },
+      {
+       "escrito": "Hugo Leonardo Pérez",
+       "nombre": "Hugo Leonardo Pérez",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 67,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "porQuien": "Jorge Rubén Jiménez",
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 23,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 13911
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Carlos Andersen",
+       "arquero": true,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 16883
+      },
+      {
+       "nombre": "Gabriel Cardano",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "otro club",
+       "pid": 17056
+      }
+     ]
+    },
+    {
+     "club": "COL",
+     "formacion": "4-4-2",
+     "jugadores": [
+      {
+       "escrito": "José Pablo Burtovoy",
+       "nombre": "José Pablo Burtovoy",
+       "puntaje": 8,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18218
+      },
+      {
+       "escrito": "Pablo Ricchetti",
+       "nombre": "Pablo Ricchetti",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1996-1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18378
+      },
+      {
+       "escrito": "Dante Unali",
+       "nombre": "Dante Unali",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central de la derecha (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 15989
+      },
+      {
+       "escrito": "Héctor Rodríguez Peña",
+       "nombre": "Héctor Rodríguez Peña",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18365
+      },
+      {
+       "escrito": "Manuel Santos Aguilar",
+       "nombre": "Manuel Santos Aguilar",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 78,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        "GF",
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 78,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 7042
+      },
+      {
+       "escrito": "Roberto Monserrat",
+       "nombre": "Roberto Monserrat",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "punta del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17608
+      },
+      {
+       "escrito": "Diego Castagno Suárez",
+       "nombre": "Diego Castagno Suárez",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17074
+      },
+      {
+       "escrito": "Nélson Agoglia",
+       "nombre": "Nélson Agoglia",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 16834
+      },
+      {
+       "escrito": "Marcelo Saralegui",
+       "nombre": "Marcelo Saralegui",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        "SG",
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "punta del medio (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17881
+      },
+      {
+       "escrito": "Fuertes",
+       "nombre": "Fuertes",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17288
+      },
+      {
+       "escrito": "Sandoval",
+       "nombre": "Sandoval",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 57,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 57,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17870
+      },
+      {
+       "escrito": "Cristian Gabriel Torres",
+       "nombre": "Cristian Gabriel Torres",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 78,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Manuel Santos Aguilar",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "entra por uno de otra punta de la cancha: el equipo cambió el dibujo, va con su perfil (1998)",
+       "duda": "cambió el dibujo",
+       "minutos": 12,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17954
+      },
+      {
+       "escrito": "Pablo Morant",
+       "nombre": "Pablo Morant",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 57,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Sandoval",
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        "FC",
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "entra por uno de otra punta de la cancha: el equipo cambió el dibujo, va con su perfil (1998)",
+       "duda": "cambió el dibujo",
+       "minutos": 33,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17625
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Joaquín Irigoytia",
+       "arquero": true,
+       "aConfirmar": false,
+       "enlace": "otro club",
+       "pid": 17436
+      },
+      {
+       "nombre": "Marcelo Goux",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17393
+      },
+      {
+       "nombre": "Pablo Cantero",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18222
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Ferro",
+   "visitante": "Boca Jrs.",
+   "goles": [
+    2,
+    4
+   ],
+   "golesTexto": [
+    [
+     "FCO",
+     "Giaccone",
+     73,
+     [
+      "penal"
+     ]
+    ],
+    [
+     "FCO",
+     "Martens",
+     89,
+     []
+    ],
+    [
+     "BOC",
+     "Sartori",
+     6,
+     [
+      "en contra"
+     ]
+    ],
+    [
+     "BOC",
+     "Navas",
+     18,
+     []
+    ],
+    [
+     "BOC",
+     "Palermo",
+     21,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "BOC",
+     "Riquelme",
+     44,
+     []
+    ]
+   ],
+   "rsssf": "09/08/1998",
+   "equipos": [
+    {
+     "club": "FCO",
+     "formacion": "4-4-2",
+     "jugadores": [
+      {
+       "escrito": "Ariel Rocha",
+       "nombre": "Ariel Rocha",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17808
+      },
+      {
+       "escrito": "Martín Vitali",
+       "nombre": "Martín Vitali",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18008
+      },
+      {
+       "escrito": "Nicolás Sartori",
+       "nombre": "Nicolás Sartori",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "enContra": [
+        6
+       ],
+       "pid": 17885
+      },
+      {
+       "escrito": "Carlos Mac Allister",
+       "nombre": "Carlos Mac Allister",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central de la izquierda (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 823
+      },
+      {
+       "escrito": "Carlos Moya",
+       "nombre": "Carlos Moya",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1996"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1996)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17632
+      },
+      {
+       "escrito": "Diego Giaccone",
+       "nombre": "Diego Giaccone",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "F",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SF",
+       "porQue": "punta del medio; su perfil es delantero (1996-1998): extremo",
+       "duda": "delantero en el medio",
+       "minutos": 90,
+       "goles": [
+        [
+         73,
+         [
+          "penal"
+         ]
+        ]
+       ],
+       "masMenos": -2,
+       "pid": 18297
+      },
+      {
+       "escrito": "Sergio Martens",
+       "nombre": "Sergio Martens",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         89,
+         []
+        ]
+       ],
+       "masMenos": -2,
+       "pid": 17556
+      },
+      {
+       "escrito": "Jorge Cordón",
+       "nombre": "Jorge Cordón",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 54,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        "SG",
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 54,
+       "goles": [],
+       "masMenos": -4,
+       "pid": 17135
+      },
+      {
+       "escrito": "Hernán Oviedo",
+       "nombre": "Hernán Oviedo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "punta del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17684
+      },
+      {
+       "escrito": "Mario Grana",
+       "nombre": "Mario Grana",
+       "puntaje": null,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 45,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 45,
+       "goles": [],
+       "masMenos": -4,
+       "pid": null
+      },
+      {
+       "escrito": "Sergio Mandra",
+       "nombre": "Sergio Mandra",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17538
+      },
+      {
+       "escrito": "Andrés César Mércuri",
+       "nombre": "Andrés César Mércuri",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 54,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "porQuien": "Jorge Cordón",
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 36,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 18350
+      },
+      {
+       "escrito": "Cristián Chaparro",
+       "nombre": "Cristián Chaparro",
+       "puntaje": 6,
+       "pais": null,
+       "titular": false,
+       "entro": 45,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Mario Grana",
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil PG, 1998)",
+       "duda": "su perfil es PG",
+       "minutos": 45,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17102
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Martín Herrera",
+       "arquero": true,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Luis Alberto Sosa",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17924
+      },
+      {
+       "nombre": "Sergio Esteban Rodríguez",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17821
+      }
+     ]
+    },
+    {
+     "club": "BOC",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Óscar Córdoba",
+       "nombre": "Óscar Córdoba",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 2129
+      },
+      {
+       "escrito": "Hugo Ibarra",
+       "nombre": "Hugo Ibarra",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 2139
+      },
+      {
+       "escrito": "Aníbal Matellán",
+       "nombre": "Aníbal Matellán",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1997"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1997)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17562
+      },
+      {
+       "escrito": "Walter Samuel",
+       "nombre": "Walter Samuel",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 2128
+      },
+      {
+       "escrito": "Rodolfo Arruabarrena",
+       "nombre": "Rodolfo Arruabarrena",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 16905
+      },
+      {
+       "escrito": "Diego Cagna",
+       "nombre": "Diego Cagna",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 8454
+      },
+      {
+       "escrito": "Mauricio Serna",
+       "nombre": "Mauricio Serna",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 87,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1996-1998)",
+       "duda": null,
+       "minutos": 87,
+       "goles": [],
+       "masMenos": 3,
+       "pid": 18403
+      },
+      {
+       "escrito": "Fernando Navas",
+       "nombre": "Fernando Navas",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 87,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 87,
+       "goles": [
+        [
+         18,
+         []
+        ]
+       ],
+       "masMenos": 3,
+       "pid": 17644
+      },
+      {
+       "escrito": "Juan Román Riquelme",
+       "nombre": "Juan Román Riquelme",
+       "puntaje": 8,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "nota de la revista"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, nota de la revista)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         44,
+         []
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 2131
+      },
+      {
+       "escrito": "Guillermo Barros Schelotto",
+       "nombre": "Guillermo Barros Schelotto",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 45,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SF",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "delantero (perfil SF, 1998)",
+       "duda": null,
+       "minutos": 45,
+       "goles": [],
+       "masMenos": 4,
+       "pid": 16943
+      },
+      {
+       "escrito": "Martín Palermo",
+       "nombre": "Martín Palermo",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         21,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 2127
+      },
+      {
+       "escrito": "José Horacio Basualdo",
+       "nombre": "José Horacio Basualdo",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 87,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "porQuien": "Mauricio Serna",
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 3,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 7814
+      },
+      {
+       "escrito": "César La Paglia",
+       "nombre": "César La Paglia",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 87,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Fernando Navas",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1996-1998)",
+       "duda": null,
+       "minutos": 3,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17457
+      },
+      {
+       "escrito": "Emiliano Juan Rey",
+       "nombre": "Emiliano Juan Rey",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 45,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Guillermo Barros Schelotto",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 45,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Roberto Abbondanzieri",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Cristian Jara Lunghi",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Talleres",
+   "visitante": "Racing Club",
+   "goles": [
+    2,
+    4
+   ],
+   "golesTexto": [
+    [
+     "TAL",
+     "A. E. Gaitán",
+     63,
+     [
+      "en contra"
+     ]
+    ],
+    [
+     "TAL",
+     "Gorocito",
+     72,
+     []
+    ],
+    [
+     "RAC",
+     "D. R. Capria",
+     9,
+     []
+    ],
+    [
+     "RAC",
+     "Latorre",
+     46,
+     [
+      "tiro libre"
+     ]
+    ],
+    [
+     "RAC",
+     "Latorre",
+     60,
+     []
+    ],
+    [
+     "RAC",
+     "G. D. Gaitán",
+     50,
+     [
+      "cabeza"
+     ]
+    ]
+   ],
+   "rsssf": "08/08/1998",
+   "equipos": [
+    {
+     "club": "TAL",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Mario Cuenca",
+       "nombre": "Mario Cuenca",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "David Ignacio Díaz",
+       "nombre": "David Ignacio Díaz",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "GF",
+       "porQue": "lateral (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "Ramón Galarza",
+       "nombre": "Ramón Galarza",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 57,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "FC",
+       "porQue": "central (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 57,
+       "goles": [],
+       "masMenos": -3,
+       "pid": null
+      },
+      {
+       "escrito": "Christian Gonzalo García",
+       "nombre": "Christian Gonzalo García",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "PF",
+       "porQue": "central (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "José María Rozzi",
+       "nombre": "José María Rozzi",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "antes",
+       "perfil": [
+        "FC",
+        null,
+        "carrera"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil FC, carrera)",
+       "duda": "su perfil es FC",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17841
+      },
+      {
+       "escrito": "Daniel Antonio Albornoz",
+       "nombre": "Daniel Antonio Albornoz",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "Javier Alejandro Villarreal",
+       "nombre": "Javier Alejandro Villarreal",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "José Luis Fernández",
+       "nombre": "José Luis Fernández",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "Diego Garay",
+       "nombre": "Diego Garay",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 67,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "antes",
+       "perfil": [
+        "SG",
+        null,
+        "carrera"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil SG, carrera)",
+       "duda": "su perfil es SG",
+       "minutos": 67,
+       "goles": [],
+       "masMenos": -3,
+       "pid": 17313
+      },
+      {
+       "escrito": "Rodrigo Daniel Astudillo",
+       "nombre": "Rodrigo Daniel Astudillo",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 78,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 78,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "José Zelaya",
+       "nombre": "José Zelaya",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "antes",
+       "perfil": [
+        "F",
+        null,
+        "carrera"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, carrera)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18028
+      },
+      {
+       "escrito": "Martín Gorocito",
+       "nombre": "Martín Gorocito",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 57,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Ramón Galarza",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "FC",
+       "porQue": "central (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 33,
+       "goles": [
+        [
+         72,
+         []
+        ]
+       ],
+       "masMenos": 1,
+       "pid": null
+      },
+      {
+       "escrito": "Andrés Fabián Cabrera",
+       "nombre": "Andrés Fabián Cabrera",
+       "puntaje": 6,
+       "pais": null,
+       "titular": false,
+       "entro": 67,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Diego Garay",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 23,
+       "goles": [],
+       "masMenos": 1,
+       "pid": null
+      },
+      {
+       "escrito": "Pablo Cuba",
+       "nombre": "Pablo Cuba",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 78,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Rodrigo Daniel Astudillo",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 12,
+       "goles": [],
+       "masMenos": 0,
+       "pid": null
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Jorge Ciancaglini",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "otro club",
+       "pid": 17109
+      },
+      {
+       "nombre": "Javier Páez",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "otro club",
+       "pid": 17691
+      }
+     ]
+    },
+    {
+     "club": "RAC",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Gastón Sessa",
+       "nombre": "Gastón Sessa",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17904
+      },
+      {
+       "escrito": "Andrés Ernesto Gaitán",
+       "nombre": "Andrés Ernesto Gaitán",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "enContra": [
+        63
+       ],
+       "pid": 17291
+      },
+      {
+       "escrito": "Diego Raúl Capria",
+       "nombre": "Diego Raúl Capria",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1997"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1997)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         9,
+         []
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 17054
+      },
+      {
+       "escrito": "Claudio Úbeda",
+       "nombre": "Claudio Úbeda",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17969
+      },
+      {
+       "escrito": "Jorge Federico Reinoso",
+       "nombre": "Jorge Federico Reinoso",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 14419
+      },
+      {
+       "escrito": "Gonzalo Daniel Gaitán",
+       "nombre": "Gonzalo Daniel Gaitán",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [
+        [
+         50,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 17292
+      },
+      {
+       "escrito": "Pablo Michelini",
+       "nombre": "Pablo Michelini",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        "GF",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17592
+      },
+      {
+       "escrito": "Rodolfo Ramón García",
+       "nombre": "Rodolfo Ramón García",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 81,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "antes",
+       "perfil": [
+        "SG",
+        null,
+        "carrera"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, carrera)",
+       "duda": null,
+       "minutos": 81,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17322
+      },
+      {
+       "escrito": "Ángel Alejandro Morales",
+       "nombre": "Ángel Alejandro Morales",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 56,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 56,
+       "goles": [],
+       "masMenos": 3,
+       "pid": null
+      },
+      {
+       "escrito": "Marcelo Delgado",
+       "nombre": "Marcelo Delgado",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17178
+      },
+      {
+       "escrito": "Diego Latorre",
+       "nombre": "Diego Latorre",
+       "puntaje": 8,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 88,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SF",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "delantero (perfil SF, 1998)",
+       "duda": null,
+       "minutos": 88,
+       "goles": [
+        [
+         46,
+         [
+          "tiro libre"
+         ]
+        ],
+        [
+         60,
+         []
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 11808
+      },
+      {
+       "escrito": "Rubén Oscar Capria",
+       "nombre": "Rubén Oscar Capria",
+       "puntaje": 4,
+       "pais": null,
+       "titular": false,
+       "entro": 56,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Ángel Alejandro Morales",
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 34,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 8587
+      },
+      {
+       "escrito": "Javier Lux",
+       "nombre": "Javier Lux",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 81,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Rodolfo Ramón García",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 9,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17525
+      },
+      {
+       "escrito": "Facundo Luis Villalba",
+       "nombre": "Facundo Luis Villalba",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 88,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Diego Latorre",
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1996-1998)",
+       "duda": "su perfil es SG",
+       "minutos": 2,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18004
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Walter Adrián Cáceres",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17035
+      },
+      {
+       "nombre": "Sergio Ariel Zanetti",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 16494
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Unión",
+   "visitante": "Gimnasia LP",
+   "goles": [
+    3,
+    2
+   ],
+   "golesTexto": [
+    [
+     "UNI",
+     "Gigena",
+     36,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "UNI",
+     "Mazzoni",
+     39,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "UNI",
+     "Noriega",
+     81,
+     []
+    ],
+    [
+     "GIM",
+     "Ferrer",
+     85,
+     []
+    ],
+    [
+     "GIM",
+     "A. G. Pereyra",
+     90,
+     [
+      "cabeza"
+     ]
+    ]
+   ],
+   "rsssf": "09/08/1998",
+   "equipos": [
+    {
+     "club": "UNI",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Pablo Oscar Cavallero",
+       "nombre": "Pablo Oscar Cavallero",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "C",
+        null,
+        "1997"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17091
+      },
+      {
+       "escrito": "Lautaro Trullet",
+       "nombre": "Lautaro Trullet",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1997"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1997)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17965
+      },
+      {
+       "escrito": "Roberto Luis Trotta",
+       "nombre": "Roberto Luis Trotta",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "FC",
+        null,
+        "1997"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1997)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 2124
+      },
+      {
+       "escrito": "Carlos Martín Mazzoni",
+       "nombre": "Carlos Martín Mazzoni",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central de la izquierda (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [
+        [
+         39,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 1,
+       "pid": 17571
+      },
+      {
+       "escrito": "Fernando Moner",
+       "nombre": "Fernando Moner",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 12953
+      },
+      {
+       "escrito": "Norberto Antonio Fernández",
+       "nombre": "Norberto Antonio Fernández",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 56,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "interior (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 56,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17248
+      },
+      {
+       "escrito": "Rubén Garate",
+       "nombre": "Rubén Garate",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 67,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 67,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17311
+      },
+      {
+       "escrito": "Silvio Fernando Mendoza",
+       "nombre": "Silvio Fernando Mendoza",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17586
+      },
+      {
+       "escrito": "Darío Cabrol",
+       "nombre": "Darío Cabrol",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17032
+      },
+      {
+       "escrito": "Darío Gigena",
+       "nombre": "Darío Gigena",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         36,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 1,
+       "pid": null
+      },
+      {
+       "escrito": "Daniel Noriega",
+       "nombre": "Daniel Noriega",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 88,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 88,
+       "goles": [
+        [
+         81,
+         []
+        ]
+       ],
+       "masMenos": 2,
+       "pid": null
+      },
+      {
+       "escrito": "Germán Alberto Castillo",
+       "nombre": "Germán Alberto Castillo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 56,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Norberto Antonio Fernández",
+       "enlace": "dudoso",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 34,
+       "goles": [],
+       "masMenos": -1,
+       "pid": null
+      },
+      {
+       "escrito": "Lorenzo José Garro",
+       "nombre": "Lorenzo José Garro",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 67,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "porQuien": "Rubén Garate",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1996-1998)",
+       "duda": null,
+       "minutos": 23,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 18296
+      },
+      {
+       "escrito": "Juan Pablo Cárdenas",
+       "nombre": "Juan Pablo Cárdenas",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 88,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Daniel Noriega",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 2,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 18225
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Rodrigo Llinás",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Miguel Barreto",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18197
+      }
+     ]
+    },
+    {
+     "club": "GIM",
+     "formacion": "3-4-1-2",
+     "jugadores": [
+      {
+       "escrito": "Guillermo Hernando",
+       "nombre": "Guillermo Hernando",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17420
+      },
+      {
+       "escrito": "Guillermo Oscar Sanguinetti",
+       "nombre": "Guillermo Oscar Sanguinetti",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central de la derecha (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17872
+      },
+      {
+       "escrito": "Leandro Cufré",
+       "nombre": "Leandro Cufré",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17157
+      },
+      {
+       "escrito": "Ariel Gustavo Pereyra",
+       "nombre": "Ariel Gustavo Pereyra",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         90,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": -1,
+       "pid": 17719
+      },
+      {
+       "escrito": "Pedro Troglio",
+       "nombre": "Pedro Troglio",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "carrilero",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1997"
+       ],
+       "puesto": "SG",
+       "porQue": "carrilero (perfil SG, 1997)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 15947
+      },
+      {
+       "escrito": "Andrés Yllana",
+       "nombre": "Andrés Yllana",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        "G",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 18016
+      },
+      {
+       "escrito": "Darío Germán Cavallo",
+       "nombre": "Darío Germán Cavallo",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 73,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 73,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17092
+      },
+      {
+       "escrito": "Sebastián Ariel Romero",
+       "nombre": "Sebastián Ariel Romero",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 82,
+       "lugar": [
+        "medio",
+        "carrilero",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "carrilero; su perfil es delantero (1998): extremo",
+       "duda": "delantero de carrilero",
+       "minutos": 82,
+       "goles": [],
+       "masMenos": -3,
+       "pid": 17832
+      },
+      {
+       "escrito": "Mariano Messera",
+       "nombre": "Mariano Messera",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "nota de la revista"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil SG, nota de la revista)",
+       "duda": "su perfil es SG",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 18351
+      },
+      {
+       "escrito": "Facundo Sava",
+       "nombre": "Facundo Sava",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17888
+      },
+      {
+       "escrito": "Fernando Nicolás Gatti",
+       "nombre": "Fernando Nicolás Gatti",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 78,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 78,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17332
+      },
+      {
+       "escrito": "Siro Darino",
+       "nombre": "Siro Darino",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 73,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "porQuien": "Darío Germán Cavallo",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 17,
+       "goles": [],
+       "masMenos": 1,
+       "pid": null
+      },
+      {
+       "escrito": "Carlos Aurellio",
+       "nombre": "Carlos Aurellio",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 82,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "carrilero",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Sebastián Ariel Romero",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "GF",
+       "porQue": "carrilero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 8,
+       "goles": [],
+       "masMenos": 2,
+       "pid": null
+      },
+      {
+       "escrito": "Rubén Ferrer",
+       "nombre": "Rubén Ferrer",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 78,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Fernando Nicolás Gatti",
+       "enlace": "otro club",
+       "perfil": [
+        "F",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1996-1998)",
+       "duda": null,
+       "minutos": 12,
+       "goles": [
+        [
+         85,
+         []
+        ]
+       ],
+       "masMenos": 1,
+       "pid": 17255
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Daniel Alejandro Bertoya",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Gustavo Dueña",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17211
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Argentinos Jrs.",
+   "visitante": "Gimnasia (Jujuy)",
+   "goles": [
+    2,
+    2
+   ],
+   "golesTexto": [
+    [
+     "ARG",
+     "Brizuela",
+     69,
+     [
+      "penal"
+     ]
+    ],
+    [
+     "ARG",
+     "Markic",
+     81,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "GJU",
+     "M. H. Lobo",
+     30,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "GJU",
+     "M. H. Lobo",
+     56,
+     []
+    ]
+   ],
+   "rsssf": "10/08/1998",
+   "equipos": [
+    {
+     "club": "ARG",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Marcelo Pontiroli",
+       "nombre": "Marcelo Pontiroli",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17750
+      },
+      {
+       "escrito": "Néstor Fernández",
+       "nombre": "Néstor Fernández",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 59,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "GF",
+       "porQue": "lateral (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 59,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "Rolando Schiavi",
+       "nombre": "Rolando Schiavi",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 2135
+      },
+      {
+       "escrito": "Diego Cocca",
+       "nombre": "Diego Cocca",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        "GF",
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17118
+      },
+      {
+       "escrito": "Fabián Garfagnoli",
+       "nombre": "Fabián Garfagnoli",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17325
+      },
+      {
+       "escrito": "Roberto Cartés",
+       "nombre": "Roberto Cartés",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": null
+      },
+      {
+       "escrito": "Diego Markic",
+       "nombre": "Diego Markic",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "nota de la revista"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, nota de la revista)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         81,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 18347
+      },
+      {
+       "escrito": "Víctor Zapata",
+       "nombre": "Víctor Zapata",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": null
+      },
+      {
+       "escrito": "Jorge Roberto Quinteros",
+       "nombre": "Jorge Roberto Quinteros",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SF",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil SF, 1998)",
+       "duda": "su perfil es SF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17765
+      },
+      {
+       "escrito": "Hugo Brizuela",
+       "nombre": "Hugo Brizuela",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         69,
+         [
+          "penal"
+         ]
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 18215
+      },
+      {
+       "escrito": "Eduardo Bennett",
+       "nombre": "Eduardo Bennett",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1996"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1996)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16969
+      },
+      {
+       "escrito": "Mariano Herrón",
+       "nombre": "Mariano Herrón",
+       "puntaje": 6,
+       "pais": null,
+       "titular": false,
+       "entro": 59,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Néstor Fernández",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "GF",
+       "porQue": "lateral (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 31,
+       "goles": [],
+       "masMenos": 2,
+       "pid": null
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Pablo Sanzotti",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Sergio Luque",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18342
+      },
+      {
+       "nombre": "Federico Insúa",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Luis Arcamone",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18186
+      }
+     ]
+    },
+    {
+     "club": "GJU",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Hernán Castellano",
+       "nombre": "Hernán Castellano",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17077
+      },
+      {
+       "escrito": "Diego Ordóñez",
+       "nombre": "Diego Ordóñez",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17670
+      },
+      {
+       "escrito": "Héctor Arzubialde",
+       "nombre": "Héctor Arzubialde",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 50,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "expulsado": "Expulsado por doble amonestación",
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        "FC",
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 50,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 7533
+      },
+      {
+       "escrito": "Marco Sandy",
+       "nombre": "Marco Sandy",
+       "puntaje": 4,
+       "pais": "Bolivia",
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "PF",
+       "porQue": "central (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": null
+      },
+      {
+       "escrito": "Sergio Dopazo",
+       "nombre": "Sergio Dopazo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 9876
+      },
+      {
+       "escrito": "Martín Mauricio Astudillo",
+       "nombre": "Martín Mauricio Astudillo",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "interior (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18189
+      },
+      {
+       "escrito": "Martín Boasso",
+       "nombre": "Martín Boasso",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 61,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1997"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1997)",
+       "duda": null,
+       "minutos": 61,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 16995
+      },
+      {
+       "escrito": "Raúl Antuña",
+       "nombre": "Raúl Antuña",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 52,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 52,
+       "goles": [],
+       "masMenos": 1,
+       "pid": null
+      },
+      {
+       "escrito": "Carlos Morales Santos",
+       "nombre": "Carlos Morales Santos",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 13027
+      },
+      {
+       "escrito": "Daniel Alejandro Juárez",
+       "nombre": "Daniel Alejandro Juárez",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SF",
+        "F",
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "delantero (perfil SF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17447
+      },
+      {
+       "escrito": "Mario Humberto Lobo",
+       "nombre": "Mario Humberto Lobo",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 80,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 80,
+       "goles": [
+        [
+         30,
+         [
+          "cabeza"
+         ]
+        ],
+        [
+         56,
+         []
+        ]
+       ],
+       "masMenos": 1,
+       "pid": 11956
+      },
+      {
+       "escrito": "Iván Sabino Castillo",
+       "nombre": "Iván Sabino Castillo",
+       "puntaje": 4,
+       "pais": null,
+       "titular": false,
+       "entro": 61,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "porQuien": "Martín Boasso",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 29,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18237
+      },
+      {
+       "escrito": "Pedro Aguirrez",
+       "nombre": "Pedro Aguirrez",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 52,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Raúl Antuña",
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "interior (perfil PF, 1998)",
+       "duda": "su perfil es PF",
+       "minutos": 38,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 16841
+      },
+      {
+       "escrito": "Gustavo Balvorín",
+       "nombre": "Gustavo Balvorín",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 80,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Mario Humberto Lobo",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 10,
+       "goles": [],
+       "masMenos": -1,
+       "pid": null
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "José Luis Campi",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "otro club",
+       "pid": 17044
+      },
+      {
+       "nombre": "Rubén Mencia",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17582
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "San Lorenzo",
+   "visitante": "Platense",
+   "goles": [
+    2,
+    2
+   ],
+   "golesTexto": [
+    [
+     "SLO",
+     "A. A. Montenegro",
+     54,
+     []
+    ],
+    [
+     "SLO",
+     "Gorosito",
+     81,
+     [
+      "penal"
+     ]
+    ],
+    [
+     "PLA",
+     "Spontón",
+     24,
+     []
+    ],
+    [
+     "PLA",
+     "Lenguita",
+     41,
+     []
+    ]
+   ],
+   "rsssf": "07/08/1998",
+   "equipos": [
+    {
+     "club": "SLO",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Oscar Passet",
+       "nombre": "Oscar Passet",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 13705
+      },
+      {
+       "escrito": "Eduardo Tuzzio",
+       "nombre": "Eduardo Tuzzio",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17968
+      },
+      {
+       "escrito": "Horacio Ameli",
+       "nombre": "Horacio Ameli",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "FC",
+        null,
+        "1996"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1996)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16881
+      },
+      {
+       "escrito": "Federico Lussenhoff",
+       "nombre": "Federico Lussenhoff",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17523
+      },
+      {
+       "escrito": "Iván Ramiro Córdoba",
+       "nombre": "Iván Ramiro Córdoba",
+       "puntaje": 5,
+       "pais": "Colombia",
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil FC, 1998)",
+       "duda": "su perfil es FC",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18253
+      },
+      {
+       "escrito": "Eduardo Coudet",
+       "nombre": "Eduardo Coudet",
+       "puntaje": null,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 22,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "lesionado": true,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 22,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17145
+      },
+      {
+       "escrito": "Fernando Galetto",
+       "nombre": "Fernando Galetto",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17297
+      },
+      {
+       "escrito": "Juan José Borrelli",
+       "nombre": "Juan José Borrelli",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 74,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1996-1998)",
+       "duda": null,
+       "minutos": 74,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 8189
+      },
+      {
+       "escrito": "Néstor Gorosito",
+       "nombre": "Néstor Gorosito",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         81,
+         [
+          "penal"
+         ]
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 11158
+      },
+      {
+       "escrito": "Enrique Raúl Estévez",
+       "nombre": "Enrique Raúl Estévez",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17225
+      },
+      {
+       "escrito": "Alberto Federico Acosta",
+       "nombre": "Alberto Federico Acosta",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 2090
+      },
+      {
+       "escrito": "Ariel Alfredo Montenegro",
+       "nombre": "Ariel Alfredo Montenegro",
+       "puntaje": 6,
+       "pais": null,
+       "titular": false,
+       "entro": 22,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Eduardo Coudet",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 68,
+       "goles": [
+        [
+         54,
+         []
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 17611
+      },
+      {
+       "escrito": "Adrián Coria",
+       "nombre": "Adrián Coria",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 74,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Juan José Borrelli",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "interior; su perfil es delantero (1998): extremo",
+       "duda": "delantero en el medio",
+       "minutos": 16,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17137
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "José Fabián Ramírez",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Damián Manusovich",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17543
+      },
+      {
+       "nombre": "Mirko Saric",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17884
+      }
+     ]
+    },
+    {
+     "club": "PLA",
+     "formacion": "4-4-2",
+     "jugadores": [
+      {
+       "escrito": "Fabián Cancelarich",
+       "nombre": "Fabián Cancelarich",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 8531
+      },
+      {
+       "escrito": "Humberto Váttimos",
+       "nombre": "Humberto Váttimos",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16120
+      },
+      {
+       "escrito": "Víctor Lorenzón",
+       "nombre": "Víctor Lorenzón",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17510
+      },
+      {
+       "escrito": "Pablo Erbín",
+       "nombre": "Pablo Erbín",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        "PF",
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 9980
+      },
+      {
+       "escrito": "Raúl Antenor García",
+       "nombre": "Raúl Antenor García",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 64,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "lesionado": true,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 64,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17320
+      },
+      {
+       "escrito": "Daniel Peinado",
+       "nombre": "Daniel Peinado",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        "G",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "punta del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 13780
+      },
+      {
+       "escrito": "Sergio Mandrini",
+       "nombre": "Sergio Mandrini",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17539
+      },
+      {
+       "escrito": "Gustavo Lenguita",
+       "nombre": "Gustavo Lenguita",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         41,
+         []
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 17485
+      },
+      {
+       "escrito": "Walter Adrián Jiménez",
+       "nombre": "Walter Adrián Jiménez",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 68,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "punta del medio; su perfil es delantero (1998): extremo",
+       "duda": "delantero en el medio",
+       "minutos": 68,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 18332
+      },
+      {
+       "escrito": "Alberto Javier Godoy",
+       "nombre": "Alberto Javier Godoy",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17354
+      },
+      {
+       "escrito": "Claudio Spontón",
+       "nombre": "Claudio Spontón",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SF",
+        null,
+        "1996"
+       ],
+       "puesto": "SF",
+       "porQue": "delantero (perfil SF, 1996)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         24,
+         []
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 15607
+      },
+      {
+       "escrito": "Daniel Alberto Loyola",
+       "nombre": "Daniel Alberto Loyola",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 64,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Raúl Antenor García",
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil PF, 1998)",
+       "duda": "su perfil es PF",
+       "minutos": 26,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17512
+      },
+      {
+       "escrito": "José Chatruc",
+       "nombre": "José Chatruc",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 68,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Walter Adrián Jiménez",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "punta del medio; su perfil es delantero (1998): extremo",
+       "duda": "delantero en el medio",
+       "minutos": 22,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17104
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Gustavo Rolando Irusta",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 11519
+      },
+      {
+       "nombre": "Víctor Bochio",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Diego Gabriel Rivarola",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18382
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Lanús",
+   "visitante": "Huracán",
+   "goles": [
+    3,
+    1
+   ],
+   "golesTexto": [
+    [
+     "LAN",
+     "Marzo",
+     7,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "LAN",
+     "Belloso",
+     60,
+     [
+      "cabeza"
+     ]
+    ],
+    [
+     "LAN",
+     "Ávalos",
+     81,
+     [
+      "en contra"
+     ]
+    ],
+    [
+     "HUR",
+     "S. R. Peralta",
+     66,
+     [
+      "penal"
+     ]
+    ]
+   ],
+   "rsssf": "09/08/1998",
+   "equipos": [
+    {
+     "club": "LAN",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Marcelo Elizaga",
+       "nombre": "Marcelo Elizaga",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": null
+      },
+      {
+       "escrito": "Gabriel Ramón",
+       "nombre": "Gabriel Ramón",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17778
+      },
+      {
+       "escrito": "Lucas Alessandria",
+       "nombre": "Lucas Alessandria",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 16857
+      },
+      {
+       "escrito": "Mariano Antonio Fernández",
+       "nombre": "Mariano Antonio Fernández",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central de la izquierda (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 18280
+      },
+      {
+       "escrito": "Juan Carlos Barrionuevo",
+       "nombre": "Juan Carlos Barrionuevo",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 16940
+      },
+      {
+       "escrito": "Julián Fernández Di Alessio",
+       "nombre": "Julián Fernández Di Alessio",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17237
+      },
+      {
+       "escrito": "Daniel Cravero",
+       "nombre": "Daniel Cravero",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 86,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        "SG",
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 86,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17147
+      },
+      {
+       "escrito": "Juan José Serrizuela",
+       "nombre": "Juan José Serrizuela",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17903
+      },
+      {
+       "escrito": "Hugo Alberto Morales",
+       "nombre": "Hugo Alberto Morales",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        "SG",
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 2,
+       "pid": 17621
+      },
+      {
+       "escrito": "José Luis Marzo",
+       "nombre": "José Luis Marzo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 65,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 65,
+       "goles": [
+        [
+         7,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 17560
+      },
+      {
+       "escrito": "Gonzalo Belloso",
+       "nombre": "Gonzalo Belloso",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 85,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 85,
+       "goles": [
+        [
+         60,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 2,
+       "pid": 16959
+      },
+      {
+       "escrito": "Fabio Pieters",
+       "nombre": "Fabio Pieters",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 86,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "porQuien": "Daniel Cravero",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1996-1998)",
+       "duda": null,
+       "minutos": 4,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18369
+      },
+      {
+       "escrito": "Sebastián Clotet",
+       "nombre": "Sebastián Clotet",
+       "puntaje": 4,
+       "pais": null,
+       "titular": false,
+       "entro": 65,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "José Luis Marzo",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 25,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17116
+      },
+      {
+       "escrito": "Fernando Gastón Soler",
+       "nombre": "Fernando Gastón Soler",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 85,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Gonzalo Belloso",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1996-1998)",
+       "duda": "su perfil es SG",
+       "minutos": 5,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18406
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Rodrigo Burela",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18216
+      },
+      {
+       "nombre": "Andrés Bressán",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17012
+      }
+     ]
+    },
+    {
+     "club": "HUR",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Luis Alberto Islas",
+       "nombre": "Luis Alberto Islas",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "C",
+        null,
+        "1996"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 2091
+      },
+      {
+       "escrito": "Fernando Ávalos",
+       "nombre": "Fernando Ávalos",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "GF",
+       "porQue": "lateral (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "enContra": [
+        81
+       ],
+       "pid": null
+      },
+      {
+       "escrito": "Raúl Osvaldo López",
+       "nombre": "Raúl Osvaldo López",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "FC",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1996-1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17503
+      },
+      {
+       "escrito": "Leonardo Asencio",
+       "nombre": "Leonardo Asencio",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central de la izquierda (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 16910
+      },
+      {
+       "escrito": "Rodolfo Graieb",
+       "nombre": "Rodolfo Graieb",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17398
+      },
+      {
+       "escrito": "Sixto Raimundo Peralta",
+       "nombre": "Sixto Raimundo Peralta",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "nota de la revista"
+       ],
+       "puesto": "G",
+       "porQue": "interior (perfil G, nota de la revista)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         66,
+         [
+          "penal"
+         ]
+        ]
+       ],
+       "masMenos": -2,
+       "pid": 17717
+      },
+      {
+       "escrito": "Gustavo Chacoma",
+       "nombre": "Gustavo Chacoma",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        "SG",
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17100
+      },
+      {
+       "escrito": "Marcos Barlatay",
+       "nombre": "Marcos Barlatay",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 18195
+      },
+      {
+       "escrito": "Daniel Andrés Montenegro",
+       "nombre": "Daniel Andrés Montenegro",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro nombre de pila",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": 17612
+      },
+      {
+       "escrito": "Mariano Toedtli",
+       "nombre": "Mariano Toedtli",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 53,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 53,
+       "goles": [],
+       "masMenos": -1,
+       "pid": null
+      },
+      {
+       "escrito": "Néstor Andrés Silvera",
+       "nombre": "Néstor Andrés Silvera",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": -2,
+       "pid": null
+      },
+      {
+       "escrito": "Antonio Mohamed",
+       "nombre": "Antonio Mohamed",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 53,
+       "salio": 69,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Mariano Toedtli",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1996-1998)",
+       "duda": "su perfil es SG",
+       "minutos": 16,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17599
+      },
+      {
+       "escrito": "Samuel Norberto Cappa",
+       "nombre": "Samuel Norberto Cappa",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 69,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Antonio Mohamed",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 21,
+       "goles": [],
+       "masMenos": -1,
+       "pid": null
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Martín Ríos",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Daniel Garipe",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Cotera",
+       "arquero": false,
+       "aConfirmar": true,
+       "enlace": "a confirmar",
+       "pid": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "Rosario Central",
+   "visitante": "Newell's",
+   "goles": [
+    1,
+    1
+   ],
+   "golesTexto": [
+    [
+     "ROS",
+     "G. E. Rivarola",
+     53,
+     []
+    ],
+    [
+     "NOB",
+     "Zamora",
+     37,
+     []
+    ]
+   ],
+   "rsssf": "09/08/1998",
+   "equipos": [
+    {
+     "club": "ROS",
+     "formacion": "4-4-2",
+     "jugadores": [
+      {
+       "escrito": "José María Buljubasich",
+       "nombre": "José María Buljubasich",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "C",
+        null,
+        "1997"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17020
+      },
+      {
+       "escrito": "Darío Marra",
+       "nombre": "Darío Marra",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 69,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "otro club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 69,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17554
+      },
+      {
+       "escrito": "Francisco Cassiani",
+       "nombre": "Francisco Cassiani",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "FC",
+       "porQue": "central (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": null
+      },
+      {
+       "escrito": "Maximiliano Cuberas",
+       "nombre": "Maximiliano Cuberas",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central de la izquierda (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17154
+      },
+      {
+       "escrito": "Juan Ramón Jara",
+       "nombre": "Juan Ramón Jara",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17439
+      },
+      {
+       "escrito": "Javier Cappelletti",
+       "nombre": "Javier Cappelletti",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "SG",
+       "porQue": "punta del medio (perfil GF, 1996-1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17053
+      },
+      {
+       "escrito": "Hugo Miguel González",
+       "nombre": "Hugo Miguel González",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 39,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "expulsado": "Expulsado por doble amonestación",
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1996-1998)",
+       "duda": null,
+       "minutos": 39,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 18313
+      },
+      {
+       "escrito": "Marcelo Carracedo",
+       "nombre": "Marcelo Carracedo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 85,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 85,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17062
+      },
+      {
+       "escrito": "Germán Ezequiel Rivarola",
+       "nombre": "Germán Ezequiel Rivarola",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "punta del medio",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        "FC",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "punta del medio (perfil GF, 1998)",
+       "duda": "su perfil es GF",
+       "minutos": 90,
+       "goles": [
+        [
+         53,
+         []
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 17800
+      },
+      {
+       "escrito": "Eduardo Bustos Montoya",
+       "nombre": "Eduardo Bustos Montoya",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17023
+      },
+      {
+       "escrito": "Rafael Maceratesi",
+       "nombre": "Rafael Maceratesi",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 45,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 45,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17526
+      },
+      {
+       "escrito": "Germán Gerbaudo",
+       "nombre": "Germán Gerbaudo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 69,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Darío Marra",
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil PF, 1998)",
+       "duda": "su perfil es PF",
+       "minutos": 21,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17338
+      },
+      {
+       "escrito": "Sebastián Flores Coronel",
+       "nombre": "Sebastián Flores Coronel",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 85,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "porQuien": "Marcelo Carracedo",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "centro del medio; su perfil es delantero (1998): extremo",
+       "duda": "delantero en el medio",
+       "minutos": 5,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18254
+      },
+      {
+       "escrito": "Líber Vespa",
+       "nombre": "Líber Vespa",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 45,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Rafael Maceratesi",
+       "enlace": "otro club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil SG, 1998)",
+       "duda": "su perfil es SG",
+       "minutos": 45,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17994
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Laureano Tombolini",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Rochi",
+       "arquero": false,
+       "aConfirmar": true,
+       "enlace": "a confirmar",
+       "pid": null
+      }
+     ]
+    },
+    {
+     "club": "NOB",
+     "formacion": "3-5-2",
+     "jugadores": [
+      {
+       "escrito": "Sebastián Cejas",
+       "nombre": "Sebastián Cejas",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1997"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17095
+      },
+      {
+       "escrito": "Fernando José Crosa",
+       "nombre": "Fernando José Crosa",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1996-1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18261
+      },
+      {
+       "escrito": "Diego Sebastián Crosa",
+       "nombre": "Diego Sebastián Crosa",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17151
+      },
+      {
+       "escrito": "Juan Pablo Vojvoda",
+       "nombre": "Juan Pablo Vojvoda",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18010
+      },
+      {
+       "escrito": "Julio Saldaña",
+       "nombre": "Julio Saldaña",
+       "puntaje": 7,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 77,
+       "lugar": [
+        "medio",
+        "carrilero",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        "GF",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "carrilero (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 77,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17854
+      },
+      {
+       "escrito": "Claudio Paris",
+       "nombre": "Claudio Paris",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17702
+      },
+      {
+       "escrito": "Gastón Liendo",
+       "nombre": "Gastón Liendo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 1,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        "FC",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17491
+      },
+      {
+       "escrito": "Pablo Guiñazú",
+       "nombre": "Pablo Guiñazú",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 86,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 2,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 86,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17413
+      },
+      {
+       "escrito": "Daniel Fagiani",
+       "nombre": "Daniel Fagiani",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "carrilero",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "carrilero (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17229
+      },
+      {
+       "escrito": "Julio Zamora",
+       "nombre": "Julio Zamora",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 56,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "expulsado": "Expulsado por doble amonestación",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 56,
+       "goles": [
+        [
+         37,
+         []
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 16484
+      },
+      {
+       "escrito": "Diego Quintana",
+       "nombre": "Diego Quintana",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 82,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        "SG",
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 82,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17762
+      },
+      {
+       "escrito": "Pablo Andrés Pooli",
+       "nombre": "Pablo Andrés Pooli",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 77,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "carrilero",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Julio Saldaña",
+       "enlace": "nuevo",
+       "perfil": [
+        null,
+        null,
+        "sin perfil"
+       ],
+       "puesto": "GF",
+       "porQue": "carrilero (sin perfil: el lugar)",
+       "duda": null,
+       "minutos": 13,
+       "goles": [],
+       "masMenos": 0,
+       "pid": null
+      },
+      {
+       "escrito": "Damián Manso",
+       "nombre": "Damián Manso",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 86,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 2,
+       "porQuien": "Pablo Guiñazú",
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 4,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17542
+      },
+      {
+       "escrito": "Nicolás Pavlovich",
+       "nombre": "Nicolás Pavlovich",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 82,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Diego Quintana",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 8,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18364
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Diego Esio Ramón Luque",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "otro club",
+       "pid": 18340
+      },
+      {
+       "nombre": "Lucas Bernardi",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "torneo": "Apertura 1998",
+   "fecha": 1,
+   "local": "River Plate",
+   "visitante": "Vélez Sarsfield",
+   "goles": [
+    1,
+    1
+   ],
+   "golesTexto": [
+    [
+     "RIV",
+     "Pizzi",
+     77,
+     []
+    ],
+    [
+     "VEL",
+     "Camps",
+     89,
+     [
+      "cabeza"
+     ]
+    ]
+   ],
+   "rsssf": "09/08/1998",
+   "equipos": [
+    {
+     "club": "RIV",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "Roberto Bonano",
+       "nombre": "Roberto Bonano",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17001
+      },
+      {
+       "escrito": "Hernán Edgardo Díaz",
+       "nombre": "Hernán Edgardo Díaz",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 9760
+      },
+      {
+       "escrito": "Pedro Sarabia",
+       "nombre": "Pedro Sarabia",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17880
+      },
+      {
+       "escrito": "Eduardo Berizzo",
+       "nombre": "Eduardo Berizzo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PF",
+        null,
+        "1998"
+       ],
+       "puesto": "PF",
+       "porQue": "central (perfil PF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 7973
+      },
+      {
+       "escrito": "Juan Pablo Sorín",
+       "nombre": "Juan Pablo Sorín",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17923
+      },
+      {
+       "escrito": "Marcelo Alejandro Escudero",
+       "nombre": "Marcelo Alejandro Escudero",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 81,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 81,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17220
+      },
+      {
+       "escrito": "Leonardo Astrada",
+       "nombre": "Leonardo Astrada",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "centro del medio (perfil G, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16911
+      },
+      {
+       "escrito": "Sergio Ángel Berti",
+       "nombre": "Sergio Ángel Berti",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 24,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "lesionado": true,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        "SG",
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "interior (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 24,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 8008
+      },
+      {
+       "escrito": "Marcelo Gallardo",
+       "nombre": "Marcelo Gallardo",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17298
+      },
+      {
+       "escrito": "Juan Pablo Ángel",
+       "nombre": "Juan Pablo Ángel",
+       "puntaje": 3,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 70,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 70,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 18185
+      },
+      {
+       "escrito": "Juan Antonio Pizzi",
+       "nombre": "Juan Antonio Pizzi",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "antes",
+       "perfil": [
+        "F",
+        null,
+        "carrera"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, carrera)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         77,
+         []
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 14088
+      },
+      {
+       "escrito": "Marcelo Adrián Gómez",
+       "nombre": "Marcelo Adrián Gómez",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 81,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "porQuien": "Marcelo Alejandro Escudero",
+       "enlace": "club",
+       "perfil": [
+        "G",
+        null,
+        "1998"
+       ],
+       "puesto": "G",
+       "porQue": "interior (perfil G, 1998)",
+       "duda": null,
+       "minutos": 9,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17362
+      },
+      {
+       "escrito": "Pablo Aimar",
+       "nombre": "Pablo Aimar",
+       "puntaje": 6,
+       "pais": null,
+       "titular": false,
+       "entro": 24,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "porQuien": "Sergio Ángel Berti",
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "nota de la revista"
+       ],
+       "puesto": "PG",
+       "porQue": "interior (perfil PG, nota de la revista)",
+       "duda": null,
+       "minutos": 66,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16842
+      },
+      {
+       "escrito": "Cristian Gastón Castillo",
+       "nombre": "Cristian Gastón Castillo",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 70,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Juan Pablo Ángel",
+       "enlace": "otro club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 20,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17080
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Franco Costanzo",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "nuevo",
+       "pid": null
+      },
+      {
+       "nombre": "Diego Placente",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 17740
+      }
+     ]
+    },
+    {
+     "club": "VEL",
+     "formacion": "4-3-1-2",
+     "jugadores": [
+      {
+       "escrito": "José Luis Chilavert",
+       "nombre": "José Luis Chilavert",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "arco",
+        "arquero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "C",
+        null,
+        "1998"
+       ],
+       "puesto": "C",
+       "porQue": "arquero",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 2061
+      },
+      {
+       "escrito": "Flavio Zandoná",
+       "nombre": "Flavio Zandoná",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16493
+      },
+      {
+       "escrito": "Víctor Sotomayor",
+       "nombre": "Víctor Sotomayor",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 15582
+      },
+      {
+       "escrito": "Sebastián Ariel Méndez",
+       "nombre": "Sebastián Ariel Méndez",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "defensa",
+        "central",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "FC",
+        null,
+        "1998"
+       ],
+       "puesto": "FC",
+       "porQue": "central (perfil FC, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17584
+      },
+      {
+       "escrito": "Raúl Ernesto Cardozo",
+       "nombre": "Raúl Ernesto Cardozo",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 50,
+       "lugar": [
+        "defensa",
+        "lateral",
+        "izquierda"
+       ],
+       "idx": 0,
+       "expulsado": "Expulsado por agresión",
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        null,
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "punta de la defensa (perfil GF, 1998)",
+       "duda": null,
+       "minutos": 50,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 8638
+      },
+      {
+       "escrito": "Carlos Compagnucci",
+       "nombre": "Carlos Compagnucci",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "derecha"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        "G",
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "interior (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 9147
+      },
+      {
+       "escrito": "Claudio Daniel Husaín",
+       "nombre": "Claudio Daniel Husaín",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 82,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SG",
+        null,
+        "1998"
+       ],
+       "puesto": "SG",
+       "porQue": "centro del medio (perfil SG, 1998)",
+       "duda": null,
+       "minutos": 82,
+       "goles": [],
+       "masMenos": -1,
+       "pid": 17428
+      },
+      {
+       "escrito": "Christian Bassedas",
+       "nombre": "Christian Bassedas",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "interior",
+        "izquierda"
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SF",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "interior (perfil SF, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 16950
+      },
+      {
+       "escrito": "Patricio Camps",
+       "nombre": "Patricio Camps",
+       "puntaje": 5,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "enganche",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "PG",
+        null,
+        "1998"
+       ],
+       "puesto": "PG",
+       "porQue": "enganche (perfil PG, 1998)",
+       "duda": null,
+       "minutos": 90,
+       "goles": [
+        [
+         89,
+         [
+          "cabeza"
+         ]
+        ]
+       ],
+       "masMenos": 0,
+       "pid": 17046
+      },
+      {
+       "escrito": "Fernando Pandolfi",
+       "nombre": "Fernando Pandolfi",
+       "puntaje": 4,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 53,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "SF",
+        "F",
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "delantero (perfil SF, 1998)",
+       "duda": null,
+       "minutos": 53,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17697
+      },
+      {
+       "escrito": "Darío Fernando Husaín",
+       "nombre": "Darío Fernando Husaín",
+       "puntaje": 6,
+       "pais": null,
+       "titular": true,
+       "entro": 0,
+       "salio": 76,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1998)",
+       "duda": null,
+       "minutos": 76,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17429
+      },
+      {
+       "escrito": "Carlos Cordone",
+       "nombre": "Carlos Cordone",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 82,
+       "salio": 90,
+       "lugar": [
+        "medio",
+        "centro del medio",
+        "centro"
+       ],
+       "idx": 0,
+       "porQuien": "Claudio Daniel Husaín",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1998"
+       ],
+       "puesto": "SF",
+       "porQue": "centro del medio; su perfil es delantero (1998): extremo",
+       "duda": "delantero en el medio",
+       "minutos": 8,
+       "goles": [],
+       "masMenos": 1,
+       "pid": 17136
+      },
+      {
+       "escrito": "Federico Hernán Domínguez",
+       "nombre": "Federico Hernán Domínguez",
+       "puntaje": 5,
+       "pais": null,
+       "titular": false,
+       "entro": 53,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Fernando Pandolfi",
+       "enlace": "club",
+       "perfil": [
+        "GF",
+        "FC",
+        "1998"
+       ],
+       "puesto": "GF",
+       "porQue": "entra por uno de otra punta de la cancha: el equipo cambió el dibujo, va con su perfil (1998)",
+       "duda": "cambió el dibujo",
+       "minutos": 37,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17202
+      },
+      {
+       "escrito": "Ariel Ercoli",
+       "nombre": "Ariel Ercoli",
+       "puntaje": null,
+       "pais": null,
+       "titular": false,
+       "entro": 76,
+       "salio": 90,
+       "lugar": [
+        "ataque",
+        "delantero",
+        null
+       ],
+       "idx": 0,
+       "porQuien": "Darío Fernando Husaín",
+       "enlace": "club",
+       "perfil": [
+        "F",
+        null,
+        "1996-1998"
+       ],
+       "puesto": "F",
+       "porQue": "delantero (perfil F, 1996-1998)",
+       "duda": null,
+       "minutos": 14,
+       "goles": [],
+       "masMenos": 0,
+       "pid": 17216
+      }
+     ],
+     "banco": [
+      {
+       "nombre": "Ariel De la Fuente",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18290
+      },
+      {
+       "nombre": "Lucas Castromán",
+       "arquero": false,
+       "aConfirmar": false,
+       "enlace": "club",
+       "pid": 18238
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

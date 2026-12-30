@@ -1,0 +1,149 @@
+# El usuario, 30/12/2026: la fecha 1 del Apertura 1998 de El Gráfico, transcripta a mano, tal cual (prueba del método de carga). Las líneas (los ";" y la formación) las elige el usuario; el orden de los jugadores es el de la revista. Lo lee tools/argentina/eg-1999.py.
+
+1) «La línea (arquero, defensa, medio, ataque) la da siempre la revista, con los ";".»
+
+De hecho, no. La línea la elijo yo, sin conocimiento particular de cada partido, según lo que considero que cada equipo utilizó en dicho partido. El orden de los jugadores SÍ los da la revista (si un jugador aparece segundo, tercero, cuarto, quinto, etc.)
+
+2) «Busqué ese mismo caso en todo el archivo y aparecieron 4:»
+
+Los nombres a corregir son Sebastián Flores Coronel, Edgardo Di Pangrazio y Pablo Luis de Santis.
+
+3) Intenté hacerlo lo mejor que pude. Descubrí que El Gráfico, en su edición Fecha 1, tiene también todos los planteles de los equipos, así que una vez cargada esta fecha, te enviaré los planteles para que: por un lado, no tener que cargar nombres de pila cada vez; y por el otro, que si aparece un nombre que no está en el plantel original, poder revisar si es un error o una compra. 
+
+Los pibes del 2000: (Edición Fecha 1 Apertura 1998) “Son el futuro y parte del presente del fútbol argentino. Talentosos y atrevidos”.
+
+1. SG Diego Fernando Markic (1977) 177 cm / 73 kg
+2. PG Juan Román Riquelme (1978) 174 cm / 74 kg
+3. PG Pablo César Aimar (1979) 169 cm / 61 kg
+4. SG Mariano Messera (1978) 172 cm / 70 kg
+5. F Luciano Martín Galletti (1980) 176 cm / 73 kg
+6. PF Gabriel Alejandro Milito (1980) 178 cm / 76 kg
+7. F Maximiliano Carlos Estévez (1977) 164 cm / 63 kg
+8. SF/SG Lucas Martín Castromán (1980) 172 cm / 75 kg
+9. G Sixto Raimundo Peralta (1979) 178 cm / 73 kg
+
+
+FECHA 1:
+
+Estudiantes 2 - 0 Colón (Piersimone x2)
+
+EST: Carlos Bossio 6; Leandro Guido Testa* 6, Pablo Quatrocchi 6, Juan Manuel Azconzábal 6, Ricardo Ismael Rojas 5; Ernesto Farías** 7, Ariel Hernán Zapata 6, Jorge Rubén Jiménez*** 6, Leonardo Oscar Mas 9; Mauricio Piersimone 8, Luciano Galleti 8
+Sup: Carlos Andersen GK, Gabriel Cardano
+*Juan Manuel Fernández a los 73’
+**Rodolfo Esteban Cardoso 6 a los 55’
+***Hugo Leonardo Pérez 5 a los 67’
+
+COL: José Pablo Burtovoy 8; Pablo Ricchetti 3, Dante Unali 4, Héctor Rodríguez Peña 3, Manuel Santos Aguilar* 3; Roberto Monserrat 5, Diego Castagno Suárez 4, Nélson Agoglia 4, Marcelo Saralegui 4; Fuertes 5, Sandoval** 3
+Sup: Joaquín Irigoytia GK, Marcelo Goux, Pablo Cantero
+*Cristian Gabriel Torres a los 78’
+**Pablo Morant 5 a los 57’
+
+Ferro 2 - 4 Boca Jrs. (Giaccone 73’ penal, Martens 89’ FCO, Sartori 6’ en contra, Navas 18, Palermo 21’ cabeza, Riquelme 44’ BOC)
+
+FCO: Ariel Rocha 4; Martín Vitali 4, Nicolás Sartori 4, Carlos Mac Allister 4, Carlos Moya 3; Diego Giaccone 5, Sergio Martens 5, Jorge Cordón* 4, Hernán Oviedo 5; Mario Grana**, Sergio Mandra 5
+Sup: Martín Herrera GK, Luis Alberto Sosa, Sergio Esteban Rodríguez
+*Andrés César Mércuri 5 a los 54’
+**Cristián Chaparro 6 a los 45’
+
+BOC: Óscar Córdoba 5; Hugo Ibarra 6, Aníbal Matellán 5, Walter Samuel 5, Rodolfo Arruabarrena 5; Diego Cagna 7, Mauricio Serna* 6, Fernando Navas** 6; Juan Román Riquelme 8; Guillermo Barros Schelotto*** 7, Martín Palermo 6
+Sup: Roberto Abbondanzieri, Cristian Jara Lunghi
+*José Horacio Basualdo a los 87*
+**César La Paglia a los 87’
+***Emiliano Juan Rey 5 a los 45’
+
+Talleres 2 - 4 Racing Club (A. E. Gaitán 63’ en contra, Gorocito 72’ TAL, D. R. Capria 9’, Latorre 46’ tiro libre y 60’, G. D. Gaitán 50’ cabeza RAC)
+
+TAL 4-3-1-2: Mario Cuenca 4; David Ignacio Díaz 4, Ramón Galarza* 4, Christian Gonzalo García 6, José María Rozzi 4; Daniel Antonio Albornoz 5, Javier Alejandro Villarreal 5, José Luis Fernández 3; Diego Garay** 4; Rodrigo Daniel Astudillo*** 3, José Zelaya 4
+Sup: Jorge Ciancaglini, Javier Páez
+*Martín Gorocito 5 a los 57’
+**Andrés Fabián Cabrera 6 a los 67’
+***Pablo Cuba a los 78’
+
+RAC 4-3-1-2: Gastón Sessa 4; Andrés Ernesto Gaitán 5, Diego Raúl Capria 7, Claudio Úbeda 5, Jorge Federico Reinoso 6; Gonzalo Daniel Gaitán 5, Pablo Michelini 6, Rodolfo Ramón García** 5; Ángel Alejandro Morales* 5; Marcelo Delgado 7, Diego Latorre*** 8
+Sup: Walter Adrián Cáceres, Sergio Ariel Zanetti
+*Rubén Oscar Capria 4 a los 56’
+**Javier Lux a los 81’
+***Facundo Luis Villalba a los 88’
+
+Unión 3 - 2 Gimnasia LP (Gigena 36’ cabeza, Mazzoni 39’ cabeza, Noriega 81’ UNI, Ferrer 85’, A. G. Pereyra 90’ cabeza GLP)
+
+UNI 4-3-1-2: Pablo Oscar Cavallero 6; Lautaro Trullet 5, Roberto Luis Trotta 6, Carlos Martín Mazzoni 6, Fernando Moner 4; Norberto Antonio Fernández* 5, Rubén Garate** 4, Silvio Fernando Mendoza 5; Darío Cabrol 5; Darío Gigena 7, Daniel Noriega*** 6
+Sup: Rodrigo Llinás, Miguel Barreto
+*Germán Alberto Castillo 5 a los 56’
+**Lorenzo José Garro 5 a los 67’
+***Juan Pablo Cárdenas a los 88’
+
+GLP 3-4-1-2: Guillermo Hernando 5; Guillermo Oscar Sanguinetti 6, Leandro Cufré 5, Ariel Gustavo Pereyra 6; Pedro Troglio 6, Andrés Yllana 6, Darío Germán Cavallo* 4, Sebastián Ariel Romero 4**; Mariano Messera 5; Facundo Sava 5, Fernando Nicolás Gatti*** 6
+Sup: Daniel Alejandro Bertoya, Gustavo Dueña
+*Siro Darino a los 73’
+**Carlos Aurellio a los 82’
+***Rubén Ferrer a los 78’
+
+Argentinos Jrs. 2 - 2 Gimnasia (Jujuy) (Brizuela 69’ penal, Markic 81’ cabeza ARG, M. H. Lobo 30’ cabeza y 56’ GYJ)
+
+ARG 4-3-1-2: Marcelo Pontiroli 5; Néstor Fernández* 5, Rolando Schiavi 5, Diego Cocca 5, Fabián Garfagnoli 5; Roberto Cartés 6, Diego Markic 6, Víctor Zapata 7; Jorge Roberto Quinteros 5; Hugo Brizuela 5, Eduardo Bennett 4
+Sup: Pablo Sanzotti, Sergio Luque, Federico Insúa, Luis Arcamone
+*Mariano Herrón 6 a los 59’
+
+GYJ 4-3-1-2: Hernán Castellano 6; Diego Ordóñez 5, Héctor Arzubialde* 5, Marco Sandy (Bolivia) 4, Sergio Dopazo 5; Martín Mauricio Astudillo 6, Martín Boasso** 6, Raúl Antuña*** 5; Carlos Morales Santos 6; Daniel Alejandro Juárez 6, Mario Humberto Lobo**** 7
+Sup: José Luis Campi, Rubén Mencia
+*Expulsado por doble amonestación a los 50’
+**Iván Sabino Castillo 4 a los 61’
+***Pedro Aguirrez 5 a los 52’
+****Gustavo Balvorín a los 80’
+
+San Lorenzo 2 - 2 Platense (A. A. Montenegro 54’, Gorosito 81’ penal SLO, Spontón 24’, Lenguita 41’ PLA)
+
+SLO 4-3-1-2: Oscar Passet 4; Eduardo Tuzzio 6, Horacio Ameli 4, Federico Lussenhoff 6, Iván Ramiro Córdoba 5 (Colombia); Eduardo Coudet*, Fernando Galetto 5, Juan José Borrelli** 5; Néstor Gorosito 6; Enrique Raúl Estévez 7, Alberto Federico Acosta 6
+Sup: José Fabián Ramírez, Damián Manusovich, Mirko Saric
+*Lesionado, Ariel Alfredo Montenegro 6 a los 22’
+**Adrián Coria a los 74’
+
+PLA 4-4-2: Fabián Cancelarich 7; Humberto Váttimos 5, Víctor Lorenzón 4, Pablo Erbín 6, Raúl Antenor García* 5; Daniel Peinado 5, Sergio Mandrini 6, Gustavo Lenguita 6, Walter Adrián Jiménez** 5; Alberto Javier Godoy 4, Claudio Spontón 7
+Sup: Gustavo Rolando Irusta, Víctor Bochio, Diego Gabriel Rivarola
+*Lesionado, Daniel Alberto Loyola 5 a los 64’
+**José Chatruc 5 a los 68’
+
+Lanús 3 - 1 Huracán (Marzo 7’ cabeza, Belloso 60’ cabeza, Ávalos 81’ en contra LAN, S. R. Peralta 66’ penal HUR)
+
+LAN 4-3-1-2: Marcelo Elizaga 7; Gabriel Ramón 4, Lucas Alessandria 5, Mariano Antonio Fernández 5, Juan Carlos Barrionuevo 4; Julián Fernández Di Alessio 6, Daniel Cravero* 5, Juan José Serrizuela 4; Hugo Alberto Morales 5; José Luis Marzo** 5, Gonzalo Belloso*** 6
+Sup: Rodrigo Burela, Andrés Bressán
+*Fabio Pieters a los 86’
+**Sebastián Clotet 4 a los 65’
+***Fernando Gastón Soler a los 85’
+
+HUR 4-3-1-2: Luis Alberto Islas 5; Fernando Ávalos 5, Raúl Osvaldo López 6, Leonardo Asencio 6, Rodolfo Graieb 5; Sixto Raimundo Peralta 7, Gustavo Chacoma 6, Marcos Barlatay 4; Daniel Andrés Montenegro 7; Mariano Toedtli* 4, Néstor Andrés Silvera 7
+Sup: Martín Ríos, Daniel Garipe, [a confirmar] Cotera
+*Antonio Mohamed (**) a los 53’
+**Samuel Norberto Cappa 5 a los 69’
+
+Rosario Central 1 - 1 Newell's (G. E. Rivarola 53’ CEN, Zamora 37’ NOB)
+
+CEN 4-4-2: José María Buljubasich 5; Darío Marra* 4, Francisco Cassiani 4, Maximiliano Cuberas 6, Juan Ramón Jara 5; Javier Cappelletti 6, Hugo Miguel González** 3, Marcelo Carracedo*** 5, Germán Ezequiel Rivarola 6; Eduardo Bustos Montoya 6, Rafael Maceratesi**** 4
+Sup: Laureano Tombolini, [a confirmar] Rochi
+*Germán Gerbaudo 5 a los 69’
+**Expulsado por doble amonestación a los 39’
+***Sebastián Flores Coronel a los 85’
+****Líber Vespa 5 a los 45’
+
+NOB 3-5-2: Sebastián Cejas 4; Fernando José Crosa 5, Diego Sebastián Crosa 6, Juan Pablo Vojvoda 5; Julio Saldaña* 7, Claudio Paris 5, Gastón Liendo 5, Pablo Guiñazú** 6, Daniel Fagiani 6; Julio Zamora*** 4, Diego Quintana**** 4
+Sup: Diego Esio Ramón Luque, Lucas Bernardi
+*Pablo Andrés Pooli a los 77’
+**Damián Manso a los 86’
+***Expulsado por doble amonestación a los 56’
+****Nicolás Pavlovich a los 82’
+
+River Plate 1 - 1 Vélez Sarsfield (Pizzi 77’ RIV, Camps 89’ cabeza VEL)
+
+RIV 4-3-1-2: Roberto Bonano 6; Hernán Edgardo Díaz 5, Pedro Sarabia 5, Eduardo Berizzo 5, Juan Pablo Sorín 5; Marcelo Alejandro Escudero* 5, Leonardo Astrada 5, Sergio Ángel Berti 5**; Marcelo Gallardo 6; Juan Pablo Ángel*** 3, Juan Antonio Pizzi 6
+Sup: Franco Costanzo, Diego Placente
+*Marcelo Adrián Gómez a los 81’
+**Lesionado, Pablo Aimar 6 a los 24’
+***Cristian Gastón Castillo 5 a los 70’
+
+VEL 4-3-1-2: José Luis Chilavert 6; Flavio Zandoná 5, Víctor Sotomayor 5, Sebastián Ariel Méndez 5, Raúl Ernesto Cardozo** 4; Carlos Compagnucci 4, Claudio Daniel Husaín* 5, Christian Bassedas 6; Patricio Camps 5; Fernando Pandolfi*** 4, Darío Fernando Husaín**** 6
+Sup: Ariel De la Fuente, Lucas Castromán
+*Carlos Cordone a los 82’
+**Expulsado por agresión a los 50’
+***Federico Hernán Domínguez 5 a los 53’
+****Ariel Ercoli a los 76’
