@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 30/12/2026. Última versión: **v3.11.9** (`data/argentina/BBGM_Argentina_2026_v.3.11.9_futbol.json`, sha256 `5700a9211eecff5d2a254bc3ddd7f84a5a08862b8d3f4882788ce8b023879e1a`: bitácora del 30/12/2026 (3)), con lo del borrador v.3.11.8.1 (el ZPOY de las dos zonas en 1967-1998 y 2026, las Estrellas de 2026, sin LMVP y el GOAT `v3.11.9`: bitácora del 30/12/2026 (2)), el ZPOY Federal de la decisión del usuario (lista 49: cambian 1977, 1980, 1986, 1992 y 1996; el ROY de 1992 pasa a Guerra por la regla) y los lugares 2 a 5 del ZPOY de 2026. Después, el borrador v.3.11.9.1 (sin versión nueva; bitácora del 30/12/2026 (4)): fórmulas de la gala desde cero, votaciones del MVP con un solo orden y el menor cambio, Daniel Aricó y los lugares del ZPOY de 2026 del usuario. Antes: v3.11.8 (`data/argentina/BBGM_Argentina_2026_v.3.11.8_futbol.json`, `55327650`, sha256 `3a8d79cddefdeb891ee186a56e39a68b348e5622b70ee4412b9db5b20c074a3a`: bitácora del 30/12/2026), con las correcciones de la liga simulada 2027 → 2068 (bitácora del 29/12/2026 (11)) menos el retiro obligatorio a los 42, que el usuario no quiso: PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada y factores por puesto de la gala. Después, el borrador v.3.11.8.1 (sin versión nueva; bitácora del 30/12/2026 (2)): el ZPOY de las dos zonas en 1967-1998 y 2026 (lista 48), las Estrellas de 2026, sin LMVP y el GOAT `v3.11.9`. Antes: v3.11.7 (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Después, la liga simulada 2027 → 2040 del usuario (bitácora del 29/12/2026 (10), sin versión nueva; `simulacion-2040-analisis.md`) y la 2027 → 2068 con correcciones en las herramientas que entran con la próxima versión, v3.11.8 (bitácora del 29/12/2026 (11), borrador v.3.11.7.1, sin versión nueva; `simulacion-2068-analisis.md`): PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada, retiro obligatorio a los 42 y factores por puesto de la gala. Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 30/12/2026. Última versión: **v3.11.10** (`data/argentina/BBGM_Argentina_2026_v.3.11.10_futbol.json`, sha256 `9b9d7ae62b75c7d1ca877347b303afac0b0f440ec1a3f9719f2d37632196cd90`: bitácora del 30/12/2026 (5)), con lo del borrador v.3.11.9.1 (fórmulas de la gala desde cero, votaciones del MVP con un solo orden, Daniel Aricó y el ZPOY de 2026 del usuario: bitácora del 30/12/2026 (4)) y 13 de las 27 propuestas de la revisión con las fórmulas nuevas (lista 50; lo denegado, fijo en `premios/decisiones-usuario.json`). Antes: v3.11.9 (`data/argentina/BBGM_Argentina_2026_v.3.11.9_futbol.json`, sha256 `5700a9211eecff5d2a254bc3ddd7f84a5a08862b8d3f4882788ce8b023879e1a`: bitácora del 30/12/2026 (3)), con lo del borrador v.3.11.8.1 (el ZPOY de las dos zonas en 1967-1998 y 2026, las Estrellas de 2026, sin LMVP y el GOAT `v3.11.9`: bitácora del 30/12/2026 (2)), el ZPOY Federal de la decisión del usuario (lista 49: cambian 1977, 1980, 1986, 1992 y 1996; el ROY de 1992 pasa a Guerra por la regla) y los lugares 2 a 5 del ZPOY de 2026. Después, el borrador v.3.11.9.1 (sin versión nueva; bitácora del 30/12/2026 (4)): fórmulas de la gala desde cero, votaciones del MVP con un solo orden y el menor cambio, Daniel Aricó y los lugares del ZPOY de 2026 del usuario. Antes: v3.11.8 (`data/argentina/BBGM_Argentina_2026_v.3.11.8_futbol.json`, `55327650`, sha256 `3a8d79cddefdeb891ee186a56e39a68b348e5622b70ee4412b9db5b20c074a3a`: bitácora del 30/12/2026), con las correcciones de la liga simulada 2027 → 2068 (bitácora del 29/12/2026 (11)) menos el retiro obligatorio a los 42, que el usuario no quiso: PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada y factores por puesto de la gala. Después, el borrador v.3.11.8.1 (sin versión nueva; bitácora del 30/12/2026 (2)): el ZPOY de las dos zonas en 1967-1998 y 2026 (lista 48), las Estrellas de 2026, sin LMVP y el GOAT `v3.11.9`. Antes: v3.11.7 (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Después, la liga simulada 2027 → 2040 del usuario (bitácora del 29/12/2026 (10), sin versión nueva; `simulacion-2040-analisis.md`) y la 2027 → 2068 con correcciones en las herramientas que entran con la próxima versión, v3.11.8 (bitácora del 29/12/2026 (11), borrador v.3.11.7.1, sin versión nueva; `simulacion-2068-analisis.md`): PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada, retiro obligatorio a los 42 y factores por puesto de la gala. Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -1421,6 +1421,61 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   gambeta, habilidoso, pase. El "José Florentín" libre borrado en la v2.15.3
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
+
+**30/12/2026 (5): v3.11.10, 13 de las 27 propuestas de la revisión con las
+fórmulas nuevas.** El usuario (tal cual en
+`premios/fuente/decision-formulas-nuevas-2026-12-30.txt`): "ACEPTADO: 1934
+All-Rookie / 1939 CB / 1943 SUB / 1948 All-Rookie / 1949 All-Rookie / 1951 MIP
+/ 1956 All-Rookie / 1966 TOTS-A / 1970 DPOY/FB / 1982 All-Rookie / 1988
+All-Rookie / 1989 TOTS-D / 1992 All-Rookie [Cambiar a otro jugador que no sea
+Gustavo López] / 1996 CB. El resto, denegados. Con esto, armá la nueva versión."
+- Lista 50 (`premios/listas/2026-12-30-50-formulas-nuevas-aceptadas.txt`, con
+  `premios-lista.ts`: 14 cambios): CB 1939 Coletta y 1996 Trotta; SUB 1943
+  Gandulla; MIP 1951 Grillo; All-Rookie 1948 (Puissegur por Mur), 1949
+  (Hernández por Trejo), 1956 (Rattín por Mascarello), 1982 (Dertycia por
+  Acuña) y 1988 (Balbo por Argüeso); TOTS-A 1966 (Oscar Más por Veira);
+  DPOY y FB 1970 (Suñé por Frassoldatti); TOTS-D 1989 (Passarella por Vega).
+- All-Rookie 1992: López se queda y Cabañas entra por Primo (BEL), el más
+  bajo del quinteto después de López, sin contar al ROY. Por la medida,
+  Cabañas (2,40) queda debajo de Primo (3,03) en las dos miradas: lo decidió
+  el usuario.
+- "1934 All-Rookie": la revisión no proponía nada en ese premio (sí el MIP
+  de 1934, Capuano, y el All-Rookie de 1938, Ledesma). Queda como estaba,
+  con la pregunta abierta al usuario.
+- Lo denegado queda fijo en `premios/decisiones-usuario.json` (la revisión ya
+  no lo propone; lo muestra en "Lo fijo, abierto a discusión"): CB y
+  All-Rookie de 1940, CB de 1943, All-Rookie de 1946, CB y TOTS-D de 1947, MID
+  de 1976, FB y MIP de 1988, FB de 1994 y FB de 1997; también el All-Rookie
+  de 1992 con López y Cabañas. `premios-elegibles.py`: un All-Rookie fijo da
+  los candidatos del ROY solo en 1931 (los candidatos de todos los años,
+  iguales).
+- OVR que movieron los premios (`premios-valores.ts`), 17 jugadores: Oscar
+  Más 1966 72 → 75 y 1967 74 → 75, Suñé 1970 69 → 71, Frassoldatti 1970
+  71 → 68, Hernández 1949 43 → 49, Trejo 1949 48 → 41, Puissegur 1948 52 → 55,
+  Mur 1948 54 → 49, Balbo 1988 60 → 62, Argüeso 1988 63 → 61, Dertycia 1982
+  57 → 59, Trotta 1996 69 → 70, Vega 1989 66 → 64, Mascarello, Capocetti y
+  tres de River 1989 (Higuaín, Luongo, Coloccini) por un punto.
+- All-Star: 1971 entra Suñé (sale Ramón Heredia) y 1989 entra Coloccini
+  (sale Vega); en 1966, 1967, 1969, 1970 y 1996 cambian los equipos de la
+  elección, con los mismos jugadores.
+- GOAT: Passarella 164,6 → 172,8 (sigue 8.º) y Oscar Más 161,9 → 166,7 (del
+  14.º al 9.º): entra en el top 12 del usuario y Alonso pasa al 13.º
+  (abierto: retocar la fórmula o dejarlo).
+- Armado: 62 s, sha256
+  `9b9d7ae62b75c7d1ca877347b303afac0b0f440ec1a3f9719f2d37632196cd90`.
+  - Validación 0 errores; auditoría 61 controles, 3 con las alertas de
+    siempre (Draft 1, Edades 4, Mismo nombre 15); los avisos del armado, los
+    mismos del borrador.
+  - Nombres de los premios: 2.448 ganadores, 0 avisos; reglas de los equipos
+    ideales: 204 quintetos, 0 problemas; control de la lista RET de Aricó: 4
+    cambios, 0 sin aplicar.
+  - Contra el borrador v.3.11.9.1: los mismos 16.276 jugadores y pid; cambian
+    los premios de 65 jugadores, el OVR de 17 (con sus avanzadas, por la
+    cuenta de la liga) y el All-Star.
+  - Fichas: 247 premiados, faltan 7 fotos (las mismas) y ningún dorsal
+    (`premios/fichas-premiados-2026-12-30-3.md`).
+- Las cuatro páginas, en los mismos links, con la v3.11.10. La v3.11.7 sale
+  de la carpeta.
 
 **30/12/2026 (4): borrador v.3.11.9.1 (sin versión nueva): fórmulas de la
 gala desde cero, votaciones del MVP con un solo orden, Daniel Aricó y el ZPOY

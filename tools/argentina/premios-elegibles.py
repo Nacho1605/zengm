@@ -176,7 +176,9 @@ for st, v in DECISIONES.items():
     if st not in salida:
         continue
     s = int(st)
-    if v.get("All-Rookie"):
+    # (solo en 1931: el All-Rookie fijo de otro año, como el de 1992 del 30/12/2026,
+    # no cambia los candidatos del ROY)
+    if v.get("All-Rookie") and s == 1931:
         salida[st]["ROY"] = sorted({resolver(s, n, c) for n, c in v["All-Rookie"]})
     for k in ("ROY", "SUB", "MIP"):
         if k in v and not isinstance(v[k][0], list):

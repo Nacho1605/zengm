@@ -1,0 +1,20 @@
+ACEPTADO:
+
+1934 All-Rookie
+1939 CB
+1943 SUB
+1948 All-Rookie
+1949 All-Rookie
+1951 MIP
+1956 All-Rookie
+1966 TOTS-A
+1970 DPOY/FB
+1982 All-Rookie
+1988 All-Rookie
+1989 TOTS-D
+1992 All-Rookie [Cambiar a otro jugador que no sea Gustavo López]
+1996 CB
+
+El resto, denegados.
+
+Con esto, armá la nueva versión.

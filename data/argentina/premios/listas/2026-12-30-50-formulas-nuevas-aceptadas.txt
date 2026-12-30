@@ -1,0 +1,41 @@
+(30/12/2026. Lo que el usuario aceptó de la revisión con las fórmulas nuevas (premios/revision-formulas-nuevas-2026-12-30.md; su mensaje, tal cual en premios/fuente/decision-formulas-nuevas-2026-12-30.txt): 13 de las 27 propuestas. 1992 All-Rookie: "Cambiar a otro jugador que no sea Gustavo López": Gustavo López se queda y Roberto Cabañas entra por Daniel Guillermo Enrique Primo (BEL), el más bajo del quinteto después de López sin contar al ROY. "1934 All-Rookie" no está: la revisión no proponía nada en el All-Rookie de 1934 (proponía el MIP de 1934, Capuano, y el All-Rookie de 1938, Ledesma); queda como estaba hasta que el usuario diga cuál era. Lo denegado queda fijo en premios/decisiones-usuario.json.)
+
+PREMIOS 1939
+CB: Sabino Coletta (IND)
+
+PREMIOS 1943
+SUB: Bernardo Gandulla (BOC)
+
+PREMIOS 1948
+All-Rookie: Vicente Sayago (PLA); Eduardo Ignacio Reggi (SLO); Miguel Donato Jaime (BAN); Carlos Gómez Sánchez (BOC); Roberto José Puissegur (NOB)
+
+PREMIOS 1949
+All-Rookie: Roque Marrapodi (FCO); José Domingo Martorelli (SLO); Elio Rubén Montaño (NOB); Claudio González (FCO); Donato Hernandez (RAC)
+
+PREMIOS 1951
+MIP: Ernesto Grillo (IND)
+
+PREMIOS 1956
+All-Rookie: Juan Alberto Castro (ROS); Ricardo Fortunato Giménez (ROS); Alfredo Rojas (LAN); José Carrillo (SLO); Antonio Rattín (BOC)
+
+PREMIOS 1966
+TOTS-A: Jaime Martinoli (RAC); Luis Artime (IND); Luis Alberto Cubilla (RIV); Yaya Rodríguez (RAC); Oscar Más (RIV)
+
+PREMIOS 1970
+DPOY: Rubén Suñé (BOC)
+FB: Rubén Suñé (BOC)
+
+PREMIOS 1982
+All-Rookie: Marcos Alberto Capocetti (UNI); Roque Erba (NCH); Gustavo Costas (RAC); Jorge Burruchaga (IND); Oscar Dertycia (INS)
+
+PREMIOS 1988
+All-Rookie: Jorge Da Silva (RIV); Rubén Paz (RAC); Jorge Manuel Díaz (ROS); Raúl José Espindola (ARG); Abel Eduardo Balbo (NOB)
+
+PREMIOS 1989
+TOTS-D: Juan Simón (BOC); Pedro Damián Monzon (IND); Sergio Zanetti (CDE); José Alberto Batista (CDE); Daniel Alberto Passarella (RIV)
+
+PREMIOS 1992
+All-Rookie: Hugo Romeo Guerra (GIM); Guillermo Daniel Rivarola (RIV); Osvaldo Javier Sodero (BEL); Gustavo López (IND); Roberto Cabañas (BOC)
+
+PREMIOS 1996
+CB: Roberto Trotta (VEL)
