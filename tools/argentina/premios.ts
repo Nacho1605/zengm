@@ -63,6 +63,8 @@ export const PRESTIGIO: Record<string, number> = {
 	C: 0.6,
 };
 const PUESTOS = Object.keys(PESOS);
+// (los de la gala nueva, en el orden de los puestos del juego)
+const PUESTOS_JUEGO = ["C", "FC", "PF", "GF", "G", "SG", "PG", "SF", "F"];
 const FUERA = "-1000 + 0*gp";
 
 // Factores por puesto de los premios que mezclan puestos (los puestos que no
@@ -172,7 +174,9 @@ const premio = (
 	resto: Record<string, unknown>,
 ) => ({ shortName, name, showStats, ...resto });
 
-const armarPremios = (F: Record<string, Record<string, number>> = factoresActuales()) => [
+// La gala hasta la v3.11.9 (PREMIOS_FORMULAS=v3.11.9 arma con ella; premiosConFactores
+// la usa siempre: sus factores por puesto no existen en la nueva)
+const armarPremiosV3119 = (F: Record<string, Record<string, number>> = factoresActuales()) => [
 	// --- Los grandes
 	premio("BDO", "Ballon d'Or", "offense", {
 		actAs: "mvp",
@@ -295,6 +299,144 @@ const armarPremios = (F: Record<string, Record<string, number>> = factoresActual
 		formulaByPos: porPuesto(F["All-Rookie"]!, (pos, f) => temporada(pos, f, 1800)),
 	}),
 ];
+
+// ---------------------------------------------------------------------------
+// Fórmulas desde cero (30/12/2026 (4); el usuario: "Quiero que corrijas las
+// fórmulas de los Awards que tenemos en el archivo desde cero"). Con las de
+// arriba, en las dos ligas simuladas del usuario (2027-2039 y 2027-2067) el
+// Balón de Oro iba al jugador de más OVR de la liga solo en el 37 % de las
+// temporadas y al de un club de los tres primeros en el 38 % (en la historia
+// del usuario, el 82 %), y en la historia la fórmula dejaba a sus MVP en el
+// puesto 3 (mediana) y a sus DPOY en el 52 (Paredes 2026, MVP, en el 63).
+// Ahora todos los premios salen de una sola medida, el nivel de la temporada
+// de cada jugador en la escala del OVR, con los números que en el motor
+// distinguen a los buenos de cada puesto (aprendidos de las 54 temporadas de
+// las dos ligas simuladas: premios-calibracion/formulas-desde-cero.py):
+//   nivel = base del puesto + peso × cada número (goles y asistencias, quites,
+//   tapones, rebotes, pérdidas, cada 90'; y la diferencia de gol con él en
+//   cancha, pm100, cada 100 posesiones),
+// con los pesos con su signo (lo bueno suma, las pérdidas restan) y sin las
+// WS. El premio = participación × (nivel − 40 + ventaja del puesto + equipo):
+// - participación: minutos jugados sobre un umbral, con tope 1 y elevada a
+//   1,5. 1950' con 43 partidos (1450' con 32: en el motor los mejores juegan
+//   unos 60' por partido; con el umbral de antes, 2010', casi nadie sumaba
+//   completo); los juveniles, 1345' (1000'), y el suplente, 900' (670') y
+//   20 partidos (15), elevada a 1,2;
+// - 40: el nivel de un suplente de la liga (así el que jugó la mitad de los
+//   minutos no gana por números de pocos minutos);
+// - ventaja del puesto (en puntos de OVR): la que hace que cada premio se
+//   reparta por puesto como los premios del usuario de 1967-2026 (los tres
+//   primeros de cada año en los premios de uno; el TOTS-D, 3 centrales y 2
+//   laterales), como el 29/12/2026 con los factores;
+// - equipo: 20 × (% de victorias − 0,5): el club que ganó el 75 % de los
+//   puntos le suma 5; los premios de juveniles y del suplente, la mitad; el
+//   MIP, nada.
+// El Botín de Oro, los puntos de la temporada (los goles) y el Playmaker, las
+// asistencias. La final (FMVP), el mismo nivel con los números de la serie
+// (el +/- por partido), 45' por partido para sumar completo y × 1,5 el que
+// ganó (× 0,5 el que perdió). Comprobado con la cuenta del juego sobre las
+// dos ligas simuladas (la de arriba da los 968 ganadores de los 968
+// premios-año que dio el juego) y contra la historia del usuario: informe
+// data/argentina/premios/formulas-desde-cero-2026-12-30.md.
+// Nivel de cada puesto, en la escala del OVR: base + peso de cada número (los que terminan en 90, cada 90 minutos)
+export const NIVEL: Record<string, { base: number; peso: [string, number][] }> = {
+	C: { base: 32.76, peso: [["pm100", 0.082], ["pts90", 0.189], ["ast90", 2.603], ["stl90", 8.313], ["drb90", 0.091], ["orb90", 0.902], ["tov90", -1.773], ["dbpm", 1.972]] },
+	FC: { base: 29.64, peso: [["pm100", 0.111], ["pts90", 1.528], ["ast90", 1.527], ["stl90", 7.005], ["blk90", 0.74], ["drb90", 0.319], ["orb90", 1.139], ["tov90", -0.092]] },
+	PF: { base: 29.91, peso: [["pm100", 0.128], ["pts90", 1.446], ["ast90", 1.49], ["stl90", 6.802], ["blk90", 1.245], ["drb90", 0.42], ["orb90", 0.921], ["tov90", -1.067]] },
+	GF: { base: 33.12, peso: [["pm100", 0.117], ["pts90", 1.29], ["ast90", 0.776], ["stl90", 3.346], ["blk90", 2.466], ["drb90", 1.47], ["orb90", 2.022], ["tov90", -1.682]] },
+	G: { base: 33.54, peso: [["pm100", 0.137], ["pts90", 1.189], ["ast90", 0.606], ["stl90", 5.583], ["blk90", 1.093], ["drb90", 1.683], ["orb90", 1.148], ["tov90", -2.275]] },
+	SG: { base: 33.78, peso: [["pm100", 0.107], ["pts90", 0.907], ["ast90", 0.764], ["stl90", 5.325], ["blk90", 2.683], ["drb90", 1.434], ["orb90", 1.835], ["tov90", -2.318]] },
+	PG: { base: 33.86, peso: [["pm100", 0.139], ["pts90", 0.791], ["ast90", 0.233], ["stl90", 6.002], ["blk90", 2.141], ["drb90", 3.851], ["orb90", 1.506], ["tov90", -3.239], ["obpm", 0.312]] },
+	SF: { base: 28.77, peso: [["pm100", 0.131], ["pts90", 0.87], ["ast90", 0.597], ["stl90", 5.006], ["blk90", 3.469], ["drb90", 3.146], ["orb90", 2.278], ["tov90", -2.257], ["tsp", 0.057]] },
+	F: { base: 28.84, peso: [["pm100", 0.126], ["pts90", 0.871], ["ast90", 1.982], ["stl90", 4.718], ["blk90", 1.782], ["drb90", 1.55], ["orb90", 2.555], ["tov90", -1.56]] },
+};
+// El mismo para la final (con los números de la serie: el +/- por partido en lugar del de cada 100 posesiones)
+export const NIVEL_SERIE: Record<string, { base: number; peso: [string, number][] }> = {
+	C: { base: 32.69, peso: [["pm90", 0.224], ["pts90", 0.071], ["ast90", 3.33], ["stl90", 9.911], ["blk90", 1.018], ["drb90", 0.143], ["orb90", 0.475], ["tov90", -2.087]] },
+	FC: { base: 29.39, peso: [["pm90", 0.223], ["pts90", 1.608], ["ast90", 1.491], ["stl90", 6.956], ["blk90", 0.732], ["drb90", 0.329], ["orb90", 1.109], ["tov90", -0.187]] },
+	PF: { base: 29.54, peso: [["pm90", 0.257], ["pts90", 1.542], ["ast90", 1.474], ["stl90", 6.756], ["blk90", 1.233], ["drb90", 0.431], ["orb90", 0.88], ["tov90", -1.169]] },
+	GF: { base: 32.73, peso: [["pm90", 0.234], ["pts90", 1.313], ["ast90", 0.745], ["stl90", 3.497], ["blk90", 2.439], ["drb90", 1.545], ["orb90", 1.893], ["tov90", -1.707]] },
+	G: { base: 32.91, peso: [["pm90", 0.276], ["pts90", 1.209], ["ast90", 0.584], ["stl90", 5.935], ["blk90", 1.109], ["drb90", 1.75], ["orb90", 1.024], ["tov90", -2.268]] },
+	SG: { base: 33.48, peso: [["pm90", 0.216], ["pts90", 0.93], ["ast90", 0.758], ["stl90", 5.48], ["blk90", 2.684], ["drb90", 1.449], ["orb90", 1.788], ["tov90", -2.357]] },
+	PG: { base: 30.96, peso: [["pm90", 0.277], ["pts90", 1.039], ["ast90", 0.383], ["stl90", 5.634], ["blk90", 2.476], ["drb90", 3.81], ["orb90", 1.603], ["tov90", -3.592]] },
+	SF: { base: 31.15, peso: [["pm90", 0.272], ["pts90", 0.971], ["ast90", 0.543], ["stl90", 4.703], ["blk90", 3.537], ["drb90", 3.124], ["orb90", 2.204], ["tov90", -2.448]] },
+	F: { base: 27.56, peso: [["pm90", 0.247], ["pts90", 1.032], ["ast90", 1.919], ["stl90", 4.436], ["blk90", 1.964], ["drb90", 1.406], ["orb90", 2.558], ["tov90", -1.993]] },
+};
+// Ventaja de cada puesto (puntos de OVR) en los premios que mezclan puestos
+export const VENTAJAS: Record<string, Record<string, number>> = {
+	"MVP": { C: 6.11, FC: -1.39, PF: -1.39, GF: -10.89, G: -2.39, SG: 2.11, PG: 0.61, SF: 1.11, F: 6.11 },
+	"ROY": { C: -9.33, FC: -1.83, PF: -1.83, GF: 0.67, G: -0.33, SG: 0.67, PG: 2.67, SF: 4.67, F: 4.67 },
+	"All-Rookie": { C: 0.94, FC: -1.56, PF: -1.56, GF: 0.44, G: -3.56, SG: 0.94, PG: 0.44, SF: 1.44, F: 2.44 },
+	"DPOY": { FC: 3.0, PF: 3.0, GF: -1.0, G: -5.0 },
+	"SUB": { FC: -2.19, PF: -2.19, GF: -0.69, G: -0.69, SG: 2.31, PG: 0.31, SF: 0.81, F: 2.31 },
+	"MID": { G: -2.5, SG: 2.5 },
+	"TOTS-D": { FC: -0.33, PF: -0.33, GF: 0.67 },
+	"TOTS-M": { G: -2.33, SG: 1.17, PG: 1.17 },
+	"TOTS-A": { SF: -0.5, F: 0.5 },
+};
+export const EQUIPO = 20;
+export const EQUIPO_JUVENILES = 10;
+export const PISO = 40;
+
+const nivelDe = (m: { base: number; peso: [string, number][] }) =>
+	"(" +
+	[
+		m.base.toFixed(2),
+		...m.peso.map(([k, b]) => `${b >= 0 ? "+" : "-"} ${Math.abs(b).toFixed(3)}*${k.endsWith("90") ? `${k.slice(0, -2)}*90/max(min, 1)` : k}`),
+	].join(" ") +
+	")";
+const armarPremiosNuevos = () => {
+	// umbrales con 43 partidos, llevados a los de la temporada (como enTemporada)
+	const P = (umbral: number, potencia: number) => `min(1, gp*min/${enTemporada(umbral)})^${potencia}`;
+	const temp = (pos: string, k: number, umbral = 1950, potencia = 1.5, equipo: number = EQUIPO) => {
+		const kk = k ? ` ${k >= 0 ? "+" : "-"} ${Math.abs(k)}` : "";
+		const t = equipo ? ` + ${equipo}*(winp - 0.5)` : "";
+		return `${P(umbral, potencia)} * (${nivelDe(NIVEL[pos]!)} - ${PISO}${kk}${t})`;
+	};
+	const por = (puestos: string[], f: (pos: string) => string) => Object.fromEntries(PUESTOS_JUEGO.map((p) => [p, puestos.includes(p) ? f(p) : FUERA]));
+	const V = VENTAJAS;
+	const mvp = por(PUESTOS_JUEGO, (p) => temp(p, V.MVP![p]!));
+	const gpSub = Math.round((20 * partidosTemporada) / PARTIDOS_CALIBRACION);
+	return [
+		premio("BDO", "Ballon d'Or", "offense", { actAs: "mvp", ...conPrincipal("SG", mvp) }),
+		premio("ZPOY", "Player of the Year", "offense", { group: "conf", ...conPrincipal("SG", mvp) }),
+		premio("Golden Boot", "Golden Boot", "offense", { formula: "pts*gp" }),
+		premio("Playmaker Award", "Playmaker of the Year", "offense", { formula: "ast*gp" }),
+		premio("Golden Glove", "Golden Glove", "defense", { ...conPrincipal("C", por(["C"], (p) => temp(p, 0, 1950, 1.2))) }),
+		premio("DPOY", "Defender of the Year", "defense", { ...conPrincipal("FC", por(Object.keys(V.DPOY!), (p) => temp(p, V.DPOY![p]!))) }),
+		premio("ROY", "Breakthrough of the Year", "offense", {
+			actAs: "roy",
+			rookie: true,
+			...conPrincipal("SG", por(PUESTOS_JUEGO, (p) => temp(p, V.ROY![p]!, 1345, 1.5, EQUIPO_JUVENILES))),
+		}),
+		premio("SUB", "Super Sub of the Year", "offense", {
+			bench: true,
+			...conPrincipal("F", por(Object.keys(V.SUB!), (p) => `min(1, gp/${gpSub}) * ` + temp(p, V.SUB![p]!, 900, 1.2, EQUIPO_JUVENILES))),
+		}),
+		premio("MIP", "Most Improved Player", "offense", { mip: true, ...conPrincipal("SG", por(PUESTOS_JUEGO, (p) => temp(p, 0, 600, 0.5, 0))) }),
+		premio("STR", "Striker of the Year", "offense", { ...conPrincipal("F", por(["F"], (p) => temp(p, 0))) }),
+		premio("WNG", "Winger of the Year", "offense", { ...conPrincipal("SF", por(["SF"], (p) => temp(p, 0))) }),
+		premio("N10", "Number 10 of the Year", "offense", { ...conPrincipal("PG", por(["PG"], (p) => temp(p, 0))) }),
+		premio("MID", "Midfielder of the Year", "offense", { ...conPrincipal("SG", por(["G", "SG"], (p) => temp(p, V.MID![p]!))) }),
+		premio("FB", "Full-Back of the Year", "defense", { ...conPrincipal("GF", por(["GF"], (p) => temp(p, 0))) }),
+		premio("CB", "Center-Back of the Year", "defense", { ...conPrincipal("FC", por(["FC", "PF"], (p) => temp(p, 0))) }),
+		premio("FMVP", "Finals MVP", "offense", {
+			statRange: -1,
+			...conPrincipal("SG", por(PUESTOS_JUEGO, (p) => `min(1, min/45) * (${nivelDe(NIVEL_SERIE[p]!)} - ${PISO}) * (0.5 + won)`)),
+		}),
+		premio("TOTS-D", "All-Defense", "defense", { numTeams: 1, ...conPrincipal("FC", por(["FC", "PF", "GF"], (p) => temp(p, V["TOTS-D"]![p]!))) }),
+		premio("TOTS-M", "All-Midfield", "offense", { numTeams: 1, ...conPrincipal("G", por(["G", "SG", "PG"], (p) => temp(p, V["TOTS-M"]![p]!))) }),
+		premio("TOTS-A", "All-Attack", "offense", { numTeams: 1, ...conPrincipal("SF", por(["SF", "F"], (p) => temp(p, V["TOTS-A"]![p]!))) }),
+		premio("All-Rookie", "All-Rookie", "offense", {
+			numTeams: 1,
+			rookie: true,
+			...conPrincipal("SG", por(PUESTOS_JUEGO, (p) => temp(p, V["All-Rookie"]![p]!, 1345, 1.5, EQUIPO_JUVENILES))),
+		}),
+	];
+};
+// La gala del armado: la nueva (desde el 30/12/2026 (4)); PREMIOS_FORMULAS=v3.11.9, la de antes
+const armarPremios = (F?: Record<string, Record<string, number>>) =>
+	F !== undefined || process.env.PREMIOS_FORMULAS === "v3.11.9" ? armarPremiosV3119(F) : armarPremiosNuevos();
 const conPartidos = (partidos: number, F?: Record<string, Record<string, number>>) => {
 	const antes = partidosTemporada;
 	partidosTemporada = partidos;

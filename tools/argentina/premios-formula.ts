@@ -81,7 +81,9 @@ const winpDe = (r: any) => {
 // Fila de la temporada regular de un jugador, como la arma el juego para los
 // premios (por partido; con dos clubes, sumada)
 const SUMAS = ["gp", "gs", "min", "pts", "ast", "tov", "blk", "drb", "orb", "stl", "fg", "fga", "ft", "fta", "tp", "tpa"];
-const POR_MINUTO = ["per", "obpm", "dbpm", "astp"];
+// (desde el 30/12/2026 (4), también pm100: la diferencia de gol con él en cancha cada 100
+// posesiones, que usan las fórmulas nuevas; con dos clubes, por minutos, como el juego)
+const POR_MINUTO = ["per", "obpm", "dbpm", "astp", "pm100"];
 const fila = (rs: any[]) => {
 	const t: Record<string, number> = {};
 	for (const k of SUMAS) {
@@ -99,6 +101,7 @@ const fila = (rs: any[]) => {
 		obpm: t.obpm!,
 		dbpm: t.dbpm!,
 		astp: t.astp!,
+		pm100: t.pm100!,
 		tsp: t.fga! + 0.44 * t.fta! > 0 ? (100 * t.pts!) / (2 * (t.fga! + 0.44 * t.fta!)) : 0,
 	};
 	for (const k of ["min", "pts", "ast", "tov", "blk", "drb", "orb", "stl"]) {
@@ -146,7 +149,7 @@ for (const p of L.players) {
 }
 
 // Fórmulas del juego → funciones (^ es potencia; min y max, también funciones)
-const VARS = ["gp", "gs", "min", "pts", "ast", "tov", "blk", "drb", "orb", "stl", "per", "obpm", "dbpm", "astp", "tsp", "winp", "teamGp", "seasonFraction"];
+const VARS = ["gp", "gs", "min", "pts", "ast", "tov", "blk", "drb", "orb", "stl", "per", "obpm", "dbpm", "astp", "pm100", "tsp", "winp", "teamGp", "seasonFraction"];
 const compiladas = new Map<string, (v: Record<string, number>) => number>();
 const evaluar = (formula: string, v: Record<string, number>) => {
 	let f = compiladas.get(formula);

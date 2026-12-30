@@ -21,8 +21,10 @@ temporada. Si quieres, haz un artefacto."
 
 ## Qué premios hay
 
-Los de la gala (`tools/argentina/premios.ts`, explicados en `../premios.md`),
-los mismos que el juego da desde 2026:
+Los de la gala (`tools/argentina/premios.ts`, explicados en `../premios.md`;
+desde el 30/12/2026 (4), con fórmulas nuevas desde cero y las votaciones con un
+solo orden por temporada: `formulas-desde-cero-2026-12-30.md`; los lugares que
+fija el usuario, en `lugares-usuario.json`), los mismos que el juego da desde 2026:
 
 | Corto | En el juego | Qué es |
 |---|---|---|

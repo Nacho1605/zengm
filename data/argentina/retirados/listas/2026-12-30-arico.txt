@@ -1,0 +1,2 @@
+(Pedido del usuario del 30/12/2026, en el chat: "El nombre de Aricó será modificado a \"Daniel Aricó\"". Transcripto como una línea de la página de retirados.)
+RET Daniel Vicente Arico (1951): nombre Daniel Vicente → Daniel; apellido Arico → Aricó

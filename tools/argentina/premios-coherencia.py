@@ -340,6 +340,7 @@ def medir(s, q):
 
 
 MED = {s: {q: medir(s, q) for q in v.get("premios", {})} for s, v in LEC.items()}
+ORDEN_LINEAS = os.environ.get("ORDEN") == "lineas"
 # El orden de cada temporada (el de las votaciones, premios-lugares.ts): la
 # medida de su equipo ideal (los titulares de su línea), la del Guante (los
 # arqueros) o, si no es titular, la del ROY o la del SUB; sin ninguna, su OVR
@@ -363,6 +364,29 @@ for s, d in T.items():
             x["S"] = (x["ovr"] - mu) / sd - 3
             x["zl"] = x["zf"] = x["S"] / 2
             x["fuente"] = "OVR"
+    # El orden de las votaciones (30/12/2026 (4); el usuario: "No me parece
+    # necesario que el #2 del MVP sea el #1 ZPOY Federal en los años en los que
+    # genuinamente no lo merezca. El MVP no es un trofeo de participación"):
+    # la medida del MVP, todos los titulares contra todos (la lectura de los
+    # partidos, con el freno del arquero, y la fórmula del MVP contra los de su
+    # puesto). Antes, la de su equipo ideal (los titulares de su línea): un
+    # atacante de 4 desvíos entre los atacantes quedaba arriba de un defensor
+    # de 2,5 entre los defensores aunque el defensor fuera mejor jugador (1992:
+    # Ruggeri, 80 de OVR y DPOY, 2,50; Guerra, del TOTS-A, 4,50). Los que no
+    # son titulares van abajo de todos, en el orden de antes (la medida del ROY
+    # o la del SUB; sin ninguna, el OVR). ORDEN=lineas escribe el de antes. El
+    # resto de esta revisión sigue con el de antes ("S").
+    mvp = med.get("MVP", {})
+    for q, x in d.items():
+        x["SV"] = mvp[q]["m"] if (q in mvp and not ORDEN_LINEAS) else x["S"]
+        x["titularSV"] = q in mvp and not ORDEN_LINEAS
+    tit = [x["SV"] for x in d.values() if x["titularSV"]]
+    resto = [x["SV"] for x in d.values() if not x["titularSV"]]
+    if tit and resto:
+        corr = min(tit) - 0.5 - max(resto)
+        for x in d.values():
+            if not x["titularSV"] and corr < 0:
+                x["SV"] += corr
 
 
 def resolver(s, g):
@@ -1230,8 +1254,8 @@ if NUEVO in T:
 
 # El orden de cada temporada, para premios-lugares.ts
 if MEDIDA:
-    Path(MEDIDA).write_text(json.dumps({"_nota": "Orden de cada temporada para las votaciones (lugares 2 a 5): la medida del 17/12 (fórmula del juego + lectura de los partidos, en desvíos), de premios-coherencia.py (25/12/2026). La lee premios-lugares.ts.",
-                                        "temporadas": {str(s): {str(q): round(x["S"], 3) for q, x in sorted(d.items())} for s, d in sorted(T.items())}}, separators=(",", ":")) + "\n")
+    Path(MEDIDA).write_text(json.dumps({"_nota": "Orden de cada temporada para las votaciones (lugares 2 a 5): la medida del 17/12 (fórmula del juego + lectura de los partidos, en desvíos), de premios-coherencia.py (25/12/2026); desde el 30/12/2026 (4), la del MVP (todos los titulares contra todos; los que no son titulares, abajo). La lee premios-lugares.ts.",
+                                        "temporadas": {str(s): {str(q): round(x["SV"], 3) for q, x in sorted(d.items())} for s, d in sorted(T.items())}}, separators=(",", ":")) + "\n")
 
 if MEDIDA and REF_EQ is not None:
     def _n(q):

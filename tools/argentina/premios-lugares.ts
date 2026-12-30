@@ -146,7 +146,21 @@ const libresZpoy: Record<string, number[]> = {};
 const tapadosZpoy: Record<string, Record<number, number>> = {};
 const SIN_ZPOY = process.env.ZPOY === "no";
 const contradicciones: string[] = [];
-const ARCHIVO_MEDIDA = new URL("../../data/argentina/premios/medida-1931-1998.json", import.meta.url);
+const vueltasTotal: [number, number][] = [];
+// Votaciones que fija el usuario (30/12/2026 (4)): premios/lugares-usuario.json
+const ARCHIVO_LUGARES_USUARIO = new URL("../../data/argentina/premios/lugares-usuario.json", import.meta.url);
+const LUGARES_USUARIO: Record<string, Record<string, any[]>> | undefined = existsSync(ARCHIVO_LUGARES_USUARIO)
+	? JSON.parse(readFileSync(ARCHIVO_LUGARES_USUARIO, "utf8")).temporadas
+	: undefined;
+const fijados: string[] = [];
+// Ventaja de cada puesto en las votaciones del MVP y del ZPOY (en desvíos de la
+// medida), calibrada con premios-calibracion/votos-mvp-puestos.py sobre los MVP
+// del usuario de 1931-1998 (30/12/2026 (4))
+const K_VOTO_MVP: Record<string, number> = { C: 0.47, FC: -0.41, PF: -0.41, GF: -0.47, G: -0.16, SG: -0.03, PG: 1.03, SF: -0.97, F: 0.53 };
+// (ORDEN_SALIDA=ARCHIVO.json: el orden de cada temporada, la medida y el de las votaciones, por pid)
+const ordenSalida: Record<number, Record<number, [number, number]>> = {};
+// (MEDIDA_ARCHIVO=ARCHIVO.json, otra; la de antes del 30/12/2026 (4), premios/medida-1931-1998-hasta-2026-12-30.json)
+const ARCHIVO_MEDIDA = process.env.MEDIDA_ARCHIVO ?? new URL("../../data/argentina/premios/medida-1931-1998.json", import.meta.url);
 const ORDEN_MEDIDA: Record<string, Record<string, number>> | undefined = process.env.MEDIDA === "no" || !existsSync(ARCHIVO_MEDIDA)
 	? undefined
 	: JSON.parse(readFileSync(ARCHIVO_MEDIDA, "utf8")).temporadas;
@@ -429,17 +443,67 @@ for (const e of L.awards ?? []) {
 			}
 		}
 	}
+	// Las reglas, con el menor cambio posible (30/12/2026 (4); el usuario: "No
+	// me parece necesario que el #2 del MVP sea el #1 ZPOY Federal en los años
+	// en los que genuinamente no lo merezca"): el orden más cercano a la medida
+	// (mínimos cuadrados) que cumple todas las reglas, con el algoritmo de
+	// Hildreth: cada regla que no se cumple acerca a los dos lo justo, la mitad
+	// cada uno, y se deshace lo que deja de hacer falta. Si el que no tiene
+	// premio está arriba de los de un equipo ideal que podría reemplazar, baja
+	// él tanto como suben ellos, y nadie pasa a otro que ninguna regla le pide
+	// pasar. Los empates, por la medida. Antes (LUGARES_METODO=subir), el de
+	// abajo subía arriba del otro y podía pasar a muchos: en 1992, los cuatro del
+	// TOTS-A subieron arriba de González (VEL, sin premio, segundo en la medida)
+	// y Guerra, ZPOY Federal, quedó segundo en el MVP.
+	const S0 = new Map(S);
+	const SUBIR = process.env.LUGARES_METODO === "subir";
+	const MAX_VUELTAS = SUBIR ? 200 : 20000;
 	let vueltas = 0;
-	for (let cambio = true; cambio && vueltas < 200; vueltas++) {
-		cambio = false;
-		for (const [a, b] of arriba) {
-			if (S.get(a)! <= S.get(b)!) {
-				S.set(a, S.get(b)! + 0.01);
-				cambio = true;
+	if (SUBIR) {
+		for (let cambio = true; cambio && vueltas < MAX_VUELTAS; vueltas++) {
+			cambio = false;
+			for (const [a, b] of arriba) {
+				if (S.get(a)! <= S.get(b)!) {
+					S.set(a, S.get(b)! + 0.01);
+					cambio = true;
+				}
 			}
 		}
+	} else {
+		const idx = new Map<Anio, number>(todos.map((a, i) => [a, i]));
+		const x = Float64Array.from(todos, (a) => S.get(a)!);
+		const pi = Int32Array.from(arriba, ([a]) => idx.get(a)!);
+		const pj = Int32Array.from(arriba, ([, b]) => idx.get(b)!);
+		const lam = new Float64Array(arriba.length);
+		const MARGEN = 0.01;
+		for (; vueltas < MAX_VUELTAS; vueltas++) {
+			let mov = 0;
+			for (let c = 0; c < pi.length; c++) {
+				const i = pi[c]!;
+				const j = pj[c]!;
+				const d = Math.max(-lam[c]!, (MARGEN - (x[i]! - x[j]!)) / 2);
+				if (d !== 0) {
+					lam[c]! += d;
+					x[i]! += d;
+					x[j]! -= d;
+					if (Math.abs(d) > mov) mov = Math.abs(d);
+				}
+			}
+			if (mov < 1e-9) break;
+		}
+		for (const [a, i] of idx) {
+			S.set(a, Math.round(x[i]! * 1000) / 1000);
+		}
+		// (sin cumplir, después de redondear: solo si dos reglas se contradicen)
+		if (vueltas < MAX_VUELTAS && arriba.some(([a, b]) => S.get(a)! <= S.get(b)!)) {
+			vueltas = MAX_VUELTAS;
+		}
 	}
-	if (vueltas >= 200) {
+	vueltasTotal.push([s, vueltas]);
+	if (process.env.ORDEN_SALIDA) {
+		ordenSalida[s] = Object.fromEntries(todos.map((a) => [a.p.pid, [Math.round(S0.get(a)! * 1000) / 1000, S.get(a)!]]));
+	}
+	if (vueltas >= MAX_VUELTAS) {
 		// El ciclo: cada uno tiene que ir arriba del siguiente, y el último arriba del primero
 		const de = new Map<Anio, [Anio, string][]>();
 		for (const [a, b, r] of arriba) {
@@ -472,13 +536,24 @@ for (const e of L.awards ?? []) {
 		}
 		contradicciones.push(`${s}: ${ciclo.join(" > ")}`);
 	}
-	const porOrden = (a: Anio, b: Anio) => S.get(b)! - S.get(a)! || b.gs - a.gs || b.gp - a.gp || a.p.pid - b.p.pid;
+	const porOrden = (a: Anio, b: Anio) => S.get(b)! - S.get(a)! || (SUBIR ? 0 : S0.get(b)! - S0.get(a)!) || b.gs - a.gs || b.gp - a.gp || a.p.pid - b.p.pid;
+	// (30/12/2026 (4)) La votación del MVP y la del ZPOY, con la ventaja de cada
+	// puesto: el orden de la temporada es parejo entre puestos (cada uno contra
+	// los de su puesto) y así un lateral del campeón podía quedar segundo en el
+	// MVP (1996, Raúl Cardozo); con la ventaja, los lugares 2 a 5 se reparten por
+	// puesto como los MVP del usuario de 1931-1998 (suavizados: PG 34 %, F 28 %,
+	// SF 11 %, arqueros y centrales 8 %, G y SG 4 %, laterales 2 %; sin ventaja
+	// quedaban PG 17 %, F 16 %, SF 29 %, centrales 16 % y laterales 7 %).
+	// VOTO_MVP_PUESTOS=no, sin ella.
+	const conVentaja = med !== undefined && !SUBIR && process.env.VOTO_MVP_PUESTOS !== "no";
+	const ventaja = (a: Anio) => (conVentaja ? (K_VOTO_MVP[a.pos] ?? 0) : 0);
+	const porVotoMvp = (a: Anio, b: Anio) => S.get(b)! + ventaja(b) - (S.get(a)! + ventaja(a)) || porOrden(a, b);
 	// El ZPOY: el primero de cada zona en el orden (con la mitad de los
 	// partidos; los destacados cuentan siempre); si no está cargado, propuesta
 	const ordenZona = (cid: number) => {
 		const cs = todos.filter((a) => zonaDe(a) === cid);
 		const minimo = (a: Anio) => con(1 / 2)(a) || destacados.has(a);
-		return [...cs.filter(minimo).sort(porOrden), ...cs.filter((a) => !minimo(a)).sort(porOrden)];
+		return [...cs.filter(minimo).sort(porVotoMvp), ...cs.filter((a) => !minimo(a)).sort(porVotoMvp)];
 	};
 	if (!SIN_ZPOY && confsDe(s).length >= 2) {
 		// (los que pueden ser el mejor de su zona sin contradecir los otros
@@ -562,7 +637,7 @@ for (const e of L.awards ?? []) {
 			case "BDO":
 				// (las menciones, de los equipos ideales y los arqueros: el que no
 				// entró a ningún equipo no queda entre los cinco del año)
-				orden = ordenar(todos.filter((a) => enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a))), con(1 / 2), porOrden);
+				orden = ordenar(todos.filter((a) => enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a))), con(1 / 2), porVotoMvp);
 				break;
 			case "DPOY":
 				orden = ordenar(todos.filter((a) => DEFENSIVOS.has(a.pos) && (enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a)))), con(1 / 2), porOrden);
@@ -659,6 +734,26 @@ for (const e of L.awards ?? []) {
 			porClub.set(club, n + 1);
 			lugares.push(a);
 		}
+		// Los que fija el usuario (premios/lugares-usuario.json, desde el 30/12/2026
+		// (4)): mandan sobre el orden de la temporada
+		const fijos = LUGARES_USUARIO?.[String(s)]?.[x.group ? `${sn} ${nombreZona(s, x.group.cid)}` : sn] as { nombre: string; club?: string }[] | undefined;
+		if (fijos) {
+			const tidDe = new Map<string, number>([...abbrev].map(([t, ab]) => [ab as string, t as number]));
+			const quienEs = (g: { nombre: string; club?: string }) => {
+				const cs = todos.filter((a) => norm(nombreDe(a.p)) === norm(g.nombre) && (!g.club || a.porTid.has(tidDe.get(g.club) ?? -99)));
+				if (cs.length !== 1) {
+					throw new Error(`premios/lugares-usuario.json, ${s} ${sn}: ${cs.length === 0 ? "no encuentro a" : "hay dos"} ${g.nombre} (${g.club ?? "sin club"})`);
+				}
+				return cs[0]!;
+			};
+			const [primero, ...resto] = fijos.map(quienEs);
+			if (primero!.p !== ganador) {
+				throw new Error(`premios/lugares-usuario.json, ${s} ${sn}: el primero (${nombreDe(primero!.p)}) no es el ganador (${nombreDe(ganador)})`);
+			}
+			lugares.splice(0, lugares.length, ...resto);
+			afuera.splice(0, afuera.length);
+			fijados.push(`${s} ${x.group ? `${sn} ${nombreZona(s, x.group.cid)}` : sn}`);
+		}
 		afueraPorClub += afuera.length;
 		premiosConCambio += afuera.length > 0 ? 1 : 0;
 		if (lugares.length < LUGARES - 1) {
@@ -704,6 +799,16 @@ if (process.env.LUGARES_TOLERANTE === "si" && faltan.length + contradicciones.le
 writeFileSync(salida, JSON.stringify(L));
 const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}${ACTUAL ? ` y del ZPOY de ${ACTUAL}` : ""}: ${agregados} en ${temporadasConLugares} temporadas (un solo orden por temporada desde el 25/12/2026)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
 console.log(resumen);
+if (process.env.ORDEN_SALIDA) {
+	writeFileSync(process.env.ORDEN_SALIDA, JSON.stringify(ordenSalida));
+}
+if (fijados.length > 0) {
+	console.log(`Votaciones que fija el usuario (premios/lugares-usuario.json): ${fijados.join(", ")}`);
+}
+if (vueltasTotal.length > 0) {
+	const peor = vueltasTotal.reduce((m, v) => (v[1] > m[1] ? v : m));
+	console.log(`Orden de cada temporada con las reglas: ${process.env.LUGARES_METODO === "subir" ? "subiendo al de abajo (como antes del 30/12/2026 (4))" : "el más cercano a la medida"}; hasta ${peor[1]} vueltas (${peor[0]})`);
+}
 // El ZPOY sin cargar (desde el 30/12/2026): la propuesta, para premios-lista.ts
 if (propuestasZpoy.length > 0) {
 	const conNac = (p: any) => ((porNombre.get(norm(nombreDe(p))) ?? []).length > 1 ? ` (${p.born.year})` : "");

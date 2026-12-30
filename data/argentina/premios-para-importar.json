@@ -7,17 +7,17 @@
 				"name": "Ballon d'Or",
 				"showStats": "offense",
 				"actAs": "mvp",
-				"formula": "0.99 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.11 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "0.95 * min(1, gp*min/2010)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SF": "0.77 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PG": "0.71 * min(1, gp*min/2010)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SG": "0.99 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"G": "0.92 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"GF": "0.78 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"FC": "1.05 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PF": "1.05 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"C": "0.92 * min(1, gp*min/2010)^1.5 * (0.1*(per/15 + (obpm + 3)/3) + 0.9*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp"
+					"C": "min(1, gp*min/1450)^1.5 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40 + 6.11 + 20*(winp - 0.5))",
+					"FC": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 1.39 + 20*(winp - 0.5))",
+					"PF": "min(1, gp*min/1450)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 - 1.39 + 20*(winp - 0.5))",
+					"GF": "min(1, gp*min/1450)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 - 10.89 + 20*(winp - 0.5))",
+					"G": "min(1, gp*min/1450)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 2.39 + 20*(winp - 0.5))",
+					"SG": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.11 + 20*(winp - 0.5))",
+					"PG": "min(1, gp*min/1450)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 0.61 + 20*(winp - 0.5))",
+					"SF": "min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 1.11 + 20*(winp - 0.5))",
+					"F": "min(1, gp*min/1450)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 6.11 + 20*(winp - 0.5))"
 				}
 			},
 			{
@@ -25,63 +25,63 @@
 				"name": "Player of the Year",
 				"showStats": "offense",
 				"group": "conf",
-				"formula": "0.99 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.11 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "0.95 * min(1, gp*min/2010)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SF": "0.77 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PG": "0.71 * min(1, gp*min/2010)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SG": "0.99 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"G": "0.92 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"GF": "0.78 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"FC": "1.05 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PF": "1.05 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"C": "0.92 * min(1, gp*min/2010)^1.5 * (0.1*(per/15 + (obpm + 3)/3) + 0.9*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp"
+					"C": "min(1, gp*min/1450)^1.5 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40 + 6.11 + 20*(winp - 0.5))",
+					"FC": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 1.39 + 20*(winp - 0.5))",
+					"PF": "min(1, gp*min/1450)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 - 1.39 + 20*(winp - 0.5))",
+					"GF": "min(1, gp*min/1450)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 - 10.89 + 20*(winp - 0.5))",
+					"G": "min(1, gp*min/1450)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 2.39 + 20*(winp - 0.5))",
+					"SG": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.11 + 20*(winp - 0.5))",
+					"PG": "min(1, gp*min/1450)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 0.61 + 20*(winp - 0.5))",
+					"SF": "min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 1.11 + 20*(winp - 0.5))",
+					"F": "min(1, gp*min/1450)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 6.11 + 20*(winp - 0.5))"
 				}
 			},
 			{
 				"shortName": "GoldenBoot",
 				"name": "Golden Boot",
 				"showStats": "offense",
-				"formula": "pts*gp*(0.85 + 0.3*tsp/100)"
+				"formula": "pts*gp"
 			},
 			{
 				"shortName": "PlaymakerAward",
 				"name": "Playmaker of the Year",
 				"showStats": "offense",
-				"formula": "ast*gp*(1 + astp/100) - 0.25*tov*gp"
+				"formula": "ast*gp"
 			},
 			{
 				"shortName": "GoldenGlove",
 				"name": "Golden Glove",
 				"showStats": "defense",
-				"formula": "min(1, gp*min/2010)^1.2 * ((dbpm + 3) + 0.3*blk + 0.08*drb + 0.1*stl) * (0.7 + 0.6*winp)",
+				"formula": "min(1, gp*min/1450)^1.2 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
-					"GF": "-1000 + 0*gp",
+					"C": "min(1, gp*min/1450)^1.2 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40 + 20*(winp - 0.5))",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "min(1, gp*min/2010)^1.2 * ((dbpm + 3) + 0.3*blk + 0.08*drb + 0.1*stl) * (0.7 + 0.6*winp)"
+					"GF": "-1000 + 0*gp",
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
 				"shortName": "DPOY",
 				"name": "Defender of the Year",
 				"showStats": "defense",
-				"formula": "1.01 * min(1, gp*min/2010)^1.5 * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 + 3 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
+					"FC": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 + 3 + 20*(winp - 0.5))",
+					"PF": "min(1, gp*min/1450)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 + 3 + 20*(winp - 0.5))",
+					"GF": "min(1, gp*min/1450)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 - 1 + 20*(winp - 0.5))",
+					"G": "min(1, gp*min/1450)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 5 + 20*(winp - 0.5))",
 					"SG": "-1000 + 0*gp",
-					"G": "0.9 * min(1, gp*min/2010)^1.5 * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp",
-					"GF": "0.96 * min(1, gp*min/2010)^1.5 * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp",
-					"FC": "1.01 * min(1, gp*min/2010)^1.5 * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp",
-					"PF": "1.01 * min(1, gp*min/2010)^1.5 * (2*(dbpm + 3)/3 + 0.15*gs/max(gp, 1)) * (0.75 + 0.5*winp) + 0.25*seasonFraction*winp",
-					"C": "-1000 + 0*gp"
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
@@ -90,17 +90,17 @@
 				"showStats": "offense",
 				"actAs": "roy",
 				"rookie": true,
-				"formula": "1.1 * min(1, gp*min/1340)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1000)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 0.67 + 10*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "1.03 * min(1, gp*min/1340)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SF": "1.36 * min(1, gp*min/1340)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PG": "0.75 * min(1, gp*min/1340)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SG": "1.1 * min(1, gp*min/1340)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"G": "0.91 * min(1, gp*min/1340)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"GF": "1.09 * min(1, gp*min/1340)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"FC": "0.65 * min(1, gp*min/1340)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PF": "0.65 * min(1, gp*min/1340)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"C": "0.45 * min(1, gp*min/1340)^1.5 * (0.1*(per/15 + (obpm + 3)/3) + 0.9*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp"
+					"C": "min(1, gp*min/1000)^1.5 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40 - 9.33 + 10*(winp - 0.5))",
+					"FC": "min(1, gp*min/1000)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 1.83 + 10*(winp - 0.5))",
+					"PF": "min(1, gp*min/1000)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 - 1.83 + 10*(winp - 0.5))",
+					"GF": "min(1, gp*min/1000)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 + 0.67 + 10*(winp - 0.5))",
+					"G": "min(1, gp*min/1000)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 0.33 + 10*(winp - 0.5))",
+					"SG": "min(1, gp*min/1000)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 0.67 + 10*(winp - 0.5))",
+					"PG": "min(1, gp*min/1000)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 2.67 + 10*(winp - 0.5))",
+					"SF": "min(1, gp*min/1000)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 4.67 + 10*(winp - 0.5))",
+					"F": "min(1, gp*min/1000)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 4.67 + 10*(winp - 0.5))"
 				}
 			},
 			{
@@ -108,17 +108,17 @@
 				"name": "Super Sub of the Year",
 				"showStats": "offense",
 				"bench": true,
-				"formula": "0.98 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
+				"formula": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 2.31 + 10*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "0.98 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"SF": "0.87 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"PG": "0.59 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"SG": "1.1 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"G": "1.14 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"GF": "1.2 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"FC": "0.81 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"PF": "0.81 * min(1, gp/15) * min(1, gp*min/670)^1.2 * (per/15 + (obpm + dbpm + 3)/3) * (0.85 + 0.3*winp)",
-					"C": "-1000 + 0*gp"
+					"C": "-1000 + 0*gp",
+					"FC": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 2.19 + 10*(winp - 0.5))",
+					"PF": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 - 2.19 + 10*(winp - 0.5))",
+					"GF": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 - 0.69 + 10*(winp - 0.5))",
+					"G": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 0.69 + 10*(winp - 0.5))",
+					"SG": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.31 + 10*(winp - 0.5))",
+					"PG": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 0.31 + 10*(winp - 0.5))",
+					"SF": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 0.81 + 10*(winp - 0.5))",
+					"F": "min(1, gp/15) * min(1, gp*min/670)^1.2 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 2.31 + 10*(winp - 0.5))"
 				}
 			},
 			{
@@ -126,108 +126,119 @@
 				"name": "Most Improved Player",
 				"showStats": "offense",
 				"mip": true,
-				"formula": "min(1, gp*min/445)^0.5 * (per/15 + (obpm + dbpm + 3)/3)"
+				"formula": "min(1, gp*min/445)^0.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40)",
+				"formulaByPos": {
+					"C": "min(1, gp*min/445)^0.5 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40)",
+					"FC": "min(1, gp*min/445)^0.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40)",
+					"PF": "min(1, gp*min/445)^0.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40)",
+					"GF": "min(1, gp*min/445)^0.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40)",
+					"G": "min(1, gp*min/445)^0.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40)",
+					"SG": "min(1, gp*min/445)^0.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40)",
+					"PG": "min(1, gp*min/445)^0.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40)",
+					"SF": "min(1, gp*min/445)^0.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40)",
+					"F": "min(1, gp*min/445)^0.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40)"
+				}
 			},
 			{
 				"shortName": "STR",
 				"name": "Striker of the Year",
 				"showStats": "offense",
-				"formula": "1 * min(1, gp*min/2010)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "1 * min(1, gp*min/2010)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
-					"GF": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "-1000 + 0*gp",
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "min(1, gp*min/1450)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))"
 				}
 			},
 			{
 				"shortName": "WNG",
 				"name": "Winger of the Year",
 				"showStats": "offense",
-				"formula": "1 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "1 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
-					"GF": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "-1000 + 0*gp",
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 20*(winp - 0.5))",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
 				"shortName": "N10",
 				"name": "Number 10 of the Year",
 				"showStats": "offense",
-				"formula": "1 * min(1, gp*min/2010)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "1 * min(1, gp*min/2010)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
-					"GF": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "-1000 + 0*gp",
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "min(1, gp*min/1450)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 20*(winp - 0.5))",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
 				"shortName": "MID",
 				"name": "Midfielder of the Year",
 				"showStats": "offense",
-				"formula": "1.08 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.5 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
-					"SG": "1.08 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"G": "0.97 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"GF": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "-1000 + 0*gp",
+					"G": "min(1, gp*min/1450)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 2.5 + 20*(winp - 0.5))",
+					"SG": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 2.5 + 20*(winp - 0.5))",
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
 				"shortName": "FB",
 				"name": "Full-Back of the Year",
 				"showStats": "defense",
-				"formula": "1 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
-					"GF": "1 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "min(1, gp*min/1450)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))",
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
 				"shortName": "CB",
 				"name": "Center-Back of the Year",
 				"showStats": "defense",
-				"formula": "1 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
+					"FC": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))",
+					"PF": "min(1, gp*min/1450)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 + 20*(winp - 0.5))",
 					"GF": "-1000 + 0*gp",
-					"FC": "1 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PF": "1 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"C": "-1000 + 0*gp"
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
@@ -235,17 +246,17 @@
 				"name": "Finals MVP",
 				"showStats": "offense",
 				"statRange": -1,
-				"formula": "1 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
+				"formula": "min(1, min/45) * ((33.48 + 0.216*pm*90/max(min, 1) + 0.930*pts*90/max(min, 1) + 0.758*ast*90/max(min, 1) + 5.480*stl*90/max(min, 1) + 2.684*blk*90/max(min, 1) + 1.449*drb*90/max(min, 1) + 1.788*orb*90/max(min, 1) - 2.357*tov*90/max(min, 1)) - 40) * (0.5 + won)",
 				"formulaByPos": {
-					"F": "1.2 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"SF": "1 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"PG": "0.88 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"SG": "0.96 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"G": "0.92 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"GF": "0.88 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"FC": "0.8 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"PF": "0.8 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)",
-					"C": "0.4 * (gmsc + 0.4*(stl + blk) + 0.3*ast) * (1 + 0.75*won) * min(1, min/45)"
+					"C": "min(1, min/45) * ((32.69 + 0.224*pm*90/max(min, 1) + 0.071*pts*90/max(min, 1) + 3.330*ast*90/max(min, 1) + 9.911*stl*90/max(min, 1) + 1.018*blk*90/max(min, 1) + 0.143*drb*90/max(min, 1) + 0.475*orb*90/max(min, 1) - 2.087*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"FC": "min(1, min/45) * ((29.39 + 0.223*pm*90/max(min, 1) + 1.608*pts*90/max(min, 1) + 1.491*ast*90/max(min, 1) + 6.956*stl*90/max(min, 1) + 0.732*blk*90/max(min, 1) + 0.329*drb*90/max(min, 1) + 1.109*orb*90/max(min, 1) - 0.187*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"PF": "min(1, min/45) * ((29.54 + 0.257*pm*90/max(min, 1) + 1.542*pts*90/max(min, 1) + 1.474*ast*90/max(min, 1) + 6.756*stl*90/max(min, 1) + 1.233*blk*90/max(min, 1) + 0.431*drb*90/max(min, 1) + 0.880*orb*90/max(min, 1) - 1.169*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"GF": "min(1, min/45) * ((32.73 + 0.234*pm*90/max(min, 1) + 1.313*pts*90/max(min, 1) + 0.745*ast*90/max(min, 1) + 3.497*stl*90/max(min, 1) + 2.439*blk*90/max(min, 1) + 1.545*drb*90/max(min, 1) + 1.893*orb*90/max(min, 1) - 1.707*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"G": "min(1, min/45) * ((32.91 + 0.276*pm*90/max(min, 1) + 1.209*pts*90/max(min, 1) + 0.584*ast*90/max(min, 1) + 5.935*stl*90/max(min, 1) + 1.109*blk*90/max(min, 1) + 1.750*drb*90/max(min, 1) + 1.024*orb*90/max(min, 1) - 2.268*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"SG": "min(1, min/45) * ((33.48 + 0.216*pm*90/max(min, 1) + 0.930*pts*90/max(min, 1) + 0.758*ast*90/max(min, 1) + 5.480*stl*90/max(min, 1) + 2.684*blk*90/max(min, 1) + 1.449*drb*90/max(min, 1) + 1.788*orb*90/max(min, 1) - 2.357*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"PG": "min(1, min/45) * ((30.96 + 0.277*pm*90/max(min, 1) + 1.039*pts*90/max(min, 1) + 0.383*ast*90/max(min, 1) + 5.634*stl*90/max(min, 1) + 2.476*blk*90/max(min, 1) + 3.810*drb*90/max(min, 1) + 1.603*orb*90/max(min, 1) - 3.592*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"SF": "min(1, min/45) * ((31.15 + 0.272*pm*90/max(min, 1) + 0.971*pts*90/max(min, 1) + 0.543*ast*90/max(min, 1) + 4.703*stl*90/max(min, 1) + 3.537*blk*90/max(min, 1) + 3.124*drb*90/max(min, 1) + 2.204*orb*90/max(min, 1) - 2.448*tov*90/max(min, 1)) - 40) * (0.5 + won)",
+					"F": "min(1, min/45) * ((27.56 + 0.247*pm*90/max(min, 1) + 1.032*pts*90/max(min, 1) + 1.919*ast*90/max(min, 1) + 4.436*stl*90/max(min, 1) + 1.964*blk*90/max(min, 1) + 1.406*drb*90/max(min, 1) + 2.558*orb*90/max(min, 1) - 1.993*tov*90/max(min, 1)) - 40) * (0.5 + won)"
 				}
 			},
 			{
@@ -253,17 +264,17 @@
 				"name": "All-Defense",
 				"showStats": "defense",
 				"numTeams": 1,
-				"formula": "1.12 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 0.33 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
+					"FC": "min(1, gp*min/1450)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 0.33 + 20*(winp - 0.5))",
+					"PF": "min(1, gp*min/1450)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 - 0.33 + 20*(winp - 0.5))",
+					"GF": "min(1, gp*min/1450)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 + 0.67 + 20*(winp - 0.5))",
 					"G": "-1000 + 0*gp",
-					"GF": "1.27 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"FC": "1.12 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PF": "1.12 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"C": "-1000 + 0*gp"
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
@@ -271,17 +282,17 @@
 				"name": "All-Midfield",
 				"showStats": "offense",
 				"numTeams": 1,
-				"formula": "0.93 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 2.33 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "-1000 + 0*gp",
-					"SF": "-1000 + 0*gp",
-					"PG": "0.67 * min(1, gp*min/2010)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SG": "1 * min(1, gp*min/2010)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"G": "0.93 * min(1, gp*min/2010)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"GF": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "-1000 + 0*gp",
+					"G": "min(1, gp*min/1450)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 2.33 + 20*(winp - 0.5))",
+					"SG": "min(1, gp*min/1450)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 1.17 + 20*(winp - 0.5))",
+					"PG": "min(1, gp*min/1450)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 1.17 + 20*(winp - 0.5))",
+					"SF": "-1000 + 0*gp",
+					"F": "-1000 + 0*gp"
 				}
 			},
 			{
@@ -289,17 +300,17 @@
 				"name": "All-Attack",
 				"showStats": "offense",
 				"numTeams": 1,
-				"formula": "1.04 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 - 0.5 + 20*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "1.16 * min(1, gp*min/2010)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SF": "1.04 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PG": "-1000 + 0*gp",
-					"SG": "-1000 + 0*gp",
-					"G": "-1000 + 0*gp",
-					"GF": "-1000 + 0*gp",
+					"C": "-1000 + 0*gp",
 					"FC": "-1000 + 0*gp",
 					"PF": "-1000 + 0*gp",
-					"C": "-1000 + 0*gp"
+					"GF": "-1000 + 0*gp",
+					"G": "-1000 + 0*gp",
+					"SG": "-1000 + 0*gp",
+					"PG": "-1000 + 0*gp",
+					"SF": "min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 - 0.5 + 20*(winp - 0.5))",
+					"F": "min(1, gp*min/1450)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 0.5 + 20*(winp - 0.5))"
 				}
 			},
 			{
@@ -308,17 +319,17 @@
 				"showStats": "offense",
 				"numTeams": 1,
 				"rookie": true,
-				"formula": "1.11 * min(1, gp*min/1340)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
+				"formula": "min(1, gp*min/1000)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 0.94 + 10*(winp - 0.5))",
 				"formulaByPos": {
-					"F": "1.01 * min(1, gp*min/1340)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SF": "1.22 * min(1, gp*min/1340)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PG": "0.72 * min(1, gp*min/1340)^1.5 * (0.7*(per/15 + (obpm + 3)/3) + 0.3*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"SG": "1.11 * min(1, gp*min/1340)^1.5 * (0.5*(per/15 + (obpm + 3)/3) + 0.5*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"G": "0.86 * min(1, gp*min/1340)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"GF": "1.1 * min(1, gp*min/1340)^1.5 * (0.35*(per/15 + (obpm + 3)/3) + 0.65*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"FC": "0.7 * min(1, gp*min/1340)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"PF": "0.7 * min(1, gp*min/1340)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp",
-					"C": "0.58 * min(1, gp*min/1340)^1.5 * (0.1*(per/15 + (obpm + 3)/3) + 0.9*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp"
+					"C": "min(1, gp*min/1000)^1.5 * ((32.76 + 0.082*pm100 + 0.189*pts*90/max(min, 1) + 2.603*ast*90/max(min, 1) + 8.313*stl*90/max(min, 1) + 0.091*drb*90/max(min, 1) + 0.902*orb*90/max(min, 1) - 1.773*tov*90/max(min, 1) + 1.972*dbpm) - 40 + 0.94 + 10*(winp - 0.5))",
+					"FC": "min(1, gp*min/1000)^1.5 * ((29.64 + 0.111*pm100 + 1.528*pts*90/max(min, 1) + 1.527*ast*90/max(min, 1) + 7.005*stl*90/max(min, 1) + 0.740*blk*90/max(min, 1) + 0.319*drb*90/max(min, 1) + 1.139*orb*90/max(min, 1) - 0.092*tov*90/max(min, 1)) - 40 - 1.56 + 10*(winp - 0.5))",
+					"PF": "min(1, gp*min/1000)^1.5 * ((29.91 + 0.128*pm100 + 1.446*pts*90/max(min, 1) + 1.490*ast*90/max(min, 1) + 6.802*stl*90/max(min, 1) + 1.245*blk*90/max(min, 1) + 0.420*drb*90/max(min, 1) + 0.921*orb*90/max(min, 1) - 1.067*tov*90/max(min, 1)) - 40 - 1.56 + 10*(winp - 0.5))",
+					"GF": "min(1, gp*min/1000)^1.5 * ((33.12 + 0.117*pm100 + 1.290*pts*90/max(min, 1) + 0.776*ast*90/max(min, 1) + 3.346*stl*90/max(min, 1) + 2.466*blk*90/max(min, 1) + 1.470*drb*90/max(min, 1) + 2.022*orb*90/max(min, 1) - 1.682*tov*90/max(min, 1)) - 40 + 0.44 + 10*(winp - 0.5))",
+					"G": "min(1, gp*min/1000)^1.5 * ((33.54 + 0.137*pm100 + 1.189*pts*90/max(min, 1) + 0.606*ast*90/max(min, 1) + 5.583*stl*90/max(min, 1) + 1.093*blk*90/max(min, 1) + 1.683*drb*90/max(min, 1) + 1.148*orb*90/max(min, 1) - 2.275*tov*90/max(min, 1)) - 40 - 3.56 + 10*(winp - 0.5))",
+					"SG": "min(1, gp*min/1000)^1.5 * ((33.78 + 0.107*pm100 + 0.907*pts*90/max(min, 1) + 0.764*ast*90/max(min, 1) + 5.325*stl*90/max(min, 1) + 2.683*blk*90/max(min, 1) + 1.434*drb*90/max(min, 1) + 1.835*orb*90/max(min, 1) - 2.318*tov*90/max(min, 1)) - 40 + 0.94 + 10*(winp - 0.5))",
+					"PG": "min(1, gp*min/1000)^1.5 * ((33.86 + 0.139*pm100 + 0.791*pts*90/max(min, 1) + 0.233*ast*90/max(min, 1) + 6.002*stl*90/max(min, 1) + 2.141*blk*90/max(min, 1) + 3.851*drb*90/max(min, 1) + 1.506*orb*90/max(min, 1) - 3.239*tov*90/max(min, 1) + 0.312*obpm) - 40 + 0.44 + 10*(winp - 0.5))",
+					"SF": "min(1, gp*min/1000)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 + 1.44 + 10*(winp - 0.5))",
+					"F": "min(1, gp*min/1000)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 2.44 + 10*(winp - 0.5))"
 				}
 			}
 		]
