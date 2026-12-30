@@ -1818,10 +1818,6 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Dalmiro Farías",
-						"club": "EST"
-					},
-					{
 						"nombre": "José Guillermo Fernández",
 						"club": "ALM"
 					},
@@ -1837,6 +1833,10 @@
 					{
 						"nombre": "Ricardo Octavio Stagi",
 						"club": "ALM"
+					},
+					{
+						"nombre": "Ramón Atilio Ledesma",
+						"club": "EST"
 					}
 				]
 			}

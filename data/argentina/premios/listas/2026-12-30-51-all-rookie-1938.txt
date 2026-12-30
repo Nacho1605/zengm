@@ -1,0 +1,4 @@
+(30/12/2026. El usuario, sobre su "1934 All-Rookie" de la lista 50 (tal cual en premios/fuente/decision-formulas-nuevas-2026-12-30-2.txt): "Me refería al All-Rookie de Ledesma". Entra la propuesta del All-Rookie de 1938 de la revisión con las fórmulas nuevas (premios/revision-formulas-nuevas-2026-12-30.md): sale Dalmiro Farías, entra Ramón Atilio Ledesma. El MIP de 1934 (Capuano) queda denegado: Cosso, fijo en premios/decisiones-usuario.json.)
+
+PREMIOS 1938
+All-Rookie: José Guillermo Fernández (ALM); Manuel Pelegrina (EST); Roberto Rodríguez (1918) (CHA); Ricardo Octavio Stagi (ALM); Ramón Atilio Ledesma (EST)
