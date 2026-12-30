@@ -37,8 +37,9 @@ const norm = (s: string) =>
 const nombreDe = (p: any) => [p.firstName, p.lastName].filter(Boolean).join(" ");
 const abbrevDe = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]));
 
-// Los premios de la gala que se pueden dar antes de 2026 (sin el de cada zona:
-// hasta 2025 hubo una sola)
+// Los premios de la gala que se pueden dar antes de 2027. El de cada zona
+// (ZPOY), desde el 30/12/2026, uno por zona ("ZPOY Metropolitano", "ZPOY
+// Federal"), en los años con dos zonas (desde 1967): hasta entonces no iba
 const ES: Record<string, [string, string?]> = {
 	BDO: ["El mejor jugador del año: el Balón de Oro (en el juego, MVP)"],
 	"Golden Boot": ["El goleador"],
@@ -54,24 +55,50 @@ const ES: Record<string, [string, string?]> = {
 	MID: ["El mejor volante (central o mediocampista)"],
 	FB: ["El mejor lateral"],
 	CB: ["El mejor central"],
-	LMVP: ["La figura de la liguilla", "llave"],
+	// (LMVP, "La figura de la liguilla", hasta el 30/12/2026: el usuario, "Eliminaremos por completo el LMVP")
 	FMVP: ["La figura de la final", "final"],
 	"TOTS-D": ["Equipo ideal: los 5 de la defensa (centrales y laterales)"],
 	"TOTS-M": ["Equipo ideal: los 5 del medio"],
 	"TOTS-A": ["Equipo ideal: los 5 del ataque (extremos y delanteros)"],
 	"All-Rookie": ["Las 5 revelaciones del año"],
 };
-const premios = (ga.awards as any[])
-	.filter((a) => !a.group)
-	.map((a) => {
-		// Desde la v3.5.14 el archivo trae los nombres cortos del juego
-		// (premios-cortos.ts); la página muestra esos
-		const interno = cortoInterno(a.shortName);
-		if (!ES[interno]) {
-			throw new Error(`Premio ${a.shortName} sin descripción en premios-web.ts`);
+// Las zonas de cada temporada (historia de "confs": desde 1967, Metropolitano
+// y Federal)
+const confsDe = (s: number): any[] => {
+	const h = ga.confs as any[];
+	if (!Array.isArray(h) || h.length === 0 || !("value" in h[0])) {
+		return h ?? [];
+	}
+	let v = h[0].value;
+	for (const x of h) {
+		if (x.start === null || x.start <= s) {
+			v = x.value;
 		}
-		return { k: cortoJuego(a.shortName), n: a.name, es: ES[interno][0], cuando: ES[interno][1] ?? "", eq: a.numTeams ? 5 : 1 };
-	});
+	}
+	return v;
+};
+const ZONAS = confsDe(TEMPORADA - 1);
+const premios = (ga.awards as any[]).flatMap((a) => {
+	// Desde la v3.5.14 el archivo trae los nombres cortos del juego
+	// (premios-cortos.ts); la página muestra esos
+	const interno = cortoInterno(a.shortName);
+	if (a.group === "conf") {
+		return ZONAS.map((c: any) => ({
+			k: `${cortoJuego(a.shortName)} ${c.name}`,
+			n: `${c.name} ${a.name}`,
+			es: `El mejor jugador de la zona ${c.name} (desde 1967; hasta 1966 había una sola zona). El MVP es siempre el de su zona`,
+			cuando: "zonas",
+			eq: 1,
+		}));
+	}
+	if (a.group) {
+		return [];
+	}
+	if (!ES[interno]) {
+		throw new Error(`Premio ${a.shortName} sin descripción en premios-web.ts`);
+	}
+	return [{ k: cortoJuego(a.shortName), n: a.name, es: ES[interno][0], cuando: ES[interno][1] ?? "", eq: a.numTeams ? 5 : 1 }];
+});
 
 // Temporadas
 const campeones = leer(new URL("campeones.json", dir)).temporadas;
@@ -188,6 +215,8 @@ for (let s = primera; s < TEMPORADA; s += 1) {
 		llave: llaves.get(s) ?? 0,
 		final: finales.has(s) || llaves.has(s),
 		pagina: conPagina.has(s),
+		// (desde el 30/12/2026: con dos zonas, el ZPOY de cada una)
+		zonas: confsDe(s).length >= 2,
 	});
 }
 const equipos = L.teams

@@ -175,7 +175,7 @@ const idDe = (j) => (j.rep ? `${j.n} (${j.nac})` : j.n);
 const texto = (g) => (g && g.id ? `${g.id}${g.club ? ` (${g.club})` : ""}` : "");
 const nombreEq = (eq) => D.equipos.find((e) => e.eq === eq)?.nombre ?? eq;
 const filasDe = (s, j) => CAND.get(s)?.get(j.i) ?? [];
-const premiosDe = (s) => D.premios.filter((p) => (p.cuando === "llave" ? s.llave : p.cuando === "final" ? s.final : true));
+const premiosDe = (s) => D.premios.filter((p) => (p.cuando === "llave" ? s.llave : p.cuando === "final" ? s.final : p.cuando === "zonas" ? s.zonas : true));
 const esGala = (nombre) => D.premios.find((p) => norm(p.k) === norm(nombre) || norm(p.n) === norm(nombre));
 
 // Lo ya cargado (a-mano.json) en el formato de la página

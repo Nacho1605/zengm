@@ -27,8 +27,9 @@
 //   usuario; ELEGIBLES=ARCHIVO para otro), lo de arriba queda sin usar;
 // - premios individuales: el primero; equipos ideales: los cinco primeros.
 // Sin FMVP (el juego lo da con los partidos de la final, que el archivo no
-// guarda por separado: queda el mejor del campeón), ni el de cada zona ni el
-// LMVP (no hay antes de 2026).
+// guarda por separado: queda el mejor del campeón) ni el de cada zona (el
+// ZPOY sale del orden de cada temporada, premios-lugares.ts, desde el
+// 30/12/2026). El LMVP no existe desde el 30/12/2026.
 //
 // El informe va por premio y, dentro de cada uno, por año (el usuario, 17/12:
 // "yo lo ordenaría por premio más que por año"). SALIDA.json lleva, además,

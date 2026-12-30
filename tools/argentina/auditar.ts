@@ -874,6 +874,10 @@ control(
 	let lugares = 0;
 	const LIDER: Record<string, string> = { "League Rebounding Leader": "trb", "League Steals Leader": "stl", "League Blocks Leader": "blk" };
 	const titulos = new Map<string, any[]>();
+	// (desde el 30/12/2026, el ZPOY de cada zona: dos premios con el mismo
+	// nombre corto en la página de la temporada, uno por zona)
+	const zonaDe = (x: any) => (x.group?.type === "conf" ? x.group.cid : null);
+	const mismo = (x: any, a: any) => x.shortName === a.shortName && zonaDe(x) === zonaDe(a);
 	for (const p of P) {
 		for (const a of p.awards ?? []) {
 			if (a.season < SEASON && LIDER[a.type]) {
@@ -883,7 +887,7 @@ control(
 			}
 			if (a.season < SEASON && a.type === undefined && a.numTeams === undefined && (a.rank ?? 1) > 1) {
 				const e = (L.awards ?? []).find((x: any) => x.season === a.season);
-				const premio = e?.awards.find((x: any) => x.shortName === a.shortName);
+				const premio = e?.awards.find((x: any) => mismo(x, a));
 				if (premio?.winner?.[a.rank - 1]?.pid !== p.pid) {
 					problemas.push(`${nombre(p)}: ${a.name} ${a.season}, lugar ${a.rank}: no está en ese lugar en la página de la temporada`);
 				}
@@ -904,7 +908,7 @@ control(
 			total += 1;
 			if (a.type === undefined) {
 				const e = (L.awards ?? []).find((x: any) => x.season === a.season);
-				const premio = e?.awards.find((x: any) => x.shortName === a.shortName);
+				const premio = e?.awards.find((x: any) => mismo(x, a));
 				if (e && !(premio?.winner.flat().some((w: any) => w.pid === p.pid))) {
 					problemas.push(`${nombre(p)}: ${a.name} ${a.season}, no está en la página de la temporada`);
 				}
@@ -920,7 +924,7 @@ control(
 		for (const a of e.season < SEASON ? e.awards : []) {
 			for (const w of a.winner.flat()) {
 				const p = P.find((x) => x.pid === w.pid);
-				if (!p?.awards.some((x: any) => x.season === e.season && x.shortName === a.shortName)) {
+				if (!p?.awards.some((x: any) => x.season === e.season && mismo(x, a))) {
 					problemas.push(`${e.season} ${a.name}: el ganador (pid ${w.pid}) no lo tiene en su ficha`);
 				}
 			}
@@ -1045,9 +1049,9 @@ control(
 			arqueros.set(s, (arqueros.get(s) ?? 0) + 1);
 		}
 	}
-	// (2026 tiene premios a mano desde el 29/12/2026, sin All-Star: estrellas.ts
-	// llega hasta 2025)
-	for (const s of [...esperado.keys()].filter((s) => s < 2026)) {
+	// (2026 tiene premios a mano desde el 29/12/2026 y, desde el 30/12/2026,
+	// también All-Star; ESTRELLAS_2026=no, como hasta la v3.11.8: sin él)
+	for (const s of [...esperado.keys()].filter((s) => s < (process.env.ESTRELLAS_2026 === "no" ? 2026 : 2027))) {
 		if ((porTemp.get(s) ?? 0) !== LIMITE) {
 			pe.push(`${s}: ${porTemp.get(s) ?? 0} Estrellas (tienen que ser ${LIMITE})`);
 		}

@@ -253,15 +253,22 @@ const armarPremios = (F: Record<string, Record<string, number>> = factoresActual
 	premio("CB", "Center-Back of the Year", "defense", {
 		...conPrincipal("FC", porPuesto(F.CB!, temporada)),
 	}),
-	// --- Liguilla (playoffs)
-	premio("LMVP", "Liguilla MVP", "offense", {
-		statRange: "playoffs",
-		formula: "(min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)",
-		formulaByPos: porPuesto(
-			SERIE,
-			(_pos, f) => `${f} * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`,
-		),
-	}),
+	// --- Liguilla (playoffs). Sin el LMVP desde el 30/12/2026 (el usuario:
+	// "Eliminaremos por completo el LMVP"; en la historia no había ninguno y en
+	// las ligas simuladas era un segundo FMVP). LMVP=si arma con él, como hasta
+	// la v3.11.8
+	...(process.env.LMVP === "si"
+		? [
+				premio("LMVP", "Liguilla MVP", "offense", {
+					statRange: "playoffs",
+					formula: "(min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)",
+					formulaByPos: porPuesto(
+						SERIE,
+						(_pos, f) => `${f} * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`,
+					),
+				}),
+			]
+		: []),
 	premio("FMVP", "Finals MVP", "offense", {
 		statRange: -1,
 		formula: partido("SG", 1),

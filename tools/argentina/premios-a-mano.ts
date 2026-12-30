@@ -108,6 +108,40 @@ const galaDelAnio = (s: number) => {
 };
 const galaDe = (premio: string) =>
 	GALA.find((a) => norm(cortoInterno(a.shortName)) === norm(cortoInterno(premio)) || norm(a.name) === norm(premio));
+// El ZPOY de cada zona (desde el 30/12/2026; el usuario: "Tenemos que calcular
+// el ZPOY histórico tanto para Metropolitano como para Federal del mismo modo
+// que calculamos todos los premios"): en a-mano.json, "ZPOY Metropolitano" y
+// "ZPOY Federal" (vale también "Metropolitano Player of the Year"), solo en los
+// años con las dos zonas (desde 1967). En el archivo va como lo guarda el
+// juego: un premio por zona en la página de la temporada, con "group": {type:
+// "conf", cid}, y lo mismo en la ficha del jugador (el juego le antepone el
+// nombre de la zona)
+const confsDe = (s: number): any[] => {
+	const h = ga.confs as any[];
+	if (!Array.isArray(h) || h.length === 0 || !("value" in h[0])) {
+		return h ?? [];
+	}
+	let v = h[0].value;
+	for (const x of h) {
+		if (x.start === null || x.start <= s) {
+			v = x.value;
+		}
+	}
+	return v;
+};
+const zonaDe = (premio: string, s: number) => {
+	const m = premio.match(/^(?:ZPOY|Player of the Year)\s+(.+)$/i) ?? premio.match(/^(.+?)\s+Player of the Year$/i);
+	if (!m) {
+		return undefined;
+	}
+	return { nombre: m[1]!, conf: confsDe(s).find((c: any) => norm(c.name) === norm(m[1]!) || norm(c.abbrev ?? "") === norm(m[1]!)) };
+};
+const cidDe = new Map<string, number>();
+for (const t of L.teams) {
+	for (const r of t.seasons ?? []) {
+		cidDe.set(`${r.season}|${t.tid}`, r.cid);
+	}
+}
 const clubesEn = (p: any, s: number) =>
 	[...new Set((p.stats ?? []).filter((r: any) => r.season === s && !r.playoffs && r.gp > 0).map((r: any) => r.tid))] as number[];
 
@@ -187,13 +221,19 @@ for (const s of temporadas) {
 			continue;
 		}
 		vistos.add(norm(premio));
-		const gala = galaDe(premio);
-		if (gala?.group) {
-			// (el de cada zona existe desde 2026: antes había una sola; el de
-			// 2026 no se carga a mano)
-			errores.push(`${s}: ${premio} es por zona: no se carga a mano (hasta 2025 había una sola zona)`);
+		// (el de cada zona: "ZPOY Metropolitano", "ZPOY Federal", desde el
+		// 30/12/2026; hasta entonces no se cargaba a mano)
+		const zona = zonaDe(premio, s);
+		const gala = zona ? GALA.find((a) => cortoInterno(a.shortName) === "ZPOY") : galaDe(premio);
+		if (zona && (!gala || !zona.conf || confsDe(s).length < 2)) {
+			errores.push(`${s}: ${premio}: ${!gala ? "la gala no tiene ZPOY" : `ese año no hay zona "${zona.nombre}" (${confsDe(s).map((c: any) => c.name).join(", ")})`}`);
 			continue;
 		}
+		if (gala?.group && !zona) {
+			errores.push(`${s}: ${premio} es por zona: va con el nombre de la zona ("ZPOY Metropolitano", "ZPOY Federal")`);
+			continue;
+		}
+		const grupo = zona ? { type: "conf", cid: zona.conf.cid as number } : undefined;
 		const equipo = gala?.numTeams !== undefined;
 		if (gala && !equipo && ganadores.length !== 1) {
 			errores.push(`${s}: ${premio} es individual: un ganador (hay ${ganadores.length})`);
@@ -231,7 +271,13 @@ for (const s of temporadas) {
 			errores.push(`${s}: ${premio}: falta el club de ${gs.filter((g: any) => g.tid === undefined).map((g: any) => g.texto).join(", ")}`);
 			continue;
 		}
-		resueltos.set(`${s}|${cortoInterno(gala.shortName)}`, gs);
+		// (el de una zona: su club, de esa zona ese año)
+		const deOtraZona = grupo ? gs.filter((g: any) => cidDe.get(`${s}|${g.tid}`) !== grupo.cid) : [];
+		if (deOtraZona.length > 0) {
+			errores.push(`${s}: ${premio}: ${deOtraZona.map((g: any) => g.texto).join(", ")}: su club no es de esa zona ese año`);
+			continue;
+		}
+		resueltos.set(`${s}|${cortoInterno(gala.shortName)}${grupo ? `|${grupo.cid}` : ""}`, gs);
 		const index = GALA.indexOf(gala);
 		for (const { p } of gs) {
 			p.awards.push({
@@ -242,6 +288,7 @@ for (const s of temporadas) {
 				rank: 1,
 				...(gala.actAs ? { actAs: gala.actAs } : {}),
 				...(equipo ? { numTeams: gala.numTeams } : {}),
+				...(grupo ? { group: grupo } : {}),
 			});
 			cargados += 1;
 		}
@@ -263,13 +310,14 @@ for (const s of temporadas) {
 				...("formulaByPos" in historia ? { formulaByPos: historia.formulaByPos } : {}),
 			};
 			const lista = gs.map(({ p, tid }: any) => ({ pid: p.pid, tid }));
-			entradaLiga.awards.push({ ...ajustes, winner: equipo ? [lista] : lista });
+			entradaLiga.awards.push({ ...ajustes, ...(grupo ? { group: grupo } : {}), winner: equipo ? [lista] : lista });
 		}
 	}
 	if (entradaLiga) {
 		entradaLiga.awards.sort(
 			(a: any, b: any) =>
-				GALA.findIndex((x) => x.shortName === a.shortName) - GALA.findIndex((x) => x.shortName === b.shortName),
+				GALA.findIndex((x) => x.shortName === a.shortName) - GALA.findIndex((x) => x.shortName === b.shortName) ||
+				(a.group?.cid ?? 0) - (b.group?.cid ?? 0),
 		);
 	}
 }

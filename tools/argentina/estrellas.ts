@@ -31,7 +31,7 @@
 // "allStars", la que lee la página All-Star del juego; al final del archivo).
 //
 // Uso (lo corre armar-v2.sh): node tools/argentina/estrellas.ts ENTRADA.json SALIDA.json
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno } from "./premios-cortos.ts";
 import { azar } from "./ratings-futbol.ts";
 
@@ -41,11 +41,13 @@ if (!entrada || !salida) {
 }
 const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
-// Primera temporada sin Estrellas a mano: 2026 (los premios a mano llegan a
-// 2026 desde el 29/12/2026; el All-Star de 2026 no se carga). Hasta el
-// 29/12/2026 salía del año de inicio de la liga (ga.startingSeason), que
-// desde entonces es 1931 (cierre.ts)
-const TEMPORADA: number = 2026;
+// Primera temporada sin Estrellas a mano: 2027 (desde el 30/12/2026; el
+// usuario: "Me acabo de dar cuenta de que 2026 no tiene All-Stars": 2026 ya
+// está en la historia y el juego arranca en 2027). ESTRELLAS_2026=no arma sin
+// las de 2026, como hasta la v3.11.8 (los premios a mano llegaban a 2026 desde
+// el 29/12/2026, sin All-Star). Hasta el 29/12/2026 salía del año de inicio de
+// la liga (ga.startingSeason), que desde entonces es 1931 (cierre.ts)
+const TEMPORADA: number = process.env.ESTRELLAS_2026 === "no" ? 2026 : 2027;
 const LIMITE = 2 * ga.allStarNum;
 const PREMIOS = ["BDO", "FMVP", "TOTS-A", "TOTS-M", "TOTS-D", "Golden Boot", "Golden Glove", "Playmaker Award"];
 // Premios que no dan la Estrella: temporada y premio
@@ -241,6 +243,94 @@ for (const [s, filas] of deTemporada) {
 		x.ajuste = clamp(part + forma + club, -6, 6);
 		x.puntaje = x.ovr + x.ajuste;
 		x.detalle = `titular ${part >= 0 ? "+" : ""}${part.toFixed(1)}, forma ${forma >= 0 ? "+" : ""}${forma.toFixed(1)}, club ${club >= 0 ? "+" : ""}${club.toFixed(1)}`;
+	}
+}
+// 2026, el año de los de hoy (desde el 30/12/2026; el usuario: "Me acabo de
+// dar cuenta de que 2026 no tiene All-Stars"), con la misma cuenta. La primera
+// mitad es el Apertura; las capturas de los planteles suman el año entero, así
+// que no hay goles ni titularidades por mitad. Lo que sí hay:
+// - el club: cómo le fue en el Apertura contra el año (tablas-2026.json), ±2,
+//   como en 1991 y 1997;
+// - la forma: el equipo ideal del Apertura que mandó el usuario
+//   (tablas-2026.json): titular +2, su Mejor Jugador +3, suplente +1. El del
+//   Clausura no cuenta, ni a favor ni en contra: fue después del parón (con
+//   él en contra, Montero, el arquero de los dos, quedaba afuera);
+// - los partidos: el que llegó de afuera a mitad de año (fichado de julio en
+//   adelante, sin partidos en 2026 en otro club de la liga) no jugó la primera
+//   mitad y no entra; el resto, con un tercio de los partidos del año;
+// - el club del partido: el que cambió de club en el año juega con el de la
+//   primera mitad, el que dejó (salidas-2026.json), como en la historia.
+const ACTUAL = 2026;
+const deMitadActual: string[] = [];
+const llegaronDespues: string[] = [];
+if (A_MITAD && ACTUAL < TEMPORADA && deTemporada.has(ACTUAL)) {
+	const leer = (r: string) => JSON.parse(readFileSync(new URL(`../../data/argentina/${r}`, import.meta.url), "utf8"));
+	const T26 = leer("tablas-2026.json");
+	const tasa = (r: any) => (r.g + 0.5 * r.e) / r.j;
+	const ap = new Map<string, any>(Object.values(T26.apertura as Record<string, any[]>).flat().map((r: any) => [r.equipo, r]));
+	const an = new Map<string, any>((T26.anual as any[]).map((r: any) => [r.equipo, r]));
+	const clubAdj = (c: string | undefined) => (c && ap.has(c) && an.has(c) ? clamp(5 * (tasa(ap.get(c)) - tasa(an.get(c))), -2, 2) : 0);
+	// (nombre normalizado → club de ese torneo)
+	const xi = (xs: any[] | undefined) => (xs ?? []).map((x: any) => ({ n: norm(x.jugador), club: x.equipo as string, mvp: x.mvp === true }));
+	const apTit = xi(T26.equipoIdealApertura?.titulares);
+	const apSup = xi(T26.equipoIdealApertura?.suplentes);
+	const salidas = leer("salidas-2026.json").jugadores as any[];
+	const salio = new Map<string, any[]>();
+	for (const j of salidas) {
+		const k = norm([j.nombre, j.apellido].filter(Boolean).join(" "));
+		salio.set(k, [...(salio.get(k) ?? []), j]);
+	}
+	const fichado = new Map<string, string>();
+	const dirP = new URL("../../data/argentina/planteles/", import.meta.url);
+	for (const f of readdirSync(dirP).filter((f) => f.endsWith(".json"))) {
+		const d = JSON.parse(readFileSync(new URL(f, dirP), "utf8"));
+		for (const j of d.jugadores ?? []) {
+			if (j.fichado) {
+				fichado.set(`${norm([j.nombre, j.apellido].filter(Boolean).join(" "))}|${d.equipo}`, j.fichado);
+			}
+		}
+	}
+	const filas = deTemporada.get(ACTUAL)!;
+	const maxPj = Math.max(...filas.map((x) => x.gp));
+	conCorte.add(ACTUAL);
+	for (const x of filas) {
+		const n = norm(nombreDe(x.p));
+		const clubes = [...x.porClub.keys()].map((tid) => abrevDe.get(tid)!);
+		// El club de la primera mitad: con dos clubes, el que dejó
+		const dejo = (salio.get(n) ?? []).filter((j) => clubes.includes(j.club)).map((j) => j.club as string);
+		const anio = abrevDe.get([...x.porClub].sort((a, b) => b[1] - a[1])[0]?.[0] ?? -1);
+		// (el club que dejó, si el pase fue a mitad de año: fichado en julio o
+		// después en el otro; si no, el de más partidos, Ascacíbar: 1 en EST y
+		// 28 en BOC)
+		const nuevo = clubes.find((c) => !dejo.includes(c));
+		const fNuevo = nuevo ? fichado.get(`${n}|${nuevo}`) : undefined;
+		const [, mesN, anN] = (fNuevo ?? "").split("/").map(Number);
+		const c1 = clubes.length > 1 && dejo.length === 1 && anN === ACTUAL && mesN >= 7 ? dejo[0] : anio;
+		// (con dos clubes, siempre: el del partido sale de acá y no del de más
+		// partidos del año)
+		if (clubes.length > 1) {
+			x.club1 = tidDe.get(c1!);
+		}
+		// Llegó de afuera a mitad de año: fichado en julio o después en su club
+		// (el único con partidos en 2026)
+		const fecha = clubes.length === 1 ? fichado.get(`${n}|${clubes[0]}`) : undefined;
+		const [, mes, an_] = (fecha ?? "").split("/").map(Number);
+		const despues = fecha !== undefined && an_ === ACTUAL && mes >= 7 && !(salio.get(n) ?? []).some((j) => (j.pj ?? 0) > 0 && j.club !== clubes[0]);
+		if (despues) {
+			llegaronDespues.push(`${nombreDe(x.p)} (${clubes[0]}, ${fecha})`);
+		}
+		x.minimo = !despues && x.gp >= Math.ceil(maxPj / 3);
+		const en = (xs: { n: string; club: string; mvp: boolean }[]) => xs.find((y) => y.n === n && (clubes.includes(y.club) || filas.filter((z) => norm(nombreDe(z.p)) === n).length === 1));
+		const a = en(apTit);
+		const forma = a ? (a.mvp ? 3 : 2) : en(apSup) ? 1 : 0;
+		const club = clubAdj(c1);
+		x.ajuste = clamp(forma + club, -6, 6);
+		x.puntaje = x.ovr + x.ajuste;
+		x.detalle = `forma ${forma >= 0 ? "+" : ""}${forma.toFixed(1)} (equipo ideal del Apertura), club ${club >= 0 ? "+" : ""}${club.toFixed(1)}${despues ? "; llegó a mitad de año" : ""}`;
+		conMitad += 1;
+		if (forma !== 0) {
+			deMitadActual.push(`${nombreDe(x.p)} ${forma > 0 ? "+" : ""}${forma}`);
+		}
 	}
 }
 const puntajeDe = (x: Fila) => x.puntaje ?? x.ovr;
@@ -494,6 +584,7 @@ if (informeArchivo || A_MITAD) {
 		"- Con un tercio de los partidos de la primera mitad como mínimo. Sin Estrella automática por los premios de fin de año.",
 		"- 36 por año: los 12 de más puntaje y el resto por línea (4 arqueros; defensores, medios y atacantes como jugaron de titulares ese año).",
 		"- Corte: 1931-1989, la fecha del partido del medio; 1992-1998, el Apertura. 1990 (un solo torneo), 1991 y 1997 (la planilla no separa los torneos de los jugadores): la temporada entera, con el ajuste del club.",
+		"- 2026 (desde el 30/12/2026): el Apertura es la primera mitad; las capturas suman el año, así que la forma sale del equipo ideal del Apertura (titular +2, su Mejor Jugador +3, suplente +1; el del Clausura no cuenta: fue después del parón), el club, de la tabla del Apertura contra la anual, y el que llegó de afuera a mitad de año no entra.",
 		"",
 	];
 	for (const s of temporadas) {
@@ -526,6 +617,9 @@ writeFileSync(salida, JSON.stringify(L));
 console.log(
 	`Estrellas: ${temporadas.length} temporadas (${temporadas[0]}-${temporadas.at(-1)}), ${LIMITE} por temporada: ${porPremio} por los premios (${PREMIOS.join(", ")}) y ${porCuenta} ${CUENTA_DEL_JUEGO ? "por la cuenta del juego (2,5 × EWA + WS; ESTRELLAS=cuenta)" : `por el OVR del año (${porFigura} entre los ${FIGURAS} mejores; por línea, ${LINEAS.map((l) => `${l} ${porLinea.get(l) ?? 0}`).join(", ")})`}`,
 );
+if (deMitadActual.length + llegaronDespues.length > 0) {
+	console.log(`All-Star ${ACTUAL}: forma por el equipo ideal del Apertura: ${deMitadActual.join(", ")}; llegaron a mitad de año, sin primera mitad (${llegaronDespues.length}): ${llegaronDespues.slice(0, 8).join(", ")}${llegaronDespues.length > 8 ? "..." : ""}`);
+}
 if (A_MITAD) {
 	console.log(`All-Star a mitad de temporada: ${conMitad} jugadores-temporada con la primera mitad (${conCorte.size} temporadas con corte); ${sinMitad} sin su fila de la primera mitad; ${idealesSin} de los equipos ideales o MVP sin Estrella y ${estrellasSinIdeal} Estrellas fuera de ellos${informeArchivo ? `; informe: ${informeArchivo}` : ""}`);
 }

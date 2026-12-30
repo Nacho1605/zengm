@@ -21,7 +21,7 @@ Condiciones: cuenta como MVP para el juego.
 
 ## Player of the Year (ZPOY)
 
-El mejor de cada zona, con la fórmula del Ballon d'Or: dos ganadores. El juego le antepone la zona: "Metropolitano Player of the Year" y "Federal Player of the Year".
+El mejor de cada zona, con la fórmula del Ballon d'Or: dos ganadores. El juego le antepone la zona: "Metropolitano Player of the Year" y "Federal Player of the Year". Desde el 30/12/2026 también en la historia (1967-1998 y 2026, los años con las dos zonas y jugadores cargados): el primero de cada zona en el orden de la temporada, el mismo de todas las votaciones; el MVP es siempre el de su zona.
 
 - F: `0.95 * min(1, gp*min/2010)^1.5 * (0.85*(per/15 + (obpm + 3)/3) + 0.15*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp`
 - SF: `0.77 * min(1, gp*min/2010)^1.5 * (0.75*(per/15 + (obpm + 3)/3) + 0.25*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp`
@@ -140,20 +140,6 @@ El mejor central (#2 y #6).
 
 - F, SF, PG, SG, G, GF, C: `-1000 + 0*gp` (no participan)
 - FC, PF: `1 * min(1, gp*min/2010)^1.5 * (0.2*(per/15 + (obpm + 3)/3) + 0.8*2*(dbpm + 3)/3) * (0.8 + 0.4*winp) + 0.3*seasonFraction*winp`
-
-## Liguilla MVP (LMVP)
-
-El mejor de la liguilla: rendimiento, cuántos partidos jugó (llegar lejos suma) y minutos por partido. Arquero y centrales, con menos peso.
-
-Condiciones: solo playoffs.
-
-- F: `1.2 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
-- SF: `1 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
-- PG, GF: `0.88 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
-- SG: `0.96 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
-- G: `0.92 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
-- FC, PF: `0.8 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
-- C: `0.4 * (min(gp, 4)/4)^0.7 * min(1, min/60) * (per/15 + (obpm + dbpm + 3)/3)`
 
 ## Finals MVP (FMVP)
 

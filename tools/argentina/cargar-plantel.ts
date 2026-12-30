@@ -345,9 +345,30 @@ const GOAT = {
 		"0.13*min(gs, 700) + 5*ast/1000",
 		"1.86*min(pm, 4200)/500 + 35.7*min(pmPlayoffs, 570)/250 + 1.6*min(max(vorpPlayoffs, 0), 8.5)",
 	].join(" + "),
+	// 30/12/2026, con los ZPOY de la historia (el usuario: "Tenemos que
+	// calcular el ZPOY histórico tanto para Metropolitano como para Federal"):
+	// la v3.11.8 con el ZPOY que no es también MVP (el MVP es siempre el de su
+	// zona: la misma fórmula; contado dos veces, Maradona pasaba al 3.º, arriba
+	// de Moreno y Erico). Los 26 primeros, iguales; GOAT=v3.11.8 arma con la
+	// anterior
+	"v3.11.9": [
+		// Dominio: MVP, Guante, premios de puesto defensivos y equipos ideales por temporada jugada
+		"1.34*awards.BDO^0.9 + 155*awards.BDO/max(numSeasons, 8) + 4*max(awards.ZPOY - awards.BDO, 0)",
+		"135*awards.GoldenGlove/max(numSeasons, 8) + 22*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8)",
+		"73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
+		// Finales y premios grandes (sin el LMVP)
+		"7.85*awards.FMVP + 0.44*champ*awards.FMVP + 2*allStarMvp",
+		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PlaymakerAward^0.6",
+		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		// Títulos según el protagonismo
+		"0.26*champ*(2 + min(max(vorp, 0), 40)/20)",
+		// Titularidades, pases, +/- de la carrera y de las finales, con los topes
+		"0.13*min(gs, 700) + 5*ast/1000",
+		"1.86*min(pm, 4200)/500 + 35.7*min(pmPlayoffs, 570)/250 + 1.6*min(max(vorpPlayoffs, 0), 8.5)",
+	].join(" + "),
 };
 if (process.env.GOAT !== "base") {
-	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.8") as keyof typeof GOAT];
+	ga.goatFormula = GOAT[(process.env.GOAT ?? "v3.11.9") as keyof typeof GOAT];
 	if (ga.goatFormula === undefined) {
 		throw new Error(`GOAT=${process.env.GOAT}: no existe`);
 	}

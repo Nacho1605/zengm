@@ -93,6 +93,46 @@ for (const t of L.teams) {
 	}
 }
 const porPid = new Map<number, any>(L.players.map((p: any) => [p.pid, p]));
+// El ZPOY de cada zona (desde el 30/12/2026; el usuario: "Tenemos que calcular
+// el ZPOY histórico tanto para Metropolitano como para Federal del mismo modo
+// que calculamos todos los premios. Naturalmente, ZPOY Metropolitano
+// coincidirá en muchas oportunidades con el MVP – pero igualmente hay que
+// hacer la revisión"): de 1967 a 1998, los años con las dos zonas y jugadores
+// cargados. La zona de cada jugador es la de su club de más partidos ese año
+// (la de hoy del club: titulos.ts, desde la v3.7.3.2). El ganador sale del
+// mismo orden de la temporada que todas las votaciones: el primero de su zona
+// con la mitad de los partidos (los de los equipos ideales y los premiados
+// cuentan siempre), así el MVP es siempre el de su zona. Si a-mano.json no
+// tiene el de una zona, con ZPOY_PROPUESTA=LISTA.txt se escribe la propuesta
+// (para premios-lista.ts) y con ZPOY_DETALLE=ARCHIVO.json, los diez primeros de
+// cada zona con su puntaje (para el informe). Con el ganador cargado, se suma
+// como los demás: primero entre los de su zona en el orden, y sus lugares 2 a 5
+// son los que siguen en su zona.
+const CID = new Map<string, number>();
+for (const t of L.teams) {
+	for (const r of t.seasons ?? []) {
+		CID.set(`${r.season}|${t.tid}`, r.cid);
+	}
+}
+const confsDe = (s: number): any[] => {
+	const h = ga.confs as any[];
+	if (!Array.isArray(h) || h.length === 0 || !("value" in h[0])) {
+		return h ?? [];
+	}
+	let v = h[0].value;
+	for (const x of h) {
+		if (x.start === null || x.start <= s) {
+			v = x.value;
+		}
+	}
+	return v;
+};
+const nombreZona = (s: number, cid: number) => confsDe(s).find((c: any) => c.cid === cid)?.name ?? `zona ${cid}`;
+const propuestasZpoy: { s: number; cid: number; a: any; tid: number }[] = [];
+const detalleZpoy: Record<string, any> = {};
+const libresZpoy: Record<string, number[]> = {};
+const tapadosZpoy: Record<string, Record<number, number>> = {};
+const SIN_ZPOY = process.env.ZPOY === "no";
 const contradicciones: string[] = [];
 const ARCHIVO_MEDIDA = new URL("../../data/argentina/premios/medida-1931-1998.json", import.meta.url);
 const ORDEN_MEDIDA: Record<string, Record<string, number>> | undefined = process.env.MEDIDA === "no" || !existsSync(ARCHIVO_MEDIDA)
@@ -200,6 +240,7 @@ const abbrev = new Map<number, string>(L.teams.map((t: any) => [t.tid, t.abbrev]
 // Para el informe: cómo se mide cada premio
 const MEDIDA: Record<string, string> = {
 	BDO: "el orden de la temporada, entre los de los equipos ideales y los arqueros",
+	ZPOY: "el orden de la temporada, los de su zona (la de su club de más partidos), desde 1967",
 	"Golden Boot": "goles reales del año (anuarios)",
 	"Playmaker Award": "asistencias del año",
 	"Golden Glove": "el orden de la temporada, arqueros",
@@ -293,15 +334,19 @@ for (const e of L.awards ?? []) {
 		} else if (Array.isArray(x.winner) && x.winner.length === 1) {
 			const a = porP.get(porPid.get(x.winner[0].pid));
 			if (a) {
-				ganadores.set(sn, a);
+				ganadores.set(x.group?.type === "conf" ? `${sn}|${x.group.cid}` : sn, a);
 			}
 		}
 	}
 	const LINEA_EQUIPO: Record<string, string> = { "TOTS-D": "D", "TOTS-M": "M", "TOTS-A": "A" };
+	// (la zona de cada uno ese año: la de su club de más partidos)
+	const zonaDe = (a: Anio) => CID.get(`${s}|${principal(a)}`);
 	const enEquipo = new Set<Anio>(["TOTS-D", "TOTS-M", "TOTS-A"].flatMap((k) => equipos.get(k) ?? []));
 	const destacados = new Set<Anio>([...enEquipo, ...(equipos.get("All-Rookie") ?? []), ...ganadores.values()]);
 	const conjunto = (sn: string): ((a: Anio) => boolean) | undefined => {
 		if (sn === "BDO") return () => true;
+		// (el ZPOY de cada zona: los de su zona)
+		if (sn.startsWith("ZPOY|")) return (a) => zonaDe(a) === Number(sn.split("|")[1]);
 		if (sn === "DPOY") return (a) => DEFENSIVOS.has(a.pos);
 		if (sn === "ROY") return debuta;
 		if (sn === "SUB") return (a) => deRotacion(a) && !enEquipo.has(a);
@@ -411,6 +456,67 @@ for (const e of L.awards ?? []) {
 		contradicciones.push(`${s}: ${ciclo.join(" > ")}`);
 	}
 	const porOrden = (a: Anio, b: Anio) => S.get(b)! - S.get(a)! || b.gs - a.gs || b.gp - a.gp || a.p.pid - b.p.pid;
+	// El ZPOY: el primero de cada zona en el orden (con la mitad de los
+	// partidos; los destacados cuentan siempre); si no está cargado, propuesta
+	const ordenZona = (cid: number) => {
+		const cs = todos.filter((a) => zonaDe(a) === cid);
+		const minimo = (a: Anio) => con(1 / 2)(a) || destacados.has(a);
+		return [...cs.filter(minimo).sort(porOrden), ...cs.filter((a) => !minimo(a)).sort(porOrden)];
+	};
+	if (!SIN_ZPOY && confsDe(s).length >= 2) {
+		// (los que pueden ser el mejor de su zona sin contradecir los otros
+		// premios: nadie de su zona arriba de ellos en el orden, ni directo ni
+		// por medio de otro; con ZPOY_LIBRES=ARCHIVO.json, para elegir el ZPOY
+		// con la medida del MVP entre ellos)
+		const encima = new Map<Anio, Anio[]>();
+		for (const [a, b] of arriba) {
+			if (!encima.has(b)) encima.set(b, []);
+			encima.get(b)!.push(a);
+		}
+		// (el que lo tapa: el primero de su zona que queda arriba de él)
+		const tapa = (x: Anio): Anio | undefined => {
+			const visto = new Set<Anio>([x]);
+			const cola = [x];
+			while (cola.length > 0) {
+				for (const a of encima.get(cola.shift()!) ?? []) {
+					if (visto.has(a)) continue;
+					if (zonaDe(a) === zonaDe(x) && a !== ganadores.get(`ZPOY|${zonaDe(x)}`)) return a;
+					visto.add(a);
+					cola.push(a);
+				}
+			}
+			return undefined;
+		};
+		const libre = (x: Anio) => tapa(x) === undefined;
+		for (const c of confsDe(s)) {
+			const orden = ordenZona(c.cid);
+			libresZpoy[`${s}|${c.cid}`] = todos.filter((a) => zonaDe(a) === c.cid && libre(a)).map((a) => a.p.pid);
+			if (process.env.ZPOY_LIBRES) {
+				tapadosZpoy[`${s}|${c.cid}`] = Object.fromEntries(
+					todos.filter((a) => zonaDe(a) === c.cid && !libre(a) && con(1 / 2)(a)).map((a) => [a.p.pid, tapa(a)!.p.pid]),
+				);
+			}
+			const premiosDe = (a: Anio) =>
+				(a.p.awards ?? []).filter((w: any) => w.season === s && w.type === undefined && (w.numTeams !== undefined || (w.rank ?? 1) === 1)).map((w: any) => cortoInterno(w.shortName));
+			detalleZpoy[`${s}|${c.cid}`] = orden.slice(0, 10).map((a) => ({
+				pid: a.p.pid,
+				nombre: nombreDe(a.p),
+				nac: a.p.born?.year,
+				club: abbrev.get(principal(a)),
+				pos: a.pos,
+				ovr: a.ovr,
+				S: Math.round(S.get(a)! * 1000) / 1000,
+				gp: a.gp,
+				gs: a.gs,
+				mitad: con(1 / 2)(a),
+				premios: premiosDe(a),
+				cargado: ganadores.get(`ZPOY|${c.cid}`) === a,
+			}));
+			if (!ganadores.has(`ZPOY|${c.cid}`) && orden[0]) {
+				propuestasZpoy.push({ s, cid: c.cid, a: orden[0].p, tid: principal(orden[0]) });
+			}
+		}
+	}
 	let alguno = false;
 	const lineas: string[] = [];
 	for (const x of e.awards ?? []) {
@@ -443,6 +549,9 @@ for (const e of L.awards ?? []) {
 				break;
 			case "DPOY":
 				orden = ordenar(todos.filter((a) => DEFENSIVOS.has(a.pos) && (enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a)))), con(1 / 2), porOrden);
+				break;
+			case "ZPOY":
+				orden = ordenZona(x.group?.cid);
 				break;
 			case "Golden Glove":
 				orden = ordenar(todos.filter((a) => a.pos === "C"), con(1 / 2), porOrden);
@@ -523,12 +632,14 @@ for (const e of L.awards ?? []) {
 			if (a.p === ganador) {
 				continue;
 			}
-			const n = porClub.get(a.tid) ?? 0;
+			// (en el ZPOY, el club de su zona: el de más partidos)
+			const club = x.group ? principal(a) : a.tid;
+			const n = porClub.get(club) ?? 0;
 			if (n >= tope) {
 				afuera.push(a);
 				continue;
 			}
-			porClub.set(a.tid, n + 1);
+			porClub.set(club, n + 1);
 			lugares.push(a);
 		}
 		afueraPorClub += afuera.length;
@@ -538,9 +649,9 @@ for (const e of L.awards ?? []) {
 		}
 		const index = GALA.findIndex((a) => a.shortName === x.shortName);
 		lugares.forEach((a, i) => {
-			x.winner.push({ pid: a.p.pid, tid: a.tid });
+			x.winner.push({ pid: a.p.pid, tid: x.group ? principal(a) : a.tid });
 			a.p.awards ??= [];
-			a.p.awards.push({ season: s, name: x.name, shortName: x.shortName, index, rank: i + 2, ...(x.actAs ? { actAs: x.actAs } : {}) });
+			a.p.awards.push({ season: s, name: x.name, shortName: x.shortName, index, rank: i + 2, ...(x.actAs ? { actAs: x.actAs } : {}), ...(x.group ? { group: x.group } : {}) });
 			agregados += 1;
 		});
 		alguno ||= lugares.length > 0;
@@ -552,7 +663,7 @@ for (const e of L.awards ?? []) {
 			return `${nombreDe(a.p)} (${abbrev.get(a.tid)}, ${ovrDe(a.p) ?? "?"}${dato ? `; ${dato}` : ""})`;
 		};
 		lineas.push(
-			`- **${etiqueta(sn)}**: ${quien({ p: ganador, tid: x.winner[0].tid })} · ${lugares.map((a, i) => `${i + 2}. ${quien(a)}`).join(" · ")}` +
+			`- **${x.group ? `${etiqueta(sn)} ${nombreZona(s, x.group.cid)}` : etiqueta(sn)}**: ${quien({ p: ganador, tid: x.winner[0].tid })} · ${lugares.map((a, i) => `${i + 2}. ${quien(x.group ? { p: a.p, tid: principal(a) } : a)}`).join(" · ")}` +
 				(afuera.length ? ` — *afuera por club: ${afuera.map(quien).join(", ")}*` : ""),
 		);
 	}
@@ -576,6 +687,31 @@ if (process.env.LUGARES_TOLERANTE === "si" && faltan.length + contradicciones.le
 writeFileSync(salida, JSON.stringify(L));
 const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (un solo orden por temporada desde el 25/12/2026)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
 console.log(resumen);
+// El ZPOY sin cargar (desde el 30/12/2026): la propuesta, para premios-lista.ts
+if (propuestasZpoy.length > 0) {
+	const conNac = (p: any) => ((porNombre.get(norm(nombreDe(p))) ?? []).length > 1 ? ` (${p.born.year})` : "");
+	const lineasZ: string[] = [
+		"(Propuesta de ZPOY de premios-lugares.ts: el primero de cada zona en el orden de la temporada, el mismo de todas las votaciones, con la mitad de los partidos; los de los equipos ideales y los premiados cuentan siempre. La zona, la de su club de más partidos ese año.)",
+	];
+	let anio = 0;
+	for (const z of propuestasZpoy.sort((a, b) => a.s - b.s || a.cid - b.cid)) {
+		if (z.s !== anio) {
+			lineasZ.push(`PREMIOS ${z.s}`);
+			anio = z.s;
+		}
+		lineasZ.push(`ZPOY ${nombreZona(z.s, z.cid)}: ${nombreDe(z.a)}${conNac(z.a)} (${abbrev.get(z.tid)})`);
+	}
+	if (process.env.ZPOY_PROPUESTA) {
+		writeFileSync(process.env.ZPOY_PROPUESTA, `${lineasZ.join("\n")}\n`);
+	}
+	console.log(`ZPOY sin cargar: ${propuestasZpoy.length} (${[...new Set(propuestasZpoy.map((z) => z.s))].length} temporadas)${process.env.ZPOY_PROPUESTA ? `; propuesta en ${process.env.ZPOY_PROPUESTA}` : " (ZPOY_PROPUESTA=LISTA.txt la escribe)"}`);
+}
+if (process.env.ZPOY_LIBRES) {
+	writeFileSync(process.env.ZPOY_LIBRES, JSON.stringify({ libres: libresZpoy, tapados: tapadosZpoy }));
+}
+if (process.env.ZPOY_DETALLE) {
+	writeFileSync(process.env.ZPOY_DETALLE, JSON.stringify(detalleZpoy));
+}
 // El informe (con un tercer argumento): cada premio, el ganador (el de la
 // lista del usuario) y los cuatro que le siguen
 if (informeArchivo) {

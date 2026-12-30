@@ -33,6 +33,10 @@ ARCHIVO, SALIDA = sys.argv[1:3]
 # Con --todos, todos los premios.
 TODOS = "--todos" in sys.argv
 TRABAJADOS = {"Ballon d'Or", "Finals MVP", "Defender of the Year", "Golden Boot", "Playmaker of the Year", "Golden Glove"}
+# (30/12/2026) también el ZPOY de cada zona, desde que se calculó para la
+# historia (1967-1998 y 2026; el usuario: "Tenemos que calcular el ZPOY
+# histórico tanto para Metropolitano como para Federal")
+TRABAJADOS |= {"Player of the Year"}
 PUESTO = "--puesto" in sys.argv
 DE_PUESTO = [("STR", "Striker of the Year", "mejor delantero centro"), ("WNG", "Winger of the Year", "mejor extremo"),
              ("N10", "Number 10 of the Year", "mejor enganche"), ("MID", "Midfielder of the Year", "mejor volante"),
@@ -157,7 +161,7 @@ if PUESTO or EQUIPOS:
 # premio, de los mayores a los menores, con el All-Rookie al final; cada
 # jugador va en cada premio que ganó
 POR_PREMIO = "--por-premio" in sys.argv
-ORDEN_PREMIOS = [("Ballon d'Or", "MVP"), ("Finals MVP", "FMVP"), ("Defender of the Year", "DPOY"), ("Golden Glove", "Guante de Oro"),
+ORDEN_PREMIOS = [("Ballon d'Or", "MVP"), ("Player of the Year", "ZPOY"), ("Finals MVP", "FMVP"), ("Defender of the Year", "DPOY"), ("Golden Glove", "Guante de Oro"),
                  ("Golden Boot", "Golden Boot"), ("Playmaker of the Year", "Playmaker"), ("Striker of the Year", "STR"),
                  ("Winger of the Year", "WNG"), ("Number 10 of the Year", "N10"), ("Midfielder of the Year", "MID"),
                  ("Full-Back of the Year", "FB"), ("Center-Back of the Year", "CB"), ("Breakthrough of the Year", "ROY"),
@@ -196,7 +200,7 @@ if POR_PREMIO:
     print(f"{len(filas)} premiados; les falta algo a {len(faltan)} (solo All-Rookie: {len(solo_ar)}): " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
     sys.exit()
 L = [f"# Datos que faltan en las fichas de los premiados de 1931-{HASTA} ({ARCHIVO.split('/')[-1]})", ""]
-L.append(f"{len(filas)} jugadores con algún premio de 1931-{HASTA} (los retirados y, desde 2026, los de hoy) " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(los individuales: MVP, FMVP, DPOY, Golden Boot, Playmaker, Guante de Oro, ROY, SUB, MIP y los de puesto, STR, WNG, N10, MID, FB y CB; sin equipos ideales ni All-Rookie). " if INDIVIDUALES else "(BDO, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
+L.append(f"{len(filas)} jugadores con algún premio de 1931-{HASTA} (los retirados y, desde 2026, los de hoy) " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(los individuales: MVP, FMVP, DPOY, Golden Boot, Playmaker, Guante de Oro, ROY, SUB, MIP y los de puesto, STR, WNG, N10, MID, FB y CB; sin equipos ideales ni All-Rookie). " if INDIVIDUALES else "(BDO, ZPOY, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
          "Obligatorios: foto y dorsal (también en cada temporada).")
 L += ["", "| Dato | Premiados sin él |", "|---|---|"]
 for k in ["dorsal", "dorsal en alguna temporada", "foto"]:

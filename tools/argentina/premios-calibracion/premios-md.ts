@@ -5,7 +5,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { PREMIOS, PESOS, FACTORES } from "../premios.ts";
 const QUE: Record<string, string> = {
 	BDO: "El mejor jugador de la temporada (cuenta como MVP para el juego). Rendimiento según el puesto, cuánto jugó y cuánto ganó su equipo. Desde el 29/12/2026, el peso de cada puesto hace que se reparta como los Balones de Oro del usuario de 1967-2026 (centrales 1,05, mediocentros 0,99, nueves 0,95, arqueros y pivotes 0,92, laterales 0,78, extremos 0,77, enganches 0,71): en el motor, los enganches, los extremos y los nueves sacan mucho más que el resto (en las ligas simuladas ganaban todos los años).",
-	ZPOY: "El mejor de cada zona, con la fórmula del Ballon d'Or: dos ganadores. El juego le antepone la zona: \"Metropolitano Player of the Year\" y \"Federal Player of the Year\".",
+	ZPOY: "El mejor de cada zona, con la fórmula del Ballon d'Or: dos ganadores. El juego le antepone la zona: \"Metropolitano Player of the Year\" y \"Federal Player of the Year\". Desde el 30/12/2026 también en la historia (1967-1998 y 2026, los años con las dos zonas y jugadores cargados): el primero de cada zona en el orden de la temporada, el mismo de todas las votaciones; el MVP es siempre el de su zona.",
 	"Golden Boot": "El goleador: los puntos del motor en toda la temporada, con un plus por la eficacia.",
 	PMK: "El asistidor: asistencias de toda la temporada, con un plus por el porcentaje de jugadas que asiste y un descuento por pérdidas.",
 	"Golden Glove": "El mejor arquero (solo arqueros): defensa, atajadas (tapones), rebotes y robos, minutos y victorias.",
@@ -19,7 +19,8 @@ const QUE: Record<string, string> = {
 	MID: "El mejor del medio: pivotes (−10%) y volantes. Desde el 29/12/2026, mitad y mitad, como los del usuario (en las ligas simuladas, los pivotes ganaban 8 de cada 10).",
 	FB: "El mejor lateral.",
 	CB: "El mejor central (#2 y #6).",
-	LMVP: "El mejor de la liguilla: rendimiento, cuántos partidos jugó (llegar lejos suma) y minutos por partido. Arquero y centrales, con menos peso.",
+	// (LMVP, el mejor de la liguilla, hasta el 30/12/2026: el usuario, "Eliminaremos por completo el LMVP"; LMVP=si arma con él)
+	LMVP: "El mejor de la liguilla: rendimiento, cuántos partidos jugó (llegar lejos suma) y minutos por partido. Arquero y centrales, con menos peso (solo con LMVP=si).",
 	FMVP: "La figura de la final: puntaje del partido, robos, tapones y asistencias; vale casi el doble si ganó; 45 minutos para sumar completo. Arquero (−60%) y centrales (−20%), con menos peso: sus rebotes inflan el puntaje.",
 	"TOTS-D": "Los 5 mejores de la defensa: centrales y laterales (+13%). Desde el 29/12/2026, en promedio 3 centrales y 2 laterales (la regla del usuario desde 1962; en un equipo de 5 no se pueden fijar puestos): con +50% salían 3,7 laterales por equipo en las ligas simuladas.",
 	"TOTS-M": "Los 5 mejores del medio: pivotes (−7%), volantes y mediapuntas (−33%: en el motor sacan mucho más que un pivote). Desde el 29/12/2026, como los del usuario de 1967-2026: casi dos enganches y medio por equipo (antes, uno).",

@@ -225,11 +225,21 @@ const antesDe = (p: any) =>
 // (desde el 12/12/2026, con el nombre corto del juego: el BDO es "MVP")
 // Los nombres de siempre (Golden Boot, TOTS-D...), salvo el Balón de Oro, que
 // desde el 12/12/2026 se llama MVP también acá (como en el juego)
-const GALA: { k: string; nombre: string }[] = (L.gameAttributes.awards ?? []).map((a: any) => {
+// (el ZPOY, desde el 30/12/2026, uno por zona: "ZPOY Metropolitano" y "ZPOY
+// Federal", con las zonas de la historia de "confs")
+const ZONAS: any[] = (() => {
+	const h = L.gameAttributes.confs as any[];
+	return Array.isArray(h) && h.length > 0 && "value" in h[0] ? h.at(-1).value : (h ?? []);
+})();
+const GALA: { k: string; nombre: string }[] = (L.gameAttributes.awards ?? []).flatMap((a: any) => {
 	const k = cortoInterno(a.shortName);
-	return { k: k === "BDO" ? cortoJuego(k) : k, nombre: a.name };
+	if (a.group === "conf") {
+		return ZONAS.map((c: any) => ({ k: `${k} ${c.name}`, nombre: `${c.name} ${a.name}` }));
+	}
+	return [{ k: k === "BDO" ? cortoJuego(k) : k, nombre: a.name }];
 });
 const cortoDe = new Map(GALA.map((g) => [g.nombre, g.k]));
+const zonaNombre = (cid: number) => ZONAS.find((c: any) => c.cid === cid)?.name;
 const premiosDe = (p: any) => {
 	const o: Record<string, number[]> = {};
 	for (const a of p.awards ?? []) {
@@ -240,7 +250,7 @@ const premiosDe = (p: any) => {
 		// (desde el 21/12/2026, también el All-Star; el usuario: "agregues el
 		// premio All-Star para que eventualmente pueda cargar todas las fichas
 		// All-Stars y All-League (TOTS)")
-		const k = a.type === "All-Star" ? "All-Star" : a.name && cortoDe.get(a.name);
+		const k = a.type === "All-Star" ? "All-Star" : a.group?.type === "conf" ? cortoDe.get(`${zonaNombre(a.group.cid)} ${a.name}`) : a.name && cortoDe.get(a.name);
 		if (k) {
 			o[k] = [...(o[k] ?? []), a.season];
 		}
