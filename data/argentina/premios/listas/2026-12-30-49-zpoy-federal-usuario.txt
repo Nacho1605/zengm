@@ -1,0 +1,38 @@
+(30/12/2026. ZPOY Federal de los 12 años que quedaron abiertos a discusión en el informe premios/zpoy-1967-2026-2026-12-30.md: la decisión del usuario, tal cual en premios/fuente/zpoy-federal-usuario-2026-12-30.txt. Cambian 1977 (Arico por José Jorge González), 1980 (Bauza por Santamaría), 1986 (Martino por Iglesias), 1992 (Guerra por Sodero) y 1996 (Saralegui por Palermo); los otros siete quedan como estaban. El ROY de 1992 pasa a Hugo Romeo Guerra por la regla de siempre, el ROY sin otro debutante arriba: como ZPOY Federal, Guerra queda arriba de Sodero, que era el ROY (propuesta de Claude del 26/12, no del usuario); Sodero sigue en el All-Rookie. Los lugares 2 a 5 del ZPOY de 2026 los da premios-lugares.ts, con el orden de la temporada.)
+
+PREMIOS 1977
+ZPOY Federal: Daniel Vicente Arico (COL)
+
+PREMIOS 1979
+ZPOY Federal: Guillermo Trama (ROS)
+
+PREMIOS 1980
+ZPOY Federal: Edgardo Bauza (ROS)
+
+PREMIOS 1981
+ZPOY Federal: José Raúl Iglesias (SAR)
+
+PREMIOS 1984
+ZPOY Federal: Oscar Dertycia (INS)
+
+PREMIOS 1985
+ZPOY Federal: Sergio Almirón (NOB)
+
+PREMIOS 1986
+ZPOY Federal: Gerardo Martino (NOB)
+
+PREMIOS 1992
+ZPOY Federal: Hugo Romeo Guerra (GIM)
+ROY: Hugo Romeo Guerra (GIM)
+
+PREMIOS 1993
+ZPOY Federal: Roberto Monserrat (BEL)
+
+PREMIOS 1995
+ZPOY Federal: Omar Arnaldo Palma (ROS)
+
+PREMIOS 1996
+ZPOY Federal: Marcelo Saralegui (COL)
+
+PREMIOS 1997
+ZPOY Federal: Hugo Ibarra (COL)

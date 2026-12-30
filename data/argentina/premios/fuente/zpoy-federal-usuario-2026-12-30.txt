@@ -1,0 +1,18 @@
+Zona Federal:
+
+1977 Daniel Aricó
+1979 Guillermo Trama
+1980 Edgardo Bauza
+1981 José Raúl Iglesias
+1984 Oscar Dertycia
+1985 Sergio Almirón
+1986 Gerardo Martino
+1992 Hugo Guerra
+1993 Roberto Monserrat
+1995 Omar Palma
+1996 Marcelo Saralegui
+1997 Hugo Ibarra
+
+Otorgar, además, como corresponde, los #2 al #5 del ZPOY en 2026.
+
+Una vez hecho, armar la v3.11.9

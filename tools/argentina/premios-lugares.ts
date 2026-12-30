@@ -72,6 +72,18 @@ const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
 const GALA: any[] = ga.awards;
 const HASTA = 1998; // (hasta el 19/12/2026, 1989; hasta el 25/12/2026, 1997)
+// (30/12/2026) 2026, la temporada de los de hoy que ya está en la historia (el
+// juego arranca en 2027): solo los lugares 2 a 5 del ZPOY de cada zona (el
+// usuario: "Otorgar, además, como corresponde, los #2 al #5 del ZPOY en
+// 2026"), del mismo orden de la temporada que todas las votaciones. Sin medida
+// para 2026, el orden es el de antes de la medida: el OVR del año y las
+// titularidades, con cada ganador de 2026 arriba de los de su premio y los de
+// los equipos ideales arriba de los de su línea que no entraron. Los otros
+// premios de 2026 siguen solo con el ganador. El SUB, con la regla de las
+// titularidades reales (2026 las tiene: las capturas), y los debutantes, los
+// del All-Rookie y el ROY (los que debutaron en 2026, el "debut" del plantel:
+// los otros no llegan a los primeros de su zona). ZPOY_2026=no, sin esos lugares.
+const ACTUAL: number | undefined = process.env.ZPOY_2026 === "no" ? undefined : 2026;
 const LUGARES = 5;
 
 const norm = (s: string) =>
@@ -163,7 +175,7 @@ for (const p of L.players) {
 			continue;
 		}
 		primera.set(p, Math.min(primera.get(p) ?? Infinity, r.season));
-		if (r.season > HASTA) {
+		if (r.season > HASTA && r.season !== ACTUAL) {
 			continue;
 		}
 		const m = porTemporada.get(r.season) ?? new Map<any, Anio>();
@@ -261,7 +273,7 @@ const faltan: string[] = [];
 const informe: string[] = [];
 for (const e of L.awards ?? []) {
 	const s: number = e.season;
-	if (s > HASTA) {
+	if (s > HASTA && s !== ACTUAL) {
 		continue;
 	}
 	const deAnio = porTemporada.get(s);
@@ -298,7 +310,12 @@ for (const e of L.awards ?? []) {
 				: { FC: "D", PF: "D", GF: "D", G: "M", SG: "M", PG: "M", SF: "A", F: "A" })[pos] ?? "";
 	const DEFENSIVOS = new Set(["C", "FC", "PF", "GF", "G"]);
 	const eleg = ELEGIBLES?.[String(s)];
-	const debuta = (a: Anio) => (eleg ? eleg.ROY.has(a.p.pid) : primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21));
+	const debuta = (a: Anio) =>
+		s === ACTUAL
+			? (equipos.get("All-Rookie") ?? []).includes(a) || ganadores.get("ROY") === a
+			: eleg
+				? eleg.ROY.has(a.p.pid)
+				: primera.get(a.p) === s && (s > 1931 || a.p.born.year >= s - 21);
 	// (desde el 25/12/2026 (2), como premios-coherencia.py: desde 1967, la regla
 	// del juego, titular en menos de la mitad de sus partidos; antes, sin el
 	// titular que se perdió partidos, el 60 % o más el año anterior y el
@@ -321,7 +338,7 @@ for (const e of L.awards ?? []) {
 	};
 	// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
 	const deRotacion = (a: Anio) =>
-		eleg ? eleg.SUB.has(a.p.pid) : !((s >= 1970 && s <= 1989) || s === 1992 || s === 1998)
+		eleg ? eleg.SUB.has(a.p.pid) : !((s >= 1970 && s <= 1989) || s === 1992 || s === 1998 || s === ACTUAL)
 			? a.gp >= maxGp / 6 && a.gp <= 0.6 * (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp) && !falto(a)
 			: (a.gs === 0 || a.gp > 2 * a.gs) && a.gp >= maxGp / 6;
 	const porP = new Map<any, Anio>(todos.map((a) => [a.p, a]));
@@ -524,8 +541,8 @@ for (const e of L.awards ?? []) {
 			continue;
 		}
 		const sn = cortoInterno(x.shortName);
-		// El FMVP, sin votación (desde la v3.7.3.5)
-		if (sn === "FMVP") {
+		// El FMVP, sin votación (desde la v3.7.3.5); en 2026, solo el ZPOY
+		if (sn === "FMVP" || (s === ACTUAL && sn !== "ZPOY")) {
 			continue;
 		}
 		const ganador = L.players.find((p: any) => p.pid === x.winner[0].pid);
@@ -685,7 +702,7 @@ if (process.env.LUGARES_TOLERANTE === "si" && faltan.length + contradicciones.le
 	throw new Error(`Lugares de los premios:\n${[...faltan, ...contradicciones.map((c) => `orden imposible (dos premios se contradicen) ${c}`)].join("\n")}`);
 }
 writeFileSync(salida, JSON.stringify(L));
-const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}: ${agregados} en ${temporadasConLugares} temporadas (un solo orden por temporada desde el 25/12/2026)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
+const resumen = `Lugares 2 a ${LUGARES} de los premios individuales 1931-${HASTA}${ACTUAL ? ` y del ZPOY de ${ACTUAL}` : ""}: ${agregados} en ${temporadasConLugares} temporadas (un solo orden por temporada desde el 25/12/2026)${cortos.length ? `; con menos de ${LUGARES} candidatos: ${cortos.join(", ")}` : ""}; variedad de clubes: ${afueraPorClub} quedaron afuera por club en ${premiosConCambio} premios; ${sinJugador} filas con goles de las tandas sin su jugador en el archivo (los en pausa y los homónimos sin forma de separarlos)`;
 console.log(resumen);
 // El ZPOY sin cargar (desde el 30/12/2026): la propuesta, para premios-lista.ts
 if (propuestasZpoy.length > 0) {
