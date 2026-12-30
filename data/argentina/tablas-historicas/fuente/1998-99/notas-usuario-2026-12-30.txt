@@ -1,0 +1,29 @@
+# El usuario, 30/12/2026, sobre el ejemplo de la fecha 1 del Apertura 1998 (apertura-1998-fecha-01-ejemplo.txt), tal cual. Pendiente: aplicar las correcciones de nombres y fichas junto con la carga de prueba de la fecha 1.
+
+Voy a hacer hincapié en un par de puntos.
+
+1) «"Héctor Rodríguez Peña" completaría el nombre: en el archivo figura solo "Rodríguez Peña".» 
+
+¿No habíamos corregido ya todos los jugadores sin nombre en el archivo? Estuve varias horas seleccionándolos a mano, me sorprendería que hubiera más.
+
+2) «Las líneas separadas por ";": dan el puesto de cada partido. Asumo que cada línea va de derecha a izquierda, como en los anuarios. Así, en una línea de 4, las puntas son los laterales.» 
+
+Acá tendría mucho cuidado en las 4-4-2 porque hay algunos jugadores que son más extremos (SF) que otros (SG) a pesar de jugar, técnicamente, en la misma posición. Ejemplo: Castromán. 
+
+3) «En el archivo hay un "José Manuel Fernández" (1971) de Estudiantes 1997. ¿Es tu "Juan Manuel"? Escribiste "Galleti" en el partido y "Galletti" en la lista. En el archivo está como Galletti.» 
+
+Me alegra que hayas podido darte cuenta de ese detalle, porque al ser un trabajo realizado por un ser humano, estará lleno de errores de este tipo. En el primer caso, el nombre correcto es José Manuel Fernández (1971), aunque también hay un Juan Ramón Fernández (1980 – GF) en el equipo de aquel año. Fue un error de El Gráfico. En el segundo caso, fue un error mío, no del anuario: el nombre es "Luciano Galletti". 
+
+4) «Hay diferencias con el archivo»
+
+Milito nació en 1980; el nombre lo recortaremos a Maximiliano Estévez; y Castromán aparece en "los pibes del 2000" como "volante derecho" en la 4-4-2 de Vélez como Bassedas, aunque sé que eventualmente se volvería delantero y/o extremo. 
+
+5) «La frase la guardo como contexto: por sí sola no sube ningún OVR.»
+
+Entiendo la metodología y la respeto, pero el contexto siempre es importante tenerlo a mano.
+
+6) «Lo único que sumaría: el minuto de cada gol. Con eso sé qué jugadores estaban en cancha en cada gol, que es lo que usan las fórmulas nuevas de los premios y el +/- del juego.»
+
+Piersimone a los 73' y al 90'.
+
+Haremos una prueba extra, cargando todos los partidos de la primera fecha del Torneo Apertura 1998, para ver si la metodología de carga que estamos utilizando es correcta. Quisiera que me devolvieras, por chat, el análisis que realizaste para realizar la carga (p. ej., seleccionar las posiciones) para saber si tengo que cambiar algunas cosas.

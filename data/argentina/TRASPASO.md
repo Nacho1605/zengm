@@ -1422,6 +1422,34 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**30/12/2026 (7): temporada 1999 de El Gráfico, fecha por fecha (método, sin
+cargar).** El usuario va a transcribir a mano los partidos del Apertura 1998 en
+adelante desde los tomos de El Gráfico (la temporada 1999 = Apertura 1998 +
+Clausura 1999). Ejemplo y respuestas, tal cual, en
+`tablas-historicas/fuente/1998-99/` (`apertura-1998-fecha-01-ejemplo.txt` y
+`notas-usuario-2026-12-30.txt`). Próximo paso: la fecha 1 completa (10
+partidos), como prueba del método; devolverle por chat el análisis de la carga.
+- Formato: "Local G - G Visitante (goleadores)"; por club, titulares por línea
+  separados por ";" con su puntaje, "*" para los cambios (minuto y puntaje, o
+  sin puntaje), "Sup:" el banco (GK = arquero). Notas de la revista (como "Los
+  pibes del 2000": puesto, nacimiento, altura y peso) = contexto que se guarda.
+- Correcciones del usuario, para aplicar con la carga (no aplicadas todavía):
+  "Juan Manuel Fernández" de EST es José Manuel Fernández (1971), error de El
+  Gráfico (en el plantel de 1999 también hay un Juan Ramón Fernández, 1980,
+  GF); "Galleti" = Luciano Galletti (error del usuario); Gabriel Milito nació
+  en 1980; Maximiliano Raúl Estevez → Maximiliano Estévez; Rodríguez Peña →
+  Héctor Rodríguez Peña; Castromán 1999, volante derecho de Vélez pero más
+  extremo (SF) que mediocentro; goles de Piersimone a los 73' y 90'.
+- Nombres de dos palabras sin nombre de pila (la lista de un solo nombre del
+  26/12 buscaba una palabra): Rodríguez Peña (COL 1998), Flores Coronel (ROS
+  1998), Di Pangrazio (UNI 1992) y de Santis (EST 1992).
+- Método de puestos propuesto (a confirmar con la prueba): la línea, la de El
+  Gráfico; en la defensa, el lugar (puntas laterales, el central de la derecha
+  FC y el de la izquierda PF); en el medio y adelante, el perfil del jugador
+  (lo que anote el usuario, después sus temporadas del archivo), no la punta de
+  la línea; el que entra por uno de su línea toma su lugar, el que entra por
+  uno de otra línea va con su perfil; el puesto del año, el de más minutos.
+
 **30/12/2026 (6): borrador v.3.11.10.1 (sin versión nueva): el All-Rookie
 de 1938.** El usuario (tal cual en
 `premios/fuente/decision-formulas-nuevas-2026-12-30-2.txt`): "Me refería al
