@@ -208,7 +208,9 @@ cambiar desde el archivo.
   25 con 42 o más; Paredes juega hasta los 46, Di María hasta los 45 y Nacho
   Fernández hasta los 43.
   - **Corrección: retiro obligatorio a los 42** (`forceRetireAge`,
-    `cargar-plantel.ts`; `RETIRO=0` arma sin él). Afecta en 2027 a Sosa
+    `cargar-plantel.ts`; `RETIRO=0` arma sin él). **El usuario, 30/12: sin
+    él** ("Armá la v3.11.8 pero sin el retiro obligatorio a los 42"): la
+    v3.11.8 sale sin tope, como siempre, y `RETIRO=42` arma con él. Afecta en 2027 a Sosa
     (42) e Insaurralde (43), que se retiran al terminar la temporada; Marco
     Ruben y Muslera, al terminar 2028.
 - **Empates:** 3,8 % (739 de 19.680).

@@ -360,13 +360,13 @@ if (process.env.GOAT !== "base") {
 // mitad de año, la IA intenta un traspaso por día de partido antes del cierre
 // y por día de agencia libre, muchos menos días que una liga normal del juego)
 ga.aiTradesFactor = 1.15;
-// Retiro obligatorio a los 42 (29/12/2026 (11); el usuario: "Libertad creativa
-// para corregir cosas"): en la liga simulada 2027 → 2068, Paredes jugó hasta
-// los 46, Di María hasta los 45 y Nacho Fernández hasta los 43 (31 retiros
-// con 42 o más en 41 temporadas). Con 42, el que cumple 42 en la temporada
-// se retira al terminarla: un arquero puede llegar a los 42 y casi ningún
-// jugador de campo pasa los 40. RETIRO=0 arma sin tope, como hasta la v3.11.7
-ga.forceRetireAge = Number(process.env.RETIRO ?? 42);
+// Retiro obligatorio: sin tope (0), como siempre. Propuesto el 29/12/2026 (11)
+// con la liga simulada 2027 → 2068 (Paredes jugó hasta los 46, Di María hasta
+// los 45 y Nacho Fernández hasta los 43; 31 retiros con 42 o más en 41
+// temporadas): a los 42, el que los cumple en la temporada se retira al
+// terminarla. El usuario, 30/12/2026: "Armá la v3.11.8 pero sin el retiro
+// obligatorio a los 42". RETIRO=42 arma con él, como el borrador v.3.11.7.1
+ga.forceRetireAge = Number(process.env.RETIRO ?? 0);
 // Expansión automática apagada (v2.30.9). El usuario la había puesto en el
 // juego (25%, tope 30) esperando que se sumaran de a poco los clubes inactivos,
 // pero el juego la arma con ciudades de su propia lista, no con los equipos

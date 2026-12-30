@@ -1,6 +1,6 @@
 # Traspaso de sesión — Liga Profesional Argentina 2026 (BBGM)
 
-Estado al 29/12/2026. Última versión: **v3.11.7** (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Después, la liga simulada 2027 → 2040 del usuario (bitácora del 29/12/2026 (10), sin versión nueva; `simulacion-2040-analisis.md`) y la 2027 → 2068 con correcciones en las herramientas que entran con la próxima versión, v3.11.8 (bitácora del 29/12/2026 (11), borrador v.3.11.7.1, sin versión nueva; `simulacion-2068-analisis.md`): PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada, retiro obligatorio a los 42 y factores por puesto de la gala. Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
+Estado al 30/12/2026. Última versión: **v3.11.8** (`data/argentina/BBGM_Argentina_2026_v.3.11.8_futbol.json`, sha256 `3a8d79cddefdeb891ee186a56e39a68b348e5622b70ee4412b9db5b20c074a3a`: bitácora del 30/12/2026), con las correcciones de la liga simulada 2027 → 2068 (bitácora del 29/12/2026 (11)) menos el retiro obligatorio a los 42, que el usuario no quiso: PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada y factores por puesto de la gala. Antes: v3.11.7 (`data/argentina/BBGM_Argentina_2026_v.3.11.7_futbol.json`, sha256 `5e8633a3f89050bb301a801b33b7645b8d9c6daf375415bdef63116618646f91`: bitácora del 29/12/2026 (9)), con lo de los borradores v.3.11.6.1 a v.3.11.6.3 (premios de 2026; asistencias, rebotes, tapones, robos y DWS: (6) a (8)), la fórmula del GOAT `v3.11.7` (informe `premios/goat-2026-12-29.md`), el Salón de la Fama recalculado (los mismos 136) y el partido de las Estrellas con el club de la primera mitad. Después, la liga simulada 2027 → 2040 del usuario (bitácora del 29/12/2026 (10), sin versión nueva; `simulacion-2040-analisis.md`) y la 2027 → 2068 con correcciones en las herramientas que entran con la próxima versión, v3.11.8 (bitácora del 29/12/2026 (11), borrador v.3.11.7.1, sin versión nueva; `simulacion-2068-analisis.md`): PER y EWA de la historia con la cuenta de hoy del juego, GOAT `v3.11.8`, suba del draft escalonada, retiro obligatorio a los 42 y factores por puesto de la gala. Antes: v3.11.6 (`4b30bde6`, sha256 `25769b5b6aa6c015d4673e5bb3d28d812d1157dc2948a4803f08d15b3f72b188`: bitácora del 29/12/2026 (5)), la revisión general de OVR del borrador v.3.11.5.1 (bitácora del 29/12/2026 (4)) con las 19 propuestas sobre los valores del usuario, que aceptó; informe `revision-ovr-2026-12-29.md`. Después, los borradores v.3.11.6.1 y v.3.11.6.2 (sin versión nueva): los premios de 2026 (bitácora del 29/12/2026 (6) y (7)); y el v.3.11.6.3: asistencias, rebotes, tapones, robos y DWS (bitácora del 29/12/2026 (8)). Mensaje para empezar la sesión que sigue: `data/argentina/traspaso-sesion-2026-12-26.md` (sigue valiendo; lo nuevo, en la bitácora del 28/12 y del 29/12). Antes: v3.11.5 (`cc0225d9`, sha256 `37cb3a82e53c65b48f07ae7dddb0f42b5ddd3de2239e9f8f4a9a3439b635e800`, la misma del borrador v.3.11.4.3: bitácora del 29/12/2026 (3)), con lo de los borradores v.3.11.4.1 (revisión general del 28/12: bitácora del 28/12/2026 (2)), v.3.11.4.2 (segunda revisión general, 29/12: bitácora del 29/12/2026; informe `fase3/revision-general-2026-12-29.md`) y v.3.11.4.3 (menos Fama en la personalidad y año de inicio de la liga en 1931, con la temporada en 2027: bitácora del 29/12/2026 (2)); v3.11.4 (jugadores de un solo nombre y escritos de dos formas, listas del usuario del 26/12 y del 28/12, `895acfd8`: bitácora del 28/12/2026); v3.11.3 (los equipos ideales de 1977 y 1978 y el Salón de la Fama recalculado, `3699c85f`: bitácora del 26/12/2026 (9)); v3.11.2 (la GOAT `v3.11.2`, `5ccfe46e`: (7) y (8)); v3.11.1 (premios 1931-1998 de la revisión del 26/12 con las decisiones del usuario, `b0b4cdaa`: bitácora del 26/12/2026 (6)); v3.11.0 (1998 de El Gráfico, `e68bef6f`); v3.10.3 (Pocho Román con su Liga 2026: bitácora del 24/12/2026 (12)); v3.10.2 (la Liga 2026 de los jugadores de hoy, estimada sin las copas: (11)); v3.10.1 (pretemporada 2027 con 2026 en la historia: (8)); v3.10.0 (GOD y MAD en Primera, ALD y ERC fuera: (6)).
 (`data/argentina/BBGM_Argentina_2026_v.3.8.0_futbol.json`, sha256
 `b51fade4a82bd7962c71400a61eb0558f758b8c2f27ea5993554fa251a4c44f9`; las anteriores, v3.7.4.2, v3.7.4.1, v3.7.4, v3.7.3.10, v3.7.3.9, v3.7.3.8, v3.7.3.7, v3.7.3.6, v3.7.3.5, v3.7.3.4, v3.7.3.3, v3.7.3.2, v3.7.3.1, v3.7.3.0, v3.7.2, v3.7.1, v3.7.0, v3.6.11, v3.6.10, v3.6.9, v3.6.8, v3.6.7, v3.6.6, v3.6.5, v3.6.4, v3.6.3, v3.6.2, v3.6.1 y v3.6.0, en la bitácora y en `versiones.md`). Fase 3
 (historia) en marcha; libres en pausa (el usuario va llenando su planilla).
@@ -645,8 +645,8 @@ hasta 1997 (bitácora del 18/12).
      (61 en 2026). La liga simulada 2027 → 2040 (v3.11.7) da 53,3 en 2039 y
      va camino a 52 en 2041: `simulacion-2040-analisis.md` §1.
    - La liga 2027 → 2068 (v3.11.7) queda en 51 a 52 desde 2043. Desde la
-     próxima versión, suba escalonada (en las herramientas desde el
-     29/12/2026 (11)): unos 61,7 estimados, `simulacion-2068-analisis.md` §1.
+     v3.11.8, suba escalonada (en las herramientas desde el 29/12/2026 (11)):
+     unos 61,7 estimados, `simulacion-2068-analisis.md` §1.
 4. **Análisis aceptados para más adelante** (llevan tiempo):
    - Presupuesto de entrenamiento por club: hace crecer más o menos a sus
      jugadores. Hoy todos tienen el nivel 34.
@@ -963,16 +963,18 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
 
 ## 5. Configuración vigente (la aplica `cargar-plantel.ts`)
 
-- **Para la próxima versión (v3.11.8; en las herramientas desde el
-  29/12/2026 (11), con la liga simulada 2027 → 2068):** retiro obligatorio a
-  los 42 (`forceRetireAge`; `RETIRO=0` sin él); suba del draft generado
+- **Desde la v3.11.8 (30/12/2026; en las herramientas desde el 29/12/2026
+  (11), con la liga simulada 2027 → 2068):** suba del draft generado
   escalonada, 38 − 0,75 × OVR sin suba, entre +12 y +38 (`SUBA_DRAFT=N`,
   pareja); GOAT `v3.11.8` (`GOAT=v3.11.7`, la anterior); factores por puesto
   de la gala calibrados con las dos ligas simuladas (`PREMIOS_FACTORES=v3.11.7`,
   los de antes); PER y EWA de 1931-2026 con la cuenta de hoy del juego
-  (`PER_VIEJO=si`, la de antes). Con las cinco variables, el armado da la
-  misma huella que la v3.11.7. Rehacer `premios-para-importar.json` con el
-  archivo armado.
+  (`PER_VIEJO=si`, la de antes). Con las cuatro variables, el armado da la
+  misma huella que la v3.11.7 (comprobado el 29/12 con el borrador).
+  `premios-para-importar.json`, rehecho con la v3.11.8. Retiro obligatorio
+  (`forceRetireAge`): sin tope, como siempre; el de 42 se propuso el 29/12 y
+  el usuario no lo quiso ("Armá la v3.11.8 pero sin el retiro obligatorio a
+  los 42"); `RETIRO=42` arma con él, como el borrador v.3.11.7.1.
 - Desde el 29/12/2026: año de inicio de la liga (`startingSeason`) 1931, lo
   pone `cierre.ts`; temporada 2027, pretemporada (desde la v3.10.1); 32
   fechas desde 2026 (v3.7.4). Personalidad con la mitad de Fama
@@ -1048,7 +1050,7 @@ Pírez 1, Correa 1. Talleres: la capitanía se la reparten Schott y Cristaldo
   (v3.11.7: nivel, premios, Estrellas, Salón de la Fama, PER, GOAT, retiros,
   lesiones) y las correcciones para la v3.11.8, con la comprobación del
   borrador v.3.11.7.1 (§8) y las propuestas sin aplicar (§9); salidas en
-  `simulacion-2068/`.
+  `simulacion-2068/`. En la v3.11.8, todas menos el retiro a los 42.
 - `simulacion-2040-analisis.md`: la liga simulada del usuario 2027 → 2040
   (v3.11.7: nivel, premios, Estrellas, Salón de la Fama, GOAT, PER y
   estadísticas contra la historia; propuestas en §8).
@@ -1306,6 +1308,10 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
 
 ## 8. Trampas conocidas
 
+- La página de la escalera (index.html) que se sirve no es la misma que la
+  copia de `escalera/index.html` (30/12/2026: 40.769 contra 40.223 bytes; las
+  otras tres páginas, iguales a su copia). Con cada versión se cambia solo
+  `escalera.json`; antes de tocar el index.html, leer el de la página.
 - Jugador sin `pid`: el juego lo descarta al importar (pasó con 150
   prospectos). `equipos-interior.ts` asigna pid a todos.
 - Al exportar, el juego redondea la altura a pulgadas enteras (hasta 1 cm).
@@ -1416,6 +1422,32 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**30/12/2026: v3.11.8, las correcciones de la liga 2027 → 2068 sin el retiro
+a los 42.** El usuario: "Armá la v3.11.8 pero sin el retiro obligatorio a los
+42". Es el borrador v.3.11.7.1 sin el retiro (bitácora del 29/12/2026 (11)):
+`cargar-plantel.ts` vuelve a `forceRetireAge` 0 (`RETIRO=42` arma con él).
+- Armado: 76 s, sha256 `3a8d79cddefdeb891ee186a56e39a68b348e5622b70ee4412b9db5b20c074a3a`.
+- Validación: 0 errores. `premios-para-importar.json`, rehecho con la
+  versión: 0 errores.
+- Auditoría: 61 controles, 3 con las alertas de siempre (Draft 1, Edades 4,
+  Mismo nombre 15).
+- Contra el borrador v.3.11.7.1, campo por campo: una sola diferencia,
+  `forceRetireAge` 42 → 0.
+- Contra la v3.11.7 (los mismos 16.276 jugadores y pid): de la configuración
+  cambian los premios (factores por puesto) y la fórmula del GOAT; las
+  fórmulas guardadas de los premios de cada temporada; los ratings de 3.365
+  prospectos generados (OVR medio 29,8 → 42,5; el más alto, 69 en las dos);
+  el PER (49.002 filas) y el EWA (42.742): PER medio 6,82 → 15,0, EWA de
+  1999-2026 −481 → +511; 0 jugadores con otro puesto u otros premios.
+- Control de la lista del 28/12: 750 cambios, 0 sin aplicar (igual a
+  `retirados/aplicado-2026-12-28.md`).
+- Nombres de los premios: 2.382 ganadores, 0 avisos.
+- Fichas: de 228 premiados faltan 4 fotos (Rivadero, Guglielminpietro, Camps
+  y Roberto Carlos Sosa) y ningún dorsal.
+- Las cuatro páginas, en los mismos links con "v3.11.8" (sus datos, iguales a
+  los de la v3.11.7 salvo la versión y la fecha). La v3.11.5 sale de la
+  carpeta (`versiones.md`).
+
 **29/12/2026 (11): liga simulada 2027 → 2068 y correcciones (borrador
 v.3.11.7.1, sin versión nueva).** El usuario mandó
 `BBGM_Argentina_2068_preseason.json.gz`: "Otra simulación. Libertad creativa
@@ -1446,7 +1478,8 @@ la próxima versión?"). Informe: `simulacion-2068-analisis.md`; salidas en
      (`ovrSinSuba`, que borra `paso-2027.ts`).
   4. Retiro obligatorio a los 42 (`forceRetireAge`): en la simulada, 25 de
      campo jugaron con 42 o más (Paredes hasta los 46). En 2027 alcanza a
-     Sosa e Insaurralde. `RETIRO=0`.
+     Sosa e Insaurralde. `RETIRO=0`. (El usuario, 30/12: sin él; la v3.11.8
+     sale sin el retiro y `RETIRO=42` arma con él.)
   5. Factores por puesto de la gala (`premios.ts`, `FACTORES`; nuevo
      `premios-calibracion/sim-calibrar-puestos.ts`): para que cada premio se
      reparta por puesto como los del usuario de 1967-2026 (TOTS-D 3 + 2), con
