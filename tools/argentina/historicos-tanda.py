@@ -1188,8 +1188,15 @@ if NUMERO == 6:
             entrada["nacimientoEstimado"] = True
         if pos90[n]["como"] == "linea":
             entrada["puestoEstimado"] = True
-        entrada["altura"] = round(ALTURA[pos] - 3 + diferencia(n))
-        entrada["alturaEstimada"] = True
+        # (31/12/2026) los nuevos de 1998-99, con la altura y el peso de la
+        # guía del Clausura 1999, si están
+        if p.get("altura"):
+            entrada["altura"] = p["altura"]
+        else:
+            entrada["altura"] = round(ALTURA[pos] - 3 + diferencia(n))
+            entrada["alturaEstimada"] = True
+        if p.get("peso"):
+            entrada["peso"] = p["peso"]
         entrada["draft"] = {"club": None if pais != "Argentina" else primera["club"], "anio": max(deb - 1, PRIMERA)}
         proc = min(p["procedencia"])[1] if p["procedencia"] else None
         if proc:

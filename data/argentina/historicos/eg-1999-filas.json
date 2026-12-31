@@ -149,7 +149,10 @@
 				"calif": 18
 			},
 			"nacimiento": 1972,
-			"lugar": "Concepción (Chile)"
+			"lugar": "Concepción (Chile)",
+			"altura": 168,
+			"peso": 68,
+			"procedencia": "Huachipato"
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -217,7 +220,9 @@
 			"prom": 5.25,
 			"calif": 16,
 			"nacimiento": 1976,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 172,
+			"peso": 68
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -245,7 +250,9 @@
 			"prom": 5.0,
 			"calif": 1,
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 168,
+			"peso": 72
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -283,7 +290,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1978,
-			"lugar": "Ituzaingó (BA)"
+			"lugar": "Ituzaingó (BA)",
+			"altura": 178,
+			"peso": 66
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -362,7 +371,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1978,
-			"lugar": "San Martín (BA)"
+			"lugar": "San Martín (BA)",
+			"altura": 175,
+			"peso": 76
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -440,7 +451,9 @@
 				"calif": 4
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 175,
+			"peso": 75
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -483,7 +496,9 @@
 				"calif": 4
 			},
 			"nacimiento": 1980,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 179,
+			"peso": 73
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -605,7 +620,10 @@
 				"calif": 8
 			},
 			"nacimiento": 1973,
-			"lugar": "González Catán (BA)"
+			"lugar": "González Catán (BA)",
+			"altura": 179,
+			"peso": 79,
+			"procedencia": "Cañuelas Fútbol Club"
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -861,7 +879,10 @@
 				"calif": 15
 			},
 			"nacimiento": 1969,
-			"lugar": "Cutral-Có (Neuquén)"
+			"lugar": "Cutral-Có (Neuquén)",
+			"altura": 168,
+			"peso": 70,
+			"procedencia": "Olimpo (Bahía Blanca)"
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -934,7 +955,10 @@
 				"calif": 1
 			},
 			"nacimiento": 1977,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 171,
+			"peso": 73,
+			"procedencia": "Club Deportivo y Social Juventud Unida"
 		},
 		{
 			"club": "Argentinos Juniors",
@@ -978,7 +1002,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1979,
-			"lugar": "San Martín (BA)"
+			"lugar": "San Martín (BA)",
+			"altura": 180,
+			"peso": 78
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1133,7 +1159,10 @@
 				"calif": 5
 			},
 			"nacimiento": 1973,
-			"lugar": "Sunchales (Santa Fe)"
+			"lugar": "Sunchales (Santa Fe)",
+			"altura": 175,
+			"peso": 76,
+			"procedencia": "Libertad (Sunchales)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1292,12 +1321,14 @@
 				"calif": 7
 			},
 			"nacimiento": 1978,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 186,
+			"peso": 80
 		},
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
-			"jugador": "GRABINSKY",
+			"jugador": "GRABINSKI, César Maximiliano",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 0,
@@ -1309,7 +1340,7 @@
 				"Grabinsky"
 			],
 			"como": [
-				"nuevo (la planilla del Apertura 1998)"
+				"nuevo (a mano: la guía del Clausura 1999, Belgrano: 'GRABINSKI, César Maximiliano', volante, 13/07/1981, debut el 11/12/1998 y 1 PJ, el de la 19ª fecha del Apertura; Cristian Grabinski es el de Newell's)"
 			],
 			"ids": [
 				2394
@@ -1320,7 +1351,12 @@
 			"mitad": {
 				"titular": 0,
 				"goles": 0
-			}
+			},
+			"altura": 187,
+			"peso": 81,
+			"procedencia": "Banco de Córdoba (Córdoba)",
+			"nacimiento": 1981,
+			"lugar": "Río Tercero (Córdoba)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1520,7 +1556,9 @@
 				"calif": 10
 			},
 			"nacimiento": 1976,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 180,
+			"peso": 77
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1562,7 +1600,10 @@
 				"calif": 10
 			},
 			"nacimiento": 1973,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 166,
+			"peso": 58,
+			"procedencia": "Club Atlético All Boys"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1596,7 +1637,10 @@
 			"prom": 4.857,
 			"calif": 7,
 			"nacimiento": 1980,
-			"lugar": "Villa Carlos Paz (Córdoba)"
+			"lugar": "Villa Carlos Paz (Córdoba)",
+			"altura": 177,
+			"peso": 67,
+			"procedencia": "Club Villa Carlos Paz (Córdoba)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1636,7 +1680,9 @@
 				"calif": 16
 			},
 			"nacimiento": 1974,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 181,
+			"peso": 77
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1704,7 +1750,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1978,
-			"lugar": "Almafuerte (Córdoba)"
+			"lugar": "Almafuerte (Córdoba)",
+			"altura": 172,
+			"peso": 70
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1765,7 +1813,10 @@
 			"prom": 5.059,
 			"calif": 17,
 			"nacimiento": 1972,
-			"lugar": "San Rafael (Mendoza)"
+			"lugar": "San Rafael (Mendoza)",
+			"altura": 178,
+			"peso": 76,
+			"procedencia": "Extremadura (España)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1840,7 +1891,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1974,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 192,
+			"peso": 90
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -2173,7 +2226,9 @@
 				"F": 1
 			},
 			"nacimiento": 1980,
-			"lugar": "San Francisco (Córdoba)"
+			"lugar": "San Francisco (Córdoba)",
+			"altura": 183,
+			"peso": 76
 		},
 		{
 			"club": "Boca Juniors",
@@ -2505,7 +2560,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1979,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 179,
+			"peso": 74
 		},
 		{
 			"club": "Boca Juniors",
@@ -2533,7 +2590,9 @@
 			"prom": 7.0,
 			"calif": 1,
 			"nacimiento": 1982,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 183,
+			"peso": 76
 		},
 		{
 			"club": "Boca Juniors",
@@ -2659,7 +2718,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1981,
-			"lugar": "Barrio Santa Inés, Resistencia (Chaco)"
+			"lugar": "Barrio Santa Inés, Resistencia (Chaco)",
+			"altura": 168,
+			"peso": 68
 		},
 		{
 			"club": "Boca Juniors",
@@ -2698,7 +2759,9 @@
 				"calif": 4
 			},
 			"nacimiento": 1980,
-			"lugar": "Moreno (BA)"
+			"lugar": "Moreno (BA)",
+			"altura": 169,
+			"peso": 64
 		},
 		{
 			"club": "Boca Juniors",
@@ -2724,7 +2787,9 @@
 				"F": 1
 			},
 			"nacimiento": 1981,
-			"lugar": "Villa Constitución (Santa Fe)"
+			"lugar": "Villa Constitución (Santa Fe)",
+			"altura": 171,
+			"peso": 76
 		},
 		{
 			"club": "Boca Juniors",
@@ -2913,7 +2978,10 @@
 				"calif": 9
 			},
 			"nacimiento": 1977,
-			"lugar": "Merlo (BA)"
+			"lugar": "Merlo (BA)",
+			"altura": 173,
+			"peso": 70,
+			"procedencia": "Quilmes Atlético Club"
 		},
 		{
 			"club": "Boca Juniors",
@@ -3021,7 +3089,10 @@
 				"calif": 3
 			},
 			"nacimiento": 1973,
-			"lugar": "Lima (Perú)"
+			"lugar": "Lima (Perú)",
+			"altura": 174,
+			"peso": 75,
+			"procedencia": "Universitario de Deportes"
 		},
 		{
 			"club": "Boca Juniors",
@@ -3266,7 +3337,9 @@
 			"prom": 5.5,
 			"calif": 2,
 			"nacimiento": 1978,
-			"lugar": "Rufino (Santa Fe)"
+			"lugar": "Rufino (Santa Fe)",
+			"altura": 182,
+			"peso": 82
 		},
 		{
 			"club": "Colón",
@@ -3772,7 +3845,10 @@
 			"prom": 5.5,
 			"calif": 2,
 			"nacimiento": 1975,
-			"lugar": "Cipolletti (Río Negro)"
+			"lugar": "Cipolletti (Río Negro)",
+			"altura": 180,
+			"peso": 74,
+			"procedencia": "Club Cipolletti"
 		},
 		{
 			"club": "Colón",
@@ -4070,7 +4146,10 @@
 				"calif": 6
 			},
 			"nacimiento": 1977,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 181,
+			"peso": 68,
+			"procedencia": "Club Atlético River Plate"
 		},
 		{
 			"club": "Colón",
@@ -4099,7 +4178,9 @@
 			"prom": 5.0,
 			"calif": 1,
 			"nacimiento": 1977,
-			"lugar": "San Fabián (Santa Fe)"
+			"lugar": "San Fabián (Santa Fe)",
+			"altura": 170,
+			"peso": 68
 		},
 		{
 			"club": "Colón",
@@ -4326,27 +4407,30 @@
 			"abrev": "EST",
 			"jugador": "ALAYES, Agustín",
 			"linea": "MED",
-			"pj": 6,
+			"pj": 7,
 			"titular": 2,
-			"entro": 4,
+			"entro": 5,
 			"goles": 0,
-			"apertura": 3,
+			"apertura": 4,
 			"clausura": 3,
 			"revista": [
-				"Alayes"
+				"Alayes",
+				"Olages"
 			],
 			"como": [
+				"a mano: el usuario, 31/12/2026: 'Error de anuario – Olages no existe'",
 				"ficha del anuario 1989-97"
 			],
 			"ids": [
-				1689
+				1689,
+				2397
 			],
 			"puestos": {
 				"G": 2
 			},
 			"puestosEntro": {
 				"G": 2,
-				"SG": 2
+				"SG": 3
 			},
 			"prom": 5.333,
 			"calif": 6,
@@ -4459,7 +4543,9 @@
 			"prom": 5.125,
 			"calif": 8,
 			"nacimiento": 1977,
-			"lugar": "Tres Arroyos (BA)"
+			"lugar": "Tres Arroyos (BA)",
+			"altura": 181,
+			"peso": 75
 		},
 		{
 			"club": "Estudiantes (LP)",
@@ -4779,7 +4865,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1980,
-			"lugar": "Gualeguaychú (Entre Ríos)"
+			"lugar": "Gualeguaychú (Entre Ríos)",
+			"altura": 173,
+			"peso": 68
 		},
 		{
 			"club": "Estudiantes (LP)",
@@ -5072,34 +5160,6 @@
 		{
 			"club": "Estudiantes (LP)",
 			"abrev": "EST",
-			"jugador": "OLAGES",
-			"linea": "MED",
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0,
-			"apertura": 1,
-			"clausura": 0,
-			"revista": [
-				"Olages"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2397
-			],
-			"puestosEntro": {
-				"SG": 1
-			},
-			"mitad": {
-				"titular": 0,
-				"goles": 0
-			}
-		},
-		{
-			"club": "Estudiantes (LP)",
-			"abrev": "EST",
 			"jugador": "PERALTA, Alejandro David",
 			"linea": "DEF",
 			"pj": 18,
@@ -5381,7 +5441,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1980,
-			"lugar": "La Plata (BA)"
+			"lugar": "La Plata (BA)",
+			"altura": 187,
+			"peso": 85
 		},
 		{
 			"club": "Estudiantes (LP)",
@@ -5574,7 +5636,10 @@
 				"calif": 4
 			},
 			"nacimiento": 1976,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 170,
+			"peso": 68,
+			"procedencia": "Club Atlético Estudiantes (Caseros)"
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -5686,7 +5751,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1980,
-			"lugar": "Azul (BA)"
+			"lugar": "Azul (BA)",
+			"altura": 171,
+			"peso": 75
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -5867,7 +5934,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1979,
-			"lugar": "Merlo (BA)"
+			"lugar": "Merlo (BA)",
+			"altura": 170,
+			"peso": 70
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -5909,7 +5978,10 @@
 				"calif": 15
 			},
 			"nacimiento": 1973,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 176,
+			"peso": 78,
+			"procedencia": "Club Deportivo Morón"
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -6009,7 +6081,10 @@
 				"calif": 16
 			},
 			"nacimiento": 1970,
-			"lugar": "Río Cuarto (Córdoba)"
+			"lugar": "Río Cuarto (Córdoba)",
+			"altura": 185,
+			"peso": 80,
+			"procedencia": "Toluca (México)"
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -6108,7 +6183,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1978,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 174,
+			"peso": 69
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -6559,7 +6636,9 @@
 			"prom": 4.5,
 			"calif": 2,
 			"nacimiento": 1978,
-			"lugar": "Trelew (Chubut)"
+			"lugar": "Trelew (Chubut)",
+			"altura": 176,
+			"peso": 71
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -6692,7 +6771,10 @@
 				"calif": 2
 			},
 			"nacimiento": 1973,
-			"lugar": "San Martín (BA)"
+			"lugar": "San Martín (BA)",
+			"altura": 174,
+			"peso": 73,
+			"procedencia": "Club Deportivo Morón"
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -6924,7 +7006,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1976,
-			"lugar": "Bolívar (BA)"
+			"lugar": "Bolívar (BA)",
+			"altura": 171,
+			"peso": 72
 		},
 		{
 			"club": "Gimnasia y Esg. (LP)",
@@ -7493,7 +7577,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1977,
-			"lugar": "La Plata (BA)"
+			"lugar": "La Plata (BA)",
+			"altura": 179,
+			"peso": 80
 		},
 		{
 			"club": "Gimnasia y Esg. (LP)",
@@ -7754,7 +7840,9 @@
 			"prom": 5.0,
 			"calif": 1,
 			"nacimiento": 1980,
-			"lugar": "Ledesma (Jujuy)"
+			"lugar": "Ledesma (Jujuy)",
+			"altura": 175,
+			"peso": 77
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -7826,7 +7914,10 @@
 				"calif": 12
 			},
 			"nacimiento": 1973,
-			"lugar": "San Juan"
+			"lugar": "San Juan",
+			"altura": 184,
+			"peso": 77,
+			"procedencia": "Elche (España)"
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -7860,7 +7951,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1979,
-			"lugar": "San Pedro (Jujuy)"
+			"lugar": "San Pedro (Jujuy)",
+			"altura": 166,
+			"peso": 64
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -7977,7 +8070,10 @@
 				"calif": 8
 			},
 			"nacimiento": 1977,
-			"lugar": "San Miguel (Tucumán)"
+			"lugar": "San Miguel (Tucumán)",
+			"altura": 182,
+			"peso": 73,
+			"procedencia": "Ñuñorco"
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -8157,7 +8253,9 @@
 				"Y": 1
 			},
 			"nacimiento": 1980,
-			"lugar": "Ledesma (Jujuy)"
+			"lugar": "Ledesma (Jujuy)",
+			"altura": 175,
+			"peso": 66
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -8405,7 +8503,9 @@
 				"Y": 1
 			},
 			"nacimiento": 1977,
-			"lugar": "San Salvador (Jujuy)"
+			"lugar": "San Salvador (Jujuy)",
+			"altura": 175,
+			"peso": 72
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -8751,7 +8851,9 @@
 			"prom": 5.545,
 			"calif": 11,
 			"nacimiento": 1977,
-			"lugar": "Fraile Pintado (Jujuy)"
+			"lugar": "Fraile Pintado (Jujuy)",
+			"altura": 179,
+			"peso": 73
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
@@ -8786,7 +8888,10 @@
 				"calif": 18
 			},
 			"nacimiento": 1971,
-			"lugar": "Cochabamba (Bolivia)"
+			"lugar": "Cochabamba (Bolivia)",
+			"altura": 183,
+			"peso": 76,
+			"procedencia": "Club Bolívar"
 		},
 		{
 			"club": "Huracán",
@@ -8918,7 +9023,10 @@
 				"calif": 13
 			},
 			"nacimiento": 1978,
-			"lugar": "Posadas (Misiones)"
+			"lugar": "Posadas (Misiones)",
+			"altura": 182,
+			"peso": 76,
+			"procedencia": "Club Atlético Nueva Chicago"
 		},
 		{
 			"club": "Huracán",
@@ -9024,7 +9132,9 @@
 			"prom": 5.0,
 			"calif": 5,
 			"nacimiento": 1982,
-			"lugar": "Ituzaingó (Buenos Aires)"
+			"lugar": "Ituzaingó (Buenos Aires)",
+			"altura": 178,
+			"peso": 73
 		},
 		{
 			"club": "Huracán",
@@ -9196,7 +9306,10 @@
 				"calif": 5
 			},
 			"nacimiento": 1973,
-			"lugar": "Santiago del Estero"
+			"lugar": "Santiago del Estero",
+			"altura": 180,
+			"peso": 76,
+			"procedencia": "Club Atlético Central Córdoba (Santiago del Estero)"
 		},
 		{
 			"club": "Huracán",
@@ -9268,7 +9381,9 @@
 			"prom": 5.0,
 			"calif": 8,
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 180,
+			"peso": 73
 		},
 		{
 			"club": "Huracán",
@@ -9306,7 +9421,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1981,
-			"lugar": "San Juan"
+			"lugar": "San Juan",
+			"altura": 180,
+			"peso": 80
 		},
 		{
 			"club": "Huracán",
@@ -9340,7 +9457,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 178,
+			"peso": 74
 		},
 		{
 			"club": "Huracán",
@@ -9615,7 +9734,9 @@
 				"calif": 6
 			},
 			"nacimiento": 1977,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 168,
+			"peso": 68
 		},
 		{
 			"club": "Huracán",
@@ -9683,7 +9804,10 @@
 			"prom": 5.357,
 			"calif": 14,
 			"nacimiento": 1976,
-			"lugar": "Montevideo (Uruguay)"
+			"lugar": "Montevideo (Uruguay)",
+			"altura": 191,
+			"peso": 85,
+			"procedencia": "Club Nacional de Football"
 		},
 		{
 			"club": "Huracán",
@@ -9842,7 +9966,9 @@
 			"prom": 5.857,
 			"calif": 7,
 			"nacimiento": 1977,
-			"lugar": "Arrecifes (BA)"
+			"lugar": "Arrecifes (BA)",
+			"altura": 185,
+			"peso": 82
 		},
 		{
 			"club": "Huracán",
@@ -9906,7 +10032,10 @@
 				"calif": 16
 			},
 			"nacimiento": 1971,
-			"lugar": "Comodoro Rivadavia (Chubut)"
+			"lugar": "Comodoro Rivadavia (Chubut)",
+			"altura": 179,
+			"peso": 75,
+			"procedencia": "Club Atlético Independiente"
 		},
 		{
 			"club": "Huracán",
@@ -9976,7 +10105,9 @@
 				"calif": 9
 			},
 			"nacimiento": 1976,
-			"lugar": "Leones (Córdoba)"
+			"lugar": "Leones (Córdoba)",
+			"altura": 182,
+			"peso": 76
 		},
 		{
 			"club": "Huracán",
@@ -10011,7 +10142,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 167,
+			"peso": 64
 		},
 		{
 			"club": "Huracán",
@@ -10041,7 +10174,9 @@
 			"prom": 5.5,
 			"calif": 2,
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 167,
+			"peso": 69
 		},
 		{
 			"club": "Independiente",
@@ -10258,7 +10393,10 @@
 				"calif": 14
 			},
 			"nacimiento": 1980,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 177,
+			"peso": 78,
+			"procedencia": "Real Madrid (España)"
 		},
 		{
 			"club": "Independiente",
@@ -10444,7 +10582,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1979,
-			"lugar": "Montevideo"
+			"lugar": "Montevideo",
+			"altura": 172,
+			"peso": 75
 		},
 		{
 			"club": "Independiente",
@@ -10483,7 +10623,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1977,
-			"lugar": "Quilmes (BA)"
+			"lugar": "Quilmes (BA)",
+			"altura": 172,
+			"peso": 70
 		},
 		{
 			"club": "Independiente",
@@ -10767,7 +10909,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1975,
-			"lugar": "Berazategui (BA)"
+			"lugar": "Berazategui (BA)",
+			"altura": 180,
+			"peso": 67
 		},
 		{
 			"club": "Independiente",
@@ -11275,7 +11419,9 @@
 			"prom": 4.0,
 			"calif": 1,
 			"nacimiento": 1980,
-			"lugar": "Lanús (BA)"
+			"lugar": "Lanús (BA)",
+			"altura": 178,
+			"peso": 71
 		},
 		{
 			"club": "Lanús",
@@ -11320,7 +11466,9 @@
 				"calif": 9
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 183,
+			"peso": 73
 		},
 		{
 			"club": "Lanús",
@@ -11355,7 +11503,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1978,
-			"lugar": "Avellaneda (BA)"
+			"lugar": "Avellaneda (BA)",
+			"altura": 175,
+			"peso": 73
 		},
 		{
 			"club": "Lanús",
@@ -11538,7 +11688,9 @@
 				"calif": 4
 			},
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 179,
+			"peso": 74
 		},
 		{
 			"club": "Lanús",
@@ -11573,7 +11725,9 @@
 				"calif": 4
 			},
 			"nacimiento": 1978,
-			"lugar": "Lomas de Zamora (BA)"
+			"lugar": "Lomas de Zamora (BA)",
+			"altura": 174,
+			"peso": 68
 		},
 		{
 			"club": "Lanús",
@@ -11737,7 +11891,10 @@
 				"calif": 18
 			},
 			"nacimiento": 1973,
-			"lugar": "Morón (BA)"
+			"lugar": "Morón (BA)",
+			"altura": 187,
+			"peso": 85,
+			"procedencia": "Club Atlético Nueva Chicago"
 		},
 		{
 			"club": "Lanús",
@@ -11838,7 +11995,9 @@
 				"X": 2
 			},
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 176,
+			"peso": 70
 		},
 		{
 			"club": "Lanús",
@@ -12136,7 +12295,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1979,
-			"lugar": "La Rioja"
+			"lugar": "La Rioja",
+			"altura": 174,
+			"peso": 74
 		},
 		{
 			"club": "Lanús",
@@ -12314,7 +12475,10 @@
 				"calif": 1
 			},
 			"nacimiento": 1981,
-			"lugar": "Santa Rosa (La Pampa)"
+			"lugar": "Santa Rosa (La Pampa)",
+			"altura": 178,
+			"peso": 73,
+			"procedencia": "General Belgrano (Santa Rosa)"
 		},
 		{
 			"club": "Newell's Old Boys",
@@ -12389,7 +12553,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1977,
-			"lugar": "Rosario (Santa Fe)"
+			"lugar": "Rosario (Santa Fe)",
+			"altura": 172,
+			"peso": 69
 		},
 		{
 			"club": "Newell's Old Boys",
@@ -12569,7 +12735,9 @@
 				"W": 1
 			},
 			"nacimiento": 1979,
-			"lugar": "Carcarañá (Santa Fe)"
+			"lugar": "Carcarañá (Santa Fe)",
+			"altura": 171,
+			"peso": 65
 		},
 		{
 			"club": "Newell's Old Boys",
@@ -12597,7 +12765,9 @@
 			"prom": 5.0,
 			"calif": 2,
 			"nacimiento": 1980,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 182,
+			"peso": 82
 		},
 		{
 			"club": "Newell's Old Boys",
@@ -13137,7 +13307,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1979,
-			"lugar": "Cañada de Gómez (Santa Fe)"
+			"lugar": "Cañada de Gómez (Santa Fe)",
+			"altura": 182,
+			"peso": 68
 		},
 		{
 			"club": "Newell's Old Boys",
@@ -13606,7 +13778,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 181,
+			"peso": 76
 		},
 		{
 			"club": "Platense",
@@ -13641,7 +13815,10 @@
 			"prom": 4.643,
 			"calif": 14,
 			"nacimiento": 1973,
-			"lugar": "Chacabuco (BA)"
+			"lugar": "Chacabuco (BA)",
+			"altura": 180,
+			"peso": 73,
+			"procedencia": "Club Atlético San Miguel"
 		},
 		{
 			"club": "Platense",
@@ -13871,7 +14048,10 @@
 				"calif": 9
 			},
 			"nacimiento": 1974,
-			"lugar": "Lanús (BA)"
+			"lugar": "Lanús (BA)",
+			"altura": 175,
+			"peso": 70,
+			"procedencia": "Unicosta (Colombia)"
 		},
 		{
 			"club": "Platense",
@@ -14235,7 +14415,10 @@
 				"goles": 0
 			},
 			"nacimiento": 1973,
-			"lugar": "Charata (Chaco)"
+			"lugar": "Charata (Chaco)",
+			"altura": 176,
+			"peso": 74,
+			"procedencia": "Club Luján"
 		},
 		{
 			"club": "Platense",
@@ -14506,7 +14689,10 @@
 				"calif": 6
 			},
 			"nacimiento": 1976,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 187,
+			"peso": 83,
+			"procedencia": "Club Atlético Almirante Brown"
 		},
 		{
 			"club": "Platense",
@@ -14579,7 +14765,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1980,
-			"lugar": "Lanús (BA)"
+			"lugar": "Lanús (BA)",
+			"altura": 170,
+			"peso": 73
 		},
 		{
 			"club": "Platense",
@@ -15085,7 +15273,9 @@
 			"prom": 4.6,
 			"calif": 10,
 			"nacimiento": 1978,
-			"lugar": "Merlo (BA)"
+			"lugar": "Merlo (BA)",
+			"altura": 169,
+			"peso": 72
 		},
 		{
 			"club": "Racing Club",
@@ -15147,7 +15337,9 @@
 			"prom": 5.0,
 			"calif": 1,
 			"nacimiento": 1978,
-			"lugar": "Reconquista (Santa Fe)"
+			"lugar": "Reconquista (Santa Fe)",
+			"altura": 176,
+			"peso": 76
 		},
 		{
 			"club": "Racing Club",
@@ -15692,7 +15884,10 @@
 				"calif": 2
 			},
 			"nacimiento": 1972,
-			"lugar": "San Luis"
+			"lugar": "San Luis",
+			"altura": 190,
+			"peso": 101,
+			"procedencia": "Instituto Atlético Central Córdoba"
 		},
 		{
 			"club": "Racing Club",
@@ -16501,7 +16696,10 @@
 			"prom": 6.2,
 			"calif": 5,
 			"nacimiento": 1980,
-			"lugar": "Asunción (Paraguay)"
+			"lugar": "Asunción (Paraguay)",
+			"altura": 172,
+			"peso": 63,
+			"procedencia": "Tembetary (Paraguay)"
 		},
 		{
 			"club": "River Plate",
@@ -17213,7 +17411,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1981,
-			"lugar": "Buenos Aires"
+			"lugar": "Buenos Aires",
+			"altura": 168,
+			"peso": 60
 		},
 		{
 			"club": "River Plate",
@@ -17331,7 +17531,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1979,
-			"lugar": "Morón (Buenos Aires)"
+			"lugar": "Morón (Buenos Aires)",
+			"altura": 165,
+			"peso": 63
 		},
 		{
 			"club": "Rosario Central",
@@ -17365,7 +17567,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1979,
-			"lugar": "Rosario (Santa Fe)"
+			"lugar": "Rosario (Santa Fe)",
+			"altura": 172,
+			"peso": 73
 		},
 		{
 			"club": "Rosario Central",
@@ -17536,7 +17740,10 @@
 				"calif": 8
 			},
 			"nacimiento": 1970,
-			"lugar": "Montevideo (Uruguay)"
+			"lugar": "Montevideo (Uruguay)",
+			"altura": 179,
+			"peso": 78,
+			"procedencia": "Vicenza (Italia)"
 		},
 		{
 			"club": "Rosario Central",
@@ -17793,7 +18000,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1980,
-			"lugar": "Rosario (Santa Fe)"
+			"lugar": "Rosario (Santa Fe)",
+			"altura": 181,
+			"peso": 73
 		},
 		{
 			"club": "Rosario Central",
@@ -17869,7 +18078,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1978,
-			"lugar": "Berrotarán (Córdoba)"
+			"lugar": "Berrotarán (Córdoba)",
+			"altura": 179,
+			"peso": 71
 		},
 		{
 			"club": "Rosario Central",
@@ -18261,7 +18472,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1979,
-			"lugar": "Badajoz (España)"
+			"lugar": "Badajoz (España)",
+			"altura": 175,
+			"peso": 68
 		},
 		{
 			"club": "Rosario Central",
@@ -18336,7 +18549,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1979,
-			"lugar": "Arteaga (Santa Fe)"
+			"lugar": "Arteaga (Santa Fe)",
+			"altura": 180,
+			"peso": 72
 		},
 		{
 			"club": "Rosario Central",
@@ -18376,7 +18591,9 @@
 				"calif": 4
 			},
 			"nacimiento": 1977,
-			"lugar": "Rosario (Santa Fe)"
+			"lugar": "Rosario (Santa Fe)",
+			"altura": 182,
+			"peso": 76
 		},
 		{
 			"club": "Rosario Central",
@@ -18566,7 +18783,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1976,
-			"lugar": "Santa Isabel (Santa Fe)"
+			"lugar": "Santa Isabel (Santa Fe)",
+			"altura": 187,
+			"peso": 78
 		},
 		{
 			"club": "Rosario Central",
@@ -18642,7 +18861,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1978,
-			"lugar": "Rosario (Santa Fe)"
+			"lugar": "Rosario (Santa Fe)",
+			"altura": 180,
+			"peso": 78
 		},
 		{
 			"club": "San Lorenzo",
@@ -19249,7 +19470,10 @@
 				"calif": 4
 			},
 			"nacimiento": 1976,
-			"lugar": "Avellaneda (BA)"
+			"lugar": "Avellaneda (BA)",
+			"altura": 170,
+			"peso": 67,
+			"procedencia": "El Porvenir"
 		},
 		{
 			"club": "San Lorenzo",
@@ -19348,7 +19572,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1977,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 168,
+			"peso": 73
 		},
 		{
 			"club": "San Lorenzo",
@@ -19498,7 +19724,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1978,
-			"lugar": "Asunción (Paraguay)"
+			"lugar": "Asunción (Paraguay)",
+			"altura": 175,
+			"peso": 74
 		},
 		{
 			"club": "San Lorenzo",
@@ -19562,7 +19790,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 175,
+			"peso": 74
 		},
 		{
 			"club": "San Lorenzo",
@@ -19718,7 +19948,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1981,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 172,
+			"peso": 61
 		},
 		{
 			"club": "San Lorenzo",
@@ -19911,7 +20143,9 @@
 				"calif": 15
 			},
 			"nacimiento": 1977,
-			"lugar": "Deán Funes (Córdoba)"
+			"lugar": "Deán Funes (Córdoba)",
+			"altura": 165,
+			"peso": 56
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -19954,7 +20188,9 @@
 				"calif": 14
 			},
 			"nacimiento": 1977,
-			"lugar": "San Francisco (Córdoba)"
+			"lugar": "San Francisco (Córdoba)",
+			"altura": 178,
+			"peso": 75
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -19999,7 +20235,10 @@
 				"calif": 9
 			},
 			"nacimiento": 1970,
-			"lugar": "Santo Tomé (Santa Fe)"
+			"lugar": "Santo Tomé (Santa Fe)",
+			"altura": 185,
+			"peso": 82,
+			"procedencia": "Club Atlético San Martín (Tucumán)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20103,7 +20342,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1979,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 177,
+			"peso": 76
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20137,7 +20378,9 @@
 				"calif": 19
 			},
 			"nacimiento": 1975,
-			"lugar": "Río Cuarto (Córdoba)"
+			"lugar": "Río Cuarto (Córdoba)",
+			"altura": 183,
+			"peso": 84
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20177,7 +20420,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1978,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 176,
+			"peso": 82
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20219,7 +20464,9 @@
 				"calif": 7
 			},
 			"nacimiento": 1975,
-			"lugar": "Deán Funes (Córdoba)"
+			"lugar": "Deán Funes (Córdoba)",
+			"altura": 181,
+			"peso": 73
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20261,7 +20508,9 @@
 				"calif": 11
 			},
 			"nacimiento": 1973,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 172,
+			"peso": 66
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20415,7 +20664,9 @@
 				"calif": 8
 			},
 			"nacimiento": 1977,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 172,
+			"peso": 62
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20492,7 +20743,10 @@
 				"calif": 12
 			},
 			"nacimiento": 1973,
-			"lugar": "Mendoza"
+			"lugar": "Mendoza",
+			"altura": 176,
+			"peso": 73,
+			"procedencia": "Godoy Cruz (Mendoza)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20528,7 +20782,10 @@
 				"calif": 9
 			},
 			"nacimiento": 1972,
-			"lugar": "Lomas de Zamora (BA)"
+			"lugar": "Lomas de Zamora (BA)",
+			"altura": 186,
+			"peso": 83,
+			"procedencia": "Instituto Atlético Central Córdoba"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20607,7 +20864,10 @@
 			"prom": 5.25,
 			"calif": 12,
 			"nacimiento": 1971,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 180,
+			"peso": 82,
+			"procedencia": "Shimizu S-Pulse (Japón)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20691,7 +20951,10 @@
 				"calif": 14
 			},
 			"nacimiento": 1976,
-			"lugar": "Córdoba"
+			"lugar": "Córdoba",
+			"altura": 172,
+			"peso": 65,
+			"procedencia": "Instituto Atlético Central Córdoba"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20795,7 +21058,10 @@
 				"calif": 6
 			},
 			"nacimiento": 1967,
-			"lugar": "Asunción (Paraguay)"
+			"lugar": "Asunción (Paraguay)",
+			"altura": 174,
+			"peso": 73,
+			"procedencia": "Club Olimpia"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20864,7 +21130,10 @@
 			"prom": 6.0,
 			"calif": 1,
 			"nacimiento": 1980,
-			"lugar": "Guiñazú (Córdoba)"
+			"lugar": "Guiñazú (Córdoba)",
+			"altura": 176,
+			"peso": 63,
+			"procedencia": "Club Unión Florida (Córdoba)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20903,7 +21172,9 @@
 				"calif": 16
 			},
 			"nacimiento": 1979,
-			"lugar": "Alta Gracia (Córdoba)"
+			"lugar": "Alta Gracia (Córdoba)",
+			"altura": 175,
+			"peso": 70
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -20971,7 +21242,9 @@
 				"goles": 0
 			},
 			"nacimiento": 1977,
-			"lugar": "Santa Fe"
+			"lugar": "Santa Fe",
+			"altura": 178,
+			"peso": 77
 		},
 		{
 			"club": "Unión",
@@ -21047,7 +21320,9 @@
 				"calif": 8
 			},
 			"nacimiento": 1979,
-			"lugar": "Santa Fe"
+			"lugar": "Santa Fe",
+			"altura": 174,
+			"peso": 79
 		},
 		{
 			"club": "Unión",
@@ -21361,7 +21636,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1980,
-			"lugar": "Esperanza (Santa Fe)"
+			"lugar": "Esperanza (Santa Fe)",
+			"altura": 173,
+			"peso": 65
 		},
 		{
 			"club": "Unión",
@@ -21516,7 +21793,10 @@
 				"calif": 19
 			},
 			"nacimiento": 1978,
-			"lugar": "Arroyito (Córdoba)"
+			"lugar": "Arroyito (Córdoba)",
+			"altura": 179,
+			"peso": 81,
+			"procedencia": "Rayo Vallecano"
 		},
 		{
 			"club": "Unión",
@@ -21546,7 +21826,10 @@
 			"prom": 5.333,
 			"calif": 15,
 			"nacimiento": 1973,
-			"lugar": "Lima (Perú)"
+			"lugar": "Lima (Perú)",
+			"altura": 170,
+			"peso": 68,
+			"procedencia": "Alianza Lima"
 		},
 		{
 			"club": "Unión",
@@ -21584,7 +21867,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1975,
-			"lugar": "Santa Fe"
+			"lugar": "Santa Fe",
+			"altura": 179,
+			"peso": 75
 		},
 		{
 			"club": "Unión",
@@ -21741,7 +22026,10 @@
 				"calif": 14
 			},
 			"nacimiento": 1977,
-			"lugar": "Puerto Ordaz (Venezuela)"
+			"lugar": "Puerto Ordaz (Venezuela)",
+			"altura": 168,
+			"peso": 71,
+			"procedencia": "Rayo Vallecano"
 		},
 		{
 			"club": "Unión",
@@ -21775,7 +22063,9 @@
 				"calif": 1
 			},
 			"nacimiento": 1977,
-			"lugar": "Santa Fe"
+			"lugar": "Santa Fe",
+			"altura": 175,
+			"peso": 71
 		},
 		{
 			"club": "Unión",
@@ -22272,7 +22562,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1979,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 176,
+			"peso": 71
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -22864,7 +23156,9 @@
 				"calif": 6
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 176,
+			"peso": 63
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -22903,7 +23197,9 @@
 				"calif": 5
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 182,
+			"peso": 78
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -23201,7 +23497,9 @@
 				"calif": 3
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 182,
+			"peso": 78
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -23530,7 +23828,9 @@
 				"calif": 2
 			},
 			"nacimiento": 1978,
-			"lugar": "Capital Federal"
+			"lugar": "Capital Federal",
+			"altura": 173,
+			"peso": 72
 		},
 		{
 			"club": "Vélez Sarsfield",

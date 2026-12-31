@@ -65,7 +65,10 @@ LINEAS = ["ARQ", "DEF", "MED", "ATA"]
 LINEA_PUESTO = {"Arquero": "ARQ", "Defensor": "DEF", "Volante": "MED", "Delantero": "ATA"}
 # ID de la planilla → nombre del jugador de El Gráfico (o nuevo, "APELLIDO,
 # Nombres"), con el porqué
-A_MANO = {}
+A_MANO = {
+    2394: ("GRABINSKI, César Maximiliano", "nuevo (a mano: la guía del Clausura 1999, Belgrano: 'GRABINSKI, César Maximiliano', volante, 13/07/1981, debut el 11/12/1998 y 1 PJ, el de la 19ª fecha del Apertura; Cristian Grabinski es el de Newell's)"),
+    2397: ("ALAYES, Agustín", "a mano: el usuario, 31/12/2026: 'Error de anuario – Olages no existe'"),
+}
 # (ID partido, club, jugador de la planilla) → ID del que fue en realidad (el
 # usuario corrige a la revista o a la planilla en un partido)
 EN_PARTIDO = {}
@@ -180,6 +183,28 @@ for r in PUN:
     if r["Puesto"] in LINEA_PUESTO:
         linea_pun[(r["Torneo"], r["Club"], r["ID jugador"])] = LINEA_PUESTO[r["Puesto"]]
 # Lo que la planilla dice de cada ID (los dos torneos juntos)
+# Procedencia de la guía → el nombre del club en el archivo (equipos.csv o la
+# forma que ya usan otros jugadores; Central Córdoba es el de Santiago por
+# Juan Domingo Contreras, y Juventud Unida, el de San Miguel por Zagharián)
+PROCEDENCIA = {
+    "River": "Club Atlético River Plate", "Independiente": "Club Atlético Independiente", "All Boys": "Club Atlético All Boys",
+    "Almirante Brown": "Club Atlético Almirante Brown", "Nueva Chicago": "Club Atlético Nueva Chicago", "Quilmes": "Quilmes Atlético Club",
+    "Morón": "Club Deportivo Morón", "Instituto (Córdoba)": "Instituto Atlético Central Córdoba", "Instituto de Córdoba": "Instituto Atlético Central Córdoba",
+    "Estudiantes (BA)": "Club Atlético Estudiantes (Caseros)", "Cipolletti (Río Negro)": "Club Cipolletti", "San Martín (Tucumán)": "Club Atlético San Martín (Tucumán)",
+    "San Miguel": "Club Atlético San Miguel", "Luján": "Club Luján", "Juventud Unida": "Club Deportivo y Social Juventud Unida",
+    "Central Córdoba": "Club Atlético Central Córdoba (Santiago del Estero)", "Cañuelas": "Cañuelas Fútbol Club", "Rayo Vallecano (España)": "Rayo Vallecano",
+    "Universitario (Perú)": "Universitario de Deportes", "Bolívar (Bolivia)": "Club Bolívar", "Alianza Lima (Perú)": "Alianza Lima", "Nacional (Uruguay)": "Club Nacional de Football",
+    "Olimpia (Paraguay)": "Club Olimpia", "Huachipato (Chile)": "Huachipato", "Nuñorco (Tucumán)": "Ñuñorco", "Unión Florida (Córdoba)": "Club Unión Florida (Córdoba)",
+    "Gral. Belgrano (La Pampa)": "General Belgrano (Santa Rosa)", "Shimitsu Pulse (Japón)": "Shimizu S-Pulse (Japón)", "Club Villa Carlos Paz (Cba)": "Club Villa Carlos Paz (Córdoba)",
+    "Banco de Córdoba (Cba)": "Banco de Córdoba (Córdoba)",
+}
+# La guía del Clausura 1999 (peso, altura, procedencia), para los nuevos
+GUIA = {}
+for r in hoja(wn, "Guía Clausura 1999"):
+    if r["ID jugador"] is not None:
+        GUIA.setdefault(r["ID jugador"], r)
+    elif r["Jugador (como figura)"] == "GRABINSKI, César Maximiliano":
+        GUIA[2394] = r
 por_id = defaultdict(lambda: {"nombres": Counter(), "figura": set(), "completo": set(), "clubes": set(), "torneos": set(), "nac": set(), "lugar": set(), "pj": 0, "lineas": Counter()})
 for r in JUG:
     x = por_id[r["ID jugador"]]
@@ -576,6 +601,22 @@ for (n, club), f in sorted(acc.items(), key=lambda kv: (kv[1]["abrev"], kv[0][0]
         x["nacimiento"] = nac.pop()
     if len(lugar) == 1:
         x["lugar"] = lugar.pop()
+    # (31/12/2026) los nuevos, con lo que da la guía del Clausura: altura (cm),
+    # peso (kg) y procedencia (College, como en las otras tandas; "Inferiores"
+    # es su club). Los que ya estaban, no: los suyos los mira el usuario
+    if any(c.startswith("nuevo") for c in x["como"]):
+        g = next((GUIA[i] for i in sorted(f["ids"]) if i in GUIA), None)
+        if g:
+            if g["Altura (m)"] and 1.55 <= g["Altura (m)"] <= 2.05:
+                x["altura"] = round(g["Altura (m)"] * 100)
+            if g["Peso (kg)"] and 50 <= g["Peso (kg)"] <= 110:
+                x["peso"] = round(g["Peso (kg)"])
+            if g["Procedencia"] and g["Procedencia"].strip() != "Inferiores":
+                x["procedencia"] = PROCEDENCIA.get(g["Procedencia"].strip(), g["Procedencia"].strip())
+            if "nacimiento" not in x and g["Fecha de nacimiento"]:
+                x["nacimiento"] = g["Fecha de nacimiento"].year
+            if "lugar" not in x and g["Lugar de nacimiento"]:
+                x["lugar"] = g["Lugar de nacimiento"]
     salida.append(x)
 # el mismo jugador no puede estar en dos clubes en el mismo torneo
 for n in {x["jugador"] for x in salida}:

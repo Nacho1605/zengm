@@ -2,10 +2,10 @@
 
 Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del usuario (`el_grafico_desde_apertura_1998.xlsx`, 31/12/2026). No toca el archivo.
 
-- 643 filas (jugador y club), 640 jugadores (690 ID de la planilla);
+- 642 filas (jugador y club), 639 jugadores (690 ID de la planilla);
 - 358 con la ficha del anuario 1989-97;
 - 92 sin ficha que son un jugador de El Gráfico hasta 1997-98 (por el nombre);
-- 240 nuevos (no jugaron hasta 1998 o no se los encuentra);
+- 239 nuevos (no jugaron hasta 1998 o no se los encuentra);
 - dibujos (defensa-medio-ataque) que salen de la partición: 4-4-2 352, 3-5-2 157, 4-5-1 118, 4-3-3 67, 3-4-3 31, 5-4-1 18, 5-3-2 15; lugares que contradicen la línea de su jugador: 575;
 - formaciones sin puestos: 2.
 
@@ -114,6 +114,7 @@ Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del us
 
 ## Casos para mirar
 
+- **ALAYES, Agustín**: la planilla lo tiene con 2 ID (1689, 2397: ALAYES, Agustín, Olages)
 - **Cristián Lionel Díaz** (IND; 28 PJ): podía ser DIAZ, Christian Fabián o DIAZ, Cristian Lionel; queda DIAZ, Cristian Lionel (su club en 1998)
 - **Horacio García** (BEL; 11 PJ): el mismo nombre que GARCIA, Horacio, en El Gráfico hasta 1992; queda como el mismo (menos de 10 años)
 - **Mariano Antonio Fernández** (LAN; 16 PJ): podía ser FERNANDEZ, M. A. o FERNANDEZ, Mariano Antonio o FERNANDEZ, Mario Antonio; queda FERNANDEZ, Mariano Antonio (su club en 1998)
@@ -303,7 +304,7 @@ partido 376, Belgrano (Córdoba): 10 titulares (sin puestos)
 - GONZÁLEZ, Walter David (planilla: Walter David González; FCO; 1 PJ; nacido en 1979)
 - GOROCITO, Martín Roberto (planilla: Martín Roberto Gorocito; TAL; 18 PJ; nacido en 1977)
 - GRABINSKI, Cristian (planilla: Cristian Grabinski; NOB; 1 PJ; nacido en ?)
-- GRABINSKY (planilla: Grabinsky; BEL; 1 PJ; nacido en ?)
+- GRABINSKI, César Maximiliano (planilla: Grabinsky; BEL; 1 PJ; nacido en ?)
 - GRADITO, César Luis (planilla: César Luis Gradito; TAL; 0 PJ; nacido en ?)
 - GRANA, Mario Darío (planilla: Mario Darío Grana; FCO; 25 PJ; nacido en 1973)
 - GUILLERMO, Adrián Sergio (planilla: Adrián Guillermo; BOC; 6 PJ; nacido en 1980)
@@ -358,7 +359,6 @@ partido 376, Belgrano (Córdoba): 10 titulares (sin puestos)
 - NORIEGA, Daniel (planilla: Daniel Noriega; UNI; 33 PJ; nacido en 1977)
 - OBOLO (planilla: Obolo; VEL; 2 PJ; nacido en ?)
 - OJEDA, Pedro Rafael (planilla: Pedro Rafael Ojeda; RAC; 18 PJ; nacido en 1972)
-- OLAGES (planilla: Olages; EST; 1 PJ; nacido en ?)
 - OLIVA, Fernando Nicolás (planilla: Fernando Nicolás Oliva; TAL; 14 PJ; nacido en 1971)
 - OLIVERA, Diego (planilla: Diego Olivera; UNI; 1 PJ; nacido en 1977)
 - ORCELLET (planilla: Orcellet; BOC; 0 PJ; nacido en ?)

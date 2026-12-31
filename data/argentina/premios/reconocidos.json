@@ -1,5 +1,5 @@
 {
- "_nota": "Premios que vienen de los reconocimientos de afuera que mandó el usuario (premios/fuente/reconocimientos-2026-12-19.txt y reconocimientos-1998-2026-12-26.txt) y que la revisión de coherencia (premios-coherencia.py) no cambia: 'equipo' = va a su equipo ideal de ese año (Equipo Ideal de América; los que entraron con la lista del 21/12, premios/listas/2026-12-21-44-reconocimientos.txt, y los que ya estaban, revision-reconocimientos-2026-12-19.md §2, sin Sorín 1997, que el usuario sacó); 'premios' = el premio queda (el Guante de Pumpido 1986 y Chilavert 1995-1998, el MID de Astrada 1997). El usuario, 26/12/2026: 'le damos importancia a esta clase de premios extraoficiales para definir algunos premios... Debería aparecer en el repositorio.' Los MVP no cambian nunca (MVP_FIJO y la regla en premios-coherencia.py). Serna 1998 (Equipo Ideal de América) no va: 9 de 38 partidos. 1992: el Guante de Luis Islas (el usuario, 26/12/2026: 'El guante de 1992 de Luis Islas es producto del Olimpia de plata, así que se mantiene').",
+ "_nota": "Premios que vienen de los reconocimientos de afuera que mandó el usuario (premios/fuente/reconocimientos-2026-12-19.txt y reconocimientos-1998-2026-12-26.txt) y que la revisión de coherencia (premios-coherencia.py) no cambia: 'equipo' = va a su equipo ideal de ese año (Equipo Ideal de América; los que entraron con la lista del 21/12, premios/listas/2026-12-21-44-reconocimientos.txt, y los que ya estaban, revision-reconocimientos-2026-12-19.md §2, sin Sorín 1997, que el usuario sacó); 'premios' = el premio queda (el Guante de Pumpido 1986 y Chilavert 1995-1998, el MID de Astrada 1997). El usuario, 26/12/2026: 'le damos importancia a esta clase de premios extraoficiales para definir algunos premios... Debería aparecer en el repositorio.' Los MVP no cambian nunca (MVP_FIJO y la regla en premios-coherencia.py). Serna 1998 (Equipo Ideal de América) no va: 9 de 38 partidos. 1992: el Guante de Luis Islas (el usuario, 26/12/2026: 'El guante de 1992 de Luis Islas es producto del Olimpia de plata, así que se mantiene'). 1999 (31/12/2026): del Equipo Ideal de América de la lista del 29/12, los que el usuario puso en su equipo ideal, y el Guante de Chilavert (Aimar, sin la mitad de los partidos, no).",
  "temporadas": {
   "1986": {
    "equipo": [
@@ -278,6 +278,32 @@
     ],
     [
      "Marcelo Gallardo",
+     "RIV"
+    ]
+   ],
+   "premios": {
+    "Golden Glove": [
+     "José Luis Félix Chilavert",
+     "VEL"
+    ]
+   }
+  },
+  "1999": {
+   "equipo": [
+    [
+     "Iván Ramiro Córdoba",
+     "SLO"
+    ],
+    [
+     "Walter Samuel",
+     "BOC"
+    ],
+    [
+     "Juan Román Riquelme",
+     "BOC"
+    ],
+    [
+     "Javier Saviola",
      "RIV"
     ]
    ],

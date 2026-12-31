@@ -358,6 +358,11 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True, con_1999=
                 p["lugares"][x["lugar"]] += 1
             if x.get("procedencia"):
                 p["procedencia"].append((anio, x["procedencia"]))
+            # (1998-99, los nuevos: de la guía del Clausura 1999)
+            if p.get("solo1999"):
+                for k in ("altura", "peso"):
+                    if x.get(k):
+                        p[k] = x[k]
             if not p["figura"]:
                 p["figura"].add(None)
             if g is None:

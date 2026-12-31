@@ -1,20 +1,162 @@
 {
-	"_nota": "Votaciones que fija el usuario: los cinco primeros de un premio, en orden (el primero es el ganador, el de premios/a-mano.json). Las lee premios-lugares.ts y mandan sobre el orden de la temporada; frena el armado si un nombre no está en ese club esa temporada o si el primero no es el ganador. 30/12/2026, el usuario: \"En el ZPOY-M 2026 le estás dando los primeros tres lugares a jugadores del mismo equipo (BOC). Hagamos: Paredes, Lozano, Montiel, Correa, Ávalos; y en el ZPOY-F 2026 reemplacemos a Nicolás Fernández por Matías Fernández o Álex Arce\" (de los dos, Matías Fernández: INR, del TOTS-M y más arriba en el orden de la temporada).",
+	"_nota": "Votaciones que fija el usuario: los cinco primeros de un premio, en orden (el primero es el ganador, el de premios/a-mano.json). Las lee premios-lugares.ts y mandan sobre el orden de la temporada; frena el armado si un nombre no está en ese club esa temporada o si el primero no es el ganador. 30/12/2026, el usuario: \"En el ZPOY-M 2026 le estás dando los primeros tres lugares a jugadores del mismo equipo (BOC). Hagamos: Paredes, Lozano, Montiel, Correa, Ávalos; y en el ZPOY-F 2026 reemplacemos a Nicolás Fernández por Matías Fernández o Álex Arce\" (de los dos, Matías Fernández: INR, del TOTS-M y más arriba en el orden de la temporada). 31/12/2026, 1999 (premios/fuente/premios-y-nombres-1999-usuario-2026-12-31.txt): MVP y ZPOY Metropolitano ('igual que el MVP'), ZPOY Federal, DPOY y Golden Glove ('¿Bonano?', libertad creativa: queda quinto, con el segundo promedio de El Gráfico entre los arqueros).",
 	"temporadas": {
-		"2026": {
+		"1999": {
+			"MVP": [
+				{
+					"nombre": "Martín Palermo",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Javier Saviola",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Juan Román Riquelme",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Diego Gastón Montenegro",
+					"club": "HUR"
+				},
+				{
+					"nombre": "Néstor Gorosito",
+					"club": "SLO"
+				}
+			],
 			"ZPOY Metropolitano": [
-				{ "nombre": "Leandro Paredes", "club": "BOC" },
-				{ "nombre": "Leandro Lozano", "club": "ARG" },
-				{ "nombre": "Gonzalo Montiel", "club": "RIV" },
-				{ "nombre": "Ángel Correa", "club": "RIV" },
-				{ "nombre": "Gabriel Ávalos", "club": "IND" }
+				{
+					"nombre": "Martín Palermo",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Javier Saviola",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Juan Román Riquelme",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Diego Gastón Montenegro",
+					"club": "HUR"
+				},
+				{
+					"nombre": "Néstor Gorosito",
+					"club": "SLO"
+				}
 			],
 			"ZPOY Federal": [
-				{ "nombre": "Ángel Di María", "club": "ROS" },
-				{ "nombre": "Lucas Zelarayán", "club": "BEL" },
-				{ "nombre": "Cristian Tarragona", "club": "UNI" },
-				{ "nombre": "Ronaldo Martínez", "club": "TAL" },
-				{ "nombre": "Matías Fernández", "club": "INR" }
+				{
+					"nombre": "Darío Gabriel Cabrol",
+					"club": "UNI"
+				},
+				{
+					"nombre": "Mario Humberto Lobo",
+					"club": "GJU"
+				},
+				{
+					"nombre": "Mariano Messera",
+					"club": "GIM"
+				},
+				{
+					"nombre": "Julio César Saldaña",
+					"club": "NOB"
+				},
+				{
+					"nombre": "Diego Héctor Garay",
+					"club": "TAL"
+				}
+			],
+			"DPOY": [
+				{
+					"nombre": "Walter Samuel",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Iván Ramiro Córdoba",
+					"club": "SLO"
+				},
+				{
+					"nombre": "José Luis Félix Chilavert",
+					"club": "VEL"
+				},
+				{
+					"nombre": "Óscar Córdoba",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Esteban Matías Cambiasso",
+					"club": "IND"
+				}
+			],
+			"Golden Glove": [
+				{
+					"nombre": "José Luis Félix Chilavert",
+					"club": "VEL"
+				},
+				{
+					"nombre": "Óscar Córdoba",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Martín Horacio Herrera",
+					"club": "FCO"
+				},
+				{
+					"nombre": "Carlos Gustavo Bossio",
+					"club": "EST"
+				},
+				{
+					"nombre": "Roberto Bonano",
+					"club": "RIV"
+				}
+			]
+		},
+		"2026": {
+			"ZPOY Metropolitano": [
+				{
+					"nombre": "Leandro Paredes",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Leandro Lozano",
+					"club": "ARG"
+				},
+				{
+					"nombre": "Gonzalo Montiel",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Ángel Correa",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Gabriel Ávalos",
+					"club": "IND"
+				}
+			],
+			"ZPOY Federal": [
+				{
+					"nombre": "Ángel Di María",
+					"club": "ROS"
+				},
+				{
+					"nombre": "Lucas Zelarayán",
+					"club": "BEL"
+				},
+				{
+					"nombre": "Cristian Tarragona",
+					"club": "UNI"
+				},
+				{
+					"nombre": "Ronaldo Martínez",
+					"club": "TAL"
+				},
+				{
+					"nombre": "Matías Fernández",
+					"club": "INR"
+				}
 			]
 		}
 	}

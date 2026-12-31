@@ -1072,7 +1072,8 @@ for (const { jugadores } of enOrden) {
 				draft: { round: 0, pick: 0, tid: -2, originalTid: -2, year: anioDraft, pot: 0, ovr: 0, skills: [] },
 				hgt: Math.round(cm / 2.54),
 				// Peso estimado: índice de masa corporal de 23 (en libras)
-				weight: Math.round(23 * (cm / 100) ** 2 * 2.20462),
+				// (el de la guía del Clausura 1999, si está; si no, el típico de su altura)
+				weight: Math.round((e.peso ?? 23 * (cm / 100) ** 2) * 2.20462),
 				imgURL: "",
 				injury: { type: "Healthy", gamesRemaining: 0 },
 				injuries: [],

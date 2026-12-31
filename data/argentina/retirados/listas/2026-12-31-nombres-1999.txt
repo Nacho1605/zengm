@@ -1,0 +1,28 @@
+RET Jarast (1979): nombre Jarast → Sebastián; apellido – → Jarast; nacimiento 1979 → 1977
+RET Furios (1979): nombre Furios → Iván; apellido – → Furios; college Club Atlético Boca Juniors → Club Atlético Patronato de la Juventud Católica
+RET Lezica (1979): nombre Lezica → Juan José; apellido – → Lezica; nacimiento 1979 → 1977
+RET Vega (1979): nombre Vega → Jorge; apellido – → Vega; nacimiento 1979 → 1980
+RET Tártara (1979): nombre Tártara → Diego; apellido – → Tártara; nacimiento 1979 → 1977; college Club Ferro Carril Oeste → Club Sportivo y Biblioteca Atenas
+RET Hudaied (1979): nombre Hudaied → Cristian; apellido – → Hudaied; nacimiento 1979 → 1980
+RET Barclay (1979): nombre Barclay → Jorge; apellido – → Barclay; nacimiento 1979 → 1978
+RET Scredis (1979): nombre Scredis → Fernando; apellido – → Screpis
+RET Ávila (1979): nombre Ávila → Leandro; apellido – → Ávila
+RET Coria (1979): nombre Coria → Carlos; apellido – → Coria; nacimiento 1979 → 1980
+RET Pavoni (1979): nombre Pavoni → Matías; apellido – → Pavoni; nacimiento 1979 → 1980; parientes: + padre José Luis Pavoni (1954)
+RET Zubeldía (1979): nombre Zubeldía → Juan Manuel; apellido – → Zubeldía; parientes: + hermano Luis Francisco Zubeldía (1981)
+RET Garcé (1979): nombre Garcé → Ariel; apellido – → Garcé
+RET Gandolfi (1979): nombre Gandolfi → Javier; apellido – → Gandolfi; nacimiento 1979 → 1980
+RET Mallea (1979): nombre Mallea → Omar; apellido – → Mallea; nacimiento 1979 → 1981
+RET Esquivel (1979): nombre Esquivel → Celso; apellido – → Esquivel; país Argentina → Paraguay; nacimiento 1979 → 1981; college Club Atlético San Lorenzo de Almagro → Club Sportivo San Lorenzo (Paraguay)
+RET Roth (1979): nombre Roth → Gabriel; apellido – → Roth
+RET Maldonado (1979): nombre Maldonado → Hernán; apellido – → Maldonado; nacimiento 1979 → 1978
+RET Obolo (1979): nombre Obolo → Mauro; apellido – → Óbolo; nacimiento 1979 → 1981
+RET Schmidhalter (1979): nombre Schmidhalter → Gonzalo; apellido – → Schmidhalter; nacimiento 1979 → 1980
+RET Leiva (1979): nombre Leiva → Guillermo; apellido – → Leiva; nacimiento 1979 → 1977
+RET Zunino (1979): nombre Zunino → Walter; apellido – → Zunino; nacimiento 1979 → 1977
+RET Barbas (1979): nombre Barbas → José Manuel; apellido – → Barbas; nacimiento 1979 → 1981
+RET Bastia (1978): nombre Bastia → Adrián; apellido – → Bastía
+RET F. Ortiz (1978): nombre F. → Fernando
+RET G. Noce (1977): nombre G. → Germán Rodolfo; parientes: + hermano Enzo Leonardo Noce (1969)
+RET G. A. Castillo (1977): nombre G. A. → Germán
+RET Cristian Grabinski (1979): nacimiento 1979 → 1980

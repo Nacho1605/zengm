@@ -16468,6 +16468,261 @@
 				]
 			}
 		],
+		"1999": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Martín Palermo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "ZPOY Metropolitano",
+				"ganadores": [
+					{
+						"nombre": "Martín Palermo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "ZPOY Federal",
+				"ganadores": [
+					{
+						"nombre": "Darío Gabriel Cabrol",
+						"club": "UNI"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Martín Palermo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Juan Román Riquelme",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "José Luis Félix Chilavert",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Walter Samuel",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Cristian Alberto Traverso",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Jorge Roberto Quinteros",
+						"club": "ARG"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Martín Palermo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Guillermo Barros Schelotto",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Juan Román Riquelme",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Mauricio Serna",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Hugo Ibarra",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Walter Samuel",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Martín Palermo",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Walter Samuel",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Hugo Ibarra",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Iván Ramiro Córdoba",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Pablo Rotchen",
+						"club": "IND"
+					},
+					{
+						"nombre": "Dante Rubén Unali",
+						"club": "COL"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Juan Román Riquelme",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Mauricio Serna",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Diego Gastón Montenegro",
+						"club": "HUR"
+					},
+					{
+						"nombre": "Esteban Matías Cambiasso",
+						"club": "IND"
+					},
+					{
+						"nombre": "Néstor Gorosito",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Martín Palermo",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Guillermo Barros Schelotto",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Jorge Roberto Quinteros",
+						"club": "ARG"
+					},
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Mario Humberto Lobo",
+						"club": "GJU"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Esteban Matías Cambiasso",
+						"club": "IND"
+					},
+					{
+						"nombre": "Martín Horacio Herrera",
+						"club": "FCO"
+					},
+					{
+						"nombre": "Marcelo Ramón Elizaga",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Iván Diego Moreno y Fabianesi",
+						"club": "ROS"
+					}
+				]
+			}
+		],
 		"2026": [
 			{
 				"premio": "BDO",
