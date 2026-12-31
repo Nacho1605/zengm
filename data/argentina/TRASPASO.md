@@ -1444,7 +1444,7 @@ sobre las 5 uniones de 1998: quedan sin hacer hasta que las acepte.
   calcula con lo de hasta 1998 (`HASTA_REVISADO` en
   `historicos-ovr-temporada.py`); 1999, con todo. Lo único que mueve años de
   antes es el suavizado con su 1999 real, como con 1998 el 25/12: 300 OVR de
-  1998 y 474 de 1983-1997; 45 premiados se mueven de 1 a 3 puntos (Camps
+  1998 y 473 de 1983-1997; 45 premiados se mueven de 1 a 3 puntos (Camps
   1998, 75 → 72). Ningún pid cambia de nombre, ningún premio cambia; 200
   jugadores más (16476).
 - **Carrileros de la 3-5-2:** "W" en `eg-1999-filas.py` (las puntas del medio
@@ -1465,6 +1465,15 @@ sobre las 5 uniones de 1998: quedan sin hacer hasta que las acepte.
   temporada; Palermo, 35 con 32 goles, campeón de los dos torneos. Fernando
   Rodolfo Navas (BOC) no es debutante si el "Navas" de Boca del Clausura 1998
   es él: no va al All-Rookie.
+- **Propuesta que se le mandó** (falta que elija): FMVP y Golden Boot
+  Palermo; ZPOY Federal Messera; DPOY y CB Samuel; Guante Óscar Córdoba;
+  Playmaker y N10 Riquelme; ROY Cambiasso; SUB Traverso; MIP Quinteros; WNG
+  Guillermo Barros Schelotto; MID Cagna; FB Arruabarrena; TOTS-D Samuel,
+  Arruabarrena, Iván Córdoba (SLO), Rotchen, Unali; TOTS-M Riquelme, Cagna,
+  Montenegro (HUR), Cambiasso, Messera; TOTS-A Palermo, Barros Schelotto,
+  Quinteros, Saviola, Lobo; All-Rookie Cambiasso, Saviola, Herrera (FCO),
+  Elizaga (LAN), Moreno y Fabianesi (ROS). MVP: Palermo (con STR y ZPOY
+  Metropolitano) o Saviola (con STR, ROY y ZPOY Metropolitano).
 - **Comprobado:** control previo sin problemas; validación 0 errores;
   auditoría 61 controles con 3 alertas (las de siempre). Páginas de premios y
   retirados actualizadas con el borrador.
