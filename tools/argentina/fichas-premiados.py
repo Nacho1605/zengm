@@ -112,8 +112,8 @@ for p in B["players"]:
     # (desde el 21/12/2026 (5), las temporadas de 1931-1997 sin dorsal son a
     # propósito: el usuario, "#1 al #11 únicamente para los once jugadores con
     # más partidos... los demás sin dorsal"; las decide dorsales-historicos.ts;
-    # desde el 25/12/2026, también 1998, de El Gráfico)
-    elif any(not s.get("jerseyNumber") and s.get("season", 9999) > 1998 for s in p.get("stats", [])):
+    # desde el 25/12/2026, también 1998, y desde el 31/12/2026, 1999, de El Gráfico)
+    elif any(not s.get("jerseyNumber") and s.get("season", 9999) > 1999 for s in p.get("stats", [])):
         falta.append("dorsal en alguna temporada")
     if not p.get("imgURL"):
         falta.append("foto")

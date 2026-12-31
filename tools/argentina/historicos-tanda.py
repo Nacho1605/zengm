@@ -115,7 +115,7 @@ PRIMERA = 1931  # la primera temporada de la liga
 # Los bordes de las planillas (sin descuento por la carrera, por_carrera): el
 # último año con anuarios (hasta el 19/12/2026 también los pegados a 1991-92,
 # que faltaba: FALTA = {1992}; desde entonces está, de las fichas de partido)
-ULTIMO = 1998 if EG else 1989  # (1997 hasta el 25/12/2026: desde entonces, 1997-98 de las hojas "Sem.")
+ULTIMO = 1999 if EG else 1989  # (1997 hasta el 25/12/2026: desde entonces, 1997-98 de las hojas "Sem."; 1998-99 desde el 31/12/2026)
 FALTA = set()
 
 # Los de la tanda: nombre del anuario, nombre y apellido en el juego (los de la
@@ -369,8 +369,9 @@ def por_carrera(pj_total, primera, ultima):
     # (con El Gráfico, desde la v3.8.0: 1997, los años pegados al que falta y,
     # como antes, 1989: el que no sigue en 1989-90 pudo irse afuera)
     # (desde el 25/12/2026, con 1997-98: 1997 también sigue siendo borde, como
-    # 1989: 1997-98 sale de otra fuente, las ediciones semanales)
-    if primera <= 1932 or ultima >= ULTIMO or ultima in (1989, 1997 if EG else 1989) or ultima + 1 in FALTA or primera - 1 in FALTA:
+    # 1989: 1997-98 sale de otra fuente, las ediciones semanales; desde el
+    # 31/12/2026, con 1998-99, también 1998)
+    if primera <= 1932 or ultima >= ULTIMO or ultima in ((1989, 1997, 1998) if EG else (1989,)) or ultima + 1 in FALTA or primera - 1 in FALTA:
         L = max(L, 0.0)
     return float(min(max(L, -4.0), 2.0))
 LEY = json.load(open(DATOS / "leyendas.json"))["jugadores"]
@@ -1152,6 +1153,11 @@ if NUMERO == 6:
         # la ficha en 1991 o 1992 → 1992)
         pais = anuario_eg.pais(p["lugar"])
         nombre, apellido = nombre_juego(n)
+        # (31/12/2026) Los nuevos de 1998-99: las tildes de la planilla del
+        # usuario mandan sobre la forma más común ("Víctor", "Forlán")
+        if p.get("solo1999"):
+            escrito = {sin_acento(w).lower(): w[:1].upper() + w[1:].lower() for w in re.split(r"[\s,]+", n) if sin_acento(w) != w}
+            nombre, apellido = (" ".join(escrito.get(sin_acento(w).lower(), w) for w in x_.split()) for x_ in (nombre, apellido))
         primera = min(filas_eg, key=lambda f: (f["temporada"], -f["pj"]))
         entrada = {
             "anuario": n,

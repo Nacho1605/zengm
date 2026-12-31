@@ -27,11 +27,15 @@
 			"puestosEntro": {
 				"F": 3,
 				"FC": 1,
-				"GF": 1,
+				"W": 1,
 				"Y": 1
 			},
 			"prom": 4.125,
 			"calif": 8,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
@@ -66,6 +70,12 @@
 			},
 			"prom": 4.667,
 			"calif": 21,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.167,
+				"calif": 6
+			},
 			"nacimiento": 1968,
 			"lugar": "La Ceiba Atlántida (Honduras)"
 		},
@@ -93,12 +103,18 @@
 				"F": 18
 			},
 			"prom": 5.889,
-			"calif": 18
+			"calif": 18,
+			"mitad": {
+				"titular": 18,
+				"goles": 13,
+				"prom": 5.889,
+				"calif": 18
+			}
 		},
 		{
 			"club": "Argentinos Juniors",
 			"abrev": "ARG",
-			"jugador": "CARTES, Roberto",
+			"jugador": "CARTÉS, Roberto",
 			"linea": "MED",
 			"pj": 32,
 			"titular": 31,
@@ -118,7 +134,7 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 13,
+				"W": 13,
 				"X": 17
 			},
 			"puestosEntro": {
@@ -126,6 +142,12 @@
 			},
 			"prom": 5.484,
 			"calif": 31,
+			"mitad": {
+				"titular": 18,
+				"goles": 1,
+				"prom": 5.667,
+				"calif": 18
+			},
 			"nacimiento": 1972,
 			"lugar": "Concepción (Chile)"
 		},
@@ -156,6 +178,12 @@
 			},
 			"prom": 5.278,
 			"calif": 36,
+			"mitad": {
+				"titular": 19,
+				"goles": 1,
+				"prom": 5.263,
+				"calif": 19
+			},
 			"nacimiento": 1972,
 			"lugar": "Capital Federal"
 		},
@@ -248,6 +276,12 @@
 			},
 			"prom": 4.6,
 			"calif": 5,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1978,
 			"lugar": "Ituzaingó (BA)"
 		},
@@ -280,20 +314,26 @@
 			"puestosEntro": {
 				"F": 1,
 				"G": 2,
-				"GF": 2,
 				"SG": 1,
+				"W": 2,
 				"X": 1,
 				"Y": 1
 			},
 			"prom": 5.0,
 			"calif": 15,
+			"mitad": {
+				"titular": 0,
+				"goles": 1,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1972,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Argentinos Juniors",
 			"abrev": "ARG",
-			"jugador": "FERNANDEZ, Néstor Fabián",
+			"jugador": "FERNÁNDEZ, Néstor Fabián",
 			"linea": "DEF",
 			"pj": 1,
 			"titular": 1,
@@ -315,6 +355,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "San Martín (BA)"
 		},
@@ -339,22 +385,28 @@
 				279
 			],
 			"puestos": {
-				"GF": 26,
 				"PF": 2,
-				"SG": 3
+				"SG": 3,
+				"W": 26
 			},
 			"puestosEntro": {
 				"FC": 1
 			},
 			"prom": 4.969,
 			"calif": 32,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.105,
+				"calif": 19
+			},
 			"nacimiento": 1970,
 			"lugar": "Fighera (Santa Fe)"
 		},
 		{
 			"club": "Argentinos Juniors",
 			"abrev": "ARG",
-			"jugador": "HERRON, Mariano Andrés",
+			"jugador": "HERRÓN, Mariano Andrés",
 			"linea": "MED",
 			"pj": 5,
 			"titular": 2,
@@ -381,13 +433,19 @@
 			},
 			"prom": 5.75,
 			"calif": 4,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.75,
+				"calif": 4
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Argentinos Juniors",
 			"abrev": "ARG",
-			"jugador": "INSUA, Federico",
+			"jugador": "INSÚA, Federico",
 			"linea": "MED",
 			"pj": 17,
 			"titular": 3,
@@ -405,19 +463,25 @@
 				1825
 			],
 			"puestos": {
-				"GF": 2,
+				"W": 2,
 				"X": 1
 			},
 			"puestosEntro": {
 				"F": 3,
-				"GF": 2,
 				"PF": 1,
 				"SG": 1,
+				"W": 2,
 				"X": 5,
 				"Y": 1
 			},
 			"prom": 5.167,
 			"calif": 6,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 4
+			},
 			"nacimiento": 1980,
 			"lugar": "Capital Federal"
 		},
@@ -453,6 +517,12 @@
 			},
 			"prom": 5.778,
 			"calif": 27,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.9,
+				"calif": 10
+			},
 			"nacimiento": 1978,
 			"lugar": "San Isidro (BA)"
 		},
@@ -483,6 +553,12 @@
 			},
 			"prom": 5.583,
 			"calif": 24,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.824,
+				"calif": 17
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -510,18 +586,24 @@
 			],
 			"puestos": {
 				"F": 3,
-				"GF": 10,
+				"W": 10,
 				"X": 4
 			},
 			"puestosEntro": {
 				"F": 1,
 				"G": 1,
-				"GF": 4,
 				"SG": 1,
+				"W": 4,
 				"X": 3
 			},
 			"prom": 5.2,
 			"calif": 20,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 5.875,
+				"calif": 8
+			},
 			"nacimiento": 1973,
 			"lugar": "González Catán (BA)"
 		},
@@ -550,10 +632,16 @@
 				"GF": 9
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 5.115,
 			"calif": 26,
+			"mitad": {
+				"titular": 18,
+				"goles": 1,
+				"prom": 5.167,
+				"calif": 18
+			},
 			"nacimiento": 1973,
 			"lugar": "Salta"
 		},
@@ -582,6 +670,12 @@
 			},
 			"prom": 5.395,
 			"calif": 38,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.368,
+				"calif": 19
+			},
 			"nacimiento": 1972,
 			"lugar": "San Andrés de Giles (BA)"
 		},
@@ -610,10 +704,14 @@
 				"FC": 7
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 5.143,
 			"calif": 7,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1965,
 			"lugar": "Cafferatta (Santa Fe)"
 		},
@@ -647,6 +745,12 @@
 			},
 			"prom": 5.97,
 			"calif": 33,
+			"mitad": {
+				"titular": 18,
+				"goles": 10,
+				"prom": 6.0,
+				"calif": 18
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -708,6 +812,12 @@
 			},
 			"prom": 5.414,
 			"calif": 29,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 5.353,
+				"calif": 17
+			},
 			"nacimiento": 1973,
 			"lugar": "Lincoln (BA)"
 		},
@@ -738,12 +848,18 @@
 			},
 			"puestosEntro": {
 				"G": 1,
-				"GF": 1,
 				"SG": 3,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 5.515,
 			"calif": 33,
+			"mitad": {
+				"titular": 13,
+				"goles": 1,
+				"prom": 5.667,
+				"calif": 15
+			},
 			"nacimiento": 1969,
 			"lugar": "Cutral-Có (Neuquén)"
 		},
@@ -773,15 +889,21 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 3
+				"W": 3
 			},
 			"prom": 5.125,
-			"calif": 8
+			"calif": 8,
+			"mitad": {
+				"titular": 5,
+				"goles": 2,
+				"prom": 5.125,
+				"calif": 8
+			}
 		},
 		{
 			"club": "Argentinos Juniors",
 			"abrev": "ARG",
-			"jugador": "ZAGHARIAN, Fernando",
+			"jugador": "ZAGHARIÁN, Fernando",
 			"linea": "ATA",
 			"pj": 2,
 			"titular": 0,
@@ -805,6 +927,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -833,16 +961,22 @@
 			],
 			"puestos": {
 				"F": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 6
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 2,
+				"W": 2,
 				"X": 3
 			},
 			"prom": 5.0,
 			"calif": 11,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 3
+			},
 			"nacimiento": 1979,
 			"lugar": "San Martín (BA)"
 		},
@@ -873,6 +1007,12 @@
 			},
 			"prom": 4.889,
 			"calif": 9,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 4.889,
+				"calif": 9
+			},
 			"nacimiento": 1975
 		},
 		{
@@ -902,10 +1042,16 @@
 				"F": 12,
 				"FC": 1,
 				"G": 2,
-				"GF": 2
+				"W": 2
 			},
 			"prom": 5.136,
 			"calif": 22,
+			"mitad": {
+				"titular": 13,
+				"goles": 4,
+				"prom": 5.167,
+				"calif": 18
+			},
 			"nacimiento": 1965,
 			"lugar": "Capital Federal"
 		},
@@ -941,6 +1087,12 @@
 			},
 			"prom": 5.622,
 			"calif": 37,
+			"mitad": {
+				"titular": 18,
+				"goles": 1,
+				"prom": 5.556,
+				"calif": 18
+			},
 			"nacimiento": 1974,
 			"lugar": "Río Ceballos (Córdoba)"
 		},
@@ -974,6 +1126,12 @@
 			},
 			"prom": 4.4,
 			"calif": 5,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 4.4,
+				"calif": 5
+			},
 			"nacimiento": 1973,
 			"lugar": "Sunchales (Santa Fe)"
 		},
@@ -1006,6 +1164,12 @@
 			},
 			"prom": 5.722,
 			"calif": 36,
+			"mitad": {
+				"titular": 17,
+				"goles": 4,
+				"prom": 5.941,
+				"calif": 17
+			},
 			"nacimiento": 1973,
 			"lugar": "Helvecia (Santa Fe)"
 		},
@@ -1036,10 +1200,16 @@
 			},
 			"puestosEntro": {
 				"G": 2,
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.429,
 			"calif": 7,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.333,
+				"calif": 3
+			},
 			"nacimiento": 1973,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -1058,7 +1228,7 @@
 				"Horacio García"
 			],
 			"como": [
-				"nuevo (la planilla del Apertura 1998)"
+				"El Gráfico 1992 (mismo nombre)"
 			],
 			"ids": [
 				1857
@@ -1068,40 +1238,22 @@
 			},
 			"puestosEntro": {
 				"F": 2,
-				"GF": 1,
+				"W": 1,
 				"X": 6
 			},
 			"prom": 5.4,
-			"calif": 5
-		},
-		{
-			"club": "Belgrano (Córdoba)",
-			"abrev": "BEL",
-			"jugador": "GOMEZ, Carlos",
-			"linea": "MED",
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0,
-			"apertura": 1,
-			"clausura": 0,
-			"revista": [
-				"Carlos Gómez"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				1849
-			],
-			"puestosEntro": {
-				"F": 1
+			"calif": 5,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.4,
+				"calif": 5
 			}
 		},
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
-			"jugador": "GONZALEZ, Esteban Nicolás",
+			"jugador": "GONZÁLEZ, Esteban Nicolás",
 			"linea": "MED",
 			"pj": 17,
 			"titular": 10,
@@ -1133,6 +1285,12 @@
 			},
 			"prom": 5.154,
 			"calif": 13,
+			"mitad": {
+				"titular": 7,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 7
+			},
 			"nacimiento": 1978,
 			"lugar": "Córdoba"
 		},
@@ -1158,6 +1316,10 @@
 			],
 			"puestosEntro": {
 				"X": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			}
 		},
 		{
@@ -1190,8 +1352,42 @@
 			},
 			"prom": 4.0,
 			"calif": 2,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1965,
 			"lugar": "Río Cuarto (Córdoba)"
+		},
+		{
+			"club": "Belgrano (Córdoba)",
+			"abrev": "BEL",
+			"jugador": "GÓMEZ, Carlos",
+			"linea": "MED",
+			"pj": 1,
+			"titular": 0,
+			"entro": 1,
+			"goles": 0,
+			"apertura": 1,
+			"clausura": 0,
+			"revista": [
+				"Carlos Gómez"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				1849
+			],
+			"puestosEntro": {
+				"F": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			}
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1216,8 +1412,8 @@
 				1171
 			],
 			"puestos": {
-				"GF": 2,
 				"SG": 13,
+				"W": 2,
 				"X": 1
 			},
 			"puestosEntro": {
@@ -1225,6 +1421,12 @@
 			},
 			"prom": 5.118,
 			"calif": 17,
+			"mitad": {
+				"titular": 16,
+				"goles": 1,
+				"prom": 5.118,
+				"calif": 17
+			},
 			"nacimiento": 1966,
 			"lugar": "San Salvador de Jujuy"
 		},
@@ -1261,34 +1463,6 @@
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
-			"jugador": "LOPEZ, Julio César",
-			"linea": "DEF",
-			"pj": 13,
-			"titular": 13,
-			"entro": 0,
-			"goles": 0,
-			"apertura": 10,
-			"clausura": 3,
-			"revista": [
-				"Julio César López"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				1858
-			],
-			"puestos": {
-				"FC": 12
-			},
-			"prom": 5.385,
-			"calif": 13,
-			"nacimiento": 1976,
-			"lugar": "Córdoba"
-		},
-		{
-			"club": "Belgrano (Córdoba)",
-			"abrev": "BEL",
 			"jugador": "LUIZ FERNANDO",
 			"linea": "DEF",
 			"pj": 17,
@@ -1317,6 +1491,40 @@
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
+			"jugador": "LÓPEZ, Julio César",
+			"linea": "DEF",
+			"pj": 13,
+			"titular": 13,
+			"entro": 0,
+			"goles": 0,
+			"apertura": 10,
+			"clausura": 3,
+			"revista": [
+				"Julio César López"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				1858
+			],
+			"puestos": {
+				"FC": 12
+			},
+			"prom": 5.385,
+			"calif": 13,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 10
+			},
+			"nacimiento": 1976,
+			"lugar": "Córdoba"
+		},
+		{
+			"club": "Belgrano (Córdoba)",
+			"abrev": "BEL",
 			"jugador": "MANRIQUE, Hernán Gabriel",
 			"linea": "MED",
 			"pj": 27,
@@ -1336,8 +1544,9 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 22,
+				"GF": 3,
 				"SG": 1,
+				"W": 19,
 				"X": 1
 			},
 			"puestosEntro": {
@@ -1346,6 +1555,12 @@
 			},
 			"prom": 5.0,
 			"calif": 27,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 4.8,
+				"calif": 10
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -1414,6 +1629,12 @@
 			},
 			"prom": 4.958,
 			"calif": 24,
+			"mitad": {
+				"titular": 16,
+				"goles": 3,
+				"prom": 5.062,
+				"calif": 16
+			},
 			"nacimiento": 1974,
 			"lugar": "Córdoba"
 		},
@@ -1442,13 +1663,19 @@
 			},
 			"prom": 5.833,
 			"calif": 36,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 5.588,
+				"calif": 17
+			},
 			"nacimiento": 1968,
 			"lugar": "Mar del Plata (BA)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
-			"jugador": "RODRIGUEZ, Carlos Gabriel Wenceslao",
+			"jugador": "RODRÍGUEZ, Carlos Gabriel Wenceslao",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 1,
@@ -1470,13 +1697,19 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Almafuerte (Córdoba)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
-			"jugador": "ROSIN, Marcelo",
+			"jugador": "ROSÍN, Marcelo",
 			"linea": "MED",
 			"pj": 2,
 			"titular": 2,
@@ -1497,7 +1730,13 @@
 				"F": 2
 			},
 			"prom": 5.0,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Belgrano (Córdoba)",
@@ -1555,10 +1794,17 @@
 				"Y": 1
 			},
 			"puestosEntro": {
-				"GF": 3
+				"GF": 2,
+				"W": 1
 			},
 			"prom": 4.8,
 			"calif": 20,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 4.7,
+				"calif": 10
+			},
 			"nacimiento": 1971,
 			"lugar": "Las Rosas (Santa Fe)"
 		},
@@ -1587,6 +1833,12 @@
 			},
 			"prom": 4.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			},
 			"nacimiento": 1974,
 			"lugar": "Córdoba"
 		},
@@ -1612,20 +1864,26 @@
 				801
 			],
 			"puestos": {
-				"GF": 9,
+				"W": 9,
 				"X": 9,
 				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 4,
 				"G": 1,
-				"GF": 1,
 				"PF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 3
 			},
 			"prom": 5.593,
 			"calif": 27,
+			"mitad": {
+				"titular": 14,
+				"goles": 3,
+				"prom": 5.75,
+				"calif": 16
+			},
 			"nacimiento": 1964,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -1658,6 +1916,12 @@
 			},
 			"prom": 5.03,
 			"calif": 33,
+			"mitad": {
+				"titular": 16,
+				"goles": 1,
+				"prom": 4.875,
+				"calif": 16
+			},
 			"nacimiento": 1974,
 			"lugar": "Río Tercero (Córdoba)"
 		},
@@ -1686,18 +1950,24 @@
 			],
 			"puestos": {
 				"F": 2,
-				"GF": 12
+				"W": 12
 			},
 			"puestosEntro": {
 				"F": 4,
 				"G": 1,
-				"GF": 1,
 				"PF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 6
 			},
 			"prom": 5.087,
 			"calif": 23,
+			"mitad": {
+				"titular": 2,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 7
+			},
 			"nacimiento": 1976,
 			"lugar": "Córdoba"
 		},
@@ -1768,6 +2038,12 @@
 			},
 			"prom": 5.708,
 			"calif": 24,
+			"mitad": {
+				"titular": 9,
+				"goles": 1,
+				"prom": 5.692,
+				"calif": 13
+			},
 			"nacimiento": 1966,
 			"lugar": "Córdoba"
 		},
@@ -1803,13 +2079,19 @@
 			},
 			"prom": 5.0,
 			"calif": 28,
+			"mitad": {
+				"titular": 13,
+				"goles": 0,
+				"prom": 5.071,
+				"calif": 14
+			},
 			"nacimiento": 1966,
 			"lugar": "San Nicolás (BA)"
 		},
 		{
 			"club": "Belgrano (Córdoba)",
 			"abrev": "BEL",
-			"jugador": "ZARATE, Darío Jesús",
+			"jugador": "ZÁRATE, Darío Jesús",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 1,
@@ -1830,7 +2112,13 @@
 				"X": 1
 			},
 			"prom": 4.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Boca Juniors",
@@ -1912,6 +2200,12 @@
 			},
 			"prom": 5.722,
 			"calif": 36,
+			"mitad": {
+				"titular": 18,
+				"goles": 2,
+				"prom": 5.556,
+				"calif": 18
+			},
 			"nacimiento": 1975,
 			"lugar": "Marcos Paz (BA)"
 		},
@@ -1945,6 +2239,12 @@
 			},
 			"prom": 5.4,
 			"calif": 10,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 4.8,
+				"calif": 5
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -1981,6 +2281,12 @@
 			},
 			"prom": 6.25,
 			"calif": 28,
+			"mitad": {
+				"titular": 12,
+				"goles": 5,
+				"prom": 6.357,
+				"calif": 14
+			},
 			"nacimiento": 1973,
 			"lugar": "La Plata (BA)"
 		},
@@ -2014,6 +2320,12 @@
 			},
 			"prom": 5.0,
 			"calif": 6,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1973,
 			"lugar": "La Plata (BA)"
 		},
@@ -2049,6 +2361,12 @@
 			},
 			"prom": 5.241,
 			"calif": 29,
+			"mitad": {
+				"titular": 11,
+				"goles": 3,
+				"prom": 5.5,
+				"calif": 14
+			},
 			"nacimiento": 1963,
 			"lugar": "Campana (BA)"
 		},
@@ -2111,6 +2429,12 @@
 			},
 			"prom": 5.71,
 			"calif": 31,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.867,
+				"calif": 15
+			},
 			"nacimiento": 1971,
 			"lugar": "Armenia (Colombia)"
 		},
@@ -2144,13 +2468,19 @@
 			},
 			"prom": 6.314,
 			"calif": 35,
+			"mitad": {
+				"titular": 19,
+				"goles": 4,
+				"prom": 6.211,
+				"calif": 19
+			},
 			"nacimiento": 1970,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Boca Juniors",
 			"abrev": "BOC",
-			"jugador": "CARRENO, Ariel Sebastián",
+			"jugador": "CARREÑO, Ariel Sebastián",
 			"linea": "ATA",
 			"pj": 1,
 			"titular": 0,
@@ -2169,6 +2499,10 @@
 			],
 			"puestosEntro": {
 				"X": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			},
 			"nacimiento": 1979,
 			"lugar": "Córdoba"
@@ -2217,7 +2551,7 @@
 				"Oscar Eduardo Córdoba"
 			],
 			"como": [
-				"El Gráfico 1998 (solo el apellido, mismo club)"
+				"El Gráfico 1998 (mismo nombre)"
 			],
 			"ids": [
 				1885
@@ -2227,6 +2561,12 @@
 			},
 			"prom": 6.037,
 			"calif": 27,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.947,
+				"calif": 19
+			},
 			"nacimiento": 1970,
 			"lugar": "Cali (Colombia)"
 		},
@@ -2285,7 +2625,7 @@
 		{
 			"club": "Boca Juniors",
 			"abrev": "BOC",
-			"jugador": "GIMENEZ, Christian",
+			"jugador": "GIMÉNEZ, Christian",
 			"linea": "ATA",
 			"pj": 10,
 			"titular": 4,
@@ -2312,6 +2652,12 @@
 			},
 			"prom": 5.25,
 			"calif": 8,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 6.333,
+				"calif": 3
+			},
 			"nacimiento": 1981,
 			"lugar": "Barrio Santa Inés, Resistencia (Chaco)"
 		},
@@ -2345,6 +2691,12 @@
 			},
 			"prom": 6.25,
 			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 6.25,
+				"calif": 4
+			},
 			"nacimiento": 1980,
 			"lugar": "Moreno (BA)"
 		},
@@ -2402,6 +2754,12 @@
 			},
 			"prom": 5.826,
 			"calif": 23,
+			"mitad": {
+				"titular": 13,
+				"goles": 0,
+				"prom": 5.769,
+				"calif": 13
+			},
 			"nacimiento": 1974,
 			"lugar": "El Colorado (Formosa)"
 		},
@@ -2434,6 +2792,12 @@
 			},
 			"prom": 5.0,
 			"calif": 3,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
@@ -2468,6 +2832,12 @@
 			},
 			"prom": 4.818,
 			"calif": 11,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 4.857,
+				"calif": 7
+			},
 			"nacimiento": 1977,
 			"lugar": "General Villegas (BA)"
 		},
@@ -2536,6 +2906,12 @@
 			},
 			"prom": 5.133,
 			"calif": 15,
+			"mitad": {
+				"titular": 8,
+				"goles": 3,
+				"prom": 5.333,
+				"calif": 9
+			},
 			"nacimiento": 1977,
 			"lugar": "Merlo (BA)"
 		},
@@ -2563,7 +2939,13 @@
 				"FC": 1
 			},
 			"prom": 7.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 7.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Boca Juniors",
@@ -2590,6 +2972,12 @@
 			},
 			"prom": 6.229,
 			"calif": 35,
+			"mitad": {
+				"titular": 19,
+				"goles": 20,
+				"prom": 6.421,
+				"calif": 19
+			},
 			"nacimiento": 1973,
 			"lugar": "La Plata"
 		},
@@ -2626,6 +3014,12 @@
 			},
 			"prom": 5.231,
 			"calif": 13,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 3
+			},
 			"nacimiento": 1973,
 			"lugar": "Lima (Perú)"
 		},
@@ -2653,7 +3047,13 @@
 				"F": 1
 			},
 			"prom": 5.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Boca Juniors",
@@ -2681,6 +3081,12 @@
 			},
 			"prom": 6.541,
 			"calif": 37,
+			"mitad": {
+				"titular": 19,
+				"goles": 3,
+				"prom": 6.158,
+				"calif": 19
+			},
 			"nacimiento": 1978,
 			"lugar": "San Fernando (Buenos Aires)"
 		},
@@ -2712,6 +3118,10 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1978
 		},
 		{
@@ -2739,6 +3149,12 @@
 			},
 			"prom": 6.147,
 			"calif": 34,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.941,
+				"calif": 17
+			},
 			"nacimiento": 1978,
 			"lugar": "Laborde (Córdoba)"
 		},
@@ -2770,6 +3186,12 @@
 			},
 			"prom": 6.481,
 			"calif": 27,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 6.389,
+				"calif": 18
+			},
 			"nacimiento": 1968,
 			"lugar": "Medellín (Colombia), barrio Buenos Aires"
 		},
@@ -2808,13 +3230,19 @@
 			},
 			"prom": 5.667,
 			"calif": 15,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 6
+			},
 			"nacimiento": 1972,
 			"lugar": "San Martín (BA)"
 		},
 		{
 			"club": "Boca Juniors",
 			"abrev": "BOC",
-			"jugador": "VALDEZ, Guillermo Miguel",
+			"jugador": "VALDÉZ, Guillermo Miguel",
 			"linea": "DEF",
 			"pj": 2,
 			"titular": 2,
@@ -2872,6 +3300,12 @@
 			},
 			"prom": 5.0,
 			"calif": 19,
+			"mitad": {
+				"titular": 14,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 15
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -2899,7 +3333,7 @@
 			"puestos": {
 				"FC": 1,
 				"G": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 24
 			},
 			"puestosEntro": {
@@ -2910,6 +3344,12 @@
 			},
 			"prom": 5.067,
 			"calif": 30,
+			"mitad": {
+				"titular": 17,
+				"goles": 3,
+				"prom": 5.111,
+				"calif": 18
+			},
 			"nacimiento": 1969,
 			"lugar": "San Miguel (Tucumán)"
 		},
@@ -2936,11 +3376,18 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 21,
-				"SG": 8
+				"GF": 20,
+				"SG": 8,
+				"W": 1
 			},
 			"prom": 5.367,
 			"calif": 30,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.471,
+				"calif": 17
+			},
 			"nacimiento": 1974,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -3003,6 +3450,12 @@
 			},
 			"prom": 5.767,
 			"calif": 30,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.684,
+				"calif": 19
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Fe"
 		},
@@ -3037,6 +3490,12 @@
 			},
 			"prom": 5.333,
 			"calif": 15,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1977,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -3072,6 +3531,12 @@
 			},
 			"prom": 5.636,
 			"calif": 11,
+			"mitad": {
+				"titular": 10,
+				"goles": 2,
+				"prom": 5.7,
+				"calif": 10
+			},
 			"nacimiento": 1972,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -3191,6 +3656,12 @@
 			},
 			"prom": 5.583,
 			"calif": 36,
+			"mitad": {
+				"titular": 18,
+				"goles": 9,
+				"prom": 5.222,
+				"calif": 18
+			},
 			"nacimiento": 1972,
 			"lugar": "Coronel Dorrego (BA)"
 		},
@@ -3225,6 +3696,12 @@
 			},
 			"prom": 4.8,
 			"calif": 5,
+			"mitad": {
+				"titular": 0,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1973,
 			"lugar": "Hurlingham (BA)"
 		},
@@ -3255,6 +3732,12 @@
 			},
 			"prom": 5.444,
 			"calif": 9,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.25,
+				"calif": 4
+			},
 			"nacimiento": 1975,
 			"lugar": "Lanús (BA)"
 		},
@@ -3350,6 +3833,12 @@
 			},
 			"prom": 5.478,
 			"calif": 23,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 5.4,
+				"calif": 10
+			},
 			"nacimiento": 1972,
 			"lugar": "Quilmes (BA)"
 		},
@@ -3379,6 +3868,12 @@
 			},
 			"prom": 5.6,
 			"calif": 35,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 5.75,
+				"calif": 16
+			},
 			"nacimiento": 1973,
 			"lugar": "Hurligham (BA)"
 		},
@@ -3413,6 +3908,12 @@
 			},
 			"prom": 5.03,
 			"calif": 33,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.111,
+				"calif": 18
+			},
 			"nacimiento": 1968,
 			"lugar": "Córdoba"
 		},
@@ -3445,6 +3946,12 @@
 			},
 			"prom": 5.185,
 			"calif": 27,
+			"mitad": {
+				"titular": 13,
+				"goles": 1,
+				"prom": 5.286,
+				"calif": 14
+			},
 			"nacimiento": 1970,
 			"lugar": "Esquel (Chubut)"
 		},
@@ -3479,6 +3986,12 @@
 			},
 			"prom": 4.778,
 			"calif": 27,
+			"mitad": {
+				"titular": 13,
+				"goles": 5,
+				"prom": 5.0,
+				"calif": 15
+			},
 			"nacimiento": 1973,
 			"lugar": "Paraná (Entre Ríos)"
 		},
@@ -3506,7 +4019,13 @@
 				"PF": 2
 			},
 			"prom": 4.5,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Colón",
@@ -3544,6 +4063,12 @@
 			},
 			"prom": 4.652,
 			"calif": 23,
+			"mitad": {
+				"titular": 4,
+				"goles": 1,
+				"prom": 4.167,
+				"calif": 6
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -3607,6 +4132,12 @@
 			},
 			"prom": 4.0,
 			"calif": 5,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 3.667,
+				"calif": 3
+			},
 			"nacimiento": 1975,
 			"lugar": "Santa Fe"
 		},
@@ -3631,8 +4162,8 @@
 				1432
 			],
 			"puestos": {
-				"GF": 2,
 				"SG": 2,
+				"W": 2,
 				"X": 15
 			},
 			"puestosEntro": {
@@ -3643,6 +4174,12 @@
 			},
 			"prom": 5.435,
 			"calif": 23,
+			"mitad": {
+				"titular": 10,
+				"goles": 2,
+				"prom": 5.154,
+				"calif": 13
+			},
 			"nacimiento": 1971,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -3671,6 +4208,12 @@
 			},
 			"prom": 6.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Fe"
 		},
@@ -3695,7 +4238,11 @@
 				1350
 			],
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			},
 			"nacimiento": 1975
 		},
@@ -3729,6 +4276,12 @@
 			},
 			"prom": 4.846,
 			"calif": 13,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 8
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -3759,6 +4312,12 @@
 			},
 			"prom": 5.5,
 			"calif": 38,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.421,
+				"calif": 19
+			},
 			"nacimiento": 1966,
 			"lugar": "San Miguel (Tucumán)"
 		},
@@ -3791,6 +4350,12 @@
 			},
 			"prom": 5.333,
 			"calif": 6,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 3
+			},
 			"nacimiento": 1978,
 			"lugar": "La Plata (BA)"
 		},
@@ -3851,6 +4416,12 @@
 			},
 			"prom": 5.536,
 			"calif": 28,
+			"mitad": {
+				"titular": 18,
+				"goles": 2,
+				"prom": 5.5,
+				"calif": 18
+			},
 			"nacimiento": 1974,
 			"lugar": "Junín (BA)"
 		},
@@ -3893,7 +4464,7 @@
 		{
 			"club": "Estudiantes (LP)",
 			"abrev": "EST",
-			"jugador": "BENITEZ, Leandro Damián",
+			"jugador": "BENÍTEZ, Leandro Damián",
 			"linea": "ATA",
 			"pj": 1,
 			"titular": 0,
@@ -3915,6 +4486,12 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1981,
 			"lugar": "Ensenada (Buenos Aires)"
 		},
@@ -3943,6 +4520,12 @@
 			},
 			"prom": 5.865,
 			"calif": 37,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.579,
+				"calif": 19
+			},
 			"nacimiento": 1973,
 			"lugar": "Córdoba"
 		},
@@ -3997,11 +4580,17 @@
 			"puestosEntro": {
 				"F": 2,
 				"G": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 4.5,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Estudiantes (LP)",
@@ -4038,6 +4627,12 @@
 			},
 			"prom": 5.294,
 			"calif": 34,
+			"mitad": {
+				"titular": 16,
+				"goles": 4,
+				"prom": 5.526,
+				"calif": 19
+			},
 			"nacimiento": 1968,
 			"lugar": "Azul (BA)"
 		},
@@ -4121,8 +4716,8 @@
 			"puestos": {
 				"F": 4,
 				"G": 2,
-				"GF": 1,
 				"SG": 2,
+				"W": 1,
 				"X": 11
 			},
 			"puestosEntro": {
@@ -4133,13 +4728,19 @@
 			},
 			"prom": 5.538,
 			"calif": 26,
+			"mitad": {
+				"titular": 13,
+				"goles": 6,
+				"prom": 5.588,
+				"calif": 17
+			},
 			"nacimiento": 1980,
 			"lugar": "Trenque Lauquen (BA)"
 		},
 		{
 			"club": "Estudiantes (LP)",
 			"abrev": "EST",
-			"jugador": "FERNANDEZ, Juan Ramón",
+			"jugador": "FERNÁNDEZ, Juan Ramón",
 			"linea": "DEF",
 			"pj": 11,
 			"titular": 3,
@@ -4171,6 +4772,12 @@
 			},
 			"prom": 5.167,
 			"calif": 6,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.2,
+				"calif": 5
+			},
 			"nacimiento": 1980,
 			"lugar": "Gualeguaychú (Entre Ríos)"
 		},
@@ -4207,6 +4814,12 @@
 			},
 			"prom": 4.636,
 			"calif": 11,
+			"mitad": {
+				"titular": 7,
+				"goles": 3,
+				"prom": 4.7,
+				"calif": 10
+			},
 			"nacimiento": 1976,
 			"lugar": "La Plata (BA)"
 		},
@@ -4242,6 +4855,12 @@
 			},
 			"prom": 5.905,
 			"calif": 21,
+			"mitad": {
+				"titular": 12,
+				"goles": 1,
+				"prom": 6.0,
+				"calif": 13
+			},
 			"nacimiento": 1980,
 			"lugar": "La Plata (Buenos Aires)"
 		},
@@ -4306,6 +4925,12 @@
 			},
 			"prom": 5.263,
 			"calif": 19,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 15
+			},
 			"nacimiento": 1970,
 			"lugar": "Capital Federal"
 		},
@@ -4394,18 +5019,24 @@
 			],
 			"puestos": {
 				"G": 7,
-				"GF": 1,
 				"SG": 3,
+				"W": 1,
 				"X": 15,
 				"Y": 4
 			},
 			"puestosEntro": {
 				"G": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 3
 			},
 			"prom": 5.735,
 			"calif": 34,
+			"mitad": {
+				"titular": 18,
+				"goles": 2,
+				"prom": 6.056,
+				"calif": 18
+			},
 			"nacimiento": 1975,
 			"lugar": "San Martín (BA)"
 		},
@@ -4432,6 +5063,10 @@
 			"puestosEntro": {
 				"G": 1,
 				"Y": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			}
 		},
 		{
@@ -4456,6 +5091,10 @@
 			],
 			"puestosEntro": {
 				"SG": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			}
 		},
 		{
@@ -4495,6 +5134,12 @@
 			},
 			"prom": 5.231,
 			"calif": 13,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 4
+			},
 			"nacimiento": 1973,
 			"lugar": "Morón (BA)"
 		},
@@ -4525,6 +5170,12 @@
 			},
 			"prom": 5.0,
 			"calif": 2,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1968
 		},
 		{
@@ -4557,6 +5208,12 @@
 			},
 			"prom": 5.2,
 			"calif": 10,
+			"mitad": {
+				"titular": 9,
+				"goles": 3,
+				"prom": 5.2,
+				"calif": 10
+			},
 			"nacimiento": 1973,
 			"lugar": "Murphy (Santa Fe)"
 		},
@@ -4587,6 +5244,12 @@
 			},
 			"prom": 5.278,
 			"calif": 36,
+			"mitad": {
+				"titular": 19,
+				"goles": 1,
+				"prom": 5.368,
+				"calif": 19
+			},
 			"nacimiento": 1974,
 			"lugar": "Quilmes (BA)"
 		},
@@ -4623,6 +5286,12 @@
 			},
 			"prom": 5.303,
 			"calif": 33,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.263,
+				"calif": 19
+			},
 			"nacimiento": 1971,
 			"lugar": "Posadas (Misiones)"
 		},
@@ -4651,8 +5320,8 @@
 			],
 			"puestos": {
 				"G": 5,
-				"GF": 2,
-				"SG": 7
+				"SG": 7,
+				"W": 2
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -4662,6 +5331,12 @@
 			},
 			"prom": 4.9,
 			"calif": 20,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.857,
+				"calif": 7
+			},
 			"nacimiento": 1970,
 			"lugar": "Arias (Córdoba)"
 		},
@@ -4691,13 +5366,20 @@
 			},
 			"puestosEntro": {
 				"G": 1,
-				"GF": 2,
+				"GF": 1,
 				"PF": 1,
+				"W": 1,
 				"X": 3,
 				"Y": 3
 			},
 			"prom": 5.091,
 			"calif": 11,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1980,
 			"lugar": "La Plata (BA)"
 		},
@@ -4728,11 +5410,17 @@
 				"GF": 25
 			},
 			"puestosEntro": {
-				"GF": 1,
-				"SG": 1
+				"SG": 1,
+				"W": 1
 			},
 			"prom": 5.419,
 			"calif": 31,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.533,
+				"calif": 15
+			},
 			"nacimiento": 1976,
 			"lugar": "Gral. Belgrano (BA)"
 		},
@@ -4797,6 +5485,12 @@
 			},
 			"prom": 5.447,
 			"calif": 38,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.737,
+				"calif": 19
+			},
 			"nacimiento": 1974,
 			"lugar": "Florencio Varela (BA)"
 		},
@@ -4832,6 +5526,12 @@
 			},
 			"prom": 5.0,
 			"calif": 33,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.2,
+				"calif": 15
+			},
 			"nacimiento": 1974,
 			"lugar": "Ciudadela (BA)"
 		},
@@ -4867,6 +5567,12 @@
 			},
 			"prom": 4.5,
 			"calif": 6,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 4
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -4901,6 +5607,12 @@
 			},
 			"prom": 5.207,
 			"calif": 29,
+			"mitad": {
+				"titular": 11,
+				"goles": 4,
+				"prom": 5.385,
+				"calif": 13
+			},
 			"nacimiento": 1975,
 			"lugar": "San Isidro (BA)"
 		},
@@ -4937,6 +5649,12 @@
 			},
 			"prom": 5.125,
 			"calif": 32,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.278,
+				"calif": 18
+			},
 			"nacimiento": 1971,
 			"lugar": "Capital Federal"
 		},
@@ -4962,6 +5680,10 @@
 			],
 			"puestosEntro": {
 				"F": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			},
 			"nacimiento": 1980,
 			"lugar": "Azul (BA)"
@@ -5031,6 +5753,12 @@
 			},
 			"prom": 4.8,
 			"calif": 5,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -5059,6 +5787,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "Junín (BA)"
 		},
@@ -5096,13 +5830,19 @@
 			},
 			"prom": 5.0,
 			"calif": 12,
+			"mitad": {
+				"titular": 9,
+				"goles": 3,
+				"prom": 5.2,
+				"calif": 10
+			},
 			"nacimiento": 1975,
 			"lugar": "San Francisco (Córdoba)"
 		},
 		{
 			"club": "Ferro Carril Oeste",
 			"abrev": "FCO",
-			"jugador": "GONZALEZ, Walter David",
+			"jugador": "GONZÁLEZ, Walter David",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 0,
@@ -5121,6 +5861,10 @@
 			],
 			"puestosEntro": {
 				"GF": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			},
 			"nacimiento": 1979,
 			"lugar": "Merlo (BA)"
@@ -5158,6 +5902,12 @@
 			},
 			"prom": 5.545,
 			"calif": 22,
+			"mitad": {
+				"titular": 14,
+				"goles": 1,
+				"prom": 5.867,
+				"calif": 15
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -5192,13 +5942,19 @@
 			},
 			"prom": 4.552,
 			"calif": 29,
+			"mitad": {
+				"titular": 13,
+				"goles": 5,
+				"prom": 5.143,
+				"calif": 14
+			},
 			"nacimiento": 1966,
 			"lugar": "Canelones (Uruguay)"
 		},
 		{
 			"club": "Ferro Carril Oeste",
 			"abrev": "FCO",
-			"jugador": "HERNANDEZ, Nicolás",
+			"jugador": "HERNÁNDEZ, Nicolás",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 0,
@@ -5246,6 +6002,12 @@
 			},
 			"prom": 6.206,
 			"calif": 34,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 16
+			},
 			"nacimiento": 1970,
 			"lugar": "Río Cuarto (Córdoba)"
 		},
@@ -5302,6 +6064,12 @@
 			},
 			"prom": 5.389,
 			"calif": 18,
+			"mitad": {
+				"titular": 14,
+				"goles": 0,
+				"prom": 5.643,
+				"calif": 14
+			},
 			"nacimiento": 1972,
 			"lugar": "Ituzaingó (BA)"
 		},
@@ -5333,6 +6101,12 @@
 			},
 			"prom": 4.143,
 			"calif": 7,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Córdoba"
 		},
@@ -5363,6 +6137,12 @@
 			},
 			"prom": 5.286,
 			"calif": 35,
+			"mitad": {
+				"titular": 18,
+				"goles": 1,
+				"prom": 5.278,
+				"calif": 18
+			},
 			"nacimiento": 1968,
 			"lugar": "Santa Rosa (La Pampa)"
 		},
@@ -5391,6 +6171,12 @@
 			},
 			"prom": 5.486,
 			"calif": 37,
+			"mitad": {
+				"titular": 18,
+				"goles": 5,
+				"prom": 5.5,
+				"calif": 18
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -5424,6 +6210,12 @@
 			},
 			"prom": 5.242,
 			"calif": 33,
+			"mitad": {
+				"titular": 19,
+				"goles": 1,
+				"prom": 5.474,
+				"calif": 19
+			},
 			"nacimiento": 1975,
 			"lugar": "Tandil (BA)"
 		},
@@ -5462,6 +6254,12 @@
 			},
 			"prom": 4.625,
 			"calif": 8,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.571,
+				"calif": 7
+			},
 			"nacimiento": 1977,
 			"lugar": "Cañada de Gómez (Santa Fe)"
 		},
@@ -5495,6 +6293,12 @@
 			},
 			"prom": 4.778,
 			"calif": 18,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 3.667,
+				"calif": 3
+			},
 			"nacimiento": 1969,
 			"lugar": "Godoy Cruz (Mendoza)"
 		},
@@ -5527,6 +6331,12 @@
 			},
 			"prom": 5.0,
 			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -5559,7 +6369,13 @@
 				"SG": 1
 			},
 			"prom": 5.0,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -5587,6 +6403,12 @@
 			},
 			"prom": 4.5,
 			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.333,
+				"calif": 3
+			},
 			"nacimiento": 1973,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -5626,6 +6448,12 @@
 			},
 			"prom": 4.917,
 			"calif": 12,
+			"mitad": {
+				"titular": 1,
+				"goles": 4,
+				"prom": 6.0,
+				"calif": 3
+			},
 			"nacimiento": 1976,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -5659,6 +6487,12 @@
 			},
 			"prom": 4.893,
 			"calif": 28,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 4.818,
+				"calif": 11
+			},
 			"nacimiento": 1976,
 			"lugar": "Los Toldos (BA)"
 		},
@@ -5690,39 +6524,14 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "San Justo (BA)"
-		},
-		{
-			"club": "Ferro Carril Oeste",
-			"abrev": "FCO",
-			"jugador": "TARTARA",
-			"linea": "MED",
-			"pj": 3,
-			"titular": 1,
-			"entro": 2,
-			"goles": 0,
-			"apertura": 0,
-			"clausura": 3,
-			"revista": [
-				"Tartara",
-				"Tártara"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2452
-			],
-			"puestos": {
-				"SG": 1
-			},
-			"puestosEntro": {
-				"G": 1,
-				"X": 1
-			},
-			"prom": 4.0,
-			"calif": 1
 		},
 		{
 			"club": "Ferro Carril Oeste",
@@ -5755,6 +6564,37 @@
 		{
 			"club": "Ferro Carril Oeste",
 			"abrev": "FCO",
+			"jugador": "TÁRTARA",
+			"linea": "MED",
+			"pj": 3,
+			"titular": 1,
+			"entro": 2,
+			"goles": 0,
+			"apertura": 0,
+			"clausura": 3,
+			"revista": [
+				"Tartara",
+				"Tártara"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2452
+			],
+			"puestos": {
+				"SG": 1
+			},
+			"puestosEntro": {
+				"G": 1,
+				"X": 1
+			},
+			"prom": 4.0,
+			"calif": 1
+		},
+		{
+			"club": "Ferro Carril Oeste",
+			"abrev": "FCO",
 			"jugador": "VALES, Gastón Andrés",
 			"linea": "DEF",
 			"pj": 13,
@@ -5778,6 +6618,12 @@
 			},
 			"prom": 5.462,
 			"calif": 13,
+			"mitad": {
+				"titular": 11,
+				"goles": 0,
+				"prom": 5.545,
+				"calif": 11
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -5811,7 +6657,7 @@
 		{
 			"club": "Ferro Carril Oeste",
 			"abrev": "FCO",
-			"jugador": "VERON, Leonardo",
+			"jugador": "VERÓN, Leonardo",
 			"linea": "ATA",
 			"pj": 4,
 			"titular": 2,
@@ -5839,6 +6685,12 @@
 			},
 			"prom": 4.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1973,
 			"lugar": "San Martín (BA)"
 		},
@@ -5870,6 +6722,12 @@
 			},
 			"prom": 5.25,
 			"calif": 12,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1975,
 			"lugar": "Moreno (BA)"
 		},
@@ -5895,17 +6753,23 @@
 				1711
 			],
 			"puestos": {
-				"GF": 2,
+				"W": 2,
 				"X": 2
 			},
 			"puestosEntro": {
 				"FC": 1,
 				"G": 2,
-				"GF": 2,
+				"W": 2,
 				"X": 2
 			},
 			"prom": 4.75,
 			"calif": 8,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 6
+			},
 			"nacimiento": 1976,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -5961,11 +6825,17 @@
 			"puestosEntro": {
 				"F": 3,
 				"G": 2,
-				"GF": 2,
+				"W": 2,
 				"X": 2
 			},
 			"prom": 4.938,
 			"calif": 16,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 8
+			},
 			"nacimiento": 1975,
 			"lugar": "Córdoba"
 		},
@@ -5998,12 +6868,18 @@
 			"puestosEntro": {
 				"FC": 2,
 				"G": 1,
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 5.095,
 			"calif": 21,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 5.25,
+				"calif": 8
+			},
 			"nacimiento": 1978,
 			"lugar": "La Plata (BA)"
 		},
@@ -6041,6 +6917,12 @@
 			},
 			"prom": 4.875,
 			"calif": 8,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Bolívar (BA)"
 		},
@@ -6065,19 +6947,25 @@
 				1151
 			],
 			"puestos": {
-				"GF": 2,
 				"PF": 3,
 				"SG": 2,
+				"W": 2,
 				"X": 4
 			},
 			"puestosEntro": {
 				"F": 3,
 				"FC": 2,
-				"GF": 2,
+				"W": 2,
 				"X": 2
 			},
 			"prom": 5.0,
 			"calif": 17,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 7
+			},
 			"nacimiento": 1973,
 			"lugar": "Río Colorado (Río Negro)"
 		},
@@ -6105,17 +6993,23 @@
 			],
 			"puestos": {
 				"G": 3,
-				"GF": 2,
 				"SG": 1,
+				"W": 2,
 				"X": 10
 			},
 			"puestosEntro": {
 				"F": 2,
-				"GF": 5,
+				"W": 5,
 				"X": 1
 			},
 			"prom": 5.095,
 			"calif": 21,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 9
+			},
 			"nacimiento": 1972,
 			"lugar": "Quilmes (BA)"
 		},
@@ -6144,10 +7038,16 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 1
+				"W": 1
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1975,
 			"lugar": "Rawson (Chubut)"
 		},
@@ -6180,13 +7080,19 @@
 			"puestosEntro": {
 				"F": 4,
 				"G": 2,
-				"GF": 7,
 				"SG": 2,
+				"W": 7,
 				"X": 2,
 				"Y": 1
 			},
 			"prom": 5.8,
 			"calif": 10,
+			"mitad": {
+				"titular": 2,
+				"goles": 5,
+				"prom": 6.333,
+				"calif": 6
+			},
 			"nacimiento": 1978,
 			"lugar": "La Plata (BA)"
 		},
@@ -6218,6 +7124,12 @@
 			},
 			"prom": 6.1,
 			"calif": 10,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 6.333,
+				"calif": 6
+			},
 			"nacimiento": 1974,
 			"lugar": "Neuquén"
 		},
@@ -6244,9 +7156,9 @@
 			],
 			"puestos": {
 				"G": 6,
-				"GF": 1,
 				"PF": 1,
 				"SG": 12,
+				"W": 1,
 				"X": 3
 			},
 			"puestosEntro": {
@@ -6258,6 +7170,12 @@
 			},
 			"prom": 5.115,
 			"calif": 26,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.125,
+				"calif": 16
+			},
 			"nacimiento": 1975,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -6283,7 +7201,7 @@
 			],
 			"puestos": {
 				"F": 1,
-				"GF": 6,
+				"W": 6,
 				"X": 1,
 				"Y": 1
 			},
@@ -6292,6 +7210,12 @@
 			},
 			"prom": 5.444,
 			"calif": 9,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.444,
+				"calif": 9
+			},
 			"nacimiento": 1960,
 			"lugar": "Corrientes (Corrientes)"
 		},
@@ -6317,17 +7241,23 @@
 			],
 			"puestos": {
 				"F": 4,
-				"GF": 15,
+				"W": 15,
 				"X": 3,
 				"Y": 2
 			},
 			"puestosEntro": {
-				"GF": 1,
+				"W": 1,
 				"X": 4,
 				"Y": 2
 			},
 			"prom": 6.267,
 			"calif": 30,
+			"mitad": {
+				"titular": 10,
+				"goles": 2,
+				"prom": 6.2,
+				"calif": 15
+			},
 			"nacimiento": 1978,
 			"lugar": "Posadas (Misiones)"
 		},
@@ -6358,6 +7288,12 @@
 			},
 			"prom": 5.774,
 			"calif": 31,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 15
+			},
 			"nacimiento": 1969,
 			"lugar": "La Plata (BA)"
 		},
@@ -6391,6 +7327,12 @@
 			},
 			"prom": 4.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1977,
 			"lugar": "La Plata (BA)"
 		},
@@ -6424,6 +7366,12 @@
 			},
 			"prom": 5.029,
 			"calif": 35,
+			"mitad": {
+				"titular": 18,
+				"goles": 4,
+				"prom": 5.389,
+				"calif": 18
+			},
 			"nacimiento": 1973,
 			"lugar": "Berazategui (BA)"
 		},
@@ -6458,6 +7406,12 @@
 			},
 			"prom": 5.29,
 			"calif": 31,
+			"mitad": {
+				"titular": 12,
+				"goles": 5,
+				"prom": 5.357,
+				"calif": 14
+			},
 			"nacimiento": 1973,
 			"lugar": "San Martín (Mendoza)"
 		},
@@ -6490,11 +7444,17 @@
 				"Y": 7
 			},
 			"puestosEntro": {
-				"GF": 2,
+				"W": 2,
 				"X": 2
 			},
 			"prom": 5.412,
 			"calif": 34,
+			"mitad": {
+				"titular": 14,
+				"goles": 2,
+				"prom": 5.467,
+				"calif": 15
+			},
 			"nacimiento": 1978,
 			"lugar": "Berisso (BA)"
 		},
@@ -6522,10 +7482,16 @@
 				"FC": 1
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "La Plata (BA)"
 		},
@@ -6558,6 +7524,12 @@
 			},
 			"prom": 5.387,
 			"calif": 31,
+			"mitad": {
+				"titular": 14,
+				"goles": 3,
+				"prom": 5.714,
+				"calif": 14
+			},
 			"nacimiento": 1972,
 			"lugar": "La Plata (BA)"
 		},
@@ -6588,6 +7560,12 @@
 			},
 			"prom": 5.258,
 			"calif": 31,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 5.412,
+				"calif": 17
+			},
 			"nacimiento": 1966,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -6613,7 +7591,7 @@
 			],
 			"puestos": {
 				"F": 25,
-				"GF": 1,
+				"W": 1,
 				"X": 1
 			},
 			"puestosEntro": {
@@ -6621,6 +7599,12 @@
 			},
 			"prom": 5.071,
 			"calif": 28,
+			"mitad": {
+				"titular": 11,
+				"goles": 6,
+				"prom": 5.273,
+				"calif": 11
+			},
 			"nacimiento": 1974,
 			"lugar": "Ituzaingó (BA)"
 		},
@@ -6646,14 +7630,20 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 23,
-				"SG": 9
+				"SG": 9,
+				"W": 23
 			},
 			"puestosEntro": {
 				"G": 1
 			},
 			"prom": 5.438,
 			"calif": 32,
+			"mitad": {
+				"titular": 19,
+				"goles": 2,
+				"prom": 5.421,
+				"calif": 19
+			},
 			"nacimiento": 1965,
 			"lugar": "Luján (BA)"
 		},
@@ -6687,6 +7677,12 @@
 			},
 			"prom": 5.514,
 			"calif": 35,
+			"mitad": {
+				"titular": 18,
+				"goles": 1,
+				"prom": 5.611,
+				"calif": 18
+			},
 			"nacimiento": 1974,
 			"lugar": "Rawson (Chubut)"
 		},
@@ -6722,6 +7718,12 @@
 			},
 			"prom": 5.333,
 			"calif": 30,
+			"mitad": {
+				"titular": 13,
+				"goles": 2,
+				"prom": 5.357,
+				"calif": 14
+			},
 			"nacimiento": 1973,
 			"lugar": "Quilmes (BA)"
 		},
@@ -6777,12 +7779,16 @@
 			"puestosEntro": {
 				"F": 1
 			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1969
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
 			"abrev": "GJU",
-			"jugador": "ANTUNA, Raúl Adolfo",
+			"jugador": "ANTUÑA, Raúl Adolfo",
 			"linea": "ATA",
 			"pj": 20,
 			"titular": 9,
@@ -6813,6 +7819,12 @@
 			},
 			"prom": 5.0,
 			"calif": 17,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 5.25,
+				"calif": 12
+			},
 			"nacimiento": 1973,
 			"lugar": "San Juan"
 		},
@@ -6841,6 +7853,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1979,
 			"lugar": "San Pedro (Jujuy)"
 		},
@@ -6875,6 +7893,12 @@
 			},
 			"prom": 4.818,
 			"calif": 11,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.833,
+				"calif": 6
+			},
 			"nacimiento": 1964,
 			"lugar": "Alta Gracia (Córdoba)"
 		},
@@ -6906,13 +7930,19 @@
 			},
 			"prom": 5.944,
 			"calif": 36,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.895,
+				"calif": 19
+			},
 			"nacimiento": 1977,
 			"lugar": "Mendoza"
 		},
 		{
 			"club": "Gimnasia y Esg. (Jujuy)",
 			"abrev": "GJU",
-			"jugador": "BALVORIN, Gustavo Alberto",
+			"jugador": "BALVORÍN, Gustavo Alberto",
 			"linea": "ATA",
 			"pj": 19,
 			"titular": 9,
@@ -6940,6 +7970,12 @@
 			},
 			"prom": 4.571,
 			"calif": 14,
+			"mitad": {
+				"titular": 6,
+				"goles": 2,
+				"prom": 4.25,
+				"calif": 8
+			},
 			"nacimiento": 1977,
 			"lugar": "San Miguel (Tucumán)"
 		},
@@ -6973,6 +8009,12 @@
 			},
 			"prom": 5.143,
 			"calif": 14,
+			"mitad": {
+				"titular": 13,
+				"goles": 2,
+				"prom": 5.143,
+				"calif": 14
+			},
 			"nacimiento": 1975
 		},
 		{
@@ -6991,7 +8033,7 @@
 				"Fernando Casartelli"
 			],
 			"como": [
-				"El Gráfico 1998 (solo el apellido, mismo club)"
+				"El Gráfico 1998 (mismo nombre)"
 			],
 			"ids": [
 				2014
@@ -7009,6 +8051,12 @@
 			},
 			"prom": 5.273,
 			"calif": 33,
+			"mitad": {
+				"titular": 14,
+				"goles": 2,
+				"prom": 5.533,
+				"calif": 15
+			},
 			"nacimiento": 1976,
 			"lugar": "Villa Angela (Chaco)"
 		},
@@ -7037,6 +8085,12 @@
 			},
 			"prom": 5.811,
 			"calif": 37,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.842,
+				"calif": 19
+			},
 			"nacimiento": 1972,
 			"lugar": "Marcos Juárez (Cordoba)"
 		},
@@ -7070,6 +8124,12 @@
 			},
 			"prom": 5.286,
 			"calif": 7,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.75,
+				"calif": 4
+			},
 			"nacimiento": 1970,
 			"lugar": "Coripatá (Bolivia)"
 		},
@@ -7131,6 +8191,12 @@
 			},
 			"prom": 5.278,
 			"calif": 18,
+			"mitad": {
+				"titular": 0,
+				"goles": 2,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -7190,6 +8256,12 @@
 			},
 			"prom": 5.0,
 			"calif": 14,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 14
+			},
 			"nacimiento": 1968
 		},
 		{
@@ -7249,8 +8321,9 @@
 				1548
 			],
 			"puestos": {
-				"GF": 11,
-				"SG": 8
+				"GF": 9,
+				"SG": 8,
+				"W": 2
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -7261,6 +8334,12 @@
 			},
 			"prom": 5.192,
 			"calif": 26,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.154,
+				"calif": 13
+			},
 			"nacimiento": 1972,
 			"lugar": "Gral. Güemes (Salta)"
 		},
@@ -7289,8 +8368,8 @@
 			},
 			"puestosEntro": {
 				"FC": 1,
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 1,
 				"Y": 2
 			},
@@ -7363,6 +8442,12 @@
 			},
 			"prom": 5.118,
 			"calif": 34,
+			"mitad": {
+				"titular": 13,
+				"goles": 1,
+				"prom": 5.133,
+				"calif": 15
+			},
 			"nacimiento": 1975,
 			"lugar": "San Salvador (Jujuy)"
 		},
@@ -7394,6 +8479,12 @@
 			},
 			"prom": 5.853,
 			"calif": 34,
+			"mitad": {
+				"titular": 16,
+				"goles": 8,
+				"prom": 5.812,
+				"calif": 16
+			},
 			"nacimiento": 1964,
 			"lugar": "San Salvador (Jujuy)"
 		},
@@ -7431,6 +8522,12 @@
 			},
 			"prom": 4.714,
 			"calif": 14,
+			"mitad": {
+				"titular": 4,
+				"goles": 1,
+				"prom": 4.833,
+				"calif": 6
+			},
 			"nacimiento": 1976,
 			"lugar": "Formosa"
 		},
@@ -7457,8 +8554,8 @@
 			],
 			"puestos": {
 				"F": 1,
-				"GF": 2,
 				"SG": 3,
+				"W": 2,
 				"X": 20,
 				"Y": 10
 			},
@@ -7467,6 +8564,12 @@
 			},
 			"prom": 5.514,
 			"calif": 37,
+			"mitad": {
+				"titular": 18,
+				"goles": 7,
+				"prom": 5.579,
+				"calif": 19
+			},
 			"nacimiento": 1968,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -7502,6 +8605,12 @@
 			},
 			"prom": 4.778,
 			"calif": 18,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 13
+			},
 			"nacimiento": 1974,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -7567,6 +8676,12 @@
 			},
 			"prom": 5.062,
 			"calif": 16,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 5.25,
+				"calif": 4
+			},
 			"nacimiento": 1970,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -7585,7 +8700,7 @@
 				"Romano"
 			],
 			"como": [
-				"El Gráfico 1998 (mismo nombre)"
+				"El Gráfico 1998 (solo el apellido, mismo club)"
 			],
 			"ids": [
 				2002
@@ -7598,6 +8713,12 @@
 			},
 			"prom": 4.0,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 3
+			},
 			"nacimiento": 1976,
 			"lugar": "Quilmes (BA)"
 		},
@@ -7658,6 +8779,12 @@
 			},
 			"prom": 5.37,
 			"calif": 27,
+			"mitad": {
+				"titular": 18,
+				"goles": 2,
+				"prom": 5.278,
+				"calif": 18
+			},
 			"nacimiento": 1971,
 			"lugar": "Cochabamba (Bolivia)"
 		},
@@ -7683,19 +8810,27 @@
 				1675
 			],
 			"puestos": {
-				"GF": 6,
+				"GF": 1,
 				"PF": 1,
-				"SG": 6
+				"SG": 6,
+				"W": 5
 			},
 			"puestosEntro": {
 				"F": 1,
 				"G": 2,
-				"GF": 3,
+				"GF": 2,
 				"SG": 2,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 4.706,
 			"calif": 17,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.375,
+				"calif": 8
+			},
 			"nacimiento": 1972,
 			"lugar": "Bella Vista (BA)"
 		},
@@ -7726,14 +8861,21 @@
 			"puestosEntro": {
 				"FC": 1,
 				"G": 1,
-				"GF": 3,
+				"GF": 1,
 				"PF": 2,
 				"SG": 1,
+				"W": 2,
 				"X": 1,
 				"Y": 1
 			},
 			"prom": 4.4,
 			"calif": 10,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.286,
+				"calif": 7
+			},
 			"nacimiento": 1972,
 			"lugar": "Capital Federal"
 		},
@@ -7764,11 +8906,17 @@
 				"PF": 2
 			},
 			"puestosEntro": {
-				"GF": 1,
-				"PF": 1
+				"PF": 1,
+				"W": 1
 			},
 			"prom": 4.893,
 			"calif": 28,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 4.769,
+				"calif": 13
+			},
 			"nacimiento": 1978,
 			"lugar": "Posadas (Misiones)"
 		},
@@ -7802,6 +8950,12 @@
 			},
 			"prom": 4.895,
 			"calif": 19,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 3
+			},
 			"nacimiento": 1974,
 			"lugar": "Baradero (BA)"
 		},
@@ -7832,6 +8986,12 @@
 			},
 			"prom": 4.875,
 			"calif": 8,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 4.875,
+				"calif": 8
+			},
 			"nacimiento": 1966
 		},
 		{
@@ -7890,7 +9050,13 @@
 				"F": 1
 			},
 			"prom": 5.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Huracán",
@@ -7923,6 +9089,12 @@
 			},
 			"prom": 5.697,
 			"calif": 33,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.389,
+				"calif": 18
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -7953,6 +9125,12 @@
 			},
 			"prom": 5.625,
 			"calif": 32,
+			"mitad": {
+				"titular": 18,
+				"goles": 2,
+				"prom": 5.389,
+				"calif": 18
+			},
 			"nacimiento": 1970,
 			"lugar": "San Isidro (BA)"
 		},
@@ -8011,6 +9189,12 @@
 			},
 			"prom": 4.8,
 			"calif": 5,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.8,
+				"calif": 5
+			},
 			"nacimiento": 1973,
 			"lugar": "Santiago del Estero"
 		},
@@ -8043,12 +9227,18 @@
 				"GF": 1
 			},
 			"prom": 4.75,
-			"calif": 4
+			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 4
+			}
 		},
 		{
 			"club": "Huracán",
 			"abrev": "HUR",
-			"jugador": "FERNANDEZ, Christian",
+			"jugador": "FERNÁNDEZ, Christian",
 			"linea": "MED",
 			"pj": 8,
 			"titular": 4,
@@ -8068,7 +9258,7 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 2
 			},
 			"puestosEntro": {
@@ -8111,13 +9301,17 @@
 			},
 			"prom": 4.882,
 			"calif": 17,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1981,
 			"lugar": "San Juan"
 		},
 		{
 			"club": "Huracán",
 			"abrev": "HUR",
-			"jugador": "GARRE, Emiliano",
+			"jugador": "GARRÉ, Emiliano",
 			"linea": "DEF",
 			"pj": 1,
 			"titular": 0,
@@ -8139,6 +9333,12 @@
 			},
 			"prom": 6.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -8201,6 +9401,12 @@
 			},
 			"prom": 4.861,
 			"calif": 36,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 4.889,
+				"calif": 18
+			},
 			"nacimiento": 1974,
 			"lugar": "Río Ceballos (Córdoba)"
 		},
@@ -8234,6 +9440,12 @@
 			},
 			"prom": 4.6,
 			"calif": 15,
+			"mitad": {
+				"titular": 13,
+				"goles": 0,
+				"prom": 4.615,
+				"calif": 13
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -8291,6 +9503,12 @@
 			},
 			"prom": 5.368,
 			"calif": 19,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.368,
+				"calif": 19
+			},
 			"nacimiento": 1965
 		},
 		{
@@ -8324,7 +9542,7 @@
 		{
 			"club": "Huracán",
 			"abrev": "HUR",
-			"jugador": "LOPEZ, Raúl Osvaldo",
+			"jugador": "LÓPEZ, Raúl Osvaldo",
 			"linea": "MED",
 			"pj": 7,
 			"titular": 5,
@@ -8348,10 +9566,16 @@
 			},
 			"puestosEntro": {
 				"FC": 1,
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.333,
-			"calif": 6
+			"calif": 6,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 4.333,
+				"calif": 6
+			}
 		},
 		{
 			"club": "Huracán",
@@ -8377,13 +9601,19 @@
 			"puestosEntro": {
 				"F": 3,
 				"G": 2,
-				"GF": 2,
 				"SG": 3,
+				"W": 2,
 				"X": 3,
 				"Y": 1
 			},
 			"prom": 5.455,
 			"calif": 11,
+			"mitad": {
+				"titular": 0,
+				"goles": 2,
+				"prom": 5.5,
+				"calif": 6
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -8412,12 +9642,18 @@
 			],
 			"puestos": {
 				"F": 7,
-				"GF": 4,
 				"SG": 5,
+				"W": 4,
 				"X": 15
 			},
 			"prom": 6.548,
 			"calif": 31,
+			"mitad": {
+				"titular": 19,
+				"goles": 7,
+				"prom": 6.737,
+				"calif": 19
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
@@ -8472,18 +9708,24 @@
 			"puestos": {
 				"FC": 1,
 				"G": 3,
-				"GF": 1,
 				"PF": 2,
-				"SG": 7
+				"SG": 7,
+				"W": 1
 			},
 			"puestosEntro": {
 				"G": 2,
-				"GF": 1,
 				"PF": 1,
-				"SG": 1
+				"SG": 1,
+				"W": 1
 			},
 			"prom": 4.611,
 			"calif": 18,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 15
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -8509,8 +9751,8 @@
 			],
 			"puestos": {
 				"G": 6,
-				"GF": 3,
 				"SG": 3,
+				"W": 3,
 				"X": 1
 			},
 			"puestosEntro": {
@@ -8521,6 +9763,12 @@
 			},
 			"prom": 4.933,
 			"calif": 15,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.273,
+				"calif": 11
+			},
 			"nacimiento": 1969,
 			"lugar": "Córdoba"
 		},
@@ -8548,8 +9796,8 @@
 			],
 			"puestos": {
 				"F": 2,
-				"GF": 6,
 				"SG": 6,
+				"W": 6,
 				"X": 10
 			},
 			"puestosEntro": {
@@ -8558,13 +9806,19 @@
 			},
 			"prom": 5.643,
 			"calif": 28,
+			"mitad": {
+				"titular": 18,
+				"goles": 8,
+				"prom": 6.111,
+				"calif": 18
+			},
 			"nacimiento": 1979,
 			"lugar": "Comodoro Rivadavia (Chubut)"
 		},
 		{
 			"club": "Huracán",
 			"abrev": "HUR",
-			"jugador": "RIOS, Martín Omar",
+			"jugador": "RÍOS, Martín Omar",
 			"linea": "ARQ",
 			"pj": 7,
 			"titular": 7,
@@ -8645,6 +9899,12 @@
 			},
 			"prom": 4.966,
 			"calif": 29,
+			"mitad": {
+				"titular": 16,
+				"goles": 5,
+				"prom": 5.062,
+				"calif": 16
+			},
 			"nacimiento": 1971,
 			"lugar": "Comodoro Rivadavia (Chubut)"
 		},
@@ -8709,6 +9969,12 @@
 			},
 			"prom": 4.5,
 			"calif": 14,
+			"mitad": {
+				"titular": 5,
+				"goles": 2,
+				"prom": 4.444,
+				"calif": 9
+			},
 			"nacimiento": 1976,
 			"lugar": "Leones (Córdoba)"
 		},
@@ -8738,6 +10004,12 @@
 			},
 			"prom": 5.067,
 			"calif": 15,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
@@ -8802,6 +10074,12 @@
 			},
 			"prom": 6.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1970,
 			"lugar": "Capital Federal"
 		},
@@ -8840,6 +10118,12 @@
 			},
 			"prom": 5.167,
 			"calif": 6,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 4
+			},
 			"nacimiento": 1978,
 			"lugar": "Cañada de Gómez (Santa Fe)"
 		},
@@ -8868,6 +10152,12 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1970
 		},
 		{
@@ -8925,6 +10215,12 @@
 			},
 			"prom": 5.815,
 			"calif": 27,
+			"mitad": {
+				"titular": 10,
+				"goles": 1,
+				"prom": 4.889,
+				"calif": 9
+			},
 			"nacimiento": 1970,
 			"lugar": "La Plata (BA)"
 		},
@@ -8955,6 +10251,12 @@
 			},
 			"prom": 6.296,
 			"calif": 27,
+			"mitad": {
+				"titular": 14,
+				"goles": 1,
+				"prom": 6.643,
+				"calif": 14
+			},
 			"nacimiento": 1980,
 			"lugar": "Capital Federal"
 		},
@@ -8990,6 +10292,12 @@
 			},
 			"prom": 4.714,
 			"calif": 7,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 4
+			},
 			"nacimiento": 1966,
 			"lugar": "Tigre (BA)"
 		},
@@ -9019,6 +10327,12 @@
 			},
 			"prom": 5.4,
 			"calif": 15,
+			"mitad": {
+				"titular": 4,
+				"goles": 2,
+				"prom": 6.25,
+				"calif": 4
+			},
 			"nacimiento": 1971,
 			"lugar": "San Fernando (BA)"
 		},
@@ -9048,7 +10362,13 @@
 				"SG": 1
 			},
 			"prom": 5.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Independiente",
@@ -9067,7 +10387,7 @@
 				"Cristian Lionel Díaz"
 			],
 			"como": [
-				"El Gráfico 1998 (nombre de pila parecido)"
+				"El Gráfico 1998 (mismo nombre)"
 			],
 			"ids": [
 				2121
@@ -9082,13 +10402,19 @@
 			},
 			"prom": 5.222,
 			"calif": 27,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 4.889,
+				"calif": 9
+			},
 			"nacimiento": 1976,
 			"lugar": "Florencio Varela (BA)"
 		},
 		{
 			"club": "Independiente",
 			"abrev": "IND",
-			"jugador": "FORLAN, Diego",
+			"jugador": "FORLÁN, Diego",
 			"linea": "ATA",
 			"pj": 2,
 			"titular": 0,
@@ -9111,13 +10437,19 @@
 			},
 			"prom": 5.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1979,
 			"lugar": "Montevideo"
 		},
 		{
 			"club": "Independiente",
 			"abrev": "IND",
-			"jugador": "GALVAN, Rubén Gastón",
+			"jugador": "GALVÁN, Rubén Gastón",
 			"linea": "MED",
 			"pj": 21,
 			"titular": 18,
@@ -9144,6 +10476,12 @@
 			},
 			"prom": 5.1,
 			"calif": 20,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "Quilmes (BA)"
 		},
@@ -9177,13 +10515,19 @@
 			},
 			"prom": 5.594,
 			"calif": 32,
+			"mitad": {
+				"titular": 15,
+				"goles": 2,
+				"prom": 5.562,
+				"calif": 16
+			},
 			"nacimiento": 1969,
 			"lugar": "Lomas de Zamora (BA)"
 		},
 		{
 			"club": "Independiente",
 			"abrev": "IND",
-			"jugador": "GOMEZ, Christian Gustavo",
+			"jugador": "GOMEZ, Cristian Gustavo",
 			"linea": "MED",
 			"pj": 23,
 			"titular": 13,
@@ -9216,6 +10560,12 @@
 			},
 			"prom": 4.619,
 			"calif": 21,
+			"mitad": {
+				"titular": 9,
+				"goles": 2,
+				"prom": 4.917,
+				"calif": 12
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -9254,6 +10604,12 @@
 			},
 			"prom": 5.333,
 			"calif": 21,
+			"mitad": {
+				"titular": 9,
+				"goles": 4,
+				"prom": 5.667,
+				"calif": 15
+			},
 			"nacimiento": 1976,
 			"lugar": "Bahía Blanca (BA)"
 		},
@@ -9289,6 +10645,12 @@
 			},
 			"prom": 5.125,
 			"calif": 8,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.2,
+				"calif": 5
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -9323,6 +10685,12 @@
 			},
 			"prom": 5.412,
 			"calif": 34,
+			"mitad": {
+				"titular": 17,
+				"goles": 2,
+				"prom": 5.0,
+				"calif": 18
+			},
 			"nacimiento": 1976,
 			"lugar": "Ciudad Evita (BA)"
 		},
@@ -9357,6 +10725,12 @@
 			},
 			"prom": 4.625,
 			"calif": 32,
+			"mitad": {
+				"titular": 19,
+				"goles": 5,
+				"prom": 4.526,
+				"calif": 19
+			},
 			"nacimiento": 1971,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -9386,6 +10760,12 @@
 			},
 			"prom": 4.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1975,
 			"lugar": "Berazategui (BA)"
 		},
@@ -9404,7 +10784,7 @@
 				"Milito"
 			],
 			"como": [
-				"El Gráfico 1998 (mismo nombre)"
+				"El Gráfico 1998 (solo el apellido, mismo club)"
 			],
 			"ids": [
 				2135
@@ -9415,6 +10795,12 @@
 			},
 			"prom": 4.96,
 			"calif": 25,
+			"mitad": {
+				"titular": 14,
+				"goles": 0,
+				"prom": 5.071,
+				"calif": 14
+			},
 			"nacimiento": 1980,
 			"lugar": "Bernal (Buenos Aires)"
 		},
@@ -9443,6 +10829,12 @@
 			},
 			"prom": 5.5,
 			"calif": 16,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 16
+			},
 			"nacimiento": 1971
 		},
 		{
@@ -9475,6 +10867,12 @@
 			},
 			"prom": 4.889,
 			"calif": 9,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Lomas de Zamora (BA)"
 		},
@@ -9510,6 +10908,12 @@
 			},
 			"prom": 4.875,
 			"calif": 8,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 3
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -9539,6 +10943,12 @@
 			},
 			"prom": 5.038,
 			"calif": 26,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 16
+			},
 			"nacimiento": 1965,
 			"lugar": "San Andrés de Giles (BA)"
 		},
@@ -9575,6 +10985,12 @@
 			},
 			"prom": 5.25,
 			"calif": 8,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -9604,6 +11020,12 @@
 			},
 			"prom": 5.968,
 			"calif": 31,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 5.938,
+				"calif": 16
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -9638,6 +11060,12 @@
 			},
 			"prom": 4.926,
 			"calif": 27,
+			"mitad": {
+				"titular": 16,
+				"goles": 5,
+				"prom": 5.0,
+				"calif": 15
+			},
 			"nacimiento": 1971,
 			"lugar": "Cochabamba (Bolivia)"
 		},
@@ -9669,6 +11097,12 @@
 			},
 			"prom": 5.476,
 			"calif": 21,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 3
+			},
 			"nacimiento": 1961,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -9704,6 +11138,12 @@
 			},
 			"prom": 4.5,
 			"calif": 10,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 9
+			},
 			"nacimiento": 1967,
 			"lugar": "Santa Fe"
 		},
@@ -9736,6 +11176,12 @@
 			},
 			"prom": 5.25,
 			"calif": 4,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1979,
 			"lugar": "Armstrong (Santa Fe)"
 		},
@@ -9794,13 +11240,19 @@
 			},
 			"prom": 5.216,
 			"calif": 37,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.211,
+				"calif": 19
+			},
 			"nacimiento": 1978,
 			"lugar": "Rafaela (Santa Fe)"
 		},
 		{
 			"club": "Lanús",
 			"abrev": "LAN",
-			"jugador": "ALMIRON, Javier",
+			"jugador": "ALMIRÓN, Javier",
 			"linea": "DEF",
 			"pj": 1,
 			"titular": 1,
@@ -9861,6 +11313,12 @@
 			},
 			"prom": 5.579,
 			"calif": 19,
+			"mitad": {
+				"titular": 8,
+				"goles": 1,
+				"prom": 5.556,
+				"calif": 9
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -9892,6 +11350,10 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1978,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -9922,6 +11384,12 @@
 			},
 			"prom": 4.923,
 			"calif": 26,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 4.938,
+				"calif": 16
+			},
 			"nacimiento": 1969,
 			"lugar": "San Miguel (Tucumán)"
 		},
@@ -9950,6 +11418,12 @@
 			},
 			"prom": 5.781,
 			"calif": 32,
+			"mitad": {
+				"titular": 17,
+				"goles": 5,
+				"prom": 5.5,
+				"calif": 16
+			},
 			"nacimiento": 1974,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -10016,6 +11490,12 @@
 			},
 			"prom": 5.0,
 			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1971,
 			"lugar": "Junín (BA)"
 		},
@@ -10051,6 +11531,12 @@
 			},
 			"prom": 4.923,
 			"calif": 13,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
@@ -10080,6 +11566,12 @@
 			},
 			"prom": 4.444,
 			"calif": 9,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 4
+			},
 			"nacimiento": 1978,
 			"lugar": "Lomas de Zamora (BA)"
 		},
@@ -10113,6 +11605,12 @@
 			},
 			"prom": 4.923,
 			"calif": 13,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 10
+			},
 			"nacimiento": 1972,
 			"lugar": "Nogoyá (Entre Ríos)"
 		},
@@ -10198,6 +11696,12 @@
 			},
 			"prom": 5.567,
 			"calif": 30,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.556,
+				"calif": 18
+			},
 			"nacimiento": 1965,
 			"lugar": "Rafaela (Santa Fe)"
 		},
@@ -10226,6 +11730,12 @@
 			},
 			"prom": 5.889,
 			"calif": 36,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.833,
+				"calif": 18
+			},
 			"nacimiento": 1973,
 			"lugar": "Morón (BA)"
 		},
@@ -10258,6 +11768,12 @@
 			},
 			"prom": 5.556,
 			"calif": 36,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.611,
+				"calif": 18
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -10289,13 +11805,19 @@
 			},
 			"prom": 5.0,
 			"calif": 16,
+			"mitad": {
+				"titular": 12,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 12
+			},
 			"nacimiento": 1978,
 			"lugar": "Lanús (BA)"
 		},
 		{
 			"club": "Lanús",
 			"abrev": "LAN",
-			"jugador": "GONZALEZ, Patricio",
+			"jugador": "GONZÁLEZ, Patricio",
 			"linea": "DEF",
 			"pj": 2,
 			"titular": 0,
@@ -10380,6 +11902,12 @@
 			},
 			"prom": 4.88,
 			"calif": 25,
+			"mitad": {
+				"titular": 8,
+				"goles": 4,
+				"prom": 5.143,
+				"calif": 14
+			},
 			"nacimiento": 1971,
 			"lugar": "Paraná (Entre Ríos)"
 		},
@@ -10413,6 +11941,12 @@
 			},
 			"prom": 5.9,
 			"calif": 30,
+			"mitad": {
+				"titular": 15,
+				"goles": 2,
+				"prom": 5.75,
+				"calif": 16
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -10481,6 +12015,12 @@
 			},
 			"prom": 4.818,
 			"calif": 11,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 4.889,
+				"calif": 9
+			},
 			"nacimiento": 1978,
 			"lugar": "Rojas (BA)"
 		},
@@ -10514,6 +12054,12 @@
 			},
 			"prom": 4.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1976
 		},
 		{
@@ -10545,13 +12091,19 @@
 			},
 			"prom": 4.81,
 			"calif": 21,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 4.9,
+				"calif": 10
+			},
 			"nacimiento": 1976,
 			"lugar": "Lanús (BA)"
 		},
 		{
 			"club": "Lanús",
 			"abrev": "LAN",
-			"jugador": "ROLDAN, Carlos Sebastián",
+			"jugador": "ROLDÁN, Carlos Sebastián",
 			"linea": "DEF",
 			"pj": 12,
 			"titular": 11,
@@ -10577,6 +12129,12 @@
 			},
 			"prom": 5.0,
 			"calif": 12,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 4.8,
+				"calif": 5
+			},
 			"nacimiento": 1979,
 			"lugar": "La Rioja"
 		},
@@ -10634,6 +12192,12 @@
 			},
 			"prom": 5.043,
 			"calif": 23,
+			"mitad": {
+				"titular": 12,
+				"goles": 1,
+				"prom": 5.25,
+				"calif": 12
+			},
 			"nacimiento": 1977,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -10666,6 +12230,12 @@
 			},
 			"prom": 4.5,
 			"calif": 4,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Adrogué (BA)"
 		},
@@ -10699,13 +12269,19 @@
 			},
 			"prom": 4.893,
 			"calif": 28,
+			"mitad": {
+				"titular": 11,
+				"goles": 5,
+				"prom": 5.2,
+				"calif": 15
+			},
 			"nacimiento": 1970,
 			"lugar": "San Rafael (Mendoza)"
 		},
 		{
 			"club": "Lanús",
 			"abrev": "LAN",
-			"jugador": "ZUBELDIA, Luis Francisco",
+			"jugador": "ZUBELDÍA, Luis Francisco",
 			"linea": "MED",
 			"pj": 4,
 			"titular": 1,
@@ -10731,6 +12307,12 @@
 			},
 			"prom": 5.0,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1981,
 			"lugar": "Santa Rosa (La Pampa)"
 		},
@@ -10764,6 +12346,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1979,
 			"lugar": "R. Sáenz Peña (Chaco)"
 		},
@@ -10794,6 +12382,12 @@
 			},
 			"prom": 5.652,
 			"calif": 23,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.8,
+				"calif": 5
+			},
 			"nacimiento": 1977,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -10823,6 +12417,12 @@
 			},
 			"prom": 5.794,
 			"calif": 34,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.556,
+				"calif": 18
+			},
 			"nacimiento": 1975,
 			"lugar": "Gualeguay (Entre Ríos)"
 		},
@@ -10858,6 +12458,12 @@
 			},
 			"prom": 5.417,
 			"calif": 24,
+			"mitad": {
+				"titular": 5,
+				"goles": 3,
+				"prom": 5.286,
+				"calif": 7
+			},
 			"nacimiento": 1978,
 			"lugar": "Funes (Santa Fe)"
 		},
@@ -10892,6 +12498,12 @@
 			},
 			"prom": 5.562,
 			"calif": 32,
+			"mitad": {
+				"titular": 18,
+				"goles": 1,
+				"prom": 5.556,
+				"calif": 18
+			},
 			"nacimiento": 1976,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -10912,7 +12524,7 @@
 				"Fernando José Crosa"
 			],
 			"como": [
-				"El Gráfico 1998 (mismo nombre)"
+				"El Gráfico 1998 (nombre de pila parecido)"
 			],
 			"ids": [
 				2178
@@ -10924,6 +12536,12 @@
 			},
 			"prom": 5.25,
 			"calif": 28,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.059,
+				"calif": 17
+			},
 			"nacimiento": 1979,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -10948,7 +12566,7 @@
 				2473
 			],
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"nacimiento": 1979,
 			"lugar": "Carcarañá (Santa Fe)"
@@ -10956,7 +12574,7 @@
 		{
 			"club": "Newell's Old Boys",
 			"abrev": "NOB",
-			"jugador": "DOMINGUEZ, Sebastián",
+			"jugador": "DOMÍNGUEZ, Sebastián",
 			"linea": "DEF",
 			"pj": 2,
 			"titular": 2,
@@ -11009,6 +12627,12 @@
 			},
 			"prom": 5.371,
 			"calif": 35,
+			"mitad": {
+				"titular": 17,
+				"goles": 4,
+				"prom": 5.412,
+				"calif": 17
+			},
 			"nacimiento": 1974,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11046,6 +12670,12 @@
 			},
 			"prom": 5.273,
 			"calif": 22,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 6
+			},
 			"nacimiento": 1976,
 			"lugar": "Río Cuarto (Córdoba)"
 		},
@@ -11074,11 +12704,17 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 1,
-				"SG": 2
+				"SG": 2,
+				"W": 1
 			},
 			"prom": 5.333,
 			"calif": 3,
+			"mitad": {
+				"titular": 0,
+				"goles": 1,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11131,16 +12767,23 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 7,
+				"W": 7,
 				"X": 6
 			},
 			"puestosEntro": {
 				"F": 4,
-				"GF": 8,
+				"GF": 1,
+				"W": 7,
 				"X": 2
 			},
 			"prom": 5.148,
 			"calif": 27,
+			"mitad": {
+				"titular": 15,
+				"goles": 1,
+				"prom": 5.062,
+				"calif": 16
+			},
 			"nacimiento": 1978,
 			"lugar": "Gral. Baldiserra (Córdoba)"
 		},
@@ -11171,10 +12814,16 @@
 			},
 			"puestosEntro": {
 				"F": 2,
-				"GF": 2
+				"W": 2
 			},
 			"prom": 6.0,
 			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 6.333,
+				"calif": 3
+			},
 			"nacimiento": 1970,
 			"lugar": "Sofía (Bulgaria)"
 		},
@@ -11200,19 +12849,26 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 4,
 				"SG": 1,
+				"W": 4,
 				"X": 6
 			},
 			"puestosEntro": {
 				"F": 1,
 				"FC": 1,
-				"GF": 2,
+				"GF": 1,
 				"SG": 2,
+				"W": 1,
 				"X": 3
 			},
 			"prom": 5.2,
 			"calif": 15,
+			"mitad": {
+				"titular": 12,
+				"goles": 3,
+				"prom": 5.214,
+				"calif": 14
+			},
 			"nacimiento": 1974,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11245,6 +12901,12 @@
 			},
 			"prom": 5.8,
 			"calif": 5,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11269,18 +12931,24 @@
 				1574
 			],
 			"puestos": {
-				"GF": 18,
 				"SG": 1,
+				"W": 18,
 				"X": 4,
 				"Y": 1
 			},
 			"puestosEntro": {
 				"F": 2,
-				"GF": 2,
+				"W": 2,
 				"X": 2
 			},
 			"prom": 5.821,
 			"calif": 28,
+			"mitad": {
+				"titular": 5,
+				"goles": 1,
+				"prom": 5.556,
+				"calif": 9
+			},
 			"nacimiento": 1979,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11306,15 +12974,22 @@
 			],
 			"puestos": {
 				"G": 4,
-				"GF": 16,
+				"GF": 3,
 				"SG": 10,
+				"W": 13,
 				"X": 3
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 5.5,
 			"calif": 34,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 5.647,
+				"calif": 17
+			},
 			"nacimiento": 1978,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11341,14 +13016,20 @@
 			],
 			"puestos": {
 				"G": 10,
-				"GF": 4,
-				"SG": 6
+				"SG": 6,
+				"W": 4
 			},
 			"puestosEntro": {
 				"F": 1
 			},
 			"prom": 5.35,
 			"calif": 20,
+			"mitad": {
+				"titular": 14,
+				"goles": 0,
+				"prom": 5.286,
+				"calif": 14
+			},
 			"nacimiento": 1973,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -11379,12 +13060,18 @@
 			},
 			"puestosEntro": {
 				"F": 5,
-				"GF": 2,
+				"W": 2,
 				"X": 1,
 				"Y": 1
 			},
 			"prom": 4.714,
 			"calif": 7,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.4,
+				"calif": 5
+			},
 			"nacimiento": 1978,
 			"lugar": "Balcarce (BA)"
 		},
@@ -11438,11 +13125,17 @@
 			"puestosEntro": {
 				"F": 2,
 				"G": 1,
-				"GF": 2,
+				"W": 2,
 				"X": 1
 			},
 			"prom": 4.333,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.333,
+				"calif": 3
+			},
 			"nacimiento": 1979,
 			"lugar": "Cañada de Gómez (Santa Fe)"
 		},
@@ -11473,12 +13166,18 @@
 			"puestosEntro": {
 				"F": 2,
 				"FC": 1,
-				"GF": 8,
 				"SG": 2,
+				"W": 8,
 				"X": 3
 			},
 			"prom": 4.769,
 			"calif": 13,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 5
+			},
 			"nacimiento": 1972,
 			"lugar": "Cafferatta (Santa Fe)"
 		},
@@ -11509,11 +13208,17 @@
 			},
 			"puestosEntro": {
 				"F": 9,
-				"GF": 2,
-				"SG": 1
+				"SG": 1,
+				"W": 2
 			},
 			"prom": 5.174,
 			"calif": 23,
+			"mitad": {
+				"titular": 13,
+				"goles": 1,
+				"prom": 5.214,
+				"calif": 14
+			},
 			"nacimiento": 1978,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -11546,6 +13251,12 @@
 			},
 			"prom": 5.417,
 			"calif": 24,
+			"mitad": {
+				"titular": 5,
+				"goles": 2,
+				"prom": 5.429,
+				"calif": 7
+			},
 			"nacimiento": 1976,
 			"lugar": "Rosario (Santa Fe), barrio Bella Vista"
 		},
@@ -11574,6 +13285,12 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -11625,8 +13342,8 @@
 				274
 			],
 			"puestos": {
-				"GF": 6,
 				"SG": 8,
+				"W": 6,
 				"X": 14
 			},
 			"puestosEntro": {
@@ -11634,6 +13351,12 @@
 			},
 			"prom": 6.103,
 			"calif": 29,
+			"mitad": {
+				"titular": 10,
+				"goles": 3,
+				"prom": 5.818,
+				"calif": 11
+			},
 			"nacimiento": 1967,
 			"lugar": "Arrecifes (BA)"
 		},
@@ -11662,6 +13385,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1977
 		},
 		{
@@ -11685,10 +13414,16 @@
 				2195
 			],
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -11722,6 +13457,12 @@
 			},
 			"prom": 5.125,
 			"calif": 24,
+			"mitad": {
+				"titular": 11,
+				"goles": 0,
+				"prom": 4.917,
+				"calif": 12
+			},
 			"nacimiento": 1975,
 			"lugar": "Cruz Alta (Córdoba)"
 		},
@@ -11754,6 +13495,12 @@
 			},
 			"prom": 5.462,
 			"calif": 13,
+			"mitad": {
+				"titular": 12,
+				"goles": 1,
+				"prom": 5.462,
+				"calif": 13
+			},
 			"nacimiento": 1966
 		},
 		{
@@ -11810,6 +13557,12 @@
 			},
 			"prom": 4.4,
 			"calif": 5,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -11846,6 +13599,12 @@
 			},
 			"prom": 4.556,
 			"calif": 9,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 5.667,
+				"calif": 3
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -11871,8 +13630,9 @@
 				2479
 			],
 			"puestos": {
-				"GF": 10,
+				"GF": 9,
 				"PF": 2,
+				"W": 1,
 				"X": 1
 			},
 			"puestosEntro": {
@@ -11908,13 +13668,20 @@
 			},
 			"puestosEntro": {
 				"F": 3,
-				"GF": 3,
+				"GF": 2,
 				"SG": 1,
+				"W": 1,
 				"X": 2,
 				"Y": 3
 			},
 			"prom": 4.5,
 			"calif": 6,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.25,
+				"calif": 4
+			},
 			"nacimiento": 1974,
 			"lugar": "Adrogué (BA)"
 		},
@@ -11943,6 +13710,12 @@
 			},
 			"prom": 5.733,
 			"calif": 15,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 5.286,
+				"calif": 7
+			},
 			"nacimiento": 1965,
 			"lugar": "Santa Fe"
 		},
@@ -12003,14 +13776,21 @@
 			"puestosEntro": {
 				"F": 1,
 				"G": 3,
-				"GF": 3,
+				"GF": 2,
 				"PF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 1,
 				"Y": 3
 			},
 			"prom": 5.364,
 			"calif": 33,
+			"mitad": {
+				"titular": 13,
+				"goles": 3,
+				"prom": 5.438,
+				"calif": 16
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -12039,12 +13819,18 @@
 				"F": 1
 			},
 			"puestosEntro": {
-				"GF": 1,
 				"PF": 1,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 4.5,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Platense",
@@ -12068,7 +13854,7 @@
 				2201
 			],
 			"puestos": {
-				"GF": 1,
+				"W": 1,
 				"X": 2
 			},
 			"puestosEntro": {
@@ -12078,6 +13864,12 @@
 			},
 			"prom": 4.667,
 			"calif": 9,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 9
+			},
 			"nacimiento": 1974,
 			"lugar": "Lanús (BA)"
 		},
@@ -12104,17 +13896,23 @@
 			],
 			"puestos": {
 				"F": 1,
-				"GF": 3,
+				"W": 3,
 				"X": 12
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 2,
 				"PF": 1,
+				"W": 2,
 				"Y": 2
 			},
 			"prom": 5.381,
 			"calif": 21,
+			"mitad": {
+				"titular": 10,
+				"goles": 2,
+				"prom": 5.182,
+				"calif": 11
+			},
 			"nacimiento": 1976,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -12145,7 +13943,13 @@
 				"X": 2
 			},
 			"prom": 4.5,
-			"calif": 6
+			"calif": 6,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 6
+			}
 		},
 		{
 			"club": "Platense",
@@ -12175,6 +13979,12 @@
 			},
 			"prom": 5.182,
 			"calif": 33,
+			"mitad": {
+				"titular": 17,
+				"goles": 4,
+				"prom": 5.118,
+				"calif": 17
+			},
 			"nacimiento": 1965,
 			"lugar": "Capital Federal"
 		},
@@ -12199,7 +14009,7 @@
 				2480
 			],
 			"puestos": {
-				"GF": 2
+				"W": 2
 			},
 			"prom": 4.0,
 			"calif": 2,
@@ -12228,12 +14038,18 @@
 			],
 			"puestos": {
 				"G": 3,
-				"GF": 8,
 				"SG": 1,
+				"W": 8,
 				"X": 1
 			},
 			"prom": 5.077,
 			"calif": 13,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 4.714,
+				"calif": 7
+			},
 			"nacimiento": 1976,
 			"lugar": "S. F. del Valle de Catamarca"
 		},
@@ -12264,11 +14080,17 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 4.829,
 			"calif": 35,
+			"mitad": {
+				"titular": 14,
+				"goles": 3,
+				"prom": 4.5,
+				"calif": 16
+			},
 			"nacimiento": 1973,
 			"lugar": "Lanús (BA)"
 		},
@@ -12293,8 +14115,8 @@
 				1171
 			],
 			"puestos": {
-				"GF": 1,
-				"SG": 5
+				"SG": 5,
+				"W": 1
 			},
 			"prom": 4.5,
 			"calif": 6,
@@ -12331,6 +14153,12 @@
 			},
 			"prom": 5.875,
 			"calif": 24,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 6.083,
+				"calif": 12
+			},
 			"nacimiento": 1969,
 			"lugar": "Azul (BA)"
 		},
@@ -12363,12 +14191,19 @@
 			"puestosEntro": {
 				"F": 3,
 				"G": 2,
-				"GF": 4,
+				"GF": 1,
+				"W": 3,
 				"X": 1,
 				"Y": 1
 			},
 			"prom": 4.571,
 			"calif": 21,
+			"mitad": {
+				"titular": 9,
+				"goles": 1,
+				"prom": 4.538,
+				"calif": 13
+			},
 			"nacimiento": 1977,
 			"lugar": "Lanús (BA)"
 		},
@@ -12395,6 +14230,10 @@
 			"puestosEntro": {
 				"F": 1
 			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1973,
 			"lugar": "Charata (Chaco)"
 		},
@@ -12420,12 +14259,18 @@
 			],
 			"puestos": {
 				"G": 8,
-				"GF": 1,
 				"SG": 2,
+				"W": 1,
 				"X": 15
 			},
 			"prom": 5.583,
 			"calif": 24,
+			"mitad": {
+				"titular": 10,
+				"goles": 1,
+				"prom": 5.75,
+				"calif": 8
+			},
 			"nacimiento": 1969,
 			"lugar": "Wilde (BA)"
 		},
@@ -12454,12 +14299,18 @@
 				"PF": 6
 			},
 			"puestosEntro": {
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 4.5,
 			"calif": 18,
+			"mitad": {
+				"titular": 13,
+				"goles": 0,
+				"prom": 4.615,
+				"calif": 13
+			},
 			"nacimiento": 1977,
 			"lugar": "San Fernando (BA)"
 		},
@@ -12494,6 +14345,12 @@
 			},
 			"prom": 4.9,
 			"calif": 20,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 5.125,
+				"calif": 8
+			},
 			"nacimiento": 1972,
 			"lugar": "Godoy Cruz (Mendoza)"
 		},
@@ -12528,6 +14385,12 @@
 			},
 			"prom": 4.808,
 			"calif": 26,
+			"mitad": {
+				"titular": 14,
+				"goles": 1,
+				"prom": 4.733,
+				"calif": 15
+			},
 			"nacimiento": 1969,
 			"lugar": "Olavarría (BA)"
 		},
@@ -12554,7 +14417,7 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 1,
+				"W": 1,
 				"X": 1
 			},
 			"puestosEntro": {
@@ -12563,6 +14426,12 @@
 			},
 			"prom": 4.667,
 			"calif": 6,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.6,
+				"calif": 5
+			},
 			"nacimiento": 1979,
 			"lugar": "Moreno (BA)"
 		},
@@ -12595,6 +14464,12 @@
 			},
 			"prom": 4.8,
 			"calif": 10,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 4.8,
+				"calif": 10
+			},
 			"nacimiento": 1967
 		},
 		{
@@ -12624,6 +14499,12 @@
 			},
 			"prom": 4.857,
 			"calif": 7,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.833,
+				"calif": 6
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
 		},
@@ -12651,7 +14532,13 @@
 				"G": 1
 			},
 			"prom": 4.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Platense",
@@ -12676,7 +14563,7 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 3
 			},
 			"puestosEntro": {
@@ -12685,6 +14572,12 @@
 			},
 			"prom": 4.571,
 			"calif": 7,
+			"mitad": {
+				"titular": 5,
+				"goles": 1,
+				"prom": 4.4,
+				"calif": 5
+			},
 			"nacimiento": 1980,
 			"lugar": "Lanús (BA)"
 		},
@@ -12713,7 +14606,13 @@
 				"X": 1
 			},
 			"prom": 4.0,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Platense",
@@ -12747,6 +14646,12 @@
 			},
 			"prom": 5.357,
 			"calif": 28,
+			"mitad": {
+				"titular": 13,
+				"goles": 3,
+				"prom": 5.571,
+				"calif": 14
+			},
 			"nacimiento": 1968,
 			"lugar": "Malabrigo (Santa Fe)"
 		},
@@ -12777,6 +14682,12 @@
 			},
 			"prom": 5.0,
 			"calif": 31,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 4.778,
+				"calif": 18
+			},
 			"nacimiento": 1965,
 			"lugar": "Capital Federal"
 		},
@@ -12812,10 +14723,16 @@
 				"X": 1
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.85,
 			"calif": 20,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 4.6,
+				"calif": 5
+			},
 			"nacimiento": 1978,
 			"lugar": "El Talar (BA)"
 		},
@@ -12868,19 +14785,26 @@
 				2407
 			],
 			"puestos": {
-				"GF": 3,
+				"W": 3,
 				"X": 5
 			},
 			"puestosEntro": {
 				"F": 1,
 				"G": 2,
-				"GF": 2,
+				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 1,
 				"Y": 1
 			},
 			"prom": 5.429,
 			"calif": 14,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 7.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -12941,6 +14865,12 @@
 			},
 			"prom": 4.857,
 			"calif": 14,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.111,
+				"calif": 9
+			},
 			"nacimiento": 1975,
 			"lugar": "Lanús (BA)"
 		},
@@ -12999,8 +14929,8 @@
 				947
 			],
 			"puestos": {
-				"GF": 1,
 				"SG": 17,
+				"W": 1,
 				"X": 2
 			},
 			"puestosEntro": {
@@ -13010,6 +14940,12 @@
 			},
 			"prom": 5.286,
 			"calif": 21,
+			"mitad": {
+				"titular": 10,
+				"goles": 3,
+				"prom": 6.0,
+				"calif": 10
+			},
 			"nacimiento": 1971,
 			"lugar": "Santa Fe"
 		},
@@ -13071,6 +15007,12 @@
 			},
 			"prom": 4.963,
 			"calif": 27,
+			"mitad": {
+				"titular": 11,
+				"goles": 2,
+				"prom": 5.182,
+				"calif": 11
+			},
 			"nacimiento": 1972,
 			"lugar": "General Belgrano (BA)"
 		},
@@ -13100,11 +15042,17 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 3
 			},
 			"prom": 5.562,
 			"calif": 16,
+			"mitad": {
+				"titular": 11,
+				"goles": 4,
+				"prom": 5.538,
+				"calif": 13
+			},
 			"nacimiento": 1970,
 			"lugar": "General Belgrano (BA)"
 		},
@@ -13164,13 +15112,19 @@
 			},
 			"prom": 3.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 3.0,
+				"calif": 1
+			},
 			"nacimiento": 1970,
 			"lugar": "San Miguel (Tucumán)"
 		},
 		{
 			"club": "Racing Club",
 			"abrev": "RAC",
-			"jugador": "CUCIT, Pablo",
+			"jugador": "CUÇIT, Pablo",
 			"linea": "DEF",
 			"pj": 1,
 			"titular": 1,
@@ -13225,6 +15179,12 @@
 			},
 			"prom": 5.379,
 			"calif": 29,
+			"mitad": {
+				"titular": 18,
+				"goles": 8,
+				"prom": 5.778,
+				"calif": 18
+			},
 			"nacimiento": 1973,
 			"lugar": "Capitán Bermúdez (Santa Fe)"
 		},
@@ -13251,6 +15211,10 @@
 			"puestosEntro": {
 				"X": 1
 			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -13272,7 +15236,7 @@
 				"Maximiliano Raúl Estévez"
 			],
 			"como": [
-				"El Gráfico 1998 (nombre de pila parecido)"
+				"El Gráfico 1998 (mismo nombre)"
 			],
 			"ids": [
 				2234
@@ -13290,6 +15254,12 @@
 			},
 			"prom": 5.357,
 			"calif": 14,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 4
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -13322,6 +15292,12 @@
 			},
 			"prom": 5.0,
 			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1970,
 			"lugar": "Capital Federal"
 		},
@@ -13355,6 +15331,12 @@
 			},
 			"prom": 4.8,
 			"calif": 5,
+			"mitad": {
+				"titular": 5,
+				"goles": 1,
+				"prom": 4.8,
+				"calif": 5
+			},
 			"nacimiento": 1973,
 			"lugar": "Necochea (BA)"
 		},
@@ -13381,7 +15363,7 @@
 			],
 			"puestos": {
 				"F": 1,
-				"GF": 1,
+				"W": 1,
 				"X": 9
 			},
 			"puestosEntro": {
@@ -13392,6 +15374,12 @@
 			},
 			"prom": 4.846,
 			"calif": 13,
+			"mitad": {
+				"titular": 11,
+				"goles": 1,
+				"prom": 4.846,
+				"calif": 13
+			},
 			"nacimiento": 1969,
 			"lugar": "Santa Fe"
 		},
@@ -13421,12 +15409,16 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 1,
 				"SG": 2,
+				"W": 1,
 				"X": 2
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1968,
 			"lugar": "Floresta (Capital Federal)"
 		},
@@ -13514,6 +15506,12 @@
 			},
 			"prom": 5.345,
 			"calif": 29,
+			"mitad": {
+				"titular": 17,
+				"goles": 9,
+				"prom": 5.882,
+				"calif": 17
+			},
 			"nacimiento": 1969,
 			"lugar": "Capital Federal"
 		},
@@ -13549,6 +15547,12 @@
 			},
 			"prom": 5.0,
 			"calif": 15,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1977,
 			"lugar": "Carcarañá (Santa Fe)"
 		},
@@ -13578,6 +15582,12 @@
 			},
 			"prom": 5.654,
 			"calif": 26,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.941,
+				"calif": 17
+			},
 			"nacimiento": 1973,
 			"lugar": "Sunchales (Santa Fe)"
 		},
@@ -13608,6 +15618,12 @@
 			},
 			"prom": 5.625,
 			"calif": 32,
+			"mitad": {
+				"titular": 18,
+				"goles": 4,
+				"prom": 5.778,
+				"calif": 18
+			},
 			"nacimiento": 1975,
 			"lugar": "Argentina"
 		},
@@ -13669,6 +15685,12 @@
 			},
 			"prom": 5.714,
 			"calif": 14,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 6.0,
+				"calif": 2
+			},
 			"nacimiento": 1972,
 			"lugar": "San Luis"
 		},
@@ -13760,6 +15782,12 @@
 			},
 			"prom": 5.455,
 			"calif": 11,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 4
+			},
 			"nacimiento": 1968,
 			"lugar": "Capital Federal"
 		},
@@ -13793,13 +15821,19 @@
 			},
 			"prom": 4.8,
 			"calif": 30,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 5.222,
+				"calif": 18
+			},
 			"nacimiento": 1967,
 			"lugar": "Banda Río Salí (Tucumán)"
 		},
 		{
 			"club": "Racing Club",
 			"abrev": "RAC",
-			"jugador": "RODRIGUEZ, Gonzalo",
+			"jugador": "RODRÍGUEZ, Gonzalo",
 			"linea": "MED",
 			"pj": 3,
 			"titular": 2,
@@ -13850,13 +15884,19 @@
 			},
 			"prom": 5.571,
 			"calif": 35,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.611,
+				"calif": 18
+			},
 			"nacimiento": 1973,
 			"lugar": "La Plata (BA)"
 		},
 		{
 			"club": "Racing Club",
 			"abrev": "RAC",
-			"jugador": "SUAREZ, Julio",
+			"jugador": "SUÁREZ, Julio",
 			"linea": "MED",
 			"pj": 3,
 			"titular": 2,
@@ -13908,6 +15948,12 @@
 			},
 			"prom": 5.0,
 			"calif": 35,
+			"mitad": {
+				"titular": 18,
+				"goles": 2,
+				"prom": 5.167,
+				"calif": 18
+			},
 			"nacimiento": 1969,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -13946,6 +15992,12 @@
 			},
 			"prom": 4.818,
 			"calif": 11,
+			"mitad": {
+				"titular": 0,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1973,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -13976,13 +16028,19 @@
 			},
 			"prom": 4.897,
 			"calif": 29,
+			"mitad": {
+				"titular": 16,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 16
+			},
 			"nacimiento": 1967,
 			"lugar": "Avellaneda (BA)"
 		},
 		{
 			"club": "Racing Club",
 			"abrev": "RAC",
-			"jugador": "ZUBELDIA",
+			"jugador": "ZUBELDÍA",
 			"linea": "MED",
 			"pj": 2,
 			"titular": 1,
@@ -14038,6 +16096,12 @@
 			},
 			"prom": 5.5,
 			"calif": 4,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1976,
 			"lugar": "Salta"
 		},
@@ -14070,44 +16134,14 @@
 			},
 			"prom": 5.833,
 			"calif": 18,
+			"mitad": {
+				"titular": 13,
+				"goles": 2,
+				"prom": 6.0,
+				"calif": 14
+			},
 			"nacimiento": 1979,
 			"lugar": "Río Cuarto (Córdoba)"
-		},
-		{
-			"club": "River Plate",
-			"abrev": "RIV",
-			"jugador": "ALVAREZ, Damián Ariel",
-			"linea": "ATA",
-			"pj": 14,
-			"titular": 10,
-			"entro": 4,
-			"goles": 2,
-			"apertura": 6,
-			"clausura": 8,
-			"revista": [
-				"Damián Alvarez",
-				"Damián Ariel Alvarez",
-				"Damián Osvaldo Alvarez"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2248
-			],
-			"puestos": {
-				"X": 6,
-				"Y": 4
-			},
-			"puestosEntro": {
-				"GF": 1,
-				"SG": 1,
-				"X": 2
-			},
-			"prom": 5.769,
-			"calif": 13,
-			"nacimiento": 1979,
-			"lugar": "Morón (Buenos Aires)"
 		},
 		{
 			"club": "River Plate",
@@ -14125,7 +16159,7 @@
 				"Juan Pablo Angel"
 			],
 			"como": [
-				"El Gráfico 1998 (solo el apellido, mismo club)"
+				"El Gráfico 1998 (mismo nombre)"
 			],
 			"ids": [
 				2255
@@ -14141,6 +16175,12 @@
 			},
 			"prom": 4.857,
 			"calif": 28,
+			"mitad": {
+				"titular": 10,
+				"goles": 4,
+				"prom": 4.643,
+				"calif": 14
+			},
 			"nacimiento": 1975,
 			"lugar": "Medellín (Colombia)"
 		},
@@ -14170,6 +16210,12 @@
 			},
 			"prom": 5.407,
 			"calif": 27,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 5.25,
+				"calif": 12
+			},
 			"nacimiento": 1970,
 			"lugar": "Capital Federal"
 		},
@@ -14198,6 +16244,12 @@
 			},
 			"prom": 6.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 6.5,
+				"calif": 2
+			},
 			"nacimiento": 1970
 		},
 		{
@@ -14226,6 +16278,12 @@
 			},
 			"prom": 5.7,
 			"calif": 30,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.533,
+				"calif": 15
+			},
 			"nacimiento": 1969,
 			"lugar": "Cruz Alta (Córdoba)"
 		},
@@ -14256,6 +16314,12 @@
 			},
 			"prom": 4.923,
 			"calif": 13,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1969,
 			"lugar": "Empalme Villa Constitución (Santa Fe)"
 		},
@@ -14283,7 +16347,13 @@
 				"F": 1
 			},
 			"prom": 5.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "River Plate",
@@ -14313,6 +16383,12 @@
 			},
 			"prom": 6.143,
 			"calif": 28,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 5.385,
+				"calif": 13
+			},
 			"nacimiento": 1970,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -14341,6 +16417,12 @@
 			},
 			"prom": 5.692,
 			"calif": 13,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.667,
+				"calif": 9
+			},
 			"nacimiento": 1969,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -14379,6 +16461,12 @@
 			},
 			"prom": 4.85,
 			"calif": 20,
+			"mitad": {
+				"titular": 3,
+				"goles": 2,
+				"prom": 4.75,
+				"calif": 8
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -14445,6 +16533,12 @@
 			},
 			"prom": 5.043,
 			"calif": 23,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.067,
+				"calif": 15
+			},
 			"nacimiento": 1965,
 			"lugar": "Sastre (Santa Fe)"
 		},
@@ -14471,8 +16565,8 @@
 				667
 			],
 			"puestos": {
-				"GF": 1,
-				"SG": 16
+				"SG": 16,
+				"W": 1
 			},
 			"puestosEntro": {
 				"SG": 1,
@@ -14480,6 +16574,12 @@
 			},
 			"prom": 5.105,
 			"calif": 19,
+			"mitad": {
+				"titular": 12,
+				"goles": 1,
+				"prom": 4.692,
+				"calif": 13
+			},
 			"nacimiento": 1972,
 			"lugar": "Punta Alta (BA)"
 		},
@@ -14505,8 +16605,8 @@
 				989
 			],
 			"puestos": {
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 11
 			},
 			"puestosEntro": {
@@ -14514,6 +16614,12 @@
 			},
 			"prom": 5.929,
 			"calif": 14,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 5.625,
+				"calif": 8
+			},
 			"nacimiento": 1976,
 			"lugar": "Merlo (BA)"
 		},
@@ -14578,12 +16684,18 @@
 				"G": 1
 			},
 			"prom": 5.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "River Plate",
 			"abrev": "RIV",
-			"jugador": "GARCE",
+			"jugador": "GARCÉ",
 			"linea": "MED",
 			"pj": 3,
 			"titular": 3,
@@ -14642,6 +16754,12 @@
 			},
 			"prom": 4.357,
 			"calif": 14,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 10
+			},
 			"nacimiento": 1970,
 			"lugar": "Capital Federal"
 		},
@@ -14732,6 +16850,12 @@
 			},
 			"prom": 5.5,
 			"calif": 12,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.286,
+				"calif": 7
+			},
 			"nacimiento": 1973,
 			"lugar": "Montecarlo (Misiones)"
 		},
@@ -14768,6 +16892,12 @@
 			},
 			"prom": 5.0,
 			"calif": 21,
+			"mitad": {
+				"titular": 8,
+				"goles": 1,
+				"prom": 4.333,
+				"calif": 9
+			},
 			"nacimiento": 1970,
 			"lugar": "Lanús (BA)"
 		},
@@ -14796,6 +16926,12 @@
 			},
 			"prom": 5.2,
 			"calif": 5,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.2,
+				"calif": 5
+			},
 			"nacimiento": 1978,
 			"lugar": "Lib. Gral. San Martín (Jujuy)"
 		},
@@ -14834,6 +16970,12 @@
 			},
 			"prom": 5.625,
 			"calif": 8,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 4
+			},
 			"nacimiento": 1980,
 			"lugar": "Río Cuarto (Córdoba)"
 		},
@@ -14867,6 +17009,12 @@
 			},
 			"prom": 4.562,
 			"calif": 16,
+			"mitad": {
+				"titular": 12,
+				"goles": 6,
+				"prom": 4.769,
+				"calif": 13
+			},
 			"nacimiento": 1968,
 			"lugar": "Santa Fe"
 		},
@@ -14903,6 +17051,12 @@
 			},
 			"prom": 5.28,
 			"calif": 25,
+			"mitad": {
+				"titular": 11,
+				"goles": 0,
+				"prom": 4.909,
+				"calif": 11
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -14936,6 +17090,12 @@
 			},
 			"prom": 4.556,
 			"calif": 9,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1974,
 			"lugar": "Bernal (BA)"
 		},
@@ -15008,6 +17168,12 @@
 			},
 			"prom": 5.043,
 			"calif": 23,
+			"mitad": {
+				"titular": 13,
+				"goles": 0,
+				"prom": 4.769,
+				"calif": 13
+			},
 			"nacimiento": 1975,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -15040,6 +17206,12 @@
 			},
 			"prom": 6.105,
 			"calif": 19,
+			"mitad": {
+				"titular": 3,
+				"goles": 2,
+				"prom": 6.6,
+				"calif": 5
+			},
 			"nacimiento": 1981,
 			"lugar": "Buenos Aires"
 		},
@@ -15075,6 +17247,12 @@
 			},
 			"prom": 5.5,
 			"calif": 14,
+			"mitad": {
+				"titular": 11,
+				"goles": 5,
+				"prom": 5.5,
+				"calif": 14
+			},
 			"nacimiento": 1976
 		},
 		{
@@ -15104,8 +17282,56 @@
 			},
 			"prom": 5.556,
 			"calif": 18,
+			"mitad": {
+				"titular": 10,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 10
+			},
 			"nacimiento": 1976,
 			"lugar": "Capital Federal"
+		},
+		{
+			"club": "River Plate",
+			"abrev": "RIV",
+			"jugador": "ÁLVAREZ, Damián Ariel",
+			"linea": "ATA",
+			"pj": 14,
+			"titular": 10,
+			"entro": 4,
+			"goles": 2,
+			"apertura": 6,
+			"clausura": 8,
+			"revista": [
+				"Damián Alvarez",
+				"Damián Ariel Alvarez",
+				"Damián Osvaldo Alvarez"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2248
+			],
+			"puestos": {
+				"X": 6,
+				"Y": 4
+			},
+			"puestosEntro": {
+				"GF": 1,
+				"SG": 1,
+				"X": 2
+			},
+			"prom": 5.769,
+			"calif": 13,
+			"mitad": {
+				"titular": 4,
+				"goles": 1,
+				"prom": 6.0,
+				"calif": 5
+			},
+			"nacimiento": 1979,
+			"lugar": "Morón (Buenos Aires)"
 		},
 		{
 			"club": "Rosario Central",
@@ -15132,6 +17358,12 @@
 			},
 			"prom": 5.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1979,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -15184,6 +17416,12 @@
 			},
 			"prom": 5.838,
 			"calif": 37,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.889,
+				"calif": 18
+			},
 			"nacimiento": 1971,
 			"lugar": "Firmat (Santa Fe)"
 		},
@@ -15217,6 +17455,12 @@
 			},
 			"prom": 5.3,
 			"calif": 10,
+			"mitad": {
+				"titular": 8,
+				"goles": 1,
+				"prom": 5.3,
+				"calif": 10
+			},
 			"nacimiento": 1976
 		},
 		{
@@ -15250,36 +17494,14 @@
 			},
 			"prom": 5.0,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1977,
 			"lugar": "San Miguel (BA)"
-		},
-		{
-			"club": "Rosario Central",
-			"abrev": "ROS",
-			"jugador": "CAMPORA, Javier Edgardo",
-			"linea": "ATA",
-			"pj": 2,
-			"titular": 0,
-			"entro": 2,
-			"goles": 0,
-			"apertura": 2,
-			"clausura": 0,
-			"revista": [
-				"Cámpora"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2276
-			],
-			"puestosEntro": {
-				"F": 2
-			},
-			"prom": 5.0,
-			"calif": 1,
-			"nacimiento": 1980,
-			"lugar": "Rosario (Santa Fe)"
 		},
 		{
 			"club": "Rosario Central",
@@ -15307,6 +17529,12 @@
 			},
 			"prom": 5.429,
 			"calif": 14,
+			"mitad": {
+				"titular": 8,
+				"goles": 1,
+				"prom": 5.5,
+				"calif": 8
+			},
 			"nacimiento": 1970,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -15337,12 +17565,18 @@
 			},
 			"puestosEntro": {
 				"F": 5,
-				"GF": 1,
 				"SG": 3,
+				"W": 1,
 				"X": 2
 			},
 			"prom": 5.0,
 			"calif": 19,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.1,
+				"calif": 10
+			},
 			"nacimiento": 1976,
 			"lugar": "Capitán Bermúdez (Santa Fe)"
 		},
@@ -15368,12 +17602,18 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 1,
 				"SG": 4,
+				"W": 1,
 				"X": 10
 			},
 			"prom": 5.941,
 			"calif": 17,
+			"mitad": {
+				"titular": 17,
+				"goles": 3,
+				"prom": 5.941,
+				"calif": 17
+			},
 			"nacimiento": 1970
 		},
 		{
@@ -15403,7 +17643,13 @@
 				"FC": 2
 			},
 			"prom": 5.0,
-			"calif": 8
+			"calif": 8,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 8
+			}
 		},
 		{
 			"club": "Rosario Central",
@@ -15471,6 +17717,12 @@
 			},
 			"prom": 5.444,
 			"calif": 9,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 5.625,
+				"calif": 8
+			},
 			"nacimiento": 1979,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -15500,8 +17752,48 @@
 			},
 			"prom": 5.765,
 			"calif": 34,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 5.688,
+				"calif": 16
+			},
 			"nacimiento": 1973,
 			"lugar": "Villada (Santa Fe)"
+		},
+		{
+			"club": "Rosario Central",
+			"abrev": "ROS",
+			"jugador": "CÁMPORA, Javier Edgardo",
+			"linea": "ATA",
+			"pj": 2,
+			"titular": 0,
+			"entro": 2,
+			"goles": 0,
+			"apertura": 2,
+			"clausura": 0,
+			"revista": [
+				"Cámpora"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2276
+			],
+			"puestosEntro": {
+				"F": 2
+			},
+			"prom": 5.0,
+			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
+			"nacimiento": 1980,
+			"lugar": "Rosario (Santa Fe)"
 		},
 		{
 			"club": "Rosario Central",
@@ -15532,6 +17824,12 @@
 			},
 			"prom": 5.6,
 			"calif": 30,
+			"mitad": {
+				"titular": 14,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 14
+			},
 			"nacimiento": 1971,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -15564,42 +17862,14 @@
 			},
 			"prom": 5.25,
 			"calif": 4,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Berrotarán (Córdoba)"
-		},
-		{
-			"club": "Rosario Central",
-			"abrev": "ROS",
-			"jugador": "FABIANESI, Iván Diego Moreno y",
-			"linea": "MED",
-			"pj": 22,
-			"titular": 21,
-			"entro": 1,
-			"goles": 6,
-			"apertura": 3,
-			"clausura": 19,
-			"revista": [
-				"Moreno Fabianesi",
-				"Moreno y Fabianesi"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2286
-			],
-			"puestos": {
-				"G": 2,
-				"SG": 14,
-				"X": 5
-			},
-			"puestosEntro": {
-				"X": 1
-			},
-			"prom": 5.571,
-			"calif": 21,
-			"nacimiento": 1979,
-			"lugar": "Badajoz (España)"
 		},
 		{
 			"club": "Rosario Central",
@@ -15624,12 +17894,18 @@
 				1771
 			],
 			"puestos": {
-				"GF": 1,
 				"SG": 7,
+				"W": 1,
 				"X": 8
 			},
 			"prom": 5.938,
 			"calif": 16,
+			"mitad": {
+				"titular": 16,
+				"goles": 6,
+				"prom": 5.938,
+				"calif": 16
+			},
 			"nacimiento": 1977
 		},
 		{
@@ -15655,6 +17931,10 @@
 			"puestosEntro": {
 				"F": 2,
 				"SG": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			},
 			"nacimiento": 1977
 		},
@@ -15687,6 +17967,12 @@
 			},
 			"prom": 5.0,
 			"calif": 20,
+			"mitad": {
+				"titular": 4,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 6
+			},
 			"nacimiento": 1975,
 			"lugar": "Arequito (Santa Fe)"
 		},
@@ -15722,6 +18008,12 @@
 			},
 			"prom": 6.25,
 			"calif": 20,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1980,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -15758,34 +18050,14 @@
 			},
 			"prom": 5.067,
 			"calif": 15,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 14
+			},
 			"nacimiento": 1978,
 			"lugar": "Santa Lucía (Corrientes)"
-		},
-		{
-			"club": "Rosario Central",
-			"abrev": "ROS",
-			"jugador": "HERNAN MEDINA, César",
-			"linea": "MED",
-			"pj": 1,
-			"titular": 1,
-			"entro": 0,
-			"goles": 0,
-			"apertura": 1,
-			"clausura": 0,
-			"revista": [
-				"César Hernán Medina"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2412
-			],
-			"puestos": {
-				"GF": 1
-			},
-			"prom": 5.0,
-			"calif": 1
 		},
 		{
 			"club": "Rosario Central",
@@ -15840,6 +18112,12 @@
 			},
 			"prom": 4.889,
 			"calif": 9,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 4.857,
+				"calif": 7
+			},
 			"nacimiento": 1970,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -15869,6 +18147,12 @@
 			},
 			"prom": 5.44,
 			"calif": 25,
+			"mitad": {
+				"titular": 8,
+				"goles": 3,
+				"prom": 5.375,
+				"calif": 8
+			},
 			"nacimiento": 1976,
 			"lugar": "Elortondo (Santa Fe)"
 		},
@@ -15898,8 +18182,86 @@
 			},
 			"prom": 5.138,
 			"calif": 29,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 5.083,
+				"calif": 12
+			},
 			"nacimiento": 1974,
 			"lugar": "Empalme Villa Constitución (Santa Fe)"
+		},
+		{
+			"club": "Rosario Central",
+			"abrev": "ROS",
+			"jugador": "MEDINA, César Hernán",
+			"linea": "MED",
+			"pj": 1,
+			"titular": 1,
+			"entro": 0,
+			"goles": 0,
+			"apertura": 1,
+			"clausura": 0,
+			"revista": [
+				"César Hernán Medina"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2412
+			],
+			"puestos": {
+				"GF": 1
+			},
+			"prom": 5.0,
+			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
+		},
+		{
+			"club": "Rosario Central",
+			"abrev": "ROS",
+			"jugador": "MORENO Y FABIANESI, Iván Diego",
+			"linea": "MED",
+			"pj": 22,
+			"titular": 21,
+			"entro": 1,
+			"goles": 6,
+			"apertura": 3,
+			"clausura": 19,
+			"revista": [
+				"Moreno Fabianesi",
+				"Moreno y Fabianesi"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2286
+			],
+			"puestos": {
+				"G": 2,
+				"SG": 14,
+				"X": 5
+			},
+			"puestosEntro": {
+				"X": 1
+			},
+			"prom": 5.571,
+			"calif": 21,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			},
+			"nacimiento": 1979,
+			"lugar": "Badajoz (España)"
 		},
 		{
 			"club": "Rosario Central",
@@ -15927,6 +18289,12 @@
 			},
 			"prom": 5.286,
 			"calif": 21,
+			"mitad": {
+				"titular": 8,
+				"goles": 1,
+				"prom": 5.375,
+				"calif": 8
+			},
 			"nacimiento": 1975,
 			"lugar": "Posadas (Misiones)"
 		},
@@ -15961,6 +18329,12 @@
 			},
 			"prom": 5.0,
 			"calif": 9,
+			"mitad": {
+				"titular": 2,
+				"goles": 1,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1979,
 			"lugar": "Arteaga (Santa Fe)"
 		},
@@ -15995,6 +18369,12 @@
 			},
 			"prom": 4.857,
 			"calif": 21,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 4
+			},
 			"nacimiento": 1977,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -16033,6 +18413,12 @@
 			},
 			"prom": 5.053,
 			"calif": 19,
+			"mitad": {
+				"titular": 10,
+				"goles": 2,
+				"prom": 5.2,
+				"calif": 10
+			},
 			"nacimiento": 1979,
 			"lugar": "Santa Eufemia (Córdoba)"
 		},
@@ -16063,6 +18449,12 @@
 			},
 			"prom": 5.333,
 			"calif": 3,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 3
+			},
 			"nacimiento": 1978,
 			"lugar": "Inriville (Córdoba)"
 		},
@@ -16096,6 +18488,12 @@
 			},
 			"prom": 5.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -16127,6 +18525,12 @@
 			},
 			"prom": 5.556,
 			"calif": 18,
+			"mitad": {
+				"titular": 6,
+				"goles": 2,
+				"prom": 5.5,
+				"calif": 6
+			},
 			"nacimiento": 1969,
 			"lugar": "Capital Federal"
 		},
@@ -16155,6 +18559,12 @@
 			},
 			"prom": 6.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 1
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Isabel (Santa Fe)"
 		},
@@ -16189,6 +18599,12 @@
 			},
 			"prom": 4.842,
 			"calif": 19,
+			"mitad": {
+				"titular": 16,
+				"goles": 2,
+				"prom": 4.938,
+				"calif": 16
+			},
 			"nacimiento": 1971,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -16214,11 +18630,17 @@
 				2287
 			],
 			"puestos": {
-				"GF": 2,
+				"W": 2,
 				"X": 1
 			},
 			"prom": 4.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1978,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -16249,6 +18671,12 @@
 			},
 			"prom": 5.538,
 			"calif": 13,
+			"mitad": {
+				"titular": 13,
+				"goles": 8,
+				"prom": 5.538,
+				"calif": 13
+			},
 			"nacimiento": 1966
 		},
 		{
@@ -16276,6 +18704,12 @@
 			},
 			"prom": 4.933,
 			"calif": 30,
+			"mitad": {
+				"titular": 14,
+				"goles": 0,
+				"prom": 4.857,
+				"calif": 14
+			},
 			"nacimiento": 1974,
 			"lugar": "Rosario (Santa Fe)"
 		},
@@ -16301,7 +18735,7 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 1,
+				"W": 1,
 				"X": 6
 			},
 			"puestosEntro": {
@@ -16312,6 +18746,12 @@
 			},
 			"prom": 5.25,
 			"calif": 12,
+			"mitad": {
+				"titular": 9,
+				"goles": 1,
+				"prom": 5.25,
+				"calif": 12
+			},
 			"nacimiento": 1974
 		},
 		{
@@ -16347,6 +18787,12 @@
 			},
 			"prom": 4.909,
 			"calif": 22,
+			"mitad": {
+				"titular": 6,
+				"goles": 3,
+				"prom": 4.889,
+				"calif": 9
+			},
 			"nacimiento": 1967,
 			"lugar": "Santa Rosa (La Pampa)"
 		},
@@ -16380,6 +18826,12 @@
 			},
 			"prom": 4.8,
 			"calif": 10,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.571,
+				"calif": 7
+			},
 			"nacimiento": 1970,
 			"lugar": "San Isidro (BA)"
 		},
@@ -16408,6 +18860,12 @@
 			},
 			"prom": 5.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -16438,6 +18896,12 @@
 			},
 			"prom": 5.8,
 			"calif": 30,
+			"mitad": {
+				"titular": 12,
+				"goles": 2,
+				"prom": 5.083,
+				"calif": 12
+			},
 			"nacimiento": 1976,
 			"lugar": "Río Negro (Colombia)"
 		},
@@ -16468,12 +18932,18 @@
 			"puestosEntro": {
 				"F": 2,
 				"G": 2,
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 5.25,
 			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 5.25,
+				"calif": 4
+			},
 			"nacimiento": 1976
 		},
 		{
@@ -16503,6 +18973,12 @@
 			},
 			"prom": 5.897,
 			"calif": 29,
+			"mitad": {
+				"titular": 15,
+				"goles": 2,
+				"prom": 5.786,
+				"calif": 14
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -16567,6 +19043,12 @@
 			},
 			"prom": 5.559,
 			"calif": 34,
+			"mitad": {
+				"titular": 13,
+				"goles": 5,
+				"prom": 5.765,
+				"calif": 17
+			},
 			"nacimiento": 1978,
 			"lugar": "Lomas de Zamora (BA)"
 		},
@@ -16600,6 +19082,12 @@
 			},
 			"prom": 4.75,
 			"calif": 4,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 4
+			},
 			"nacimiento": 1978,
 			"lugar": "Lanús (BA)"
 		},
@@ -16634,6 +19122,12 @@
 			},
 			"prom": 4.6,
 			"calif": 5,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.75,
+				"calif": 4
+			},
 			"nacimiento": 1976,
 			"lugar": "Corrientes"
 		},
@@ -16668,13 +19162,58 @@
 			},
 			"prom": 5.889,
 			"calif": 27,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.273,
+				"calif": 11
+			},
 			"nacimiento": 1971,
 			"lugar": "Monte Cristo (Córdoba)"
 		},
 		{
 			"club": "San Lorenzo",
 			"abrev": "SLO",
-			"jugador": "GONZALEZ, Hernán Adrián",
+			"jugador": "GALLARDO, Omar Ricardo",
+			"linea": "MED",
+			"pj": 12,
+			"titular": 6,
+			"entro": 6,
+			"goles": 0,
+			"apertura": 1,
+			"clausura": 11,
+			"revista": [
+				"Omar Ricardo Gallardo"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2417
+			],
+			"puestos": {
+				"G": 3,
+				"SG": 1,
+				"X": 2
+			},
+			"puestosEntro": {
+				"F": 1,
+				"G": 1,
+				"SG": 4
+			},
+			"prom": 5.111,
+			"calif": 9,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			}
+		},
+		{
+			"club": "San Lorenzo",
+			"abrev": "SLO",
+			"jugador": "GONZÁLEZ, Hernán Adrián",
 			"linea": "MED",
 			"pj": 8,
 			"titular": 6,
@@ -16703,6 +19242,12 @@
 			},
 			"prom": 5.429,
 			"calif": 7,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 4
+			},
 			"nacimiento": 1976,
 			"lugar": "Avellaneda (BA)"
 		},
@@ -16728,7 +19273,7 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 1,
+				"W": 1,
 				"X": 28
 			},
 			"puestosEntro": {
@@ -16736,6 +19281,12 @@
 			},
 			"prom": 6.062,
 			"calif": 32,
+			"mitad": {
+				"titular": 15,
+				"goles": 9,
+				"prom": 5.812,
+				"calif": 16
+			},
 			"nacimiento": 1964,
 			"lugar": "San Fernando (BA)"
 		},
@@ -16790,6 +19341,12 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -16821,6 +19378,12 @@
 			},
 			"prom": 6.438,
 			"calif": 16,
+			"mitad": {
+				"titular": 16,
+				"goles": 3,
+				"prom": 6.438,
+				"calif": 16
+			},
 			"nacimiento": 1974
 		},
 		{
@@ -16851,6 +19414,12 @@
 			},
 			"prom": 5.071,
 			"calif": 14,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 5.333,
+				"calif": 9
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -16884,13 +19453,19 @@
 			},
 			"prom": 5.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 2,
+				"goles": 1,
+				"prom": 5.667,
+				"calif": 3
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "San Lorenzo",
 			"abrev": "SLO",
-			"jugador": "MOREL RODRIGUEZ, Claudio",
+			"jugador": "MOREL RODRÍGUEZ, Claudio",
 			"linea": "DEF",
 			"pj": 8,
 			"titular": 8,
@@ -16916,6 +19491,12 @@
 			},
 			"prom": 5.25,
 			"calif": 8,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1978,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -16952,7 +19533,7 @@
 		{
 			"club": "San Lorenzo",
 			"abrev": "SLO",
-			"jugador": "ORTIZ, Matías Javier",
+			"jugador": "ORTÍZ, Matías Javier",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 0,
@@ -16974,6 +19555,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -17008,6 +19595,12 @@
 			},
 			"prom": 4.68,
 			"calif": 25,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 4.692,
+				"calif": 13
+			},
 			"nacimiento": 1972,
 			"lugar": "Formosa"
 		},
@@ -17036,41 +19629,14 @@
 			},
 			"prom": 5.8,
 			"calif": 35,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 5.647,
+				"calif": 17
+			},
 			"nacimiento": 1965,
 			"lugar": "Santa Fe (Santa Fe)"
-		},
-		{
-			"club": "San Lorenzo",
-			"abrev": "SLO",
-			"jugador": "RICARDO GALLARDO, Omar",
-			"linea": "MED",
-			"pj": 12,
-			"titular": 6,
-			"entro": 6,
-			"goles": 0,
-			"apertura": 1,
-			"clausura": 11,
-			"revista": [
-				"Omar Ricardo Gallardo"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2417
-			],
-			"puestos": {
-				"G": 3,
-				"SG": 1,
-				"X": 2
-			},
-			"puestosEntro": {
-				"F": 1,
-				"G": 1,
-				"SG": 4
-			},
-			"prom": 5.111,
-			"calif": 9
 		},
 		{
 			"club": "San Lorenzo",
@@ -17105,6 +19671,12 @@
 			},
 			"prom": 5.222,
 			"calif": 9,
+			"mitad": {
+				"titular": 5,
+				"goles": 1,
+				"prom": 5.5,
+				"calif": 6
+			},
 			"nacimiento": 1970,
 			"lugar": "Bell Ville (Córdoba)"
 		},
@@ -17141,6 +19713,10 @@
 			},
 			"prom": 6.1,
 			"calif": 10,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1981,
 			"lugar": "Capital Federal"
 		},
@@ -17173,6 +19749,12 @@
 			},
 			"prom": 5.857,
 			"calif": 21,
+			"mitad": {
+				"titular": 2,
+				"goles": 3,
+				"prom": 5.667,
+				"calif": 3
+			},
 			"nacimiento": 1977,
 			"lugar": "Tandil (BA)"
 		},
@@ -17210,6 +19792,12 @@
 			},
 			"prom": 4.636,
 			"calif": 11,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -17240,6 +19828,12 @@
 			},
 			"prom": 5.242,
 			"calif": 33,
+			"mitad": {
+				"titular": 15,
+				"goles": 0,
+				"prom": 5.4,
+				"calif": 15
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -17310,6 +19904,12 @@
 			},
 			"prom": 5.4,
 			"calif": 20,
+			"mitad": {
+				"titular": 15,
+				"goles": 1,
+				"prom": 5.667,
+				"calif": 15
+			},
 			"nacimiento": 1977,
 			"lugar": "Deán Funes (Córdoba)"
 		},
@@ -17347,6 +19947,12 @@
 			},
 			"prom": 5.464,
 			"calif": 28,
+			"mitad": {
+				"titular": 13,
+				"goles": 4,
+				"prom": 5.429,
+				"calif": 14
+			},
 			"nacimiento": 1977,
 			"lugar": "San Francisco (Córdoba)"
 		},
@@ -17386,6 +19992,12 @@
 			},
 			"prom": 5.6,
 			"calif": 20,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 5.444,
+				"calif": 9
+			},
 			"nacimiento": 1970,
 			"lugar": "Santo Tomé (Santa Fe)"
 		},
@@ -17422,6 +20034,12 @@
 			},
 			"prom": 5.0,
 			"calif": 19,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.111,
+				"calif": 9
+			},
 			"nacimiento": 1973,
 			"lugar": "Montevideo (Uruguay)"
 		},
@@ -17478,6 +20096,12 @@
 			},
 			"prom": 3.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 3.0,
+				"calif": 1
+			},
 			"nacimiento": 1979,
 			"lugar": "Córdoba"
 		},
@@ -17506,13 +20130,59 @@
 			},
 			"prom": 5.794,
 			"calif": 34,
+			"mitad": {
+				"titular": 19,
+				"goles": 0,
+				"prom": 5.632,
+				"calif": 19
+			},
 			"nacimiento": 1975,
 			"lugar": "Río Cuarto (Córdoba)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
 			"abrev": "TAL",
-			"jugador": "DIAZ, David Ignacio",
+			"jugador": "DURÁN, Cristian Alberto",
+			"linea": "ATA",
+			"pj": 5,
+			"titular": 1,
+			"entro": 4,
+			"goles": 0,
+			"apertura": 3,
+			"clausura": 2,
+			"revista": [
+				"Duran",
+				"Durán"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2317
+			],
+			"puestos": {
+				"F": 1
+			},
+			"puestosEntro": {
+				"F": 2,
+				"G": 1,
+				"SG": 1
+			},
+			"prom": 5.0,
+			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			},
+			"nacimiento": 1978,
+			"lugar": "Córdoba"
+		},
+		{
+			"club": "Talleres (Córdoba)",
+			"abrev": "TAL",
+			"jugador": "DÍAZ, David Ignacio",
 			"linea": "DEF",
 			"pj": 19,
 			"titular": 13,
@@ -17542,47 +20212,19 @@
 			},
 			"prom": 4.688,
 			"calif": 16,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.286,
+				"calif": 7
+			},
 			"nacimiento": 1975,
 			"lugar": "Deán Funes (Córdoba)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
 			"abrev": "TAL",
-			"jugador": "DURAN, Cristian Alberto",
-			"linea": "ATA",
-			"pj": 5,
-			"titular": 1,
-			"entro": 4,
-			"goles": 0,
-			"apertura": 3,
-			"clausura": 2,
-			"revista": [
-				"Duran",
-				"Durán"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2317
-			],
-			"puestos": {
-				"F": 1
-			},
-			"puestosEntro": {
-				"F": 2,
-				"G": 1,
-				"SG": 1
-			},
-			"prom": 5.0,
-			"calif": 2,
-			"nacimiento": 1978,
-			"lugar": "Córdoba"
-		},
-		{
-			"club": "Talleres (Córdoba)",
-			"abrev": "TAL",
-			"jugador": "FERNANDEZ, José Luis María",
+			"jugador": "FERNÁNDEZ, José Luis María",
 			"linea": "MED",
 			"pj": 24,
 			"titular": 20,
@@ -17601,17 +20243,23 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 17
 			},
 			"puestosEntro": {
-				"GF": 1,
 				"SG": 2,
+				"W": 1,
 				"X": 1
 			},
 			"prom": 4.87,
 			"calif": 23,
+			"mitad": {
+				"titular": 9,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 11
+			},
 			"nacimiento": 1973,
 			"lugar": "Córdoba"
 		},
@@ -17639,7 +20287,13 @@
 				"FC": 1
 			},
 			"prom": 4.0,
-			"calif": 1
+			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 1
+			}
 		},
 		{
 			"club": "Talleres (Córdoba)",
@@ -17665,12 +20319,18 @@
 			],
 			"puestos": {
 				"F": 1,
-				"GF": 3,
 				"SG": 6,
+				"W": 3,
 				"X": 18
 			},
 			"prom": 6.143,
 			"calif": 28,
+			"mitad": {
+				"titular": 15,
+				"goles": 9,
+				"prom": 6.267,
+				"calif": 15
+			},
 			"nacimiento": 1975,
 			"lugar": "San Francisco (Córdoba)"
 		},
@@ -17702,6 +20362,12 @@
 			},
 			"prom": 5.433,
 			"calif": 30,
+			"mitad": {
+				"titular": 18,
+				"goles": 0,
+				"prom": 5.389,
+				"calif": 18
+			},
 			"nacimiento": 1974,
 			"lugar": "Valle del Totoral (Córdoba)"
 		},
@@ -17729,8 +20395,8 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 4
 			},
 			"puestosEntro": {
@@ -17742,6 +20408,12 @@
 			},
 			"prom": 4.9,
 			"calif": 10,
+			"mitad": {
+				"titular": 6,
+				"goles": 2,
+				"prom": 5.0,
+				"calif": 8
+			},
 			"nacimiento": 1977,
 			"lugar": "Córdoba"
 		},
@@ -17771,6 +20443,12 @@
 			},
 			"prom": 5.448,
 			"calif": 29,
+			"mitad": {
+				"titular": 16,
+				"goles": 0,
+				"prom": 5.312,
+				"calif": 16
+			},
 			"nacimiento": 1966,
 			"lugar": "Humboldt (Santa Fe)"
 		},
@@ -17795,8 +20473,9 @@
 				2324
 			],
 			"puestos": {
-				"GF": 14,
-				"SG": 10
+				"GF": 11,
+				"SG": 10,
+				"W": 3
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -17806,6 +20485,12 @@
 			},
 			"prom": 5.143,
 			"calif": 28,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 4.917,
+				"calif": 12
+			},
 			"nacimiento": 1973,
 			"lugar": "Mendoza"
 		},
@@ -17836,6 +20521,12 @@
 			},
 			"prom": 5.708,
 			"calif": 24,
+			"mitad": {
+				"titular": 9,
+				"goles": 1,
+				"prom": 5.222,
+				"calif": 9
+			},
 			"nacimiento": 1972,
 			"lugar": "Lomas de Zamora (BA)"
 		},
@@ -17873,6 +20564,12 @@
 			},
 			"prom": 4.75,
 			"calif": 8,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 6
+			},
 			"nacimiento": 1966,
 			"lugar": "Gualeguay (Entre Ríos)"
 		},
@@ -17946,6 +20643,12 @@
 			},
 			"prom": 5.263,
 			"calif": 19,
+			"mitad": {
+				"titular": 11,
+				"goles": 0,
+				"prom": 5.545,
+				"calif": 11
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
@@ -17981,6 +20684,12 @@
 			},
 			"prom": 5.733,
 			"calif": 30,
+			"mitad": {
+				"titular": 10,
+				"goles": 5,
+				"prom": 6.071,
+				"calif": 14
+			},
 			"nacimiento": 1976,
 			"lugar": "Córdoba"
 		},
@@ -18037,13 +20746,19 @@
 			},
 			"prom": 4.667,
 			"calif": 6,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 4
+			},
 			"nacimiento": 1973,
 			"lugar": "Los Surgentes (Córdoba)"
 		},
 		{
 			"club": "Talleres (Córdoba)",
 			"abrev": "TAL",
-			"jugador": "SUAREZ, Silvio Daniel",
+			"jugador": "SUÁREZ, Silvio Daniel",
 			"linea": "DEF",
 			"pj": 19,
 			"titular": 17,
@@ -18073,6 +20788,12 @@
 			},
 			"prom": 5.111,
 			"calif": 18,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 5.167,
+				"calif": 6
+			},
 			"nacimiento": 1967,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -18105,6 +20826,12 @@
 			},
 			"prom": 3.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 3.5,
+				"calif": 2
+			},
 			"nacimiento": 1976,
 			"lugar": "Elche (España)"
 		},
@@ -18169,6 +20896,12 @@
 			},
 			"prom": 5.889,
 			"calif": 27,
+			"mitad": {
+				"titular": 16,
+				"goles": 1,
+				"prom": 6.062,
+				"calif": 16
+			},
 			"nacimiento": 1979,
 			"lugar": "Alta Gracia (Córdoba)"
 		},
@@ -18198,11 +20931,18 @@
 			},
 			"puestosEntro": {
 				"F": 6,
-				"GF": 2,
-				"SG": 1
+				"GF": 1,
+				"SG": 1,
+				"W": 1
 			},
 			"prom": 5.179,
 			"calif": 28,
+			"mitad": {
+				"titular": 5,
+				"goles": 3,
+				"prom": 5.455,
+				"calif": 11
+			},
 			"nacimiento": 1968,
 			"lugar": "San Miguel (Tucumán)"
 		},
@@ -18226,6 +20966,10 @@
 			"ids": [
 				2337
 			],
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1977,
 			"lugar": "Santa Fe"
 		},
@@ -18260,6 +21004,12 @@
 			},
 			"prom": 4.0,
 			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.0,
+				"calif": 2
+			},
 			"nacimiento": 1978,
 			"lugar": "Tostado (Santa Fe)"
 		},
@@ -18290,6 +21040,12 @@
 			},
 			"prom": 4.875,
 			"calif": 8,
+			"mitad": {
+				"titular": 8,
+				"goles": 0,
+				"prom": 4.875,
+				"calif": 8
+			},
 			"nacimiento": 1979,
 			"lugar": "Santa Fe"
 		},
@@ -18318,10 +21074,16 @@
 			},
 			"puestosEntro": {
 				"F": 2,
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.6,
 			"calif": 5,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.6,
+				"calif": 5
+			},
 			"nacimiento": 1972,
 			"lugar": "Asunción (Paraguay)"
 		},
@@ -18347,7 +21109,7 @@
 			],
 			"puestos": {
 				"F": 2,
-				"GF": 4,
+				"W": 4,
 				"X": 29
 			},
 			"puestosEntro": {
@@ -18355,6 +21117,12 @@
 			},
 			"prom": 5.514,
 			"calif": 35,
+			"mitad": {
+				"titular": 19,
+				"goles": 7,
+				"prom": 5.842,
+				"calif": 19
+			},
 			"nacimiento": 1972,
 			"lugar": "Santa Fe"
 		},
@@ -18374,16 +21142,16 @@
 				"Juan Pablo Cárdenas"
 			],
 			"como": [
-				"El Gráfico 1998 (solo el apellido, mismo club)"
+				"El Gráfico 1998 (mismo nombre)"
 			],
 			"ids": [
 				2359
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 4,
 				"PF": 1,
 				"SG": 1,
+				"W": 4,
 				"X": 10
 			},
 			"puestosEntro": {
@@ -18394,13 +21162,19 @@
 			},
 			"prom": 4.789,
 			"calif": 19,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 4.7,
+				"calif": 10
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Unión",
 			"abrev": "UNI",
-			"jugador": "CASTILLO, Germán Pablo",
+			"jugador": "CASTILLO, G. A.",
 			"linea": "MED",
 			"pj": 27,
 			"titular": 19,
@@ -18414,15 +21188,15 @@
 				"Germán Pablo Castillo"
 			],
 			"como": [
-				"El Gráfico 1998 (mismo nombre)"
+				"El Gráfico 1998 (iniciales en 1998, mismo club)"
 			],
 			"ids": [
 				2349
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 3,
 				"SG": 2,
+				"W": 3,
 				"X": 11,
 				"Y": 2
 			},
@@ -18434,6 +21208,12 @@
 			},
 			"prom": 5.25,
 			"calif": 24,
+			"mitad": {
+				"titular": 6,
+				"goles": 2,
+				"prom": 5.0,
+				"calif": 11
+			},
 			"nacimiento": 1977,
 			"lugar": "El Trébol (Santa Fe)"
 		},
@@ -18464,6 +21244,12 @@
 			},
 			"prom": 6.03,
 			"calif": 33,
+			"mitad": {
+				"titular": 17,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 16
+			},
 			"nacimiento": 1974,
 			"lugar": "Lomas de Zamora (BA)"
 		},
@@ -18532,6 +21318,12 @@
 			},
 			"prom": 5.107,
 			"calif": 28,
+			"mitad": {
+				"titular": 16,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 16
+			},
 			"nacimiento": 1974,
 			"lugar": "Esperanza (Santa Fe)"
 		},
@@ -18562,6 +21354,12 @@
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 1,
+				"prom": 4.0,
+				"calif": 1
+			},
 			"nacimiento": 1980,
 			"lugar": "Esperanza (Santa Fe)"
 		},
@@ -18588,17 +21386,23 @@
 				798
 			],
 			"puestos": {
-				"GF": 2,
 				"SG": 9,
+				"W": 2,
 				"X": 8
 			},
 			"puestosEntro": {
-				"GF": 1,
 				"PF": 1,
+				"W": 1,
 				"X": 3
 			},
 			"prom": 5.273,
 			"calif": 22,
+			"mitad": {
+				"titular": 10,
+				"goles": 1,
+				"prom": 4.7,
+				"calif": 10
+			},
 			"nacimiento": 1973,
 			"lugar": "Córdoba (Córdoba)"
 		},
@@ -18631,6 +21435,12 @@
 			},
 			"prom": 4.667,
 			"calif": 9,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.333,
+				"calif": 6
+			},
 			"nacimiento": 1967,
 			"lugar": "Empalme Villa Constitución (Santa Fe)"
 		},
@@ -18660,11 +21470,17 @@
 			"puestosEntro": {
 				"F": 3,
 				"G": 1,
-				"GF": 1,
-				"SG": 1
+				"SG": 1,
+				"W": 1
 			},
 			"prom": 4.6,
 			"calif": 5,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.6,
+				"calif": 5
+			},
 			"nacimiento": 1978,
 			"lugar": "Bell Ville (Córdoba)"
 		},
@@ -18693,6 +21509,12 @@
 			},
 			"prom": 5.237,
 			"calif": 38,
+			"mitad": {
+				"titular": 19,
+				"goles": 8,
+				"prom": 5.474,
+				"calif": 19
+			},
 			"nacimiento": 1978,
 			"lugar": "Arroyito (Córdoba)"
 		},
@@ -18729,7 +21551,7 @@
 		{
 			"club": "Unión",
 			"abrev": "UNI",
-			"jugador": "LLINAS, Rodrigo Fernando",
+			"jugador": "LLINÁS, Rodrigo Fernando",
 			"linea": "ARQ",
 			"pj": 6,
 			"titular": 4,
@@ -18755,6 +21577,12 @@
 			},
 			"prom": 5.8,
 			"calif": 5,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 6.667,
+				"calif": 3
+			},
 			"nacimiento": 1975,
 			"lugar": "Santa Fe"
 		},
@@ -18786,6 +21614,12 @@
 			},
 			"prom": 5.429,
 			"calif": 7,
+			"mitad": {
+				"titular": 7,
+				"goles": 2,
+				"prom": 5.429,
+				"calif": 7
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Fe"
 		},
@@ -18812,18 +21646,24 @@
 			],
 			"puestos": {
 				"G": 4,
-				"GF": 1,
 				"SG": 18,
+				"W": 1,
 				"X": 1
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 1,
 				"SG": 1,
+				"W": 1,
 				"X": 2
 			},
 			"prom": 4.929,
 			"calif": 28,
+			"mitad": {
+				"titular": 10,
+				"goles": 0,
+				"prom": 5.083,
+				"calif": 12
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Fe"
 		},
@@ -18853,6 +21693,12 @@
 			},
 			"prom": 4.912,
 			"calif": 34,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 4.882,
+				"calif": 17
+			},
 			"nacimiento": 1967,
 			"lugar": "Mercedes (BA)"
 		},
@@ -18881,13 +21727,19 @@
 			},
 			"puestosEntro": {
 				"F": 5,
-				"GF": 1,
 				"SG": 3,
+				"W": 1,
 				"X": 5,
 				"Y": 1
 			},
 			"prom": 5.5,
 			"calif": 26,
+			"mitad": {
+				"titular": 10,
+				"goles": 2,
+				"prom": 5.071,
+				"calif": 14
+			},
 			"nacimiento": 1977,
 			"lugar": "Puerto Ordaz (Venezuela)"
 		},
@@ -18916,6 +21768,12 @@
 			},
 			"prom": 7.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 7.0,
+				"calif": 1
+			},
 			"nacimiento": 1977,
 			"lugar": "Santa Fe"
 		},
@@ -18945,6 +21803,12 @@
 			},
 			"prom": 5.5,
 			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1973
 		},
 		{
@@ -18979,6 +21843,12 @@
 			},
 			"prom": 4.909,
 			"calif": 22,
+			"mitad": {
+				"titular": 7,
+				"goles": 3,
+				"prom": 4.929,
+				"calif": 14
+			},
 			"nacimiento": 1977,
 			"lugar": "Santa Fe"
 		},
@@ -19007,6 +21877,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1971,
 			"lugar": "Villa Constitución (Santa Fe)"
 		},
@@ -19066,6 +21942,10 @@
 				"SG": 3,
 				"X": 2
 			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1975,
 			"lugar": "Villa Mineti (Santa Fe)"
 		},
@@ -19097,6 +21977,12 @@
 			},
 			"prom": 5.286,
 			"calif": 35,
+			"mitad": {
+				"titular": 17,
+				"goles": 1,
+				"prom": 5.235,
+				"calif": 17
+			},
 			"nacimiento": 1969,
 			"lugar": "Pigüe (BA)"
 		},
@@ -19129,6 +22015,12 @@
 			},
 			"prom": 4.917,
 			"calif": 12,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 4.4,
+				"calif": 5
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Fe"
 		},
@@ -19192,6 +22084,12 @@
 			},
 			"prom": 5.333,
 			"calif": 18,
+			"mitad": {
+				"titular": 16,
+				"goles": 3,
+				"prom": 5.312,
+				"calif": 16
+			},
 			"nacimiento": 1976,
 			"lugar": "Santa Fe"
 		},
@@ -19222,7 +22120,13 @@
 				"X": 2
 			},
 			"prom": 5.0,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -19246,11 +22150,17 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 5,
+				"W": 5,
 				"X": 20
 			},
 			"prom": 5.926,
 			"calif": 27,
+			"mitad": {
+				"titular": 15,
+				"goles": 2,
+				"prom": 5.8,
+				"calif": 15
+			},
 			"nacimiento": 1973,
 			"lugar": "Capital Federal"
 		},
@@ -19279,6 +22189,12 @@
 			},
 			"prom": 5.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 1
+			},
 			"nacimiento": 1978
 		},
 		{
@@ -19306,17 +22222,23 @@
 				"X": 1
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.667,
 			"calif": 3,
+			"mitad": {
+				"titular": 1,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			},
 			"nacimiento": 1975,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Vélez Sarsfield",
 			"abrev": "VEL",
-			"jugador": "BUJAN, Esteban",
+			"jugador": "BUJÁN, Esteban",
 			"linea": "MED",
 			"pj": 7,
 			"titular": 5,
@@ -19343,6 +22265,12 @@
 			},
 			"prom": 4.6,
 			"calif": 5,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
@@ -19368,15 +22296,45 @@
 			],
 			"puestos": {
 				"F": 6,
-				"GF": 2,
 				"SG": 3,
+				"W": 2,
 				"X": 3,
 				"Y": 7
 			},
 			"prom": 5.143,
 			"calif": 21,
+			"mitad": {
+				"titular": 12,
+				"goles": 2,
+				"prom": 5.0,
+				"calif": 12
+			},
 			"nacimiento": 1972,
 			"lugar": "Capital Federal"
+		},
+		{
+			"club": "Vélez Sarsfield",
+			"abrev": "VEL",
+			"jugador": "CANTORO, Lucas Maximiliano",
+			"linea": "MED",
+			"pj": 1,
+			"titular": 0,
+			"entro": 1,
+			"goles": 0,
+			"apertura": 0,
+			"clausura": 1,
+			"revista": [
+				"Lucas Maximiliano Cantoro"
+			],
+			"como": [
+				"nuevo (la planilla del Apertura 1998)"
+			],
+			"ids": [
+				2509
+			],
+			"puestosEntro": {
+				"X": 1
+			}
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -19403,10 +22361,14 @@
 				"X": 1
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 4.0,
 			"calif": 1,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			},
 			"nacimiento": 1976,
 			"lugar": "Ramos Mejía (BA)"
 		},
@@ -19442,6 +22404,12 @@
 			},
 			"prom": 5.353,
 			"calif": 17,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.857,
+				"calif": 7
+			},
 			"nacimiento": 1967,
 			"lugar": "Morón (BA)"
 		},
@@ -19468,8 +22436,9 @@
 			],
 			"puestos": {
 				"G": 1,
-				"GF": 5,
-				"SG": 9
+				"GF": 1,
+				"SG": 9,
+				"W": 4
 			},
 			"puestosEntro": {
 				"F": 1,
@@ -19480,6 +22449,12 @@
 			},
 			"prom": 5.2,
 			"calif": 20,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 5.091,
+				"calif": 11
+			},
 			"nacimiento": 1980,
 			"lugar": "Villa Flandria, Luján (Buenos Aires)"
 		},
@@ -19509,6 +22484,12 @@
 			},
 			"prom": 6.077,
 			"calif": 26,
+			"mitad": {
+				"titular": 13,
+				"goles": 3,
+				"prom": 6.077,
+				"calif": 13
+			},
 			"nacimiento": 1965,
 			"lugar": "Luque (Paraguay)"
 		},
@@ -19542,6 +22523,12 @@
 			},
 			"prom": 4.625,
 			"calif": 8,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 6
+			},
 			"nacimiento": 1968,
 			"lugar": "Monte Buey (Córdoba)"
 		},
@@ -19571,12 +22558,19 @@
 			},
 			"puestosEntro": {
 				"F": 2,
-				"GF": 3,
+				"GF": 2,
+				"W": 1,
 				"X": 1,
 				"Y": 1
 			},
 			"prom": 5.059,
 			"calif": 17,
+			"mitad": {
+				"titular": 8,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 11
+			},
 			"nacimiento": 1974,
 			"lugar": "General Rodríguez (BA)"
 		},
@@ -19614,6 +22608,12 @@
 			},
 			"prom": 5.0,
 			"calif": 24,
+			"mitad": {
+				"titular": 7,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 11
+			},
 			"nacimiento": 1978,
 			"lugar": "Mar del Plata (BA)"
 		},
@@ -19639,8 +22639,8 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 5,
 				"PF": 10,
+				"W": 5,
 				"X": 3
 			},
 			"puestosEntro": {
@@ -19651,6 +22651,12 @@
 			},
 			"prom": 5.167,
 			"calif": 24,
+			"mitad": {
+				"titular": 11,
+				"goles": 1,
+				"prom": 5.154,
+				"calif": 13
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -19689,6 +22695,12 @@
 			},
 			"prom": 5.056,
 			"calif": 18,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 5
+			},
 			"nacimiento": 1976,
 			"lugar": "Lanús (BA)"
 		},
@@ -19718,11 +22730,17 @@
 			},
 			"puestosEntro": {
 				"F": 1,
-				"GF": 3,
+				"W": 3,
 				"X": 2
 			},
 			"prom": 5.0,
 			"calif": 4,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -19749,8 +22767,8 @@
 			],
 			"puestos": {
 				"G": 3,
-				"GF": 1,
 				"SG": 4,
+				"W": 1,
 				"X": 6
 			},
 			"puestosEntro": {
@@ -19761,6 +22779,12 @@
 			},
 			"prom": 5.278,
 			"calif": 18,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 5.667,
+				"calif": 6
+			},
 			"nacimiento": 1979,
 			"lugar": "Gral. Villegas (BA)"
 		},
@@ -19791,13 +22815,19 @@
 			},
 			"prom": 5.583,
 			"calif": 12,
+			"mitad": {
+				"titular": 6,
+				"goles": 0,
+				"prom": 5.167,
+				"calif": 6
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Vélez Sarsfield",
 			"abrev": "VEL",
-			"jugador": "GONZALEZ, Roy Aníbal",
+			"jugador": "GONZÁLEZ, Roy Aníbal",
 			"linea": "MED",
 			"pj": 14,
 			"titular": 8,
@@ -19817,7 +22847,7 @@
 				2391
 			],
 			"puestos": {
-				"GF": 5,
+				"W": 5,
 				"X": 3
 			},
 			"puestosEntro": {
@@ -19827,6 +22857,12 @@
 			},
 			"prom": 5.1,
 			"calif": 10,
+			"mitad": {
+				"titular": 6,
+				"goles": 1,
+				"prom": 5.167,
+				"calif": 6
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -19860,6 +22896,12 @@
 			},
 			"prom": 5.0,
 			"calif": 9,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 5.0,
+				"calif": 5
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -19886,11 +22928,17 @@
 			],
 			"puestos": {
 				"G": 3,
-				"GF": 4,
-				"SG": 15
+				"SG": 15,
+				"W": 4
 			},
 			"prom": 5.364,
 			"calif": 22,
+			"mitad": {
+				"titular": 11,
+				"goles": 0,
+				"prom": 5.273,
+				"calif": 11
+			},
 			"nacimiento": 1974,
 			"lugar": "San Justo (BA)"
 		},
@@ -19927,6 +22975,12 @@
 			},
 			"prom": 6.0,
 			"calif": 23,
+			"mitad": {
+				"titular": 11,
+				"goles": 5,
+				"prom": 6.333,
+				"calif": 12
+			},
 			"nacimiento": 1976,
 			"lugar": "Haedo (BA)"
 		},
@@ -19955,7 +23009,13 @@
 				"PF": 1
 			},
 			"prom": 4.5,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -19979,6 +23039,10 @@
 			],
 			"puestosEntro": {
 				"X": 1
+			},
+			"mitad": {
+				"titular": 0,
+				"goles": 0
 			}
 		},
 		{
@@ -20006,7 +23070,13 @@
 				"GF": 2
 			},
 			"prom": 4.5,
-			"calif": 6
+			"calif": 6,
+			"mitad": {
+				"titular": 3,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			}
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -20032,7 +23102,7 @@
 				1809
 			],
 			"puestos": {
-				"GF": 3,
+				"W": 3,
 				"X": 3
 			},
 			"puestosEntro": {
@@ -20043,32 +23113,14 @@
 			},
 			"prom": 5.5,
 			"calif": 6,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 5.5,
+				"calif": 2
+			},
 			"nacimiento": 1978,
 			"lugar": "Paraná (Entre Ríos)"
-		},
-		{
-			"club": "Vélez Sarsfield",
-			"abrev": "VEL",
-			"jugador": "MAXIMILIANO CANTORO, Lucas",
-			"linea": "MED",
-			"pj": 1,
-			"titular": 0,
-			"entro": 1,
-			"goles": 0,
-			"apertura": 0,
-			"clausura": 1,
-			"revista": [
-				"Lucas Maximiliano Cantoro"
-			],
-			"como": [
-				"nuevo (la planilla del Apertura 1998)"
-			],
-			"ids": [
-				2509
-			],
-			"puestosEntro": {
-				"X": 1
-			}
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -20102,6 +23154,12 @@
 			},
 			"prom": 5.591,
 			"calif": 22,
+			"mitad": {
+				"titular": 12,
+				"goles": 0,
+				"prom": 5.615,
+				"calif": 13
+			},
 			"nacimiento": 1977,
 			"lugar": "Capital Federal"
 		},
@@ -20136,6 +23194,12 @@
 			},
 			"prom": 4.75,
 			"calif": 4,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.667,
+				"calif": 3
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -20161,8 +23225,9 @@
 			],
 			"puestos": {
 				"G": 2,
-				"GF": 3,
+				"GF": 2,
 				"SG": 1,
+				"W": 1,
 				"X": 5
 			},
 			"prom": 5.273,
@@ -20221,6 +23286,12 @@
 			},
 			"prom": 5.92,
 			"calif": 25,
+			"mitad": {
+				"titular": 15,
+				"goles": 7,
+				"prom": 5.867,
+				"calif": 15
+			},
 			"nacimiento": 1974,
 			"lugar": "Capital Federal"
 		},
@@ -20248,12 +23319,18 @@
 				"PF": 2
 			},
 			"prom": 6.0,
-			"calif": 2
+			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 6.0,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Vélez Sarsfield",
 			"abrev": "VEL",
-			"jugador": "RAMIREZ, César",
+			"jugador": "RAMÍREZ, César",
 			"linea": "ATA",
 			"pj": 10,
 			"titular": 6,
@@ -20308,6 +23385,12 @@
 			},
 			"prom": 5.25,
 			"calif": 4,
+			"mitad": {
+				"titular": 4,
+				"goles": 0,
+				"prom": 5.25,
+				"calif": 4
+			},
 			"nacimiento": 1978
 		},
 		{
@@ -20365,6 +23448,12 @@
 			},
 			"prom": 5.35,
 			"calif": 20,
+			"mitad": {
+				"titular": 9,
+				"goles": 0,
+				"prom": 5.444,
+				"calif": 9
+			},
 			"nacimiento": 1968,
 			"lugar": "Córdoba (Córdoba)"
 		},
@@ -20397,13 +23486,19 @@
 			},
 			"prom": 4.857,
 			"calif": 7,
+			"mitad": {
+				"titular": 5,
+				"goles": 0,
+				"prom": 4.8,
+				"calif": 5
+			},
 			"nacimiento": 1979,
 			"lugar": "Capital Federal"
 		},
 		{
 			"club": "Vélez Sarsfield",
 			"abrev": "VEL",
-			"jugador": "VALDEMARIN, Lucas",
+			"jugador": "VALDEMARÍN, Lucas",
 			"linea": "ATA",
 			"pj": 2,
 			"titular": 1,
@@ -20424,10 +23519,16 @@
 				"F": 1
 			},
 			"puestosEntro": {
-				"GF": 1
+				"W": 1
 			},
 			"prom": 5.0,
 			"calif": 2,
+			"mitad": {
+				"titular": 1,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 2
+			},
 			"nacimiento": 1978,
 			"lugar": "Capital Federal"
 		},
@@ -20460,7 +23561,11 @@
 				"F": 1
 			},
 			"prom": 5.5,
-			"calif": 4
+			"calif": 4,
+			"mitad": {
+				"titular": 0,
+				"goles": 0
+			}
 		},
 		{
 			"club": "Vélez Sarsfield",
@@ -20492,6 +23597,12 @@
 			},
 			"prom": 4.947,
 			"calif": 19,
+			"mitad": {
+				"titular": 12,
+				"goles": 2,
+				"prom": 5.0,
+				"calif": 12
+			},
 			"nacimiento": 1968,
 			"lugar": "Zárate (BA)"
 		},
@@ -20513,7 +23624,7 @@
 				"Zárate"
 			],
 			"como": [
-				"El Gráfico 1998 (mismo nombre)"
+				"El Gráfico 1998 (solo el apellido, mismo club)"
 			],
 			"ids": [
 				2390
@@ -20528,6 +23639,12 @@
 			},
 			"prom": 5.286,
 			"calif": 7,
+			"mitad": {
+				"titular": 3,
+				"goles": 1,
+				"prom": 5.0,
+				"calif": 4
+			},
 			"nacimiento": 1978,
 			"lugar": "Haedo (BA)"
 		}

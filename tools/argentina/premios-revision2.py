@@ -38,7 +38,7 @@ f1 = lambda x: f"{x:.1f}".replace(".", ",")
 f2 = lambda x: f"{x:.2f}".replace(".", ",")
 # (25/12/2026: hasta 1998, con 1990-1998 de premios-revision2-datos.py; el
 # usuario: "amplialo hasta 1998 con la lectura de El Gráfico")
-HASTA = 1998
+HASTA = 1999  # (1998 hasta el 31/12/2026)
 
 # ---------------------------------------------------------------------------
 # 1. El archivo: jugadores, OVR y puesto de cada temporada, premios
@@ -469,7 +469,7 @@ def ranking(s, q, ganador=None):
                 for x in r:  # el que más veces entró desde el banco
                     x["_l"] += 0.5 * ze[id(x)]
             return sorted(r, key=lambda x: -x["_l"])
-        elif s in set(range(1970, 1990)) | {1992, 1998}:
+        elif s in set(range(1970, 1990)) | {1992, 1998, 1999}:
             # (desde el 25/12/2026 (2), la regla del juego: titular en menos de
             # la mitad de sus partidos; antes, entrar desde el banco la mitad de
             # las veces que fue titular, y entraban Batista 1990 o Francescoli 1996)

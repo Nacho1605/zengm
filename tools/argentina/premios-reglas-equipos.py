@@ -38,7 +38,7 @@ ARCHIVO, INFORME = sys.argv[1], sys.argv[2]
 DEC = json.load(open("data/argentina/premios/decisiones-usuario.json"))["temporadas"]
 L = json.load(open(ARCHIVO))
 ABR = {t["tid"]: t["abbrev"] for t in L["teams"]}
-TITULARES_REALES = set(range(1970, 1990)) | {1992, 1998}
+TITULARES_REALES = set(range(1970, 1990)) | {1992, 1998, 1999}
 EQ = {"TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A"}
 LI = {"TOTS-D": "D", "TOTS-M": "M", "TOTS-A": "A"}
 
@@ -72,7 +72,7 @@ for p in L["players"]:
     nom = (p.get("firstName", "") + " " + p.get("lastName", "")).strip()
     for r in p.get("stats", []):
         s = r["season"]
-        if r["playoffs"] or not r.get("gp") or not 1931 <= s <= 1998 or s not in rat:
+        if r["playoffs"] or not r.get("gp") or not 1931 <= s <= 1999 or s not in rat:
             continue
         x = d[s].setdefault(p["pid"], {"nombre": nom, "gp": 0, "gs": 0, "tids": Counter(), "pos": rat[s]["pos"]})
         x["gp"] += r["gp"]
@@ -80,7 +80,7 @@ for p in L["players"]:
         x["tids"][r["tid"]] += r["gp"]
     for a in p.get("awards", []):
         s = a.get("season")
-        if a.get("rank") == 1 and a.get("shortName") and s and 1931 <= s <= 1998:
+        if a.get("rank") == 1 and a.get("shortName") and s and 1931 <= s <= 1999:
             gan[s].setdefault(EQ.get(a["shortName"], a["shortName"]), []).append(p["pid"])
 
 problemas = defaultdict(list)

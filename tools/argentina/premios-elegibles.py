@@ -49,7 +49,7 @@ RAIZ = Path(__file__).resolve().parents[2]
 D = RAIZ / "data/argentina"
 ARCHIVO = sys.argv[1]
 SALIDA = Path(sys.argv[2]) if len(sys.argv) > 2 else D / "premios/elegibles-1931-1998.json"
-DESDE, HASTA = 1931, 1998
+DESDE, HASTA = 1931, 1999  # (1998 hasta el 31/12/2026)
 MEJORA_MIN = 2
 norm = lambda s: " ".join(unicodedata.normalize("NFD", str(s)).encode("ascii", "ignore").decode().lower().split())
 

@@ -63,7 +63,7 @@ def dia(x):
 
 T = {}
 # --- clubes y corte, de los partidos de liga
-for s in range(1931, 1999):
+for s in range(1931, 2000):
     f = D / f"partidos-historicos/{s}.json"
     if not f.exists():
         continue
@@ -206,7 +206,7 @@ def nombre_sem(x, club, s):
 # solo dos fechas: sin corte de los jugadores, como 1989-90 y 1990-91)
 # 1991-92 y 1997-98, de las filas de El Gráfico (partidos de cada torneo); en
 # 1997-98, los goles, titularidades y el promedio del Apertura, de la hoja Sem.
-for anio, archivo in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json")):
+for anio, archivo in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json"), (1999, "eg-1999-filas.json")):
     t = T.get(anio)
     if t is None or t["corte"] is None:
         continue
@@ -219,6 +219,14 @@ for anio, archivo in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json")
         y["pj1"] += x.get("apertura", 0)
         y["tit"] += x.get("titular", 0)
         y["goles"] += x.get("goles", 0)
+        # (1998-99, desde el 31/12/2026: el Apertura viene en la fila)
+        m = x.get("mitad")
+        if m:
+            y["tit1"] += m["titular"]
+            y["goles1"] += m["goles"]
+            if m.get("calif"):
+                y["prom1"] += m["prom"] * m["calif"]
+                y["promPj1"] += m["calif"]
 if 1998 in T:
     t = T[1998]
     _m98 = json.load(open(D / "historicos/eg-mismo-jugador.json")).get("1998", {})

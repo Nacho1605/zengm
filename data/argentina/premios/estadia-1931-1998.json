@@ -11442,7 +11442,7 @@
 "Campeonato Nacional": 3
 }
 },
-"daniel vicente arico": {
+"daniel arico": {
 "estadia": 14,
 "club": 50,
 "torneos": {
@@ -16143,7 +16143,7 @@
 "Campeonato Nacional": 16
 }
 },
-"daniel vicente arico": {
+"daniel arico": {
 "estadia": 38,
 "club": 54,
 "torneos": {
@@ -37140,7 +37140,7 @@
 "Clausura 1992": 8
 }
 },
-"de santis": {
+"pablo luis de santis": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -47160,7 +47160,7 @@
 "Apertura 1997": 1
 }
 },
-"rodriguez pena": {
+"hector rodriguez pena": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -48120,7 +48120,7 @@
 "Apertura 1997": 13
 }
 },
-"maximiliano raul estevez": {
+"maximiliano estevez": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -48400,7 +48400,7 @@
 "Apertura 1997": 1
 }
 },
-"flores coronel": {
+"sebastian flores coronel": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -48797,6 +48797,1651 @@
 "club": 38,
 "torneos": {
 "Clausura 1998": 5
+}
+}
+}
+},
+"1999": {
+"ARG": {
+"hugo brizuela": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 18
+}
+},
+"diego luis cogliandro": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 17
+}
+},
+"diego hernan de la vega": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"nestor fabian fernandez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"mariano andres herron": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 5
+}
+},
+"pablo martin salomon sabbag": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 7
+}
+},
+"ricardo viveros": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 9
+}
+},
+"fernando zagharian": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+}
+},
+"BEL": {
+"diego alejandro alarcon": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 9
+}
+},
+"horacio garcia": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 11
+}
+},
+"grabinsky": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"carlos gomez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"marcelo hugo herrera": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 18
+}
+},
+"jarast": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"luiz fernando": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 17
+}
+},
+"gaston enrique martina": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 9
+}
+},
+"carlos gabriel wenceslao rodriguez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"marcelo rosin": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"luis enrique rueda": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 17
+}
+},
+"dario alberto sala": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"sergio daniel umpierrez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 10
+}
+},
+"dario jesus zarate": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+}
+},
+"BOC": {
+"roberto carlos abbondancieri": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 8
+}
+},
+"juan manuel arostegui": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"sebastian battaglia": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"ariel sebastian carreno": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"fabricio coloccini": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"christian juan dollberg": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"furios": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"adrian sergio guillermo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 6
+}
+},
+"esteban jose herrera": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"cristian munoz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"f. ortiz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"emiliano juan rey": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"guillermo miguel valdez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+}
+},
+"COL": {
+"silvio azogue": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 5
+}
+},
+"gaston fernando cordoba": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 17
+}
+},
+"leonardo nicolas diaz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 8
+}
+},
+"christian favre": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"eduardo luis iachetti": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"joaquin irigoytia": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"hector rodriguez pena": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"eduardo juan ramon romani": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"ariel segalla": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"cristian gabriel torres": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+}
+},
+"EST": {
+"carlos sebastian andersen": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"jorge s. baratteri": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 10
+}
+},
+"leandro damian benitez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"juan brown": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"gabriel alberto cardano": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 6
+}
+},
+"horacio cardozo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"maximiliano cejas": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"bruno gimenez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 15
+}
+},
+"roberto martin lanfranchi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 5
+}
+},
+"lezica": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"olages": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"hugo leonardo perez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 4
+}
+},
+"mauricio piersimone": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 11
+}
+},
+"carlos alberto yaque": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 16
+}
+}
+},
+"FCO": {
+"agustin de la canal": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"nicolas ignacio diez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 14
+}
+},
+"mariano javier fossas": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"walter david gonzalez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"nicolas hernandez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"hudaied": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"hernan fernando oviedo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 5
+}
+},
+"luis alberto sosa": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"cristian alberto tula": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"tartara": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"vega": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 6
+}
+}
+},
+"GIM": {
+"barclay": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"ruben dario ferrer": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"alberto marcico": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 10
+}
+}
+},
+"GJU": {
+"jose luis almaraz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"silvio ricardo andrade": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"hector javier arce": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"martin mariano boasso": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 16
+}
+},
+"victor hugo chazarreta": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"elias gustavo antonio coronel": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"sergio daniel dopazo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 15
+}
+},
+"carlos enrique garnier": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 10
+}
+},
+"pedro alberto guiberguis": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 8
+}
+},
+"mariano francisco inglemona": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"jose maria paz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 6
+}
+},
+"andres sebastian romano": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"carmelo daniel ruscitto": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 11
+}
+}
+},
+"HUR": {
+"carlos julio bustos": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 8
+}
+},
+"pablo ignacio calandria": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 6
+}
+},
+"samuel cappa": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"roberto chaparro": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"juan domingo contreras": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 5
+}
+},
+"alfredo cotera": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 6
+}
+},
+"christian fernandez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 8
+}
+},
+"emiliano garre": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"luis oscar gonzalez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 7
+}
+},
+"marcos juan gutierrez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 11
+}
+},
+"luis islas": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 19
+}
+},
+"diego cesar ledesma": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 5
+}
+},
+"raul osvaldo lopez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 7
+}
+},
+"sebastian morquio": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 14
+}
+},
+"martin omar rios": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 7
+}
+},
+"scredis": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"osvaldo javier sodero": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"nicolas vara": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+}
+},
+"IND": {
+"jose fabian albornoz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 4
+}
+},
+"claudio david arzeno": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"avila": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"carlos castilla": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"diego forlan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"faryd camilo mondragon": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 17
+}
+},
+"cesar alfredo velazquez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+}
+},
+"LAN": {
+"javier almiron": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"andres alberto bressan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 10
+}
+},
+"coria": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"cristian de la corte": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"patricio gonzalez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"julian kmet": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 11
+}
+},
+"javier morales": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 10
+}
+},
+"hernan alejandro raices": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 6
+}
+},
+"martin javier roman": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+}
+},
+"NOB": {
+"ricardo acevedo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"raul damiani": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"sebastian dominguez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"cristian grabinski": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"pavoni": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"pablo andres pooli": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 7
+}
+},
+"juan cruz real": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"ariel david ruggeri": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"victor gabriel toledo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"pablo cesar villar": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"julio alberto zamora": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 13
+}
+}
+},
+"PLA": {
+"barbas": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"esteban horacio busto": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 14
+}
+},
+"diego marcelo ceballos": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"claudinho": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 4
+}
+},
+"enrique eugenio colliard": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 10
+}
+},
+"henrique da silva": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 6
+}
+},
+"javier andres formidabile": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"marcelo hugo herrera": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 6
+}
+},
+"daniel nelson landriel": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"daniel fernando peinado": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 10
+}
+},
+"diego gabriel rivarola": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"mariano sardi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"walter adrian viqueira": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"zunino": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+}
+},
+"RAC": {
+"bastia": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 14
+}
+},
+"walter adrian caceres": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"luciano castillo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 11
+}
+},
+"hugo rolando corbalan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"pablo cucit": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"nicolas ignacio diez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"andres ernesto gaitan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"gonzalo daniel gaitan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 7
+}
+},
+"gabriel harguindeguy": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"mariano alcides juan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 5
+}
+},
+"javier musa": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"damian pessacq": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"vicente principiano": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 7
+}
+},
+"gonzalo rodriguez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"julio suarez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"zubeldia": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+}
+},
+"RIV": {
+"celso ayala": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"luciano beutler": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"nelson rafael cuevas": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 6
+}
+},
+"leonel fernando gancedo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 15
+}
+},
+"gandolfi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"garce": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"gustavo adrian lombardi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 7
+}
+},
+"mallea": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"jose maria paz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 5
+}
+},
+"leonardo alfredo ramos": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 15
+}
+},
+"santiago hernan solari": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 15
+}
+}
+},
+"ROS": {
+"sergio becerra": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"eduardo ariel bustos montoya": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 12
+}
+},
+"marcelo carracedo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 17
+}
+},
+"francisco cassiani": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 10
+}
+},
+"cristian daniel colusso": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 7
+}
+},
+"javier edgardo campora": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"walter nicolas gaitan": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 16
+}
+},
+"ezequiel iglesias": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"cesar hernan medina": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"juan pablo rochi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 4
+}
+},
+"emanuel diego ruiz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"laureano martin tombolini": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"ruben mario villarreal": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+}
+},
+"SLO": {
+"alberto acosta": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 13
+}
+},
+"federico basavilbaso": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 14
+}
+},
+"adrian norberto coria": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 10
+}
+},
+"esquivel": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"claudio huertas": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"marcelo ledesma": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"federico lussenhoff": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 16
+}
+},
+"ariel alfredo montenegro": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 4
+}
+},
+"hector mario nunez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"matias javier ortiz": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"gustavo zapata": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 8
+}
+}
+},
+"TAL": {
+"jorge luis ciancaglini": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 4
+}
+},
+"pablo alberto cuba": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"ramon galarza": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"fernando nicolas oliva": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 14
+}
+},
+"roth": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+},
+"pablo marcelo trobbiani": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"david vega": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 3
+}
+}
+},
+"UNI": {
+"ignacio arroyo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"cristian biaggioni": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 8
+}
+},
+"harles bourdier": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 6
+}
+},
+"cristian edgardo domizi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 18
+}
+},
+"matias donnet": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 5
+}
+},
+"lorenzo garro": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 7
+}
+},
+"juan jose jayo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 15
+}
+},
+"carlos martin mazzoni": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 7
+}
+},
+"diego olivera": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"felix ismael pereyra": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"gustavo daniel raggio": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"carlos leonardo rodriguez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"julio valli": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 13
+}
+}
+},
+"VEL": {
+"cristian bardaro": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 3
+}
+},
+"juan dario batalla": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"lucas maximiliano cantoro": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 1
+}
+},
+"ariel pablo ercoli": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 8
+}
+},
+"walter ledesma": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"leiva": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 1
+}
+},
+"guillermo morigi": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 11
+}
+},
+"obolo": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"mauricio pellegrino": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
+}
+},
+"cesar ramirez": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 10
+}
+},
+"ruben dario rivero": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 4
+}
+},
+"schmidhalter": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Clausura 1999": 2
+}
+},
+"lucas valdemarin": {
+"estadia": 19,
+"club": 38,
+"torneos": {
+"Apertura 1998": 2
 }
 }
 }

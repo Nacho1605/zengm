@@ -151,7 +151,7 @@ def hoja(wb, nombre):
 # --- El Gráfico hasta 1997-98 (anuario_eg.py, con 1991-92 y 1997-98)
 wa = openpyxl.load_workbook(DATOS / "tablas-historicas/fuente/anuarios_1967_1989_parte2.xlsx", read_only=True, data_only=True)
 N67 = {r[3] for r in wa["Jugadores"].iter_rows(min_row=2, values_only=True) if r and r[3]}
-_, personas, _ = anuario_eg.leer(PLANILLA, N67, con_1998=True)
+_, personas, _ = anuario_eg.leer(PLANILLA, N67, con_1998=True, con_1999=False)
 canon = {f: n for n, p in personas.items() for f in p["formas"]}
 info = {}
 for n, p in personas.items():
@@ -240,29 +240,30 @@ def separar(completo, apellido):
 def nombre_nuevo(x, id_=None):
     """'APELLIDO, Nombres' con el nombre completo de la planilla; el apellido,
     como lo imprime la revista (el final del nombre completo que coincide con
-    una forma de la revista)."""
+    una forma de la revista). Con las tildes y la ñ de la planilla
+    ("ANTUÑA", "GARCÉ"), que historicos-tanda.py pasa al nombre del juego."""
     completo = max(x["completo"], key=len) if x["completo"] else max(x["nombres"], key=lambda k: (x["nombres"][k], len(k)))
     if "," in completo:
-        return sin(completo.partition(",")[0]) + ", " + completo.partition(",")[2].strip()
+        return completo.partition(",")[0].upper() + ", " + completo.partition(",")[2].strip()
     w = completo.split()
     if len(w) == 1:
-        return sin(w[0])
+        return w[0].upper()
     for ap, _ in COMA.get(id_, Counter()).most_common():
         par = separar(completo, ap)
         if par:
-            return f"{sin(par[0])}, {par[1]}"
+            return f"{par[0].upper()}, {par[1]}"
     # sin guía ni plantel: el apellido más corto con que la imprime la revista
     # (sin contar el nombre entero)
     ks = []
     for f in x["figura"]:
         fw = [p for p in f.split() if not (len(p) == 2 and p.endswith("."))]
-        for k in range(min(len(fw), len(w) - 1), 0, -1):
-            if [sin(p) for p in w[-k:]] == [sin(p) for p in fw[-k:]]:
-                ks.append(k)
-                break
+        # (la forma entera es el final del nombre: "Cantoro", no "Lucas
+        # Maximiliano Cantoro")
+        if 0 < len(fw) < len(w) and [sin(p) for p in w[-len(fw):]] == [sin(p) for p in fw]:
+            ks.append(len(fw))
     k = min(ks) if ks else 1
     NOMBRE_SIN_GUIA.append(completo)
-    return f"{sin(' '.join(w[-k:]))}, {' '.join(w[:-k])}"
+    return f"{' '.join(w[-k:]).upper()}, {' '.join(w[:-k])}"
 
 
 def compatibles(a, b):
@@ -283,7 +284,7 @@ def candidatos(x):
     formas = set(x["nombres"]) | x["completo"] | x["figura"]
     nac = x["nac"]
     salida = {}
-    for forma in formas:
+    for forma in sorted(formas):
         w = palabras(forma)
         iniciales = [p for p in w if len(p) == 1]
         w = [p for p in w if len(p) > 1]
@@ -331,6 +332,10 @@ def candidatos(x):
     return salida
 
 
+NOMBRES_TANDAS = {}
+for t in range(1, 6):
+    for e in json.load(open(DATOS / f"historicos/tanda-{t}.json"))["jugadores"]:
+        NOMBRES_TANDAS[sin(e["anuario"])] = e["anuario"]
 quien, como, dudas, uniones = {}, {}, [], []
 NOMBRE_SIN_GUIA = []
 for id_, x in por_id.items():
@@ -359,7 +364,7 @@ for id_, x in por_id.items():
     pilas = [palabras(" ".join(p for p in f.split() if sin(p) not in set(" ".join(palabras(n.partition(',')[0])) for n in c)))
              for f in set(x["nombres"]) | x["completo"] | x["figura"]] if c else []
     mismos = sorted(o for o in c if info[o]["clubes98"] & x["clubes"] and (not info[o]["conComa"] or any(compatibles(palabras(o.partition(",")[2]), [p for p in pl if not all(p in palabras(o.partition(",")[0]) for _ in [0])]) for pl in pilas)))
-    if len(elegidos) > 1 and len(mismos) >= 2:
+    if len(mismos) >= 2:
         elegidos = [sorted(mismos, key=lambda k: (-sum(f["pj"] for f in personas[k]["filas"] if f["temporada"] == 1998), k))[0]]
     if len(elegidos) == 1:
         n = elegidos[0]
@@ -371,7 +376,20 @@ for id_, x in por_id.items():
         continue
     if len(elegidos) > 1:
         dudas.append(f"- **{nombre_p}** ({', '.join(sorted(x['clubes']))}; {x['pj']} PJ): podía ser {' o '.join(sorted(c))}; queda como jugador nuevo")
-    quien[id_], como[id_] = nombre_nuevo(x, id_), "nuevo (la planilla del Apertura 1998)"
+    n = nombre_nuevo(x, id_)
+    # el mismo nombre que uno de El Gráfico de antes de 1996: el mismo jugador
+    # si pasaron menos de 10 años (la regla de los homónimos de las tandas:
+    # Horacio García, Talleres 1992 y Belgrano 1999)
+    viejo = next((canon[f] for f in canon if sin(f) == sin(n)), None)
+    if viejo and 1999 - info[viejo]["ultima"] < 10 and not (x["nac"] and info[viejo]["nac"] and min(abs(a - info[viejo]["nac"]) for a in x["nac"]) > 1):
+        quien[id_], como[id_] = viejo, f"El Gráfico {info[viejo]['ultima']} (mismo nombre)"
+        dudas.append(f"- **{nombre_p}** ({', '.join(sorted(x['clubes']))}; {x['pj']} PJ): el mismo nombre que {viejo}, en El Gráfico hasta {info[viejo]['ultima']}; queda como el mismo (menos de 10 años)")
+        continue
+    # (el nombre de uno de las tandas 1 a 5 va sin tildes, como en sus
+    # planillas: anuarios-eg-enlaces.py lo separa como homónimo)
+    if sin(n) in NOMBRES_TANDAS:
+        n = NOMBRES_TANDAS[sin(n)]
+    quien[id_], como[id_] = n, "nuevo (la planilla del Apertura 1998)"
 
 # Dos ID de la planilla en el mismo jugador de 1998 escrito solo con el
 # apellido (Pereyra, River: Guillermo Ariel y Gabriel Ernesto): el de 1998 es
@@ -462,6 +480,11 @@ for (pid, club), rs in partidos.items():
             ps[i] = "F" if i == nueve else "Y"
     if len(tam) == 4 and tam[2] == 3 and ps[-tam[-1] - 1] == "SG":
         ps[-tam[-1] - 1] = "X"
+    # en el medio de cinco con tres atrás, las puntas del orden no son por
+    # fuerza los carrileros: "W" (lateral si es defensor; si no, volante o
+    # enganche: lo decide historicos-ovr-temporada.py)
+    if tam[1] == 3 and tam[2] == 5:
+        ps = ["W" if p == "GF" else p for p in ps]
     for x, p in zip(tit, ps):
         puesto_lugar[(pid, club, x["Jugador"])] = p
 # (LUGARES=ARCHIVO.json: el puesto de cada titular en cada partido, para
@@ -484,11 +507,17 @@ for (pid, club), rs in partidos.items():
         i = x["ID jugador"]
         n = quien[i]
         f = acc.setdefault((n, club), {"club": club, "abrev": clubes[club], "jugador": n, "pj": 0, "titular": 0, "entro": 0, "goles": 0, "apertura": 0, "clausura": 0,
-                                       "revista": set(), "como": set(), "promSuma": 0.0, "calif": 0, "ids": set(), "puestos": Counter(), "puestosEntro": Counter()})
+                                       "revista": set(), "como": set(), "promSuma": 0.0, "calif": 0, "promSuma1": 0.0, "calif1": 0, "tit1": 0, "goles1": 0, "ids": set(), "puestos": Counter(), "puestosEntro": Counter()})
         f["pj"] += 1
         f["titular" if x["Rol"] == "Titular" else "entro"] += 1
         f["goles"] += x["Goles"] or 0
         f["apertura" if x["Torneo"].startswith("Apertura") else "clausura"] += 1
+        if x["Torneo"].startswith("Apertura"):
+            f["tit1"] += x["Rol"] == "Titular"
+            f["goles1"] += x["Goles"] or 0
+            if x["Puntaje El Gráfico"] is not None:
+                f["promSuma1"] += x["Puntaje El Gráfico"]
+                f["calif1"] += 1
         if x["Jugador (como figura)"]:
             f["revista"].add(x["Jugador (como figura)"])
         f["como"].add(como[i])
@@ -538,6 +567,9 @@ for (n, club), f in sorted(acc.items(), key=lambda kv: (kv[1]["abrev"], kv[0][0]
     if f["calif"]:
         x["prom"] = round(f["promSuma"] / f["calif"], 3)
         x["calif"] = f["calif"]
+    # el Apertura, para la primera mitad de las Estrellas (primera-mitad.py)
+    if f["apertura"]:
+        x["mitad"] = {"titular": f["tit1"], "goles": f["goles1"], **({"prom": round(f["promSuma1"] / f["calif1"], 3), "calif": f["calif1"]} if f["calif1"] else {})}
     nac = set().union(*(por_id[i]["nac"] for i in f["ids"]))
     lugar = set().union(*(por_id[i]["lugar"] for i in f["ids"]))
     if len(nac) == 1:
@@ -583,13 +615,13 @@ json.dump({
     "filas": salida,
 }, open(SALIDA, "w"), ensure_ascii=False, indent="\t")
 
-enl = [(i, n) for i, n in quien.items() if como[i].startswith("El Gráfico 1998")]
+enl = [(i, n) for i, n in quien.items() if como[i].startswith("El Gráfico")]
 nuevos = [(i, n) for i, n in quien.items() if como[i].startswith("nuevo")]
 L = ["# 1998-99 (Apertura 1998 y Clausura 1999): quién es quién", "",
      "Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del usuario (`el_grafico_desde_apertura_1998.xlsx`, 31/12/2026). No toca el archivo.", "",
      f"- {len(salida)} filas (jugador y club), {len({x['jugador'] for x in salida})} jugadores ({len(por_id)} ID de la planilla);",
      f"- {sum(1 for i in quien if como[i].startswith('ficha'))} con la ficha del anuario 1989-97;",
-     f"- {len(enl)} sin ficha que son un jugador de El Gráfico de 1997-98 (por el nombre);",
+     f"- {len(enl)} sin ficha que son un jugador de El Gráfico hasta 1997-98 (por el nombre);",
      f"- {len(nuevos)} nuevos (no jugaron hasta 1998 o no se los encuentra);",
      f"- dibujos (defensa-medio-ataque) que salen de la partición: {', '.join(f'{k} {v}' for k, v in particiones.most_common())}; lugares que contradicen la línea de su jugador: {choques_tot};",
      f"- formaciones sin puestos: {len(sin_11)}.", "",
