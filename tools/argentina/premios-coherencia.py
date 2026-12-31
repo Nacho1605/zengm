@@ -115,7 +115,13 @@ AMANO = json.load(open(D / "premios/a-mano.json"))["temporadas"]
 # Candidatos del ROY (y el All-Rookie), el SUB y el MIP (26/12/2026): los de
 # premios/elegibles-1931-1998.json (premios-elegibles.py, las reglas del
 # usuario; ELEGIBLES=ARCHIVO en el entorno para otro)
-ELEG = {int(t): {k: set(v) for k, v in x.items()} for t, x in json.load(open(os.environ.get("ELEGIBLES", D / "premios/elegibles-1931-1998.json")))["temporadas"].items()}
+_eleg = json.load(open(os.environ.get("ELEGIBLES", D / "premios/elegibles-1931-1998.json")))
+ELEG = {int(t): {k: set(v) for k, v in x.items()} for t, x in _eleg["temporadas"].items()}
+# (31/12/2026 (2)) ROY, SUB y MIP salen de una sola regla, igual todos los años
+# (premios-elegibles.py; el usuario: "Solo busco que sigan un criterio linear e
+# idéntico para cada uno de los años"): esta revisión los toma como están ahí y
+# no los cambia ni los discute
+TRES = {int(t): {k: v[2] for k, v in x.items()} for t, x in _eleg.get("ganadores", {}).items()}
 # El MVP no cambia (el usuario, 26/12/2026: "los MVP los mantendremos, pues
 # están basados tanto en el Olimpia de Plata como en el Rey de América. Con
 # este criterio, en 1998, el MVP iría al delantero centro de Boca, Martín
@@ -976,7 +982,10 @@ for s in range(DESDE, HASTA + 1):
     rot = lambda x: rot_base(x) and x["pid"] not in en_equipo
     sub = W.get("SUB")
     de_rotacion = rot_base
-    if sub is None or not de_rotacion(d[sub]):
+    if s in TRES:
+        if sub != TRES[s].get("SUB"):
+            cambiar("SUB", TRES[s].get("SUB"), "la regla única (premios-elegibles.py)")
+    elif sub is None or not de_rotacion(d[sub]):
         q = mejor_m("SUB", rot) or next((q for q in orden if rot(d[q])), None)
         porque = "nuevo (1998)" if nuevo else por_que_no_sub(sub, s)
         cambiar("SUB", q, porque)
@@ -1046,17 +1055,21 @@ for s in range(DESDE, HASTA + 1):
     # 6. ROY y All-Rookie
     deb = lambda x: x["deb"]
     roy = W.get("ROY")
-    if roy is None or not d[roy]["deb"]:
+    if s in TRES:
+        if roy != TRES[s].get("ROY"):
+            cambiar("ROY", TRES[s].get("ROY"), "la regla única (premios-elegibles.py)")
+        roy = TRES[s].get("ROY")
+    elif roy is None or not d[roy]["deb"]:
         q = mejor_m("ROY", deb) or mejor(deb, 0.25)
         if q is not None:
             cambiar("ROY", q, "nuevo (1998)" if nuevo else "el ROY tiene que ser debutante")
         roy = q
-    if roy is not None and not nuevo:
+    if roy is not None and not nuevo and s not in TRES:
         q = retador("ROY", roy, deb)
         if q is not None:
             cambiar("ROY", q, por_que("ROY", roy, q))
             roy = q
-    if roy is not None:
+    if roy is not None and s not in TRES:
         arriba_del_roy = [q for q in debs if q != roy and roy in bajo.get(q, ())]
         if arriba_del_roy:
             libres = [q for q in debs if not any(q in bajo.get(o, ()) for o in debs if o != q)]
@@ -1127,7 +1140,7 @@ for s in range(DESDE, HASTA + 1):
         # (si el que queda arriba es el SUB y el del All-Rookie es mejor, el que
         # cambia es el SUB: Sivori 1954, no Beraza al All-Rookie)
         MS = m_de("SUB")
-        if W.get("SUB") == c and rot(d[m]) and (MS[m]["m"] if m in MS else d[m]["S"]) > (MS[c]["m"] if c in MS else d[c]["S"]):
+        if s not in TRES and W.get("SUB") == c and rot(d[m]) and (MS[m]["m"] if m in MS else d[m]["S"]) > (MS[c]["m"] if c in MS else d[c]["S"]):
             cambiar("SUB", m, f"{nombre(P[m])} está en el All-Rookie, es de rotación y tiene más medida en el SUB que {nombre(P[c])}")
             bajo, conj = grafo()
             continue
@@ -1156,7 +1169,10 @@ for s in range(DESDE, HASTA + 1):
     # (el MIP que también es MVP queda si cumple: Di Stéfano 1947; uno nuevo no
     # es el MVP)
     subio = lambda x: x["pid"] in ELEG[s]["MIP"] and x["pid"] != mvp
-    if nuevo or mip not in d or mip not in ELEG[s]["MIP"]:
+    if s in TRES:
+        if mip != TRES[s].get("MIP"):
+            cambiar("MIP", TRES[s].get("MIP"), "la regla única (premios-elegibles.py)")
+    elif nuevo or mip not in d or mip not in ELEG[s]["MIP"]:
         cand = sorted((q for q in d if subio(d[q]) and elig(q, 1 / 3)), key=lambda q: (-(MM[q]["m"] if q in MM and not MM[q]["fuera"] else -99), -(suba(q) or 0), -d[q]["S"]))
         if cand:
             cambiar("MIP", cand[0], "nuevo (1998)" if nuevo else (por_que_no_mip(mip, s) if mip in d else "faltaba"))
@@ -1203,7 +1219,7 @@ for s in range(DESDE, HASTA + 1):
     # Dudas: el ganador que otro supera en la suma de las dos miradas por 1,5 o
     # más sin ganarle en las dos (no cambia: las miradas no coinciden), y el
     # MVP del Olimpia que la medida cambiaría
-    for k in ["DPOY", "Golden Glove"] + POSICIONALES[:-1] + ["ROY", "SUB", "MIP"]:  # (el MVP no cambia: sin dudas)
+    for k in ["DPOY", "Golden Glove"] + POSICIONALES[:-1] + ([] if s in TRES else ["ROY", "SUB", "MIP"]):  # (el MVP no cambia: sin dudas)
         q = W.get(k)
         m = m_de(k)
         if q is None or nuevo or q not in m or (k in POSICIONALES and not puestos(k, s)) or k in fijo_pid:

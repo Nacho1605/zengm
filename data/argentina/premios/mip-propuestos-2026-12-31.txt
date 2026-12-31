@@ -1,3 +1,4 @@
+(DESCARTADOS el 31/12/2026: el usuario, "Muchos de estos nuevos MIP rompen reglas clave". Los reemplaza la regla única de premios-elegibles.py: roy-sub-mip-regla-unica-2026-12-31.md y la lista 56)
 (31/12/2026. MIP que pide la revisión de coherencia fuera de 1988-2000, con la regla de premios-elegibles.py, sobre el borrador v.3.12.0.3. NO aplicados: decide el usuario)
 1932 MIP: Arturo Naón (GIM, F, OVR 64, 18 de titular en 19 PJ) → Luis Manuel Fazio (IND, FC, OVR 68, 34 de titular en 34 PJ) — ya jugaba en Primera antes de 1931: sus años de antes no están para medir la mejora (OVR 64, el mejor desde 1931 61)
 1937 MIP: Benito Matas (LAN, PG, OVR 52, 28 de titular en 28 PJ) → José Manuel Moreno (RIV, PG, OVR 86, 32 de titular en 32 PJ) — no mejoró lo suficiente contra sus últimas temporadas: OVR 52, promedio de 1936: 44.0

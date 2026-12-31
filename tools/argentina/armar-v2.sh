@@ -35,7 +35,17 @@ fi
 if [ -z "$desde" ]; then
 	rm -f "$tmp"/*.json
 fi
+# HASTA_PASO=estrellas (31/12/2026): para después de ese paso y deja lo de ese
+# paso en SALIDA (el archivo sin terminar que usa premios-elegibles.py)
+hasta="${HASTA_PASO:-}"
+ultimo=""
 corre() {
+	if [ -n "$hasta" ] && [ "$ultimo" = "$hasta" ]; then
+		cp "$tmp/$hasta.json" "$salida"
+		echo "Hasta el paso $hasta: $salida"
+		exit 0
+	fi
+	ultimo="$1"
 	if [ -n "$desde" ]; then
 		if [ "$1" != "$desde" ]; then
 			return 1

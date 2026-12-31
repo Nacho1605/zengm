@@ -1,6 +1,6 @@
-# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.3_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.4_futbol.json)
 
-970 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 286 les falta algo (foto 283, dorsal 7). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (183 de los 286 solo tienen el TOTS-R).
+956 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 298 les falta algo (foto 297, dorsal 3). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (172 de los 298 solo tienen el TOTS-R).
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
@@ -17,16 +17,16 @@
 | MID | 1 | 47 |
 | FB | 0 | 27 |
 | CB | 1 | 41 |
-| ROY | 2 | 71 |
-| SUB | 24 | 70 |
-| MIP | 10 | 68 |
+| ROY | 14 | 71 |
+| SUB | 28 | 65 |
+| MIP | 21 | 69 |
 | TOTS-D | 21 | 177 |
 | TOTS-M | 16 | 190 |
 | TOTS-A | 10 | 188 |
 | Líder de rebotes | 19 | 48 |
 | Líder de quites | 5 | 35 |
 | Líder de tapones | 6 | 23 |
-| TOTS-R | 195 | 355 |
+| TOTS-R | 194 | 355 |
 
 ## MVP: a 0 de 51 les falta algo
 
@@ -80,48 +80,75 @@ Todos con la ficha completa.
 
 - Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
 
-## ROY: a 2 de 71 les falta algo
+## ROY: a 14 de 71 les falta algo
 
-- Gustavo Bartelt (1978): 1998 LAN. Falta: dorsal.
+- José García (1916): 1936 RAC. Falta: foto.
+- Correa Dos Santos Jurandyr (1920): 1940 FCO. Falta: foto.
+- Casimiro Ávalos (1925): 1945 LAN. Falta: foto.
+- Nicolás Alfredo Vivas (1931): 1951 LAN. Falta: foto.
+- Roberto Francisco Bellomo (1937): 1957 HUR. Falta: foto.
+- Ramón Gerardo Ledesma (1951): 1971 NOB. Falta: foto.
+- Horacio Antonio Milozzi (1956): 1976 QUI. Falta: foto.
+- Roberto Rigante (1957): 1977 IND. Falta: foto.
+- Luis Ernesto Abramovich (1964): 1984 CHA. Falta: foto.
+- Antonio Mohamed (1970): 1991 HUR. Falta: foto.
+- Silvio René Carrario (1971): 1995 TAL. Falta: foto.
+- Danilo Tosello (1969): 1996 BEL. Falta: foto.
+- Esteban Matías Cambiasso (1980): 1999 IND. Falta: foto.
 - Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
 
-## SUB: a 24 de 70 les falta algo
+## SUB: a 28 de 65 les falta algo
 
-- Marcelino Dionisio Funes (1915): 1935 IND. Falta: foto.
-- Raúl Humberto Natino (1915): 1936 IND. Falta: foto.
-- Francisco Provvidente (1914): 1937 BOC. Falta: dorsal.
-- Américo Di Leo (1918): 1939 BOC. Falta: dorsal y foto.
-- Martín Carlos Larretchart (1917): 1941 RAC. Falta: foto.
+- Francisco Garrafa (1912): 1932 RAC. Falta: foto.
+- Rodolfo de Jonge (1912): 1933 IND. Falta: foto.
+- Aníbal Troncoso (1912): 1936 BOC. Falta: foto.
+- Manuel Fidel (1913): 1941 GIM. Falta: foto.
+- Mateo Nicolau (1920): 1943 SLO. Falta: foto.
+- Delfín J. Unzue (1917): 1944 HUR. Falta: foto.
 - Hugo Wigner Reyes (1922): 1946 RAC. Falta: foto.
-- José Giarrizzo (1931): 1951 SLO. Falta: foto.
-- Juan Carlos Mendiburu (1930): 1952 VEL. Falta: foto.
-- Antonio Héctor Garabal (1933): 1954 FCO. Falta: foto.
+- Antonio Rodolfo Iglesias (1924): 1949 PLA. Falta: foto.
+- Fernando Rubio (1918): 1951 IND. Falta: foto.
+- Felipe Antonio Magnelli (1928): 1952 BOC. Falta: foto.
 - Juan Carlos Navarro (1930): 1955 BOC. Falta: foto.
-- Horacio Darío Onzari (1934): 1956 HUR. Falta: foto.
-- Felipe Di Stefano (1938): 1958 LAN. Falta: dorsal y foto.
-- Raúl Decaria (1940): 1960 IND. Falta: foto.
-- Aírton Diogo (1929): 1961 ARG. Falta: dorsal.
+- Ramón Gregorio Abeledo (1936): 1958 IND. Falta: foto.
+- Oscar Roberto Villano (1936): 1960 HUR. Falta: foto.
+- Héctor César Pederzoli (1936): 1961 RIV. Falta: foto.
 - Luis Raúl Cardoso (1930): 1962 ATL. Falta: foto.
+- José María Silvero (1932): 1963 BOC, 1964 BOC. Falta: foto.
 - Alfio Basile (1944): 1965 RAC. Falta: foto.
-- Héctor Oscar Artico (1950): 1977 RIV. Falta: foto.
-- José Carlos Fantaguzzi (1962): 1984 FCO. Falta: foto.
+- Oscar Osvaldo Calics (1943): 1970 SLO. Falta: foto.
+- Edgardo Luis Cantu (1947): 1973 HUR. Falta: foto.
+- Armando Oscar Ovide (1946): 1974 BOC. Falta: foto.
+- Oscar Sabino Regenhardt (1955): 1978 UNI. Falta: foto.
+- Silvio Ramón Sotelo (1951): 1981 FCO. Falta: foto.
+- Sergio Esteban Gurrieri (1956): 1985 EST. Falta: foto.
 - Marcelo Omar Caviglia (1967): 1989 CDE. Falta: foto.
-- Carlos Alberto Graff (1973): 1993 PLA. Falta: foto.
+- Albeiro Usuriaga (1966): 1995 IND. Falta: foto.
 - Silvio René Carrario (1971): 1996 RAC. Falta: foto.
-- Federico Hernán Domínguez (1976): 1998 VEL. Falta: foto.
-- Cristian Alberto Traverso (1972): 1999 BOC. Falta: foto.
-- Martín Cardetti (1975): 2000 RIV. Falta: foto.
+- Leonel Fernando Gancedo (1971): 1998 RIV. Falta: foto.
+- Cristian Alberto Traverso (1972): 1999 BOC, 2000 BOC. Falta: foto.
 
-## MIP: a 10 de 68 les falta algo
+## MIP: a 21 de 69 les falta algo
 
-- Francisco Sixto Fandiño (1914): 1939 RAC. Falta: foto.
-- Julio Ezequiel Gagliardo (1920): 1941 EST. Falta: foto.
-- Oscar Gómez Sánchez (1939): 1961 GIM. Falta: foto.
+- Tomás González (1912): 1933 GIM. Falta: foto.
+- Alfredo González (1912): 1936 TRE/BOC. Falta: foto.
+- Roberto Terzolo (1914): 1938 CHA. Falta: foto.
+- Luis Franzolini (1915): 1939 IND. Falta: foto.
+- Rubén Omar Noceda (1918): 1940 FCO. Falta: foto.
+- Rafael Sanz (1916): 1941 BAN. Falta: foto.
+- Aníbal Fernando Mosca (1935): 1960 VEL. Falta: foto.
+- Raúl Ramón Navarro (1943): 1967 HUR. Falta: foto.
+- Alberto Pompeo Tardivo (1946): 1968 COL. Falta: foto.
+- Ángel Alberto Marcos (1944): 1969 CHA. Falta: foto.
+- Ricardo Antonio Lavolpe (1951): 1974 BAN. Falta: foto.
 - José Rubén Scalise (1951): 1975 HUR. Falta: foto.
 - Alberto Beltrán (1953): 1976 RIV/GIM. Falta: foto.
-- Oscar Antonio Coullery (1953): 1977 ROS. Falta: foto.
-- Jorge Roberto Rinaldi (1960): 1984 SLO. Falta: foto.
-- Claudio Martín París (1973): 1993 EST. Falta: foto.
+- Osvaldo Salvador Escudero (1958): 1981 BOC. Falta: foto.
+- Juan Manuel Llop (1961): 1986 NOB. Falta: foto.
+- Jorge Omar Ferrer (1966): 1988 GIM. Falta: foto.
+- Horacio Aldo Humoller (1966): 1990 UNI. Falta: foto.
+- Carlos Javier Netto (1970): 1993 ARG. Falta: foto.
+- Roberto Fabián Pompei (1970): 1995 VEL. Falta: foto.
 - Jorge Roberto Quinteros (1974): 1999 ARG. Falta: foto.
 - Damián Alejandro Manso (1979): 2000 NOB. Falta: foto.
 
@@ -220,7 +247,7 @@ Todos con la ficha completa.
 - Enzo Leonardo Noce (1969): 1997 GIM, 1998 GIM, 1999 GIM. Falta: foto.
 - Gustavo Jorge Campagnuolo (1973): 2000 SLO. Falta: foto.
 
-## TOTS-R: a 195 de 355 les falta algo
+## TOTS-R: a 194 de 355 les falta algo
 
 - Alberto Fassora (1912): 1931 RAC. Falta: foto.
 - Oscar José Sciarra (1912): 1931 FCO. Falta: foto.
@@ -297,7 +324,6 @@ Todos con la ficha completa.
 - Anacleto Peano (1939): 1959 NOB. Falta: foto.
 - José Rosendo Toledo (1939): 1959 EST. Falta: foto.
 - Miguel Ángel Sánchez (1939): 1959 LAN. Falta: foto.
-- Eduardo Restivo (1940): 1960 CHA. Falta: foto.
 - Francisco Rodrigues (1940): 1960 ROS. Falta: foto.
 - Carlos Luis Borges (1941): 1961 RAC. Falta: dorsal y foto.
 - Juan Carlos Mesias (1941): 1961 RAC. Falta: foto.
@@ -324,9 +350,9 @@ Todos con la ficha completa.
 - Adolfo Fernández Vázquez (1950): 1970 ATL. Falta: foto.
 - Carlos Alberto Fenoy (1950): 1970 NOB. Falta: foto.
 - Luciano Frattura (1950): 1970 ATL. Falta: foto.
-- Hugo Osvaldo Peña (1951): 1971 ARG. Falta: foto.
 - Héctor Hugo Eugui (1951): 1971 ARG. Falta: foto.
 - Marcelo Jorge Moreno (1951): 1971 FCO. Falta: foto.
+- Ramón Gerardo Ledesma (1951): 1971 NOB. Falta: foto.
 - Carlos Alfredo Guerini (1952): 1972 BEL. Falta: foto.
 - Carlos Ángel López (1952): 1972 RIV. Falta: foto.
 - Baudilio Jauregui (1953): 1973 RIV. Falta: foto.
@@ -365,10 +391,10 @@ Todos con la ficha completa.
 - Marcelo Alberto Aldape (1963): 1983 TEM. Falta: foto.
 - Osvaldo René Biain (1963): 1983 SLO. Falta: foto.
 - Luis Darío Erramuspe (1962): 1984 ATL. Falta: foto.
+- Luis Ernesto Abramovich (1964): 1984 CHA. Falta: foto.
 - Manuel Esteban Serrano (1964): 1984 CAR. Falta: foto.
 - Alfredo Santiago Juárez (1965): 1985 SMT. Falta: foto.
 - Claudio Javier Nigretti (1965): 1985 CDE. Falta: foto.
-- Mario Rubén Moyano (1965): 1985 HLH. Falta: foto.
 - Daniel Fabio Andrada (1966): 1986 CDE. Falta: foto.
 - Gustavo Daniel Fernández (1966): 1986 GIM. Falta: foto.
 - Richard Tavares (1964): 1986 CAR. Falta: foto.
@@ -397,7 +423,7 @@ Todos con la ficha completa.
 - Luis Marcelo Lobo (1968): 1995 GJU. Falta: foto.
 - Marcelo Saralegui (1971): 1995 RAC. Falta: foto.
 - Silvio René Carrario (1971): 1995 TAL. Falta: foto.
-- César Leonardo Monasterio (1971): 1996 PLA. Falta: foto.
+- Danilo Tosello (1969): 1996 BEL. Falta: foto.
 - Leonardo Nicolás Díaz (1972): 1996 COL. Falta: foto.
 - Oscar Julio Ferro (1967): 1996 FCO. Falta: foto.
 - Ricardo Rojas (1971): 1996 EST. Falta: foto.

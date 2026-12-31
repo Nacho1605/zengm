@@ -192,9 +192,13 @@ const ELEGIBLES: Record<string, Record<string, Set<number>>> | undefined =
 					Object.fromEntries(Object.entries(v).map(([k, xs]) => [k, new Set(xs)])),
 				]),
 			);
-// (31/12/2026) y el orden de la votación del MIP: año → pid → [mejora, puntaje]
-const MEJORA: Record<string, Record<string, [number, number]>> =
-	process.env.ELEGIBLES === "no" || !existsSync(ARCHIVO_ELEGIBLES) ? {} : (JSON.parse(readFileSync(ARCHIVO_ELEGIBLES, "utf8")).mejora ?? {});
+// (31/12/2026 (2)) y el orden de esas tres votaciones: año → premio → [pid,
+// puntaje] del primero al último, con una sola regla para todos los años (el
+// usuario: "Solo busco que sigan un criterio linear e idéntico para cada uno de
+// los años"). El ganador es el primero: si a-mano.json tiene a otro, el armado
+// frena (volver a pasar la lista que escribe premios-elegibles.py)
+const ORDEN_TRES: Record<string, Record<string, [number, number][]>> =
+	process.env.ELEGIBLES === "no" || !existsSync(ARCHIVO_ELEGIBLES) ? {} : (JSON.parse(readFileSync(ARCHIVO_ELEGIBLES, "utf8")).orden ?? {});
 
 // Lo de cada jugador en cada temporada (temporada regular)
 type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number>; porTid: Map<number, number> };
@@ -288,9 +292,9 @@ const MEDIDA: Record<string, string> = {
 	"Playmaker Award": "asistencias del año",
 	"Golden Glove": "el orden de la temporada, arqueros",
 	DPOY: "el orden de la temporada, arqueros, centrales, laterales y volantes centrales (de campo, de los equipos ideales)",
-	ROY: "el orden de la temporada, debutantes (los del All-Rookie, arriba)",
-	SUB: "el orden de la temporada, jugadores de rotación fuera de los equipos ideales",
-	MIP: "suba de OVR contra el promedio de sus últimas temporadas (hasta 3), un jugador en ascenso",
+	ROY: "la regla única de premios-elegibles.py, debutantes (los del All-Rookie, arriba)",
+	SUB: "la regla única de premios-elegibles.py, suplentes fuera de los equipos ideales",
+	MIP: "la regla única de premios-elegibles.py, la mejora contra el promedio de sus últimas temporadas (hasta 3)",
 };
 type Lugar = Anio & { dato?: string };
 // El nombre del premio en el informe (el BDO, con el del juego)
@@ -300,6 +304,8 @@ let temporadasConLugares = 0;
 let afueraPorClub = 0;
 let premiosConCambio = 0;
 const cortos: string[] = [];
+// ganadores de ROY, SUB o MIP que no son los de la regla única (31/12/2026 (2))
+const fueraDeRegla: string[] = [];
 const faltan: string[] = [];
 const informe: string[] = [];
 for (const e of L.awards ?? []) {
@@ -702,6 +708,11 @@ for (const e of L.awards ?? []) {
 			const minimo = (a: Anio) => minimo0(a) || suyos.has(a);
 			return [...cs.filter(minimo).sort(cmp), ...cs.filter((a) => !minimo(a)).sort(cmp)];
 		};
+		const deLaRegla = (k: string) => (ORDEN_TRES[String(s)]?.[k] ?? []).map(([pid]) => deAnio.get(porPid.get(pid))).filter(Boolean) as Anio[];
+		if (["ROY", "SUB", "MIP"].includes(sn) && ORDEN_TRES[String(s)]?.[sn] && deLaRegla(sn)[0]?.p !== ganador) {
+			const quien = deLaRegla(sn)[0];
+			fueraDeRegla.push(`${s} ${sn}: ${nombreDe(ganador)} (por la regla, ${quien ? nombreDe(quien.p) : "nadie"})`);
+		}
 		switch (sn) {
 			case "BDO":
 				// (las menciones, de los equipos ideales y los arqueros: el que no
@@ -730,10 +741,16 @@ for (const e of L.awards ?? []) {
 			case "ROY":
 				candidatos = todos.filter(debuta);
 				orden = ordenar(candidatos, con(1 / 3), porOrden);
+				if (ORDEN_TRES[String(s)]?.ROY) {
+					// (los otros cuatro del All-Rookie primero, en el orden de la regla)
+					const o = deLaRegla("ROY");
+					const ar = new Set(equipos.get("All-Rookie") ?? []);
+					orden = [...o.filter((a) => ar.has(a)), ...orden.filter((a) => ar.has(a) && !o.includes(a)), ...o.filter((a) => !ar.has(a))];
+				}
 				break;
 			case "SUB":
 				candidatos = todos.filter((a) => deRotacion(a) && !enEquipo.has(a));
-				orden = ordenar(candidatos, con(1 / 6), porOrden);
+				orden = ORDEN_TRES[String(s)]?.SUB ? deLaRegla("SUB") : ordenar(candidatos, con(1 / 6), porOrden);
 				datoDe = (a) => `${a.gs} de titular en ${a.gp} PJ`;
 				break;
 			case "MIP": {
@@ -745,11 +762,15 @@ for (const e of L.awards ?? []) {
 					return prev.length ? Math.round(10 * (a.ovr - prev.reduce((t: number, r: any) => t + r.ovr, 0) / prev.length)) / 10 : undefined;
 				};
 				candidatos = todos.filter((a) => con(1 / 3)(a) && (antes(a) ?? 0) > 0 && (!eleg || eleg.MIP.has(a.p.pid)));
-				// (desde el 31/12/2026, el orden de premios-elegibles.py: lo que mejoró
-				// más la mitad de lo que supera al titular típico del año)
-				const punt = (a: Anio) => MEJORA[String(s)]?.[String(a.p.pid)]?.[1] ?? antes(a)!;
-				orden = candidatos.sort((a, b) => punt(b) - punt(a) || porOvr(a, b));
-				datoDe = (a) => (antes(a) !== undefined ? `${antes(a)! > 0 ? "+" : ""}${antes(a)}` : undefined);
+				// (desde el 31/12/2026 (2), el orden de premios-elegibles.py: el que más
+				// mejoró contra sus últimas temporadas)
+				orden = ORDEN_TRES[String(s)]?.MIP ? deLaRegla("MIP") : candidatos.sort((a, b) => antes(b)! - antes(a)! || porOvr(a, b));
+				// (la mejora de la regla, la misma que ordena)
+				const mejoraDe = new Map((ORDEN_TRES[String(s)]?.MIP ?? []).map(([pid, m]) => [pid, m]));
+				datoDe = (a) => {
+					const m = mejoraDe.get(a.p.pid) ?? antes(a);
+					return m !== undefined ? `${m > 0 ? "+" : ""}${m}` : undefined;
+				};
 				break;
 			}
 			case "FMVP": {
@@ -866,6 +887,9 @@ for (const e of L.awards ?? []) {
 for (const p of L.players) {
 	// (por temporada, sin mover los de antes: los lugares quedan al final de su año)
 	p.awards?.sort((a: any, b: any) => a.season - b.season);
+}
+if (fueraDeRegla.length > 0) {
+	throw new Error(`ROY, SUB o MIP que no son los de la regla única (volver a pasar la lista de premios-elegibles.py --lista):\n${fueraDeRegla.join("\n")}`);
 }
 // (25/12/2026) LUGARES_TOLERANTE=si: avisa en lugar de frenar (para medir los
 // premios de antes de la revisión de coherencia; el orden de esos años queda

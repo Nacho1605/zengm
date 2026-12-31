@@ -1,0 +1,267 @@
+(31/12/2026. ROY, SUB y MIP de 1931 a 2000 con una sola regla para todos los años, la de premios-elegibles.py; el usuario: "Recalculá ROY, SUB y MIP de 1931 a 2000". Los que no están acá quedan iguales. Entre los que cambian hay elegidos por el usuario: MIP 1934 Cosso, SUB 1986 Gorosito, MIP 1988 García, ROY 1999 Saviola y SUB 2000 Cardetti)
+PREMIOS 1932
+SUB: Francisco Garrafa (RAC)
+MIP: Tomás Beristain (PLA)
+
+PREMIOS 1933
+ROY: Alberto Chividini (SLO)
+SUB: Rodolfo de Jonge (IND)
+MIP: Tomás González (1912) (GIM)
+
+PREMIOS 1934
+SUB: Gabriel Magán (SLO)
+MIP: Jorge Alberti (HUR)
+
+PREMIOS 1935
+SUB: Emilio Baldonedo (HUR)
+MIP: Carlos Wilson (TRE)
+
+PREMIOS 1936
+ROY: José García (1916) (RAC)
+SUB: Aníbal Troncoso (BOC)
+MIP: Alfredo González (1912) (BOC)
+
+PREMIOS 1937
+SUB: Genaro Canteli (SLO)
+MIP: Sabino Coletta (IND)
+
+PREMIOS 1938
+SUB: Bernabé Ferreyra (1909) (RIV)
+MIP: Roberto Terzolo (CHA)
+
+PREMIOS 1939
+SUB: Ángel Labruna (RIV)
+MIP: Luis Franzolini (IND)
+
+PREMIOS 1940
+ROY: Correa Dos Santos Jurandyr (FCO)
+SUB: Carlos Peucelle (RIV)
+MIP: Rubén Omar Noceda (FCO)
+
+PREMIOS 1941
+SUB: Manuel Fidel (GIM)
+MIP: Rafael Sanz (BAN)
+
+PREMIOS 1942
+SUB: Félix Loustau (RIV)
+MIP: Ángel Labruna (RIV)
+
+PREMIOS 1943
+SUB: Mateo Nicolau (SLO)
+
+PREMIOS 1944
+SUB: Delfín J. Unzue (HUR)
+MIP: Oscar Sastre (IND)
+
+PREMIOS 1945
+ROY: Casimiro Ávalos (LAN)
+MIP: Julio Cozzi (PLA)
+
+PREMIOS 1946
+MIP: Mierko Blazina (SLO)
+
+PREMIOS 1947
+SUB: Raúl Leguizamón (IND)
+MIP: Miguel Ángel Rugilo (VEL)
+
+PREMIOS 1948
+MIP: Llamil Simes (RAC)
+
+PREMIOS 1949
+SUB: Antonio Rodolfo Iglesias (PLA)
+MIP: Santiago Vernazza (PLA)
+
+PREMIOS 1950
+SUB: Juan Carlos Fonda (RAC)
+
+PREMIOS 1951
+ROY: Nicolás Alfredo Vivas (LAN)
+SUB: Fernando Rubio (IND)
+MIP: Nicolás Moreno (BAN)
+
+PREMIOS 1952
+SUB: Felipe Antonio Magnelli (BOC)
+MIP: Oscar Luis Gaggino (HUR)
+
+PREMIOS 1953
+ROY: Ernesto Sansone (VEL)
+SUB: Doroteo Mario Civico (SLO)
+
+PREMIOS 1954
+ROY: Enrique Omar Sivori (RIV)
+SUB: José Sanfilippo (SLO)
+MIP: Ricardo Bonelli (IND)
+
+PREMIOS 1955
+ROY: Antonio Roma (FCO)
+MIP: Federico Edwards (BOC)
+
+PREMIOS 1956
+SUB: Eliseo Prado (RIV)
+MIP: Juan Alberto Bendazzi (LAN)
+
+PREMIOS 1957
+ROY: Roberto Francisco Bellomo (HUR)
+SUB: Alberto Arcangel Britos (IND)
+
+PREMIOS 1958
+ROY: Rubén Héctor Sosa (RAC)
+SUB: Ramón Gregorio Abeledo (IND)
+MIP: Héctor Antonio (EST)
+
+PREMIOS 1959
+ROY: Agustín Pedro Ambrosich (NOB)
+MIP: Rubén Marino Navarro (IND)
+
+PREMIOS 1960
+ROY: Tomás Rolan (IND)
+SUB: Oscar Roberto Villano (HUR)
+MIP: Aníbal Fernando Mosca (VEL)
+All-Rookie: Hugo Osvaldo González (ARG); Edgardo Jorge D'Ascenzo (IND); Francisco Rodrigues (ROS); Tomás Rolan (IND); Martín Canseco (ARG)
+
+PREMIOS 1961
+ROY: Orlando Peçanha (BOC)
+SUB: Héctor César Pederzoli (RIV)
+MIP: Luis Artime (ATL)
+
+PREMIOS 1962
+ROY: Juan Carlos Carone (ATL)
+
+PREMIOS 1963
+ROY: Ángel Clemente Rojas (BOC)
+SUB: José María Silvero (BOC)
+MIP: Mario Rodríguez Varela (IND)
+
+PREMIOS 1964
+SUB: José María Silvero (BOC)
+MIP: Daniel Willington (VEL)
+
+PREMIOS 1965
+ROY: Bernardo Acosta (LAN)
+MIP: Roberto Rogel (GIM)
+
+PREMIOS 1967
+MIP: Raúl Ramón Navarro (HUR)
+
+PREMIOS 1968
+ROY: Julio Meléndez (BOC)
+MIP: Alberto Pompeo Tardivo (COL)
+
+PREMIOS 1969
+MIP: Ángel Alberto Marcos (CHA)
+
+PREMIOS 1970
+SUB: Oscar Osvaldo Calics (SLO)
+MIP: Quique Wolff (RAC)
+
+PREMIOS 1971
+ROY: Ramón Gerardo Ledesma (NOB)
+All-Rookie: Héctor Hugo Eugui (ARG); Marcelo Jorge Moreno (FCO); Ramón Gerardo Ledesma (NOB); Héctor Carlos Pelaez (FCO); Osvaldo Potente (BOC)
+
+PREMIOS 1972
+SUB: Sergio Villar (SLO)
+MIP: Omar Larrosa (HUR)
+
+PREMIOS 1973
+SUB: Edgardo Luis Cantu (HUR)
+MIP: Daniel Buglione (HUR)
+
+PREMIOS 1974
+SUB: Armando Oscar Ovide (BOC)
+MIP: Ricardo Antonio Lavolpe (BAN)
+
+PREMIOS 1975
+SUB: Américo Gallego (NOB)
+
+PREMIOS 1976
+ROY: Horacio Antonio Milozzi (QUI)
+SUB: Sergio Apolo Robles (NOB)
+
+PREMIOS 1977
+ROY: Roberto Rigante (IND)
+SUB: Roberto Perfumo (RIV)
+MIP: Sergio Fortunato (QUI)
+
+PREMIOS 1978
+SUB: Oscar Sabino Regenhardt (UNI)
+MIP: Fernando Husef Alí (UNI)
+
+PREMIOS 1979
+MIP: Héctor Chazarreta (ROS)
+
+PREMIOS 1980
+SUB: Héctor Yazalde (NOB)
+
+PREMIOS 1981
+SUB: Silvio Ramón Sotelo (FCO)
+MIP: Osvaldo Salvador Escudero (BOC)
+
+PREMIOS 1982
+SUB: Sergio Apolo Robles (SAR)
+
+PREMIOS 1983
+SUB: Carlos Morete (IND)
+MIP: Alberto Márcico (FCO)
+
+PREMIOS 1984
+ROY: Luis Ernesto Abramovich (CHA)
+SUB: Esteban Fernando González (FCO)
+MIP: Mario Hernán Videla (ARG)
+All-Rookie: Enrique Borrelli (CHA); Luis Ernesto Abramovich (CHA); Carlos Navarro Montoya (VEL); Luis Darío Erramuspe (ATL); Manuel Esteban Serrano (CAR)
+
+PREMIOS 1985
+ROY: José Luis Rodríguez (1965) (CDE)
+SUB: Sergio Esteban Gurrieri (EST)
+MIP: Héctor Enrique (RIV)
+All-Rookie: Jorge Villazán (RIV); Alfredo Santiago Juárez (SMT); Claudio Javier Nigretti (CDE); Victor Hugo Crema (ERC); José Luis Rodríguez (1965) (CDE)
+
+PREMIOS 1986
+ROY: José Alberto Batista (CDE)
+SUB: Norberto Alonso (RIV)
+MIP: Juan Manuel Llop (NOB)
+
+PREMIOS 1987
+SUB: Claudio Borghi (ARG)
+MIP: Néstor Gorosito (RIV)
+
+PREMIOS 1988
+SUB: Omar Arnaldo Palma (RIV)
+MIP: Jorge Omar Ferrer (GIM)
+
+PREMIOS 1989
+ROY: Sergio Zanetti (CDE)
+MIP: Carlos Alfaro Moreno (IND)
+
+PREMIOS 1990
+MIP: Horacio Aldo Humoller (UNI)
+
+PREMIOS 1991
+ROY: Antonio Mohamed (HUR)
+MIP: Walter Pico (BOC)
+
+PREMIOS 1993
+SUB: Juan Simón (BOC)
+MIP: Carlos Javier Netto (ARG)
+
+PREMIOS 1994
+SUB: Gustavo López (IND)
+
+PREMIOS 1995
+ROY: Silvio René Carrario (TAL)
+SUB: Albeiro Usuriaga (IND)
+MIP: Roberto Fabián Pompei (VEL)
+
+PREMIOS 1996
+ROY: Danilo Tosello (BEL)
+MIP: Martín Palermo (EST)
+All-Rookie: Leonardo Nicolás Díaz (COL); Oscar Julio Ferro (FCO); Danilo Tosello (BEL); Horacio Ameli (COL); Ricardo Rojas (EST)
+
+PREMIOS 1998
+ROY: Jorge Bermúdez (BOC)
+SUB: Leonel Fernando Gancedo (RIV)
+
+PREMIOS 1999
+ROY: Esteban Matías Cambiasso (IND)
+
+PREMIOS 2000
+SUB: Cristian Alberto Traverso (BOC)

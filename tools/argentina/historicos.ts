@@ -426,13 +426,16 @@ const PUESTOS_TEMPORADAS: Record<string, Record<string, string>> = Object.fromEn
 }
 // Un premio de un puesto dice dónde jugó ese año (desde la v3.5.8): si el
 // archivo de puestos lo pone en otro, manda el premio
-for (const c of puestosPorPremios(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), (Array.isArray(league.gameAttributes) ? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value])) : league.gameAttributes).awards)) {
+// (PREMIOS_A_MANO=OTRO.json, como en premios-a-mano.ts: el armado sin ROY, SUB ni
+// MIP de premios-elegibles.py)
+const A_MANO_URL = process.env.PREMIOS_A_MANO ?? new URL("premios/a-mano.json", dir);
+for (const c of puestosPorPremios(historicos, JSON.parse(readFileSync(A_MANO_URL, "utf8")), (Array.isArray(league.gameAttributes) ? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value])) : league.gameAttributes).awards)) {
 	console.log(`Puesto por premio: ${c}`);
 }
 const GA = Array.isArray(league.gameAttributes)
 	? Object.fromEntries(league.gameAttributes.map((x: any) => [x.key, x.value]))
 	: league.gameAttributes;
-const porPremios = ajustarPorPremios(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), GA.awards);
+const porPremios = ajustarPorPremios(historicos, JSON.parse(readFileSync(A_MANO_URL, "utf8")), GA.awards);
 console.log(
 	`Premios → OVR: ${porPremios.cambios.length} temporadas movidas por los premios a mano: ${porPremios.subidas} suben por sus premios, ${porPremios.bajadas} bajan (titulares sin premio por encima de los premiados) y ${porPremios.alLado} de al lado`,
 );
@@ -552,7 +555,7 @@ const PASES: Record<string, number> = JSON.parse(readFileSync(new URL("historico
 const RASGOS_PASE = new Set(["pase", "cerebro", "centrador"]);
 const rasgosDe = (e: any): string[] => (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[claveHistorico(e)]) ?? [];
 const CREADOR_DEL_ANIO = new Set<string>(
-	Object.entries(JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")).temporadas as Record<string, any[]>).flatMap(([s, xs]) =>
+	Object.entries(JSON.parse(readFileSync(A_MANO_URL, "utf8")).temporadas as Record<string, any[]>).flatMap(([s, xs]) =>
 		xs.filter((x) => x.premio === "Playmaker Award" || x.premio === "N10").flatMap((x) => x.ganadores.map((g: any) => `${s}|${g.club}|${g.nombre}`)),
 	),
 );
@@ -1421,7 +1424,7 @@ const ordenarClubesDelAnio = (p: any) => {
 	// El FMVP de cada año (desde el 12/12/2026, propuesta #3 aceptada por el
 	// usuario: "que el FMVP juegue siempre las finales y quede entre los
 	// mejores de su club en ellas"): la figura de los playoffs de su club
-	const fmvp = ganadoresDelPremio(historicos, JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")), GA.awards, "FMVP");
+	const fmvp = ganadoresDelPremio(historicos, JSON.parse(readFileSync(A_MANO_URL, "utf8")), GA.awards, "FMVP");
 	const figuras = new Set<string>();
 	for (const [e, x] of paraPlayoffs) {
 		const p = jugadorDe.get(e);
