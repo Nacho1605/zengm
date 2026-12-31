@@ -172,16 +172,16 @@ const GOAT = {
 	"v3.5.14": [
 		"10*awards.BDO + 8*awards.DPOY + 7*(awards.CB + awards.FB + awards.MID + awards.WNG) + 6*awards.ZPOY + 4*(awards.GoldenGlove + awards.N10 + awards.STR)",
 		"3*awards.TOTSM + 2*(awards.TOTSD + awards.TOTSA + awards.FMVP + awards.LMVP)",
-		"awards.GoldenBoot + awards.PlaymakerAward + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		"awards.GoldenBoot + awards.PMK + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR",
 		"3*champ",
 		`0.05*max(${NIVEL} - 45, 0)^1.5*min(gs, 700)/100`,
 	].join(" + "),
 	"v3.6.3": [
 		// Premios grandes
-		"12*awards.BDO + 4*awards.ZPOY + 4*awards.GoldenBoot + 5*awards.GoldenGlove + 3*awards.PlaymakerAward + 5*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"12*awards.BDO + 4*awards.ZPOY + 4*awards.GoldenBoot + 5*awards.GoldenGlove + 3*awards.PMK + 5*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
 		// Premios de puesto y equipos ideales, con rendimiento decreciente
 		"7*(awards.DPOY + awards.CB + awards.FB + awards.MID + awards.WNG + awards.N10 + awards.STR)^0.6",
-		"3*(awards.TOTSA + awards.TOTSM + awards.TOTSD + allStar)^0.6 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		"3*(awards.TOTSA + awards.TOTSM + awards.TOTSD + allStar)^0.6 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR",
 		// Títulos según el protagonismo
 		"champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Valor de la carrera
@@ -206,11 +206,11 @@ const GOAT = {
 	// anterior; en el archivo desde el borrador v.3.6.5.2 hasta el v.3.6.5.11)
 	"v3.6.5.2": [
 		// Premios grandes y finales
-		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 3*awards.PlaymakerAward + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 3*awards.PMK + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
 		"2.5*champ*(awards.FMVP + awards.LMVP)",
 		// Premios de puesto (defensa y ataque), equipos ideales y Estrellas
 		"10*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + 2*(awards.N10 + awards.STR + awards.WNG)^0.6",
-		"2.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6 + 3*allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		"2.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6 + 3*allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR",
 		// Títulos según el protagonismo
 		"1.3*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Valor de la carrera
@@ -233,11 +233,11 @@ const GOAT = {
 	// arma con la anterior, la de las Estrellas)
 	"v3.6.6": [
 		// Premios grandes y finales
-		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 6*awards.PlaymakerAward + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
+		"14*awards.BDO^0.9 + 4*awards.ZPOY + 2.5*awards.GoldenBoot + 8*awards.GoldenGlove + 6*awards.PMK + 14*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
 		"2.5*champ*(awards.FMVP + awards.LMVP)",
 		// Premios de puesto (defensa y ataque), equipos ideales y Estrellas
 		"10*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + 2*(awards.N10 + awards.STR + awards.WNG)^0.6",
-		"2.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6 + 3*allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		"2.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)^0.6 + 3*allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR",
 		// Títulos según el protagonismo
 		"2.5*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Valor de la carrera
@@ -261,12 +261,12 @@ const GOAT = {
 		// MVP: un poco por cantidad y mucho por temporada jugada (dominio)
 		"3*awards.BDO^0.9 + 207*awards.BDO/max(numSeasons, 8) + 4*awards.ZPOY",
 		// Finales y premios grandes
-		"3*(awards.FMVP + awards.LMVP) + 2*allStarMvp + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PlaymakerAward",
+		"3*(awards.FMVP + awards.LMVP) + 2*allStarMvp + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PMK",
 		"0.25*champ*(awards.FMVP + awards.LMVP)",
 		// Premios de puesto defensivos y equipos ideales por temporada jugada
 		"2.8*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6",
 		"29*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
-		"allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+		"allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR",
 		// Títulos según el protagonismo
 		"2.1*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Titularidades, +/- de la carrera y de las finales
@@ -288,8 +288,8 @@ const GOAT = {
 		"49*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
 		// Finales y premios grandes
 		"1.2*(awards.FMVP + awards.LMVP) + 2.3*champ*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
-		"3.1*awards.GoldenBoot + 2.8*awards.GoldenGlove^0.6 + 5*awards.PlaymakerAward^0.6",
-		"0.6*allStar^0.5 + 0.6*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		"3.1*awards.GoldenBoot + 2.8*awards.GoldenGlove^0.6 + 5*awards.PMK^0.6",
+		"0.6*allStar^0.5 + 0.6*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR)",
 		// Títulos según el protagonismo
 		"0.56*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Titularidades, pases, +/- de la carrera y de las finales
@@ -312,8 +312,8 @@ const GOAT = {
 		"73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
 		// Finales y premios grandes
 		"7.85*(awards.FMVP + awards.LMVP) + 0.44*champ*(awards.FMVP + awards.LMVP) + 2*allStarMvp",
-		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PlaymakerAward^0.6",
-		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PMK^0.6",
+		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR)",
 		// Títulos según el protagonismo
 		"0.26*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Titularidades, pases, +/- de la carrera y de las finales
@@ -337,8 +337,8 @@ const GOAT = {
 		"73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
 		// Finales y premios grandes (sin el LMVP)
 		"7.85*awards.FMVP + 0.44*champ*awards.FMVP + 2*allStarMvp",
-		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PlaymakerAward^0.6",
-		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PMK^0.6",
+		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR)",
 		// Títulos según el protagonismo
 		"0.26*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Titularidades, pases, +/- de la carrera y de las finales, con los topes
@@ -358,8 +358,8 @@ const GOAT = {
 		"73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)",
 		// Finales y premios grandes (sin el LMVP)
 		"7.85*awards.FMVP + 0.44*champ*awards.FMVP + 2*allStarMvp",
-		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PlaymakerAward^0.6",
-		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)",
+		"6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove^0.6 + 5.4*awards.PMK^0.6",
+		"0.7*allStar^0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR)",
 		// Títulos según el protagonismo
 		"0.26*champ*(2 + min(max(vorp, 0), 40)/20)",
 		// Titularidades, pases, +/- de la carrera y de las finales, con los topes

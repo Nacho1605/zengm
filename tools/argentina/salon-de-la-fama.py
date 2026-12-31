@@ -78,6 +78,7 @@ PESOS = {
     "FMVP": 3,
     "GoldenBoot": 3,
     "PlaymakerAward": 3,
+    "PMK": 3,
     "TOTSA": 2,
     "TOTSM": 2,
     "TOTSD": 2,
@@ -85,9 +86,10 @@ PESOS = {
     "MIP": 0.5,
     "SUB": 0.5,
     "AllRookie": 0.5,
+    "TOTSR": 0.5,
 }
 # Como se escriben en las listas del usuario
-VISTA = {"GoldenGlove": "Golden Glove", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "TOTSA": "TOTS-A", "TOTSM": "TOTS-M", "TOTSD": "TOTS-D", "AllRookie": "All-Rookie"}
+VISTA = {"GoldenGlove": "Golden Glove", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "PMK": "PMK", "TOTSA": "TOTS-A", "TOTSM": "TOTS-M", "TOTSD": "TOTS-D", "AllRookie": "All-Rookie", "TOTSR": "TOTS-R"}
 LINEA = {"C": "ARQ", "FC": "CEN", "PF": "CEN", "GF": "LAT", "G": "MED", "SG": "MED", "PG": "MED-OF", "SF": "EXT", "F": "DEL"}
 LINEAS = ["ARQ", "CEN", "LAT", "MED", "MED-OF", "EXT", "DEL"]
 

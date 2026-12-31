@@ -16518,8 +16518,8 @@
 				"premio": "Golden Glove",
 				"ganadores": [
 					{
-						"nombre": "José Luis Félix Chilavert",
-						"club": "VEL"
+						"nombre": "Óscar Córdoba",
+						"club": "BOC"
 					}
 				]
 			},
@@ -16527,7 +16527,7 @@
 				"premio": "DPOY",
 				"ganadores": [
 					{
-						"nombre": "Walter Samuel",
+						"nombre": "Óscar Córdoba",
 						"club": "BOC"
 					}
 				]
@@ -16719,6 +16719,261 @@
 					{
 						"nombre": "Iván Diego Moreno y Fabianesi",
 						"club": "ROS"
+					}
+				]
+			}
+		],
+		"2000": [
+			{
+				"premio": "BDO",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ZPOY Metropolitano",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ZPOY Federal",
+				"ganadores": [
+					{
+						"nombre": "Esteban Fuertes",
+						"club": "COL"
+					}
+				]
+			},
+			{
+				"premio": "Golden Boot",
+				"ganadores": [
+					{
+						"nombre": "Daniel Ángel Jiménez",
+						"club": "INS"
+					}
+				]
+			},
+			{
+				"premio": "Playmaker Award",
+				"ganadores": [
+					{
+						"nombre": "Pablo Aimar",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "Golden Glove",
+				"ganadores": [
+					{
+						"nombre": "Roberto Bonano",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "DPOY",
+				"ganadores": [
+					{
+						"nombre": "Mario Alberto Yepes",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "ROY",
+				"ganadores": [
+					{
+						"nombre": "Mario Alberto Yepes",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "SUB",
+				"ganadores": [
+					{
+						"nombre": "Martín Cardetti",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "MIP",
+				"ganadores": [
+					{
+						"nombre": "Damián Alejandro Manso",
+						"club": "NOB"
+					}
+				]
+			},
+			{
+				"premio": "STR",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "WNG",
+				"ganadores": [
+					{
+						"nombre": "Christian Bassedas",
+						"club": "VEL"
+					}
+				]
+			},
+			{
+				"premio": "N10",
+				"ganadores": [
+					{
+						"nombre": "Pablo Aimar",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "MID",
+				"ganadores": [
+					{
+						"nombre": "Leandro Atilio Romagnoli",
+						"club": "SLO"
+					}
+				]
+			},
+			{
+				"premio": "FB",
+				"ganadores": [
+					{
+						"nombre": "Hugo Ibarra",
+						"club": "BOC"
+					}
+				]
+			},
+			{
+				"premio": "CB",
+				"ganadores": [
+					{
+						"nombre": "Mario Alberto Yepes",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "FMVP",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-D",
+				"ganadores": [
+					{
+						"nombre": "Mario Alberto Yepes",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Walter Samuel",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Sebastián Ariel Méndez",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Hugo Ibarra",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Horacio Aldo Humoller",
+						"club": "TAL"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-M",
+				"ganadores": [
+					{
+						"nombre": "Pablo Aimar",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Damián Alejandro Manso",
+						"club": "NOB"
+					},
+					{
+						"nombre": "Leandro Atilio Romagnoli",
+						"club": "SLO"
+					},
+					{
+						"nombre": "Juan Román Riquelme",
+						"club": "BOC"
+					},
+					{
+						"nombre": "Rubén Oscar Capria",
+						"club": "CHA"
+					}
+				]
+			},
+			{
+				"premio": "TOTS-A",
+				"ganadores": [
+					{
+						"nombre": "Javier Saviola",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Christian Bassedas",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Daniel Ángel Jiménez",
+						"club": "INS"
+					},
+					{
+						"nombre": "Juan Pablo Ángel",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Juan Antonio Pizzi",
+						"club": "ROS"
+					}
+				]
+			},
+			{
+				"premio": "All-Rookie",
+				"ganadores": [
+					{
+						"nombre": "Mario Alberto Yepes",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Diego Alonso",
+						"club": "GIM"
+					},
+					{
+						"nombre": "Diego Fernando Klimowicz",
+						"club": "LAN"
+					},
+					{
+						"nombre": "Fabio Hernán Schiavi",
+						"club": "CHA"
+					},
+					{
+						"nombre": "Walter Erviti",
+						"club": "SLO"
 					}
 				]
 			}

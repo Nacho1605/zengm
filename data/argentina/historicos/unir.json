@@ -1315,6 +1315,34 @@
 			"tanda": 6,
 			"lugar": 1443,
 			"nota": "31/12/2026: la misma persona que JIMENEZ, Walter Adrián (historicos/eg-mismo-jugador.json); deja su lugar 1443 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "PENA, Rodríguez",
+			"antesDe": "PEREYRA",
+			"pid": true,
+			"draft": {
+				"club": "COL",
+				"anio": 1997
+			},
+			"idPagina": "Héctor Rodríguez Peña",
+			"unidoCon": "RODRIGUEZ, Héctor Ignacio",
+			"tanda": 6,
+			"lugar": 1477,
+			"nota": "31/12/2026: la misma persona que RODRIGUEZ, Héctor Ignacio (historicos/eg-mismo-jugador.json); deja su lugar 1477 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "RODIGUEZ, Héctor Ignacio",
+			"antesDe": "ROJAS, Arístides Fabián",
+			"pid": true,
+			"draft": {
+				"club": "COL",
+				"anio": 1997
+			},
+			"idPagina": "Héctor Ignacio Rodiguez",
+			"unidoCon": "RODRIGUEZ, Héctor Ignacio",
+			"tanda": 6,
+			"lugar": 1496,
+			"nota": "31/12/2026: la misma persona que RODRIGUEZ, Héctor Ignacio (historicos/eg-mismo-jugador.json); deja su lugar 1496 de la tanda 6, su pid y su pick"
 		}
 	]
 }

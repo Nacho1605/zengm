@@ -1,5 +1,5 @@
 {
-	"_nota": "Votaciones que fija el usuario: los cinco primeros de un premio, en orden (el primero es el ganador, el de premios/a-mano.json). Las lee premios-lugares.ts y mandan sobre el orden de la temporada; frena el armado si un nombre no está en ese club esa temporada o si el primero no es el ganador. 30/12/2026, el usuario: \"En el ZPOY-M 2026 le estás dando los primeros tres lugares a jugadores del mismo equipo (BOC). Hagamos: Paredes, Lozano, Montiel, Correa, Ávalos; y en el ZPOY-F 2026 reemplacemos a Nicolás Fernández por Matías Fernández o Álex Arce\" (de los dos, Matías Fernández: INR, del TOTS-M y más arriba en el orden de la temporada). 31/12/2026, 1999 (premios/fuente/premios-y-nombres-1999-usuario-2026-12-31.txt): MVP y ZPOY Metropolitano ('igual que el MVP'), ZPOY Federal, DPOY y Golden Glove ('¿Bonano?', libertad creativa: queda quinto, con el segundo promedio de El Gráfico entre los arqueros).",
+	"_nota": "Votaciones que fija el usuario: los cinco primeros de un premio, en orden (el primero es el ganador, el de premios/a-mano.json). Las lee premios-lugares.ts y mandan sobre el orden de la temporada; frena el armado si un nombre no está en ese club esa temporada o si el primero no es el ganador. 30/12/2026, el usuario: \"En el ZPOY-M 2026 le estás dando los primeros tres lugares a jugadores del mismo equipo (BOC). Hagamos: Paredes, Lozano, Montiel, Correa, Ávalos; y en el ZPOY-F 2026 reemplacemos a Nicolás Fernández por Matías Fernández o Álex Arce\" (de los dos, Matías Fernández: INR, del TOTS-M y más arriba en el orden de la temporada). 31/12/2026, 1999 (premios/fuente/premios-y-nombres-1999-usuario-2026-12-31.txt): MVP y ZPOY Metropolitano ('igual que el MVP'), ZPOY Federal, DPOY y Golden Glove ('¿Bonano?', libertad creativa: queda quinto, con el segundo promedio de El Gráfico entre los arqueros). 31/12/2026 (2), 2000 (la 1999/00; premios/fuente/premios-2000-usuario-2026-12-31.txt: \"El orden (1-5) de los premios será (estimativamente – esto es una guía, no leyes talladas sobre piedra, sujeto a cambios)\"): MPOY y FPOY son el ZPOY Metropolitano y el Federal; el MPOY, los del MVP (\"MPOY: [MVP]\"); el Botín, por los goles. Los cinco del PMK (Playmaker Award) también ordenan las asistencias de ese año (historicos.ts). Y 1999: \"Cambiamos el orden del Golden Glove/DPOY de 1999 y le damos ambos a Óscar Córdoba (BOC)\".",
 	"temporadas": {
 		"1999": {
 			"MVP": [
@@ -70,6 +70,10 @@
 			],
 			"DPOY": [
 				{
+					"nombre": "Óscar Córdoba",
+					"club": "BOC"
+				},
+				{
 					"nombre": "Walter Samuel",
 					"club": "BOC"
 				},
@@ -82,22 +86,18 @@
 					"club": "VEL"
 				},
 				{
-					"nombre": "Óscar Córdoba",
-					"club": "BOC"
-				},
-				{
 					"nombre": "Esteban Matías Cambiasso",
 					"club": "IND"
 				}
 			],
 			"Golden Glove": [
 				{
-					"nombre": "José Luis Félix Chilavert",
-					"club": "VEL"
-				},
-				{
 					"nombre": "Óscar Córdoba",
 					"club": "BOC"
+				},
+				{
+					"nombre": "José Luis Félix Chilavert",
+					"club": "VEL"
 				},
 				{
 					"nombre": "Martín Horacio Herrera",
@@ -110,6 +110,294 @@
 				{
 					"nombre": "Roberto Bonano",
 					"club": "RIV"
+				}
+			]
+		},
+		"2000": {
+			"MVP": [
+				{
+					"nombre": "Javier Saviola",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Martín Palermo",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Pablo Aimar",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Juan Román Riquelme",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Leandro Atilio Romagnoli",
+					"club": "SLO"
+				}
+			],
+			"ZPOY Metropolitano": [
+				{
+					"nombre": "Javier Saviola",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Martín Palermo",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Pablo Aimar",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Juan Román Riquelme",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Leandro Atilio Romagnoli",
+					"club": "SLO"
+				}
+			],
+			"ZPOY Federal": [
+				{
+					"nombre": "Esteban Fuertes",
+					"club": "COL"
+				},
+				{
+					"nombre": "Damián Alejandro Manso",
+					"club": "NOB"
+				},
+				{
+					"nombre": "Daniel Ángel Jiménez",
+					"club": "INS"
+				},
+				{
+					"nombre": "Juan Antonio Pizzi",
+					"club": "ROS"
+				},
+				{
+					"nombre": "Ezequiel González",
+					"club": "ROS"
+				}
+			],
+			"DPOY": [
+				{
+					"nombre": "Mario Alberto Yepes",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Walter Samuel",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Roberto Bonano",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Sebastián Ariel Méndez",
+					"club": "VEL"
+				},
+				{
+					"nombre": "Óscar Córdoba",
+					"club": "BOC"
+				}
+			],
+			"Golden Glove": [
+				{
+					"nombre": "Roberto Bonano",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Óscar Córdoba",
+					"club": "BOC"
+				},
+				{
+					"nombre": "José Luis Félix Chilavert",
+					"club": "VEL"
+				},
+				{
+					"nombre": "Gustavo Jorge Campagnuolo",
+					"club": "SLO"
+				},
+				{
+					"nombre": "Mario Eduardo Cuenca",
+					"club": "TAL"
+				}
+			],
+			"Playmaker Award": [
+				{
+					"nombre": "Pablo Aimar",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Juan Román Riquelme",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Leandro Atilio Romagnoli",
+					"club": "SLO"
+				},
+				{
+					"nombre": "Federico Insúa",
+					"club": "ARG"
+				},
+				{
+					"nombre": "Mariano Messera",
+					"club": "GIM"
+				}
+			],
+			"STR": [
+				{
+					"nombre": "Javier Saviola",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Martín Palermo",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Juan Pablo Ángel",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Esteban Fuertes",
+					"club": "COL"
+				},
+				{
+					"nombre": "Daniel Ángel Jiménez",
+					"club": "INS"
+				}
+			],
+			"WNG": [
+				{
+					"nombre": "Christian Bassedas",
+					"club": "VEL"
+				},
+				{
+					"nombre": "Guillermo Barros Schelotto",
+					"club": "BOC"
+				},
+				{
+					"nombre": "César Leonardo Torres",
+					"club": "BEL"
+				},
+				{
+					"nombre": "Gustavo Alberto Balvorín",
+					"club": "GJU"
+				},
+				{
+					"nombre": "Maximiliano Rodríguez",
+					"club": "NOB"
+				}
+			],
+			"N10": [
+				{
+					"nombre": "Pablo Aimar",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Juan Román Riquelme",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Diego Gastón Montenegro",
+					"club": "IND"
+				},
+				{
+					"nombre": "Rubén Oscar Capria",
+					"club": "CHA"
+				},
+				{
+					"nombre": "Ezequiel González",
+					"club": "ROS"
+				}
+			],
+			"MID": [
+				{
+					"nombre": "Leandro Atilio Romagnoli",
+					"club": "SLO"
+				},
+				{
+					"nombre": "Damián Alejandro Manso",
+					"club": "NOB"
+				},
+				{
+					"nombre": "Diego Cagna",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Leonardo Astrada",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Pablo Andrés Michelini",
+					"club": "SLO"
+				}
+			],
+			"FB": [
+				{
+					"nombre": "Hugo Ibarra",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Rodolfo Arruabarrena",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Diego Rodolfo Placente",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Horacio Aldo Humoller",
+					"club": "TAL"
+				},
+				{
+					"nombre": "Eduardo Rodrigo Domínguez",
+					"club": "VEL"
+				}
+			],
+			"CB": [
+				{
+					"nombre": "Mario Alberto Yepes",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Walter Samuel",
+					"club": "BOC"
+				},
+				{
+					"nombre": "Sebastián Ariel Méndez",
+					"club": "VEL"
+				},
+				{
+					"nombre": "Julián Edgardo Maidana",
+					"club": "TAL"
+				},
+				{
+					"nombre": "Eduardo Tuzzio",
+					"club": "SLO"
+				}
+			],
+			"ROY": [
+				{
+					"nombre": "Mario Alberto Yepes",
+					"club": "RIV"
+				},
+				{
+					"nombre": "Diego Alonso",
+					"club": "GIM"
+				},
+				{
+					"nombre": "Diego Fernando Klimowicz",
+					"club": "LAN"
+				},
+				{
+					"nombre": "Walter Erviti",
+					"club": "SLO"
+				},
+				{
+					"nombre": "Claudio Romualdo Sarría",
+					"club": "INS"
 				}
 			]
 		},

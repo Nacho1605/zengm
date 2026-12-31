@@ -33,7 +33,7 @@ const CENTRALES = [["C"], ["FC", "PF"], ["GF"], ["G"], ["SG"], ["PG"], ["SF"], [
 const PREMIOS: Record<string, { puestos: string[]; n: number; corto: string; grupos: string[][] }> = {
 	BDO: { puestos: POS, n: 3, corto: "MVP", grupos: CENTRALES },
 	ROY: { puestos: POS, n: 3, corto: "ROY", grupos: CENTRALES },
-	"All-Rookie": { puestos: POS, n: 5, corto: "AllRookie", grupos: CENTRALES },
+	"All-Rookie": { puestos: POS, n: 5, corto: "TOTSR", grupos: CENTRALES },
 	// sin el arquero, como hasta ahora (tiene el Guante)
 	DPOY: { puestos: ["FC", "PF", "GF", "G"], n: 3, corto: "DPOY", grupos: [["FC", "PF"], ["GF"], ["G"]] },
 	SUB: { puestos: ["FC", "PF", "GF", "G", "SG", "PG", "SF", "F"], n: 3, corto: "SUB", grupos: CENTRALES.slice(1) },

@@ -63,8 +63,8 @@ ab = {t["tid"]: t["abbrev"] for t in L["teams"]}
 P = {p["pid"]: p for p in L["players"]}
 nombre = lambda pid: " ".join(x for x in (P[pid]["firstName"], P[pid]["lastName"]) if x)
 cuenta_nombre = Counter(nombre(pid) for pid in P)
-CORTO = {"BDO": "MVP", "Ballon d'Or": "MVP", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "Playmaker Award": "Playmaker",
-         "GoldenGlove": "Golden Glove", "TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A", "AllRookie": "All-Rookie"}
+CORTO = {"BDO": "MVP", "Ballon d'Or": "MVP", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "PMK": "Playmaker", "Playmaker Award": "Playmaker",
+         "GoldenGlove": "Golden Glove", "TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A", "AllRookie": "All-Rookie", "TOTSR": "All-Rookie"}
 GANA = defaultdict(lambda: defaultdict(list))  # s -> premio -> [pid] (los de rank 1)
 for p in L["players"]:
     for a in p.get("awards", []):

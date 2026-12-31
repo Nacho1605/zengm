@@ -17,7 +17,7 @@ def rank(formula):
     c=gr.compilar(formula)
     return sorted(((gr.evaluar(c,o),n,pos) for n,pos,o in objs), key=lambda t:-t[0])
 def variante(play, pico, champ, gb, ast, gs):
-    f=base.replace('3*awards.PlaymakerAward', f'{play}*awards.PlaymakerAward')
+    f=base.replace('3*awards.PMK', f'{play}*awards.PMK')
     f=f.replace('2*(0.35*max(min(perPeak', f'{pico}*(0.35*max(min(perPeak')
     f=f.replace('1.3*champ*(2 +', f'{champ}*champ*(2 +')
     f=f.replace('2.5*awards.GoldenBoot', f'{gb}*awards.GoldenBoot')

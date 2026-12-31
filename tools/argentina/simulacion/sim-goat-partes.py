@@ -9,8 +9,8 @@ partes = {
  'Guante/temp': '135*awards.GoldenGlove/max(numSeasons, 8)', 'Def/temp': '22*(awards.DPOY + awards.CB + awards.FB + awards.MID)/max(numSeasons, 8)',
  'Ideal/temp': '73.5*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8)',
  'FMVP+LMVP': '7.85*(awards.FMVP + awards.LMVP) + 0.44*champ*(awards.FMVP + awards.LMVP)', 'ASMVP': '2*allStarMvp',
- 'Botín/Guante/Playm': '6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove**0.6 + 5.4*awards.PlaymakerAward**0.6',
- 'Estrellas/menores': '0.7*allStar**0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie)',
+ 'Botín/Guante/Playm': '6.04*awards.GoldenBoot + 3.16*awards.GoldenGlove**0.6 + 5.4*awards.PMK**0.6',
+ 'Estrellas/menores': '0.7*allStar**0.5 + 1.2*(awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR)',
  'Títulos': '0.26*champ*(2 + min(max(vorp, 0), 40)/20)', 'Tit+pases': '0.13*min(gs, 700) + 5*ast/1000',
  '+/-': '1.86*pm/500', 'Finales': '35.7*pmPlayoffs/250 + 1.6*max(vorpPlayoffs, 0)'}
 cod = {k: gr.compilar(v) for k, v in partes.items()}

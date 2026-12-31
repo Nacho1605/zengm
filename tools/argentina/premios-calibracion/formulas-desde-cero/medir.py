@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gala import *
 G32 = json.load(open(F + sys.argv[1]))
 G43 = json.load(open(F + sys.argv[2])) if len(sys.argv) > 2 else None
-NOMBRE = {"BDO": "MVP", "Golden Boot": "GoldenBoot", "Playmaker Award": "PlaymakerAward", "Golden Glove": "GoldenGlove", "TOTS-D": "TOTSD", "TOTS-M": "TOTSM", "TOTS-A": "TOTSA", "All-Rookie": "AllRookie"}
+NOMBRE = {"BDO": "MVP", "Golden Boot": "GoldenBoot", "Playmaker Award": "PMK", "Golden Glove": "GoldenGlove", "TOTS-D": "TOTSD", "TOTS-M": "TOTSM", "TOTS-A": "TOTSA", "All-Rookie": "TOTSR"}
 ORD = ["C", "FC", "PF", "GF", "G", "SG", "PG", "SF", "F"]
 sims = [cargar("sim2040.json"), cargar("sim2068.json")]
 hasta = [2039, 2067]

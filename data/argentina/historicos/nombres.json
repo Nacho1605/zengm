@@ -3666,6 +3666,24 @@
 			"apellido": "Arias",
 			"antes": "Federico Arias",
 			"por": "Claude, 31/12/2026: el de Gimnasia de Jujuy (2000), otro que el de Rosario Central; \"(GJU)\" es solo para no confundirlos"
+		},
+		"RODRIGUEZ, Héctor Ignacio": {
+			"nombre": "Héctor",
+			"apellido": "Rodríguez Peña",
+			"antes": "Héctor Ignacio Rodríguez",
+			"por": "el usuario, 30 y 31/12/2026: Héctor Rodríguez Peña es Héctor Ignacio Rodríguez"
+		},
+		"VALLI, Julio": {
+			"nombre": "Martín Julio",
+			"apellido": "Valli",
+			"antes": "Julio Valli",
+			"por": "el usuario, 31/12/2026: 'Acepto las cuatro correcciones de 1998/99'"
+		},
+		"ERVITTI, Juan José": {
+			"nombre": "Walter",
+			"apellido": "Erviti",
+			"antes": "Juan José Ervitti",
+			"por": "el usuario, 31/12/2026: 'Acepto (...) Walter Erviti'"
 		}
 	}
 }

@@ -14,7 +14,7 @@
 // referencia. Más todos los jugadores del archivo (menos los prospectos del
 // draft), para los que no tienen carrera cargada esa temporada.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
+import { cortoInterno, cortoJuego, cortoVista } from "./premios-cortos.ts";
 
 const [archivo] = process.argv.slice(2);
 if (!archivo) {
@@ -97,7 +97,9 @@ const premios = (ga.awards as any[]).flatMap((a) => {
 	if (!ES[interno]) {
 		throw new Error(`Premio ${a.shortName} sin descripción en premios-web.ts`);
 	}
-	return [{ k: cortoJuego(a.shortName), n: a.name, es: ES[interno][0], cuando: ES[interno][1] ?? "", eq: a.numTeams ? 5 : 1 }];
+	// (v, desde el 31/12/2026: como se ve y como se copia, "PMK", "TOTS-R",
+	// "TOTS-D"; k, el del juego, es la clave de lo que el usuario anotó)
+	return [{ k: cortoJuego(a.shortName), v: cortoVista(a.shortName), n: a.name, es: ES[interno][0], cuando: ES[interno][1] ?? "", eq: a.numTeams ? 5 : 1 }];
 });
 
 // Temporadas

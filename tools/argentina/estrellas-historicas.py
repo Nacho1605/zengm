@@ -63,7 +63,7 @@ for nombre, a, b in eras + [("Todo", 1931, 1989)]:
     tot = sum(c.values()); tt = sum(tit.values())
     print(" ", nombre, " · ".join(f"{g} {100*c[g]/tot:.0f} % ({100*tit[g]/tt:.0f} %)" for g in ORDEN))
 # Premios a mano contra las Estrellas
-for tipo in ["BDO", "TOTSA", "TOTSM", "TOTSD", "GoldenGlove", "CB", "FB", "MID", "WNG", "N10", "STR", "DPOY", "GoldenBoot", "PlaymakerAward"]:
+for tipo in ["BDO", "TOTSA", "TOTSM", "TOTSD", "GoldenGlove", "CB", "FB", "MID", "WNG", "N10", "STR", "DPOY", "GoldenBoot", "PlaymakerAward", "PMK"]:
     si = no = 0
     for s, r in res.items():
         est = {(x["nombre"], x["nac"]) for x in r["estrellas"]}

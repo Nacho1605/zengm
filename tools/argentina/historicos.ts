@@ -546,6 +546,18 @@ if (CONFIG_PARTIDOS.reales) {
 // Asistencias (desde la v3.5.6, conversion/asistencias-historicas.ts): los
 // pases de gol reales en 1932-1966, estimadas por puesto y goles en 1967-1989
 const PASES: Record<string, number> = JSON.parse(readFileSync(new URL("historicos/pases-de-gol-1932-1966.json", dir), "utf8")).pases;
+// (31/12/2026) los que se distinguen por el pase: rasgos de pase, visión o
+// centro, y los años de su Playmaker o de su N10 (premios/a-mano.json); en los
+// años estimados, nunca menos de lo que se espera de su puesto y sus goles
+const RASGOS_PASE = new Set(["pase", "cerebro", "centrador"]);
+const rasgosDe = (e: any): string[] => (e.pid !== undefined ? LEYENDAS.find((x) => x.pid === e.pid)?.rasgos : RASGOS[claveHistorico(e)]) ?? [];
+const CREADOR_DEL_ANIO = new Set<string>(
+	Object.entries(JSON.parse(readFileSync(new URL("premios/a-mano.json", dir), "utf8")).temporadas as Record<string, any[]>).flatMap(([s, xs]) =>
+		xs.filter((x) => x.premio === "Playmaker Award" || x.premio === "N10").flatMap((x) => x.ganadores.map((g: any) => `${s}|${g.club}|${g.nombre}`)),
+	),
+);
+const esPasador = (h: Historico, f: any) =>
+	rasgosDe(h.e).some((r) => RASGOS_PASE.has(r.replace(/\+$/, ""))) || CREADOR_DEL_ANIO.has(`${f.temporada}|${f.club}|${h.nombre}`);
 const asistencias = asistenciasHistoricas(
 	historicos.flatMap((h) =>
 		h.e.carrera.map((f: any) => ({
@@ -554,7 +566,7 @@ const asistencias = asistenciasHistoricas(
 			pos: h.e.posTemp[f.temporada] ?? h.e.pos,
 			pj: f.pj,
 			goles: f.goles,
-			...(f.temporada <= ULTIMO_REAL ? { pases: PASES[`${h.e.anuario}|${f.temporada}|${f.clubAnuario}`] ?? 0 } : {}),
+			...(f.temporada <= ULTIMO_REAL ? { pases: PASES[`${h.e.anuario}|${f.temporada}|${f.clubAnuario}`] ?? 0 } : esPasador(h, f) ? { pasador: true } : {}),
 			semilla: `${h.e.semilla ?? h.nombre}|${f.temporada}|${f.club}|asistencias`,
 		})),
 	),
@@ -871,6 +883,55 @@ for (const h of historicos) {
 		);
 	}
 	console.log(`Posibles Playmakers 1967-1989: ${movidos} temporadas con las asistencias reordenadas`);
+
+	// Años en los que el usuario fijó los cinco del Playmaker
+	// (premios/lugares-usuario.json, "Playmaker Award"; desde el 31/12/2026, 2000):
+	// los cinco totales más altos del año, en su orden (también los grandes
+	// pasadores). No se inventan asistencias: los que tenían esos totales pasan a
+	// los que dejan los de la lista
+	const LUGARES_USUARIO: Record<string, Record<string, { nombre: string; club: string }[]>> = JSON.parse(readFileSync(new URL("premios/lugares-usuario.json", dir), "utf8")).temporadas;
+	for (const [anioTxt, votos] of Object.entries(LUGARES_USUARIO)) {
+		const lista = votos["Playmaker Award"];
+		const anio = Number(anioTxt);
+		if (!lista || anio > ULTIMA_HISTORICA) {
+			continue;
+		}
+		const unidades: Unidad[] = [];
+		for (const h of historicos) {
+			const filas = h.e.carrera.filter((f: any) => f.temporada === anio && f.pj > 0 && asistencias.apg.get(f) !== undefined);
+			if (filas.length) {
+				const u: Unidad = { h, filas, pj: filas.reduce((s: number, f: any) => s + f.pj, 0), total: 0 };
+				u.total = totalDe(u);
+				unidades.push(u);
+			}
+		}
+		const orden = lista.map((g) => {
+			const xs = unidades.filter((u) => u.h.nombre === g.nombre && u.filas.some((f: any) => f.club === g.club));
+			if (xs.length !== 1) {
+				throw new Error(`premios/lugares-usuario.json, Playmaker ${anio}: ${xs.length} jugadores para ${g.nombre} (${g.club})`);
+			}
+			return xs[0]!;
+		});
+		const porTotal = [...unidades].sort((a, b) => b.total - a.total);
+		const arriba = porTotal.slice(0, orden.length);
+		const desplazados = arriba.filter((u) => !orden.includes(u));
+		const liberados = orden.filter((u) => !arriba.includes(u)).map((u) => u.total).sort((a, b) => b - a);
+		const antesDe = new Map(orden.map((u) => [u, u.total]));
+		desplazados.forEach((u, i) => ponerTotal(u, liberados[i]!));
+		// (de abajo hacia arriba, cada uno por encima de todos los que siguen)
+		for (let i = orden.length - 1; i >= 0; i--) {
+			const u = orden[i]!;
+			const maxAbajo = Math.max(0, ...unidades.filter((x) => !orden.slice(0, i + 1).includes(x)).map(totalDe));
+			let objetivo = Math.max(arriba[i]!.total, maxAbajo + 1);
+			ponerTotal(u, objetivo);
+			while (totalDe(u) <= maxAbajo) {
+				ponerTotal(u, ++objetivo);
+			}
+		}
+		console.log(
+			`Playmaker ${anio} (orden del usuario): ${orden.map((u) => `${u.h.nombre} ${antesDe.get(u)} → ${totalDe(u)}`).join("; ")}${desplazados.length ? `; bajan a los totales que quedaron libres: ${desplazados.map((u) => `${u.h.nombre} ${u.total} → ${totalDe(u)}`).join(", ")}` : ""}`,
+		);
+	}
 
 	// Playmakers de 1931-1966 (desde el 10/12/2026; el usuario: "En 1931-1966
 	// los pases son reales y definimos el Playmaker por la cantidad de partidos

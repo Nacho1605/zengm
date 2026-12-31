@@ -100,7 +100,7 @@ ul.antes { margin: 6px 0 0; padding-left: 18px; columns: 2 300px; font-size: 0.9
 	<header>
 		<div class="label">Liga Profesional 2026 · <span id="version">cargando</span></div>
 		<h1>Premios por temporada</h1>
-		<p class="sub">Elegí la temporada y escribí el ganador de cada premio: al tipear aparecen primero los que jugaron ese año (con su club, partidos, goles y, de 1932 a 1966, pases de gol de las planillas) y después todos los demás del archivo. En el ROY y los All-Rookie, la página avisa si el elegido ya había jugado antes. Si el jugador no tiene carrera cargada ese año, elegí su club. Los premios de la gala quedan en la ficha del jugador y en la página de la temporada del juego, igual que los que el juego dará desde 2027. En <b>Otros premios</b> va cualquier otro nombre (por ejemplo "Goleador Metropolitano"): esos se ven solo en la ficha del jugador. Al final, copiá la lista y pegámela en el chat.</p>
+		<p class="sub">Elegí la temporada y escribí el ganador de cada premio: al tipear aparecen primero los que jugaron ese año (con su club, partidos, goles y, de 1932 a 1966, pases de gol de las planillas) y después todos los demás del archivo. En el ROY y el TOTS-R, la página avisa si el elegido ya había jugado antes. Si el jugador no tiene carrera cargada ese año, elegí su club. Los premios de la gala quedan en la ficha del jugador y en la página de la temporada del juego, igual que los que el juego dará desde 2027. En <b>Otros premios</b> va cualquier otro nombre (por ejemplo "Goleador Metropolitano"): esos se ven solo en la ficha del jugador. Al final, copiá la lista y pegámela en el chat.</p>
 	</header>
 
 	<div class="temporada" aria-label="Temporada">
@@ -161,6 +161,8 @@ const CLAVE = "premios-anotados-v1";
 let D = null;
 let anot = {};
 try { anot = JSON.parse(localStorage.getItem(CLAVE) || "{}") || {}; } catch { anot = {}; }
+// (31/12/2026) lo anotado con las abreviaturas de antes: PMK y TOTS-R
+for (const t of Object.values(anot)) for (const [de, a] of [["PlaymakerAward", "PMK"], ["AllRookie", "TOTSR"]]) if (t?.gala && de in t.gala) { t.gala[a] ??= t.gala[de]; delete t.gala[de]; }
 const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(anot)); } catch {} };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const norm = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
@@ -168,7 +170,7 @@ const estado = { s: null, orden: "gol", buscar: "", club: "", pos: "" };
 let J = []; // jugadores: {i, n, nac, rep, pos, est, deb, id, q}
 let POR_ID = new Map();
 let CAND = new Map(); // temporada -> Map(i -> [{eq, pj, gol, pas}])
-const DEBUTANTES = new Set(["ROY", "All-Rookie", "AllRookie"]);
+const DEBUTANTES = new Set(["ROY", "TOTSR"]);
 const pasesTxt = (f, corto) => (f.pas != null ? (corto ? ` ${f.pas} P` : `, ${f.pas} pases`) : "");
 
 const idDe = (j) => (j.rep ? `${j.n} (${j.nac})` : j.n);
@@ -275,7 +277,7 @@ function render() {
 		const lugares = Array.from({ length: p.eq }, (_, k) => slotHtml(s, v[k], `gala|${p.k}|${k}`)).join("");
 		const ap = aplicado(s.s, p.k);
 		return `<article class="premio${cambio ? " cambio" : ""}">
-			<div class="premio-cab"><h3>${esc(p.n)}</h3><span class="corto">${esc(p.k)}</span></div>
+			<div class="premio-cab"><h3>${esc(p.n)}</h3><span class="corto">${esc(p.v ?? p.k)}</span></div>
 			<p class="es">${esc(p.es)}</p>
 			${lugares}
 			${ap ? `<span class="aplicado"><b>En el archivo:</b> ${esc(ap.map(texto).join("; "))}</span>` : ""}
@@ -338,10 +340,10 @@ function renderLista() {
 		const ls = [];
 		for (const p of D.premios) {
 			if (!(t.gala && p.k in t.gala)) continue;
-			donde = `${s} ${p.k}`;
+			donde = `${s} ${p.v ?? p.k}`;
 			const gs = listos(t.gala[p.k]);
 			if (!gs.length && t.gala[p.k].some((g) => g.id)) continue;
-			ls.push(gs.length ? `${p.k}: ${gs.map(texto).join("; ")}` : `Quitar · ${p.k}`);
+			ls.push(gs.length ? `${p.v ?? p.k}: ${gs.map(texto).join("; ")}` : `Quitar · ${p.v ?? p.k}`);
 		}
 		if (t.otros) {
 			const ahora = t.otros.filter((o) => o.nombre.trim());

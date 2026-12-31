@@ -3680,7 +3680,7 @@
 		{
 			"club": "Colón",
 			"abrev": "COL",
-			"jugador": "FAVRE, Christian",
+			"jugador": "FAVRE, Gonzalo",
 			"linea": "MED",
 			"pj": 1,
 			"titular": 1,
@@ -3692,7 +3692,7 @@
 				"Favre"
 			],
 			"como": [
-				"ficha del anuario 1989-97"
+				"a mano: el Favre de Colón del Clausura 1999 es Gonzalo (sigue en Colón en 1999/00), no Christian"
 			],
 			"ids": [
 				1752
@@ -3701,8 +3701,7 @@
 				"SG": 1
 			},
 			"prom": 4.0,
-			"calif": 1,
-			"nacimiento": 1974
+			"calif": 1
 		},
 		{
 			"club": "Colón",
@@ -4074,38 +4073,6 @@
 		{
 			"club": "Colón",
 			"abrev": "COL",
-			"jugador": "PENA, Rodríguez",
-			"linea": "DEF",
-			"pj": 2,
-			"titular": 2,
-			"entro": 0,
-			"goles": 0,
-			"apertura": 2,
-			"clausura": 0,
-			"revista": [
-				"Rodríguez Peña"
-			],
-			"como": [
-				"El Gráfico 1998 (mismo nombre)"
-			],
-			"ids": [
-				1919
-			],
-			"puestos": {
-				"PF": 2
-			},
-			"prom": 4.5,
-			"calif": 2,
-			"mitad": {
-				"titular": 2,
-				"goles": 0,
-				"prom": 4.5,
-				"calif": 2
-			}
-		},
-		{
-			"club": "Colón",
-			"abrev": "COL",
 			"jugador": "RICCHETTI, Pablo Javier",
 			"linea": "DEF",
 			"pj": 31,
@@ -4150,6 +4117,38 @@
 			"altura": 181,
 			"peso": 68,
 			"procedencia": "Club Atlético River Plate"
+		},
+		{
+			"club": "Colón",
+			"abrev": "COL",
+			"jugador": "RODRIGUEZ, Héctor Ignacio",
+			"linea": "DEF",
+			"pj": 2,
+			"titular": 2,
+			"entro": 0,
+			"goles": 0,
+			"apertura": 2,
+			"clausura": 0,
+			"revista": [
+				"Rodríguez Peña"
+			],
+			"como": [
+				"a mano: Héctor Rodríguez Peña es Héctor Ignacio Rodríguez (la planilla de 1999/00 le da la misma ficha, la 1203)"
+			],
+			"ids": [
+				1919
+			],
+			"puestos": {
+				"PF": 2
+			},
+			"prom": 4.5,
+			"calif": 2,
+			"mitad": {
+				"titular": 2,
+				"goles": 0,
+				"prom": 4.5,
+				"calif": 2
+			}
 		},
 		{
 			"club": "Colón",

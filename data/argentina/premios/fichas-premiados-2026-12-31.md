@@ -1,100 +1,91 @@
-# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.11.10.5_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.2_futbol.json)
 
-956 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 288 les falta algo (foto 286, dorsal 6). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final (180 de los 288 solo tienen el All-Rookie).
+971 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 287 les falta algo (foto 284, dorsal 7). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (183 de los 287 solo tienen el TOTS-R).
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
-| MVP | 0 | 51 |
-| ZPOY | 5 | 60 |
-| FMVP | 1 | 60 |
-| DPOY | 0 | 47 |
-| Guante de Oro | 0 | 42 |
-| Golden Boot | 1 | 57 |
-| Playmaker | 2 | 55 |
-| STR | 0 | 52 |
-| WNG | 1 | 43 |
-| N10 | 1 | 43 |
-| MID | 4 | 46 |
+| MVP | 0 | 52 |
+| ZPOY | 1 | 62 |
+| FMVP | 0 | 61 |
+| DPOY | 1 | 48 |
+| Guante de Oro | 0 | 44 |
+| Golden Boot | 1 | 58 |
+| PMK | 0 | 56 |
+| STR | 0 | 53 |
+| WNG | 0 | 44 |
+| N10 | 0 | 44 |
+| MID | 1 | 47 |
 | FB | 0 | 27 |
-| CB | 0 | 40 |
-| ROY | 3 | 70 |
-| SUB | 23 | 69 |
-| MIP | 10 | 67 |
-| TOTS-D | 19 | 175 |
-| TOTS-M | 18 | 186 |
-| TOTS-A | 11 | 186 |
+| CB | 1 | 41 |
+| ROY | 2 | 71 |
+| SUB | 24 | 70 |
+| MIP | 11 | 68 |
+| TOTS-D | 21 | 177 |
+| TOTS-M | 16 | 190 |
+| TOTS-A | 10 | 188 |
 | Líder de rebotes | 19 | 48 |
-| Líder de quites | 5 | 34 |
+| Líder de quites | 5 | 35 |
 | Líder de tapones | 6 | 23 |
-| All-Rookie | 192 | 350 |
+| TOTS-R | 195 | 355 |
 
-## MVP: a 0 de 51 les falta algo
+## MVP: a 0 de 52 les falta algo
 
 Todos con la ficha completa.
 
-## ZPOY: a 5 de 60 les falta algo
+## ZPOY: a 1 de 62 les falta algo
 
-- Daniel Aricó (1951): 1977 COL. Falta: foto.
-- Darío Javier Franco (1969): 1991 NOB. Falta: foto.
 - Marcelo Saralegui (1971): 1996 COL. Falta: foto.
-- Roberto Carlos Sosa (1975): 1998 GIM. Falta: foto.
-- Darío Gabriel Cabrol (1972): 1999 UNI. Falta: foto.
 
-## FMVP: a 1 de 60 les falta algo
-
-- Patricio Alejandro Camps (1972): 1998 VEL. Falta: foto.
-
-## DPOY: a 0 de 47 les falta algo
+## FMVP: a 0 de 61 les falta algo
 
 Todos con la ficha completa.
 
-## Guante de Oro: a 0 de 42 les falta algo
+## DPOY: a 1 de 48 les falta algo
+
+- Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
+
+## Guante de Oro: a 0 de 44 les falta algo
 
 Todos con la ficha completa.
 
-## Golden Boot: a 1 de 57 les falta algo
+## Golden Boot: a 1 de 58 les falta algo
 
-- Roberto Carlos Sosa (1975): 1998 GIM. Falta: foto.
+- Daniel Ángel Jiménez (1970): 2000 INS. Falta: foto.
 
-## Playmaker: a 2 de 55 les falta algo
-
-- Claudio Alejandro Rivadero (1970): 1994 BEL. Falta: foto.
-- Andrés Guglielminpietro (1974): 1998 GIM. Falta: foto.
-
-## STR: a 0 de 52 les falta algo
+## PMK: a 0 de 56 les falta algo
 
 Todos con la ficha completa.
 
-## WNG: a 1 de 43 les falta algo
+## STR: a 0 de 53 les falta algo
 
-- Andrés Guglielminpietro (1974): 1998 GIM. Falta: foto.
+Todos con la ficha completa.
 
-## N10: a 1 de 43 les falta algo
+## WNG: a 0 de 44 les falta algo
 
-- Patricio Alejandro Camps (1972): 1998 VEL. Falta: foto.
+Todos con la ficha completa.
 
-## MID: a 4 de 46 les falta algo
+## N10: a 0 de 44 les falta algo
 
-- Darío Javier Franco (1969): 1991 NOB. Falta: foto.
-- Walter Reinaldo Pico (1968): 1993 BOC/VEL. Falta: foto.
-- Diego Cagna (1969): 1994 IND. Falta: foto.
-- Mauricio Serna (1968): 1999 BOC. Falta: foto.
+Todos con la ficha completa.
+
+## MID: a 1 de 47 les falta algo
+
+- Leandro Atilio Romagnoli (1981): 2000 SLO. Falta: foto.
 
 ## FB: a 0 de 27 les falta algo
 
 Todos con la ficha completa.
 
-## CB: a 0 de 40 les falta algo
+## CB: a 1 de 41 les falta algo
 
-Todos con la ficha completa.
+- Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
 
-## ROY: a 3 de 70 les falta algo
+## ROY: a 2 de 71 les falta algo
 
-- Héctor Carlos Pelaez (1951): 1971 FCO. Falta: foto.
-- Juan Alberto Acosta Silva (1960): 1980 NOB. Falta: foto.
-- Gustavo Bartelt (1978): 1998 LAN. Falta: foto.
+- Gustavo Bartelt (1978): 1998 LAN. Falta: dorsal.
+- Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
 
-## SUB: a 23 de 69 les falta algo
+## SUB: a 24 de 70 les falta algo
 
 - Marcelino Dionisio Funes (1915): 1935 IND. Falta: foto.
 - Raúl Humberto Natino (1915): 1936 IND. Falta: foto.
@@ -119,8 +110,9 @@ Todos con la ficha completa.
 - Silvio René Carrario (1971): 1996 RAC. Falta: foto.
 - Federico Hernán Domínguez (1976): 1998 VEL. Falta: foto.
 - Cristian Alberto Traverso (1972): 1999 BOC. Falta: foto.
+- Martín Cardetti (1975): 2000 RIV. Falta: foto.
 
-## MIP: a 10 de 67 les falta algo
+## MIP: a 11 de 68 les falta algo
 
 - Francisco Sixto Fandiño (1914): 1939 RAC. Falta: foto.
 - Julio Ezequiel Gagliardo (1920): 1941 EST. Falta: foto.
@@ -132,8 +124,9 @@ Todos con la ficha completa.
 - Claudio Martín París (1973): 1993 EST. Falta: foto.
 - Liber Ernesto Vespa (1971): 1998 ARG. Falta: foto.
 - Jorge Roberto Quinteros (1974): 1999 ARG. Falta: foto.
+- Damián Alejandro Manso (1979): 2000 NOB. Falta: foto.
 
-## TOTS-D: a 19 de 175 les falta algo
+## TOTS-D: a 21 de 177 les falta algo
 
 - Ernesto Cichino (1912): 1931 CHA. Falta: foto.
 - Eusebio Oscar Montañes (1912): 1938 GIM. Falta: foto.
@@ -146,7 +139,7 @@ Todos con la ficha completa.
 - Carlos Vicente Squeo (1949): 1983 LOM/INS. Falta: foto.
 - Lucio Román del Mul (1960): 1984 CAR. Falta: foto.
 - Lorenzo Ovidio Ojeda (1957): 1987 CDE. Falta: foto.
-- Horacio Aldo Humoller (1966): 1990 UNI. Falta: foto.
+- Horacio Aldo Humoller (1966): 1990 UNI, 2000 TAL. Falta: foto.
 - Néstor Oscar Craviotto (1963): 1991 EST/IND. Falta: foto.
 - Juan Ramón Jara (1970): 1994 ROS. Falta: foto.
 - Juan Andrés Gómez (1971): 1995 ARG. Falta: foto.
@@ -154,41 +147,40 @@ Todos con la ficha completa.
 - Federico Lussenhoff (1974): 1998 SLO. Falta: foto.
 - Dante Rubén Unali (1966): 1999 COL. Falta: foto.
 - Iván Ramiro Córdoba (1976): 1999 SLO. Falta: foto.
+- Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
+- Sebastián Ariel Méndez (1977): 2000 VEL. Falta: foto.
 
-## TOTS-M: a 18 de 186 les falta algo
+## TOTS-M: a 16 de 190 les falta algo
 
 - Cataldo Spitale (1912): 1934 PLA. Falta: foto.
 - Antonio José del Felice (1916): 1938 ATL. Falta: foto.
 - Darío Andrés Siviski (1963): 1990 SLO. Falta: foto.
 - Claudio Martín Cabrera (1962): 1991 ARG. Falta: foto.
-- Darío Javier Franco (1969): 1991 NOB. Falta: foto.
 - Daniel Guillermo Enrique Primo (1969): 1992 BEL. Falta: foto.
 - Luis Alberto Carranza (1972): 1992 RAC. Falta: foto.
-- Walter Reinaldo Pico (1968): 1993 BOC/VEL. Falta: foto.
-- Diego Cagna (1969): 1994 IND, 1998 BOC. Falta: foto.
 - Jorge Rubén Jiménez (1970): 1994 BAN. Falta: foto.
 - Hugo Norberto Castillo (1971): 1995 CDE. Falta: foto.
 - Fernando Héctor Quiroz (1968): 1997 RAC. Falta: foto.
 - Guillermo Morigi (1974): 1997 VEL. Falta: foto.
-- Patricio Alejandro Camps (1972): 1998 VEL. Falta: foto.
 - Victor Manuel López (1971): 1998 FCO. Falta: foto.
 - Diego Gastón Montenegro (1979): 1999 HUR. Falta: foto.
 - Esteban Matías Cambiasso (1980): 1999 IND. Falta: foto.
-- Mauricio Serna (1968): 1999 BOC. Falta: foto.
+- Damián Alejandro Manso (1979): 2000 NOB. Falta: foto.
+- Leandro Atilio Romagnoli (1981): 2000 SLO. Falta: foto.
+- Rubén Oscar Capria (1969): 2000 CHA. Falta: foto.
 
-## TOTS-A: a 11 de 186 les falta algo
+## TOTS-A: a 10 de 188 les falta algo
 
-- Daniel Aricó (1951): 1977 COL. Falta: foto.
 - Néstor Aníbal Baru (1951): 1978 RAC. Falta: foto.
 - Juan Gilberto Funes (1963): 1990 VEL. Falta: foto.
 - Rolando Francisco Mannarino (1968): 1991 GIM. Falta: foto.
 - Luis Alberto Carranza (1972): 1994 BOC. Falta: foto.
 - Silvio René Carrario (1971): 1995 TAL. Falta: foto.
 - Martín Andrés Posse (1975): 1997 VEL, 1998 VEL. Falta: foto.
-- Andrés Guglielminpietro (1974): 1998 GIM. Falta: foto.
-- Roberto Carlos Sosa (1975): 1998 GIM. Falta: foto.
 - Jorge Roberto Quinteros (1974): 1999 ARG. Falta: foto.
-- Mario Humberto Lobo (1968): 1999 GJU. Falta: foto.
+- Mario Humberto Lobo (1964): 1999 GJU. Falta: foto.
+- Daniel Ángel Jiménez (1970): 2000 INS. Falta: foto.
+- Juan Pablo Ángel (1975): 2000 RIV. Falta: foto.
 
 ## Líder de rebotes: a 19 de 48 les falta algo
 
@@ -210,15 +202,15 @@ Todos con la ficha completa.
 - Héctor Rodolfo Baley (1948): 1984 TAL. Falta: foto.
 - Carlos Mario Goyen (1961): 1989 ARG. Falta: foto.
 - Rubén Osvaldo Cousillas (1960): 1990 MAN. Falta: foto.
-- Hernán Claudio Castellano (1972): 1999 GJU. Falta: foto.
+- Gastón Alejandro Sessa (1973): 1999 RAC. Falta: foto.
 
-## Líder de quites: a 5 de 34 les falta algo
+## Líder de quites: a 5 de 35 les falta algo
 
 - Roberto Miguel Moreno (1928): 1955 CHA. Falta: foto.
 - Horacio Miguel de Filippo (1947): 1975 FCO. Falta: foto.
 - Lorenzo Ovidio Ojeda (1957): 1987 CDE. Falta: foto.
 - Néstor Oscar Craviotto (1963): 1989 EST. Falta: foto.
-- Mauricio Serna (1968): 1999 BOC. Falta: foto.
+- Dante Rubén Unali (1966): 2000 COL. Falta: foto.
 
 ## Líder de tapones: a 6 de 23 les falta algo
 
@@ -226,10 +218,10 @@ Todos con la ficha completa.
 - Sebastián Gualco (1912): 1938 SLO. Falta: foto.
 - Osvaldo Simonetti (1922): 1951 IND. Falta: foto.
 - Osvaldo Jorge Negri (1936): 1958 RAC, 1959 RAC. Falta: foto.
-- Enzo Leonardo Noce (1969): 1997 GIM, 1998 GIM. Falta: foto.
-- Marcelo Luis Pontiroli (1972): 1999 ARG. Falta: foto.
+- Enzo Leonardo Noce (1969): 1997 GIM, 1998 GIM, 1999 GIM. Falta: foto.
+- Gustavo Jorge Campagnuolo (1973): 2000 SLO. Falta: foto.
 
-## All-Rookie: a 192 de 350 les falta algo
+## TOTS-R: a 195 de 355 les falta algo
 
 - Alberto Fassora (1912): 1931 RAC. Falta: foto.
 - Oscar José Sciarra (1912): 1931 FCO. Falta: foto.
@@ -334,7 +326,6 @@ Todos con la ficha completa.
 - Carlos Alberto Fenoy (1950): 1970 NOB. Falta: foto.
 - Luciano Frattura (1950): 1970 ATL. Falta: foto.
 - Hugo Osvaldo Peña (1951): 1971 ARG. Falta: foto.
-- Héctor Carlos Pelaez (1951): 1971 FCO. Falta: foto.
 - Héctor Hugo Eugui (1951): 1971 ARG. Falta: foto.
 - Marcelo Jorge Moreno (1951): 1971 FCO. Falta: foto.
 - Carlos Alfredo Guerini (1952): 1972 BEL. Falta: foto.
@@ -364,7 +355,6 @@ Todos con la ficha completa.
 - Osvaldo Héctor Damiano (1959): 1979 VEL. Falta: foto.
 - Ramón Antonio Ibarra (1959): 1979 SMT. Falta: foto.
 - Daniel Edgardo Omar Teglia (1960): 1980 ROS. Falta: foto.
-- Juan Alberto Acosta Silva (1960): 1980 NOB. Falta: foto.
 - Mario Gualberto Alles (1960): 1980 ARG. Falta: foto.
 - Adelqui Mario Cornaglia (1961): 1981 ROS. Falta: foto.
 - Carlos Isidro Olaran (1961): 1981 ARG. Falta: foto.
@@ -415,7 +405,7 @@ Todos con la ficha completa.
 - Carlos Martín Mazzoni (1976): 1997 UNI. Falta: foto.
 - Josemir Lujambio (1971): 1997 HCO. Falta: foto.
 - Washington Sebastián Abreu (1976): 1997 SLO. Falta: foto.
-- Gustavo Bartelt (1978): 1998 LAN. Falta: foto.
+- Gustavo Bartelt (1978): 1998 LAN. Falta: dorsal.
 - Julián Kmet (1977): 1998 LAN. Falta: foto.
 - Martín Mauricio Astudillo (1977): 1998 GJU. Falta: foto.
 - Nolberto Solano (1978): 1998 BOC. Falta: foto.
@@ -423,3 +413,8 @@ Todos con la ficha completa.
 - Iván Diego Moreno y Fabianesi (1979): 1999 ROS. Falta: foto.
 - Marcelo Ramón Elizaga (1973): 1999 LAN. Falta: foto.
 - Martín Horacio Herrera (1970): 1999 FCO. Falta: foto.
+- Diego Alonso (1975): 2000 GIM. Falta: foto.
+- Diego Fernando Klimowicz (1974): 2000 LAN. Falta: foto.
+- Fabio Hernán Schiavi (1970): 2000 CHA. Falta: foto.
+- Mario Alberto Yepes (1976): 2000 RIV. Falta: foto.
+- Walter Erviti (1980): 2000 SLO. Falta: foto.

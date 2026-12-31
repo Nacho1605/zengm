@@ -53,6 +53,20 @@
 //   1931-1966);
 // - cada temporada suma lo mismo que antes en relación a su promedio, por la
 //   época.
+//
+// Desde el 31/12/2026 (el usuario: "Revisar el hecho de que hay una temporada
+// de Riquelme que no tiene asistencias – estamos hablando de un top 15 máximo
+// asistente en la historia del fútbol mundial"): en los años estimados el azar
+// podía dejar en cero a cualquiera (150 temporadas de 15 partidos o más de
+// enganches y punteros, y 161 de delanteros). Ahora, solo en las estimadas:
+// - enganches y extremos: nunca menos de la mitad de lo esperado para su
+//   puesto y sus goles (PISO_CREADORES);
+// - los que se distinguen por el pase ("pasador": rasgos de pase, visión o
+//   centro, y los años de su Playmaker o de su N10): nunca menos de lo
+//   esperado, en cualquier puesto;
+// - nadie de campo abajo de lo que da el 10 % de abajo de su puesto en el motor
+//   (lo que ya tenían los defensores y los volantes de marca).
+// Los que ya estaban arriba quedan igual.
 import { readdirSync, readFileSync } from "node:fs";
 import { motorCampo } from "./carrera.ts";
 import { DEFENSIVOS } from "./puntos-base.ts";
@@ -82,11 +96,14 @@ export const EXPONENTE_EPOCA = 0.3;
 // De lo que el anuario no anotó, la parte que va como lo anotado del jugador
 // (el resto, con el reparto de 2026)
 export const PROPIO_SIN_ANOTAR = 0.3;
+// Pisos de las estimadas (31/12/2026)
+export const PISO_CREADORES = 0.5;
+const CREADORES = new Set(["PG", "SF"]);
 const REFERENCIA_EPOCA = [1967, 1998] as const;
 const ULTIMO_HISTORICO = ULTIMA_HISTORICA; // (la referencia de la época queda en 1967-1998)
 const LINEA: Record<string, string> = { FC: "CEN", PF: "CEN", GF: "LAT", G: "MED", SG: "MED", PG: "OFE", SF: "OFE", F: "DEL" };
 
-export type FilaAst = { clave: unknown; temporada: number; pos: string; pj: number; goles: number; pases?: number; semilla: string };
+export type FilaAst = { clave: unknown; temporada: number; pos: string; pj: number; goles: number; pases?: number; pasador?: boolean; semilla: string };
 type Ajuste = { a: number; b: number; sd: number; n: number; de: string };
 
 // Azar con semilla: FNV-1a y mulberry32 (como carrera.ts); casi normal con la
@@ -282,7 +299,9 @@ export const asistenciasHistoricas = (filas: FilaAst[]) => {
 				puntaje.set(f, parte * r.pases + (1 - parte) * sinAnotar);
 			} else {
 				const peso = f.pj / (f.pj + k(f.pj));
-				puntaje.set(f, Math.max(0, m.a + m.b * r.goles + m.sd * peso * normal(f.semilla)));
+				const esperado = Math.max(0, m.a + m.b * r.goles);
+				const piso = f.pasador ? esperado : CREADORES.has(f.pos) ? PISO_CREADORES * esperado : 0;
+				puntaje.set(f, Math.max(piso, m.a + m.b * r.goles + m.sd * peso * normal(f.semilla)));
 			}
 		}
 		// (las temporadas con pases, con promedio 1; las estimadas, como antes,
@@ -313,7 +332,7 @@ export const asistenciasHistoricas = (filas: FilaAst[]) => {
 			apg.set(f.clave, {
 				// (el 20 % de los defensores, solo hasta 1998: compensa los pases
 				// que los anuarios no les anotaban; en 2026 están todos contados)
-				apg: DEFENSIVOS.has(f.pos) ? Math.max(f.temporada <= ULTIMO_HISTORICO ? x * SUBA_ASISTENCIAS_DEFENSIVOS : x, PISO_MOTOR[f.pos]!) : x,
+				apg: DEFENSIVOS.has(f.pos) ? Math.max(f.temporada <= ULTIMO_HISTORICO ? x * SUBA_ASISTENCIAS_DEFENSIVOS : x, PISO_MOTOR[f.pos]!) : f.pases === undefined ? Math.max(x, PISO_MOTOR[f.pos] ?? 0) : x,
 				relativo: v,
 				real: f.pases !== undefined,
 			});

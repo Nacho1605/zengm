@@ -45,7 +45,7 @@
 				"formula": "pts*gp"
 			},
 			{
-				"shortName": "PlaymakerAward",
+				"shortName": "PMK",
 				"name": "Playmaker of the Year",
 				"showStats": "offense",
 				"formula": "ast*gp"
@@ -314,7 +314,7 @@
 				}
 			},
 			{
-				"shortName": "AllRookie",
+				"shortName": "TOTSR",
 				"name": "All-Rookie",
 				"showStats": "offense",
 				"numTeams": 1,

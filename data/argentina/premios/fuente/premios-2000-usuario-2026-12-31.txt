@@ -1,0 +1,36 @@
+Mensaje del usuario del 31/12/2026, tal cual (premios de la temporada 1999/00, la 2000 del archivo, y correcciones):
+
+¿Cómo era que veníamos manejándonos con respecto a los años de MVP de los Olimpia de Plata? Porque eso puede cambiar un par de MVP.
+
+Acepto las cuatro correcciones de 1998/99, los valores de Alfaro Moreno y Walter Erviti.
+
+Cambiamos el orden del Golden Glove/DPOY de 1999 y le damos ambos a Óscar Córdoba (BOC).
+
+Revisar el hecho de que hay una temporada de Riquelme que no tiene asistencias – estamos hablando de un top 15 máximo asistente en la historia del fútbol mundial.
+
+Revisar los top 5 de los MIP hasta el momento – hay muchos que no cumplen la regla, como Palermo MIP-3 en un año en el cual tuvo menos goles que el anterior.
+
+A partir de ahora le cambiamos la abreviatura del Playmaker Award a PMK y la del All-Rookie a TOTS-R. Corregir todas las fórmulas.
+
+Cambiasso es G, no PG. Insúa y Romagnoli eventualmente se vuelven PG.
+
+El orden (1-5) de los premios será (estimativamente – esto es una guía, no leyes talladas sobre piedra, sujeto a cambios):
+
+MVP: Saviola, Palermo, Aimar, Riquelme, Romagnoli
+MPOY: [MVP]
+FPOY: Fuertes, Manso, Jiménez, Pizzi, González
+FMVP: Saviola
+DPOY: Yepes, Samuel, Bonano, Méndez, Córdoba
+Golden Glove: Bonano, Córdoba, Chilavert, Campagnuolo, Cuenca
+Golden Boot: [Por orden de goles totales]
+PMK: Aimar, Riquelme, Romagnoli, Insúa, Messera
+STR: Saviola, Palermo, Ángel, Fuertes, Jiménez
+WNG: Bassedas, Barros Schelotto, Torres, Balvorín, Rodríguez
+N10: Aimar, Riquelme, Montenegro, Capria, González
+MID: Romagnoli, Manso, Cagna, Astrada, Michelini
+FB: Ibarra, Arruabarrena, Placente, Humoller, Domínguez
+CB: Yepes, Samuel, Méndez, Maidana, Tuzzio
+ROY: Yepes, Alonso, Klimowicz, Erviti, Sarría
+SUB: [Libertad creativa]
+MIP: [Libertad creativa]
+TOTS-D, TOTS-M, TOTS-A y TOTS-R: [Libertad creativa]

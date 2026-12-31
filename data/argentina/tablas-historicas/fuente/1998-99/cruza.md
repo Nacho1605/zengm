@@ -3,8 +3,8 @@
 Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del usuario (`el_grafico_desde_apertura_1998.xlsx`, 31/12/2026). No toca el archivo.
 
 - 642 filas (jugador y club), 639 jugadores (690 ID de la planilla);
-- 358 con la ficha del anuario 1989-97;
-- 93 sin ficha que son un jugador de El Gráfico hasta 1997-98 (por el nombre);
+- 357 con la ficha del anuario 1989-97;
+- 92 sin ficha que son un jugador de El Gráfico hasta 1997-98 (por el nombre);
 - 238 nuevos (no jugaron hasta 1998 o no se los encuentra);
 - dibujos (defensa-medio-ataque) que salen de la partición: 4-4-2 352, 3-5-2 157, 4-5-1 118, 4-3-3 67, 3-4-3 31, 5-4-1 18, 5-3-2 15; lugares que contradicen la línea de su jugador: 575;
 - formaciones sin puestos: 2.
@@ -55,7 +55,6 @@ Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del us
 - Huertas (SLO; 1 PJ) → **HUERTAS** (solo el apellido en 1998, en LAN; apellido único)
 - Hugo Miguel González (ROS; 19 PJ) → **GONZALEZ, Hugo Miguel** (mismo nombre)
 - Hugo R. Brizuela (ARG; 18 PJ) → **BRIZUELA** (solo el apellido en 1998, mismo club)
-- Héctor Rodríguez Peña (COL; 2 PJ) → **PENA, Rodríguez** (mismo nombre)
 - Héctor Villalba (RIV; 0 PJ) → **VILLALBA, H. H.** (iniciales en 1998, mismo club)
 - Iván Ramiro Córdoba (SLO; 30 PJ) → **CORDOBA, Iván Ramiro** (mismo nombre)
 - Iván Sabino Castillo (GJU; 10 PJ) → **CASTILLO, Iván Sabino** (mismo nombre)

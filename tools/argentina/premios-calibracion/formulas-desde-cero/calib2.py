@@ -9,7 +9,7 @@ CEN = [["C"], ["FC", "PF"], ["GF"], ["G"], ["SG"], ["PG"], ["SF"], ["F"]]
 CFG = {
     "MVP": (dict(U=U1, p=1.5, puestos=ORD), "MVP", 3, CEN),
     "ROY": (dict(U=1000, T=TJ, p=1.5, puestos=ORD, flags=("rookie",)), "ROY", 3, CEN),
-    "All-Rookie": (dict(U=1000, T=TJ, p=1.5, puestos=ORD, flags=("rookie",)), "AllRookie", 5, CEN),
+    "All-Rookie": (dict(U=1000, T=TJ, p=1.5, puestos=ORD, flags=("rookie",)), "TOTSR", 5, CEN),
     "DPOY": (dict(U=U1, p=1.5, puestos=["FC", "PF", "GF", "G"]), "DPOY", 3, [["FC", "PF"], ["GF"], ["G"]]),
     "SUB": (dict(U=670, T=TJ, p=1.2, puestos=ORD[1:], flags=("bench",), gpmin=15), "SUB", 3, CEN[1:]),
     "MID": (dict(U=U1, p=1.5, puestos=["G", "SG"]), "MID", 3, [["G"], ["SG"]]),

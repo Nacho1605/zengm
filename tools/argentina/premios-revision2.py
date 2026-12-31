@@ -55,8 +55,8 @@ for p in L["players"]:
     for r in p.get("stats", []):
         if not r.get("playoffs") and r["season"] >= 1990:
             AST[(p["pid"], r["season"])] += r.get("ast", 0)
-CORTO = {"BDO": "MVP", "Ballon d'Or": "MVP", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "GoldenGlove": "Golden Glove",
-         "TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A", "AllRookie": "All-Rookie"}
+CORTO = {"BDO": "MVP", "Ballon d'Or": "MVP", "GoldenBoot": "Golden Boot", "PlaymakerAward": "Playmaker", "PMK": "Playmaker", "GoldenGlove": "Golden Glove",
+         "TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A", "AllRookie": "All-Rookie", "TOTSR": "All-Rookie"}
 GANA = defaultdict(lambda: defaultdict(list))  # s -> premio -> [(rank, pid)]
 for p in L["players"]:
     for a in p.get("awards", []):

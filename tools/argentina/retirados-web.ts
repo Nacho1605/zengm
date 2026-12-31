@@ -15,7 +15,7 @@
 // los reales (planillas de los anuarios o capturas de la carrera), si se
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { cortoInterno, cortoJuego } from "./premios-cortos.ts";
+import { cortoInterno, cortoVista } from "./premios-cortos.ts";
 import { carreraConUsuario, claveHistorico, usuarioDe } from "./historicos-usuario.ts";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
 import { nacidosHasta, sortearMuerte } from "./muertes.ts";
@@ -236,7 +236,8 @@ const GALA: { k: string; nombre: string }[] = (L.gameAttributes.awards ?? []).fl
 	if (a.group === "conf") {
 		return ZONAS.map((c: any) => ({ k: `${k} ${c.name}`, nombre: `${c.name} ${a.name}` }));
 	}
-	return [{ k: k === "BDO" ? cortoJuego(k) : k, nombre: a.name }];
+	// (desde el 31/12/2026, también PMK y TOTS-R)
+	return [{ k: cortoVista(k), nombre: a.name }];
 });
 const cortoDe = new Map(GALA.map((g) => [g.nombre, g.k]));
 const zonaNombre = (cid: number) => ZONAS.find((c: any) => c.cid === cid)?.name;
@@ -496,7 +497,7 @@ writeFileSync(
 				defecto: DEFECTOS.includes(k),
 			})),
 		// (el All-Star, desde el 21/12/2026, antes de los equipos ideales)
-		premios: [...GALA.filter((g) => !g.k.startsWith("TOTS") && g.k !== "All-Rookie"), { k: "All-Star", nombre: "All-Star" }, ...GALA.filter((g) => g.k.startsWith("TOTS") || g.k === "All-Rookie")]
+		premios: [...GALA.filter((g) => !g.k.startsWith("TOTS")), { k: "All-Star", nombre: "All-Star" }, ...GALA.filter((g) => g.k.startsWith("TOTS"))]
 			.map((g) => ({ ...g, n: jugadores.filter((j) => j.prem?.[g.k]).length }))
 			.filter((g) => g.n > 0),
 		aplicadas,

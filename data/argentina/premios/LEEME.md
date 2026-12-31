@@ -30,7 +30,7 @@ fija el usuario, en `lugares-usuario.json`), los mismos que el juego da desde 20
 |---|---|---|
 | BDO | Ballon d'Or | el mejor del año (para el juego, el MVP) |
 | Golden Boot | Golden Boot | el goleador |
-| Playmaker Award | Playmaker of the Year | el asistidor |
+| PMK (antes Playmaker Award) | Playmaker of the Year | el asistidor |
 | Golden Glove | Golden Glove | el mejor arquero |
 | DPOY | Defender of the Year | el mejor defensor |
 | ROY | Breakthrough of the Year | la revelación (para el juego, el ROY) |
@@ -47,7 +47,7 @@ fija el usuario, en `lugares-usuario.json`), los mismos que el juego da desde 20
 | TOTS-D | All-Defense | equipo ideal: 5 de la defensa |
 | TOTS-M | All-Midfield | equipo ideal: 5 del medio |
 | TOTS-A | All-Attack | equipo ideal: 5 del ataque |
-| All-Rookie | All-Rookie | las 5 revelaciones |
+| TOTS-R (antes All-Rookie) | All-Rookie | las 5 revelaciones |
 
 **Nombres cortos en el juego (desde la v3.5.14,** pedido del usuario: "reemplazando
 los guiones o espacios por caracteres legibles para el juego"): el lector de
@@ -57,7 +57,10 @@ AllRookie (`tools/argentina/premios-cortos.ts`; los cambia
 `premios-a-mano.ts` al armar). En las listas, en `a-mano.json` y en las
 herramientas se sigue usando la forma de la tabla; valen las dos. En la
 fórmula del GOAT: `awards.GoldenGlove`, `awards.TOTSD`...
-(`goat-2026-12-06.md`).
+(`goat-2026-12-06.md`). **Desde el 31/12/2026** (pedido del usuario),
+PlaymakerAward es PMK y AllRookie es TOTSR (TOTS-R en las páginas y las
+listas; el juego corta los nombres en el guion): `awards.PMK`, `awards.TOTSR`.
+En las listas siguen valiendo los nombres de antes.
 
 El de cada zona (ZPOY, "Metropolitano/Federal Player of the Year") existe
 desde 2026: antes había una sola zona. Los equipos ideales no tienen arquero

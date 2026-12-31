@@ -120,11 +120,12 @@ ELEG = {int(t): {k: set(v) for k, v in x.items()} for t, x in json.load(open(os.
 # están basados tanto en el Olimpia de Plata como en el Rey de América. Con
 # este criterio, en 1998, el MVP iría al delantero centro de Boca, Martín
 # Palermo")
-MVP_FIJO = {1998: ("Martín Palermo", "BOC"), 1999: ("Martín Palermo", "BOC"), 2000: ("Juan Román Riquelme", "BOC")}
-# 1999 (31/12/2026): Palermo, el que eligió el usuario para la 1998/99. 2000,
-# sin elegir todavía: el de su lista (Olimpia de Plata y Rey de América de 2000,
-# del año calendario: Riquelme); MVP_NUEVO="Nombre|CLUB" en el entorno prueba
-# con otro en la temporada nueva
+MVP_FIJO = {1998: ("Martín Palermo", "BOC"), 1999: ("Martín Palermo", "BOC"), 2000: ("Javier Saviola", "RIV")}
+# 1999 y 2000 (31/12/2026): Palermo y Saviola, los que eligió el usuario para la
+# 1998/99 y la 1999/00 (los dos, por el año en que empieza la temporada: Saviola
+# fue el Olimpia de Plata de 1999; hasta 1998 el MVP va por el año en que
+# termina); MVP_NUEVO="Nombre|CLUB" en el entorno prueba con otro en la
+# temporada nueva
 if NUEVO not in MVP_FIJO or os.environ.get("MVP_NUEVO"):
     MVP_FIJO[NUEVO] = tuple(os.environ["MVP_NUEVO"].split("|"))
 # Los reconocimientos de afuera (premios/reconocidos.json, 26/12/2026): los del

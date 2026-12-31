@@ -66,7 +66,7 @@ ley = {x["pid"]: x for x in json.load(open("data/argentina/leyendas.json"))["jug
 abbr = {t["tid"]: t["abbrev"] for t in B["teams"]}
 NO = {"All-Star", "Won Championship", "Inducted into the Hall of Fame"}
 CORTO = {"Ballon d'Or": "MVP", "Defender of the Year": "DPOY", "Finals MVP": "FMVP", "Golden Boot": "Golden Boot",
-         "Playmaker of the Year": "Playmaker", "Golden Glove": "Guante", "Breakthrough of the Year": "ROY",
+         "Playmaker of the Year": "PMK", "Golden Glove": "Guante", "Breakthrough of the Year": "ROY",
          "Super Sub of the Year": "SUB", "Most Improved Player": "MIP"}
 
 tandas = collections.defaultdict(list)
@@ -164,12 +164,12 @@ if PUESTO or EQUIPOS:
 # jugador va en cada premio que ganó
 POR_PREMIO = "--por-premio" in sys.argv
 ORDEN_PREMIOS = [("Ballon d'Or", "MVP"), ("Player of the Year", "ZPOY"), ("Finals MVP", "FMVP"), ("Defender of the Year", "DPOY"), ("Golden Glove", "Guante de Oro"),
-                 ("Golden Boot", "Golden Boot"), ("Playmaker of the Year", "Playmaker"), ("Striker of the Year", "STR"),
+                 ("Golden Boot", "Golden Boot"), ("Playmaker of the Year", "PMK"), ("Striker of the Year", "STR"),
                  ("Winger of the Year", "WNG"), ("Number 10 of the Year", "N10"), ("Midfielder of the Year", "MID"),
                  ("Full-Back of the Year", "FB"), ("Center-Back of the Year", "CB"), ("Breakthrough of the Year", "ROY"),
                  ("Super Sub of the Year", "SUB"), ("Most Improved Player", "MIP"), ("All-Defense", "TOTS-D"),
                  ("All-Midfield", "TOTS-M"), ("All-Attack", "TOTS-A"), ("League Rebounding Leader", "Líder de rebotes"),
-                 ("League Steals Leader", "Líder de quites"), ("League Blocks Leader", "Líder de tapones"), ("All-Rookie", "All-Rookie")]
+                 ("League Steals Leader", "Líder de quites"), ("League Blocks Leader", "Líder de tapones"), ("All-Rookie", "TOTS-R")]
 if POR_PREMIO:
     tipos = [t for t, _ in ORDEN_PREMIOS] + sorted({t for x in filas for t in x["porTipo"]} - {t for t, _ in ORDEN_PREMIOS})
     rot = dict(ORDEN_PREMIOS)
@@ -178,8 +178,8 @@ if POR_PREMIO:
     L = [f"# Datos que faltan en las fichas de los premiados de 1931-{HASTA}, por premio ({ARCHIVO.split('/')[-1]})", "",
          f"{len(filas)} jugadores con algún premio de 1931-{HASTA} (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); "
          f"a {len(faltan)} les falta algo (foto {cuenta.get('foto', 0)}, dorsal {cuenta.get('dorsal', 0)}). Obligatorios: foto y dorsal "
-         f"(también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el All-Rookie, al final "
-         f"({len(solo_ar)} de los {len(faltan)} solo tienen el All-Rookie).", "",
+         f"(también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final "
+         f"({len(solo_ar)} de los {len(faltan)} solo tienen el TOTS-R).", "",
          "| Premio | Les falta algo | Ganadores |", "|---|---|---|"]
     for t in tipos:
         tot = sum(1 for x in filas if t in x["porTipo"])
@@ -199,10 +199,10 @@ if POR_PREMIO:
             L.append("Todos con la ficha completa.")
         L.append("")
     open(SALIDA, "w").write("\n".join(L))
-    print(f"{len(filas)} premiados; les falta algo a {len(faltan)} (solo All-Rookie: {len(solo_ar)}): " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
+    print(f"{len(filas)} premiados; les falta algo a {len(faltan)} (solo TOTS-R: {len(solo_ar)}): " + ", ".join(f"{k} {v}" for k, v in cuenta.most_common()))
     sys.exit()
 L = [f"# Datos que faltan en las fichas de los premiados de 1931-{HASTA} ({ARCHIVO.split('/')[-1]})", ""]
-L.append(f"{len(filas)} jugadores con algún premio de 1931-{HASTA} (los retirados y, desde 2026, los de hoy) " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(los individuales: MVP, FMVP, DPOY, Golden Boot, Playmaker, Guante de Oro, ROY, SUB, MIP y los de puesto, STR, WNG, N10, MID, FB y CB; sin equipos ideales ni All-Rookie). " if INDIVIDUALES else "(BDO, ZPOY, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
+L.append(f"{len(filas)} jugadores con algún premio de 1931-{HASTA} (los retirados y, desde 2026, los de hoy) " + ("(todos los premios, sin contar Estrellas, títulos ni Salón de la Fama). " if TODOS else "(los individuales: MVP, FMVP, DPOY, Golden Boot, PMK, Guante de Oro, ROY, SUB, MIP y los de puesto, STR, WNG, N10, MID, FB y CB; sin equipos ideales ni All-Rookie). " if INDIVIDUALES else "(BDO, ZPOY, FMVP, DPOY, Golden Boot, Playmaker y Guante de Oro, los ya trabajados; con --todos, todos). ") +
          "Obligatorios: foto y dorsal (también en cada temporada).")
 L += ["", "| Dato | Premiados sin él |", "|---|---|"]
 for k in ["dorsal", "dorsal en alguna temporada", "foto"]:

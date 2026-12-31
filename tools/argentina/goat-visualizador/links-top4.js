@@ -2,7 +2,7 @@ const { abrir } = require("./abrir.js");
 const BASE = "https://icamcmusic-ship-it.github.io/bbgm-league-explorer/";
 const CUSTOMS = [
 	"awards.BDO",
-	"(awards.GoldenGlove + awards.CB + awards.FB + awards.MID + awards.DPOY)^0.6|(awards.STR + awards.WNG + awards.N10 + awards.PlaymakerAward + awards.GoldenBoot)^0.6",
+	"(awards.GoldenGlove + awards.CB + awards.FB + awards.MID + awards.DPOY)^0.6|(awards.STR + awards.WNG + awards.N10 + awards.PMK + awards.GoldenBoot)^0.6",
 	"gs",
 	"pts|ast",
 	"perPeak|vorpPeak",

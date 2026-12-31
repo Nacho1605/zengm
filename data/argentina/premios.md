@@ -23,7 +23,7 @@ El premio = participación × (nivel − 40 + ventaja del puesto + equipo):
 - ventaja del puesto (puntos de OVR): la que hace que cada premio se reparta por puesto como los premios del usuario de 1967-2026;
 - equipo: 20 × (% de victorias − 0,5): el club que ganó el 75 % de los puntos le suma 5; los premios de novatos y el del suplente, 10; el MIP, nada.
 
-## Ballon d'Or (BDO)
+## Ballon d'Or (MVP)
 
 El mejor jugador de la temporada (cuenta como MVP para el juego): el nivel de la temporada de su puesto, por la parte de la temporada que jugó y con el equipo. La ventaja de cada puesto hace que se reparta como los MVP del usuario de 1967-2026: arqueros +6,11, delanteros +6,11, mediocentros +2,11, extremos +1,11, enganches +0,61, centrales #2 -1,39, centrales #6 -1,39, pivotes -2,39, laterales -10,89.
 
@@ -59,7 +59,7 @@ El goleador: los puntos del motor de toda la temporada (en fútbol, los goles). 
 
 `pts*gp`
 
-## Playmaker of the Year (Playmaker Award)
+## Playmaker of the Year (PMK)
 
 El asistidor: las asistencias de toda la temporada. Sin el plus ni el descuento de antes (con ellos, en la historia, 8 de los 68 Playmaker no eran del que más pases dio).
 
@@ -222,7 +222,7 @@ Condiciones: equipo de 5.
 - SF: `min(1, gp*min/1450)^1.5 * ((28.77 + 0.131*pm100 + 0.870*pts*90/max(min, 1) + 0.597*ast*90/max(min, 1) + 5.006*stl*90/max(min, 1) + 3.469*blk*90/max(min, 1) + 3.146*drb*90/max(min, 1) + 2.278*orb*90/max(min, 1) - 2.257*tov*90/max(min, 1) + 0.057*tsp) - 40 - 0.5 + 20*(winp - 0.5))`
 - F: `min(1, gp*min/1450)^1.5 * ((28.84 + 0.126*pm100 + 0.871*pts*90/max(min, 1) + 1.982*ast*90/max(min, 1) + 4.718*stl*90/max(min, 1) + 1.782*blk*90/max(min, 1) + 1.550*drb*90/max(min, 1) + 2.555*orb*90/max(min, 1) - 1.560*tov*90/max(min, 1)) - 40 + 0.5 + 20*(winp - 0.5))`
 
-## All-Rookie (All-Rookie)
+## All-Rookie (TOTS-R)
 
 Los 5 mejores novatos, con la fórmula de la revelación y la ventaja de los All-Rookie del usuario: delanteros +2,44, extremos +1,44, arqueros +0,94, mediocentros +0,94, laterales +0,44, enganches +0,44, centrales #2 -1,56, centrales #6 -1,56, pivotes -3,56.
 

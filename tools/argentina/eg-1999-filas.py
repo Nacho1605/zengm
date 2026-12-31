@@ -67,11 +67,22 @@ LINEA_PUESTO = {"Arquero": "ARQ", "Defensor": "DEF", "Volante": "MED", "Delanter
 # Nombres"), con el porqué
 A_MANO = {
     2394: ("GRABINSKI, César Maximiliano", "nuevo (a mano: la guía del Clausura 1999, Belgrano: 'GRABINSKI, César Maximiliano', volante, 13/07/1981, debut el 11/12/1998 y 1 PJ, el de la 19ª fecha del Apertura; Cristian Grabinski es el de Newell's)"),
+    # (31/12/2026, el usuario: "Acepto las cuatro correcciones de 1998/99", con
+    # la planilla de 1999/00; la cuarta, el Ortiz de San Lorenzo del Apertura
+    # 1998 como Fernando, no: era un error de Claude. La guía del Apertura 1999
+    # da a Fernando con 2 PJ y 1 gol, los de Boca, y como alta de San Lorenzo
+    # recién en agosto de 1999, y la de Boca lo da de baja a Mallorca; Matías
+    # Javier estaba en el plantel de San Lorenzo)
+    1752: ("FAVRE, Gonzalo", "a mano: el Favre de Colón del Clausura 1999 es Gonzalo (sigue en Colón en 1999/00), no Christian"),
+    1919: ("RODRIGUEZ, Héctor Ignacio", "a mano: Héctor Rodríguez Peña es Héctor Ignacio Rodríguez (la planilla de 1999/00 le da la misma ficha, la 1203)"),
     2397: ("ALAYES, Agustín", "a mano: el usuario, 31/12/2026: 'Error de anuario – Olages no existe'"),
 }
 # (ID partido, club, jugador de la planilla) → ID del que fue en realidad (el
 # usuario corrige a la revista o a la planilla en un partido)
 EN_PARTIDO = {}
+# ID que la planilla de 1998/99 le dio a otro (casos de A_MANO): su nacimiento y
+# su lugar no son los del jugador
+FICHA_DE_OTRO = {1752}
 
 
 def sin(x):
@@ -595,8 +606,8 @@ for (n, club), f in sorted(acc.items(), key=lambda kv: (kv[1]["abrev"], kv[0][0]
     # el Apertura, para la primera mitad de las Estrellas (primera-mitad.py)
     if f["apertura"]:
         x["mitad"] = {"titular": f["tit1"], "goles": f["goles1"], **({"prom": round(f["promSuma1"] / f["calif1"], 3), "calif": f["calif1"]} if f["calif1"] else {})}
-    nac = set().union(*(por_id[i]["nac"] for i in f["ids"]))
-    lugar = set().union(*(por_id[i]["lugar"] for i in f["ids"]))
+    nac = set().union(*(por_id[i]["nac"] for i in f["ids"] if i not in FICHA_DE_OTRO))
+    lugar = set().union(*(por_id[i]["lugar"] for i in f["ids"] if i not in FICHA_DE_OTRO))
     if len(nac) == 1:
         x["nacimiento"] = nac.pop()
     if len(lugar) == 1:

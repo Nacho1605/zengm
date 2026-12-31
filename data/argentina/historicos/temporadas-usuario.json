@@ -100,6 +100,10 @@
 			"nombre": "Diego Maradona",
 			"asistencias": { "lider": true, "nota": "el usuario, 07/12/2026: 'se deberán aumentar sus estadísticas de asistencias a lo largo de toda su carrera. Las de Maradona también'. En cada temporada, al menos las por partido del que más dio ese año, en proporción a su OVR contra el mejor de su carrera; los años de su Playmaker Award, primero" }
 		},
+		"RIQUELME, Juan Román|1982": {
+			"nombre": "Juan Román Riquelme",
+			"asistencias": { "lider": true, "nota": "el usuario, 31/12/2026: 'Revisar el hecho de que hay una temporada de Riquelme que no tiene asistencias – estamos hablando de un top 15 máximo asistente en la historia del fútbol mundial'. Como Bochini, Alonso y Maradona: en cada temporada, al menos las por partido del que más dio ese año, en proporción a su OVR contra el mejor de su carrera" }
+		},
 		"VIDALLE, Enrique Bernardo|1952": {
 			"nombre": "Enrique Vidallé",
 			"tope": { "ovr": 71, "nota": "el usuario en el chat (10/12/2026): 'me gustaría mantener a Vidallé en 71 OVR'. Con el Guante 1985 (de Guillén a Vidallé, el mismo día) los premios lo empujaban de 70 a 74 en 1985" }

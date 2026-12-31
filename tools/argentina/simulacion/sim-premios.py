@@ -21,7 +21,7 @@ for a in sorted((a for a in sim['awards'] if a['season'] >= 2027), key=lambda a:
         w = x.get('winner') or []
         if w and isinstance(w[0], list): w = [v for eq in w for v in eq]
         if not w: print(f"  {x['shortName']}: —"); continue
-        if x['shortName'] in ('TOTSD', 'TOTSM', 'TOTSA', 'AllRookie'):
+        if x['shortName'] in ('TOTSD', 'TOTSM', 'TOTSA', 'AllRookie', 'TOTSR'):
             print(f"  {x['shortName']}: " + '; '.join(info(v['pid'], v['tid'], y) for v in w))
             for v in w: pos[x['shortName']][[r for r in P[v['pid']]['ratings'] if r['season'] == y][-1]['pos']] += 1
         else:

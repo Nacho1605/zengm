@@ -5,7 +5,7 @@ import json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gala import *
 G = json.load(open(F + "gala-v3117.json"))
-NOMBRE = {"BDO": "MVP", "Golden Boot": "GoldenBoot", "Playmaker Award": "PlaymakerAward", "Golden Glove": "GoldenGlove", "TOTS-D": "TOTSD", "TOTS-M": "TOTSM", "TOTS-A": "TOTSA", "All-Rookie": "AllRookie"}
+NOMBRE = {"BDO": "MVP", "Golden Boot": "GoldenBoot", "Playmaker Award": "PMK", "Golden Glove": "GoldenGlove", "TOTS-D": "TOTSD", "TOTS-M": "TOTSM", "TOTS-A": "TOTSA", "All-Rookie": "TOTSR"}
 for liga, hasta in (("sim2040.json", 2039), ("sim2068.json", 2067)):
     por = cargar(liga)
     iguales = total = 0

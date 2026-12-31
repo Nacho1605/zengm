@@ -6,9 +6,9 @@
   ]
  },
  {
-  "nombre": "Premios: FMVP, Botín, Guante, Playmaker, de puesto defensivos y Estrellas",
+  "nombre": "Premios: FMVP, Botín, Guante, PMK, de puesto defensivos y Estrellas",
   "terms": [
-   "3*awards.FMVP + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PlaymakerAward + 0.25*champ*awards.FMVP + 2.8*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie"
+   "3*awards.FMVP + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PMK + 0.25*champ*awards.FMVP + 2.8*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR"
   ]
  },
  {
@@ -38,7 +38,7 @@
  {
   "nombre": "Fórmula del juego entera",
   "terms": [
-   "3*awards.MVP^0.9 + 207*awards.MVP/max(numSeasons, 8) + 3*awards.FMVP + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PlaymakerAward + 0.25*champ*awards.FMVP + 2.8*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + 29*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8) + allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie + 2.1*champ*(2 + min(max(vorp, 0), 40)/20) + 0.098*min(gs, 700) + 6.7*pm/500 + (2*pmPlayoffs/250 + 3.9*max(vorpPlayoffs, 0)) * min(1, max(gpPlayoffs - 14, 0))"
+   "3*awards.MVP^0.9 + 207*awards.MVP/max(numSeasons, 8) + 3*awards.FMVP + 1.9*awards.GoldenBoot + 3*awards.GoldenGlove + 2.9*awards.PMK + 0.25*champ*awards.FMVP + 2.8*(awards.DPOY + awards.CB + awards.FB + awards.MID)^0.6 + 29*(awards.TOTSA + awards.TOTSM + awards.TOTSD)/max(numSeasons, 8) + allStar^0.5 + awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR + 2.1*champ*(2 + min(max(vorp, 0), 40)/20) + 0.098*min(gs, 700) + 6.7*pm/500 + (2*pmPlayoffs/250 + 3.9*max(vorpPlayoffs, 0)) * min(1, max(gpPlayoffs - 14, 0))"
   ]
  }
 ]

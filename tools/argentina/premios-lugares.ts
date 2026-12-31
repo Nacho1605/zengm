@@ -59,7 +59,7 @@
 // Uso (lo corre armar-v2.sh): node tools/argentina/premios-lugares.ts ENTRADA.json SALIDA.json [INFORME.md]
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { cortoInterno } from "./premios-cortos.ts";
+import { cortoInterno, cortoVista } from "./premios-cortos.ts";
 import { PUESTOS } from "./premios-valores.ts";
 import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
 import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
@@ -180,6 +180,9 @@ const ELEGIBLES: Record<string, Record<string, Set<number>>> | undefined =
 					Object.fromEntries(Object.entries(v).map(([k, xs]) => [k, new Set(xs)])),
 				]),
 			);
+// (31/12/2026) y el orden de la votación del MIP: año → pid → [mejora, puntaje]
+const MEJORA: Record<string, Record<string, [number, number]>> =
+	process.env.ELEGIBLES === "no" || !existsSync(ARCHIVO_ELEGIBLES) ? {} : (JSON.parse(readFileSync(ARCHIVO_ELEGIBLES, "utf8")).mejora ?? {});
 
 // Lo de cada jugador en cada temporada (temporada regular)
 type Anio = { p: any; gp: number; gs: number; min: number; ast: number; ovr: number; pos: string; tid: number; tids: Set<number>; porTid: Map<number, number> };
@@ -279,7 +282,7 @@ const MEDIDA: Record<string, string> = {
 };
 type Lugar = Anio & { dato?: string };
 // El nombre del premio en el informe (el BDO, con el del juego)
-const etiqueta = (sn: string) => (sn === "BDO" ? "MVP (Balón de Oro)" : sn);
+const etiqueta = (sn: string) => (sn === "BDO" ? "MVP (Balón de Oro)" : cortoVista(sn));
 let agregados = 0;
 let temporadasConLugares = 0;
 let afueraPorClub = 0;
@@ -678,7 +681,10 @@ for (const e of L.awards ?? []) {
 					return prev.length ? Math.round(10 * (a.ovr - prev.reduce((t: number, r: any) => t + r.ovr, 0) / prev.length)) / 10 : undefined;
 				};
 				candidatos = todos.filter((a) => con(1 / 3)(a) && (antes(a) ?? 0) > 0 && (!eleg || eleg.MIP.has(a.p.pid)));
-				orden = candidatos.sort((a, b) => antes(b)! - antes(a)! || porOvr(a, b));
+				// (desde el 31/12/2026, el orden de premios-elegibles.py: lo que mejoró
+				// más la mitad de lo que supera al titular típico del año)
+				const punt = (a: Anio) => MEJORA[String(s)]?.[String(a.p.pid)]?.[1] ?? antes(a)!;
+				orden = candidatos.sort((a, b) => punt(b) - punt(a) || porOvr(a, b));
 				datoDe = (a) => (antes(a) !== undefined ? `${antes(a)! > 0 ? "+" : ""}${antes(a)}` : undefined);
 				break;
 			}

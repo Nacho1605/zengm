@@ -1019,7 +1019,7 @@ control(
 	// ese año
 	const pe: string[] = [];
 	const LIMITE = 2 * ga.allStarNum;
-	const DAN = new Set(["MVP", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward"]);
+	const DAN = new Set(["MVP", "FMVP", "TOTSA", "TOTSM", "TOTSD", "GoldenBoot", "GoldenGlove", "PlaymakerAward", "PMK"]);
 	const porTemp = new Map<number, number>();
 	const arqueros = new Map<number, number>();
 	let estrellas = 0;

@@ -327,7 +327,7 @@ for s in ANIOS:
         L.append("")
 L += ["## Controles", "", f"- Reglas 1 a 9 en las 8 temporadas: {len(problemas)} problemas." + ("" if not problemas else " " + "; ".join(problemas)), ""]
 Path(INFORME).write_text("\n".join(L), encoding="utf8")
-corto = {"BDO": "MVP", "Golden Boot": "GoldenBoot", "Playmaker Award": "PlaymakerAward", "Golden Glove": "GoldenGlove", "TOTS-D": "TOTSD", "TOTS-M": "TOTSM", "TOTS-A": "TOTSA", "All-Rookie": "AllRookie"}
+corto = {"BDO": "MVP", "Golden Boot": "GoldenBoot", "Playmaker Award": "PMK", "Golden Glove": "GoldenGlove", "TOTS-D": "TOTSD", "TOTS-M": "TOTSM", "TOTS-A": "TOTSA", "All-Rookie": "TOTSR"}
 out = []
 for s in ANIOS:
     ps = [p for p in T[s] if T[s][p] != ANTES[s].get(p)]

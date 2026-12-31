@@ -21,7 +21,7 @@
 ],
 [
 "playm",
-"awards.PlaymakerAward",
+"awards.PMK",
 6
 ],
 [
@@ -61,7 +61,7 @@
 ],
 [
 "menores",
-"awards.ROY + awards.SUB + awards.MIP + 0.5*awards.AllRookie",
+"awards.ROY + awards.SUB + awards.MIP + 0.5*awards.TOTSR",
 1
 ],
 [
@@ -171,7 +171,7 @@
 ],
 [
 "premRate",
-"10*(awards.MVP + awards.PlaymakerAward + awards.GoldenBoot + awards.FMVP)/max(numSeasons, 8)",
+"10*(awards.MVP + awards.PMK + awards.GoldenBoot + awards.FMVP)/max(numSeasons, 8)",
 0
 ],
 [
