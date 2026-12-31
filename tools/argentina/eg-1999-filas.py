@@ -604,7 +604,8 @@ for (n, club), f in sorted(acc.items(), key=lambda kv: (kv[1]["abrev"], kv[0][0]
     # (31/12/2026) los nuevos, con lo que da la guía del Clausura: altura (cm),
     # peso (kg) y procedencia (College, como en las otras tandas; "Inferiores"
     # es su club). Los que ya estaban, no: los suyos los mira el usuario
-    if any(c.startswith("nuevo") for c in x["como"]):
+    # (y Fernando Navas, 1877: nuevo hasta que se le pasó su Clausura 1998)
+    if any(c.startswith("nuevo") for c in x["como"]) or 1877 in f["ids"]:
         g = next((GUIA[i] for i in sorted(f["ids"]) if i in GUIA), None)
         if g:
             if g["Altura (m)"] and 1.55 <= g["Altura (m)"] <= 2.05:

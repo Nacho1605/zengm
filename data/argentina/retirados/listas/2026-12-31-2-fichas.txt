@@ -1,0 +1,16 @@
+RET Diego Cagna (1969): foto → https://i.imgur.com/a4MUHnH.png
+RET Mauricio Serna (1968): foto → https://img.a.transfermarkt.technology/portrait/big/s_102181_123_2013_10_02_1.jpg?lm=4711; altura 174 → 167
+RET Roberto Carlos Sosa (1975): foto → https://img.a.transfermarkt.technology/portrait/big/19285-1407143723.jpg?lm=4711; altura 175 → 192; peso 70 → 90; college Club de Gimnasia y Esgrima La Plata → Club Atlético All Boys (Santa Rosa)
+RET Patricio Alejandro Camps (1972): nombre Patricio Alejandro → Patricio; foto → https://img.a.transfermarkt.technology/portrait/big/257946-1712337920.jpg?lm=4711; altura 175 → 176
+RET Darío Javier Franco (1969): nombre Darío Javier → Darío; foto → https://i.imgur.com/VYWaV71.png; altura 173 → 187; peso 69 → 80
+RET Andrés Guglielminpietro (1974): foto → https://img.a.transfermarkt.technology/portrait/big/s_5787_123_2012_2.jpg?lm=4711; altura 181 → 185; college Club de Gimnasia y Esgrima La Plata → Club Somisa (San Nicolás)
+RET Daniel Aricó (1951): foto → https://i.imgur.com/EZZJGP3.png; muerte – → 2020; peso 70 → 72; + pelota parada
+RET Darío Gabriel Cabrol (1972): nombre Darío Gabriel → Darío; foto → https://i.imgur.com/xnSenws.png; puesto SG → PG
+RET Walter Reinaldo Pico (1968): nombre Walter Reinaldo → Walter; foto → https://i.imgur.com/C3hGTGB.png
+RET Gustavo Bartelt (1978): foto → https://i.imgur.com/Yi85CXC.png
+RET Claudio Alejandro Rivadero (1970): nombre Claudio Alejandro → Claudio; foto → https://i.imgur.com/8TjQwP5.png; college Talleres → Club Atlético Talleres
+RET Juan Alberto Acosta Silva (1960): foto → https://i.imgur.com/8Zhp10B.png; nacimiento 1960 → 1957; college Bella Vista (Montevideo) → Club Atlético Bella Vista; draft (año) 1979 → 1972
+RET Marcelo Saralegui (1971): altura 169 → 172; peso 66 → 70; college Racing Club → Club Nacional de Football; + pelota parada
+RET Héctor Carlos Pelaez (1951): foto → https://i.imgur.com/I7lAeFp.png
+RET Roberto Carlos Abbondancieri (1972): nombre Roberto Carlos → Roberto; apellido Abbondancieri → Abbondanzieri
+RET Ricardo V. Gugliermetti (1925): nombre Ricardo V. → Ricardo

@@ -604,7 +604,7 @@
 		},
 		{
 			"anuario": "CASTILLA, Miguel Carlos",
-			"antesDe": "CASTILLO, G.",
+			"antesDe": "CASTILLO, G. A.",
 			"pid": true,
 			"draft": {
 				"club": "GYT",
@@ -614,7 +614,7 @@
 			"unidoCon": "CASTILLA, Carlos Federico",
 			"tanda": 6,
 			"lugar": 1345,
-			"nota": "28/12/2026: la misma persona que CASTILLA, Carlos Federico (historicos/eg-mismo-jugador.json); deja su lugar 1345 de la tanda 6, su pid y su pick"
+			"nota": "28/12/2026: la misma persona que CASTILLA, Carlos Federico (historicos/eg-mismo-jugador.json); deja su lugar 1345 de la tanda 6, su pid y su pick (31/12/2026: iba antes de \"CASTILLO, G.\", que también se juntó)"
 		},
 		{
 			"anuario": "CIGLIC, Mariano Gabriel",
@@ -1189,6 +1189,132 @@
 			"tanda": 6,
 			"lugar": 1531,
 			"nota": "28/12/2026: la misma persona que VITALI, Martín Ariel (historicos/eg-mismo-jugador.json); deja su lugar 1531 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "ABBONDANCIERI, Roberto Carlos",
+			"antesDe": "ABDALA, Pablo Andrés",
+			"pid": true,
+			"draft": {
+				"club": "ROS",
+				"anio": 1994
+			},
+			"idPagina": "Roberto Carlos Abbondancieri",
+			"unidoCon": "ABBONDANCIERI, Roberto Carlos",
+			"tanda": 6,
+			"lugar": 0,
+			"nota": "31/12/2026: es Roberto Abbondanzieri, leyenda de la base (pid 2062) que vuelve de la pausa; deja su lugar 0 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CASTILLO, G.",
+			"antesDe": "CASTILLO, G. A.",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "G. Castillo",
+			"unidoCon": "CASTILLO, G. A.",
+			"tanda": 6,
+			"lugar": 1346,
+			"nota": "31/12/2026: la misma persona que CASTILLO, G. A. (historicos/eg-mismo-jugador.json); deja su lugar 1346 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "CASTILLO, Germán Pablo",
+			"antesDe": "CASTILLO, Iván Sabino",
+			"pid": true,
+			"draft": {
+				"club": "UNI",
+				"anio": 1997
+			},
+			"idPagina": "Germán Pablo Castillo",
+			"unidoCon": "CASTILLO, G. A.",
+			"tanda": 6,
+			"lugar": 1348,
+			"nota": "31/12/2026: la misma persona que CASTILLO, G. A. (historicos/eg-mismo-jugador.json); deja su lugar 1348 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FAVRE, Cristian",
+			"antesDe": "FAVRE, Gonzalo",
+			"pid": true,
+			"draft": {
+				"club": "COL",
+				"anio": 1997
+			},
+			"idPagina": "Cristian Favre",
+			"unidoCon": "FAVRE, Christian",
+			"tanda": 6,
+			"lugar": 1388,
+			"nota": "31/12/2026: la misma persona que FAVRE, Christian (historicos/eg-mismo-jugador.json); deja su lugar 1388 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FERNANDEZ, M. A.",
+			"antesDe": "FERNANDEZ, Mariano Antonio",
+			"pid": true,
+			"draft": {
+				"club": "LAN",
+				"anio": 1997
+			},
+			"idPagina": "M. A. Fernández",
+			"unidoCon": "FERNANDEZ, Mariano Antonio",
+			"tanda": 6,
+			"lugar": 1391,
+			"nota": "31/12/2026: la misma persona que FERNANDEZ, Mariano Antonio (historicos/eg-mismo-jugador.json); deja su lugar 1391 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FERNANDEZ, Mario Antonio",
+			"antesDe": "FERNANDO, Luis",
+			"pid": true,
+			"draft": {
+				"club": "LAN",
+				"anio": 1997
+			},
+			"idPagina": "Mario Antonio Fernández",
+			"unidoCon": "FERNANDEZ, Mariano Antonio",
+			"tanda": 6,
+			"lugar": 1393,
+			"nota": "31/12/2026: la misma persona que FERNANDEZ, Mariano Antonio (historicos/eg-mismo-jugador.json); deja su lugar 1393 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GOMEZ, C. G.",
+			"antesDe": "GOMEZ, Cristian Gustavo",
+			"pid": true,
+			"draft": {
+				"club": "IND",
+				"anio": 1997
+			},
+			"idPagina": "C. G. Gómez",
+			"unidoCon": "GOMEZ, Cristian Gustavo",
+			"tanda": 6,
+			"lugar": 1417,
+			"nota": "31/12/2026: la misma persona que GOMEZ, Cristian Gustavo (historicos/eg-mismo-jugador.json); deja su lugar 1417 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "GOMEZ, Christian Gustavo",
+			"antesDe": "GOMEZ, Cristian Gustavo",
+			"pid": true,
+			"draft": {
+				"club": "IND",
+				"anio": 1997
+			},
+			"idPagina": "Christian Gustavo Gómez",
+			"unidoCon": "GOMEZ, Cristian Gustavo",
+			"tanda": 6,
+			"lugar": 1418,
+			"nota": "31/12/2026: la misma persona que GOMEZ, Cristian Gustavo (historicos/eg-mismo-jugador.json); deja su lugar 1418 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "JIMENEZ, W. A.",
+			"antesDe": "JIMENEZ, Walter Adrián",
+			"pid": true,
+			"draft": {
+				"club": "PLA",
+				"anio": 1997
+			},
+			"idPagina": "W. A. Jiménez",
+			"unidoCon": "JIMENEZ, Walter Adrián",
+			"tanda": 6,
+			"lugar": 1443,
+			"nota": "31/12/2026: la misma persona que JIMENEZ, Walter Adrián (historicos/eg-mismo-jugador.json); deja su lugar 1443 de la tanda 6, su pid y su pick"
 		}
 	]
 }

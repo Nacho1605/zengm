@@ -70,7 +70,15 @@
 		"MAZZUCCO": {"es": "MAZZUCO, Guillermo Martín", "por": "el usuario, 28/12/2026: 'Martín Mazzucco (1974)' (Estudiantes 1992-93 a 1996-97 como Mazzuco; nunca en el mismo partido)"},
 		"PERLOT": {"es": "PERTOT, Arístides", "por": "el usuario, 28/12/2026: 'Arístides Pertot (1976)' (Deportivo Español 1995-96 a 1997-98; nunca en el mismo partido)"},
 		"SANTORI": {"es": "SARTORI, Nicolás", "por": "el usuario, 28/12/2026: 'Nicolás Sartori (1976)' (Ferro 1996-97 y 1997-98; nunca en el mismo partido)"},
-		"VITALE": {"es": "VITALI, Martín Ariel", "por": "Claude, 28/12/2026 (el usuario lo salteó): Ferro, defensor, 1 partido; Vitali, defensor de Ferro, juega 34 y nunca en el mismo partido"}
+		"VITALE": {"es": "VITALI, Martín Ariel", "por": "Claude, 28/12/2026 (el usuario lo salteó): Ferro, defensor, 1 partido; Vitali, defensor de Ferro, juega 34 y nunca en el mismo partido"},
+		"GOMEZ, C. G.": {"es": "GOMEZ, Cristian Gustavo", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"GOMEZ, Christian Gustavo": {"es": "GOMEZ, Cristian Gustavo", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"FAVRE, Cristian": {"es": "FAVRE, Christian", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"CASTILLO, G.": {"es": "CASTILLO, G. A.", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"CASTILLO, Germán Pablo": {"es": "CASTILLO, G. A.", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"FERNANDEZ, M. A.": {"es": "FERNANDEZ, Mariano Antonio", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"FERNANDEZ, Mario Antonio": {"es": "FERNANDEZ, Mariano Antonio", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"},
+		"JIMENEZ, W. A.": {"es": "JIMENEZ, Walter Adrián", "por": "el usuario, 31/12/2026: 'Acepto todos los cambios propuestos' (su anuario 1998/99 lo da como uno solo; nunca en el mismo partido)"}
 	},
 	"fichas": {
 		"ARRUABARRENA, Horacio Martín": {"es": "ARRUABARRENA, Rodolfo Martín", "por": "el usuario, 28/12/2026: \"'Horacio Martín' era un error del anuario de 1993, el nombre real es Rodolfo (Martín)... uniremos con el Horacio Martín de BOC 1993\""},

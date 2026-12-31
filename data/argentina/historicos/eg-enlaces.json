@@ -3213,9 +3213,6 @@
 		}
 	},
 	"nuevos": {
-		"ABBONDANCIERI, Roberto Carlos": {
-			"como": "no está en 1932-1989"
-		},
 		"ABDALA, Pablo Andrés": {
 			"como": "no está en 1932-1989"
 		},
@@ -7269,13 +7266,7 @@
 		"CASTILLA, Miguel Alfredo": {
 			"como": "no está en 1932-1989"
 		},
-		"CASTILLO, G.": {
-			"como": "no está en 1932-1989"
-		},
 		"CASTILLO, G. A.": {
-			"como": "no está en 1932-1989"
-		},
-		"CASTILLO, Germán Pablo": {
 			"como": "no está en 1932-1989"
 		},
 		"CASTILLO, Iván Sabino": {
@@ -7359,22 +7350,13 @@
 		"FARIAS": {
 			"como": "no está en 1932-1989"
 		},
-		"FAVRE, Cristian": {
-			"como": "no está en 1932-1989"
-		},
 		"FAVRE, Gonzalo": {
 			"como": "no está en 1932-1989"
 		},
 		"FERNANDEZ, L. C.": {
 			"como": "no está en 1932-1989"
 		},
-		"FERNANDEZ, M. A.": {
-			"como": "no está en 1932-1989"
-		},
 		"FERNANDEZ, Mariano Antonio": {
-			"como": "no está en 1932-1989"
-		},
-		"FERNANDEZ, Mario Antonio": {
 			"como": "no está en 1932-1989"
 		},
 		"FERNANDO, Luis": {
@@ -7426,12 +7408,6 @@
 			"como": "no está en 1932-1989"
 		},
 		"GOMEZ, Angel Sebastián Adrián": {
-			"como": "no está en 1932-1989"
-		},
-		"GOMEZ, C. G.": {
-			"como": "no está en 1932-1989"
-		},
-		"GOMEZ, Christian Gustavo": {
 			"como": "no está en 1932-1989"
 		},
 		"GOMEZ, Cristian Gustavo": {
@@ -7498,9 +7474,6 @@
 			"como": "no está en 1932-1989"
 		},
 		"JEANDET": {
-			"como": "no está en 1932-1989"
-		},
-		"JIMENEZ, W. A.": {
 			"como": "no está en 1932-1989"
 		},
 		"JIMENEZ, Walter Adrián": {
@@ -8328,6 +8301,11 @@
 		}
 	},
 	"leyendas": {
+		"ABBONDANCIERI, Roberto Carlos": {
+			"nombre": "Roberto Abbondanzieri",
+			"nacimiento": 1973,
+			"pid": 2062
+		},
 		"BERMUDEZ, Jorge": {
 			"nombre": "Jorge Bermúdez",
 			"nacimiento": 1972,

@@ -10355,7 +10355,10 @@
 			"personalidad": [
 				"F"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_102181_123_2013_10_02_1.jpg?lm=4711",
+			"altura": 167,
+			"peso": 69
 		},
 		"Fernando Soler": {
 			"personalidad": [
@@ -10887,7 +10890,10 @@
 			"personalidad": [
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/EZZJGP3.png",
+			"muerte": 2020,
+			"peso": 72
 		},
 		"Gabriel Milito": {
 			"nacimiento": 1980,
@@ -11167,6 +11173,185 @@
 				"F"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Diego Cagna": {
+			"foto": "https://i.imgur.com/a4MUHnH.png",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Carlos Sosa": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/19285-1407143723.jpg?lm=4711",
+			"altura": 192,
+			"peso": 90,
+			"college": "Club Atlético All Boys (Santa Rosa)",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Patricio Camps": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/257946-1712337920.jpg?lm=4711",
+			"altura": 176,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Darío Franco": {
+			"foto": "https://i.imgur.com/VYWaV71.png",
+			"altura": 187,
+			"peso": 80,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Andrés Guglielminpietro": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/s_5787_123_2012_2.jpg?lm=4711",
+			"altura": 185,
+			"college": "Club Somisa (San Nicolás)",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Darío Cabrol": {
+			"foto": "https://i.imgur.com/xnSenws.png",
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"peso": 76
+		},
+		"Walter Pico": {
+			"foto": "https://i.imgur.com/C3hGTGB.png",
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gustavo Bartelt": {
+			"foto": "https://i.imgur.com/Yi85CXC.png",
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Claudio Rivadero": {
+			"foto": "https://i.imgur.com/8TjQwP5.png",
+			"college": "Club Atlético Talleres",
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Alberto Acosta Silva": {
+			"foto": "https://i.imgur.com/8Zhp10B.png",
+			"nacimiento": 1957,
+			"college": "Club Atlético Bella Vista",
+			"draftAnio": 1972,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Marcelo Saralegui": {
+			"altura": 172,
+			"peso": 70,
+			"college": "Club Nacional de Football",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Héctor Carlos Pelaez": {
+			"foto": "https://i.imgur.com/I7lAeFp.png",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Roberto Abbondanzieri": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ricardo Gugliermetti": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mario Humberto Lobo": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"nacimiento": 1964,
+			"altura": 176,
+			"peso": 72,
+			"parientes": [
+				{
+					"tipo": "brother",
+					"nombre": "Luis Marcelo Lobo",
+					"nacimiento": 1968,
+					"nota": "el usuario, 31/12/2026, en la página de retirados"
+				}
+			]
+		},
+		"Cristian Alberto Traverso": {
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 179,
+			"peso": 75
+		},
+		"Dante Rubén Unali": {
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 177,
+			"peso": 74
+		},
+		"Diego Gastón Montenegro": {
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 177,
+			"peso": 70
+		},
+		"Iván Ramiro Córdoba": {
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 180,
+			"peso": 70
+		},
+		"Jorge Roberto Quinteros": {
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 182,
+			"peso": 79
 		}
 	}
 }

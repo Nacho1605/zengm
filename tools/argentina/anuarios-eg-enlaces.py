@@ -116,6 +116,9 @@ PAUSA = json.load(open(DATOS / "retirados/en-pausa.json"))["jugadores"]
 # pid, al final de la tanda 6 ("leyendas")
 VOLVIERON = json.load(open(DATOS / "retirados/en-pausa.json")).get("volvieron", [])
 
+# Los que El Gráfico escribe con otro apellido (31/12/2026: Abbondancieri es
+# Roberto Abbondanzieri; el usuario le corrigió el nombre)
+ALIAS_PAUSA = {"ABBONDANCIERI, Roberto Carlos": {"ROBERTO", "ABBONDANZIERI"}}
 enlaces, nuevos, pausa, volvieron = {}, {}, {}, {}
 dudas = []
 grafias = []
@@ -124,7 +127,7 @@ for n, p in sorted(personas.items()):
     clubes_eg = {f["abrev"] for f in p["filas"]}
     primera_eg = min(f["temporada"] for f in p["filas"])
     # En pausa
-    t = tokens(n)
+    t = tokens(n) | ALIAS_PAUSA.get(n, set())
     for lista, destino in ((PAUSA, pausa), (VOLVIERON, volvieron)):
         en_pausa = [x for x in lista if tokens(x["nombre"]) <= t and (B is None or abs(x["nacimiento"] - B) <= 4)]
         if en_pausa:

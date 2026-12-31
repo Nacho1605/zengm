@@ -73,6 +73,9 @@ A_MANO = {
     ("Newell's Old Boys", "Ricardo Rocha"): ("RICARDO ROCHA (Ricardo Barreto Da Rocha)", "a mano: el Ricardo Rocha de Newell's 1996-97 (el brasileño)"),
     # Rambert: la planilla le da 1 partido en Boca en el Apertura 1997 (el de
     # la ficha 1996-97) y el de River queda sin ficha
+    # Navas, de Boca en el Clausura 1998 (31/12/2026): Fernando Rodolfo, que
+    # debutó el 02/05/1998 (guía del Clausura 1999), no Mauro Esteban, de Racing
+    ("Boca Juniors", "Navas"): ("NAVAS, Fernando Rodolfo", "a mano: Fernando Rodolfo Navas (la guía del Clausura 1999: debut el 02/05/1998 en Boca)"),
     ("River Plate", "Rambert"): ("RAMBERT, Sebastián Pascual", "a mano: Sebastián Rambert (Boca en 1996-97)"),
 }
 

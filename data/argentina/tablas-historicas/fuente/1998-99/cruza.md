@@ -4,8 +4,8 @@ Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del us
 
 - 642 filas (jugador y club), 639 jugadores (690 ID de la planilla);
 - 358 con la ficha del anuario 1989-97;
-- 92 sin ficha que son un jugador de El Gráfico hasta 1997-98 (por el nombre);
-- 239 nuevos (no jugaron hasta 1998 o no se los encuentra);
+- 93 sin ficha que son un jugador de El Gráfico hasta 1997-98 (por el nombre);
+- 238 nuevos (no jugaron hasta 1998 o no se los encuentra);
 - dibujos (defensa-medio-ataque) que salen de la partición: 4-4-2 352, 3-5-2 157, 4-5-1 118, 4-3-3 67, 3-4-3 31, 5-4-1 18, 5-3-2 15; lugares que contradicen la línea de su jugador: 575;
 - formaciones sin puestos: 2.
 
@@ -42,6 +42,7 @@ Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del us
 - Fernando Casartelli (GJU; 33 PJ) → **CASARTELLI, Fernando** (mismo nombre)
 - Fernando Javier Crosa (NOB; 28 PJ) → **CROSA, Fernando Javier** (nombre de pila parecido)
 - Fernando Ortíz (BOC; 1 PJ) → **ORTIZ, F.** (iniciales en 1998, mismo club)
+- Fernando Rodolfo Navas (BOC; 25 PJ) → **NAVAS, Fernando Rodolfo** (solo el apellido, mismo club)
 - Fernando Soler (LAN; 10 PJ) → **SOLER** (solo el apellido en 1998, mismo club)
 - Gabriel A. Cardano (EST; 6 PJ) → **CARDANO, Gabriel Alberto** (mismo nombre)
 - Gabriel Alejandro Milito (IND; 25 PJ) → **MILITO, Gabriel** (solo el apellido, mismo club)
@@ -106,18 +107,13 @@ Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del us
 
 ## El mismo jugador escrito de varias formas en 1998 (para unir)
 
-- Cristián Gustavo Gómez (IND; 23 PJ): GOMEZ, C. G. y GOMEZ, Christian Gustavo y GOMEZ, Cristian Gustavo; 1999 va con GOMEZ, Cristian Gustavo
-- FAVRE, Christian (COL; 1 PJ): FAVRE, Christian y FAVRE, Cristian; 1999 va con FAVRE, Christian
-- Germán Alberto Castillo (UNI; 27 PJ): CASTILLO, G. y CASTILLO, G. A. y CASTILLO, Germán Pablo; 1999 va con CASTILLO, G. A.
-- Mariano Antonio Fernández (LAN; 16 PJ): FERNANDEZ, M. A. y FERNANDEZ, Mariano Antonio; 1999 va con FERNANDEZ, Mariano Antonio
-- Wálter Adrián Jiménez (PLA; 22 PJ): JIMENEZ, W. A. y JIMENEZ, Walter Adrián; 1999 va con JIMENEZ, Walter Adrián
+(ninguno)
 
 ## Casos para mirar
 
 - **ALAYES, Agustín**: la planilla lo tiene con 2 ID (1689, 2397: ALAYES, Agustín, Olages)
 - **Cristián Lionel Díaz** (IND; 28 PJ): podía ser DIAZ, Christian Fabián o DIAZ, Cristian Lionel; queda DIAZ, Cristian Lionel (su club en 1998)
 - **Horacio García** (BEL; 11 PJ): el mismo nombre que GARCIA, Horacio, en El Gráfico hasta 1992; queda como el mismo (menos de 10 años)
-- **Mariano Antonio Fernández** (LAN; 16 PJ): podía ser FERNANDEZ, M. A. o FERNANDEZ, Mariano Antonio o FERNANDEZ, Mario Antonio; queda FERNANDEZ, Mariano Antonio (su club en 1998)
 - **PEREYRA** (1998, solo el apellido): en 1999 hay 2 con ese apellido en su club; 1998 va con Guillermo Ariel Pereyra (el de más partidos) y PEREYRA, Gabriel Ernesto queda nuevo
 
 ## Nuevos con el apellido de uno de su club en 1998
@@ -127,7 +123,6 @@ Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del us
 - FERNÁNDEZ, Nereo (UNI; 0 PJ; nacido en ?): en 1998 su club tenía a FERNANDEZ, Norberto Antonio (nacido en 1973; con ficha)
 - MERCADO, Jorge Horacio (IND; 2 PJ; nacido en 1975): en 1998 su club tenía a MERCADO, Daniel Gustavo (nacido en 1971; con ficha)
 - MORALES, Javier (LAN; 10 PJ; nacido en ?): en 1998 su club tenía a MORALES, Hugo Alberto (nacido en 1974; con ficha)
-- NAVAS, Fernando Rodolfo (BOC; 25 PJ; nacido en 1977): en 1998 su club tenía a NAVAS, Mauro Esteban (nacido en 1974; con ficha)
 - PEREYRA, Gabriel Ernesto (RIV; 0 PJ; nacido en ?): en 1998 su club tenía a PEREYRA (nacido en ?; solo 1998)
 
 ## Nombres nuevos sin la guía ni los planteles (el apellido, de la revista)
@@ -355,7 +350,6 @@ partido 376, Belgrano (Córdoba): 10 titulares (sin puestos)
 - MORENO, Carlos Alberto (planilla: Carlos Alberto Moreno; ARG; 27 PJ; nacido en 1973)
 - MORQUIO, Sebastián (planilla: Sebastián Morquio; HUR; 14 PJ; nacido en 1976)
 - MUSA, Javier (planilla: Javier Musa; RAC; 1 PJ; nacido en ?)
-- NAVAS, Fernando Rodolfo (planilla: Fernando Rodolfo Navas; BOC; 25 PJ; nacido en 1977)
 - NORIEGA, Daniel (planilla: Daniel Noriega; UNI; 33 PJ; nacido en 1977)
 - OBOLO (planilla: Obolo; VEL; 2 PJ; nacido en ?)
 - OJEDA, Pedro Rafael (planilla: Pedro Rafael Ojeda; RAC; 18 PJ; nacido en 1972)

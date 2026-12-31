@@ -38705,7 +38705,7 @@
 "Apertura 1992": 6
 }
 },
-"walter reinaldo pico": {
+"walter pico": {
 "estadia": 2,
 "club": 38,
 "torneos": {
@@ -39904,7 +39904,7 @@
 "Apertura 1992": 1
 }
 },
-"walter reinaldo pico": {
+"walter pico": {
 "estadia": 35,
 "club": 38,
 "torneos": {
@@ -41430,7 +41430,7 @@
 "Clausura 1994": 5
 }
 },
-"walter reinaldo pico": {
+"walter pico": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -41676,7 +41676,7 @@
 "Clausura 1995": 10
 }
 },
-"claudio alejandro rivadero": {
+"claudio rivadero": {
 "estadia": 1,
 "club": 38,
 "torneos": {
@@ -42968,7 +42968,7 @@
 "Clausura 1995": 1
 }
 },
-"claudio alejandro rivadero": {
+"claudio rivadero": {
 "estadia": 28,
 "club": 38,
 "torneos": {
@@ -44971,7 +44971,7 @@
 }
 },
 "BOC": {
-"roberto carlos abbondancieri": {
+"roberto abbondanzieri": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -46341,7 +46341,7 @@
 }
 },
 "ROS": {
-"roberto carlos abbondancieri": {
+"roberto abbondanzieri": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -46859,7 +46859,7 @@
 "Apertura 1997": 1
 }
 },
-"mauro esteban navas": {
+"fernando rodolfo navas": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -47748,13 +47748,6 @@
 "Clausura 1998": 18
 }
 },
-"c. g. gomez": {
-"estadia": 19,
-"club": 38,
-"torneos": {
-"Clausura 1998": 10
-}
-},
 "daniel alejandro islas": {
 "estadia": 19,
 "club": 38,
@@ -47832,20 +47825,6 @@
 "club": 38,
 "torneos": {
 "Apertura 1997": 14
-}
-},
-"m. a. fernandez": {
-"estadia": 19,
-"club": 38,
-"torneos": {
-"Clausura 1998": 6
-}
-},
-"mario antonio fernandez": {
-"estadia": 19,
-"club": 38,
-"torneos": {
-"Clausura 1998": 1
 }
 },
 "claudio huertas": {
@@ -48025,13 +48004,6 @@
 "club": 38,
 "torneos": {
 "Clausura 1998": 3
-}
-},
-"w. a. jimenez": {
-"estadia": 19,
-"club": 38,
-"torneos": {
-"Clausura 1998": 9
 }
 },
 "cesar leonardo monasterio": {
@@ -48565,25 +48537,11 @@
 "Apertura 1997": 17
 }
 },
-"g. castillo": {
-"estadia": 19,
-"club": 38,
-"torneos": {
-"Clausura 1998": 3
-}
-},
 "german castillo": {
 "estadia": 19,
 "club": 38,
 "torneos": {
-"Clausura 1998": 5
-}
-},
-"german pablo castillo": {
-"estadia": 19,
-"club": 38,
-"torneos": {
-"Clausura 1998": 2
+"Clausura 1998": 10
 }
 },
 "norberto antonio fernandez": {
@@ -48961,7 +48919,7 @@
 }
 },
 "BOC": {
-"roberto carlos abbondancieri": {
+"roberto abbondanzieri": {
 "estadia": 19,
 "club": 38,
 "torneos": {
