@@ -1,0 +1,49 @@
+Premios América le responde a El País 2026, que mandó el usuario el 31/12/2026
+(dos capturas, copiadas en esta carpeta: rey-de-america-2026-captura.png y
+equipo-ideal-de-america-2026-captura.png). SOLO GUARDADO: no se aplicó nada.
+
+Mensaje del usuario, tal cual:
+"Estoy cargando la temporada 1999/00.
+
+Todavía no hagas nada más que guardar esta información.
+
+Se otorgaron los Premios América le responde a El País 2026."
+
+== Rey de América 2026 ==
+(N.º | posición | futbolista | país | equipo | puntos)
+1.º  | MED | Leandro Paredes          | Argentina | Boca Juniors                | 70
+2.º  | DEF | Gustavo Gómez            | Paraguay  | Palmeiras                   | 49
+3.º  | DEL | José Manuel López        | Argentina | Palmeiras                   | 46
+4.º  | DEL | Lionel Messi             | Argentina | Inter Miami                 | 41
+5.º  | MED | Jhon Arias               | Colombia  | Palmeiras                   | 11
+6.º  | MED | Giorgian de Arrascaeta   | Uruguay   | Flamengo                    | 7
+7.º  | DEL | Ramón Sosa               | Paraguay  | Palmeiras                   | 6
+8.º  | DEL | Samuel Lino              | Brasil    | Flamengo                    | 3
+8.º  | POR | Carlos Miguel            | Brasil    | Palmeiras                   | 3
+10.º | DEL | Álex Arce                | Paraguay  | Independiente Rivadavia     | 2
+10.º | DEL | Ángel Di María           | Argentina | Rosario Central             | 2
+12.º | MED | Gilberto Mora            | México    | Tijuana                     | 1
+12.º | DEL | Leonel Flores            | Argentina | Boca Juniors                | 1
+12.º | MED | Adalberto Carrasquilla   | Panamá    | Pumas UNAM                  | 1
+12.º | DEL | Brian Rodríguez          | Uruguay   | América (México)            | 1
+12.º | DEL | Guido Carrillo           | Argentina | Estudiantes (LP)            | 1
+12.º | DEL | Enner Valencia           | Ecuador   | Pachuca / Boca Juniors      | 1
+12.º | DEL | Bruno Henrique Pinto     | Brasil    | Flamengo                    | 1
+12.º | DEL | Ángel Correa             | Argentina | Tigres UNAL [sic] / River Plate | 1
+12.º | DEL | Miguel Merentiel         | Uruguay   | Boca Juniors                | 1
+12.º | DEL | Eryc Castillo            | Ecuador   | Alianza Lima (Perú)         | 1
+
+== Equipo Ideal de América 2026 ==
+(posición | futbolista | país | equipo; entre paréntesis, el número que la captura
+pone al lado del nombre; la estrella, Paredes)
+POR | Carlos Miguel              | Brasil    | Palmeiras
+DEF | Agustín Giay               | Argentina | Palmeiras
+DEF | Gustavo Gómez (6)          | Paraguay  | Palmeiras
+DEF | Facundo Herrera            | Argentina | Boca Juniors
+DEF | Lautaro Blanco             | Argentina | Boca Juniors
+MED | Leandro Paredes (estrella) | Argentina | Boca Juniors
+MED | Marlon Freitas (2)         | Brasil    | Palmeiras
+MED | Jhon Arias (2)             | Colombia  | Palmeiras
+MED | Giorgian de Arrascaeta (5) | Uruguay   | Flamengo
+DEL | Miguel Merentiel           | Uruguay   | Boca Juniors
+DEL | José Manuel López (2)      | Argentina | Palmeiras

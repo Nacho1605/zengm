@@ -1422,6 +1422,14 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**31/12/2026 (5): Premios América le responde a El País 2026, solo
+guardados.** El usuario: "Estoy cargando la temporada 1999/00. Todavía no hagas
+nada más que guardar esta información". Rey de América (21 votados, gana
+Paredes) y Equipo Ideal de América, tal cual en
+`premios/fuente/premios-america-el-pais-2026-usuario-2026-12-31.txt`, con las
+dos capturas. No se aplicó nada: ni premios, ni OVR, ni páginas. Queda
+esperando su temporada 1999/00 y su respuesta sobre el 16 de Bartelt.
+
 **31/12/2026 (4): v3.12.0, la temporada 1999.** El usuario: "Acepto todos los
 cambios propuestos en este mensaje y aclaro solamente un punto (el resto, a
 discernir)... Armá" (mensaje tal cual en
