@@ -1,0 +1,437 @@
+# 1998-99 (Apertura 1998 y Clausura 1999): quién es quién
+
+Lo arma `tools/argentina/eg-1999-filas.py` con la planilla de El Gráfico del usuario (`el_grafico_desde_apertura_1998.xlsx`, 31/12/2026). No toca el archivo.
+
+- 643 filas (jugador y club), 640 jugadores (690 ID de la planilla);
+- 358 con la ficha del anuario 1989-97;
+- 91 sin ficha que son un jugador de El Gráfico de 1997-98 (por el nombre);
+- 241 nuevos (no jugaron hasta 1998 o no se los encuentra);
+- dibujos (defensa-medio-ataque) que salen de la partición: 4-4-2 352, 3-5-2 157, 4-5-1 118, 4-3-3 67, 3-4-3 31, 5-4-1 18, 5-3-2 15; lugares que contradicen la línea de su jugador: 575;
+- formaciones sin puestos: 2.
+
+## Sin ficha que son un jugador de 1997-98
+
+- Adrián Bastía (RAC; 14 PJ) → **BASTIA** (solo el apellido en 1998, mismo club)
+- Alejandro Nicolás (EST; 2 PJ) → **NICOLAS** (solo el apellido en 1998, mismo club)
+- Alfredo Nicolás Cotera (HUR; 6 PJ) → **COTERA** (solo el apellido en 1998, mismo club)
+- Alsina (NOB; 0 PJ) → **ALSINA, Oscar Milton** (solo el apellido, mismo club)
+- Andrés César Mércuri (FCO; 16 PJ) → **MERCURI** (solo el apellido en 1998, mismo club)
+- Andrés Sebastián Romano (GJU; 3 PJ) → **ROMANO, Andrés Sebastián** (mismo nombre)
+- Ariel Alberto Giaccone (FCO; 17 PJ) → **GIACCONE** (solo el apellido en 1998, mismo club)
+- Ariel De la Fuente (VEL; 12 PJ) → **FUENTE, Ariel De la** (mismo nombre)
+- Ariel Rubén Segalla (COL; 2 PJ) → **SEGALLA** (solo el apellido en 1998, mismo club)
+- Becerra (ROS; 1 PJ) → **BECERRA** (solo el apellido en 1998, en CDE; apellido único)
+- Carlos Alberto Yaqué (EST; 16 PJ) → **YAQUE** (solo el apellido en 1998, en FCO; apellido único)
+- Carlos Federico Castilla (IND; 2 PJ) → **CASTILLA, Carlos Federico** (mismo nombre)
+- Christian Fernando Muñoz (BOC; 4 PJ) → **MUNOZ** (solo el apellido en 1998, mismo club)
+- Claudinho (PLA; 4 PJ) → **CLAUDINHO** (solo el apellido en 1998, mismo club)
+- Cristian Bardaro (VEL; 3 PJ) → **BARDARO** (solo el apellido en 1998, mismo club)
+- Cristian Gabriel De la Corte (LAN; 4 PJ) → **CORTE, De la** (mismo nombre)
+- Cristian Gabriel Verón (PLA; 21 PJ) → **VERON, Cristian** (mismo nombre)
+- Cristian Gonzalo García (TAL; 30 PJ) → **GARCIA, Cristian Diego** (nombre de pila parecido)
+- Cristian Raúl Ledesma (ARG; 27 PJ) → **LEDESMA, Cristian** (solo el apellido, mismo club)
+- Cristián Gustavo Gómez (IND; 23 PJ) → **GOMEZ, Christian Gustavo** (mismo nombre)
+- Cristián Lionel Díaz (IND; 28 PJ) → **DIAZ, Cristian Lionel** (nombre de pila parecido)
+- Diego Esio Ramón Luque (NOB; 5 PJ) → **LUQUE, Diego Esio Ramón** (mismo nombre)
+- Diego Fernando Markic (ARG; 24 PJ) → **MARKIC** (solo el apellido en 1998, mismo club)
+- Diego Gabriel Rivarola (PLA; 1 PJ) → **RIVAROLA, Diego Gabriel** (mismo nombre)
+- Ernesto Antonio Farías (EST; 29 PJ) → **FARIAS** (solo el apellido en 1998, mismo club)
+- Ezequiel González (ROS; 24 PJ) → **GONZALEZ, Ezequiel** (mismo nombre)
+- Ezequiel Guillermo Jesús Amaya (IND; 12 PJ) → **AMAYA, Ezequiel Guillermo Jesús** (mismo nombre)
+- Fabio Ariel Pieters (LAN; 13 PJ) → **PIETERS** (solo el apellido en 1998, mismo club)
+- Fernando Casartelli (GJU; 33 PJ) → **CASARTELLI, Fernando** (solo el apellido, mismo club)
+- Fernando Javier Crosa (NOB; 28 PJ) → **CROSA, Fernando Javier** (mismo nombre)
+- Fernando Ortíz (BOC; 1 PJ) → **ORTIZ, F.** (iniciales en 1998, mismo club)
+- Fernando Soler (LAN; 10 PJ) → **SOLER** (solo el apellido en 1998, mismo club)
+- Gabriel A. Cardano (EST; 6 PJ) → **CARDANO, Gabriel Alberto** (mismo nombre)
+- Gabriel Alejandro Milito (IND; 25 PJ) → **MILITO, Gabriel** (mismo nombre)
+- Germán Alberto Castillo (UNI; 27 PJ) → **CASTILLO, Germán Pablo** (mismo nombre)
+- Germán Rodolfo Noce (GIM; 4 PJ) → **NOCE, G.** (iniciales en 1998, mismo club)
+- Guillermo Ariel Pereyra (RIV; 10 PJ) → **PEREYRA** (solo el apellido en 1998, mismo club)
+- Gustavo Alberto Núñez (IND; 10 PJ) → **NUNEZ, Gustavo Alberto** (solo el apellido, mismo club)
+- Harles Daniel Bourdier (UNI; 6 PJ) → **BOURDIER** (solo el apellido en 1998, mismo club)
+- Huertas (SLO; 1 PJ) → **HUERTAS** (solo el apellido en 1998, en LAN; apellido único)
+- Hugo Miguel González (ROS; 19 PJ) → **GONZALEZ, Hugo Miguel** (mismo nombre)
+- Hugo R. Brizuela (ARG; 18 PJ) → **BRIZUELA** (solo el apellido en 1998, mismo club)
+- Héctor Rodríguez Peña (COL; 2 PJ) → **PENA, Rodríguez** (mismo nombre)
+- Héctor Villalba (RIV; 0 PJ) → **VILLALBA, H. H.** (iniciales en 1998, mismo club)
+- Iván Ramiro Córdoba (SLO; 30 PJ) → **CORDOBA, Iván Ramiro** (mismo nombre)
+- Iván Sabino Castillo (GJU; 10 PJ) → **CASTILLO, Iván Sabino** (mismo nombre)
+- Jorge Hernán Bermúdez (BOC; 32 PJ) → **BERMUDEZ, Jorge** (mismo nombre)
+- José Pablo Burtovoy (COL; 30 PJ) → **BURTOVOY** (solo el apellido en 1998, mismo club)
+- Juan Carlos Falcón (VEL; 19 PJ) → **FALCON** (solo el apellido en 1998, mismo club)
+- Juan Pablo Angel (RIV; 31 PJ) → **ANGEL, Juan Pablo** (solo el apellido, mismo club)
+- Juan Pablo Cárdenas (UNI; 24 PJ) → **CARDENAS, Juan Pablo** (solo el apellido, mismo club)
+- Julián Andrés Kmet (LAN; 11 PJ) → **KMET** (solo el apellido en 1998, mismo club)
+- Leonardo Ariel Orsi (HUR; 19 PJ) → **ORSI** (solo el apellido en 1998, mismo club)
+- Lorenzo José Garro (UNI; 7 PJ) → **GARRO** (solo el apellido en 1998, mismo club)
+- Lucas Martín Castromán (VEL; 22 PJ) → **CASTROMAN** (solo el apellido en 1998, mismo club)
+- Luciano Beutler (RIV; 1 PJ) → **BEUTLER** (solo el apellido en 1998, mismo club)
+- Luciano Martín Galletti (EST; 24 PJ) → **GALLETTI** (solo el apellido en 1998, mismo club)
+- Luis Federico Arcamone (ARG; 14 PJ) → **ARCAMONE** (solo el apellido en 1998, mismo club)
+- Marcos Ignacio Barlatay (HUR; 20 PJ) → **BARLATAY** (solo el apellido en 1998, en GYT; apellido único)
+- Mariano Antonio Fernández (LAN; 16 PJ) → **FERNANDEZ, Mariano Antonio** (mismo nombre)
+- Mariano Messera (GIM; 31 PJ) → **MESSERA** (solo el apellido en 1998, mismo club)
+- Mario Turdó (IND; 6 PJ) → **TURDO** (solo el apellido en 1998, mismo club)
+- Martín Mauricio Astudillo (GJU; 36 PJ) → **ASTUDILLO, Martín Mauricio** (mismo nombre)
+- Matías Nicolás Gigli (NOB; 5 PJ) → **GIGLI** (solo el apellido en 1998, mismo club)
+- Mauricio Alberto Serna (BOC; 29 PJ) → **SERNA** (solo el apellido en 1998, mismo club)
+- Mauricio Hugo Piersimone (EST; 11 PJ) → **PIERSIMONE** (solo el apellido en 1998, mismo club)
+- Maximiliano Carlos Estévez (RAC; 17 PJ) → **ESTEVEZ, Maximiliano Raúl** (nombre de pila parecido)
+- Maximiliano Cejas (EST; 1 PJ) → **CEJAS, Maximiliano** (mismo nombre)
+- Maximiliano Oscar Zanello (PLA; 16 PJ) → **ZANELLO** (solo el apellido en 1998, en RAC; apellido único)
+- Maximiliano Pellegrino (VEL; 2 PJ) → **PELLEGRINO, Mauricio** (solo el apellido, mismo club)
+- Miguel Angel Barreto (UNI; 6 PJ) → **BARRETO** (solo el apellido en 1998, mismo club)
+- Nicolás Pavlovich (NOB; 12 PJ) → **PAVLOVICH** (solo el apellido en 1998, mismo club)
+- Norberto Raúl Acosta (RIV; 5 PJ) → **ACOSTA, Norberto Raúl** (mismo nombre)
+- Oscar Carmelo Sánchez (IND; 28 PJ) → **SANCHEZ, Oscar Carmelo** (mismo nombre)
+- Oscar Eduardo Córdoba (BOC; 27 PJ) → **CORDOBA, Oscar Eduardo** (solo el apellido, mismo club)
+- Pablo Cantero (COL; 21 PJ) → **CANTERO, Pablo** (mismo nombre)
+- Pablo César Villar (NOB; 1 PJ) → **VILLAR** (solo el apellido en 1998, mismo club)
+- Pablo Fernando Del Río (IND; 12 PJ) → **RIO, Pablo Fernando Del** (mismo nombre)
+- Pablo Fernando Rodríguez (BEL; 0 PJ) → **RODRIGUEZ, Pablo** (mismo nombre)
+- Pablo Gustavo Piro (GJU; 17 PJ) → **PIRO** (solo el apellido en 1998, mismo club)
+- Paulo Miranda (PLA; 8 PJ) → **MIRANDA, Paulo** (mismo nombre)
+- Ramón Enrique Rosales (UNI; 5 PJ) → **ROSALES** (solo el apellido en 1998, mismo club)
+- Ricardo Javier Acevedo (NOB; 3 PJ) → **ACEVEDO** (solo el apellido en 1998, mismo club)
+- Roberto Chaparro (HUR; 1 PJ) → **CHAPARRO, Roberto** (mismo nombre)
+- Rodrigo Luis Tomás Burela (LAN; 3 PJ) → **BURELA, Rodrigo Luis Tomás** (mismo nombre)
+- Rolando David Zárate (VEL; 12 PJ) → **ZARATE, Rolando Fabián** (mismo nombre)
+- Sebastián Battaglia (BOC; 4 PJ) → **BATTAGLIA** (solo el apellido en 1998, mismo club)
+- Sebastián Gonzalo Flores Coronel (ROS; 13 PJ) → **CORONEL, Flores** (mismo nombre)
+- Sergio Gustavo Luque (ARG; 0 PJ) → **LUQUE, Sergio Gustavo** (mismo nombre)
+- Silvio Andrés Azoge (COL; 5 PJ) → **AZOGE** (solo el apellido en 1998, mismo club)
+- Wálter Adrián Jiménez (PLA; 22 PJ) → **JIMENEZ, Walter Adrián** (mismo nombre)
+
+## El mismo jugador escrito de varias formas en 1998 (para unir)
+
+- Cristián Gustavo Gómez (IND; 23 PJ): GOMEZ, C. G. y GOMEZ, Christian Gustavo y GOMEZ, Cristian Gustavo; 1999 va con GOMEZ, Christian Gustavo
+- FAVRE, Christian (COL; 1 PJ): FAVRE, Christian y FAVRE, Cristian; 1999 va con FAVRE, Christian
+- Germán Alberto Castillo (UNI; 27 PJ): CASTILLO, G. y CASTILLO, G. A. y CASTILLO, Germán Pablo; 1999 va con CASTILLO, Germán Pablo
+- Mariano Antonio Fernández (LAN; 16 PJ): FERNANDEZ, M. A. y FERNANDEZ, Mariano Antonio; 1999 va con FERNANDEZ, Mariano Antonio
+- Wálter Adrián Jiménez (PLA; 22 PJ): JIMENEZ, W. A. y JIMENEZ, Walter Adrián; 1999 va con JIMENEZ, Walter Adrián
+
+## Casos para mirar
+
+- **Cristián Lionel Díaz** (IND; 28 PJ): podía ser DIAZ, Christian Fabián o DIAZ, Cristian Lionel; queda DIAZ, Cristian Lionel (su club en 1998)
+- **Mariano Antonio Fernández** (LAN; 16 PJ): podía ser FERNANDEZ, M. A. o FERNANDEZ, Mariano Antonio o FERNANDEZ, Mario Antonio; queda FERNANDEZ, Mariano Antonio (su club en 1998)
+- **PEREYRA** (1998, solo el apellido): en 1999 hay 2 con ese apellido en su club; 1998 va con Guillermo Ariel Pereyra (el de más partidos) y PEREYRA, Gabriel Ernesto queda nuevo
+
+## Nuevos con el apellido de uno de su club en 1998
+
+- DONNET, Matías (UNI; 5 PJ; nacido en 1980): en 1998 su club tenía a DONNET, Ariel José (nacido en 1974; con ficha)
+- FERNANDEZ, Christian (HUR; 8 PJ; nacido en 1979): en 1998 su club tenía a FERNANDEZ, Norberto Antonio (nacido en 1973; con ficha)
+- FERNANDEZ, Nereo (UNI; 0 PJ; nacido en ?): en 1998 su club tenía a FERNANDEZ, Norberto Antonio (nacido en 1973; con ficha)
+- MERCADO, Jorge Horacio (IND; 2 PJ; nacido en 1975): en 1998 su club tenía a MERCADO, Daniel Gustavo (nacido en 1971; con ficha)
+- MORALES, Javier (LAN; 10 PJ; nacido en ?): en 1998 su club tenía a MORALES, Hugo Alberto (nacido en 1974; con ficha)
+- NAVAS, Fernando Rodolfo (BOC; 25 PJ; nacido en 1977): en 1998 su club tenía a NAVAS, Mauro Esteban (nacido en 1974; con ficha)
+- PEREYRA, Gabriel Ernesto (RIV; 0 PJ; nacido en ?): en 1998 su club tenía a PEREYRA (nacido en ?; solo 1998)
+
+## Nombres nuevos sin la guía ni los planteles (el apellido, de la revista)
+
+- Cristian Grabinski
+- Cristián Vella
+- César Hernán Medina
+- César Luis Gradito
+- César Ramírez
+- Damián Pessacq
+- Diego César Ledesma
+- Diego Marcelo Ceballos
+- Ezequiel Iglesias
+- Gabriel Ernesto Pereyra
+- Gabriel Harguindeguy
+- Gonzalo Rodríguez
+- Horacio Cardozo
+- Iván Diego Moreno y Fabianesi
+- Jara Lunghi
+- Javier Andrés Formidabile
+- Javier Morales
+- Javier Musa
+- José Fabián Ramírez
+- Juan Brown
+- Julio Andrés Arca
+- Julio Suárez
+- Julio Valli
+- Leandro Damián Benítez
+- Lucas Maximiliano Cantoro
+- Luis Oscar González
+- Nereo Fernández
+- Nicolás Hernández
+- Omar Ricardo Gallardo
+- Pablo Martín Salomón Sabbag
+- Roy Aníbal González
+- Rubén Mario Villarreal
+- Vicente Principiano
+- Walter Ledesma
+
+## Nacimiento distinto
+
+(ninguno)
+
+## Formaciones sin puestos
+
+partido 199, Estudiantes (LP): 10 titulares (sin puestos)
+partido 376, Belgrano (Córdoba): 10 titulares (sin puestos)
+
+## Control: los partidos contra 1999.json (RSSSF)
+
+380 partidos en la planilla, 381 en 1999.json; diferencias:
+
+- Apertura 1998, 7.ª fecha, BOC-NOB: la planilla 2-1, 1999.json [2, 0] (Jugado)
+- Clausura 1999, 7.ª fecha, COL-UNI: la planilla 0-0, 1999.json [None, None] (Resultado distinto para cada club)
+- Apertura 1998, 3.ª fecha, IND-RAC: solo en 1999.json (Anulado, [None, None])
+
+## Control: la fecha 1 contra la carga a mano del 30/12
+
+- FCO Mario Grana: puntaje 4 en la planilla, None a mano
+- Unión-Gimnasia LP, GIM: Carlos Aurellio (entró 82') no está así en la planilla
+- Unión-Gimnasia LP, GIM: en la planilla entra AURELIO, Carlos Darío, que a mano no está así
+- Lanús-Huracán, HUR: Antonio Mohamed (entró 53') no está así en la planilla
+- Lanús-Huracán, HUR: en la planilla entra Gustavo David Mhamed, que a mano no está así
+- VEL Raúl Ernesto Cardozo: sale a los 53 en la planilla, a los 50 a mano
+- VEL Fernando Pandolfi: sale a los 76 en la planilla, a los 53 a mano
+- VEL Darío Fernando Husaín: sale a los 50 (expulsado) en la planilla, a los 76 a mano
+
+## Nuevos
+
+- ALBA (planilla: Alba; GJU; 0 PJ; nacido en ?)
+- ALBORNOZ, Daniel Alberto (planilla: Daniel Antonio Albornoz; TAL; 22 PJ; nacido en 1977)
+- ALMARAZ, José Luis (planilla: José Luis Almaraz; GJU; 2 PJ; nacido en 1980)
+- ALMIRON, Javier (planilla: Javier Almirón; LAN; 1 PJ; nacido en 1980)
+- ALVAREZ (planilla: Alvarez; NOB; 0 PJ; nacido en ?)
+- ALVAREZ, Cristian Osvaldo (planilla: Cristian Osvaldo Alvarez; LAN; 21 PJ; nacido en 1978)
+- ALVAREZ, Damián Ariel (planilla: Damián Alvarez; RIV; 14 PJ; nacido en 1979)
+- ALVAREZ, Guillermo Rafael (planilla: Guillermo Rafael Alvarez; NOB; 0 PJ; nacido en 1976)
+- ANTUNA, Raúl Adolfo (planilla: Raúl Adolfo Antuña; GJU; 20 PJ; nacido en 1973)
+- ARAUJO (planilla: Araujo; RAC; 0 PJ; nacido en ?)
+- ARCA, Julio Andrés (planilla: Julio Andrés Arca; ARG; 0 PJ; nacido en 1981)
+- ARCE, Héctor Javier (planilla: Héctor Javier Arce; GJU; 1 PJ; nacido en 1979)
+- ARIAS, Federico (planilla: Federico Arias; ROS; 2 PJ; nacido en 1979)
+- ARMOA, Adrián Fernando (planilla: Adrián Fernando Armoa; LAN; 2 PJ; nacido en 1978)
+- AROSTEGUI, Juan Manuel (planilla: Juan Manuel Aróstegui; BOC; 1 PJ; nacido en 1980)
+- ARROYO, Ignacio (planilla: Ignacio Arroyo; UNI; 1 PJ; nacido en 1977)
+- ASTUDILLO, Rodrigo Daniel (planilla: Rodrigo Daniel Astudillo; TAL; 28 PJ; nacido en 1977)
+- AVALOS, Fernando Héctor (planilla: Fernando Héctor Avalos; HUR; 29 PJ; nacido en 1978)
+- AVILA (planilla: Avila; IND; 1 PJ; nacido en ?)
+- AYALA, Mario Daniel (planilla: Mario Daniel Ayala; FCO; 9 PJ; nacido en 1976)
+- BALVORIN, Gustavo Alberto (planilla: Gustavo Alberto Balvorín; GJU; 19 PJ; nacido en 1977)
+- BARATTERI, Jorge S. (planilla: Jorge S. Baratteri; EST; 10 PJ; nacido en 1977)
+- BARBAS (planilla: Barbas; PLA; 1 PJ; nacido en ?)
+- BARBIERI, Germán Ricardo (planilla: Germán Ricardo Barbieri; GJU; 0 PJ; nacido en 1976)
+- BARCLAY (planilla: Barclay; GIM; 1 PJ; nacido en ?)
+- BENITEZ, Leandro Damián (planilla: Leandro Damián Benítez; EST; 1 PJ; nacido en 1981)
+- BERNACCHIA, Martín Ariel (planilla: Martín Ariel Bernacchia; VEL; 0 PJ; nacido en 1977)
+- BERNARDI, Lucas Ademar (planilla: Lucas Ademar Bernardi; NOB; 23 PJ; nacido en 1977)
+- BERTOYA, Daniel Alejandro (planilla: Daniel Alejandro Bertoya; GIM; 0 PJ; nacido en 1975)
+- BETANCOR, Juan Carlos (planilla: Juan Carlos Betancor; COL; 0 PJ; nacido en 1977)
+- BIAGGIONI, Cristian (planilla: Cristian Biaggioni; UNI; 8 PJ; nacido en 1979)
+- BRAVO, Christian Fernando (planilla: Christian Fernando Bravo; PLA; 10 PJ; nacido en 1978)
+- BROWN, Juan (planilla: Juan Brown; EST; 2 PJ; nacido en ?)
+- BUJAN, Esteban (planilla: Esteban Buján; VEL; 7 PJ; nacido en 1979)
+- BUSTO, Esteban Horacio (planilla: Esteban Horacio Busto; PLA; 14 PJ; nacido en 1973)
+- CABRERA, Andrés Fabián (planilla: Andrés Fabián Cabrera; TAL; 30 PJ; nacido en 1970)
+- CALANDRIA, Pablo Ignacio (planilla: Pablo Calandria; HUR; 6 PJ; nacido en 1982)
+- CALVINO, Sebastián (planilla: Sebastián Calviño; LAN; 0 PJ; nacido en 1978)
+- CAMBIASSO, Esteban Matías (planilla: Esteban Matías Cambiasso; IND; 27 PJ; nacido en 1980)
+- CAMPORA, Javier Edgardo (planilla: Javier Edgardo Cámpora; ROS; 2 PJ; nacido en 1980)
+- CANALS, Ricardo Vicente (planilla: Ricardo Vicente Canals; ROS; 14 PJ; nacido en 1970)
+- CAPPA, Samuel (planilla: Samuel Cappa; HUR; 1 PJ; nacido en ?)
+- CARBONI, Ezequiel Alejo (planilla: Ezequiel Carboni; LAN; 18 PJ; nacido en 1979)
+- CARDOZO, Horacio (planilla: Horacio Cardozo; EST; 4 PJ; nacido en ?)
+- CARNERO, Cristián Gabriel (planilla: Cristián Gabriel Carnero; BEL; 10 PJ; nacido en 1973)
+- CARRENO, Ariel Sebastián (planilla: Ariel Sebastián Carreño; BOC; 1 PJ; nacido en 1979)
+- CARTES, Roberto (planilla: Roberto Cartés; ARG; 32 PJ; nacido en 1972)
+- CASSIANI, Francisco (planilla: Francisco Cassiani; ROS; 10 PJ; nacido en ?)
+- CASTILLO, Luciano (planilla: Luciano Castillo; RAC; 11 PJ; nacido en 1978)
+- CEBALLOS, Diego Marcelo (planilla: Diego Marcelo Ceballos; PLA; 1 PJ; nacido en 1980)
+- CHAZARRETA, Víctor Hugo (planilla: Víctor Chazarreta; GJU; 1 PJ; nacido en 1980)
+- CIGLIC, Dante Maximiliano (planilla: Dante Maximiliano Ciglic; LAN; 9 PJ; nacido en 1978)
+- COGLIANDRO, Diego Luis (planilla: Diego Luis Cogliandro; ARG; 17 PJ; nacido en 1976)
+- COLLIARD, Enrique Eugenio (planilla: Enrique Eugenio Colliard; PLA; 10 PJ; nacido en 1974)
+- COLOCCINI, Fabricio (planilla: Fabricio Coloccini; BOC; 1 PJ; nacido en 1982)
+- CONTRERAS, Juan Domingo (planilla: Juan Domingo Contreras; HUR; 5 PJ; nacido en 1973)
+- CORIA (planilla: Coria; LAN; 1 PJ; nacido en ?)
+- COSTANZO, Franco (planilla: Franco Costanzo; RIV; 0 PJ; nacido en 1980)
+- CRUDO, Guillermo Héctor (planilla: Guillermo Héctor Crudo; ARG; 0 PJ; nacido en 1967)
+- CUBA, Pablo Alberto (planilla: Pablo Alberto Cuba; TAL; 2 PJ; nacido en 1979)
+- CUCIT, Pablo (planilla: Pablo Cuçit; RAC; 1 PJ; nacido en 1978)
+- CUENCA, Mario Eduardo (planilla: Mario David Cuenca; TAL; 34 PJ; nacido en 1975)
+- CUEVAS, Nelson Rafael (planilla: Nelson Rafael Cuevas; RIV; 6 PJ; nacido en 1980)
+- DA SILVA, Henrique (planilla: Henrique Da Silva; PLA; 6 PJ; nacido en ?)
+- DAMIANI, Raúl (planilla: Raúl Damiani; NOB; 1 PJ; nacido en 1979)
+- DARINO, Siro Maximiliano (planilla: Siro Maximiliano Darino; GIM; 10 PJ; nacido en 1976)
+- DE JESUS, Norberto Mauro (planilla: Norberto Mauro De Jesús; IND; 0 PJ; nacido en 1975)
+- DE LA CANAL, Agustín (planilla: Agustín De La Canal; FCO; 1 PJ; nacido en 1980)
+- DE LA VEGA, Diego Hernán (planilla: Diego De La Vega; ARG; 1 PJ; nacido en 1979)
+- DENIS, Ceferino (planilla: Ceferino Denis; ARG; 6 PJ; nacido en 1978)
+- DEZOTTI, Pedro Andrés (planilla: Pedro Alberto Dezotti; UNI; 0 PJ; nacido en 1972)
+- DIAZ, David Ignacio (planilla: David Ignacio Díaz; TAL; 19 PJ; nacido en 1975)
+- DIAZ, Iván Cristian (planilla: Iván Díaz; UNI; 0 PJ; nacido en ?)
+- DOMINGUEZ, Sebastián (planilla: Sebastián Domínguez; NOB; 2 PJ; nacido en 1980)
+- DONNET, Matías (planilla: Matías Donnet; UNI; 5 PJ; nacido en 1980)
+- DURAN, Cristian Alberto (planilla: Cristian Alberto Durán; TAL; 5 PJ; nacido en 1978)
+- ELIZAGA, Marcelo Ramón (planilla: Marcelo Ramón Elizaga; LAN; 36 PJ; nacido en 1973)
+- ERROZ, Diego José (planilla: Diego José Erroz; ROS; 6 PJ; nacido en 1978)
+- ESQUIVEL (planilla: Esquivel; SLO; 1 PJ; nacido en ?)
+- FABIAN RAMIREZ, José (planilla: José Fabián Ramírez; SLO; 0 PJ; nacido en ?)
+- FABIANESI, Iván Diego Moreno y (planilla: Iván Diego Moreno y Fabianesi; ROS; 22 PJ; nacido en 1979)
+- FERNANDEZ, Christian (planilla: Christian Fernández; HUR; 8 PJ; nacido en 1979)
+- FERNANDEZ, José Luis María (planilla: José Luis Fernández; TAL; 24 PJ; nacido en 1973)
+- FERNANDEZ, Juan Ramón (planilla: Juan Ramón Fernández; EST; 11 PJ; nacido en 1980)
+- FERNANDEZ, Nereo (planilla: Nereo Fernández; UNI; 0 PJ; nacido en ?)
+- FERNANDEZ, Néstor Fabián (planilla: Néstor Fernández; ARG; 1 PJ; nacido en 1978)
+- FORLAN, Diego (planilla: Diego Forlán; IND; 2 PJ; nacido en 1979)
+- FORMIDABILE, Javier Andrés (planilla: Javier Andrés Formidabile; PLA; 2 PJ; nacido en 1978)
+- FORNILLO (planilla: Fornillo; HUR; 0 PJ; nacido en ?)
+- FURIOS (planilla: Furios; BOC; 1 PJ; nacido en ?)
+- GALARZA, Ramón (planilla: Ramón Galarza; TAL; 1 PJ; nacido en ?)
+- GALVAN, Rubén Gastón (planilla: Rubén Gastón Galván; IND; 21 PJ; nacido en 1977)
+- GANDOLFI (planilla: Gandolfi; RIV; 1 PJ; nacido en ?)
+- GARCE (planilla: Garcé; RIV; 3 PJ; nacido en ?)
+- GARCIA, Horacio (planilla: Horacio García; BEL; 11 PJ; nacido en ?)
+- GARIPE, César Daniel (planilla: César Daniel Garipe; HUR; 20 PJ; nacido en 1981)
+- GARRE (planilla: Garré; SLO; 0 PJ; nacido en ?)
+- GARRE, Emiliano (planilla: Emiliano Garré; HUR; 1 PJ; nacido en 1978)
+- GIGENA, Darío Alberto (planilla: Darío Alberto Gigena; UNI; 38 PJ; nacido en 1978)
+- GIMENEZ, Christian (planilla: Christian Giménez; BOC; 10 PJ; nacido en 1981)
+- GODINO, Nicolás Miguel (planilla: Nicolás Miguel Godino; BEL; 0 PJ; nacido en 1979)
+- GOMEZ, Carlos (planilla: Carlos Gómez; BEL; 1 PJ; nacido en ?)
+- GONZALEZ, Esteban Nicolás (planilla: Esteban Nicolás González; BEL; 17 PJ; nacido en 1978)
+- GONZALEZ, Hernán Adrián (planilla: Hernán Adrián González; SLO; 8 PJ; nacido en 1976)
+- GONZALEZ, Luis Oscar (planilla: Luis González; HUR; 7 PJ; nacido en 1981)
+- GONZALEZ, Patricio (planilla: Patricio González; LAN; 2 PJ; nacido en 1979)
+- GONZALEZ, Roy Aníbal (planilla: Roy Aníbal González; VEL; 14 PJ; nacido en 1978)
+- GONZALEZ, Walter David (planilla: Walter David González; FCO; 1 PJ; nacido en 1979)
+- GOROCITO, Martín Roberto (planilla: Martín Roberto Gorocito; TAL; 18 PJ; nacido en 1977)
+- GRABINSKI, Cristian (planilla: Cristian Grabinski; NOB; 1 PJ; nacido en ?)
+- GRABINSKY (planilla: Grabinsky; BEL; 1 PJ; nacido en ?)
+- GRADITO, César Luis (planilla: César Luis Gradito; TAL; 0 PJ; nacido en ?)
+- GRANA, Mario Darío (planilla: Mario Darío Grana; FCO; 25 PJ; nacido en 1973)
+- GUILLERMO, Adrián Sergio (planilla: Adrián Guillermo; BOC; 6 PJ; nacido en 1980)
+- HARGUINDEGUY, Gabriel (planilla: Gabriel Harguindeguy; RAC; 2 PJ; nacido en ?)
+- HERBELLA, Juan Manuel (planilla: Juan Manuel Herbella; VEL; 9 PJ; nacido en 1978)
+- HERNAN MEDINA, César (planilla: César Hernán Medina; ROS; 1 PJ; nacido en ?)
+- HERNANDEZ, Nicolás (planilla: Nicolás Hernández; FCO; 1 PJ; nacido en ?)
+- HERRERA, Esteban José (planilla: Esteban José Herrera; BOC; 1 PJ; nacido en 1981)
+- HERRERA, Martín Horacio (planilla: Martín Horacio Herrera; FCO; 34 PJ; nacido en 1970)
+- HERRON, Mariano Andrés (planilla: Mariano Andrés Herrón; ARG; 5 PJ; nacido en 1978)
+- HUDAIED (planilla: Hudaied; FCO; 2 PJ; nacido en ?)
+- IACHETTI, Eduardo Luis (planilla: Eduardo Luis Iachetti; COL; 4 PJ; nacido en 1975)
+- IGLESIAS, Ezequiel (planilla: Ezequiel Iglesias; ROS; 1 PJ; nacido en ?)
+- INFANTINO, Rodrigo (planilla: Rodrigo Infantino; FCO; 0 PJ; nacido en 1976)
+- INGLEMONA, Mariano Francisco (planilla: Mariano Francisco Inglemona; GJU; 3 PJ; nacido en 1977)
+- INSUA, Federico (planilla: Federico Insúa; ARG; 17 PJ; nacido en 1980)
+- IZAGUIRRE (planilla: Izaguirre; UNI; 0 PJ; nacido en ?)
+- JARAST (planilla: Jarast; BEL; 3 PJ; nacido en ?)
+- JAYO, Juan José (planilla: Juan José Jayo; UNI; 15 PJ; nacido en 1973)
+- LANDABURU, Fabio (planilla: Fabio Landaburu; FCO; 7 PJ; nacido en 1978)
+- LANDRIEL, Daniel Nelson (planilla: Daniel Nelson Landriel; PLA; 1 PJ; nacido en 1973)
+- LEDESMA, Diego César (planilla: Diego César Ledesma; HUR; 5 PJ; nacido en ?)
+- LEDESMA, Marcelo (planilla: Marcelo Ledesma; SLO; 1 PJ; nacido en 1977)
+- LEDESMA, Walter (planilla: Walter Ledesma; VEL; 2 PJ; nacido en ?)
+- LEIVA (planilla: Leiva; VEL; 1 PJ; nacido en ?)
+- LEYENDA (planilla: Leyenda; VEL; 0 PJ; nacido en ?)
+- LEZICA (planilla: Lezica; EST; 4 PJ; nacido en ?)
+- LILLO, Gustavo Alejandro (planilla: Gustavo Alejandro Lillo; TAL; 30 PJ; nacido en 1973)
+- LLINAS, Rodrigo Fernando (planilla: Rodrigo Fernando Llinás; UNI; 6 PJ; nacido en 1975)
+- LOPEZ, Julio César (planilla: Julio César López; BEL; 13 PJ; nacido en 1976)
+- LOPEZ, Raúl Osvaldo (planilla: Raúl Osvaldo López; HUR; 7 PJ; nacido en ?)
+- LOSCRI (planilla: Loscri; RAC; 0 PJ; nacido en ?)
+- LUCA, Marcelo Antonio (planilla: Marcelo Antonio Luca; IND; 0 PJ; nacido en 1977)
+- LUNGHI, Jara (planilla: Jara Lunghi; BOC; 0 PJ; nacido en ?)
+- MAIDANA, Julián Edgardo (planilla: Julián Maidana; TAL; 24 PJ; nacido en 1972)
+- MALDONADO (planilla: Maldonado; VEL; 6 PJ; nacido en ?)
+- MALLEA (planilla: Mallea; RIV; 1 PJ; nacido en ?)
+- MANRIQUE, Hernán Gabriel (planilla: Hernán Gabriel Manrique; BEL; 27 PJ; nacido en 1973)
+- MARTINA, Gastón Enrique (planilla: Gastón Enrique Martina; BEL; 9 PJ; nacido en 1980)
+- MAXIMILIANO CANTORO, Lucas (planilla: Lucas Maximiliano Cantoro; VEL; 1 PJ; nacido en ?)
+- MEDINA, Hernán Esteban (planilla: Hernán Esteban Medina; BEL; 25 PJ; nacido en 1974)
+- MERCADO, Jorge Horacio (planilla: Jorge Horacio Mercado; IND; 2 PJ; nacido en 1975)
+- MHAMED, Gustavo David (planilla: Gustavo David Mhamed; HUR; 14 PJ; nacido en 1977)
+- MONTENEGRO, Andrés (planilla: Andrés Montenegro; VEL; 7 PJ; nacido en 1978)
+- MORALES, Javier (planilla: Javier Morales; LAN; 10 PJ; nacido en ?)
+- MOREL RODRIGUEZ, Claudio (planilla: Claudio Morel Rodríguez; SLO; 8 PJ; nacido en 1978)
+- MORENO, Carlos Alberto (planilla: Carlos Alberto Moreno; ARG; 27 PJ; nacido en 1973)
+- MORQUIO, Sebastián (planilla: Sebastián Morquio; HUR; 14 PJ; nacido en 1976)
+- MUSA, Javier (planilla: Javier Musa; RAC; 1 PJ; nacido en ?)
+- NAVAS, Fernando Rodolfo (planilla: Fernando Rodolfo Navas; BOC; 25 PJ; nacido en 1977)
+- NORIEGA, Daniel (planilla: Daniel Noriega; UNI; 33 PJ; nacido en 1977)
+- OBOLO (planilla: Obolo; VEL; 2 PJ; nacido en ?)
+- OJEDA, Pedro Rafael (planilla: Pedro Rafael Ojeda; RAC; 18 PJ; nacido en 1972)
+- OLAGES (planilla: Olages; EST; 1 PJ; nacido en ?)
+- OLIVA, Fernando Nicolás (planilla: Fernando Nicolás Oliva; TAL; 14 PJ; nacido en 1971)
+- OLIVERA, Diego (planilla: Diego Olivera; UNI; 1 PJ; nacido en 1977)
+- ORCELLET (planilla: Orcellet; BOC; 0 PJ; nacido en ?)
+- ORTIZ, Matías Javier (planilla: Matías Javier Ortíz; SLO; 1 PJ; nacido en 1978)
+- PALOS (planilla: Palos; NOB; 0 PJ; nacido en ?)
+- PANIGUTTI, Emerson (planilla: Emerson Panigutti; FCO; 4 PJ; nacido en ?)
+- PAVONI (planilla: Pavoni; NOB; 1 PJ; nacido en ?)
+- PEREDA, José Antonio (planilla: José Antonio Pereda; BOC; 19 PJ; nacido en 1973)
+- PEREYRA, Gabriel Ernesto (planilla: Gabriel Ernesto Pereyra; RIV; 0 PJ; nacido en ?)
+- PEREYRA, Norman Tomás (planilla: Norman Tomás Pereyra; PLA; 7 PJ; nacido en 1976)
+- PESSACQ, Damián (planilla: Damián Pessacq; RAC; 2 PJ; nacido en ?)
+- PICCOLLI (planilla: Piccolli; COL; 0 PJ; nacido en ?)
+- PIERUCCI, Fernando (planilla: Fernando Pierucci; ROS; 18 PJ; nacido en 1979)
+- PIHUELA, Franco (planilla: Franco Pihuela; SLO; 0 PJ; nacido en 1979)
+- PINO, Cristian Miguel (planilla: Cristian Miguel Pino; TAL; 32 PJ; nacido en 1976)
+- POOLI, Pablo Andrés (planilla: Pablo Andrés Pooli; NOB; 7 PJ; nacido en 1979)
+- PRINCIPIANO, Vicente (planilla: Vicente Principiano; RAC; 7 PJ; nacido en ?)
+- QUIROGA, Arnaldo (planilla: Arnaldo Quiroga; ROS; 22 PJ; nacido en 1977)
+- RAMIREZ, César (planilla: César Ramírez; VEL; 10 PJ; nacido en 1977)
+- REY, Emiliano Juan (planilla: Emiliano Juan Rey; BOC; 1 PJ; nacido en ?)
+- RICARDO GALLARDO, Omar (planilla: Omar Ricardo Gallardo; SLO; 12 PJ; nacido en ?)
+- RICCHETTI, Pablo Javier (planilla: Pablo Javier Ricchetti; COL; 31 PJ; nacido en 1977)
+- RIOS, Martín Omar (planilla: Martín Omar Ríos; HUR; 7 PJ; nacido en 1977)
+- RODRIGUEZ, Carlos Gabriel Wenceslao (planilla: Gabriel Rodríguez; BEL; 1 PJ; nacido en 1978)
+- RODRIGUEZ, Gonzalo (planilla: Gonzalo Rodríguez; RAC; 3 PJ; nacido en ?)
+- ROLDAN, Carlos Sebastián (planilla: Carlos Sebastián Roldán; LAN; 12 PJ; nacido en 1979)
+- ROMAGNOLI, Leandro Atilio (planilla: Leandro Romagnoli; SLO; 13 PJ; nacido en 1981)
+- ROMANI, Eduardo Juan Ramón (planilla: Eduardo Juan Ramón Romani; COL; 2 PJ; nacido en 1977)
+- ROSIN, Marcelo (planilla: Marcelo Rosín; BEL; 2 PJ; nacido en ?)
+- ROTH (planilla: Roth; TAL; 3 PJ; nacido en ?)
+- RUEDA, Luis Enrique (planilla: Luis Enrique Rueda; BEL; 17 PJ; nacido en 1972)
+- RUSCITTO, Carmelo Daniel (planilla: Carmelo Daniel Ruscitto; GJU; 11 PJ; nacido en 1977)
+- SABBAG, Pablo Martín Salomón (planilla: Pablo Martín Salomón Sabbag; ARG; 7 PJ; nacido en 1974)
+- SACCONE, Alejandro Sebastián (planilla: Alejandro Sebastián Saccone; RIV; 0 PJ; nacido en 1974)
+- SAGORAK, Juan Matías (planilla: Juan Matías Sagorak; GIM; 2 PJ; nacido en 1977)
+- SAJA, Diego Sebastián (planilla: Diego Sebastián Saja; SLO; 0 PJ; nacido en 1979)
+- SALA, Darío Alberto (planilla: Darío Alberto Sala; BEL; 2 PJ; nacido en 1974)
+- SALOMON, Sebastián (planilla: Sebastián Salomón; LAN; 0 PJ; nacido en 1978)
+- SANDY, Marco Antonio (planilla: Marco Antonio Sandy; GJU; 27 PJ; nacido en 1971)
+- SANTO, Guillermo Hernán (planilla: Guillermo Hernán Santo; PLA; 7 PJ; nacido en 1980)
+- SANZOTTI, Raúl Alejandro (planilla: Raúl Alejandro Sanzotti; ARG; 0 PJ; nacido en 1975)
+- SARDI, Mariano (planilla: Mariano Sardi; PLA; 2 PJ; nacido en ?)
+- SAVIOLA, Javier Pedro (planilla: Javier Pedro Saviola; RIV; 19 PJ; nacido en 1981)
+- SCHMIDHALTER (planilla: Schmidhalter; VEL; 2 PJ; nacido en ?)
+- SCREDIS (planilla: Scredis; HUR; 1 PJ; nacido en ?)
+- SILVERA, Andrés Néstor (planilla: Andrés Silvera; HUR; 29 PJ; nacido en 1971)
+- SIMONE, Fabrizio Antonio (planilla: Fabrizio Antonio Simone; EST; 17 PJ; nacido en 1980)
+- SOLANA, Gerardo Ariel (planilla: Gerardo Ariel Solana; ARG; 35 PJ; nacido en 1969)
+- SPERONI, Julián María (planilla: Julián María Speroni; PLA; 0 PJ; nacido en 1979)
+- SUAREZ, Julio (planilla: Julio Suárez; RAC; 3 PJ; nacido en ?)
+- SUAREZ, Silvio Daniel (planilla: Silvio Daniel Suárez; TAL; 19 PJ; nacido en 1967)
+- SUAREZ, Víctor Daniel (planilla: Víctor Daniel Suárez; TAL; 0 PJ; nacido en ?)
+- TARTARA (planilla: Tártara; FCO; 3 PJ; nacido en ?)
+- TAUBER, Nicolás (planilla: Nicolás Tauber; EST; 0 PJ; nacido en 1980)
+- TOEDTLI, Mariano Ramón (planilla: Mariano Ramón Toedtli; HUR; 23 PJ; nacido en 1976)
+- TOMBOLINI, Laureano Martín (planilla: Laureano Martín Tombolini; ROS; 1 PJ; nacido en 1976)
+- TORRES, Alfredo (planilla: Alfredo Torres; HUR; 15 PJ; nacido en 1979)
+- TULA, Cristian Alberto (planilla: Cristian Alberto Tula; FCO; 2 PJ; nacido en 1978)
+- UNGARETTI (planilla: Ungaretti; RIV; 0 PJ; nacido en ?)
+- VALDEMARIN, Lucas (planilla: Lucas Valdemarín; VEL; 2 PJ; nacido en 1978)
+- VALDEZ, Guillermo Miguel (planilla: Guillermo Miguel Valdéz; BOC; 2 PJ; nacido en 1978)
+- VALLI, Julio (planilla: Julio Valli; UNI; 13 PJ; nacido en ?)
+- VARA, Nicolás (planilla: Nicolás Vara; HUR; 3 PJ; nacido en 1979)
+- VEGA (planilla: Vega; FCO; 6 PJ; nacido en ?)
+- VEGA, David (planilla: David Vega; TAL; 3 PJ; nacido en 1980)
+- VELLA, Cristián (planilla: Cristián Vella; VEL; 5 PJ; nacido en ?)
+- VERON, Leonardo (planilla: Leonardo Verón; FCO; 4 PJ; nacido en 1973)
+- VILLARREAL, Javier Alejandro (planilla: Javier Alejandro Villarreal; TAL; 27 PJ; nacido en 1979)
+- VILLARREAL, Rubén Mario (planilla: Rubén Mario Villarreal; ROS; 3 PJ; nacido en 1978)
+- VIVEROS, Ricardo (planilla: Ricardo Viveros; ARG; 9 PJ; nacido en ?)
+- ZAGHARIAN, Fernando (planilla: Fernando Zagharián; ARG; 2 PJ; nacido en 1977)
+- ZAPATA, Víctor Eduardo (planilla: Víctor Eduardo Zapata; ARG; 15 PJ; nacido en 1979)
+- ZARATE, Darío Jesús (planilla: Darío Zárate; BEL; 1 PJ; nacido en ?)
+- ZUBELDIA (planilla: Zubeldía; RAC; 2 PJ; nacido en ?)
+- ZUBELDIA, Luis Francisco (planilla: Luis Francisco Zubeldía; LAN; 4 PJ; nacido en 1981)
+- ZUNINO (planilla: Zunino; PLA; 3 PJ; nacido en ?)
