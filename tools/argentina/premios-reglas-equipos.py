@@ -33,12 +33,14 @@ No toca el archivo.
 import json
 import sys
 from collections import Counter, defaultdict
+from pathlib import Path
 
 ARCHIVO, INFORME = sys.argv[1], sys.argv[2]
 DEC = json.load(open("data/argentina/premios/decisiones-usuario.json"))["temporadas"]
 L = json.load(open(ARCHIVO))
 ABR = {t["tid"]: t["abbrev"] for t in L["teams"]}
-TITULARES_REALES = set(range(1970, 1990)) | {1992, 1998, 1999}
+ULTIMA = json.load(open(Path(__file__).resolve().parents[2] / "data/argentina/historicos/ultima-temporada.json"))["ultima"]
+TITULARES_REALES = set(range(1970, 1990)) | {1992, *range(1998, ULTIMA + 1)}
 EQ = {"TOTSD": "TOTS-D", "TOTSM": "TOTS-M", "TOTSA": "TOTS-A"}
 LI = {"TOTS-D": "D", "TOTS-M": "M", "TOTS-A": "A"}
 
@@ -72,7 +74,7 @@ for p in L["players"]:
     nom = (p.get("firstName", "") + " " + p.get("lastName", "")).strip()
     for r in p.get("stats", []):
         s = r["season"]
-        if r["playoffs"] or not r.get("gp") or not 1931 <= s <= 1999 or s not in rat:
+        if r["playoffs"] or not r.get("gp") or not 1931 <= s <= ULTIMA or s not in rat:
             continue
         x = d[s].setdefault(p["pid"], {"nombre": nom, "gp": 0, "gs": 0, "tids": Counter(), "pos": rat[s]["pos"]})
         x["gp"] += r["gp"]
@@ -80,12 +82,12 @@ for p in L["players"]:
         x["tids"][r["tid"]] += r["gp"]
     for a in p.get("awards", []):
         s = a.get("season")
-        if a.get("rank") == 1 and a.get("shortName") and s and 1931 <= s <= 1999:
+        if a.get("rank") == 1 and a.get("shortName") and s and 1931 <= s <= ULTIMA:
             gan[s].setdefault(EQ.get(a["shortName"], a["shortName"]), []).append(p["pid"])
 
 problemas = defaultdict(list)
 n_eq = 0
-for s in range(1931, 1999):
+for s in range(1931, ULTIMA + 1):
     if s not in d:
         continue
     G = max(GCLUB[s].values())
@@ -156,7 +158,7 @@ for s in range(1931, 1999):
                     problemas[s].append(f"{eq}: {nom(q)} es del puesto del {k} y el ganador, {d[s][w]['nombre']} ({d[s][w]['club']}), no está en ningún equipo ideal")
 
 with open(INFORME, "w") as f:
-    f.write(f"# Reglas de los equipos ideales 1931-1998\n\n`{ARCHIVO.rsplit('/', 1)[-1]}`: {n_eq} quintetos de {len([s for s in d])} temporadas; ")
+    f.write(f"# Reglas de los equipos ideales 1931-{ULTIMA}\n\n`{ARCHIVO.rsplit('/', 1)[-1]}`: {n_eq} quintetos de {len([s for s in d])} temporadas; ")
     f.write(f"{sum(len(v) for v in problemas.values())} problemas.\n\n")
     for s in sorted(problemas):
         f.write(f"## {s}\n\n" + "".join(f"- {x}\n" for x in problemas[s]) + "\n")

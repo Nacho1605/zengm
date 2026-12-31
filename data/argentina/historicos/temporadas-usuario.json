@@ -27,15 +27,14 @@
 		"ALFARO MORENO, Carlos Alejandro|1963": {
 			"nombre": "Carlos Alfaro Moreno",
 			"retiro": 2002,
-			"temporadas": [
-				{ "temporada": 2000, "club": "FCO", "pj": 15, "titular": 10, "goles": 1, "ovr": 56, "nota": "1999/2000; titularidades estimadas. Lo demás de su carrera, afuera; se retira en Ecuador en 2002" }
-			],
+			"temporadas": [],
 			"reemplazadasPorElGrafico": {
-				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse",
+				"nota": "desde la v3.8.0 (18/12/2026): las trae el anuario de El Gráfico de ese año (eg-enlaces.json), que manda; quedan acá tal cual, sin usarse (2000, desde el 31/12/2026: el anuario 1999/00, historicos/eg-2000-filas.json, 15 PJ, 11 de titular y 1 gol)",
 				"temporadas": [
 					{ "temporada": 1990, "club": "IND", "pj": 34, "titular": 34, "goles": 13, "ovr": 73, "nota": "1989/90. El usuario: en Independiente (1988-1991), 38 goles en 100 partidos: 14 en 1988/89 (ya en los anuarios, con 33 partidos), 13 en 1989/90 y 8 + 3 en 1990/91. Los 67 partidos que quedan, repartidos por mitades; titular en todos, como en 1988/89 (estimado)" },
 					{ "temporada": 1991, "club": "IND", "pj": 33, "titular": 33, "goles": 11, "ovr": 71, "nota": "1990/91: Apertura 1990 (8 goles) y Clausura 1991 (3)" },
-					{ "temporada": 1993, "club": "IND", "pj": 20, "titular": 16, "goles": 6, "ovr": 67, "nota": "el usuario: 'En 1993 volvió a Independiente anotando 6 goles en 20 partidos' (va en 1993, el año que dio; duda: puede ser el Apertura 1993, que sería 1994); titularidades estimadas" }
+					{ "temporada": 1993, "club": "IND", "pj": 20, "titular": 16, "goles": 6, "ovr": 67, "nota": "el usuario: 'En 1993 volvió a Independiente anotando 6 goles en 20 partidos' (va en 1993, el año que dio; duda: puede ser el Apertura 1993, que sería 1994); titularidades estimadas" },
+					{ "temporada": 2000, "club": "FCO", "pj": 15, "titular": 10, "goles": 1, "ovr": 56, "nota": "1999/2000; titularidades estimadas. Lo demás de su carrera, afuera; se retira en Ecuador en 2002" }
 				]
 			}
 		},

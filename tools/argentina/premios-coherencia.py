@@ -98,7 +98,8 @@ LATERALES = 1962
 # desde 1990 el WNG no va solo al TOTS-A (las formaciones sin extremos)
 WNG_LIBRE = 1990
 D = Path(__file__).resolve().parents[2] / "data/argentina"
-DESDE, HASTA, NUEVO = 1931, 1999, 1999  # (1998 hasta el 31/12/2026)
+ULTIMA = json.load(open(D / "historicos/ultima-temporada.json"))["ultima"]
+DESDE, HASTA, NUEVO = 1931, ULTIMA, ULTIMA
 # (desde el 25/12/2026 (2), la medida del 17/12: un cambio necesita que el otro
 # gane en las dos miradas y que la suma de los dos desvíos lo deje al menos
 # UMBRAL adelante; hasta entonces, 4 puntos de OVR y titularidades)
@@ -119,11 +120,13 @@ ELEG = {int(t): {k: set(v) for k, v in x.items()} for t, x in json.load(open(os.
 # están basados tanto en el Olimpia de Plata como en el Rey de América. Con
 # este criterio, en 1998, el MVP iría al delantero centro de Boca, Martín
 # Palermo")
-MVP_FIJO = {1998: ("Martín Palermo", "BOC")}
-# 1999 (31/12/2026): el de la lista del usuario (Olimpia de Plata y Rey de
-# América de 1999, los dos del año calendario: Saviola); MVP_NUEVO="Nombre|CLUB"
-# en el entorno prueba con otro (Palermo, el de la temporada 1998/99)
-MVP_FIJO[1999] = tuple(os.environ.get("MVP_NUEVO", "Javier Saviola|RIV").split("|"))
+MVP_FIJO = {1998: ("Martín Palermo", "BOC"), 1999: ("Martín Palermo", "BOC"), 2000: ("Juan Román Riquelme", "BOC")}
+# 1999 (31/12/2026): Palermo, el que eligió el usuario para la 1998/99. 2000,
+# sin elegir todavía: el de su lista (Olimpia de Plata y Rey de América de 2000,
+# del año calendario: Riquelme); MVP_NUEVO="Nombre|CLUB" en el entorno prueba
+# con otro en la temporada nueva
+if NUEVO not in MVP_FIJO or os.environ.get("MVP_NUEVO"):
+    MVP_FIJO[NUEVO] = tuple(os.environ["MVP_NUEVO"].split("|"))
 # Los reconocimientos de afuera (premios/reconocidos.json, 26/12/2026): los del
 # Equipo Ideal de América que el usuario puso o dejó en su equipo ideal
 # (1986-1997, lista del 21/12; 1998, su mensaje del 26/12) van a su equipo
@@ -204,7 +207,7 @@ for s, d in T.items():
 # liga: se fue o se retiró). Labruna 1947 (27 y 22 de 30 alrededor) o Ricagni
 # 1953 (se fue a Italia) no son suplentes.
 # (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
-TITULARES_REALES = set(range(1970, 1990)) | {1992, 1998, 1999}
+TITULARES_REALES = set(range(1970, 1990)) | {1992, *range(1998, HASTA + 1)}
 
 
 def cuota_pj(pid, t):

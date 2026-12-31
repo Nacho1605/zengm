@@ -57,6 +57,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { motorCampo } from "./carrera.ts";
 import { DEFENSIVOS } from "./puntos-base.ts";
 import { posicion } from "../ratings-futbol.ts";
+import { ULTIMA_HISTORICA } from "../ultima-temporada.ts";
 // Defensores y volantes de marca (desde el 12/12/2026, después de la
 // v3.7.3.1; el usuario: "aumentá levemente los minutos, goles y
 // asistencias"): un 20 % más y, como mínimo, lo que da el 10 % de abajo de su
@@ -82,7 +83,7 @@ export const EXPONENTE_EPOCA = 0.3;
 // (el resto, con el reparto de 2026)
 export const PROPIO_SIN_ANOTAR = 0.3;
 const REFERENCIA_EPOCA = [1967, 1998] as const;
-const ULTIMO_HISTORICO = 1999; // (1998 hasta el 31/12/2026; la referencia de la época queda en 1967-1998)
+const ULTIMO_HISTORICO = ULTIMA_HISTORICA; // (la referencia de la época queda en 1967-1998)
 const LINEA: Record<string, string> = { FC: "CEN", PF: "CEN", GF: "LAT", G: "MED", SG: "MED", PG: "OFE", SF: "OFE", F: "DEL" };
 
 export type FilaAst = { clave: unknown; temporada: number; pos: string; pj: number; goles: number; pases?: number; semilla: string };

@@ -39,6 +39,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { premiosConPartidos } from "./premios.ts";
 import { cortoInterno } from "./premios-cortos.ts";
+import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
 
 const [archivo, informe, salidaJson] = process.argv.slice(2);
 if (!archivo || !informe) {
@@ -47,7 +48,7 @@ if (!archivo || !informe) {
 const L = JSON.parse(readFileSync(archivo, "utf8"));
 const DESDE = 1931;
 // (25/12/2026: hasta 1998; HASTA=1989 en el entorno, como el 17/12)
-const HASTA = Number(process.env.HASTA ?? 1999); // (1998 hasta el 31/12/2026)
+const HASTA = Number(process.env.HASTA ?? ULTIMA_HISTORICA);
 const SIN_CUENTA = new Set(["ZPOY", "LMVP", "FMVP"]);
 const LARGO = Math.sqrt(90 / 48); // quarterLengthFactor: 2 tiempos de 45'
 const MPG_MIP = 20;

@@ -58,6 +58,7 @@ import { cambiosDeDireccion, MAX_CAMBIOS, sinMontanaRusa } from "./montana-rusa.
 import { asistenciasHistoricas, COBERTURA_MODERNA, factorEpoca, ULTIMO_REAL } from "./conversion/asistencias-historicas.ts";
 import { claveHistorico, claveUsuario, filasUsuario, USUARIO, usuarioDe } from "./historicos-usuario.ts";
 import { dorsalesHistoricos } from "./dorsales-historicos.ts";
+import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -486,7 +487,7 @@ if (CONFIG_PARTIDOS.reales) {
 	for (const archivo of readdirSync(new URL("tablas-historicas/", dir)).filter((x) => /^\d{4}\.json$/.test(x))) {
 		const t = JSON.parse(readFileSync(new URL(`tablas-historicas/${archivo}`, dir), "utf8"));
 		// (desde la v3.8.0, también los anuarios de El Gráfico, hasta 1997)
-		if (t.temporada > 1999) { // (1997 hasta el 25/12/2026; 1998 hasta el 31/12/2026)
+		if (t.temporada > ULTIMA_HISTORICA) {
 			continue;
 		}
 		for (const torneo of t.torneos ?? [{ filas: t.filas }]) {
@@ -877,11 +878,11 @@ for (const h of historicos) {
 	// para que queden primeros en ese sentido"): con los pases llevados a la
 	// escala del motor, seis quedaban segundos o terceros. El ganador pasa a
 	// tener una asistencia más que el primero de los demás; nadie más cambia
-	// (desde el 29/12/2026, también 1990-1998 y, desde el 31/12/2026, 1999: los años sin la lista de
+	// (desde el 29/12/2026, también desde 1990: los años sin la lista de
 	// posibles Playmakers; con las asistencias nuevas, el ganador tiene que
 	// seguir primero)
 	for (const { h, temporada } of porPremios.playmaker) {
-		if (CANDIDATOS[String(temporada)] || temporada > 1999) {
+		if (CANDIDATOS[String(temporada)] || temporada > ULTIMA_HISTORICA) {
 			continue;
 		}
 		const unidades: Unidad[] = [];

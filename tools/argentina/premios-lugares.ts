@@ -62,6 +62,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno } from "./premios-cortos.ts";
 import { PUESTOS } from "./premios-valores.ts";
 import { carreraConUsuario, claveHistorico } from "./historicos-usuario.ts";
+import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
 
 const [entrada, salida, informeArchivo] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -71,7 +72,7 @@ const dir = new URL("../../data/argentina/", import.meta.url);
 const L = JSON.parse(readFileSync(entrada, "utf8"));
 const ga = Array.isArray(L.gameAttributes) ? Object.fromEntries(L.gameAttributes.map((x: any) => [x.key, x.value])) : L.gameAttributes;
 const GALA: any[] = ga.awards;
-const HASTA = 1999; // (hasta el 19/12/2026, 1989; hasta el 25/12/2026, 1997; hasta el 31/12/2026, 1998)
+const HASTA = ULTIMA_HISTORICA; // (hasta el 19/12/2026, 1989)
 // (30/12/2026) 2026, la temporada de los de hoy que ya está en la historia (el
 // juego arranca en 2027): solo los lugares 2 a 5 del ZPOY de cada zona (el
 // usuario: "Otorgar, además, como corresponde, los #2 al #5 del ZPOY en
@@ -351,9 +352,9 @@ for (const e of L.awards ?? []) {
 		const v = despues(a);
 		return u !== undefined && u >= 0.6 && (v === undefined || v >= 0.6);
 	};
-	// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y 1998 (las hojas "Sem."); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
+	// (titularidades reales: 1970-1989 (formaciones de los anuarios; en 1967-1969 casi no registran entradas desde el banco: 0, 1 y 0 suplentes por la regla del juego), 1992 (las fichas de El Gráfico de cada fecha) y desde 1998 (las hojas "Sem." y las ediciones semanales); en 1990-1991 y 1993-1997 son estimadas por los partidos del año (anuario_eg.py) y no distinguen al suplente: ahí, como antes de 1967, por partidos)
 	const deRotacion = (a: Anio) =>
-		eleg ? eleg.SUB.has(a.p.pid) : !((s >= 1970 && s <= 1989) || s === 1992 || s === 1998 || s === 1999 || s === ACTUAL)
+		eleg ? eleg.SUB.has(a.p.pid) : !((s >= 1970 && s <= 1989) || s === 1992 || s >= 1998)
 			? a.gp >= maxGp / 6 && a.gp <= 0.6 * (GCLUB.get(`${s}|${principal(a)}`) ?? maxGp) && !falto(a)
 			: (a.gs === 0 || a.gp > 2 * a.gs) && a.gp >= maxGp / 6;
 	const porP = new Map<any, Anio>(todos.map((a) => [a.p, a]));

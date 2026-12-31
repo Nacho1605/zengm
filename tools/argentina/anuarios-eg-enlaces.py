@@ -119,6 +119,10 @@ VOLVIERON = json.load(open(DATOS / "retirados/en-pausa.json")).get("volvieron", 
 # Los que El Gráfico escribe con otro apellido (31/12/2026: Abbondancieri es
 # Roberto Abbondanzieri; el usuario le corrigió el nombre)
 ALIAS_PAUSA = {"ABBONDANCIERI, Roberto Carlos": {"ROBERTO", "ABBONDANZIERI"}}
+# El mismo aunque pasen 10 años o más (31/12/2026): Alex Gustavo Rodríguez,
+# Deportivo Armenio 1988 y 1989 y Chacarita 2000 (la guía de El Gráfico: debut
+# el 14/05/1988)
+MISMO_A_MANO = {"RODRIGUEZ, Alex Gustavo"}
 enlaces, nuevos, pausa, volvieron = {}, {}, {}, {}
 dudas = []
 grafias = []
@@ -129,7 +133,10 @@ for n, p in sorted(personas.items()):
     # En pausa
     t = tokens(n) | ALIAS_PAUSA.get(n, set())
     for lista, destino in ((PAUSA, pausa), (VOLVIERON, volvieron)):
-        en_pausa = [x for x in lista if tokens(x["nombre"]) <= t and (B is None or abs(x["nacimiento"] - B) <= 4)]
+        # (31/12/2026) sin nacimiento en El Gráfico, el de la pausa tiene que
+        # tener 16 años o más en esa temporada: el Carlos Sánchez de Instituto
+        # en 2000 no es el nacido en 1986 (retirado de la planilla de libres)
+        en_pausa = [x for x in lista if tokens(x["nombre"]) <= t and (primera_eg - x["nacimiento"] >= 16 if B is None else abs(x["nacimiento"] - B) <= 4)]
         if en_pausa:
             destino[n] = {"nombre": en_pausa[0]["nombre"], "nacimiento": en_pausa[0]["nacimiento"], "pid": en_pausa[0]["pid"]}
             break
@@ -154,7 +161,7 @@ for n, p in sorted(personas.items()):
     for c in cands:
         nac_ok = B is None or c["primera"] - B >= 16
         mismo_debut = D is not None and c["primera"] - 2 <= D <= c["ultima"] + 1
-        if nac_ok and (primera_eg - c["ultima"] < 10 or mismo_debut):
+        if nac_ok and (primera_eg - c["ultima"] < 10 or mismo_debut or n in MISMO_A_MANO):
             club = bool(clubes_eg & set(c["clubes"])) or any(sin(p["debutClub"] or "").startswith(sin(x)[:4]) for x in c["clubes"])
             ok.append((c, "club" if club else "hueco"))
     if not ok:

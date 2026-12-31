@@ -43,12 +43,13 @@ from anuario_unir import fila as unir  # noqa: E402
 
 SALIDA = Path(sys.argv[1]) if len(sys.argv) > 1 else D / "premios/estadia-1931-1998.json"
 CLUBES = json.load(open(D / "clubes-anuarios.json"))["clubes"]
+ULTIMA = json.load(open(D / "historicos/ultima-temporada.json"))["ultima"]
 LIGAS67 = {"Campeonato Metropolitano", "Campeonato Nacional", "Campeonato de Primera División"}
 norm = lambda s: " ".join(unicodedata.normalize("NFD", str(s)).encode("ascii", "ignore").decode().lower().split())
 
 # Partidos de cada club en cada torneo del año
 TOR = {}  # s -> abrev -> torneo -> pj
-for s in range(1931, 2000):
+for s in range(1931, ULTIMA + 1):
     t = json.load(open(D / f"tablas-historicas/{s}.json"))
     acc = defaultdict(dict)
     for tor in t.get("torneos", [t]):
@@ -129,7 +130,7 @@ for r in we["Fichas"].iter_rows(min_row=2, values_only=True):
             PT_EG[k][noms[0]] += r[15]
         else:
             SIN_TORNEO[s] += 1
-for anio, arch in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json"), (1999, "eg-1999-filas.json")):
+for anio, arch in ((a, f"eg-{a}-filas.json") for a in (1992, *range(1998, ULTIMA + 1))):
     for x in json.load(open(D / "historicos" / arch))["filas"]:
         # (las dos formas del mismo jugador, historicos/eg-mismo-jugador.json, desde el 26/12/2026)
         j = anuario_eg.mismo(anio, x["jugador"])
@@ -205,7 +206,7 @@ for f in sorted((D / "historicos").glob("tanda-*.json")):
         for c in e.get("carrera", []):
             por_s[c["temporada"]].append(c)
         for s, cs in por_s.items():
-            if s > 1999 or len({c["club"] for c in cs}) < 2:
+            if s > ULTIMA or len({c["club"] for c in cs}) < 2:
                 continue
             if any((e["anuario"], s, c["club"]) in PT for c in cs):
                 continue

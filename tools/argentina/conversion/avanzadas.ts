@@ -49,6 +49,7 @@
 // 19/12/2026); después de 1997, como estaban.
 
 import { readFileSync, writeFileSync } from "node:fs";
+import { ULTIMA_HISTORICA } from "../ultima-temporada.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -59,7 +60,7 @@ if (!entrada || !salida) {
 const DESDE = 1931;
 // (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; 1991-92 desde
 // el 19/12/2026, de las fichas de partido de la revista: hasta entonces, sin 1992)
-const HASTA = 1999; // (1997 hasta el 25/12/2026; 1998 hasta el 31/12/2026)
+const HASTA = ULTIMA_HISTORICA;
 const SIN = new Set<number>();
 // (desde la v3.10.2, 24/12/2026: también 2026, la Liga de los jugadores de hoy
 // de actuales-2026.ts; el juego usa el PER del año anterior para valorar a los

@@ -8,6 +8,7 @@
 
 import { readdirSync, readFileSync } from "node:fs";
 import { nombresCompletos } from "./equipos-csv.ts";
+import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
 
 const [file, oficial = new URL("../..", import.meta.url).pathname] =
 	process.argv.slice(2);
@@ -943,7 +944,7 @@ control(
 		const filas = new Map<number, Map<any, any[]>>();
 		for (const p of P) {
 			for (const r of p.stats ?? []) {
-				if (!r.playoffs && r.gp > 0 && r.season >= 1931 && r.season <= 1999) {
+				if (!r.playoffs && r.gp > 0 && r.season >= 1931 && r.season <= ULTIMA_HISTORICA) {
 					const m = filas.get(r.season) ?? new Map<any, any[]>();
 					m.set(p, [...(m.get(p) ?? []), r]);
 					filas.set(r.season, m);

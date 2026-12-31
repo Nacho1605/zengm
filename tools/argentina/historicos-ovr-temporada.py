@@ -801,22 +801,23 @@ if opcion("--1990"):
     # (desde el 25/12/2026, también 1997-98: eg-1998-filas.py parte cada
     # formación en líneas con la línea del anuario de los que tienen ficha)
     # (desde el 31/12/2026, también 1998-99: eg-1999-filas.py)
-    FORMACIONES_EG = (1992, 1998, 1999)
-    # Los lugares de 1999 no cambian el puesto de la carrera de 1990-1998 (ni la
-    # vara de esos años, ya revisada con el usuario): se guardan también aparte
+    # (y cada temporada desde entonces, eg-anio-filas.py)
+    ULTIMA_EG = json.load(open(DATOS / "historicos/ultima-temporada.json"))["ultima"]
+    FORMACIONES_EG = (1992, *range(1998, ULTIMA_EG + 1))
+    # Los lugares de 1999 en adelante no cambian el puesto de la carrera de
+    # 1990-1998 (ni la vara de esos años, ya revisada con el usuario) y los de
+    # cada temporada nueva no cambian los de las anteriores: cada una, con lo de
+    # hasta esa temporada
     HASTA_REVISADO = 1998
-    slots92 = defaultdict(Counter)
     slots92_rev = defaultdict(Counter)
     slots_s = defaultdict(Counter)
     for f in EG_FILAS:
         if f["temporada"] in FORMACIONES_EG:
             for k, v in f.get("puestos", {}).items():
-                slots92[f["jugador"]][k] += v
                 slots_s[(f["temporada"], f["jugador"])][k] += v
                 if f["temporada"] <= HASTA_REVISADO:
                     slots92_rev[f["jugador"]][k] += v
             for k, v in f.get("puestosEntro", {}).items():
-                slots92[f["jugador"]][k] += 0.5 * v
                 slots_s[(f["temporada"], f["jugador"])][k] += 0.5 * v
                 if f["temporada"] <= HASTA_REVISADO:
                     slots92_rev[f["jugador"]][k] += 0.5 * v
@@ -837,7 +838,7 @@ if opcion("--1990"):
         slots92_sin[n_] = Counter({k: v for k, v in slots92_sin[n_].items() if v > 1e-9})
 
     def puesto92(n_, enganche, slots=None, eng_fuerte=False, linea_s=None, lateral=False):
-        c = Counter(slots if slots is not None else slots92.get(n_, {}))
+        c = Counter(slots or {})
         # (31/12/2026) "W": las puntas del medio de cinco de una 3-5-2 de
         # 1998-99 (eg-1999-filas.py): el orden de la revista no dice quién es el
         # carrilero; lateral si El Gráfico lo da defensor y, si no, volante o
@@ -868,12 +869,6 @@ if opcion("--1990"):
 
     # El puesto de cada uno (el de su carrera) y el de cada temporada
     for n_, p_ in EG_PERSONAS.items():
-        lin_todo = Counter()
-        pj_todo = goles_todo = 0
-        for f in p_["filas"]:
-            lin_todo[f["linea"]] += f["pj"] or 1
-            pj_todo += f["pj"]
-            goles_todo += f["goles"]
         enl = ENLACES["enlaces"].get(n_)
         previo = carrera_pos.get(calc_de(enl)) if enl else None
         # Las leyendas de la base que volvieron de la pausa (desde el
@@ -926,22 +921,23 @@ if opcion("--1990"):
                 base, como = por_linea(linea, pj_t, goles_t), "linea"
             return base, como, p92, enganche, eng_fuerte
 
-        # (31/12/2026) Hasta 1998, con lo de hasta 1998; 1999, con todo
-        final = None
-        f99 = [f for f in p_["filas"] if f["temporada"] > HASTA_REVISADO]
-        if f99:
-            final = puesto_carrera(lin_todo, pj_todo, goles_todo, None)
-        if f99 and len(f99) < len(p_["filas"]):
-            lin_todo = Counter()
-            pj_todo = goles_todo = 0
+        # (31/12/2026) Hasta 1998, con lo de hasta 1998; de 1999 en adelante,
+        # cada temporada con lo de hasta esa temporada
+        def hasta_corte(corte):
+            lin, pj_t, goles_t, sl = Counter(), 0, 0, Counter()
             for f in p_["filas"]:
-                if f["temporada"] <= HASTA_REVISADO:
-                    lin_todo[f["linea"]] += f["pj"] or 1
-                    pj_todo += f["pj"]
-                    goles_todo += f["goles"]
-            base, como, p92, enganche, eng_fuerte = puesto_carrera(lin_todo, pj_todo, goles_todo, slots92_rev.get(n_, {}))
-        else:
-            base, como, p92, enganche, eng_fuerte = puesto_carrera(lin_todo, pj_todo, goles_todo, None)
+                if f["temporada"] <= corte:
+                    lin[f["linea"]] += f["pj"] or 1
+                    pj_t += f["pj"]
+                    goles_t += f["goles"]
+            for s_ in FORMACIONES_EG:
+                if s_ <= corte:
+                    for k, v in slots_s.get((s_, n_), {}).items():
+                        sl[k] += v
+            return lin, pj_t, goles_t, sl
+
+        lin_todo, pj_todo, goles_todo, _sl = hasta_corte(max(HASTA_REVISADO, min(f["temporada"] for f in p_["filas"])))
+        base, como, p92, enganche, eng_fuerte = puesto_carrera(lin_todo, pj_todo, goles_todo, _sl)
         # (desde el 28/12/2026) Las formas que se juntan (anuario_eg.ORIGEN)
         # no dan el puesto de la carrera, que es el de sus otras temporadas
         # (así la forma que se junta no cambia la vara de esos años: Garfagnoli,
@@ -966,7 +962,7 @@ if opcion("--1990"):
             li = t["lineas"].most_common(1)[0][0]
             rk = rank_pos.get((s_, n_))
             if s_ > HASTA_REVISADO:
-                base, como, p92, enganche, eng_fuerte = final
+                base, como, p92, enganche, eng_fuerte = puesto_carrera(*hasta_corte(s_))
             p_s = puesto92(n_, enganche, slots_s.get((s_, n_), {}), eng_fuerte, li if s_ >= 1998 else None, lateral=li == "DEF") if s_ in FORMACIONES_EG else None
             if p_s:
                 pos_s = p_s

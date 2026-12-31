@@ -258,7 +258,7 @@ for (s, c), x in C.items():
 sys.path.insert(0, str(RAIZ / "tools/argentina"))
 import anuario_eg  # noqa: E402
 
-EG = range(1990, 2000)  # (hasta 1998 hasta el 31/12/2026)
+EG = range(1990, json.load(open(D / "historicos/ultima-temporada.json"))["ultima"] + 1)
 TAB = {}
 for s in EG:
     t = json.load(open(D / f"tablas-historicas/{s}.json"))

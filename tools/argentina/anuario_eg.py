@@ -134,7 +134,7 @@ def _parte_titular():
     return {k: tit / pj for k, (pj, tit) in acc.items()}
 
 
-def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True, con_1999=True):
+def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True, con_1999=True, hasta=None):
     """Las fichas de la planilla: (filas, personas, avisos).
 
     filas: una por jugador, temporada y club: dict con temporada (int), club
@@ -147,7 +147,10 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True, con_1999=
     con_1998 (desde el 25/12/2026): lo mismo con 1997-98 (historicos/
     eg-1998-filas.json, de las hojas "Sem." de la planilla; eg-1998-filas.py).
     con_1999 (desde el 31/12/2026): lo mismo con 1998-99 (historicos/
-    eg-1999-filas.json, del anuario 1998/99 del usuario; eg-1999-filas.py)."""
+    eg-1999-filas.json, del anuario 1998/99 del usuario; eg-1999-filas.py).
+    Desde 2000 (31/12/2026), cada temporada de esa planilla (historicos/
+    eg-AÑO-filas.json, eg-anio-filas.py) se suma sola; hasta=AÑO, solo hasta
+    esa temporada."""
     PARTES.clear()
     ORIGEN.clear()
     wb = openpyxl.load_workbook(planilla, read_only=True, data_only=True)
@@ -287,6 +290,9 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True, con_1999=
         extra.append((1998, DATOS / "historicos/eg-1998-filas.json"))
     if con_1998 and con_1999:
         extra.append((1999, DATOS / "historicos/eg-1999-filas.json"))
+        extra += sorted((int(f.name[3:7]), f) for f in (DATOS / "historicos").glob("eg-[0-9][0-9][0-9][0-9]-filas.json") if int(f.name[3:7]) >= 2000)
+    if hasta is not None:
+        extra = [(a, f) for a, f in extra if a <= hasta]
     for anio, f92 in extra:
         if not f92.exists():
             continue
@@ -387,7 +393,7 @@ def leer(planilla, nombres_1967_1989=(), con_1992=True, con_1998=True, con_1999=
             orden = sorted(p["nacimientos"].items(), key=lambda kv: (-kv[1], not 16 <= deb - kv[0] <= 24, abs(deb - kv[0] - 20)))
             p["nacimiento"] = orden[0][0]
             # (los que solo están en 1991-92 no tienen debut: el estimado no sirve de control)
-            if not 14 <= deb - p["nacimiento"] <= 36 and not ((p.get("solo1992") or p.get("solo1998") or p.get("solo1999")) and not p["debut"]):
+            if not 14 <= deb - p["nacimiento"] <= 36 and not (any(k.startswith("solo") for k in p) and not p["debut"]):
                 avisos.append(f"{n}: nacimiento {p['nacimiento']} y debut {deb}: no cuadra; se estima el nacimiento con el debut")
                 p["nacimiento"] = None
         else:

@@ -28,6 +28,7 @@
 // Uso: node tools/argentina/lideres.ts ENTRADA.json SALIDA.json
 
 import { readFileSync, writeFileSync } from "node:fs";
+import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
 
 const [entrada, salida] = process.argv.slice(2);
 if (!entrada || !salida) {
@@ -54,7 +55,7 @@ const valorEn = (v: any, s: number) => {
 const DESDE = 1931;
 // (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; 1991-92 desde
 // el 19/12/2026, de las fichas de partido de la revista: hasta entonces, sin 1992)
-const HASTA = 1999; // (1997 hasta el 25/12/2026; 1998 hasta el 31/12/2026)
+const HASTA = ULTIMA_HISTORICA;
 const SIN = new Set<number>();
 const MINIMO = 58 / 82;
 const TITULOS = [

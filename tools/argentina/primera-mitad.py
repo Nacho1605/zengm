@@ -36,6 +36,7 @@ from pathlib import Path
 import openpyxl
 
 D = Path(__file__).resolve().parents[2] / "data/argentina"
+ULTIMA = json.load(open(D / "historicos/ultima-temporada.json"))["ultima"]
 F = D / "tablas-historicas/fuente"
 SALIDA = Path(sys.argv[1]) if len(sys.argv) > 1 else D / "historicos/primera-mitad.json"
 CLUB = json.load(open(D / "clubes-anuarios.json"))["clubes"]
@@ -63,7 +64,7 @@ def dia(x):
 
 T = {}
 # --- clubes y corte, de los partidos de liga
-for s in range(1931, 2000):
+for s in range(1931, ULTIMA + 1):
     f = D / f"partidos-historicos/{s}.json"
     if not f.exists():
         continue
@@ -206,7 +207,7 @@ def nombre_sem(x, club, s):
 # solo dos fechas: sin corte de los jugadores, como 1989-90 y 1990-91)
 # 1991-92 y 1997-98, de las filas de El Gráfico (partidos de cada torneo); en
 # 1997-98, los goles, titularidades y el promedio del Apertura, de la hoja Sem.
-for anio, archivo in ((1992, "eg-1992-filas.json"), (1998, "eg-1998-filas.json"), (1999, "eg-1999-filas.json")):
+for anio, archivo in ((a, f"eg-{a}-filas.json") for a in (1992, *range(1998, ULTIMA + 1))):
     t = T.get(anio)
     if t is None or t["corte"] is None:
         continue

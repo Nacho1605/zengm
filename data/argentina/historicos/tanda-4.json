@@ -3520,7 +3520,7 @@
 					"min": 900,
 					"golesForma": 0,
 					"suavizado": 56.2,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 58
 				},
 				{
@@ -3534,7 +3534,7 @@
 					"min": 2970,
 					"golesForma": 0,
 					"suavizado": 64.2,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 66
 				},
 				{
@@ -3548,7 +3548,7 @@
 					"min": 2790,
 					"golesForma": 0,
 					"suavizado": 69.4,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 71
 				},
 				{
@@ -3562,8 +3562,8 @@
 					"min": 3060,
 					"golesForma": 0,
 					"suavizado": 69.6,
-					"carrera": 1.7,
-					"ovr": 71
+					"carrera": 1.9,
+					"ovr": 72
 				},
 				{
 					"temporada": 1992,
@@ -3577,8 +3577,8 @@
 					"calculado": 59.3,
 					"posEG": "C",
 					"suavizado": 64.7,
-					"carrera": 1.7,
-					"ovr": 66
+					"carrera": 1.9,
+					"ovr": 67
 				},
 				{
 					"temporada": 1993,
@@ -3592,7 +3592,7 @@
 					"calculado": 68.1,
 					"posEG": "C",
 					"suavizado": 68.2,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 70
 				},
 				{
@@ -3607,7 +3607,7 @@
 					"calculado": 73.2,
 					"posEG": "C",
 					"suavizado": 72.4,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 74
 				},
 				{
@@ -3621,8 +3621,8 @@
 					"jerarquia": 0,
 					"calculado": 74.7,
 					"posEG": "C",
-					"suavizado": 75.4,
-					"carrera": 1.7,
+					"suavizado": 75.3,
+					"carrera": 1.9,
 					"ovr": 77
 				},
 				{
@@ -3636,8 +3636,8 @@
 					"jerarquia": 0,
 					"calculado": 80.2,
 					"posEG": "C",
-					"suavizado": 76.8,
-					"carrera": 1.7,
+					"suavizado": 76.6,
+					"carrera": 1.9,
 					"ovr": 79
 				},
 				{
@@ -3651,8 +3651,8 @@
 					"jerarquia": 0,
 					"calculado": 68.3,
 					"posEG": "C",
-					"suavizado": 73.3,
-					"carrera": 1.7,
+					"suavizado": 72.9,
+					"carrera": 1.9,
 					"ovr": 75
 				},
 				{
@@ -3667,7 +3667,7 @@
 					"calculado": 73.2,
 					"posEG": "C",
 					"suavizado": 71.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 73
 				},
 				{
@@ -3681,9 +3681,24 @@
 					"jerarquia": 0,
 					"calculado": 66.0,
 					"posEG": "C",
-					"suavizado": 67.3,
-					"carrera": 1.7,
-					"ovr": 69
+					"suavizado": 69.7,
+					"carrera": 1.9,
+					"ovr": 72
+				},
+				{
+					"temporada": 2000,
+					"pj": 34,
+					"base": 70.4,
+					"como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
+					"min": 3060,
+					"golesForma": 6,
+					"analisis": 3.0,
+					"jerarquia": 0,
+					"calculado": 73.4,
+					"posEG": "C",
+					"suavizado": 72.0,
+					"carrera": 1.9,
+					"ovr": 74
 				}
 			],
 			"carrera": [
@@ -3801,6 +3816,16 @@
 					"titular": 26,
 					"entro": 0,
 					"goles": 4,
+					"elGrafico": true
+				},
+				{
+					"temporada": 2000,
+					"club": "VEL",
+					"clubAnuario": "Vélez Sarsfield",
+					"pj": 34,
+					"titular": 34,
+					"entro": 0,
+					"goles": 8,
 					"elGrafico": true
 				}
 			],
@@ -5569,7 +5594,7 @@
 					"min": 540,
 					"golesForma": 0,
 					"suavizado": 43.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 45
 				},
 				{
@@ -5583,7 +5608,7 @@
 					"min": 1100,
 					"golesForma": 0,
 					"suavizado": 51.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 53
 				},
 				{
@@ -5597,7 +5622,7 @@
 					"min": 2710,
 					"golesForma": 3,
 					"suavizado": 59.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 61
 				},
 				{
@@ -5612,7 +5637,7 @@
 					"calculado": 63.9,
 					"posEG": "FC",
 					"suavizado": 62.9,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 65
 				},
 				{
@@ -5627,7 +5652,7 @@
 					"calculado": 60.7,
 					"posEG": "FC",
 					"suavizado": 63.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 65
 				},
 				{
@@ -5642,8 +5667,8 @@
 					"calculado": 65.8,
 					"posEG": "PF",
 					"suavizado": 65.8,
-					"carrera": 1.7,
-					"ovr": 67
+					"carrera": 1.9,
+					"ovr": 68
 				},
 				{
 					"temporada": 1993,
@@ -5657,8 +5682,8 @@
 					"calculado": 71.0,
 					"posEG": "FC",
 					"suavizado": 67.8,
-					"carrera": 1.7,
-					"ovr": 69
+					"carrera": 1.9,
+					"ovr": 70
 				},
 				{
 					"temporada": 1994,
@@ -5672,7 +5697,7 @@
 					"calculado": 58.9,
 					"posEG": "FC",
 					"suavizado": 66.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 68
 				},
 				{
@@ -5687,7 +5712,7 @@
 					"calculado": 72.3,
 					"posEG": "FC",
 					"suavizado": 68.4,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 70
 				},
 				{
@@ -5702,7 +5727,7 @@
 					"calculado": 69.3,
 					"posEG": "FC",
 					"suavizado": 67.3,
-					"carrera": 1.7,
+					"carrera": 1.9,
 					"ovr": 69
 				},
 				{
@@ -5716,8 +5741,8 @@
 					"jerarquia": 0,
 					"calculado": 52.4,
 					"posEG": "FC",
-					"suavizado": 64.0,
-					"carrera": 1.7,
+					"suavizado": 63.9,
+					"carrera": 1.9,
 					"ovr": 66
 				},
 				{
@@ -5731,8 +5756,8 @@
 					"jerarquia": 0,
 					"calculado": 44.9,
 					"posEG": "FC",
-					"suavizado": 62.9,
-					"carrera": 1.7,
+					"suavizado": 63.0,
+					"carrera": 1.9,
 					"ovr": 65
 				},
 				{
@@ -5746,9 +5771,24 @@
 					"jerarquia": 0,
 					"calculado": 65.1,
 					"posEG": "FC",
-					"suavizado": 64.3,
-					"carrera": 1.7,
-					"ovr": 66
+					"suavizado": 64.7,
+					"carrera": 1.9,
+					"ovr": 67
+				},
+				{
+					"temporada": 2000,
+					"pj": 30,
+					"base": 67.5,
+					"como": "contra los de su línea ese año (El Gráfico; titularidades estimadas)",
+					"min": 2635,
+					"golesForma": 2,
+					"analisis": 0.0,
+					"jerarquia": 0,
+					"calculado": 67.5,
+					"posEG": "FC",
+					"suavizado": 67.1,
+					"carrera": 1.9,
+					"ovr": 69
 				}
 			],
 			"carrera": [
@@ -5887,6 +5927,16 @@
 					"titular": 35,
 					"entro": 0,
 					"goles": 2,
+					"elGrafico": true
+				},
+				{
+					"temporada": 2000,
+					"club": "RIV",
+					"clubAnuario": "River Plate",
+					"pj": 30,
+					"titular": 29,
+					"entro": 1,
+					"goles": 3,
 					"elGrafico": true
 				}
 			],

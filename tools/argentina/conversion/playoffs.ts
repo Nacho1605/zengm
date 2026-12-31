@@ -51,6 +51,7 @@ import { completarTemporada, MIN_TITULAR as MIN_TITULAR_MOTOR, MIN_TITULAR_HISTO
 // (PUNTOS_POR_GOL y techoPPG: gol ×0,85 y techo desde 45 desde el 13/12/2026; GOL y TECHO_PPG)
 import { PUNTOS_POR_GOL, techoPPG } from "./escala.ts";
 import { juegosEnPuntos, llavesHistoricas } from "./series.ts";
+import { ULTIMA_HISTORICA } from "../ultima-temporada.ts";
 
 const dir = new URL("../../../data/argentina/", import.meta.url);
 const leer = (archivo: string) => JSON.parse(readFileSync(new URL(archivo, dir), "utf8"));
@@ -72,7 +73,7 @@ export const TOPE_PARTIDO = 61;
 // (desde la v3.8.0, hasta 1997, con los anuarios de El Gráfico; 1991-92 desde
 // el 19/12/2026, de las fichas de partido de la revista: hasta entonces,
 // SIN_JUGADORES = 1992)
-export const ULTIMA_TEMPORADA = 1999; // (1997 hasta el 25/12/2026; 1998 hasta el 31/12/2026)
+export const ULTIMA_TEMPORADA = ULTIMA_HISTORICA;
 export const SIN_JUGADORES = new Set<number>();
 export const conJugadores = (s: number) => s <= ULTIMA_TEMPORADA && !SIN_JUGADORES.has(s);
 

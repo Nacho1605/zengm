@@ -24,7 +24,9 @@ import collections
 import glob
 import json
 import sys
+from pathlib import Path
 
+ULTIMA = json.load(open(Path(__file__).resolve().parents[2] / "data/argentina/historicos/ultima-temporada.json"))["ultima"]
 HASTA = 2026  # (desde el 29/12/2026; desde el 19/12/2026, 2025; antes, 1989) los premios a mano llegan hasta 2026
 ARCHIVO, SALIDA = sys.argv[1:3]
 # Los premios ya trabajados con el usuario (10/12: "Estoy hablando de los
@@ -113,7 +115,7 @@ for p in B["players"]:
     # propósito: el usuario, "#1 al #11 únicamente para los once jugadores con
     # más partidos... los demás sin dorsal"; las decide dorsales-historicos.ts;
     # desde el 25/12/2026, también 1998, y desde el 31/12/2026, 1999, de El Gráfico)
-    elif any(not s.get("jerseyNumber") and s.get("season", 9999) > 1999 for s in p.get("stats", [])):
+    elif any(not s.get("jerseyNumber") and s.get("season", 9999) > ULTIMA for s in p.get("stats", [])):
         falta.append("dorsal en alguna temporada")
     if not p.get("imgURL"):
         falta.append("foto")
