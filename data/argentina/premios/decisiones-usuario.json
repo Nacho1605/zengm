@@ -1,5 +1,5 @@
 {
- "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro). El usuario, 26/12/2026 (5), sobre las opciones de la revisión: los quintetos de \"equipos\" (TOTS-D y TOTS-M de la regla de los cuatro clubes y del 3+2, y el TOTS-A de 1990: 'Carlos Alfaro Moreno se queda en TOTS-A') quedan fijos tal cual; \"sinCuatroClubes\": 'No sale nadie – excepción a la regla' (1935 y 1943 TOTS-M, 1946 TOTS-M, 1951 TOTS-D); 'Sobre tus dudas y discusiones: mantengo TODOS los casos que figuran ahí'. 1931 TOTS-A (el usuario: 'si el que entra en el TOTS-A al sacar a Guaita es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un delantero centro para reemplazar a Guaita en el TOTS-A. Lo dejo a tu criterio'): el WNG queda de Guaita (la medida lo pone arriba de Peucelle) y entra Herminio Masantonio (HUR), el mejor delantero centro que cabe (Estudiantes y Boca ya tienen dos). Después (26/12/2026 (6)), 1931 TOTS-A: 'Cambiá a Alberino por Guaita' (Guaita vuelve y Alberino sale: tres de Estudiantes, Zozaya, Scopelli y Guaita, el STR, el N10 y el WNG; \"sinTope\": excepción al tope de 2 por club); 1997 TOTS-A: 'mantené a Barros Schelotto (su posición es bastante ambigua – lo marqué como SF para que cuente en las votaciones para el WNG)' (\"sinPuesto\": excepción a la coherencia del puesto). Después (26/12/2026 (9)), los cuatro con menos de la mitad de los partidos del año: 'Que salgan Mastrángelo, Alonso y Reinaldi – Francescoli se queda porque 1985 es una lockout season' (\"fuera\": 1977 TOTS-A Mastrángelo, 1978 TOTS-M Alonso y TOTS-A Reinaldi; \"sinMitad\" en 1985: excepción a la regla de la mitad de los partidos en sus tres equipos ideales). El usuario, 30/12/2026, sobre la revisión con las fórmulas nuevas (premios/revision-formulas-nuevas-2026-12-30.md; su mensaje, tal cual en premios/fuente/decision-formulas-nuevas-2026-12-30.txt): acepta 13 de las 27 propuestas (lista 50) y 'El resto, denegados': quedan fijos como estaban el CB y el All-Rookie de 1940, el CB de 1943, el All-Rookie de 1946, el CB y el TOTS-D de 1947, el MID de 1976, el FB y el MIP de 1988, el FB de 1994 y el de 1997. Y '1992 All-Rookie [Cambiar a otro jugador que no sea Gustavo López]': fijo el quinteto con López y Cabañas (sale Primo). El MIP de 1934 y el All-Rookie de 1938 no se fijan: su '1934 All-Rookie' no es una de las propuestas (pregunta abierta). El All-Rookie fijo de un año que no es 1931 no cambia los candidatos del ROY (premios-elegibles.py: solo en 1931). Después (30/12/2026): 'Me refería al All-Rookie de Ledesma': entra el All-Rookie de 1938 (lista 51) y el MIP de 1934 queda denegado (Cosso, fijo). 31/12/2026, 1999: los premios de puesto, el DPOY, el Guante y los tres equipos ideales de su lista (premios/fuente/premios-y-nombres-1999-usuario-2026-12-31.txt). El usuario, 31/12/2026: los premios de la 1999/00 (2000; lista 53) y, en 1999, el Guante y el DPOY de Óscar Córdoba; de 2000, el SUB, el MIP y los equipos ideales los eligió Claude (\"Libertad creativa\").",
+ "_nota": "Premios que el usuario decide a mano sobre una revisión (premios-coherencia.py no los cambia; premios-elegibles.py suma a sus candidatos los del ROY, el SUB y el MIP). El usuario, 26/12/2026, sobre la revisión del 26/12 (premios/revision-reglas-2026-12-26.md): 'Acepto todos los cambios entre 1932 y 1989... Los únicos cambios 1932-1989 que no acepto son: 1. STR 1981 2. MID 1984 3. SUB 1986 4. N10 1989' (quedan como en la v3.11.0) y 'En 1931 es imposible establecer con claridad la cuestión de los rookies, así que lo vamos a mantener como está en la última versión cargada' (el ROY y el All-Rookie de 1931 de la v3.11.0; los candidatos del ROY de 1931 son esos cinco). El usuario, 26/12/2026 (3), sobre la revisión premios/revision-reglas-2026-12-26-2.md: 'En 1931, Guaita debe salir del quinteto, y en 1997, Ortega. Ambos casos, sin modificar los premios' (\"fuera\": no van a ese equipo ideal aunque tengan premio) y 'en 1997, que mantenemos a Chilavert como GK y DPOY'. Y: 'cuando pido revisión o análisis es porque todo se abre a discusión, no hay nada pétreo' (lo de acá se respeta, pero el informe muestra dónde la revisión elegiría a otro). El usuario, 26/12/2026 (5), sobre las opciones de la revisión: los quintetos de \"equipos\" (TOTS-D y TOTS-M de la regla de los cuatro clubes y del 3+2, y el TOTS-A de 1990: 'Carlos Alfaro Moreno se queda en TOTS-A') quedan fijos tal cual; \"sinCuatroClubes\": 'No sale nadie – excepción a la regla' (1935 y 1943 TOTS-M, 1946 TOTS-M, 1951 TOTS-D); 'Sobre tus dudas y discusiones: mantengo TODOS los casos que figuran ahí'. 1931 TOTS-A (el usuario: 'si el que entra en el TOTS-A al sacar a Guaita es Peucelle, entonces debemos darle el WNG a Peucelle, o elegir un delantero centro para reemplazar a Guaita en el TOTS-A. Lo dejo a tu criterio'): el WNG queda de Guaita (la medida lo pone arriba de Peucelle) y entra Herminio Masantonio (HUR), el mejor delantero centro que cabe (Estudiantes y Boca ya tienen dos). Después (26/12/2026 (6)), 1931 TOTS-A: 'Cambiá a Alberino por Guaita' (Guaita vuelve y Alberino sale: tres de Estudiantes, Zozaya, Scopelli y Guaita, el STR, el N10 y el WNG; \"sinTope\": excepción al tope de 2 por club); 1997 TOTS-A: 'mantené a Barros Schelotto (su posición es bastante ambigua – lo marqué como SF para que cuente en las votaciones para el WNG)' (\"sinPuesto\": excepción a la coherencia del puesto). Después (26/12/2026 (9)), los cuatro con menos de la mitad de los partidos del año: 'Que salgan Mastrángelo, Alonso y Reinaldi – Francescoli se queda porque 1985 es una lockout season' (\"fuera\": 1977 TOTS-A Mastrángelo, 1978 TOTS-M Alonso y TOTS-A Reinaldi; \"sinMitad\" en 1985: excepción a la regla de la mitad de los partidos en sus tres equipos ideales). El usuario, 30/12/2026, sobre la revisión con las fórmulas nuevas (premios/revision-formulas-nuevas-2026-12-30.md; su mensaje, tal cual en premios/fuente/decision-formulas-nuevas-2026-12-30.txt): acepta 13 de las 27 propuestas (lista 50) y 'El resto, denegados': quedan fijos como estaban el CB y el All-Rookie de 1940, el CB de 1943, el All-Rookie de 1946, el CB y el TOTS-D de 1947, el MID de 1976, el FB y el MIP de 1988, el FB de 1994 y el de 1997. Y '1992 All-Rookie [Cambiar a otro jugador que no sea Gustavo López]': fijo el quinteto con López y Cabañas (sale Primo). El MIP de 1934 y el All-Rookie de 1938 no se fijan: su '1934 All-Rookie' no es una de las propuestas (pregunta abierta). El All-Rookie fijo de un año que no es 1931 no cambia los candidatos del ROY (premios-elegibles.py: solo en 1931). Después (30/12/2026): 'Me refería al All-Rookie de Ledesma': entra el All-Rookie de 1938 (lista 51) y el MIP de 1934 queda denegado (Cosso, fijo). 31/12/2026, 1999: los premios de puesto, el DPOY, el Guante y los tres equipos ideales de su lista (premios/fuente/premios-y-nombres-1999-usuario-2026-12-31.txt). El usuario, 31/12/2026: los premios de la 1999/00 (2000; lista 53) y, en 1999, el Guante y el DPOY de Óscar Córdoba; de 2000, el SUB, el MIP y los equipos ideales los eligió Claude (\"Libertad creativa\"). El usuario, 31/12/2026 (2): los MVP (\"BDO\") de 1988 a 2000, que mandan sobre el Olimpia de Plata ('Entonces confirmamos esto', premios/fuente/mvp-1988-2000-usuario-2026-12-31.txt; lista 54): Olimpia del año en que empieza la temporada en 1996, 1997, 1998, 1999 y 2000 (Francescoli 1995, Chilavert 1996, Salas 1997, Palermo 1998, Saviola 1999), el del año en que termina en 1991 (Ruggeri) y 1993 (Medina Bello), y elección del usuario en los demás.",
  "temporadas": {
   "1931": {
    "ROY": [
@@ -1222,6 +1222,10 @@
    }
   },
   "1988": {
+   "BDO": [
+    "Roque Alfaro",
+    "NOB"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1256,12 +1260,20 @@
    ]
   },
   "1989": {
+   "BDO": [
+    "Ricardo Bochini",
+    "IND"
+   ],
    "N10": [
     "Ricardo Bochini",
     "IND"
    ]
   },
   "1990": {
+   "BDO": [
+    "Ricardo Bochini",
+    "IND"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1310,6 +1322,10 @@
    }
   },
   "1991": {
+   "BDO": [
+    "Oscar Ruggeri",
+    "VEL"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1336,6 +1352,10 @@
    }
   },
   "1992": {
+   "BDO": [
+    "Ramón Díaz",
+    "RIV"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1384,6 +1404,10 @@
    ]
   },
   "1993": {
+   "BDO": [
+    "Ramón Ismael Medina Bello",
+    "RIV"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1410,6 +1434,10 @@
    }
   },
   "1994": {
+   "BDO": [
+    "Manteca Martínez",
+    "BOC"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1440,6 +1468,10 @@
    ]
   },
   "1995": {
+   "BDO": [
+    "José Luis Félix Chilavert",
+    "VEL"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1466,6 +1498,10 @@
    }
   },
   "1996": {
+   "BDO": [
+    "Enzo Francescoli",
+    "RIV"
+   ],
    "equipos": {
     "TOTS-D": [
      [
@@ -1492,6 +1528,10 @@
    }
   },
   "1997": {
+   "BDO": [
+    "José Luis Félix Chilavert",
+    "VEL"
+   ],
    "DPOY": [
     "José Luis Félix Chilavert",
     "VEL"
@@ -1536,7 +1576,17 @@
     "COL"
    ]
   },
+  "1998": {
+   "BDO": [
+    "Marcelo Salas",
+    "RIV"
+   ]
+  },
   "1999": {
+   "BDO": [
+    "Martín Palermo",
+    "BOC"
+   ],
    "DPOY": [
     "Óscar Córdoba",
     "BOC"
@@ -1639,6 +1689,10 @@
    }
   },
   "2000": {
+   "BDO": [
+    "Javier Saviola",
+    "RIV"
+   ],
    "DPOY": [
     "Mario Alberto Yepes",
     "RIV"

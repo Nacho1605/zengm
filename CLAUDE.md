@@ -823,10 +823,16 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes), hasta el 10/12: desde
   entonces, Cerviño (el mejor del campeón).
-- **Olimpia de Plata y MVP:** hasta 1998, la temporada N (la que termina en N)
-  lleva el Olimpia del año N; Palermo 1999 y Saviola 2000, elegidos por el
-  usuario, van con el año en que la temporada empieza (Olimpia 1998 y 1999).
-  Votaciones que fija el usuario: `premios/lugares-usuario.json`.
+- **Olimpia de Plata y MVP:** los MVP de 1988 a 2000 son los que eligió el
+  usuario el 31/12/2026 (`premios/decisiones-usuario.json`, "BDO"; tal cual en
+  `premios/fuente/mvp-1988-2000-usuario-2026-12-31.txt`): Alfaro, Bochini (1989
+  y 1990), Ruggeri, Ramón Díaz, Medina Bello, Manteca Martínez, Chilavert,
+  Francescoli, Chilavert, Salas, Palermo y Saviola. No siguen una sola regla (de
+  1996 a 2000, el Olimpia del año en que empieza la temporada): no cambiarlos
+  por el Olimpia. Los Olimpia, en `premios/olimpia-de-plata.json` (solo para las
+  votaciones). Votaciones que fija el usuario: `premios/lugares-usuario.json`;
+  si una mejora mueve votaciones de otros años, se aplica (el usuario: "Cada
+  input es una retroalimentación constante a la historia de la liga").
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
   escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug

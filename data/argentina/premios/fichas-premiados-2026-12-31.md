@@ -1,17 +1,17 @@
-# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.2_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.3_futbol.json)
 
-971 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 287 les falta algo (foto 284, dorsal 7). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (183 de los 287 solo tienen el TOTS-R).
+970 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 286 les falta algo (foto 283, dorsal 7). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (183 de los 286 solo tienen el TOTS-R).
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
-| MVP | 0 | 52 |
-| ZPOY | 1 | 62 |
-| FMVP | 0 | 61 |
+| MVP | 0 | 51 |
+| ZPOY | 1 | 61 |
+| FMVP | 0 | 60 |
 | DPOY | 1 | 48 |
 | Guante de Oro | 0 | 44 |
 | Golden Boot | 1 | 58 |
 | PMK | 0 | 56 |
-| STR | 0 | 53 |
+| STR | 0 | 52 |
 | WNG | 0 | 44 |
 | N10 | 0 | 44 |
 | MID | 1 | 47 |
@@ -19,7 +19,7 @@
 | CB | 1 | 41 |
 | ROY | 2 | 71 |
 | SUB | 24 | 70 |
-| MIP | 11 | 68 |
+| MIP | 10 | 68 |
 | TOTS-D | 21 | 177 |
 | TOTS-M | 16 | 190 |
 | TOTS-A | 10 | 188 |
@@ -28,15 +28,15 @@
 | Líder de tapones | 6 | 23 |
 | TOTS-R | 195 | 355 |
 
-## MVP: a 0 de 52 les falta algo
+## MVP: a 0 de 51 les falta algo
 
 Todos con la ficha completa.
 
-## ZPOY: a 1 de 62 les falta algo
+## ZPOY: a 1 de 61 les falta algo
 
 - Marcelo Saralegui (1971): 1996 COL. Falta: foto.
 
-## FMVP: a 0 de 61 les falta algo
+## FMVP: a 0 de 60 les falta algo
 
 Todos con la ficha completa.
 
@@ -56,7 +56,7 @@ Todos con la ficha completa.
 
 Todos con la ficha completa.
 
-## STR: a 0 de 53 les falta algo
+## STR: a 0 de 52 les falta algo
 
 Todos con la ficha completa.
 
@@ -112,7 +112,7 @@ Todos con la ficha completa.
 - Cristian Alberto Traverso (1972): 1999 BOC. Falta: foto.
 - Martín Cardetti (1975): 2000 RIV. Falta: foto.
 
-## MIP: a 11 de 68 les falta algo
+## MIP: a 10 de 68 les falta algo
 
 - Francisco Sixto Fandiño (1914): 1939 RAC. Falta: foto.
 - Julio Ezequiel Gagliardo (1920): 1941 EST. Falta: foto.
@@ -122,7 +122,6 @@ Todos con la ficha completa.
 - Oscar Antonio Coullery (1953): 1977 ROS. Falta: foto.
 - Jorge Roberto Rinaldi (1960): 1984 SLO. Falta: foto.
 - Claudio Martín París (1973): 1993 EST. Falta: foto.
-- Liber Ernesto Vespa (1971): 1998 ARG. Falta: foto.
 - Jorge Roberto Quinteros (1974): 1999 ARG. Falta: foto.
 - Damián Alejandro Manso (1979): 2000 NOB. Falta: foto.
 

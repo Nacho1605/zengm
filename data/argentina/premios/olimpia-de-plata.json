@@ -1,0 +1,33 @@
+{
+ "_nota": "Olimpia de Plata de cada año calendario, de las listas del usuario (premios/fuente/reconocimientos-2026-12-19.txt y olimpia-fmvp-reconocimientos-1999-2026-2026-12-29.txt), con el nombre del archivo y el club de acá; sin 1978 (Kempes, Valencia) ni 1986 (Maradona, Napoli). La lee premios-lugares.ts: en la votación del MVP, el Olimpia del año en que empieza o termina la temporada va arriba de sus compañeros de club (salvo el MVP). Los MVP no salen de acá: los elige el usuario.",
+ "anios": {
+  "1970": ["Héctor Yazalde", "IND"],
+  "1971": ["José Pastoriza", "IND"],
+  "1972": ["Ángel Hugo Bargas", "CHA"],
+  "1973": ["Miguel Ángel Brindisi", "HUR"],
+  "1974": ["Miguel Ángel Raimondo", "IND"],
+  "1975": ["Héctor Scotta", "SLO"],
+  "1976": ["Daniel Alberto Passarella", "RIV"],
+  "1977": ["Ubaldo Fillol", "RIV"],
+  "1979": ["Diego Maradona", "ARG"],
+  "1980": ["Diego Maradona", "ARG"],
+  "1981": ["Diego Maradona", "BOC"],
+  "1982": ["Hugo Orlando Gatti", "BOC"],
+  "1983": ["Ricardo Bochini", "IND"],
+  "1984": ["Alberto Márcico", "FCO"],
+  "1985": ["Enzo Francescoli", "RIV"],
+  "1987": ["Néstor Fabbri", "RAC"],
+  "1988": ["Rubén Paz", "RAC"],
+  "1989": ["Carlos Alfaro Moreno", "IND"],
+  "1990": ["Sergio Goycochea", "RAC"],
+  "1991": ["Oscar Ruggeri", "VEL"],
+  "1992": ["Luis Islas", "IND"],
+  "1993": ["Ramón Ismael Medina Bello", "RIV"],
+  "1994": ["Carlos Navarro Montoya", "BOC"],
+  "1995": ["Enzo Francescoli", "RIV"],
+  "1996": ["José Luis Félix Chilavert", "VEL"],
+  "1997": ["Marcelo Salas", "RIV"],
+  "1998": ["Martín Palermo", "BOC"],
+  "1999": ["Javier Saviola", "RIV"]
+ }
+}

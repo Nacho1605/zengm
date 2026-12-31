@@ -158,6 +158,18 @@ const clavesUsadas = new Set<string>();
 // Ventaja de cada puesto en las votaciones del MVP y del ZPOY (en desvíos de la
 // medida), calibrada con premios-calibracion/votos-mvp-puestos.py sobre los MVP
 // del usuario de 1931-1998 (30/12/2026 (4))
+// (31/12/2026 (2)) El MVP va primero sin bajar a nadie, y el ZPOY de la otra
+// zona, arriba de los suyos también en la votación del MVP. En todos los años (el
+// usuario: "No importa si mueven votaciones de otros años. Cada input es una
+// retroalimentación constante a la historia de la liga"). LUGARES_MVP=mitad, como
+// antes.
+const MVP_PRIMERO = process.env.LUGARES_MVP !== "mitad";
+// Olimpia de Plata de cada año calendario (de las listas del usuario): el que
+// cubre la temporada, desde 1986 el del año en que empieza y el del año en que
+// termina, va arriba de sus compañeros de club en la votación del MVP (1989:
+// Alfaro Moreno, detrás de Bochini, el MVP que eligió el usuario, y no de Insúa,
+// con el tope de 2 por club)
+const OLIMPIA: Record<string, [string, string]> = JSON.parse(readFileSync(new URL("premios/olimpia-de-plata.json", dir), "utf8")).anios;
 const K_VOTO_MVP: Record<string, number> = { C: 0.47, FC: -0.41, PF: -0.41, GF: -0.47, G: -0.16, SG: -0.03, PG: 1.03, SF: -0.97, F: 0.53 };
 // (ORDEN_SALIDA=ARCHIVO.json: el orden de cada temporada, la medida y el de las votaciones, por pid)
 const ordenSalida: Record<number, Record<number, [number, number]>> = {};
@@ -477,6 +489,15 @@ for (const e of L.awards ?? []) {
 	} else {
 		const idx = new Map<Anio, number>(todos.map((a, i) => [a, i]));
 		const x = Float64Array.from(todos, (a) => S.get(a)!);
+		// (31/12/2026 (2)) El MVP va arriba de todos sin bajar a nadie: en su
+		// votación es siempre el primero. Con la mitad de la distancia cada uno,
+		// un MVP que eligió el usuario con poca medida (Chilavert 1997, 24
+		// partidos) achataba a los mejores del año y Francescoli, el primero por
+		// la medida, quedaba afuera de los cinco.
+		const bdo = ganadores.get("BDO");
+		if (bdo && MVP_PRIMERO) {
+			x[idx.get(bdo)!] = Math.max(...x) + 1;
+		}
 		const pi = Int32Array.from(arriba, ([a]) => idx.get(a)!);
 		const pj = Int32Array.from(arriba, ([, b]) => idx.get(b)!);
 		const lam = new Float64Array(arriba.length);
@@ -552,7 +573,50 @@ for (const e of L.awards ?? []) {
 	// VOTO_MVP_PUESTOS=no, sin ella.
 	const conVentaja = med !== undefined && !SUBIR && process.env.VOTO_MVP_PUESTOS !== "no";
 	const ventaja = (a: Anio) => (conVentaja ? (K_VOTO_MVP[a.pos] ?? 0) : 0);
-	const porVotoMvp = (a: Anio, b: Anio) => S.get(b)! + ventaja(b) - (S.get(a)! + ventaja(a)) || porOrden(a, b);
+	// (31/12/2026 (2)) El ZPOY de cada zona va arriba de los de su zona también
+	// en la votación del MVP: con la ventaja de cada puesto podía quedar debajo
+	// (1988: Rubén Paz, SF, ZPOY Metropolitano, detrás de Perazzo, Meza y
+	// Fillol). Como en el orden de la temporada, con el menor cambio: él y los de
+	// su zona que lo pasaban quedan en el promedio, él primero. (En la zona del
+	// MVP no hace falta: el ZPOY es él.) Solo mira a los que pueden recibir
+	// votos: los equipos ideales y los arqueros.
+	const votoMvp = new Map<Anio, number>(todos.map((a) => [a, S.get(a)! + ventaja(a)]));
+	const recibeVotos = (a: Anio) => enEquipo.has(a) || (a.pos === "C" && con(1 / 2)(a));
+	const arribaDe = (w: Anio, son: (a: Anio) => boolean) => {
+		const rivales = todos
+			.filter((a) => a !== w && a !== ganadores.get("BDO") && recibeVotos(a) && son(a))
+			.sort((a, b) => votoMvp.get(b)! - votoMvp.get(a)! || porOrden(a, b));
+		let suma = votoMvp.get(w)!;
+		let n = 0;
+		while (n < rivales.length && votoMvp.get(rivales[n]!)! >= suma / (n + 1)) {
+			suma += votoMvp.get(rivales[n]!)!;
+			n += 1;
+		}
+		if (n > 0) {
+			votoMvp.set(w, suma / (n + 1) + 0.001);
+			rivales.slice(0, n).forEach((a, i) => votoMvp.set(a, suma / (n + 1) - 0.00001 * i));
+		}
+	};
+	if (conVentaja && MVP_PRIMERO) {
+		// (el Olimpia de Plata, primero: los ZPOY, después, mandan; si él mismo es el
+		// ZPOY, ya va arriba de los suyos)
+		const zpoy = new Set([...ganadores].filter(([k]) => k.startsWith("ZPOY|")).map(([, w]) => w));
+		for (const y of s >= 1986 ? [s - 1, s] : [s]) {
+			const o = OLIMPIA[String(y)];
+			const w = o && todos.find((a) => nombreDe(a.p) === o[0] && abbrev.get(principal(a)) === o[1]);
+			if (w && w !== ganadores.get("BDO") && !zpoy.has(w) && recibeVotos(w)) {
+				// (sube sin bajar a nadie, como el MVP)
+				const suyos = todos.filter((a) => a !== w && a !== ganadores.get("BDO") && recibeVotos(a) && principal(a) === principal(w));
+				votoMvp.set(w, Math.max(votoMvp.get(w)!, ...suyos.map((a) => votoMvp.get(a)! + 0.001)));
+			}
+		}
+		for (const [k, w] of ganadores) {
+			if (k.startsWith("ZPOY|") && w !== ganadores.get("BDO")) {
+				arribaDe(w, (a) => zonaDe(a) === Number(k.split("|")[1]));
+			}
+		}
+	}
+	const porVotoMvp = (a: Anio, b: Anio) => votoMvp.get(b)! - votoMvp.get(a)! || porOrden(a, b);
 	// El ZPOY: el primero de cada zona en el orden (con la mitad de los
 	// partidos; los destacados cuentan siempre); si no está cargado, propuesta
 	const ordenZona = (cid: number) => {

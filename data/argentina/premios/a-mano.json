@@ -13664,8 +13664,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Rubén Paz",
-						"club": "RAC"
+						"nombre": "Roque Alfaro",
+						"club": "NOB"
 					}
 				]
 			},
@@ -13919,7 +13919,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alfaro Moreno",
+						"nombre": "Ricardo Bochini",
 						"club": "IND"
 					}
 				]
@@ -13928,7 +13928,7 @@
 				"premio": "ZPOY Metropolitano",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alfaro Moreno",
+						"nombre": "Ricardo Bochini",
 						"club": "IND"
 					}
 				]
@@ -14063,7 +14063,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Carlos Alfaro Moreno",
+						"nombre": "Ricardo Bochini",
 						"club": "IND"
 					}
 				]
@@ -15196,7 +15196,7 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Carlos Navarro Montoya",
+						"nombre": "Manteca Martínez",
 						"club": "BOC"
 					}
 				]
@@ -15205,7 +15205,7 @@
 				"premio": "ZPOY Metropolitano",
 				"ganadores": [
 					{
-						"nombre": "Carlos Navarro Montoya",
+						"nombre": "Manteca Martínez",
 						"club": "BOC"
 					}
 				]
@@ -15451,8 +15451,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Enzo Francescoli",
-						"club": "RIV"
+						"nombre": "José Luis Félix Chilavert",
+						"club": "VEL"
 					}
 				]
 			},
@@ -15460,8 +15460,8 @@
 				"premio": "ZPOY Metropolitano",
 				"ganadores": [
 					{
-						"nombre": "Enzo Francescoli",
-						"club": "RIV"
+						"nombre": "José Luis Félix Chilavert",
+						"club": "VEL"
 					}
 				]
 			},
@@ -15706,8 +15706,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "José Luis Félix Chilavert",
-						"club": "VEL"
+						"nombre": "Enzo Francescoli",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15715,8 +15715,8 @@
 				"premio": "ZPOY Metropolitano",
 				"ganadores": [
 					{
-						"nombre": "José Luis Félix Chilavert",
-						"club": "VEL"
+						"nombre": "Enzo Francescoli",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15796,8 +15796,8 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Turu Flores",
-						"club": "VEL"
+						"nombre": "Enzo Francescoli",
+						"club": "RIV"
 					}
 				]
 			},
@@ -15963,8 +15963,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Marcelo Salas",
-						"club": "RIV"
+						"nombre": "José Luis Félix Chilavert",
+						"club": "VEL"
 					}
 				]
 			},
@@ -15972,8 +15972,8 @@
 				"premio": "ZPOY Metropolitano",
 				"ganadores": [
 					{
-						"nombre": "Marcelo Salas",
-						"club": "RIV"
+						"nombre": "José Luis Félix Chilavert",
+						"club": "VEL"
 					}
 				]
 			},
@@ -16218,8 +16218,8 @@
 				"premio": "BDO",
 				"ganadores": [
 					{
-						"nombre": "Martín Palermo",
-						"club": "BOC"
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
 					}
 				]
 			},
@@ -16227,8 +16227,8 @@
 				"premio": "ZPOY Metropolitano",
 				"ganadores": [
 					{
-						"nombre": "Martín Palermo",
-						"club": "BOC"
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
 					}
 				]
 			},
@@ -16299,8 +16299,8 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Liber Ernesto Vespa",
-						"club": "ARG"
+						"nombre": "Andrés Guglielminpietro",
+						"club": "GIM"
 					}
 				]
 			},
@@ -16308,8 +16308,8 @@
 				"premio": "STR",
 				"ganadores": [
 					{
-						"nombre": "Martín Palermo",
-						"club": "BOC"
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
 					}
 				]
 			},
@@ -16421,8 +16421,16 @@
 				"premio": "TOTS-A",
 				"ganadores": [
 					{
-						"nombre": "Martín Palermo",
-						"club": "BOC"
+						"nombre": "Marcelo Salas",
+						"club": "RIV"
+					},
+					{
+						"nombre": "Christian Bassedas",
+						"club": "VEL"
+					},
+					{
+						"nombre": "Martín Andrés Posse",
+						"club": "VEL"
 					},
 					{
 						"nombre": "Andrés Guglielminpietro",
@@ -16431,14 +16439,6 @@
 					{
 						"nombre": "Roberto Carlos Sosa",
 						"club": "GIM"
-					},
-					{
-						"nombre": "Martín Andrés Posse",
-						"club": "VEL"
-					},
-					{
-						"nombre": "Christian Bassedas",
-						"club": "VEL"
 					}
 				]
 			},

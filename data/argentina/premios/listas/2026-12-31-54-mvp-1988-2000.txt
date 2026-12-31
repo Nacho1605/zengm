@@ -1,0 +1,24 @@
+(31/12/2026. Los MVP de 1987/88 a 1999/00 que confirmó el usuario; su mensaje, tal cual, en premios/fuente/mvp-1988-2000-usuario-2026-12-31.txt. "Corregí todos los premios entre estos años, no solo el MVP": con cada MVP nuevo, el ZPOY de su zona, el premio de su puesto y, si es del campeón, el FMVP; el resto, en la lista 55. Solo van los que cambian)
+PREMIOS 1988
+BDO: Roque Alfaro (NOB)
+PREMIOS 1989
+BDO: Ricardo Bochini (IND)
+ZPOY Metropolitano: Ricardo Bochini (IND)
+FMVP: Ricardo Bochini (IND)
+PREMIOS 1994
+BDO: Manteca Martínez (BOC)
+ZPOY Metropolitano: Manteca Martínez (BOC)
+PREMIOS 1995
+BDO: José Luis Félix Chilavert (VEL)
+ZPOY Metropolitano: José Luis Félix Chilavert (VEL)
+PREMIOS 1996
+BDO: Enzo Francescoli (RIV)
+ZPOY Metropolitano: Enzo Francescoli (RIV)
+STR: Enzo Francescoli (RIV)
+PREMIOS 1997
+BDO: José Luis Félix Chilavert (VEL)
+ZPOY Metropolitano: José Luis Félix Chilavert (VEL)
+PREMIOS 1998
+BDO: Marcelo Salas (RIV)
+ZPOY Metropolitano: Marcelo Salas (RIV)
+STR: Marcelo Salas (RIV)
