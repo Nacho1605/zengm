@@ -16,6 +16,7 @@
 // conocen. Con ANTERIOR, el OVR que tenía cada uno en esa versión.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cortoInterno, cortoVista } from "./premios-cortos.ts";
+import { ULTIMA_HISTORICA } from "./ultima-temporada.ts";
 import { carreraConUsuario, claveHistorico, usuarioDe } from "./historicos-usuario.ts";
 import { DEFECTOS, FORMA_VIGENTE, RASGOS_AMBOS, RASGOS_ARQUERO } from "./ratings-futbol.ts";
 import { nacidosHasta, sortearMuerte } from "./muertes.ts";
@@ -259,6 +260,23 @@ const premiosDe = (p: any) => {
 	return o;
 };
 
+// Para cargar ahora (01/01/2027; el usuario: "¿Se pueden agregar los 36
+// jugadores sin nombre de pila a la ficha de premiados? Para hacer todo más
+// rápido y junto"): los premiados sin foto (como fichas-premiados.py: todos los
+// premios menos las Estrellas, los títulos y el Salón; sin los que solo tienen
+// el TOTS-R) y los de la última temporada sin nombre de pila (un solo nombre o
+// una inicial). { f: lo que falta, a: los años de sus premios o su temporada }
+const SIN_CONTAR = ["All-Star", "Won Championship", "Inducted into the Hall of Fame"];
+const paraCargar = (p: any) => {
+	const gana = (p.awards ?? []).filter((x: any) => !SIN_CONTAR.includes(x.type ?? x.name) && x.season <= ULTIMA_HISTORICA && (x.numTeams !== undefined || (x.rank ?? 1) === 1));
+	const foto = !p.imgURL && gana.some((x: any) => (x.type ?? x.name) !== "All-Rookie");
+	const jugadas = (p.stats ?? []).filter((x: any) => !x.playoffs).map((x: any) => x.season);
+	const nombrePila = jugadas.length > 0 && Math.max(...jugadas) === ULTIMA_HISTORICA && (!p.firstName || !p.lastName || /^\p{L}{1,2}\.$/u.test(p.firstName));
+	return foto || nombrePila
+		? { carg: { f: [...(foto ? ["foto"] : []), ...(nombrePila ? ["nombre"] : [])], a: [...new Set(foto ? gana.map((x: any) => x.season) : [ULTIMA_HISTORICA])].sort() } }
+		: {};
+};
+
 // Los campos que se omiten cuando valen esto (la página los repone)
 const VACIOS: Record<string, unknown> = { antes: null, muerte: null, foto: "", pers: [], r: [], jer: 0, jerEst: "", jerPor: "", anillos: 0, hof: false, hofAnio: null, prem: {}, college: "", pais: "", num: "", par: [] };
 const jugadores: any[] = [];
@@ -411,6 +429,7 @@ for (const p of retirados) {
 		hof: !!p.hof,
 		hofAnio: (p.awards ?? []).find((a: any) => a.type === "Inducted into the Hall of Fame")?.season ?? null,
 		prem: premiosDe(p),
+		...paraCargar(p),
 		// Dorsal (desde la v3.5.19): el que muestra el juego (el del jugador o,
 		// si no tiene, el de su última temporada)
 		num: (p.jerseyNumber ?? p.stats?.at(-1)?.jerseyNumber) || "",

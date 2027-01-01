@@ -1,6 +1,8 @@
 # Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.6_futbol.json)
 
-975 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 318 les falta algo (foto 317, dorsal 3). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (172 de los 318 solo tienen el TOTS-R).
+975 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 317 les falta algo (foto 317, dorsal 0). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (171 de los 317 solo tienen el TOTS-R).
+
+Sin número por las reglas de los dorsales (uno por jugador en cada club y temporada), sin nada que cargar: Carlos Luis Borges, José Domingo Martorelli, Gustavo Bartelt.
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
@@ -26,7 +28,7 @@
 | Líder de rebotes | 19 | 48 |
 | Líder de quites | 5 | 35 |
 | Líder de tapones | 6 | 23 |
-| TOTS-R | 194 | 355 |
+| TOTS-R | 193 | 355 |
 
 ## Para cargar: los 146, cada uno una sola vez (sin los que solo tienen el TOTS-R)
 
@@ -176,6 +178,45 @@
 - Mario Alberto Yepes (1976): DPOY 2000 RIV; CB 2000 RIV; ROY 2000 RIV; TOTS-D 2000 RIV; TOTS-R 2000 RIV. Falta: foto.
 - Rubén Oscar Capria (1969): TOTS-M 2000 CHA. Falta: foto.
 - Sebastián Ariel Méndez (1977): TOTS-D 2000 VEL. Falta: foto.
+
+## Para cargar: los 36 de la temporada 2000 sin nombre de pila
+
+- Sandoval (ARG): delantero, 9 partidos. Falta: nombre de pila.
+- Bordicio (BEL): lateral, 9 partidos. Falta: nombre de pila.
+- Bazzi (BOC): central, 1 partido. Falta: nombre de pila.
+- J. Calvo (BOC): lateral, 3 partidos. Falta: nombre de pila.
+- Capurro (COL): volante central, 1 partido. Falta: nombre de pila.
+- Cháfer (COL): delantero, 2 partidos. Falta: nombre de pila.
+- Krupoviesa (EST): lateral, 8 partidos. Falta: nombre de pila.
+- Nardi (EST): mediocampista, 3 partidos. Falta: nombre de pila.
+- A. Ferrero (FCO): lateral, 2 partidos. Falta: nombre de pila.
+- Cracco (FCO): lateral, 8 partidos. Falta: nombre de pila.
+- Lagos (FCO): lateral, 7 partidos. Falta: nombre de pila.
+- Salmerón (FCO): delantero, 2 partidos. Falta: nombre de pila.
+- Cinalli (GIM): delantero, 1 partido. Falta: nombre de pila.
+- F. Molina (GIM): mediocampista, 1 partido. Falta: nombre de pila.
+- F. Fernández (GJU): mediocampista, 1 partido. Falta: nombre de pila.
+- Pino (GJU): central, 1 partido. Falta: nombre de pila.
+- Scarafiocca (GJU): mediocampista, 1 partido. Falta: nombre de pila.
+- M. Manrique (IND): central, 1 partido. Falta: nombre de pila.
+- Barrera (INS): mediocampista, 1 partido. Falta: nombre de pila.
+- Capdevilla (INS): mediocampista, 7 partidos. Falta: nombre de pila.
+- Grimoldi (INS): volante central, 1 partido. Falta: nombre de pila.
+- Lorenzetti (INS): mediocampista, 1 partido. Falta: nombre de pila.
+- Minero (INS): mediocampista, 1 partido. Falta: nombre de pila.
+- Giannunzio (LAN): mediocampista, 1 partido. Falta: nombre de pila.
+- R. Díaz (LAN): volante central, 1 partido. Falta: nombre de pila.
+- Poncio (NOB): mediocampista, 1 partido. Falta: nombre de pila.
+- M. García (RAC): mediocampista, 2 partidos. Falta: nombre de pila.
+- Norfords (RAC): mediocampista, 1 partido. Falta: nombre de pila.
+- M. Lequi (ROS): delantero, 1 partido. Falta: nombre de pila.
+- Di Lorenzo (SLO): mediocampista, 2 partidos. Falta: nombre de pila.
+- Escobar (TAL): delantero, 3 partidos. Falta: nombre de pila.
+- Gattesco (TAL): central, 2 partidos. Falta: nombre de pila.
+- Valdés (TAL): mediocampista, 4 partidos. Falta: nombre de pila.
+- Vales (TAL): lateral, 1 partido. Falta: nombre de pila.
+- Armesto (VEL): mediocampista, 1 partido. Falta: nombre de pila.
+- Centurión (VEL): delantero, 1 partido. Falta: nombre de pila.
 
 ## MVP: a 0 de 51 les falta algo
 
@@ -417,7 +458,7 @@ Todos con la ficha completa.
 - Enzo Leonardo Noce (1969): 1997 GIM, 1998 GIM, 1999 GIM. Falta: foto.
 - Gustavo Jorge Campagnuolo (1973): 2000 SLO. Falta: foto.
 
-## TOTS-R: a 194 de 355 les falta algo
+## TOTS-R: a 193 de 355 les falta algo
 
 - Alberto Fassora (1912): 1931 RAC. Falta: foto.
 - Oscar José Sciarra (1912): 1931 FCO. Falta: foto.
@@ -469,7 +510,7 @@ Todos con la ficha completa.
 - Claudio González (1929): 1949 FCO. Falta: foto.
 - Donato Hernandez (1929): 1949 RAC. Falta: foto.
 - Elio Rubén Montaño (1929): 1949 NOB. Falta: foto.
-- José Domingo Martorelli (1929): 1949 SLO. Falta: dorsal y foto.
+- José Domingo Martorelli (1929): 1949 SLO. Falta: foto.
 - Antonio Amaya (1930): 1950 IND. Falta: foto.
 - Enrique Esquide (1930): 1950 CHA. Falta: foto.
 - Néstor Enrique Santos (1930): 1950 IND. Falta: foto.
@@ -495,7 +536,7 @@ Todos con la ficha completa.
 - José Rosendo Toledo (1939): 1959 EST. Falta: foto.
 - Miguel Ángel Sánchez (1939): 1959 LAN. Falta: foto.
 - Francisco Rodrigues (1940): 1960 ROS. Falta: foto.
-- Carlos Luis Borges (1941): 1961 RAC. Falta: dorsal y foto.
+- Carlos Luis Borges (1941): 1961 RAC. Falta: foto.
 - Juan Carlos Mesias (1941): 1961 RAC. Falta: foto.
 - Luis Eduardo Suárez (1941): 1961 IND. Falta: foto.
 - Jorge Hugo Fernández (1942): 1962 ATL. Falta: foto.
@@ -600,7 +641,6 @@ Todos con la ficha completa.
 - Carlos Martín Mazzoni (1976): 1997 UNI. Falta: foto.
 - Josemir Lujambio (1971): 1997 HCO. Falta: foto.
 - Washington Sebastián Abreu (1976): 1997 SLO. Falta: foto.
-- Gustavo Bartelt (1978): 1998 LAN. Falta: dorsal.
 - Julián Kmet (1977): 1998 LAN. Falta: foto.
 - Martín Mauricio Astudillo (1977): 1998 GJU. Falta: foto.
 - Nolberto Solano (1978): 1998 BOC. Falta: foto.

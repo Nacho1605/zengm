@@ -23,6 +23,7 @@
 import collections
 import glob
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -96,6 +97,7 @@ def ficha(p, e):
 
 
 filas = []
+sin_numero = []
 for p in B["players"]:
     # (desde el 12/12/2026, sin los lugares 2 a 5 de las votaciones: premios-lugares.ts)
     aw = [a for a in p.get("awards", []) if a["season"] <= HASTA and (a.get("type") or a.get("name")) not in NO
@@ -110,7 +112,13 @@ for p in B["players"]:
     n = nombre(p)
     falta = []
     if not p.get("jerseyNumber") and not any(s.get("jerseyNumber") for s in p.get("stats", [])):
-        falta.append("dorsal")
+        # (desde el 01/01/2027, el retirado que solo jugó temporadas históricas y
+        # quedó sin número va aparte: no es un dato para cargar, lo deciden las
+        # reglas de dorsales-historicos.ts, un número por jugador en cada club)
+        if p["tid"] == -3 and all(s.get("season", 9999) <= ULTIMA for s in p.get("stats", [])):
+            sin_numero.append(n)
+        else:
+            falta.append("dorsal")
     # (desde el 21/12/2026 (5), las temporadas de 1931-1997 sin dorsal son a
     # propósito: el usuario, "#1 al #11 únicamente para los once jugadores con
     # más partidos... los demás sin dorsal"; las decide dorsales-historicos.ts;
@@ -162,6 +170,7 @@ if PUESTO or EQUIPOS:
 # porque los All-Rookie son demasiados y contaminan la lista"), una sección por
 # premio, de los mayores a los menores, con el All-Rookie al final; cada
 # jugador va en cada premio que ganó
+PUESTO_TXT = {"C": "arquero", "FC": "central", "PF": "central", "GF": "lateral", "G": "volante central", "SG": "mediocampista", "PG": "enganche", "SF": "extremo", "F": "delantero"}
 POR_PREMIO = "--por-premio" in sys.argv
 ORDEN_PREMIOS = [("Ballon d'Or", "MVP"), ("Player of the Year", "ZPOY"), ("Finals MVP", "FMVP"), ("Defender of the Year", "DPOY"), ("Golden Glove", "Guante de Oro"),
                  ("Golden Boot", "Golden Boot"), ("Playmaker of the Year", "PMK"), ("Striker of the Year", "STR"),
@@ -180,6 +189,7 @@ if POR_PREMIO:
          f"a {len(faltan)} les falta algo (foto {cuenta.get('foto', 0)}, dorsal {cuenta.get('dorsal', 0)}). Obligatorios: foto y dorsal "
          f"(también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final "
          f"({len(solo_ar)} de los {len(faltan)} solo tienen el TOTS-R).", "",
+         *([f"Sin número por las reglas de los dorsales (uno por jugador en cada club y temporada), sin nada que cargar: {', '.join(sin_numero)}.", ""] if sin_numero else []),
          "| Premio | Les falta algo | Ganadores |", "|---|---|---|"]
     for t in tipos:
         tot = sum(1 for x in filas if t in x["porTipo"])
@@ -196,9 +206,22 @@ if POR_PREMIO:
         for t in tipos:
             if t in x["porTipo"]:
                 pr.append(f"{rot.get(t, t)} " + ", ".join(f"{a} {x['clubes'][a]}" for a in x["porTipo"][t]))
-        solo = " **Sin nombre de pila.**" if " " not in x["n"] else ""
-        L.append(f"- {x['n']} ({x['nac']}): {'; '.join(pr)}. Falta: {' y '.join(x['falta'])}.{solo}")
+        L.append(f"- {x['n']} ({x['nac']}): {'; '.join(pr)}. Falta: {' y '.join(x['falta'])}.")
     L.append("")
+    # (01/01/2027; el usuario: "¿Se pueden agregar los 36 jugadores sin nombre de
+    # pila a la ficha de premiados? Para hacer todo más rápido y junto") los de la
+    # última temporada con un solo nombre o una inicial
+    sinNombre = []
+    for p in B["players"]:
+        tt = [s for s in p.get("stats", []) if not s.get("playoffs")]
+        if p["tid"] == -3 and tt and max(s["season"] for s in tt) == ULTIMA and (not p["firstName"] or not p["lastName"] or re.fullmatch(r"\w{1,2}\.", p["firstName"])):
+            u = [s for s in tt if s["season"] == ULTIMA]
+            sinNombre.append((abbr.get(u[-1]["tid"], "?"), nombre(p), p["ratings"][-1].get("pos") or "?", sum(s["gp"] for s in u)))
+    sinNombre.sort()
+    if sinNombre:
+        L += [f"## Para cargar: los {len(sinNombre)} de la temporada {ULTIMA} sin nombre de pila", ""]
+        L += [f"- {n} ({c}): {PUESTO_TXT.get(pos, pos)}, {pj} {'partido' if pj == 1 else 'partidos'}. Falta: nombre de pila." for c, n, pos, pj in sinNombre]
+        L.append("")
     for t in tipos:
         xs = sorted((x for x in faltan if t in x["porTipo"]), key=lambda x: (x["porTipo"][t][0], x["n"]))
         tot = sum(1 for x in filas if t in x["porTipo"])

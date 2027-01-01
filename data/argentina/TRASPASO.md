@@ -1446,6 +1446,26 @@ hacer lo que quieras". sha256 del borrador
   rehecho con este borrador y con una lista corrida al principio (los 146, cada
   uno una sola vez; `fichas-premiados.py --todos --por-premio`): a todos les falta
   solo la foto. El usuario las carga ahora; cuando llegue la lista, aplicar y armar.
+- **Los 36 de 1999/00 sin nombre de pila, con los premiados** (el usuario: "¿Se
+  pueden agregar los 36 jugadores sin nombre de pila a la ficha de premiados?
+  Para hacer todo más rápido y junto"): sección propia en ese archivo y, en la
+  página de retirados, "Para cargar ahora: sin foto o sin nombre (182)" en la
+  lista de premios ("carg" en `retirados.json`, de `retirados-web.ts`), con lo que
+  le falta a cada uno y ✓ cuando ya lo anotó. De paso, un defecto viejo de la
+  página: al pasar de Nombre a Apellido se perdía el cursor y el apellido no
+  quedaba; probado en un navegador (Tab, clic, Enter, foto, recargar).
+- **Dorsales** (el usuario: "¿Cómo puede ser que haya jugadores que les falta
+  dorsal si hubo una asignación automática?"): los tres premiados sin número
+  (Borges, RAC 1961; Martorelli, SLO 1949; Bartelt, LAN 1998; los tres, solo
+  TOTS-R) no tienen un dato sin cargar: es la regla del 21/12 (un número por
+  jugador; 1-11 al que más jugó en cada lugar; suplentes recién desde 1959 y
+  1968). La lista ya no los da como faltantes. Efecto a la vista: el que repartió
+  sus partidos entre dos lugares puede quedar sin número aunque haya sido titular
+  (Matosas, RIV 1965, 31 de titular, 12 en el 3 y 13 en el 6; Pedernera, RIV 1940,
+  26): 1.238 de los 16.291 lugares de los once con más titularidades, en 923 de
+  1.481 planteles. **Preguntado al usuario** si los once con más titularidades
+  llevan siempre del 1 al 11 (arreglaría a Martorelli; Borges y Bartelt son los
+  12.º de su plantel).
 
 **01/01/2027 (2): los picks quedan como están; OVR contra Win Shares y el 0/0 del
 draft (sin tocar el archivo ni las herramientas).** El usuario: "Yo los dejaría

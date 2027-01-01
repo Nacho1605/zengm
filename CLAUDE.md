@@ -74,7 +74,10 @@ oficial.
   peso, etcétera: vamos a dejar de contarlo como algo 'obligatorio' para
   remarcar... Si no cambié el estimado, no pasa nada"). El dorsal tiene que estar también
   en las temporadas (el juego lo toma de ahí; `historicos.ts` lo copia de la
-  ficha desde el 10/12).
+  ficha desde el 10/12). Desde el 01/01/2027, en la página de retirados, "Para
+  cargar ahora" (lista de premios) junta a los premiados sin foto y a los de la
+  última temporada sin nombre de pila; los retirados sin número por las reglas
+  de los dorsales ya no cuentan como faltantes.
 - Cuando pide una revisión o un análisis, todo se abre a discusión (el
   usuario, 26/12: "no hay nada pétreo"): lo fijo (sus decisiones, los
   reconocimientos, los MVP) se respeta, pero el informe muestra dónde la
