@@ -1,6 +1,6 @@
-# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.4_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.5_futbol.json)
 
-956 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 298 les falta algo (foto 297, dorsal 3). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (172 de los 298 solo tienen el TOTS-R).
+975 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 318 les falta algo (foto 317, dorsal 3). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (172 de los 318 solo tienen el TOTS-R).
 
 | Premio | Les falta algo | Ganadores |
 |---|---|---|
@@ -19,7 +19,7 @@
 | CB | 1 | 41 |
 | ROY | 14 | 71 |
 | SUB | 28 | 65 |
-| MIP | 21 | 69 |
+| MIP | 42 | 69 |
 | TOTS-D | 21 | 177 |
 | TOTS-M | 16 | 190 |
 | TOTS-A | 10 | 188 |
@@ -128,27 +128,48 @@ Todos con la ficha completa.
 - Leonel Fernando Gancedo (1971): 1998 RIV. Falta: foto.
 - Cristian Alberto Traverso (1972): 1999 BOC, 2000 BOC. Falta: foto.
 
-## MIP: a 21 de 69 les falta algo
+## MIP: a 42 de 69 les falta algo
 
 - Tomás González (1912): 1933 GIM. Falta: foto.
 - Alfredo González (1912): 1936 TRE/BOC. Falta: foto.
+- Francisco Fazioli (1914): 1937 EST. Falta: foto.
 - Roberto Terzolo (1914): 1938 CHA. Falta: foto.
 - Luis Franzolini (1915): 1939 IND. Falta: foto.
-- Rubén Omar Noceda (1918): 1940 FCO. Falta: foto.
+- Federico Camilo Juan Fatechi (1916): 1940 BAN. Falta: foto.
 - Rafael Sanz (1916): 1941 BAN. Falta: foto.
+- Mario José Filippo (1919): 1943 LAN. Falta: foto.
+- Pío Sixto Corcuera (1921): 1944 BOC. Falta: foto.
+- Carlos Miguel Spinelli (1923): 1946 CHA. Falta: foto.
+- Marcos Ricardo Busico (1924): 1947 CHA. Falta: foto.
+- Pablo Enrique Mallegni (1929): 1952 VEL. Falta: foto.
+- Antonio Jorge Gauna (1928): 1953 ROS. Falta: foto.
+- Emilio Fernández (1931): 1955 LAN. Falta: foto.
+- Luis Alfredo Manzi (1928): 1956 VEL. Falta: foto.
+- Norberto Antonio Desanzo (1935): 1958 ATL. Falta: foto.
+- Miguel Ángel Vidal (1936): 1959 HUR. Falta: foto.
 - Aníbal Fernando Mosca (1935): 1960 VEL. Falta: foto.
-- Raúl Ramón Navarro (1943): 1967 HUR. Falta: foto.
-- Alberto Pompeo Tardivo (1946): 1968 COL. Falta: foto.
+- Armando Luis Mareque (1938): 1961 VEL. Falta: foto.
+- Abel Omar Vieitez (1942): 1965 ARG. Falta: foto.
+- Andrés Arturo Bertolotti (1943): 1967 QUI. Falta: foto.
 - Ángel Alberto Marcos (1944): 1969 CHA. Falta: foto.
-- Ricardo Antonio Lavolpe (1951): 1974 BAN. Falta: foto.
+- Horacio René Ibáñez (1948): 1972 ATL. Falta: foto.
 - José Rubén Scalise (1951): 1975 HUR. Falta: foto.
 - Alberto Beltrán (1953): 1976 RIV/GIM. Falta: foto.
-- Osvaldo Salvador Escudero (1958): 1981 BOC. Falta: foto.
+- Hugo Daniel Tocalli (1957): 1980 QUI. Falta: foto.
+- Rolando Ramón Barrera (1957): 1981 NOB. Falta: foto.
+- Osvaldo Inre Coloccini (1958): 1982 CAR. Falta: foto.
+- Jorge Roberto Rinaldi (1960): 1984 SLO. Falta: foto.
+- José Carlos Fantaguzzi (1962): 1985 FCO. Falta: foto.
 - Juan Manuel Llop (1961): 1986 NOB. Falta: foto.
-- Jorge Omar Ferrer (1966): 1988 GIM. Falta: foto.
-- Horacio Aldo Humoller (1966): 1990 UNI. Falta: foto.
+- Claudio Martín Cabrera (1962): 1987 VEL. Falta: foto.
+- Daniel Alberto Romero Ergo (1966): 1989 CAR. Falta: foto.
+- Carlos Mario Goyen (1961): 1990 ARG. Falta: foto.
+- Flavio Gabriel Zandona (1966): 1991 SLO. Falta: foto.
+- Raúl Alejandro Peralta (1969): 1992 CDE/QUI. Falta: foto.
 - Carlos Javier Netto (1970): 1993 ARG. Falta: foto.
+- Sergio Aníbal Mandrini (1969): 1994 FCO. Falta: foto.
 - Roberto Fabián Pompei (1970): 1995 VEL. Falta: foto.
+- Iván César Gabrich (1972): 1996 NOB. Falta: foto.
 - Jorge Roberto Quinteros (1974): 1999 ARG. Falta: foto.
 - Damián Alejandro Manso (1979): 2000 NOB. Falta: foto.
 

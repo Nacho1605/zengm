@@ -177,6 +177,7 @@ Dónde se ven:
 | `listas/2026-12-31-54-mvp-1988-2000.txt` | 1988 a 1998 (7) | borrador v.3.12.0.3 | los MVP de 1987/88 a 1999/00 que confirmó el usuario (`fuente/mvp-1988-2000-usuario-2026-12-31.txt`) y lo que va con cada uno: ZPOY, FMVP 1989 y STR 1996 y 1998 |
 | `listas/2026-12-31-55-revision-1988-2000.txt` | 1998 | borrador v.3.12.0.3 | la revisión de coherencia con esos MVP: TOTS-A (Salas por Palermo) y MIP (Guglielminpietro por Vespa) |
 | `listas/2026-12-31-56-roy-sub-mip-regla-unica.txt` | 1932 a 2000 | borrador v.3.12.0.4 | ROY, SUB y MIP con una sola regla para todos los años (el usuario: "Solo busco que sigan un criterio linear e idéntico para cada uno de los años" y "Recalculá ROY, SUB y MIP de 1931 a 2000"): cambian 29 ROY, 49 SUB y 52 MIP, y 5 TOTS-R para que entre el ROY. La escribe `premios-elegibles.py --lista`; año por año, con los que siguen y por qué: `roy-sub-mip-regla-unica-2026-12-31.md` |
+| `listas/2027-01-01-57-mip-tres-temporadas-sin-top5-draft.txt` | 1937 a 1996 | borrador v.3.12.0.5 | dos condiciones más para el MIP, del usuario: tres temporadas en la liga antes de la del premio (en 1932 y 1933, las que hubo) y no ser de los cinco mejores de su draft ("crecimiento esperado"): cambian 43 MIP; ROY y SUB, iguales. Tabla con cada cambio y el porqué, en `roy-sub-mip-regla-unica-2026-12-31.md` |
 
 Revisión de las 23 temporadas (06/12): `revision-1932-1954-2026-12-06.md`.
 Revisión de 1955-1966 y reparto por club de los equipos ideales (06/12):

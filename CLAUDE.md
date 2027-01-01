@@ -836,6 +836,14 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
 - **ROY, SUB y MIP** (31/12/2026): "no son tan importantes para mí", dijo el
   usuario; no pedirle que los elija ni defender elecciones viejas: los da la
   regla única (`premios-elegibles.py`), también los de una temporada nueva.
+  El resto de los cambios, aceptado (01/01/2027). **MIP** (01/01/2027): tres
+  temporadas en la liga antes de la del premio (en 1932 y 1933, las que hubo) y
+  nadie del "Top 5 del draft" (el usuario: "crecimiento esperado"), que se mide
+  con los cinco mejores de cada draft por sus tres mejores OVR, porque el número
+  de pick del archivo sale del orden de carga (las leyendas primero y el resto
+  alfabético). Propuesto, sin respuesta: ordenar los picks por ese mismo
+  criterio. Al cargar temporadas nuevas, el top 5 de los drafts recientes puede
+  cambiar y con él algún MIP de los últimos años.
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
   escalera): https://claude.ai/artifact/SmkqSYD7QYiJ6iPDzXSpT4 (slug

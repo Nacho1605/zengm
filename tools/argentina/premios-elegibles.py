@@ -93,10 +93,23 @@
 #     y, como mucho, un All-Star;
 #   - no es el MVP de ese año ni fue MIP antes.
 #   Ya no se afloja nada si hay pocos candidatos.
+#   Desde el 01/01/2027 (el usuario: "Salvo en las primeras temporadas, el
+#   jugador tiene que tener por lo menos tres temporadas en la liga para
+#   calificar; y tampoco podemos seleccionar a jugadores que estén en el Top 5
+#   del draft de un determinado año, porque allí el crecimiento del jugador se
+#   califica como 'crecimiento esperado'"), además:
+#   - tres temporadas en la liga antes de la del premio (PREVIAS); en 1932 y
+#     1933, todas las que hubo (una y dos);
+#   - no es de los cinco mejores de su draft (TOP5): los del mismo año de draft
+#     con club, por el promedio de sus tres mejores OVR (empate, el mejor; los
+#     que no jugaron tres temporadas, después). El número de pick del archivo no
+#     sirve para esto: salvo las leyendas, que van primero, sale del orden
+#     alfabético de la planilla (Boyé, 13.º de 1940; Artime, 7.º de 1958).
 #
 # Uso: python3 -I tools/argentina/premios-elegibles.py BASE.json [SALIDA.json] [--lista LISTA.txt] [--detalle DETALLE.md]
 # (SALIDA, por defecto data/argentina/premios/elegibles-1931-1998.json; LISTA,
-# los cambios contra premios/a-mano.json, para premios-lista.ts)
+# los cambios contra premios/a-mano.json, para premios-lista.ts; con --contra
+# OTRO.json, el informe compara con esos premios en lugar de a-mano.json)
 import json
 import statistics
 import sys
@@ -119,8 +132,10 @@ def opcion(k):
     return v
 
 
-SIN_TRES, LISTA, DETALLE = opcion("--sin-tres"), opcion("--lista"), opcion("--detalle")
-AMANO = json.load(open(D / "premios/a-mano.json"))
+SIN_TRES, LISTA, DETALLE, CONTRA = opcion("--sin-tres"), opcion("--lista"), opcion("--detalle"), opcion("--contra")
+if CONTRA and LISTA:
+    raise SystemExit("--contra es solo para el informe: la lista sale de los cambios contra premios/a-mano.json")
+AMANO = json.load(open(CONTRA or D / "premios/a-mano.json"))
 if SIN_TRES:
     for st, xs in AMANO["temporadas"].items():
         if int(st) <= json.load(open(D / "historicos/ultima-temporada.json"))["ultima"]:
@@ -237,6 +252,16 @@ def goles(q, s):
     return sum(x[0] for x in xs), sum(x[1] for x in xs)
 
 
+# Los cinco mejores de cada draft, que no pueden ser MIP (01/01/2027)
+PREVIAS = 3
+CAMADA = defaultdict(list)
+for q, p in P.items():
+    if p["draft"]["tid"] >= 0:
+        v = sorted((OVR[(q, t)] for t in T if q in T[t]), reverse=True)
+        CAMADA[p["draft"]["year"]].append((len(v) < 3, -round(sum(v[:3]) / len(v[:3]), 2), -v[0], -sum(T[t][q]["gp"] for t in T if q in T[t]), q))
+TOP5 = {x[-1]: i + 1 for xs in CAMADA.values() for i, x in enumerate(sorted(xs)[:5])}
+
+
 # Lo que no cumple del MIP (31/12/2026), y su mejora
 def mip_no(q, s, G, titular):
     x = T[s][q]
@@ -283,6 +308,11 @@ def mip_no(q, s, G, titular):
         no.append("MVP ese año")
     if q in FUE_MIP:
         no.append("ya fue MIP")
+    # (01/01/2027)
+    if len(prev) < min(PREVIAS, s - DESDE):
+        no.append(f"menos de tres temporadas antes ({len(prev)})")
+    if q in TOP5:
+        no.append(f"entre los cinco mejores de su draft ({TOP5[q]}.º de {P[q]['draft']['year']})")
     return no, round(mejora, 1)
 
 
@@ -507,5 +537,12 @@ resumen = "; ".join(f"{k}: {a} iguales, {b} cambian" for k, (a, b) in cuantos.it
 print(resumen)
 if LISTA:
     Path(LISTA).write_text("\n".join(lineas))
+REGLA = f"""**La regla, igual en todas las temporadas** (detalle en el encabezado de `tools/argentina/premios-elegibles.py`):
+
+- **Temporada de cada jugador** (ROY y SUB): su OVR contra los titulares de su puesto ese año, su producción contra los de su puesto (goles de los de arriba, goles recibidos por su club de los de atrás, las dos cosas de los volantes) y los partidos que jugó. Solo datos que están en todos los años, y sin el empujón que el premio da al OVR.
+- **ROY:** el debutante con la mejor temporada, con la mitad de los partidos de su club y el 45 % de los del club que más jugó. Si un debutante está en un equipo ideal del año, sale de ahí.
+- **SUB:** la mejor temporada entre los suplentes (titular en menos de 2/5 de los partidos de su club, o la mitad de sus partidos desde el banco), con un cuarto de los partidos del año, sin arqueros ni los de los equipos ideales.
+- **MIP:** el que más mejoró contra el promedio de sus últimas temporadas (hasta 3), hasta 29 años, jugando seguido ese año y sin faltar el anterior, sin bajar los goles si es de ataque, con el nivel de un titular típico, y que no fuera figura (premios grandes, equipos ideales o dos All-Star), ni MIP antes, ni el MVP de ese año. Desde el 01/01/2027, con tres temporadas en la liga antes de esa (en 1932 y 1933, todas las que hubo) y sin los cinco mejores de cada draft (por sus tres mejores temporadas): su crecimiento es "crecimiento esperado".
+- **1931:** sin MIP (no hay temporada anterior) y con los cinco debutantes que confirmó el usuario.""".split("\n")
 if DETALLE:
-    Path(DETALLE).write_text("\n".join(["# ROY, SUB y MIP de 1931 a 2000 con una sola regla", "", resumen, "", *informe]))
+    Path(DETALLE).write_text("\n".join(["# ROY, SUB y MIP de 1931 a 2000 con una sola regla", "", resumen, "", *REGLA, "", *informe]))

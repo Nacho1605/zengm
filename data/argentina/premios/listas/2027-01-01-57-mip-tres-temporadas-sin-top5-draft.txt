@@ -1,0 +1,129 @@
+(01/01/2027. MIP de 1932 a 2000 con dos condiciones más en la regla única de premios-elegibles.py; el usuario: "Salvo en las primeras temporadas, el jugador tiene que tener por lo menos tres temporadas en la liga para calificar; y tampoco podemos seleccionar a jugadores que estén en el Top 5 del draft de un determinado año, porque allí el crecimiento del jugador se califica como 'crecimiento esperado'. El resto, acepto todos los cambios". Cambian 43; los que no están acá quedan iguales. ROY y SUB, sin cambios)
+PREMIOS 1937
+MIP: Francisco Fazioli (EST)
+
+PREMIOS 1940
+MIP: Federico Camilo Juan Fatechi (BAN)
+
+PREMIOS 1942
+MIP: Bruno Rodolfi (RIV)
+
+PREMIOS 1943
+MIP: Mario José Filippo (LAN)
+
+PREMIOS 1944
+MIP: Pío Sixto Corcuera (BOC)
+
+PREMIOS 1945
+MIP: Oscar Sastre (IND)
+
+PREMIOS 1946
+MIP: Carlos Miguel Spinelli (CHA)
+
+PREMIOS 1947
+MIP: Marcos Ricardo Busico (CHA)
+
+PREMIOS 1948
+MIP: Juan Carlos Colman (1922) (NOB)
+
+PREMIOS 1949
+MIP: Enrique Pesarini (CHA)
+
+PREMIOS 1952
+MIP: Pablo Enrique Mallegni (VEL)
+
+PREMIOS 1953
+MIP: Antonio Jorge Gauna (ROS)
+
+PREMIOS 1954
+MIP: Jorge Maldonado (1929) (PLA)
+
+PREMIOS 1955
+MIP: Emilio Fernández (LAN)
+
+PREMIOS 1956
+MIP: Luis Alfredo Manzi (VEL)
+
+PREMIOS 1957
+MIP: Juan Eulogio Urriolabeitia (RIV)
+
+PREMIOS 1958
+MIP: Norberto Antonio Desanzo (ATL)
+
+PREMIOS 1959
+MIP: Miguel Ángel Vidal (HUR)
+
+PREMIOS 1961
+MIP: Armando Luis Mareque (VEL)
+
+PREMIOS 1962
+MIP: Pedro Galeano (GIM)
+
+PREMIOS 1963
+MIP: Roberto Ferreiro (IND)
+
+PREMIOS 1964
+MIP: José Eduardo Curia (VEL)
+
+PREMIOS 1965
+MIP: Abel Omar Vieitez (ARG)
+
+PREMIOS 1966
+MIP: Juan Carlos Rulli (RAC)
+
+PREMIOS 1967
+MIP: Andrés Arturo Bertolotti (QUI)
+
+PREMIOS 1968
+MIP: Alfredo Obberti (AND)
+
+PREMIOS 1972
+MIP: Horacio René Ibáñez (ATL)
+
+PREMIOS 1974
+MIP: Gerónimo Saccardi (FCO)
+
+PREMIOS 1978
+MIP: Luis Andreuchi (QUI)
+
+PREMIOS 1980
+MIP: Hugo Daniel Tocalli (QUI)
+
+PREMIOS 1981
+MIP: Rolando Ramón Barrera (NOB)
+
+PREMIOS 1982
+MIP: Osvaldo Inre Coloccini (CAR)
+
+PREMIOS 1983
+MIP: Rubén Darío Insúa (SLO)
+
+PREMIOS 1984
+MIP: Jorge Roberto Rinaldi (SLO)
+
+PREMIOS 1985
+MIP: José Carlos Fantaguzzi (FCO)
+
+PREMIOS 1987
+MIP: Claudio Martín Cabrera (VEL)
+
+PREMIOS 1988
+MIP: Juan José Meza (VEL)
+
+PREMIOS 1989
+MIP: Daniel Alberto Romero Ergo (CAR)
+
+PREMIOS 1990
+MIP: Carlos Mario Goyen (ARG)
+
+PREMIOS 1991
+MIP: Flavio Gabriel Zandona (SLO)
+
+PREMIOS 1992
+MIP: Raúl Alejandro Peralta (CDE)
+
+PREMIOS 1994
+MIP: Sergio Aníbal Mandrini (FCO)
+
+PREMIOS 1996
+MIP: Iván César Gabrich (NOB)
