@@ -1440,9 +1440,9 @@ draft de sus respectivos años. ¿Por qué es eso? ¿Cómo se corrije?"
   original, que en la historia es casi alfabético (8 de cada 10 picks seguidos):
   ahí no dicen nada (Simes 1942, del final de la lista al 1.º). El orden por WS
   sí vale.
-- **0/0 en el draft:** 1.006 jugadores: 870 de los planteles y 2 libres sin
+- **0/0 en el draft:** 1.006 jugadores: 870 de los planteles y 64 libres sin
   `draft.ovr` ni `draft.pot` (el juego, al importar, pone 0 si no hay ratings del
-  año del draft: `augmentPartialPlayer.ts`), otros 82 libres en 0 y 52 leyendas
+  año del draft: `augmentPartialPlayer.ts`), otros 20 libres en 0 y 52 leyendas
   en 0, porque `historicos.ts` (al final) solo completa a los históricos que
   crea él (`creadosPids`). Los otros 11.735 retirados tienen los de su primera
   temporada. Solo se muestra: el juego no usa esos números en nada, y su editor
