@@ -52,6 +52,25 @@
 //    startingSeason) − año del draft − 5) y el visualizador del usuario toma
 //    el archivo como otra liga la primera vez (versions.js compara el año de
 //    inicio).
+//
+// Desde el 01/01/2027 (el usuario: "hay jugadores que tienen 0 OVR / 0 POT en
+// el draft de sus respectivos años. ¿Por qué es eso? ¿Cómo se corrije?" y "Te
+// doy total libertad creativa"):
+//
+// 6. OVR y POT del draft. Los de los planteles, 84 libres y las leyendas de la
+//    base no los tenían (el juego, al importar, pone 0 si no hay ratings del
+//    año del draft) y los retirados que llegaron a la liga años después del
+//    draft tenían los de su primera temporada acá (Severino Varela, 78/78 en
+//    1931). Una sola regla, el valor a la edad del draft:
+//    - primera temporada conocida, la del draft o la siguiente: su OVR y su POT;
+//    - si es posterior: el POT de esa temporada (el techo) y el OVR que da ese
+//      POT a la edad del draft con la cuenta del juego (72,31 − 2,33 × edad +
+//      0,83 × OVR), nunca más que el OVR conocido ni menos de 10 (el piso de
+//      los históricos).
+//    El POT de una temporada sin POT (los de hoy: el juego se los calcula al
+//    importar) sale de la misma cuenta. Los libres que traen el valor de la
+//    base lo conservan, y los prospectos no se tocan (se los pone el juego).
+//    Solo se ve en las páginas del draft: el juego no usa estos números en nada.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { nacidosHasta, sortearMuerte } from "./muertes.ts";
@@ -191,6 +210,44 @@ const antesInicio = ga.startingSeason;
 ga.startingSeason = INICIO;
 console.log(`Año de inicio de la liga: ${INICIO} (era ${antesInicio}); temporada ${ga.season}, pretemporada`);
 lineas.push(`- Año de inicio de la liga: ${INICIO} (era ${antesInicio}); la temporada sigue en ${ga.season}, en la pretemporada.`);
+
+// 6. OVR y POT del draft
+const A = 72.31428908571982;
+const B = 2.33062761;
+const C = 0.83308748;
+const PISO_DRAFT = 10;
+const potDe = (ovr: number, edad: number) =>
+	edad >= 29 ? ovr : Math.min(100, Math.max(ovr, Math.round(A - B * edad + C * ovr)));
+const draftCompletados = new Map<string, number>();
+let draftCorregidos = 0;
+for (const p of league.players) {
+	const sinValor = !p.draft.ovr && !p.draft.pot;
+	if (p.tid === -2 || (p.tid === -1 && !sinValor)) {
+		continue;
+	}
+	const r = p.ratings[0];
+	const pot = Math.max(r.ovr, r.pot ?? potDe(r.ovr, r.season - p.born.year));
+	let ovr = r.ovr;
+	if (r.season > p.draft.year + 1) {
+		const aEsaEdad = Math.round((pot - A + B * (p.draft.year - p.born.year)) / C);
+		ovr = Math.min(r.ovr, Math.max(PISO_DRAFT, aEsaEdad));
+	}
+	if (sinValor) {
+		const grupo = p.tid === -3 ? "leyendas" : p.tid === -1 ? "libres" : "planteles";
+		draftCompletados.set(grupo, (draftCompletados.get(grupo) ?? 0) + 1);
+	} else if (p.draft.ovr !== ovr || p.draft.pot !== pot) {
+		draftCorregidos += 1;
+	}
+	p.draft.ovr = ovr;
+	p.draft.pot = pot;
+}
+const enCero = league.players.filter((p: any) => p.tid !== -2 && !(p.draft.ovr > 0 && p.draft.pot >= p.draft.ovr));
+if (enCero.length > 0) {
+	throw new Error(`Draft sin OVR o con el POT más bajo que el OVR: ${enCero.slice(0, 5).map((p: any) => `${p.firstName} ${p.lastName} ${p.draft.ovr}/${p.draft.pot}`).join(", ")} (${enCero.length})`);
+}
+const completados = [...draftCompletados].map(([g, n]) => `${g} ${n}`).join(", ");
+console.log(`OVR y POT del draft: completados ${completados}; ${draftCorregidos} retirados que llegaron años después, al valor de la edad del draft`);
+lineas.push(`- OVR y POT del draft: completados ${completados}; ${draftCorregidos} retirados que llegaron a la liga años después del draft, al valor de esa edad.`);
 
 if (informe) {
 	writeFileSync(informe, `# Cierre del armado\n\n${lineas.join("\n")}\n`);

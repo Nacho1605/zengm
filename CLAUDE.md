@@ -306,7 +306,9 @@ arrancar en 2027)". Con eso, los menús de temporadas y los líderes van desde
 1931 y la negrita de las fichas sale también en las temporadas viejas; el
 Salón de la Fama del juego ya no les suma a los de hoy los años antes de 2021,
 y el visualizador del usuario toma el archivo como otra liga la primera vez.
-Informe: `fase3/revision-general-2026-12-29.md`). Al cargar un equipo nuevo:
+Informe: `fase3/revision-general-2026-12-29.md`; desde el 01/01/2027, también el
+OVR y el POT del draft de cada jugador, a la edad del draft: planteles, libres y
+leyendas salían 0/0). Al cargar un equipo nuevo:
 agregar su abreviatura al final de la lista en `armar-v2.sh`. **Desde la
 v3.10.0 (24/12/2026)**, después de `cargar-plantel.ts` va `ascensos.ts`:
 suben GOD y MAD (sus planteles, con "pidAlFinal": el pid después de todos,
