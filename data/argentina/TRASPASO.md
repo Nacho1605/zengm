@@ -1442,6 +1442,10 @@ hacer lo que quieras". sha256 del borrador
   en otra cosa que el OVR y el POT del draft, y nada más del archivo cambia; ninguno
   en 0 ni con el POT más bajo que el OVR. Validación, 0 errores; auditoría, las
   mismas 3 alertas. Las páginas no muestran estos números: quedan como estaban.
+- **Fichas para la versión que sigue:** `premios/fichas-premiados-2026-12-31.md`
+  rehecho con este borrador y con una lista corrida al principio (los 146, cada
+  uno una sola vez; `fichas-premiados.py --todos --por-premio`): a todos les falta
+  solo la foto. El usuario las carga ahora; cuando llegue la lista, aplicar y armar.
 
 **01/01/2027 (2): los picks quedan como están; OVR contra Win Shares y el 0/0 del
 draft (sin tocar el archivo ni las herramientas).** El usuario: "Yo los dejaría

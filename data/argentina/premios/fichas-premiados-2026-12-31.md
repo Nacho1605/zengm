@@ -1,4 +1,4 @@
-# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.5_futbol.json)
+# Datos que faltan en las fichas de los premiados de 1931-2026, por premio (BBGM_Argentina_2026_v.3.12.0.6_futbol.json)
 
 975 jugadores con algún premio de 1931-2026 (los retirados y, desde 2026, los de hoy) (todos los premios, sin contar Estrellas, títulos ni Salón de la Fama); a 318 les falta algo (foto 317, dorsal 3). Obligatorios: foto y dorsal (también en cada temporada). Cada jugador va en cada premio que ganó, de los mayores a los menores; el TOTS-R, al final (172 de los 318 solo tienen el TOTS-R).
 
@@ -27,6 +27,155 @@
 | Líder de quites | 5 | 35 |
 | Líder de tapones | 6 | 23 |
 | TOTS-R | 194 | 355 |
+
+## Para cargar: los 146, cada uno una sola vez (sin los que solo tienen el TOTS-R)
+
+- Eduardo Scandone (1912): Líder de rebotes 1931 EST. Falta: foto.
+- Ernesto Cichino (1912): TOTS-D 1931 CHA. Falta: foto.
+- Ángel Bosio (1912): Líder de tapones 1931 TRE. Falta: foto.
+- Francisco Garrafa (1912): SUB 1932 RAC. Falta: foto.
+- Néstor Sangiovanni (1912): Líder de rebotes 1932 IND. Falta: foto.
+- Rodolfo de Jonge (1912): SUB 1933 IND. Falta: foto.
+- Tomás González (1912): MIP 1933 GIM. Falta: foto.
+- Cataldo Spitale (1912): TOTS-M 1934 PLA. Falta: foto.
+- Luis Abel Visini (1912): Líder de rebotes 1935 TRE. Falta: foto.
+- Alfredo González (1912): MIP 1936 TRE/BOC. Falta: foto.
+- Aníbal Troncoso (1912): SUB 1936 BOC. Falta: foto.
+- José García (1916): ROY 1936 RAC; TOTS-R 1936 RAC. Falta: foto.
+- Sebastián Gualco (1912): Líder de rebotes 1936 SLO; Líder de tapones 1938 SLO. Falta: foto.
+- Atilio Herrera (1912): Líder de rebotes 1937 GIM. Falta: foto.
+- Francisco Fazioli (1914): MIP 1937 EST. Falta: foto.
+- Antonio José del Felice (1916): TOTS-M 1938 ATL. Falta: foto.
+- Eusebio Oscar Montañes (1912): TOTS-D 1938 GIM. Falta: foto.
+- Roberto Terzolo (1914): MIP 1938 CHA. Falta: foto.
+- Luis Franzolini (1915): MIP 1939 IND. Falta: foto.
+- Correa Dos Santos Jurandyr (1920): ROY 1940 FCO; TOTS-R 1940 FCO. Falta: foto.
+- Federico Camilo Juan Fatechi (1916): MIP 1940 BAN. Falta: foto.
+- Juan Alberto Honores (1921): Líder de rebotes 1941 NOB. Falta: foto.
+- Manuel Fidel (1913): SUB 1941 GIM. Falta: foto.
+- Rafael Sanz (1916): MIP 1941 BAN. Falta: foto.
+- Bruno Barrionuevo (1916): Líder de rebotes 1942 HUR. Falta: foto.
+- Mario José Filippo (1919): MIP 1943 LAN. Falta: foto.
+- Mateo Nicolau (1920): SUB 1943 SLO. Falta: foto.
+- Delfín J. Unzue (1917): SUB 1944 HUR. Falta: foto.
+- Juan Manuel Filgueiras (1924): TOTS-D 1950 HUR; TOTS-R 1944 RAC. Falta: foto.
+- Pío Sixto Corcuera (1921): MIP 1944 BOC. Falta: foto.
+- Antonio Cammarata (1924): Líder de rebotes 1945 IND. Falta: foto.
+- Casimiro Ávalos (1925): ROY 1945 LAN; TOTS-R 1945 LAN. Falta: foto.
+- Carlos Miguel Spinelli (1923): MIP 1946 CHA. Falta: foto.
+- Hugo Wigner Reyes (1922): SUB 1946 RAC. Falta: foto.
+- Marcos Ricardo Busico (1924): MIP 1947 CHA. Falta: foto.
+- Antonio Rodolfo Iglesias (1924): SUB 1949 PLA. Falta: foto.
+- Fernando Rubio (1918): SUB 1951 IND. Falta: foto.
+- Nicolás Alfredo Vivas (1931): ROY 1951 LAN; TOTS-R 1951 LAN. Falta: foto.
+- Osvaldo Simonetti (1922): Líder de rebotes 1951 IND; Líder de tapones 1951 IND. Falta: foto.
+- Felipe Antonio Magnelli (1928): SUB 1952 BOC. Falta: foto.
+- Pablo Enrique Mallegni (1929): MIP 1952 VEL. Falta: foto.
+- Antonio Jorge Gauna (1928): MIP 1953 ROS. Falta: foto.
+- Emilio Fernández (1931): MIP 1955 LAN. Falta: foto.
+- Juan Carlos Navarro (1930): SUB 1955 BOC. Falta: foto.
+- Roberto Miguel Moreno (1928): Líder de quites 1955 CHA. Falta: foto.
+- Luis Alfredo Manzi (1928): MIP 1956 VEL. Falta: foto.
+- Roberto Francisco Bellomo (1937): ROY 1957 HUR; TOTS-R 1957 HUR. Falta: foto.
+- Norberto Antonio Desanzo (1935): MIP 1958 ATL. Falta: foto.
+- Osvaldo Jorge Negri (1936): Líder de rebotes 1960 RAC; Líder de tapones 1958 RAC, 1959 RAC. Falta: foto.
+- Ramón Gregorio Abeledo (1936): SUB 1958 IND. Falta: foto.
+- Miguel Ángel Vidal (1936): MIP 1959 HUR. Falta: foto.
+- Aníbal Fernando Mosca (1935): MIP 1960 VEL. Falta: foto.
+- Oscar Roberto Villano (1936): SUB 1960 HUR. Falta: foto.
+- Armando Luis Mareque (1938): MIP 1961 VEL. Falta: foto.
+- Héctor César Pederzoli (1936): SUB 1961 RIV. Falta: foto.
+- Luis Raúl Cardoso (1930): SUB 1962 ATL. Falta: foto.
+- José María Silvero (1932): SUB 1963 BOC, 1964 BOC. Falta: foto.
+- Oscar Osvaldo Calics (1943): SUB 1970 SLO; TOTS-R 1963 BAN. Falta: foto.
+- Carlos Jorge Minoian (1938): Líder de rebotes 1964 GIM, 1965 GIM. Falta: foto.
+- Abel Omar Vieitez (1942): MIP 1965 ARG. Falta: foto.
+- Alfio Basile (1944): SUB 1965 RAC. Falta: foto.
+- Carlos Adolfo Buttice (1945): Líder de rebotes 1966 SLO. Falta: foto.
+- Andrés Arturo Bertolotti (1943): MIP 1967 QUI. Falta: foto.
+- Ángel Alberto Marcos (1944): MIP 1969 CHA. Falta: foto.
+- Carlos Alberto Fenoy (1950): Líder de rebotes 1973 VEL; TOTS-R 1970 NOB. Falta: foto.
+- César Augusto Laraignee (1948): TOTS-D 1970 RIV. Falta: foto.
+- Néstor Togneri (1945): TOTS-D 1971 EST. Falta: foto.
+- Ramón Gerardo Ledesma (1951): ROY 1971 NOB; TOTS-R 1971 NOB. Falta: foto.
+- Horacio René Ibáñez (1948): MIP 1972 ATL. Falta: foto.
+- Edgardo Luis Cantu (1947): SUB 1973 HUR. Falta: foto.
+- Armando Oscar Ovide (1946): SUB 1974 BOC. Falta: foto.
+- Juan Carlos Piris (1948): TOTS-D 1974 SLO. Falta: foto.
+- Rubén Omar Sánchez (1946): Líder de rebotes 1974 BOC. Falta: foto.
+- Horacio Miguel de Filippo (1947): Líder de quites 1975 FCO. Falta: foto.
+- José Rubén Scalise (1951): MIP 1975 HUR. Falta: foto.
+- Alberto Beltrán (1953): MIP 1976 RIV/GIM. Falta: foto.
+- Horacio Antonio Milozzi (1956): ROY 1976 QUI; TOTS-D 1976 QUI; TOTS-R 1976 QUI. Falta: foto.
+- Lorenzo Ovidio Ojeda (1957): TOTS-D 1987 CDE; Líder de quites 1987 CDE; TOTS-R 1977 LAN/HUR. Falta: foto.
+- Roberto Rigante (1957): ROY 1977 IND; TOTS-R 1977 IND. Falta: foto.
+- Néstor Aníbal Baru (1951): TOTS-A 1978 RAC. Falta: foto.
+- Oscar Sabino Regenhardt (1955): SUB 1978 UNI. Falta: foto.
+- Hugo Daniel Tocalli (1957): MIP 1980 QUI. Falta: foto.
+- Luis Adolfo Galván (1950): TOTS-D 1980 TAL. Falta: foto.
+- Carlos Mario Goyen (1961): MIP 1990 ARG; Líder de rebotes 1989 ARG; TOTS-R 1981 IND. Falta: foto.
+- Rolando Ramón Barrera (1957): MIP 1981 NOB. Falta: foto.
+- Silvio Ramón Sotelo (1951): SUB 1981 FCO. Falta: foto.
+- Osvaldo Inre Coloccini (1958): MIP 1982 CAR. Falta: foto.
+- Carlos Alberto Rodríguez (1956): Líder de rebotes 1983 RAC. Falta: foto.
+- Carlos Vicente Squeo (1949): TOTS-D 1983 LOM/INS. Falta: foto.
+- Héctor Rodolfo Baley (1948): Líder de rebotes 1984 TAL. Falta: foto.
+- Jorge Roberto Rinaldi (1960): MIP 1984 SLO. Falta: foto.
+- Lucio Román del Mul (1960): TOTS-D 1984 CAR. Falta: foto.
+- Luis Ernesto Abramovich (1964): ROY 1984 CHA; TOTS-R 1984 CHA. Falta: foto.
+- José Carlos Fantaguzzi (1962): MIP 1985 FCO. Falta: foto.
+- Sergio Esteban Gurrieri (1956): SUB 1985 EST. Falta: foto.
+- Juan Manuel Llop (1961): MIP 1986 NOB. Falta: foto.
+- Claudio Martín Cabrera (1962): MIP 1987 VEL; TOTS-M 1991 ARG. Falta: foto.
+- Daniel Alberto Romero Ergo (1966): MIP 1989 CAR. Falta: foto.
+- Marcelo Omar Caviglia (1967): SUB 1989 CDE. Falta: foto.
+- Néstor Oscar Craviotto (1963): TOTS-D 1991 EST/IND; Líder de quites 1989 EST. Falta: foto.
+- Darío Andrés Siviski (1963): TOTS-M 1990 SLO. Falta: foto.
+- Horacio Aldo Humoller (1966): TOTS-D 1990 UNI, 2000 TAL. Falta: foto.
+- Juan Gilberto Funes (1963): TOTS-A 1990 VEL. Falta: foto.
+- Rubén Osvaldo Cousillas (1960): Líder de rebotes 1990 MAN. Falta: foto.
+- Antonio Mohamed (1970): ROY 1991 HUR; TOTS-R 1991 HUR. Falta: foto.
+- Flavio Gabriel Zandona (1966): MIP 1991 SLO. Falta: foto.
+- Rolando Francisco Mannarino (1968): TOTS-A 1991 GIM. Falta: foto.
+- Daniel Guillermo Enrique Primo (1969): TOTS-M 1992 BEL. Falta: foto.
+- Luis Alberto Carranza (1972): TOTS-M 1992 RAC; TOTS-A 1994 BOC. Falta: foto.
+- Raúl Alejandro Peralta (1969): MIP 1992 CDE/QUI. Falta: foto.
+- Carlos Javier Netto (1970): MIP 1993 ARG. Falta: foto.
+- Jorge Rubén Jiménez (1970): TOTS-M 1994 BAN; TOTS-R 1994 BAN. Falta: foto.
+- Juan Ramón Jara (1970): TOTS-D 1994 ROS. Falta: foto.
+- Sergio Aníbal Mandrini (1969): MIP 1994 FCO. Falta: foto.
+- Albeiro Usuriaga (1966): SUB 1995 IND. Falta: foto.
+- Gustavo Jorge Campagnuolo (1973): Líder de tapones 2000 SLO; TOTS-R 1995 CDE. Falta: foto.
+- Hugo Norberto Castillo (1971): TOTS-M 1995 CDE. Falta: foto.
+- Juan Andrés Gómez (1971): TOTS-D 1995 ARG. Falta: foto.
+- Marcelo Saralegui (1971): ZPOY 1996 COL; TOTS-R 1995 RAC. Falta: foto.
+- Ricardo Daniel Altamirano (1967): TOTS-D 1995 RIV. Falta: foto.
+- Roberto Fabián Pompei (1970): MIP 1995 VEL. Falta: foto.
+- Silvio René Carrario (1971): ROY 1995 TAL; SUB 1996 RAC; TOTS-A 1995 TAL; TOTS-R 1995 TAL. Falta: foto.
+- Danilo Tosello (1969): ROY 1996 BEL; TOTS-R 1996 BEL. Falta: foto.
+- Iván César Gabrich (1972): MIP 1996 NOB. Falta: foto.
+- Enzo Leonardo Noce (1969): Líder de tapones 1997 GIM, 1998 GIM, 1999 GIM. Falta: foto.
+- Fernando Héctor Quiroz (1968): TOTS-M 1997 RAC. Falta: foto.
+- Guillermo Morigi (1974): TOTS-M 1997 VEL. Falta: foto.
+- Martín Andrés Posse (1975): TOTS-A 1997 VEL, 1998 VEL. Falta: foto.
+- Federico Lussenhoff (1974): TOTS-D 1998 SLO. Falta: foto.
+- Leonel Fernando Gancedo (1971): SUB 1998 RIV. Falta: foto.
+- Victor Manuel López (1971): TOTS-M 1998 FCO. Falta: foto.
+- Cristian Alberto Traverso (1972): SUB 1999 BOC, 2000 BOC. Falta: foto.
+- Dante Rubén Unali (1966): TOTS-D 1999 COL; Líder de quites 2000 COL. Falta: foto.
+- Diego Gastón Montenegro (1979): TOTS-M 1999 HUR. Falta: foto.
+- Esteban Matías Cambiasso (1980): ROY 1999 IND; TOTS-M 1999 IND; TOTS-R 1999 IND. Falta: foto.
+- Gastón Alejandro Sessa (1973): Líder de rebotes 1999 RAC. Falta: foto.
+- Iván Ramiro Córdoba (1976): TOTS-D 1999 SLO. Falta: foto.
+- Jorge Roberto Quinteros (1974): MIP 1999 ARG; TOTS-A 1999 ARG. Falta: foto.
+- Mario Humberto Lobo (1964): TOTS-A 1999 GJU. Falta: foto.
+- Damián Alejandro Manso (1979): MIP 2000 NOB; TOTS-M 2000 NOB. Falta: foto.
+- Daniel Ángel Jiménez (1970): Golden Boot 2000 INS; TOTS-A 2000 INS. Falta: foto.
+- Juan Pablo Ángel (1975): TOTS-A 2000 RIV. Falta: foto.
+- Leandro Atilio Romagnoli (1981): MID 2000 SLO; TOTS-M 2000 SLO. Falta: foto.
+- Mario Alberto Yepes (1976): DPOY 2000 RIV; CB 2000 RIV; ROY 2000 RIV; TOTS-D 2000 RIV; TOTS-R 2000 RIV. Falta: foto.
+- Rubén Oscar Capria (1969): TOTS-M 2000 CHA. Falta: foto.
+- Sebastián Ariel Méndez (1977): TOTS-D 2000 VEL. Falta: foto.
 
 ## MVP: a 0 de 51 les falta algo
 

@@ -186,6 +186,19 @@ if POR_PREMIO:
         if tot:
             L.append(f"| {rot.get(t, t)} | {sum(1 for x in faltan if t in x['porTipo'])} | {tot} |")
     L.append("")
+    # (01/01/2027; el usuario: "Pasame la lista de los premiados sin ficha y las
+    # cargo ahora") primero, la lista corrida: cada jugador una sola vez, sin
+    # los que solo tienen el TOTS-R, por el año de su primer premio
+    corrida = sorted((x for x in faltan if set(x["porTipo"]) != {"All-Rookie"}), key=lambda x: (x["primero"], x["n"]))
+    L += [f"## Para cargar: los {len(corrida)}, cada uno una sola vez (sin los que solo tienen el TOTS-R)", ""]
+    for x in corrida:
+        pr = []
+        for t in tipos:
+            if t in x["porTipo"]:
+                pr.append(f"{rot.get(t, t)} " + ", ".join(f"{a} {x['clubes'][a]}" for a in x["porTipo"][t]))
+        solo = " **Sin nombre de pila.**" if " " not in x["n"] else ""
+        L.append(f"- {x['n']} ({x['nac']}): {'; '.join(pr)}. Falta: {' y '.join(x['falta'])}.{solo}")
+    L.append("")
     for t in tipos:
         xs = sorted((x for x in faltan if t in x["porTipo"]), key=lambda x: (x["porTipo"][t][0], x["n"]))
         tot = sum(1 for x in filas if t in x["porTipo"])
