@@ -1422,6 +1422,38 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**01/01/2027 (2): los picks quedan como están; OVR contra Win Shares y el 0/0 del
+draft (sin tocar el archivo ni las herramientas).** El usuario: "Yo los dejaría
+así como están, pero me genera una duda, porque el visualizador tiene una sección
+de "redraft" en la cual se reordenan por Win Shares. ¿El OVR está vinculado
+directamente con las WS? Asimismo: hay jugadores que tienen 0 OVR / 0 POT en el
+draft de sus respectivos años. ¿Por qué es eso? ¿Cómo se corrije?"
+- **Picks de los históricos:** no se reordenan.
+- **OVR y WS:** sin vínculo directo. Las WS salen de las estadísticas, los
+  minutos y el club; se suman año a año. El OVR es un nivel. Van parecidos
+  (borrador v.3.12.0.5, orden de los retirados hasta 2000 con 30 partidos o más:
+  0,82 entre las WS de la carrera y sus tres mejores OVR; por temporada, 0,69).
+  En los drafts de 1931-1996, el primero por WS (temporada regular, como el
+  visualizador) es el de mejor OVR en 35 de 66, y de los cinco mejores coinciden
+  3,1 en promedio. Ej.: 1976, Bauza (OVR 70) 38,1 WS y Almirón (76) 18,9.
+- **"Steals" y "busts" del redraft** (js/redraft.js): comparan con el pick
+  original, que en la historia es casi alfabético (8 de cada 10 picks seguidos):
+  ahí no dicen nada (Simes 1942, del final de la lista al 1.º). El orden por WS
+  sí vale.
+- **0/0 en el draft:** 1.006 jugadores: 870 de los planteles y 2 libres sin
+  `draft.ovr` ni `draft.pot` (el juego, al importar, pone 0 si no hay ratings del
+  año del draft: `augmentPartialPlayer.ts`), otros 82 libres en 0 y 52 leyendas
+  en 0, porque `historicos.ts` (al final) solo completa a los históricos que
+  crea él (`creadosPids`). Los otros 11.735 retirados tienen los de su primera
+  temporada. Solo se muestra: el juego no usa esos números en nada, y su editor
+  de jugadores no los deja cambiar.
+- **Propuesto, sin respuesta:** completarlos al armar. Leyendas, como los demás
+  retirados (Bochini 67/86, Maradona 66/90). Planteles y libres, estimado: POT =
+  el techo de hoy (el mejor OVR del archivo o el POT del juego) y OVR = el que da
+  ese POT a la edad del draft con la misma cuenta (72,31 − 2,33 × edad + 0,83 ×
+  OVR), con piso de 10: Paredes 58/79, Montiel 59/75, Arce (RIE) 47/67; mediana
+  35/55 (los 415 libres que traen el de la base: 32/58).
+
 **01/01/2027: MIP con tres temporadas antes y sin el top 5 del draft (borrador
 v.3.12.0.5, sin versión nueva).** El usuario: "Hacemos un pequeño cambio en el
 MIP. Salvo en las primeras temporadas, el jugador tiene que tener por lo menos
@@ -1449,7 +1481,7 @@ acepto todos los cambios." sha256 del borrador
 - **Fichas:** `premios/fichas-premiados-2026-12-31.md` rehecho: 146 sin contar los
   que solo tienen TOTS-R (eran 126).
 - **Propuesto al usuario:** que los picks del archivo sigan ese mismo orden (hoy,
-  de carga). Sin respuesta; no se tocó.
+  de carga). Respondió que no: quedan como están (ver (2)).
 
 **31/12/2026 (9): ROY, SUB y MIP de 1931 a 2000 con una sola regla (borrador
 v.3.12.0.4, sin versión nueva).** El usuario, sobre los 13 MIP propuestos en

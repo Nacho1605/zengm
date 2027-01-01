@@ -841,8 +841,8 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   nadie del "Top 5 del draft" (el usuario: "crecimiento esperado"), que se mide
   con los cinco mejores de cada draft por sus tres mejores OVR, porque el número
   de pick del archivo sale del orden de carga (las leyendas primero y el resto
-  alfabético). Propuesto, sin respuesta: ordenar los picks por ese mismo
-  criterio. Al cargar temporadas nuevas, el top 5 de los drafts recientes puede
+  alfabético). **Los picks quedan así** (el usuario, 01/01/2027: "Yo los
+  dejaría así como están"): no reordenarlos. Al cargar temporadas nuevas, el top 5 de los drafts recientes puede
   cambiar y con él algún MIP de los últimos años.
 - **Página de retirados e históricos** (desde el 04/12, pedido del usuario:
   "solo será sobre jugadores retirados/históricos", con el formato de la
