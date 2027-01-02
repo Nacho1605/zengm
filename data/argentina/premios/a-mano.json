@@ -1439,8 +1439,8 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Genaro Canteli",
-						"club": "SLO"
+						"nombre": "Humberto José Coloccini",
+						"club": "RIV"
 					}
 				]
 			},
@@ -2126,8 +2126,9 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Correa Dos Santos Jurandyr",
-						"club": "FCO"
+						"nombre": "José Pedro Battagliero",
+						"nac": 1916,
+						"club": "ATL"
 					}
 				]
 			},
@@ -6259,8 +6260,8 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Ramón Gregorio Abeledo",
-						"club": "IND"
+						"nombre": "Francisco Lombardo",
+						"club": "BOC"
 					}
 				]
 			},
@@ -6943,7 +6944,7 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Héctor César Pederzoli",
+						"nombre": "Francisco Lombardo",
 						"club": "RIV"
 					}
 				]
@@ -8884,8 +8885,8 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Rubén Hugo Ayala",
-						"club": "SLO"
+						"nombre": "Rubén Díaz",
+						"club": "RAC"
 					}
 				]
 			},
@@ -9385,8 +9386,8 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Ramón Gerardo Ledesma",
-						"club": "NOB"
+						"nombre": "Héctor Hugo Eugui",
+						"club": "ARG"
 					}
 				]
 			},
@@ -12353,8 +12354,8 @@
 						"club": "NOB"
 					},
 					{
-						"nombre": "Rubén Galletti",
-						"club": "EST"
+						"nombre": "Ricardo Gareca",
+						"club": "BOC"
 					}
 				]
 			},
@@ -12707,7 +12708,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Luis Ernesto Abramovich",
+						"nombre": "Guillermo Rodríguez",
 						"club": "CHA"
 					}
 				]
@@ -12872,7 +12873,7 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
-						"nombre": "Enrique Borrelli",
+						"nombre": "Guillermo Rodríguez",
 						"club": "CHA"
 					},
 					{

@@ -628,7 +628,9 @@ PAIS_DE = [
     ("Venezuela", r"Venezuela|Caracas"),
     ("México", r"México|Mexico"),
     ("España", r"España|Bilbao|Barcelona|Madrid|Valencia \(Esp|Sevilla|Zaragoza|Español \(Esp"),
-    ("Italia", r"Italia|Juventus|Torino|\bMilan\b|Internazionale|\bRoma\b|Napoli|Genoa|Lazio|Fiorentina|Bologna"),
+    # (02/01/2027) "Deportivo Italiano" y "Sportivo Italiano" son de acá: siete
+    # argentinos figuraban italianos
+    ("Italia", r"Italia(?!no)|Juventus|Torino|\bMilan\b|Internazionale|\bRoma\b|Napoli|Genoa|Lazio|Fiorentina|Bologna"),
     ("Francia", r"Francia|Marsella|Olympique|Nantes|Mónaco|Monaco"),
     ("Portugal", r"Portugal|Lisboa|Oporto|Porto \(Por|Benfica|Sporting \(Lis"),
 ]

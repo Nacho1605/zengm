@@ -254,14 +254,15 @@
   },
   "GIUSTI, Ricardo Omar": {
    "nombre": "Ricardo Giusti",
-   "nacimiento": 1954,
+   "nacimiento": 1956,
    "ajuste": 0,
    "objetivo": {
     "1987": 70,
-    "1988": 68
+    "1988": 68,
+    "1986": 69
    },
    "sinFreno": true,
-   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1987 y 10.º de Sudamérica (El País): entre los mejores mediocampistas del año."
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): Equipo Ideal de América 1987 y 10.º de Sudamérica (El País): entre los mejores mediocampistas del año. (el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 53 partidos en la Selección, 1983-1990; campeón del mundo 1986: sus números de la liga (goles y pases) no lo muestran."
   },
   "PAZ, Rubén Walter": {
    "nombre": "Rubén Paz",
@@ -814,6 +815,1076 @@
    },
    "sinFreno": true,
    "por": "(el usuario, lista del 02/01/2027) en la nota de Honores: 'uno de los cinco mejores arqueros de la historia del Perú, al igual que José Soriano (BAN/RIV/ATL)': un punto o dos más en sus años de Banfield y River."
+  },
+  "GALVAN, Luis Adolfo": {
+   "nombre": "Luis Adolfo Galván",
+   "nacimiento": 1950,
+   "ajuste": 0,
+   "objetivo": {
+    "1978": 70,
+    "1979": 68,
+    "1980": 69
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 34 partidos en la Selección, 1975-1982; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "OLGUIN, Jorge Mario": {
+   "nombre": "Jorge Olguín",
+   "nacimiento": 1952,
+   "ajuste": 0,
+   "objetivo": {
+    "1977": 68,
+    "1978": 70,
+    "1979": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 60 partidos en la Selección, 1976-1982; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "TARANTINI, Alberto César": {
+   "nombre": "Alberto Tarantini",
+   "nacimiento": 1955,
+   "ajuste": 0,
+   "objetivo": {
+    "1977": 68,
+    "1979": 68,
+    "1980": 70
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 61 partidos en la Selección, 1974-1982; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LUQUE, Leopoldo Jacinto": {
+   "nombre": "Leopoldo Jacinto Luque",
+   "nacimiento": 1952,
+   "ajuste": 0,
+   "objetivo": {
+    "1977": 70,
+    "1978": 70
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 45 partidos en la Selección, 1975-1981; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ORTIZ, Oscar Alberto": {
+   "nombre": "Oscar Alberto Ortiz",
+   "nacimiento": 1951,
+   "ajuste": 0,
+   "objetivo": {
+    "1977": 68,
+    "1978": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 23 partidos en la Selección, 1975-1979; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VILLA, Ricardo Julio": {
+   "nombre": "Ricardo Julio Villa",
+   "nacimiento": 1953,
+   "ajuste": 0,
+   "objetivo": {
+    "1977": 64,
+    "1978": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 17 partidos en la Selección, 1975-1978; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "OVIEDO, Miguel Angel": {
+   "nombre": "Miguel Ángel Oviedo",
+   "nacimiento": 1953,
+   "ajuste": 0,
+   "objetivo": {
+    "1978": 64,
+    "1979": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 10 partidos en la Selección, 1975-1979; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BROWN, José Luis": {
+   "nombre": "José Luis Brown",
+   "nacimiento": 1956,
+   "ajuste": 0,
+   "objetivo": {
+    "1983": 69,
+    "1985": 68,
+    "1986": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 36 partidos en la Selección, 1983-1990; campeón del mundo 1986: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "OLARTICOECHEA, Julio Jorge": {
+   "nombre": "Julio Olarticoechea",
+   "nacimiento": 1958,
+   "ajuste": 0,
+   "objetivo": {
+    "1985": 67,
+    "1986": 69
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 27 partidos en la Selección, 1983-1990; campeón del mundo 1986: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GARRE, Oscar Alfredo": {
+   "nombre": "Oscar Garré",
+   "nacimiento": 1956,
+   "ajuste": 0,
+   "objetivo": {
+    "1985": 68,
+    "1986": 69
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 41 partidos en la Selección, 1983-1988; campeón del mundo 1986: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CLAUSEN, Néstor Rolando": {
+   "nombre": "Néstor Clausen",
+   "nacimiento": 1962,
+   "ajuste": 0,
+   "objetivo": {
+    "1985": 65,
+    "1986": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 26 partidos en la Selección, 1983-1989; campeón del mundo 1986: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ALTAMIRANO, Ricardo Daniel": {
+   "nombre": "Ricardo Daniel Altamirano",
+   "nacimiento": 1967,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 67,
+    "1992": 66,
+    "1993": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 28 partidos en la Selección, 1991-1995; campeón de América 1991, 1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VAZQUEZ, Sergio Fabián": {
+   "nombre": "Sergio Fabián Vázquez",
+   "nacimiento": 1966,
+   "ajuste": 0,
+   "objetivo": {
+    "1991": 69,
+    "1992": 68,
+    "1993": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 30 partidos en la Selección, 1991-1994; campeón de América 1991, 1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BORELLI, Jorge Horacio": {
+   "nombre": "Jorge Borelli",
+   "nacimiento": 1961,
+   "ajuste": 0,
+   "objetivo": {
+    "1993": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 15 partidos en la Selección, 1993-1994; campeón de América 1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ZOZAYA, Alberto Máximo": {
+   "nombre": "Alberto Zozaya",
+   "nacimiento": 1908,
+   "ajuste": 0,
+   "objetivo": {
+    "1936": 66,
+    "1937": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1933-1937; campeón de América 1937: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "TARRIO, Oscar": {
+   "nombre": "Oscar Tarrío",
+   "nacimiento": 1909,
+   "ajuste": 0,
+   "objetivo": {
+    "1937": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 13 partidos en la Selección, 1929-1937; campeón de América 1929, 1937: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SBARRA, Roberto Jorge": {
+   "nombre": "Roberto Sbarra",
+   "nacimiento": 1912,
+   "ajuste": 0,
+   "objetivo": {
+    "1940": 64,
+    "1941": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 11 partidos en la Selección, 1935-1941; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ESPERON, Gregorio Juan": {
+   "nombre": "Gregorio Juan Esperon",
+   "nacimiento": 1913,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 10 partidos en la Selección, 1940-1942; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "MARVEZY, Juan Andrés": {
+   "nombre": "Juan Andrés Marvezy",
+   "nacimiento": 1917,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1937-1941; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BELEN, Alberto Edmundo": {
+   "nombre": "Alberto Edmundo Belén",
+   "nacimiento": 1917,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1940-1943; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ARREGUI, Gabino": {
+   "nombre": "Gabino Arregui",
+   "nacimiento": 1914,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1940-1941; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "COLOMBO, Bartolomé": {
+   "nombre": "Bartolomé Colombo",
+   "nacimiento": 1914,
+   "ajuste": 0,
+   "objetivo": {
+    "1945": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 17 partidos en la Selección, 1937-1945; campeón de América 1937, 1941, 1945: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "FERRARO, Juan José": {
+   "nombre": "Juan José Ferraro",
+   "nacimiento": 1924,
+   "ajuste": 0,
+   "objetivo": {
+    "1945": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1945-1956; campeón de América 1945: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PALMA, Nicolás": {
+   "nombre": "Nicolás Palma",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1945": 64,
+    "1947": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1945-1947; campeón de América 1945, 1947: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SALVINI, Juan Carlos": {
+   "nombre": "Juan Carlos Salvini",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1946": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1945-1946; campeón de América 1946: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SUED, Ezra": {
+   "nombre": "Ezra Sued",
+   "nacimiento": 1923,
+   "ajuste": 0,
+   "objetivo": {
+    "1946": 64,
+    "1947": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1945-1947; campeón de América 1946, 1947: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VIDELA, Eusebio": {
+   "nombre": "Eusebio Videla",
+   "nacimiento": 1915,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1941-1942; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CECCONATO, Carlos José": {
+   "nombre": "Carlos José Cecconato",
+   "nacimiento": 1930,
+   "ajuste": 0,
+   "objetivo": {
+    "1955": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 12 partidos en la Selección, 1953-1956; campeón de América 1955: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BONELLI, Ricardo Segundo": {
+   "nombre": "Ricardo Bonelli",
+   "nacimiento": 1932,
+   "ajuste": 0,
+   "objetivo": {
+    "1955": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1954-1956; campeón de América 1955: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "JUAREZ, Miguel Antonio": {
+   "nombre": "Miguel Antonio Juárez",
+   "nacimiento": 1936,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1957-1963; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BENEGAS, Adolfo Jorge": {
+   "nombre": "Adolfo Jorge Benegas",
+   "nacimiento": 1927,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1956-1957; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SCHANDLEIN, Angel Osvaldo": {
+   "nombre": "Ángel Osvaldo Schandlein",
+   "nacimiento": 1931,
+   "ajuste": 0,
+   "objetivo": {
+    "1956": 65,
+    "1957": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 12 partidos en la Selección, 1956-1957; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GIMENEZ, Juan Carlos": {
+   "nombre": "Juan Carlos Giménez",
+   "nacimiento": 1926,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 11 partidos en la Selección, 1956-1957; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CRUZ, Osvaldo Héctor": {
+   "nombre": "Osvaldo Héctor Cruz",
+   "nacimiento": 1931,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 66,
+    "1958": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 25 partidos en la Selección, 1953-1958; campeón de América 1955, 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PIZARRO, Federico Antonio": {
+   "nombre": "Federico Antonio Pizarro",
+   "nacimiento": 1927,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1954-1957; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DOMINGUEZ, Rogelio Antonio": {
+   "nombre": "Rogelio Domínguez",
+   "nacimiento": 1931,
+   "ajuste": 0,
+   "objetivo": {
+    "1956": 68,
+    "1957": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 21 partidos en la Selección, 1956-1962; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GUIDI, Juan Héctor": {
+   "nombre": "Juan Héctor Guidi",
+   "nacimiento": 1930,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 69,
+    "1958": 67,
+    "1960": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 37 partidos en la Selección, 1956-1961; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LOMBARDO, Francisco Juan": {
+   "nombre": "Francisco Lombardo",
+   "nacimiento": 1925,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 66,
+    "1959": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 37 partidos en la Selección, 1952-1959; campeón de América 1955, 1959: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "RODRIGUEZ, Juan José": {
+   "nombre": "Yaya Rodríguez",
+   "nacimiento": 1937,
+   "ajuste": 0,
+   "objetivo": {
+    "1959": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1959-1959; campeón de América 1959: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CARDOSO, Luis Raúl": {
+   "nombre": "Luis Raúl Cardoso",
+   "nacimiento": 1930,
+   "ajuste": 0,
+   "objetivo": {
+    "1959": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1956-1959; campeón de América 1959: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VARACKA, José": {
+   "nombre": "José Varacka",
+   "nacimiento": 1932,
+   "ajuste": 0,
+   "objetivo": {
+    "1959": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 28 partidos en la Selección, 1956-1965; campeón de América 1959: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "HEREDIA, Ramón Armando": {
+   "nombre": "Ramón Heredia",
+   "nacimiento": 1951,
+   "ajuste": 0,
+   "objetivo": {
+    "1972": 70,
+    "1973": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 30 partidos en la Selección, 1971-1974: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "WOLFF, Enrique Ernesto": {
+   "nombre": "Quique Wolff",
+   "nacimiento": 1949,
+   "ajuste": 0,
+   "objetivo": {
+    "1972": 69,
+    "1973": 68,
+    "1974": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 29 partidos en la Selección, 1972-1974: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CARNEVALI, Daniel Alberto": {
+   "nombre": "Daniel Carnevali",
+   "nacimiento": 1946,
+   "ajuste": 0,
+   "objetivo": {
+    "1972": 69,
+    "1973": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 26 partidos en la Selección, 1972-1974: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GARECA, Ricardo Alberto": {
+   "nombre": "Ricardo Gareca",
+   "nacimiento": 1958,
+   "ajuste": 0,
+   "objetivo": {
+    "1982": 69,
+    "1983": 69
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 26 partidos en la Selección, 1981-1985: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DIAZ, Hernán Edgardo": {
+   "nombre": "Hernán Díaz",
+   "nacimiento": 1965,
+   "ajuste": 0,
+   "objetivo": {
+    "1994": 66,
+    "1996": 67,
+    "1997": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 28 partidos en la Selección, 1987-1998: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "HUSAIN, Claudio Daniel": {
+   "nombre": "Claudio Daniel Husain",
+   "nacimiento": 1974,
+   "ajuste": 0,
+   "objetivo": {
+    "1998": 65,
+    "1999": 66,
+    "2000": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 25 partidos en la Selección, 1997-2002: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BURGOS, Germán Adrián Ramón": {
+   "nombre": "Germán Burgos",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 66,
+    "1997": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 38 partidos en la Selección, 1995-2002: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DELGADO, Marcelo Alejandro": {
+   "nombre": "Marcelo Delgado",
+   "nacimiento": 1973,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 67,
+    "1998": 65,
+    "2000": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 34 partidos en la Selección, 1995-2001: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BASUALDO, José Horacio": {
+   "nombre": "José Basualdo",
+   "nacimiento": 1963,
+   "ajuste": 0,
+   "objetivo": {
+    "1994": 68,
+    "1995": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 31 partidos en la Selección, 1989-1995; campeón de América 1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BARBAS, Juan Alberto": {
+   "nombre": "Juan Barbas",
+   "nacimiento": 1959,
+   "ajuste": 0,
+   "objetivo": {
+    "1981": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 33 partidos en la Selección, 1979-1985: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CALDERON, Gabriel Humberto": {
+   "nombre": "Gabriel Calderón",
+   "nacimiento": 1960,
+   "ajuste": 0,
+   "objetivo": {
+    "1981": 66,
+    "1982": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 23 partidos en la Selección, 1980-1990: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "RINALDI, Jorge Roberto": {
+   "nombre": "Jorge Roberto Rinaldi",
+   "nacimiento": 1960,
+   "ajuste": 0,
+   "objetivo": {
+    "1984": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 14 partidos en la Selección, 1983-1985: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CAMINO, Julián": {
+   "nombre": "Julián Camino",
+   "nacimiento": 1959,
+   "ajuste": 0,
+   "objetivo": {
+    "1983": 66,
+    "1984": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 13 partidos en la Selección, 1983-1985: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DOMINICHI, Jorge Eduardo": {
+   "nombre": "Jorge Eduardo Dominichi",
+   "nacimiento": 1947,
+   "ajuste": 0,
+   "objetivo": {
+    "1971": 65,
+    "1972": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 13 partidos en la Selección, 1971-1972: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LORENZO, Néstor Gabriel": {
+   "nombre": "Néstor Gabriel Lorenzo",
+   "nacimiento": 1966,
+   "ajuste": 0,
+   "objetivo": {
+    "1989": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 13 partidos en la Selección, 1988-1990: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CHAZARRETA, Enrique Salvador": {
+   "nombre": "Enrique Chazarreta",
+   "nacimiento": 1947,
+   "ajuste": 0,
+   "objetivo": {
+    "1973": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 12 partidos en la Selección, 1973-1974: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "JUAREZ, Ernesto Humberto": {
+   "nombre": "Ernesto Humberto Juárez",
+   "nacimiento": 1935,
+   "ajuste": 0,
+   "objetivo": {
+    "1962": 65,
+    "1963": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 12 partidos en la Selección, 1962-1963: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SACCHI, Federico": {
+   "nombre": "Federico Sacchi",
+   "nacimiento": 1936,
+   "ajuste": 0,
+   "objetivo": {
+    "1961": 66,
+    "1962": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 15 partidos en la Selección, 1960-1965: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VIDAL, Miguel Angel": {
+   "nombre": "Miguel Ángel Vidal",
+   "nacimiento": 1936,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 66,
+    "1961": 65,
+    "1962": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 16 partidos en la Selección, 1960-1964: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PINEDA, Mauricio Héctor": {
+   "nombre": "Mauricio Héctor Pineda",
+   "nacimiento": 1975,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 65,
+    "1997": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 11 partidos en la Selección, 1996-1998: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BATTAGLIERO, José Pedro": {
+   "nombre": "José Pedro Battagliero",
+   "nacimiento": 1916,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 63,
+    "1945": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 10 partidos en la Selección, 1940-1945: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DIAZ, Rubén Osvaldo": {
+   "nombre": "Rubén Díaz",
+   "nacimiento": 1946,
+   "ajuste": 0,
+   "objetivo": {
+    "1970": 65,
+    "1971": 64,
+    "1972": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 10 partidos en la Selección, 1970-1972: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SOLARI, Jorge Raúl": {
+   "nombre": "Jorge Raúl Solari",
+   "nacimiento": 1940,
+   "ajuste": 0,
+   "objetivo": {
+    "1967": 62,
+    "1968": 64,
+    "1969": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 10 partidos en la Selección, 1966-1969: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ARAGUEZ, Manuel Leandro": {
+   "nombre": "Manuel Leandro Araguez",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1939": 63,
+    "1940": 61
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1938-1940: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ARRIETA, Luis Eduardo": {
+   "nombre": "Luis Eduardo Arrieta",
+   "nacimiento": 1919,
+   "ajuste": 0,
+   "objetivo": {
+    "1939": 64,
+    "1940": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1939-1941: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ESCUDERO, Marcelo Alejandro": {
+   "nombre": "Marcelo Alejandro Escudero",
+   "nacimiento": 1972,
+   "ajuste": 0,
+   "objetivo": {
+    "1995": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1994-1995: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "MINNITI, Héctor Salvador": {
+   "nombre": "Héctor Minniti",
+   "nacimiento": 1943,
+   "ajuste": 0,
+   "objetivo": {
+    "1968": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1968-1969: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PIAZZA, Osvaldo José": {
+   "nombre": "Osvaldo Piazza",
+   "nacimiento": 1947,
+   "ajuste": 0,
+   "objetivo": {
+    "1972": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1972-1972: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SEMENEWICZ, Alejandro Estanislao": {
+   "nombre": "Alejandro Estanislao Semenewicz",
+   "nacimiento": 1949,
+   "ajuste": 0,
+   "objetivo": {
+    "1972": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1972-1972: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "AGUIRRE, Roberto Rodolfo": {
+   "nombre": "Roberto Rodolfo Aguirre",
+   "nacimiento": 1942,
+   "ajuste": 0,
+   "objetivo": {
+    "1968": 63,
+    "1969": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1968-1969: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ALVAREZ, Carlos Alberto": {
+   "nombre": "Carlos Alberto Álvarez",
+   "nacimiento": 1935,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1960-1960: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "JIMENEZ, Walter Antonio": {
+   "nombre": "Walter Antonio Jiménez",
+   "nacimiento": 1938,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1960-1960: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "FERNANDEZ, Enrique Santiago": {
+   "nombre": "Enrique Fernández",
+   "nacimiento": 1944,
+   "ajuste": 0,
+   "objetivo": {
+    "1963": 61
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1963-1963: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LOIACONO, Francisco Ramón": {
+   "nombre": "Francisco Loiácono",
+   "nacimiento": 1935,
+   "ajuste": 0,
+   "objetivo": {
+    "1956": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1956-1956: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LOPEZ, Nelson Juan": {
+   "nombre": "Nelson Juan López",
+   "nacimiento": 1941,
+   "ajuste": 0,
+   "objetivo": {
+    "1967": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1967-1969: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SERRIZUELA, José Tiburcio": {
+   "nombre": "José Tiburcio Serrizuela",
+   "nacimiento": 1967,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1990-1990: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VILLARREAL, José Luis": {
+   "nombre": "José Luis Villarreal",
+   "nacimiento": 1968,
+   "ajuste": 0,
+   "objetivo": {
+    "1992": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1991-1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ABELEDO, Ramón Gregorio": {
+   "nombre": "Ramón Gregorio Abeledo",
+   "nacimiento": 1936,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 63,
+    "1962": 59
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1960-1962: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "ASAD, Julio Daniel": {
+   "nombre": "Julio Daniel Asad",
+   "nacimiento": 1951,
+   "ajuste": 0,
+   "objetivo": {
+    "1975": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1975-1976: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "D'ASCENZO, Edgardo Jorge": {
+   "nombre": "Edgardo Jorge D'Ascenzo",
+   "nacimiento": 1935,
+   "ajuste": 0,
+   "objetivo": {
+    "1960": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1960-1960: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GUERINI, Carlos Alfredo": {
+   "nombre": "Carlos Alfredo Guerini",
+   "nacimiento": 1952,
+   "ajuste": 0,
+   "objetivo": {
+    "1973": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1973-1973: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PENTRELLI, Luis": {
+   "nombre": "Luis Pentrelli",
+   "nacimiento": 1931,
+   "ajuste": 0,
+   "objetivo": {
+    "1956": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1956-1956: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VAZQUEZ, José Ricardo": {
+   "nombre": "José Ricardo Vázquez",
+   "nacimiento": 1940,
+   "ajuste": 0,
+   "objetivo": {
+    "1963": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 7 partidos en la Selección, 1963-1963: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "HEREDIA, Juan Carlos": {
+   "nombre": "Juan Carlos Heredia",
+   "nacimiento": 1922,
+   "ajuste": 0,
+   "objetivo": {
+    "1941": 61
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1940-1942: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LAFERRARA, Angel Ricardo": {
+   "nombre": "Ángel Ricardo Laferrara",
+   "nacimiento": 1916,
+   "ajuste": 0,
+   "objetivo": {
+    "1940": 63
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1940-1942: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "LOPEZ, Arcadio Julio": {
+   "nombre": "Arcadio Julio López",
+   "nacimiento": 1915,
+   "ajuste": 0,
+   "objetivo": {
+    "1935": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1931-1939: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "OCAÑO, Victorio Orlando": {
+   "nombre": "Victorio Orlando Ocaño",
+   "nacimiento": 1954,
+   "ajuste": 0,
+   "objetivo": {
+    "1975": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1975-1980: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PARDO, Mario": {
+   "nombre": "Mario Pardo",
+   "nacimiento": 1943,
+   "ajuste": 0,
+   "objetivo": {
+    "1967": 60
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1967-1968: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "RIVAROLA, Juan Antonio": {
+   "nombre": "Juan Antonio Rivarola",
+   "nacimiento": 1912,
+   "ajuste": 0,
+   "objetivo": {
+    "1932": 62
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1929-1935; campeón de América 1929: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SQUEO, Carlos Vicente": {
+   "nombre": "Carlos Vicente Squeo",
+   "nacimiento": 1949,
+   "ajuste": 0,
+   "objetivo": {
+    "1974": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1974-1974: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VILLAVERDE, Hugo Eduardo": {
+   "nombre": "Hugo Villaverde",
+   "nacimiento": 1954,
+   "ajuste": 0,
+   "objetivo": {
+    "1979": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 6 partidos en la Selección, 1979-1979: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SIMEONE, Diego Pablo": {
+   "nombre": "Diego Simeone",
+   "nacimiento": 1970,
+   "ajuste": 0,
+   "objetivo": {
+    "1990": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 108 partidos en la Selección, 1988-2002; campeón de América 1991, 1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VIVAS, Nelson David": {
+   "nombre": "Nelson Vivas",
+   "nacimiento": 1969,
+   "ajuste": 0,
+   "objetivo": {
+    "1995": 64,
+    "1996": 64
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 42 partidos en la Selección, 1994-2003: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PLACENTE, Diego Rodolfo": {
+   "nombre": "Diego Rodolfo Placente",
+   "nacimiento": 1977,
+   "ajuste": 0,
+   "objetivo": {
+    "2000": 68
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 22 partidos en la Selección, 2000-2005: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CRESPO, Hernán Jorge": {
+   "nombre": "Hernán Crespo",
+   "nacimiento": 1975,
+   "ajuste": 0,
+   "objetivo": {
+    "1995": 65
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 64 partidos en la Selección, 1995-2008: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "CANIGGIA, Claudio Paul": {
+   "nombre": "Claudio Caniggia",
+   "nacimiento": 1967,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 50 partidos en la Selección, 1987-2002; campeón de América 1991: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VERON, Juan Sebastián": {
+   "nombre": "Juan Sebastián Verón",
+   "nacimiento": 1975,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 67
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 75 partidos en la Selección, 1996-2011: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SENSINI, Roberto Néstor": {
+   "nombre": "Roberto Sensini",
+   "nacimiento": 1966,
+   "ajuste": 0,
+   "objetivo": {
+    "1988": 66
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 60 partidos en la Selección, 1987-2000: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "SOLARI, Santiago Hernán": {
+   "nombre": "Santiago Hernán Solari",
+   "nacimiento": 1976,
+   "ajuste": 0,
+   "objetivo": {
+    "1999": 61
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 11 partidos en la Selección, 1999-2004: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PAZ, Pablo Ariel": {
+   "nombre": "Pablo Ariel Paz",
+   "nacimiento": 1973,
+   "ajuste": 0,
+   "objetivo": {
+    "1996": 61
+   },
+   "sinFreno": true,
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 23 partidos en la Selección, 1996-1998: sus números de la liga (goles y pases) no lo muestran."
   }
  }
 }

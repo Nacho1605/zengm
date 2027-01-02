@@ -828,6 +828,13 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   jugador de rotación" (el usuario, 06/12); FMVP 1948 Veiga = la huelga de
   1948 (las últimas cinco fechas, con suplentes), hasta el 10/12: desde
   entonces, Cerviño (el mejor del campeón).
+- **Selección Argentina** (02/01/2027; el usuario mandó el anexo de Wikipedia: "deberás
+  utilizar de contexto"): `data/argentina/seleccion/lista.json` (partidos, años y títulos
+  de los 1.374, con su jugador del archivo), de `python3 -I
+  tools/argentina/seleccion-argentina.py ARCHIVO.json INFORME.md [ANTES.json]`. Mirarla al
+  valorar a un histórico, sobre todo defensores y mediocampistas; ojo con los que jugaron
+  en la Selección desde afuera. Los OVR que subieron por esto,
+  `seleccion/ovr-seleccion.json`.
 - **Olimpia de Plata y MVP:** los MVP de 1988 a 2000 son los que eligió el
   usuario el 31/12/2026 (`premios/decisiones-usuario.json`, "BDO"; tal cual en
   `premios/fuente/mvp-1988-2000-usuario-2026-12-31.txt`): Alfaro, Bochini (1989
