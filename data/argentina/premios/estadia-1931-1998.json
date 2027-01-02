@@ -122,7 +122,7 @@
 "dos clubes en el año": 1
 }
 },
-"oscar luppo": {
+"oscar antonio lupo": {
 "estadia": 1,
 "club": 34,
 "torneos": {
@@ -187,28 +187,28 @@
 }
 }
 },
-"HUR": {
-"miguel prestipino": {
-"estadia": 1,
+"VEL": {
+"oscar antonio lupo": {
+"estadia": 23,
 "club": 34,
 "torneos": {
-"dos clubes en el año": 1
-}
+"dos clubes en el año": 23
 }
 },
-"VEL": {
 "juan bautista romano": {
 "estadia": 4,
 "club": 34,
 "torneos": {
 "dos clubes en el año": 4
 }
+}
 },
-"oscar luppo": {
-"estadia": 23,
+"HUR": {
+"miguel prestipino": {
+"estadia": 1,
 "club": 34,
 "torneos": {
-"dos clubes en el año": 23
+"dos clubes en el año": 1
 }
 }
 },
@@ -3155,7 +3155,7 @@
 "Copa de Honor": 1
 }
 },
-"angel bosio": {
+"angel bossio": {
 "estadia": 17,
 "club": 34,
 "torneos": {
@@ -6195,7 +6195,7 @@
 "Campeonato Metropolitano": 1
 }
 },
-"carlos jorge minoian": {
+"carlos minoian": {
 "estadia": 22,
 "club": 37,
 "torneos": {
@@ -6920,7 +6920,7 @@
 "Campeonato Nacional": 1
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 15,
 "club": 37,
 "torneos": {
@@ -7196,7 +7196,7 @@
 "Campeonato Nacional": 7
 }
 },
-"cesar augusto laraignee": {
+"cesar laraignee": {
 "estadia": 22,
 "club": 39,
 "torneos": {
@@ -10317,7 +10317,7 @@
 "Campeonato Nacional": 4
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 14,
 "club": 50,
 "torneos": {
@@ -12833,7 +12833,7 @@
 "Campeonato Metropolitano": 11
 }
 },
-"cesar augusto laraignee": {
+"cesar laraignee": {
 "estadia": 34,
 "club": 47,
 "torneos": {
@@ -24760,7 +24760,7 @@
 "Campeonato Nacional": 14
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 40,
 "club": 54,
 "torneos": {
@@ -24916,7 +24916,7 @@
 "Campeonato Metropolitano": 9
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 14,
 "club": 54,
 "torneos": {
@@ -26480,7 +26480,7 @@
 "Campeonato Nacional": 5
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 18,
 "club": 32,
 "torneos": {
@@ -27794,7 +27794,7 @@
 "Campeonato Metropolitano": 12
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 36,
 "club": 50,
 "torneos": {
@@ -32396,7 +32396,7 @@
 "Campeonato Nacional": 7
 }
 },
-"hector rodolfo baley": {
+"hector baley": {
 "estadia": 36,
 "club": 52,
 "torneos": {
@@ -32522,7 +32522,7 @@
 "Campeonato Metropolitano": 17
 }
 },
-"daniel jose valencia": {
+"jose daniel valencia": {
 "estadia": 36,
 "club": 52,
 "torneos": {
@@ -36669,7 +36669,7 @@
 }
 },
 "EST": {
-"nestor oscar craviotto": {
+"nestor craviotto": {
 "estadia": 15,
 "club": 38,
 "torneos": {
@@ -36685,7 +36685,7 @@
 }
 },
 "IND": {
-"nestor oscar craviotto": {
+"nestor craviotto": {
 "estadia": 16,
 "club": 38,
 "torneos": {
@@ -39912,7 +39912,7 @@
 "Clausura 1993": 19
 }
 },
-"martin andres posse": {
+"martin posse": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -39979,7 +39979,7 @@
 "Apertura 1993": 13
 }
 },
-"jorge roberto quinteros": {
+"jorge quinteros": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -41423,7 +41423,7 @@
 "Clausura 1994": 4
 }
 },
-"sebastian ariel mendez": {
+"sebastian mendez": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -41841,7 +41841,7 @@
 "Apertura 1994": 1
 }
 },
-"gustavo jorge campagnuolo": {
+"gustavo campagnuolo": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -43071,7 +43071,7 @@
 "Clausura 1995": 3
 }
 },
-"martin andres posse": {
+"martin posse": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -43145,7 +43145,7 @@
 "Apertura 1995": 12
 }
 },
-"leonel fernando gancedo": {
+"leonel gancedo": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -43931,7 +43931,7 @@
 "Clausura 1996": 16
 }
 },
-"luis alberto carranza": {
+"beto carranza": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -44125,7 +44125,7 @@
 "Apertura 1995": 15
 }
 },
-"damian alejandro manso": {
+"damian manso": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -44647,7 +44647,7 @@
 "Clausura 1996": 11
 }
 },
-"luis alberto carranza": {
+"beto carranza": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -45824,7 +45824,7 @@
 "Apertura 1996": 3
 }
 },
-"diego gaston montenegro": {
+"rolfi montenegro": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -46236,7 +46236,7 @@
 "Clausura 1997": 12
 }
 },
-"carlos javier netto": {
+"carlos netto": {
 "estadia": 31,
 "club": 38,
 "torneos": {
@@ -46485,7 +46485,7 @@
 "Apertura 1996": 3
 }
 },
-"luis alberto carranza": {
+"beto carranza": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -46527,7 +46527,7 @@
 "Apertura 1996": 1
 }
 },
-"carlos javier netto": {
+"carlos netto": {
 "estadia": 3,
 "club": 38,
 "torneos": {
@@ -47190,7 +47190,7 @@
 "Clausura 1998": 1
 }
 },
-"luis alberto carranza": {
+"beto carranza": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -48050,7 +48050,7 @@
 "Clausura 1998": 10
 }
 },
-"ruben oscar capria": {
+"ruben capria": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -48169,7 +48169,7 @@
 "Clausura 1998": 13
 }
 },
-"fernando hector quiroz": {
+"fernando quiroz": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -48277,7 +48277,7 @@
 "Apertura 1997": 8
 }
 },
-"carlos javier netto": {
+"carlos netto": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -49916,7 +49916,7 @@
 "Clausura 1999": 6
 }
 },
-"leonel fernando gancedo": {
+"leonel gancedo": {
 "estadia": 19,
 "club": 38,
 "torneos": {
@@ -51418,7 +51418,7 @@
 "Clausura 2000": 18
 }
 },
-"diego gaston montenegro": {
+"rolfi montenegro": {
 "estadia": 19,
 "club": 38,
 "torneos": {

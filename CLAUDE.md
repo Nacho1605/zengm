@@ -834,7 +834,11 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   tools/argentina/seleccion-argentina.py ARCHIVO.json INFORME.md [ANTES.json]`. Mirarla al
   valorar a un histórico, sobre todo defensores y mediocampistas; ojo con los que jugaron
   en la Selección desde afuera. Los OVR que subieron por esto,
-  `seleccion/ovr-seleccion.json`.
+  `seleccion/ovr-seleccion.json`. Planteles campeones de la Copa América (capturas del
+  usuario): tal cual en `seleccion/copas-america-campeones.txt` (llegaron 1921-1955; faltan
+  1957, 1959, 1991, 1993, 2021 y 2024), que la herramienta pasa a "copasAmerica" de
+  `lista.json`. Un nacimiento estimado que no cierre con su primer partido en la Selección
+  se estima de nuevo con 20 años ahí ("nacimientoSeleccion" en `desde-juego.json`).
 - **Olimpia de Plata y MVP:** los MVP de 1988 a 2000 son los que eligió el
   usuario el 31/12/2026 (`premios/decisiones-usuario.json`, "BDO"; tal cual en
   `premios/fuente/mvp-1988-2000-usuario-2026-12-31.txt`): Alfaro, Bochini (1989

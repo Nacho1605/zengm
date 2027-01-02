@@ -1,0 +1,149 @@
+# Planteles campeones de la Copa América (Sudamericano), de las capturas que mandó el usuario
+# (02/01/2027: 1921 a 1955; 1957 a 2024, en otro mensaje). Dos capturas por torneo: el plantel
+# completo y el once inicial con las pelotas paradas. Tal cual: "*" = el nombre en dorado en la
+# captura; los números (1955), los de la captura; "/" = dos que se reparten el puesto.
+# Puestos de la captura: GK arquero, CB zaguero, DMF medio, SS segunda punta (entreala), AMF
+# mediapunta, RWF y LWF punteros, CF centrodelantero.
+
+== 1921
+GK: Américo TESORIERE*, Ernesto KIESSEL
+DF: Adolfo CELLI*, Florindo BEARZOTTI, Juan PRESTA
+MF: José LÓPEZ, Miguel DELLAVALLE, Emilio SOLARI, Alfredo ELLI
+FW: Pedro CALOMINO, Julio LIBONATTI*, Blas SARUPPO, Raúl ECHEVERRÍA, Vicente GONZÁLEZ, Gabino SOSA, Jaime CHAVÍN
+Once: GK TESORIERE, CB CELLI, CB BEARZOTTI, DMF LÓPEZ, DMF DELLAVALLE, DMF SOLARI, SS LIBONATTI, SS ECHEVERRÍA, RWF CALOMINO, LWF GONZÁLEZ, CF SARUPPO
+Capitán: Emilio Solari
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner izquierdo: Vicente González
+Córner derecho: Pedro Calomino
+Penal: Pedro Calomino
+
+== 1925
+GK: Américo TESORIERE*
+DF: Ludovico BIDOGLIO*, Ramón MUTIS*
+MF: Ángel Segundo MÉDICI, Luis VACCARO*, Mario FORTUNATO
+FW: Domingo TARASCONI*, Martín SÁNCHEZ, Juan Carlos IRURIETA, Manuel SEOANE*, Juan BIANCHI, Alfredo GARASINI, Antonio CERROTTI, Alejandro DE LOS SANTOS
+Once: GK TESORIERE, CB BIDOGLIO, CB MUTTIS, DMF MÉDICI, DMF VACCARO, DMF FORTUNATO, SS SÁNCHEZ, SS SEOANE, RWF TARASCONE, LWF BIANCHI, CF IRURIETA
+Capitán: Américo Tesoriere
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner izquierdo: Juan Bianchi
+Córner derecho: Domingo Tarascone
+Penal: Domingo Tarascone
+
+== 1927
+GK: Octavio DÍAZ, Ángel BOSSIO*
+DF: Ludovico BIDOGLIO*, Humberto RECANATINI*
+MF: Juan EVARISTO*, Luis MONTI*, Adolfo ZUMELZÚ, José FOSSA
+FW: Alfredo CARRICABERRY*, Juan José MAGLIO, Manuel FERREIRA*, Manuel SEOANE*, Segundo LUNA, Pedro OCHOA*, Raimundo ORSI*
+Once: GK DÍAZ, CB BIDOGLIO, CB RECANATINI, DMF EVARISTO, DMF MONTI, DMF ZUMELZÚ, SS MAGLIO, SS SEOANE, RWF CARRICABERRY, LWF LUNA, CF FERREIRA
+Capitán: Manuel Ferreira
+Tiro libre corto: Luis Monti
+Tiro libre largo: Luis Monti/Humberto Recanatini
+Tiro libre 2: -
+Córner izquierdo: Segundo Luna
+Córner derecho: Alfredo Carricaberry
+Penal: Humberto Recanatini
+
+== 1929
+GK: Ángel BOSSIO*, Juan BOTASSO*
+DF: Oscar TARRÍO, Fernando PATERNOSTER*, Alberto CUELLO, Edmundo PIAGGIO
+MF: Juan EVARISTO*, Adolfo ZUMELZÚ, Alberto CHIVIDINI, Rodolfo ORLANDINI, Pedro CHALÚ, Pablo BARTOLUCCI
+FW: Carlos PEUCELLE*, Juan RIVAROLA, Manuel FERREIRA*, Roberto CHERRO*, Mario EVARISTO*, Manuel SEOANE*, Alberto FASSORA, Natalio PERINETTI, Domingo TARASCONI*
+Once: GK BOSSIO, CB TARRÍO, CB PATERNOSTER, DMF J. EVARISTO, DMF ZUMELZÚ, DMF CHIVIDINI, SS RIVAROLA, SS CHERRO, RWF PEUCELLE, LWF M. EVARISTO, CF FERREIRA
+Capitán: Manuel Ferreira
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner izquierdo: Mario Evaristo
+Córner derecho: Carlos Peucelle
+Penal: Manuel Ferreira
+
+== 1937
+GK: Juan ESTRADA, Fernando BELLO*
+DF: Oscar TARRÍO, Juan Carlos IRIBARREN, Luis FAZIO, Alberto CUELLO
+MF: Antonio SASTRE*, José María MINELLA*, Celestino MARTÍNEZ, Héctor BLOTTO, Ernesto LAZZATTI*, Bartolomé COLOMBO
+FW: Carlos PEUCELLE*, Francisco VARALLO*, Alberto ZOZAYA*, Alejandro SCOPELLI*, Enrique GARCÍA*, Raúl EMEAL, Enrique GUAITA*, Roberto CHERRO*, Bernabé FERREYRA*, Vicente DE LA MATA*
+Once: GK ESTRADA / BELLO, CB TARRÍO, CB IRIBARREN, DMF SASTRE, DMF MINELLA / LAZZATTI, DMF MARTÍNEZ, SS VARALLO, SS SCOPELLI / CHERRO, RWF PEUCELLE, LWF GARCÍA, CF ZOZAYA
+Capitán: José Maria Minella | Francisco Varallo
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner izquierdo: Enrique García
+Córner derecho: Carlos Peucelle
+Penal: -
+
+== 1941
+GK: Juan ESTRADA, Sebastián GUALCO
+DF: José SALOMÓN*, Jorge ALBERTI*, Lorenzo GILLI, Sabino COLETTA
+MF: Bartolomé COLOMBO, José María MINELLA*, Roberto SBARRA, Juan GAYOL, Eusebio VIDELA, José BATAGLIERO, Gregorio ESPERÓN
+FW: Adolfo PEDERNERA*, José Manuel MORENO*, Juan MARVEZZI, Antonio SASTRE*, Enrique GARCÍA*, Luis ARRIETA, Alberto BELÉN, Gabino ARREGUI, Ricardo ALARCÓN
+Once: GK ESTRADA / GUALCO, CB SALOMÓN, CB ALBERTI, DMF COLOMBO, DMF MINELLA, DMF SBARRA, SS/AMF MORENO, SS/AMF SASTRE, RWF PEDERNERA, LWF GARCÍA, CF MARVEZZI
+Capitán: José María Minella
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner izquierdo: Enrique García
+Córner derecho: Adolfo Pedernera
+Penal: -
+
+== 1945
+GK: Héctor RICARDO, Fernando BELLO*
+DF: José SALOMÓN*, Rodolfo DE ZORZI*, Nicolás PALMA, Roberto YEBRA
+MF: Carlos SOSA*, Ángel PERUCCA*, Bartolomé COLOMBO, Oscar SASTRE, Natalio PESCIA*, Alfredo FOGEL, Enrique ESPINOSA
+FW: Juan Carlos MUÑOZ*, Norberto MÉNDEZ*, René PONTONI*, Rinaldo MARTINO*, Félix LOUSTAU*, Mario BOYÉ*, Armando FARRO*, Manuel PELEGRINA*, Juan José FERRARO, Vicente DE LA MATA*
+Once: GK RICARDO, CB SALOMÓN, CB DE ZORZI, DMF SOSA, DMF PERUCCA, DMF COLOMBO, SS/AMF MÉNDEZ, SS/AMF MARTINO, RWF MUÑOZ / BOYÉ, LWF LOUSTAU, CF PONTONI
+Capitán: José Salomón
+Tiro libre corto: Rinaldo Martino
+Tiro libre largo: Carlos Sosa
+Tiro libre 2: Mario Boyé
+Córner derecho: Juan Carlos Muñoz/Mario Boyé
+Córner izquierdo: Félix Loustau
+Penal: René Pontoni
+Suben en tiros libres y córners: ninguno
+
+== 1946
+GK: Claudio VACCA, Gabriel OGANDO
+DF: José SALOMÓN*, Juan Carlos SOBRERO, José Manuel MARANTE, Eduardo 'Zurdo' RODRÍGUEZ
+MF: Juan Carlos FONDA, León STREMBEL, Natalio PESCIA*, José RAMOS, Carlos SOSA*, Saúl ONGARO
+FW: Vicente DE LA MATA*, Norberto MÉNDEZ*, Adolfo PEDERNERA*, Ángel LABRUNA*, Félix LOUSTAU*, Ezra SUED, Mario BOYÉ*, René PONTONI*, Rinaldo MARTINO*, Juan Carlos SALVINI
+Once: GK VACCA, CB SALOMÓN, CB SOBRERO, DMF FONDA, DMF STREMBEL, DMF PESCIA, SS/AMF PEDERNERA, SS/AMF LABRUNA, RWF DE LA MATA / SALVINI, LWF LOUSTAU, CF MÉNDEZ
+Capitán: José Salomón
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner derecho: Vicente De La Mata/Juan Carlos Salvini
+Córner izquierdo: Félix Loustau
+Penal: Adolfo Pedernera/Saúl Ongaro
+Suben en tiros libres y córners: ninguno
+
+== 1947
+GK: Julio COZZI*, Obdulio DIANO
+DF: José Manuel MARANTE, Juan Carlos SOBRERO, Nicolás PALMA, Juan Carlos COLMAN
+MF: Norberto YÁCONO*, Angel PERUCCA*, Natalio PESCIA*, Néstor ROSSI*, Oscar SASTRE, Ernesto GUTIÉRREZ
+FW: Mario BOYÉ*, Norberto MÉNDEZ*, Alfredo DI STÉFANO*, José Manuel MORENO*, Félix LOUSTAU*, Ezra SUED, René PONTONI*, Camilo CERVINO*, Mario FERNÁNDEZ, Francisco CAMPANA
+Once: GK COZZI, CB MARANTE / COLMAN, CB SOBRERO, DMF YÁCONO, DMF PERUCCA, DMF PESCIA, SS/AMF MÉNDEZ, SS/AMF MORENO, RWF BOYÉ, LWF LOUSTAU, CF DI STÉFANO / PONTONI
+Capitán: José Marante
+Tiro libre corto: Mario Boyé
+Tiro libre largo: Mario Boyé
+Tiro libre 2: -
+Córner derecho: Mario Boyé
+Córner izquierdo: Félix Loustau
+Penal: Alfredo Di Stéfano
+Suben en tiros libres y córners: ninguno
+
+== 1955
+GK: 1 Julio MUSIMESSI, Roque MARRAPODI
+DF: 2 Pedro DELLACHA*, 3 Federico VAIRO*, 4 Juan LOMBARDO, Luis BAGNATTO, Juan Carlos COLMAN
+MF: 5 Eliseo MOURIÑO* (C), 6 Ernesto GUTIÉRREZ*, Gilberto SOLA, Arnaldo BALAY*, Guillermo LEGUÍA
+FW: 7 Rodolfo MICHELI, 8 Carlos CECCONATO, 9 Ricardo BONELLI, 10 Ernesto GRILLO*, 11 Osvaldo CRUZ, José BORELLO, Ángel LABRUNA*, Norberto CONDE, Santiago VERNAZZA*, Ernesto CUCCHIARONI*
+Once: GK MUSIMESSI, CB LOMBARDO, CB DELLACHA, CB VAIRO, DMF MOURIÑO / BALAY, DMF GUTIÉRREZ, SS/AMF CECCONATO, SS/AMF GRILLO / LABRUNA, RWF MICHELI, LWF CRUZ / CUCCHIARONI, CF BONELLI / BORELLO
+Capitán: Eliseo Mouriño | Ángel Labruna
+Tiro libre corto: -
+Tiro libre largo: -
+Tiro libre 2: -
+Córner derecho: Rodolfo Micheli
+Córner izquierdo: Osvaldo Cruz/Ernesto Cucchiaroni
+Penal: Ricardo Bonelli

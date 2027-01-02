@@ -1,5 +1,5 @@
 {
-"_nota": "Jugadores de la Selección Argentina (partidos contra selecciones), del anexo de Wikipedia que mandó el usuario el 02/01/2027 (CC BY-SA). 'archivo': nombre y nacimiento en nuestro archivo, para los que jugaron en la Selección entre 1931 y 2001. Goles en negativo: recibidos (arqueros). Lo escribe tools/argentina/seleccion-argentina.py.",
+"_nota": "Jugadores de la Selección Argentina (partidos contra selecciones), del anexo de Wikipedia que mandó el usuario el 02/01/2027 (CC BY-SA). 'archivo': nombre y nacimiento en nuestro archivo, para los que jugaron en la Selección entre 1925 y 2001. Goles en negativo: recibidos (arqueros). Lo escribe tools/argentina/seleccion-argentina.py.",
 "jugadores": [
 {
 "nombre": "Abbatángelo, Donato",
@@ -404,7 +404,11 @@
 "goles": 0,
 "desde": 1928,
 "hasta": 1929,
-"logros": []
+"logros": [],
+"archivo": [
+"Jorge Alonso",
+1908
+]
 },
 {
 "nombre": "Alonso, Norberto",
@@ -446,7 +450,11 @@
 "goles": -1,
 "desde": 1930,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Eduardo Alterio",
+1912
+]
 },
 {
 "nombre": "Álvarez, Carlos",
@@ -811,7 +819,11 @@
 "goles": 0,
 "desde": 1928,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Juan Gregorio Arrillaga",
+1908
+]
 },
 {
 "nombre": "Arruabarrena, Rodolfo",
@@ -1242,7 +1254,11 @@
 "goles": 0,
 "desde": 1924,
 "hasta": 1932,
-"logros": []
+"logros": [],
+"archivo": [
+"Pablo Juan Bartolucci",
+1904
+]
 },
 {
 "nombre": "Basanta, José María",
@@ -1826,6 +1842,10 @@
 "Campeonato Sudamericano 1925",
 "Campeonato Sudamericano 1927",
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928"
+],
+"archivo": [
+"Ludovico Bidoglio",
+1900
 ]
 },
 {
@@ -2063,7 +2083,11 @@
 "goles": 0,
 "desde": 1930,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Camilo Antonio Bonelli",
+1912
+]
 },
 {
 "nombre": "Bonelli, Ricardo",
@@ -2232,6 +2256,10 @@
 "logros": [
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Juan Bottaso",
+1908
 ]
 },
 {
@@ -3253,6 +3281,10 @@
 "logros": [
 "Campeonato Sudamericano 1927",
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928"
+],
+"archivo": [
+"Alfredo Demetrio Carricaberry",
+1903
 ]
 },
 {
@@ -3628,8 +3660,8 @@
 "hasta": 1933,
 "logros": [],
 "archivo": [
-"Pedro José Chalu",
-1912
+"Pedro José Chalú",
+1909
 ]
 },
 {
@@ -3748,6 +3780,10 @@
 "logros": [
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Alberto Chividini",
+1906
 ]
 },
 {
@@ -4552,6 +4588,10 @@
 "hasta": 1930,
 "logros": [
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"José Della Torre",
+1906
 ]
 },
 {
@@ -4844,6 +4884,10 @@
 "logros": [
 "Campeonato Sudamericano 1927",
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928"
+],
+"archivo": [
+"Octavio Díaz",
+1900
 ]
 },
 {
@@ -5274,7 +5318,7 @@
 "Campeonato Sudamericano 1941"
 ],
 "archivo": [
-"Gregorio Juan Esperon",
+"Gregorio Juan Esperón",
 1913
 ]
 },
@@ -5360,6 +5404,10 @@
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928",
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Juan Evaristo",
+1902
 ]
 },
 {
@@ -5372,6 +5420,10 @@
 "logros": [
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Mario Evaristo",
+1908
 ]
 },
 {
@@ -5734,6 +5786,10 @@
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928",
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Manuel Ferreira",
+1905
 ]
 },
 {
@@ -6013,6 +6069,10 @@
 "hasta": 1927,
 "logros": [
 "Campeonato Sudamericano 1927"
+],
+"archivo": [
+"José Hipólito Fossa",
+1904
 ]
 },
 {
@@ -6024,8 +6084,8 @@
 "hasta": 1931,
 "logros": [],
 "archivo": [
-"Domingo Fossatti",
-1911
+"Domingo Atilio Fossati",
+1912
 ]
 },
 {
@@ -6221,6 +6281,10 @@
 "hasta": 1930,
 "logros": [
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928"
+],
+"archivo": [
+"Ambrosio Enrique Gainzarain",
+1912
 ]
 },
 {
@@ -7069,7 +7133,11 @@
 "goles": 0,
 "desde": 1930,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Luis Gómez",
+1912
+]
 },
 {
 "nombre": "Gómez, Marcelo",
@@ -7929,7 +7997,11 @@
 "goles": -4,
 "desde": 1923,
 "hasta": 1925,
-"logros": []
+"logros": [],
+"archivo": [
+"Jorge Félix Iribarren",
+1898
+]
 },
 {
 "nombre": "Irribarren, Juan",
@@ -8199,7 +8271,11 @@
 "goles": 0,
 "desde": 1929,
 "hasta": 1929,
-"logros": []
+"logros": [],
+"archivo": [
+"Esteban Kuko",
+1909
+]
 },
 {
 "nombre": "Labruna, Ángel",
@@ -8733,7 +8809,7 @@
 "logros": [],
 "archivo": [
 "Arcadio Julio López",
-1915
+1911
 ]
 },
 {
@@ -9012,8 +9088,8 @@
 "hasta": 1932,
 "logros": [],
 "archivo": [
-"Oscar Luppo",
-1911
+"Oscar Antonio Lupo",
+1912
 ]
 },
 {
@@ -9179,6 +9255,10 @@
 "hasta": 1931,
 "logros": [
 "Campeonato Sudamericano 1927"
+],
+"archivo": [
+"Juan Félix Maglio",
+1905
 ]
 },
 {
@@ -9386,7 +9466,11 @@
 "goles": 0,
 "desde": 1928,
 "hasta": 1928,
-"logros": []
+"logros": [],
+"archivo": [
+"Pedro Marassi",
+1908
+]
 },
 {
 "nombre": "Márcico, Alberto",
@@ -9697,7 +9781,7 @@
 "Campeonato Sudamericano 1941"
 ],
 "archivo": [
-"Juan Andrés Marvezy",
+"Juan Andrés Marvezzi",
 1917
 ]
 },
@@ -10395,7 +10479,11 @@
 "goles": 0,
 "desde": 1929,
 "hasta": 1929,
-"logros": []
+"logros": [],
+"archivo": [
+"Gerardo Moreyras",
+1909
+]
 },
 {
 "nombre": "Morgada, Ismael",
@@ -10404,7 +10492,11 @@
 "goles": 0,
 "desde": 1929,
 "hasta": 1929,
-"logros": []
+"logros": [],
+"archivo": [
+"Ismael Morgada",
+1903
+]
 },
 {
 "nombre": "Morgan, Eduardo",
@@ -10594,6 +10686,10 @@
 "logros": [
 "Campeonato Sudamericano 1925",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Ramón Muttis",
+1899
 ]
 },
 {
@@ -10852,6 +10948,10 @@
 "logros": [
 "Campeonato Sudamericano 1927",
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928"
+],
+"archivo": [
+"Pedro Ochoa",
+1900
 ]
 },
 {
@@ -11534,6 +11634,10 @@
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928",
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Fernando Paternoster",
+1908
 ]
 },
 {
@@ -11737,7 +11841,11 @@
 "goles": 0,
 "desde": 1927,
 "hasta": 1927,
-"logros": []
+"logros": [],
+"archivo": [
+"Donato Alberto Penella",
+1907
+]
 },
 {
 "nombre": "Pentrelli, Luis",
@@ -11913,6 +12021,10 @@
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928",
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Natalio Perinetti",
+1900
 ]
 },
 {
@@ -12653,6 +12765,10 @@
 "hasta": 1931,
 "logros": [
 "Campeonato Sudamericano 1927"
+],
+"archivo": [
+"Humberto Juan Recanatini",
+1899
 ]
 },
 {
@@ -12858,7 +12974,7 @@
 ],
 "archivo": [
 "Juan Antonio Rivarola",
-1912
+1909
 ]
 },
 {
@@ -13791,7 +13907,11 @@
 "goles": 0,
 "desde": 1928,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Leonardo Sandoval",
+1908
+]
 },
 {
 "nombre": "Sandoval, Raimundo",
@@ -14266,6 +14386,10 @@
 "Campeonato Sudamericano 1925",
 "Campeonato Sudamericano 1927",
 "Campeonato Sudamericano 1929"
+],
+"archivo": [
+"Manuel Seoane",
+1902
 ]
 },
 {
@@ -14667,7 +14791,7 @@
 ],
 "archivo": [
 "Carlos Spadaro",
-1912
+1908
 ]
 },
 {
@@ -14686,7 +14810,11 @@
 "goles": 2,
 "desde": 1930,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Francisco Sponda",
+1912
+]
 },
 {
 "nombre": "Squeo, Carlos",
@@ -14944,6 +15072,10 @@
 "logros": [
 "Campeonato Sudamericano 1925",
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928"
+],
+"archivo": [
+"Domingo Tarasconi",
+1903
 ]
 },
 {
@@ -15776,7 +15908,11 @@
 "goles": 0,
 "desde": 1930,
 "hasta": 1930,
-"logros": []
+"logros": [],
+"archivo": [
+"Olegario Viegas",
+1911
+]
 },
 {
 "nombre": "Vieyro, Ernesto",
@@ -16374,6 +16510,10 @@
 "Fútbol en los Juegos Olímpicos de Ámsterdam 1928",
 "Campeonato Sudamericano 1929",
 "Copa Mundial de Fútbol de 1930"
+],
+"archivo": [
+"Adolfo Bernabé Zumelzú",
+1907
 ]
 },
 {
@@ -18035,5 +18175,1990 @@
 "linea": "Delantero"
 }
 ]
+},
+"copasAmerica": {
+"1921": {
+"plantel": [
+{
+"nombre": "Américo TESORIERE",
+"linea": "GK",
+"destacado": true,
+"titular": "GK",
+"anexo": "Tesoriere, Américo"
+},
+{
+"nombre": "Ernesto KIESSEL",
+"linea": "GK",
+"anexo": "Kiessel, Ernesto"
+},
+{
+"nombre": "Adolfo CELLI",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Celli, Adolfo"
+},
+{
+"nombre": "Florindo BEARZOTTI",
+"linea": "DF",
+"titular": "CB",
+"anexo": "Bearzotti, Florindo"
+},
+{
+"nombre": "Juan PRESTA",
+"linea": "DF",
+"anexo": "Presta, Juan"
+},
+{
+"nombre": "José LÓPEZ",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "López, José"
+},
+{
+"nombre": "Miguel DELLAVALLE",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Dellavalle, Miguel"
+},
+{
+"nombre": "Emilio SOLARI",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Solari, Emilio"
+},
+{
+"nombre": "Alfredo ELLI",
+"linea": "MF"
+},
+{
+"nombre": "Pedro CALOMINO",
+"linea": "FW",
+"titular": "RWF",
+"anexo": "Calomino, Pedro"
+},
+{
+"nombre": "Julio LIBONATTI",
+"linea": "FW",
+"destacado": true,
+"titular": "SS",
+"anexo": "Libonatti, Julio"
+},
+{
+"nombre": "Blas SARUPPO",
+"linea": "FW",
+"titular": "CF",
+"anexo": "Saruppo, Blas"
+},
+{
+"nombre": "Raúl ECHEVERRÍA",
+"linea": "FW",
+"titular": "SS",
+"anexo": "Echeverría, Raúl"
+},
+{
+"nombre": "Vicente GONZÁLEZ",
+"linea": "FW",
+"titular": "LWF",
+"anexo": "González, Vicente"
+},
+{
+"nombre": "Gabino SOSA",
+"linea": "FW",
+"anexo": "Sosa, Gabino"
+},
+{
+"nombre": "Jaime CHAVÍN",
+"linea": "FW",
+"anexo": "Chavín, Jaime"
+}
+],
+"Capitán": "Emilio Solari",
+"Córner izquierdo": "Vicente González",
+"Córner derecho": "Pedro Calomino",
+"Penal": "Pedro Calomino"
+},
+"1925": {
+"plantel": [
+{
+"nombre": "Américo TESORIERE",
+"linea": "GK",
+"destacado": true,
+"titular": "GK",
+"anexo": "Tesoriere, Américo"
+},
+{
+"nombre": "Ludovico BIDOGLIO",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Bidoglio, Ludovico",
+"archivo": [
+"Ludovico Bidoglio",
+1900
+]
+},
+{
+"nombre": "Ramón MUTIS",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Mutis, Ramón",
+"archivo": [
+"Ramón Muttis",
+1899
+]
+},
+{
+"nombre": "Ángel Segundo MÉDICI",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Médici, Segundo"
+},
+{
+"nombre": "Luis VACCARO",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Vaccaro, Luis"
+},
+{
+"nombre": "Mario FORTUNATO",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Fortunato, Mario"
+},
+{
+"nombre": "Domingo TARASCONI",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF",
+"anexo": "Tarasconi, Domingo",
+"archivo": [
+"Domingo Tarasconi",
+1903
+]
+},
+{
+"nombre": "Martín SÁNCHEZ",
+"linea": "FW",
+"titular": "SS",
+"anexo": "Sánchez, Martín"
+},
+{
+"nombre": "Juan Carlos IRURIETA",
+"linea": "FW",
+"titular": "CF",
+"anexo": "Irurieta, Juan Carlos"
+},
+{
+"nombre": "Manuel SEOANE",
+"linea": "FW",
+"destacado": true,
+"titular": "SS",
+"anexo": "Seoane, Manuel",
+"archivo": [
+"Manuel Seoane",
+1902
+]
+},
+{
+"nombre": "Juan BIANCHI",
+"linea": "FW",
+"titular": "LWF",
+"anexo": "Bianchi, Juan"
+},
+{
+"nombre": "Alfredo GARASINI",
+"linea": "FW",
+"anexo": "Garassini, Alfredo"
+},
+{
+"nombre": "Antonio CERROTTI",
+"linea": "FW",
+"anexo": "Cerotti, Antonio"
+},
+{
+"nombre": "Alejandro DE LOS SANTOS",
+"linea": "FW",
+"anexo": "De Los Santos, Alejandro"
+}
+],
+"Capitán": "Américo Tesoriere",
+"Córner izquierdo": "Juan Bianchi",
+"Córner derecho": "Domingo Tarascone",
+"Penal": "Domingo Tarascone"
+},
+"1927": {
+"plantel": [
+{
+"nombre": "Octavio DÍAZ",
+"linea": "GK",
+"titular": "GK",
+"anexo": "Díaz, Octavio",
+"archivo": [
+"Octavio Díaz",
+1900
+]
+},
+{
+"nombre": "Ángel BOSSIO",
+"linea": "GK",
+"destacado": true,
+"anexo": "Bossio, Ángel",
+"archivo": [
+"Ángel Bossio",
+1905
+]
+},
+{
+"nombre": "Ludovico BIDOGLIO",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Bidoglio, Ludovico",
+"archivo": [
+"Ludovico Bidoglio",
+1900
+]
+},
+{
+"nombre": "Humberto RECANATINI",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Recanatini, Humberto",
+"archivo": [
+"Humberto Juan Recanatini",
+1899
+]
+},
+{
+"nombre": "Juan EVARISTO",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Evaristo, Juan",
+"archivo": [
+"Juan Evaristo",
+1902
+]
+},
+{
+"nombre": "Luis MONTI",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Monti, Luis"
+},
+{
+"nombre": "Adolfo ZUMELZÚ",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Zumelzú, Adolfo",
+"archivo": [
+"Adolfo Bernabé Zumelzú",
+1907
+]
+},
+{
+"nombre": "José FOSSA",
+"linea": "MF",
+"anexo": "Fossa, José",
+"archivo": [
+"José Hipólito Fossa",
+1904
+]
+},
+{
+"nombre": "Alfredo CARRICABERRY",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF",
+"anexo": "Carricaberry, Alfredo",
+"archivo": [
+"Alfredo Demetrio Carricaberry",
+1903
+]
+},
+{
+"nombre": "Juan José MAGLIO",
+"linea": "FW",
+"titular": "SS",
+"anexo": "Maglio, Juan",
+"archivo": [
+"Juan Félix Maglio",
+1905
+]
+},
+{
+"nombre": "Manuel FERREIRA",
+"linea": "FW",
+"destacado": true,
+"titular": "CF",
+"anexo": "Ferreira, Manuel",
+"archivo": [
+"Manuel Ferreira",
+1905
+]
+},
+{
+"nombre": "Manuel SEOANE",
+"linea": "FW",
+"destacado": true,
+"titular": "SS",
+"anexo": "Seoane, Manuel",
+"archivo": [
+"Manuel Seoane",
+1902
+]
+},
+{
+"nombre": "Segundo LUNA",
+"linea": "FW",
+"titular": "LWF",
+"anexo": "Luna, Segundo"
+},
+{
+"nombre": "Pedro OCHOA",
+"linea": "FW",
+"destacado": true,
+"anexo": "Ochoa, Pedro",
+"archivo": [
+"Pedro Ochoa",
+1900
+]
+},
+{
+"nombre": "Raimundo ORSI",
+"linea": "FW",
+"destacado": true,
+"anexo": "Orsi, Raimundo",
+"archivo": [
+"Raimundo Orsi",
+1901
+]
+}
+],
+"Capitán": "Manuel Ferreira",
+"Tiro libre corto": "Luis Monti",
+"Tiro libre largo": "Luis Monti/Humberto Recanatini",
+"Córner izquierdo": "Segundo Luna",
+"Córner derecho": "Alfredo Carricaberry",
+"Penal": "Humberto Recanatini"
+},
+"1929": {
+"plantel": [
+{
+"nombre": "Ángel BOSSIO",
+"linea": "GK",
+"destacado": true,
+"titular": "GK",
+"anexo": "Bossio, Ángel",
+"archivo": [
+"Ángel Bossio",
+1905
+]
+},
+{
+"nombre": "Juan BOTASSO",
+"linea": "GK",
+"destacado": true,
+"anexo": "Botasso, Juan",
+"archivo": [
+"Juan Bottaso",
+1908
+]
+},
+{
+"nombre": "Oscar TARRÍO",
+"linea": "DF",
+"titular": "CB",
+"anexo": "Tarrío, Oscar",
+"archivo": [
+"Oscar Tarrío",
+1909
+]
+},
+{
+"nombre": "Fernando PATERNOSTER",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Paternoster, Fernando",
+"archivo": [
+"Fernando Paternoster",
+1908
+]
+},
+{
+"nombre": "Alberto CUELLO",
+"linea": "DF",
+"anexo": "Cuello, Alberto",
+"archivo": [
+"Alberto Cuello",
+1908
+]
+},
+{
+"nombre": "Edmundo PIAGGIO",
+"linea": "DF",
+"archivo": [
+"Edmundo Piaggio",
+1909
+]
+},
+{
+"nombre": "Juan EVARISTO",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Evaristo, Juan",
+"archivo": [
+"Juan Evaristo",
+1902
+]
+},
+{
+"nombre": "Adolfo ZUMELZÚ",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Zumelzú, Adolfo",
+"archivo": [
+"Adolfo Bernabé Zumelzú",
+1907
+]
+},
+{
+"nombre": "Alberto CHIVIDINI",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Chividini, Alberto",
+"archivo": [
+"Alberto Chividini",
+1906
+]
+},
+{
+"nombre": "Rodolfo ORLANDINI",
+"linea": "MF",
+"anexo": "Orlandini, Rodolfo"
+},
+{
+"nombre": "Pedro CHALÚ",
+"linea": "MF",
+"archivo": [
+"Pedro José Chalú",
+1909
+]
+},
+{
+"nombre": "Pablo BARTOLUCCI",
+"linea": "MF",
+"anexo": "Bartolucci, Pablo",
+"archivo": [
+"Pablo Juan Bartolucci",
+1904
+]
+},
+{
+"nombre": "Carlos PEUCELLE",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF",
+"anexo": "Peucelle, Carlos",
+"archivo": [
+"Carlos Peucelle",
+1908
+]
+},
+{
+"nombre": "Juan RIVAROLA",
+"linea": "FW",
+"titular": "SS",
+"anexo": "Rivarola, Antonio",
+"archivo": [
+"Juan Antonio Rivarola",
+1909
+]
+},
+{
+"nombre": "Manuel FERREIRA",
+"linea": "FW",
+"destacado": true,
+"titular": "CF",
+"anexo": "Ferreira, Manuel",
+"archivo": [
+"Manuel Ferreira",
+1905
+]
+},
+{
+"nombre": "Roberto CHERRO",
+"linea": "FW",
+"destacado": true,
+"titular": "SS",
+"anexo": "Cherro, Roberto",
+"archivo": [
+"Roberto Cherro",
+1907
+]
+},
+{
+"nombre": "Mario EVARISTO",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF",
+"anexo": "Evaristo, Mario",
+"archivo": [
+"Mario Evaristo",
+1908
+]
+},
+{
+"nombre": "Manuel SEOANE",
+"linea": "FW",
+"destacado": true,
+"anexo": "Seoane, Manuel",
+"archivo": [
+"Manuel Seoane",
+1902
+]
+},
+{
+"nombre": "Alberto FASSORA",
+"linea": "FW",
+"archivo": [
+"Alberto Fassora",
+1909
+]
+},
+{
+"nombre": "Natalio PERINETTI",
+"linea": "FW",
+"anexo": "Perinetti, Natalio",
+"archivo": [
+"Natalio Perinetti",
+1900
+]
+},
+{
+"nombre": "Domingo TARASCONI",
+"linea": "FW",
+"destacado": true,
+"anexo": "Tarasconi, Domingo",
+"archivo": [
+"Domingo Tarasconi",
+1903
+]
+}
+],
+"Capitán": "Manuel Ferreira",
+"Córner izquierdo": "Mario Evaristo",
+"Córner derecho": "Carlos Peucelle",
+"Penal": "Manuel Ferreira"
+},
+"1937": {
+"plantel": [
+{
+"nombre": "Juan ESTRADA",
+"linea": "GK",
+"titular": "GK (compartido)",
+"anexo": "Estrada, Juan",
+"archivo": [
+"Juan Estrada",
+1912
+]
+},
+{
+"nombre": "Fernando BELLO",
+"linea": "GK",
+"destacado": true,
+"titular": "GK (compartido)",
+"anexo": "Bello, Fernando",
+"archivo": [
+"Fernando Bello",
+1910
+]
+},
+{
+"nombre": "Oscar TARRÍO",
+"linea": "DF",
+"titular": "CB",
+"anexo": "Tarrío, Oscar",
+"archivo": [
+"Oscar Tarrío",
+1909
+]
+},
+{
+"nombre": "Juan Carlos IRIBARREN",
+"linea": "DF",
+"titular": "CB",
+"anexo": "Irribarren, Juan",
+"archivo": [
+"Juan Carlos Iribarren",
+1901
+]
+},
+{
+"nombre": "Luis FAZIO",
+"linea": "DF",
+"anexo": "Fazio, Luis",
+"archivo": [
+"Luis Manuel Fazio",
+1911
+]
+},
+{
+"nombre": "Alberto CUELLO",
+"linea": "DF",
+"anexo": "Cuello, Alberto",
+"archivo": [
+"Alberto Cuello",
+1908
+]
+},
+{
+"nombre": "Antonio SASTRE",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Sastre, Antonio",
+"archivo": [
+"Antonio Sastre",
+1911
+]
+},
+{
+"nombre": "José María MINELLA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF (compartido)",
+"anexo": "Minella, José",
+"archivo": [
+"José María Minella",
+1909
+]
+},
+{
+"nombre": "Celestino MARTÍNEZ",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Martínez, Celestino",
+"archivo": [
+"Celestino Martínez",
+1914
+]
+},
+{
+"nombre": "Héctor BLOTTO",
+"linea": "MF",
+"anexo": "Blotto, Héctor",
+"archivo": [
+"Héctor Blotto",
+1913
+]
+},
+{
+"nombre": "Ernesto LAZZATTI",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF (compartido)",
+"anexo": "Lazzatti, Ernesto",
+"archivo": [
+"Ernesto Lazzatti",
+1914
+]
+},
+{
+"nombre": "Bartolomé COLOMBO",
+"linea": "MF",
+"anexo": "Colombo, Bartolomé",
+"archivo": [
+"Bartolomé Colombo",
+1914
+]
+},
+{
+"nombre": "Carlos PEUCELLE",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF",
+"anexo": "Peucelle, Carlos",
+"archivo": [
+"Carlos Peucelle",
+1908
+]
+},
+{
+"nombre": "Francisco VARALLO",
+"linea": "FW",
+"destacado": true,
+"titular": "SS",
+"anexo": "Varallo, Francisco",
+"archivo": [
+"Francisco Varallo",
+1910
+]
+},
+{
+"nombre": "Alberto ZOZAYA",
+"linea": "FW",
+"destacado": true,
+"titular": "CF",
+"anexo": "Zozaya, Alberto",
+"archivo": [
+"Alberto Zozaya",
+1908
+]
+},
+{
+"nombre": "Alejandro SCOPELLI",
+"linea": "FW",
+"destacado": true,
+"titular": "SS (compartido)",
+"anexo": "Scopelli, Alejandro",
+"archivo": [
+"Alejandro Scopelli",
+1908
+]
+},
+{
+"nombre": "Enrique GARCÍA",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF",
+"anexo": "García, Enrique",
+"archivo": [
+"Enrique García",
+1912
+]
+},
+{
+"nombre": "Raúl EMEAL",
+"linea": "FW",
+"archivo": [
+"Raúl Florio Emeal",
+1914
+]
+},
+{
+"nombre": "Enrique GUAITA",
+"linea": "FW",
+"destacado": true,
+"anexo": "Guaita, Enrique",
+"archivo": [
+"Enrique Guaita",
+1910
+]
+},
+{
+"nombre": "Roberto CHERRO",
+"linea": "FW",
+"destacado": true,
+"titular": "SS (compartido)",
+"anexo": "Cherro, Roberto",
+"archivo": [
+"Roberto Cherro",
+1907
+]
+},
+{
+"nombre": "Bernabé FERREYRA",
+"linea": "FW",
+"destacado": true,
+"anexo": "Ferreyra, Bernabé",
+"archivo": [
+"Bernabé Ferreyra",
+1909
+]
+},
+{
+"nombre": "Vicente DE LA MATA",
+"linea": "FW",
+"destacado": true,
+"anexo": "De La Mata, Vicente",
+"archivo": [
+"Vicente de la Mata",
+1918
+]
+}
+],
+"Capitán": "José Maria Minella | Francisco Varallo",
+"Córner izquierdo": "Enrique García",
+"Córner derecho": "Carlos Peucelle"
+},
+"1941": {
+"plantel": [
+{
+"nombre": "Juan ESTRADA",
+"linea": "GK",
+"titular": "GK (compartido)",
+"anexo": "Estrada, Juan",
+"archivo": [
+"Juan Estrada",
+1912
+]
+},
+{
+"nombre": "Sebastián GUALCO",
+"linea": "GK",
+"titular": "GK (compartido)",
+"anexo": "Gualco, Sebastián",
+"archivo": [
+"Sebastián Gualco",
+1912
+]
+},
+{
+"nombre": "José SALOMÓN",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Salomón, José",
+"archivo": [
+"José Salomón",
+1916
+]
+},
+{
+"nombre": "Jorge ALBERTI",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Alberti, Jorge",
+"archivo": [
+"Jorge Alberti",
+1912
+]
+},
+{
+"nombre": "Lorenzo GILLI",
+"linea": "DF",
+"archivo": [
+"Lorenzo Gilli",
+1905
+]
+},
+{
+"nombre": "Sabino COLETTA",
+"linea": "DF",
+"anexo": "Coletta, Sabino",
+"archivo": [
+"Sabino Coletta",
+1914
+]
+},
+{
+"nombre": "Bartolomé COLOMBO",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Colombo, Bartolomé",
+"archivo": [
+"Bartolomé Colombo",
+1914
+]
+},
+{
+"nombre": "José María MINELLA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Minella, José",
+"archivo": [
+"José María Minella",
+1909
+]
+},
+{
+"nombre": "Roberto SBARRA",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Sbarra, Roberto",
+"archivo": [
+"Roberto Sbarra",
+1912
+]
+},
+{
+"nombre": "Juan GAYOL",
+"linea": "MF",
+"anexo": "Gayol, Juan",
+"archivo": [
+"Juan Feliciano Gayol",
+1919
+]
+},
+{
+"nombre": "Eusebio VIDELA",
+"linea": "MF",
+"anexo": "Videla, Eusebio",
+"archivo": [
+"Eusebio Videla",
+1915
+]
+},
+{
+"nombre": "José BATAGLIERO",
+"linea": "MF",
+"anexo": "Battagliero, José",
+"archivo": [
+"José Pedro Battagliero",
+1916
+]
+},
+{
+"nombre": "Gregorio ESPERÓN",
+"linea": "MF",
+"anexo": "Esperón, Gregorio",
+"archivo": [
+"Gregorio Juan Esperón",
+1913
+]
+},
+{
+"nombre": "Adolfo PEDERNERA",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF",
+"anexo": "Pedernera, Adolfo",
+"archivo": [
+"Adolfo Pedernera",
+1918
+]
+},
+{
+"nombre": "José Manuel MORENO",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Moreno, José Manuel",
+"archivo": [
+"José Manuel Moreno",
+1916
+]
+},
+{
+"nombre": "Juan MARVEZZI",
+"linea": "FW",
+"titular": "CF",
+"anexo": "Marvezzi, Juan",
+"archivo": [
+"Juan Andrés Marvezzi",
+1917
+]
+},
+{
+"nombre": "Antonio SASTRE",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Sastre, Antonio",
+"archivo": [
+"Antonio Sastre",
+1911
+]
+},
+{
+"nombre": "Enrique GARCÍA",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF",
+"anexo": "García, Enrique",
+"archivo": [
+"Enrique García",
+1912
+]
+},
+{
+"nombre": "Luis ARRIETA",
+"linea": "FW",
+"anexo": "Arrieta, Luis",
+"archivo": [
+"Luis Eduardo Arrieta",
+1919
+]
+},
+{
+"nombre": "Alberto BELÉN",
+"linea": "FW",
+"anexo": "Belén, Alberto",
+"archivo": [
+"Alberto Edmundo Belén",
+1917
+]
+},
+{
+"nombre": "Gabino ARREGUI",
+"linea": "FW",
+"anexo": "Arregui, Gabino",
+"archivo": [
+"Gabino Arregui",
+1914
+]
+},
+{
+"nombre": "Ricardo ALARCÓN",
+"linea": "FW",
+"anexo": "Alarcón, Ricardo",
+"archivo": [
+"Ricardo Alarcón",
+1914
+]
+}
+],
+"Capitán": "José María Minella",
+"Córner izquierdo": "Enrique García",
+"Córner derecho": "Adolfo Pedernera"
+},
+"1945": {
+"plantel": [
+{
+"nombre": "Héctor RICARDO",
+"linea": "GK",
+"titular": "GK",
+"anexo": "Ricardo, Héctor",
+"archivo": [
+"Héctor Ricardo",
+1920
+]
+},
+{
+"nombre": "Fernando BELLO",
+"linea": "GK",
+"destacado": true,
+"anexo": "Bello, Fernando",
+"archivo": [
+"Fernando Bello",
+1910
+]
+},
+{
+"nombre": "José SALOMÓN",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Salomón, José",
+"archivo": [
+"José Salomón",
+1916
+]
+},
+{
+"nombre": "Rodolfo DE ZORZI",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "De Zorzi, Rodolfo",
+"archivo": [
+"Rodolfo De Zorzi",
+1921
+]
+},
+{
+"nombre": "Nicolás PALMA",
+"linea": "DF",
+"anexo": "Palma, Nicolás",
+"archivo": [
+"Nicolás Palma",
+1919
+]
+},
+{
+"nombre": "Roberto YEBRA",
+"linea": "DF",
+"anexo": "Yebra, Saturnino",
+"archivo": [
+"Saturnino Roberto Yebra",
+1923
+]
+},
+{
+"nombre": "Carlos SOSA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Sosa, Carlos",
+"archivo": [
+"Carlos Sosa",
+1919
+]
+},
+{
+"nombre": "Ángel PERUCCA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Perucca, Ángel",
+"archivo": [
+"Ángel Perucca",
+1919
+]
+},
+{
+"nombre": "Bartolomé COLOMBO",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Colombo, Bartolomé",
+"archivo": [
+"Bartolomé Colombo",
+1914
+]
+},
+{
+"nombre": "Oscar SASTRE",
+"linea": "MF",
+"anexo": "Sastre, Oscar",
+"archivo": [
+"Oscar Sastre",
+1920
+]
+},
+{
+"nombre": "Natalio PESCIA",
+"linea": "MF",
+"destacado": true,
+"anexo": "Pescia, Natalio",
+"archivo": [
+"Natalio Pescia",
+1922
+]
+},
+{
+"nombre": "Alfredo FOGEL",
+"linea": "MF",
+"archivo": [
+"Alfredo Augusto Fogel",
+1919
+]
+},
+{
+"nombre": "Enrique ESPINOSA",
+"linea": "MF",
+"anexo": "Espinosa, Enrique",
+"archivo": [
+"Enrique Espinosa",
+1922
+]
+},
+{
+"nombre": "Juan Carlos MUÑOZ",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF (compartido)",
+"anexo": "Munoz, Juan Carlos",
+"archivo": [
+"Juan Carlos Muñoz",
+1919
+]
+},
+{
+"nombre": "Norberto MÉNDEZ",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Méndez, Norberto",
+"archivo": [
+"Norberto Méndez",
+1923
+]
+},
+{
+"nombre": "René PONTONI",
+"linea": "FW",
+"destacado": true,
+"titular": "CF",
+"anexo": "Pontoni, René",
+"archivo": [
+"René Pontoni",
+1920
+]
+},
+{
+"nombre": "Rinaldo MARTINO",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Martino, Rinaldo",
+"archivo": [
+"Rinaldo Martino",
+1921
+]
+},
+{
+"nombre": "Félix LOUSTAU",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF",
+"anexo": "Loustau, Félix",
+"archivo": [
+"Félix Loustau",
+1922
+]
+},
+{
+"nombre": "Mario BOYÉ",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF (compartido)",
+"anexo": "Boyé, Mario",
+"archivo": [
+"Mario Boyé",
+1922
+]
+},
+{
+"nombre": "Armando FARRO",
+"linea": "FW",
+"destacado": true,
+"anexo": "Farro, Armando",
+"archivo": [
+"Armando Farro",
+1920
+]
+},
+{
+"nombre": "Manuel PELEGRINA",
+"linea": "FW",
+"destacado": true,
+"anexo": "Pelegrina, Manuel",
+"archivo": [
+"Manuel Pelegrina",
+1919
+]
+},
+{
+"nombre": "Juan José FERRARO",
+"linea": "FW",
+"anexo": "Ferraro, Juan José",
+"archivo": [
+"Juan José Ferraro",
+1924
+]
+},
+{
+"nombre": "Vicente DE LA MATA",
+"linea": "FW",
+"destacado": true,
+"anexo": "De La Mata, Vicente",
+"archivo": [
+"Vicente de la Mata",
+1918
+]
+}
+],
+"Capitán": "José Salomón",
+"Tiro libre corto": "Rinaldo Martino",
+"Tiro libre largo": "Carlos Sosa",
+"Tiro libre 2": "Mario Boyé",
+"Córner derecho": "Juan Carlos Muñoz/Mario Boyé",
+"Córner izquierdo": "Félix Loustau",
+"Penal": "René Pontoni",
+"Suben en tiros libres y córners": "ninguno"
+},
+"1946": {
+"plantel": [
+{
+"nombre": "Claudio VACCA",
+"linea": "GK",
+"titular": "GK",
+"anexo": "Vacca, Claudio",
+"archivo": [
+"Claudio Vacca",
+1915
+]
+},
+{
+"nombre": "Gabriel OGANDO",
+"linea": "GK",
+"anexo": "Ogando, Gabriel",
+"archivo": [
+"Gabriel Mario Ogando",
+1921
+]
+},
+{
+"nombre": "José SALOMÓN",
+"linea": "DF",
+"destacado": true,
+"titular": "CB",
+"anexo": "Salomón, José",
+"archivo": [
+"José Salomón",
+1916
+]
+},
+{
+"nombre": "Juan Carlos SOBRERO",
+"linea": "DF",
+"titular": "CB",
+"anexo": "Sobrero, Juan",
+"archivo": [
+"Juan Carlos Sobrero",
+1919
+]
+},
+{
+"nombre": "José Manuel MARANTE",
+"linea": "DF",
+"anexo": "Marante, José",
+"archivo": [
+"José Marante",
+1915
+]
+},
+{
+"nombre": "Eduardo 'Zurdo' RODRÍGUEZ",
+"linea": "DF",
+"anexo": "Rodríguez, Eduardo",
+"archivo": [
+"Eduardo Enrique Rodríguez",
+1918
+]
+},
+{
+"nombre": "Juan Carlos FONDA",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Fonda, Juan",
+"archivo": [
+"Juan Carlos Fonda",
+1919
+]
+},
+{
+"nombre": "León STREMBEL",
+"linea": "MF",
+"titular": "DMF",
+"anexo": "Strembel, León",
+"archivo": [
+"León Strembel",
+1918
+]
+},
+{
+"nombre": "Natalio PESCIA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Pescia, Natalio",
+"archivo": [
+"Natalio Pescia",
+1922
+]
+},
+{
+"nombre": "José RAMOS",
+"linea": "MF",
+"anexo": "Ramos, José",
+"archivo": [
+"José Ramos",
+1918
+]
+},
+{
+"nombre": "Carlos SOSA",
+"linea": "MF",
+"destacado": true,
+"anexo": "Sosa, Carlos",
+"archivo": [
+"Carlos Sosa",
+1919
+]
+},
+{
+"nombre": "Saúl ONGARO",
+"linea": "MF",
+"anexo": "Ongaro, Saúl",
+"archivo": [
+"Saúl Ongaro",
+1916
+]
+},
+{
+"nombre": "Vicente DE LA MATA",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF (compartido)",
+"anexo": "De La Mata, Vicente",
+"archivo": [
+"Vicente de la Mata",
+1918
+]
+},
+{
+"nombre": "Norberto MÉNDEZ",
+"linea": "FW",
+"destacado": true,
+"titular": "CF",
+"anexo": "Méndez, Norberto",
+"archivo": [
+"Norberto Méndez",
+1923
+]
+},
+{
+"nombre": "Adolfo PEDERNERA",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Pedernera, Adolfo",
+"archivo": [
+"Adolfo Pedernera",
+1918
+]
+},
+{
+"nombre": "Ángel LABRUNA",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Labruna, Ángel",
+"archivo": [
+"Ángel Labruna",
+1918
+]
+},
+{
+"nombre": "Félix LOUSTAU",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF",
+"anexo": "Loustau, Félix",
+"archivo": [
+"Félix Loustau",
+1922
+]
+},
+{
+"nombre": "Ezra SUED",
+"linea": "FW",
+"anexo": "Sued, Ezra",
+"archivo": [
+"Ezra Sued",
+1923
+]
+},
+{
+"nombre": "Mario BOYÉ",
+"linea": "FW",
+"destacado": true,
+"anexo": "Boyé, Mario",
+"archivo": [
+"Mario Boyé",
+1922
+]
+},
+{
+"nombre": "René PONTONI",
+"linea": "FW",
+"destacado": true,
+"anexo": "Pontoni, René",
+"archivo": [
+"René Pontoni",
+1920
+]
+},
+{
+"nombre": "Rinaldo MARTINO",
+"linea": "FW",
+"destacado": true,
+"anexo": "Martino, Rinaldo",
+"archivo": [
+"Rinaldo Martino",
+1921
+]
+},
+{
+"nombre": "Juan Carlos SALVINI",
+"linea": "FW",
+"titular": "RWF (compartido)",
+"anexo": "Salvini, Juan",
+"archivo": [
+"Juan Carlos Salvini",
+1919
+]
+}
+],
+"Capitán": "José Salomón",
+"Córner derecho": "Vicente De La Mata/Juan Carlos Salvini",
+"Córner izquierdo": "Félix Loustau",
+"Penal": "Adolfo Pedernera/Saúl Ongaro",
+"Suben en tiros libres y córners": "ninguno"
+},
+"1947": {
+"plantel": [
+{
+"nombre": "Julio COZZI",
+"linea": "GK",
+"destacado": true,
+"titular": "GK",
+"anexo": "Cozzi, Julio",
+"archivo": [
+"Julio Cozzi",
+1922
+]
+},
+{
+"nombre": "Obdulio DIANO",
+"linea": "GK",
+"anexo": "Diano, Obdulio",
+"archivo": [
+"Obdulio Diano",
+1919
+]
+},
+{
+"nombre": "José Manuel MARANTE",
+"linea": "DF",
+"titular": "CB (compartido)",
+"anexo": "Marante, José",
+"archivo": [
+"José Marante",
+1915
+]
+},
+{
+"nombre": "Juan Carlos SOBRERO",
+"linea": "DF",
+"titular": "CB",
+"anexo": "Sobrero, Juan",
+"archivo": [
+"Juan Carlos Sobrero",
+1919
+]
+},
+{
+"nombre": "Nicolás PALMA",
+"linea": "DF",
+"anexo": "Palma, Nicolás",
+"archivo": [
+"Nicolás Palma",
+1919
+]
+},
+{
+"nombre": "Juan Carlos COLMAN",
+"linea": "DF",
+"titular": "CB (compartido)",
+"anexo": "Colman, Juan",
+"archivo": [
+"Juan Carlos Colman",
+1922
+]
+},
+{
+"nombre": "Norberto YÁCONO",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Yacono, Norberto",
+"archivo": [
+"Norberto Yácono",
+1919
+]
+},
+{
+"nombre": "Angel PERUCCA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Perucca, Ángel",
+"archivo": [
+"Ángel Perucca",
+1919
+]
+},
+{
+"nombre": "Natalio PESCIA",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF",
+"anexo": "Pescia, Natalio",
+"archivo": [
+"Natalio Pescia",
+1922
+]
+},
+{
+"nombre": "Néstor ROSSI",
+"linea": "MF",
+"destacado": true,
+"anexo": "Rossi, Néstor",
+"archivo": [
+"Néstor Rossi",
+1925
+]
+},
+{
+"nombre": "Oscar SASTRE",
+"linea": "MF",
+"anexo": "Sastre, Oscar",
+"archivo": [
+"Oscar Sastre",
+1920
+]
+},
+{
+"nombre": "Ernesto GUTIÉRREZ",
+"linea": "MF",
+"anexo": "Gutiérrez, Ernesto",
+"archivo": [
+"Ernesto Gutiérrez",
+1925
+]
+},
+{
+"nombre": "Mario BOYÉ",
+"linea": "FW",
+"destacado": true,
+"titular": "RWF",
+"anexo": "Boyé, Mario",
+"archivo": [
+"Mario Boyé",
+1922
+]
+},
+{
+"nombre": "Norberto MÉNDEZ",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Méndez, Norberto",
+"archivo": [
+"Norberto Méndez",
+1923
+]
+},
+{
+"nombre": "Alfredo DI STÉFANO",
+"linea": "FW",
+"destacado": true,
+"titular": "CF (compartido)",
+"anexo": "Di Stefano, Alfredo",
+"archivo": [
+"Alfredo Di Stéfano",
+1926
+]
+},
+{
+"nombre": "José Manuel MORENO",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF",
+"anexo": "Moreno, José Manuel",
+"archivo": [
+"José Manuel Moreno",
+1916
+]
+},
+{
+"nombre": "Félix LOUSTAU",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF",
+"anexo": "Loustau, Félix",
+"archivo": [
+"Félix Loustau",
+1922
+]
+},
+{
+"nombre": "Ezra SUED",
+"linea": "FW",
+"anexo": "Sued, Ezra",
+"archivo": [
+"Ezra Sued",
+1923
+]
+},
+{
+"nombre": "René PONTONI",
+"linea": "FW",
+"destacado": true,
+"titular": "CF (compartido)",
+"anexo": "Pontoni, René",
+"archivo": [
+"René Pontoni",
+1920
+]
+},
+{
+"nombre": "Camilo CERVINO",
+"linea": "FW",
+"destacado": true,
+"anexo": "Cervino, Camilo",
+"archivo": [
+"Camilo Cervino",
+1926
+]
+},
+{
+"nombre": "Mario FERNÁNDEZ",
+"linea": "FW",
+"anexo": "Fernández, Mario",
+"archivo": [
+"Mario Fernández",
+1922
+]
+},
+{
+"nombre": "Francisco CAMPANA",
+"linea": "FW",
+"anexo": "Campana, Francisco",
+"archivo": [
+"Francisco Campana",
+1925
+]
+}
+],
+"Capitán": "José Marante",
+"Tiro libre corto": "Mario Boyé",
+"Tiro libre largo": "Mario Boyé",
+"Córner derecho": "Mario Boyé",
+"Córner izquierdo": "Félix Loustau",
+"Penal": "Alfredo Di Stéfano",
+"Suben en tiros libres y córners": "ninguno"
+},
+"1955": {
+"plantel": [
+{
+"nombre": "Julio MUSIMESSI",
+"linea": "GK",
+"numero": 1,
+"titular": "GK",
+"anexo": "Musimessi, Julio",
+"archivo": [
+"Julio Elías Musimessi",
+1924
+]
+},
+{
+"nombre": "Roque MARRAPODI",
+"linea": "GK",
+"anexo": "Marrapodi, Roque",
+"archivo": [
+"Roque Marrapodi",
+1929
+]
+},
+{
+"nombre": "Pedro DELLACHA",
+"linea": "DF",
+"numero": 2,
+"destacado": true,
+"titular": "CB",
+"anexo": "Dellacha, Pedro",
+"archivo": [
+"Pedro Dellacha",
+1926
+]
+},
+{
+"nombre": "Federico VAIRO",
+"linea": "DF",
+"numero": 3,
+"destacado": true,
+"titular": "CB",
+"anexo": "Vairo, Federico",
+"archivo": [
+"Federico Vairo",
+1930
+]
+},
+{
+"nombre": "Juan LOMBARDO",
+"linea": "DF",
+"numero": 4,
+"titular": "CB",
+"anexo": "Lombardi, Francisco",
+"archivo": [
+"Francisco Lombardo",
+1925
+]
+},
+{
+"nombre": "Luis BAGNATTO",
+"linea": "DF",
+"anexo": "Bagnato, Luis",
+"archivo": [
+"Luis Ángel Bagnato",
+1924
+]
+},
+{
+"nombre": "Juan Carlos COLMAN",
+"linea": "DF",
+"anexo": "Colman, Juan",
+"archivo": [
+"Juan Carlos Colman",
+1922
+]
+},
+{
+"nombre": "Eliseo MOURIÑO",
+"linea": "MF",
+"numero": 5,
+"destacado": true,
+"titular": "DMF (compartido)",
+"anexo": "Mourino, Eliseo",
+"archivo": [
+"Eliseo Mouriño",
+1927
+]
+},
+{
+"nombre": "Ernesto GUTIÉRREZ",
+"linea": "MF",
+"numero": 6,
+"destacado": true,
+"titular": "DMF",
+"anexo": "Gutiérrez, Ernesto",
+"archivo": [
+"Ernesto Gutiérrez",
+1925
+]
+},
+{
+"nombre": "Gilberto SOLA",
+"linea": "MF",
+"archivo": [
+"Pascasio Sola",
+1927
+]
+},
+{
+"nombre": "Arnaldo BALAY",
+"linea": "MF",
+"destacado": true,
+"titular": "DMF (compartido)",
+"anexo": "Balay, Arnaldo",
+"archivo": [
+"Arnaldo Balay",
+1928
+]
+},
+{
+"nombre": "Guillermo LEGUÍA",
+"linea": "MF",
+"archivo": [
+"Guillermo Enrique Leguía",
+1930
+]
+},
+{
+"nombre": "Rodolfo MICHELI",
+"linea": "FW",
+"numero": 7,
+"titular": "RWF",
+"anexo": "Micheli, Rodolfo",
+"archivo": [
+"Rodolfo Micheli",
+1930
+]
+},
+{
+"nombre": "Carlos CECCONATO",
+"linea": "FW",
+"numero": 8,
+"titular": "SS/AMF",
+"anexo": "Cecconato, Carlos",
+"archivo": [
+"Carlos José Cecconato",
+1930
+]
+},
+{
+"nombre": "Ricardo BONELLI",
+"linea": "FW",
+"numero": 9,
+"titular": "CF (compartido)",
+"anexo": "Bonelli, Ricardo",
+"archivo": [
+"Ricardo Bonelli",
+1932
+]
+},
+{
+"nombre": "Ernesto GRILLO",
+"linea": "FW",
+"numero": 10,
+"destacado": true,
+"titular": "SS/AMF (compartido)",
+"anexo": "Grillo, Ernesto",
+"archivo": [
+"Ernesto Grillo",
+1929
+]
+},
+{
+"nombre": "Osvaldo CRUZ",
+"linea": "FW",
+"numero": 11,
+"titular": "LWF (compartido)",
+"anexo": "Cruz, Osvaldo",
+"archivo": [
+"Osvaldo Héctor Cruz",
+1931
+]
+},
+{
+"nombre": "José BORELLO",
+"linea": "FW",
+"titular": "CF (compartido)",
+"anexo": "Borello, José",
+"archivo": [
+"José Borello",
+1929
+]
+},
+{
+"nombre": "Ángel LABRUNA",
+"linea": "FW",
+"destacado": true,
+"titular": "SS/AMF (compartido)",
+"anexo": "Labruna, Ángel",
+"archivo": [
+"Ángel Labruna",
+1918
+]
+},
+{
+"nombre": "Norberto CONDE",
+"linea": "FW",
+"anexo": "Conde, Norberto",
+"archivo": [
+"Norberto Conde",
+1931
+]
+},
+{
+"nombre": "Santiago VERNAZZA",
+"linea": "FW",
+"destacado": true,
+"anexo": "Vernazza, Santiago",
+"archivo": [
+"Santiago Vernazza",
+1927
+]
+},
+{
+"nombre": "Ernesto CUCCHIARONI",
+"linea": "FW",
+"destacado": true,
+"titular": "LWF (compartido)",
+"anexo": "Cucchiaroni, Ernesto",
+"archivo": [
+"Ernesto Cucchiaroni",
+1927
+]
+}
+],
+"Capitán": "Eliseo Mouriño | Ángel Labruna",
+"Córner derecho": "Rodolfo Micheli",
+"Córner izquierdo": "Osvaldo Cruz/Ernesto Cucchiaroni",
+"Penal": "Ricardo Bonelli"
+}
 }
 }

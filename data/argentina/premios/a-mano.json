@@ -11341,6 +11341,10 @@
 				"premio": "All-Rookie",
 				"ganadores": [
 					{
+						"nombre": "Antonio Alzamendi",
+						"club": "IND"
+					},
+					{
 						"nombre": "Omar Orlando Atondo",
 						"club": "ATL"
 					},
@@ -11353,12 +11357,8 @@
 						"club": "ATL"
 					},
 					{
-						"nombre": "Daniel José Valencia",
-						"club": "TAL"
-					},
-					{
-						"nombre": "Antonio Alzamendi",
-						"club": "IND"
+						"nombre": "José Ángel Úbeda",
+						"club": "HUR"
 					}
 				]
 			}

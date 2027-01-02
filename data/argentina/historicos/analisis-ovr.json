@@ -1259,7 +1259,13 @@
    "pases": {
     "1931": -0.1,
     "1933": -0.1
-   }
+   },
+   "temporadas": {
+    "1931": 6.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1928-1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "ALONSO, Juan": {
    "nombre": "Juan Alonso",
@@ -2199,7 +2205,13 @@
    "pases": {
     "1931": -0.1,
     "1932": -0.1
-   }
+   },
+   "temporadas": {
+    "1931": 7.7
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1931-1931: sus números de la liga (goles y pases) no lo muestran."
   },
   "ARTIME, Luis": {
    "nombre": "Luis Artime",
@@ -2504,7 +2516,14 @@
     "1933": 0.2,
     "1935": -0.1,
     "1936": -0.1
-   }
+   },
+   "temporadas": {
+    "1931": 3.0,
+    "1933": 8.6
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1932-1932: sus números de la liga (goles y pases) no lo muestran."
   },
   "BAGLIETTO, Lorenzo C.": {
    "nombre": "Lorenzo C. Baglietto",
@@ -2571,7 +2590,14 @@
     "1957": -0.1,
     "1959": 0.1,
     "1960": -0.1
-   }
+   },
+   "temporadas": {
+    "1954": 4.2,
+    "1955": 10.7
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 3 partidos en la Selección, 1955-1958; titular en la Copa América 1955: sus números de la liga (goles y pases) no lo muestran."
   },
   "BALBUENA, Agustín Alberto": {
    "nombre": "Agustín Alberto Balbuena",
@@ -3003,7 +3029,13 @@
    "nacimiento": 1913,
    "pases": {
     "1933": -0.1
-   }
+   },
+   "temporadas": {
+    "1933": 7.4
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección); en el plantel campeón de 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "BARZA, José Albino": {
    "nombre": "José Albino Barza",
@@ -4094,7 +4126,14 @@
     "1943": -0.1,
     "1944": -0.1,
     "1945": -0.1
-   }
+   },
+   "temporadas": {
+    "1936": 3.3,
+    "1937": 5.5
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 6 partidos en la Selección, 1937-1942; en el plantel campeón de 1937: sus números de la liga (goles y pases) no lo muestran."
   },
   "BOERO, Dante": {
    "nombre": "Dante Boero",
@@ -5297,7 +5336,13 @@
     "1953": -0.3,
     "1954": 0.3,
     "1955": -0.5
-   }
+   },
+   "temporadas": {
+    "1947": 8.5
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 1 partidos en la Selección, 1947-1947; en el plantel campeón de 1947: sus números de la liga (goles y pases) no lo muestran."
   },
   "CAMPANA, Ricardo": {
    "nombre": "Ricardo Campana",
@@ -5820,7 +5865,13 @@
     "1932": 1.9,
     "1933": -0.2,
     "1936": 0.3
-   }
+   },
+   "temporadas": {
+    "1932": 11.3
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección); titular en la Copa América 1927: sus números de la liga (goles y pases) no lo muestran."
   },
   "CARRIQUIRI, Rubén José": {
    "nombre": "Rubén José Carriquiri",
@@ -6188,7 +6239,13 @@
    "pases": {
     "1931": -0.2,
     "1936": -0.8
-   }
+   },
+   "temporadas": {
+    "1931": 6.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 3 partidos en la Selección, 1931-1931: sus números de la liga (goles y pases) no lo muestran."
   },
   "CASTRO, Enrique Ernesto": {
    "nombre": "Enrique Ernesto Castro",
@@ -6619,7 +6676,7 @@
    }
   },
   "CHALU, Pedro José": {
-   "nombre": "Pedro José Chalu",
+   "nombre": "Pedro José Chalú",
    "nacimiento": 1912,
    "pases": {
     "1931": 0.1,
@@ -7840,12 +7897,13 @@
     "1961": 0.9
    },
    "temporadas": {
-    "1957": 5.1,
+    "1955": 4.9,
+    "1957": 8.2,
     "1958": 17.9
    },
    "sinFreno": true,
    "revision": 0.0,
-   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 25 partidos en la Selección, 1953-1958; campeón de América 1955, 1957: sus números de la liga (goles y pases) no lo muestran."
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 25 partidos en la Selección, 1953-1958; campeón de América 1955, 1957: sus números de la liga (goles y pases) no lo muestran. (los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 25 partidos en la Selección, 1953-1958; titular en la Copa América 1955; campeón de América 1957: sus números de la liga (goles y pases) no lo muestran."
   },
   "CUADRAT, Jaime": {
    "nombre": "Jaime Cuadrat",
@@ -10012,7 +10070,7 @@
    }
   },
   "ESPERON, Gregorio Juan": {
-   "nombre": "Gregorio Juan Esperon",
+   "nombre": "Gregorio Juan Esperón",
    "nacimiento": 1913,
    "pases": {
     "1934": 0.2,
@@ -10237,7 +10295,14 @@
     "1931": -0.1,
     "1932": -0.1,
     "1936": -0.1
-   }
+   },
+   "temporadas": {
+    "1931": 12.6,
+    "1932": 15.7
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 25 partidos en la Selección, 1922-1930; titular en la Copa América 1927, 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "EVARISTO, Marino (Mario)": {
    "nombre": "Marino (mario) Evaristo",
@@ -10246,7 +10311,14 @@
     "1931": -0.7,
     "1932": -0.2,
     "1933": -0.4
-   }
+   },
+   "temporadas": {
+    "1931": 28.0,
+    "1933": 7.3
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 9 partidos en la Selección, 1929-1930; titular en la Copa América 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "EWART, Benigno Pedro Andrés": {
    "nombre": "Benigno Pedro Andrés Ewart",
@@ -11040,7 +11112,16 @@
     "1934": -0.4,
     "1935": 0.5,
     "1936": -0.5
-   }
+   },
+   "temporadas": {
+    "1931": 8.2,
+    "1932": 13.5,
+    "1933": 3.1,
+    "1934": 9.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 21 partidos en la Selección, 1927-1930; titular en la Copa América 1927, 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "FERREIRO, Manuel": {
    "nombre": "Manuel Ferreiro",
@@ -12380,7 +12461,13 @@
    "nacimiento": 1912,
    "pases": {
     "1932": -0.1
-   }
+   },
+   "temporadas": {
+    "1932": 7.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1931-1931: sus números de la liga (goles y pases) no lo muestran."
   },
   "GARIBALDI, Tomás Antonio": {
    "nombre": "Tomás Antonio Garibaldi",
@@ -12555,7 +12642,14 @@
     "1941": 1.0,
     "1942": 1.2,
     "1943": 0.9
-   }
+   },
+   "temporadas": {
+    "1940": 4.0,
+    "1941": 10.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1941-1941; en el plantel campeón de 1941: sus números de la liga (goles y pases) no lo muestran."
   },
   "GAYOL, Roberto Alfonso": {
    "nombre": "Roberto Alfonso Gayol",
@@ -13918,7 +14012,13 @@
     "1952": -0.1,
     "1953": 0.1,
     "1954": -0.1
-   }
+   },
+   "temporadas": {
+    "1954": 8.3
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 23 partidos en la Selección, 1947-1956; titular en la Copa América 1955; en el plantel campeón de 1947: sus números de la liga (goles y pases) no lo muestran."
   },
   "GUTIERREZ, Julián": {
    "nombre": "Julián Gutiérrez",
@@ -15375,7 +15475,7 @@
    }
   },
   "LEGUIA, Guillermo Enrique": {
-   "nombre": "Guillermo Enrique Leguia",
+   "nombre": "Guillermo Enrique Leguía",
    "nacimiento": 1930,
    "pases": {
     "1950": 0.3,
@@ -15384,7 +15484,13 @@
     "1954": 0.1,
     "1957": -0.1,
     "1958": -0.1
-   }
+   },
+   "temporadas": {
+    "1954": 8.1
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección); en el plantel campeón de 1955: sus números de la liga (goles y pases) no lo muestran."
   },
   "LEGUIZAMON, Emilio Oscar": {
    "nombre": "Emilio Oscar Leguizamón",
@@ -16378,6 +16484,7 @@
    "nombre": "Oscar Antonio Lupo",
    "nacimiento": 1912,
    "pases": {
+    "1931": -0.5,
     "1932": -0.2,
     "1933": -0.2,
     "1937": -0.2
@@ -16559,7 +16666,14 @@
     "1932": -0.7,
     "1933": 0.4,
     "1934": -0.4
-   }
+   },
+   "temporadas": {
+    "1932": 14.4,
+    "1933": 12.0
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección); titular en la Copa América 1927: sus números de la liga (goles y pases) no lo muestran."
   },
   "MAGNELLI, Felipe Antonio": {
    "nombre": "Felipe Antonio Magnelli",
@@ -17658,7 +17772,7 @@
    }
   },
   "MARVEZY, Juan Andrés": {
-   "nombre": "Juan Andrés Marvezy",
+   "nombre": "Juan Andrés Marvezzi",
    "nacimiento": 1917,
    "pases": {
     "1937": -0.7,
@@ -17669,11 +17783,12 @@
     "1942": -0.4
    },
    "temporadas": {
-    "1941": 11.3
+    "1940": 0.6,
+    "1941": 14.2
    },
    "sinFreno": true,
    "revision": 0.0,
-   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1937-1941; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 9 partidos en la Selección, 1937-1941; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran. (los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 9 partidos en la Selección, 1937-1941; titular en la Copa América 1941: sus números de la liga (goles y pases) no lo muestran."
   },
   "MARZABAL, Osvaldo José": {
    "nombre": "Osvaldo José Marzabal",
@@ -19180,7 +19295,16 @@
     "1957": -0.1,
     "1958": 0.2,
     "1959": 0.2
-   }
+   },
+   "temporadas": {
+    "1954": 4.4,
+    "1955": 16.6,
+    "1957": 4.1,
+    "1960": 40.0
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 26 partidos en la Selección, 1952-1959; titular en la Copa América 1955; campeón de América 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "MOYANO, Carlos Bernabé": {
    "nombre": "Carlos Bernabé Moyano",
@@ -19364,7 +19488,14 @@
     "1951": 1.0,
     "1952": 0.2,
     "1953": -0.2
-   }
+   },
+   "temporadas": {
+    "1944": 1.8,
+    "1945": 13.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 11 partidos en la Selección, 1942-1945; titular en la Copa América 1945: sus números de la liga (goles y pases) no lo muestran."
   },
   "MUÑOZ, Manuel": {
    "nombre": "Manuel Muñoz",
@@ -26368,7 +26499,14 @@
     "1931": 0.3,
     "1932": 0.8,
     "1933": 0.4
-   }
+   },
+   "temporadas": {
+    "1931": 10.1,
+    "1933": 40.0
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 18 partidos en la Selección, 1924-1929; titular en la Copa América 1925, 1927; en el plantel campeón de 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "SEQUEIRA, Federico Santiago": {
    "nombre": "Federico Santiago Sequeira",
@@ -26978,7 +27116,14 @@
    "pases": {
     "1932": -0.1,
     "1933": 1.2
-   }
+   },
+   "temporadas": {
+    "1932": 6.3,
+    "1933": 4.7
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 5 partidos en la Selección, 1928-1931: sus números de la liga (goles y pases) no lo muestran."
   },
   "SPANDRE, Eduardo": {
    "nombre": "Eduardo Spandre",
@@ -27453,7 +27598,13 @@
     "1931": 0.5,
     "1932": -0.2,
     "1936": -0.8
-   }
+   },
+   "temporadas": {
+    "1931": 6.4
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 24 partidos en la Selección, 1922-1929; titular en la Copa América 1925; en el plantel campeón de 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "TARDIVO, Alberto Pompeo": {
    "nombre": "Alberto Pompeo Tardivo",
@@ -30626,13 +30777,6 @@
     "1931": -0.7
    }
   },
-  "LUPPO, Oscar": {
-   "nombre": "Oscar Luppo",
-   "nacimiento": 1911,
-   "pases": {
-    "1931": -0.5
-   }
-  },
   "MAIDANA, Francisco": {
    "nombre": "Francisco Maidana",
    "nacimiento": 1911,
@@ -30729,7 +30873,13 @@
    "nacimiento": 1911,
    "pases": {
     "1931": 0.3
-   }
+   },
+   "temporadas": {
+    "1931": 14.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1927-1928; en el plantel campeón de 1927: sus números de la liga (goles y pases) no lo muestran."
   },
   "OLMO, Roberto": {
    "nombre": "Roberto Olmo",
@@ -31005,11 +31155,17 @@
    }
   },
   "ZUMELZU, Adolfo Bernabé": {
-   "nombre": "Adolfo Bernabé Zumelzu",
+   "nombre": "Adolfo Bernabé Zumelzú",
    "nacimiento": 1911,
    "pases": {
     "1931": -0.1
-   }
+   },
+   "temporadas": {
+    "1931": 20.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 13 partidos en la Selección, 1927-1930; titular en la Copa América 1927, 1929: sus números de la liga (goles y pases) no lo muestran."
   },
   "CHILAVERT, José Luis Félix": {
    "nombre": "José Luis Félix Chilavert",
@@ -32134,6 +32290,117 @@
    "sinFreno": true,
    "revision": 0.0,
    "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 23 partidos en la Selección, 1996-1998: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "PATERNOSTER, Fernando": {
+   "nombre": "Fernando Paternoster",
+   "nacimiento": 1912,
+   "temporadas": {
+    "1931": 17.6,
+    "1932": 9.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 16 partidos en la Selección, 1928-1930; titular en la Copa América 1929: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BIDOGLIO, Ludovico": {
+   "nombre": "Ludovico Bidoglio",
+   "nacimiento": 1911,
+   "temporadas": {
+    "1931": 3.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 34 partidos en la Selección, 1921-1928; titular en la Copa América 1925, 1927: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DIAZ, Octavio": {
+   "nombre": "Octavio Díaz",
+   "nacimiento": 1912,
+   "temporadas": {
+    "1932": 14.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección); titular en la Copa América 1927: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GRIMOLDI, Fortunato": {
+   "nombre": "Fortunato Grimoldi",
+   "nacimiento": 1912,
+   "temporadas": {
+    "1931": 23.8,
+    "1932": 4.4
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1931-1931: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "IRIBARREN, Juan Carlos": {
+   "nombre": "Juan Carlos Iribarren",
+   "nacimiento": 1912,
+   "temporadas": {
+    "1935": 5.0,
+    "1936": 5.6,
+    "1937": 8.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 17 partidos en la Selección, 1922-1937; titular en la Copa América 1937: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "RICARDO, Héctor": {
+   "nombre": "Héctor Ricardo",
+   "nacimiento": 1920,
+   "temporadas": {
+    "1944": 1.5,
+    "1945": 5.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 7 partidos en la Selección, 1945-1945; titular en la Copa América 1945: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "YEBRA, Saturnino Roberto": {
+   "nombre": "Saturnino Roberto Yebra",
+   "nacimiento": 1923,
+   "temporadas": {
+    "1945": 7.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 1 partidos en la Selección, 1945-1945; en el plantel campeón de 1945: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "DIANO, Obdulio": {
+   "nombre": "Obdulio Diano",
+   "nacimiento": 1919,
+   "temporadas": {
+    "1947": 4.3
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 1 partidos en la Selección, 1947-1947; en el plantel campeón de 1947: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BAGNATO, Luis Angel": {
+   "nombre": "Luis Ángel Bagnato",
+   "nacimiento": 1924,
+   "temporadas": {
+    "1954": 4.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 1 partidos en la Selección, 1955-1955; en el plantel campeón de 1955: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "VALENCIA, José Daniel": {
+   "nombre": "José Daniel Valencia",
+   "nacimiento": 1953,
+   "temporadas": {
+    "1976": 7.9,
+    "1977": 9.5,
+    "1978": 18.3,
+    "1979": 8.8,
+    "1980": 4.0,
+    "1981": 3.9,
+    "1982": 40.0
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 41 partidos en la Selección, 1975-1982; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
   }
  }
 }

@@ -7,10 +7,14 @@
 # están aplicados como "objetivo" en historicos/analisis-ovr-revision.json. Con un
 # archivo de antes, escribe el informe de los cambios.
 #   python3 -I tools/argentina/seleccion-argentina.py ARCHIVO.json INFORME.md [ANTES.json]
+# Desde el 02/01/2027 (2), también los planteles campeones de la Copa América de las
+# capturas del usuario (seleccion/copas-america-campeones.txt), con su once inicial,
+# en "copasAmerica".
 # Escribe data/argentina/seleccion/lista.json. Cada uno se busca por el apellido y el
 # nombre de pila (el del archivo y el del anuario) con los años a la vista; los
 # homónimos, a mano (MANO). El enlace con el archivo va solo para los que jugaron en
-# la Selección hasta 2001 (la historia cargada llega a 2000).
+# la Selección entre 1925 (algunos seguían en la liga en 1931) y 2001 (la historia
+# cargada llega a 2000).
 import collections
 import json
 import re
@@ -21,7 +25,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2] / "data/argentina"
 ARCHIVO, INFORME = sys.argv[1:3]
 TEXTO = (RAIZ / "tablas-historicas/fuente/wikipedia/futbolistas-seleccion-argentina-2027-01-02.wikitext").read_text(encoding="utf8")
-HASTA = 2001
+DESDE, HASTA = 1925, 2001
 
 
 def limpio(s):
@@ -103,9 +107,9 @@ for p in LIGA["players"]:
 
 MANO = {("Castro, José", 1979): ("José Antonio Castro", 1955), ("Cosso, Agustín", 1936): ("Agustín Cosso", 1909),
         ("Díaz, Ramón", 1979): ("Ramón Díaz", 1959), ("Díaz, Rubén", 1970): ("Rubén Díaz", 1946),
-        ("Fossati, Domingo", 1931): ("Domingo Fossatti", 1911), ("González, José", 1933): ("José María González", 1912),
+        ("Fossati, Domingo", 1931): ("Domingo Atilio Fossati", 1912), ("González, José", 1933): ("José María González", 1912),
         ("López, Carlos", 1979): ("Carlos Ángel López", 1952), ("López, Juan José", 1972): ("Juan José López", 1950),
-        ("López, Miguel Ángel", 1967): ("Miguel Ángel López", 1942), ("Luppo, Oscar", 1932): ("Oscar Luppo", 1911),
+        ("López, Miguel Ángel", 1967): ("Miguel Ángel López", 1942), ("Luppo, Oscar", 1932): ("Oscar Antonio Lupo", 1912),
         ("Mac Allister, Carlos", 1993): ("Carlos Mac Allister", 1969), ("Rodríguez, Juan", 1959): ("Yaya Rodríguez", 1937),
         ("Rodríguez, Mario", 1962): ("Mario Rodríguez Varela", 1937), ("Zorrilla, Juan", 1940): ("José Zorrilla", 1915),
         ("García, R.", 1931): None, ("Del Felice, Antonio", 1931): None}
@@ -134,39 +138,95 @@ def buscar(w):
     return out[0][1]
 
 
+def copas():
+    """Planteles campeones: cada uno con su línea, si fue titular (y en qué puesto), su fila del anexo y su jugador del archivo"""
+    res, aviso = {}, []
+    for b in re.split(r"^== ", (RAIZ / "seleccion/copas-america-campeones.txt").read_text(encoding="utf8"), flags=re.M)[1:]:
+        anio, campos = int(b[:4]), dict(l.split(": ", 1) for l in b.split("\n")[1:] if ": " in l)
+        pl = []
+        for linea in ("GK", "DF", "MF", "FW"):
+            for x in campos[linea].split(", "):
+                m = re.match(r"(?:(\d+) )?(.+?)(\*)?( \(C\))?$", x)
+                pl.append({"nombre": m.group(2), "linea": linea, **({"numero": int(m.group(1))} if m.group(1) else {}), **({"destacado": True} if m.group(3) else {})})
+        for x in campos["Once"].split(", "):
+            puesto, quienes = x.split(" ", 1)
+            for q in quienes.split(" / "):
+                ini, _, ap = q.rpartition(". ")
+                c = [y for y in pl if suena(norm(y["nombre"])).endswith(" " + suena(norm(ap))) and norm(y["nombre"]).startswith(norm(ini))]
+                c = c or [y for y in pl if suena(norm(ap))[:-1] in suena(norm(y["nombre"]))]
+                if len(c) != 1:
+                    raise SystemExit(f"Copa América {anio}: {x} → {c}")
+                c[0]["titular"] = puesto + (" (compartido)" if " / " in quienes else "")
+        for y in pl:
+            pi, ap = [], []
+            for t in re.sub(r"'.*?'", "", y["nombre"]).split():
+                (ap if t.isupper() else pi).append(t)
+            pi, ap = " ".join(pi), " ".join(ap)
+            c = [w for w in LISTA if w["desde"] <= anio + 1 and (w["hasta"] or 2026) >= anio - 2
+                 and suena(norm(ap)) in (suena(norm(w["nombre"].partition(",")[0])), suena(norm(w["articulo"]))[-len(suena(norm(ap))):])]
+            if len(c) > 1:
+                c = [w for w in c if norm(pi).split()[0] in norm(w["nombre"] + " " + w["articulo"]).split()]
+            w = c[0] if len(c) == 1 else None
+            q = w.get("archivo") if w else None
+            if w:
+                y["anexo"] = w["nombre"]
+            if not q:
+                q = buscar({"nombre": f"{ap}, {pi}", "articulo": f"{pi} {ap}", "desde": anio, "hasta": anio})
+                q = [q["n"], q["nac"]] if q else None
+            if q:
+                y["archivo"] = q
+            if anio >= 1929 and not q:
+                aviso.append(f"{anio} {y['nombre']}: no está en el archivo")
+        res[anio] = {"plantel": pl, **{k: v for k, v in campos.items() if k not in ("GK", "DF", "MF", "FW", "Once") and v != "-"}}
+    return res, aviso
+
+
 LISTA = leer()
 n_mios = 0
 for w in LISTA:
-    q = buscar(w) if (w["hasta"] or 2026) >= 1931 and w["desde"] <= HASTA else None
+    q = buscar(w) if (w["hasta"] or 2026) >= DESDE and w["desde"] <= HASTA else None
     if q:
         w["archivo"] = [q["n"], q["nac"]]
         n_mios += 1
+COPAS, AVISOS = copas()
 json.dump({
-    "_nota": "Jugadores de la Selección Argentina (partidos contra selecciones), del anexo de Wikipedia que mandó el usuario el 02/01/2027 (CC BY-SA). 'archivo': nombre y nacimiento en nuestro archivo, para los que jugaron en la Selección entre 1931 y 2001. Goles en negativo: recibidos (arqueros). Lo escribe tools/argentina/seleccion-argentina.py.",
-    "jugadores": LISTA, "mundiales": mundiales()}, open(RAIZ / "seleccion/lista.json", "w"), ensure_ascii=False, indent=0)
-cand = [w for w in LISTA if (w["hasta"] or 2026) >= 1931 and w["desde"] <= HASTA]
-print(f"{len(LISTA)} jugadores; {len(cand)} de 1931-{HASTA}, {n_mios} en el archivo; planteles de {len(mundiales())} Mundiales ({sorted(set(len(v) for v in mundiales().values()))} jugadores)")
+    "_nota": "Jugadores de la Selección Argentina (partidos contra selecciones), del anexo de Wikipedia que mandó el usuario el 02/01/2027 (CC BY-SA). 'archivo': nombre y nacimiento en nuestro archivo, para los que jugaron en la Selección entre 1925 y 2001. Goles en negativo: recibidos (arqueros). Lo escribe tools/argentina/seleccion-argentina.py.",
+    "jugadores": LISTA, "mundiales": mundiales(), "copasAmerica": COPAS}, open(RAIZ / "seleccion/lista.json", "w"), ensure_ascii=False, indent=0)
+cand = [w for w in LISTA if (w["hasta"] or 2026) >= DESDE and w["desde"] <= HASTA]
+print(f"{len(LISTA)} jugadores; {len(cand)} de {DESDE}-{HASTA}, {n_mios} en el archivo; planteles de {len(mundiales())} Mundiales ({sorted(set(len(v) for v in mundiales().values()))} jugadores)")
 camp = collections.Counter(re.search(r"\d{4}", x).group(0) for w in LISTA for x in w["logros"] if "Sudamericano" in x or "Copa América" in x)
+print(f"Planteles de la Copa América: {len(COPAS)} ({sum(len(c['plantel']) for c in COPAS.values())} lugares)", *AVISOS, sep="\n  ")
 print("Copas América:", len(camp), dict(sorted(camp.items())))
 
 # Informe: los que cambiaron, contra un archivo de antes
 if len(sys.argv) > 3:
-    antes = {((p["firstName"] + " " + p["lastName"]).strip(), p["born"]["year"]): {r["season"]: r["ovr"] for r in p["ratings"]} for p in json.load(open(sys.argv[3]))["players"]}
+    # (por pid: el nombre y el nacimiento pueden haber cambiado)
+    nombre_de = {p["pid"]: ((p["firstName"] + " " + p["lastName"]).strip(), p["born"]["year"]) for p in json.load(open(ARCHIVO))["players"] if "pid" in p}
+    antes = {nombre_de[p["pid"]]: {r["season"]: r["ovr"] for r in p["ratings"]} for p in json.load(open(sys.argv[3]))["players"] if p.get("pid") in nombre_de}
+    # los que fueron campeones de América sin jugar contra otra selección no están en el anexo
+    SIN = {"partidos": 0, "desde": "", "hasta": "", "logros": []}
+    campeon = collections.defaultdict(set)
+    for a, c in COPAS.items():
+        for y in c["plantel"]:
+            if y.get("archivo"):
+                campeon[tuple(y["archivo"])].add(str(a))
     de, filas = {tuple(w["archivo"]): w for w in LISTA if w.get("archivo")}, []
     for p in json.load(open(RAIZ / "seleccion/ovr-seleccion.json"))["jugadores"]:
         k = p["nombre"], p["nacimiento"]
-        q, w, v = JUG[k], de[k], antes[k]
-        titulos = sorted({re.search(r"\d{4}", x).group(0) + (" (Mundial)" if "Mundial de F" in x else "") for x in w["logros"]
+        q, w, v = JUG[k], de.get(k, SIN), antes[k]
+        titulos = sorted(campeon[k] | {re.search(r"\d{4}", x).group(0) + (" (Mundial)" if "Mundial de F" in x else "") for x in w["logros"]
                           if "Sudamericano" in x or "Copa América" in x or ("Mundial de F" in x and re.search("1978|1986", x))})
         corto = [a for a, m in p["objetivo"].items() if abs(q["serie"][int(a)] - m) > 2]
         if corto:
             print("  lejos de la meta:", *k, {a: (p["objetivo"][a], q["serie"][int(a)]) for a in corto})
-        filas.append((w["partidos"], f"| {p['nombre']} | {'/'.join(q['club'])} | {w['partidos']} | {w['desde']}-{w['hasta'] or ''} | {', '.join(titulos) or '–'} | " + "; ".join(f"{a}: {v[int(a)]} → {q['serie'][int(a)]}" for a in p["objetivo"]) + f" | {max(v.values())} → {max(q['serie'].values())} |"))
+        if not any(v.get(int(a)) != q["serie"][int(a)] for a in p["objetivo"]):
+            continue
+        filas.append((w["partidos"], f"| {p['nombre']} | {'/'.join(q['club'])} | {w['partidos']} | {w['desde']}-{w['hasta'] or ''} | {', '.join(titulos) or '–'} | " + "; ".join(f"{a}: {v.get(int(a), '–')} → {q['serie'][int(a)]}" for a in p["objetivo"]) + f" | {max(v.values())} → {max(q['serie'].values())} |"))
     filas.sort(key=lambda t: -t[0])
     Path(INFORME).write_text("\n".join([
         "# OVR con el contexto de la Selección Argentina (02/01/2027)", "",
-        "El usuario mandó el anexo de Wikipedia con todos los jugadores de la Selección: \"deberás utilizar de contexto\". "
-        f"De los {len(cand)} que jugaron en la Selección entre 1931 y {HASTA}, {n_mios} están en el archivo. Estos son los {len(filas)} que, jugando en la liga, tenían un OVR bajo para lo que fueron en la Selección: casi todos defensores y mediocampistas, a los que los goles y los pases no les muestran el nivel. Los demás ya estaban en su lugar.", "",
+        "El usuario mandó el anexo de Wikipedia con todos los jugadores de la Selección (\"deberás utilizar de contexto\") y los planteles campeones de la Copa América (`seleccion/copas-america-campeones.txt`). "
+        f"De los {len(cand)} que jugaron en la Selección entre {DESDE} y {HASTA}, {n_mios} están en el archivo. Estos son los {len(filas)} que cambian entre las dos versiones de abajo: los que, jugando en la liga, tenían un OVR bajo para lo que fueron en la Selección: casi todos defensores y mediocampistas, a los que los goles y los pases no les muestran el nivel. Los demás ya estaban en su lugar.", "",
         "- Solo suben, y en los años en que eran de la Selección (las temporadas de al lado acompañan un poco).",
         "- El anexo da los partidos de toda la carrera, no por año: a los que jugaron en la Selección sobre todo desde afuera (Simeone, Verón, Crespo, Caniggia...) se les sube poco.",
         "- Los valores los puso Claude mirando a cada uno (`seleccion/ovr-seleccion.json`): si alguno no cierra, el usuario lo corrige en la página de retirados.", "",

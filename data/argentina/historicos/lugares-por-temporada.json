@@ -42030,6 +42030,9 @@
 "FOSSA, José Mario|1978|Atlanta": {
 "11": 1
 },
+"FOSSATI, Domingo Atilio|1931|Boca Juniors": {
+"1": 24
+},
 "FOSSATI, Domingo Atilio|1932|Boca Juniors": {
 "1": 3
 },
@@ -42041,9 +42044,6 @@
 },
 "FOSSATI, Jorge Daniel|1987|Rosario Central": {
 "1": 16
-},
-"FOSSATTI, Domingo|1931|Boca Juniors": {
-"1": 24
 },
 "FOX, Ricardo|1956|Ferro Carril Oeste": {
 "7": 22
@@ -62536,6 +62536,13 @@
 "LUPIA, Orlando|1950|Platense": {
 "11": 6
 },
+"LUPO, Oscar Antonio|1931|San Lorenzo": {
+"9": 1
+},
+"LUPO, Oscar Antonio|1931|Vélez Sarsfield": {
+"9": 1,
+"10": 22
+},
 "LUPO, Oscar Antonio|1932|Vélez Sarsfield": {
 "9": 1,
 "10": 17
@@ -62606,13 +62613,6 @@
 "2": 8,
 "8": 1,
 "11": 3
-},
-"LUPPO, Oscar|1931|San Lorenzo": {
-"9": 1
-},
-"LUPPO, Oscar|1931|Vélez Sarsfield": {
-"9": 1,
-"10": 22
 },
 "LUQUE, Carmelo Enrique|1968|Huracán (Corrientes)": {
 "3": 14
@@ -110599,49 +110599,6 @@
 "VALENCIA, Benito Emilio|1979|San Martín (Tucumán)": {
 "9": 8
 },
-"VALENCIA, Daniel José|1978|Talleres (Córdoba)": {
-"10": 15
-},
-"VALENCIA, Daniel José|1979|Talleres (Córdoba)": {
-"10": 9
-},
-"VALENCIA, Daniel José|1980|Talleres (Córdoba)": {
-"7": 6,
-"10": 28
-},
-"VALENCIA, Daniel José|1981|Talleres (Córdoba)": {
-"7": 7,
-"10": 24
-},
-"VALENCIA, Daniel José|1982|Talleres (Córdoba)": {
-"7": 1,
-"10": 7,
-"11": 1
-},
-"VALENCIA, Daniel José|1983|Talleres (Córdoba)": {
-"7": 5,
-"10": 18,
-"11": 6
-},
-"VALENCIA, Daniel José|1984|Talleres (Córdoba)": {
-"7": 4,
-"10": 16
-},
-"VALENCIA, Daniel José|1985|Talleres (Córdoba)": {
-"7": 1,
-"10": 8
-},
-"VALENCIA, Daniel José|1986|Talleres (Córdoba)": {
-"10": 12
-},
-"VALENCIA, Daniel José|1987|Talleres (Córdoba)": {
-"10": 5
-},
-"VALENCIA, Daniel José|1988|Talleres (Córdoba)": {
-"7": 9,
-"9": 1,
-"10": 8
-},
 "VALENCIA, José Daniel|1973|Gimnasia y Esg. (Jujuy)": {
 "5": 1,
 "11": 4
@@ -110655,6 +110612,49 @@
 },
 "VALENCIA, José Daniel|1977|Talleres (Córdoba)": {
 "10": 17
+},
+"VALENCIA, José Daniel|1978|Talleres (Córdoba)": {
+"10": 15
+},
+"VALENCIA, José Daniel|1979|Talleres (Córdoba)": {
+"10": 9
+},
+"VALENCIA, José Daniel|1980|Talleres (Córdoba)": {
+"7": 6,
+"10": 28
+},
+"VALENCIA, José Daniel|1981|Talleres (Córdoba)": {
+"7": 7,
+"10": 24
+},
+"VALENCIA, José Daniel|1982|Talleres (Córdoba)": {
+"7": 1,
+"10": 7,
+"11": 1
+},
+"VALENCIA, José Daniel|1983|Talleres (Córdoba)": {
+"7": 5,
+"10": 18,
+"11": 6
+},
+"VALENCIA, José Daniel|1984|Talleres (Córdoba)": {
+"7": 4,
+"10": 16
+},
+"VALENCIA, José Daniel|1985|Talleres (Córdoba)": {
+"7": 1,
+"10": 8
+},
+"VALENCIA, José Daniel|1986|Talleres (Córdoba)": {
+"10": 12
+},
+"VALENCIA, José Daniel|1987|Talleres (Córdoba)": {
+"10": 5
+},
+"VALENCIA, José Daniel|1988|Talleres (Córdoba)": {
+"7": 9,
+"9": 1,
+"10": 8
 },
 "VALENTE, Aníbal|1936|Huracán": {
 "4": 3

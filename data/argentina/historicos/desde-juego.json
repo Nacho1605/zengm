@@ -1,5 +1,5 @@
 {
-	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda. Desde la v3.5.18, también lo que el usuario anota en la página de retirados (lo pasa tools/argentina/retirados-lista.ts): altura (cm), peso (kg), club del draft ('draftClub', abreviatura; null = sin draft), país y parientes ('parientes': hermano, padre o hijo; historicos.ts los vincula de los dos lados). Desde el 07/12/2026 (el usuario, con el anuario de 1931: 'no tiene que haber ningún jugador real ni nada por el estilo que esté fuera del rango 1931–2026'), ningún draft antes de 1931: los que tenían uno anterior pasaron a 1931 ('draftAnioAntes': el de antes). Desde el 12/12/2026 (propuesta #4, aceptada por el usuario), las 14 leyendas de la base que tenían el draft de la base el mismo año de su debut o después (Maradona 1977 con debut en 1976, Redondo 1987 con debut en 1986, y 12 el mismo año) pasan al año anterior a su debut en las estadísticas, con el mismo club y pick ('draftAnioAntes': el de la base).",
+	"_nota": "Lo que el usuario cambió en el juego a los históricos (su liga exportada del 04/12/2026, sobre la v3.3.3): año de nacimiento, año de muerte ('muerte', diedYear), College (club de inferiores), año del draft (el de antes de su debut, como la regla del archivo: debut en 1939 → draft 1938), foto y personalidad ('personalidad': rasgos del juego F, L, $, W). Lo aplica tools/argentina/historicos.ts (desde la v3.3.4), por nombre, también a las leyendas de la base (Fillol). El azar de los ratings sigue con el año de la tanda. Desde la v3.5.18, también lo que el usuario anota en la página de retirados (lo pasa tools/argentina/retirados-lista.ts): altura (cm), peso (kg), club del draft ('draftClub', abreviatura; null = sin draft), país y parientes ('parientes': hermano, padre o hijo; historicos.ts los vincula de los dos lados). Desde el 07/12/2026 (el usuario, con el anuario de 1931: 'no tiene que haber ningún jugador real ni nada por el estilo que esté fuera del rango 1931–2026'), ningún draft antes de 1931: los que tenían uno anterior pasaron a 1931 ('draftAnioAntes': el de antes). Desde el 12/12/2026 (propuesta #4, aceptada por el usuario), las 14 leyendas de la base que tenían el draft de la base el mismo año de su debut o después (Maradona 1977 con debut en 1976, Redondo 1987 con debut en 1986, y 12 el mismo año) pasan al año anterior a su debut en las estadísticas, con el mismo club y pick ('draftAnioAntes': el de la base). Desde el 02/01/2027, 'nacimientoSeleccion': el nacimiento que estimábamos con el debut en la liga daba menos de 18 años en su primer partido en la Selección (anexo y planteles de la Copa América del usuario); se estimó de nuevo con 20 años en ese partido.",
 	"jugadores": {
 		"Arsenio Erico": {
 			"nacimiento": 1915,
@@ -11937,6 +11937,86 @@
 				"F"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Humberto Juan Recanatini": {
+			"nacimiento": 1899,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1919); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Octavio Díaz": {
+			"nacimiento": 1900,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1920); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Alfredo Demetrio Carricaberry": {
+			"nacimiento": 1903,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1923); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Pablo Juan Bartolucci": {
+			"nacimiento": 1904,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1924); antes, 1913 (debut en la liga a los 20)"
+		},
+		"Juan Félix Maglio": {
+			"nacimiento": 1905,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1925); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Jorge Alonso": {
+			"nacimiento": 1908,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1928); antes, 1913 (debut en la liga a los 20)"
+		},
+		"Donato Alberto Penella": {
+			"nacimiento": 1907,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1927); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Juan Gregorio Arrillaga": {
+			"nacimiento": 1908,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1928); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Arcadio Julio López": {
+			"nacimiento": 1911,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1931); antes, 1915 (debut en la liga a los 20)"
+		},
+		"Fernando Paternoster": {
+			"nacimiento": 1908,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1928); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Leonardo Sandoval": {
+			"nacimiento": 1908,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1928); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Carlos Spadaro": {
+			"nacimiento": 1908,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1928); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Adolfo Bernabé Zumelzú": {
+			"nacimiento": 1907,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1927); antes, 1911 (debut en la liga a los 20)"
+		},
+		"Pedro José Chalú": {
+			"nacimiento": 1909,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1929); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Esteban Kuko": {
+			"nacimiento": 1909,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1929); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Pedro Marassi": {
+			"nacimiento": 1908,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1928); antes, 1911 (debut en la liga a los 20)"
+		},
+		"Gerardo Moreyras": {
+			"nacimiento": 1909,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1929); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Juan Antonio Rivarola": {
+			"nacimiento": 1909,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1929); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Edmundo Piaggio": {
+			"nacimiento": 1909,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1929); antes, 1912 (debut en la liga a los 20)"
+		},
+		"Alberto Fassora": {
+			"nacimiento": 1909,
+			"nacimientoSeleccion": "estimado de nuevo el 02/01/2027: 20 años en su primer partido en la Selección (1929); antes, 1912 (debut en la liga a los 20)"
 		}
 	}
 }

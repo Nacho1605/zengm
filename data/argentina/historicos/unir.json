@@ -1,5 +1,5 @@
 {
-	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json. Desde el 10/12/2026 también Vicente de la Mata II (el usuario: \"es la misma persona que Vicente de la Mata (1947)\"): la planilla de 1932-1966 lo escribe \"DE LA MATA, Vicente (h)\" y la de 1967-1989 como al padre; el corte entre los dos, en CORTES (historicos-tanda.py) y SEPARAR_CALCULO_DESDE (historicos-ovr-temporada.py). Desde el 19/12/2026 también Juan Carlos Heredia, el hijo: la planilla de 1967-1989 lo escribe \"HEREDIA, Juan Carlos (h)\" en 1980 y como al padre en 1971-1972 y 1981-1982.",
+	"_nota": "Jugadores que la planilla de los anuarios escribe de dos formas (con y sin coma) y que el usuario junta en uno (10/12/2026: 'Te doy permiso de juntar a los brasileños, con los siguientes nombres oficiales'). Cada forma de la izquierda se lee como la de la derecha en todas las hojas (tools/argentina/anuario_unir.py: historicos-ovr-temporada.py, historicos-tanda.py, puestos-temporada.py y asistencias-verificar.py); la de la derecha es la que ya tenía datos anotados (Delém, Orlando Peçanha) o, si no, la forma sin coma (la del apodo). Los nombres oficiales, en nombres.json (Orlando Peçanha, en NOMBRE_CORREGIDO de historicos-tanda.py). Hay que rehacer las tandas, puestos-por-temporada.json y pases-de-gol-1932-1966.json. Desde el 10/12/2026 también Vicente de la Mata II (el usuario: \"es la misma persona que Vicente de la Mata (1947)\"): la planilla de 1932-1966 lo escribe \"DE LA MATA, Vicente (h)\" y la de 1967-1989 como al padre; el corte entre los dos, en CORTES (historicos-tanda.py) y SEPARAR_CALCULO_DESDE (historicos-ovr-temporada.py). Desde el 19/12/2026 también Juan Carlos Heredia, el hijo: la planilla de 1967-1989 lo escribe \"HEREDIA, Juan Carlos (h)\" en 1980 y como al padre en 1971-1972 y 1981-1982. Desde el 02/01/2027 también los tres que mostró el anexo de la Selección (el usuario: \"Juntá a los tres. Son, efectivamente, el mismo jugador.\"): Oscar Luppo de 1931 con Oscar Antonio Lupo, Domingo Fossatti de 1931 con Domingo Atilio Fossati y Daniel José Valencia (1978-1988) con José Daniel Valencia (1973-1977).",
 	"unir": {
 		"DELEM Vladem Lázaro Ruiz Quevedo": "DELEM, Vladem Lázaro Ruiz Quevedo",
 		"ORLANDO, Pecanha de Carvalho": "ORLANDO Pecanha de Carvalho",
@@ -13,9 +13,12 @@
 		"CLAUDIO, Luiz": "CLAUDIO Luiz",
 		"CONCEICAO, Deraldo Dos Santos": "CONCEICAO Deraldo Dos Santos",
 		"DE LA MATA, Vicente (h)": "DE LA MATA, Vicente",
-		"HEREDIA, Juan Carlos (h)": "HEREDIA, Juan Carlos"
+		"HEREDIA, Juan Carlos (h)": "HEREDIA, Juan Carlos",
+		"LUPPO, Oscar": "LUPO, Oscar Antonio",
+		"FOSSATTI, Domingo": "FOSSATI, Domingo Atilio",
+		"VALENCIA, Daniel José": "VALENCIA, José Daniel"
 	},
-	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo). Desde el 26/12/2026 también los de la tanda 6 que eran la misma persona escrita de dos formas en 1991-92 o 1997-98 (historicos/eg-mismo-jugador.json): 'tanda' 6 y 'lugar', su lugar en la tanda de antes (historicos.ts corre el límite de los nuevos de 1998, 1288, por los que estaban antes de él; camadas-futuras.ts saltea el pid de los de 1998 entre los del final). Desde el 28/12/2026 también las dos formas de las fichas que el usuario junta (eg-mismo-jugador.json, \"fichas\": Horacio Martín Arruabarrena y Adrián Fornero, antes del lugar 1288).",
+	"_huecos": "Desde el 10/12/2026: el lugar que tenía cada forma que se junta en la tanda 3 (antes de \"antesDe\") y su pick del draft, y el pick de antes de la forma que queda si su draft cambió (\"pid\": false). historicos.ts saltea ese pid y ese pick: así no cambia el pid ni el pick de nadie más (la página de retirados sigue a cada jugador por su pid entre versiones). Calculado con la tanda 3 de la v3.6.3. \"idPagina\": su id en la página de retirados de la v3.6.3 (retirados-web.ts se lo da como nombre de antes al jugador junto, así lo anotado con él pasa al nuevo). Desde el 26/12/2026 también los de la tanda 6 que eran la misma persona escrita de dos formas en 1991-92 o 1997-98 (historicos/eg-mismo-jugador.json): 'tanda' 6 y 'lugar', su lugar en la tanda de antes (historicos.ts corre el límite de los nuevos de 1998, 1288, por los que estaban antes de él; camadas-futuras.ts saltea el pid de los de 1998 entre los del final). Desde el 28/12/2026 también las dos formas de las fichas que el usuario junta (eg-mismo-jugador.json, \"fichas\": Horacio Martín Arruabarrena y Adrián Fornero, antes del lugar 1288). Desde el 02/01/2027, los de la tanda 5 (1931) que siguieron en la tanda 3: el hueco queda en la tanda 5.",
 	"huecos": [
 		{
 			"anuario": "ALFEU Martha de Freita",
@@ -1343,6 +1346,39 @@
 			"tanda": 6,
 			"lugar": 1496,
 			"nota": "31/12/2026: la misma persona que RODRIGUEZ, Héctor Ignacio (historicos/eg-mismo-jugador.json); deja su lugar 1496 de la tanda 6, su pid y su pick"
+		},
+		{
+			"anuario": "FOSSATTI, Domingo",
+			"antesDe": "FRAILE, Juan F.",
+			"pid": true,
+			"draft": {
+				"club": "BOC",
+				"anio": 1931
+			},
+			"idPagina": "Domingo Fossatti",
+			"unidoCon": "FOSSATI, Domingo Atilio"
+		},
+		{
+			"anuario": "LUPPO, Oscar",
+			"antesDe": "MACIAS, Manuel",
+			"pid": true,
+			"draft": {
+				"club": "VEL",
+				"anio": 1931
+			},
+			"idPagina": "Oscar Luppo",
+			"unidoCon": "LUPO, Oscar Antonio"
+		},
+		{
+			"anuario": "VALENCIA, Daniel José",
+			"antesDe": "VALENCIA, José Daniel",
+			"pid": true,
+			"draft": {
+				"club": "TAL",
+				"anio": 1977
+			},
+			"idPagina": "Daniel José Valencia",
+			"unidoCon": "VALENCIA, José Daniel"
 		}
 	]
 }

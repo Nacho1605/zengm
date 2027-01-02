@@ -1,5 +1,5 @@
 {
- "_nota": "OVR al que tiene que llegar cada temporada por lo que el jugador fue en la Selección (análisis de Claude, 02/01/2027, con el anexo que mandó el usuario: 'deberás utilizar de contexto'). Solo suben. Está aplicado en historicos/analisis-ovr-revision.json y analisis-ovr.json ('objetivo').",
+ "_nota": "OVR al que tiene que llegar cada temporada por lo que el jugador fue en la Selección (análisis de Claude, 02/01/2027, con el anexo que mandó el usuario: 'deberás utilizar de contexto'). Solo suben. Está aplicado en historicos/analisis-ovr-revision.json y analisis-ovr.json ('objetivo'). 'copas': puestos o subidos con los planteles campeones de la Copa América (1921-1955) que mandó el usuario el mismo día, y los que habían dejado la Selección hacia 1930 y seguían en la liga en 1931.",
  "jugadores": [
   {
    "nombre": "Luis Adolfo Galván",
@@ -149,18 +149,20 @@
    }
   },
   {
-   "nombre": "Gregorio Juan Esperon",
+   "nombre": "Gregorio Juan Esperón",
    "nacimiento": 1913,
    "objetivo": {
     "1941": 65
    }
   },
   {
-   "nombre": "Juan Andrés Marvezy",
+   "nombre": "Juan Andrés Marvezzi",
    "nacimiento": 1917,
    "objetivo": {
-    "1941": 64
-   }
+    "1940": 65,
+    "1941": 66
+   },
+   "copas": true
   },
   {
    "nombre": "Alberto Edmundo Belén",
@@ -267,9 +269,11 @@
    "nombre": "Osvaldo Héctor Cruz",
    "nacimiento": 1931,
    "objetivo": {
-    "1957": 66,
+    "1955": 68,
+    "1957": 68,
     "1958": 65
-   }
+   },
+   "copas": true
   },
   {
    "nombre": "Federico Antonio Pizarro",
@@ -671,7 +675,7 @@
   },
   {
    "nombre": "Arcadio Julio López",
-   "nacimiento": 1915,
+   "nacimiento": 1911,
    "objetivo": {
     "1935": 62
    }
@@ -692,7 +696,7 @@
   },
   {
    "nombre": "Juan Antonio Rivarola",
-   "nacimiento": 1912,
+   "nacimiento": 1909,
    "objetivo": {
     "1932": 62
    }
@@ -774,6 +778,308 @@
    "objetivo": {
     "1996": 61
    }
+  },
+  {
+   "nombre": "Fernando Paternoster",
+   "nacimiento": 1908,
+   "objetivo": {
+    "1931": 67,
+    "1932": 63
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Juan Evaristo",
+   "nacimiento": 1902,
+   "objetivo": {
+    "1931": 67,
+    "1932": 60
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Adolfo Bernabé Zumelzú",
+   "nacimiento": 1907,
+   "objetivo": {
+    "1931": 57
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Pablo Juan Bartolucci",
+   "nacimiento": 1904,
+   "objetivo": {
+    "1933": 50
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Manuel Ferreira",
+   "nacimiento": 1905,
+   "objetivo": {
+    "1931": 72,
+    "1932": 70,
+    "1933": 66,
+    "1934": 63
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Mario Evaristo",
+   "nacimiento": 1908,
+   "objetivo": {
+    "1931": 58,
+    "1932": 54,
+    "1933": 54
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Manuel Seoane",
+   "nacimiento": 1902,
+   "objetivo": {
+    "1931": 69,
+    "1932": 69,
+    "1933": 71
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Domingo Tarasconi",
+   "nacimiento": 1903,
+   "objetivo": {
+    "1931": 67
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Ludovico Bidoglio",
+   "nacimiento": 1900,
+   "objetivo": {
+    "1931": 71
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Octavio Díaz",
+   "nacimiento": 1900,
+   "objetivo": {
+    "1932": 50
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Alfredo Demetrio Carricaberry",
+   "nacimiento": 1903,
+   "objetivo": {
+    "1932": 57
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Juan Félix Maglio",
+   "nacimiento": 1905,
+   "objetivo": {
+    "1932": 50,
+    "1933": 50,
+    "1934": 47
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Pedro Ochoa",
+   "nacimiento": 1900,
+   "objetivo": {
+    "1931": 50
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Carlos Spadaro",
+   "nacimiento": 1908,
+   "objetivo": {
+    "1932": 56,
+    "1933": 56
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Emilio Castro",
+   "nacimiento": 1911,
+   "objetivo": {
+    "1931": 57
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Mario Celio Artel",
+   "nacimiento": 1912,
+   "objetivo": {
+    "1931": 54
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Fortunato Grimoldi",
+   "nacimiento": 1912,
+   "objetivo": {
+    "1931": 48,
+    "1932": 48
+   },
+   "copas": true
+  },
+  {
+   "nombre": "José Gargiulo",
+   "nacimiento": 1912,
+   "objetivo": {
+    "1932": 50
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Jorge Alonso",
+   "nacimiento": 1908,
+   "objetivo": {
+    "1931": 50
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Aquiles Esteban Baglietto",
+   "nacimiento": 1913,
+   "objetivo": {
+    "1931": 53,
+    "1933": 54
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Juan Carlos Iribarren",
+   "nacimiento": 1901,
+   "objetivo": {
+    "1935": 64,
+    "1936": 65,
+    "1937": 63
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Héctor Blotto",
+   "nacimiento": 1913,
+   "objetivo": {
+    "1936": 60,
+    "1937": 61
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Juan Feliciano Gayol",
+   "nacimiento": 1919,
+   "objetivo": {
+    "1940": 56,
+    "1941": 57
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Héctor Ricardo",
+   "nacimiento": 1920,
+   "objetivo": {
+    "1944": 68,
+    "1945": 68
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Juan Carlos Muñoz",
+   "nacimiento": 1919,
+   "objetivo": {
+    "1944": 69,
+    "1945": 69
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Saturnino Roberto Yebra",
+   "nacimiento": 1923,
+   "objetivo": {
+    "1945": 60
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Obdulio Diano",
+   "nacimiento": 1919,
+   "objetivo": {
+    "1947": 62
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Francisco Campana",
+   "nacimiento": 1925,
+   "objetivo": {
+    "1947": 61
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Ernesto Gutiérrez",
+   "nacimiento": 1925,
+   "objetivo": {
+    "1954": 65
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Eliseo Mouriño",
+   "nacimiento": 1927,
+   "objetivo": {
+    "1954": 70,
+    "1955": 71,
+    "1957": 68,
+    "1960": 66
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Arnaldo Balay",
+   "nacimiento": 1928,
+   "objetivo": {
+    "1954": 62,
+    "1955": 62
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Luis Ángel Bagnato",
+   "nacimiento": 1924,
+   "objetivo": {
+    "1954": 62
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Guillermo Enrique Leguía",
+   "nacimiento": 1930,
+   "objetivo": {
+    "1954": 55
+   },
+   "copas": true
+  },
+  {
+   "nombre": "José Daniel Valencia",
+   "nacimiento": 1953,
+   "objetivo": {
+    "1976": 62,
+    "1977": 66,
+    "1978": 69,
+    "1979": 68,
+    "1980": 67,
+    "1981": 65,
+    "1982": 65
+   },
+   "copas": true
   }
  ]
 }
