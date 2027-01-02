@@ -1,0 +1,187 @@
+# Lista del bloguero Glavisted, "especializado en historia del fútbol", pegada por el usuario el 02/01/2027.
+# El usuario: "Tristemente, la lista está desactualizada desde 2012", "tengo algunas discrepancias con la
+# lista, pero... son gustos de autor" y "el equipo que aparece a la derecha de cada nombre es su equipo
+# insignia a lo largo de su carrera". Tal cual.
+
+Arqueros
+
+01. CARRIZO, Amadeo | River Plate (Argentina)
+02. FILLOL, Ubaldo | River Plate (Argentina)
+03. TESORIERE, Américo | Boca Juniors (Argentina)
+04. ROMA, Antonio | Boca Juniors (Argentina)
+05. GATTI, Hugo | Boca Juniors (Argentina)
+06. COZZI, Julio | Millonarios (Colombia)
+07. DOMÍNGUEZ, Rogelio | Real Madrid (España)
+08. SANTORO, Miguel Ángel | Independiente (Argentina)
+09. GOYCOCHEA, Sergio | Olimpia (Paraguay)
+10. PUMPIDO, Nery | River Plate (Argentina)
+11. GUALCO, Sebastián | San Lorenzo (Argentina)
+12. CEJAS, Agustín | Racing Club (Argentina)
+13. MARÍN, Miguel | Cruz Azul (México)
+14. BELLO, Fernando | Independiente (Argentina)
+15. ANDRADA, Edgardo | Rosario Central (Argentina)
+
+Defensas Centrales
+
+01. PASSARELLA, Daniel | River Plate (Argentina)
+02. PERFUMO, Roberto | Racing Club (Argentina)
+03. RUGGERI, Óscar | River Plate (Argentina)
+04. AYALA, Roberto | Valencia (España)
+05. DELLACHA, Pedro | Racing Club (Argentina)
+06. SALOMÓN, José | Racing Club (Argentina)
+07. BIDOGLIO, Ludovico | Boca Juniors (Argentina)
+08. SACCHI, Federico | Racing Club (Argentina)
+09. RAMOS DELGADO, José | Santos (Brasil)
+10. BASSO, Óscar | San Lorenzo (Argentina)
+11. ALBRECHT, Rafael | San Lorenzo (Argentina)
+12. SÁ, Francisco | Independiente (Argentina)
+13. SAMUEL, Walter | AS Roma (Italia)
+14. SENSINI, Roberto | Parma (Italia)
+15. PIAZZA, Osvaldo | Saint-Étienne (Francia)
+16. MOUZO, Roberto | Boca Juniors (Argentina)
+
+Laterales Derechos
+
+01. ZANETTI, Javier | Inter de Milán (Italia)
+02. SOSA, Carlos | Boca Juniors (Argentina)
+03. EVARISTO, Juan | Boca Juniors (Argentina)
+04. YÁCONO, Norberto | River Plate (Argentina)
+05. OLARTICOECHEA, Julio | Racing Club (Argentina)
+06. OLGUÍN, Jorge | San Lorenzo (Argentina)
+07. WOLFF, Enrique | Real Madrid (España)
+08. IBARRA, Hugo | Boca Juniors (Argentina)
+09. LOMBARDO, Francisco | Boca Juniors (Argentina)
+
+Laterales Izquierdos
+
+01. MARZOLINI, Silvio | Boca Juniors (Argentina)
+02. SORÍN, Juan Pablo | Cruzeiro (Brasil)
+03. PESCIA, Natalio | Boca Juniors (Argentina)
+04. TARANTINI, Alberto | Boca Juniors (Argentina)
+05. CARRASCOSA, Jorge | Huracán (Argentina)
+06. VAIRO, Federico | River Plate (Argentina)
+07. SUÁREZ, Pedro | Boca Juniors (Argentina)
+08. RAMOS, José | River Plate (Argentina)
+09. GUTIÉRREZ, Ernesto | Racing Club (Argentina)
+
+Mediocampistas Defensivos
+
+01. MONTI, Luis | Juventus (Italia)
+02. REDONDO, Fernando | Real Madrid (España)
+03. ROSSI, Néstor | River Plate (Argentina)
+04. RATTÍN, Antonio | Boca Juniors (Argentina)
+05. PERUCCA, Ángel | Newell's Old Boys (Argentina)
+06. MASCHERANO, Javier | Barcelona (España)
+07. OLAZAR, Francisco | Racing Club (Argentina)
+08. MOURIÑO, Eliseo | Boca Juniors (Argentina)
+09. GALLEGO, Américo | River Plate (Argentina)
+10. BATISTA, Sergio | Argentinos Juniors (Argentina)
+11. MARANGONI, Claudio | Independiente (Argentina)
+12. ALMEYDA, Matías | River Plate (Argentina)
+
+Mediocampistas Centrales
+
+01. ARDILES, Osvaldo | Tottenham Hotspur (Inglaterra)
+02. BRINDISI, Miguel Ángel | Huracán (Argentina)
+03. VERÓN, Juan Sebastián | Estudiantes de La Plata (Argentina)
+04. SIMEONE, Diego | Atlético Madrid (España)
+05. LAZZATTI, Ernesto | Boca Juniors (Argentina)
+06. CAMBIASSO, Esteban | Inter de Milán (Italia)
+07. MINELLA, José María | River Plate (Argentina)
+08. GIUSTI, Ricardo | Independiente (Argentina)
+09. BARBAS, Juan | Real Zaragoza (España)
+10. BASUALDO, José | Vélez Sarsfield (Argentina)
+
+Mediocampistas Ofensivos
+
+01. BOCHINI, Ricardo | Independiente (Argentina)
+02. RIQUELME, Juan Román | Boca Juniors (Argentina)
+03. ALONSO, Norberto | River Plate (Argentina)
+04. BURRUCHAGA, Jorge | Independiente (Argentina)
+05. AIMAR, Pablo | Valencia (España)
+06. BABINGTON, Carlos | Huracán (Argentina)
+07. PASTORIZA, José Omar | Independiente (Argentina)
+08. ROSSI, Óscar | San Lorenzo (Argentina)
+09. MARTINO, Gerardo | Newell's Old Boys (Argentina)
+10. GOROSITO, Néstor | San Lorenzo (Argentina)
+
+Mediapuntas
+
+01. MARADONA, Diego | Nápoli (Italia)
+02. MORENO, José Manuel | River Plate (Argentina)
+03. PEDERNERA, Adolfo | River Plate (Argentina)
+04. SÍVORI, Omar | Juventus (Italia)
+05. SASTRE, Antonio | Independiente (Argentina)
+06. MARTINO, Rinaldo | San Lorenzo (Argentina)
+07. ONEGA, Ermindo | River Plate (Argentina)
+08. GRILLO, Ernesto | Independiente (Argentina)
+09. MASCHIO, Humberto | Racing Club (Argentina)
+10. ORTEGA, Ariel | River Plate (Argentina)
+11. MÁRCICO, Alberto | Ferro Carril Oeste (Argentina)
+12. BORGHI, Claudio | Argentinos Juniors (Argentina)
+
+Extremos Derechos
+
+01. CORBATTA, Omar | Racing Club (Argentina)
+02. PEUCELLE, Carlos | River Plate (Argentina)
+03. HOUSEMAN, René | Huracán (Argentina)
+04. CANIGGIA, Claudio | Atalanta (Italia)
+05. BERTONI, Daniel | Independiente (Argentina)
+06. MUÑOZ, Juan Carlos | River Plate (Argentina)
+07. AYALA, Rubén | Atlético Madrid (España)
+08. SCOTTA, Héctor | San Lorenzo (Argentina)
+09. BOYÉ, Mario | Boca Juniors (Argentina)
+10. BERNAO, Raúl | Independiente (Argentina)
+
+Extremos Izquierdos
+
+01. ORSI, Raimundo | Juventus (Italia)
+02. LOUSTAU, Félix | River Plate (Argentina)
+03. MÁS, Óscar | River Plate (Argentina)
+04. GARCÍA, Enrique | Racing Club (Argentina)
+05. GUAITA, Enrique | Estudiantes de La Plata (Argentina)
+06. PELEGRINA, Manuel | Estudiantes de La Plata (Argentina)
+07. PERINETTI, Juan | Racing Club (Argentina)
+08. VERÓN, Juan Ramón | Estudiantes de La Plata (Argentina)
+09. CUCCHIARONI, Ernesto | Sampdoria (Italia)
+10. CRUZ, Osvaldo | Independiente (Argentina)
+
+Segundos Delanteros
+
+01. DI STÉFANO, Alfredo | Real Madrid (España)
+02. MESSI, Lionel | Barcelona (España)
+03. KEMPES, Mario | Valencia (España)
+04. LABRUNA, Ángel | River Plate (Argentina)
+05. SEOANE, Manuel | Independiente (Argentina)
+06. OHACO, Alberto | Racing Club (Argentina)
+07. MÉNDEZ, Norberto | Racing Club (Argentina)
+08. FERREIRA, Manuel | Estudiantes de La Plata (Argentina)
+09. OCHOA, Pedro | Racing Club (Argentina)
+10. DE LA MATA, Vicente | Independiente (Argentina)
+11. TÉVEZ, Carlos | Boca Juniors (Argentina)
+12. MENÉNDEZ, Norberto | Boca Juniors (Argentina)
+13. ROJAS, Ángel Clemente | Boca Juniors (Argentina)
+14. DÍAZ, Ramón | River Plate (Argentina)
+
+Centrodelanteros
+
+01. BATISTUTA, Gabriel | Fiorentina (Italia)
+02. FERREYRA, Bernabé | River Plate (Argentina)
+03. PONTONI, René | San Lorenzo (Argentina)
+04. ARTIME, Luis | Nacional (Uruguay)
+05. CRESPO, Hernán | Parma (Italia)
+06. SANFILIPPO, José | San Lorenzo (Argentina)
+07. MASANTONIO, Herminio | Huracán (Argentina)
+08. VARALLO, Francisco | Boca Juniors (Argentina)
+09. CHERRO, Roberto | Boca Juniors (Argentina)
+10. ANGELILLO, Antonio | Inter de Milán (Italia)
+11. BIANCHI, Carlos | Stade de Reims (Francia)
+12. STÁBILE, Guillermo | Huracán (Argentina)
+13. LIBONATTI, Julio | Torino (Italia)
+14. VALDANO, Jorge | Real Madrid (España)
+15. PALERMO, Martín | Boca Juniors (Argentina)
+16. ONNIS, Delio | AS Mónaco (Francia)
+17. YAZALDE, Héctor | Sporting Lisboa (Portugal)
+18. TARASCONI, Domingo | Boca Juniors (Argentina)
+19. SARLANGA, Jaime | Boca Juniors (Argentina)
+20. MILITO, Diego | Inter de Milán (Italia)

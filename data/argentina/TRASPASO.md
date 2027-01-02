@@ -1422,6 +1422,16 @@ y ERC aceptadas; Tirado (NOB) cargado igual.
   era una copia vieja de Gabriel (misma foto, 1999, debut en Argentinos); José
   (INR, 1996) y Gabriel (ARG, 1999) siguen intactos.
 
+**02/01/2027 (9): la lista de Glavisted, cruzada, sin aplicar nada.** El usuario mandó la lista del
+bloguero (147 argentinos por puesto, hasta 2012; el club es "su equipo insignia a lo largo de su
+carrera"; "tengo algunas discrepancias con la lista"): tal cual en
+`premios/fuente/glavisted-mejores-argentinos-2012.txt`.
+- 138 están en el archivo (Tévez, en pausa; Messi, Mascherano y seis anteriores a 1931, no); de los 97
+  con ocho temporadas o más acá, 80 están entre los 30 mejores de su línea; 78 están en el Salón.
+- **Propuesta, a la espera del usuario:** subir a Sacchi, Juan Carlos Muñoz, Norberto Menéndez, Ángel
+  Clemente Rojas, Cherro y Bernao (valores por año en `premios/glavisted-contra-el-archivo-2027-01-02.md`).
+  Si acepta: "objetivo" en `historicos/analisis-ovr-revision.json`, como los de la Selección.
+
 **02/01/2027 (8): equipos ideales de 1978 y Salón de la Fama, borrador v.3.13.0.2.** El usuario: "Poné
 a Passarella, Galván y Valencia, no a Ruggeri; y actualizá el Salón de la Fama" (lista 62).
 - **1978:** TOTS-D Mazzoni, Bottaniz, Passarella, Galván y Medina (salen Pavoni y Trossero: por el 3+2,
