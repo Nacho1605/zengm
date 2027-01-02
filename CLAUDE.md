@@ -835,8 +835,8 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   valorar a un histórico, sobre todo defensores y mediocampistas; ojo con los que jugaron
   en la Selección desde afuera. Los OVR que subieron por esto,
   `seleccion/ovr-seleccion.json`. Planteles campeones de la Copa América (capturas del
-  usuario): tal cual en `seleccion/copas-america-campeones.txt` (llegaron 1921-1955; faltan
-  1957, 1959, 1991, 1993, 2021 y 2024), que la herramienta pasa a "copasAmerica" de
+  usuario): tal cual en `seleccion/copas-america-campeones.txt` (los 16, de 1921 a 2024),
+  que la herramienta pasa a "copasAmerica" de
   `lista.json`. Un nacimiento estimado que no cierre con su primer partido en la Selección
   se estima de nuevo con 20 años ahí ("nacimientoSeleccion" en `desde-juego.json`).
 - **Olimpia de Plata y MVP:** los MVP de 1988 a 2000 son los que eligió el

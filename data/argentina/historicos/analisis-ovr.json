@@ -3319,7 +3319,7 @@
    "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 8 partidos en la Selección, 1940-1943; campeón de América 1941: sus números de la liga (goles y pases) no lo muestran."
   },
   "BELEN, Raúl Oscar": {
-   "nombre": "Raúl Oscar Belen",
+   "nombre": "Raúl Oscar Belén",
    "nacimiento": 1931,
    "pases": {
     "1951": 0.5,
@@ -3337,7 +3337,14 @@
     "1964": 0.1,
     "1965": -0.6,
     "1966": -0.2
-   }
+   },
+   "temporadas": {
+    "1959": 2.1,
+    "1960": 4.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 31 partidos en la Selección, 1959-1963; titular en la Copa América 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "BELFIORE, Carlos Alberto": {
    "nombre": "Carlos Alberto Belfiore",
@@ -4713,7 +4720,14 @@
     "1963": -0.3,
     "1964": -0.7,
     "1965": -0.2
-   }
+   },
+   "temporadas": {
+    "1956": 8.4,
+    "1960": 2.4
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 7 partidos en la Selección, 1957-1962; en el plantel campeón de 1957, 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "BRUGO, Andrés Luis": {
    "nombre": "Andrés Luis Brugo",
@@ -5176,7 +5190,14 @@
     "1961": 0.3,
     "1962": -0.5,
     "1964": 0.1
-   }
+   },
+   "temporadas": {
+    "1959": 4.0,
+    "1960": 1.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 13 partidos en la Selección, 1959-1962; titular en la Copa América 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "CALOCERO, Roque": {
    "nombre": "Roque Calocero",
@@ -5505,7 +5526,14 @@
     "1963": -0.2,
     "1965": -0.2,
     "1966": -0.2
-   }
+   },
+   "temporadas": {
+    "1959": 11.0,
+    "1960": 1.4
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 11 partidos en la Selección, 1959-1962; titular en la Copa América 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "CAPDEVILA, Elvio Martín": {
    "nombre": "Elvio Martín Capdevila",
@@ -8412,7 +8440,13 @@
     "1956": 0.8,
     "1957": 0.5,
     "1958": -0.8
-   }
+   },
+   "temporadas": {
+    "1957": 4.0
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 5 partidos en la Selección, 1956-1957; en el plantel campeón de 1957: sus números de la liga (goles y pases) no lo muestran."
   },
   "DE CICCO, Angel J.": {
    "nombre": "Ángel J. de Cicco",
@@ -13872,7 +13906,7 @@
    }
   },
   "GUENZATTI, Osvaldo Oscar": {
-   "nombre": "Osvaldo Oscar Guenzatti",
+   "nombre": "Osvaldo Oscar Güenzatti",
    "nacimiento": 1932,
    "pases": {
     "1952": -0.2,
@@ -13882,7 +13916,14 @@
     "1959": -0.9,
     "1960": -0.9,
     "1961": -0.7
-   }
+   },
+   "temporadas": {
+    "1958": 0.3,
+    "1959": 33.6
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 2 partidos en la Selección, 1959-1959; en el plantel campeón de 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "GUERINI, Alfredo": {
    "nombre": "Alfredo Guerini",
@@ -20036,13 +20077,20 @@
    }
   },
   "NUIN, Julio Alberto": {
-   "nombre": "Julio Alberto Nuin",
+   "nombre": "Julio Alberto Nuín",
    "nacimiento": 1938,
    "pases": {
     "1962": -0.1,
     "1963": -0.2,
     "1964": -0.2
-   }
+   },
+   "temporadas": {
+    "1958": 1.8,
+    "1959": 8.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 1 partidos en la Selección, 1959-1959; en el plantel campeón de 1959: sus números de la liga (goles y pases) no lo muestran."
   },
   "NUMA, Cayetano": {
    "nombre": "Cayetano Numa",
@@ -26802,7 +26850,7 @@
    }
   },
   "SIVORI, Enrique Omar": {
-   "nombre": "Enrique Omar Sivori",
+   "nombre": "Enrique Omar Sívori",
    "nacimiento": 1934,
    "pases": {
     "1954": 0.2,
@@ -31396,21 +31444,21 @@
    "nombre": "Gabriel Batistuta",
    "nacimiento": 1969,
    "temporadas": {
-    "1991": 12.2
+    "1991": 15.1
    },
    "sinFreno": true,
    "revision": 0.0,
-   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 1.º de Sudamérica (El Mundo) en 1991 (Boca y Fiorentina): entre los mejores delanteros de 1990/91."
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 1.º de Sudamérica (El Mundo) en 1991 (Boca y Fiorentina): entre los mejores delanteros de 1990/91. (los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 78 partidos en la Selección, 1991-2002; titular en la Copa América 1991, 1993: sus números de la liga (goles y pases) no lo muestran."
   },
   "RODRIGUEZ, Leonardo Adrián": {
    "nombre": "Leonardo Adrián Rodríguez",
    "nacimiento": 1969,
    "temporadas": {
-    "1991": 9.7
+    "1991": 15.4
    },
    "sinFreno": true,
    "revision": 0.0,
-   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 6.º de Sudamérica (El Mundo) en 1991 (San Lorenzo y Toulon)."
+   "por": "Reconocimientos de afuera que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; cuentan también la Libertadores y la Selección, así que el OVR llega a la par de los mejores, sin pasarlos): 6.º de Sudamérica (El Mundo) en 1991 (San Lorenzo y Toulon). (los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 29 partidos en la Selección, 1991-1994; titular en la Copa América 1991; en el plantel campeón de 1993: sus números de la liga (goles y pases) no lo muestran."
   },
   "GAMBOA, Fernando Andrés": {
    "nombre": "Fernando Gamboa",
@@ -32245,11 +32293,12 @@
    "nombre": "Claudio Caniggia",
    "nacimiento": 1967,
    "temporadas": {
+    "1988": 7.4,
     "1996": 1.4
    },
    "sinFreno": true,
    "revision": 0.0,
-   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 50 partidos en la Selección, 1987-2002; campeón de América 1991: sus números de la liga (goles y pases) no lo muestran."
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 50 partidos en la Selección, 1987-2002; campeón de América 1991: sus números de la liga (goles y pases) no lo muestran. (los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 50 partidos en la Selección, 1987-2002; titular en la Copa América 1991: sus números de la liga (goles y pases) no lo muestran."
   },
   "VERON, Juan Sebastián": {
    "nombre": "Juan Sebastián Verón",
@@ -32401,6 +32450,28 @@
    "sinFreno": true,
    "revision": 0.0,
    "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 41 partidos en la Selección, 1975-1982; campeón del mundo 1978: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "GRIFFA, Jorge Bernardo": {
+   "nombre": "Jorge Bernardo Griffa",
+   "nacimiento": 1934,
+   "temporadas": {
+    "1957": 1.3,
+    "1958": 17.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 4 partidos en la Selección, 1959-1959; titular en la Copa América 1959: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "REDONDO, Fernando Carlos": {
+   "nombre": "Fernando Redondo",
+   "nacimiento": 1970,
+   "temporadas": {
+    "1989": 3.2,
+    "1990": 6.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 29 partidos en la Selección, 1992-1999; titular en la Copa América 1993: sus números de la liga (goles y pases) no lo muestran."
   }
  }
 }

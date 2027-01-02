@@ -5334,7 +5334,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Enrique Omar Sivori",
+						"nombre": "Enrique Omar Sívori",
 						"club": "RIV"
 					}
 				]
@@ -5352,9 +5352,8 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Jorge Maldonado",
-						"nac": 1929,
-						"club": "PLA"
+						"nombre": "Tito Álvarez Vega",
+						"club": "LAN"
 					}
 				]
 			},
@@ -5506,7 +5505,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Enrique Omar Sivori",
+						"nombre": "Enrique Omar Sívori",
 						"club": "RIV"
 					},
 					{
@@ -5866,7 +5865,7 @@
 				"premio": "FMVP",
 				"ganadores": [
 					{
-						"nombre": "Enrique Omar Sivori",
+						"nombre": "Enrique Omar Sívori",
 						"club": "RIV"
 					}
 				]
@@ -5938,7 +5937,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Enrique Omar Sivori",
+						"nombre": "Enrique Omar Sívori",
 						"club": "RIV"
 					},
 					{

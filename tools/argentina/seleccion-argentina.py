@@ -13,8 +13,8 @@
 # Escribe data/argentina/seleccion/lista.json. Cada uno se busca por el apellido y el
 # nombre de pila (el del archivo y el del anuario) con los años a la vista; los
 # homónimos, a mano (MANO). El enlace con el archivo va solo para los que jugaron en
-# la Selección entre 1925 (algunos seguían en la liga en 1931) y 2001 (la historia
-# cargada llega a 2000).
+# la Selección desde 1925 (algunos seguían en la liga en 1931); los de los últimos años,
+# si están en los planteles de hoy o entre los libres.
 import collections
 import json
 import re
@@ -25,7 +25,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2] / "data/argentina"
 ARCHIVO, INFORME = sys.argv[1:3]
 TEXTO = (RAIZ / "tablas-historicas/fuente/wikipedia/futbolistas-seleccion-argentina-2027-01-02.wikitext").read_text(encoding="utf8")
-DESDE, HASTA = 1925, 2001
+DESDE, HASTA = 1925, 2026
 
 
 def limpio(s):
@@ -112,6 +112,9 @@ MANO = {("Castro, José", 1979): ("José Antonio Castro", 1955), ("Cosso, Agust�
         ("López, Miguel Ángel", 1967): ("Miguel Ángel López", 1942), ("Luppo, Oscar", 1932): ("Oscar Antonio Lupo", 1912),
         ("Mac Allister, Carlos", 1993): ("Carlos Mac Allister", 1969), ("Rodríguez, Juan", 1959): ("Yaya Rodríguez", 1937),
         ("Rodríguez, Mario", 1962): ("Mario Rodríguez Varela", 1937), ("Zorrilla, Juan", 1940): ("José Zorrilla", 1915),
+        # (de 2002 en adelante: el que no está en el archivo se confundía con otro)
+        ("Rodríguez, Maximiliano", 2003): ("Maximiliano Rodríguez", 1981), ("Gaitán, Nicolás", 2009): None,
+        ("Gómez, José Luis", 2017): None, ("Rodríguez, Luis", 2009): None,
         ("García, R.", 1931): None, ("Del Felice, Antonio", 1931): None}
 
 
@@ -138,6 +141,10 @@ def buscar(w):
     return out[0][1]
 
 
+# Apellidos de las capturas que el anexo escribe de otra forma
+COMO_EN_EL_ANEXO = {"SCHADLEIN": "SCHANDLEIN"}
+
+
 def copas():
     """Planteles campeones: cada uno con su línea, si fue titular (y en qué puesto), su fila del anexo y su jugador del archivo"""
     res, aviso = {}, []
@@ -161,7 +168,7 @@ def copas():
             pi, ap = [], []
             for t in re.sub(r"'.*?'", "", y["nombre"]).split():
                 (ap if t.isupper() else pi).append(t)
-            pi, ap = " ".join(pi), " ".join(ap)
+            pi, ap = " ".join(pi), COMO_EN_EL_ANEXO.get(" ".join(ap), " ".join(ap))
             c = [w for w in LISTA if w["desde"] <= anio + 1 and (w["hasta"] or 2026) >= anio - 2
                  and suena(norm(ap)) in (suena(norm(w["nombre"].partition(",")[0])), suena(norm(w["articulo"]))[-len(suena(norm(ap))):])]
             if len(c) > 1:
@@ -175,7 +182,7 @@ def copas():
                 q = [q["n"], q["nac"]] if q else None
             if q:
                 y["archivo"] = q
-            if anio >= 1929 and not q:
+            if 1929 <= anio < 2000 and not q:  # (los de 2021 y 2024 que siguen afuera no están)
                 aviso.append(f"{anio} {y['nombre']}: no está en el archivo")
         res[anio] = {"plantel": pl, **{k: v for k, v in campos.items() if k not in ("GK", "DF", "MF", "FW", "Once") and v != "-"}}
     return res, aviso

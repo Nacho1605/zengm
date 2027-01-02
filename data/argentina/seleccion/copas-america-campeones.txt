@@ -1,9 +1,12 @@
 # Planteles campeones de la Copa América (Sudamericano), de las capturas que mandó el usuario
-# (02/01/2027: 1921 a 1955; 1957 a 2024, en otro mensaje). Dos capturas por torneo: el plantel
+# (02/01/2027: 1921 a 1955 en un mensaje y 1957 a 2024 en el siguiente). Dos capturas por torneo: el plantel
 # completo y el once inicial con las pelotas paradas. Tal cual: "*" = el nombre en dorado en la
 # captura; los números (1955), los de la captura; "/" = dos que se reparten el puesto.
 # Puestos de la captura: GK arquero, CB zaguero, DMF medio, SS segunda punta (entreala), AMF
-# mediapunta, RWF y LWF punteros, CF centrodelantero.
+# mediapunta, RWF y LWF punteros, CF centrodelantero; RB y LB laterales, CMF interior, RMF y LMF
+# volantes por afuera. El de 2024 viene en otro formato (la tabla de Wikipedia, sin nombres en
+# dorado ni pelotas paradas; el once, del dibujo de la final): sus columnas, en las líneas "N.º".
+# En 2021 la captura escribe "L. MARTÍNEZ" al delantero (Lautaro); acá "La.", porque hay dos.
 
 == 1921
 GK: Américo TESORIERE*, Ernesto KIESSEL
@@ -147,3 +150,116 @@ Tiro libre 2: -
 Córner derecho: Rodolfo Micheli
 Córner izquierdo: Osvaldo Cruz/Ernesto Cucchiaroni
 Penal: Ricardo Bonelli
+
+== 1957
+GK: 1 Rogelio DOMÍNGUEZ*, Antonio ROMA*
+DF: 2 Pedro DELLACHA*, 4 Juan Carlos GIMÉNEZ, 6 Federico VAIRO*, David IÑIGO, Federico PIZARRO
+MF: 3 Ángel SCHADLEIN, 5 Néstor ROSSI*, Adolfo BENEGAS, Héctor GUIDI*, Oscar MANTEGARI
+FW: 7 Omar CORBATTA*, 8 Humberto MASCHIO*, 9 Antonio ANGELILLO*, 10 Omar SÍVORI*, 11 Osvaldo CRUZ, Juan CASTRO, Miguel JUÁREZ, José SANFILIPPO*, Roberto BROOKES, Héctor DE BOURGOING*
+Once: GK DOMÍNGUEZ, CB GIMÉNEZ, CB DELLACHA, CB VAIRO, DMF ROSSI, DMF SCHADLEIN, SS/AMF MASCHIO, SS/AMF SÍVORI, RWF CORBATTA, LWF CRUZ, CF ANGELILLO
+Capitán: Pedro Dellacha
+Tiro libre corto: Omar Corbatta
+Tiro libre largo: Néstor Rossi
+Tiro libre 2: -
+Córner derecho: Omar Corbatta
+Córner izquierdo: Osvaldo Cruz
+Penal: Omar Corbatta
+
+== 1959
+GK: 1 Jorge NEGRI, Juan BERTOLDI
+DF: 2 Jorge GRIFFA, 4 Juan LOMBARDO, 6 Juan Carlos MURÚA, Julio NUÍN, Luis CARDOSO, Carmelo SIMEONE*
+MF: 3 Vladislao CAP*, 5 Eliseo MOURIÑO*, José VARACKA*, Carlos GRIGUOL
+FW: 7 Omar CORBATTA*, 8 Juan José PIZZUTI, 9 Waldemar MANFREDINI, 10 Pedro CALLÁ, 11 Oscar BELÉN, Rubén SOSA, Roberto BROOKES, Osvaldo NARDIELLO, Osvaldo GÜENZATTI, Juan José RODRÍGUEZ
+Once: GK NEGRI, CB LOMBARDO / SIMEONE, CB GRIFFA / CARDOSO, CB MURÚA, DMF MOURIÑO, DMF CAP, SS/AMF PIZZUTI, SS/AMF CALLÁ, RWF CORBATTA, LWF BELÉN, CF SOSA / MANFREDINI
+Capitán: Eliseo Mouriño
+Tiro libre corto: Omar Corbatta
+Tiro libre largo: Eliseo Mouriño
+Tiro libre 2: -
+Córner derecho: Omar Corbatta
+Córner izquierdo: Oscar Belén
+Penal: Omar Corbatta
+
+== 1991
+GK: 1 Sergio GOYCOCHEA*, 12 Alejandro LANARI, 22 Fabián CANCELARICH*
+DF: 2 Sergio VÁZQUEZ*, 3 Carlos ENRIQUE*, 4 Fabián BASUALDO*, 6 Oscar RUGGERI*, 13 Fernando GAMBOA, 14 Néstor CRAVIOTTO, 15 Ricardo ALTAMIRANO*
+MF: 5 Leonardo ASTRADA*, 8 Darío FRANCO*, 10 Diego SIMEONE*, 17 Gustavo ZAPATA, 20 Leonardo RODRÍGUEZ*, 21 Blas GIUNTA*
+FW: 7 Claudio CANIGGIA*, 9 Gabriel BATISTUTA*, 11 Diego LATORRE, 16 Claudio GARCÍA, 18 Ramón MEDINA BELLO*, 19 Antonio MOHAMED
+Once: GK GOYCOCHEA, CB VÁZQUEZ, CB RUGGERI, RB F. BASUALDO, LB C. ENRIQUE / CRAVIOTTO / ALTAMIRANO, DMF ASTRADA, CMF SIMEONE, CMF FRANCO, AMF L. RODRÍGUEZ / LATORRE, SS CANIGGIA, CF BATISTUTA
+Capitán: Oscar Ruggeri
+Tiro libre corto: Gabriel Batistuta/Leonardo Rodríguez
+Tiro libre largo: Leonardo Rodríguez/Fabián Basualdo
+Tiro libre 2: Leonardo Rodríguez
+Córner izquierdo: Leonardo Rodríguez
+Córner derecho: Leonardo Rodríguez
+Penal: Gabriel Batistuta
+Van a cabecear: Oscar Ruggeri
+
+== 1993
+GK: 1 Sergio GOYCOCHEA*, 12 Luis ISLAS*, 21 Norberto SCOPONI*
+DF: 2 Sergio VÁZQUEZ*, 3 Ricardo ALTAMIRANO*, 4 Fabián BASUALDO*, 6 Oscar RUGGERI*, 13 Fernando CÁCERES*, 14 Néstor CRAVIOTTO, 15 Jorge BORELLI*
+MF: 5 Fernando REDONDO*, 8 Darío FRANCO*, 10 Diego SIMEONE*, 11 Néstor GOROSITO*, 17 Gustavo ZAPATA, 20 Leonardo RODRÍGUEZ*, 22 Alejandro MANCUSO*, 23 José BASUALDO*
+FW: 7 Ramón MEDINA BELLO*, 9 Gabriel BATISTUTA*, 16 Claudio GARCÍA, 18 Alberto ACOSTA*, 19 Julio ZAMORA
+Once: GK GOYCOCHEA, CB BORELLI, CB RUGGERI, RB F. BASUALDO, LB ALTAMIRANO, DMF REDONDO, CMF ZAPATA, CMF SIMEONE, AMF GOROSITO, CF ACOSTA, CF BATISTUTA
+Cambios: Cáceres por Ruggeri (39, lesión) y Leonardo Rodríguez por Gorosito (64)
+Capitán: Oscar Ruggeri
+Tiro libre corto: Gabriel Batistuta/Néstor Gorosito/Leonardo Rodríguez
+Tiro libre largo: Néstor Gorosito/Jorge Borelli/Fabián Basualdo/Diego Simeone/Fernando Redondo/Leonardo Rodríguez
+Tiro libre 2: -
+Córner izquierdo: Néstor Gorosito/Leonardo Rodríguez
+Córner derecho: Néstor Gorosito/Leonardo Rodríguez
+Penal: Gabriel Batistuta
+Van a cabecear: Oscar Ruggeri
+Estrategia: ataque por el centro; cambian de lado Acosta/Batistuta
+
+== 2021
+GK: 1 Franco ARMANI*, 12 Agustín MARCHESÍN, 23 Emiliano MARTÍNEZ*, 28 Juan MUSSO
+DF: 2 Lucas MARTÍNEZ QUARTA, 3 Nicolás TAGLIAFICO, 4 Gonzalo MONTIEL, 6 Germán PEZZELLA, 8 Marcos ACUÑA, 13 Cristian ROMERO, 19 Nicolás OTAMENDI*, 25 Lisandro MARTÍNEZ, 26 Nahuel MOLINA
+MF: 5 Leandro PAREDES, 7 Rodrigo DE PAUL, 11 Ángel DI MARÍA*, 14 Exequiel PALACIOS, 17 Nicolás DOMÍNGUEZ, 18 Guido RODRÍGUEZ, 20 Giovani LO CELSO
+FW: 9 Sergio AGÜERO*, 10 Lionel MESSI* (C), 15 Nicolás GONZÁLEZ, 16 Joaquín CORREA, 21 Ángel CORREA, 22 Lautaro MARTÍNEZ*, 24 Alejandro GÓMEZ*, 27 Julián ÁLVAREZ
+Once: GK E. MARTÍNEZ, CB ROMERO, CB OTAMENDI, RB MONTIEL, LB ACUÑA, DMF PAREDES, CMF DE PAUL, CMF/AMF/LMF LO CELSO, RMF DI MARÍA, AMF/SS MESSI, CF La. MARTÍNEZ
+Cambios: Rodríguez por Paredes (53), Tagliafico por Lo Celso (62), Pezzella por Romero (78), González por Lautaro Martínez (78) y Palacios por Di María (78)
+Notas: Tagliafico entró de lateral izquierdo y Acuña pasó de volante por izquierda; con los tres últimos cambios, Argentina dejó de atacar
+Capitán: Lionel Messi
+Tiro libre corto: Lionel Messi
+Tiro libre largo: Lionel Messi/Cristian Romero/Rodrigo De Paul
+Tiro libre 2: Leandro Paredes
+Córner izquierdo: Lionel Messi/Rodrigo De Paul
+Córner derecho: Lionel Messi
+Penal: Lionel Messi
+Van a cabecear: Cristian Romero, Nicolás Otamendi, Guido Rodríguez
+Estrategia: ataque por la derecha; ataque por la izquierda; cambia de lado Di María; contraataque; posesión en el primer tiempo; defensa total en el segundo
+
+== 2024
+GK: 1 Franco ARMANI, 12 Gerónimo RULLI, 23 Emiliano MARTÍNEZ
+DF: 2 Lucas MARTÍNEZ QUARTA, 3 Nicolás TAGLIAFICO, 4 Gonzalo MONTIEL, 6 Germán PEZZELLA, 8 Marcos ACUÑA, 13 Cristian ROMERO, 19 Nicolás OTAMENDI, 25 Lisandro MARTÍNEZ, 26 Nahuel MOLINA
+MF: 5 Leandro PAREDES, 7 Rodrigo DE PAUL, 14 Exequiel PALACIOS, 16 Giovani LO CELSO, 17 Alejandro GARNACHO, 18 Guido RODRÍGUEZ, 20 Alexis MAC ALLISTER, 21 Valentín CARBONI, 24 Enzo FERNÁNDEZ
+FW: 9 Julián ÁLVAREZ, 10 Lionel MESSI (C), 11 Ángel DI MARÍA, 15 Nicolás GONZÁLEZ, 22 Lautaro MARTÍNEZ
+Once: GK E. MARTÍNEZ, CB Li. MARTÍNEZ, CB ROMERO, RB MONTIEL, LB TAGLIAFICO, CMF FERNÁNDEZ, CMF DE PAUL, LMF MAC ALLISTER, RMF DI MARÍA, SS MESSI, CF ÁLVAREZ
+Rival en la final: Colombia (Vargas; S. Arias, Sánchez, Cuesta, Mojica; Ríos, Lerma, J. Arias; Rodríguez, Córdoba, Díaz)
+Cuerpo técnico: Lionel Scaloni (46 años), Walter Samuel (46 años)
+N.º 1: Franco Armani | POR | 37 años | 19 PJ | 0 G | River Plate | debutó en Ferro Carril Oeste
+N.º 12: Gerónimo Rulli | POR | 32 años | 4 PJ | 0 G | Ajax | debutó en Estudiantes de La Plata
+N.º 23: Emiliano Martínez | POR | 31 años | 39 PJ | 0 G | Aston Villa | debutó en Oxford United
+N.º 2: Lucas Martínez Quarta | DEF | 28 años | 14 PJ | 0 G | Fiorentina | debutó en River Plate
+N.º 3: Nicolás Tagliafico | DEF | 31 años | 57 PJ | 1 G | Olympique Lyonnais | debutó en Banfield
+N.º 4: Gonzalo Montiel | DEF | 27 años | 26 PJ | 1 G | Nottingham Forest | debutó en River Plate
+N.º 6: Germán Pezzella | DEF | 32 años | 40 PJ | 3 G | Real Betis | debutó en River Plate
+N.º 8: Marcos Acuña | DEF | 32 años | 57 PJ | 0 G | Sevilla | debutó en Ferro Carril Oeste
+N.º 13: Cristian Romero | DEF | 26 años | 31 PJ | 3 G | Tottenham Hotspur | debutó en Belgrano
+N.º 19: Nicolás Otamendi | DEF | 36 años | 112 PJ | 6 G | S. L. Benfica | debutó en Vélez Sarsfield
+N.º 25: Lisandro Martínez | DEF | 26 años | 18 PJ | 0 G | Manchester United | debutó en Newell's Old Boys
+N.º 26: Nahuel Molina | DEF | 26 años | 38 PJ | 1 G | Atlético de Madrid | debutó en Boca Juniors
+N.º 5: Leandro Paredes | MED | 29 años | 62 PJ | 5 G | Roma | debutó en Boca Juniors
+N.º 7: Rodrigo de Paul | MED | 30 años | 64 PJ | 2 G | Atlético de Madrid | debutó en Racing Club
+N.º 14: Exequiel Palacios | MED | 25 años | 29 PJ | 0 G | Bayer Leverkusen | debutó en River Plate
+N.º 16: Giovani Lo Celso | MED | 28 años | 52 PJ | 3 G | Tottenham Hotspur | debutó en Rosario Central
+N.º 17: Alejandro Garnacho | MED | 19 años | 5 PJ | 0 G | Manchester United | debutó en Manchester United
+N.º 18: Guido Rodríguez | MED | 30 años | 29 PJ | 1 G | Real Betis | debutó en River Plate
+N.º 20: Alexis Mac Allister | MED | 25 años | 26 PJ | 2 G | Liverpool | debutó en Argentinos Juniors
+N.º 21: Valentín Carboni | MED | 19 años | 2 PJ | 0 G | Monza | debutó en Internazionale
+N.º 24: Enzo Fernández | MED | 23 años | 23 PJ | 4 G | Chelsea | debutó en River Plate
+N.º 9: Julián Álvarez | DEL | 24 años | 31 PJ | 7 G | Manchester City | debutó en River Plate
+N.º 10: Lionel Messi | DEL | 36 años | 182 PJ | 108 G | Inter Miami | debutó en Barcelona
+N.º 11: Ángel Di María | DEL | 36 años | 140 PJ | 31 G | S. L. Benfica | debutó en Rosario Central
+N.º 15: Nicolás González | DEL | 26 años | 34 PJ | 5 G | Fiorentina | debutó en Argentinos Juniors
+N.º 22: Lautaro Martínez | DEL | 26 años | 58 PJ | 24 G | Internazionale | debutó en Racing Club

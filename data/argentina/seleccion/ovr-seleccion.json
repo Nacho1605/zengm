@@ -1,5 +1,5 @@
 {
- "_nota": "OVR al que tiene que llegar cada temporada por lo que el jugador fue en la Selección (análisis de Claude, 02/01/2027, con el anexo que mandó el usuario: 'deberás utilizar de contexto'). Solo suben. Está aplicado en historicos/analisis-ovr-revision.json y analisis-ovr.json ('objetivo'). 'copas': puestos o subidos con los planteles campeones de la Copa América (1921-1955) que mandó el usuario el mismo día, y los que habían dejado la Selección hacia 1930 y seguían en la liga en 1931.",
+ "_nota": "OVR al que tiene que llegar cada temporada por lo que el jugador fue en la Selección (análisis de Claude, 02/01/2027, con el anexo que mandó el usuario: 'deberás utilizar de contexto'). Solo suben. Está aplicado en historicos/analisis-ovr-revision.json y analisis-ovr.json ('objetivo'). 'copas': puestos o subidos con los planteles campeones de la Copa América (1921-2024) que mandó el usuario el mismo día, y los que habían dejado la Selección hacia 1930 y seguían en la liga en 1931.",
  "jugadores": [
   {
    "nombre": "Luis Adolfo Galván",
@@ -748,8 +748,10 @@
    "nombre": "Claudio Caniggia",
    "nacimiento": 1967,
    "objetivo": {
-    "1996": 67
-   }
+    "1996": 67,
+    "1988": 65
+   },
+   "copas": true
   },
   {
    "nombre": "Juan Sebastián Verón",
@@ -1078,6 +1080,102 @@
     "1980": 67,
     "1981": 65,
     "1982": 65
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Jorge Bernardo Griffa",
+   "nacimiento": 1934,
+   "objetivo": {
+    "1957": 60,
+    "1958": 63
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Julio Alberto Nuín",
+   "nacimiento": 1938,
+   "objetivo": {
+    "1958": 57,
+    "1959": 59
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Roberto Leonardo Brookes",
+   "nacimiento": 1936,
+   "objetivo": {
+    "1956": 55,
+    "1960": 62
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Vladislao Cap",
+   "nacimiento": 1934,
+   "objetivo": {
+    "1959": 67,
+    "1960": 65
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Raúl Oscar Belén",
+   "nacimiento": 1931,
+   "objetivo": {
+    "1959": 72,
+    "1960": 71
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Osvaldo Oscar Güenzatti",
+   "nacimiento": 1932,
+   "objetivo": {
+    "1958": 58,
+    "1959": 56
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Héctor de Bourgoing",
+   "nacimiento": 1934,
+   "objetivo": {
+    "1957": 66
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Pedro Eugenio Callá",
+   "nacimiento": 1934,
+   "objetivo": {
+    "1959": 69,
+    "1960": 69
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Leonardo Adrián Rodríguez",
+   "nacimiento": 1969,
+   "objetivo": {
+    "1991": 70
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Gabriel Batistuta",
+   "nacimiento": 1969,
+   "objetivo": {
+    "1991": 73
+   },
+   "copas": true
+  },
+  {
+   "nombre": "Fernando Redondo",
+   "nacimiento": 1970,
+   "objetivo": {
+    "1989": 63,
+    "1990": 66
    },
    "copas": true
   }
