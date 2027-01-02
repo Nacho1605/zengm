@@ -24,7 +24,7 @@
 #   SUB y All-Rookie 0,5) + 1 por título + 4 por cada lista mundial (los 23
 #   mejores del mundo de ese año) y 2 más por cada podio + 1,5 por cada punto
 #   de nivel (promedio de sus 5 mejores OVR) por encima de 60.
-# - 115 lugares (131 desde el 19/12/2026, con 1990-1997; 133 desde el 26/12/2026, con 1998): el 75 % se reparte entre las 7 líneas según lo que jugó cada
+# - 115 lugares (131 desde el 19/12/2026, con 1990-1997; 133 desde el 26/12/2026, con 1998; 136 desde el 02/01/2027, con 1999 y 2000): el 75 % se reparte entre las 7 líneas según lo que jugó cada
 #   una en toda la historia (titularidades), así ninguna queda afuera; el
 #   resto, a los mejores puntajes de cualquier línea.
 # - Además, los que estuvieron en dos listas mundiales o en un podio: lo que
@@ -53,7 +53,9 @@ CUADRO = DATOS / "salon-de-la-fama/miembros.md"
 # (desde el 26/12/2026, con 1998: 133, la misma proporción, 68 temporadas: 115 × 68 / 59
 # = 132,5; el usuario: "descongela el Salón de la Fama. Harás el recálculo, ahora que
 # actualizamos All-Leagues y All-Stars")
-LUGARES = 133
+# (desde el 02/01/2027, con 1999 y 2000: 136, la misma proporción, 70 temporadas: 115 × 70 / 59
+# = 136,4; el usuario: "actualizá el Salón de la Fama")
+LUGARES = 136
 PISO = 0.75
 ESPERA = 5
 ESTRELLA = 3

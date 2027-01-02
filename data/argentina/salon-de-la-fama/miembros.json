@@ -8,7 +8,7 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "general",
-			"por": "118.º de la historia",
+			"por": "119.º de la historia",
 			"puntaje": 48.3,
 			"induccion": 1942
 		},
@@ -20,7 +20,7 @@
 			"linea": "DEL",
 			"puerta": "línea",
 			"por": "6.º de su línea",
-			"puntaje": 98.1,
+			"puntaje": 98.6,
 			"induccion": 1944
 		},
 		{
@@ -35,25 +35,25 @@
 			"induccion": 1944
 		},
 		{
-			"nombre": "Esteban Malazzo",
-			"nacimiento": 1909,
-			"pid": 12285,
-			"puesto": "GF",
-			"linea": "LAT",
-			"puerta": "línea",
-			"por": "14.º de su línea",
-			"puntaje": 34.3,
-			"induccion": 1944
-		},
-		{
 			"nombre": "Diego García",
 			"nacimiento": 1907,
 			"pid": 10665,
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "general",
-			"por": "82.º de la historia",
+			"por": "86.º de la historia",
 			"puntaje": 59.8,
+			"induccion": 1945
+		},
+		{
+			"nombre": "Alberto Zozaya",
+			"nacimiento": 1908,
+			"pid": 16573,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "general",
+			"por": "101.º de la historia",
+			"puntaje": 54.6,
 			"induccion": 1945
 		},
 		{
@@ -64,7 +64,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "5.º de su línea",
-			"puntaje": 109.5,
+			"puntaje": 110.0,
 			"induccion": 1946
 		},
 		{
@@ -74,7 +74,7 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "8.º de su línea",
+			"por": "7.º de su línea",
 			"puntaje": 84.3,
 			"induccion": 1946
 		},
@@ -86,7 +86,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "9.º de su línea",
-			"puntaje": 76.5,
+			"puntaje": 73.5,
 			"induccion": 1946
 		},
 		{
@@ -118,8 +118,19 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "110.º de la historia",
+			"por": "111.º de la historia",
 			"puntaje": 50.6,
+			"induccion": 1948
+		},
+		{
+			"nombre": "Sabino Coletta",
+			"nacimiento": 1914,
+			"pid": 9097,
+			"puesto": "PF",
+			"linea": "CEN",
+			"puerta": "general",
+			"por": "125.º de la historia",
+			"puntaje": 47.0,
 			"induccion": 1948
 		},
 		{
@@ -151,9 +162,20 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "línea",
-			"por": "7.º de su línea",
-			"puntaje": 64.0,
+			"por": "6.º de su línea",
+			"puntaje": 67.0,
 			"induccion": 1949
+		},
+		{
+			"nombre": "Emilio Baldonedo",
+			"nacimiento": 1916,
+			"pid": 7667,
+			"puesto": "PG",
+			"linea": "MED-OF",
+			"puerta": "línea",
+			"por": "11.º de su línea",
+			"puntaje": 70.7,
+			"induccion": 1950
 		},
 		{
 			"nombre": "José Salomón",
@@ -167,14 +189,14 @@
 			"induccion": 1950
 		},
 		{
-			"nombre": "Emilio Baldonedo",
-			"nacimiento": 1916,
-			"pid": 7667,
-			"puesto": "PG",
-			"linea": "MED-OF",
-			"puerta": "línea",
-			"por": "11.º de su línea",
-			"puntaje": 70.2,
+			"nombre": "Herminio Masantonio",
+			"nacimiento": 1910,
+			"pid": 12585,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "general",
+			"por": "72.º de la historia",
+			"puntaje": 64.7,
 			"induccion": 1950
 		},
 		{
@@ -184,19 +206,8 @@
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "línea",
-			"por": "12.º de su línea",
-			"puntaje": 69.4,
-			"induccion": 1950
-		},
-		{
-			"nombre": "Herminio Masantonio",
-			"nacimiento": 1910,
-			"pid": 12585,
-			"puesto": "F",
-			"linea": "DEL",
-			"puerta": "general",
-			"por": "65.º de la historia",
-			"puntaje": 67.7,
+			"por": "14.º de su línea",
+			"puntaje": 61.4,
 			"induccion": 1950
 		},
 		{
@@ -209,17 +220,6 @@
 			"por": "114.º de la historia",
 			"puntaje": 50.0,
 			"induccion": 1950
-		},
-		{
-			"nombre": "Aarón Wergifker",
-			"nacimiento": 1914,
-			"pid": 16412,
-			"puesto": "GF",
-			"linea": "LAT",
-			"puerta": "línea",
-			"por": "15.º de su línea",
-			"puntaje": 34.3,
-			"induccion": 1951
 		},
 		{
 			"nombre": "Arsenio Erico",
@@ -251,7 +251,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "10.º de su línea",
-			"puntaje": 71.9,
+			"puntaje": 72.4,
 			"induccion": 1952
 		},
 		{
@@ -272,7 +272,7 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "7.º de su línea",
+			"por": "6.º de su línea",
 			"puntaje": 84.5,
 			"induccion": 1954
 		},
@@ -283,8 +283,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "101.º de la historia",
-			"puntaje": 54.7,
+			"por": "102.º de la historia",
+			"puntaje": 54.2,
 			"induccion": 1954
 		},
 		{
@@ -294,8 +294,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "57.º de la historia",
-			"puntaje": 71.0,
+			"por": "58.º de la historia",
+			"puntaje": 70.5,
 			"induccion": 1955
 		},
 		{
@@ -328,7 +328,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "8.º de su línea",
-			"puntaje": 92.5,
+			"puntaje": 92.0,
 			"induccion": 1956
 		},
 		{
@@ -360,7 +360,7 @@
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "línea",
-			"por": "14.º de su línea",
+			"por": "13.º de su línea",
 			"puntaje": 62.4,
 			"induccion": 1957
 		},
@@ -371,8 +371,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "9.º de su línea",
-			"puntaje": 51.7,
+			"por": "13.º de su línea",
+			"puntaje": 45.7,
 			"induccion": 1957
 		},
 		{
@@ -383,7 +383,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "5.º de su línea",
-			"puntaje": 168.5,
+			"puntaje": 168.0,
 			"induccion": 1958
 		},
 		{
@@ -394,7 +394,7 @@
 			"linea": "LAT",
 			"puerta": "línea",
 			"por": "3.º de su línea",
-			"puntaje": 81.2,
+			"puntaje": 78.2,
 			"induccion": 1958
 		},
 		{
@@ -415,8 +415,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "línea",
-			"por": "4.º de su línea",
-			"puntaje": 112.9,
+			"por": "5.º de su línea",
+			"puntaje": 109.9,
 			"induccion": 1959
 		},
 		{
@@ -427,7 +427,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "4.º de su línea",
-			"puntaje": 110.5,
+			"puntaje": 110.0,
 			"induccion": 1960
 		},
 		{
@@ -437,7 +437,7 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "línea",
-			"por": "10.º de su línea",
+			"por": "9.º de su línea",
 			"puntaje": 76.9,
 			"induccion": 1960
 		},
@@ -470,8 +470,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "8.º de su línea",
-			"puntaje": 64.1,
+			"por": "6.º de su línea",
+			"puntaje": 67.1,
 			"induccion": 1961
 		},
 		{
@@ -480,9 +480,9 @@
 			"pid": 15478,
 			"puesto": "PG",
 			"linea": "MED-OF",
-			"puerta": "lista mundial",
-			"por": "2 listas mundiales",
-			"puntaje": 43.5,
+			"puerta": "general",
+			"por": "121.º de la historia",
+			"puntaje": 47.9,
 			"induccion": 1962
 		},
 		{
@@ -504,7 +504,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "6.º de su línea",
-			"puntaje": 159.8,
+			"puntaje": 159.3,
 			"induccion": 1963
 		},
 		{
@@ -515,7 +515,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "1.º de su línea",
-			"puntaje": 128.0,
+			"puntaje": 128.5,
 			"induccion": 1963
 		},
 		{
@@ -526,7 +526,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "16.º de su línea",
-			"puntaje": 57.4,
+			"puntaje": 57.9,
 			"induccion": 1963
 		},
 		{
@@ -537,7 +537,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "1.º de su línea",
-			"puntaje": 207.6,
+			"puntaje": 205.1,
 			"induccion": 1964
 		},
 		{
@@ -558,19 +558,8 @@
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "línea",
-			"por": "13.º de su línea",
-			"puntaje": 65.5,
-			"induccion": 1964
-		},
-		{
-			"nombre": "Rodolfo Micheli",
-			"nacimiento": 1930,
-			"pid": 12834,
-			"puesto": "SF",
-			"linea": "EXT",
-			"puerta": "línea",
-			"por": "15.º de su línea",
-			"puntaje": 51.3,
+			"por": "12.º de su línea",
+			"puntaje": 68.5,
 			"induccion": 1964
 		},
 		{
@@ -580,8 +569,19 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "10.º de su línea",
-			"puntaje": 50.1,
+			"por": "9.º de su línea",
+			"puntaje": 53.1,
+			"induccion": 1964
+		},
+		{
+			"nombre": "Rodolfo Micheli",
+			"nacimiento": 1930,
+			"pid": 12834,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "línea",
+			"por": "14.º de su línea",
+			"puntaje": 51.3,
 			"induccion": 1964
 		},
 		{
@@ -591,7 +591,7 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "general",
-			"por": "120.º de la historia",
+			"por": "123.º de la historia",
 			"puntaje": 47.4,
 			"induccion": 1964
 		},
@@ -602,8 +602,8 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "13.º de su línea",
-			"puntaje": 62.0,
+			"por": "11.º de su línea",
+			"puntaje": 67.4,
 			"induccion": 1965
 		},
 		{
@@ -614,18 +614,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "18.º de su línea",
-			"puntaje": 53.2,
-			"induccion": 1965
-		},
-		{
-			"nombre": "Alfredo Pérez",
-			"nacimiento": 1929,
-			"pid": 13893,
-			"puesto": "FC",
-			"linea": "CEN",
-			"puerta": "general",
-			"por": "124.º de la historia",
-			"puntaje": 46.6,
+			"puntaje": 56.2,
 			"induccion": 1965
 		},
 		{
@@ -635,8 +624,19 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "6.º de su línea",
-			"puntaje": 86.0,
+			"por": "8.º de su línea",
+			"puntaje": 83.0,
+			"induccion": 1966
+		},
+		{
+			"nombre": "Francisco Lombardo",
+			"nacimiento": 1925,
+			"pid": 11976,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "línea",
+			"por": "18.º de su línea",
+			"puntaje": 37.8,
 			"induccion": 1966
 		},
 		{
@@ -647,7 +647,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "12.º de su línea",
-			"puntaje": 66.7,
+			"puntaje": 66.2,
 			"induccion": 1968
 		},
 		{
@@ -678,9 +678,9 @@
 			"pid": 16090,
 			"puesto": "G",
 			"linea": "MED",
-			"puerta": "general",
-			"por": "96.º de la historia",
-			"puntaje": 56.3,
+			"puerta": "línea",
+			"por": "14.º de su línea",
+			"puntaje": 63.8,
 			"induccion": 1971
 		},
 		{
@@ -690,7 +690,7 @@
 			"puesto": "FC",
 			"linea": "CEN",
 			"puerta": "general",
-			"por": "115.º de la historia",
+			"por": "117.º de la historia",
 			"puntaje": 49.6,
 			"induccion": 1971
 		},
@@ -702,7 +702,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "7.º de su línea",
-			"puntaje": 82.7,
+			"puntaje": 79.7,
 			"induccion": 1972
 		},
 		{
@@ -712,8 +712,8 @@
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "línea",
-			"por": "11.º de su línea",
-			"puntaje": 59.7,
+			"por": "13.º de su línea",
+			"puntaje": 59.5,
 			"induccion": 1972
 		},
 		{
@@ -745,7 +745,7 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "general",
-			"por": "87.º de la historia",
+			"por": "90.º de la historia",
 			"puntaje": 58.5,
 			"induccion": 1973
 		},
@@ -756,20 +756,9 @@
 			"puesto": "PF",
 			"linea": "CEN",
 			"puerta": "general",
-			"por": "121.º de la historia",
+			"por": "128.º de la historia",
 			"puntaje": 46.6,
 			"induccion": 1973
-		},
-		{
-			"nombre": "Carlos Timoteo Griguol",
-			"nacimiento": 1934,
-			"pid": 11201,
-			"puesto": "G",
-			"linea": "MED",
-			"puerta": "general",
-			"por": "108.º de la historia",
-			"puntaje": 51.1,
-			"induccion": 1974
 		},
 		{
 			"nombre": "Antonio Rattín",
@@ -779,7 +768,7 @@
 			"linea": "MED",
 			"puerta": "línea",
 			"por": "2.º de su línea",
-			"puntaje": 134.8,
+			"puntaje": 135.3,
 			"induccion": 1975
 		},
 		{
@@ -800,8 +789,8 @@
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "general",
-			"por": "117.º de la historia",
-			"puntaje": 48.6,
+			"por": "116.º de la historia",
+			"puntaje": 49.6,
 			"induccion": 1975
 		},
 		{
@@ -811,8 +800,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "13.º de su línea",
-			"puntaje": 35.5,
+			"por": "17.º de su línea",
+			"puntaje": 39.0,
 			"induccion": 1975
 		},
 		{
@@ -845,7 +834,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "10.º de su línea",
-			"puntaje": 74.1,
+			"puntaje": 77.1,
 			"induccion": 1977
 		},
 		{
@@ -855,8 +844,8 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "línea",
-			"por": "6.º de su línea",
-			"puntaje": 66.4,
+			"por": "5.º de su línea",
+			"puntaje": 70.4,
 			"induccion": 1977
 		},
 		{
@@ -871,25 +860,25 @@
 			"induccion": 1977
 		},
 		{
-			"nombre": "Ricardo Pavoni",
-			"nacimiento": 1943,
-			"pid": 13739,
-			"puesto": "GF",
-			"linea": "LAT",
-			"puerta": "línea",
-			"por": "7.º de su línea",
-			"puntaje": 67.3,
-			"induccion": 1981
-		},
-		{
 			"nombre": "Miguel Ángel Raimondo",
 			"nacimiento": 1943,
 			"pid": 14300,
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "10.º de su línea",
+			"por": "13.º de su línea",
 			"puntaje": 64.4,
+			"induccion": 1981
+		},
+		{
+			"nombre": "Ricardo Pavoni",
+			"nacimiento": 1943,
+			"pid": 13739,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "línea",
+			"por": "8.º de su línea",
+			"puntaje": 61.3,
 			"induccion": 1981
 		},
 		{
@@ -898,20 +887,9 @@
 			"pid": 2071,
 			"puesto": "G",
 			"linea": "MED",
-			"puerta": "general",
-			"por": "98.º de la historia",
-			"puntaje": 55.0,
-			"induccion": 1981
-		},
-		{
-			"nombre": "Antonio Rosl",
-			"nacimiento": 1944,
-			"pid": 14890,
-			"puesto": "GF",
-			"linea": "LAT",
 			"puerta": "línea",
 			"por": "16.º de su línea",
-			"puntaje": 33.2,
+			"puntaje": 58.0,
 			"induccion": 1981
 		},
 		{
@@ -933,7 +911,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "5.º de su línea",
-			"puntaje": 111.0,
+			"puntaje": 111.5,
 			"induccion": 1983
 		},
 		{
@@ -943,8 +921,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "92.º de la historia",
-			"puntaje": 57.2,
+			"por": "83.º de la historia",
+			"puntaje": 60.2,
 			"induccion": 1983
 		},
 		{
@@ -954,8 +932,8 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "16.º de su línea",
-			"puntaje": 56.6,
+			"por": "15.º de su línea",
+			"puntaje": 59.6,
 			"induccion": 1985
 		},
 		{
@@ -976,8 +954,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "103.º de la historia",
-			"puntaje": 53.6,
+			"por": "96.º de la historia",
+			"puntaje": 56.6,
 			"induccion": 1986
 		},
 		{
@@ -987,7 +965,7 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "general",
-			"por": "111.º de la historia",
+			"por": "112.º de la historia",
 			"puntaje": 50.3,
 			"induccion": 1986
 		},
@@ -998,8 +976,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "18.º de su línea",
-			"puntaje": 32.1,
+			"por": "11.º de su línea",
+			"puntaje": 46.7,
 			"induccion": 1986
 		},
 		{
@@ -1009,7 +987,7 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "general",
-			"por": "81.º de la historia",
+			"por": "84.º de la historia",
 			"puntaje": 60.0,
 			"induccion": 1987
 		},
@@ -1020,9 +998,20 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "línea",
-			"por": "9.º de su línea",
+			"por": "8.º de su línea",
 			"puntaje": 57.5,
 			"induccion": 1987
+		},
+		{
+			"nombre": "Alberto Tarantini",
+			"nacimiento": 1955,
+			"pid": 15735,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "línea",
+			"por": "14.º de su línea",
+			"puntaje": 42.0,
+			"induccion": 1988
 		},
 		{
 			"nombre": "Miguel Ángel Brindisi",
@@ -1041,9 +1030,9 @@
 			"pid": 8042,
 			"puesto": "F",
 			"linea": "DEL",
-			"puerta": "general",
-			"por": "54.º de la historia",
-			"puntaje": 73.8,
+			"puerta": "línea",
+			"por": "11.º de su línea",
+			"puntaje": 70.8,
 			"induccion": 1989
 		},
 		{
@@ -1053,19 +1042,8 @@
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "línea",
-			"por": "13.º de su línea",
-			"puntaje": 57.4,
-			"induccion": 1989
-		},
-		{
-			"nombre": "Víctor Marchetti",
-			"nacimiento": 1949,
-			"pid": 12405,
-			"puesto": "PG",
-			"linea": "MED-OF",
-			"puerta": "general",
-			"por": "123.º de la historia",
-			"puntaje": 46.6,
+			"por": "10.º de su línea",
+			"puntaje": 60.4,
 			"induccion": 1989
 		},
 		{
@@ -1076,7 +1054,7 @@
 			"linea": "EXT",
 			"puerta": "línea",
 			"por": "2.º de su línea",
-			"puntaje": 117.5,
+			"puntaje": 119.0,
 			"induccion": 1990
 		},
 		{
@@ -1086,8 +1064,8 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "línea",
-			"por": "8.º de su línea",
-			"puntaje": 58.9,
+			"por": "9.º de su línea",
+			"puntaje": 55.9,
 			"induccion": 1991
 		},
 		{
@@ -1096,9 +1074,9 @@
 			"pid": 12043,
 			"puesto": "SG",
 			"linea": "MED",
-			"puerta": "línea",
-			"por": "15.º de su línea",
-			"puntaje": 57.2,
+			"puerta": "general",
+			"por": "103.º de la historia",
+			"puntaje": 54.0,
 			"induccion": 1991
 		},
 		{
@@ -1108,8 +1086,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "97.º de la historia",
-			"puntaje": 55.6,
+			"por": "106.º de la historia",
+			"puntaje": 53.1,
 			"induccion": 1991
 		},
 		{
@@ -1120,19 +1098,8 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "7.º de su línea",
-			"puntaje": 106.3,
+			"puntaje": 106.8,
 			"induccion": 1992
-		},
-		{
-			"nombre": "Héctor Scotta",
-			"nacimiento": 1950,
-			"pid": 2075,
-			"puesto": "F",
-			"linea": "DEL",
-			"puerta": "general",
-			"por": "62.º de la historia",
-			"puntaje": 69.5,
-			"induccion": 1993
 		},
 		{
 			"nombre": "Américo Gallego",
@@ -1141,8 +1108,30 @@
 			"puesto": "G",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "11.º de su línea",
-			"puntaje": 64.0,
+			"por": "9.º de su línea",
+			"puntaje": 70.5,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Héctor Scotta",
+			"nacimiento": 1950,
+			"pid": 2075,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "general",
+			"por": "63.º de la historia",
+			"puntaje": 69.5,
+			"induccion": 1993
+		},
+		{
+			"nombre": "Jorge Olguín",
+			"nacimiento": 1952,
+			"pid": 13383,
+			"puesto": "FC",
+			"linea": "CEN",
+			"puerta": "general",
+			"por": "120.º de la historia",
+			"puntaje": 48.2,
 			"induccion": 1993
 		},
 		{
@@ -1153,7 +1142,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "1.º de su línea",
-			"puntaje": 156.0,
+			"puntaje": 163.0,
 			"induccion": 1994
 		},
 		{
@@ -1164,7 +1153,7 @@
 			"linea": "ARQ",
 			"puerta": "línea",
 			"por": "3.º de su línea",
-			"puntaje": 117.9,
+			"puntaje": 120.9,
 			"induccion": 1994
 		},
 		{
@@ -1173,8 +1162,8 @@
 			"pid": 9132,
 			"puesto": "SF",
 			"linea": "EXT",
-			"puerta": "general",
-			"por": "109.º de la historia",
+			"puerta": "línea",
+			"por": "15.º de su línea",
 			"puntaje": 50.8,
 			"induccion": 1994
 		},
@@ -1185,8 +1174,8 @@
 			"puesto": "PG",
 			"linea": "MED-OF",
 			"puerta": "general",
-			"por": "105.º de la historia",
-			"puntaje": 52.7,
+			"por": "104.º de la historia",
+			"puntaje": 53.7,
 			"induccion": 1995
 		},
 		{
@@ -1197,7 +1186,7 @@
 			"linea": "MED-OF",
 			"puerta": "línea",
 			"por": "2.º de su línea",
-			"puntaje": 179.8,
+			"puntaje": 192.8,
 			"induccion": 1996
 		},
 		{
@@ -1208,18 +1197,7 @@
 			"linea": "ARQ",
 			"puerta": "línea",
 			"por": "2.º de su línea",
-			"puntaje": 129.9,
-			"induccion": 1996
-		},
-		{
-			"nombre": "Oscar Agonil",
-			"nacimiento": 1956,
-			"pid": 7023,
-			"puesto": "GF",
-			"linea": "LAT",
-			"puerta": "línea",
-			"por": "17.º de su línea",
-			"puntaje": 32.4,
+			"puntaje": 135.9,
 			"induccion": 1996
 		},
 		{
@@ -1230,19 +1208,8 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "6.º de su línea",
-			"puntaje": 96.3,
+			"puntaje": 87.3,
 			"induccion": 1997
-		},
-		{
-			"nombre": "Antonio Alzamendi",
-			"nacimiento": 1957,
-			"pid": 2080,
-			"puesto": "F",
-			"linea": "DEL",
-			"puerta": "general",
-			"por": "99.º de la historia",
-			"puntaje": 54.8,
-			"induccion": 1998
 		},
 		{
 			"nombre": "Ramón Díaz",
@@ -1251,8 +1218,19 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "general",
-			"por": "102.º de la historia",
-			"puntaje": 54.2,
+			"por": "94.º de la historia",
+			"puntaje": 57.2,
+			"induccion": 1998
+		},
+		{
+			"nombre": "Antonio Alzamendi",
+			"nacimiento": 1957,
+			"pid": 2080,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "general",
+			"por": "108.º de la historia",
+			"puntaje": 51.8,
 			"induccion": 1998
 		},
 		{
@@ -1263,19 +1241,8 @@
 			"linea": "DEL",
 			"puerta": "lista mundial",
 			"por": "1 lista mundial, 1 en el podio",
-			"puntaje": 38.1,
+			"puntaje": 38.6,
 			"induccion": 1998
-		},
-		{
-			"nombre": "Juan Simón",
-			"nacimiento": 1960,
-			"pid": 2084,
-			"puesto": "FC",
-			"linea": "CEN",
-			"puerta": "general",
-			"por": "116.º de la historia",
-			"puntaje": 48.9,
-			"induccion": 1999
 		},
 		{
 			"nombre": "Oscar Garré",
@@ -1284,20 +1251,20 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "12.º de su línea",
-			"puntaje": 42.2,
+			"por": "10.º de su línea",
+			"puntaje": 50.3,
 			"induccion": 1999
 		},
 		{
-			"nombre": "Gerardo Martino",
-			"nacimiento": 1962,
-			"pid": 12561,
-			"puesto": "G",
-			"linea": "MED",
+			"nombre": "Juan Simón",
+			"nacimiento": 1960,
+			"pid": 2084,
+			"puesto": "FC",
+			"linea": "CEN",
 			"puerta": "general",
-			"por": "119.º de la historia",
-			"puntaje": 47.8,
-			"induccion": 2001
+			"por": "118.º de la historia",
+			"puntaje": 49.4,
+			"induccion": 1999
 		},
 		{
 			"nombre": "Ángel Comizzo",
@@ -1306,7 +1273,7 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "general",
-			"por": "122.º de la historia",
+			"por": "129.º de la historia",
 			"puntaje": 46.6,
 			"induccion": 2001
 		},
@@ -1317,19 +1284,8 @@
 			"puesto": "C",
 			"linea": "ARQ",
 			"puerta": "línea",
-			"por": "5.º de su línea",
-			"puntaje": 79.2,
-			"induccion": 2002
-		},
-		{
-			"nombre": "Alberto Márcico",
-			"nacimiento": 1960,
-			"pid": 12409,
-			"puesto": "F",
-			"linea": "DEL",
-			"puerta": "línea",
-			"por": "9.º de su línea",
-			"puntaje": 78.6,
+			"por": "7.º de su línea",
+			"puntaje": 66.2,
 			"induccion": 2002
 		},
 		{
@@ -1339,8 +1295,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "6.º de su línea",
-			"puntaje": 67.4,
+			"por": "7.º de su línea",
+			"puntaje": 64.4,
 			"induccion": 2002
 		},
 		{
@@ -1350,8 +1306,8 @@
 			"puesto": "SF",
 			"linea": "EXT",
 			"puerta": "línea",
-			"por": "14.º de su línea",
-			"puntaje": 57.3,
+			"por": "11.º de su línea",
+			"puntaje": 60.3,
 			"induccion": 2002
 		},
 		{
@@ -1361,8 +1317,8 @@
 			"puesto": "GF",
 			"linea": "LAT",
 			"puerta": "línea",
-			"por": "11.º de su línea",
-			"puntaje": 44.0,
+			"por": "12.º de su línea",
+			"puntaje": 46.2,
 			"induccion": 2002
 		},
 		{
@@ -1384,7 +1340,7 @@
 			"linea": "CEN",
 			"puerta": "línea",
 			"por": "2.º de su línea",
-			"puntaje": 132.7,
+			"puntaje": 135.7,
 			"induccion": 2003
 		},
 		{
@@ -1394,8 +1350,8 @@
 			"puesto": "F",
 			"linea": "DEL",
 			"puerta": "línea",
-			"por": "5.º de su línea",
-			"puntaje": 109.8,
+			"por": "4.º de su línea",
+			"puntaje": 114.8,
 			"induccion": 2003
 		},
 		{
@@ -1405,19 +1361,8 @@
 			"puesto": "SG",
 			"linea": "MED",
 			"puerta": "línea",
-			"por": "9.º de su línea",
+			"por": "10.º de su línea",
 			"puntaje": 70.3,
-			"induccion": 2003
-		},
-		{
-			"nombre": "Leonardo Astrada",
-			"nacimiento": 1970,
-			"pid": 16911,
-			"puesto": "G",
-			"linea": "MED",
-			"puerta": "línea",
-			"por": "12.º de su línea",
-			"puntaje": 62.5,
 			"induccion": 2003
 		},
 		{
@@ -1426,20 +1371,9 @@
 			"pid": 13600,
 			"puesto": "SG",
 			"linea": "MED",
-			"puerta": "general",
-			"por": "100.º de la historia",
-			"puntaje": 54.7,
-			"induccion": 2003
-		},
-		{
-			"nombre": "Diego Latorre",
-			"nacimiento": 1969,
-			"pid": 11808,
-			"puesto": "PG",
-			"linea": "MED-OF",
-			"puerta": "general",
-			"por": "125.º de la historia",
-			"puntaje": 46.1,
+			"puerta": "línea",
+			"por": "17.º de su línea",
+			"puntaje": 55.2,
 			"induccion": 2003
 		},
 		{
@@ -1454,14 +1388,58 @@
 			"induccion": 2004
 		},
 		{
+			"nombre": "Alberto Márcico",
+			"nacimiento": 1960,
+			"pid": 12409,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "línea",
+			"por": "10.º de su línea",
+			"puntaje": 75.1,
+			"induccion": 2004
+		},
+		{
+			"nombre": "Leonardo Astrada",
+			"nacimiento": 1970,
+			"pid": 16911,
+			"puesto": "G",
+			"linea": "MED",
+			"puerta": "línea",
+			"por": "12.º de su línea",
+			"puntaje": 66.8,
+			"induccion": 2005
+		},
+		{
 			"nombre": "Rubén Paz",
 			"nacimiento": 1959,
 			"pid": 2089,
 			"puesto": "SG",
 			"linea": "MED",
+			"puerta": "general",
+			"por": "115.º de la historia",
+			"puntaje": 49.6,
+			"induccion": 2005
+		},
+		{
+			"nombre": "Guillermo Barros Schelotto",
+			"nacimiento": 1973,
+			"pid": 16943,
+			"puesto": "SF",
+			"linea": "EXT",
+			"puerta": "general",
+			"por": "126.º de la historia",
+			"puntaje": 46.7,
+			"induccion": 2005
+		},
+		{
+			"nombre": "Hernán Díaz",
+			"nacimiento": 1965,
+			"pid": 9760,
+			"puesto": "GF",
+			"linea": "LAT",
 			"puerta": "línea",
-			"por": "14.º de su línea",
-			"puntaje": 59.6,
+			"por": "16.º de su línea",
+			"puntaje": 41.3,
 			"induccion": 2005
 		},
 		{
@@ -1470,9 +1448,9 @@
 			"pid": 7171,
 			"puesto": "SF",
 			"linea": "EXT",
-			"puerta": "línea",
-			"por": "10.º de su línea",
-			"puntaje": 61.8,
+			"puerta": "general",
+			"por": "122.º de la historia",
+			"puntaje": 47.6,
 			"induccion": 2007
 		},
 		{
@@ -1483,7 +1461,7 @@
 			"linea": "ARQ",
 			"puerta": "línea",
 			"por": "4.º de su línea",
-			"puntaje": 101.4,
+			"puntaje": 117.7,
 			"induccion": 2009
 		},
 		{
@@ -1492,10 +1470,54 @@
 			"pid": 2082,
 			"puesto": "FC",
 			"linea": "CEN",
+			"puerta": "general",
+			"por": "124.º de la historia",
+			"puntaje": 47.3,
+			"induccion": 2009
+		},
+		{
+			"nombre": "Roberto Trotta",
+			"nacimiento": 1969,
+			"pid": 2124,
+			"puesto": "PF",
+			"linea": "CEN",
 			"puerta": "línea",
 			"por": "19.º de su línea",
-			"puntaje": 50.3,
-			"induccion": 2009
+			"puntaje": 53.7,
+			"induccion": 2010
+		},
+		{
+			"nombre": "Marcelo Salas",
+			"nacimiento": 1974,
+			"pid": 2125,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "general",
+			"por": "95.º de la historia",
+			"puntaje": 57.0,
+			"induccion": 2013
+		},
+		{
+			"nombre": "Hugo Ibarra",
+			"nacimiento": 1974,
+			"pid": 2139,
+			"puesto": "GF",
+			"linea": "LAT",
+			"puerta": "línea",
+			"por": "15.º de su línea",
+			"puntaje": 41.8,
+			"induccion": 2015
+		},
+		{
+			"nombre": "Martín Palermo",
+			"nacimiento": 1973,
+			"pid": 2127,
+			"puesto": "F",
+			"linea": "DEL",
+			"puerta": "general",
+			"por": "85.º de la historia",
+			"puntaje": 59.9,
+			"induccion": 2016
 		}
 	]
 }
