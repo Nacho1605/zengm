@@ -5626,7 +5626,8 @@
 				"$",
 				"W"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/aSU18KR.png"
 		},
 		"Ariel López": {
 			"foto": "https://i.imgur.com/4RMgB8E.png",
@@ -10112,7 +10113,10 @@
 			"personalidad": [
 				"$"
 			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"foto": "https://i.imgur.com/IS6goeO.png",
+			"altura": 185,
+			"peso": 80
 		},
 		"Damián Maltagliatti": {
 			"college": "Instituto Atlético Central Córdoba",
@@ -11150,7 +11154,7 @@
 			"parientes": [
 				{
 					"tipo": "brother",
-					"nombre": "Enzo Leonardo Noce",
+					"nombre": "Enzo Noce",
 					"nacimiento": 1969,
 					"nota": "el usuario, 31/12/2026, en la página de retirados"
 				}
@@ -11327,31 +11331,611 @@
 			"altura": 177,
 			"peso": 74
 		},
-		"Diego Gastón Montenegro": {
-			"personalidad": [
-				"F",
-				"W"
-			],
-			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
-			"altura": 177,
-			"peso": 70
-		},
 		"Iván Ramiro Córdoba": {
 			"personalidad": [
 				"$"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
-			"altura": 180,
-			"peso": 70
+			"altura": 173,
+			"peso": 70,
+			"foto": "https://i.imgur.com/rYzBao8.jpeg",
+			"college": "Corporación de Fútbol Deportivo Rionegro",
+			"draftAnio": 1993
 		},
-		"Jorge Roberto Quinteros": {
+		"Martín Posse": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/26370-1712338128.jpg?lm=4711",
+			"altura": 171,
+			"peso": 70,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Buttice": {
+			"foto": "https://i.imgur.com/uRanHJg.jpeg",
+			"nacimiento": 1942,
+			"muerte": 2018,
+			"altura": 184,
+			"peso": 84,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Leandro Romagnoli": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/15694-1453989868.jpg?lm=4711",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Héctor Baley": {
+			"foto": "https://i.imgur.com/BwpXwT7.jpg",
+			"nacimiento": 1950,
+			"altura": 186,
+			"peso": 80,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Damián Manso": {
+			"foto": "https://i.imgur.com/L1mP403.png",
+			"altura": 167,
+			"peso": 62,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Enzo Noce": {
+			"foto": "https://i.imgur.com/sE0HTEv.png",
+			"altura": 178,
+			"peso": 76,
+			"college": "Club de Gimnasia y Esgrima La Plata",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rubén Omar Sánchez": {
+			"foto": "https://i.imgur.com/sPFbXJk.png",
+			"nacimiento": 1945,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Pío Corcuera": {
+			"foto": "https://i.imgur.com/UwHo7Hk.png",
+			"muerte": 2011,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Alberto Fenoy": {
+			"foto": "https://i.imgur.com/dFFXIfF.png",
+			"altura": 183,
+			"peso": 82,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Goyén": {
+			"foto": "https://i.imgur.com/hMnhtSK.jpg",
+			"nacimiento": 1956,
+			"altura": 182,
+			"peso": 78,
+			"draftAnio": 1975,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Minoian": {
+			"foto": "https://i.imgur.com/U7ga8p8.png",
+			"nacimiento": 1939,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Mario Alberto Yepes": {
+			"foto": "https://i.imgur.com/k0RakXB.png",
+			"college": "Cortuluá Fútbol Club",
+			"draftAnio": 1994,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Néstor Aníbal Baru": {
+			"foto": "https://i.imgur.com/vom9MqM.png",
+			"nacimiento": 1949,
+			"muerte": 2006,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gustavo Campagnuolo": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/55912-1697732071.jpg?lm=4711",
+			"altura": 189,
+			"peso": 80,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Francisco Fazioli": {
+			"foto": "https://i.imgur.com/gKigocP.png",
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Victor Manuel López": {
+			"foto": "https://i.imgur.com/vRTOQjG.png",
+			"college": "Club Atlético Peñarol",
+			"draftAnio": 1989,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Alberto Rodríguez": {
+			"foto": "https://i.imgur.com/yw2tUSV.png",
+			"nacimiento": 1952,
+			"muerte": 2026,
+			"college": "Club Rosario Puerto Belgrano (Bahía Blanca)",
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Néstor Sangiovanni": {
+			"foto": "https://i.imgur.com/iBK6FUv.png",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Osvaldo Simonetti": {
+			"foto": "https://i.imgur.com/oXfduBp.png",
+			"nacimiento": 1926,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Luis Abel Visini": {
+			"foto": "https://i.imgur.com/wMxuH4e.png",
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Bruno Barrionuevo": {
+			"foto": "https://i.imgur.com/BxNdh8z.png",
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ángel Bossio": {
+			"foto": "https://i.imgur.com/IWA6yN5.jpg",
+			"nacimiento": 1905,
+			"muerte": 1978,
+			"altura": 173,
+			"peso": 75,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Esteban Cambiasso": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/7520-1462280899.jpg?lm=4711",
+			"college": "Asociación Atlética Argentinos Juniors",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Beto Carranza": {
+			"foto": "https://i.imgur.com/rJULr5C.png",
+			"altura": 173,
+			"peso": 71,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Manuel Llop": {
+			"foto": "https://i.imgur.com/RBufVGZ.jpeg",
+			"nacimiento": 1963,
+			"altura": 173,
+			"peso": 74,
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Ángel Alberto Marcos": {
+			"foto": "https://i.imgur.com/nHdjPCU.png",
+			"nacimiento": 1943,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Sebastián Méndez": {
+			"foto": "https://i.imgur.com/5wQvBFn.png",
+			"altura": 177,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Oscar Montañés": {
+			"foto": "https://i.imgur.com/lMMySQH.png",
+			"muerte": 1990,
+			"college": "Club Social y Deportivo Martín D. Yrigoyen",
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Daniel Primo": {
+			"foto": "https://i.imgur.com/kF6b0Hd.jpeg",
+			"college": "Club Sportivo Belgrano",
+			"personalidad": [
+				"$",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"José María Silvero": {
+			"foto": "https://i.imgur.com/ioHPHMB.png",
+			"nacimiento": 1931,
+			"muerte": 2010,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Albeiro Usuriaga": {
+			"foto": "https://i.imgur.com/oeCt5V9.png",
+			"muerte": 2004,
+			"altura": 192,
+			"peso": 80,
+			"college": "América de Cali",
+			"draftAnio": 1985,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Pablo Ángel": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/3278-1591807425.jpg?lm=4711",
+			"altura": 185,
+			"peso": 78,
+			"college": "Atlético Nacional",
+			"draftAnio": 1992,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Alberto Beltrán": {
+			"foto": "https://i.imgur.com/rObu7ge.png",
+			"nacimiento": 1947,
+			"muerte": 2025,
+			"college": "Club Lavalle (Córdoba)",
+			"draftClub": "TAL",
+			"draftAnio": 1965,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rubén Capria": {
+			"foto": "https://i.imgur.com/lWGwTq0.png",
+			"nacimiento": 1970,
+			"altura": 181,
+			"peso": 83,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Hugo Norberto Castillo": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/808440-1712339606.jpg?lm=4711",
+			"altura": 175,
+			"peso": 75,
+			"college": "Club Deportivo Guaraní Antonio Franco",
+			"draftClub": "GAF",
+			"draftAnio": 1990,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Osvaldo Inre Coloccini": {
+			"foto": "https://i.imgur.com/CtRaO7e.png",
+			"parientes": [
+				{
+					"tipo": "son",
+					"nombre": "Fabricio Coloccini",
+					"nacimiento": 1982,
+					"nota": "el usuario, 02/01/2027, en la página de retirados"
+				}
+			],
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Gilberto Funes": {
+			"foto": "https://i.imgur.com/InCrstH.jpg",
+			"muerte": 1992,
+			"college": "Club Atlético Huracán (San Luis)",
+			"draftClub": "SAR",
+			"draftAnio": 1980,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Iván César Gabrich": {
+			"foto": "https://img.a.transfermarkt.technology/portrait/big/149508-1713802020.jpg?lm=4711",
+			"altura": 189,
+			"peso": 86,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Andrés Gómez": {
+			"foto": "https://i.imgur.com/TsDhK9V.png",
+			"personalidad": [
+				"F",
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Atilio Herrera": {
+			"foto": "https://i.imgur.com/a7y1cB2.png",
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Honores": {
+			"foto": "https://i.imgur.com/vfRTqPE.png",
+			"nacimiento": 1915,
+			"muerte": 1990,
+			"altura": 182,
+			"peso": 78,
+			"college": "Club Sport Alfonso Ugarte",
+			"draftAnio": 1933,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Miliki Jiménez": {
+			"foto": "https://i.imgur.com/bJhdrZb.png",
+			"altura": 192,
+			"peso": 93,
+			"college": "Club Atlético Peñarol (Rafaela)",
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Horacio Milozzi": {
+			"foto": "https://i.imgur.com/pPgD59l.png",
+			"nacimiento": 1948,
+			"altura": 189,
+			"peso": 91,
+			"college": "Club La Pampa (Chivilcoy)",
+			"draftClub": "SAR",
+			"draftAnio": 1974,
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Rolfi Montenegro": {
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
+			"altura": 172,
+			"peso": 74,
+			"foto": "https://i.imgur.com/L2Gw5c4.png"
+		},
+		"Osvaldo Negri": {
+			"foto": "https://i.imgur.com/tyuz8xb.png",
+			"nacimiento": 1933,
+			"muerte": 2013,
+			"college": "Racing Club",
+			"draftClub": "CGL",
+			"draftAnio": 1954,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Juan Carlos Piris": {
+			"foto": "https://i.imgur.com/d9TPwBs.png",
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Hugo Tocalli": {
+			"foto": "https://i.imgur.com/Zra8sZN.png",
+			"pais": "Argentina",
+			"nacimiento": 1948,
+			"college": "Club Atlético San Lorenzo",
+			"draftClub": "MOR",
+			"draftAnio": 1969,
+			"personalidad": [
+				"$",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Antonio Cammarata": {
+			"foto": "https://i.imgur.com/KNNv6zq.png",
+			"nacimiento": 1923,
+			"muerte": 2017,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Néstor Craviotto": {
+			"foto": "https://i.imgur.com/6mUZ7sn.png",
+			"altura": 183,
+			"peso": 80,
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Leonel Gancedo": {
+			"foto": "https://i.imgur.com/ueGH6iL.png",
+			"altura": 180,
+			"peso": 75,
+			"college": "Asociación Atlética Argentinos Juniors",
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Francisco Garrafa": {
+			"foto": "https://i.imgur.com/wIkKwjs.jpeg",
+			"muerte": 1958,
+			"muerteSorteo": "el usuario, 02/01/2027: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1934) y hasta 2025",
+			"personalidad": [
+				"F",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Jorge Rubén Jiménez": {
+			"foto": "https://i.imgur.com/QRyEB4v.png",
+			"altura": 179,
+			"peso": 78,
+			"personalidad": [
+				"L"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"César Laraignée": {
+			"foto": "https://i.imgur.com/7AiSmCg.png",
+			"nacimiento": 1949,
+			"altura": 182,
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Carlos Netto": {
+			"foto": "https://i.imgur.com/s9t4dmF.png",
+			"altura": 178,
+			"peso": 76,
+			"college": "Asociación Atlética Argentinos Juniors",
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Raúl Alejandro Peralta": {
+			"foto": "https://i.imgur.com/kSJfTTK.png",
+			"altura": 176,
+			"peso": 73,
+			"personalidad": [
+				"L",
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Jorge Quinteros": {
 			"personalidad": [
 				"$",
 				"F"
 			],
 			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")",
 			"altura": 182,
-			"peso": 79
+			"peso": 79,
+			"foto": "https://i.imgur.com/Golz9tT.png"
+		},
+		"Fernando Quiroz": {
+			"foto": "https://i.imgur.com/cUVBZX4.png",
+			"personalidad": [
+				"$"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Eduardo Scandone": {
+			"foto": "https://i.imgur.com/KTj31W7.png",
+			"nacimiento": 1905,
+			"college": "Club Atlético Tigre",
+			"draftClub": "SLO",
+			"muerte": 1974,
+			"muerteSorteo": "el usuario, 02/01/2027: \"?\" (no se sabe); año sorteado con la cuenta de muertes del juego, después del retiro (1932) y hasta 2025",
+			"personalidad": [
+				"$",
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Gastón Sessa": {
+			"foto": "https://i.imgur.com/oHEKPIA.png",
+			"altura": 183,
+			"peso": 88,
+			"personalidad": [
+				"W"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
+		},
+		"Néstor Togneri": {
+			"foto": "https://i.imgur.com/kZfTTl0.jpg",
+			"nacimiento": 1942,
+			"muerte": 1999,
+			"draftAnio": 1961,
+			"personalidad": [
+				"F"
+			],
+			"personalidadAzar": "al azar (el usuario, 07/12/2026: \"si no le fue asignada una manualmente, se hará lo propio de manera aleatoria\")"
 		}
 	}
 }

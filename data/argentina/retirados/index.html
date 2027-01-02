@@ -311,7 +311,7 @@ function filas() {
 	if (estado.epoca) xs = xs.filter((j) => epocaDe(j) === estado.epoca);
 	if (estado.premio) xs = xs.filter(conPremio);
 	if (estado.buscar) { const q = sinAcento(estado.buscar.trim()); xs = xs.filter((j) => j._q.includes(q)); }
-	const clave = (j) => ({ premio: anios(j)[0] ?? 9999, nombre: j.a + " " + j.n, debut: (j.draft.eq || "~") + (j.draft.anio ?? ""), rasgos: rasgosDe(j).join(","), editar: anot[j.id] ? 0 : 1 })[estado.orden] ?? j[estado.orden] ?? (estado.dir < 0 ? -1 : 9999);
+	const clave = (j) => ({ premio: anios(j)[0] ?? 9999, nombre: j.a + " " + j.n, debut: (j.draft.eq || "~") + (j.draft.anio ?? ""), rasgos: rasgosDe(j).join(","), editar: anot[j.id] ? 0 : 1, ...(j.muerte === "?" ? { muerte: estado.dir < 0 ? 0 : 9998 } : {}) })[estado.orden] ?? j[estado.orden] ?? (estado.dir < 0 ? -1 : 9999);
 	xs.sort((a, b) => {
 		const x = clave(a), y = clave(b);
 		const c = typeof x === "string" ? x.localeCompare(y) : x - y;
@@ -417,7 +417,7 @@ function render() {
 			${cols[2].k === "premio" ? `<td class="izq">${esc(anios(j).join(", "))}${anios(j).length > 1 ? ` <span class="marca">×${anios(j).length}</span>` : ""}${estado.premio === "CARGAR" ? `<br><span class="pos">${faltaTxt(j)}</span>` : ""}</td>` : ""}
 			<td class="izq pos">${esc(origenTxt(j.o))}</td>
 			${cel(["nac"], esc(valorDe(j, "nac") ?? "–"))}
-			${cel(["muerte"], esc(valorDe(j, "muerte") || "–") + (j.muerteSorteo && j.muerte && valorDe(j, "muerte") === j.muerte ? ' <small title="Año sorteado con la cuenta de muertes del juego (no es un dato real)">sorteo</small>' : ""))}
+			${cel(["muerte"], valorDe(j, "muerte") === "?" ? '<span title="No se sabe: lo que lleva el archivo salió por sorteo">?</span>' : esc(valorDe(j, "muerte") || "–"))}
 			${cel(["cm"], valorDe(j, "cm") ? esc(valorDe(j, "cm")) + " cm" : "–")}
 			${cel(["kg"], valorDe(j, "kg") ? esc(valorDe(j, "kg")) + " kg" : "–")}
 			${cel(["pais"], esc(valorDe(j, "pais") || "–"), true)}

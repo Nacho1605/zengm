@@ -115,7 +115,7 @@ for (const [abbrev, region, name, club, ref] of EQUIPOS) {
 const HISTORICOS: [string, number, string][] = [
 	["SLM", 2, "Club Atlético San Lorenzo (Mar del Plata)"],
 	["LED", 5, "Club Atlético Ledesma (Libertador General San Martín, Jujuy)"],
-	["GAF", 6, "Club Guaraní Antonio Franco (Posadas)"],
+	["GAF", 6, "Club Deportivo Guaraní Antonio Franco"],
 	["ACO", 5, "Club Atlético Concepción (Banda del Río Salí, Tucumán)"],
 	["MAN", 6, "Club Deportivo Mandiyú (Corrientes)"],
 	["HCR", 9, "Club Atlético Huracán (Comodoro Rivadavia)"],

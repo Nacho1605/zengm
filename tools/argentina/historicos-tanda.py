@@ -615,7 +615,9 @@ def nombre_juego(anuario):
 
 # País por la procedencia (tanda 3): si llegó de un club del exterior
 PAIS_DE = [
-    ("Uruguay", r"Uruguay|Montevideo|Montev\.|\(Mont\.\)|Rampla|Danubio|Defensor \(|Huracán Buceo|Peñarol(?! \((Mar|Cba|Córdoba|Rosario))|Wanderers \(Montevideo\)|Montevideo Wanderers|Cerro \(Mont|Cerro de Montevideo|Sud América"),
+    # (02/01/2027) Peñarol de Mar del Plata, San Juan, Rafaela, Paraná o Elortondo y
+    # Concepción del Uruguay son de acá: nueve argentinos figuraban uruguayos
+    ("Uruguay", r"(?<!Concepción del )(?<!Concep\. del )(?<!C\. del )Uruguay|Montevideo|Montev\.|\(Mont\.\)|Rampla|Danubio|Defensor \(|Huracán Buceo|(?<!Argentino )(?<!Sp\. )(?<!Sportivo )Peñarol(?! \((?!Mont|Uru))|Wanderers \(Montevideo\)|Montevideo Wanderers|Cerro \(Mont|Cerro de Montevideo|Sud América"),
     ("Paraguay", r"Paraguay|Asunción|Cerro Porteño|Olimpia \(As|Guaraní \(As|Libertad \(As"),
     ("Brasil", r"Brasil|\(Río\)|Río de Janeiro|Sao Paulo|São Paulo|Porto Alegre|Flamengo|Palmeiras|Gremio|Grêmio|Fluminense|Corinthians|Vasco da Gama|Botafogo|Santos \(Br|Cruzeiro|Bahía \(Br"),
     ("Chile", r"\bChile\b|Colo Colo|Valparaíso|Santiago \(Chile\)|Universidad de Chile|Univ\. de Chile|Unión Española|Audax Italiano|Everton \(Viña|Viña del Mar"),

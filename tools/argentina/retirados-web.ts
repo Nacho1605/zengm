@@ -127,12 +127,12 @@ for (const f of readdirSync(dirHist).filter((f) => /^tanda-\d+\.json$/.test(f)).
 		pidDeAnuario.set(`${e.anuario}#${e.homonimo ?? 1}`, p.pid);
 		claveDe.set(p.pid, claveHistorico(e));
 		// Muerte sorteada por un "?" del usuario (desde el 10/12/2026): la página
-		// deja de mostrar el "?" pendiente
+		// deja el "?" (desde el 02/01/2027, a la vista; no queda pendiente)
 		if (o.muerteSorteo) {
 			muerteSorteoDe.add(p.pid);
 		}
 		// Muerte sorteada al armar (desde el 28/12/2026, cierre.ts: los de 100
-		// años o más sin año de muerte): la página la marca como sorteada
+		// años o más sin año de muerte): también "?" en la página
 		if (!("muerte" in o) && p.born.year <= nacidosHasta(L.gameAttributes.season) && p.diedYear === sortearMuerte(`${p.firstName} ${p.lastName}`.trim(), p.born.year, p.retiredYear, L.gameAttributes.season - 1)) {
 			muerteSorteoDe.add(p.pid);
 		}
@@ -408,7 +408,12 @@ for (const p of retirados) {
 		antes: antesDe(p),
 		temporadas,
 		nac: p.born.year,
-		muerte: p.diedYear ?? null,
+		// (desde el 02/01/2027; el usuario: "En los RET que sorteaste de
+		// fallecimiento, me gustaría que se mantenga con un ? en esta planilla,
+		// debido a que es confuso tener que modificar fechas de fallecimiento que
+		// parecen ya haber sido cargadas") el año sorteado queda en el archivo, y
+		// la página muestra "?"
+		muerte: muerteSorteoDe.has(p.pid) ? "?" : (p.diedYear ?? null),
 		...(muerteSorteoDe.has(p.pid) ? { muerteSorteo: true } : {}),
 		pais: p.born.loc ?? "",
 		cm: o.cm ?? Math.round(p.hgt * 2.54),

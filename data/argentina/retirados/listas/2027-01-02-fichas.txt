@@ -1,0 +1,63 @@
+RET Martín Andrés Posse (1975): nombre Martín Andrés → Martín; foto → https://img.a.transfermarkt.technology/portrait/big/26370-1712338128.jpg?lm=4711; altura 176 → 171; peso 71 → 70
+RET Carlos Adolfo Buttice (1945): nombre Carlos Adolfo → Carlos; foto → https://i.imgur.com/uRanHJg.jpeg; nacimiento 1945 → 1942; muerte – → 2018; altura 179 → 184; peso 73 → 84
+RET Leandro Atilio Romagnoli (1981): nombre Leandro Atilio → Leandro; foto → https://img.a.transfermarkt.technology/portrait/big/15694-1453989868.jpg?lm=4711
+RET Héctor Rodolfo Baley (1948): nombre Héctor Rodolfo → Héctor; foto → https://i.imgur.com/BwpXwT7.jpg; nacimiento 1948 → 1950; altura 184 → 186; peso 78 → 80
+RET Sebastián Gualco (1912): foto → https://i.imgur.com/aSU18KR.png
+RET Damián Alejandro Manso (1979): nombre Damián Alejandro → Damián; foto → https://i.imgur.com/L1mP403.png; puesto SG → PG; altura 176 → 167; peso 71 → 62
+RET Enzo Leonardo Noce (1969): nombre Enzo Leonardo → Enzo; foto → https://i.imgur.com/sE0HTEv.png; altura 185 → 178; peso 79 → 76; college Gimnasia → Club de Gimnasia y Esgrima La Plata; nota: Otra nota general utilizando el caso de este jugador. Hay cientos de jugadores con College "Gimnasia", "Estudiantes", "Peñarol", etcétera, sin utilizar el nombre correcto del club. Hay que homogeneizar todos los College de los jugadores, eso no puede permitirse.
+RET Rubén Omar Sánchez (1946): foto → https://i.imgur.com/sPFbXJk.png; nacimiento 1946 → 1945
+RET Pío Sixto Corcuera (1921): nombre Pío Sixto → Pío; foto → https://i.imgur.com/UwHo7Hk.png; muerte 1990 → 2011; nota: Esta nota no es solo para Corcuera sino para todos los jugadores. En los RET que sorteaste de fallecimiento, me gustaría que se mantenga con un ? en esta planilla, debido a que es confuso tener que modificar fechas de fallecimiento que parecen ya haber sido cargadas. En este caso, no figuraba "?" sino "1990", lo cual, en mi opinión, es un error metodológico.
+RET Carlos Alberto Fenoy (1950): foto → https://i.imgur.com/dFFXIfF.png; altura 186 → 183; peso 79 → 82
+RET Carlos Mario Goyen (1961): nombre Carlos Mario → Carlos; apellido Goyen → Goyén; foto → https://i.imgur.com/hMnhtSK.jpg; nacimiento 1961 → 1956; altura 185 → 182; peso 79 → 78; draft (año) 1980 → 1975; nota: Sus temporadas 1983/84 (campeón de la Primera División, Libertadores e Intercontinental) fueron mejores que sus temporadas 1990/91 en las cuales fue All-Star y ganó el MIP – considero que, por eso, el MIP debe reemplazarse.
+RET Federico Lussenhoff (1974): foto → https://i.imgur.com/IS6goeO.png; altura 171 → 185; peso 67 → 80; nota: ¿Mediocentro con la 7 pero TOTS-D? ¿Es un caso de cambio de posición? Yo lo recuerdo como defensor central.
+RET Carlos Jorge Minoian (1938): nombre Carlos Jorge → Carlos; foto → https://i.imgur.com/U7ga8p8.png; nacimiento 1938 → 1939
+RET Mario Alberto Yepes (1976): foto → https://i.imgur.com/k0RakXB.png; college Asociación Deportivo Cali → Cortuluá Fútbol Club; draft (año) 1999 → 1994
+RET Néstor Aníbal Baru (1951): foto → https://i.imgur.com/vom9MqM.png; nacimiento 1951 → 1949; muerte – → 2006
+RET Gustavo Jorge Campagnuolo (1973): nombre Gustavo Jorge → Gustavo; foto → https://img.a.transfermarkt.technology/portrait/big/55912-1697732071.jpg?lm=4711; altura 183 → 189; peso 77 → 80
+RET Francisco Fazioli (1914): foto → https://i.imgur.com/gKigocP.png
+RET Victor Manuel López (1971): foto → https://i.imgur.com/vRTOQjG.png; college Club Ferro Carril Oeste → Club Atlético Peñarol; draft (año) 1993 → 1989
+RET Carlos Alberto Rodríguez (1956): foto → https://i.imgur.com/yw2tUSV.png; nacimiento 1956 → 1952; muerte – → 2026; college Rosario Puerto Belgrano (Bahía Blanca) → Club Rosario Puerto Belgrano (Bahía Blanca)
+RET Néstor Sangiovanni (1912): foto → https://i.imgur.com/iBK6FUv.png
+RET Osvaldo Simonetti (1922): foto → https://i.imgur.com/oXfduBp.png; nacimiento 1922 → 1926
+RET Luis Abel Visini (1912): foto → https://i.imgur.com/wMxuH4e.png
+RET Bruno Barrionuevo (1916): foto → https://i.imgur.com/BxNdh8z.png
+RET Ángel Bosio (1912): apellido Bosio → Bossio; foto → https://i.imgur.com/IWA6yN5.jpg; nacimiento 1912 → 1905; muerte 1961 → 1978; altura 183 → 173; peso 77 → 75; + reflejos+; nota: "La Maravilla Elástica"; considerado uno de los tres mejores arqueros argentinos del período 1920-1931 junto a Américo Tesoriere y Marcos Croce. Predecesor de Juan Botasso – mejor arquero de la primera década del profesionalismo – como arquero de la Selección Argentina. (Este contexto afecta a todos los jugadores mencionados)
+RET Esteban Matías Cambiasso (1980): nombre Esteban Matías → Esteban; foto → https://img.a.transfermarkt.technology/portrait/big/7520-1462280899.jpg?lm=4711; college Real Madrid (España) → Asociación Atlética Argentinos Juniors; nota: Hermano de Nicolás Cambiasso (1978), arquero de OLI y ALL, todavía no cargado en el archivo.
+RET Luis Alberto Carranza (1972): nombre Luis Alberto → Beto; foto → https://i.imgur.com/rJULr5C.png; altura 180 → 173; peso 74 → 71
+RET Juan Manuel Llop (1961): foto → https://i.imgur.com/RBufVGZ.jpeg; nacimiento 1961 → 1963; altura 175 → 173; peso 70 → 74
+RET Ángel Alberto Marcos (1944): foto → https://i.imgur.com/nHdjPCU.png; nacimiento 1944 → 1943
+RET Sebastián Ariel Méndez (1977): nombre Sebastián Ariel → Sebastián; foto → https://i.imgur.com/5wQvBFn.png; altura 179 → 177
+RET Eusebio Oscar Montañes (1912): nombre Eusebio Oscar → Oscar; apellido Montañes → Montañés; foto → https://i.imgur.com/lMMySQH.png; muerte 1994 → 1990; college Liga Cordobesa → Club Social y Deportivo Martín D. Yrigoyen
+RET Daniel Guillermo Enrique Primo (1969): nombre Daniel Guillermo Enrique → Daniel; foto → https://i.imgur.com/kF6b0Hd.jpeg; college Club Atlético Belgrano → Club Sportivo Belgrano
+RET José María Silvero (1932): foto → https://i.imgur.com/ioHPHMB.png; nacimiento 1932 → 1931; muerte – → 2010
+RET Albeiro Usuriaga (1966): foto → https://i.imgur.com/oeCt5V9.png; muerte – → 2004; altura 175 → 192; peso 70 → 80; college Club Atlético Independiente → América de Cali; draft (año) 1993 → 1985; + habilidoso+, + veloz
+RET Juan Pablo Ángel (1975): foto → https://img.a.transfermarkt.technology/portrait/big/3278-1591807425.jpg?lm=4711; altura 181 → 185; peso 75 → 78; college Club Atlético River Plate → Atlético Nacional; draft (año) 1997 → 1992; nota: Si no me equivoco, en 1998 anotó 2 goles en 12 partidos; y en la 1998-99 anotó 11 goles en 31 partidos. En la 1996-97, en Colombia, antes de llegar a River, anotó 17 goles en 22 partidos.
+RET Alberto Beltrán (1953): foto → https://i.imgur.com/rObu7ge.png; nacimiento 1953 → 1947; muerte – → 2025; college Instituto Atlético Central Córdoba → Club Lavalle (Córdoba); draft (club) INS → TAL; draft (año) 1972 → 1965
+RET Rubén Oscar Capria (1969): nombre Rubén Oscar → Rubén; foto → https://i.imgur.com/lWGwTq0.png; nacimiento 1969 → 1970; altura 175 → 181; peso 70 → 83; + pelota parada
+RET Hugo Norberto Castillo (1971): foto → https://img.a.transfermarkt.technology/portrait/big/808440-1712339606.jpg?lm=4711; altura 170 → 175; peso 67 → 75; college Club Deportivo Español → Club Deportivo Guaraní Antonio Franco; draft (club) CDE → GAF; draft (año) 1993 → 1990
+RET Osvaldo Inre Coloccini (1958): foto → https://i.imgur.com/CtRaO7e.png; parientes: + hijo Fabricio Coloccini (1982); nota: Su hijo no era SG – en su debut ocupó el lugar de Walter Samuel.
+RET Iván Ramiro Córdoba (1976): foto → https://i.imgur.com/rYzBao8.jpeg; altura 180 → 173; college Club Atlético San Lorenzo de Almagro → Corporación de Fútbol Deportivo Rionegro; draft (año) 1997 → 1993; + aereo+, + veloz+; nota: Uno de los jugadores más atléticos de la historia, con un salto vertical prodigioso de más de 75 centímetros y una velocidad de punta que lo catalogaba, usualmente, como el defensor más rápido del mundo.
+RET Juan Gilberto Funes (1963): foto → https://i.imgur.com/InCrstH.jpg; muerte – → 1992; college Club Atlético Sarmiento (Junín) → Club Atlético Huracán (San Luis); draft (club) GEM → SAR; draft (año) 1982 → 1980; + potente; nota: En 1990 estuvo a punto de jugar en BOC pero no pudo pasar los exámenes médicos y fue obligado a retirarse del fútbol profesional. Murió en 1992 a causa de una endocarditis protésica. Analizar si equivale a una Tragic Death según los valores del juego. Me sorprenden sus bajos valores pre-1990, así que los acompaño con otras estadísticas. Entre 1984 y 1986 jugó en Millonarios, de Colombia, anotando 44 goles en 88 partidos. En RIV, destacó más en Copas Internacionales que en Liga.
+RET Iván César Gabrich (1972): foto → https://img.a.transfermarkt.technology/portrait/big/149508-1713802020.jpg?lm=4711; altura 178 → 189; peso 73 → 86
+RET Juan Andrés Gómez (1971): foto → https://i.imgur.com/TsDhK9V.png
+RET Atilio Herrera (1912): foto → https://i.imgur.com/a7y1cB2.png
+RET Juan Alberto Honores (1921): nombre Juan Alberto → Juan; foto → https://i.imgur.com/vfRTqPE.png; nacimiento 1921 → 1915; muerte 1970 → 1990; altura 181 → 182; peso 75 → 78; college Universitario de Deportes → Club Sport Alfonso Ugarte; draft (año) 1940 → 1933; nota: Considerado tradicionalmente como uno de los cinco mejores arqueros de la historia del Perú, al igual que José Soriano (BAN/RIV/ATL). Los otros tres no jugaron en Argentina.
+RET Daniel Ángel Jiménez (1970): nombre Daniel Ángel → Miliki; foto → https://i.imgur.com/bJhdrZb.png; altura 176 → 192; peso 71 → 93; college Club Atlético Huracán → Club Atlético Peñarol (Rafaela); + aereo; nota: Supuestamente en 1996/97 jugó en RAC. Es el segundo goleador histórico de INS detrás de Oscar Dertycia.
+RET Horacio Antonio Milozzi (1956): nombre Horacio Antonio → Horacio; foto → https://i.imgur.com/pPgD59l.png; nacimiento 1956 → 1948; altura 179 → 189; peso 73 → 91; college Club Atlético Sarmiento (Junín) → Club La Pampa (Chivilcoy); draft (club) QUI → SAR; draft (año) 1975 → 1974
+RET Diego Gastón Montenegro (1979): nombre Diego Gastón → Rolfi; foto → https://i.imgur.com/L2Gw5c4.png; altura 177 → 172; peso 70 → 74
+RET Osvaldo Jorge Negri (1936): nombre Osvaldo Jorge → Osvaldo; foto → https://i.imgur.com/tyuz8xb.png; nacimiento 1936 → 1933; muerte – → 2013; college Club Atlético Colegiales → Racing Club; draft (club) RAC → CGL; draft (año) 1955 → 1954
+RET Juan Carlos Piris (1948): foto → https://i.imgur.com/d9TPwBs.png
+RET Hugo Daniel Tocalli (1957): nombre Hugo Daniel → Hugo; foto → https://i.imgur.com/Zra8sZN.png; país Colombia → Argentina; nacimiento 1957 → 1948; college América de Cali → Club Atlético San Lorenzo; draft (club) – → MOR; draft (año) 1976 → 1969
+RET Antonio Cammarata (1924): foto → https://i.imgur.com/KNNv6zq.png; nacimiento 1924 → 1923; muerte 1994 → 2017
+RET Néstor Oscar Craviotto (1963): nombre Néstor Oscar → Néstor; foto → https://i.imgur.com/6mUZ7sn.png; altura 176 → 183; peso 71 → 80
+RET Leonel Fernando Gancedo (1971): nombre Leonel Fernando → Leonel; foto → https://i.imgur.com/ueGH6iL.png; altura 172 → 180; peso 68 → 75; college Argentinos → Asociación Atlética Argentinos Juniors
+RET Francisco Garrafa (1912): foto → https://i.imgur.com/wIkKwjs.jpeg; muerte 1979 → ?
+RET Jorge Rubén Jiménez (1970): foto → https://i.imgur.com/QRyEB4v.png; altura 175 → 179; peso 70 → 78; + recuperador
+RET César Augusto Laraignee (1948): nombre César Augusto → César; apellido Laraignee → Laraignée; foto → https://i.imgur.com/7AiSmCg.png; nacimiento 1948 → 1949; altura 185 → 182
+RET Carlos Javier Netto (1970): nombre Carlos Javier → Carlos; foto → https://i.imgur.com/s9t4dmF.png; altura 175 → 178; peso 70 → 76; college Argentinos → Asociación Atlética Argentinos Juniors; + larga distancia
+RET Raúl Alejandro Peralta (1969): foto → https://i.imgur.com/kSJfTTK.png; altura 182 → 176; peso 76 → 73
+RET Jorge Roberto Quinteros (1974): nombre Jorge Roberto → Jorge; foto → https://i.imgur.com/Golz9tT.png; puesto SF → F
+RET Fernando Héctor Quiroz (1968): nombre Fernando Héctor → Fernando; foto → https://i.imgur.com/cUVBZX4.png
+RET Eduardo Scandone (1912): foto → https://i.imgur.com/KTj31W7.png; nacimiento 1912 → 1905; muerte 1993 → ?; college Club Estudiantes de La Plata → Club Atlético Tigre; draft (club) EST → SLO
+RET Gastón Alejandro Sessa (1973): nombre Gastón Alejandro → Gastón; foto → https://i.imgur.com/oHEKPIA.png; altura 185 → 183; peso 79 → 88
+RET Néstor Togneri (1945): foto → https://i.imgur.com/kZfTTl0.jpg; nacimiento 1945 → 1942; muerte – → 1999; draft (año) 1964 → 1961; + pulmon

@@ -901,7 +901,12 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   hasta 2026; si "sobrevive", vivo), semilla fija por jugador, y la marca
   ("muerteSorteo") hace que la página deje de mostrarlo pendiente. El sorteo
   lo hace `retirados-lista.ts` (desde la lista de arqueros del 10/12; hasta
-  2025: de 2026 en adelante lo sortea el juego). LMVP: desde la
+  2025: de 2026 en adelante lo sortea el juego). Desde el 02/01/2027, la página
+  muestra "?" a los de año sorteado (el usuario: "es confuso tener que modificar
+  fechas de fallecimiento que parecen ya haber sido cargadas"); el archivo
+  lleva el año. Si una lista cambia nombres, pasarlos también a mano a
+  `premios/decisiones-usuario.json`, `premios/lugares-usuario.json` y
+  `historicos/analisis-ovr.json` (el aplicador no lo hace). LMVP: desde la
   v3.5.19 no hay (el juego no lo muestra): los de 1967-1985 son FMVP.
 - **Escalera por puesto del usuario** (página con todos los jugadores, sus
   números y una columna "Tu OVR" para anotar cambios):
@@ -1031,7 +1036,8 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   de draft → el de ese club (desde la v3.7.3.6, salvo el retirado que el
   usuario deja vacío a propósito en la página de retirados, "college → –":
   Hugo Osvaldo González, "No hizo inferiores"). Las equivalencias, en
-  `data/argentina/colleges.json` (sumar ahí cada forma nueva; la auditoría
+  `data/argentina/colleges.json` (el usuario, 02/01/2027: "Hay que homogeneizar
+  todos los College de los jugadores"; sumar ahí cada forma nueva; la auditoría
   avisa si queda una vieja). Los planteles y las tandas no se tocan. El
   draft ya iba por club (el juego muestra la abreviatura): no cambia.
 - Club sin localidad: el más importante (Estudiantes = La Plata, Talleres =

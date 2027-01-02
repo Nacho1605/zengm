@@ -1761,7 +1761,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Eusebio Oscar Montañes",
+						"nombre": "Oscar Montañés",
 						"club": "GIM"
 					}
 				]
@@ -3061,7 +3061,7 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Pío Sixto Corcuera",
+						"nombre": "Pío Corcuera",
 						"club": "BOC"
 					}
 				]
@@ -9236,7 +9236,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "César Augusto Laraignee",
+						"nombre": "César Laraignée",
 						"club": "RIV"
 					}
 				]
@@ -10663,7 +10663,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Horacio Antonio Milozzi",
+						"nombre": "Horacio Milozzi",
 						"club": "QUI"
 					}
 				]
@@ -10682,7 +10682,7 @@
 				"ganadores": [
 					{
 						"nombre": "Alberto Beltrán",
-						"nac": 1953,
+						"nac": 1947,
 						"club": "GIM"
 					}
 				]
@@ -10766,7 +10766,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Horacio Antonio Milozzi",
+						"nombre": "Horacio Milozzi",
 						"club": "QUI"
 					},
 					{
@@ -10841,7 +10841,7 @@
 						"club": "QUI"
 					},
 					{
-						"nombre": "Horacio Antonio Milozzi",
+						"nombre": "Horacio Milozzi",
 						"club": "QUI"
 					},
 					{
@@ -11704,8 +11704,8 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Hugo Daniel Tocalli",
-						"club": "QUI"
+						"nombre": "Juan Barbas",
+						"club": "RAC"
 					}
 				]
 			},
@@ -12123,7 +12123,7 @@
 						"club": "ROS"
 					},
 					{
-						"nombre": "Carlos Mario Goyen",
+						"nombre": "Carlos Goyén",
 						"club": "IND"
 					}
 				]
@@ -14261,8 +14261,8 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Carlos Mario Goyen",
-						"club": "ARG"
+						"nombre": "Ariel Rubén Cuffaro Russo",
+						"club": "ROS"
 					}
 				]
 			},
@@ -14604,7 +14604,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Néstor Oscar Craviotto",
+						"nombre": "Néstor Craviotto",
 						"club": "IND"
 					}
 				]
@@ -14880,11 +14880,11 @@
 						"club": "PLA"
 					},
 					{
-						"nombre": "Luis Alberto Carranza",
+						"nombre": "Beto Carranza",
 						"club": "RAC"
 					},
 					{
-						"nombre": "Daniel Guillermo Enrique Primo",
+						"nombre": "Daniel Primo",
 						"club": "BEL"
 					}
 				]
@@ -15027,7 +15027,7 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Carlos Javier Netto",
+						"nombre": "Carlos Netto",
 						"club": "ARG"
 					}
 				]
@@ -15417,7 +15417,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Luis Alberto Carranza",
+						"nombre": "Beto Carranza",
 						"club": "BOC"
 					},
 					{
@@ -15701,7 +15701,7 @@
 						"club": "RAC"
 					},
 					{
-						"nombre": "Gustavo Jorge Campagnuolo",
+						"nombre": "Gustavo Campagnuolo",
 						"club": "CDE"
 					}
 				]
@@ -16159,7 +16159,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Fernando Héctor Quiroz",
+						"nombre": "Fernando Quiroz",
 						"club": "RAC"
 					},
 					{
@@ -16188,7 +16188,7 @@
 						"club": "IND"
 					},
 					{
-						"nombre": "Martín Andrés Posse",
+						"nombre": "Martín Posse",
 						"club": "VEL"
 					}
 				]
@@ -16296,7 +16296,7 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Leonel Fernando Gancedo",
+						"nombre": "Leonel Gancedo",
 						"club": "RIV"
 					}
 				]
@@ -16435,7 +16435,7 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Martín Andrés Posse",
+						"nombre": "Martín Posse",
 						"club": "VEL"
 					},
 					{
@@ -16542,7 +16542,7 @@
 				"premio": "ROY",
 				"ganadores": [
 					{
-						"nombre": "Esteban Matías Cambiasso",
+						"nombre": "Esteban Cambiasso",
 						"club": "IND"
 					}
 				]
@@ -16560,7 +16560,7 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Jorge Roberto Quinteros",
+						"nombre": "Jorge Quinteros",
 						"club": "ARG"
 					}
 				]
@@ -16665,11 +16665,11 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Diego Gastón Montenegro",
+						"nombre": "Rolfi Montenegro",
 						"club": "HUR"
 					},
 					{
-						"nombre": "Esteban Matías Cambiasso",
+						"nombre": "Esteban Cambiasso",
 						"club": "IND"
 					},
 					{
@@ -16690,7 +16690,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Jorge Roberto Quinteros",
+						"nombre": "Jorge Quinteros",
 						"club": "ARG"
 					},
 					{
@@ -16711,7 +16711,7 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Esteban Matías Cambiasso",
+						"nombre": "Esteban Cambiasso",
 						"club": "IND"
 					},
 					{
@@ -16761,7 +16761,7 @@
 				"premio": "Golden Boot",
 				"ganadores": [
 					{
-						"nombre": "Daniel Ángel Jiménez",
+						"nombre": "Miliki Jiménez",
 						"club": "INS"
 					}
 				]
@@ -16806,8 +16806,8 @@
 				"premio": "SUB",
 				"ganadores": [
 					{
-						"nombre": "Cristian Alberto Traverso",
-						"club": "BOC"
+						"nombre": "Víctor Eduardo Zapata",
+						"club": "RIV"
 					}
 				]
 			},
@@ -16815,7 +16815,7 @@
 				"premio": "MIP",
 				"ganadores": [
 					{
-						"nombre": "Damián Alejandro Manso",
+						"nombre": "Damián Manso",
 						"club": "NOB"
 					}
 				]
@@ -16851,7 +16851,7 @@
 				"premio": "MID",
 				"ganadores": [
 					{
-						"nombre": "Leandro Atilio Romagnoli",
+						"nombre": "Leandro Romagnoli",
 						"club": "SLO"
 					}
 				]
@@ -16895,7 +16895,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Sebastián Ariel Méndez",
+						"nombre": "Sebastián Méndez",
 						"club": "VEL"
 					},
 					{
@@ -16916,11 +16916,11 @@
 						"club": "RIV"
 					},
 					{
-						"nombre": "Damián Alejandro Manso",
+						"nombre": "Damián Manso",
 						"club": "NOB"
 					},
 					{
-						"nombre": "Leandro Atilio Romagnoli",
+						"nombre": "Leandro Romagnoli",
 						"club": "SLO"
 					},
 					{
@@ -16928,7 +16928,7 @@
 						"club": "BOC"
 					},
 					{
-						"nombre": "Rubén Oscar Capria",
+						"nombre": "Rubén Capria",
 						"club": "CHA"
 					}
 				]
@@ -16945,7 +16945,7 @@
 						"club": "VEL"
 					},
 					{
-						"nombre": "Daniel Ángel Jiménez",
+						"nombre": "Miliki Jiménez",
 						"club": "INS"
 					},
 					{

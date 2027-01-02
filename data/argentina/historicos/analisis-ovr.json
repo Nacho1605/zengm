@@ -7370,7 +7370,7 @@
    }
   },
   "CORCUERA, Pío Sixto": {
-   "nombre": "Pío Sixto Corcuera",
+   "nombre": "Pío Corcuera",
    "nacimiento": 1921,
    "pases": {
     "1941": -0.6,
@@ -18665,7 +18665,7 @@
    }
   },
   "MONTAÑES, Eusebio Oscar": {
-   "nombre": "Eusebio Oscar Montañes",
+   "nombre": "Oscar Montañés",
    "nacimiento": 1912,
    "pases": {
     "1932": -0.1,
@@ -26584,9 +26584,15 @@
    ],
    "constante": 6.5,
    "temporadas": {
-    "1944": 0.6
+    "1942": 5.9,
+    "1943": 3.6,
+    "1944": 4.0,
+    "1945": 3.3,
+    "1946": 1.8
    },
-   "sinFreno": true
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(el usuario, lista del 02/01/2027) en la nota de Honores: 'uno de los cinco mejores arqueros de la historia del Perú, al igual que José Soriano (BAN/RIV/ATL)': un punto o dos más en sus años de Banfield y River."
   },
   "SOSA LARGO, Porfirio": {
    "nombre": "Porfirio Sosa Largo",
@@ -31186,6 +31192,67 @@
    },
    "revision": 0.0,
    "por": "Partidos de estrellas que mandó el usuario el 19/12/2026 (premios/fuente/reconocimientos-2026-12-19.txt; el usuario, 21/12: 'no merecen sí o sí una estrella de All-Star; lo que sí es que se pueden utilizar sus nombres como guías contextuales... y con respecto a los partidos de estrellas entre locales vs. extranjeros, comparar a los extranjeros entre sí'): titular del combinado de extranjeros en la defensa (uruguayo según el dato; en el archivo, argentino) (18/11/1964); estaba con 48, último de los defensores extranjeros: llega a la altura de los cuatro o cinco mejores extranjeros de su línea ese año, sin pasarlos."
+  },
+  "GOYEN, Carlos Mario": {
+   "nombre": "Carlos Goyén",
+   "nacimiento": 1956,
+   "temporadas": {
+    "1983": 5.3,
+    "1984": 11.2
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(el usuario, lista del 02/01/2027) 'Sus temporadas 1983/84 (campeón de la Primera División, Libertadores e Intercontinental) fueron mejores que sus temporadas 1990/91': el arquero de Independiente campeón queda arriba de sus años de Argentinos, entre los cuatro mejores de 1983."
+  },
+  "BOSIO, Angel": {
+   "nombre": "Ángel Bossio",
+   "nacimiento": 1905,
+   "temporadas": {
+    "1931": 4.9,
+    "1932": 5.0,
+    "1933": 2.9,
+    "1934": 2.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(el usuario, lista del 02/01/2027) 'La Maravilla Elástica'; 'uno de los tres mejores arqueros argentinos del período 1920-1931 junto a Américo Tesoriere y Marcos Croce. Predecesor de Juan Botasso... como arquero de la Selección Argentina': entre los cinco mejores arqueros de sus años de Talleres y de River, siempre por debajo de Bottaso."
+  },
+  "BOTTASO, Juan": {
+   "nombre": "Juan Bottaso",
+   "nacimiento": 1908,
+   "temporadas": {
+    "1931": 0.9,
+    "1932": 3.4,
+    "1933": 3.2,
+    "1934": 3.8
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(el usuario, lista del 02/01/2027) en la nota de Bossio: 'mejor arquero de la primera década del profesionalismo': el mejor arquero de la liga en 1931, 1932 y 1933, con un pico arriba del de Bello (73 en 1938)."
+  },
+  "HONORES, Juan Alberto": {
+   "nombre": "Juan Honores",
+   "nacimiento": 1915,
+   "temporadas": {
+    "1941": 1.3,
+    "1942": 10.9
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(el usuario, lista del 02/01/2027) 'Considerado tradicionalmente como uno de los cinco mejores arqueros de la historia del Perú, al igual que José Soriano (BAN/RIV/ATL)': el mejor arquero de 1941 y de los primeros de 1942; sus dos últimos años jugó poco y bajan como estaban."
+  },
+  "FUNES, Juan Gilberto": {
+   "nombre": "Juan Gilberto Funes",
+   "nacimiento": 1963,
+   "temporadas": {
+    "1983": 0.2,
+    "1984": 16.1,
+    "1987": 38.5,
+    "1988": 14.3
+   },
+   "sinFreno": true,
+   "revision": 0.0,
+   "por": "(el usuario, lista del 02/01/2027) 'Me sorprenden sus bajos valores pre-1990, así que los acompaño con otras estadísticas. Entre 1984 y 1986 jugó en Millonarios, de Colombia, anotando 44 goles en 88 partidos. En RIV, destacó más en Copas Internacionales que en Liga': en River jugó nueve partidos de liga por año (las copas no están en los anuarios) y queda cerca de su nivel de Vélez 1990; en Gimnasia de Mendoza, el pibe que se va a Millonarios (seis goles en ocho partidos en 1984)."
   }
  }
 }

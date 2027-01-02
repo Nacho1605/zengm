@@ -104,7 +104,7 @@
     },
     {
      "pid": 11165,
-     "nombre": "Carlos Mario Goyen",
+     "nombre": "Carlos Goyén",
      "club": "ARG"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
      "pid": 9327,
-     "nombre": "Néstor Oscar Craviotto",
+     "nombre": "Néstor Craviotto",
      "club": "EST"
     },
     {
@@ -924,7 +924,7 @@
     },
     {
      "pid": 8587,
-     "nombre": "Rubén Oscar Capria",
+     "nombre": "Rubén Capria",
      "club": "EST"
     }
    ],
@@ -988,7 +988,7 @@
     },
     {
      "pid": 9327,
-     "nombre": "Néstor Oscar Craviotto",
+     "nombre": "Néstor Craviotto",
      "club": "IND"
     },
     {
@@ -1077,12 +1077,12 @@
     },
     {
      "pid": 17064,
-     "nombre": "Luis Alberto Carranza",
+     "nombre": "Beto Carranza",
      "club": "RAC"
     },
     {
      "pid": 17766,
-     "nombre": "Fernando Héctor Quiroz",
+     "nombre": "Fernando Quiroz",
      "club": "HUR"
     },
     {
@@ -1531,12 +1531,12 @@
     },
     {
      "pid": 17064,
-     "nombre": "Luis Alberto Carranza",
+     "nombre": "Beto Carranza",
      "club": "RAC"
     },
     {
      "pid": 17756,
-     "nombre": "Daniel Guillermo Enrique Primo",
+     "nombre": "Daniel Primo",
      "club": "BEL"
     },
     {
@@ -1578,7 +1578,7 @@
     },
     {
      "pid": 9327,
-     "nombre": "Néstor Oscar Craviotto",
+     "nombre": "Néstor Craviotto",
      "club": "IND"
     },
     {
@@ -1652,7 +1652,7 @@
     },
     {
      "pid": 17756,
-     "nombre": "Daniel Guillermo Enrique Primo",
+     "nombre": "Daniel Primo",
      "club": "BEL"
     },
     {
@@ -2099,7 +2099,7 @@
     },
     {
      "pid": 8587,
-     "nombre": "Rubén Oscar Capria",
+     "nombre": "Rubén Capria",
      "club": "EST"
     },
     {
@@ -2173,7 +2173,7 @@
     },
     {
      "pid": 9327,
-     "nombre": "Néstor Oscar Craviotto",
+     "nombre": "Néstor Craviotto",
      "club": "IND"
     },
     {
@@ -2284,7 +2284,7 @@
     },
     {
      "pid": 17064,
-     "nombre": "Luis Alberto Carranza",
+     "nombre": "Beto Carranza",
      "club": "BOC"
     },
     {
@@ -2558,7 +2558,7 @@
     },
     {
      "pid": 17064,
-     "nombre": "Luis Alberto Carranza",
+     "nombre": "Beto Carranza",
      "club": "BOC"
     },
     {
@@ -2610,7 +2610,7 @@
     },
     {
      "pid": 17064,
-     "nombre": "Luis Alberto Carranza",
+     "nombre": "Beto Carranza",
      "club": "BOC"
     }
    ],
@@ -2684,7 +2684,7 @@
     },
     {
      "pid": 8587,
-     "nombre": "Rubén Oscar Capria",
+     "nombre": "Rubén Capria",
      "club": "EST"
     },
     {
@@ -2763,7 +2763,7 @@
     },
     {
      "pid": 9327,
-     "nombre": "Néstor Oscar Craviotto",
+     "nombre": "Néstor Craviotto",
      "club": "IND"
     },
     {
@@ -3054,7 +3054,7 @@
     },
     {
      "pid": 17653,
-     "nombre": "Enzo Leonardo Noce",
+     "nombre": "Enzo Noce",
      "club": "GIM"
     },
     {
@@ -3222,7 +3222,7 @@
     },
     {
      "pid": 17765,
-     "nombre": "Jorge Roberto Quinteros",
+     "nombre": "Jorge Quinteros",
      "club": "ARG"
     },
     {
@@ -3321,7 +3321,7 @@
     },
     {
      "pid": 17648,
-     "nombre": "Carlos Javier Netto",
+     "nombre": "Carlos Netto",
      "club": "SLO"
     },
     {
@@ -3536,7 +3536,7 @@
     },
     {
      "pid": 17653,
-     "nombre": "Enzo Leonardo Noce",
+     "nombre": "Enzo Noce",
      "club": "GIM"
     }
    ]
@@ -3612,7 +3612,7 @@
     },
     {
      "pid": 17653,
-     "nombre": "Enzo Leonardo Noce",
+     "nombre": "Enzo Noce",
      "club": "GIM"
     },
     {
@@ -3634,7 +3634,7 @@
     },
     {
      "pid": 17653,
-     "nombre": "Enzo Leonardo Noce",
+     "nombre": "Enzo Noce",
      "club": "GIM"
     },
     {
@@ -3701,7 +3701,7 @@
     },
     {
      "pid": 8587,
-     "nombre": "Rubén Oscar Capria",
+     "nombre": "Rubén Capria",
      "club": "RAC"
     },
     {
@@ -3785,7 +3785,7 @@
     },
     {
      "pid": 17753,
-     "nombre": "Martín Andrés Posse",
+     "nombre": "Martín Posse",
      "club": "VEL"
     },
     {
@@ -3797,7 +3797,7 @@
    "WNG": [
     {
      "pid": 17765,
-     "nombre": "Jorge Roberto Quinteros",
+     "nombre": "Jorge Quinteros",
      "club": "ARG"
     },
     {
@@ -3864,7 +3864,7 @@
     },
     {
      "pid": 8587,
-     "nombre": "Rubén Oscar Capria",
+     "nombre": "Rubén Capria",
      "club": "RAC"
     },
     {
@@ -4054,7 +4054,7 @@
     },
     {
      "pid": 17753,
-     "nombre": "Martín Andrés Posse",
+     "nombre": "Martín Posse",
      "club": "VEL"
     },
     {
@@ -4207,7 +4207,7 @@
     },
     {
      "pid": 17653,
-     "nombre": "Enzo Leonardo Noce",
+     "nombre": "Enzo Noce",
      "club": "GIM"
     },
     {
@@ -4229,7 +4229,7 @@
     },
     {
      "pid": 17653,
-     "nombre": "Enzo Leonardo Noce",
+     "nombre": "Enzo Noce",
      "club": "GIM"
     },
     {
@@ -4380,7 +4380,7 @@
     },
     {
      "pid": 17753,
-     "nombre": "Martín Andrés Posse",
+     "nombre": "Martín Posse",
      "club": "VEL"
     }
    ],
