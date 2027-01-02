@@ -17002,27 +17002,51 @@
 "1930": [
 {
 "nombre": "Ángel Bossio",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Ángel Bossio",
+1905
+]
 },
 {
 "nombre": "Juan Botasso",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Juan Bottaso",
+1908
+]
 },
 {
 "nombre": "Alberto Chividini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Alberto Chividini",
+1906
+]
 },
 {
 "nombre": "José Della Torre",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Della Torre",
+1906
+]
 },
 {
 "nombre": "Juan Evaristo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Juan Evaristo",
+1902
+]
 },
 {
 "nombre": "Ramón Muttis",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Ramón Muttis",
+1899
+]
 },
 {
 "nombre": "Rodolfo Orlandini",
@@ -17030,11 +17054,19 @@
 },
 {
 "nombre": "Fernando Paternoster",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Fernando Paternoster",
+1908
+]
 },
 {
 "nombre": "Adolfo Zumelzú",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Adolfo Bernabé Zumelzú",
+1907
+]
 },
 {
 "nombre": "Luis Monti",
@@ -17042,7 +17074,11 @@
 },
 {
 "nombre": "Pedro Suárez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Pedro Arico Suárez",
+1908
+]
 },
 {
 "nombre": "Edmundo Piaggio",
@@ -17050,35 +17086,67 @@
 },
 {
 "nombre": "Mario Evaristo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Mario Evaristo",
+1908
+]
 },
 {
 "nombre": "Roberto Cherro",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Roberto Cherro",
+1907
+]
 },
 {
 "nombre": "Attilio Demaría",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Atilio José Demaria",
+1911
+]
 },
 {
 "nombre": "Manuel Ferreira",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Manuel Ferreira",
+1905
+]
 },
 {
 "nombre": "Natalio Perinetti",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Natalio Perinetti",
+1900
+]
 },
 {
 "nombre": "Carlos Peucelle",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Carlos Peucelle",
+1908
+]
 },
 {
 "nombre": "Alejandro Scopelli",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Alejandro Scopelli",
+1908
+]
 },
 {
 "nombre": "Carlos Spadaro",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Carlos Spadaro",
+1908
+]
 },
 {
 "nombre": "Guillermo Stábile",
@@ -17086,7 +17154,11 @@
 },
 {
 "nombre": "Francisco Varallo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Francisco Varallo",
+1910
+]
 }
 ],
 "1934": [
@@ -17104,7 +17176,11 @@
 },
 {
 "nombre": "Ernesto Belis",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Ernesto Antonio Belis",
+1912
+]
 },
 {
 "nombre": "Enrique Chimento",
@@ -17112,7 +17188,11 @@
 },
 {
 "nombre": "Juan Pedevilla",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Juan Carlos Pedevila",
+1911
+]
 },
 {
 "nombre": "Ernesto Albarracín",
@@ -17120,7 +17200,11 @@
 },
 {
 "nombre": "Arcadio López",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Arcadio Julio López",
+1911
+]
 },
 {
 "nombre": "Alfonso Lorenzo",
@@ -17132,7 +17216,11 @@
 },
 {
 "nombre": "Constantino Urbieta Sosa",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Constantino Urbieta Sosa",
+1912
+]
 },
 {
 "nombre": "Alfredo Devincenzi",
@@ -17140,7 +17228,11 @@
 },
 {
 "nombre": "Alberto Galateo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Alberto Luis Galateo",
+1915
+]
 },
 {
 "nombre": "Roberto Irañeta",
@@ -17156,7 +17248,11 @@
 },
 {
 "nombre": "Francisco Rúa",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Francisco Rua",
+1912
+]
 },
 {
 "nombre": "Federico Wilde",
@@ -17166,187 +17262,367 @@
 "1958": [
 {
 "nombre": "Amadeo Carrizo",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Amadeo Carrizo",
+1926
+]
 },
 {
 "nombre": "Julio Elías Musimessi",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Julio Elías Musimessi",
+1924
+]
 },
 {
 "nombre": "Pedro Dellacha",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Pedro Dellacha",
+1926
+]
 },
 {
 "nombre": "Federico Vairo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Federico Vairo",
+1930
+]
 },
 {
 "nombre": "Francisco Lombardo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Francisco Lombardo",
+1925
+]
 },
 {
 "nombre": "José Varacka",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Varacka",
+1932
+]
 },
 {
 "nombre": "Alfredo Pérez",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Alfredo Pérez",
+1929
+]
 },
 {
 "nombre": "Federico Edwards",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Federico Edwards",
+1931
+]
 },
 {
 "nombre": "David Acevedo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"David Acevedo",
+1936
+]
 },
 {
 "nombre": "José Ramos Delgado",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Ramos Delgado",
+1935
+]
 },
 {
 "nombre": "Néstor Rossi",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Néstor Rossi",
+1925
+]
 },
 {
 "nombre": "Eliseo Prado",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Eliseo Prado",
+1929
+]
 },
 {
 "nombre": "Eliseo Mouriño",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Eliseo Mouriño",
+1927
+]
 },
 {
 "nombre": "Ludovico Avio",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ludovico Héctor Avio",
+1936
+]
 },
 {
 "nombre": "Orestes Omar Corbatta",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Oreste Osmar Corbatta",
+1936
+]
 },
 {
 "nombre": "Norberto Menéndez",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Norberto Menéndez",
+1936
+]
 },
 {
 "nombre": "Alfredo Rojas",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Alfredo Rojas",
+1937
+]
 },
 {
 "nombre": "Ángel Labruna",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ángel Labruna",
+1918
+]
 },
 {
 "nombre": "Norberto Boggio",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Norberto Constante Boggio",
+1929
+]
 },
 {
 "nombre": "Ricardo Infante",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ricardo Infante",
+1924
+]
 },
 {
 "nombre": "José Sanfilippo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"José Sanfilippo",
+1935
+]
 },
 {
 "nombre": "Osvaldo Héctor Cruz",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Osvaldo Héctor Cruz",
+1931
+]
 }
 ],
 "1962": [
 {
 "nombre": "Antonio Roma",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Antonio Roma",
+1932
+]
 },
 {
 "nombre": "Rogelio Domínguez",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Rogelio Domínguez",
+1931
+]
 },
 {
 "nombre": "José Ramos Delgado",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Ramos Delgado",
+1935
+]
 },
 {
 "nombre": "Silvio Marzolini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Silvio Marzolini",
+1940
+]
 },
 {
 "nombre": "Alberto Sainz",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Alberto Sainz",
+1938
+]
 },
 {
 "nombre": "Raúl Páez",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Raúl Alberto Paez",
+1938
+]
 },
 {
 "nombre": "Alberto Mariotti",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Alberto Jorge Mariotti",
+1935
+]
 },
 {
 "nombre": "Rubén Marino Navarro",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Rubén Marino Navarro",
+1933
+]
 },
 {
 "nombre": "José Albrecht",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Rafael Albrecht",
+1941
+]
 },
 {
 "nombre": "Vladislao Cap",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Vladislao Cap",
+1934
+]
 },
 {
 "nombre": "Federico Sacchi",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Federico Sacchi",
+1936
+]
 },
 {
 "nombre": "Oscar Rossi",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Oscar Rossi",
+1930
+]
 },
 {
 "nombre": "Antonio Rattín",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Antonio Rattín",
+1937
+]
 },
 {
 "nombre": "Héctor Facundo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Héctor Osvaldo Facundo",
+1937
+]
 },
 {
 "nombre": "Martín Pando",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Martín Pando",
+1934
+]
 },
 {
 "nombre": "Marcelo Pagani",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Marcelo Ernesto Pagani",
+1939
+]
 },
 {
 "nombre": "José Sanfilippo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"José Sanfilippo",
+1935
+]
 },
 {
 "nombre": "Raúl Oscar Belén",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Raúl Oscar Belén",
+1931
+]
 },
 {
 "nombre": "Rubén Héctor Sosa",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Rubén Héctor Sosa",
+1936
+]
 },
 {
 "nombre": "Juan Carlos Oleniak",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Juan Carlos Oleniak",
+1940
+]
 },
 {
 "nombre": "Ramón Abeledo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ramón Gregorio Abeledo",
+1936
+]
 },
 {
 "nombre": "Alberto Mario González",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Alberto Mario González",
+1940
+]
 }
 ],
 "1966": [
 {
 "nombre": "Antonio Roma",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Antonio Roma",
+1932
+]
 },
 {
 "nombre": "Gustavo Irusta",
@@ -17354,183 +17630,359 @@
 },
 {
 "nombre": "Hugo Gatti",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Hugo Orlando Gatti",
+1944
+]
 },
 {
 "nombre": "Roberto Perfumo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Perfumo",
+1942
+]
 },
 {
 "nombre": "Oscar Calics",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Oscar Osvaldo Calics",
+1943
+]
 },
 {
 "nombre": "Silvio Marzolini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Silvio Marzolini",
+1940
+]
 },
 {
 "nombre": "Roberto Ferreiro",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Ferreiro",
+1935
+]
 },
 {
 "nombre": "Nelson López",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nelson Juan López",
+1941
+]
 },
 {
 "nombre": "José Varacka",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"José Varacka",
+1932
+]
 },
 {
 "nombre": "Carmelo Simeone",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Carmelo Simeone",
+1934
+]
 },
 {
 "nombre": "Antonio Rattín",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Antonio Rattín",
+1937
+]
 },
 {
 "nombre": "José Pastoriza",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"José Pastoriza",
+1942
+]
 },
 {
 "nombre": "José Albrecht",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"José Rafael Albrecht",
+1941
+]
 },
 {
 "nombre": "Juan Carlos Sarnari",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Carlos Sarnari",
+1942
+]
 },
 {
 "nombre": "Mario Chaldú",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Mario Norberto Chaldu",
+1943
+]
 },
 {
 "nombre": "Jorge Solari",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Jorge Raúl Solari",
+1940
+]
 },
 {
 "nombre": "Alberto Mario González",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Alberto Mario González",
+1940
+]
 },
 {
 "nombre": "Alfredo Rojas",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Alfredo Rojas",
+1937
+]
 },
 {
 "nombre": "Luis Artime",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Luis Artime",
+1938
+]
 },
 {
 "nombre": "Ermindo Onega",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ermindo Onega",
+1940
+]
 },
 {
 "nombre": "Oscar Más",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Oscar Más",
+1946
+]
 },
 {
 "nombre": "Aníbal Tarabini",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Aníbal Tarabini",
+1941
+]
 }
 ],
 "1974": [
 {
 "nombre": "Daniel Alberto Carnevalli",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Daniel Carnevali",
+1946
+]
 },
 {
 "nombre": "Ubaldo Fillol",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Ubaldo Fillol",
+1950
+]
 },
 {
 "nombre": "Miguel Ángel Santoro",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Miguel Ángel Santoro",
+1942
+]
 },
 {
 "nombre": "Ángel Bargas",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Ángel Hugo Bargas",
+1946
+]
 },
 {
 "nombre": "Jorge Carrascosa",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Jorge Carrascosa",
+1948
+]
 },
 {
 "nombre": "Rubén Oscar Glaría",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Rubén Glaría",
+1948
+]
 },
 {
 "nombre": "Ramón Heredia",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Ramón Heredia",
+1951
+]
 },
 {
 "nombre": "Roberto Perfumo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Perfumo",
+1942
+]
 },
 {
 "nombre": "Francisco Sá",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Francisco Sá",
+1945
+]
 },
 {
 "nombre": "Carlos Squeo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Carlos Vicente Squeo",
+1949
+]
 },
 {
 "nombre": "Néstor Togneri",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Néstor Togneri",
+1942
+]
 },
 {
 "nombre": "Enrique Wolff",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Quique Wolff",
+1949
+]
 },
 {
 "nombre": "Miguel Brindisi",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Miguel Ángel Brindisi",
+1950
+]
 },
 {
 "nombre": "Enrique Chazarreta",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Enrique Chazarreta",
+1947
+]
 },
 {
 "nombre": "Roberto Telch",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Roberto Telch",
+1943
+]
 },
 {
 "nombre": "Rubén Ayala",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Rubén Hugo Ayala",
+1950
+]
 },
 {
 "nombre": "Carlos Babington",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Carlos Babington",
+1949
+]
 },
 {
 "nombre": "Agustín Balbuena",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Agustín Alberto Balbuena",
+1946
+]
 },
 {
 "nombre": "René Houseman",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"René Houseman",
+1953
+]
 },
 {
 "nombre": "Mario Kempes",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Mario Alberto Kempes",
+1954
+]
 },
 {
 "nombre": "Aldo Pedro Poy",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Aldo Pedro Poy",
+1945
+]
 },
 {
 "nombre": "Héctor Yazalde",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Héctor Yazalde",
+1946
+]
 }
 ],
 "1978": [
 {
 "nombre": "Héctor Baley",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Héctor Baley",
+1950
+]
 },
 {
 "nombre": "Ubaldo Fillol",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Ubaldo Fillol",
+1950
+]
 },
 {
 "nombre": "Ricardo La Volpe",
@@ -17538,179 +17990,351 @@
 },
 {
 "nombre": "Luis Galván",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Luis Adolfo Galván",
+1950
+]
 },
 {
 "nombre": "Rubén Galván",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Rubén Galván",
+1951
+]
 },
 {
 "nombre": "Daniel Pedro Killer",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Daniel Killer",
+1949
+]
 },
 {
 "nombre": "Jorge Olguín",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Jorge Olguín",
+1952
+]
 },
 {
 "nombre": "Rubén Pagnanini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Rubén Pagnanini",
+1949
+]
 },
 {
 "nombre": "Daniel Passarella",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Daniel Alberto Passarella",
+1953
+]
 },
 {
 "nombre": "Alberto Tarantini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Alberto Tarantini",
+1955
+]
 },
 {
 "nombre": "Norberto Alonso",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Norberto Alonso",
+1953
+]
 },
 {
 "nombre": "Osvaldo Ardiles",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Osvaldo César Ardiles",
+1952
+]
 },
 {
 "nombre": "Américo Gallego",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Américo Gallego",
+1955
+]
 },
 {
 "nombre": "René Houseman",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"René Houseman",
+1953
+]
 },
 {
 "nombre": "Omar Larrosa",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Omar Larrosa",
+1947
+]
 },
 {
 "nombre": "Miguel Oviedo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Miguel Ángel Oviedo",
+1953
+]
 },
 {
 "nombre": "Daniel Valencia",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"José Daniel Valencia",
+1953
+]
 },
 {
 "nombre": "Julio Villa",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ricardo Julio Villa",
+1953
+]
 },
 {
 "nombre": "Daniel Bertoni",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Daniel Bertoni",
+1955
+]
 },
 {
 "nombre": "Mario Kempes",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Mario Alberto Kempes",
+1954
+]
 },
 {
 "nombre": "Leopoldo Luque",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Leopoldo Jacinto Luque",
+1952
+]
 },
 {
 "nombre": "Oscar Alberto Ortiz",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Oscar Alberto Ortiz",
+1951
+]
 }
 ],
 "1982": [
 {
 "nombre": "Héctor Baley",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Héctor Baley",
+1950
+]
 },
 {
 "nombre": "Ubaldo Fillol",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Ubaldo Fillol",
+1950
+]
 },
 {
 "nombre": "Nery Pumpido",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Nery Pumpido",
+1957
+]
 },
 {
 "nombre": "Luis Galván",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Luis Adolfo Galván",
+1950
+]
 },
 {
 "nombre": "Julio Olarticoechea",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Julio Olarticoechea",
+1958
+]
 },
 {
 "nombre": "Jorge Olguín",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Jorge Olguín",
+1952
+]
 },
 {
 "nombre": "Daniel Passarella",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Daniel Alberto Passarella",
+1953
+]
 },
 {
 "nombre": "Alberto Tarantini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Alberto Tarantini",
+1955
+]
 },
 {
 "nombre": "Enzo Trossero",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Enzo Trossero",
+1953
+]
 },
 {
 "nombre": "José Van Tuyne",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Van Tuyne",
+1954
+]
 },
 {
 "nombre": "Osvaldo Ardiles",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Osvaldo César Ardiles",
+1952
+]
 },
 {
 "nombre": "Juan Barbas",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Barbas",
+1959
+]
 },
 {
 "nombre": "Américo Gallego",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Américo Gallego",
+1955
+]
 },
 {
 "nombre": "Diego Maradona",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Maradona",
+1960
+]
 },
 {
 "nombre": "Patricio Hernández",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Patricio José Hernandez",
+1956
+]
 },
 {
 "nombre": "Daniel Bertoni",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Daniel Bertoni",
+1955
+]
 },
 {
 "nombre": "Gabriel Calderón",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gabriel Calderón",
+1960
+]
 },
 {
 "nombre": "Ramón Díaz",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ramón Díaz",
+1959
+]
 },
 {
 "nombre": "Mario Kempes",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Mario Alberto Kempes",
+1954
+]
 },
 {
 "nombre": "Santiago Santamaria",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Santiago Santamaría",
+1952
+]
 },
 {
 "nombre": "Jorge Valdano",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Jorge Alberto Francisco Valdano",
+1953
+]
 },
 {
 "nombre": "Daniel Valencia",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"José Daniel Valencia",
+1953
+]
 }
 ],
 "1986": [
 {
 "nombre": "Luis Islas",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Luis Islas",
+1966
+]
 },
 {
 "nombre": "Nery Pumpido",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Nery Pumpido",
+1957
+]
 },
 {
 "nombre": "Héctor Zelada",
@@ -17718,363 +18342,715 @@
 },
 {
 "nombre": "Tata Brown",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Luis Brown",
+1956
+]
 },
 {
 "nombre": "Daniel Passarella",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Daniel Alberto Passarella",
+1953
+]
 },
 {
 "nombre": "Néstor Clausen",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Néstor Clausen",
+1962
+]
 },
 {
 "nombre": "José Luis Cucciufo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Luis Cuciuffo",
+1961
+]
 },
 {
 "nombre": "Oscar Garré",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Oscar Garré",
+1956
+]
 },
 {
 "nombre": "Julio Olarticoechea",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Julio Olarticoechea",
+1958
+]
 },
 {
 "nombre": "Oscar Ruggeri",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Oscar Ruggeri",
+1962
+]
 },
 {
 "nombre": "Sergio Batista",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Sergio Batista",
+1962
+]
 },
 {
 "nombre": "Ricardo Enrique Bochini",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ricardo Bochini",
+1954
+]
 },
 {
 "nombre": "Claudio Borghi",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Claudio Borghi",
+1964
+]
 },
 {
 "nombre": "Diego Maradona",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Maradona",
+1960
+]
 },
 {
 "nombre": "Héctor Enrique",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Héctor Enrique",
+1963
+]
 },
 {
 "nombre": "Ricardo Giusti",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ricardo Giusti",
+1956
+]
 },
 {
 "nombre": "Carlos Daniel Tapia",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Carlos Tapia",
+1962
+]
 },
 {
 "nombre": "Marcelo Trobbiani",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Marcelo Antonio Trobbiani",
+1953
+]
 },
 {
 "nombre": "Jorge Burruchaga",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Jorge Burruchaga",
+1962
+]
 },
 {
 "nombre": "Sergio Omar Almirón",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Sergio Almirón",
+1958
+]
 },
 {
 "nombre": "Jorge Valdano",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Jorge Alberto Francisco Valdano",
+1953
+]
 },
 {
 "nombre": "Pedro Pasculli",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Pedro Pablo Pasculli",
+1960
+]
 }
 ],
 "1990": [
 {
 "nombre": "Nery Pumpido",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Nery Pumpido",
+1957
+]
 },
 {
 "nombre": "Ángel Comizzo",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Ángel Comizzo",
+1962
+]
 },
 {
 "nombre": "Sergio Goycochea",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Sergio Goycochea",
+1963
+]
 },
 {
 "nombre": "Fabián Cancelarich",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Fabián Oscar Cancelarich",
+1967
+]
 },
 {
 "nombre": "Edgardo Bauza",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Edgardo Bauza",
+1958
+]
 },
 {
 "nombre": "Néstor Fabbri",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Néstor Fabbri",
+1969
+]
 },
 {
 "nombre": "Néstor Lorenzo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Néstor Gabriel Lorenzo",
+1966
+]
 },
 {
 "nombre": "Pedro Monzón",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Pedro Damián Monzon",
+1962
+]
 },
 {
 "nombre": "Roberto Sensini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Sensini",
+1966
+]
 },
 {
 "nombre": "José Serrizuela",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Tiburcio Serrizuela",
+1967
+]
 },
 {
 "nombre": "Oscar Ruggeri",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Oscar Ruggeri",
+1962
+]
 },
 {
 "nombre": "Juan Simón",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Juan Simón",
+1960
+]
 },
 {
 "nombre": "Sergio Batista",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Sergio Batista",
+1962
+]
 },
 {
 "nombre": "José Basualdo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"José Basualdo",
+1963
+]
 },
 {
 "nombre": "Jorge Burruchaga",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Jorge Burruchaga",
+1962
+]
 },
 {
 "nombre": "Diego Maradona",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Maradona",
+1960
+]
 },
 {
 "nombre": "Ricardo Giusti",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ricardo Giusti",
+1956
+]
 },
 {
 "nombre": "Julio Olarticoechea",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Julio Olarticoechea",
+1958
+]
 },
 {
 "nombre": "Pedro Troglio",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Pedro Antonio Troglio",
+1963
+]
 },
 {
 "nombre": "Abel Balbo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Abel Eduardo Balbo",
+1966
+]
 },
 {
 "nombre": "Gabriel Calderón",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gabriel Calderón",
+1960
+]
 },
 {
 "nombre": "Claudio Caniggia",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Claudio Caniggia",
+1967
+]
 },
 {
 "nombre": "Gustavo Dezotti",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gustavo Dezotti",
+1964
+]
 }
 ],
 "1994": [
 {
 "nombre": "Sergio Goycochea",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Sergio Goycochea",
+1963
+]
 },
 {
 "nombre": "Luis Islas",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Luis Islas",
+1966
+]
 },
 {
 "nombre": "Norberto Scoponi",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Norberto Scoponi",
+1961
+]
 },
 {
 "nombre": "Sergio Vázquez",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Sergio Fabián Vázquez",
+1966
+]
 },
 {
 "nombre": "José Chamot",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Antonio Chamot",
+1969
+]
 },
 {
 "nombre": "Roberto Sensini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Sensini",
+1966
+]
 },
 {
 "nombre": "Oscar Ruggeri",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Oscar Ruggeri",
+1962
+]
 },
 {
 "nombre": "Fernando Cáceres",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Fernando Cáceres",
+1970
+]
 },
 {
 "nombre": "Jorge Borelli",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Jorge Borelli",
+1961
+]
 },
 {
 "nombre": "Hernán Díaz",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Hernán Díaz",
+1965
+]
 },
 {
 "nombre": "Fernando Redondo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Fernando Redondo",
+1970
+]
 },
 {
 "nombre": "José Basualdo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"José Basualdo",
+1963
+]
 },
 {
 "nombre": "Diego Maradona",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Maradona",
+1960
+]
 },
 {
 "nombre": "Diego Simeone",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Simeone",
+1970
+]
 },
 {
 "nombre": "Hugo Leonardo Pérez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Hugo Leonardo Pérez",
+1968
+]
 },
 {
 "nombre": "Leonardo Rodríguez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Leonardo Adrián Rodríguez",
+1969
+]
 },
 {
 "nombre": "Alejandro Mancuso",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Alejandro Mancuso",
+1968
+]
 },
 {
 "nombre": "Claudio Caniggia",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Claudio Caniggia",
+1967
+]
 },
 {
 "nombre": "Gabriel Batistuta",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gabriel Batistuta",
+1969
+]
 },
 {
 "nombre": "Ramón Medina Bello",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ramón Ismael Medina Bello",
+1969
+]
 },
 {
 "nombre": "Ariel Ortega",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ariel Arnaldo Ortega",
+1974
+]
 },
 {
 "nombre": "Abel Balbo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Abel Eduardo Balbo",
+1966
+]
 }
 ],
 "1998": [
 {
 "nombre": "Carlos Roa",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Carlos Roa",
+1969
+]
 },
 {
 "nombre": "Germán Burgos",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Germán Burgos",
+1969
+]
 },
 {
 "nombre": "Pablo Cavallero",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Pablo Oscar Cavallero",
+1974
+]
 },
 {
 "nombre": "Roberto Ayala",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Ayala",
+1973
+]
 },
 {
 "nombre": "José Chamot",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Antonio Chamot",
+1969
+]
 },
 {
 "nombre": "Héctor Pineda",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Mauricio Héctor Pineda",
+1975
+]
 },
 {
 "nombre": "Roberto Sensini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Sensini",
+1966
+]
 },
 {
 "nombre": "Pablo Paz",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Pablo Ariel Paz",
+1973
+]
 },
 {
 "nombre": "Nelson Vivas",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nelson Vivas",
+1969
+]
 },
 {
 "nombre": "Javier Zanetti",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Javier Zanetti",
+1973
+]
 },
 {
 "nombre": "Matías Almeyda",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Matías Almeyda",
+1973
+]
 },
 {
 "nombre": "Diego Simeone",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Simeone",
+1970
+]
 },
 {
 "nombre": "Juan Sebastián Verón",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Sebastián Verón",
+1975
+]
 },
 {
 "nombre": "Leonardo Astrada",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Leonardo Astrada",
+1970
+]
 },
 {
 "nombre": "Sergio Berti",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Sergio Berti",
+1969
+]
 },
 {
 "nombre": "Marcelo Gallardo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Marcelo Gallardo",
+1976
+]
 },
 {
 "nombre": "Claudio Javier López",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Claudio López",
+1974
+]
 },
 {
 "nombre": "Gabriel Batistuta",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gabriel Batistuta",
+1969
+]
 },
 {
 "nombre": "Ariel Ortega",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ariel Arnaldo Ortega",
+1974
+]
 },
 {
 "nombre": "Abel Balbo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Abel Eduardo Balbo",
+1966
+]
 },
 {
 "nombre": "Hernán Crespo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Hernán Crespo",
+1975
+]
 },
 {
 "nombre": "Marcelo Alejandro Delgado",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Marcelo Delgado",
+1973
+]
 }
 ],
 "2002": [
 {
 "nombre": "Germán Burgos",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Germán Burgos",
+1969
+]
 },
 {
 "nombre": "Pablo Cavallero",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Pablo Oscar Cavallero",
+1974
+]
 },
 {
 "nombre": "Roberto Bonano",
@@ -18082,93 +19058,181 @@
 },
 {
 "nombre": "Roberto Ayala",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Ayala",
+1973
+]
 },
 {
 "nombre": "Mauricio Pochettino",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Mauricio Roberto Pochettino",
+1972
+]
 },
 {
 "nombre": "Walter Samuel",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Walter Samuel",
+1978
+]
 },
 {
 "nombre": "Diego Placente",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Diego Rodolfo Placente",
+1977
+]
 },
 {
 "nombre": "José Chamot",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"José Antonio Chamot",
+1969
+]
 },
 {
 "nombre": "Juan Pablo Sorín",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Pablo Sorín",
+1976
+]
 },
 {
 "nombre": "Matías Almeyda",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Matías Almeyda",
+1973
+]
 },
 {
 "nombre": "Javier Zanetti",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Javier Zanetti",
+1973
+]
 },
 {
 "nombre": "Ariel Ortega",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ariel Arnaldo Ortega",
+1974
+]
 },
 {
 "nombre": "Juan Sebastián Verón",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Sebastián Verón",
+1975
+]
 },
 {
 "nombre": "Diego Simeone",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Diego Simeone",
+1970
+]
 },
 {
 "nombre": "Claudio Husaín",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Claudio Daniel Husain",
+1974
+]
 },
 {
 "nombre": "Pablo Aimar",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Pablo Aimar",
+1979
+]
 },
 {
 "nombre": "Marcelo Gallardo",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Marcelo Gallardo",
+1976
+]
 },
 {
 "nombre": "Claudio Javier López",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Claudio López",
+1974
+]
 },
 {
 "nombre": "Gabriel Batistuta",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gabriel Batistuta",
+1969
+]
 },
 {
 "nombre": "Gustavo Adrián López",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Gustavo López",
+1973
+]
 },
 {
 "nombre": "Kily González",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Cristian Alberto González",
+1974
+]
 },
 {
 "nombre": "Hernán Crespo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Hernán Crespo",
+1975
+]
 },
 {
 "nombre": "Claudio Caniggia",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Claudio Caniggia",
+1967
+]
 }
 ],
 "2006": [
 {
 "nombre": "Roberto Abbondanzieri",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Roberto Abbondanzieri",
+1973
+]
 },
 {
 "nombre": "Leo Franco",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Leonardo Neorén Franco",
+1977
+]
 },
 {
 "nombre": "Oscar Ustari",
@@ -18176,39 +19240,75 @@
 },
 {
 "nombre": "Roberto Ayala",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Roberto Ayala",
+1973
+]
 },
 {
 "nombre": "Juan Pablo Sorín",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Juan Pablo Sorín",
+1976
+]
 },
 {
 "nombre": "Fabricio Coloccini",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Fabricio Coloccini",
+1982
+]
 },
 {
 "nombre": "Gabriel Heinze",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Gabriel Heinze",
+1978
+]
 },
 {
 "nombre": "Lionel Scaloni",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Lionel Sebastián Scaloni",
+1978
+]
 },
 {
 "nombre": "Gabriel Milito",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Gabriel Milito",
+1980
+]
 },
 {
 "nombre": "Leandro Cufré",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Leandro Damián Cufré",
+1978
+]
 },
 {
 "nombre": "Nicolás Burdisso",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nicolás Burdisso",
+1982
+]
 },
 {
 "nombre": "Esteban Cambiasso",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Esteban Cambiasso",
+1980
+]
 },
 {
 "nombre": "Javier Mascherano",
@@ -18216,27 +19316,51 @@
 },
 {
 "nombre": "Juan Román Riquelme",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Román Riquelme",
+1978
+]
 },
 {
 "nombre": "Pablo Aimar",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Pablo Aimar",
+1979
+]
 },
 {
 "nombre": "Maxi Rodríguez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Maximiliano Rodríguez",
+1981
+]
 },
 {
 "nombre": "Lucho González",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Luis Oscar González",
+1981
+]
 },
 {
 "nombre": "Javier Saviola",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Javier Saviola",
+1982
+]
 },
 {
 "nombre": "Hernán Crespo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Hernán Crespo",
+1975
+]
 },
 {
 "nombre": "Carlos Tévez",
@@ -18252,7 +19376,11 @@
 },
 {
 "nombre": "Julio Cruz",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Julio Cruz",
+1975
+]
 }
 ],
 "2010": [
@@ -18278,23 +19406,43 @@
 },
 {
 "nombre": "Nicolás Burdisso",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nicolás Burdisso",
+1982
+]
 },
 {
 "nombre": "Gabriel Heinze",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Gabriel Heinze",
+1978
+]
 },
 {
 "nombre": "Ariel Garcé",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Ariel Garcé",
+1979
+]
 },
 {
 "nombre": "Walter Samuel",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Walter Samuel",
+1978
+]
 },
 {
 "nombre": "Nicolás Otamendi",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nicolás Otamendi",
+1988
+]
 },
 {
 "nombre": "Mario Bolatti",
@@ -18302,11 +19450,19 @@
 },
 {
 "nombre": "Ángel Di María",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ángel Di María",
+1988
+]
 },
 {
 "nombre": "Juan Sebastián Verón",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Juan Sebastián Verón",
+1975
+]
 },
 {
 "nombre": "Javier Mascherano",
@@ -18318,7 +19474,11 @@
 },
 {
 "nombre": "Maxi Rodríguez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Maximiliano Rodríguez",
+1981
+]
 },
 {
 "nombre": "Javier Pastore",
@@ -18342,11 +19502,19 @@
 },
 {
 "nombre": "Martín Palermo",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Martín Palermo",
+1973
+]
 },
 {
 "nombre": "Diego Milito",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Diego Milito",
+1980
+]
 }
 ],
 "2014": [
@@ -18380,11 +19548,19 @@
 },
 {
 "nombre": "Marcos Rojo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Marcos Rojo",
+1990
+]
 },
 {
 "nombre": "Federico Fernández",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Federico Fernández",
+1989
+]
 },
 {
 "nombre": "José Basanta",
@@ -18400,15 +19576,27 @@
 },
 {
 "nombre": "Ángel Di María",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ángel Di María",
+1988
+]
 },
 {
 "nombre": "Enzo Pérez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Enzo Pérez",
+1986
+]
 },
 {
 "nombre": "Maxi Rodríguez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Maximiliano Rodríguez",
+1981
+]
 },
 {
 "nombre": "Augusto Matías Fernández",
@@ -18450,7 +19638,11 @@
 },
 {
 "nombre": "Franco Armani",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Franco Armani",
+1987
+]
 },
 {
 "nombre": "Willy Caballero",
@@ -18474,15 +19666,27 @@
 },
 {
 "nombre": "Marcos Acuña",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Marcos Acuña",
+1991
+]
 },
 {
 "nombre": "Marcos Rojo",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Marcos Rojo",
+1990
+]
 },
 {
 "nombre": "Nicolás Otamendi",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nicolás Otamendi",
+1988
+]
 },
 {
 "nombre": "Lucas Biglia",
@@ -18494,11 +19698,19 @@
 },
 {
 "nombre": "Ángel Di María",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Ángel Di María",
+1988
+]
 },
 {
 "nombre": "Maximiliano Meza",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Maximiliano Meza",
+1992
+]
 },
 {
 "nombre": "Javier Mascherano",
@@ -18506,11 +19718,19 @@
 },
 {
 "nombre": "Enzo Pérez",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Enzo Pérez",
+1986
+]
 },
 {
 "nombre": "Eduardo Salvio",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Eduardo Salvio",
+1990
+]
 },
 {
 "nombre": "Giovani Lo Celso",
@@ -18518,7 +19738,11 @@
 },
 {
 "nombre": "Cristian Pavón",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Cristian Pavón",
+1996
+]
 },
 {
 "nombre": "Gonzalo Higuaín",
@@ -18540,7 +19764,11 @@
 "2022": [
 {
 "nombre": "Franco Armani",
-"linea": "Arqueros"
+"linea": "Arqueros",
+"archivo": [
+"Franco Armani",
+1987
+]
 },
 {
 "nombre": "Gerónimo Rulli",
@@ -18560,7 +19788,11 @@
 },
 {
 "nombre": "Gonzalo Montiel",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Gonzalo Montiel",
+1997
+]
 },
 {
 "nombre": "Germán Pezzella",
@@ -18572,7 +19804,11 @@
 },
 {
 "nombre": "Nicolás Otamendi",
-"linea": "Defensores"
+"linea": "Defensores",
+"archivo": [
+"Nicolás Otamendi",
+1988
+]
 },
 {
 "nombre": "Lisandro Martínez",
@@ -18584,7 +19820,11 @@
 },
 {
 "nombre": "Leandro Paredes",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Leandro Paredes",
+1994
+]
 },
 {
 "nombre": "Rodrigo De Paul",
@@ -18592,7 +19832,11 @@
 },
 {
 "nombre": "Marcos Acuña",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Marcos Acuña",
+1991
+]
 },
 {
 "nombre": "Exequiel Palacios",
@@ -18600,7 +19844,11 @@
 },
 {
 "nombre": "Thiago Almada",
-"linea": "Mediocampista"
+"linea": "Mediocampista",
+"archivo": [
+"Thiago Almada",
+2001
+]
 },
 {
 "nombre": "Alejandro Darío Gómez",
@@ -18628,11 +19876,19 @@
 },
 {
 "nombre": "Ángel Di María",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ángel Di María",
+1988
+]
 },
 {
 "nombre": "Ángel Correa",
-"linea": "Delantero"
+"linea": "Delantero",
+"archivo": [
+"Ángel Correa",
+1995
+]
 },
 {
 "nombre": "Paulo Dybala",

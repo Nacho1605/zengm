@@ -3,8 +3,10 @@
 El usuario: "Ahora que tenemos los datos de todos los jugadores que jugaron en torneos para la
 Selección Argentina – ¿no debería modificar eso algunos All-Stars y/o All-League?".
 
-**Sin aplicar: falta que el usuario decida.** Calculado sobre la v3.13.0 con una copia de
-`estrellas.ts`; el archivo no cambió.
+**Aplicada el 02/01/2027 en el borrador v.3.13.0.1** (el usuario: "Aplicar a las Estrellas"). Los
+equipos ideales no cambian. Al enlazar los planteles de los Mundiales con el archivo apareció una
+más: José Pastoriza 1966, en lugar de Carlos Timoteo Griguol (174 Estrellas, no 173). Las de cada
+año, con su puntaje: `estrellas-mitad-2027-01-02.md`.
 
 ## Por qué Valencia tenía una sola
 
@@ -31,7 +33,7 @@ parejo.
 
 ## Qué cambiaría
 
-173 Estrellas de 2.556 (71 temporadas). OVR promedio de los que entran, 66,4; de los que salen, 66,8.
+174 Estrellas de 2.556 (71 temporadas). OVR promedio de los que entran, 66,4; de los que salen, 66,8.
 
 | Jugador (2 o más) | Partidos en la Selección | Estrellas | Años nuevos |
 |---|---|---|---|
@@ -65,7 +67,7 @@ parejo.
 | León Strembel | 9 | 1 → 3 | 1945, 1946 |
 | Ángel Alberto Marcos | 7 | 0 → 2 | 1969, 1970 |
 
-Pierden 2 o más: Roque Alfaro (7 → 4); Alberto Luis Fanesi (3 → 1); Alberto Ríos (5 → 3); Alcides Merlo (2 → 0); Alfio Basile (3 → 1); Bruno Barrionuevo (5 → 3); Diego Latorre (6 → 4); Francisco Javier Gerónimo (4 → 2); Hugo Curioni (2 → 0); Héctor Cúper (9 → 7); Juan Carlos Guzmán (2 → 0); Ramón Boveda (3 → 1); Victor Hugo Marchesini (4 → 2).
+Pierden 2 o más: Roque Alfaro (7 → 4); Alberto Luis Fanesi (3 → 1); Alberto Ríos (5 → 3); Alcides Merlo (2 → 0); Alfio Basile (3 → 1); Bruno Barrionuevo (5 → 3); Diego Latorre (6 → 4); Carlos Timoteo Griguol (9 → 7); Francisco Javier Gerónimo (4 → 2); Hugo Curioni (2 → 0); Héctor Cúper (9 → 7); Juan Carlos Guzmán (2 → 0); Ramón Boveda (3 → 1); Victor Hugo Marchesini (4 → 2).
 
 ## Equipos ideales (All-League)
 
@@ -109,7 +111,7 @@ Si el usuario quiere alguno, va a mano en `premios/decisiones-usuario.json`.
 - **1963:** entran José Ricardo Vázquez (CHA, 11 PJ, OVR 62). Salen Juan Carlos Biagioli (EST, 26 PJ, OVR 64).
 - **1964:** entran José Varacka (RIV, 19 PJ, OVR 66). Salen Jorge Maldonado (IND, 23 PJ, OVR 64).
 - **1965:** entran Roberto Telch (SLO, 32 PJ, OVR 64). Salen Héctor Rubén Beron (FCO, 32 PJ, OVR 64).
-- **1966:** entran Hugo Orlando Gatti (RIV, 8 PJ, OVR 67, ausente por el Mundial); Oscar Osvaldo Calics (SLO, 31 PJ, OVR 65); Roberto Ferreiro (IND, 21 PJ, OVR 64); Ermindo Onega (RIV, 13 PJ, OVR 63). Salen Ángel Clemente Rojas (BOC, 20 PJ, OVR 64); Juan Carlos Murúa (PLA, 32 PJ, OVR 65); Alfio Basile (RAC, 38 PJ, OVR 66); Alfredo Mariano Gironacci (NOB, 33 PJ, OVR 68).
+- **1966:** entran Hugo Orlando Gatti (RIV, 8 PJ, OVR 67, ausente por el Mundial); Oscar Osvaldo Calics (SLO, 31 PJ, OVR 65); Roberto Ferreiro (IND, 21 PJ, OVR 64); Ermindo Onega (RIV, 13 PJ, OVR 63). Salen Ángel Clemente Rojas (BOC, 20 PJ, OVR 64); Juan Carlos Murúa (PLA, 32 PJ, OVR 65); Alfio Basile (RAC, 38 PJ, OVR 66); Alfredo Mariano Gironacci (NOB, 33 PJ, OVR 68). Además, entra José Pastoriza y sale Carlos Timoteo Griguol.
 - **1967:** entran Roberto Telch (SLO, 25 PJ, OVR 67); Luis Gregorio Gallo (VEL, 37 PJ, OVR 66); David Acevedo (IND, 33 PJ, OVR 66); José Bernabé Leonardi (FCO, 35 PJ, OVR 66). Salen Aurelio José Pascuttini (ROS, 36 PJ, OVR 67); Carlos Timoteo Griguol (ROS, 36 PJ, OVR 67); Ricardo Pavoni (IND, 37 PJ, OVR 67); Juan Carlos Guzmán (RIV, 33 PJ, OVR 67).
 - **1968:** entran Raúl Armando Savoy (IND, 29 PJ, OVR 66); Oscar Malbernat (EST, 27 PJ, OVR 65); Carlos Veglio (SLO, 26 PJ, OVR 64). Salen Idalino Monges (IND, 13 PJ, OVR 65); Roberto Salomone (RAC, 38 PJ, OVR 67); Jorge Recio (RIV, 35 PJ, OVR 68).
 - **1969:** entran Ángel Alberto Marcos (CHA, 38 PJ, OVR 67); Luis Gregorio Gallo (VEL, 26 PJ, OVR 65); Juan Carlos Rulli (RAC, 35 PJ, OVR 65). Salen Juan Carlos Guzmán (RIV, 26 PJ, OVR 65); Alberto Ríos (VEL, 38 PJ, OVR 67); Luis Alberto Giribet (HUR, 39 PJ, OVR 68).

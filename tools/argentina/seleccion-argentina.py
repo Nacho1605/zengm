@@ -10,6 +10,9 @@
 # Desde el 02/01/2027 (2), también los planteles campeones de la Copa América de las
 # capturas del usuario (seleccion/copas-america-campeones.txt), con su once inicial,
 # en "copasAmerica".
+# Desde el 02/01/2027 (7), cada uno de los planteles de los Mundiales también lleva su
+# jugador del archivo ("archivo"): estrellas.ts suma la Selección (MUNDIAL_A_MANO, los
+# que el anexo escribe de dos formas; el que no está en el archivo, sin enlace).
 # Escribe data/argentina/seleccion/lista.json. Cada uno se busca por el apellido y el
 # nombre de pila (el del archivo y el del anuario) con los años a la vista; los
 # homónimos, a mano (MANO). El enlace con el archivo va solo para los que jugaron en
@@ -188,6 +191,40 @@ def copas():
     return res, aviso
 
 
+# El anexo escribe de otra forma a estos en el plantel de su Mundial
+MUNDIAL_A_MANO = {"Daniel Alberto Carnevalli": "Daniel Carnevali", "José Luis Cucciufo": "José Luis Cuciuffo"}
+
+
+def planteles_mundiales():
+    """Los planteles de los Mundiales con el jugador del archivo: el del anexo con ese nombre en esos años o, si no jugó, el que está en la liga"""
+    res, aviso = mundiales(), []
+    for anio, pl in res.items():
+        a = int(anio)
+        for y in pl:
+            n = MUNDIAL_A_MANO.get(y["nombre"], y["nombre"])
+            w = suena(norm(n)).split()
+            cerca = [x for x in LISTA if x["desde"] <= a + 1 and (x["hasta"] or 2026) >= a - 1]
+            # el artículo del anexo o el nombre del archivo, entero; si no, el apellido y el primer nombre
+            formas = lambda x: [suena(norm(f)) for f in (x["articulo"], x["nombre"].partition(",")[2] + " " + x["nombre"].partition(",")[0], (x.get("archivo") or [""])[0]) if f]
+            c = [x for x in cerca if " ".join(w) in formas(x)]
+            c = c or [x for x in cerca if any(f.split()[-1] == w[-1] and w[0] in f.split() for f in formas(x))]
+            if len(c) > 1:
+                raise SystemExit(f"Mundial {anio}: {y['nombre']} → {[x['nombre'] for x in c]}")
+            q = c[0].get("archivo") if c else None
+            # (1934: fue la liga amateur, que no está en el archivo; el que aparece con ese nombre es otro)
+            if not c and a >= 1958:
+                for k in range(1, len(n.split())):
+                    x = buscar({"nombre": f"{' '.join(n.split()[k:])}, {' '.join(n.split()[:k])}", "articulo": n, "desde": a, "hasta": a})
+                    if x and a in x["serie"]:
+                        q = [x["n"], x["nac"]]
+                        break
+            if q:
+                y["archivo"] = list(q)
+            elif 1958 <= a <= 2000:
+                aviso.append(f"{anio} {y['nombre']}: no está en el archivo" + ("" if c else " ni en el anexo"))
+    return res, aviso
+
+
 LISTA = leer()
 n_mios = 0
 for w in LISTA:
@@ -196,11 +233,12 @@ for w in LISTA:
         w["archivo"] = [q["n"], q["nac"]]
         n_mios += 1
 COPAS, AVISOS = copas()
+MUNDIALES, AVISOS_M = planteles_mundiales()
 json.dump({
     "_nota": "Jugadores de la Selección Argentina (partidos contra selecciones), del anexo de Wikipedia que mandó el usuario el 02/01/2027 (CC BY-SA). 'archivo': nombre y nacimiento en nuestro archivo, para los que jugaron en la Selección entre 1925 y 2001. Goles en negativo: recibidos (arqueros). Lo escribe tools/argentina/seleccion-argentina.py.",
-    "jugadores": LISTA, "mundiales": mundiales(), "copasAmerica": COPAS}, open(RAIZ / "seleccion/lista.json", "w"), ensure_ascii=False, indent=0)
+    "jugadores": LISTA, "mundiales": MUNDIALES, "copasAmerica": COPAS}, open(RAIZ / "seleccion/lista.json", "w"), ensure_ascii=False, indent=0)
 cand = [w for w in LISTA if (w["hasta"] or 2026) >= DESDE and w["desde"] <= HASTA]
-print(f"{len(LISTA)} jugadores; {len(cand)} de {DESDE}-{HASTA}, {n_mios} en el archivo; planteles de {len(mundiales())} Mundiales ({sorted(set(len(v) for v in mundiales().values()))} jugadores)")
+print(f"{len(LISTA)} jugadores; {len(cand)} de {DESDE}-{HASTA}, {n_mios} en el archivo; planteles de {len(MUNDIALES)} Mundiales ({sorted(set(len(v) for v in MUNDIALES.values()))} jugadores; {sum('archivo' in y for v in MUNDIALES.values() for y in v)} enlazados)", *AVISOS_M, sep="\n  ")
 camp = collections.Counter(re.search(r"\d{4}", x).group(0) for w in LISTA for x in w["logros"] if "Sudamericano" in x or "Copa América" in x)
 print(f"Planteles de la Copa América: {len(COPAS)} ({sum(len(c['plantel']) for c in COPAS.values())} lugares)", *AVISOS, sep="\n  ")
 print("Copas América:", len(camp), dict(sorted(camp.items())))

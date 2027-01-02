@@ -110,7 +110,7 @@ const lineaDe = (pos: string | undefined, s: number) =>
 const ARQUEROS = 4; // dos por plantel de 18
 const FIGURAS = 12; // los de más OVR del año, siempre
 let porFigura = 0;
-type Fila = { p: any; gp: number; gs: number; ovr: number; pos: string; linea: string; porClub: Map<number, number>; puntaje?: number; ajuste?: number; minimo?: boolean; detalle?: string; club1?: number };
+type Fila = { p: any; gp: number; gs: number; ovr: number; pos: string; linea: string; porClub: Map<number, number>; puntaje?: number; ajuste?: number; minimo?: boolean; detalle?: string; club1?: number; seleccion?: number; sinSeleccion?: number; motivo?: string };
 const deTemporada = new Map<number, Fila[]>();
 for (const p of L.players) {
 	const porTemporada = new Map<number, Fila>();
@@ -333,6 +333,92 @@ if (A_MITAD && ACTUAL < TEMPORADA && deTemporada.has(ACTUAL)) {
 		}
 	}
 }
+// La Selección y los clubes que solo jugaron el Nacional (desde el 02/01/2027
+// (7); el usuario: "Ahora que tenemos los datos de todos los jugadores que
+// jugaron en torneos para la Selección Argentina – ¿no debería modificar eso
+// algunos All-Stars...? ¿no hace ruido un José Daniel Valencia con 41 partidos
+// a lo largo de ocho temporadas en la Selección Nacional que solo tenga un
+// All-Star en toda su carrera?", y después "Aplicar a las Estrellas"), hasta
+// 2000 (2026 queda como estaba). Propuesta con los cambios año por año:
+// data/argentina/premios/propuesta-estrellas-seleccion-2027-01-02.md.
+// - El Nacional se jugaba en la segunda mitad del año: en 1967-1984, el club
+//   que no llegó a un tercio de los partidos de la primera mitad (Talleres
+//   hasta 1979, Instituto, San Martín...) no podía tener Estrellas. Su jugador
+//   se mide con su propio torneo: titular en la mitad de los partidos de su
+//   club, sin ajuste de la primera mitad.
+// - La Selección suma (seleccion/lista.json): medio punto por cada partido por
+//   año que jugó en ella (partidos / años entre el primero y el último; el
+//   anexo no los da por año), hasta 2,5, en los años en que estuvo; desde 1986
+//   la temporada termina a mitad de año, así que también la que sigue a su
+//   último año. Y 1 más la temporada de un Mundial o de una Copa América
+//   ganada, si estuvo en el plantel.
+// - El del plantel de ese torneo que no llegó al mínimo de la primera mitad
+//   entra con un quinto de los partidos de su club, sin descuento por lo que
+//   faltó (Passarella y Fillol 1978, concentrados para el Mundial).
+// - Los capitanes y el orden de elección de los dos equipos siguen saliendo del
+//   puntaje sin la Selección.
+// ESTRELLAS_SELECCION=no arma como hasta la v3.13.0.
+const SELECCION = A_MITAD && process.env.ESTRELLAS_SELECCION !== "no";
+const SEL = { porPartido: 0.5, tope: 2.5, torneo: 1, minimo: 1 / 5, hasta: 2000 };
+const conSeleccion: string[] = [];
+if (SELECCION) {
+	const lista = JSON.parse(readFileSync(new URL("../../data/argentina/seleccion/lista.json", import.meta.url), "utf8"));
+	const clave = (nombre: string, nacimiento: number) => `${nombre}|${nacimiento}`;
+	const deSeleccion = new Map<string, any>(lista.jugadores.filter((j: any) => j.archivo).map((j: any) => [clave(j.archivo[0], j.archivo[1]), j]));
+	const torneoDe = new Map<string, string>();
+	for (const [nombre, de] of [["Mundial", lista.mundiales], ["Copa América", Object.fromEntries(Object.entries(lista.copasAmerica).map(([s, c]: any) => [s, c.plantel]))]] as [string, Record<string, any[]>][]) {
+		for (const [s, plantel] of Object.entries(de)) {
+			for (const j of plantel) {
+				if (j.archivo) {
+					torneoDe.set(`${clave(j.archivo[0], j.archivo[1])}|${s}`, nombre);
+				}
+			}
+		}
+	}
+	const visto = new Set<string>();
+	for (const [s, filas] of deTemporada) {
+		if (s > SEL.hasta) {
+			continue;
+		}
+		const clubes = (PM[String(s)]?.clubes ?? {}) as Record<string, Record<string, number>>;
+		const maxPj1 = Math.max(0, ...Object.values(clubes).map((c) => c.pj1 ?? 0));
+		const maxPj = Math.max(...filas.map((x) => x.gp));
+		for (const x of filas) {
+			const club = abrevDe.get([...x.porClub].sort((a, b) => b[1] - a[1])[0]?.[0] ?? -1)!;
+			const delClub = clubes[club]?.pj ?? maxPj;
+			if (s >= 1967 && s <= 1984 && maxPj1 > 0 && (clubes[club]?.pj1 ?? 0) < maxPj1 / 3) {
+				x.minimo = x.gs >= Math.ceil(delClub / 2);
+				x.ajuste = 0;
+				x.puntaje = x.ovr;
+				x.detalle = "su club jugó solo el Nacional";
+				x.motivo = "solo el Nacional";
+			}
+			x.sinSeleccion = x.puntaje ?? x.ovr;
+			const k = clave(nombreDe(x.p), x.p.born?.year);
+			const j = deSeleccion.get(k);
+			const torneo = torneoDe.get(`${k}|${s}`);
+			if (j || torneo) {
+				visto.add(k);
+			}
+			const estuvo = j !== undefined && j.desde <= s && s <= (j.hasta ?? SEL.hasta) + (s >= 1986 ? 1 : 0);
+			if (!estuvo && !torneo) {
+				continue;
+			}
+			x.seleccion = (estuvo ? Math.min(SEL.tope, (SEL.porPartido * j.partidos) / ((j.hasta ?? 2026) - j.desde + 1)) : 0) + (torneo ? SEL.torneo : 0);
+			const min = conCorte.has(s) ? x.minimo === true : x.gp >= Math.ceil(maxPj / 3);
+			if (torneo && !min && x.gp >= Math.ceil(delClub * SEL.minimo)) {
+				x.minimo = true;
+				x.ajuste = Math.max(0, x.ajuste ?? 0);
+				x.motivo = `con la Selección (${torneo})`;
+			} else {
+				x.minimo = min;
+			}
+			x.puntaje = x.ovr + (x.ajuste ?? 0) + x.seleccion;
+			x.detalle = `${x.detalle ? `${x.detalle}, ` : ""}Selección +${x.seleccion.toFixed(1)}${torneo ? ` (${torneo})` : ""}`;
+		}
+	}
+	conSeleccion.push(...visto);
+}
 const puntajeDe = (x: Fila) => x.puntaje ?? x.ovr;
 // Reparte un total entero en proporción (los restos más grandes primero)
 const repartir = (cuota: Map<string, number>, total: number) => {
@@ -430,7 +516,7 @@ for (const s of temporadas) {
 		const maxPj = Math.max(...filas.map((x) => x.gp));
 		const minPj = Math.ceil(maxPj / 3);
 		// (con la primera mitad, el mínimo es de los partidos de la primera mitad)
-		const alcanza = (x: Fila) => (conCorte.has(s) ? x.minimo === true : x.gp >= minPj);
+		const alcanza = (x: Fila) => (conCorte.has(s) ? x.minimo === true : (x.minimo ?? x.gp >= minPj));
 		const porPuntaje = (a: Fila, b: Fila) => puntajeDe(b) - puntajeDe(a) || b.ovr - a.ovr || b.gs - a.gs || b.gp - a.gp || a.p.pid - b.p.pid;
 		const cupo = cuposDe(filas);
 		// Las figuras del año entran siempre: los 12 de más OVR (con los
@@ -525,10 +611,11 @@ const clubDe = (p: any, s: number) => {
 const partidosDe = (p: any, s: number) =>
 	(p.stats ?? []).filter((r: any) => r.season === s && !r.playoffs).reduce((a: number[], r: any) => [a[0]! + (r.gp ?? 0), a[1]! + (r.gs ?? 0)], [0, 0]);
 const equipoDe = (p: any) => (p.lastName ? p.lastName : p.firstName);
-// (los capitanes y el orden de elección, con el puntaje de la primera mitad)
+// (los capitanes y el orden de elección, con el puntaje de la primera mitad,
+// sin la Selección)
 const ptsDe = (p: any, s: number) => {
 	const f = (deTemporada.get(s) ?? []).find((f) => f.p === p);
-	return f ? puntajeDe(f) : ovrDe(p, s);
+	return f ? (f.sinSeleccion ?? puntajeDe(f)) : ovrDe(p, s);
 };
 L.allStars = [];
 const conClubDeMitad: string[] = [];
@@ -582,6 +669,11 @@ if (informeArchivo || A_MITAD) {
 		"",
 		"- Puntaje = OVR del año + el ajuste de la primera mitad (como mucho ±6): titular (cuánto jugó de titular en la primera mitad contra la temporada, ±3), forma (goles por partido de la primera mitad contra la temporada, más pesados en los delanteros; los arqueros, los goles que le hicieron a su club; de 1992 a 1998, también el promedio de El Gráfico; ±3) y club (cómo le iba a su club en la primera mitad contra el año, ±2).",
 		"- Con un tercio de los partidos de la primera mitad como mínimo. Sin Estrella automática por los premios de fin de año.",
+		...(SELECCION
+			? [
+					"- La Selección (desde el 02/01/2027, hasta 2000): medio punto por cada partido por año que jugó en ella, hasta 2,5, en los años en que estuvo, y 1 más el año de un Mundial o de una Copa América ganada con él en el plantel; al que faltó por ese torneo no se le descuenta y le alcanza con un quinto de los partidos de su club. En 1967-1984, el que jugó en un club que solo tuvo el Nacional se mide con ese torneo (titular en la mitad de sus partidos).",
+				]
+			: []),
 		"- 36 por año: los 12 de más puntaje y el resto por línea (4 arqueros; defensores, medios y atacantes como jugaron de titulares ese año).",
 		"- Corte: 1931-1989, la fecha del partido del medio; 1992-1998, el Apertura. 1990 (un solo torneo), 1991 y 1997 (la planilla no separa los torneos de los jugadores): la temporada entera, con el ajuste del club.",
 		"- 2026 (desde el 30/12/2026): el Apertura es la primera mitad; las capturas suman el año, así que la forma sale del equipo ideal del Apertura (titular +2, su Mejor Jugador +3, suplente +1; el del Clausura no cuenta: fue después del parón), el club, de la tabla del Apertura contra la anual, y el que llegó de afuera a mitad de año no entra.",
@@ -593,14 +685,14 @@ if (informeArchivo || A_MITAD) {
 		const fila = (p: any) => (deTemporada.get(s) ?? []).find((f) => f.p === p);
 		const txt = (p: any) => {
 			const f = fila(p);
-			return f ? `${nombreDe(p)} (${abrevDe.get([...f.porClub].sort((a, b) => b[1] - a[1])[0]?.[0] ?? -1)}, ${f.pos}, OVR ${f.ovr}${f.ajuste ? ` ${f.ajuste >= 0 ? "+" : ""}${f.ajuste.toFixed(1)}` : ""})` : nombreDe(p);
+			return f ? `${nombreDe(p)} (${abrevDe.get([...f.porClub].sort((a, b) => b[1] - a[1])[0]?.[0] ?? -1)}, ${f.pos}, OVR ${f.ovr}${f.ajuste ? ` ${f.ajuste >= 0 ? "+" : ""}${f.ajuste.toFixed(1)}` : ""}${f.seleccion ? `, Selección +${f.seleccion.toFixed(1)}` : ""}${f.motivo ? `, ${f.motivo}` : ""})` : nombreDe(p);
 		};
 		const sin = ideales.filter((p: any) => !est.has(p));
 		const solo = [...est].filter((p) => !ideales.includes(p));
 		idealesSin += sin.length;
 		estrellasSinIdeal += solo.length;
 		md.push(`## ${s}${PM[String(s)]?.corte ? ` (corte: ${PM[String(s)].corte})` : ""}`, "");
-		md.push(`- Estrellas: ${[...est].sort((a, b) => ptsDe(b, s) - ptsDe(a, s)).map(txt).join(" · ")}`);
+		md.push(`- Estrellas: ${[...est].sort((a, b) => (fila(b) ? puntajeDe(fila(b)!) : 0) - (fila(a) ? puntajeDe(fila(a)!) : 0)).map(txt).join(" · ")}`);
 		if (sin.length) {
 			md.push(`- De los equipos ideales (o MVP), sin Estrella: ${sin.map((p: any) => `${txt(p)}${fila(p)?.detalle ? ` [${fila(p)!.detalle}${fila(p)!.minimo === false ? "; pocos partidos en la primera mitad" : ""}]` : ""}`).join(" · ")}`);
 		}
@@ -628,4 +720,8 @@ console.log(
 );
 for (const a of avisos) {
 	console.log(`  ${a}`);
+}
+if (SELECCION) {
+	const conMotivo = temporadas.flatMap((s) => (estrellasDe.get(s) ?? []).flatMap((p: any) => ((m) => (m ? [`${s} ${nombreDe(p)} (${m})`] : []))((deTemporada.get(s) ?? []).find((f) => f.p === p)?.motivo)));
+	console.log(`All-Star con la Selección (hasta ${SEL.hasta}): ${conSeleccion.length} jugadores de la Selección en el archivo; entran sin el mínimo de la primera mitad: ${conMotivo.length} (${conMotivo.slice(0, 6).join("; ")}...)`);
 }
