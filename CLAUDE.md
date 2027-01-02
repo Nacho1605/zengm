@@ -130,7 +130,8 @@ oficial.
      Otra vez el 29/12 (el usuario: "descongelá y rearmá momentáneamente el
      HOF"): los mismos 136, sin cambios; y otra vez en pausa. Otra vez el
      02/01/2027 (el usuario: "actualizá el Salón de la Fama"): con 1999 y 2000,
-     136 lugares, 138 miembros; y otra vez en pausa.
+     136 lugares, 138 miembros; y otra vez en pausa. Y en la v3.13.1 (el usuario:
+     "Con el Salón de la Fama actualizado de vuelta"): 140 miembros; otra vez en pausa.
   5. Nada de controles, informes ni herramientas extra sin pedido; el armado
      se espera en un solo paso. Esfuerzo medio para las listas de rutina.
   6. **Un error no rehace la carga** (desde la v3.5.19; la v3.5.19 tardó más

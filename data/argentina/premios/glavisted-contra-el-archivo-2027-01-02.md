@@ -53,7 +53,7 @@ desproporcionadamente sobrevalorados". Los seis subieron; lo demás, en "Lo que 
   (Brunetti) y Sívori (Massei) · 1959 Murúa (Ambrosich) · 1966 Albrecht (Rogel) · 1969 Pastoriza (Madurga) · 1971
   Brindisi (Zanabria) · 1974 Bertoni (García Cambón) · 1975 Bochini (Potente) · 1976 Ardiles (Leone) · 1980 Brindisi
   (Ribolzi) · 1981 Arregui (Cañete) · 1984 Alonso (Arregui) · 1985 Olarticoechea (Finarolli).
-- **A consultar: quintetos que eligió el usuario el 26/12/2026** (no se tocaron). Con lo mismo, entrarían: 1938 Minella y
+- **Los quintetos que había elegido el usuario el 26/12/2026** (aceptado el mismo día, en la v3.13.1; lista 64). Entran: 1938 Minella y
   Arico Suárez (por Wergifker y del Felice) · 1939 Arico Suárez (Spinetto) · 1953 Mouriño y Ernesto Gutiérrez (Balay y
   Minni) · 1956 Lombardo (Cap) · 1962 Ramos Delgado (Clariá) · 1970 Perfumo y Marzolini (Laraignée y Frassoldatti) · 1982
   Ruggeri (Cúper). Son 10 cambios en 7 años.
