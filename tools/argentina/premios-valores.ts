@@ -30,6 +30,14 @@
 //   "Entre los N mejores" = un punto arriba del que ocupa ese lugar entre los
 //   que no tienen ese premio. Con varios premios el mismo año, cuenta el que
 //   más pide.
+//   Desde el 02/01/2027, un premio suma como mucho EMPUJON_TOPE (4, como el
+//   freno) al que no tiene otro respaldo (el usuario: "Asegurate que los que no
+//   figuran en esta lista no estén desproporcionadamente sobrevalorados"): si
+//   una figura del año quedaba sin ese premio, el elegido subía 7 u 8 puntos
+//   para pasarla (José Luis Rodríguez 1988, 69 → 76). Respaldo: las leyendas
+//   (abajo; cuentan las listas mundiales), la lista de los mejores argentinos de
+//   Glavisted (historicos/glavisted.json), 10 partidos en la Selección
+//   (seleccion/lista.json) o el MVP de ese año. EMPUJON=libre arma como antes.
 // - Freno (nerf): el titular (al menos la mitad de los partidos del que más
 //   jugó ese año) sin ningún premio que estaba por encima de los premiados de
 //   su línea en los equipos ideales (los arqueros: del Golden Glove) baja la
@@ -46,6 +54,7 @@
 // v3.5.6), FMVP, LMVP, SUB y los premios libres no mueven el OVR (sí cuentan
 // como premio para el freno).
 export const FRENO_TOPE = 4;
+export const EMPUJON_TOPE = process.env.EMPUJON === "libre" ? Infinity : 4;
 
 const norm = (s: string) =>
 	s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
@@ -89,7 +98,8 @@ export const PUESTOS = (premio: string, s: number): { pos: string[]; texto: stri
 // el archivo (los que usa la lista de premios)
 // "leyenda": sin frenos (desde la v3.5.7; el usuario, 06/12: "Sin frenos para
 // las leyendas"; Moreno no ganó el de 1938 "solo porque existió Arsenio Erico")
-export type Historico = { e: any; nombre: string; nac: number; leyenda?: boolean };
+// "respaldo": el empujón de un premio, sin tope (desde el 02/01/2027)
+export type Historico = { e: any; nombre: string; nac: number; leyenda?: boolean; respaldo?: boolean };
 
 // Puesto de una temporada (desde la v3.5.8: "posTemp", del archivo de puestos
 // del proyecto "Anuarios"; si no, el de la carrera)
@@ -294,6 +304,8 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 			motivo.set(t, texto);
 		}
 	};
+	const conMvp = new Set(pedidos.filter((x) => x.sn === "BDO").map((x) => x.t));
+	let conTope = 0;
 	for (const x of pedidos) {
 		let meta: number | undefined;
 		let texto: string;
@@ -320,7 +332,13 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 		}
 		const falta = meta - original.get(x.t)!;
 		if (falta > 0) {
-			mover(x.t, Math.ceil(falta / 2), `${texto}; sube la mitad`);
+			const mitad = Math.ceil(falta / 2);
+			if (mitad > EMPUJON_TOPE && !x.h.leyenda && !x.h.respaldo && !conMvp.has(x.t)) {
+				conTope += 1;
+				mover(x.t, EMPUJON_TOPE, `${texto}; sube ${EMPUJON_TOPE} (el tope sin otro respaldo; la mitad eran ${mitad})`);
+			} else {
+				mover(x.t, mitad, `${texto}; sube la mitad`);
+			}
 		}
 	}
 
@@ -413,6 +431,7 @@ export const ajustarPorPremios = (hs: Historico[], aMano: any, gala: { name: str
 		avisos,
 		playmaker,
 		frenos,
+		conTope,
 		// quién tuvo algún premio cada temporada (desde el 14/12/2026: la
 		// corrección de la montaña rusa mueve esas temporadas lo menos posible)
 		premiadosDe,

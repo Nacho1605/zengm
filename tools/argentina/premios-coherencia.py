@@ -95,6 +95,17 @@ if os.environ.get("REFERENCIA"):
     REF_EQ = {t: {x["premio"]: x["ganadores"] for x in xs if x["premio"] in ("TOTS-D", "TOTS-M")} for t, xs in json.load(open(os.environ["REFERENCIA"]))["temporadas"].items()}
 # desde 1962 hay laterales (4-2-4): el TOTS-D, con tres centrales y dos laterales
 LATERALES = 1962
+# (02/01/2027; el usuario mandó la lista de los 147 mejores argentinos por
+# puesto del blog de Glavisted, historicos/glavisted.json, y pidió: "Revisá los
+# All-Star/All-League de estos jugadores") En un equipo ideal, si uno de la
+# lista y uno que no está en ella rindieron parejo ese año (la suma de las dos
+# miradas, con PAREJOS puntos de diferencia como mucho), entra el de la lista
+# cuando su OVR es NIVEL_LISTA puntos mayor o más; con las mismas reglas de
+# siempre (tope por club, cuatro clubes, 3+2, la mitad de los partidos, los
+# premiados en su equipo). Uno de la lista no sale por uno que no está en ella
+# si su OVR es igual o mayor. Desde 1990 sigue mandando el promedio de El Gráfico.
+PAREJOS = 0.5
+NIVEL_LISTA = 4
 # desde 1990 el WNG no va solo al TOTS-A (las formaciones sin extremos)
 WNG_LIBRE = 1990
 D = Path(__file__).resolve().parents[2] / "data/argentina"
@@ -328,6 +339,22 @@ def zs(vals):
     return [(x - mu) / sd if x is not None else None for x in vals]
 
 
+# (02/01/2027; el usuario: "Revisá los All-Star/All-League de estos jugadores",
+# la lista de los mejores argentinos de Glavisted) Hasta 1961 los enganches e
+# interiores (PG) van al TOTS-A y los half laterales (GF) al TOTS-M, pero la
+# fórmula del juego de esos equipos no tiene esos puestos (da -1000 a todos):
+# esa mirada quedaba en 0 para todos ellos y nunca le ganaban en las dos a un
+# extremo, un delantero o un "5" (Labruna 1950, 81 de OVR y el mejor del año de
+# su línea, afuera; Moreno, Martino, Grillo, Sosa...). Ahora, la fórmula del
+# equipo donde el juego sí los tiene (TOTS-M para los PG, TOTS-D para los GF),
+# contra los de su puesto, como los demás. Y un puesto con menos de cinco
+# jugadores en el año (Sastre, el único SG de 1931 a 1942: siempre 0) se mide
+# contra toda su línea.
+OTRA_LINEA = {"TOTS-A": ("TOTS-M", "TOTS-D"), "TOTS-M": ("TOTS-D", "TOTS-A"), "TOTS-D": ("TOTS-M", "TOTS-A")}
+SIN_FORMULA = -900
+POCOS_DEL_PUESTO = 5
+
+
 def medir(s, q):
     rows = LEC.get(s, {}).get("premios", {}).get(q, [])
     fs = FS.get((s, FQ.get(q, q)), {})
@@ -338,10 +365,18 @@ def medir(s, q):
     # equipos ideales; desde el 25/12/2026 (2), también estos)
     if q in ("DPOY*", "TOTS-D", "TOTS-M", "TOTS-A", "All-Rookie", "MVP", "ROY", "SUB", "MIP", "FMVP"):
         zf = [None] * len(rows)
+        crudo = [fs.get(x["pid"]) for x in rows]
+        if q in OTRA_LINEA:
+            for i, x in enumerate(rows):
+                if crudo[i] is not None and crudo[i] <= SIN_FORMULA:
+                    crudo[i] = next((v for v in (FS.get((s, o), {}).get(x["pid"]) for o in OTRA_LINEA[q]) if v is not None and v > SIN_FORMULA), None)
         for pos in {x["pos"] for x in rows}:
             idx = [i for i, x in enumerate(rows) if x["pos"] == pos]
-            for i, z in zip(idx, zs([fs.get(rows[i]["pid"]) for i in idx])):
-                zf[i] = z
+            todos = len(idx) < POCOS_DEL_PUESTO and (q in OTRA_LINEA or q == "MVP")
+            base = range(len(rows)) if todos else idx
+            de = dict(zip(base, zs([crudo[i] for i in base])))
+            for i in idx:
+                zf[i] = de[i]
     else:
         zf = zs([fs.get(x["pid"]) for x in rows])
     fin = [z for z in zf if z is not None]
@@ -423,6 +458,9 @@ def info(pid, s):
     x = T[s][pid]
     return f"{nombre(P[pid])} ({ABR[x['club']]}, {x['pos']}, OVR {x['ovr']}, {x['gs']} de titular en {x['gp']} PJ)"
 
+
+_glav = {tuple(x["archivo"]) for x in json.load(open(D / "historicos/glavisted.json"))["jugadores"] if x.get("archivo")}
+GLAV = {q for q, p in P.items() if (nombre(p), p["born"]["year"]) in _glav}
 
 cambios = defaultdict(list)  # s -> [(premio, antes, después, porqué)]
 OPCIONES = defaultdict(list)  # s -> opciones de la regla de los cuatro clubes
@@ -830,6 +868,7 @@ for s in range(DESDE, HASTA + 1):
             e.append(q)
             if not nuevo:
                 ch.append((None, q, "faltaba uno"))
+        le_gana = lambda c, m: d[c]["zl"] - d[m]["zl"] >= LECTURA_MIN and d[c]["zf"] > d[m]["zf"] and d[c]["S"] >= d[m]["S"] + UMBRAL
         while not nuevo:
             mejora = None
             for c in orden:
@@ -839,13 +878,32 @@ for s in range(DESDE, HASTA + 1):
                 if not cand:
                     continue
                 m = min(cand, key=lambda m: d[m]["S"])
-                if d[c]["zl"] - d[m]["zl"] >= LECTURA_MIN and d[c]["zf"] > d[m]["zf"] and d[c]["S"] >= d[m]["S"] + UMBRAL:
-                    mejora = (c, m)
+                if le_gana(c, m) and not (m in GLAV and c not in GLAV and d[m]["ovr"] >= d[c]["ovr"]):
+                    mejora = (c, m, False)
                     break
+            # (02/01/2027) los de la lista de Glavisted: parejos en lo que
+            # rindieron ese año, decide el nivel (NIVEL_LISTA)
+            for c in orden if not mejora else []:
+                if c in e or c not in GLAV or not cabe(c) or not regular(c):
+                    continue
+                cand = [m for m in e if m not in forz and m not in GLAV and no_peor(V(sin(e, m) + [c]), V(e))
+                        and d[c]["S"] >= d[m]["S"] - PAREJOS and d[c]["ovr"] >= d[m]["ovr"] + NIVEL_LISTA]
+                if not cand:
+                    continue
+                m = min(cand, key=lambda m: (d[m]["S"], d[m]["ovr"]))
+                # (si otro de afuera, que también podría entrar por él, le gana
+                # en las dos miradas, no entra)
+                if any(q != c and q not in e and cabe(q) and le_gana(q, c) and no_peor(V(sin(e, m) + [q]), V(e)) for q in orden):
+                    continue
+                mejora = (c, m, True)
+                break
             if not mejora:
                 break
-            c, m = mejora
+            c, m, por_nivel = mejora
             e = sin(e, m) + [c]
+            if por_nivel:
+                ch.append((m, c, f"de la lista de los mejores argentinos (Glavisted): parejos en lo que rindieron ese año (suma de las dos miradas {d[c]['S']:+.1f} contra {d[m]['S']:+.1f}) y su nivel es mayor: OVR {d[c]['ovr']} contra {d[m]['ovr']}"))
+                continue
             ch.append((m, c, f"le gana en las dos miradas al más bajo sin premio: fórmula del juego {d[c]['zf']:+.1f} contra {d[m]['zf']:+.1f}, lectura de los partidos {d[c]['zl']:+.1f} contra {d[m]['zl']:+.1f} (suma {d[c]['S'] - d[m]['S']:+.1f})"))
         return e, ch
 

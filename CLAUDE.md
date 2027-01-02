@@ -841,6 +841,16 @@ partidos, como el juego); `premios/goat-2026-12-21.md`,
   que la herramienta pasa a "copasAmerica" de
   `lista.json`. Un nacimiento estimado que no cierre con su primer partido en la Selección
   se estima de nuevo con 20 años ahí ("nacimientoSeleccion" en `desde-juego.json`).
+- **Lista de Glavisted** (02/01/2027; 147 argentinos por puesto, hasta 2012; "son gustos de
+  autor", el usuario): alarma por tramos, no orden. Enlazada en `historicos/glavisted.json`;
+  tal cual en `premios/fuente/glavisted-mejores-argentinos-2012.txt`; informe
+  `premios/glavisted-contra-el-archivo-2027-01-02.md`. Los que no están no pueden quedar
+  "desproporcionadamente sobrevalorados": un premio les suma como mucho 4 de OVR
+  (`EMPUJON_TOPE` en `premios-valores.ts`; con respaldo no hay tope: la lista, 10 partidos en
+  la Selección o la jerarquía vieja; `EMPUJON=libre`, sin él). En un equipo ideal, parejos en el
+  rendimiento del año, entra el de la lista si su OVR es 4 mayor (`premios-coherencia.py`; no
+  toca los quintetos que eligió el usuario). Una temporada de menos de 10 partidos no puede ser
+  la mejor de una carrera (`historicos-tanda.py`).
 - **Olimpia de Plata y MVP:** los MVP de 1988 a 2000 son los que eligió el
   usuario el 31/12/2026 (`premios/decisiones-usuario.json`, "BDO"; tal cual en
   `premios/fuente/mvp-1988-2000-usuario-2026-12-31.txt`): Alfaro, Bochini (1989

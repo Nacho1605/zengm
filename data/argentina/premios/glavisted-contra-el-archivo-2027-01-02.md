@@ -2,11 +2,15 @@
 
 02/01/2027, sobre el borrador v.3.13.0.2. La lista, tal cual: `fuente/glavisted-mejores-argentinos-2012.txt`.
 El usuario: "tengo algunas discrepancias con la lista, pero... son gustos de autor". Se usa como alarma por tramos,
-no como orden, y solo para subir. **Nada de esto está aplicado.**
+no como orden.
+
+**Aplicado el 02/01/2027, borrador v.3.13.0.3.** El usuario: "Acepto todos los cambios que propongas y agrego: 1. Revisá
+los All-Star/All-League de estos jugadores 2. Asegurate que los que no figuran en esta lista no estén
+desproporcionadamente sobrevalorados". Los seis subieron; lo demás, en "Lo que se hizo".
 
 "Nivel" = promedio de los cinco mejores OVR; "lugar" = entre los de su línea con 3 temporadas o más.
 
-## Propuesta: seis jugadores
+## Los seis que subieron
 
 - **Federico Sacchi** (CEN): nivel 62.2 → 66.6, lugar 204.º → 73.º. 1961: 66 → 71, 1962: 65 → 70, 1963: 62 → 68, 1964: 58 → 64. 8.º central de la lista. 15 partidos en la Selección (1960-1965), campeón con Racing en 1961 (TOTS-M) y con Boca en 1965, titular del combinado de la AFA en 1961. Es el caso más claro: los otros centrales de su altura en la lista (Ramos Delgado 74, Basso 71, Albrecht 76) están mucho más arriba.
 - **Juan Carlos Muñoz** (EXT): nivel 66.2 → 69.8, lugar 55.º → 30.º. 1942: 61 → 66, 1943: 65 → 69, 1944: 69 → 72, 1945: 69 → 72, 1946: 67 → 70. 6.º extremo derecho. Puntero de La Máquina: campeón en 1941, 1942 y 1945, Playmaker de 1944, 11 partidos en la Selección y campeón de América en 1945. Queda debajo de Boyé, Loustau y Pelegrina todos los años.
@@ -28,6 +32,54 @@ no como orden, y solo para subir. **Nada de esto está aplicado.**
 - **Alberto Márcico** y **Claudio Borghi:** él los pone de mediapuntas; en el archivo son delanteros hasta 1985 y 1987 por su lugar en las formaciones de los anuarios (Márcico, enganche desde 1993).
 - **Jorge Olguín:** lateral derecho en la lista, central en el archivo (jugó de lateral en la liga en 1973 y 1974).
 - **Federico Vairo:** lateral izquierdo en la lista, central en el archivo.
+
+## Lo que se hizo (borrador v.3.13.0.3)
+
+### Equipos ideales
+
+- **Error encontrado** (de Claude, desde la revisión del 25/12/2026): cada jugador se mide con dos miradas, la fórmula del
+  juego y la lectura de los partidos. Hasta 1961 la fórmula les daba cero a todos los enganches y a los half laterales
+  (esa fórmula no tiene esos puestos en esos años), así que entraban solo por la otra mirada. Arreglado en
+  `premios-coherencia.py`: se usa la fórmula del equipo ideal donde el juego sí tiene el puesto, y un puesto con menos de
+  cinco jugadores en el año se mide contra toda su línea.
+- **Regla nueva:** si uno de la lista y otro de afuera rindieron parejo ese año (hasta medio desvío entre las dos miradas) y
+  el de la lista tiene 4 puntos más de OVR o más, entra el de la lista. Con las reglas de siempre (dos por club, cuatro
+  clubes, tres centrales y dos laterales, la mitad de los partidos). Desde 1990 sigue mandando el promedio de El Gráfico.
+- **Entran** (año: entra, por quién sale): 1932 Antonio Sastre y Arico Suárez (Dañil y Stagnaro) · 1933 Sastre y Arico
+  Suárez (Martim y Pompey) · 1934 Arico Suárez (Spitale) y Cherro (Cosso) · 1939 y 1940 Moreno (Lángara) · 1941 Sastre
+  (Zubieta) · 1942 Carlos Sosa (Rodolfi) · 1943 Rinaldo Martino (Roberto Martino) · 1944 Salomón (Eduardo Rodríguez) y
+  Rinaldo Martino (Severino Varela) · 1947 Pescia (Luis Villa) · 1949 Loustau (Contini) · 1950 Labruna (Walter Gómez) ·
+  1951 Pescia (Venini) · 1952 Vairo (Gaggino) y Pescia (Sola) · 1954 Grillo y Labruna (Bonelli y Berni) · 1955 Daponte
+  (Brunetti) y Sívori (Massei) · 1959 Murúa (Ambrosich) · 1966 Albrecht (Rogel) · 1969 Pastoriza (Madurga) · 1971
+  Brindisi (Zanabria) · 1974 Bertoni (García Cambón) · 1975 Bochini (Potente) · 1976 Ardiles (Leone) · 1980 Brindisi
+  (Ribolzi) · 1981 Arregui (Cañete) · 1984 Alonso (Arregui) · 1985 Olarticoechea (Finarolli).
+- **A consultar: quintetos que eligió el usuario el 26/12/2026** (no se tocaron). Con lo mismo, entrarían: 1938 Minella y
+  Arico Suárez (por Wergifker y del Felice) · 1939 Arico Suárez (Spinetto) · 1953 Mouriño y Ernesto Gutiérrez (Balay y
+  Minni) · 1956 Lombardo (Cap) · 1962 Ramos Delgado (Clariá) · 1970 Perfumo y Marzolini (Laraignée y Frassoldatti) · 1982
+  Ruggeri (Cúper). Son 10 cambios en 7 años.
+- ROY, SUB y MIP, con la regla única y los OVR nuevos: ROY 1939 Perucca y 1959 Marzolini; SUB 1978 Mastrángelo; MIP 1948
+  Cerioni, 1949 Pesarini, 1956 Bendazzi, 1967 Navarro, 1978 Trama, 1980 Sanabria, 1985 Videla, 1988 Cornaglia y 1991 Pico.
+  Todo, en `listas/2027-01-02-63-all-league-lista-glavisted.txt`.
+
+### Estrellas
+
+- Los de la lista ganan 18 y pierden 5. Los que siguen sin Estrella en un año de OVR alto jugaron poco la primera mitad
+  (Labruna 1947, Bianchi 1970, Pescia 1943, Cherro 1933, Crespo 1994): es la regla de mitad de temporada. Nada a mano.
+
+### Los que no están en la lista
+
+- **Tope al empujón de los premios:** un premio suma como mucho 4 puntos al que no tiene otro respaldo (la lista, diez
+  partidos en la Selección o la jerarquía que le había puesto el usuario; el MVP de ese año, sin tope). 93 temporadas.
+  `EMPUJON=libre` arma sin él.
+- **Trece bajados a mano** (nivel antes → ahora): Juárez 71,2 → 68,8 · Biasutto 74,6 → 72,2 · Spilinga 71,6 → 69,2 ·
+  Potente 72,6 → 70,2 · Benito 70,2 → 68,2 · Cervino 71,4 → 69,4 · Minoian 69,6 → 67,6 · Noce 70,4 → 68,4 · Ricagni
+  69,8 → 68,0 · Vernazza 74,4 → 73,0 · Higinio García 71,6 → 70,2 · Carone 71,4 → 70,2 · Malazzo 68,4 → 67,2. El porqué de
+  cada uno, en `historicos/analisis-ovr-revision.json`.
+- **Bajan solo por el tope:** Severino Varela 75,0 → 72,7 · Cañete 68,2 → 66,0 · Almirón 73,4 → 71,8 · Iglesias 72,0 → 70,4 ·
+  José Luis Rodríguez 71,8 → 70,2 · Orte 69,2 → 67,8 · Carrasco 67,7 → 66,3 · Gottardi 72,2 → 71,2 · Alfaro 71,8 → 71,0.
+- **Quedan altos, con razón:** los extranjeros (la lista es solo de argentinos: Erico, Francescoli, Chilavert, Paz,
+  Alzamendi, Walter Gómez, Benítez Cáceres...), los MVP Alfaro y Palma, y Diego García, Baldonedo, Vaghi, Latorre, Daniel
+  Onega, Simes, Tarabini, Comas, Galletti, Astrada e Ibagaza (premios y números de sus años).
 
 ## Los 147
 

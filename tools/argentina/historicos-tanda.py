@@ -362,6 +362,29 @@ def suavizar(serie, lam=0.1, zigzag=0.3, salto=8, plena=30):
     return [float(y) for y in x]
 
 
+# Jugaron poco en la liga ese año porque estuvieron con la Selección campeona
+# (América 1957, y de ahí a Italia; Mundial 1978): conservan su OVR
+POCOS_POR_LA_SELECCION = {("ANGELILLO, Antonio Valentin", 1957), ("SIVORI, Enrique Omar", 1957), ("VILLA, Ricardo Julio", 1978)}
+
+
+def tope_pocos(temps, clave, minimo=10):
+    """Una temporada de menos de `minimo` partidos no puede ser la mejor de la
+    carrera (desde el 02/01/2027; el usuario: "Asegurate que los que no figuran
+    en esta lista no estén desproporcionadamente sobrevalorados": Argüeso, 71
+    por un partido en 1979 con 62 en su mejor año completo): baja hasta la mejor
+    de las de `minimo` partidos o más. Quedan las que un reconocimiento de afuera
+    o la Selección subió a propósito ("temporadas" del análisis: Valencia
+    1978), los de POCOS_POR_LA_SELECCION y los que nunca llegaron a esa cantidad en un año."""
+    llenas = [t["ovr"] for t in temps.values() if t["pj"] >= minimo]
+    if not llenas:
+        return
+    a = ANALISIS.get(clave, {}).get("temporadas", {})
+    for s, t in temps.items():
+        if t["pj"] < minimo and t["ovr"] > max(llenas) and a.get(str(s), 0) <= 0 and (clave, s) not in POCOS_POR_LA_SELECCION:
+            t["sinTopePocos"] = t["ovr"]
+            t["ovr"] = max(llenas)
+
+
 def por_carrera(pj_total, primera, ultima):
     """Lo que suma la carrera: 1,5 por cada vez que se duplican sus partidos
     sobre 150, de -4 a +2; sin descuento si toca un borde de las planillas."""
@@ -1008,6 +1031,8 @@ for item in TANDA:
             if v < 20:
                 t["sinPiso"] = round(v, 1)
             t["ovr"] = round(piso_suave(v))
+        hom = extra.get("homonimo")
+        tope_pocos(temporadas, f"{anuario}#{hom}" if hom and hom > 1 else anuario)
     # Hasta la tanda 1 (02/12): suavizado de las temporadas con menos de 15
     # partidos, sin la carrera, y piso de 25
     completas = [s for s, t in temporadas.items() if t["pj"] >= REGULAR]
@@ -1148,6 +1173,7 @@ if NUMERO == 6:
             if v < 20:
                 t["sinPiso"] = round(v, 1)
             t["ovr"] = round(piso_suave(v))
+        tope_pocos(temps, clave_a)
         cuenta = Counter()
         for s in orden:
             cuenta[temps[s]["posEG"]] += temps[s]["pj"]
@@ -1240,6 +1266,7 @@ if NUMERO == 6:
             if v < 20:
                 t["sinPiso"] = round(v, 1)
             t["ovr"] = round(piso_suave(v))
+        tope_pocos(temps, n)
         cuenta = Counter()
         for s in orden:
             cuenta[temps[s]["posEG"]] += temps[s]["pj"]

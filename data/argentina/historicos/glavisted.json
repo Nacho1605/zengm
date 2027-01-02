@@ -1,0 +1,1577 @@
+{
+ "_nota": "La lista de los mejores argentinos por puesto de Glavisted (hasta 2012, premios/fuente/glavisted-mejores-argentinos-2012.txt, tal cual) con el histórico de las tandas de cada uno (clave del anuario; el homónimo que no es el primero, ANUARIO#N). Sin clave: los que no están en el archivo. Contexto, no regla (el usuario, 02/01/2027: 'tengo algunas discrepancias con la lista'): historicos.ts la usa solo como respaldo de afuera para el tope de los empujones de los premios (premios-valores.ts).",
+ "jugadores": [
+  {
+   "puesto": "Arqueros",
+   "lugar": 1,
+   "nombre": "CARRIZO, Amadeo",
+   "club": "River Plate",
+   "archivo": [
+    "Amadeo Carrizo",
+    1926
+   ],
+   "clave": "CARRIZO, Amadeo Raúl"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 2,
+   "nombre": "FILLOL, Ubaldo",
+   "club": "River Plate",
+   "archivo": [
+    "Ubaldo Fillol",
+    1950
+   ],
+   "clave": "FILLOL, Ubaldo Matildo"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 3,
+   "nombre": "TESORIERE, Américo",
+   "club": "Boca Juniors"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 4,
+   "nombre": "ROMA, Antonio",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Antonio Roma",
+    1932
+   ],
+   "clave": "ROMA, Antonio"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 5,
+   "nombre": "GATTI, Hugo",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Hugo Orlando Gatti",
+    1944
+   ],
+   "clave": "GATTI, Hugo Orlando"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 6,
+   "nombre": "COZZI, Julio",
+   "club": "Millonarios",
+   "archivo": [
+    "Julio Cozzi",
+    1922
+   ],
+   "clave": "COZZI, Julio Adolfo"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 7,
+   "nombre": "DOMÍNGUEZ, Rogelio",
+   "club": "Real Madrid",
+   "archivo": [
+    "Rogelio Domínguez",
+    1931
+   ],
+   "clave": "DOMINGUEZ, Rogelio Antonio"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 8,
+   "nombre": "SANTORO, Miguel Ángel",
+   "club": "Independiente",
+   "archivo": [
+    "Miguel Ángel Santoro",
+    1942
+   ],
+   "clave": "SANTORO, Miguel Angel"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 9,
+   "nombre": "GOYCOCHEA, Sergio",
+   "club": "Olimpia",
+   "archivo": [
+    "Sergio Goycochea",
+    1963
+   ],
+   "clave": "GOYCOCHEA, Sergio Javier"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 10,
+   "nombre": "PUMPIDO, Nery",
+   "club": "River Plate",
+   "archivo": [
+    "Nery Pumpido",
+    1957
+   ],
+   "clave": "PUMPIDO, Nery Alberto"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 11,
+   "nombre": "GUALCO, Sebastián",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Sebastián Gualco",
+    1912
+   ],
+   "clave": "GUALCO, Sebastián Inocencio"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 12,
+   "nombre": "CEJAS, Agustín",
+   "club": "Racing Club",
+   "archivo": [
+    "Agustín Cejas",
+    1945
+   ],
+   "clave": "CEJAS, Agustín Mario"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 13,
+   "nombre": "MARÍN, Miguel",
+   "club": "Cruz Azul",
+   "archivo": [
+    "Miguel Marin",
+    1945
+   ],
+   "clave": "MARIN, José Miguel"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 14,
+   "nombre": "BELLO, Fernando",
+   "club": "Independiente",
+   "archivo": [
+    "Fernando Bello",
+    1910
+   ],
+   "clave": "BELLO, Blas Fernando"
+  },
+  {
+   "puesto": "Arqueros",
+   "lugar": 15,
+   "nombre": "ANDRADA, Edgardo",
+   "club": "Rosario Central",
+   "archivo": [
+    "Edgardo Andrada",
+    1939
+   ],
+   "clave": "ANDRADA, Edgardo Norberto"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 1,
+   "nombre": "PASSARELLA, Daniel",
+   "club": "River Plate",
+   "archivo": [
+    "Daniel Alberto Passarella",
+    1953
+   ],
+   "clave": "PASSARELLA, Daniel Alberto"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 2,
+   "nombre": "PERFUMO, Roberto",
+   "club": "Racing Club",
+   "archivo": [
+    "Roberto Perfumo",
+    1942
+   ],
+   "clave": "PERFUMO, Roberto Alfredo"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 3,
+   "nombre": "RUGGERI, Óscar",
+   "club": "River Plate",
+   "archivo": [
+    "Oscar Ruggeri",
+    1962
+   ],
+   "clave": "RUGGERI, Oscar Alfredo"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 4,
+   "nombre": "AYALA, Roberto",
+   "club": "Valencia",
+   "archivo": [
+    "Roberto Ayala",
+    1973
+   ],
+   "clave": "AYALA, Roberto Fabián"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 5,
+   "nombre": "DELLACHA, Pedro",
+   "club": "Racing Club",
+   "archivo": [
+    "Pedro Dellacha",
+    1926
+   ],
+   "clave": "DELLACHA, Pedro Rodolfo"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 6,
+   "nombre": "SALOMÓN, José",
+   "club": "Racing Club",
+   "archivo": [
+    "José Salomón",
+    1916
+   ],
+   "clave": "SALOMON, José"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 7,
+   "nombre": "BIDOGLIO, Ludovico",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Ludovico Bidoglio",
+    1900
+   ],
+   "clave": "BIDOGLIO, Ludovico"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 8,
+   "nombre": "SACCHI, Federico",
+   "club": "Racing Club",
+   "archivo": [
+    "Federico Sacchi",
+    1936
+   ],
+   "clave": "SACCHI, Federico"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 9,
+   "nombre": "RAMOS DELGADO, José",
+   "club": "Santos",
+   "archivo": [
+    "José Ramos Delgado",
+    1935
+   ],
+   "clave": "RAMOS DELGADO, José Manuel"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 10,
+   "nombre": "BASSO, Óscar",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Oscar Basso",
+    1922
+   ],
+   "clave": "BASSO, Oscar Alberto Américo"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 11,
+   "nombre": "ALBRECHT, Rafael",
+   "club": "San Lorenzo",
+   "archivo": [
+    "José Rafael Albrecht",
+    1941
+   ],
+   "clave": "ALBRECHT, José Rafael"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 12,
+   "nombre": "SÁ, Francisco",
+   "club": "Independiente",
+   "archivo": [
+    "Francisco Sá",
+    1945
+   ],
+   "clave": "SA, Francisco Pedro Manuel"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 13,
+   "nombre": "SAMUEL, Walter",
+   "club": "AS Roma",
+   "archivo": [
+    "Walter Samuel",
+    1978
+   ],
+   "clave": "SAMUEL, Walter Adrián"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 14,
+   "nombre": "SENSINI, Roberto",
+   "club": "Parma",
+   "archivo": [
+    "Roberto Sensini",
+    1966
+   ],
+   "clave": "SENSINI, Roberto Néstor"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 15,
+   "nombre": "PIAZZA, Osvaldo",
+   "club": "Saint-Étienne",
+   "archivo": [
+    "Osvaldo Piazza",
+    1947
+   ],
+   "clave": "PIAZZA, Osvaldo José"
+  },
+  {
+   "puesto": "Defensas Centrales",
+   "lugar": 16,
+   "nombre": "MOUZO, Roberto",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Roberto Mouzo",
+    1953
+   ],
+   "clave": "MOUZO, Roberto"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 1,
+   "nombre": "ZANETTI, Javier",
+   "club": "Inter de Milán",
+   "archivo": [
+    "Javier Zanetti",
+    1973
+   ],
+   "clave": "ZANETTI, Javier Adelmar"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 2,
+   "nombre": "SOSA, Carlos",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Carlos Sosa",
+    1919
+   ],
+   "clave": "SOSA, Carlos Adolfo"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 3,
+   "nombre": "EVARISTO, Juan",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Juan Evaristo",
+    1902
+   ],
+   "clave": "EVARISTO, Juan"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 4,
+   "nombre": "YÁCONO, Norberto",
+   "club": "River Plate",
+   "archivo": [
+    "Norberto Yácono",
+    1919
+   ],
+   "clave": "YACONO, Norberto Antonio"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 5,
+   "nombre": "OLARTICOECHEA, Julio",
+   "club": "Racing Club",
+   "archivo": [
+    "Julio Olarticoechea",
+    1958
+   ],
+   "clave": "OLARTICOECHEA, Julio Jorge"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 6,
+   "nombre": "OLGUÍN, Jorge",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Jorge Olguín",
+    1952
+   ],
+   "clave": "OLGUIN, Jorge Mario"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 7,
+   "nombre": "WOLFF, Enrique",
+   "club": "Real Madrid",
+   "archivo": [
+    "Quique Wolff",
+    1949
+   ],
+   "clave": "WOLFF, Enrique Ernesto"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 8,
+   "nombre": "IBARRA, Hugo",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Hugo Ibarra",
+    1974
+   ],
+   "clave": "IBARRA, Hugo Benjamín"
+  },
+  {
+   "puesto": "Laterales Derechos",
+   "lugar": 9,
+   "nombre": "LOMBARDO, Francisco",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Francisco Lombardo",
+    1925
+   ],
+   "clave": "LOMBARDO, Francisco Juan"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 1,
+   "nombre": "MARZOLINI, Silvio",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Silvio Marzolini",
+    1940
+   ],
+   "clave": "MARZOLINI, Silvio"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 2,
+   "nombre": "SORÍN, Juan Pablo",
+   "club": "Cruzeiro",
+   "archivo": [
+    "Juan Pablo Sorín",
+    1976
+   ],
+   "clave": "SORIN, Juan Pablo"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 3,
+   "nombre": "PESCIA, Natalio",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Natalio Pescia",
+    1922
+   ],
+   "clave": "PESCIA, Natalio Agustín"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 4,
+   "nombre": "TARANTINI, Alberto",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Alberto Tarantini",
+    1955
+   ],
+   "clave": "TARANTINI, Alberto César"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 5,
+   "nombre": "CARRASCOSA, Jorge",
+   "club": "Huracán",
+   "archivo": [
+    "Jorge Carrascosa",
+    1948
+   ],
+   "clave": "CARRASCOSA, Jorge"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 6,
+   "nombre": "VAIRO, Federico",
+   "club": "River Plate",
+   "archivo": [
+    "Federico Vairo",
+    1930
+   ],
+   "clave": "VAIRO, Federico"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 7,
+   "nombre": "SUÁREZ, Pedro",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Pedro Arico Suárez",
+    1908
+   ],
+   "clave": "SUAREZ, Pedro Bonifacio \"Arico\""
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 8,
+   "nombre": "RAMOS, José",
+   "club": "River Plate",
+   "archivo": [
+    "José Ramos",
+    1918
+   ],
+   "clave": "RAMOS, José"
+  },
+  {
+   "puesto": "Laterales Izquierdos",
+   "lugar": 9,
+   "nombre": "GUTIÉRREZ, Ernesto",
+   "club": "Racing Club",
+   "archivo": [
+    "Ernesto Gutiérrez",
+    1925
+   ],
+   "clave": "GUTIERREZ, Ernesto"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 1,
+   "nombre": "MONTI, Luis",
+   "club": "Juventus"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 2,
+   "nombre": "REDONDO, Fernando",
+   "club": "Real Madrid",
+   "archivo": [
+    "Fernando Redondo",
+    1970
+   ],
+   "clave": "REDONDO, Fernando Carlos"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 3,
+   "nombre": "ROSSI, Néstor",
+   "club": "River Plate",
+   "archivo": [
+    "Néstor Rossi",
+    1925
+   ],
+   "clave": "ROSSI, Néstor Raúl"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 4,
+   "nombre": "RATTÍN, Antonio",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Antonio Rattín",
+    1937
+   ],
+   "clave": "RATTIN, Antonio Ubaldo"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 5,
+   "nombre": "PERUCCA, Ángel",
+   "club": "Newell's Old Boys",
+   "archivo": [
+    "Ángel Perucca",
+    1919
+   ],
+   "clave": "PERUCCA, Angel"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 6,
+   "nombre": "MASCHERANO, Javier",
+   "club": "Barcelona"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 7,
+   "nombre": "OLAZAR, Francisco",
+   "club": "Racing Club"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 8,
+   "nombre": "MOURIÑO, Eliseo",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Eliseo Mouriño",
+    1927
+   ],
+   "clave": "MOURIÑO, Eliseo Victor"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 9,
+   "nombre": "GALLEGO, Américo",
+   "club": "River Plate",
+   "archivo": [
+    "Américo Gallego",
+    1955
+   ],
+   "clave": "GALLEGO, Américo Rubén"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 10,
+   "nombre": "BATISTA, Sergio",
+   "club": "Argentinos Juniors",
+   "archivo": [
+    "Sergio Batista",
+    1962
+   ],
+   "clave": "BATISTA, Sergio Daniel"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 11,
+   "nombre": "MARANGONI, Claudio",
+   "club": "Independiente",
+   "archivo": [
+    "Claudio Marangoni",
+    1954
+   ],
+   "clave": "MARANGONI, Claudio Oscar"
+  },
+  {
+   "puesto": "Mediocampistas Defensivos",
+   "lugar": 12,
+   "nombre": "ALMEYDA, Matías",
+   "club": "River Plate",
+   "archivo": [
+    "Matías Almeyda",
+    1973
+   ],
+   "clave": "ALMEYDA, Matías Jesús"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 1,
+   "nombre": "ARDILES, Osvaldo",
+   "club": "Tottenham Hotspur",
+   "archivo": [
+    "Osvaldo César Ardiles",
+    1952
+   ],
+   "clave": "ARDILES, Osvaldo César"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 2,
+   "nombre": "BRINDISI, Miguel Ángel",
+   "club": "Huracán",
+   "archivo": [
+    "Miguel Ángel Brindisi",
+    1950
+   ],
+   "clave": "BRINDISI, Miguel Angel"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 3,
+   "nombre": "VERÓN, Juan Sebastián",
+   "club": "Estudiantes de La Plata",
+   "archivo": [
+    "Juan Sebastián Verón",
+    1975
+   ],
+   "clave": "VERON, Juan Sebastián"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 4,
+   "nombre": "SIMEONE, Diego",
+   "club": "Atlético Madrid",
+   "archivo": [
+    "Diego Simeone",
+    1970
+   ],
+   "clave": "SIMEONE, Diego Pablo"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 5,
+   "nombre": "LAZZATTI, Ernesto",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Ernesto Lazzatti",
+    1914
+   ],
+   "clave": "LAZZATTI, Ernesto"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 6,
+   "nombre": "CAMBIASSO, Esteban",
+   "club": "Inter de Milán",
+   "archivo": [
+    "Esteban Cambiasso",
+    1980
+   ],
+   "clave": "CAMBIASSO, Esteban Matías"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 7,
+   "nombre": "MINELLA, José María",
+   "club": "River Plate",
+   "archivo": [
+    "José María Minella",
+    1909
+   ],
+   "clave": "MINELLA, José María"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 8,
+   "nombre": "GIUSTI, Ricardo",
+   "club": "Independiente",
+   "archivo": [
+    "Ricardo Giusti",
+    1956
+   ],
+   "clave": "GIUSTI, Ricardo Omar"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 9,
+   "nombre": "BARBAS, Juan",
+   "club": "Real Zaragoza",
+   "archivo": [
+    "Juan Barbas",
+    1959
+   ],
+   "clave": "BARBAS, Juan Alberto"
+  },
+  {
+   "puesto": "Mediocampistas Centrales",
+   "lugar": 10,
+   "nombre": "BASUALDO, José",
+   "club": "Vélez Sarsfield",
+   "archivo": [
+    "José Basualdo",
+    1963
+   ],
+   "clave": "BASUALDO, José Horacio"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 1,
+   "nombre": "BOCHINI, Ricardo",
+   "club": "Independiente",
+   "archivo": [
+    "Ricardo Bochini",
+    1954
+   ],
+   "clave": "BOCHINI, Ricardo Enrique"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 2,
+   "nombre": "RIQUELME, Juan Román",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Juan Román Riquelme",
+    1978
+   ],
+   "clave": "RIQUELME, Juan Román"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 3,
+   "nombre": "ALONSO, Norberto",
+   "club": "River Plate",
+   "archivo": [
+    "Norberto Alonso",
+    1953
+   ],
+   "clave": "ALONSO, Norberto Osvaldo"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 4,
+   "nombre": "BURRUCHAGA, Jorge",
+   "club": "Independiente",
+   "archivo": [
+    "Jorge Burruchaga",
+    1962
+   ],
+   "clave": "BURRUCHAGA, Jorge Luis"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 5,
+   "nombre": "AIMAR, Pablo",
+   "club": "Valencia",
+   "archivo": [
+    "Pablo Aimar",
+    1979
+   ],
+   "clave": "AIMAR, Pablo César"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 6,
+   "nombre": "BABINGTON, Carlos",
+   "club": "Huracán",
+   "archivo": [
+    "Carlos Babington",
+    1949
+   ],
+   "clave": "BABINGTON, Carlos Alberto"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 7,
+   "nombre": "PASTORIZA, José Omar",
+   "club": "Independiente",
+   "archivo": [
+    "José Pastoriza",
+    1942
+   ],
+   "clave": "PASTORIZA, José Omar"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 8,
+   "nombre": "ROSSI, Óscar",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Oscar Rossi",
+    1930
+   ],
+   "clave": "ROSSI, Oscar Pablo"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 9,
+   "nombre": "MARTINO, Gerardo",
+   "club": "Newell's Old Boys",
+   "archivo": [
+    "Gerardo Martino",
+    1962
+   ],
+   "clave": "MARTINO, Gerardo Daniel"
+  },
+  {
+   "puesto": "Mediocampistas Ofensivos",
+   "lugar": 10,
+   "nombre": "GOROSITO, Néstor",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Néstor Gorosito",
+    1964
+   ],
+   "clave": "GOROSITO, Néstor Raúl"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 1,
+   "nombre": "MARADONA, Diego",
+   "club": "Nápoli",
+   "archivo": [
+    "Diego Maradona",
+    1960
+   ],
+   "clave": "MARADONA, Diego Armando"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 2,
+   "nombre": "MORENO, José Manuel",
+   "club": "River Plate",
+   "archivo": [
+    "José Manuel Moreno",
+    1916
+   ],
+   "clave": "MORENO, José Manuel"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 3,
+   "nombre": "PEDERNERA, Adolfo",
+   "club": "River Plate",
+   "archivo": [
+    "Adolfo Pedernera",
+    1918
+   ],
+   "clave": "PEDERNERA, Adolfo Alfredo"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 4,
+   "nombre": "SÍVORI, Omar",
+   "club": "Juventus",
+   "archivo": [
+    "Enrique Omar Sívori",
+    1935
+   ],
+   "clave": "SIVORI, Enrique Omar"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 5,
+   "nombre": "SASTRE, Antonio",
+   "club": "Independiente",
+   "archivo": [
+    "Antonio Sastre",
+    1911
+   ],
+   "clave": "SASTRE, Antonio"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 6,
+   "nombre": "MARTINO, Rinaldo",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Rinaldo Martino",
+    1921
+   ],
+   "clave": "MARTINO, Fioramonte Rinaldo"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 7,
+   "nombre": "ONEGA, Ermindo",
+   "club": "River Plate",
+   "archivo": [
+    "Ermindo Onega",
+    1940
+   ],
+   "clave": "ONEGA, Ermindo Angel"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 8,
+   "nombre": "GRILLO, Ernesto",
+   "club": "Independiente",
+   "archivo": [
+    "Ernesto Grillo",
+    1929
+   ],
+   "clave": "GRILLO, Ernesto"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 9,
+   "nombre": "MASCHIO, Humberto",
+   "club": "Racing Club",
+   "archivo": [
+    "Humberto Maschio",
+    1934
+   ],
+   "clave": "MASCHIO, Humberto Dionisio"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 10,
+   "nombre": "ORTEGA, Ariel",
+   "club": "River Plate",
+   "archivo": [
+    "Ariel Arnaldo Ortega",
+    1974
+   ],
+   "clave": "ORTEGA, Ariel Arnaldo"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 11,
+   "nombre": "MÁRCICO, Alberto",
+   "club": "Ferro Carril Oeste",
+   "archivo": [
+    "Alberto Márcico",
+    1960
+   ],
+   "clave": "MARCICO, Alberto José"
+  },
+  {
+   "puesto": "Mediapuntas",
+   "lugar": 12,
+   "nombre": "BORGHI, Claudio",
+   "club": "Argentinos Juniors",
+   "archivo": [
+    "Claudio Borghi",
+    1964
+   ],
+   "clave": "BORGHI, Claudio Daniel"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 1,
+   "nombre": "CORBATTA, Omar",
+   "club": "Racing Club",
+   "archivo": [
+    "Oreste Osmar Corbatta",
+    1936
+   ],
+   "clave": "CORBATTA, Oreste Osmar"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 2,
+   "nombre": "PEUCELLE, Carlos",
+   "club": "River Plate",
+   "archivo": [
+    "Carlos Peucelle",
+    1908
+   ],
+   "clave": "PEUCELLE, Carlos Desiderio"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 3,
+   "nombre": "HOUSEMAN, René",
+   "club": "Huracán",
+   "archivo": [
+    "René Houseman",
+    1953
+   ],
+   "clave": "HOUSEMAN, René Orlando"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 4,
+   "nombre": "CANIGGIA, Claudio",
+   "club": "Atalanta",
+   "archivo": [
+    "Claudio Caniggia",
+    1967
+   ],
+   "clave": "CANIGGIA, Claudio Paul"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 5,
+   "nombre": "BERTONI, Daniel",
+   "club": "Independiente",
+   "archivo": [
+    "Daniel Bertoni",
+    1955
+   ],
+   "clave": "BERTONI, Ricardo Daniel"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 6,
+   "nombre": "MUÑOZ, Juan Carlos",
+   "club": "River Plate",
+   "archivo": [
+    "Juan Carlos Muñoz",
+    1919
+   ],
+   "clave": "MUÑOZ, Juan Carlos"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 7,
+   "nombre": "AYALA, Rubén",
+   "club": "Atlético Madrid",
+   "archivo": [
+    "Rubén Hugo Ayala",
+    1950
+   ],
+   "clave": "AYALA, Rubén Hugo"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 8,
+   "nombre": "SCOTTA, Héctor",
+   "club": "San Lorenzo",
+   "archivo": [
+    "Héctor Scotta",
+    1950
+   ],
+   "clave": "SCOTTA, Héctor Horacio"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 9,
+   "nombre": "BOYÉ, Mario",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Mario Boyé",
+    1922
+   ],
+   "clave": "BOYE, Mario Emilio Heriberto"
+  },
+  {
+   "puesto": "Extremos Derechos",
+   "lugar": 10,
+   "nombre": "BERNAO, Raúl",
+   "club": "Independiente",
+   "archivo": [
+    "Raúl Bernao",
+    1941
+   ],
+   "clave": "BERNAO, Raúl Emilio"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 1,
+   "nombre": "ORSI, Raimundo",
+   "club": "Juventus",
+   "archivo": [
+    "Raimundo Orsi",
+    1901
+   ],
+   "clave": "ORSI, Raimundo Bibiani"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 2,
+   "nombre": "LOUSTAU, Félix",
+   "club": "River Plate",
+   "archivo": [
+    "Félix Loustau",
+    1922
+   ],
+   "clave": "LOUSTAU, Félix"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 3,
+   "nombre": "MÁS, Óscar",
+   "club": "River Plate",
+   "archivo": [
+    "Oscar Más",
+    1946
+   ],
+   "clave": "MAS, Oscar"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 4,
+   "nombre": "GARCÍA, Enrique",
+   "club": "Racing Club",
+   "archivo": [
+    "Enrique García",
+    1912
+   ],
+   "clave": "GARCIA, Enrique"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 5,
+   "nombre": "GUAITA, Enrique",
+   "club": "Estudiantes de La Plata",
+   "archivo": [
+    "Enrique Guaita",
+    1910
+   ],
+   "clave": "GUAITA, Enrique"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 6,
+   "nombre": "PELEGRINA, Manuel",
+   "club": "Estudiantes de La Plata",
+   "archivo": [
+    "Manuel Pelegrina",
+    1919
+   ],
+   "clave": "PELEGRINA, Manuel Gregorio"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 7,
+   "nombre": "PERINETTI, Juan",
+   "club": "Racing Club",
+   "archivo": [
+    "Natalio Perinetti",
+    1900
+   ],
+   "clave": "PERINETTI, Natalio"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 8,
+   "nombre": "VERÓN, Juan Ramón",
+   "club": "Estudiantes de La Plata",
+   "archivo": [
+    "Juan Ramón Verón",
+    1945
+   ],
+   "clave": "VERON, Juan Ramón"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 9,
+   "nombre": "CUCCHIARONI, Ernesto",
+   "club": "Sampdoria",
+   "archivo": [
+    "Ernesto Cucchiaroni",
+    1927
+   ],
+   "clave": "CUCCHIARONI, Ernesto Bernardo"
+  },
+  {
+   "puesto": "Extremos Izquierdos",
+   "lugar": 10,
+   "nombre": "CRUZ, Osvaldo",
+   "club": "Independiente",
+   "archivo": [
+    "Osvaldo Héctor Cruz",
+    1931
+   ],
+   "clave": "CRUZ, Osvaldo Héctor"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 1,
+   "nombre": "DI STÉFANO, Alfredo",
+   "club": "Real Madrid",
+   "archivo": [
+    "Alfredo Di Stéfano",
+    1926
+   ],
+   "clave": "DI STEFANO, Alfredo Stéfano"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 2,
+   "nombre": "MESSI, Lionel",
+   "club": "Barcelona"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 3,
+   "nombre": "KEMPES, Mario",
+   "club": "Valencia",
+   "archivo": [
+    "Mario Alberto Kempes",
+    1954
+   ],
+   "clave": "KEMPES, Mario Alberto"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 4,
+   "nombre": "LABRUNA, Ángel",
+   "club": "River Plate",
+   "archivo": [
+    "Ángel Labruna",
+    1918
+   ],
+   "clave": "LABRUNA, Angel Amadeo"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 5,
+   "nombre": "SEOANE, Manuel",
+   "club": "Independiente",
+   "archivo": [
+    "Manuel Seoane",
+    1902
+   ],
+   "clave": "SEOANE, Manuel"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 6,
+   "nombre": "OHACO, Alberto",
+   "club": "Racing Club"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 7,
+   "nombre": "MÉNDEZ, Norberto",
+   "club": "Racing Club",
+   "archivo": [
+    "Norberto Méndez",
+    1923
+   ],
+   "clave": "MENDEZ, Norberto Doroteo"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 8,
+   "nombre": "FERREIRA, Manuel",
+   "club": "Estudiantes de La Plata",
+   "archivo": [
+    "Manuel Ferreira",
+    1905
+   ],
+   "clave": "FERREIRA, Manuel"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 9,
+   "nombre": "OCHOA, Pedro",
+   "club": "Racing Club",
+   "archivo": [
+    "Pedro Ochoa",
+    1900
+   ],
+   "clave": "OCHOA, Pedro"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 10,
+   "nombre": "DE LA MATA, Vicente",
+   "club": "Independiente",
+   "archivo": [
+    "Vicente de la Mata",
+    1918
+   ],
+   "clave": "DE LA MATA, Vicente"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 11,
+   "nombre": "TÉVEZ, Carlos",
+   "club": "Boca Juniors"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 12,
+   "nombre": "MENÉNDEZ, Norberto",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Norberto Menéndez",
+    1936
+   ],
+   "clave": "MENENDEZ, Norberto"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 13,
+   "nombre": "ROJAS, Ángel Clemente",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Ángel Clemente Rojas",
+    1944
+   ],
+   "clave": "ROJAS, Angel Clemente"
+  },
+  {
+   "puesto": "Segundos Delanteros",
+   "lugar": 14,
+   "nombre": "DÍAZ, Ramón",
+   "club": "River Plate",
+   "archivo": [
+    "Ramón Díaz",
+    1959
+   ],
+   "clave": "DIAZ, Ramón Angel"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 1,
+   "nombre": "BATISTUTA, Gabriel",
+   "club": "Fiorentina",
+   "archivo": [
+    "Gabriel Batistuta",
+    1969
+   ],
+   "clave": "BATISTUTA, Gabriel Omar"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 2,
+   "nombre": "FERREYRA, Bernabé",
+   "club": "River Plate",
+   "archivo": [
+    "Bernabé Ferreyra",
+    1909
+   ],
+   "clave": "FERREYRA, Bernabé"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 3,
+   "nombre": "PONTONI, René",
+   "club": "San Lorenzo",
+   "archivo": [
+    "René Pontoni",
+    1920
+   ],
+   "clave": "PONTONI, René Alejandro"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 4,
+   "nombre": "ARTIME, Luis",
+   "club": "Nacional",
+   "archivo": [
+    "Luis Artime",
+    1938
+   ],
+   "clave": "ARTIME, Luis"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 5,
+   "nombre": "CRESPO, Hernán",
+   "club": "Parma",
+   "archivo": [
+    "Hernán Crespo",
+    1975
+   ],
+   "clave": "CRESPO, Hernán Jorge"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 6,
+   "nombre": "SANFILIPPO, José",
+   "club": "San Lorenzo",
+   "archivo": [
+    "José Sanfilippo",
+    1935
+   ],
+   "clave": "SANFILIPPO, José Francisco"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 7,
+   "nombre": "MASANTONIO, Herminio",
+   "club": "Huracán",
+   "archivo": [
+    "Herminio Masantonio",
+    1910
+   ],
+   "clave": "MASANTONIO, Herminio"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 8,
+   "nombre": "VARALLO, Francisco",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Francisco Varallo",
+    1910
+   ],
+   "clave": "VARALLO, Francisco Antonio"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 9,
+   "nombre": "CHERRO, Roberto",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Roberto Cherro",
+    1907
+   ],
+   "clave": "CHERRO, Roberto Eugenio"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 10,
+   "nombre": "ANGELILLO, Antonio",
+   "club": "Inter de Milán",
+   "archivo": [
+    "Antonio Angelillo",
+    1937
+   ],
+   "clave": "ANGELILLO, Antonio Valentin"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 11,
+   "nombre": "BIANCHI, Carlos",
+   "club": "Stade de Reims",
+   "archivo": [
+    "Carlos Bianchi",
+    1949
+   ],
+   "clave": "BIANCHI, Carlos"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 12,
+   "nombre": "STÁBILE, Guillermo",
+   "club": "Huracán"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 13,
+   "nombre": "LIBONATTI, Julio",
+   "club": "Torino"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 14,
+   "nombre": "VALDANO, Jorge",
+   "club": "Real Madrid",
+   "archivo": [
+    "Jorge Alberto Francisco Valdano",
+    1953
+   ],
+   "clave": "VALDANO, Jorge Alberto Francisco"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 15,
+   "nombre": "PALERMO, Martín",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Martín Palermo",
+    1973
+   ],
+   "clave": "PALERMO, Martín"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 16,
+   "nombre": "ONNIS, Delio",
+   "club": "AS Mónaco",
+   "archivo": [
+    "Delio Onnis",
+    1948
+   ],
+   "clave": "ONNIS, Delio"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 17,
+   "nombre": "YAZALDE, Héctor",
+   "club": "Sporting Lisboa",
+   "archivo": [
+    "Héctor Yazalde",
+    1946
+   ],
+   "clave": "YAZALDE, Héctor Casimiro"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 18,
+   "nombre": "TARASCONI, Domingo",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Domingo Tarasconi",
+    1903
+   ],
+   "clave": "TARASCONI, Domingo Alberto"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 19,
+   "nombre": "SARLANGA, Jaime",
+   "club": "Boca Juniors",
+   "archivo": [
+    "Jaime Sarlanga",
+    1916
+   ],
+   "clave": "SARLANGA, Jaime"
+  },
+  {
+   "puesto": "Centrodelanteros",
+   "lugar": 20,
+   "nombre": "MILITO, Diego",
+   "club": "Inter de Milán",
+   "archivo": [
+    "Diego Milito",
+    1980
+   ],
+   "clave": "MILITO, Diego Alberto"
+  }
+ ]
+}

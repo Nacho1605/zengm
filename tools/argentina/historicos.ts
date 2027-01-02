@@ -215,6 +215,31 @@ const historicos: Historico[] = cargadas.flatMap(({ archivo, jugadores }) =>
 		return { e, nombre: nombreTanda, nac: o.nacimiento ?? e.nacimiento, leyenda };
 	}),
 );
+// Respaldo (desde el 02/01/2027): los de la lista de Glavisted, los de 10
+// partidos o más en la Selección y los que tuvieron jerarquía positiva hasta el
+// 11/12/2026 (historicos/jerarquia-hasta-2026-12-11.json; Evaristo Barrera). El empujón de un premio no tiene tope
+// para ellos ni para las leyendas (premios-valores.ts, EMPUJON_TOPE)
+const GLAVISTED = new Set<string>(JSON.parse(readFileSync(new URL("historicos/glavisted.json", dir), "utf8")).jugadores.filter((x: any) => x.clave).map((x: any) => x.clave));
+const CON_JERARQUIA_ANTES = new Set<string>(
+	Object.entries(JSON.parse(readFileSync(new URL("historicos/jerarquia-hasta-2026-12-11.json", dir), "utf8")).jugadores as Record<string, { jerarquia: number }>)
+		.filter(([, x]) => x.jerarquia > 0)
+		.map(([k]) => k),
+);
+const DE_SELECCION = new Set<string>(
+	JSON.parse(readFileSync(new URL("seleccion/lista.json", dir), "utf8"))
+		.jugadores.filter((x: any) => x.archivo && x.partidos >= 10)
+		.map((x: any) => x.archivo.join("|")),
+);
+for (const h of historicos) {
+	h.respaldo = GLAVISTED.has(claveJer(h.e)) || CON_JERARQUIA_ANTES.has(claveJer(h.e)) || DE_SELECCION.has(`${h.nombre}|${h.nac}`);
+}
+{
+	const claves = new Set(historicos.map((h) => claveJer(h.e)));
+	const perdidos = [...GLAVISTED].filter((k) => !claves.has(k));
+	if (perdidos.length > 0) {
+		throw new Error(`historicos/glavisted.json: no están en las tandas ${perdidos.join("; ")}`);
+	}
+}
 // La tanda a la jerarquía de referencia, para los premios (la diferencia vuelve
 // al final, en todas las temporadas, también las puestas a mano)
 const conDeltaJer = historicos.filter((h) => deltaJer(h.e) !== 0);
@@ -437,7 +462,7 @@ const GA = Array.isArray(league.gameAttributes)
 	: league.gameAttributes;
 const porPremios = ajustarPorPremios(historicos, JSON.parse(readFileSync(A_MANO_URL, "utf8")), GA.awards);
 console.log(
-	`Premios → OVR: ${porPremios.cambios.length} temporadas movidas por los premios a mano: ${porPremios.subidas} suben por sus premios, ${porPremios.bajadas} bajan (titulares sin premio por encima de los premiados) y ${porPremios.alLado} de al lado`,
+	`Premios → OVR: ${porPremios.cambios.length} temporadas movidas por los premios a mano: ${porPremios.subidas} suben por sus premios, ${porPremios.bajadas} bajan (titulares sin premio por encima de los premiados) y ${porPremios.alLado} de al lado; ${porPremios.conTope} empujones con el tope de 4 (sin otro respaldo)`,
 );
 for (const c of porPremios.cambios) {
 	console.log(`Premios → OVR: ${c}`);

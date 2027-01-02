@@ -1,0 +1,109 @@
+(02/01/2027. El usuario: "Acepto todos los cambios que propongas y agrego: 1. Revisá los All-Star/All-League de estos jugadores 2. Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados", por la lista de los mejores argentinos de Glavisted. Equipos ideales de 1932 a 1985 con premios-coherencia.py corregido: hasta 1961 la fórmula del juego daba cero a los enganches y a los half laterales; y, parejos en el rendimiento del año, entra el de la lista si su OVR es 4 puntos mayor. Los quintetos que había elegido el usuario, sin tocar. ROY, SUB y MIP, los de la regla única (premios-elegibles.py), con los OVR nuevos.)
+PREMIOS 1932
+TOTS-M: Juan Carlos Corazzo (IND); Carlos Miguel Santamaría (RIV); José María Minella (GIM); Antonio Sastre (1911) (IND); Pedro Arico Suárez (BOC)
+
+PREMIOS 1933
+TOTS-M: José María Minella (GIM); Juan Carlos Corazzo (IND); Alberto Chividini (SLO); Antonio Sastre (1911) (IND); Pedro Arico Suárez (BOC)
+
+PREMIOS 1934
+TOTS-M: Juan Carlos Corazzo (IND); Ernesto Lazzatti (BOC); Aarón Wergifker (RIV); Roberto Sbarra (EST); Pedro Arico Suárez (BOC)
+TOTS-A: Evaristo Barrera (RAC); Bernabé Ferreyra (1909) (RIV); Vicente Cusatti (BOC); Antonio Sastre (1911) (IND); Roberto Cherro (BOC)
+
+PREMIOS 1939
+ROY: Ángel Perucca (NOB)
+TOTS-A: Arsenio Erico (IND); Emilio Baldonedo (HUR); Herminio Masantonio (HUR); Enrique García (1912) (RAC); José Manuel Moreno (RIV)
+
+PREMIOS 1940
+TOTS-A: Arsenio Erico (IND); Emilio Baldonedo (HUR); Delfín Benítez Cáceres (RAC); Enrique García (1912) (RAC); José Manuel Moreno (RIV)
+
+PREMIOS 1941
+TOTS-M: Ángel Perucca (NOB); José Ramos (RIV); Norberto Yácono (RIV); Ernesto Lazzatti (BOC); Antonio Sastre (1911) (IND)
+
+PREMIOS 1942
+TOTS-M: Norberto Yácono (RIV); Ernesto Lazzatti (BOC); Ángel Zubieta (SLO); Ángel Perucca (NOB); Carlos Sosa (BOC)
+
+PREMIOS 1943
+TOTS-A: Ángel Labruna (RIV); Adolfo Pedernera (RIV); Mario Boyé (BOC); Jaime Sarlanga (BOC); Rinaldo Martino (SLO)
+
+PREMIOS 1944
+TOTS-D: José Marante (BOC); Víctor Valussi (BOC); Ricardo Vaghi (RIV); Ángel Zubieta (SLO); José Salomón (RAC)
+TOTS-A: Ángel Labruna (RIV); Atilio Mellone (HUR); Mario Boyé (BOC); Manuel Pelegrina (EST); Rinaldo Martino (SLO)
+
+PREMIOS 1947
+TOTS-M: José Ramos (RIV); Néstor Rossi (RIV); Oscar Sastre (IND); Saúl Ongaro (RAC); Natalio Pescia (BOC)
+
+PREMIOS 1948
+MIP: Quique Cerioni (HUR)
+
+PREMIOS 1949
+TOTS-A: Ángel Labruna (RIV); Rubén Bravo (RAC); Norberto Méndez (RAC); Santiago Vernazza (PLA); Félix Loustau (RIV)
+
+PREMIOS 1950
+TOTS-A: Carlos Lacasia (IND); Mario Papa (SLO); Norberto Méndez (RAC); Ezra Sued (RAC); Ángel Labruna (RIV)
+
+PREMIOS 1951
+TOTS-M: Eliseo Mouriño (BAN); Ernesto Gutiérrez (RAC); Héctor D'Angelo (BAN); León Strembel (LAN); Natalio Pescia (BOC)
+
+PREMIOS 1952
+TOTS-D: Pedro Dellacha (RAC); José García Pérez (RAC); Luis Ángel Bagnato (BAN); Oscar Basso (SLO); Federico Vairo (ROS)
+TOTS-M: Ernesto Gutiérrez (RAC); Héctor Ferrari (RIV); Eliseo Mouriño (BAN); Quique Cerioni (HUR); Natalio Pescia (BOC)
+
+PREMIOS 1954
+TOTS-A: José Borello (BOC); Norberto Conde (VEL); Rodolfo Micheli (IND); Ernesto Grillo (IND); Ángel Labruna (RIV)
+
+PREMIOS 1955
+TOTS-M: José Varacka (IND); Oscar Mantegari (RIV); Néstor Rossi (RIV); Francisco Lombardo (BOC); Nicolás Daponte (LAN)
+TOTS-A: Ángel Labruna (RIV); Francisco Loiácono (GIM); Humberto Maschio (RAC); Ernesto Cucchiaroni (BOC); Enrique Omar Sívori (RIV)
+
+PREMIOS 1956
+MIP: Juan Alberto Bendazzi (LAN)
+
+PREMIOS 1959
+ROY: Silvio Marzolini (FCO)
+TOTS-D: Rubén Marino Navarro (IND); Oscar Clariá (ATL); David Carmelo Iñigo (SLO); Alberto Arcangel Britos (IND); Juan Carlos Murúa (RAC)
+TOTS-R: Agustín Pedro Ambrosich (NOB); Anacleto Peano (NOB); Miguel Ángel Sánchez (LAN); Silvio Marzolini (FCO); Humberto Cancino (SLO)
+
+PREMIOS 1966
+TOTS-D: Roberto Perfumo (RAC); Rubén Díaz (RAC); Silvio Marzolini (BOC); Roberto Matosas (RIV); José Rafael Albrecht (SLO)
+
+PREMIOS 1967
+MIP: Raúl Ramón Navarro (HUR)
+
+PREMIOS 1969
+TOTS-M: Miguel Ángel Raimondo (IND); Leonardo Recúpero (CHA); Carlos Manuel Rodríguez (RIV); Miguel Ángel Brindisi (HUR); José Pastoriza (IND)
+
+PREMIOS 1971
+TOTS-M: José Pastoriza (IND); Miguel Ángel Benito (VEL); Miguel Ángel Raimondo (IND); Ángel Landucci (ROS); Miguel Ángel Brindisi (HUR)
+
+PREMIOS 1974
+TOTS-A: Mario Alberto Kempes (ROS); Héctor Scotta (SLO); Roberto Cecilio Cabral (ROS); Carlos Morete (RIV); Daniel Bertoni (IND)
+
+PREMIOS 1975
+TOTS-M: Norberto Alonso (RIV); Miguel Ángel Brindisi (HUR); Juan José López (1950) (RIV); Víctor Marchetti (UNI); Ricardo Bochini (IND)
+
+PREMIOS 1976
+TOTS-M: Víctor Marchetti (UNI); Omar Larrosa (HUR); Rubén Suñé (BOC); Américo Gallego (NOB); Osvaldo César Ardiles (HUR)
+
+PREMIOS 1978
+SUB: Ernesto Mastrángelo (BOC)
+MIP: Guillermo Trama (ROS)
+
+PREMIOS 1980
+MIP: Dante Sanabria (HUR)
+TOTS-M: Diego Maradona (ARG); Norberto Alonso (RIV); Patricio José Hernandez (EST); Juan José López (1950) (RIV); Miguel Ángel Brindisi (HUR)
+
+PREMIOS 1981
+TOTS-M: Gerónimo Saccardi (FCO); Juan Ramón Carrasco (RAC); Mario Alberto Kempes (RIV); Diego Maradona (BOC); Carlos Alberto Arregui (FCO)
+
+PREMIOS 1984
+TOTS-M: Enzo Francescoli (RIV); Sergio Batista (ARG); Roberto Gasparini (CAR); José Daniel Ponce (EST); Norberto Alonso (RIV)
+
+PREMIOS 1985
+MIP: Mario Hernán Videla (ARG)
+TOTS-M: Enzo Francescoli (RIV); Sergio Batista (ARG); Mario Hernán Videla (ARG); Claudio Morresi (HUR); Julio Olarticoechea (BOC)
+
+PREMIOS 1988
+MIP: Adelqui Mario Cornaglia (ROS)
+
+PREMIOS 1991
+MIP: Walter Pico (BOC)

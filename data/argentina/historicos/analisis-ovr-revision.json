@@ -1446,14 +1446,16 @@
   },
   "SACCHI, Federico": {
    "nombre": "Federico Sacchi",
-   "nacimiento": 1936,
+   "nacimiento": 1938,
    "ajuste": 0,
    "objetivo": {
-    "1961": 66,
-    "1962": 65
+    "1961": 71,
+    "1962": 70,
+    "1963": 68,
+    "1964": 64
    },
    "sinFreno": true,
-   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 15 partidos en la Selección, 1960-1965: sus números de la liga (goles y pases) no lo muestran."
+   "por": "(el anexo de la Selección Argentina que mandó el usuario, 02/01/2027: 'deberás utilizar de contexto') 15 partidos en la Selección, 1960-1965: sus números de la liga (goles y pases) no lo muestran. (la lista de los mejores argentinos por puesto de Glavisted que mandó el usuario, 02/01/2027; aceptado por él ese día) 8.º central. 15 partidos en la Selección (1960-1965), campeón con Racing en 1961 y con Boca en 1965, titular del combinado de la AFA en 1961: quedaba 204.º de los centrales."
   },
   "VIDAL, Miguel Angel": {
    "nombre": "Miguel Ángel Vidal",
@@ -2153,11 +2155,14 @@
    "nacimiento": 1919,
    "ajuste": 0,
    "objetivo": {
-    "1944": 69,
-    "1945": 69
+    "1942": 66,
+    "1943": 69,
+    "1944": 72,
+    "1945": 72,
+    "1946": 70
    },
    "sinFreno": true,
-   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 11 partidos en la Selección, 1942-1945; titular en la Copa América 1945: sus números de la liga (goles y pases) no lo muestran."
+   "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 11 partidos en la Selección, 1942-1945; titular en la Copa América 1945: sus números de la liga (goles y pases) no lo muestran. (la lista de los mejores argentinos por puesto de Glavisted que mandó el usuario, 02/01/2027; aceptado por él ese día) 6.º extremo derecho. Puntero de La Máquina: campeón en 1941, 1942 y 1945, Playmaker de 1944, 11 partidos en la Selección y campeón de América en 1945. Queda debajo de Boyé, Loustau y Pelegrina todos los años."
   },
   "YEBRA, Saturnino Roberto": {
    "nombre": "Saturnino Roberto Yebra",
@@ -2356,6 +2361,139 @@
    },
    "sinFreno": true,
    "por": "(los planteles campeones de la Copa América que mandó el usuario, 02/01/2027, y el anexo de la Selección) 29 partidos en la Selección, 1992-1999; titular en la Copa América 1993: sus números de la liga (goles y pases) no lo muestran."
+  },
+  "BIASUTTO, Carlos Angel": {
+   "nombre": "Carlos Biasutto",
+   "nacimiento": 1945,
+   "ajuste": -3,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) quinto arquero de la historia, encima de Roma y Santoro, sin Selección y con un solo título: queda entre los quince mejores."
+  },
+  "SPILINGA, Antonino Rodolfo": {
+   "nombre": "Antonino Rodolfo Spilinga",
+   "nacimiento": 1938,
+   "ajuste": -3,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) ocho temporadas de 69 a 72 en Argentinos y All Boys, sin Selección, títulos ni premios: estaba a la par de arqueros de la Selección."
+  },
+  "NOCE, Enzo Leonardo": {
+   "nombre": "Enzo Noce",
+   "nacimiento": 1969,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) sin Selección, títulos ni premios: queda debajo de Burgos, Islas y Cristante en esos años."
+  },
+  "MINOIAN, Carlos Jorge": {
+   "nombre": "Carlos Minoian",
+   "nacimiento": 1938,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) sin Selección, títulos ni premios, con equipos del fondo de la tabla."
+  },
+  "GARCIA, Higinio Florentino": {
+   "nombre": "Higinio Florentino García",
+   "nacimiento": 1920,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) central del Racing tricampeón con un solo partido en la Selección: quedaba 13.º, encima de centrales con 20 o más (el usuario ya lo había bajado 4 con la jerarquía)."
+  },
+  "MALAZZO, Esteban": {
+   "nombre": "Esteban Malazzo",
+   "nacimiento": 1912,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) campeón con River, sin Selección: quedaba 11.º de los laterales y medios (el usuario ya lo había bajado 4 con la jerarquía)."
+  },
+  "JUAREZ, Miguel Angel": {
+   "nombre": "Miguel Ángel Juárez",
+   "nacimiento": 1955,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) dos años de primer nivel (1981 y 1982) con 76, encima de extremos de la Selección, sin Selección ni títulos."
+  },
+  "POTENTE, Osvaldo Rubén": {
+   "nombre": "Osvaldo Potente",
+   "nacimiento": 1951,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) tres partidos en la Selección y ningún título en los años de Alonso, Bochini y Babington."
+  },
+  "CARONE, Juan Carlos": {
+   "nombre": "Juan Carlos Carone",
+   "nacimiento": 1942,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) cinco partidos en la Selección y ningún título en esos años: quedaba 17.º de los extremos (el usuario ya lo había bajado 2 con la jerarquía)."
+  },
+  "VERNAZZA, Santiago Julio": {
+   "nombre": "Santiago Vernazza",
+   "nacimiento": 1927,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) seis partidos en la Selección y sin listas mundiales: quedaba 11.º de los extremos, a la par de los de la lista (el usuario ya lo había bajado 3 con la jerarquía)."
+  },
+  "CERVINO, Camilo Rodolfo": {
+   "nombre": "Camilo Cervino",
+   "nacimiento": 1924,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) un partido en la Selección: con 75 y 76 en 1947 y 1948 quedaba a la par de Boyé y Loustau."
+  },
+  "RICAGNI, Eduardo": {
+   "nombre": "Eduardo Ricagni",
+   "nacimiento": 1924,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) un solo año de primer nivel (1952), sin Selección ni títulos (el usuario ya lo había bajado 5 con la jerarquía)."
+  },
+  "BENITO, Miguel Angel Alfredo": {
+   "nombre": "Miguel Ángel Benito",
+   "nacimiento": 1949,
+   "ajuste": -2,
+   "por": "(el usuario, 02/01/2027: 'Asegurate que los que no figuran en esta lista no estén desproporcionadamente sobrevalorados', por la lista de los mejores argentinos de Glavisted) sin Selección ni títulos: quedaba 24.º de los delanteros, encima de Menéndez y Ángel Clemente Rojas."
+  },
+  "MENENDEZ, Norberto": {
+   "nombre": "Norberto Menéndez",
+   "nacimiento": 1934,
+   "ajuste": 0,
+   "objetivo": {
+    "1957": 71,
+    "1958": 69,
+    "1959": 67,
+    "1960": 66,
+    "1962": 65
+   },
+   "sinFreno": true,
+   "por": "(la lista de los mejores argentinos por puesto de Glavisted que mandó el usuario, 02/01/2027; aceptado por él ese día) 12.º segundo delantero. Campeón seis veces (River 1955-1957, Boca 1962, 1964 y 1965), STR y 3.º del MVP en 1957, 14 partidos en la Selección."
+  },
+  "ROJAS, Angel Clemente": {
+   "nombre": "Ángel Clemente Rojas",
+   "nacimiento": 1943,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 69,
+    "1965": 73,
+    "1966": 67,
+    "1968": 65,
+    "1969": 71
+   },
+   "sinFreno": true,
+   "por": "(la lista de los mejores argentinos por puesto de Glavisted que mandó el usuario, 02/01/2027; aceptado por él ese día) 13.º segundo delantero. Campeón con Boca en 1964, 1965, 1969 y 1970; 2.º del MVP y N10 en 1965, FMVP en 1969."
+  },
+  "CHERRO, Roberto Eugenio": {
+   "nombre": "Roberto Cherro",
+   "nacimiento": 1912,
+   "ajuste": 0,
+   "objetivo": {
+    "1931": 73,
+    "1934": 74,
+    "1935": 74,
+    "1937": 72
+   },
+   "sinFreno": true,
+   "por": "(la lista de los mejores argentinos por puesto de Glavisted que mandó el usuario, 02/01/2027; aceptado por él ese día) 9.º centrodelantero. Campeón en 1931, 1934 y 1935, 16 partidos en la Selección (1926-1937), en la lista mundial de 1926, 1928 y 1930."
+  },
+  "BERNAO, Raúl Emilio": {
+   "nombre": "Raúl Bernao",
+   "nacimiento": 1941,
+   "ajuste": 0,
+   "objetivo": {
+    "1964": 66,
+    "1966": 68,
+    "1967": 70,
+    "1969": 68,
+    "1970": 70
+   },
+   "sinFreno": true,
+   "por": "(la lista de los mejores argentinos por puesto de Glavisted que mandó el usuario, 02/01/2027; aceptado por él ese día) 10.º extremo derecho. Campeón con Independiente en 1963 y 1967, Playmaker de 1967 y 1970, 15 partidos en la Selección (1963-1969)."
   }
  }
 }
